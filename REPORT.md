@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T21:54:15Z (paper trading, never real money)
+Updated 2026-11-28T22:09:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 363 routine calls and 9 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 4566 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 365 routine calls and 9 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 4569 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-28T21:54:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:53Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 22:09Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:54Z KarenBench (MIGRATED, $208,222 mcap, $69,058 5m vol): PASS at conviction 3, PASS: KarenBench flow is 0.92x its hourly pace, 12 minutes off a $253k spike, with no outside catalyst and 16 same-ticker copies. Blocker: flow below pace (V1, V6).  
+  CA `6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j`
 - 21:53Z KarenBench (MIGRATED, $109,659 mcap, $42,388 5m vol): PASS at conviction 3, PASS: KarenBench is 11 minutes old and sitting on its own high (0% off), with no higher low and a 17-copy same-ticker field. Chasing a launch spike (V1, V6, V17).  
   CA `4kfjiozjBVrj3emFHG2C24jDND8HSZ4iN3fSR6d5pump`
 - 21:50Z JOB (MIGRATED, $2,591,701 mcap, $2,256 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
@@ -94,24 +96,22 @@ Updated 2026-11-28T21:54:15Z (paper trading, never real money)
   CA `857vZAY67kchWkHgAz3usmVgpnYycMuHHDApNcb4pump`
 - 20:57Z BITCOINU (MIGRATED, $629,197 mcap, $5,929 5m vol): PASS at conviction 2, PASS — no printed higher low, 76% off the high, and the animal-mascot theme is dead on the radar. Clean holders don't fix a dead story (V1, V13).  
   CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
-- 20:43Z XRP1000 (MIGRATED, $128,721 mcap, $5,896 5m vol): REJECT, Top 10 hold 32.5% ex-pool (>25%) (V13)  
-  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 8, dumped 27, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 41, ran 8, dumped 28, flat 3, open 2 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
     CA `fMEwHFwbEmAWg5n5tvrVTJJR9cZnH2dTzZy3hY5pump`
   - ran: DIH up to 2.4x  
     CA `3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ`
-- too new / sniping: blocked 40, ran 2, dumped 37, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 40, ran 2, dumped 38, flat 0, open 0 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-- flow below pace: blocked 37, ran 5, dumped 26, flat 4, open 2 (saving losses: keep it)
+- flow below pace: blocked 38, ran 5, dumped 27, flat 4, open 2 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
@@ -188,16 +188,16 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now: fresh pump.fun launches with name hooks are getting spikes and dumping hard, while animal and mascot names are fading. In scan_movers, NIHATO (-96.6% 1h), tremps (-95%) and ELON (-93% 1h, $38 on 5m) show the pattern: a 0-1h-old coin spikes on a name hook, then collapses. The only coin with real flow is NELSON ($678k cap, $46.8k 5m, 54% buys, 3.5h old, +131% 1h), a person-name ticker that has survived past the launch spike, so it's the one to research first. Charm (0.2h, $15k cap, $7.6k 5m, 61% buys) is the one to watch as a launch-style name, but it sits under the $10k 5m floor. Baboon Smirk, offer cat, DogWifJob and BRUH are animal or mascot names with 5m volume under $350 each, so that theme is dead. The crawler's Bagwork, ISLAND and ELON-at-cap claims don't match scan_movers, so I'm discarding them. Trump headlines are loud, but no Trump coin is moving, so the news isn't the trade. Research NELSON first, with its stop at the level where the thesis breaks. Holder, dev and bundle checks still run before any entry.
+Trencher read: the trenches are active, not quiet. Two themes are carrying volume and one is fading. (1) Karen complaint-meme cluster: KarenBench (pumpswap, $99k cap, $44.7k 5m, 60% buys) and a second KarenBench on pump.fun ($11k cap, $22k 5m, 57% buys), plus Karen Language Model, which is already -97% at $1.4k. The first spike is what the trenches sell into (V1, V5). (2) Name-mashup/brand hooks are the strongest flow: Jiff Pom (JIFFPOM, $267k cap, $93.6k 5m, 86% buys) is up 591% in an hour and only 18 minutes old, so it's a late-spike chase unless it holds. Animal and mascot names are fading (offer cat, Baboon Smirk, DogWifJob, BRUH all under $2.4k 5m), and most sub-2h coins are spiking then dumping. Setups to research, not buy: the pump.fun KarenBench at $11k cap is the earlier version of a ticker that already sits as a $99k pumpswap copy, so first prove which one is the original and not a vamp (V1, V3); JIFFPOM only if it reclaims its spike low with buys holding above half. Holder, dev and bundle checks run on each before any entry. Discarded: crawler claims not in scan_movers (NELSON, Charm at $15k/$7.6k where scan_movers shows $36.5k/$1.1k, Bagwork, ISLAND); the Trump headlines are not a trade because no Trump coin is moving. No hack-named coins appear in the movers, so none are named as setups.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- KarenBench: $903,538 1h vol, $195,376 mcap, +315% 1h  
+  CA `6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j`
 - KarenBench: $380,307 1h vol, $99,151 mcap, +91% 1h  
   CA `4kfjiozjBVrj3emFHG2C24jDND8HSZ4iN3fSR6d5pump`
 - JIFFPOM: $366,249 1h vol, $267,118 mcap, +591% 1h  
   CA `2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump`
-- KLM: $190,455 1h vol, $1,409 mcap, -97% 1h  
-  CA `857vZAY67kchWkHgAz3usmVgpnYycMuHHDApNcb4pump`
 - BITCOINU: $105,265 1h vol, $325,690 mcap, -51% 1h  
   CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
-- KarenBench: $75,348 1h vol, $11,334 mcap, +55% 1h  
+- KarenBench: $87,972 1h vol, $3,212 mcap, -56% 1h  
   CA `9KUZJLWYKmRHpt48auVswqHgscCKmQDhwXBJEFGwpump`
