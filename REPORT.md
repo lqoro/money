@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T20:07:43Z (paper trading, never real money)
+Updated 2026-11-28T20:22:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 365 routine calls and 9 plan-limit hits in 48h
-- Watch log: 82 coins being followed, 4540 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 80 coins being followed, 4543 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-28T20:07:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:06Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 20:22Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:12Z BITCOINU (MIGRATED, $617,033 mcap, $5,848 5m vol): PASS at conviction 3, PASS: Bitcoin Inu, lower highs and a bottom buy with no catalyst on a dead animal-mascot story. Blocker: "no higher low" plus "bottom buy, no catalyst" (V1, V6, V13).  
+  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
 - 20:05Z tremps (MIGRATED, $85,209 mcap, $9,959 5m vol): PASS at conviction 2, PASS: 12 minutes old, 3.5% off a peak it printed after a +37% five-minute candle, and one of 26 copies of the ticker. Chasing a spike with no structure (V1, V6, V13).  
   CA `9VkYJFkYxh8fgf7y9yA4jZ4y9WTYXTRHyzhJGmySpump`
 - 19:58Z offer (MIGRATED, $48,045 mcap, $5,286 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-11-28T20:07:43Z (paper trading, never real money)
   CA `CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump`
 - 19:38Z ELON (MIGRATED, $47,345 mcap, $26,185 5m vol): PASS at conviction 3, PASS, blocker "too new": 2-minute-old copy at 0% off its high with no higher low, and top 10 at 23.6%. Farm until proven otherwise (V1, V6, V13).  
   CA `DN9tppvvTFWHRdAHCmRPE7mUhQqV2i7snjVQt9Rkpump`
-- 19:30Z Bagwork (FINAL_STRETCH, $17,471 mcap, $33,563 5m vol): PASS at conviction 2, PASS: Bagwork is a 3-minute-old pump.fun copy with a +746% 5m spike, zero radar buzz and a 1-day-old site that doesn't show its own CA. Blocked by chasing spike, too new, no higher low. (V1, V6, V13)  
-  CA `6RYvBPsLQt8Jos6mmPbBeFx692yq5pPfSoJmHTBtpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -118,21 +118,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-- near the high / chasing: blocked 33, ran 7, dumped 23, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 7, dumped 24, flat 2, open 0 (saving losses: keep it)
   - ran: urcoin up to 1.71x  
     CA `25m4Lkct8nsYyqAMeE8rvjM3y5Zrrax46TLqNJjbpump`
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
     CA `6PFm828RKNJqKvjXQz82hhGvGNWFXZcBHNCF4U7spump`
-- falling knife (code): blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
-  - ran: Split up to 1.54x  
-    CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
-- falling knife / no higher low: blocked 16, ran 2, dumped 11, flat 3, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 17, ran 2, dumped 11, flat 3, open 1 (saving losses: keep it)
   - ran: Hoppy up to 1.76x  
     CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
+- falling knife (code): blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
+  - ran: Split up to 1.54x  
+    CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
 - bundles over the line: blocked 14, ran 3, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: Dragon up to 1.55x  
     CA `cg3HaDWhAKFfj9aq79TWUBgmxfs4G7byQ7feaxnpump`
@@ -195,11 +195,11 @@ The tape isn't quiet, it's young. The only movers clearing the $10k 5-minute flo
 ## Moving most in its scans, last 30 min (1h volume)
 - nelson: $318,375 1h vol, $305,915 mcap, +100% 1h  
   CA `ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump`
-- NIHATO: $318,140 1h vol, $63,928 mcap, +117% 1h  
-  CA `4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump`
-- nelson: $166,486 1h vol, $1,337 mcap, -96% 1h  
-  CA `GsL7U8YEcFJE2NrQ5mAALjuUm3giPk71WraLAuBCpump`
-- ZK6900: $158,443 1h vol, $1,732 mcap, -98% 1h  
+- tremps: $112,321 1h vol, $85,209 mcap, +187% 1h  
+  CA `9VkYJFkYxh8fgf7y9yA4jZ4y9WTYXTRHyzhJGmySpump`
+- Bagwork: $88,495 1h vol, $2,538 mcap, +23% 1h  
+  CA `6RYvBPsLQt8Jos6mmPbBeFx692yq5pPfSoJmHTBtpump`
+- ZK6900: $78,129 1h vol, $1,800 mcap, -98% 1h  
   CA `CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump`
-- STEADY: $121,043 1h vol, $370,525 mcap, +115% 1h  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
+- BITCOINU: $55,413 1h vol, $617,033 mcap, -9% 1h  
+  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
