@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T18:06:21Z (paper trading, never real money)
+Updated 2026-11-28T18:21:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 358 routine calls and 9 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 4523 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 361 routine calls and 9 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 4525 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-28T18:06:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:06Z: 11 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 18:20Z: 5 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:17Z Kohler (FINAL_STRETCH, $17,553 mcap, $2,675 5m vol): PASS at conviction 2, PASS: flow at 0.34x pace on a 1h-old pump.fun launch with 5 same-name copies and top 10 at 24%. Blocker: flow below pace. Fading spike, not a trade (V1, V6, V13).  
+  CA `GMat1LbX2USa4vWSXBMSLPyD5JrY6KJuj4rybLQEpump`
+- 18:14Z ZK6900 (MIGRATED, $43,011 mcap, $55,368 5m vol): PASS at conviction 3, PASS: 7-minute-old copy in a 7-coin ZK6900 field, 5m volume at 8.8x its hourly pace, no printed higher low and no catalyst. Wait for a base. (V1, V6, V13)  
+  CA `CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump`
+- 18:12Z STEADY (DIP, $146,529 mcap, $2,527 5m vol): PASS at conviction 2, PASS: no catalyst, theme pace 0.25x, top 10 at 21.8%. Dead story dip, not a bottom. (V1, V6, V13)  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
+- 18:11Z CLAUDIO (MIGRATED, $81,655 mcap, $15,858 5m vol): PASS at conviction 3, PASS: target too close. CLAUDIO is 13 minutes old, its first resistance is only 1.14x away, and entry sits about 25% above its only printed higher low. Crowded 25-copy ticker. (V1, V6, V13)  
+  CA `AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump`
 - 18:01Z TIMMY (MIGRATED, $141,088 mcap, $1,913 5m vol): REJECT, 5m volume $1,913 is dead (<$2,000) (V1)  
   CA `6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump`
 - 17:54Z BITCOINU (DIP, $898,697 mcap, $8,093 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.31x the hour's pace, under 0.6x)  
@@ -88,14 +96,6 @@ Updated 2026-11-28T18:06:21Z (paper trading, never real money)
   CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
 - 17:34Z hacked (DIP, $36,826 mcap, $71 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 17:31Z Kohler (no setup, $14,289 mcap, $11,359 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `GMat1LbX2USa4vWSXBMSLPyD5JrY6KJuj4rybLQEpump`
-- 17:16Z TIMMY (MIGRATED, $229,353 mcap, $237,207 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump`
-- 17:15Z STEADY (DIP, $134,958 mcap, $1,994 5m vol): REJECT, 5m volume $1,994 is dead (<$2,000) (V1)  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 17:10Z Fireball (MIGRATED, $335,098 mcap, $2,851 5m vol): PASS at conviction 3, PASS: 72% off the high with no catalyst, theme pace 0.6x, and the site doesn't show this CA. Burned-out copy field, not a bottom (V1, V3, V6, V13).  
-  CA `B9wbjDJ4FbHMsZmoXAkJSTAwuePaJUKbySvnK5zApump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
     CA `fMEwHFwbEmAWg5n5tvrVTJJR9cZnH2dTzZy3hY5pump`
-- flow below pace: blocked 38, ran 5, dumped 26, flat 4, open 3 (saving losses: keep it)
+- flow below pace: blocked 39, ran 5, dumped 27, flat 4, open 3 (saving losses: keep it)
   - ran: Hoppy up to 1.76x  
     CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
-- too new / sniping: blocked 34, ran 2, dumped 32, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 2, dumped 32, flat 0, open 1 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
@@ -135,24 +135,24 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `At5hmwDn4YgPDoic1UN7zMdTtCoiXJsMhnKaoazEpump`
   - ran: USD1 up to 1.55x  
     CA `8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump`
-- falling knife / no higher low: blocked 15, ran 2, dumped 9, flat 3, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 16, ran 3, dumped 9, flat 3, open 1 (saving losses: keep it)
   - ran: Hoppy up to 1.76x  
     CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- other: blocked 14, ran 3, dumped 10, flat 1, open 0 (saving losses: keep it)
+  - ran: ZK6900 up to 1.73x  
+    CA `CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump`
+- other: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: Christmas up to 1.89x  
     CA `5hkBYuFQDpAAqemCiVqXCuU6Ya5dqKhtRobzJsg6pump`
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
-  - ran: Kohler up to 1.61x  
-    CA `GMat1LbX2USa4vWSXBMSLPyD5JrY6KJuj4rybLQEpump`
 - RugCheck danger: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: Snowball up to 1.56x  
     CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
   - ran: Bedlington up to 1.61x  
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
-- dev share over 1%: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: Fug up to 1.58x  
     CA `7mSf4uWLkgdkqBfSoxniv5aZ1sDCXCiquJNcisjXpump`
 
@@ -197,11 +197,11 @@ The meta is thin: the tape is mostly quiet, and the coins moving are fresh pump.
 ## Moving most in its scans, last 30 min (1h volume)
 - TIMMY: $431,958 1h vol, $143,681 mcap, +210% 1h  
   CA `6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump`
-- BRUH: $398,808 1h vol, $12,166,605 mcap, +2% 1h  
+- BRUH: $400,371 1h vol, $11,928,977 mcap, +5% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - BITCOINU: $277,797 1h vol, $905,935 mcap, -55% 1h  
   CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
-- P=NP: $207,651 1h vol, $31,200 mcap, -60% 1h  
-  CA `CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump`
-- ATTN: $39,478 1h vol, $13,492 mcap, -77% 1h  
-  CA `D93retv2ARUMciip7EA4rUWtu653QhjQKCkni1FPpump`
+- CLAUDIO: $124,567 1h vol, $82,943 mcap, +180% 1h  
+  CA `AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump`
+- Kohler: $98,393 1h vol, $17,669 mcap, +188% 1h  
+  CA `GMat1LbX2USa4vWSXBMSLPyD5JrY6KJuj4rybLQEpump`
