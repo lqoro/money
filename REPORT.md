@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T15:50:36Z (paper trading, never real money)
+Updated 2026-11-28T16:05:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 364 routine calls and 9 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 4501 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 363 routine calls and 9 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 4503 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-28T15:50:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:49Z: 8 coins, 8 with pairs, 1 passed the market filters, 1 researched
+- 16:05Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:01Z Zhaki (DIP, $135,273 mcap, $2,204 5m vol): REJECT, Dev holds 4.2% (>1%) (V13, V17)  
+  CA `2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump`
+- 15:55Z TIMMY (MIGRATED, $79,791 mcap, $13,733 5m vol): PASS at conviction 3, PASS — TIMMY is the leader of a 26-copy "timmy" vamp field, but its 5m flow is 0.93x its hourly pace, the theme is at 0.73x, there is no catalyst, and there is no printed higher low. Blocker: "flow below pace" plus "no breakout" (V1, V3, V6).  
+  CA `B6JwxRFd5Nomou9v2CELN3rjgwVxCzoAZbZqLHszpump`
 - 15:50Z BRUH (MIGRATED, $9,391,531 mcap, $13,482 5m vol): PASS at conviction 3, PASS, big cap, no room, flow below pace. BRUH is a $9.4M copy-meta coin with 5m flow at 0.42x its hourly pace. It's a farm-shaped chart, not a breakout. (V1, V6, V13)  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 15:44Z STEADY (DIP, $124,150 mcap, $8,179 5m vol): PASS at conviction 4, PASS — STEADY is a DIP with clean holders and no story behind it: the theme is its own launchpad's name, nothing on the radar names it, and the entry is about 47% above its printed higher low. Blocker: "dead story" plus "mid-range". (V1, V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-11-28T15:50:36Z (paper trading, never real money)
   CA `HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump`
 - 15:23Z GROKSIE (MIGRATED, $56,553 mcap, $7,740 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
   CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
-- 15:19Z John (MIGRATED, $35,016 mcap, $2,362 5m vol): PASS at conviction 3, PASS: flow at 0.14x pace, no higher low, 15-copy vamp field, no catalyst. Blocker: flow below pace. (V1, V6)  
-  CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
-- 15:15Z Zhaki (DIP, $151,572 mcap, $2,449 5m vol): REJECT, Dev holds 4.2% (>1%) (V13, V17)  
-  CA `2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7sxuap7Q4uoAJFBW3ensq6QTa2KwgGosfFwoeXtJpump`
   - ran: SUNDANCE up to 1.71x  
     CA `F7dG1t56z9oJpyM3eVs4PgTUDgU2KHcCumABWUxpump`
-- flow below pace: blocked 38, ran 4, dumped 25, flat 4, open 5 (saving losses: keep it)
+- flow below pace: blocked 39, ran 5, dumped 25, flat 4, open 5 (saving losses: keep it)
   - ran: Hoppy up to 1.76x  
     CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
   - ran: SpaceXCoin up to 1.52x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-- near the high / chasing: blocked 35, ran 7, dumped 24, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 7, dumped 25, flat 2, open 1 (saving losses: keep it)
   - ran: urcoin up to 1.71x  
     CA `25m4Lkct8nsYyqAMeE8rvjM3y5Zrrax46TLqNJjbpump`
   - ran: Meme up to 2.06x  
@@ -145,7 +145,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5hkBYuFQDpAAqemCiVqXCuU6Ya5dqKhtRobzJsg6pump`
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
-- RugCheck danger: blocked 10, ran 2, dumped 7, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: Snowball up to 1.56x  
     CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
   - ran: Bedlington up to 1.61x  
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 The trenches are trading small, fresh pump.fun/pumpswap launches, not the Trump dinner story. Rising: a seasonal Santa theme (SANTA, 0h old, $13.9k cap, $33k 5m, 61% buys, +262% 1h), an art theme (Artcoin, pumpswap, $181k cap, $23.6k 5m, 60% buys, +531% 1h) and Groksie, a Grok-named coin ($56k cap, $9.2k 5m, 55% buys, +68% 1h, just under the $10k bar). Fading: animal mascots (Frankenhamster -70% 1h on $23 of 5m volume, Baboon Smirk -10%) and joke tickers (Mona Lisa -87%, 2027 -84%), and no Trump coin is in the movers. Setups to research, none a buy yet: Artcoin as a MIGRATED probe (clears the $30k cap and $10k 5m bars; its 5m volume is about 13% of cap, so the crawler's "volume above cap" bot flag doesn't hold on scan_movers numbers). Conviction 4 means PASS until holder, dev and bundle checks come back clean. SANTA is a 0h new-pair chase I won't touch; Groksie only gets interesting if 5m volume clears $10k with buyers holding. The crawler's per-coin figures conflict with scan_movers (John Stockman shows -50% 1h at $37.7k, not +258%; Artcoin's cap is $181k, not $50.6k), so I'm using scan_movers numbers only. A Christmas seasonal meta four weeks out is early, which is when V5 says to look.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Artcoin: $628,917 1h vol, $180,595 mcap, +531% 1h  
-  CA `HnRPNwcYZFhsuRg5ChqdBEUR7DLx1XrGXdYkuSBqpump`
+- Bedlington: $624,359 1h vol, $2,550 mcap, -99% 1h  
+  CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
 - BRUH: $386,682 1h vol, $9,391,531 mcap, +23% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- Mona: $167,269 1h vol, $9,357 mcap, -87% 1h  
-  CA `pCH6bfSwqFimDVtnYe59otToqHP1TTyhWwzfC4pYMRa`
-- GROKSIE: $102,881 1h vol, $56,117 mcap, +68% 1h  
-  CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
-- 2027: $89,085 1h vol, $4,303 mcap, -84% 1h  
-  CA `2rNXHv3NmzbvD3TSixKtSgY47yDNUGXA5wnvdY6jpump`
+- TIMMY: $177,995 1h vol, $77,710 mcap, +162% 1h  
+  CA `B6JwxRFd5Nomou9v2CELN3rjgwVxCzoAZbZqLHszpump`
+- nothing: $91,715 1h vol, $1,400 mcap, -98% 1h  
+  CA `q9VM1LRTCB7P7TNLRKyZJUPtdoH3e9FRuVFyY9Xpump`
+- SANTA: $88,376 1h vol, $6,538 mcap, +70% 1h  
+  CA `santCwrMkr8b8Zaqy41bKpYkX5CSfXSAK8ACz42r32f`
