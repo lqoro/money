@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T23:40:11Z (paper trading, never real money)
+Updated 2026-11-28T23:55:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 370 routine calls and 9 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 4589 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 369 routine calls and 9 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 4592 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-28T23:40:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:39Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 23:54Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:46Z FIX6900 (FINAL_STRETCH, $23,216 mcap, $54,608 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
+  CA `A8MyYW6diXrmg6mBmrX76dAqe8s194utgiAwww8Bpump`
+- 23:42Z XRP1000 (DIP, $67,907 mcap, $6,409 5m vol): REJECT, Top 10 hold 28.5% ex-pool (>25%) (V13)  
+  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 - 23:37Z ROCKET (DIP, $442,827 mcap, $6,060 5m vol): PASS at conviction 2, PASS — bottom buy with no narrative on the radar, 14 same-ticker copies, and this CA isn't on the team's own site. Blocker: "no narrative". (V1, V3, V6)  
   CA `6C9r2gzu8Pr54hTevHo3x5gSj9JqtpApj7obJnrtpump`
 - 23:33Z SIS (MIGRATED, $387,872 mcap, $73,596 5m vol): PASS at conviction 3, PASS: chasing spike, target too close. Up 377% in 5m, first resistance 1.14x away, no printed higher low, no socials. Let it come back and show a base (V1, V6).  
@@ -92,10 +96,6 @@ Updated 2026-11-28T23:40:11Z (paper trading, never real money)
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - 23:15Z alidade (no setup, $13,319 mcap, $18,266 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
-- 23:14Z BITCOINU (MIGRATED, $281,482 mcap, $2,558 5m vol): PASS at conviction 3, PASS. Bitcoin Inu is 89% off a $2.64M peak with $2.5k of 5m flow, no catalyst and 21 copies of the ticker. That's a bottom buy with nothing under it (V1, V6, V13).  
-  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
-- 23:14Z Deg (MIGRATED, $39,682 mcap, $33,204 5m vol): PASS at conviction 2, PASS. 18 copies of "deg" in the field, and this one isn't the leader (DEG is). Too new, 5m spike at 3.4x pace, no higher low printed. Copy pile (V1, V3).  
-  CA `28JEYp237tJEK1EbJsKapBEWJ7CVy9VDEWqwH1bapump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -104,14 +104,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-- flow below pace: blocked 39, ran 5, dumped 26, flat 5, open 3 (saving losses: keep it)
+- flow below pace: blocked 39, ran 5, dumped 28, flat 5, open 1 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- top 10 over 25%: blocked 36, ran 9, dumped 25, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 36, ran 9, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
@@ -128,13 +128,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: Split up to 1.54x  
     CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
-- other: blocked 16, ran 3, dumped 11, flat 1, open 1 (saving losses: keep it)
+- other: blocked 16, ran 4, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Christmas up to 1.89x  
     CA `5hkBYuFQDpAAqemCiVqXCuU6Ya5dqKhtRobzJsg6pump`
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
-  - ran: QUANT up to 2.45x  
-    CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
+  - ran: alidade up to 1.69x  
+    CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
 - falling knife / no higher low: blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
@@ -145,7 +145,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `At5hmwDn4YgPDoic1UN7zMdTtCoiXJsMhnKaoazEpump`
   - ran: USD1 up to 1.55x  
     CA `8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump`
-- thin 5m volume: blocked 8, ran 2, dumped 4, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 2, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: Vicewire up to 1.81x  
     CA `viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6`
   - ran: offer up to 1.85x  
@@ -203,5 +203,5 @@ The movers aren't quiet, but the volume sits in one theme: a KarenBench name clu
   CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
 - KarenBench: $232,759 1h vol, $31,400 mcap, -81% 1h  
   CA `6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j`
-- Deg: $122,050 1h vol, $45,181 mcap, +57% 1h  
-  CA `28JEYp237tJEK1EbJsKapBEWJ7CVy9VDEWqwH1bapump`
+- NWO: $87,854 1h vol, $79,820 mcap, +107% 1h  
+  CA `fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump`
