@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T19:21:44Z (paper trading, never real money)
+Updated 2026-11-28T19:36:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 360 routine calls and 9 plan-limit hits in 48h
-- Watch log: 79 coins being followed, 4532 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 77 coins being followed, 4536 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-28T19:21:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:20Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 19:35Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:30Z Bagwork (FINAL_STRETCH, $17,471 mcap, $33,563 5m vol): PASS at conviction 2, PASS: Bagwork is a 3-minute-old pump.fun copy with a +746% 5m spike, zero radar buzz and a 1-day-old site that doesn't show its own CA. Blocked by chasing spike, too new, no higher low. (V1, V6, V13)  
+  CA `6RYvBPsLQt8Jos6mmPbBeFx692yq5pPfSoJmHTBtpump`
+- 19:26Z BITCOINU (MIGRATED, $711,408 mcap, $4,794 5m vol): PASS at conviction 3, PASS: a bottom buy 73% off a $2.6M blow-off, on an inu meta that's fading, with no catalyst. Clean holders don't fix that. (V1, V6, V13)  
+  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
 - 19:18Z BUZZ (FINAL_STRETCH, $19,406 mcap, $40,350 5m vol): PASS at conviction 3, PASS — up 155% on the last 5m at 11x the hourly pace, inside a 14-copy vamp field with four bigger same-ticker tokens. That's a spike, not a pullback. Wait for the retrace and a printed higher low (V1, V6).  
   CA `C6pZVzryX2ryJjBewypsw9dbdmAMJeTLFqDE5HwApump`
 - 19:16Z nelson (MIGRATED, $69,336 mcap, $35,538 5m vol): PASS at conviction 3, PASS: chasing spike, and not the NELSON leader. This is a 12-minute-old copy at $69k, 9% off its $76k peak, with 5m flow at 3.8x pace and no printed higher low. Blockers: "chasing spike", "too new", "no higher low" (V1, V6, V13).  
@@ -92,14 +96,10 @@ Updated 2026-11-28T19:21:44Z (paper trading, never real money)
   CA `CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump`
 - 18:57Z STEADY (MIGRATED, $226,823 mcap, $7,190 5m vol): PASS at conviction 3, PASS: chasing spike, no catalyst, sellers leading. A 27% 5m pop on a 38% pullback with no live story is a bounce, not a bottom. (V1, V6)  
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 18:56Z JOB (MIGRATED, $2,608,537 mcap, $8,957 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
-  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
-- 18:48Z TIMMY (DIP, $137,918 mcap, $2,999 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
-  CA `6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 7, dumped 33, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 43, ran 7, dumped 32, flat 3, open 1 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
-- too new / sniping: blocked 36, ran 2, dumped 32, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 2, dumped 33, flat 0, open 2 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `At5hmwDn4YgPDoic1UN7zMdTtCoiXJsMhnKaoazEpump`
   - ran: USD1 up to 1.55x  
     CA `8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump`
-- other: blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
+- other: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Christmas up to 1.89x  
     CA `5hkBYuFQDpAAqemCiVqXCuU6Ya5dqKhtRobzJsg6pump`
   - ran: Bagwork up to 1.81x  
@@ -201,13 +201,13 @@ Setups to research, not buy: PAIRLESS and SLAB Drop clear the $10k 5m floor, but
 Sizing note: I'm using scan_movers only, since the crawler's numbers disagree with it on several coins.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZK6900: $491,357 1h vol, $103,871 mcap, +248% 1h  
-  CA `CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump`
 - nelson: $261,538 1h vol, $173,086 mcap, +167% 1h  
   CA `ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump`
-- BRUH: $197,816 1h vol, $13,061,767 mcap, +1% 1h  
+- BRUH: $139,759 1h vol, $13,142,952 mcap, -1% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- PAIRLESS: $137,851 1h vol, $3,784 mcap, -1% 1h  
+- PAIRLESS: $138,047 1h vol, $3,295 mcap, -14% 1h  
   CA `J1Fcxcd7zC272nDxLtD5Ta5iFAM2dDhXaA8GFFFzqzyD`
 - nelson: $111,275 1h vol, $69,336 mcap, +133% 1h  
   CA `GsL7U8YEcFJE2NrQ5mAALjuUm3giPk71WraLAuBCpump`
+- OBAMA: $109,751 1h vol, $39,514 mcap, +29% 1h  
+  CA `3v8fWxnfyeFQSNW5sxfRwbXfCw3773UuKSoNBpTfpump`
