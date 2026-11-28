@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T16:50:50Z (paper trading, never real money)
+Updated 2026-11-28T17:05:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 366 routine calls and 9 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 4513 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 364 routine calls and 9 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 4516 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-28T16:50:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:49Z: 6 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 17:05Z: 6 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:03Z JOB (MIGRATED, $2,730,399 mcap, $3,633 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
+  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
 - 16:47Z MoonGirl (MIGRATED, $121,973 mcap, $2,506 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
   CA `F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump`
 - 16:47Z Zhaki (MIGRATED, $104,455 mcap, $3,953 5m vol): REJECT, Dev holds 4.5% (>1%) (V13, V17)  
@@ -94,26 +96,24 @@ Updated 2026-11-28T16:50:50Z (paper trading, never real money)
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 16:30Z STEADY (DIP, $114,513 mcap, $4,130 5m vol): PASS at conviction 3, PASS: no catalyst, no printed higher low, and a 69% dip on a platform token nobody is talking about. Blocker "dead story". (V1, V6, V13)  
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 16:27Z Cooke (FINAL_STRETCH, $16,482 mcap, $12,679 5m vol): REJECT, Dev holds 5.8% (>1%) (V13, V17)  
-  CA `GfCYBjm53ccUbyyDUqWTQc2idTsjM1EQCPPYUiR3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 10, dumped 33, flat 3, open 1 (saving losses: keep it)
-  - ran: MSTR up to 1.69x  
-    CA `57sCZ82FwS5Dfs7FN9nshtU5Mkb3w1dqhmPUuCPvpump`
-  - ran: Kuro up to 2.05x  
-    CA `7sxuap7Q4uoAJFBW3ensq6QTa2KwgGosfFwoeXtJpump`
+- top 10 over 25%: blocked 45, ran 8, dumped 33, flat 3, open 1 (saving losses: keep it)
   - ran: SUNDANCE up to 1.71x  
     CA `F7dG1t56z9oJpyM3eVs4PgTUDgU2KHcCumABWUxpump`
-- flow below pace: blocked 38, ran 5, dumped 25, flat 4, open 4 (saving losses: keep it)
+  - ran: PENGUIN up to 1.59x  
+    CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
+  - ran: Simyo up to 2.72x  
+    CA `fMEwHFwbEmAWg5n5tvrVTJJR9cZnH2dTzZy3hY5pump`
+- flow below pace: blocked 38, ran 5, dumped 26, flat 4, open 3 (saving losses: keep it)
   - ran: Hoppy up to 1.76x  
     CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
-- too new / sniping: blocked 37, ran 3, dumped 33, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 3, dumped 33, flat 0, open 0 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
@@ -134,10 +134,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `At5hmwDn4YgPDoic1UN7zMdTtCoiXJsMhnKaoazEpump`
   - ran: USD1 up to 1.55x  
     CA `8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump`
-- falling knife (code): blocked 17, ran 1, dumped 15, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: Split up to 1.54x  
     CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
-- falling knife / no higher low: blocked 16, ran 2, dumped 9, flat 3, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 16, ran 2, dumped 10, flat 3, open 1 (saving losses: keep it)
   - ran: Hoppy up to 1.76x  
     CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
   - ran: SPSC up to 1.58x  
@@ -152,7 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FVBzzG4ZcAgxSLW1rWjNC9EH9CgEgz1A4puNYexMpump`
   - ran: Fug up to 1.58x  
     CA `7mSf4uWLkgdkqBfSoxniv5aZ1sDCXCiquJNcisjXpump`
-- RugCheck danger: blocked 9, ran 2, dumped 5, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: Snowball up to 1.56x  
     CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
   - ran: Bedlington up to 1.61x  
@@ -199,11 +199,11 @@ The trenches are trading fresh pump.fun launches and Inu-style dog mascots right
 ## Moving most in its scans, last 30 min (1h volume)
 - TIMMY: $403,772 1h vol, $85,209 mcap, +20% 1h  
   CA `B6JwxRFd5Nomou9v2CELN3rjgwVxCzoAZbZqLHszpump`
-- BRUH: $342,455 1h vol, $10,285,994 mcap, +14% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - RI: $209,976 1h vol, $44,500 mcap, +98% 1h  
   CA `FvNopjpk7upJ4GghufMrJJ7W8aaH2tdoEozDZtUbiYKD`
-- BITCOINU: $94,762 1h vol, $1,034,974 mcap, -7% 1h  
-  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
 - P=NP: $92,185 1h vol, $23,217 mcap, +152% 1h  
   CA `CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump`
+- JOB: $62,680 1h vol, $2,730,399 mcap, +31% 1h  
+  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
+- atf: $46,336 1h vol, $2,101 mcap, +5% 1h  
+  CA `FDubarsoPNtdArUFcoMEhhfcZT2Ahepzs3ggwgnGpump`
