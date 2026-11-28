@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T18:21:26Z (paper trading, never real money)
+Updated 2026-11-28T18:36:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 361 routine calls and 9 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 4525 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 359 routine calls and 9 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 4527 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-28T18:21:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:20Z: 5 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 18:36Z: 8 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:35Z NELSON (FINAL_STRETCH, $14,536 mcap, $10,745 5m vol): PASS at conviction 2, PASS: one of 17 "nelson" copies, no socials, no holder data, and the theme is trading at 0.13x its hourly pace. The 5m volume is almost three-quarters of a $14.5k cap, which looks like a wash (V6, V13).  
+  CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
+- 18:21Z CBUCKS (MIGRATED, $7,006,712 mcap, $7,346 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 18:17Z Kohler (FINAL_STRETCH, $17,553 mcap, $2,675 5m vol): PASS at conviction 2, PASS: flow at 0.34x pace on a 1h-old pump.fun launch with 5 same-name copies and top 10 at 24%. Blocker: flow below pace. Fading spike, not a trade (V1, V6, V13).  
   CA `GMat1LbX2USa4vWSXBMSLPyD5JrY6KJuj4rybLQEpump`
 - 18:14Z ZK6900 (MIGRATED, $43,011 mcap, $55,368 5m vol): PASS at conviction 3, PASS: 7-minute-old copy in a 7-coin ZK6900 field, 5m volume at 8.8x its hourly pace, no printed higher low and no catalyst. Wait for a base. (V1, V6, V13)  
@@ -92,21 +96,17 @@ Updated 2026-11-28T18:21:26Z (paper trading, never real money)
   CA `9mzd8ozjxXu9ApNoQaSbAXWcRJB7rGpaD9LLMdo5Pn2c`
 - 17:50Z P=NP (MIGRATED, $31,200 mcap, $2,384 5m vol): PASS at conviction 2, PASS: flow below pace (0.14x hourly) on a 71.5% drawdown with no catalyst and no printed higher low. The crowd left the proofofmath theme. (V1, V6)  
   CA `CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump`
-- 17:49Z JOB (MIGRATED, $2,673,697 mcap, $2,251 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
-  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
-- 17:34Z hacked (DIP, $36,826 mcap, $71 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 8, dumped 32, flat 4, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 8, dumped 32, flat 3, open 1 (saving losses: keep it)
   - ran: SUNDANCE up to 1.71x  
     CA `F7dG1t56z9oJpyM3eVs4PgTUDgU2KHcCumABWUxpump`
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
     CA `fMEwHFwbEmAWg5n5tvrVTJJR9cZnH2dTzZy3hY5pump`
-- flow below pace: blocked 39, ran 5, dumped 27, flat 4, open 3 (saving losses: keep it)
+- flow below pace: blocked 39, ran 5, dumped 26, flat 4, open 4 (saving losses: keep it)
   - ran: Hoppy up to 1.76x  
     CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
   - ran: SpaceXCoin up to 1.52x  
@@ -118,14 +118,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-- near the high / chasing: blocked 33, ran 7, dumped 23, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 7, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: urcoin up to 1.71x  
     CA `25m4Lkct8nsYyqAMeE8rvjM3y5Zrrax46TLqNJjbpump`
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
     CA `6PFm828RKNJqKvjXQz82hhGvGNWFXZcBHNCF4U7spump`
-- falling knife (code): blocked 18, ran 1, dumped 16, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 1, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: Split up to 1.54x  
     CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
 - bundles over the line: blocked 16, ran 3, dumped 10, flat 2, open 1 (saving losses: keep it)
@@ -152,7 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
   - ran: Bedlington up to 1.61x  
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
-- dev share over 1%: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: Fug up to 1.58x  
     CA `7mSf4uWLkgdkqBfSoxniv5aZ1sDCXCiquJNcisjXpump`
 
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 The meta is thin: the tape is mostly quiet, and the coins moving are fresh pump.fun launches with no story behind them. Only two coins are doing real 5m volume: BRUH ($40k on a $13.9M cap, 517h old, 61% buys, +28% 1h) and Kohler ($11.7k 5m on a $15.8k cap, 0.3h old, 55% buys, +606% 1h). Themes: fresh meme-name launches (Kohler, P=NP, XmasCooke) where the spike is the whole story; Inu/animal mascots fading (Raydium Inu -68% 1h, Baboon Smirk 85% buys on only $625 of 5m volume); and Christmas, early and thin (XmasCooke $1.3k 5m, $SENDMAS 217h old at 20% buys). Fading or dead: TIMMY -98%, ATTN -89%, MemeFirm 0 buys, RESPAWN 6% buys, and no Trump coin is on the tape, so the dinner news isn't the trade. Setup to research only: Kohler clears the $10k 5m floor, but its 5m volume nearly equals its cap, the wash pattern (V13), so at most a probe after holder, dev and bundle checks, with a -30% stop and initials at 2x; BRUH fails recon (over the $11M cap, past the 12h age limit). Heads up: the crawler's numbers don't match scan_movers (P=NP shows $2k 5m not $92k, ATTN $151 not $42k, Raydium Inu is an $11.5k cap at -68%, and Bitcoin Inu, Bedlington and El Gato aren't on the tape), so I'm using scan_movers only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TIMMY: $431,958 1h vol, $143,681 mcap, +210% 1h  
-  CA `6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump`
-- BRUH: $400,371 1h vol, $11,928,977 mcap, +5% 1h  
+- BRUH: $420,002 1h vol, $12,415,601 mcap, -8% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- BITCOINU: $277,797 1h vol, $905,935 mcap, -55% 1h  
-  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
+- NELSON: $130,368 1h vol, $14,536 mcap, +452% 1h  
+  CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
 - CLAUDIO: $124,567 1h vol, $82,943 mcap, +180% 1h  
   CA `AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump`
 - Kohler: $98,393 1h vol, $17,669 mcap, +188% 1h  
   CA `GMat1LbX2USa4vWSXBMSLPyD5JrY6KJuj4rybLQEpump`
+- ZK6900: $75,232 1h vol, $43,011 mcap, +44% 1h  
+  CA `CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump`
