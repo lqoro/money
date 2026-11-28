@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T22:09:27Z (paper trading, never real money)
+Updated 2026-11-28T22:24:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 365 routine calls and 9 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 4569 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 366 routine calls and 9 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 4572 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-28T22:09:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:09Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 22:23Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:19Z STEADY (DIP, $227,855 mcap, $2,553 5m vol): PASS at conviction 2, PASS: STEADY is a DIP with no printed higher low, the price already under its hourly low, and the theme is too thin to be a bottom buy. Blocker "no higher low" (V1, V6).  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
+- 22:18Z KarenBench (MIGRATED, $41,988 mcap, $4,601 5m vol): PASS at conviction 2, PASS: chasing a spike on a split crowd. $4.6k 5m at 0.11x pace, and this copy isn't the leader. (V1, V3, V6)  
+  CA `6R7BjWkLp9q8u3oftvLin8b99EjsmdaX798vUdpXEkAR`
+- 22:13Z Charm (FINAL_STRETCH, $20,180 mcap, $3,608 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
+  CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
 - 21:54Z KarenBench (MIGRATED, $208,222 mcap, $69,058 5m vol): PASS at conviction 3, PASS: KarenBench flow is 0.92x its hourly pace, 12 minutes off a $253k spike, with no outside catalyst and 16 same-ticker copies. Blocker: flow below pace (V1, V6).  
   CA `6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j`
 - 21:53Z KarenBench (MIGRATED, $109,659 mcap, $42,388 5m vol): PASS at conviction 3, PASS: KarenBench is 11 minutes old and sitting on its own high (0% off), with no higher low and a 17-copy same-ticker field. Chasing a launch spike (V1, V6, V17).  
@@ -90,16 +96,10 @@ Updated 2026-11-28T22:09:27Z (paper trading, never real money)
   CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 - 21:25Z offer (MIGRATED, $42,492 mcap, $1,890 5m vol): REJECT, 5m volume $1,890 is dead (<$2,000) (V1)  
   CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- 21:14Z STEADY (DIP, $221,457 mcap, $6,088 5m vol): PASS at conviction 3, PASS: DIP with no catalyst and a mid-range entry. Blocker: no catalyst, entry 23% above the higher low. (V1, V6)  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 21:01Z KLM (MIGRATED, $82,185 mcap, $10,020 5m vol): PASS at conviction 3, PASS. Chasing a 16-minute-old pump, 8% off its own high, with no higher low and 24 same-name copies. Name hooks are dumping on the radar. (V1, V6, V13)  
-  CA `857vZAY67kchWkHgAz3usmVgpnYycMuHHDApNcb4pump`
-- 20:57Z BITCOINU (MIGRATED, $629,197 mcap, $5,929 5m vol): PASS at conviction 2, PASS — no printed higher low, 76% off the high, and the animal-mascot theme is dead on the radar. Clean holders don't fix a dead story (V1, V13).  
-  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 8, dumped 28, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 41, ran 7, dumped 28, flat 3, open 3 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
@@ -111,7 +111,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-- flow below pace: blocked 38, ran 5, dumped 27, flat 4, open 2 (saving losses: keep it)
+- flow below pace: blocked 39, ran 5, dumped 27, flat 4, open 3 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
@@ -136,7 +136,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5hkBYuFQDpAAqemCiVqXCuU6Ya5dqKhtRobzJsg6pump`
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
-- bundles over the line: blocked 13, ran 3, dumped 9, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 3, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: Dragon up to 1.55x  
     CA `cg3HaDWhAKFfj9aq79TWUBgmxfs4G7byQ7feaxnpump`
   - ran: monky up to 96.37x  
@@ -193,11 +193,11 @@ Trencher read: the trenches are active, not quiet. Two themes are carrying volum
 ## Moving most in its scans, last 30 min (1h volume)
 - KarenBench: $903,538 1h vol, $195,376 mcap, +315% 1h  
   CA `6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j`
-- KarenBench: $380,307 1h vol, $99,151 mcap, +91% 1h  
-  CA `4kfjiozjBVrj3emFHG2C24jDND8HSZ4iN3fSR6d5pump`
-- JIFFPOM: $366,249 1h vol, $267,118 mcap, +591% 1h  
-  CA `2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump`
-- BITCOINU: $105,265 1h vol, $325,690 mcap, -51% 1h  
-  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
-- KarenBench: $87,972 1h vol, $3,212 mcap, -56% 1h  
+- KarenBench: $507,733 1h vol, $43,687 mcap, +5% 1h  
+  CA `6R7BjWkLp9q8u3oftvLin8b99EjsmdaX798vUdpXEkAR`
+- KarenBench: $88,013 1h vol, $3,142 mcap, -57% 1h  
   CA `9KUZJLWYKmRHpt48auVswqHgscCKmQDhwXBJEFGwpump`
+- DIAMOND: $65,617 1h vol, $9,454 mcap, +360% 1h  
+  CA `7UAd49H2mWKA9KBdEkiwSKDhB3XjZEtK6CK62bupump`
+- Chance: $36,293 1h vol, $12,343 mcap, +396% 1h  
+  CA `BZw7gVLsgoDDdwiNyeHz4TBHTuFDJznbuVRTjmr4pump`
