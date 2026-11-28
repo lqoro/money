@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T17:36:11Z (paper trading, never real money)
+Updated 2026-11-28T17:51:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 361 routine calls and 9 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 4520 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 358 routine calls and 9 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 4523 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-28T17:36:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:35Z: 5 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 17:50Z: 11 coins, 8 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 17:50Z P=NP (MIGRATED, $31,200 mcap, $2,384 5m vol): PASS at conviction 2, PASS: flow below pace (0.14x hourly) on a 71.5% drawdown with no catalyst and no printed higher low. The crowd left the proofofmath theme. (V1, V6)  
+  CA `CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump`
+- 17:49Z JOB (MIGRATED, $2,673,697 mcap, $2,251 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
+  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
 - 17:34Z hacked (DIP, $36,826 mcap, $71 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 17:31Z Kohler (no setup, $14,289 mcap, $11,359 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -92,10 +96,6 @@ Updated 2026-11-28T17:36:11Z (paper trading, never real money)
   CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
 - 16:47Z MoonGirl (MIGRATED, $121,973 mcap, $2,506 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
   CA `F1aGWw6nDzqVYig3zpkALMgwX6PpoDRjfjoyShYdpump`
-- 16:47Z Zhaki (MIGRATED, $104,455 mcap, $3,953 5m vol): REJECT, Dev holds 4.5% (>1%) (V13, V17)  
-  CA `2YAfPhCrGSW82Ra33sWgurXt4dQ29SwXusvUXdJGpump`
-- 16:44Z P=NP (FINAL_STRETCH, $17,879 mcap, $86,124 5m vol): PASS at conviction 2, PASS: chasing a +94% 5-minute spike on a coin 4 minutes old, with a 9-copy vamp field and a 0-day-old domain. Blocker: chasing spike (V1, V3, V6).  
-  CA `CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,20 +106,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
     CA `fMEwHFwbEmAWg5n5tvrVTJJR9cZnH2dTzZy3hY5pump`
-- flow below pace: blocked 37, ran 5, dumped 26, flat 4, open 2 (saving losses: keep it)
+- flow below pace: blocked 38, ran 5, dumped 26, flat 4, open 3 (saving losses: keep it)
   - ran: Hoppy up to 1.76x  
     CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
-- too new / sniping: blocked 35, ran 3, dumped 32, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 2, dumped 32, flat 0, open 0 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-  - ran: P=NP up to 4.31x  
-    CA `CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump`
 - near the high / chasing: blocked 33, ran 7, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: urcoin up to 1.71x  
     CA `25m4Lkct8nsYyqAMeE8rvjM3y5Zrrax46TLqNJjbpump`
@@ -192,16 +190,16 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are trading fresh pump.fun launches and Inu-style dog mascots right now, not the Trump story: no Trump coin is in the scan_movers tape, and the dinner headlines aren't moving volume. Sub-hour launches are rising on 52-66% buy ratios, led by P=NP ($92k 5m on a $23k cap), FILL (+862% 1h) and ATTN ($42k 5m on $117k), but several 5m volumes are larger than the cap, which reads like a farm or wash until proven otherwise (V13). Inu mascots are split: Raydium Inu ($44.5k cap, 0.5h old, $21k 5m, 57% buys, +98% 1h) and Bitcoin Inu ($1.03M cap, $21.8k 5m, 58% buys) have buyers, while Bedlington Terrier (-99%) and El Gato (-94%, zero buys) are dead, and XmasCooke is the only seasonal coin in the movers at +670% 1h on a $16.7k cap, so Christmas is early and thin. Setups to research, not buys: Raydium Inu as a MIGRATED-style probe (age under 12h, cap over $30k, 5m over $10k, though +98% in an hour is a chase risk) and Bitcoin Inu for holder and bundle checks; no conviction yet until holders, dev and bundles come back clean. The crawler's SANTA, Groksie and Artcoin figures are not in scan_movers, so I'm not counting them.
+The meta is thin: the tape is mostly quiet, and the coins moving are fresh pump.fun launches with no story behind them. Only two coins are doing real 5m volume: BRUH ($40k on a $13.9M cap, 517h old, 61% buys, +28% 1h) and Kohler ($11.7k 5m on a $15.8k cap, 0.3h old, 55% buys, +606% 1h). Themes: fresh meme-name launches (Kohler, P=NP, XmasCooke) where the spike is the whole story; Inu/animal mascots fading (Raydium Inu -68% 1h, Baboon Smirk 85% buys on only $625 of 5m volume); and Christmas, early and thin (XmasCooke $1.3k 5m, $SENDMAS 217h old at 20% buys). Fading or dead: TIMMY -98%, ATTN -89%, MemeFirm 0 buys, RESPAWN 6% buys, and no Trump coin is on the tape, so the dinner news isn't the trade. Setup to research only: Kohler clears the $10k 5m floor, but its 5m volume nearly equals its cap, the wash pattern (V13), so at most a probe after holder, dev and bundle checks, with a -30% stop and initials at 2x; BRUH fails recon (over the $11M cap, past the 12h age limit). Heads up: the crawler's numbers don't match scan_movers (P=NP shows $2k 5m not $92k, ATTN $151 not $42k, Raydium Inu is an $11.5k cap at -68%, and Bitcoin Inu, Bedlington and El Gato aren't on the tape), so I'm using scan_movers only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BRUH: $450,162 1h vol, $12,177,038 mcap, +17% 1h  
+- BRUH: $471,886 1h vol, $13,947,582 mcap, +28% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- BITCOINU: $449,709 1h vol, $992,457 mcap, +9% 1h  
-  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
-- P=NP: $393,217 1h vol, $16,917 mcap, -39% 1h  
+- P=NP: $207,651 1h vol, $31,200 mcap, -60% 1h  
   CA `CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump`
-- TIMMY: $323,531 1h vol, $229,353 mcap, +394% 1h  
-  CA `6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump`
-- ATTN: $251,097 1h vol, $15,318 mcap, -49% 1h  
+- TIMMY: $151,456 1h vol, $1,437 mcap, -99% 1h  
+  CA `B6JwxRFd5Nomou9v2CELN3rjgwVxCzoAZbZqLHszpump`
+- ATTN: $63,460 1h vol, $12,592 mcap, -89% 1h  
   CA `D93retv2ARUMciip7EA4rUWtu653QhjQKCkni1FPpump`
+- RI: $57,237 1h vol, $11,477 mcap, -68% 1h  
+  CA `FvNopjpk7upJ4GghufMrJJ7W8aaH2tdoEozDZtUbiYKD`
