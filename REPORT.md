@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T19:52:34Z (paper trading, never real money)
+Updated 2026-11-28T20:07:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 364 routine calls and 9 plan-limit hits in 48h
-- Watch log: 79 coins being followed, 4539 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 365 routine calls and 9 plan-limit hits in 48h
+- Watch log: 82 coins being followed, 4540 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-28T19:52:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:51Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 20:06Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:05Z tremps (MIGRATED, $85,209 mcap, $9,959 5m vol): PASS at conviction 2, PASS: 12 minutes old, 3.5% off a peak it printed after a +37% five-minute candle, and one of 26 copies of the ticker. Chasing a spike with no structure (V1, V6, V13).  
+  CA `9VkYJFkYxh8fgf7y9yA4jZ4y9WTYXTRHyzhJGmySpump`
+- 19:58Z offer (MIGRATED, $48,045 mcap, $5,286 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
+  CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
+- 19:58Z XRP1000 (MIGRATED, $78,503 mcap, $21,257 5m vol): REJECT, Top 10 hold 32.2% ex-pool (>25%) (V13)  
+  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
+- 19:56Z nelson (MIGRATED, $305,915 mcap, $16,234 5m vol): PASS at conviction 2, PASS: 5m flow at 0.61x its hourly pace, 22 tokens share the ticker, and the theme is at 0.26x pace. Name-copy field, no structure, no catalyst. (V1, V6, V13)  
+  CA `ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump`
 - 19:52Z NIHATO (MIGRATED, $64,617 mcap, $130,496 5m vol): PASS at conviction 3, PASS: chasing spike. NIHATO is up 28% on the 5m and 5.1x its hourly pace, 12 minutes old, with no printed higher low and no RugCheck data. Wait for the retrace. (V1, V6, V13)  
   CA `4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump`
 - 19:42Z STEADY (MIGRATED, $369,077 mcap, $15,552 5m vol): PASS at conviction 3, PASS: chasing spike. The last 5m candle is up 27% and sells outnumber buys 110 to 83 on a coin up about 4x off its 15m low. That's a pump, not a pullback (V1, V6).  
@@ -88,37 +96,29 @@ Updated 2026-11-28T19:52:34Z (paper trading, never real money)
   CA `DN9tppvvTFWHRdAHCmRPE7mUhQqV2i7snjVQt9Rkpump`
 - 19:30Z Bagwork (FINAL_STRETCH, $17,471 mcap, $33,563 5m vol): PASS at conviction 2, PASS: Bagwork is a 3-minute-old pump.fun copy with a +746% 5m spike, zero radar buzz and a 1-day-old site that doesn't show its own CA. Blocked by chasing spike, too new, no higher low. (V1, V6, V13)  
   CA `6RYvBPsLQt8Jos6mmPbBeFx692yq5pPfSoJmHTBtpump`
-- 19:26Z BITCOINU (MIGRATED, $711,408 mcap, $4,794 5m vol): PASS at conviction 3, PASS: a bottom buy 73% off a $2.6M blow-off, on an inu meta that's fading, with no catalyst. Clean holders don't fix that. (V1, V6, V13)  
-  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
-- 19:18Z BUZZ (FINAL_STRETCH, $19,406 mcap, $40,350 5m vol): PASS at conviction 3, PASS — up 155% on the last 5m at 11x the hourly pace, inside a 14-copy vamp field with four bigger same-ticker tokens. That's a spike, not a pullback. Wait for the retrace and a printed higher low (V1, V6).  
-  CA `C6pZVzryX2ryJjBewypsw9dbdmAMJeTLFqDE5HwApump`
-- 19:16Z nelson (MIGRATED, $69,336 mcap, $35,538 5m vol): PASS at conviction 3, PASS: chasing spike, and not the NELSON leader. This is a 12-minute-old copy at $69k, 9% off its $76k peak, with 5m flow at 3.8x pace and no printed higher low. Blockers: "chasing spike", "too new", "no higher low" (V1, V6, V13).  
-  CA `GsL7U8YEcFJE2NrQ5mAALjuUm3giPk71WraLAuBCpump`
-- 19:10Z nelson (MIGRATED, $173,086 mcap, $20,838 5m vol): PASS at conviction 2, PASS: NELSON is 1.23x from its high, 5m flow is 0.96x pace, and there's no printed higher low after a 12x spike. Target too close, flow below pace, no higher low (V1, V6, V13).  
-  CA `ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 7, dumped 30, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 7, dumped 29, flat 3, open 3 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
     CA `fMEwHFwbEmAWg5n5tvrVTJJR9cZnH2dTzZy3hY5pump`
   - ran: DIH up to 2.4x  
     CA `3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ`
-- flow below pace: blocked 39, ran 7, dumped 26, flat 4, open 2 (saving losses: keep it)
+- flow below pace: blocked 39, ran 6, dumped 26, flat 4, open 3 (saving losses: keep it)
   - ran: Hoppy up to 1.76x  
     CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
-- too new / sniping: blocked 39, ran 2, dumped 35, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 2, dumped 36, flat 0, open 1 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-- near the high / chasing: blocked 33, ran 7, dumped 22, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 7, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: urcoin up to 1.71x  
     CA `25m4Lkct8nsYyqAMeE8rvjM3y5Zrrax46TLqNJjbpump`
   - ran: Meme up to 2.06x  
@@ -193,13 +193,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 The tape isn't quiet, it's young. The only movers clearing the $10k 5-minute floor (Bagwork, ISLAND, Le Elon Coin) are 0 to 0.1h-old pump.fun launches, so the shared thread is fresh launches riding a spike with celebrity or AI-ish name hooks (ELON, GROKBALL, "Island, 2026"). Animal and mascot names are fading (Timmy -99% 1h with zero 5m volume, Kohler -82%, CLAUDIO -98%). The crawler's PAIRLESS and SLAB volume figures don't match scan_movers (PAIRLESS shows $1 on 5m), so I'm trusting scan_movers. Research only, not buys: Bagwork ($36k 5m on a $17k cap, 67% buys), ISLAND and ELON. Their 5m volume is at or above cap, which is wash or bot-flow territory until holder, dev and bundle checks come back (V13), and I don't snipe brand-new pairs. NELSON is out: its 5m volume is down to $2.7k, under the floor. Trump headlines are loud but no Trump coin is in the movers, so the news isn't the trade.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZK6900: $332,842 1h vol, $1,899 mcap, -98% 1h  
-  CA `CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump`
+- nelson: $318,375 1h vol, $305,915 mcap, +100% 1h  
+  CA `ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump`
 - NIHATO: $318,140 1h vol, $63,928 mcap, +117% 1h  
   CA `4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump`
+- nelson: $166,486 1h vol, $1,337 mcap, -96% 1h  
+  CA `GsL7U8YEcFJE2NrQ5mAALjuUm3giPk71WraLAuBCpump`
+- ZK6900: $158,443 1h vol, $1,732 mcap, -98% 1h  
+  CA `CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump`
 - STEADY: $121,043 1h vol, $370,525 mcap, +115% 1h  
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- PAIRLESS: $114,660 1h vol, $3,274 mcap, -62% 1h  
-  CA `J1Fcxcd7zC272nDxLtD5Ta5iFAM2dDhXaA8GFFFzqzyD`
-- SLAB: $52,222 1h vol, $2,091 mcap, -61% 1h  
-  CA `HLBmCeQtLXomAzb8FXF4s2hKqNN39Rj5dA7TLfLLpump`
