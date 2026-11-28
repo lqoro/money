@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T22:39:34Z (paper trading, never real money)
+Updated 2026-11-28T22:54:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 365 routine calls and 9 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 4578 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 364 routine calls and 9 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 4583 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-28T22:39:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:39Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 22:54Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:44Z KarenBench (MIGRATED, $519,033 mcap, $192,675 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
+- 22:41Z KarenBench (MIGRATED, $37,899 mcap, $57,522 5m vol): PASS at conviction 2, PASS: KarenBench isn't the leader. The .SI copy has about 3x this coin's 5m flow, and this one is down 85% from peak with no higher low and no catalyst. Split crowd and falling knife (V1, V3).  
+  CA `6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j`
 - 22:28Z BITCOINU (MIGRATED, $289,422 mcap, $2,454 5m vol): PASS at conviction 3, PASS: BITCOINU is 89% off its $2.64M peak with $2.5k of 5m flow at 0.42x pace. Dead flow on a bottom buy, and the theme is at 0.43x pace with no catalyst. Clean holders don't fix that (V1, V6).  
   CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
 - 22:24Z XRP1000 (MIGRATED, $152,619 mcap, $3,207 5m vol): REJECT, Top 10 hold 32.2% ex-pool (>25%) (V13)  
@@ -92,26 +96,22 @@ Updated 2026-11-28T22:39:34Z (paper trading, never real money)
   CA `4kfjiozjBVrj3emFHG2C24jDND8HSZ4iN3fSR6d5pump`
 - 21:50Z JOB (MIGRATED, $2,591,701 mcap, $2,256 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
   CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
-- 21:50Z JIFFPOM (MIGRATED, $320,409 mcap, $79,416 5m vol): REJECT, Top 10 hold 33.5% ex-pool (>25%) (V13)  
-  CA `2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump`
-- 21:43Z BITCOINU (MIGRATED, $325,690 mcap, $4,388 5m vol): PASS at conviction 3, PASS: 87.7% off the $2.64M high is past the 60% buy zone, 5m flow is at 0.5x pace, and 20 copies share the ticker. Falling knife, not a pullback (V1, V6, V13).  
-  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 40, ran 9, dumped 28, flat 2, open 1 (saving losses: keep it)
+- too new / sniping: blocked 40, ran 2, dumped 38, flat 0, open 0 (saving losses: keep it)
+  - ran: SpaceXCoin up to 1.52x  
+    CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
+  - ran: FARM up to 1.65x  
+    CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
+- top 10 over 25%: blocked 39, ran 9, dumped 27, flat 2, open 1 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
     CA `fMEwHFwbEmAWg5n5tvrVTJJR9cZnH2dTzZy3hY5pump`
   - ran: DIH up to 2.4x  
     CA `3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ`
-- too new / sniping: blocked 40, ran 2, dumped 38, flat 0, open 0 (saving losses: keep it)
-  - ran: SpaceXCoin up to 1.52x  
-    CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
-  - ran: FARM up to 1.65x  
-    CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-- flow below pace: blocked 39, ran 5, dumped 27, flat 5, open 2 (saving losses: keep it)
+- flow below pace: blocked 38, ran 5, dumped 27, flat 5, open 1 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
@@ -128,7 +128,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: Split up to 1.54x  
     CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
-- falling knife / no higher low: blocked 15, ran 1, dumped 11, flat 2, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 15, ran 1, dumped 10, flat 2, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - other: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
@@ -143,7 +143,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `At5hmwDn4YgPDoic1UN7zMdTtCoiXJsMhnKaoazEpump`
   - ran: USD1 up to 1.55x  
     CA `8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump`
-- RugCheck danger: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 10, ran 2, dumped 6, flat 1, open 1 (saving losses: keep it)
   - ran: Snowball up to 1.56x  
     CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
   - ran: Bedlington up to 1.61x  
@@ -193,13 +193,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 Trencher read: the trenches are active, not quiet. Two themes are carrying volume and one is fading. (1) Karen complaint-meme cluster: KarenBench (pumpswap, $99k cap, $44.7k 5m, 60% buys) and a second KarenBench on pump.fun ($11k cap, $22k 5m, 57% buys), plus Karen Language Model, which is already -97% at $1.4k. The first spike is what the trenches sell into (V1, V5). (2) Name-mashup/brand hooks are the strongest flow: Jiff Pom (JIFFPOM, $267k cap, $93.6k 5m, 86% buys) is up 591% in an hour and only 18 minutes old, so it's a late-spike chase unless it holds. Animal and mascot names are fading (offer cat, Baboon Smirk, DogWifJob, BRUH all under $2.4k 5m), and most sub-2h coins are spiking then dumping. Setups to research, not buy: the pump.fun KarenBench at $11k cap is the earlier version of a ticker that already sits as a $99k pumpswap copy, so first prove which one is the original and not a vamp (V1, V3); JIFFPOM only if it reclaims its spike low with buys holding above half. Holder, dev and bundle checks run on each before any entry. Discarded: crawler claims not in scan_movers (NELSON, Charm at $15k/$7.6k where scan_movers shows $36.5k/$1.1k, Bagwork, ISLAND); the Trump headlines are not a trade because no Trump coin is moving. No hack-named coins appear in the movers, so none are named as setups.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KarenBench: $582,486 1h vol, $17,560 mcap, -66% 1h  
-  CA `4kfjiozjBVrj3emFHG2C24jDND8HSZ4iN3fSR6d5pump`
-- JIFFPOM: $561,814 1h vol, $1,380 mcap, -99% 1h  
+- KarenBench: $776,737 1h vol, $37,899 mcap, -82% 1h  
+  CA `6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j`
+- KarenBench: $671,075 1h vol, $519,033 mcap, +381% 1h  
+  CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
+- JIFFPOM: $444,399 1h vol, $1,383 mcap, -99% 1h  
   CA `2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump`
-- KarenBench: $507,733 1h vol, $43,687 mcap, +5% 1h  
-  CA `6R7BjWkLp9q8u3oftvLin8b99EjsmdaX798vUdpXEkAR`
-- DIAMOND: $71,023 1h vol, $8,038 mcap, +291% 1h  
-  CA `7UAd49H2mWKA9KBdEkiwSKDhB3XjZEtK6CK62bupump`
-- BITCOINU: $69,993 1h vol, $289,422 mcap, -3% 1h  
-  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
+- KarenBench: $324,568 1h vol, $166,170 mcap, +271% 1h  
+  CA `7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump`
+- KarenBench: $230,218 1h vol, $18,337 mcap, -83% 1h  
+  CA `4kfjiozjBVrj3emFHG2C24jDND8HSZ4iN3fSR6d5pump`
