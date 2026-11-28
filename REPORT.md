@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T21:08:19Z (paper trading, never real money)
+Updated 2026-11-28T21:23:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 365 routine calls and 9 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 4556 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 71 coins being followed, 4559 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-28T21:08:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:07Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 21:23Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:14Z STEADY (DIP, $221,457 mcap, $6,088 5m vol): PASS at conviction 3, PASS: DIP with no catalyst and a mid-range entry. Blocker: no catalyst, entry 23% above the higher low. (V1, V6)  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - 21:01Z KLM (MIGRATED, $82,185 mcap, $10,020 5m vol): PASS at conviction 3, PASS. Chasing a 16-minute-old pump, 8% off its own high, with no higher low and 24 same-name copies. Name hooks are dumping on the radar. (V1, V6, V13)  
   CA `857vZAY67kchWkHgAz3usmVgpnYycMuHHDApNcb4pump`
 - 20:57Z BITCOINU (MIGRATED, $629,197 mcap, $5,929 5m vol): PASS at conviction 2, PASS — no printed higher low, 76% off the high, and the animal-mascot theme is dead on the radar. Clean holders don't fix a dead story (V1, V13).  
@@ -94,12 +96,10 @@ Updated 2026-11-28T21:08:19Z (paper trading, never real money)
   CA `9VkYJFkYxh8fgf7y9yA4jZ4y9WTYXTRHyzhJGmySpump`
 - 19:58Z offer (MIGRATED, $48,045 mcap, $5,286 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
   CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- 19:58Z XRP1000 (MIGRATED, $78,503 mcap, $21,257 5m vol): REJECT, Top 10 hold 32.2% ex-pool (>25%) (V13)  
-  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 8, dumped 27, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 40, ran 8, dumped 26, flat 3, open 3 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
@@ -118,33 +118,33 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
-- near the high / chasing: blocked 34, ran 7, dumped 23, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 7, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: urcoin up to 1.71x  
     CA `25m4Lkct8nsYyqAMeE8rvjM3y5Zrrax46TLqNJjbpump`
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
     CA `6PFm828RKNJqKvjXQz82hhGvGNWFXZcBHNCF4U7spump`
-- falling knife (code): blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
-  - ran: Split up to 1.54x  
-    CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
-- falling knife / no higher low: blocked 16, ran 2, dumped 11, flat 3, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 17, ran 2, dumped 11, flat 3, open 1 (saving losses: keep it)
   - ran: Hoppy up to 1.76x  
     CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- bundles over the line: blocked 14, ran 3, dumped 10, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
+  - ran: Split up to 1.54x  
+    CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
+- other: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
+  - ran: Christmas up to 1.89x  
+    CA `5hkBYuFQDpAAqemCiVqXCuU6Ya5dqKhtRobzJsg6pump`
+  - ran: Bagwork up to 1.81x  
+    CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
+- bundles over the line: blocked 13, ran 3, dumped 9, flat 0, open 1 (saving losses: keep it)
   - ran: Dragon up to 1.55x  
     CA `cg3HaDWhAKFfj9aq79TWUBgmxfs4G7byQ7feaxnpump`
   - ran: monky up to 96.37x  
     CA `At5hmwDn4YgPDoic1UN7zMdTtCoiXJsMhnKaoazEpump`
   - ran: USD1 up to 1.55x  
     CA `8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump`
-- other: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
-  - ran: Christmas up to 1.89x  
-    CA `5hkBYuFQDpAAqemCiVqXCuU6Ya5dqKhtRobzJsg6pump`
-  - ran: Bagwork up to 1.81x  
-    CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
 - RugCheck danger: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: Snowball up to 1.56x  
     CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
@@ -193,13 +193,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 Meta right now: fresh pump.fun launches with name hooks are getting spikes and dumping hard, while animal and mascot names are fading. In scan_movers, NIHATO (-96.6% 1h), tremps (-95%) and ELON (-93% 1h, $38 on 5m) show the pattern: a 0-1h-old coin spikes on a name hook, then collapses. The only coin with real flow is NELSON ($678k cap, $46.8k 5m, 54% buys, 3.5h old, +131% 1h), a person-name ticker that has survived past the launch spike, so it's the one to research first. Charm (0.2h, $15k cap, $7.6k 5m, 61% buys) is the one to watch as a launch-style name, but it sits under the $10k 5m floor. Baboon Smirk, offer cat, DogWifJob and BRUH are animal or mascot names with 5m volume under $350 each, so that theme is dead. The crawler's Bagwork, ISLAND and ELON-at-cap claims don't match scan_movers, so I'm discarding them. Trump headlines are loud, but no Trump coin is moving, so the news isn't the trade. Research NELSON first, with its stop at the level where the thesis breaks. Holder, dev and bundle checks still run before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- nelson: $503,917 1h vol, $677,749 mcap, +131% 1h  
-  CA `ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump`
-- NIHATO: $265,968 1h vol, $1,679 mcap, -97% 1h  
-  CA `4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump`
-- XRP1000: $135,067 1h vol, $137,337 mcap, +365% 1h  
-  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 - KLM: $114,477 1h vol, $80,431 mcap, +171% 1h  
   CA `857vZAY67kchWkHgAz3usmVgpnYycMuHHDApNcb4pump`
-- tremps: $108,756 1h vol, $1,357 mcap, -98% 1h  
+- SOL0: $85,656 1h vol, $31,170 mcap, +6% 1h  
+  CA `XTMEYjjrSzanNvMigYU8T5ZzHCrF7wZcTekyefpsoLo`
+- tremps: $68,596 1h vol, $1,354 mcap, -98% 1h  
   CA `9VkYJFkYxh8fgf7y9yA4jZ4y9WTYXTRHyzhJGmySpump`
+- BITCOINU: $68,497 1h vol, $629,197 mcap, -0% 1h  
+  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
+- STEADY: $63,661 1h vol, $221,457 mcap, -8% 1h  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
