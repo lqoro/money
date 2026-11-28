@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T20:38:03Z (paper trading, never real money)
+Updated 2026-11-28T20:53:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 365 routine calls and 9 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 4547 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 77 coins being followed, 4550 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-28T20:38:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:37Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 20:52Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:43Z XRP1000 (MIGRATED, $128,721 mcap, $5,896 5m vol): REJECT, Top 10 hold 32.5% ex-pool (>25%) (V13)  
+  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
+- 20:41Z nelson (MIGRATED, $677,749 mcap, $46,761 5m vol): PASS at conviction 3, PASS: nelson is 6.7% off a 0.2h-old peak after a 3x in one hour, with no printed higher low. Chasing, and a 15-copy field. (V1, V6)  
+  CA `ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump`
 - 20:28Z STEADY (DIP, $239,454 mcap, $9,183 5m vol): PASS at conviction 3, PASS — DIP with no catalyst, theme pace 0.95x, 5m flow $9.2k under the $10k bar, and it's one of three "Steady" tickers. Blocker: "dead story". (V1, V6, V13)  
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - 20:25Z Charm (FINAL_STRETCH, $15,293 mcap, $7,699 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-11-28T20:38:03Z (paper trading, never real money)
   CA `ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump`
 - 19:52Z NIHATO (MIGRATED, $64,617 mcap, $130,496 5m vol): PASS at conviction 3, PASS: chasing spike. NIHATO is up 28% on the 5m and 5.1x its hourly pace, 12 minutes old, with no printed higher low and no RugCheck data. Wait for the retrace. (V1, V6, V13)  
   CA `4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump`
-- 19:42Z STEADY (MIGRATED, $369,077 mcap, $15,552 5m vol): PASS at conviction 3, PASS: chasing spike. The last 5m candle is up 27% and sells outnumber buys 110 to 83 on a coin up about 4x off its 15m low. That's a pump, not a pullback (V1, V6).  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 19:41Z JOB (MIGRATED, $2,675,258 mcap, $2,942 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
-  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,19 +106,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `fMEwHFwbEmAWg5n5tvrVTJJR9cZnH2dTzZy3hY5pump`
   - ran: DIH up to 2.4x  
     CA `3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ`
-- flow below pace: blocked 39, ran 7, dumped 26, flat 4, open 2 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 2, dumped 37, flat 0, open 0 (saving losses: keep it)
+  - ran: SpaceXCoin up to 1.52x  
+    CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
+  - ran: FARM up to 1.65x  
+    CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
+- flow below pace: blocked 38, ran 6, dumped 26, flat 4, open 2 (saving losses: keep it)
   - ran: Hoppy up to 1.76x  
     CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
-- too new / sniping: blocked 39, ran 2, dumped 36, flat 0, open 1 (saving losses: keep it)
-  - ran: SpaceXCoin up to 1.52x  
-    CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
-  - ran: FARM up to 1.65x  
-    CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-- near the high / chasing: blocked 32, ran 7, dumped 23, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 7, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: urcoin up to 1.71x  
     CA `25m4Lkct8nsYyqAMeE8rvjM3y5Zrrax46TLqNJjbpump`
   - ran: Meme up to 2.06x  
@@ -190,16 +190,16 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The tape isn't quiet, it's young. The only movers clearing the $10k 5-minute floor (Bagwork, ISLAND, Le Elon Coin) are 0 to 0.1h-old pump.fun launches, so the shared thread is fresh launches riding a spike with celebrity or AI-ish name hooks (ELON, GROKBALL, "Island, 2026"). Animal and mascot names are fading (Timmy -99% 1h with zero 5m volume, Kohler -82%, CLAUDIO -98%). The crawler's PAIRLESS and SLAB volume figures don't match scan_movers (PAIRLESS shows $1 on 5m), so I'm trusting scan_movers. Research only, not buys: Bagwork ($36k 5m on a $17k cap, 67% buys), ISLAND and ELON. Their 5m volume is at or above cap, which is wash or bot-flow territory until holder, dev and bundle checks come back (V13), and I don't snipe brand-new pairs. NELSON is out: its 5m volume is down to $2.7k, under the floor. Trump headlines are loud but no Trump coin is in the movers, so the news isn't the trade.
+Meta right now: fresh pump.fun launches with name hooks are getting spikes and dumping hard, while animal and mascot names are fading. In scan_movers, NIHATO (-96.6% 1h), tremps (-95%) and ELON (-93% 1h, $38 on 5m) show the pattern: a 0-1h-old coin spikes on a name hook, then collapses. The only coin with real flow is NELSON ($678k cap, $46.8k 5m, 54% buys, 3.5h old, +131% 1h), a person-name ticker that has survived past the launch spike, so it's the one to research first. Charm (0.2h, $15k cap, $7.6k 5m, 61% buys) is the one to watch as a launch-style name, but it sits under the $10k 5m floor. Baboon Smirk, offer cat, DogWifJob and BRUH are animal or mascot names with 5m volume under $350 each, so that theme is dead. The crawler's Bagwork, ISLAND and ELON-at-cap claims don't match scan_movers, so I'm discarding them. Trump headlines are loud, but no Trump coin is moving, so the news isn't the trade. Research NELSON first, with its stop at the level where the thesis breaks. Holder, dev and bundle checks still run before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- NIHATO: $775,714 1h vol, $1,705 mcap, -94% 1h  
+- NIHATO: $567,972 1h vol, $1,692 mcap, -97% 1h  
   CA `4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump`
-- ELON: $164,439 1h vol, $4,251 mcap, -90% 1h  
-  CA `DN9tppvvTFWHRdAHCmRPE7mUhQqV2i7snjVQt9Rkpump`
+- nelson: $503,917 1h vol, $677,749 mcap, +131% 1h  
+  CA `ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump`
+- tremps: $211,118 1h vol, $1,357 mcap, -95% 1h  
+  CA `9VkYJFkYxh8fgf7y9yA4jZ4y9WTYXTRHyzhJGmySpump`
+- XRP1000: $135,067 1h vol, $137,337 mcap, +365% 1h  
+  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 - STEADY: $113,278 1h vol, $243,008 mcap, -16% 1h  
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- SOL0: $72,484 1h vol, $16,636 mcap, -44% 1h  
-  CA `XTMEYjjrSzanNvMigYU8T5ZzHCrF7wZcTekyefpsoLo`
-- BITCOINU: $55,413 1h vol, $617,033 mcap, -9% 1h  
-  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
