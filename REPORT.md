@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T19:06:39Z (paper trading, never real money)
+Updated 2026-11-28T19:21:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 360 routine calls and 9 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 4531 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 79 coins being followed, 4532 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-11-28T19:06:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:05Z: 8 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 19:20Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:18Z BUZZ (FINAL_STRETCH, $19,406 mcap, $40,350 5m vol): PASS at conviction 3, PASS — up 155% on the last 5m at 11x the hourly pace, inside a 14-copy vamp field with four bigger same-ticker tokens. That's a spike, not a pullback. Wait for the retrace and a printed higher low (V1, V6).  
+  CA `C6pZVzryX2ryJjBewypsw9dbdmAMJeTLFqDE5HwApump`
+- 19:16Z nelson (MIGRATED, $69,336 mcap, $35,538 5m vol): PASS at conviction 3, PASS: chasing spike, and not the NELSON leader. This is a 12-minute-old copy at $69k, 9% off its $76k peak, with 5m flow at 3.8x pace and no printed higher low. Blockers: "chasing spike", "too new", "no higher low" (V1, V6, V13).  
+  CA `GsL7U8YEcFJE2NrQ5mAALjuUm3giPk71WraLAuBCpump`
+- 19:10Z nelson (MIGRATED, $173,086 mcap, $20,838 5m vol): PASS at conviction 2, PASS: NELSON is 1.23x from its high, 5m flow is 0.96x pace, and there's no printed higher low after a 12x spike. Target too close, flow below pace, no higher low (V1, V6, V13).  
+  CA `ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump`
+- 19:09Z OBAMA (MIGRATED, $35,539 mcap, $69,645 5m vol): PASS at conviction 2, PASS: chasing spike, too new, and a 29-copy vamp field with no printed higher low. Blocker "chasing spike". (V1, V6, V13)  
+  CA `3v8fWxnfyeFQSNW5sxfRwbXfCw3773UuKSoNBpTfpump`
+- 19:06Z CBUCKS (MIGRATED, $7,557,981 mcap, $8,366 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 19:02Z Kohler (FINAL_STRETCH, $15,011 mcap, $2,240 5m vol): PASS at conviction 2, PASS. Five coins named "kohler", no story on the radar, no catalyst, and $2.2k of 5m flow. A bottom buy needs all three, and this has none. (V1, V13)  
   CA `GMat1LbX2USa4vWSXBMSLPyD5JrY6KJuj4rybLQEpump`
 - 19:00Z ZK6900 (MIGRATED, $100,871 mcap, $37,467 5m vol): PASS at conviction 3, PASS: flow below pace (0.92x hourly, theme 0.45x), 53 min old and still bleeding off an 18-minute-old spike, no printed higher low. Name-spike field, no catalyst. (V1, V6, V13)  
@@ -86,39 +96,29 @@ Updated 2026-11-28T19:06:39Z (paper trading, never real money)
   CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
 - 18:48Z TIMMY (DIP, $137,918 mcap, $2,999 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
   CA `6yiZmaeQSW3FUHYjqtzZFNSM6Xy4zJ89XeQRcg6mpump`
-- 18:40Z BITCOINU (MIGRATED, $705,834 mcap, $3,449 5m vol): PASS at conviction 3, PASS: BITCOINU flow is 0.57x its hourly pace, and it's 73% off the high, past the buy zone. Blocker: flow below pace. Let it go. (V1, V6)  
-  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
-- 18:35Z NELSON (FINAL_STRETCH, $14,536 mcap, $10,745 5m vol): PASS at conviction 2, PASS: one of 17 "nelson" copies, no socials, no holder data, and the theme is trading at 0.13x its hourly pace. The 5m volume is almost three-quarters of a $14.5k cap, which looks like a wash (V6, V13).  
-  CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- 18:21Z CBUCKS (MIGRATED, $7,006,712 mcap, $7,346 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 18:17Z Kohler (FINAL_STRETCH, $17,553 mcap, $2,675 5m vol): PASS at conviction 2, PASS: flow at 0.34x pace on a 1h-old pump.fun launch with 5 same-name copies and top 10 at 24%. Blocker: flow below pace. Fading spike, not a trade (V1, V6, V13).  
-  CA `GMat1LbX2USa4vWSXBMSLPyD5JrY6KJuj4rybLQEpump`
-- 18:14Z ZK6900 (MIGRATED, $43,011 mcap, $55,368 5m vol): PASS at conviction 3, PASS: 7-minute-old copy in a 7-coin ZK6900 field, 5m volume at 8.8x its hourly pace, no printed higher low and no catalyst. Wait for a base. (V1, V6, V13)  
-  CA `CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 8, dumped 33, flat 3, open 1 (saving losses: keep it)
-  - ran: SUNDANCE up to 1.71x  
-    CA `F7dG1t56z9oJpyM3eVs4PgTUDgU2KHcCumABWUxpump`
+- top 10 over 25%: blocked 44, ran 7, dumped 33, flat 3, open 1 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
     CA `fMEwHFwbEmAWg5n5tvrVTJJR9cZnH2dTzZy3hY5pump`
-- flow below pace: blocked 39, ran 6, dumped 26, flat 4, open 3 (saving losses: keep it)
+  - ran: DIH up to 2.4x  
+    CA `3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ`
+- flow below pace: blocked 40, ran 6, dumped 27, flat 4, open 3 (saving losses: keep it)
   - ran: Hoppy up to 1.76x  
     CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
-- too new / sniping: blocked 35, ran 2, dumped 32, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 2, dumped 32, flat 0, open 2 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-- near the high / chasing: blocked 33, ran 8, dumped 22, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 8, dumped 22, flat 2, open 0 (saving losses: keep it)
   - ran: urcoin up to 1.71x  
     CA `25m4Lkct8nsYyqAMeE8rvjM3y5Zrrax46TLqNJjbpump`
   - ran: Meme up to 2.06x  
@@ -128,18 +128,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: Split up to 1.54x  
     CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
-- bundles over the line: blocked 15, ran 3, dumped 10, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 16, ran 2, dumped 11, flat 3, open 0 (saving losses: keep it)
+  - ran: Hoppy up to 1.76x  
+    CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
+  - ran: SPSC up to 1.58x  
+    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
+- bundles over the line: blocked 14, ran 3, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: Dragon up to 1.55x  
     CA `cg3HaDWhAKFfj9aq79TWUBgmxfs4G7byQ7feaxnpump`
   - ran: monky up to 96.37x  
     CA `At5hmwDn4YgPDoic1UN7zMdTtCoiXJsMhnKaoazEpump`
   - ran: USD1 up to 1.55x  
     CA `8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump`
-- falling knife / no higher low: blocked 15, ran 2, dumped 9, flat 3, open 1 (saving losses: keep it)
-  - ran: Hoppy up to 1.76x  
-    CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
-  - ran: SPSC up to 1.58x  
-    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - other: blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: Christmas up to 1.89x  
     CA `5hkBYuFQDpAAqemCiVqXCuU6Ya5dqKhtRobzJsg6pump`
@@ -150,9 +150,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
   - ran: Bedlington up to 1.61x  
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
-- dev share over 1%: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
-  - ran: Fug up to 1.58x  
-    CA `7mSf4uWLkgdkqBfSoxniv5aZ1sDCXCiquJNcisjXpump`
+- thin 5m volume: blocked 7, ran 2, dumped 3, flat 2, open 0 (mixed)
+  - ran: STEADY up to 1.94x  
+    CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
+  - ran: Vicewire up to 1.81x  
+    CA `viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6`
 
 ## Daily review (2026-11-28, claude-opus-5-5)
 Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% net under the simple plan, and every setup and every stage is negative. A rough 95% range for the pooled average is about -17% to -8% (wider still because same-day coins move together), so this isn't noise around zero. Before costs, the pooled result is only about -3% and MIGRATED is about -1%. Most of the loss is the 9.9% estimated round trip on a $10 buy, the same thing that broke the live trades (fees and slippage were $18.83 of the $25.79 lost). With 1.5x / -20% exits and ~10% costs, about 43% of entries would need to reach 1.5x before -20% just to break even. The observed rate is 20% (22.8% for MIGRATED). Nothing can be said about the routine model's picks: it made 0 would-buys out of 124 coins it judged, so there is nothing to compare against what it passed on. Coins it passed on (-12.9% net) and coins the checklist killed (-13.0%) did almost exactly the same.
@@ -201,11 +203,11 @@ Sizing note: I'm using scan_movers only, since the crawler's numbers disagree wi
 ## Moving most in its scans, last 30 min (1h volume)
 - ZK6900: $491,357 1h vol, $103,871 mcap, +248% 1h  
   CA `CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump`
-- BRUH: $256,883 1h vol, $13,153,445 mcap, +4% 1h  
+- nelson: $261,538 1h vol, $173,086 mcap, +167% 1h  
+  CA `ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump`
+- BRUH: $197,816 1h vol, $13,061,767 mcap, +1% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- CLAUDIO: $252,422 1h vol, $1,927 mcap, -94% 1h  
-  CA `AmtZAoGaLSjAKnAqfBQrMxuHEz3JpJQdZ5nzQD9Dpump`
-- PAIRLESS: $130,352 1h vol, $3,730 mcap, -3% 1h  
+- PAIRLESS: $137,851 1h vol, $3,784 mcap, -1% 1h  
   CA `J1Fcxcd7zC272nDxLtD5Ta5iFAM2dDhXaA8GFFFzqzyD`
-- BITCOINU: $72,360 1h vol, $705,834 mcap, -25% 1h  
-  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
+- nelson: $111,275 1h vol, $69,336 mcap, +133% 1h  
+  CA `GsL7U8YEcFJE2NrQ5mAALjuUm3giPk71WraLAuBCpump`
