@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T20:22:55Z (paper trading, never real money)
+Updated 2026-11-28T20:38:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 365 routine calls and 9 plan-limit hits in 48h
-- Watch log: 80 coins being followed, 4543 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 78 coins being followed, 4547 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-28T20:22:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:22Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 20:37Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:28Z STEADY (DIP, $239,454 mcap, $9,183 5m vol): PASS at conviction 3, PASS — DIP with no catalyst, theme pace 0.95x, 5m flow $9.2k under the $10k bar, and it's one of three "Steady" tickers. Blocker: "dead story". (V1, V6, V13)  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
+- 20:25Z Charm (FINAL_STRETCH, $15,293 mcap, $7,699 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
+  CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
 - 20:12Z BITCOINU (MIGRATED, $617,033 mcap, $5,848 5m vol): PASS at conviction 3, PASS: Bitcoin Inu, lower highs and a bottom buy with no catalyst on a dead animal-mascot story. Blocker: "no higher low" plus "bottom buy, no catalyst" (V1, V6, V13).  
   CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
 - 20:05Z tremps (MIGRATED, $85,209 mcap, $9,959 5m vol): PASS at conviction 2, PASS: 12 minutes old, 3.5% off a peak it printed after a +37% five-minute candle, and one of 26 copies of the ticker. Chasing a spike with no structure (V1, V6, V13).  
@@ -92,21 +96,17 @@ Updated 2026-11-28T20:22:55Z (paper trading, never real money)
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - 19:41Z JOB (MIGRATED, $2,675,258 mcap, $2,942 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
   CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
-- 19:41Z P=NP (MIGRATED, $30,464 mcap, $3,218 5m vol): PASS at conviction 3, PASS: blocker "no higher low" plus "chasing spike". Five-minute flow is at pace, but the candles are saw-tooth and the coin is up 35% in 5m. Theme pace 0.98x fails the bottom-buy gate. (V1, V6, V13)  
-  CA `CzG2i96mBNQxb8RpayfcuhPAXnaNy5dEtiemJaeKpump`
-- 19:38Z ELON (MIGRATED, $47,345 mcap, $26,185 5m vol): PASS at conviction 3, PASS, blocker "too new": 2-minute-old copy at 0% off its high with no higher low, and top 10 at 23.6%. Farm until proven otherwise (V1, V6, V13).  
-  CA `DN9tppvvTFWHRdAHCmRPE7mUhQqV2i7snjVQt9Rkpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 42, ran 7, dumped 29, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 7, dumped 28, flat 3, open 4 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
     CA `fMEwHFwbEmAWg5n5tvrVTJJR9cZnH2dTzZy3hY5pump`
   - ran: DIH up to 2.4x  
     CA `3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ`
-- flow below pace: blocked 39, ran 6, dumped 26, flat 4, open 3 (saving losses: keep it)
+- flow below pace: blocked 39, ran 7, dumped 26, flat 4, open 2 (saving losses: keep it)
   - ran: Hoppy up to 1.76x  
     CA `CFX1gH7CKYwqYXrfDkS2MUxJcEhs8PT63DyRA1chpump`
   - ran: SpaceXCoin up to 1.52x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-- near the high / chasing: blocked 33, ran 7, dumped 24, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 7, dumped 23, flat 2, open 0 (saving losses: keep it)
   - ran: urcoin up to 1.71x  
     CA `25m4Lkct8nsYyqAMeE8rvjM3y5Zrrax46TLqNJjbpump`
   - ran: Meme up to 2.06x  
@@ -193,13 +193,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 The tape isn't quiet, it's young. The only movers clearing the $10k 5-minute floor (Bagwork, ISLAND, Le Elon Coin) are 0 to 0.1h-old pump.fun launches, so the shared thread is fresh launches riding a spike with celebrity or AI-ish name hooks (ELON, GROKBALL, "Island, 2026"). Animal and mascot names are fading (Timmy -99% 1h with zero 5m volume, Kohler -82%, CLAUDIO -98%). The crawler's PAIRLESS and SLAB volume figures don't match scan_movers (PAIRLESS shows $1 on 5m), so I'm trusting scan_movers. Research only, not buys: Bagwork ($36k 5m on a $17k cap, 67% buys), ISLAND and ELON. Their 5m volume is at or above cap, which is wash or bot-flow territory until holder, dev and bundle checks come back (V13), and I don't snipe brand-new pairs. NELSON is out: its 5m volume is down to $2.7k, under the floor. Trump headlines are loud but no Trump coin is in the movers, so the news isn't the trade.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- nelson: $318,375 1h vol, $305,915 mcap, +100% 1h  
-  CA `ChMSoitxHt2cYCqqJzQ3S5ZzFmNVtkZ4HW5qqDRupump`
-- tremps: $112,321 1h vol, $85,209 mcap, +187% 1h  
-  CA `9VkYJFkYxh8fgf7y9yA4jZ4y9WTYXTRHyzhJGmySpump`
-- Bagwork: $88,495 1h vol, $2,538 mcap, +23% 1h  
-  CA `6RYvBPsLQt8Jos6mmPbBeFx692yq5pPfSoJmHTBtpump`
-- ZK6900: $78,129 1h vol, $1,800 mcap, -98% 1h  
-  CA `CQpb2WSz3GiS3geRyxukRrE1DyxxV8XBFwCaWuNwpump`
+- NIHATO: $775,714 1h vol, $1,705 mcap, -94% 1h  
+  CA `4gYMYuDMEpTr9X29ghhAubRUK2DJ3sx66c1G97b6pump`
+- ELON: $164,439 1h vol, $4,251 mcap, -90% 1h  
+  CA `DN9tppvvTFWHRdAHCmRPE7mUhQqV2i7snjVQt9Rkpump`
+- STEADY: $113,278 1h vol, $243,008 mcap, -16% 1h  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
+- SOL0: $72,484 1h vol, $16,636 mcap, -44% 1h  
+  CA `XTMEYjjrSzanNvMigYU8T5ZzHCrF7wZcTekyefpsoLo`
 - BITCOINU: $55,413 1h vol, $617,033 mcap, -9% 1h  
   CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
