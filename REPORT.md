@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T23:09:54Z (paper trading, never real money)
+Updated 2026-11-28T23:24:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 367 routine calls and 9 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 4584 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 366 routine calls and 9 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 4588 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-28T23:09:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:09Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 23:24Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:15Z STEADY (DIP, $249,768 mcap, $1,714 5m vol): REJECT, 5m volume $1,714 is dead (<$2,000) (V1)  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
+- 23:15Z alidade (no setup, $13,319 mcap, $18,266 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
+- 23:14Z BITCOINU (MIGRATED, $281,482 mcap, $2,558 5m vol): PASS at conviction 3, PASS. Bitcoin Inu is 89% off a $2.64M peak with $2.5k of 5m flow, no catalyst and 21 copies of the ticker. That's a bottom buy with nothing under it (V1, V6, V13).  
+  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
+- 23:14Z Deg (MIGRATED, $39,682 mcap, $33,204 5m vol): PASS at conviction 2, PASS. 18 copies of "deg" in the field, and this one isn't the leader (DEG is). Too new, 5m spike at 3.4x pace, no higher low printed. Copy pile (V1, V3).  
+  CA `28JEYp237tJEK1EbJsKapBEWJ7CVy9VDEWqwH1bapump`
 - 23:07Z SI (DIP, $41,591 mcap, $9,507 5m vol): PASS at conviction 4, PASS: no printed higher low, sellers still in control, and the Christmas story is the team's own pitch. Blocker: "no higher low" (V1, V6).  
   CA `7CWcxWcLASwZrVQD3r5w1UKkVyib7PyTpdG2iZSJpump`
 - 23:05Z JOB (MIGRATED, $2,721,487 mcap, $4,494 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
@@ -88,30 +96,22 @@ Updated 2026-11-28T23:09:54Z (paper trading, never real money)
   CA `6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j`
 - 22:28Z BITCOINU (MIGRATED, $289,422 mcap, $2,454 5m vol): PASS at conviction 3, PASS: BITCOINU is 89% off its $2.64M peak with $2.5k of 5m flow at 0.42x pace. Dead flow on a bottom buy, and the theme is at 0.43x pace with no catalyst. Clean holders don't fix that (V1, V6).  
   CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
-- 22:24Z XRP1000 (MIGRATED, $152,619 mcap, $3,207 5m vol): REJECT, Top 10 hold 32.2% ex-pool (>25%) (V13)  
-  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
-- 22:19Z STEADY (DIP, $227,855 mcap, $2,553 5m vol): PASS at conviction 2, PASS: STEADY is a DIP with no printed higher low, the price already under its hourly low, and the theme is too thin to be a bottom buy. Blocker "no higher low" (V1, V6).  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 22:18Z KarenBench (MIGRATED, $41,988 mcap, $4,601 5m vol): PASS at conviction 2, PASS: chasing a spike on a split crowd. $4.6k 5m at 0.11x pace, and this copy isn't the leader. (V1, V3, V6)  
-  CA `6R7BjWkLp9q8u3oftvLin8b99EjsmdaX798vUdpXEkAR`
-- 22:13Z Charm (FINAL_STRETCH, $20,180 mcap, $3,608 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
-  CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 40, ran 2, dumped 38, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 41, ran 2, dumped 38, flat 0, open 1 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-- flow below pace: blocked 38, ran 5, dumped 26, flat 5, open 2 (saving losses: keep it)
+- flow below pace: blocked 37, ran 5, dumped 25, flat 5, open 2 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- top 10 over 25%: blocked 37, ran 9, dumped 26, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 36, ran 9, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
@@ -125,13 +125,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
     CA `6PFm828RKNJqKvjXQz82hhGvGNWFXZcBHNCF4U7spump`
-- falling knife / no higher low: blocked 16, ran 1, dumped 11, flat 2, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 16, ran 1, dumped 12, flat 2, open 1 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - falling knife (code): blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: Split up to 1.54x  
     CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
-- other: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
+- other: blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: Christmas up to 1.89x  
     CA `5hkBYuFQDpAAqemCiVqXCuU6Ya5dqKhtRobzJsg6pump`
   - ran: Bagwork up to 1.81x  
@@ -150,7 +150,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
   - ran: KarenBench up to 2.05x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
-- thin 5m volume: blocked 6, ran 2, dumped 3, flat 1, open 0 (mixed)
+- thin 5m volume: blocked 8, ran 2, dumped 3, flat 1, open 2 (mixed)
   - ran: Vicewire up to 1.81x  
     CA `viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6`
   - ran: offer up to 1.85x  
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 The movers aren't quiet, but the volume sits in one theme: a KarenBench name cluster. Three CAs are moving $57k to $193k on the 5-minute, including two under 20 minutes old at $166k and $519k cap, which is the copy-pile pattern vamps run on (V1). Animals show up only as thin spikes: The Three Eared Kitten (pump.fun, $12.6k cap, +408% in an hour, 71% buys) has just $3.7k on the 5-minute, under the $10k bar. Everything older than about 17 hours (Bitcoin Inu, Vicewire, BRUH) is under $2.5k on the 5-minute, so that part is fading. JIFFPOM isn't in the movers as the crawler described it. Here it's -99% on the hour with zero 5-minute volume, so it's dead, not a chase. Setups to research, not buy: the KarenBench CAs, but which one is the original is unproven, so prove that before anything else (V1, V3); and the kitten only if 5-minute volume climbs past $10k with buyers holding. Holder, dev and bundle checks run on each before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KarenBench: $776,737 1h vol, $37,899 mcap, -82% 1h  
-  CA `6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j`
-- KarenBench: $671,075 1h vol, $519,033 mcap, +381% 1h  
-  CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
-- KarenBench: $324,568 1h vol, $166,170 mcap, +271% 1h  
-  CA `7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump`
-- JIFFPOM: $130,992 1h vol, $1,382 mcap, -100% 1h  
-  CA `2q8rC13SDcA3rcXHw5CoNux3bAMa5k7fje2JpZ8Ppump`
-- KarenBench: $116,896 1h vol, $22,205 mcap, +2% 1h  
+- Deg: $122,050 1h vol, $45,181 mcap, +57% 1h  
+  CA `28JEYp237tJEK1EbJsKapBEWJ7CVy9VDEWqwH1bapump`
+- KarenBench: $113,320 1h vol, $31,114 mcap, -33% 1h  
+  CA `6R7BjWkLp9q8u3oftvLin8b99EjsmdaX798vUdpXEkAR`
+- alidade: $112,839 1h vol, $15,325 mcap, +540% 1h  
+  CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
+- SI: $105,219 1h vol, $41,591 mcap, +35% 1h  
+  CA `7CWcxWcLASwZrVQD3r5w1UKkVyib7PyTpdG2iZSJpump`
+- KarenBench: $82,386 1h vol, $19,073 mcap, +28% 1h  
   CA `4kfjiozjBVrj3emFHG2C24jDND8HSZ4iN3fSR6d5pump`
