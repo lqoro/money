@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T09:45:34Z (paper trading, never real money)
+Updated 2026-11-29T10:00:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 389 routine calls and 8 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 4692 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 391 routine calls and 7 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 4696 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-11-29T09:45:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:45Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 10:00Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:58Z 凌龙 (MIGRATED, $78,756 mcap, $9,867 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
+  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
+- 09:57Z SIS (MIGRATED, $3,085,192 mcap, $2,295 5m vol): PASS at conviction 3, PASS: $3.1M mcap, 5m flow at 0.85x pace, no printed higher low, and I've been stopped out here already. Blocker: "big cap, no room" plus "flow below pace." (V1, V6)  
+  CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
+- 09:52Z 凌龙 (MIGRATED, $93,455 mcap, $19,618 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
+  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
+- 09:49Z MemeGuys (DIP, $735,399 mcap, $5,749 5m vol): PASS at conviction 3, PASS: MemeGuys is a DIP with no story behind it. Blocker: "no catalyst, not on radar." The ticker is 10-way crowded and the 15m candles show no higher low. (V1, V6, V13)  
+  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
+- 09:47Z BLOB (MIGRATED, $329,035 mcap, $2,918 5m vol): PASS at conviction 3, PASS: flow below pace, no higher low, dead-ish story. BLOB is down 69% off its 24h peak with 5m volume at 0.12x its hourly pace and sellers ahead for the hour. Nothing here to buy. (V1, V6)  
+  CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
+- 09:47Z 凌龙 (MIGRATED, $67,940 mcap, $10,036 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
+  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
 - 09:42Z 凌龙 (MIGRATED, $80,225 mcap, $13,013 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
   CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
 - 09:40Z MoonDoge (MIGRATED, $384,476 mcap, $2,943 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, theme at 0.78x with 21 copies, and the site doesn't show the CA. Crowded dog-copy, not a buy (V1, V3, V13).  
@@ -84,22 +96,10 @@ Updated 2026-11-29T09:45:34Z (paper trading, never real money)
   CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
 - 09:37Z BRUH (MIGRATED, $10,881,418 mcap, $3,669 5m vol): PASS at conviction 4, PASS: big cap, no room. $10.9M mcap, 5m flow $3.7k and selling 15 to 10, no printed higher low. Farm-shaped on the 8-copy ticker field (V1, V6).  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- 09:36Z 凌龙 (MIGRATED, $94,890 mcap, $14,469 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
-- 09:31Z 凌龙 (MIGRATED, $65,594 mcap, $26,236 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
-- 09:29Z NWO (MIGRATED, $144,155 mcap, $2,459 5m vol): PASS at conviction 3, PASS: target too close. Prior high $163k is only 1.13x from $144k, and 5m flow is $2.5k in a field where the 5m leaders run $19k to $99k. Website is down, holders are unverified, and nine tokens share the ticker (V1, V6, V13).  
-  CA `fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump`
-- 09:29Z BUDDY (FINAL_STRETCH, $14,399 mcap, $25,020 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `6iPjKZCCp2zSTL1pJ2HJ2roDyXQ3Y41Rmk13Esu92AQs`
-- 09:26Z 凌龙 (MIGRATED, $71,900 mcap, $26,123 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
-- 09:20Z 凌龙 (MIGRATED, $65,367 mcap, $15,444 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 41, ran 4, dumped 31, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 41, ran 4, dumped 30, flat 3, open 4 (saving losses: keep it)
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- near the high / chasing: blocked 37, ran 10, dumped 24, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 36, ran 10, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
@@ -127,29 +127,27 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
-- other: blocked 19, ran 4, dumped 13, flat 1, open 1 (saving losses: keep it)
+- other: blocked 18, ran 4, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
   - ran: alidade up to 1.69x  
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
-- falling knife (code): blocked 17, ran 3, dumped 13, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 4, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Split up to 1.54x  
     CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
-- falling knife / no higher low: blocked 16, ran 1, dumped 11, flat 2, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 16, ran 1, dumped 10, flat 2, open 3 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- RugCheck didn't load: blocked 9, ran 1, dumped 4, flat 0, open 4 (saving losses: keep it)
+- RugCheck didn't load: blocked 8, ran 1, dumped 3, flat 0, open 4 (saving losses: keep it)
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
-- bundles over the line: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
-  - ran: monky up to 96.37x  
-    CA `At5hmwDn4YgPDoic1UN7zMdTtCoiXJsMhnKaoazEpump`
+- bundles over the line: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: USD1 up to 1.55x  
     CA `8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump`
 - RugCheck danger: blocked 6, ran 2, dumped 4, flat 0, open 0 (saving losses: keep it)
@@ -197,13 +195,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 Meta, from scan_movers only: the live flow is a mixed trench, not the Trump-dinner news (no Trump-named coin is in the movers). Holiday (TRENCHMAS, $13.7k cap, +477% in 1h, 58% buys, 0.3h old) and dogs (Bedlington Terrier at 59% buys and MoonDoge at 81% buys, but -76% and -6% on the hour) are the clearest themes, and wisdom/intelligence (FOW, SIS) is fading with 5m volume under $2.5k. The strongest real flow is Linglong 凌龙 ($59k cap, $29k 5m, 57% buys, +110% 1h, pumpswap, 12 min old). I'm passing on Epstein "The Rape Pill" ($101k, $14k 5m): the name is tasteless, nobody outside the scandal gets it, and I won't be the exit for it (V6). Setups to research: Linglong 凌龙 as a migrated candidate, probe-size at most if holder, dev and bundle checks come back clean, with initials at 2x, a stop near -30%, and out if 5m volume falls to half its hourly pace; skip the second Linglong ($2.9k cap, $467 5m), which looks like a vamp (V1). TRENCHMAS is a watch only while 5m stays above $10k, since holiday metas get front-run early (V5). The crawler's FOW and DUGE figures don't match scan (DUGE shows $127 5m with 0% buys), so neither is a setup right now. Paper trading, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 凌龙: $285,989 1h vol, $82,043 mcap, +190% 1h  
+- BLOB: $303,955 1h vol, $321,150 mcap, -56% 1h  
+  CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
+- 凌龙: $293,115 1h vol, $81,811 mcap, +125% 1h  
   CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
 - Epstein: $285,090 1h vol, $58,259 mcap, +20% 1h  
   CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- JOB: $115,754 1h vol, $2,509,993 mcap, -2% 1h  
-  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
-- Linglong: $69,851 1h vol, $2,688 mcap, +17% 1h  
-  CA `6ooVNu6ivcj1ERFWDJKwry8hAt4UpfQCVaKMxtd9pump`
-- CRACK: $62,916 1h vol, $3,457 mcap, +30% 1h  
+- CRACK: $71,207 1h vol, $2,636 mcap, -1% 1h  
   CA `G7rRq3um4F9HtwNnBt6qhME9T6hKPFyYY4DQn4gNpump`
+- MemeGuys: $61,375 1h vol, $747,892 mcap, +3% 1h  
+  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
