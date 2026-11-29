@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T06:13:37Z (paper trading, never real money)
+Updated 2026-11-29T06:28:39Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 374 routine calls and 9 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 4650 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 74 coins being followed, 4652 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-11-29T06:13:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:13Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:27Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:12Z INTERNET (FINAL_STRETCH, $24,452 mcap, $18,388 5m vol): PASS at conviction 2, PASS — 5m candle up 254% at 5.6x hourly pace, no higher low, nine same-ticker copies. Chasing a spike on a micro-launch. (V1, V6, V13)  
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
-- near the high / chasing: blocked 38, ran 10, dumped 23, flat 3, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 38, ran 10, dumped 24, flat 3, open 1 (saving losses: keep it)
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
     CA `6PFm828RKNJqKvjXQz82hhGvGNWFXZcBHNCF4U7spump`
   - ran: CELL up to 1.82x  
     CA `B7gcRhyzBcyUsLoUinjh6rsmjtfYWHD5b7bz4EHxpump`
-- too new / sniping: blocked 38, ran 3, dumped 34, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 3, dumped 35, flat 0, open 0 (saving losses: keep it)
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
   - ran: twizzy up to 1.53x  
@@ -199,11 +199,11 @@ Trenches are quiet on 5-minute flow, and the crawler's Trump-dinner and fee narr
 ## Moving most in its scans, last 30 min (1h volume)
 - MemeGuys: $81,889 1h vol, $616,072 mcap, -44% 1h  
   CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
-- CHANCE: $72,251 1h vol, $72,015 mcap, +146% 1h  
-  CA `2HGZyUbcqXfGN8SAD5EfUgiAf3vQZVdA6WuH7xGvpump`
 - BLOB: $58,686 1h vol, $776,841 mcap, +17% 1h  
   CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
-- JOB: $57,662 1h vol, $2,668,875 mcap, -1% 1h  
+- JOB: $56,807 1h vol, $2,710,699 mcap, +3% 1h  
   CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
-- SOLAMI: $54,983 1h vol, $10,817 mcap, +441% 1h  
+- ZENTRO: $46,950 1h vol, $7,425 mcap, +232% 1h  
+  CA `BknxCsErsJqukXoCsZC2oJva8bjdikCbQVBw4dk8pump`
+- SOLAMI: $43,179 1h vol, $10,948 mcap, +36% 1h  
   CA `9q9D8wjCkWYsuYiD5uRVWEyZ2PkNkM1ZXPrEiG5Ypump`
