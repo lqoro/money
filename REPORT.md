@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T01:41:15Z (paper trading, never real money)
+Updated 2026-11-29T01:56:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 371 routine calls and 9 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4604 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 369 routine calls and 9 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 4607 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-29T01:41:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:40Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 01:55Z: 7 coins, 7 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 01:55Z USD1 (DIP, $40,390 mcap, $2,576 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
+  CA `4ASeYRkgxt4Ds5XcxTDbHA6Nd7N3uw9MW4dSc3kQpump`
+- 01:49Z SIS (MIGRATED, $2,421,948 mcap, $10,993 5m vol): PASS at conviction 3, PASS: SIS is sitting at its high ($2.42M, 0.3% off) on 5m flow at 0.29x its hourly pace, and RugCheck didn't load. Re-entering a coin I already lost on, at $2.4M, with no flow. (V1, V6)  
+  CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
 - 01:29Z STEADY (DIP, $213,423 mcap, $3,429 5m vol): PASS at conviction 3, PASS — DIP with no catalyst and a fading word-clone theme. Steady's own site and the web show no story, and the printed higher low is broken. Dead story (V1, V6).  
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - 01:29Z BTCButt (MIGRATED, $489,335 mcap, $6,695 5m vol): REJECT, Top 10 hold 35.3% ex-pool (>25%) (V13)  
@@ -92,20 +96,9 @@ Updated 2026-11-29T01:41:15Z (paper trading, never real money)
   CA `9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump`
 - 01:13Z Fortnite2 (MIGRATED, $382,612 mcap, $52,408 5m vol): PASS at conviction 3, PASS — blocker "chasing spike": the $512k high printed about 12 minutes ago, the coin is down 25% from it in that window, 5m flow is 0.94x hourly pace, and no catalyst is on the radar for a bottom buy. Probably a spike top, not a dip (V1, V6).  
   CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
-- 01:08Z HALO (FINAL_STRETCH, $15,505 mcap, $5,829 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
-  CA `DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK`
-- 01:05Z KarenBench (FINAL_STRETCH, $22,594 mcap, $7,806 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 41, ran 6, dumped 29, flat 5, open 1 (saving losses: keep it)
-  - ran: SpaceXCoin up to 1.52x  
-    CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
-  - ran: DIHBALL up to 1.78x  
-    CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
-  - ran: SPSC up to 1.58x  
-    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - too new / sniping: blocked 41, ran 3, dumped 38, flat 0, open 0 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
@@ -113,20 +106,27 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
-- top 10 over 25%: blocked 38, ran 11, dumped 23, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 40, ran 5, dumped 29, flat 5, open 1 (saving losses: keep it)
+  - ran: SpaceXCoin up to 1.52x  
+    CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
+  - ran: DIHBALL up to 1.78x  
+    CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
+  - ran: SPSC up to 1.58x  
+    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
+- top 10 over 25%: blocked 37, ran 11, dumped 22, flat 2, open 2 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
     CA `fMEwHFwbEmAWg5n5tvrVTJJR9cZnH2dTzZy3hY5pump`
   - ran: DIH up to 2.4x  
     CA `3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ`
-- near the high / chasing: blocked 34, ran 8, dumped 23, flat 2, open 1 (saving losses: keep it)
-  - ran: urcoin up to 1.71x  
-    CA `25m4Lkct8nsYyqAMeE8rvjM3y5Zrrax46TLqNJjbpump`
+- near the high / chasing: blocked 31, ran 6, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
     CA `6PFm828RKNJqKvjXQz82hhGvGNWFXZcBHNCF4U7spump`
+  - ran: CELL up to 1.82x  
+    CA `B7gcRhyzBcyUsLoUinjh6rsmjtfYWHD5b7bz4EHxpump`
 - falling knife / no higher low: blocked 15, ran 1, dumped 11, flat 2, open 1 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
@@ -137,9 +137,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
   - ran: alidade up to 1.69x  
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
-- falling knife (code): blocked 14, ran 1, dumped 12, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: Split up to 1.54x  
     CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
+  - ran: KarenBench up to 1.55x  
+    CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
 - bundles over the line: blocked 12, ran 3, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: Dragon up to 1.55x  
     CA `cg3HaDWhAKFfj9aq79TWUBgmxfs4G7byQ7feaxnpump`
@@ -197,13 +199,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 The trenches are trading fresh meme-name pops under about 1.2 hours old: BTCButt ($446k cap, $95k on the 5-minute, 71% buys, +1166% on the hour), Fortnite2 ($211k, $45k 5m, 61% buys, +355%), RIZZMAS3 (Christmas-style, $41k 5m, +344%), and luh twizzy ($21k 5m, 66% buys). Clone piles are fading: FIX6900 is down 93-96% on both CAs with almost no 5-minute volume, and KarenBench is split (+202% on a $14k cap, -38% on a $35k cap). Animal and dog names are fading too (Gemma at 24% buys, Deg -53%, Bitcoin Inu -53%), and the old coins BRUH and DogWifJob have only about $3k of 5-minute volume, which is dead attention. Trump dinner and WLFI headlines are not what's moving on this board, and the SIS, Santa Inu, kitten and QuantBot numbers from the crawler are not in scan_movers, so I'm not using them. Setups to research, not buy yet: BTCButt and Fortnite2 are the only coins in the MIGRATED range with real flow, so holder, dev and bundle checks come first, and BTCButt has to be proven as the original against the dumping Bitcoin Inu before anything else. RIZZMAS3 and twizzy are six minutes old, too new for us to chase.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Fortnite2: $696,373 1h vol, $374,792 mcap, +85% 1h  
-  CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
+- SIS: $452,677 1h vol, $2,429,306 mcap, +29% 1h  
+  CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
 - BTCButt: $419,305 1h vol, $502,682 mcap, +1327% 1h  
   CA `F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump`
-- MoonDoge: $328,262 1h vol, $421,673 mcap, +1086% 1h  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
-- fortnite2: $81,246 1h vol, $107,586 mcap, +546% 1h  
-  CA `9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump`
-- CONTROLLER: $79,312 1h vol, $13,851 mcap, -60% 1h  
+- USD1: $96,639 1h vol, $40,390 mcap, -32% 1h  
+  CA `4ASeYRkgxt4Ds5XcxTDbHA6Nd7N3uw9MW4dSc3kQpump`
+- CONTROLLER: $81,356 1h vol, $9,674 mcap, -72% 1h  
   CA `Xq8EA8SAtt8JWVdZWjkcny6QuSzjfgE86r6hYu4pump`
+- KarenBench: $70,931 1h vol, $31,114 mcap, +146% 1h  
+  CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
