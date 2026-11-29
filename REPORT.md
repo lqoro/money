@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T15:03:50Z (paper trading, never real money)
+Updated 2026-11-29T15:18:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 403 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4757 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 67 coins being followed, 4760 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-29T15:03:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:02Z: 4 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 15:18Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:13Z XRP1000 (MIGRATED, $167,876 mcap, $2,647 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
+  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
+- 15:13Z Bully (MIGRATED, $188,561 mcap, $16,193 5m vol): REJECT, Dev holds 23.2% (>1%) (V13, V17)  
+  CA `MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump`
+- 15:08Z MemeGuys (DIP, $780,733 mcap, $10,283 5m vol): PASS at conviction 4, PASS: no catalyst, no printed higher low, and the team's own site doesn't show this CA. Dip with no story behind it (V1, V13).  
+  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
 - 15:03Z BLOB (MIGRATED, $272,522 mcap, $2,007 5m vol): PASS at conviction 2, PASS: BLOB is a DIP at 74% off its high with no live catalyst and $2k of 5m flow. Blocker: "dead story" / no catalyst (V1, V6, V13).  
   CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
 - 14:58Z MoonDoge (MIGRATED, $389,101 mcap, $8,939 5m vol): PASS at conviction 4, PASS: chasing spike. The 5m candle is up 33% on $8.9k of volume, the first target is only 1.26x away, and entry sits 49% above the printed higher low. Hard lines pass, but the setup doesn't. (V1, V6)  
@@ -90,16 +96,10 @@ Updated 2026-11-29T15:03:50Z (paper trading, never real money)
   CA `MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump`
 - 14:24Z CBUCKS (MIGRATED, $6,601,035 mcap, $2,233 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 14:23Z MemeGuys (DIP, $536,603 mcap, $3,915 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.45x the hour's pace, under 0.6x)  
-  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
-- 14:22Z STEADY (MIGRATED, $380,698 mcap, $8,029 5m vol): PASS at conviction 3, PASS: no printed higher low, top 10 at 22%, no catalyst on a bottom buy. Steady is a vamp field with a 1.7-day-old domain. (V1, V6, V13)  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 14:12Z MoonDoge (DIP, $213,585 mcap, $6,426 5m vol): PASS at conviction 3, PASS — 66% off a $632k peak, sitting on its hourly low with no higher low, no catalyst, and the team's own site says "CA TBA". Falling knife with a vamp field. (V1, V6, V13)  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 44, ran 10, dumped 28, flat 3, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 44, ran 10, dumped 30, flat 3, open 1 (saving losses: keep it)
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
@@ -113,27 +113,23 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- flow below pace: blocked 38, ran 4, dumped 28, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 37, ran 4, dumped 28, flat 3, open 2 (saving losses: keep it)
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
-- top 10 over 25%: blocked 31, ran 9, dumped 20, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 8, dumped 20, flat 1, open 2 (saving losses: keep it)
   - ran: SPEC up to 1.86x  
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
   - ran: Groo up to 1.59x  
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
-- falling knife (code): blocked 17, ran 4, dumped 12, flat 0, open 1 (saving losses: keep it)
-  - ran: Split up to 1.54x  
-    CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
-  - ran: KarenBench up to 1.55x  
-    CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
-  - ran: Fortnite2 up to 1.61x  
-    CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
+- falling knife / no higher low: blocked 16, ran 1, dumped 10, flat 3, open 2 (saving losses: keep it)
+  - ran: SPSC up to 1.58x  
+    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - other: blocked 16, ran 5, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
@@ -141,24 +137,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
-- falling knife / no higher low: blocked 15, ran 1, dumped 10, flat 3, open 1 (saving losses: keep it)
-  - ran: SPSC up to 1.58x  
-    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
+- falling knife (code): blocked 16, ran 4, dumped 12, flat 0, open 0 (saving losses: keep it)
+  - ran: Split up to 1.54x  
+    CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
+  - ran: KarenBench up to 1.55x  
+    CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
+  - ran: Fortnite2 up to 1.61x  
+    CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- RugCheck danger: blocked 7, ran 2, dumped 4, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
   - ran: Snowball up to 1.56x  
     CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
   - ran: Bedlington up to 1.61x  
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
-- dev share over 1%: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
+  - ran: LINEAGTAVI up to 1.54x  
+    CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
+- dev share over 1%: blocked 7, ran 2, dumped 4, flat 0, open 1 (saving losses: keep it)
   - ran: Fug up to 1.58x  
     CA `7mSf4uWLkgdkqBfSoxniv5aZ1sDCXCiquJNcisjXpump`
   - ran: FIX6900 up to 1.95x  
     CA `A8MyYW6diXrmg6mBmrX76dAqe8s194utgiAwww8Bpump`
-  - ran: Bully up to 2.49x  
-    CA `MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump`
 
 ## Daily review (2026-11-29, claude-opus-5-5)
 Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8% net on the simple plan, and costs averaged 9.6%. Before costs that is about +0.8%, which is a coin flip that the $10 fees then eat. The best bucket is FINAL_STRETCH: n=34, 38.2% ran, -3.3% net (about +6.7% before costs). That is one day and 34 coins. The standard error is around ±5 points, so it can't be told apart from zero or from the other setups. The second question has no answer, because the routine model made 0 would-buys in 24h. It said PASS on all 142 coins that reached it, so there are no picks to compare against the coins it passed on. Those 142 passes did slightly worse (-9.9% net) than the 71 coins the code checklist rejected (-5.9%), but the gap is inside the noise.
@@ -196,16 +196,16 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: fresh PumpSwap and pump.fun launches under about an hour old, with volume bursts and buy ratios of 0.55 to 0.68, in three styles: mascot animals (SNAP, the capybara, $14.7k cap, $10.5k 5m, +274% 1h), jokes and people (Joe at $77k with $29.8k 5m and 0.65 buys; Shadowfax at $34k with $18.4k 5m, 0.55 buys), and SPX-6900-style riffs (GIF6900 at $13.4k with $20k 5m, 0.62 buys). Fading: WOLF21 (-98%, $1.8k cap, $6 in 5m), Taurus (no 5m volume), FNB2, XRP1000, Da Huang and gorg (0.18 buys). Setups to research, not buy: Joe, GIF6900 and SNAP. Their 5m burst is 22% to 81% of the hour's volume, so each needs holder, dev and bundle checks, and 5m volume holding above $10k on a pullback with buys back above 0.5. If one passes, it's a probe-sized entry with initials at 2x, a -30% stop, and out if 5m volume falls to half its hourly pace. The crawler's figures for Joe ($33k), WOLF21 ($76k original) and Taurus ($7.2k 5m) don't match scan_movers, so I used the scan numbers. BRUH (537h old, $11.7M) is not part of this meta. Paper trading, not financial advice.
+The meta right now is fresh-launch flow, not one story: PumpSwap and pump.fun tokens under about 2 hours old with 5-minute buy ratios of 0.55 to 0.69, led by Bully ($182k cap, +929% in 1h, $17k 5m), LINEAGTAVI ($80k, $83k 5m, 0.55 buys) and Roscoe, the propeller-hat dog ($21k, 0.69 buys, but only $7.8k 5m, under the $10k bar). The second theme is ironic joke names: "Do nothing and win" ($12k, 0.62 buys, +24% 1h) and P=NP ($25k, 0.67 buys, but only $922 5m), both thin. Fading: the SPX-style GIF6900 (-92%, zero buys in 5m), Joe (-98%, zero 5m volume), the capybara SNAP (zero buys, -78%) and Shadowfax (-48%); VAMP, a copy launched at age 0 with $37k cap and 0.46 buys, is a vamp test, not a buy. The crawler's Joe, GIF6900 and SNAP setups are stale, since scan_movers shows them dead, and the Trump dinner headlines are loud but no Trump-named coin is in the movers. Setups to research: Bully only on a pullback that holds above $10k 5m with buys back above 0.5 (it's chased after +929%), MemeGuys ($778k, 11.6h, $10.6k 5m, 0.63 buys) as the lower-risk migrated name, and LINEAGTAVI only if its burst cools to half its hourly pace with buys holding. Holder, dev and bundle checks still run on each before any entry. Paper trading, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - LINEAGTAVI: $300,722 1h vol, $79,979 mcap, +167% 1h  
   CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
-- Joe: $93,548 1h vol, $2,118 mcap, -99% 1h  
-  CA `EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump`
-- BRUH: $81,955 1h vol, $11,864,516 mcap, -9% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- Joe: $74,159 1h vol, $1,372 mcap, -98% 1h  
-  CA `Fjzy1vFEauenHiyrpuFtvFTSzeoeKCyueGFRwvJ9pump`
+- Everything: $225,668 1h vol, $10,458 mcap, -65% 1h  
+  CA `7Lo5X3iYdM7DzARRsmUDrGLGiwAq31MbH7BnJszE7HGV`
+- Bully: $202,100 1h vol, $182,178 mcap, +929% 1h  
+  CA `MkjKUZCmynUhoULY9GfHedvv55UCVV4hb26Pskqpump`
+- MemeGuys: $119,414 1h vol, $778,065 mcap, +51% 1h  
+  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
 - MoonDoge: $55,185 1h vol, $389,101 mcap, +10% 1h  
   CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
