@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T06:28:39Z (paper trading, never real money)
+Updated 2026-11-29T06:43:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 374 routine calls and 9 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 4652 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 376 routine calls and 9 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 4658 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-29T06:28:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:27Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 06:42Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:37Z MoonDoge (MIGRATED, $475,420 mcap, $4,300 5m vol): PASS at conviction 3, PASS — flow below pace (0.88x) on a 22-copy MoonDoge field, no catalyst, and the site says "CONTRACT TBA" on a 0.3-day-old domain. Blocker: "flow below pace". (V1, V6, V13)  
+  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- 06:33Z SIS (MIGRATED, $2,941,136 mcap, $2,332 5m vol): PASS at conviction 3, PASS: 5m flow at 0.57x pace and $2.3k, far under the $10k bar, on a $2.9M coin with no printed higher low. Blocker: flow below pace. (V1, V6)  
+  CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
+- 06:33Z JOB (MIGRATED, $2,743,595 mcap, $8,206 5m vol): PASS at conviction 3, PASS, big cap, no room. JOB is a $2.74M migrated copy in a 13-coin field, 18% off its $3.36M high, with the first resistance only 1.22x away and no verified holder data. (V1, V6, V13)  
+  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
+- 06:29Z WISHFROG (FINAL_STRETCH, $22,406 mcap, $3,493 5m vol): PASS at conviction 3, PASS: thin flow, no socials, holders unverified, 831% 1h run already priced. Blockers: flow below pace, no X, no holder data. Farm-shaped until proven otherwise (V1, V6, V13).  
+  CA `CBBgaKyp1wiwnW4jCA1LVfGUxChHhUsQG5W7vFLFpump`
 - 06:12Z INTERNET (FINAL_STRETCH, $24,452 mcap, $18,388 5m vol): PASS at conviction 2, PASS — 5m candle up 254% at 5.6x hourly pace, no higher low, nine same-ticker copies. Chasing a spike on a micro-launch. (V1, V6, V13)  
   CA `34j6vEuFRaPsmnHXKk7eDchQgtpadHjKvYfHppurpump`
 - 06:02Z MemeGuys (DIP, $623,302 mcap, $5,243 5m vol): PASS at conviction 3, PASS: DIP with no catalyst, theme flow below pace, no printed higher low, and the site doesn't show this CA. Blocker: "no catalyst" (V1, V6, V13).  
@@ -88,18 +96,10 @@ Updated 2026-11-29T06:28:39Z (paper trading, never real money)
   CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
 - 05:48Z SIS (MIGRATED, $2,685,790 mcap, $5,280 5m vol): PASS at conviction 2, PASS: target too close (first resistance about 1.25x), above $1M with no room, 5m flow $5.3k under the $10k bar, and the site domain is 7 hours old. (V1, V3, V6)  
   CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
-- 05:46Z CHANCE (MIGRATED, $72,015 mcap, $21,629 5m vol): PASS at conviction 3, PASS: too new, still bleeding off its bond spike, and no story. Blocker "too new" plus "no catalyst" (V1, V6).  
-  CA `2HGZyUbcqXfGN8SAD5EfUgiAf3vQZVdA6WuH7xGvpump`
-- 05:27Z JOB (MIGRATED, $2,606,964 mcap, $10,999 5m vol): PASS at conviction 3, PASS — big cap, no room: the 24h peak is only 1.29x away, there's no printed higher low, and the narrative is fading on the radar. Farm-shaped theme with 13 copies. (V1, V6)  
-  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
-- 05:17Z BRUH (MIGRATED, $10,826,800 mcap, $3,317 5m vol): PASS at conviction 1, PASS. $10.8M cap, $3.3k 5m flow, no printed higher low, and the story is fading on the radar. Blocker: big cap, no room (V1, V6).  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- 05:16Z MemeGuys (DIP, $969,271 mcap, $6,419 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.25x the hour's pace, under 0.6x)  
-  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 40, ran 4, dumped 30, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 41, ran 4, dumped 31, flat 3, open 3 (saving losses: keep it)
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6PFm828RKNJqKvjXQz82hhGvGNWFXZcBHNCF4U7spump`
   - ran: CELL up to 1.82x  
     CA `B7gcRhyzBcyUsLoUinjh6rsmjtfYWHD5b7bz4EHxpump`
-- too new / sniping: blocked 38, ran 3, dumped 35, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 3, dumped 33, flat 0, open 0 (saving losses: keep it)
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
   - ran: twizzy up to 1.53x  
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 Trenches are quiet on 5-minute flow, and the crawler's Trump-dinner and fee narratives don't show up in any mover, so I'm not chasing headlines. Four themes repeat across the scan: gambling/luck names (CHANCE, GAMBALL), old dog and bitcoin parodies (BITGOIN, BRUH, BLOB, MoonDoge) that are fading on $354 to $3k of 5m volume, fresh pump.fun micro-launches that spike on the hour and die on the 5-minute (SOLAMI, ZENTRO, droid), and one AI-tech name (SIS). Only CHANCE is rising on real flow ($72k cap, $21.6k 5m, 62% buys, about 12 minutes old), and it's the only mover that clears the $10k 5m bar; it's a MIGRATED research candidate with holder, dev and bundle checks first, probe-sized at most. SIS is only worth a look if its 5m flow returns and a GitHub check passes, since tech names here are LARP risk. The crawler's PUMPMAN and peanooh figures conflict with scan (PUMPMAN $44.6k with $2.9k 5m, peanooh $1.8k with zero 5m), so those migrated setups are off, and P and "nothing to lose" aren't on scan, so they stay unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MemeGuys: $81,889 1h vol, $616,072 mcap, -44% 1h  
-  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
-- BLOB: $58,686 1h vol, $776,841 mcap, +17% 1h  
-  CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
-- JOB: $56,807 1h vol, $2,710,699 mcap, +3% 1h  
+- CHANCE: $261,395 1h vol, $6,210 mcap, -93% 1h  
+  CA `2HGZyUbcqXfGN8SAD5EfUgiAf3vQZVdA6WuH7xGvpump`
+- WISHFROG: $87,849 1h vol, $19,322 mcap, +703% 1h  
+  CA `CBBgaKyp1wiwnW4jCA1LVfGUxChHhUsQG5W7vFLFpump`
+- MoonDoge: $59,149 1h vol, $464,018 mcap, -0% 1h  
+  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- SIS: $48,944 1h vol, $2,940,888 mcap, +0% 1h  
+  CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
+- JOB: $48,805 1h vol, $2,743,595 mcap, +5% 1h  
   CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
-- ZENTRO: $46,950 1h vol, $7,425 mcap, +232% 1h  
-  CA `BknxCsErsJqukXoCsZC2oJva8bjdikCbQVBw4dk8pump`
-- SOLAMI: $43,179 1h vol, $10,948 mcap, +36% 1h  
-  CA `9q9D8wjCkWYsuYiD5uRVWEyZ2PkNkM1ZXPrEiG5Ypump`
