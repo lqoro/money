@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T05:58:37Z (paper trading, never real money)
+Updated 2026-11-29T06:13:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 374 routine calls and 9 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 4650 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 76 coins being followed, 4650 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-29T05:58:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:57Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 06:13Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:12Z INTERNET (FINAL_STRETCH, $24,452 mcap, $18,388 5m vol): PASS at conviction 2, PASS — 5m candle up 254% at 5.6x hourly pace, no higher low, nine same-ticker copies. Chasing a spike on a micro-launch. (V1, V6, V13)  
+  CA `34j6vEuFRaPsmnHXKk7eDchQgtpadHjKvYfHppurpump`
+- 06:02Z MemeGuys (DIP, $623,302 mcap, $5,243 5m vol): PASS at conviction 3, PASS: DIP with no catalyst, theme flow below pace, no printed higher low, and the site doesn't show this CA. Blocker: "no catalyst" (V1, V6, V13).  
+  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
+- 05:59Z BLOB (DIP, $771,296 mcap, $3,608 5m vol): PASS at conviction 3, PASS: no catalyst, theme pace 0.74x, sellers in control, RugCheck dark on a 686h-old coin. Blocker: "no catalyst" (bottom-buy owner rule). The dog's a cute pet, not a buy. (V1, V13)  
+  CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
 - 05:56Z PUMPMAN (DIP, $44,138 mcap, $2,817 5m vol): PASS at conviction 3, PASS. Not the theme leader, theme flow under pace, no catalyst, and a 0.2-day-old site with an unverified holder table. Blocker: "split crowd" plus "theme volume below pace."  
   CA `7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump`
 - 05:51Z MoonDoge (MIGRATED, $380,305 mcap, $2,761 5m vol): PASS at conviction 3, PASS: flow at 0.63x pace, sellers 3:1 over the hour, no printed higher low, no catalyst, and 23 copies of the ticker. Blocker: "flow below pace" (V1, V6, V13).  
@@ -90,23 +96,17 @@ Updated 2026-11-29T05:58:37Z (paper trading, never real money)
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 05:16Z MemeGuys (DIP, $969,271 mcap, $6,419 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.25x the hour's pace, under 0.6x)  
   CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
-- 05:13Z BLOB (DIP, $740,281 mcap, $7,075 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, narrative not rising, and RugCheck never loaded on a 6-way ticker field. Blocker "no catalyst". (V1, V13)  
-  CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
-- 05:07Z BITGOIN (MIGRATED, $355,547 mcap, $3,192 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ`
-- 05:05Z MoonDoge (MIGRATED, $475,886 mcap, $3,868 5m vol): PASS at conviction 3, PASS — 24 copies of the ticker, no catalyst, and the site says CA "TBA" on a 5-hour-old domain. Bottom buy with no story behind it. Blocker: no catalyst / narrative not rising (V1, V6, V13).  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 39, ran 4, dumped 29, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 40, ran 4, dumped 30, flat 3, open 3 (saving losses: keep it)
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
-- near the high / chasing: blocked 38, ran 10, dumped 24, flat 3, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 38, ran 10, dumped 23, flat 3, open 2 (saving losses: keep it)
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
@@ -134,16 +134,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
-- falling knife (code): blocked 17, ran 3, dumped 14, flat 0, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 16, ran 1, dumped 11, flat 2, open 2 (saving losses: keep it)
+  - ran: SPSC up to 1.58x  
+    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
+- falling knife (code): blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Split up to 1.54x  
     CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
-- falling knife / no higher low: blocked 16, ran 1, dumped 11, flat 2, open 2 (saving losses: keep it)
-  - ran: SPSC up to 1.58x  
-    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - bundles over the line: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: monky up to 96.37x  
     CA `At5hmwDn4YgPDoic1UN7zMdTtCoiXJsMhnKaoazEpump`
@@ -194,16 +194,16 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is fresh pump.fun-native names under about 2 hours old with buy-skewed 5-minute flow: PUMPMAN ($79k cap, $30k 5m, 61% buys, 0.6h old), peanooh ($65k, $24k 5m, 52% buys, 1.3h), P ($21k, $15.8k 5m, 64% buys, 0.1h) and nothing to lose ($15k, $11.3k 5m, 61% buys, 0.2h). The last two are single-letter and slogan names riding the platform itself. The dog and bitcoin parody legacy coins (BITGOIN, JOB, CBUCKS, BRUH) are 30 to 1,282 hours old with 5m volume in the low thousands or below, and the burn and cat names (BURN, CAT, AI, Fortnite 2) are down 23 to 72% on the hour, so those are fading. The Trump dinner headlines are not showing up in trench volume, and CHRISTMAS is not on scan_movers, so the crawler's claims about it are unverified. Setups to research, not buy: PUMPMAN and peanooh as MIGRATED candidates (pumpswap, under 12h, both clear the $10k 5m bar), using scan numbers because the crawler's peanooh figures ($122k cap, +316%) conflict. P and nothing to lose are still on the bonding curve well below bond, so they are FINAL_STRETCH candidates only if their 5m volume holds as they climb. Holder, dev and bundle checks run on each one before any size is considered.
+Trenches are quiet on 5-minute flow, and the crawler's Trump-dinner and fee narratives don't show up in any mover, so I'm not chasing headlines. Four themes repeat across the scan: gambling/luck names (CHANCE, GAMBALL), old dog and bitcoin parodies (BITGOIN, BRUH, BLOB, MoonDoge) that are fading on $354 to $3k of 5m volume, fresh pump.fun micro-launches that spike on the hour and die on the 5-minute (SOLAMI, ZENTRO, droid), and one AI-tech name (SIS). Only CHANCE is rising on real flow ($72k cap, $21.6k 5m, 62% buys, about 12 minutes old), and it's the only mover that clears the $10k 5m bar; it's a MIGRATED research candidate with holder, dev and bundle checks first, probe-sized at most. SIS is only worth a look if its 5m flow returns and a GitHub check passes, since tech names here are LARP risk. The crawler's PUMPMAN and peanooh figures conflict with scan (PUMPMAN $44.6k with $2.9k 5m, peanooh $1.8k with zero 5m), so those migrated setups are off, and P and "nothing to lose" aren't on scan, so they stay unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- MemeGuys: $81,889 1h vol, $616,072 mcap, -44% 1h  
+  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
 - CHANCE: $72,251 1h vol, $72,015 mcap, +146% 1h  
   CA `2HGZyUbcqXfGN8SAD5EfUgiAf3vQZVdA6WuH7xGvpump`
-- SOLAMI: $53,213 1h vol, $11,915 mcap, +496% 1h  
+- BLOB: $58,686 1h vol, $776,841 mcap, +17% 1h  
+  CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
+- JOB: $57,662 1h vol, $2,668,875 mcap, -1% 1h  
+  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
+- SOLAMI: $54,983 1h vol, $10,817 mcap, +441% 1h  
   CA `9q9D8wjCkWYsuYiD5uRVWEyZ2PkNkM1ZXPrEiG5Ypump`
-- MoonDoge: $52,987 1h vol, $380,305 mcap, -25% 1h  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
-- PUMPMAN: $49,410 1h vol, $44,597 mcap, -25% 1h  
-  CA `7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump`
-- ZENTRO: $43,195 1h vol, $5,362 mcap, +139% 1h  
-  CA `BknxCsErsJqukXoCsZC2oJva8bjdikCbQVBw4dk8pump`
