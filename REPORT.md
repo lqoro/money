@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T19:35:39Z (paper trading, never real money)
+Updated 2026-11-29T19:50:49Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 400 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 4806 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 401 routine calls and 0 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 4811 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-29T19:35:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:34Z: 6 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 19:50Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:48Z Kimchi (DIP, $289,321 mcap, $486,004 5m vol): REJECT, Dev holds 5.2% (>1%) (V13, V17)  
+  CA `AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE`
+- 19:47Z WOJAK (MIGRATED, $1,742,571 mcap, $2,203 5m vol): PASS at conviction 2, PASS: no live flow, no higher low, and the meta is fading. Blocker "flow below pace". Legacy wojak, not a trade. (V1, V6)  
+  CA `8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump`
+- 19:45Z GROKTIMUS (DIP, $95,516 mcap, $10,580 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.35x the hour's pace, under 0.6x)  
+  CA `Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump`
+- 19:37Z STEADY (MIGRATED, $702,364 mcap, $5,417 5m vol): PASS at conviction 3, PASS — 4.5% off the 24h high, 5m buys at 28% of flow, and $5.4k of 5m volume under the $10k gate. Chasing a crowded copy field (V1, V6).  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - 19:35Z SOLNERO (FINAL_STRETCH, $15,490 mcap, $15,367 5m vol): PASS at conviction 3, PASS: no story, a 190% 1h spike at 4x pace, and top 10 at 22.6%. Blocker "chasing spike" plus "dead story." Let it go. (V1, V6, V13)  
   CA `NeroU5kwTkVbr59pJkKfGpvXXWZadeSdxS5EbSXNXcU`
 - 19:31Z STEADY (MIGRATED, $644,923 mcap, $7,162 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
@@ -88,14 +96,6 @@ Updated 2026-11-29T19:35:39Z (paper trading, never real money)
   CA `28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump`
 - 19:18Z GROKTIMUS (MIGRATED, $256,573 mcap, $20,564 5m vol): PASS at conviction 3, PASS: 5m flow is 0.4x its hourly pace, and this is the second GROKTIMUS CA, not the 5m leader. Blockers: "flow below pace", "split crowd" (V1, V3).  
   CA `4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ`
-- 19:17Z Dude (FINAL_STRETCH, $14,874 mcap, $3,832 5m vol): REJECT, Top 10 hold 30.6% ex-pool (>25%) (V13)  
-  CA `3NUuDAWptNfL73P9JpjzeWN3kD4kqrHEaZkw6oaupump`
-- 19:15Z USAID (MIGRATED, $35,330 mcap, $15,249 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
-  CA `TH9s3pq2hfKQoRUn3zHYkCrE4wKo2azx5YesRz9pump`
-- 19:12Z XRP1000 (MIGRATED, $201,532 mcap, $4,167 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
-  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
-- 19:01Z WOJAK (MIGRATED, $1,769,366 mcap, $8,352 5m vol): PASS at conviction 2, PASS. Big cap, sell-dominated flow (19 buys vs 70 sells), no printed higher low, and a legacy meme with 11 copies on a fading story. Blockers: big cap no room, flow, no higher low, bottom buy without a rising narrative (V1, V6, V13).  
-  CA `8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -111,14 +111,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- flow below pace: blocked 31, ran 3, dumped 21, flat 4, open 3 (saving losses: keep it)
+- flow below pace: blocked 31, ran 3, dumped 22, flat 4, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 29, ran 8, dumped 17, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 9, dumped 18, flat 2, open 0 (saving losses: keep it)
   - ran: SPEC up to 1.86x  
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
   - ran: MEMES up to 1.72x  
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
-- falling knife (code): blocked 15, ran 3, dumped 10, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 10, flat 0, open 3 (saving losses: keep it)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 Meta from scan_movers, not the news: name clones riding AI and government words (Groktimus x3, USAID x3), plus cute animal and joke-name coins (pup, Dude, Falcor, GAME, 4fees, Hold), nearly all under 2h old. The Trump-dinner headlines aren't what the trenches are trading. Rising: Groktimus (CAs 4uA8…, Bq8t…, 74Ks…; $112k and $270k caps, $78k and $29k 5m volume, buy ratio 0.54–0.59) and USAID TH9s… ($35k cap, $15.2k 5m, 0.5 buys, +17% 1h, 0.7h old). Fading: Falcor -75% on 31 dollars of 5m volume, ROCKET -54%, and legacy WOJAK at 0.21 buy ratio on $1.77M. Setups to research, not buys: the USAID TH9s coin as a MIGRATED-style probe at conviction 5 (political-topic name is a narrative risk; out if 5m volume drops under $10k or it loses its low), and whichever Groktimus CA proves to be the original, since three CAs share one name and the right-token check decides it. Correction: the crawler's meta_summary cites USAID Files at $27k and 10.6h, and a Liquidation/BADEND coin, neither of which appears in scan_movers, so I'm not using those numbers. Holder, dev and bundle checks still run on every coin before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GROKTIMUS: $627,208 1h vol, $269,595 mcap, +3395% 1h  
-  CA `4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ`
-- GROKTIMUS: $88,237 1h vol, $1,377 mcap, -98% 1h  
-  CA `74KsR9Czc3CF2gQTw2mjNhL2WNCAnD5CekGdTKncpump`
-- Dude: $70,085 1h vol, $17,273 mcap, +590% 1h  
-  CA `3NUuDAWptNfL73P9JpjzeWN3kD4kqrHEaZkw6oaupump`
+- Kimchi: $1,066,303 1h vol, $273,689 mcap, +882% 1h  
+  CA `AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE`
+- GROKTIMUS: $358,117 1h vol, $95,516 mcap, +67% 1h  
+  CA `Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump`
+- P=NP: $91,115 1h vol, $3,341 mcap, +8% 1h  
+  CA `7ecSKqwuqn5FrY7e4XB2hcPfhdp4xJJMbPaFLNpypump`
 - USAID: $59,416 1h vol, $16,584 mcap, -65% 1h  
   CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
-- MoonDoge: $56,013 1h vol, $316,431 mcap, -10% 1h  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- STEADY: $56,484 1h vol, $703,547 mcap, +20% 1h  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
