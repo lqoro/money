@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T13:02:21Z (paper trading, never real money)
+Updated 2026-11-29T13:17:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 407 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 4735 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 406 routine calls and 0 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 4738 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-29T13:02:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:01Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 13:17Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:07Z 凌龙 (DIP, $104,202 mcap, $937 5m vol): REJECT, 5m volume $937 is dead (<$2,000) (V1)  
+  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
+- 13:03Z Taurus (MIGRATED, $81,824 mcap, $7,200 5m vol): PASS at conviction 3, PASS — chasing, 7.5% off a $88k high on a migrated coin with 5m flow under pace and no printed higher low. Blocker: "chasing" plus "flow below pace". (V1, V6)  
+  CA `CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump`
 - 12:58Z WOLF21 (MIGRATED, $76,236 mcap, $10,318 5m vol): PASS at conviction 3, PASS. WOLF21 is the volume leader in a 26-copy "alpha" field, but 5m flow is at 0.42x pace, the 5m buy share is 0.48, and the 15m candles are a saw-tooth. Blocker: "flow below pace" (V1, V6, V13).  
   CA `3SwVWzvaXa7Pure7PdjRAncQrNrej4srVvySpwXHpump`
 - 12:52Z MemeGuys (DIP, $921,831 mcap, $5,429 5m vol): PASS at conviction 3, PASS: flow below pace, no catalyst, and the site doesn't show this CA. Blocker "flow below pace" (theme 0.67x pace, 5m $5.4k). Passing (V6, V13).  
@@ -92,28 +96,24 @@ Updated 2026-11-29T13:02:21Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 12:34Z POD (MIGRATED, $69,097 mcap, $2,143 5m vol): PASS at conviction 3, PASS: chasing spike. POD is up 50% on its last 5m candle with sellers outnumbering buyers (10 vs 17), and it has no named catalyst. Wait for a retrace and a higher low. (V1, V6)  
   CA `EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod`
-- 12:13Z WOLF21 (MIGRATED, $82,575 mcap, $37,255 5m vol): PASS at conviction 3, PASS: WOLF21 is sitting at its high, 0.7h old, up 183% in an hour with a +33% 5m candle. That's a chase with no printed higher low (blockers: "chasing", "chasing spike", "too new", "no higher low"). (V1, V6)  
-  CA `3SwVWzvaXa7Pure7PdjRAncQrNrej4srVvySpwXHpump`
-- 12:06Z MemeGuys (DIP, $850,051 mcap, $7,598 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, the radar never named this story, and the first resistance is one candle away. The site shows "CA TBA", not this CA. Wait. (V1, V3, V6)  
-  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 44, ran 4, dumped 33, flat 3, open 4 (saving losses: keep it)
+- flow below pace: blocked 43, ran 4, dumped 31, flat 3, open 5 (saving losses: keep it)
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
-- too new / sniping: blocked 41, ran 3, dumped 37, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 41, ran 4, dumped 37, flat 0, open 0 (saving losses: keep it)
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- near the high / chasing: blocked 40, ran 10, dumped 25, flat 3, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 40, ran 10, dumped 26, flat 3, open 1 (saving losses: keep it)
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
@@ -144,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 15, ran 1, dumped 11, flat 3, open 0 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- thin 5m volume: blocked 7, ran 1, dumped 5, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 5, flat 0, open 2 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
 - RugCheck danger: blocked 6, ran 2, dumped 4, flat 0, open 0 (saving losses: keep it)
@@ -194,16 +194,16 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, from scan_movers: fresh PumpSwap/pump.fun launches under about 5 hours old with Chinese-character names (凌龙 Linglong, 嗑嗑, 大黄, 悟空 Wukong SI), buy ratios of 0.55-0.67 and $1-6k of 5m volume, plus a mixed animal/doge cluster (MoonDoge -45% and Dug -12% in the hour, WOLF21 "The Alpha" +74%). Rising: Cygnus (PumpSwap, $76k cap, 0.2h old, $15.2k 5m, 0.63 buys, +158% 1h) and WOLF21 ($38k cap, 1.1h old); STEADY (Raydium, $436k, +76% 1h) has the trend but only $2.7k 5m. Fading: BLOB (693h old, 0.15 buys), Da Huang and depressed cat (1,400+ hours old, thin volume) and POD (Raydium, $52k, -23%). The crawler's summary doesn't match the scan: its POD numbers, KYC/Casinu/67 and "no mover clears $10k" are wrong, since Cygnus does, so I'm discarding them and not anchoring on the Trump-dinner headlines, which aren't in the movers. Setup to research: Cygnus, conviction-5 probe only if 5m volume holds above $10k and a pullback holds on buys, initials at 2x, -30% stop, out if 5m volume falls to half its hourly pace; no chasing the +158% spike. Linglong stays on watch until 5m crosses $10k; holder, dev and bundle checks still run on each before any entry. Paper trading, not financial advice.
+The trenches are trading fresh PumpSwap launches, mostly under a day old, with small caps ($33k to $100k) and buy ratios of 0.55 to 0.67 on the stronger names. Two themes repeat: jokes and people (Joe, Meme Guys, BRUH) and animals (WOLF21, wizard cat, depressed cat), plus a Chinese-character cluster (凌龙 Linglong, 大黄, 悟空, 嗑嗑) that is mostly thin or fading, with Linglong the only one with a pulse ($99k cap, $2k 5m). Rising: Joe ($33k, 0.1h old, $51k 5m, 0.60 buys, though all of its hourly volume landed in 5 minutes, which looks like a launch burst or bundle), Taurus (+176% 1h but only $7.2k 5m, so no chase), and WOLF21 at $76k with $11.2k 5m, which is the original; the second WOLF21 at $43k and -33% is a vamp. Fading: depressed cat, wizard cat, Da Huang, 嗑嗑 (0 buys) and fortnite2 (0.18 buys). Setups to research, not buy: Joe as a conviction-5 probe only if holder, dev and bundle checks come back clean and 5m volume holds above $10k on a pullback with buys back above 0.5, with initials at 2x, a -30% stop, and out if 5m volume falls to half its hourly pace; WOLF21 original only if buys flip above 0.5 with volume holding; Linglong on watch until 5m crosses $10k. I'm ignoring the crawler's Cygnus, MoonDoge, POD, KYC and Casinu figures because they aren't in this scan, and the Trump-dinner headlines are not a setup since the TRUMP coin is weakening and isn't in the movers. Paper trading, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - WOLF21: $294,801 1h vol, $76,138 mcap, +36% 1h  
   CA `3SwVWzvaXa7Pure7PdjRAncQrNrej4srVvySpwXHpump`
-- NEMU: $240,262 1h vol, $63,323 mcap, +115% 1h  
-  CA `FNbW2igj9iRAFoSHUNKk8kXgUP7FbiVBEPfn2qQApump`
+- Taurus: $145,168 1h vol, $81,824 mcap, +176% 1h  
+  CA `CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump`
 - STEADY: $102,075 1h vol, $500,792 mcap, +30% 1h  
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - MemeGuys: $96,778 1h vol, $921,831 mcap, +13% 1h  
   CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
-- MoonDoge: $57,453 1h vol, $477,703 mcap, +73% 1h  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- BRUH: $88,436 1h vol, $11,905,559 mcap, +4% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
