@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T22:07:25Z (paper trading, never real money)
+Updated 2026-11-29T22:22:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 393 routine calls and 0 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 4835 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 391 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 4837 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-11-29T22:07:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:06Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 22:22Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 22:04Z Spud (MIGRATED, $107,577 mcap, $119,041 5m vol): PASS at conviction 3, PASS — 17 minutes old, up 28% in the last 5m, no printed higher low, and 29 copies of the cub name. Chasing the spike, not buying a structure (V1, V6).  
@@ -99,18 +99,11 @@ Updated 2026-11-29T22:07:25Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 39, ran 2, dumped 36, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 2, dumped 37, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- flow below pace: blocked 34, ran 3, dumped 24, flat 4, open 3 (saving losses: keep it)
-  - ran: SPSC up to 1.58x  
-    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-  - ran: John up to 1.61x  
-    CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
-  - ran: NELSON up to 1.67x  
-    CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
 - near the high / chasing: blocked 34, ran 6, dumped 26, flat 1, open 1 (saving losses: keep it)
   - ran: fsjal up to 1.57x  
     CA `28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump`
@@ -118,6 +111,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
+- flow below pace: blocked 33, ran 3, dumped 23, flat 4, open 3 (saving losses: keep it)
+  - ran: SPSC up to 1.58x  
+    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
+  - ran: John up to 1.61x  
+    CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
+  - ran: NELSON up to 1.67x  
+    CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
 - top 10 over 25%: blocked 28, ran 8, dumped 17, flat 1, open 2 (saving losses: keep it)
   - ran: SPEC up to 1.86x  
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 The trenches meta is young mascot and animal coins plus cloned-name tickers, and most of it is fading. Sol Bro is the only one with real flow: 0.4h old, $252k cap, $100k 5m, 0.56 buys, up 779% in an hour. It fits the MIGRATED setup (age under 12h, cap over $30k, 5m volume over $10k), but it's parabolic, so I'd wait for a 40-50% pullback with volume holding before I'd touch it (house dip rule). DOGGO ($17k cap, $12.4k 5m, 0.54 buys, down 44% in an hour) and slopper inu (up 607% on only $2.1k 5m) are the other mascot names with life, but they fail the cap or volume lines. Kimchi, Paperclip, both Newaris, Pinkjak, Lucky Cat, MoonDoge, XRP1000 and Wojak are fading, and most have 5m volume under $2k, which is dead. The crawler's Trump-dinner story isn't in the trenches: no Trump coin is in scan_movers, so the news is not the meta. Percy, Groktimus, USAID and Rocket Raccoon come from the crawler text only and aren't in scan_movers, so I can't verify them and they are not setups. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SOLBRO: $678,621 1h vol, $211,834 mcap, +17% 1h  
-  CA `FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump`
 - Spud: $552,432 1h vol, $107,577 mcap, +243% 1h  
   CA `59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump`
-- DOGGO: $80,199 1h vol, $3,222 mcap, -90% 1h  
-  CA `86DioThoxsxwNdMtamYL645jgidj8nYRgHX5BE7Kpump`
 - birds: $57,458 1h vol, $89,462 mcap, +150% 1h  
   CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
-- Malice: $50,572 1h vol, $2,157 mcap, -13% 1h  
+- Q3329: $52,828 1h vol, $13,708 mcap, +49% 1h  
+  CA `Hkrnq7M6N88nERmZifyd1esEcjAjon8oTFqCq43gpump`
+- pumpy: $51,227 1h vol, $3,009 mcap, -22% 1h  
+  CA `pumpYscu1MSRQMEFob56HKUcveRaJVWD5HGws6F8BVi`
+- Malice: $50,641 1h vol, $2,179 mcap, -12% 1h  
   CA `Eeowddgj7RsDMFDNEMk5LfP5iYRXKe2gKveg1EM4pump`
