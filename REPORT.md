@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T00:40:53Z (paper trading, never real money)
+Updated 2026-11-29T00:55:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 369 routine calls and 9 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 4589 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 366 routine calls and 9 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 4591 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-29T00:40:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:40Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 00:55Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:52Z twizzy (FINAL_STRETCH, $16,154 mcap, $19,169 5m vol): PASS at conviction 3, PASS: 3 minutes old, up 444% on the 5m at 12x the hourly pace, no printed higher low, top 10 at 21%, and four copies of the ticker. Chasing a spike with no structure (V1, V6, V13).  
+  CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
+- 00:43Z BTCButt (MIGRATED, $445,804 mcap, $94,782 5m vol): REJECT, Top 10 hold 51.7% ex-pool (>25%) (V13)  
+  CA `F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump`
 - 00:37Z MEMEDEX (MIGRATED, $32,260 mcap, $4,690 5m vol): PASS at conviction 2, PASS — too new, no printed higher low, and the team's own site shows different contract addresses. Blocker: "too new". (V1, V3)  
   CA `G9P6eJFK9FXgfEVkzJYUr5yERq13USyoqKPdp4HDpump`
 - 00:33Z STEADY (DIP, $217,953 mcap, $2,358 5m vol): PASS at conviction 3, PASS: dead story, no catalyst, no printed higher low. Clean holders don't make up for that. (V1, V6)  
@@ -92,13 +96,14 @@ Updated 2026-11-29T00:40:53Z (paper trading, never real money)
   CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
 - 00:16Z KarenBench (DIP, $1,339,750 mcap, $4,935 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.38x the hour's pace, under 0.6x)  
   CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
-- 23:46Z FIX6900 (FINAL_STRETCH, $23,216 mcap, $54,608 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
-  CA `A8MyYW6diXrmg6mBmrX76dAqe8s194utgiAwww8Bpump`
-- 23:42Z XRP1000 (DIP, $67,907 mcap, $6,409 5m vol): REJECT, Top 10 hold 28.5% ex-pool (>25%) (V13)  
-  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
+- too new / sniping: blocked 41, ran 2, dumped 37, flat 0, open 2 (saving losses: keep it)
+  - ran: SpaceXCoin up to 1.52x  
+    CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
+  - ran: FARM up to 1.65x  
+    CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
 - flow below pace: blocked 40, ran 5, dumped 26, flat 5, open 4 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
@@ -106,12 +111,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- too new / sniping: blocked 40, ran 2, dumped 37, flat 0, open 1 (saving losses: keep it)
-  - ran: SpaceXCoin up to 1.52x  
-    CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
-  - ran: FARM up to 1.65x  
-    CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-- top 10 over 25%: blocked 36, ran 10, dumped 24, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 36, ran 10, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 The trenches are trading a copy pile and an AI-name pump, not the Trump news. Four KarenBench CAs (all under 2.3h old) are the biggest cluster: the $2.1M-cap one does $20k on the 5-minute at 75% buys, the $47k one does $35k at 57%, and the two smaller ones are down 62-81% on the hour, so the original is unproven and that comes first (V1, V3). Rising: AI and index-riff names. SIS ("super intelligence satellites") is at $383k cap with $85k on the 5-minute, 74% buys, 30 min old, already on PumpSwap and inside the MIGRATED range. FIX6900 ("Fantasy Index 6900") is still on the pump.fun curve at $23.5k cap with $60k on the 5-minute and 62% buys. QuantBot is 0.1h old, too new for us to chase. Fading: the holiday name Santa Inu (-95% on the hour, $35 on the 5-minute), the animals (The Three Eared Kitten is $7.4k cap, $267 on the 5-minute, -46% on the hour, not the $12.6k and +408% in the crawler summary), and the old coins (BRUH, Rocket Raccoon, DogWifJob all under $7k on the 5-minute). Setups to research, not buy: SIS first, if the "satellites" idea has real GitHub work and isn't a LARP (V1); whichever KarenBench CA proves it's the original; FIX6900 only if its $60k on a $23k cap is organic and not a farm (V13). Holder, dev and bundle checks run on each before any entry. Note: JIFFPOM is not in scan_movers, and the crawler summary's numbers for KarenBench and the kitten don't match the scan rows, so I used the scan rows.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SIS: $795,958 1h vol, $1,670,404 mcap, +553% 1h  
-  CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
 - Fortnite2: $677,234 1h vol, $211,268 mcap, +355% 1h  
   CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
-- FIX6900: $178,324 1h vol, $3,572 mcap, -93% 1h  
-  CA `A8MyYW6diXrmg6mBmrX76dAqe8s194utgiAwww8Bpump`
-- KarenBench: $157,934 1h vol, $1,363,715 mcap, -20% 1h  
-  CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
-- Gemma: $81,975 1h vol, $5,034 mcap, +14% 1h  
+- BTCButt: $204,486 1h vol, $445,804 mcap, +1166% 1h  
+  CA `F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump`
+- Gemma: $84,283 1h vol, $2,514 mcap, -43% 1h  
   CA `6ny6bph6epkSg2JrqgXY96y5sNFXmkE31NRwjXjtpump`
+- FIX6900: $70,774 1h vol, $3,282 mcap, -89% 1h  
+  CA `3wKLGZRX9p2YWaRUW4Dpr2Vz5qicn485J2JZ43xJpump`
+- FIX6900: $63,715 1h vol, $3,054 mcap, -96% 1h  
+  CA `A8MyYW6diXrmg6mBmrX76dAqe8s194utgiAwww8Bpump`
