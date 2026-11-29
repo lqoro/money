@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T11:31:38Z (paper trading, never real money)
+Updated 2026-11-29T11:46:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 399 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4719 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 397 routine calls and 0 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 4719 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-29T11:31:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:31Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 11:46Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:38Z SIS (DIP, $2,640,052 mcap, $153,657 5m vol): PASS at conviction 3, PASS — 5m candle just dumped −38% on 5.3x pace with no printed higher low, the story is fading, and I was stopped out of this coin before. Dump, not a dip. (V1, V6)  
+  CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
 - 11:26Z BRUH (MIGRATED, $10,909,094 mcap, $3,092 5m vol): PASS at conviction 2, PASS: BRUH is a $10.9M cap with $3.1k of 5m volume, sellers winning 7 to 11, and lower highs. The story is a fan-made parody that the crawler already marks as fading. Blocker: big cap, no room; flow below pace; no higher low. (V1, V6, V13)  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 11:21Z MemeGuys (DIP, $898,147 mcap, $6,944 5m vol): PASS at conviction 3, PASS — mid-range entry 34% above the printed higher low, no catalyst for a bottom buy, and the site says "CA TBA" on a 4-day-old domain. Blocker: mid-range, no catalyst. (V1, V3, V6, V13)  
@@ -94,19 +96,17 @@ Updated 2026-11-29T11:31:38Z (paper trading, never real money)
   CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
 - 11:01Z POD (MIGRATED, $66,992 mcap, $2,829 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
   CA `EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod`
-- 10:51Z WOLF21 (FINAL_STRETCH, $21,719 mcap, $2,808 5m vol): REJECT, Top 10 hold 29.6% ex-pool (>25%) (V13)  
-  CA `9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 42, ran 4, dumped 30, flat 3, open 5 (saving losses: keep it)
+- flow below pace: blocked 42, ran 4, dumped 31, flat 3, open 4 (saving losses: keep it)
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
-- near the high / chasing: blocked 40, ran 10, dumped 24, flat 3, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 40, ran 10, dumped 26, flat 3, open 1 (saving losses: keep it)
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
@@ -141,13 +141,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
-- falling knife / no higher low: blocked 15, ran 1, dumped 10, flat 3, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 16, ran 1, dumped 11, flat 3, open 1 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - bundles over the line: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: USD1 up to 1.55x  
     CA `8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump`
-- RugCheck didn't load: blocked 7, ran 1, dumped 3, flat 1, open 2 (saving losses: keep it)
+- RugCheck didn't load: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
 - RugCheck danger: blocked 6, ran 2, dumped 4, flat 0, open 0 (saving losses: keep it)
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 The trench meta is fresh pump.fun and PumpSwap launches under about 3 hours old, in three clusters: animal coins (BTC Bedlington Terrier, KYC Know Your Cat, DUG), Chinese-named memes (凌龙 Linglong, 嗑嗑 Pupu, WUKONG SI), and brainrot slang ("67" six seven, Casinu), all on $1–6k of 5m volume with buy ratios around 0.5–0.7. Rising: Linglong ($140k cap, +105% 1h, 56% buys) and POD (Raydium, $76k cap, +251% 1h, 71% buys). Fading: SIS (AI coin, $3M cap, $2.6k 5m), BRUH (535 hours old, near-dead volume), and Epstein "The Rape Pill", which I'm passing on as a tasteless scandal coin I won't be the exit for. The crawler's TVMARE setup is void because scan shows $1.5k cap, -97% in 1h and $9 of 5m volume, and the Trump-dinner headlines don't show up in the movers, so I'm not anchoring on them. Linglong is the one to research, but no mover clears the $10k 5m MIGRATED bar yet (it's at $5.7k), so it stays on watch until volume crosses $10k with buys holding; then a conviction-5 probe with initials at 2x, a -30% stop, and out if 5m volume falls to half its hourly pace. Paper trading, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 凌龙: $155,438 1h vol, $140,092 mcap, +105% 1h  
-  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
-- KAIDOR: $102,343 1h vol, $6,703 mcap, -3% 1h  
-  CA `4X6g5kuf2XtMznxD8TxNqThSiLHV1LZYV7K77T6Hpump`
+- SIS: $348,125 1h vol, $2,640,052 mcap, -12% 1h  
+  CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
 - MemeGuys: $66,913 1h vol, $898,147 mcap, +8% 1h  
   CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
-- CASINU: $52,328 1h vol, $4,019 mcap, +94% 1h  
+- CASINU: $53,545 1h vol, $2,905 mcap, +40% 1h  
   CA `83N7cHqXe4pTSnDoiTEx7bp9pF26rJ5fFyBFg3E6pump`
-- MoonDoge: $46,867 1h vol, $572,649 mcap, +61% 1h  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- BLOB: $45,164 1h vol, $276,644 mcap, -14% 1h  
+  CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
+- BRUH: $38,859 1h vol, $10,868,149 mcap, -3% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
