@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T02:11:26Z (paper trading, never real money)
+Updated 2026-11-29T02:26:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 372 routine calls and 9 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4611 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 370 routine calls and 9 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 4612 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-29T02:11:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:10Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 02:25Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:14Z BTCButt (MIGRATED, $116,646 mcap, $5,570 5m vol): PASS at conviction 2, PASS: 5m flow at 0.34x its hourly pace, 79% off the high with no printed higher low, and the site still shows the CA as TBA. Blocker: flow below pace. Let it come back to life first (V1, V6, V13).  
+  CA `F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump`
 - 02:07Z AI (MIGRATED, $41,274 mcap, $18,149 5m vol): PASS at conviction 2, PASS: chasing a +41% five-minute spike at 12x hourly pace, no printed higher low, RugCheck didn't load, vamp field. Blockers: "chasing spike", "no higher low", "too new" (V1, V6, V13).  
   CA `92f4YuXA7FWrpxghHGRrViDZ236UE22Jv6wjdMkCpump`
 - 02:04Z MoonDoge (MIGRATED, $472,302 mcap, $2,723 5m vol): PASS at conviction 2, PASS: flow below pace. MoonDoge is printing $2.7k on 5m, 0.28x its hourly pace and under the $10k bar, and it's one of 21 copies of its ticker. (V1, V6)  
@@ -94,26 +96,24 @@ Updated 2026-11-29T02:11:26Z (paper trading, never real money)
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - 01:29Z BTCButt (MIGRATED, $489,335 mcap, $6,695 5m vol): REJECT, Top 10 hold 35.3% ex-pool (>25%) (V13)  
   CA `F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump`
-- 01:29Z JOB (MIGRATED, $2,603,728 mcap, $12,696 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
-  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 42, ran 3, dumped 38, flat 0, open 1 (saving losses: keep it)
-  - ran: SpaceXCoin up to 1.52x  
-    CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
-  - ran: FARM up to 1.65x  
-    CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
-  - ran: twizzy up to 1.53x  
-    CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
-- flow below pace: blocked 40, ran 5, dumped 28, flat 5, open 2 (saving losses: keep it)
+- flow below pace: blocked 40, ran 5, dumped 30, flat 4, open 1 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- top 10 over 25%: blocked 37, ran 11, dumped 23, flat 2, open 1 (saving losses: keep it)
+- too new / sniping: blocked 40, ran 3, dumped 36, flat 0, open 1 (saving losses: keep it)
+  - ran: SpaceXCoin up to 1.52x  
+    CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
+  - ran: FARM up to 1.65x  
+    CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
+  - ran: twizzy up to 1.53x  
+    CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
+- top 10 over 25%: blocked 36, ran 11, dumped 23, flat 2, open 0 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
   - ran: alidade up to 1.69x  
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
-- bundles over the line: blocked 12, ran 3, dumped 8, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 3, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: Dragon up to 1.55x  
     CA `cg3HaDWhAKFfj9aq79TWUBgmxfs4G7byQ7feaxnpump`
   - ran: monky up to 96.37x  
@@ -201,11 +201,11 @@ The meta is fresh pump.fun name pops with real buyers, not the Trump/WLFI news (
 ## Moving most in its scans, last 30 min (1h volume)
 - Fortnite2: $582,823 1h vol, $203,054 mcap, -45% 1h  
   CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
-- SIS: $452,677 1h vol, $2,429,306 mcap, +29% 1h  
-  CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
 - fortnite2: $198,563 1h vol, $98,860 mcap, +31% 1h  
   CA `9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump`
+- BTCButt: $197,809 1h vol, $116,646 mcap, -79% 1h  
+  CA `F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump`
 - MoonDoge: $116,744 1h vol, $472,302 mcap, +49% 1h  
   CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
-- USD1: $96,639 1h vol, $40,390 mcap, -32% 1h  
-  CA `4ASeYRkgxt4Ds5XcxTDbHA6Nd7N3uw9MW4dSc3kQpump`
+- JOB: $73,699 1h vol, $2,601,296 mcap, -1% 1h  
+  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
