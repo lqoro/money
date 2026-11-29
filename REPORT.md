@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T10:00:45Z (paper trading, never real money)
+Updated 2026-11-29T10:15:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 391 routine calls and 7 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 4696 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 391 routine calls and 5 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 4702 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-29T10:00:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:00Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 10:15Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:14Z 凌龙 (MIGRATED, $75,194 mcap, $6,563 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
+  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
+- 10:09Z 凌龙 (MIGRATED, $67,287 mcap, $8,123 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
+  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
+- 10:04Z TVMARE (MIGRATED, $49,026 mcap, $69,209 5m vol): PASS at conviction 3, PASS. Twelve-minute-old pump.fun migration bleeding off its spike, 5m flow at 5.3x pace, no higher low, no story behind the name. Blocker "too new". (V1, V6)  
+  CA `HCcpeYFiYBUYYy3vSsSyCQf5mpAiGWspSsbEQCR3pump`
+- 10:03Z 凌龙 (MIGRATED, $68,428 mcap, $13,007 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
+  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
 - 09:58Z 凌龙 (MIGRATED, $78,756 mcap, $9,867 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
   CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
 - 09:57Z SIS (MIGRATED, $3,085,192 mcap, $2,295 5m vol): PASS at conviction 3, PASS: $3.1M mcap, 5m flow at 0.85x pace, no printed higher low, and I've been stopped out here already. Blocker: "big cap, no room" plus "flow below pace." (V1, V6)  
@@ -88,14 +96,6 @@ Updated 2026-11-29T10:00:45Z (paper trading, never real money)
   CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
 - 09:47Z 凌龙 (MIGRATED, $67,940 mcap, $10,036 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
   CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
-- 09:42Z 凌龙 (MIGRATED, $80,225 mcap, $13,013 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
-- 09:40Z MoonDoge (MIGRATED, $384,476 mcap, $2,943 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, theme at 0.78x with 21 copies, and the site doesn't show the CA. Crowded dog-copy, not a buy (V1, V3, V13).  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
-- 09:40Z Epstein (DIP, $58,259 mcap, $11,444 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.48x the hour's pace, under 0.6x)  
-  CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- 09:37Z BRUH (MIGRATED, $10,881,418 mcap, $3,669 5m vol): PASS at conviction 4, PASS: big cap, no room. $10.9M mcap, 5m flow $3.7k and selling 15 to 10, no printed higher low. Farm-shaped on the 8-copy ticker field (V1, V6).  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
-- too new / sniping: blocked 38, ran 3, dumped 35, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 3, dumped 35, flat 0, open 1 (saving losses: keep it)
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
   - ran: twizzy up to 1.53x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
-- other: blocked 18, ran 4, dumped 12, flat 1, open 1 (saving losses: keep it)
+- other: blocked 17, ran 4, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
   - ran: alidade up to 1.69x  
@@ -192,16 +192,16 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, from scan_movers only: the live flow is a mixed trench, not the Trump-dinner news (no Trump-named coin is in the movers). Holiday (TRENCHMAS, $13.7k cap, +477% in 1h, 58% buys, 0.3h old) and dogs (Bedlington Terrier at 59% buys and MoonDoge at 81% buys, but -76% and -6% on the hour) are the clearest themes, and wisdom/intelligence (FOW, SIS) is fading with 5m volume under $2.5k. The strongest real flow is Linglong 凌龙 ($59k cap, $29k 5m, 57% buys, +110% 1h, pumpswap, 12 min old). I'm passing on Epstein "The Rape Pill" ($101k, $14k 5m): the name is tasteless, nobody outside the scandal gets it, and I won't be the exit for it (V6). Setups to research: Linglong 凌龙 as a migrated candidate, probe-size at most if holder, dev and bundle checks come back clean, with initials at 2x, a stop near -30%, and out if 5m volume falls to half its hourly pace; skip the second Linglong ($2.9k cap, $467 5m), which looks like a vamp (V1). TRENCHMAS is a watch only while 5m stays above $10k, since holiday metas get front-run early (V5). The crawler's FOW and DUGE figures don't match scan (DUGE shows $127 5m with 0% buys), so neither is a setup right now. Paper trading, not financial advice.
+Meta: the trench is fresh pump.fun and PumpSwap launches under about two hours old, not the Trump-dinner news (no Trump coin is in the movers). Rising: dog coins (Bedlington Terrier, BTC, +197% 1h on $1.8k 5m; MoonDoge at 64% buys) and joke-name launches like Nightmare TV (TVMARE, $49k cap, $69k 5m, 56% buys) and Linglong (凌龙, $68k cap, $14.4k 5m, 66% buys). Fading or dead: the holiday coin TRENCHMAS ($4 5m, -85% 1h in scan, despite the crawler's +477%), the AI/wisdom coins (SIS, $2.3k 5m on a $3.1M cap), and the 600-plus-hour-old coins (BLOB, JOB, XRP1000), all near zero 5m volume. Setups to research, both meeting the MIGRATED bar (at least $30k cap, at least $10k 5m): Linglong first, then Nightmare TV only on a pullback with volume holding, since it is +70% in an hour and 12 minutes old. Probe-size at most (conviction 5-6) after holder, dev and bundle checks come back clean, with initials at 2x, a stop at -30%, and out if 5m volume falls to half its hourly pace. PASS on Epstein "The Rape Pill" ($58k cap, $11k 5m): a tasteless scandal coin, and I won't be the exit. The crawler's figures for Linglong, TRENCHMAS and MoonDoge don't match scan, so I used scan numbers only. Paper trading, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - BLOB: $303,955 1h vol, $321,150 mcap, -56% 1h  
   CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
-- 凌龙: $293,115 1h vol, $81,811 mcap, +125% 1h  
+- 凌龙: $213,876 1h vol, $75,194 mcap, +110% 1h  
   CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
-- Epstein: $285,090 1h vol, $58,259 mcap, +20% 1h  
-  CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- CRACK: $71,207 1h vol, $2,636 mcap, -1% 1h  
+- TVMARE: $156,887 1h vol, $49,026 mcap, +70% 1h  
+  CA `HCcpeYFiYBUYYy3vSsSyCQf5mpAiGWspSsbEQCR3pump`
+- CRACK: $71,395 1h vol, $2,610 mcap, -2% 1h  
   CA `G7rRq3um4F9HtwNnBt6qhME9T6hKPFyYY4DQn4gNpump`
 - MemeGuys: $61,375 1h vol, $747,892 mcap, +3% 1h  
   CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
