@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T23:22:49Z (paper trading, never real money)
+Updated 2026-11-29T23:37:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 388 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 4852 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 58 coins being followed, 4856 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-29T23:22:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:22Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 23:37Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:26Z SBB (DIP, $124,071 mcap, $8,678 5m vol): PASS at conviction 3, PASS: SBB is a 13-minute-old DIP with no printed higher low, zero buzz and no catalyst. Blockers: "no higher low", "dead story". Holders are clean, but holders don't make a bottom buy (V1, V6).  
+  CA `eyQ3pBUJrM4nUzNQqoY6yoGvjDyJFGEtDinvibncSBB`
 - 23:19Z USD (MIGRATED, $41,341 mcap, $58,148 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `t6oqQHFx8cNxi9istRKVwru4kEMs4ZTzSosM2yv1USD`
 - 23:18Z Kimchi (MIGRATED, $371,336 mcap, $114,641 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-11-29T23:22:49Z (paper trading, never real money)
   CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 - 22:49Z Spud (MIGRATED, $35,441 mcap, $17,114 5m vol): PASS at conviction 3, PASS — Spud is down 76% from a $148k peak, 5m flow is 0.24x its hourly pace, and the last 5m candle is up 29%. Chasing a spike on a fading coin. (flow below pace, chasing spike, no higher low)  
   CA `59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump`
-- 22:33Z USD (MIGRATED, $37,733 mcap, $18,627 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `t6oqQHFx8cNxi9istRKVwru4kEMs4ZTzSosM2yv1USD`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -118,14 +118,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 29, ran 7, dumped 16, flat 0, open 6 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 7, dumped 17, flat 0, open 5 (saving losses: keep it)
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
   - ran: Groo up to 1.59x  
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
-- falling knife / no higher low: blocked 18, ran 1, dumped 12, flat 3, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 19, ran 1, dumped 12, flat 3, open 3 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - other: blocked 17, ran 5, dumped 10, flat 1, open 1 (saving losses: keep it)
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- RugCheck danger: blocked 10, ran 3, dumped 6, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 10, ran 3, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: Snowball up to 1.56x  
     CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
   - ran: Bedlington up to 1.61x  
@@ -192,16 +192,16 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The live meta is young animal and mascot coins with real buyers (Spud the cub at $108k cap and $119k 5m, 59% buys, +243% in an hour; Q3329 and USD are fresh pumpfun names pulling 5m flow) while the older dog and parody tickers fade (DOGGO -79%, XRP1000 and SOLBROS under $500 on 5m, XmasCooke -32%). The Trump-dinner headlines have no matching coin in scan_movers, so the news is not the meta. Spud is the only mover that clears the MIGRATED lines (under 12h, cap over $30k, 5m over $10k), but it's parabolic, so my only setup is a 40-50% pullback with 5m volume still above $10k, initials at 2x, and out if 5m volume falls to half its hourly pace. Q3329 is a brand-new bonding-curve pair, which I don't snipe, and DIP and USD fail the $10k 5m line. Sol Bro, Kimchi, Paperclip, Percy and Groktimus appear only in the crawler text, not in scan_movers, so I'm treating them as unverified. Holder and bundle checks are still pending on Spud, so this isn't a "no buys" call. Paper only, not financial advice.
+The meta right now is fresh launches, not old stories. The coins with real 5m flow are almost all under an hour old, on pump.fun, PumpSwap and Meteora DBC. Two themes show up across several of them: money/currency parody (USD at $62k 5m and 55% buys, SENT at $61k 5m and 64% buys) and dog/doge jokes (Dogetimus up 1353% in 1h on $103k 5m, while the older dog tail, DIP and MoonDoge, is fading). Animal and mascot names are fading in this scan: go birds is down to $2.9k 5m against $34k over 1h, the 4 Mizoram Bears and Vibe Inu have no 5m volume, and MoonDoge is down 98%. Setups I'd look at: USD is the cleanest fit for the MIGRATED lines (0.8h old, $45k cap, $62k 5m). Kimchi ($371k cap, $115k 5m, 76% buys) and Dogetimus are runners I'd only enter on a 40-50% pullback with 5m volume still above $10k, initials at 2x. Spud, DOGGO, XRP1000 and SOLBROS from the crawler text are not in scan_movers, so I'm treating them as unverified. SENT and Sigma are pump.fun names under $16k, too early for my lines. Holder, dev and bundle checks are still pending on every coin above. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - USD: $857,631 1h vol, $44,741 mcap, +23% 1h  
   CA `t6oqQHFx8cNxi9istRKVwru4kEMs4ZTzSosM2yv1USD`
 - Kimchi: $521,518 1h vol, $371,336 mcap, +310% 1h  
   CA `99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump`
-- Dogetimus: $397,057 1h vol, $512,765 mcap, +1353% 1h  
-  CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
-- Q3329: $86,026 1h vol, $2,143 mcap, -77% 1h  
-  CA `Hkrnq7M6N88nERmZifyd1esEcjAjon8oTFqCq43gpump`
-- SENT: $61,428 1h vol, $13,913 mcap, +114% 1h  
+- ELEMENT: $96,563 1h vol, $45,901 mcap, +510% 1h  
+  CA `4BoHVjBbBrPWCyiAEuqgMv3bHDcupk9NmgPJ1MSEvaRi`
+- SENT: $84,853 1h vol, $2,387 mcap, -63% 1h  
   CA `BmtFA8CuW6FPW6JYnfdmC2V3YSaWAe9j4iSsP6Cppump`
+- SBB: $56,134 1h vol, $124,071 mcap, +127% 1h  
+  CA `eyQ3pBUJrM4nUzNQqoY6yoGvjDyJFGEtDinvibncSBB`
