@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T11:46:51Z (paper trading, never real money)
+Updated 2026-11-29T12:02:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 397 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 4719 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 398 routine calls and 0 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 4724 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-11-29T11:46:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:46Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 12:01Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:57Z WOLF21 (MIGRATED, $37,889 mcap, $5,435 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump`
+- 11:56Z MoonDoge (DIP, $245,743 mcap, $3,009 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.56x the hour's pace, under 0.6x)  
+  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- 11:51Z depcat (MIGRATED, $91,900 mcap, $1,894 5m vol): REJECT, 5m volume $1,894 is dead (<$2,000) (V1)  
+  CA `B4v7fATuSdtNsJximsbLXZ5wMenSvujfED71xe5ZxrPk`
+- 11:51Z Cygnus (MIGRATED, $75,615 mcap, $20,219 5m vol): PASS at conviction 2, PASS: chasing. Cygnus is 6.9% off a peak printed minutes ago, after +156% in 1h, with no higher low and a 14-minute-old coin in a 22-copy field (V1, V6).  
+  CA `451CosUjE6rmb5UKjH9LYnsNxFR2WH49qd3X5ToHpump`
+- 11:50Z 凌龙 (MIGRATED, $132,984 mcap, $4,503 5m vol): PASS at conviction 3, PASS: flow below pace. $4.5k 5m is 0.42x its hourly average, and this coin is about 1% of a 19-copy 凌龙 field that pushes $415k of 5m volume. Blocker: "flow below pace" (V1, V3, V6).  
+  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
 - 11:38Z SIS (DIP, $2,640,052 mcap, $153,657 5m vol): PASS at conviction 3, PASS — 5m candle just dumped −38% on 5.3x pace with no printed higher low, the story is fading, and I was stopped out of this coin before. Dump, not a dip. (V1, V6)  
   CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
 - 11:26Z BRUH (MIGRATED, $10,909,094 mcap, $3,092 5m vol): PASS at conviction 2, PASS: BRUH is a $10.9M cap with $3.1k of 5m volume, sellers winning 7 to 11, and lower highs. The story is a fan-made parody that the crawler already marks as fading. Blocker: big cap, no room; flow below pace; no higher low. (V1, V6, V13)  
@@ -86,47 +96,44 @@ Updated 2026-11-29T11:46:51Z (paper trading, never real money)
   CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
 - 11:18Z STEADY (MIGRATED, $332,010 mcap, $5,127 5m vol): PASS at conviction 3, PASS — chasing spike. 5m flow is 3.6x the hour's pace on a coin 23% off its high, with sellers ahead on the 5m, and the launchpad's domain is 1.6 days old. Wait for the retrace and a printed higher low. (V1, V3)  
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 11:15Z 噗噗 (FINAL_STRETCH, $22,024 mcap, $5,317 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `Er1R114TLxiqUEbJXodhfZGuXkcw2ZRjRB2TQPDNpump`
-- 11:11Z MoonDoge (MIGRATED, $572,649 mcap, $5,039 5m vol): PASS at conviction 3, PASS. Chasing: 9% off a $632k high after a +60% hour, with sellers outnumbering buyers 5 to 1 over the hour. The site doesn't show the CA and the domain is 10 hours old (V1, V3, V13).  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
-- 11:07Z POD (MIGRATED, $75,578 mcap, $2,206 5m vol): PASS at conviction 2, PASS: POD is 5.5% off its $80k high, inside the 10% chase zone. Flow is thin ($2.2k 5m), the story is not on the radar, and top 10 holds 23.7%. Blocker "chasing". (V1, V6)  
-  CA `EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod`
-- 11:04Z 凌龙 (MIGRATED, $140,664 mcap, $6,931 5m vol): PASS at conviction 3, PASS: not the leader of a 20-copy Linglong vamp field, and 5m flow is at 0.53x pace. Blocker "split crowd" (V1, V3).  
-  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
-- 11:01Z POD (MIGRATED, $66,992 mcap, $2,829 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 42, ran 4, dumped 31, flat 3, open 4 (saving losses: keep it)
+- flow below pace: blocked 42, ran 4, dumped 32, flat 3, open 3 (saving losses: keep it)
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
-- near the high / chasing: blocked 40, ran 10, dumped 26, flat 3, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 40, ran 11, dumped 26, flat 3, open 0 (saving losses: keep it)
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
     CA `6PFm828RKNJqKvjXQz82hhGvGNWFXZcBHNCF4U7spump`
   - ran: CELL up to 1.82x  
     CA `B7gcRhyzBcyUsLoUinjh6rsmjtfYWHD5b7bz4EHxpump`
-- too new / sniping: blocked 40, ran 3, dumped 37, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 3, dumped 36, flat 0, open 0 (saving losses: keep it)
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- top 10 over 25%: blocked 30, ran 9, dumped 19, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 30, ran 10, dumped 19, flat 1, open 0 (mixed)
   - ran: DIH up to 2.4x  
     CA `3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ`
   - ran: SPEC up to 1.86x  
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
+- falling knife (code): blocked 18, ran 4, dumped 13, flat 0, open 1 (saving losses: keep it)
+  - ran: Split up to 1.54x  
+    CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
+  - ran: KarenBench up to 1.55x  
+    CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
+  - ran: Fortnite2 up to 1.61x  
+    CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
 - other: blocked 17, ran 4, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
@@ -134,27 +141,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
-- falling knife (code): blocked 17, ran 4, dumped 13, flat 0, open 0 (saving losses: keep it)
-  - ran: Split up to 1.54x  
-    CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
-  - ran: KarenBench up to 1.55x  
-    CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
-  - ran: Fortnite2 up to 1.61x  
-    CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
 - falling knife / no higher low: blocked 16, ran 1, dumped 11, flat 3, open 1 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- bundles over the line: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
-  - ran: USD1 up to 1.55x  
-    CA `8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump`
-- RugCheck didn't load: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 7, ran 1, dumped 5, flat 0, open 1 (saving losses: keep it)
+  - ran: offer up to 1.85x  
+    CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
+- RugCheck didn't load: blocked 7, ran 2, dumped 4, flat 1, open 0 (saving losses: keep it)
+  - ran: STEADY up to 1.67x  
+    CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
-- RugCheck danger: blocked 6, ran 2, dumped 4, flat 0, open 0 (saving losses: keep it)
-  - ran: Snowball up to 1.56x  
-    CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
-  - ran: Bedlington up to 1.61x  
-    CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
+- bundles over the line: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
+  - ran: USD1 up to 1.55x  
+    CA `8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump`
 
 ## Daily review (2026-11-28, claude-opus-5-5)
 Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% net under the simple plan, and every setup and every stage is negative. A rough 95% range for the pooled average is about -17% to -8% (wider still because same-day coins move together), so this isn't noise around zero. Before costs, the pooled result is only about -3% and MIGRATED is about -1%. Most of the loss is the 9.9% estimated round trip on a $10 buy, the same thing that broke the live trades (fees and slippage were $18.83 of the $25.79 lost). With 1.5x / -20% exits and ~10% costs, about 43% of entries would need to reach 1.5x before -20% just to break even. The observed rate is 20% (22.8% for MIGRATED). Nothing can be said about the routine model's picks: it made 0 would-buys out of 124 coins it judged, so there is nothing to compare against what it passed on. Coins it passed on (-12.9% net) and coins the checklist killed (-13.0%) did almost exactly the same.
@@ -197,11 +197,11 @@ The trench meta is fresh pump.fun and PumpSwap launches under about 3 hours old,
 ## Moving most in its scans, last 30 min (1h volume)
 - SIS: $348,125 1h vol, $2,640,052 mcap, -12% 1h  
   CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
-- MemeGuys: $66,913 1h vol, $898,147 mcap, +8% 1h  
-  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
-- CASINU: $53,545 1h vol, $2,905 mcap, +40% 1h  
-  CA `83N7cHqXe4pTSnDoiTEx7bp9pF26rJ5fFyBFg3E6pump`
-- BLOB: $45,164 1h vol, $276,644 mcap, -14% 1h  
-  CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
-- BRUH: $38,859 1h vol, $10,868,149 mcap, -3% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- Cygnus: $132,939 1h vol, $75,959 mcap, +158% 1h  
+  CA `451CosUjE6rmb5UKjH9LYnsNxFR2WH49qd3X5ToHpump`
+- 凌龙: $127,686 1h vol, $128,080 mcap, +21% 1h  
+  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
+- MoonDoge: $63,931 1h vol, $245,743 mcap, -45% 1h  
+  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- WOLF21: $38,719 1h vol, $37,889 mcap, +74% 1h  
+  CA `9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump`
