@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T05:13:18Z (paper trading, never real money)
+Updated 2026-11-29T05:28:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 372 routine calls and 9 plan-limit hits in 48h
-- Watch log: 79 coins being followed, 4637 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 373 routine calls and 9 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 4643 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-29T05:13:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:12Z: 9 coins, 9 with pairs, 1 passed the market filters, 1 researched
+- 05:28Z: 16 coins, 16 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:27Z JOB (MIGRATED, $2,606,964 mcap, $10,999 5m vol): PASS at conviction 3, PASS — big cap, no room: the 24h peak is only 1.29x away, there's no printed higher low, and the narrative is fading on the radar. Farm-shaped theme with 13 copies. (V1, V6)  
+  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
+- 05:17Z BRUH (MIGRATED, $10,826,800 mcap, $3,317 5m vol): PASS at conviction 1, PASS. $10.8M cap, $3.3k 5m flow, no printed higher low, and the story is fading on the radar. Blocker: big cap, no room (V1, V6).  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- 05:16Z MemeGuys (DIP, $969,271 mcap, $6,419 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.25x the hour's pace, under 0.6x)  
+  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
 - 05:13Z BLOB (DIP, $740,281 mcap, $7,075 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, narrative not rising, and RugCheck never loaded on a 6-way ticker field. Blocker "no catalyst". (V1, V13)  
   CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
 - 05:07Z BITGOIN (MIGRATED, $355,547 mcap, $3,192 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
@@ -90,16 +96,10 @@ Updated 2026-11-29T05:13:18Z (paper trading, never real money)
   CA `6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ`
 - 04:51Z SIS (MIGRATED, $3,302,208 mcap, $1,237 5m vol): REJECT, 5m volume $1,237 is dead (<$2,000) (V1)  
   CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
-- 04:51Z BITGOIN (MIGRATED, $376,172 mcap, $5,762 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ`
-- 04:46Z BITGOIN (MIGRATED, $339,318 mcap, $7,102 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ`
-- 04:45Z nothing (no setup, $14,337 mcap, $11,645 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `7oLhrngksKR6U1tdNYxAUEQvdVW2K7isBt5dsUBdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 39, ran 5, dumped 28, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 38, ran 4, dumped 29, flat 3, open 2 (saving losses: keep it)
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
@@ -134,24 +134,22 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
-- falling knife / no higher low: blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 17, ran 1, dumped 12, flat 2, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-  - ran: MemeGuys up to 1.53x  
-    CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
-- falling knife (code): blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 3, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: Split up to 1.54x  
     CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
-- bundles over the line: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: monky up to 96.37x  
     CA `At5hmwDn4YgPDoic1UN7zMdTtCoiXJsMhnKaoazEpump`
   - ran: USD1 up to 1.55x  
     CA `8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump`
-- thin 5m volume: blocked 8, ran 2, dumped 3, flat 1, open 2 (mixed)
+- thin 5m volume: blocked 7, ran 2, dumped 3, flat 1, open 1 (mixed)
   - ran: Vicewire up to 1.81x  
     CA `viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6`
   - ran: offer up to 1.85x  
@@ -199,13 +197,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 The meta is fresh pump.fun-native names under about 2 hours old with buy-skewed 5-minute flow: PUMPMAN ($79k cap, $30k 5m, 61% buys, 0.6h old), peanooh ($65k, $24k 5m, 52% buys, 1.3h), P ($21k, $15.8k 5m, 64% buys, 0.1h) and nothing to lose ($15k, $11.3k 5m, 61% buys, 0.2h). The last two are single-letter and slogan names riding the platform itself. The dog and bitcoin parody legacy coins (BITGOIN, JOB, CBUCKS, BRUH) are 30 to 1,282 hours old with 5m volume in the low thousands or below, and the burn and cat names (BURN, CAT, AI, Fortnite 2) are down 23 to 72% on the hour, so those are fading. The Trump dinner headlines are not showing up in trench volume, and CHRISTMAS is not on scan_movers, so the crawler's claims about it are unverified. Setups to research, not buy: PUMPMAN and peanooh as MIGRATED candidates (pumpswap, under 12h, both clear the $10k 5m bar), using scan numbers because the crawler's peanooh figures ($122k cap, +316%) conflict. P and nothing to lose are still on the bonding curve well below bond, so they are FINAL_STRETCH candidates only if their 5m volume holds as they climb. Holder, dev and bundle checks run on each one before any size is considered.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BITGOIN: $88,031 1h vol, $345,774 mcap, +49% 1h  
+- MemeGuys: $306,224 1h vol, $969,271 mcap, +29% 1h  
+  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
+- PUMPMAN: $237,666 1h vol, $32,091 mcap, -70% 1h  
+  CA `7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump`
+- peanooh: $222,400 1h vol, $2,054 mcap, -98% 1h  
+  CA `4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump`
+- BITGOIN: $87,962 1h vol, $306,817 mcap, +33% 1h  
   CA `6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ`
-- BRUH: $64,838 1h vol, $11,071,151 mcap, +3% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- CAT: $52,219 1h vol, $6,358 mcap, -79% 1h  
-  CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- MoonDoge: $44,952 1h vol, $475,662 mcap, -10% 1h  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
-- BURN: $40,393 1h vol, $18,946 mcap, -20% 1h  
-  CA `BurNCpNTqQWPtUpXBMjiaZo9YqubdZKfWj4MvZXNcTo7`
+- P: $59,611 1h vol, $3,437 mcap, -3% 1h  
+  CA `2nxP5USshKrC6fjjhcHgTfLtEatFPn93qtCfe18qpump`
