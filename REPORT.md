@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T21:07:00Z (paper trading, never real money)
+Updated 2026-11-29T21:22:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 393 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 4824 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 67 coins being followed, 4827 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-29T21:07:00Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:06Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 21:21Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:15Z CBUCKS (MIGRATED, $6,964,046 mcap, $2,986 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 21:00Z MoonDoge (DIP, $291,456 mcap, $3,199 5m vol): PASS at conviction 2, PASS: bottom buy with no catalyst, theme pace 0.94x, sellers at 24% of 5m, no higher low. Falling knife on a fan coin with 14 copies (V1, V13).  
   CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
 - 21:00Z SOLBRO (MIGRATED, $248,673 mcap, $93,871 5m vol): PASS at conviction 3, PASS: Sol Bro is 22 minutes old, up 766% in an hour, with no printed higher low and the first resistance only 1.18x away. It's a copy in a 23-coin "bro" vamp field with no catalyst. Blocker: "too new" / "no higher low". (V1, V3, V6)  
@@ -94,8 +96,6 @@ Updated 2026-11-29T21:07:00Z (paper trading, never real money)
   CA `28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump`
 - 20:15Z MoonDoge (DIP, $297,005 mcap, $2,422 5m vol): PASS at conviction 2, PASS: no catalyst, 5m flow at 0.64x pace, sellers at 61% on the 5m, and the site says CA TBA on a 0.8-day-old domain. Blocker: no catalyst and flow below pace. (V1, V6, V13)  
   CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
-- 20:14Z SOLBRO (FINAL_STRETCH, $17,336 mcap, $20,196 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
-  CA `FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 27, ran 8, dumped 16, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 27, ran 8, dumped 16, flat 1, open 2 (saving losses: keep it)
   - ran: SPEC up to 1.86x  
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
   - ran: MEMES up to 1.72x  
@@ -197,11 +197,11 @@ The meta in scan_movers is AI-name clones and cute mascot coins, not the Trump d
 ## Moving most in its scans, last 30 min (1h volume)
 - SOLBRO: $600,893 1h vol, $252,373 mcap, +779% 1h  
   CA `FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump`
-- Kimchi: $147,506 1h vol, $18,453 mcap, -79% 1h  
+- Kimchi: $102,877 1h vol, $18,310 mcap, -75% 1h  
   CA `AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE`
-- GROKTIMUS: $125,261 1h vol, $1,560 mcap, -99% 1h  
-  CA `2FUeCF4dcUYF84aHngiZXtqQjB1ZJrN27Q11g6cvpump`
-- DOGGO: $77,314 1h vol, $12,027 mcap, +395% 1h  
-  CA `86DioThoxsxwNdMtamYL645jgidj8nYRgHX5BE7Kpump`
-- PAPERCLIP: $71,594 1h vol, $1,911 mcap, -93% 1h  
+- PAPERCLIP: $71,596 1h vol, $1,871 mcap, -94% 1h  
   CA `8ZVLAgowD85ngSQaKx4F7HmZG4bTQhhRTQGVAwcPpump`
+- Roots: $62,314 1h vol, $2,866 mcap, +38% 1h  
+  CA `6tonVaRLL7AZLcmwvA24tXjtnpq3C8FaEszz7DpSpump`
+- DOGGO: $58,655 1h vol, $17,446 mcap, -44% 1h  
+  CA `86DioThoxsxwNdMtamYL645jgidj8nYRgHX5BE7Kpump`
