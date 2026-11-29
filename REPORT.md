@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T21:52:13Z (paper trading, never real money)
+Updated 2026-11-29T22:07:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 392 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 4831 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 393 routine calls and 0 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 4835 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-29T21:52:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:51Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 22:06Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:04Z Spud (MIGRATED, $107,577 mcap, $119,041 5m vol): PASS at conviction 3, PASS — 17 minutes old, up 28% in the last 5m, no printed higher low, and 29 copies of the cub name. Chasing the spike, not buying a structure (V1, V6).  
+  CA `59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump`
+- 21:53Z birds (MIGRATED, $75,203 mcap, $2,151 5m vol): PASS at conviction 3, PASS. go birds is a 13-copy "birds" field where the original is still the leader, but 5m flow is $2.2k at 0.46x its hourly pace, and the fade is already printed. Blocker: flow below pace. (V1, V6, V13)  
+  CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
 - 21:47Z WOJAK (DIP, $1,467,311 mcap, $2,685 5m vol): PASS at conviction 3, PASS: no printed higher low. It just made a lower low at $0.001467 after a failed bounce, and there's no catalyst for a bottom buy (V1, V6, owner bottom-buy rule).  
   CA `8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump`
 - 21:46Z MoonDoge (MIGRATED, $163,847 mcap, $2,265 5m vol): PASS at conviction 3, PASS: falling knife with no higher low, 5m flow at 0.62x pace, and 14 copies of the ticker. The site doesn't even show the CA. (V1, V6, V13)  
@@ -92,18 +96,21 @@ Updated 2026-11-29T21:52:13Z (paper trading, never real money)
   CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
 - 21:00Z SOLBRO (MIGRATED, $248,673 mcap, $93,871 5m vol): PASS at conviction 3, PASS: Sol Bro is 22 minutes old, up 766% in an hour, with no printed higher low and the first resistance only 1.18x away. It's a copy in a 23-coin "bro" vamp field with no catalyst. Blocker: "too new" / "no higher low". (V1, V3, V6)  
   CA `FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump`
-- 20:56Z SI (FINAL_STRETCH, $15,184 mcap, $2,098 5m vol): PASS at conviction 3, PASS: chasing spike, and the story isn't on the radar. SI is up 607% in an hour with a +35% 5m candle, 5m flow is 0.58x its hourly pace, and no meta is carrying it. Blocker: chasing spike. (V1, V6)  
-  CA `CCcA36ukx1DAsGd2bbPJHmp9KCFr9dVrLcVeccvHpump`
-- 20:44Z depcat (DIP, $61,389 mcap, $3,730 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
-  CA `B4v7fATuSdtNsJximsbLXZ5wMenSvujfED71xe5ZxrPk`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 2, dumped 36, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 2, dumped 36, flat 0, open 1 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
+- flow below pace: blocked 34, ran 3, dumped 24, flat 4, open 3 (saving losses: keep it)
+  - ran: SPSC up to 1.58x  
+    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
+  - ran: John up to 1.61x  
+    CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
+  - ran: NELSON up to 1.67x  
+    CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
 - near the high / chasing: blocked 34, ran 6, dumped 26, flat 1, open 1 (saving losses: keep it)
   - ran: fsjal up to 1.57x  
     CA `28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump`
@@ -111,14 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
-- flow below pace: blocked 33, ran 3, dumped 23, flat 4, open 3 (saving losses: keep it)
-  - ran: SPSC up to 1.58x  
-    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-  - ran: John up to 1.61x  
-    CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
-  - ran: NELSON up to 1.67x  
-    CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 28, ran 8, dumped 16, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 28, ran 8, dumped 17, flat 1, open 2 (saving losses: keep it)
   - ran: SPEC up to 1.86x  
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
   - ran: MEMES up to 1.72x  
@@ -197,11 +197,11 @@ The trenches meta is young mascot and animal coins plus cloned-name tickers, and
 ## Moving most in its scans, last 30 min (1h volume)
 - SOLBRO: $678,621 1h vol, $211,834 mcap, +17% 1h  
   CA `FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump`
-- RETIRE: $96,237 1h vol, $21,549 mcap, +688% 1h  
-  CA `J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb`
-- DOGGO: $79,311 1h vol, $3,402 mcap, -89% 1h  
+- Spud: $552,432 1h vol, $107,577 mcap, +243% 1h  
+  CA `59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump`
+- DOGGO: $80,199 1h vol, $3,222 mcap, -90% 1h  
   CA `86DioThoxsxwNdMtamYL645jgidj8nYRgHX5BE7Kpump`
-- Roots: $62,809 1h vol, $2,161 mcap, +4% 1h  
-  CA `6tonVaRLL7AZLcmwvA24tXjtnpq3C8FaEszz7DpSpump`
-- birds: $51,804 1h vol, $69,457 mcap, +120% 1h  
+- birds: $57,458 1h vol, $89,462 mcap, +150% 1h  
   CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
+- Malice: $50,572 1h vol, $2,157 mcap, -13% 1h  
+  CA `Eeowddgj7RsDMFDNEMk5LfP5iYRXKe2gKveg1EM4pump`
