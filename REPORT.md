@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T22:52:46Z (paper trading, never real money)
+Updated 2026-11-29T23:07:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 389 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 4847 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 388 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 4849 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-29T22:52:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:52Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 23:07Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:06Z Sigma (FINAL_STRETCH, $14,486 mcap, $19,243 5m vol): PASS at conviction 2, PASS — +78% in 5m on 7.2x hourly pace, a 17-copy "sigma" vamp field, and no radar mention. That's a spike in a crowd, not a setup. (V1, V6, V13)  
+  CA `5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE`
+- 23:03Z Dogetimus (MIGRATED, $484,032 mcap, $93,564 5m vol): REJECT, Top 10 hold 40.5% ex-pool (>25%) (V13)  
+  CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
+- 23:00Z birds (MIGRATED, $76,862 mcap, $2,786 5m vol): PASS at conviction 2, PASS — birds, a 13-copy ticker field, just spiked +33% on 5m with sellers ahead 35 to 27, $2.8k of 5m flow and no catalyst behind it. Blocker: chasing spike (V1, V6).  
+  CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
 - 22:50Z XRP1000 (MIGRATED, $197,167 mcap, $2,776 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
   CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 - 22:49Z Spud (MIGRATED, $35,441 mcap, $17,114 5m vol): PASS at conviction 3, PASS — Spud is down 76% from a $148k peak, 5m flow is 0.24x its hourly pace, and the last 5m candle is up 29%. Chasing a spike on a fading coin. (flow below pace, chasing spike, no higher low)  
@@ -90,41 +96,35 @@ Updated 2026-11-29T22:52:46Z (paper trading, never real money)
   CA `59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump`
 - 21:53Z birds (MIGRATED, $75,203 mcap, $2,151 5m vol): PASS at conviction 3, PASS. go birds is a 13-copy "birds" field where the original is still the leader, but 5m flow is $2.2k at 0.46x its hourly pace, and the fade is already printed. Blocker: flow below pace. (V1, V6, V13)  
   CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
-- 21:47Z WOJAK (DIP, $1,467,311 mcap, $2,685 5m vol): PASS at conviction 3, PASS: no printed higher low. It just made a lower low at $0.001467 after a failed bounce, and there's no catalyst for a bottom buy (V1, V6, owner bottom-buy rule).  
-  CA `8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump`
-- 21:46Z MoonDoge (MIGRATED, $163,847 mcap, $2,265 5m vol): PASS at conviction 3, PASS: falling knife with no higher low, 5m flow at 0.62x pace, and 14 copies of the ticker. The site doesn't even show the CA. (V1, V6, V13)  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
-- 21:45Z SOLBRO (MIGRATED, $206,380 mcap, $16,172 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.27x the hourly average), no printed higher low, and a bottom buy with no catalyst on a fading mascot meta. Blocker: "flow below pace." (V1, V6)  
-  CA `FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 2, dumped 36, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 2, dumped 35, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- near the high / chasing: blocked 33, ran 6, dumped 25, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 34, ran 6, dumped 25, flat 1, open 2 (saving losses: keep it)
   - ran: fsjal up to 1.57x  
     CA `28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
-- flow below pace: blocked 32, ran 3, dumped 22, flat 4, open 3 (saving losses: keep it)
+- flow below pace: blocked 31, ran 3, dumped 22, flat 4, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 29, ran 8, dumped 17, flat 1, open 3 (saving losses: keep it)
-  - ran: SPEC up to 1.86x  
-    CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
+- top 10 over 25%: blocked 28, ran 7, dumped 16, flat 1, open 4 (saving losses: keep it)
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
   - ran: Groo up to 1.59x  
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
+  - ran: GROKSIE up to 1.56x  
+    CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
 - falling knife / no higher low: blocked 17, ran 1, dumped 12, flat 3, open 1 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
@@ -197,11 +197,11 @@ Trencher: The live meta is young animal and mascot coins with real buyers (Spud 
 ## Moving most in its scans, last 30 min (1h volume)
 - Spud: $863,112 1h vol, $38,130 mcap, -56% 1h  
   CA `59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump`
-- Q3329: $86,002 1h vol, $2,202 mcap, -76% 1h  
+- Dogetimus: $397,057 1h vol, $512,765 mcap, +1353% 1h  
+  CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
+- Q3329: $86,008 1h vol, $2,190 mcap, -76% 1h  
   CA `Hkrnq7M6N88nERmZifyd1esEcjAjon8oTFqCq43gpump`
-- DIP: $60,067 1h vol, $13,426 mcap, +462% 1h  
-  CA `EBuDw2NcSVTWFRLdXLFgzsoLeQYGaFVZBqeGdeWM9fye`
-- pumpy: $51,646 1h vol, $2,338 mcap, -40% 1h  
-  CA `pumpYscu1MSRQMEFob56HKUcveRaJVWD5HGws6F8BVi`
-- MoonDoge: $51,047 1h vol, $98,913 mcap, -40% 1h  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- Cipher: $47,167 1h vol, $2,295 mcap, +13% 1h  
+  CA `AJ3fa2f1Sd6xsY7JKM65yXLg9J3X8rGDVCBYGEGDpump`
+- Phish: $45,664 1h vol, $2,334 mcap, -10% 1h  
+  CA `3Nq1TknY3Q1jk2KTiR5u3YuPimYGRqF9HXtPSiqqpump`
