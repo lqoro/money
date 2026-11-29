@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T18:19:59Z (paper trading, never real money)
+Updated 2026-11-29T18:35:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 399 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 4795 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 400 routine calls and 0 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 4795 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-29T18:19:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:19Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 18:34Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 18:34Z GROKTIMUS (MIGRATED, $88,081 mcap, $43,070 5m vol): PASS at conviction 2, PASS. Ten-minute-old spike at 9.5% off its peak, 3.7x hourly flow, no higher low, and a 25-copy name field with two GROKTIMUS CAs. Spike-and-die shape (V1, V6, V13).  
+  CA `74KsR9Czc3CF2gQTw2mjNhL2WNCAnD5CekGdTKncpump`
+- 18:32Z CBUCKS (MIGRATED, $6,584,921 mcap, $4,022 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 18:32Z GROKTIMUS (MIGRATED, $41,245 mcap, $34,266 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
+  CA `4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ`
+- 18:22Z Falcor (FINAL_STRETCH, $17,307 mcap, $18,618 5m vol): PASS at conviction 3, PASS: chasing spike. 5m up 26% on 3.8x hourly pace, no printed higher low, and it's the 19th copy of a cog/falcor name with zero outside buzz (V1, V6, V13).  
+  CA `FfJJnJ22yzB3SkHqKCmfn6DnAktLB8RXwNmaei4Kpump`
 - 18:16Z XRP1000 (MIGRATED, $211,642 mcap, $6,281 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
   CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 - 18:11Z BADEND (DIP, $105,930 mcap, $8,641 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.51x the hour's pace, under 0.6x)  
@@ -88,14 +96,6 @@ Updated 2026-11-29T18:19:59Z (paper trading, never real money)
   CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
 - 17:55Z STEADY (MIGRATED, $532,763 mcap, $2,701 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.54x the hourly pace), no printed higher low, no breakout. Clean holders, but a vamp-field follower without the flow. (V1, V6)  
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 17:37Z Ani (DIP, $62,352 mcap, $6,485 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
-  CA `9nHXX4nT7pMcsK7giozxpvuAx7h2pRYxJFXEBdSTpump`
-- 17:35Z Solve (MIGRATED, $273,314 mcap, $6,615 5m vol): PASS at conviction 2, PASS — bottom buy with no narrative, no catalyst, no printed higher low, and a 3-day-old AI-math site. Blockers: "no catalyst", "no higher low", "target too close". (V1, V6, V13)  
-  CA `22xfCgu2A8mp8q7YjppsiChfHuvSJZPtSDEJbnWxpump`
-- 17:28Z BOPZOP (DIP, $104,075 mcap, $2,652 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
-  CA `2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX`
-- 17:27Z pup (MIGRATED, $55,580 mcap, $27,721 5m vol): PASS at conviction 3, PASS: pup's first resistance is 1.15x away, it's 15 minutes old, and it's one of 20 copies. Blockers: "target too close", "too new" (V1, V6).  
-  CA `9CpKSjqL3dgfoZoiWKLo3cJZdAEHTHVL2m1XsSqxsbXd`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- near the high / chasing: blocked 38, ran 7, dumped 28, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 39, ran 7, dumped 28, flat 2, open 2 (saving losses: keep it)
   - ran: HIJAK up to 1.59x  
     CA `5jvUfm5zau2cKswxdLtQaPZavfF6mdmbhsbUHuZ3pump`
   - ran: FoMo up to 1.74x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 27, ran 8, dumped 16, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 28, ran 8, dumped 16, flat 1, open 3 (saving losses: keep it)
   - ran: SPEC up to 1.86x  
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
   - ran: MEMES up to 1.72x  
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 Meta from scan_movers: most of the volume is in brand-new name clones of meme animals and characters (pup, capy, EVEMAS, SHREK, CHEESEBALL, SMYA). Nearly all are under 2h old, down 28-95% on the hour, with 5m volume under $4k, which is the spike-and-die pattern (V6). The coins with live flow are USAID Files (pumpfun, $27k cap, +196% 1h, $14.5k 5m, 0.55 buys, 10.6h old), a political-topic name that is rising, and Liquidation (BADEND, $107k, $8.7k 5m, flat with buys). Legacy memes (WOJAK, MoonDoge, Harry Bolz) are flat to fading on thin 5m volume. The crawler's AI-companion and MoonWojak themes are not in the movers, so I'm not using them. Setups to research: USAID Files as a FINAL_STRETCH probe at conviction 5, only if the chart stays clean and it holds its recent low. Its political-topic name is a narrative risk, though no politician posted the CA so that rule doesn't trigger. Out if it stalls under bond for 45 min, and watch for the pre-bond dump (V1). Liquidation is a watch only until its 5m volume clears $10k with buys holding (V1, V6). Holder, dev and bundle checks still run on each before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- pup: $400,021 1h vol, $22,393 mcap, -23% 1h  
+- pup: $219,301 1h vol, $17,013 mcap, -51% 1h  
   CA `9CpKSjqL3dgfoZoiWKLo3cJZdAEHTHVL2m1XsSqxsbXd`
 - BADEND: $204,154 1h vol, $107,338 mcap, +1% 1h  
   CA `6oJ9Vsbm2b54rPNKc8zGGKkGHZNVAQVSLymVLtDbpump`
+- GROKTIMUS: $140,443 1h vol, $88,081 mcap, +190% 1h  
+  CA `74KsR9Czc3CF2gQTw2mjNhL2WNCAnD5CekGdTKncpump`
+- GROKTIMUS: $132,546 1h vol, $41,245 mcap, -9% 1h  
+  CA `4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ`
 - WOJAK: $87,541 1h vol, $1,780,733 mcap, +24% 1h  
   CA `8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump`
-- USAID: $57,366 1h vol, $27,360 mcap, +196% 1h  
-  CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
-- STEADY: $57,359 1h vol, $533,119 mcap, +11% 1h  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
