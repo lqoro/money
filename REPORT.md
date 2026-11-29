@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T13:48:02Z (paper trading, never real money)
+Updated 2026-11-29T14:03:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 404 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4744 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 68 coins being followed, 4746 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-29T13:48:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:47Z: 7 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 14:03Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:01Z Joe (MIGRATED, $74,634 mcap, $29,154 5m vol): PASS at conviction 3, PASS: chasing at the high, not the leader of its own ticker field, and 15 minutes off launch. Wait for a real pullback. (V1, V6)  
+  CA `Fjzy1vFEauenHiyrpuFtvFTSzeoeKCyueGFRwvJ9pump`
+- 13:53Z SNAP (FINAL_STRETCH, $14,710 mcap, $10,507 5m vol): PASS at conviction 2, PASS: chasing spike. SNAP is up 37% on 5m at 3.8x its hourly pace, 10% off a 0.28h-old peak, and it's the 9th capybara copy with no catalyst. Blocker: "chasing spike" (V1, V6).  
+  CA `FdxCXTuAGsWYhGfR7qKCg23MFis79pmn9UfmzmtKpump`
+- 13:52Z SHADOWFAX (no setup, $17,624 mcap, $19,272 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump`
 - 13:47Z P=NP (MIGRATED, $38,740 mcap, $11,337 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
   CA `GwyxfscXrGdKgbPqfsSeZsEVuzkiazyAt2RB8Bu9cRS7`
 - 13:37Z MemeGuys (DIP, $791,561 mcap, $5,793 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.56x the hour's pace, under 0.6x)  
@@ -90,16 +96,17 @@ Updated 2026-11-29T13:48:02Z (paper trading, never real money)
   CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
 - 13:07Z 凌龙 (DIP, $104,202 mcap, $937 5m vol): REJECT, 5m volume $937 is dead (<$2,000) (V1)  
   CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
-- 13:03Z Taurus (MIGRATED, $81,824 mcap, $7,200 5m vol): PASS at conviction 3, PASS — chasing, 7.5% off a $88k high on a migrated coin with 5m flow under pace and no printed higher low. Blocker: "chasing" plus "flow below pace". (V1, V6)  
-  CA `CkH6e3fUVPyhkPeG1FQb3VSDrvD9g9U54Vo8xzHMpump`
-- 12:58Z WOLF21 (MIGRATED, $76,236 mcap, $10,318 5m vol): PASS at conviction 3, PASS. WOLF21 is the volume leader in a 26-copy "alpha" field, but 5m flow is at 0.42x pace, the 5m buy share is 0.48, and the 15m candles are a saw-tooth. Blocker: "flow below pace" (V1, V6, V13).  
-  CA `3SwVWzvaXa7Pure7PdjRAncQrNrej4srVvySpwXHpump`
-- 12:52Z MemeGuys (DIP, $921,831 mcap, $5,429 5m vol): PASS at conviction 3, PASS: flow below pace, no catalyst, and the site doesn't show this CA. Blocker "flow below pace" (theme 0.67x pace, 5m $5.4k). Passing (V6, V13).  
-  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 43, ran 4, dumped 33, flat 3, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 42, ran 10, dumped 26, flat 3, open 3 (saving losses: keep it)
+  - ran: Meme up to 2.06x  
+    CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
+  - ran: IceBall up to 1.67x  
+    CA `6PFm828RKNJqKvjXQz82hhGvGNWFXZcBHNCF4U7spump`
+  - ran: CELL up to 1.82x  
+    CA `B7gcRhyzBcyUsLoUinjh6rsmjtfYWHD5b7bz4EHxpump`
+- flow below pace: blocked 41, ran 4, dumped 31, flat 3, open 3 (saving losses: keep it)
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
@@ -113,13 +120,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- near the high / chasing: blocked 40, ran 10, dumped 26, flat 3, open 1 (saving losses: keep it)
-  - ran: Meme up to 2.06x  
-    CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
-  - ran: IceBall up to 1.67x  
-    CA `6PFm828RKNJqKvjXQz82hhGvGNWFXZcBHNCF4U7spump`
-  - ran: CELL up to 1.82x  
-    CA `B7gcRhyzBcyUsLoUinjh6rsmjtfYWHD5b7bz4EHxpump`
 - top 10 over 25%: blocked 31, ran 9, dumped 19, flat 1, open 2 (saving losses: keep it)
   - ran: SPEC up to 1.86x  
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
@@ -134,16 +134,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
-- falling knife / no higher low: blocked 15, ran 1, dumped 10, flat 3, open 1 (saving losses: keep it)
-  - ran: SPSC up to 1.58x  
-    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- other: blocked 15, ran 4, dumped 10, flat 1, open 0 (saving losses: keep it)
+- other: blocked 16, ran 5, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
   - ran: alidade up to 1.69x  
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
+- falling knife / no higher low: blocked 15, ran 1, dumped 10, flat 3, open 1 (saving losses: keep it)
+  - ran: SPSC up to 1.58x  
+    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - thin 5m volume: blocked 8, ran 1, dumped 5, flat 0, open 2 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
@@ -201,9 +201,9 @@ The trenches are trading fresh PumpSwap launches, mostly under a day old, with s
   CA `EB8AoYDjq8FeAYGWWxeoeBCH4R4vq3ZHE2TY2BEQpump`
 - WOJAK: $248,328 1h vol, $1,822,953 mcap, -11% 1h  
   CA `8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump`
-- WOLF21: $221,957 1h vol, $1,769 mcap, -98% 1h  
+- WOLF21: $160,558 1h vol, $1,767 mcap, -98% 1h  
   CA `3SwVWzvaXa7Pure7PdjRAncQrNrej4srVvySpwXHpump`
+- Joe: $133,572 1h vol, $77,069 mcap, +156% 1h  
+  CA `Fjzy1vFEauenHiyrpuFtvFTSzeoeKCyueGFRwvJ9pump`
 - MemeGuys: $125,403 1h vol, $758,575 mcap, -6% 1h  
   CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
-- BRUH: $106,335 1h vol, $12,327,015 mcap, +6% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
