@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T20:51:55Z (paper trading, never real money)
+Updated 2026-11-29T21:07:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 392 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 4822 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 393 routine calls and 0 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 4824 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-29T20:51:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:51Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 21:06Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:00Z MoonDoge (DIP, $291,456 mcap, $3,199 5m vol): PASS at conviction 2, PASS: bottom buy with no catalyst, theme pace 0.94x, sellers at 24% of 5m, no higher low. Falling knife on a fan coin with 14 copies (V1, V13).  
+  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- 21:00Z SOLBRO (MIGRATED, $248,673 mcap, $93,871 5m vol): PASS at conviction 3, PASS: Sol Bro is 22 minutes old, up 766% in an hour, with no printed higher low and the first resistance only 1.18x away. It's a copy in a 23-coin "bro" vamp field with no catalyst. Blocker: "too new" / "no higher low". (V1, V3, V6)  
+  CA `FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump`
+- 20:56Z SI (FINAL_STRETCH, $15,184 mcap, $2,098 5m vol): PASS at conviction 3, PASS: chasing spike, and the story isn't on the radar. SI is up 607% in an hour with a +35% 5m candle, 5m flow is 0.58x its hourly pace, and no meta is carrying it. Blocker: chasing spike. (V1, V6)  
+  CA `CCcA36ukx1DAsGd2bbPJHmp9KCFr9dVrLcVeccvHpump`
 - 20:44Z depcat (DIP, $61,389 mcap, $3,730 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
   CA `B4v7fATuSdtNsJximsbLXZ5wMenSvujfED71xe5ZxrPk`
 - 20:30Z GROKTIMUS (DIP, $76,644 mcap, $3,049 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.28x the hour's pace, under 0.6x)  
@@ -90,42 +96,36 @@ Updated 2026-11-29T20:51:55Z (paper trading, never real money)
   CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
 - 20:14Z SOLBRO (FINAL_STRETCH, $17,336 mcap, $20,196 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
   CA `FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump`
-- 20:09Z GROKTIMUS (MIGRATED, $197,429 mcap, $244,282 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `2FUeCF4dcUYF84aHngiZXtqQjB1ZJrN27Q11g6cvpump`
-- 19:48Z Kimchi (DIP, $289,321 mcap, $486,004 5m vol): REJECT, Dev holds 5.2% (>1%) (V13, V17)  
-  CA `AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE`
-- 19:47Z WOJAK (MIGRATED, $1,742,571 mcap, $2,203 5m vol): PASS at conviction 2, PASS: no live flow, no higher low, and the meta is fading. Blocker "flow below pace". Legacy wojak, not a trade. (V1, V6)  
-  CA `8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 2, dumped 36, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 2, dumped 36, flat 0, open 1 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- near the high / chasing: blocked 37, ran 7, dumped 28, flat 1, open 1 (saving losses: keep it)
-  - ran: FoMo up to 1.74x  
-    CA `Gq8YSaiaT6FMcTaagxzLdb6xBsVBm9zNiA94xzotpump`
+- near the high / chasing: blocked 36, ran 6, dumped 28, flat 1, open 1 (saving losses: keep it)
   - ran: fsjal up to 1.57x  
     CA `28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- flow below pace: blocked 32, ran 3, dumped 22, flat 4, open 3 (saving losses: keep it)
+  - ran: ZEN up to 2.28x  
+    CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
+- flow below pace: blocked 33, ran 3, dumped 23, flat 4, open 3 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 28, ran 9, dumped 16, flat 2, open 1 (mixed)
+- top 10 over 25%: blocked 27, ran 8, dumped 16, flat 2, open 1 (saving losses: keep it)
   - ran: SPEC up to 1.86x  
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
   - ran: Groo up to 1.59x  
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
-- falling knife / no higher low: blocked 17, ran 1, dumped 12, flat 3, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 18, ran 1, dumped 12, flat 3, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - other: blocked 16, ran 5, dumped 10, flat 1, open 0 (saving losses: keep it)
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 The meta in scan_movers is AI-name clones and cute mascot coins, not the Trump dinner. Groktimus (2FUe..., $203k cap, $254k 5m, 0.63 buys, 0.1h old) is the only coin here with real flow, so it's the AI-name theme's leader. The crawler's other two Groktimus CAs and its $270k figure aren't in scan_movers, so I can't confirm them. Mascot coins are split: Percy "Elon's Dog" ($6k cap, $34.6k 5m, 0.52 buys) and Sol Bro ($16k cap, $21.5k 5m, 0.56 buys) are rising, while Rocket Raccoon (-87% 1h), Dude (-80%) and MoonDoge are fading. USAID is up 462% in an hour, but its 5m volume is $1.8k with 0.46 buys, which is under my $2k dead line, and the crawler's $15.2k figure doesn't match the scan, so it's not a setup right now. Research, not buys: Groktimus 2FUe... for the right-token check against its clones, and Percy or Sol Bro only if holder, dev and bundle checks come back clean. Those two are under an hour old, so they're new-pair territory and I won't snipe them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Kimchi: $1,028,784 1h vol, $20,769 mcap, -93% 1h  
+- SOLBRO: $600,893 1h vol, $252,373 mcap, +779% 1h  
+  CA `FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump`
+- Kimchi: $147,506 1h vol, $18,453 mcap, -79% 1h  
   CA `AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE`
-- STEADY: $141,295 1h vol, $646,336 mcap, +9% 1h  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- GROKTIMUS: $126,228 1h vol, $77,235 mcap, -6% 1h  
-  CA `Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump`
-- Lucky: $72,764 1h vol, $8,435 mcap, +162% 1h  
-  CA `GCKegb2zpEHmvqKzGkorzy1e2qX6R7hSbt8EAzbgyZKA`
-- PAPERCLIP: $71,540 1h vol, $1,898 mcap, -93% 1h  
+- GROKTIMUS: $125,261 1h vol, $1,560 mcap, -99% 1h  
+  CA `2FUeCF4dcUYF84aHngiZXtqQjB1ZJrN27Q11g6cvpump`
+- DOGGO: $77,314 1h vol, $12,027 mcap, +395% 1h  
+  CA `86DioThoxsxwNdMtamYL645jgidj8nYRgHX5BE7Kpump`
+- PAPERCLIP: $71,594 1h vol, $1,911 mcap, -93% 1h  
   CA `8ZVLAgowD85ngSQaKx4F7HmZG4bTQhhRTQGVAwcPpump`
