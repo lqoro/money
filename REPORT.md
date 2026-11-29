@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T02:56:57Z (paper trading, never real money)
+Updated 2026-11-29T03:11:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 372 routine calls and 9 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 4616 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 373 routine calls and 9 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 4618 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-29T02:56:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:56Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 03:11Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:58Z CHRISTMAS (FINAL_STRETCH, $16,405 mcap, $13,923 5m vol): PASS at conviction 3, PASS: chasing spike. Up 586% in an hour, 5m candle +46%, 3.9x hourly pace, no higher low, holders unverified. Wait for the retrace. (V1, V6)  
+  CA `7Sr8G8wcRasn4bRho6YqYk7YUJ2G7p2Pv71e636npump`
 - 02:56Z fortnite2 (DIP, $53,536 mcap, $3,193 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
   CA `9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump`
 - 02:54Z NWO (MIGRATED, $134,128 mcap, $3,297 5m vol): PASS at conviction 3, PASS: chasing spike. NWO is printing at its high after a +29% 5m candle, with no higher low that survives the spike and an unverified holder table. (V1, V6)  
@@ -94,19 +96,17 @@ Updated 2026-11-29T02:56:57Z (paper trading, never real money)
   CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
 - 02:14Z BTCButt (MIGRATED, $116,646 mcap, $5,570 5m vol): PASS at conviction 2, PASS: 5m flow at 0.34x its hourly pace, 79% off the high with no printed higher low, and the site still shows the CA as TBA. Blocker: flow below pace. Let it come back to life first (V1, V6, V13).  
   CA `F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump`
-- 02:07Z AI (MIGRATED, $41,274 mcap, $18,149 5m vol): PASS at conviction 2, PASS: chasing a +41% five-minute spike at 12x hourly pace, no printed higher low, RugCheck didn't load, vamp field. Blockers: "chasing spike", "no higher low", "too new" (V1, V6, V13).  
-  CA `92f4YuXA7FWrpxghHGRrViDZ236UE22Jv6wjdMkCpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 41, ran 5, dumped 29, flat 4, open 3 (saving losses: keep it)
+- flow below pace: blocked 41, ran 5, dumped 30, flat 4, open 2 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- too new / sniping: blocked 40, ran 4, dumped 36, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 4, dumped 35, flat 0, open 0 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `fMEwHFwbEmAWg5n5tvrVTJJR9cZnH2dTzZy3hY5pump`
   - ran: DIH up to 2.4x  
     CA `3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ`
-- near the high / chasing: blocked 33, ran 7, dumped 22, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 34, ran 8, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
     CA `6PFm828RKNJqKvjXQz82hhGvGNWFXZcBHNCF4U7spump`
   - ran: CELL up to 1.82x  
     CA `B7gcRhyzBcyUsLoUinjh6rsmjtfYWHD5b7bz4EHxpump`
-- falling knife (code): blocked 17, ran 2, dumped 13, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: Split up to 1.54x  
     CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
   - ran: KarenBench up to 1.55x  
@@ -196,7 +196,7 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is fresh pump.fun name pops with real buyers, not the Trump/WLFI news (none of those coins are in scan_movers). Bitcoin-named coins and pop-culture names are where the volume is, but most spikes are already fading: BTCButt is +1327% on the hour with 67% buys on $7.2k 5m, while Bitcoin Inu, Retarded Bitcoin and the stablecoin-parody clones (USD1, XRP1000, MEMEDEX) are dying on near-zero 5m volume. Fortnite2 is -45% on the hour but still has $21k 5m and 59% buys, which makes it a dip to research, not a trigger. Setups to research, not buy yet: KarenBench first (about $31k cap on the bonding curve, $11k 5m clears our bar, 74% buys; confirm its CA matches the one on its own site), then BTCButt once its 5m is back above $10k and it's proven as the original against the Bitcoin clones, and Fortnite2 only if I can pin its peak. RIZZMAS3 is $26 of 5m volume on a 100%-buy thin book, so it's not a Christmas meta. The crawler's volume and age figures for BTCButt, Fortnite2 and RIZZMAS3 don't match scan_movers, so I'm using scan_movers numbers; the crawler figures are unverified. Not a hack coin in the set, so nothing blocked.
+Meta, from scan_movers: fresh pump.fun names with real 5m volume and buy-skewed flow. The strongest are holiday names (CHRISTMAS: $16k cap, $13.9k 5m, 60% buys, +585% on the hour, about 12 min old) and internet-culture names (All Inu: $95k cap, $22k 5m, 63% buys, +225% on the hour; KarenBench: 87% buys but only $5.7k 5m, under our $10k bar). Fading: the Bitcoin and stablecoin-parody clones (Bitcoin Inu at -98% with zero 5m volume, USD1 at $82 5m) and Anchor (zero 5m buys), so the bitcoin-name trade is over in this scan. Fortnite 2 appears under two CAs. The $221k one (Ht6NzHQ...) has $14.8k 5m and 57% buys at -10% on the hour; the $53k copy is -52%. Setups to research, not buy: the Fortnite 2 original as a dip-watch once it's confirmed as the original, All Inu on a pullback rather than chasing the +225%, and CHRISTMAS as a FINAL_STRETCH candidate if its holder and bundle checks come back clean. The holiday meta is about four weeks out, so it may run early and fade fast (V5). Crawler figures for BTCButt, RIZZMAS3 and KarenBench don't match scan_movers. I used scan_movers numbers and treat the crawler figures as unverified. Nothing here is a hack coin, and nothing is a buy yet.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - AI: $451,067 1h vol, $95,318 mcap, +225% 1h  
@@ -207,5 +207,5 @@ The meta is fresh pump.fun name pops with real buyers, not the Trump/WLFI news (
   CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
 - fortnite2: $85,890 1h vol, $53,548 mcap, -52% 1h  
   CA `9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump`
-- CONTROLLER: $66,472 1h vol, $19,100 mcap, +134% 1h  
-  CA `Xq8EA8SAtt8JWVdZWjkcny6QuSzjfgE86r6hYu4pump`
+- ZEN: $60,178 1h vol, $25,375 mcap, +1127% 1h  
+  CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
