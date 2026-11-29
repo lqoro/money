@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T04:42:37Z (paper trading, never real money)
+Updated 2026-11-29T04:57:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 375 routine calls and 9 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 4633 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 373 routine calls and 9 plan-limit hits in 48h
+- Watch log: 79 coins being followed, 4634 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-11-29T04:42:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:42Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 04:56Z: 18 coins, 18 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 04:57Z BITGOIN (MIGRATED, $365,980 mcap, $2,721 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
+  CA `6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ`
+- 04:51Z SIS (MIGRATED, $3,302,208 mcap, $1,237 5m vol): REJECT, 5m volume $1,237 is dead (<$2,000) (V1)  
+  CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
+- 04:51Z BITGOIN (MIGRATED, $376,172 mcap, $5,762 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
+  CA `6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ`
+- 04:46Z BITGOIN (MIGRATED, $339,318 mcap, $7,102 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
+  CA `6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ`
+- 04:45Z nothing (no setup, $14,337 mcap, $11,645 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `7oLhrngksKR6U1tdNYxAUEQvdVW2K7isBt5dsUBdpump`
 - 04:41Z BURN (MIGRATED, $36,538 mcap, $7,198 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
   CA `BurNCpNTqQWPtUpXBMjiaZo9YqubdZKfWj4MvZXNcTo7`
 - 04:41Z P (FINAL_STRETCH, $22,164 mcap, $15,671 5m vol): PASS at conviction 3, PASS: chasing spike. P is a 9-minute-old pump.fun ticker that ran +87% on the 5m, with holders and bundles unverified and no story behind a one-letter name. Blocker: "chasing spike" (V1, V6, V13).  
@@ -86,27 +96,17 @@ Updated 2026-11-29T04:42:37Z (paper trading, never real money)
   CA `4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump`
 - 04:40Z PUMPMAN (DIP, $79,495 mcap, $30,109 5m vol): PASS at conviction 3, PASS: no higher low, no catalyst, and a 17-copy vamp field with a 2-hour-old site that doesn't show this CA. Holders unverified. (V1, V3, V6, V13)  
   CA `7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump`
-- 04:36Z fortnite2 (MIGRATED, $32,352 mcap, $2,684 5m vol): PASS at conviction 2, PASS: Fortnite 2 is 81% off its $168k high, the theme is at 0.88x pace, and nothing catalyzes a bottom buy. Blocker: "bottom buy gate" (V1, V6).  
-  CA `9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump`
-- 04:35Z BURN (MIGRATED, $43,630 mcap, $4,803 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `BurNCpNTqQWPtUpXBMjiaZo9YqubdZKfWj4MvZXNcTo7`
-- 04:34Z BITGOIN (MIGRATED, $333,143 mcap, $11,363 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ`
-- 04:31Z MemeGuys (MIGRATED, $1,055,517 mcap, $16,824 5m vol): PASS at conviction 3, PASS: 5m flow is 0.3x the hourly pace, the coin is 4% off a +2,891% hour peak, and no higher low has printed. Blow-off, not a setup. (V1, V6)  
-  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
-- 04:30Z BURN (MIGRATED, $43,653 mcap, $3,536 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `BurNCpNTqQWPtUpXBMjiaZo9YqubdZKfWj4MvZXNcTo7`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 41, ran 4, dumped 29, flat 3, open 5 (saving losses: keep it)
+- flow below pace: blocked 41, ran 4, dumped 30, flat 3, open 4 (saving losses: keep it)
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
-- near the high / chasing: blocked 38, ran 9, dumped 23, flat 2, open 4 (saving losses: keep it)
+- near the high / chasing: blocked 38, ran 9, dumped 24, flat 2, open 3 (saving losses: keep it)
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
@@ -127,16 +127,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ`
   - ran: SPEC up to 1.86x  
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
-- falling knife / no higher low: blocked 17, ran 1, dumped 12, flat 2, open 2 (saving losses: keep it)
-  - ran: SPSC up to 1.58x  
-    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- other: blocked 16, ran 3, dumped 10, flat 1, open 2 (saving losses: keep it)
+- other: blocked 17, ran 3, dumped 11, flat 1, open 2 (saving losses: keep it)
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
   - ran: alidade up to 1.69x  
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
+- falling knife / no higher low: blocked 17, ran 1, dumped 12, flat 2, open 2 (saving losses: keep it)
+  - ran: SPSC up to 1.58x  
+    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - falling knife (code): blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Split up to 1.54x  
     CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
@@ -205,7 +205,7 @@ Trencher meta read, from scan_movers (scan numbers used; crawler figures unverif
   CA `4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump`
 - PUMPMAN: $335,823 1h vol, $79,495 mcap, +73% 1h  
   CA `7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump`
-- BITGOIN: $81,248 1h vol, $317,279 mcap, -7% 1h  
+- BRUH: $95,378 1h vol, $11,083,267 mcap, +1% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- BITGOIN: $95,189 1h vol, $369,237 mcap, +31% 1h  
   CA `6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ`
-- MoonDoge: $56,047 1h vol, $512,267 mcap, +1% 1h  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
