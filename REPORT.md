@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T05:28:33Z (paper trading, never real money)
+Updated 2026-11-29T05:43:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 373 routine calls and 9 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 4643 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 372 routine calls and 9 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 4649 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-11-29T05:28:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:28Z: 16 coins, 16 with pairs, 0 passed the market filters, 0 researched
+- 05:42Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 05:27Z JOB (MIGRATED, $2,606,964 mcap, $10,999 5m vol): PASS at conviction 3, PASS — big cap, no room: the 24h peak is only 1.29x away, there's no printed higher low, and the narrative is fading on the radar. Farm-shaped theme with 13 copies. (V1, V6)  
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
-- near the high / chasing: blocked 38, ran 10, dumped 24, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 38, ran 10, dumped 24, flat 3, open 1 (saving losses: keep it)
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
@@ -154,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `viCEWiReoWxwmRRfGmWmpP1FFdB8Jm8PzZChVJ9dvg6`
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- RugCheck didn't load: blocked 6, ran 1, dumped 1, flat 0, open 4 (too few played out to judge)
+- RugCheck didn't load: blocked 6, ran 1, dumped 2, flat 0, open 3 (saving losses: keep it)
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
 
@@ -199,11 +199,11 @@ The meta is fresh pump.fun-native names under about 2 hours old with buy-skewed 
 ## Moving most in its scans, last 30 min (1h volume)
 - MemeGuys: $306,224 1h vol, $969,271 mcap, +29% 1h  
   CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
-- PUMPMAN: $237,666 1h vol, $32,091 mcap, -70% 1h  
-  CA `7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump`
-- peanooh: $222,400 1h vol, $2,054 mcap, -98% 1h  
+- peanooh: $157,737 1h vol, $1,896 mcap, -99% 1h  
   CA `4XQBx2V5SQK5LPhYGwDEgM5LCFBiGgA1H1aU68eRpump`
-- BITGOIN: $87,962 1h vol, $306,817 mcap, +33% 1h  
+- PUMPMAN: $139,741 1h vol, $33,219 mcap, -47% 1h  
+  CA `7UvgwFn5n9P2WRPx1WoEXjyiKtmznGm2zRdCRWLCpump`
+- BITGOIN: $61,531 1h vol, $284,345 mcap, -26% 1h  
   CA `6XGHv8KvqJg5Kekr8zydwmpHrJhWSARJZKJNTHJ97UyQ`
-- P: $59,611 1h vol, $3,437 mcap, -3% 1h  
-  CA `2nxP5USshKrC6fjjhcHgTfLtEatFPn93qtCfe18qpump`
+- BRUH: $41,950 1h vol, $10,826,800 mcap, +2% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
