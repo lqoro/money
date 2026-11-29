@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T22:37:43Z (paper trading, never real money)
+Updated 2026-11-29T22:52:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 392 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 4843 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 389 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 4847 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-29T22:37:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:36Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 22:52Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:50Z XRP1000 (MIGRATED, $197,167 mcap, $2,776 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
+  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
+- 22:49Z Spud (MIGRATED, $35,441 mcap, $17,114 5m vol): PASS at conviction 3, PASS — Spud is down 76% from a $148k peak, 5m flow is 0.24x its hourly pace, and the last 5m candle is up 29%. Chasing a spike on a fading coin. (flow below pace, chasing spike, no higher low)  
+  CA `59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump`
 - 22:33Z USD (MIGRATED, $37,733 mcap, $18,627 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `t6oqQHFx8cNxi9istRKVwru4kEMs4ZTzSosM2yv1USD`
 - 22:31Z CBUCKS (MIGRATED, $6,676,273 mcap, $2,045 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
@@ -92,33 +96,29 @@ Updated 2026-11-29T22:37:43Z (paper trading, never real money)
   CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
 - 21:45Z SOLBRO (MIGRATED, $206,380 mcap, $16,172 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.27x the hourly average), no printed higher low, and a bottom buy with no catalyst on a fading mascot meta. Blocker: "flow below pace." (V1, V6)  
   CA `FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump`
-- 21:39Z STEADY (MIGRATED, $653,134 mcap, $6,107 5m vol): PASS at conviction 3, PASS. Target too close: first resistance (0.000767) is only 1.17x away, and the story is a crowded copy field with no catalyst. (V1, V6, V13)  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 21:27Z RETIRE (FINAL_STRETCH, $21,549 mcap, $10,800 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 39, ran 2, dumped 37, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 2, dumped 36, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- near the high / chasing: blocked 34, ran 6, dumped 26, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 6, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: fsjal up to 1.57x  
     CA `28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
-- flow below pace: blocked 32, ran 3, dumped 23, flat 4, open 2 (saving losses: keep it)
+- flow below pace: blocked 32, ran 3, dumped 22, flat 4, open 3 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 28, ran 8, dumped 17, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 8, dumped 17, flat 1, open 3 (saving losses: keep it)
   - ran: SPEC up to 1.86x  
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
   - ran: MEMES up to 1.72x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- RugCheck danger: blocked 10, ran 3, dumped 6, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
   - ran: Snowball up to 1.56x  
     CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
   - ran: Bedlington up to 1.61x  
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 Trencher: The live meta is young animal and mascot coins with real buyers (Spud the cub at $108k cap and $119k 5m, 59% buys, +243% in an hour; Q3329 and USD are fresh pumpfun names pulling 5m flow) while the older dog and parody tickers fade (DOGGO -79%, XRP1000 and SOLBROS under $500 on 5m, XmasCooke -32%). The Trump-dinner headlines have no matching coin in scan_movers, so the news is not the meta. Spud is the only mover that clears the MIGRATED lines (under 12h, cap over $30k, 5m over $10k), but it's parabolic, so my only setup is a 40-50% pullback with 5m volume still above $10k, initials at 2x, and out if 5m volume falls to half its hourly pace. Q3329 is a brand-new bonding-curve pair, which I don't snipe, and DIP and USD fail the $10k 5m line. Sol Bro, Kimchi, Paperclip, Percy and Groktimus appear only in the crawler text, not in scan_movers, so I'm treating them as unverified. Holder and bundle checks are still pending on Spud, so this isn't a "no buys" call. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Q3329: $85,122 1h vol, $3,136 mcap, -66% 1h  
+- Spud: $863,112 1h vol, $38,130 mcap, -56% 1h  
+  CA `59XKr4DsCqHKPRm4LGheZ1F5FKV4UaYKZx2J1pzNpump`
+- Q3329: $86,002 1h vol, $2,202 mcap, -76% 1h  
   CA `Hkrnq7M6N88nERmZifyd1esEcjAjon8oTFqCq43gpump`
-- DIP: $55,413 1h vol, $8,192 mcap, +243% 1h  
+- DIP: $60,067 1h vol, $13,426 mcap, +462% 1h  
   CA `EBuDw2NcSVTWFRLdXLFgzsoLeQYGaFVZBqeGdeWM9fye`
-- pumpy: $51,600 1h vol, $2,257 mcap, -42% 1h  
+- pumpy: $51,646 1h vol, $2,338 mcap, -40% 1h  
   CA `pumpYscu1MSRQMEFob56HKUcveRaJVWD5HGws6F8BVi`
 - MoonDoge: $51,047 1h vol, $98,913 mcap, -40% 1h  
   CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
-- RETIRE: $36,617 1h vol, $7,878 mcap, -72% 1h  
-  CA `J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb`
