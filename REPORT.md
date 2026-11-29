@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T08:29:58Z (paper trading, never real money)
+Updated 2026-11-29T08:45:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 382 routine calls and 9 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 4679 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 72 coins being followed, 4680 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-29T08:29:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:29Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 08:44Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:32Z JOB (MIGRATED, $2,617,451 mcap, $2,416 5m vol): PASS at conviction 3, PASS: first resistance is only 1.08x away and the coin is over $1M with no room. The website doesn't show this CA. Blockers: target too close, big cap no room, bottom-buy rule unmet (V1, V6, V13).  
+  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
 - 08:18Z MemeGuys (DIP, $765,845 mcap, $2,682 5m vol): PASS at conviction 3, PASS: MemeGuys has no live flow ($2.7k 5m, 0.77x pace), the first resistance sits about 1.07x away, and nothing on the radar backs the "guys" story. Blocker: flow below pace. (V1, V6)  
   CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
 - 08:17Z BTC (no setup, $13,886 mcap, $18,299 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -94,8 +96,6 @@ Updated 2026-11-29T08:29:58Z (paper trading, never real money)
   CA `EU8xckw4bnpFiNREhCtLtzByW8fK7BFATp9Cp8JFMfpQ`
 - 07:32Z MemeGuys (DIP, $629,141 mcap, $3,315 5m vol): PASS at conviction 3, PASS — DIP with no live story: zero buzz, theme pace 0.71x under the 1x bottom-buy bar, 7 same-ticker copies, RugCheck dark, and the site is 3.7 days old and says "CA TBA" (V1, V6, V13).  
   CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
-- 07:30Z BLOB (DIP, $741,334 mcap, $2,753 5m vol): PASS at conviction 3, PASS: flow below pace, no catalyst, theme at 0.73x, no printed higher low. Dead money until it proves otherwise. (V1, V6)  
-  CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
-- other: blocked 19, ran 3, dumped 12, flat 1, open 3 (saving losses: keep it)
+- other: blocked 19, ran 4, dumped 12, flat 1, open 2 (saving losses: keep it)
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
   - ran: alidade up to 1.69x  
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 The trenches are busy but mostly spiking. Two themes have live flow in scan_movers: intelligence/wisdom (Fountain of Wisdom, $22.5k cap, $36k 5m, 62% buys, 12 min old; super intelligence satellites at $3.0M, 58% buys, flat on the hour) and dogs (Dugecoin, $18k cap, $18k 5m, 60% buys, +594% on the hour; DogWifJob at $2.5M, 65% buys). Fading hard is the holiday and joke-spike wave: Christmas is -87% with $16 of 5m volume, Catyo is -97% with zero 5m flow, Blackhat Inu has 0% buys, and cyber is at $29k with zero 5m volume after +741%. The Trump-dinner headlines have no matching flow in the movers, and the crawler's GIF6900, Derp and $16k Christmas figures are not in scan, so I'm using scan data only. Setups to research now are FOW and DUGE, probe-size at most, and only if holder, dev and bundle checks come back clean and 5m volume holds above $10k; both are spike-shaped (most of their hour's volume arrived in the last 5 minutes), so plan initials at 2x, a stop near -30%, and out if 5m volume drops to half its hourly pace. This is paper trading, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FOW: $109,940 1h vol, $20,726 mcap, -54% 1h  
-  CA `EU8xckw4bnpFiNREhCtLtzByW8fK7BFATp9Cp8JFMfpQ`
-- cyber: $74,506 1h vol, $29,136 mcap, +741% 1h  
-  CA `8nr6X5Xg27vDCtDMRGZjf45L6eVUvXz4kc2iYVeMpump`
-- SPAD: $67,272 1h vol, $10,716 mcap, +17% 1h  
+- DUGE: $94,468 1h vol, $4,031 mcap, +54% 1h  
+  CA `8xW753ugncm15xadWWaHGLA1FqcBPKAMq7ChYrTepump`
+- SPAD: $74,576 1h vol, $2,142 mcap, -77% 1h  
   CA `3A9mWtE5x55dQBaQQ7etmr8jnMHuK8Ur9Zgt64W4pump`
-- MoonDoge: $49,146 1h vol, $399,920 mcap, +16% 1h  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- FOW: $71,043 1h vol, $27,084 mcap, -12% 1h  
+  CA `EU8xckw4bnpFiNREhCtLtzByW8fK7BFATp9Cp8JFMfpQ`
 - BLOB: $46,694 1h vol, $737,334 mcap, -9% 1h  
   CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
+- Linglong: $46,237 1h vol, $11,954 mcap, +422% 1h  
+  CA `6ooVNu6ivcj1ERFWDJKwry8hAt4UpfQCVaKMxtd9pump`
