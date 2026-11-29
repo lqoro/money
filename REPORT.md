@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T19:50:49Z (paper trading, never real money)
+Updated 2026-11-29T20:06:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 401 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 4811 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 397 routine calls and 0 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 4814 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-11-29T19:50:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:50Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 20:05Z: 10 coins, 9 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 19:48Z Kimchi (DIP, $289,321 mcap, $486,004 5m vol): REJECT, Dev holds 5.2% (>1%) (V13, V17)  
@@ -99,14 +99,14 @@ Updated 2026-11-29T19:50:49Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 40, ran 8, dumped 30, flat 1, open 1 (saving losses: keep it)
-  - ran: HIJAK up to 1.59x  
-    CA `5jvUfm5zau2cKswxdLtQaPZavfF6mdmbhsbUHuZ3pump`
+- near the high / chasing: blocked 39, ran 7, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: FoMo up to 1.74x  
     CA `Gq8YSaiaT6FMcTaagxzLdb6xBsVBm9zNiA94xzotpump`
   - ran: fsjal up to 1.57x  
     CA `28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump`
-- too new / sniping: blocked 40, ran 2, dumped 38, flat 0, open 0 (saving losses: keep it)
+  - ran: KarenBench up to 1.99x  
+    CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
+- too new / sniping: blocked 38, ran 2, dumped 36, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
@@ -118,14 +118,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 29, ran 9, dumped 18, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 28, ran 9, dumped 17, flat 2, open 0 (mixed)
   - ran: SPEC up to 1.86x  
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
   - ran: Groo up to 1.59x  
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
-- falling knife / no higher low: blocked 17, ran 1, dumped 11, flat 3, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 17, ran 1, dumped 12, flat 3, open 1 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - other: blocked 16, ran 5, dumped 10, flat 1, open 0 (saving losses: keep it)
@@ -199,9 +199,9 @@ Meta from scan_movers, not the news: name clones riding AI and government words 
   CA `AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE`
 - GROKTIMUS: $358,117 1h vol, $95,516 mcap, +67% 1h  
   CA `Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump`
-- P=NP: $91,115 1h vol, $3,341 mcap, +8% 1h  
-  CA `7ecSKqwuqn5FrY7e4XB2hcPfhdp4xJJMbPaFLNpypump`
-- USAID: $59,416 1h vol, $16,584 mcap, -65% 1h  
-  CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
+- freg: $146,819 1h vol, $20,058 mcap, -32% 1h  
+  CA `28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump`
+- USAID: $109,326 1h vol, $53,092 mcap, +462% 1h  
+  CA `TH9s3pq2hfKQoRUn3zHYkCrE4wKo2azx5YesRz9pump`
 - STEADY: $56,484 1h vol, $703,547 mcap, +20% 1h  
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
