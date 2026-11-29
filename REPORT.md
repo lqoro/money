@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-28T23:55:14Z (paper trading, never real money)
+Updated 2026-11-29T00:10:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 369 routine calls and 9 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 4592 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 366 routine calls and 9 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 4583 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-11-28T23:55:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:54Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 00:09Z: 11 coins, 11 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 23:46Z FIX6900 (FINAL_STRETCH, $23,216 mcap, $54,608 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
@@ -99,11 +99,6 @@ Updated 2026-11-28T23:55:14Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 40, ran 2, dumped 38, flat 0, open 0 (saving losses: keep it)
-  - ran: SpaceXCoin up to 1.52x  
-    CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
-  - ran: FARM up to 1.65x  
-    CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
 - flow below pace: blocked 39, ran 5, dumped 28, flat 5, open 1 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
@@ -111,7 +106,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- top 10 over 25%: blocked 36, ran 9, dumped 24, flat 1, open 2 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 2, dumped 37, flat 0, open 0 (saving losses: keep it)
+  - ran: SpaceXCoin up to 1.52x  
+    CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
+  - ran: FARM up to 1.65x  
+    CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
+- top 10 over 25%: blocked 36, ran 10, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
@@ -125,9 +125,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
     CA `6PFm828RKNJqKvjXQz82hhGvGNWFXZcBHNCF4U7spump`
-- falling knife (code): blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
-  - ran: Split up to 1.54x  
-    CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
 - other: blocked 16, ran 4, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Christmas up to 1.89x  
     CA `5hkBYuFQDpAAqemCiVqXCuU6Ya5dqKhtRobzJsg6pump`
@@ -138,6 +135,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
+- falling knife (code): blocked 15, ran 1, dumped 14, flat 0, open 0 (saving losses: keep it)
+  - ran: Split up to 1.54x  
+    CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
 - bundles over the line: blocked 13, ran 3, dumped 9, flat 0, open 1 (saving losses: keep it)
   - ran: Dragon up to 1.55x  
     CA `cg3HaDWhAKFfj9aq79TWUBgmxfs4G7byQ7feaxnpump`
@@ -192,16 +192,16 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The movers aren't quiet, but the volume sits in one theme: a KarenBench name cluster. Three CAs are moving $57k to $193k on the 5-minute, including two under 20 minutes old at $166k and $519k cap, which is the copy-pile pattern vamps run on (V1). Animals show up only as thin spikes: The Three Eared Kitten (pump.fun, $12.6k cap, +408% in an hour, 71% buys) has just $3.7k on the 5-minute, under the $10k bar. Everything older than about 17 hours (Bitcoin Inu, Vicewire, BRUH) is under $2.5k on the 5-minute, so that part is fading. JIFFPOM isn't in the movers as the crawler described it. Here it's -99% on the hour with zero 5-minute volume, so it's dead, not a chase. Setups to research, not buy: the KarenBench CAs, but which one is the original is unproven, so prove that before anything else (V1, V3); and the kitten only if 5-minute volume climbs past $10k with buyers holding. Holder, dev and bundle checks run on each before any entry.
+The trenches are trading a copy pile and an AI-name pump, not the Trump news. Four KarenBench CAs (all under 2.3h old) are the biggest cluster: the $2.1M-cap one does $20k on the 5-minute at 75% buys, the $47k one does $35k at 57%, and the two smaller ones are down 62-81% on the hour, so the original is unproven and that comes first (V1, V3). Rising: AI and index-riff names. SIS ("super intelligence satellites") is at $383k cap with $85k on the 5-minute, 74% buys, 30 min old, already on PumpSwap and inside the MIGRATED range. FIX6900 ("Fantasy Index 6900") is still on the pump.fun curve at $23.5k cap with $60k on the 5-minute and 62% buys. QuantBot is 0.1h old, too new for us to chase. Fading: the holiday name Santa Inu (-95% on the hour, $35 on the 5-minute), the animals (The Three Eared Kitten is $7.4k cap, $267 on the 5-minute, -46% on the hour, not the $12.6k and +408% in the crawler summary), and the old coins (BRUH, Rocket Raccoon, DogWifJob all under $7k on the 5-minute). Setups to research, not buy: SIS first, if the "satellites" idea has real GitHub work and isn't a LARP (V1); whichever KarenBench CA proves it's the original; FIX6900 only if its $60k on a $23k cap is organic and not a farm (V13). Holder, dev and bundle checks run on each before any entry. Note: JIFFPOM is not in scan_movers, and the crawler summary's numbers for KarenBench and the kitten don't match the scan rows, so I used the scan rows.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KarenBench: $1,678,379 1h vol, $2,099,544 mcap, +1846% 1h  
-  CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
-- KarenBench: $760,556 1h vol, $46,612 mcap, +4% 1h  
-  CA `7ANMUA6V6US9UnJguguGJfnAiTCJQcwLaJNJP58Upump`
-- SIS: $582,727 1h vol, $383,335 mcap, +885% 1h  
-  CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
-- KarenBench: $232,759 1h vol, $31,400 mcap, -81% 1h  
-  CA `6hwxNVeQkvVofATvEZtuMkV8tG5cjUx2z9ffg5rQyh9j`
-- NWO: $87,854 1h vol, $79,820 mcap, +107% 1h  
-  CA `fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump`
+- Deg: $119,098 1h vol, $22,219 mcap, -45% 1h  
+  CA `28JEYp237tJEK1EbJsKapBEWJ7CVy9VDEWqwH1bapump`
+- FIX6900: $59,777 1h vol, $23,529 mcap, +276% 1h  
+  CA `A8MyYW6diXrmg6mBmrX76dAqe8s194utgiAwww8Bpump`
+- BITCOINU: $43,272 1h vol, $136,288 mcap, -49% 1h  
+  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
+- BRUH: $40,921 1h vol, $12,561,881 mcap, -2% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- STEADY: $38,903 1h vol, $179,757 mcap, -30% 1h  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
