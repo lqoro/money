@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T02:41:37Z (paper trading, never real money)
+Updated 2026-11-29T02:56:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 371 routine calls and 9 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 4614 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 372 routine calls and 9 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 4616 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,61 +73,61 @@ Updated 2026-11-29T02:41:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:40Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 02:56Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 02:56Z fortnite2 (DIP, $53,536 mcap, $3,193 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
+  CA `9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump`
+- 02:54Z NWO (MIGRATED, $134,128 mcap, $3,297 5m vol): PASS at conviction 3, PASS: chasing spike. NWO is printing at its high after a +29% 5m candle, with no higher low that survives the spike and an unverified holder table. (V1, V6)  
+  CA `fz4TjLRCLStGixFzqNqZqwimvCYzZW2yqXxQfhRpump`
+- 02:52Z AI (MIGRATED, $95,576 mcap, $20,359 5m vol): PASS at conviction 3, PASS. All Inu is a pump.fun clone in a fading Inu field, 5m flow at 0.54x pace, no printed higher low, and RugCheck never loaded. Blocker: flow below pace. (V1, V6, V13)  
+  CA `92f4YuXA7FWrpxghHGRrViDZ236UE22Jv6wjdMkCpump`
+- 02:49Z MoonDoge (MIGRATED, $541,672 mcap, $4,015 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.52x hourly, theme at 0.39x), no printed higher low, and the site shows "CA TBA" on a domain hours old. One of 19-24 copies. (V1, V6, V13)  
+  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- 02:47Z KarenBench (MIGRATED, $73,338 mcap, $5,585 5m vol): PASS at conviction 3, PASS: chasing spike. KarenBench is at its high, up 44% on 5m, with no higher low and holders unverified. Research it, don't buy it. (V1, V6)  
+  CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
+- 02:45Z ZEN (FINAL_STRETCH, $21,716 mcap, $25,376 5m vol): PASS at conviction 3, PASS: 12-minute-old copy of a six-way ZEN field, up 950% in an hour and 106% on the last 5m candle. The site sells crypto-to-fiat and doesn't show this CA. Chasing a spike with no printed higher low (V1, V6, V13).  
+  CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
+- 02:43Z Fortnite2 (DIP, $208,539 mcap, $13,712 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
+  CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
 - 02:35Z SIS (MIGRATED, $2,652,679 mcap, $3,062 5m vol): PASS at conviction 3, PASS — 5m flow is $3.1k at 0.62x its hourly pace, and the coin is already $2.65M with no catalyst. The crowd is thin and not arriving (V1, V6).  
   CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
 - 02:14Z BTCButt (MIGRATED, $116,646 mcap, $5,570 5m vol): PASS at conviction 2, PASS: 5m flow at 0.34x its hourly pace, 79% off the high with no printed higher low, and the site still shows the CA as TBA. Blocker: flow below pace. Let it come back to life first (V1, V6, V13).  
   CA `F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump`
 - 02:07Z AI (MIGRATED, $41,274 mcap, $18,149 5m vol): PASS at conviction 2, PASS: chasing a +41% five-minute spike at 12x hourly pace, no printed higher low, RugCheck didn't load, vamp field. Blockers: "chasing spike", "no higher low", "too new" (V1, V6, V13).  
   CA `92f4YuXA7FWrpxghHGRrViDZ236UE22Jv6wjdMkCpump`
-- 02:04Z MoonDoge (MIGRATED, $472,302 mcap, $2,723 5m vol): PASS at conviction 2, PASS: flow below pace. MoonDoge is printing $2.7k on 5m, 0.28x its hourly pace and under the $10k bar, and it's one of 21 copies of its ticker. (V1, V6)  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
-- 02:02Z KarenBench (MIGRATED, $34,723 mcap, $6,082 5m vol): PASS at conviction 2, PASS: KarenBench is 8 minutes old, down 26% in 5m on 41% buys, with no printed higher low, no catalyst and RugCheck dark. Blocker: "too new" (V1, V6).  
-  CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- 02:01Z fortnite2 (MIGRATED, $98,860 mcap, $10,868 5m vol): PASS at conviction 3, PASS — 8% off the high, 5m flow at 0.66x pace, and this CA is not the Fortnite2 field leader. Chasing a split crowd (V1, V3, V6).  
-  CA `9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump`
-- 01:58Z Fortnite2 (DIP, $203,407 mcap, $22,813 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
-  CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
-- 01:55Z USD1 (DIP, $40,390 mcap, $2,576 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
-  CA `4ASeYRkgxt4Ds5XcxTDbHA6Nd7N3uw9MW4dSc3kQpump`
-- 01:49Z SIS (MIGRATED, $2,421,948 mcap, $10,993 5m vol): PASS at conviction 3, PASS: SIS is sitting at its high ($2.42M, 0.3% off) on 5m flow at 0.29x its hourly pace, and RugCheck didn't load. Re-entering a coin I already lost on, at $2.4M, with no flow. (V1, V6)  
-  CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
-- 01:29Z STEADY (DIP, $213,423 mcap, $3,429 5m vol): PASS at conviction 3, PASS — DIP with no catalyst and a fading word-clone theme. Steady's own site and the web show no story, and the printed higher low is broken. Dead story (V1, V6).  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 41, ran 5, dumped 30, flat 4, open 2 (saving losses: keep it)
+- flow below pace: blocked 41, ran 5, dumped 29, flat 4, open 3 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- too new / sniping: blocked 40, ran 3, dumped 36, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 40, ran 4, dumped 36, flat 0, open 0 (saving losses: keep it)
   - ran: SpaceXCoin up to 1.52x  
     CA `G2XqmSc8vJpLLwaLVXUeNkxsrhVT8vQ3Pje8MqeDpump`
   - ran: FARM up to 1.65x  
     CA `2dynAjPBnkqzjUwozgn8pDRkCf7k7CDJkLfcf4rupump`
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
-- top 10 over 25%: blocked 36, ran 11, dumped 23, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 35, ran 11, dumped 22, flat 2, open 0 (saving losses: keep it)
   - ran: PENGUIN up to 1.59x  
     CA `5NawJgPe9yoyDYijrdwC3Lg94MJaZ9LaoJP1T6hKBrBL`
   - ran: Simyo up to 2.72x  
     CA `fMEwHFwbEmAWg5n5tvrVTJJR9cZnH2dTzZy3hY5pump`
   - ran: DIH up to 2.4x  
     CA `3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ`
-- near the high / chasing: blocked 31, ran 6, dumped 22, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 7, dumped 22, flat 2, open 2 (saving losses: keep it)
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
     CA `6PFm828RKNJqKvjXQz82hhGvGNWFXZcBHNCF4U7spump`
   - ran: CELL up to 1.82x  
     CA `B7gcRhyzBcyUsLoUinjh6rsmjtfYWHD5b7bz4EHxpump`
-- falling knife (code): blocked 16, ran 2, dumped 13, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 2, dumped 13, flat 0, open 2 (saving losses: keep it)
   - ran: Split up to 1.54x  
     CA `HAP9FcXubD88SjRHMY1kr5iukpRZgeMAgCBam3Vtpump`
   - ran: KarenBench up to 1.55x  
@@ -199,13 +199,13 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 The meta is fresh pump.fun name pops with real buyers, not the Trump/WLFI news (none of those coins are in scan_movers). Bitcoin-named coins and pop-culture names are where the volume is, but most spikes are already fading: BTCButt is +1327% on the hour with 67% buys on $7.2k 5m, while Bitcoin Inu, Retarded Bitcoin and the stablecoin-parody clones (USD1, XRP1000, MEMEDEX) are dying on near-zero 5m volume. Fortnite2 is -45% on the hour but still has $21k 5m and 59% buys, which makes it a dip to research, not a trigger. Setups to research, not buy yet: KarenBench first (about $31k cap on the bonding curve, $11k 5m clears our bar, 74% buys; confirm its CA matches the one on its own site), then BTCButt once its 5m is back above $10k and it's proven as the original against the Bitcoin clones, and Fortnite2 only if I can pin its peak. RIZZMAS3 is $26 of 5m volume on a 100%-buy thin book, so it's not a Christmas meta. The crawler's volume and age figures for BTCButt, Fortnite2 and RIZZMAS3 don't match scan_movers, so I'm using scan_movers numbers; the crawler figures are unverified. Not a hack coin in the set, so nothing blocked.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BTCButt: $197,809 1h vol, $116,646 mcap, -79% 1h  
-  CA `F4aessL1aFAuVSjbH9PcmKB9t8H1FJeS6xQmznF1pump`
-- CONTROLLER: $65,385 1h vol, $22,726 mcap, +59% 1h  
+- AI: $451,067 1h vol, $95,318 mcap, +225% 1h  
+  CA `92f4YuXA7FWrpxghHGRrViDZ236UE22Jv6wjdMkCpump`
+- Fortnite2: $264,302 1h vol, $221,026 mcap, -10% 1h  
+  CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
+- MoonDoge: $93,104 1h vol, $544,791 mcap, +28% 1h  
+  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- fortnite2: $85,890 1h vol, $53,548 mcap, -52% 1h  
+  CA `9WX6FsC8DGCvGBn4GYwZuGR4cAGCZqYtpKopRBVxpump`
+- CONTROLLER: $66,472 1h vol, $19,100 mcap, +134% 1h  
   CA `Xq8EA8SAtt8JWVdZWjkcny6QuSzjfgE86r6hYu4pump`
-- SIS: $60,664 1h vol, $2,597,712 mcap, +40% 1h  
-  CA `ZeWQZaZgYu6J89QgDisoyUvkPYKbsSSTYkbGWxcpump`
-- BITCOINU: $50,861 1h vol, $1,712 mcap, -98% 1h  
-  CA `ATbAsdCwrhhVg23DRnWpjqx6kx7ivoK5o8ysNmu1pump`
-- JOB: $47,670 1h vol, $2,555,559 mcap, -4% 1h  
-  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
