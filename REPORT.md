@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T20:06:03Z (paper trading, never real money)
+Updated 2026-11-29T20:21:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 397 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 4814 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 72 coins being followed, 4815 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-11-29T20:06:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:05Z: 10 coins, 9 with pairs, 0 passed the market filters, 0 researched
+- 20:21Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:19Z XRP1000 (MIGRATED, $211,295 mcap, $1,407 5m vol): REJECT, 5m volume $1,407 is dead (<$2,000) (V1)  
+  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
+- 20:15Z freg (DIP, $39,696 mcap, $14,022 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump`
+- 20:15Z MoonDoge (DIP, $297,005 mcap, $2,422 5m vol): PASS at conviction 2, PASS: no catalyst, 5m flow at 0.64x pace, sellers at 61% on the 5m, and the site says CA TBA on a 0.8-day-old domain. Blocker: no catalyst and flow below pace. (V1, V6, V13)  
+  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- 20:14Z SOLBRO (FINAL_STRETCH, $17,336 mcap, $20,196 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
+  CA `FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump`
+- 20:09Z GROKTIMUS (MIGRATED, $197,429 mcap, $244,282 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `2FUeCF4dcUYF84aHngiZXtqQjB1ZJrN27Q11g6cvpump`
 - 19:48Z Kimchi (DIP, $289,321 mcap, $486,004 5m vol): REJECT, Dev holds 5.2% (>1%) (V13, V17)  
   CA `AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE`
 - 19:47Z WOJAK (MIGRATED, $1,742,571 mcap, $2,203 5m vol): PASS at conviction 2, PASS: no live flow, no higher low, and the meta is fading. Blocker "flow below pace". Legacy wojak, not a trade. (V1, V6)  
@@ -86,16 +96,6 @@ Updated 2026-11-29T20:06:03Z (paper trading, never real money)
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - 19:35Z SOLNERO (FINAL_STRETCH, $15,490 mcap, $15,367 5m vol): PASS at conviction 3, PASS: no story, a 190% 1h spike at 4x pace, and top 10 at 22.6%. Blocker "chasing spike" plus "dead story." Let it go. (V1, V6, V13)  
   CA `NeroU5kwTkVbr59pJkKfGpvXXWZadeSdxS5EbSXNXcU`
-- 19:31Z STEADY (MIGRATED, $644,923 mcap, $7,162 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 19:29Z MoonDoge (DIP, $316,431 mcap, $4,215 5m vol): PASS at conviction 3, PASS. MoonDoge is a DIP with no catalyst on a 0.9x theme, in a 14-copy ticker field, and its site doesn't show this CA. Blocker: "no catalyst / theme pace" (V1, V13).  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
-- 19:26Z STEADY (MIGRATED, $628,291 mcap, $2,494 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 19:19Z freg (FINAL_STRETCH, $16,414 mcap, $15,838 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump`
-- 19:18Z GROKTIMUS (MIGRATED, $256,573 mcap, $20,564 5m vol): PASS at conviction 3, PASS: 5m flow is 0.4x its hourly pace, and this is the second GROKTIMUS CA, not the 5m leader. Blockers: "flow below pace", "split crowd" (V1, V3).  
-  CA `4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 28, ran 9, dumped 17, flat 2, open 0 (mixed)
+- top 10 over 25%: blocked 28, ran 8, dumped 17, flat 2, open 1 (saving losses: keep it)
   - ran: SPEC up to 1.86x  
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
   - ran: MEMES up to 1.72x  
@@ -135,23 +135,23 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
-- falling knife (code): blocked 16, ran 3, dumped 10, flat 0, open 3 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 11, flat 0, open 2 (saving losses: keep it)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- RugCheck danger: blocked 9, ran 4, dumped 5, flat 0, open 0 (mixed)
+- thin 5m volume: blocked 10, ran 1, dumped 6, flat 1, open 2 (saving losses: keep it)
+  - ran: offer up to 1.85x  
+    CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
+- RugCheck danger: blocked 9, ran 3, dumped 5, flat 0, open 1 (mixed)
   - ran: Snowball up to 1.56x  
     CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
   - ran: Bedlington up to 1.61x  
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
-- thin 5m volume: blocked 9, ran 1, dumped 6, flat 1, open 1 (saving losses: keep it)
-  - ran: offer up to 1.85x  
-    CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
 - RugCheck didn't load: blocked 6, ran 1, dumped 3, flat 1, open 1 (saving losses: keep it)
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
@@ -192,16 +192,16 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta from scan_movers, not the news: name clones riding AI and government words (Groktimus x3, USAID x3), plus cute animal and joke-name coins (pup, Dude, Falcor, GAME, 4fees, Hold), nearly all under 2h old. The Trump-dinner headlines aren't what the trenches are trading. Rising: Groktimus (CAs 4uA8…, Bq8t…, 74Ks…; $112k and $270k caps, $78k and $29k 5m volume, buy ratio 0.54–0.59) and USAID TH9s… ($35k cap, $15.2k 5m, 0.5 buys, +17% 1h, 0.7h old). Fading: Falcor -75% on 31 dollars of 5m volume, ROCKET -54%, and legacy WOJAK at 0.21 buy ratio on $1.77M. Setups to research, not buys: the USAID TH9s coin as a MIGRATED-style probe at conviction 5 (political-topic name is a narrative risk; out if 5m volume drops under $10k or it loses its low), and whichever Groktimus CA proves to be the original, since three CAs share one name and the right-token check decides it. Correction: the crawler's meta_summary cites USAID Files at $27k and 10.6h, and a Liquidation/BADEND coin, neither of which appears in scan_movers, so I'm not using those numbers. Holder, dev and bundle checks still run on every coin before any entry. Paper only, not financial advice.
+The meta in scan_movers is AI-name clones and cute mascot coins, not the Trump dinner. Groktimus (2FUe..., $203k cap, $254k 5m, 0.63 buys, 0.1h old) is the only coin here with real flow, so it's the AI-name theme's leader. The crawler's other two Groktimus CAs and its $270k figure aren't in scan_movers, so I can't confirm them. Mascot coins are split: Percy "Elon's Dog" ($6k cap, $34.6k 5m, 0.52 buys) and Sol Bro ($16k cap, $21.5k 5m, 0.56 buys) are rising, while Rocket Raccoon (-87% 1h), Dude (-80%) and MoonDoge are fading. USAID is up 462% in an hour, but its 5m volume is $1.8k with 0.46 buys, which is under my $2k dead line, and the crawler's $15.2k figure doesn't match the scan, so it's not a setup right now. Research, not buys: Groktimus 2FUe... for the right-token check against its clones, and Percy or Sol Bro only if holder, dev and bundle checks come back clean. Those two are under an hour old, so they're new-pair territory and I won't snipe them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Kimchi: $1,066,303 1h vol, $273,689 mcap, +882% 1h  
-  CA `AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE`
-- GROKTIMUS: $358,117 1h vol, $95,516 mcap, +67% 1h  
-  CA `Bq8t7KDUF6iABDCywSLRWV9JU69TjT79qb5PLqe5pump`
-- freg: $146,819 1h vol, $20,058 mcap, -32% 1h  
+- GROKTIMUS: $356,547 1h vol, $203,196 mcap, +146% 1h  
+  CA `2FUeCF4dcUYF84aHngiZXtqQjB1ZJrN27Q11g6cvpump`
+- freg: $165,438 1h vol, $39,696 mcap, +34% 1h  
   CA `28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump`
 - USAID: $109,326 1h vol, $53,092 mcap, +462% 1h  
   CA `TH9s3pq2hfKQoRUn3zHYkCrE4wKo2azx5YesRz9pump`
-- STEADY: $56,484 1h vol, $703,547 mcap, +20% 1h  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
+- PAPERCLIP: $67,513 1h vol, $8,541 mcap, -71% 1h  
+  CA `8ZVLAgowD85ngSQaKx4F7HmZG4bTQhhRTQGVAwcPpump`
+- Percy: $64,257 1h vol, $3,791 mcap, -8% 1h  
+  CA `CCP7b2spwQ3o56zfCvMTUtjPGART8LbvwHN5JHw6rUpE`
