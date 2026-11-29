@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T21:22:04Z (paper trading, never real money)
+Updated 2026-11-29T21:37:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 393 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4827 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 392 routine calls and 0 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 4829 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-29T21:22:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:21Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 21:36Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:27Z RETIRE (FINAL_STRETCH, $21,549 mcap, $10,800 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
+  CA `J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb`
 - 21:15Z CBUCKS (MIGRATED, $6,964,046 mcap, $2,986 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 21:00Z MoonDoge (DIP, $291,456 mcap, $3,199 5m vol): PASS at conviction 2, PASS: bottom buy with no catalyst, theme pace 0.94x, sellers at 24% of 5m, no higher low. Falling knife on a fan coin with 14 copies (V1, V13).  
@@ -94,8 +96,6 @@ Updated 2026-11-29T21:22:04Z (paper trading, never real money)
   CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 - 20:15Z freg (DIP, $39,696 mcap, $14,022 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `28Knq7JJezTtxU1eYMKLgQLRzEarkozMvzDxxrntpump`
-- 20:15Z MoonDoge (DIP, $297,005 mcap, $2,422 5m vol): PASS at conviction 2, PASS: no catalyst, 5m flow at 0.64x pace, sellers at 61% on the 5m, and the site says CA TBA on a 0.8-day-old domain. Blocker: no catalyst and flow below pace. (V1, V6, V13)  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -111,21 +111,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
-- flow below pace: blocked 33, ran 3, dumped 23, flat 4, open 3 (saving losses: keep it)
+- flow below pace: blocked 33, ran 3, dumped 24, flat 5, open 1 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 27, ran 8, dumped 16, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 28, ran 8, dumped 16, flat 1, open 3 (saving losses: keep it)
   - ran: SPEC up to 1.86x  
     CA `6DmC5KR6DF62Gfz5oe8uVkNFrQb5N3kdXpKswA7pump`
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
   - ran: Groo up to 1.59x  
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
-- falling knife / no higher low: blocked 18, ran 1, dumped 12, flat 3, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 18, ran 1, dumped 13, flat 4, open 0 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - other: blocked 16, ran 5, dumped 10, flat 1, open 0 (saving losses: keep it)
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
-- falling knife (code): blocked 16, ran 4, dumped 11, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 4, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
@@ -192,16 +192,16 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta in scan_movers is AI-name clones and cute mascot coins, not the Trump dinner. Groktimus (2FUe..., $203k cap, $254k 5m, 0.63 buys, 0.1h old) is the only coin here with real flow, so it's the AI-name theme's leader. The crawler's other two Groktimus CAs and its $270k figure aren't in scan_movers, so I can't confirm them. Mascot coins are split: Percy "Elon's Dog" ($6k cap, $34.6k 5m, 0.52 buys) and Sol Bro ($16k cap, $21.5k 5m, 0.56 buys) are rising, while Rocket Raccoon (-87% 1h), Dude (-80%) and MoonDoge are fading. USAID is up 462% in an hour, but its 5m volume is $1.8k with 0.46 buys, which is under my $2k dead line, and the crawler's $15.2k figure doesn't match the scan, so it's not a setup right now. Research, not buys: Groktimus 2FUe... for the right-token check against its clones, and Percy or Sol Bro only if holder, dev and bundle checks come back clean. Those two are under an hour old, so they're new-pair territory and I won't snipe them. Paper only, not financial advice.
+The trenches meta is young mascot and animal coins plus cloned-name tickers, and most of it is fading. Sol Bro is the only one with real flow: 0.4h old, $252k cap, $100k 5m, 0.56 buys, up 779% in an hour. It fits the MIGRATED setup (age under 12h, cap over $30k, 5m volume over $10k), but it's parabolic, so I'd wait for a 40-50% pullback with volume holding before I'd touch it (house dip rule). DOGGO ($17k cap, $12.4k 5m, 0.54 buys, down 44% in an hour) and slopper inu (up 607% on only $2.1k 5m) are the other mascot names with life, but they fail the cap or volume lines. Kimchi, Paperclip, both Newaris, Pinkjak, Lucky Cat, MoonDoge, XRP1000 and Wojak are fading, and most have 5m volume under $2k, which is dead. The crawler's Trump-dinner story isn't in the trenches: no Trump coin is in scan_movers, so the news is not the meta. Percy, Groktimus, USAID and Rocket Raccoon come from the crawler text only and aren't in scan_movers, so I can't verify them and they are not setups. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SOLBRO: $600,893 1h vol, $252,373 mcap, +779% 1h  
-  CA `FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump`
 - Kimchi: $102,877 1h vol, $18,310 mcap, -75% 1h  
   CA `AdYMcUXF6weBiz4GiFuko2B5NLEH1qnk6qGfg91Xx4tE`
-- PAPERCLIP: $71,596 1h vol, $1,871 mcap, -94% 1h  
-  CA `8ZVLAgowD85ngSQaKx4F7HmZG4bTQhhRTQGVAwcPpump`
-- Roots: $62,314 1h vol, $2,866 mcap, +38% 1h  
-  CA `6tonVaRLL7AZLcmwvA24tXjtnpq3C8FaEszz7DpSpump`
-- DOGGO: $58,655 1h vol, $17,446 mcap, -44% 1h  
+- RETIRE: $96,237 1h vol, $21,549 mcap, +688% 1h  
+  CA `J3E49Pxat7Eu2PHoBr1UBQqEfuBJCxpuvS93Bfahzetb`
+- DOGGO: $76,764 1h vol, $5,810 mcap, -81% 1h  
   CA `86DioThoxsxwNdMtamYL645jgidj8nYRgHX5BE7Kpump`
+- Roots: $62,777 1h vol, $2,236 mcap, +8% 1h  
+  CA `6tonVaRLL7AZLcmwvA24tXjtnpq3C8FaEszz7DpSpump`
+- birds: $44,228 1h vol, $51,667 mcap, +81% 1h  
+  CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
