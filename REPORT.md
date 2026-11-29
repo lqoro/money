@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T11:01:26Z (paper trading, never real money)
+Updated 2026-11-29T11:16:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 393 routine calls and 1 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 4713 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 395 routine calls and 0 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 4716 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-29T11:01:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:00Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 11:16Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:15Z 噗噗 (FINAL_STRETCH, $22,024 mcap, $5,317 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `Er1R114TLxiqUEbJXodhfZGuXkcw2ZRjRB2TQPDNpump`
+- 11:11Z MoonDoge (MIGRATED, $572,649 mcap, $5,039 5m vol): PASS at conviction 3, PASS. Chasing: 9% off a $632k high after a +60% hour, with sellers outnumbering buyers 5 to 1 over the hour. The site doesn't show the CA and the domain is 10 hours old (V1, V3, V13).  
+  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- 11:07Z POD (MIGRATED, $75,578 mcap, $2,206 5m vol): PASS at conviction 2, PASS: POD is 5.5% off its $80k high, inside the 10% chase zone. Flow is thin ($2.2k 5m), the story is not on the radar, and top 10 holds 23.7%. Blocker "chasing". (V1, V6)  
+  CA `EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod`
+- 11:04Z 凌龙 (MIGRATED, $140,664 mcap, $6,931 5m vol): PASS at conviction 3, PASS: not the leader of a 20-copy Linglong vamp field, and 5m flow is at 0.53x pace. Blocker "split crowd" (V1, V3).  
+  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
 - 11:01Z POD (MIGRATED, $66,992 mcap, $2,829 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
   CA `EPLKeTrfCPLs32Jf6GnwJcntDAx5smoZyTviqKjkupod`
 - 10:51Z WOLF21 (FINAL_STRETCH, $21,719 mcap, $2,808 5m vol): REJECT, Top 10 hold 29.6% ex-pool (>25%) (V13)  
@@ -88,18 +96,10 @@ Updated 2026-11-29T11:01:26Z (paper trading, never real money)
   CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
 - 10:30Z KAIDOR (FINAL_STRETCH, $15,821 mcap, $24,587 5m vol): PASS at conviction 2, PASS: four minutes old, up 223% on 5m, and the team's own site says the name and logo can be changed after launch. That's a rebrand waiting to happen. Blockers: chasing spike, too new (V1, V6, V13).  
   CA `4X6g5kuf2XtMznxD8TxNqThSiLHV1LZYV7K77T6Hpump`
-- 10:26Z MoonDoge (DIP, $345,560 mcap, $3,168 5m vol): PASS at conviction 3, PASS: MoonDoge is a 21-copy "moondoge" field with $3.2k 5m flow, under the $10k bar, and its theme runs at 0.82x pace with no catalyst I can name. Blocker: bottom-buy gate. (V1, V6, V13)  
-  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
-- 10:24Z JOB (MIGRATED, $2,590,052 mcap, $3,853 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
-  CA `9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump`
-- 10:20Z 凌龙 (MIGRATED, $84,247 mcap, $12,180 5m vol): PASS at conviction 3, PASS: flow below pace, and the first resistance is only 1.25x away. Linglong is a thin copy in a fading joke-name field (V1, V3, V6).  
-  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
-- 10:14Z 凌龙 (MIGRATED, $75,194 mcap, $6,563 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 42, ran 5, dumped 30, flat 3, open 4 (saving losses: keep it)
+- flow below pace: blocked 41, ran 4, dumped 31, flat 3, open 3 (saving losses: keep it)
   - ran: DIHBALL up to 1.78x  
     CA `99CQuNiF6WN44xyKqPP9N41x5R9Uu8MkTM9CK3Rzpump`
   - ran: SPSC up to 1.58x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- near the high / chasing: blocked 37, ran 10, dumped 23, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 39, ran 10, dumped 23, flat 2, open 4 (saving losses: keep it)
   - ran: Meme up to 2.06x  
     CA `CV1NPi8L2PSYMfALBh7GCfUwELZzG3DrLUUjCkeapump`
   - ran: IceBall up to 1.67x  
     CA `6PFm828RKNJqKvjXQz82hhGvGNWFXZcBHNCF4U7spump`
   - ran: CELL up to 1.82x  
     CA `B7gcRhyzBcyUsLoUinjh6rsmjtfYWHD5b7bz4EHxpump`
-- top 10 over 25%: blocked 29, ran 9, dumped 18, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 30, ran 9, dumped 18, flat 1, open 2 (saving losses: keep it)
   - ran: DIH up to 2.4x  
     CA `3AYshf6BKsM9HVxbPk6vZ3QyWC5H4zTetAANynLrDmmZ`
   - ran: SPEC up to 1.86x  
@@ -144,11 +144,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 16, ran 1, dumped 10, flat 3, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- RugCheck didn't load: blocked 9, ran 2, dumped 3, flat 1, open 3 (mixed)
+- RugCheck didn't load: blocked 8, ran 1, dumped 3, flat 2, open 2 (saving losses: keep it)
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
-  - ran: 凌龙 up to 2.13x  
-    CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
 - bundles over the line: blocked 7, ran 1, dumped 5, flat 0, open 1 (saving losses: keep it)
   - ran: USD1 up to 1.55x  
     CA `8Y24KBnY9gaNWDaxohxtEU1gxESvfwdYeGFuHJKpump`
@@ -194,16 +192,16 @@ Nothing has a positive edge after costs. All 225 settled coins averaged -12.9% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the trench is fresh pump.fun and PumpSwap launches under about two hours old, not the Trump-dinner news (no Trump coin is in the movers). Rising: dog coins (Bedlington Terrier, BTC, +197% 1h on $1.8k 5m; MoonDoge at 64% buys) and joke-name launches like Nightmare TV (TVMARE, $49k cap, $69k 5m, 56% buys) and Linglong (凌龙, $68k cap, $14.4k 5m, 66% buys). Fading or dead: the holiday coin TRENCHMAS ($4 5m, -85% 1h in scan, despite the crawler's +477%), the AI/wisdom coins (SIS, $2.3k 5m on a $3.1M cap), and the 600-plus-hour-old coins (BLOB, JOB, XRP1000), all near zero 5m volume. Setups to research, both meeting the MIGRATED bar (at least $30k cap, at least $10k 5m): Linglong first, then Nightmare TV only on a pullback with volume holding, since it is +70% in an hour and 12 minutes old. Probe-size at most (conviction 5-6) after holder, dev and bundle checks come back clean, with initials at 2x, a stop at -30%, and out if 5m volume falls to half its hourly pace. PASS on Epstein "The Rape Pill" ($58k cap, $11k 5m): a tasteless scandal coin, and I won't be the exit. The crawler's figures for Linglong, TRENCHMAS and MoonDoge don't match scan, so I used scan numbers only. Paper trading, not financial advice.
+The trench meta is fresh pump.fun and PumpSwap launches under about 3 hours old, in three clusters: animal coins (BTC Bedlington Terrier, KYC Know Your Cat, DUG), Chinese-named memes (凌龙 Linglong, 嗑嗑 Pupu, WUKONG SI), and brainrot slang ("67" six seven, Casinu), all on $1–6k of 5m volume with buy ratios around 0.5–0.7. Rising: Linglong ($140k cap, +105% 1h, 56% buys) and POD (Raydium, $76k cap, +251% 1h, 71% buys). Fading: SIS (AI coin, $3M cap, $2.6k 5m), BRUH (535 hours old, near-dead volume), and Epstein "The Rape Pill", which I'm passing on as a tasteless scandal coin I won't be the exit for. The crawler's TVMARE setup is void because scan shows $1.5k cap, -97% in 1h and $9 of 5m volume, and the Trump-dinner headlines don't show up in the movers, so I'm not anchoring on them. Linglong is the one to research, but no mover clears the $10k 5m MIGRATED bar yet (it's at $5.7k), so it stays on watch until volume crosses $10k with buys holding; then a conviction-5 probe with initials at 2x, a -30% stop, and out if 5m volume falls to half its hourly pace. Paper trading, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TVMARE: $198,698 1h vol, $1,456 mcap, -97% 1h  
-  CA `HCcpeYFiYBUYYy3vSsSyCQf5mpAiGWspSsbEQCR3pump`
-- Epstein: $65,718 1h vol, $1,605 mcap, -98% 1h  
-  CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- MemeGuys: $61,292 1h vol, $704,837 mcap, -15% 1h  
-  CA `5psLpCxHLBLRQtBA2tCgDjYrqmEtoxvxuPzn85g5pump`
-- BLOB: $46,625 1h vol, $302,298 mcap, -5% 1h  
-  CA `8s11PkgQt4ZzdZ7oo84hK5t9HG1EvdgAjcg4W7Lpump`
-- KYC: $40,244 1h vol, $6,219 mcap, +71% 1h  
-  CA `8tf9RvcCtDTFiLagWi977Ht2mVXPrBSWFkRMukAvyVFw`
+- 凌龙: $155,438 1h vol, $140,092 mcap, +105% 1h  
+  CA `FcNhZdWvpxN4cmaxdQSu1yVf18himz28TcUw8orZ1avF`
+- KAIDOR: $100,399 1h vol, $8,384 mcap, +71% 1h  
+  CA `4X6g5kuf2XtMznxD8TxNqThSiLHV1LZYV7K77T6Hpump`
+- CASINU: $51,716 1h vol, $5,165 mcap, +150% 1h  
+  CA `83N7cHqXe4pTSnDoiTEx7bp9pF26rJ5fFyBFg3E6pump`
+- MoonDoge: $46,867 1h vol, $572,649 mcap, +61% 1h  
+  CA `DfJiZgqHebN7zD9wtJ7kqmVdNeLJUCKEoh9pnrqDpump`
+- 噗噗: $43,964 1h vol, $22,024 mcap, +70% 1h  
+  CA `Er1R114TLxiqUEbJXodhfZGuXkcw2ZRjRB2TQPDNpump`
