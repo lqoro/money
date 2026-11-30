@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T16:46:46Z (paper trading, never real money)
+Updated 2026-11-30T17:01:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 362 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 4694 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 361 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 4696 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T16:46:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:45Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 17:01Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:53Z Biscuit (MIGRATED, $90,994 mcap, $3,750 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump`
+- 16:49Z chris (FINAL_STRETCH, $17,290 mcap, $2,533 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
+  CA `Fe3q2LFJxNNxmavugUYZB1ooEf1w1z9SXhWw9gaxuMp8`
 - 16:42Z DIGS (MIGRATED, $284,030 mcap, $2,247 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 - 16:40Z Nothing (FINAL_STRETCH, $19,682 mcap, $9,400 5m vol): PASS at conviction 2, PASS: 20-copy "Nothing" vamp field, bundle cluster at 4.1%, no catalyst on the radar, 5m flow at $9.4k under the $10k bar. Split crowd. (V1, V3, V6)  
@@ -92,10 +96,6 @@ Updated 2026-11-30T16:46:46Z (paper trading, never real money)
   CA `CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump`
 - 16:05Z SOLMAN (FINAL_STRETCH, $18,140 mcap, $2,202 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
   CA `GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump`
-- 16:02Z CASHBULL (MIGRATED, $114,727 mcap, $22,698 5m vol): PASS at conviction 3, PASS: chasing spike, no printed higher low, and no bottom-buy catalyst. A 5m candle up 33% at 9.5x hourly pace is a spike, not a pullback. Blockers: "chasing spike", "no higher low", "no catalyst". (V1, V6)  
-  CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
-- 15:55Z ctrl+c (FINAL_STRETCH, $15,900 mcap, $7,191 5m vol): PASS at conviction 3, PASS. Not the leader of its ticker field, and it's 15 minutes old and 5x off its hourly low. Blocker: "split crowd" (V1, V3).  
-  CA `FuxboMEWNuWZnZGUEGUa3UkvvK7fc9zrbFxb89X6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- top 10 over 25%: blocked 26, ran 5, dumped 15, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 27, ran 5, dumped 16, flat 2, open 4 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: Charm up to 1.74x  
@@ -144,23 +144,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
   - ran: BTC up to 2.14x  
     CA `BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump`
-- RugCheck danger: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
-  - ran: LINEAGTAVI up to 1.54x  
-    CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
-  - ran: SUMI up to 2.46x  
-    CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
-- bundles over the line: blocked 8, ran 3, dumped 2, flat 1, open 2 (cost more winners than it saved: loosen it)
+- bundles over the line: blocked 8, ran 2, dumped 2, flat 1, open 3 (mixed)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-  - ran: Biscuit up to 1.55x  
-    CA `CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump`
-- thin 5m volume: blocked 8, ran 2, dumped 4, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 2, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: NPC up to 1.62x  
     CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
+- RugCheck danger: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
+  - ran: LINEAGTAVI up to 1.54x  
+    CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
+  - ran: SUMI up to 2.46x  
+    CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
 
 ## Daily review (2026-11-30, claude-opus-5-5)
 Nothing has a positive edge after costs. All 189 settled coins average -8.8% net, and round-trip cost averages 9.8%, so before costs the market slice made about +1%. Fees take all of it. Even the best bucket, FINAL_STRETCH, is -3.2% net on n=26. With an exit of 1.5x or a -20% stop and ~10% cost, you break even only if about 43% of entries reach 1.5x before the stop. FINAL_STRETCH reached 38.5% (10/26), with a rough 95% range of 20–59%, so nobody can call it either way yet. The routine model logged zero would-buys out of 117 coins it researched, so there is nothing to compare against the coins it passed on. Its passes (-10.6% net, median peak 1.17x) did worse than the coins the checklist rejected (-5.8%, median peak 1.41x). That gap is inside the noise and mixes different setups, so it says nothing about the model's judgment yet.
@@ -201,13 +199,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 Not quiet. The meta in the trenches right now is fresh pump.fun launches riding three themes, not the Trump dinner or WLFI news, which don't show up in the movers. (1) Holiday names are the strongest flow: Santadia ($266k cap, $148k 5m, 70% buys, about 6 minutes old) is the biggest, while Advent Calendar is dead ($11 on 5m, 0% buys). (2) Fortnite/gaming is split: FORTNITE INFINITE is up 136% in an hour but only $578 on 5m at an $8k cap, and Peely is down 98% with zero 5m volume. (3) Fresh joke names with buy-heavy 5m flow (Conk $11.9k 5m at 58% buys, Nothing $9.4k at 59%, bort 68% buys) are mostly launch spikes under two hours old. Setups to research, no conviction yet: Conk as the earliest and cleanest-looking flow, Santadia only with a tight stop since it is up 645% in an hour, and INFINITE only after 5m volume comes back. The crawler's INFINITE figures ($289k cap, $33k 5m) and ctrl+c/ctrl+v figures (65% buys) don't match scan_movers (ctrl+c/ctrl+v shows 0% buys and -57% over 1h), so I used the scan numbers and am not treating ctrl+c/ctrl+v as rising. Holder, dev and bundle checks still run on each coin before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DELIA: $297,907 1h vol, $50,403 mcap, +76% 1h  
-  CA `3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6`
+- Biscuit: $309,655 1h vol, $90,994 mcap, +211% 1h  
+  CA `CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump`
 - Santadia: $250,116 1h vol, $265,754 mcap, +645% 1h  
   CA `CpeKiZFMPQNVSjGPFuwJ3nXhreg1LJ8MbgJxHUdDpump`
-- DODOS: $185,221 1h vol, $43,261 mcap, +47% 1h  
-  CA `HwXp2unPV5wN1n3g6y5uWX15XgG9SJZXNgph5SCfpump`
-- bort: $142,704 1h vol, $12,457 mcap, +422% 1h  
+- bort: $147,168 1h vol, $9,787 mcap, +310% 1h  
   CA `3EcZ4qGp6wCKpZxnrCz2zHuafoPS1dGsTx9Q1ttMpump`
-- NAT: $115,045 1h vol, $6,239 mcap, +103% 1h  
+- NAT: $125,944 1h vol, $8,985 mcap, +192% 1h  
   CA `Ado7uiRsDtmqvBDSyU67Hzr3U4fqEkXhuaYuAziYpump`
+- QSHIELD: $77,234 1h vol, $9,427 mcap, +2% 1h  
+  CA `4o6zjsnovqZUwqpqM3QzvrbeLMq9TaM8dDW8zLtapump`
