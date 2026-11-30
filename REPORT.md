@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T15:15:54Z (paper trading, never real money)
+Updated 2026-11-30T15:30:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 372 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 4687 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 370 routine calls and 0 plan-limit hits in 48h
+- Watch log: 49 coins being followed, 4688 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-11-30T15:15:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:15Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:30Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 15:12Z INFINITE (MIGRATED, $828,041 mcap, $21,568 5m vol): PASS at conviction 2, PASS: chasing spike, and it's not the vamp leader. INFINITE (GfrVn3…) has $21.6k 5m against $97.8k on the other INFINITE CA, and it's sitting 3% off a fresh peak after a +28% candle. (V1, V6, V13)  
@@ -99,14 +99,14 @@ Updated 2026-11-30T15:15:54Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 6, dumped 30, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 6, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- near the high / chasing: blocked 35, ran 7, dumped 25, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 7, dumped 26, flat 2, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
   - ran: HALO up to 1.63x  
     CA `DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK`
-- flow below pace: blocked 26, ran 4, dumped 21, flat 1, open 0 (saving losses: keep it)
-  - ran: John up to 1.61x  
-    CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
+- flow below pace: blocked 24, ran 3, dumped 20, flat 1, open 0 (saving losses: keep it)
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
   - ran: GROKTIMUS up to 1.55x  
     CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- falling knife (code): blocked 16, ran 6, dumped 10, flat 0, open 0 (mixed)
+  - ran: MoonJak up to 1.53x  
+    CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
+- falling knife (code): blocked 15, ran 6, dumped 9, flat 0, open 0 (mixed)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
@@ -199,13 +199,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 Trencher, meta read from scan_movers. The trenches are running on fresh launches with short generic names (SUMI, RED, Neil, Haku, 1492, Decembear), mostly under $15k caps and 1.5 hours old or less. Those launches get the flow for an hour and then dump: SUMI is down 97% with zero 5m volume, RED is down 76%, and Decembear is down 92%. The one name with real pop-culture weight is INFINITE (FORTNITE INFINITE), 12 minutes old at a $226k cap with $22k of 5m volume and 81% buys. The seasonal sub-theme is thin: Decembear is the only December name in the movers, and it's fading. Legacy names (DIGS, MoonBoy, CS16, PEPE) are fading. The crawler's SUMI and RED volume figures don't match scan, so I'm using scan numbers only. The news (Trump dinner, WLFI, prediction markets) isn't driving the movers at all. Setups to research now, with no conviction until checks return: INFINITE first, with an original-vs-vamp check against other Fortnite-named tokens; 1492 only after a bundle check, since $11k of 5m volume on a $7k cap is suspicious. SUMI and RED are dead or vamp-risk, not setups. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- INFINITE: $1,652,717 1h vol, $284,086 mcap, +888% 1h  
-  CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
 - INFINITE: $500,241 1h vol, $855,985 mcap, +1554% 1h  
   CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
-- Blade: $102,018 1h vol, $1,434 mcap, -98% 1h  
-  CA `3mPV9JpPfK63wv8ZXsqHKwTqBirk5Wg7qdJoqmxxpump`
-- IBRL: $101,214 1h vol, $5,956 mcap, +54% 1h  
+- IBRL: $106,088 1h vol, $4,457 mcap, +15% 1h  
   CA `7iPsikmHp37C7CZbTte1RhBJx63t3QmMpirrrfyFfasg`
-- PEELY: $73,739 1h vol, $62,463 mcap, +113% 1h  
-  CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
+- 1492: $63,998 1h vol, $2,048 mcap, -74% 1h  
+  CA `GKdvtNjaCHgyPh7vqaGXrAqnx5xb9vUpj97U8xBrpump`
+- SLOP: $53,306 1h vol, $40,363 mcap, +38% 1h  
+  CA `Bmg5a2f4qWkkftSavq9w4fdn1aNkEnKERguLm7bKdyRj`
+- SOLMAN: $47,500 1h vol, $19,669 mcap, +828% 1h  
+  CA `GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump`
