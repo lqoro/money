@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T22:34:49Z (paper trading, never real money)
+Updated 2026-11-30T22:49:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 351 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 4747 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 59 coins being followed, 4750 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T22:34:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:34Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 22:48Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:45Z Uribo (no setup, $13,635 mcap, $6,617 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `9KWBaXowwwomDud6UvGifKpVEzS9wofW4fyzHP9pump`
+- 22:38Z Echo (MIGRATED, $57,108 mcap, $6,167 5m vol): PASS at conviction 3, PASS — bottom buy with no catalyst, 5m flow $6.2k under the $10k bar, and the first resistance is only 1.33x away. Echo is a vamp-field leader with clean holders, but the story is not paid for yet (V1, V3, V6).  
+  CA `HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump`
 - 22:32Z ISHI-GO (DIP, $37,155 mcap, $54,195 5m vol): PASS at conviction 2, PASS — 18 minutes old, 56% off an $85k spike, 27 copies in the "ishi" field, sellers ahead on 5m, and no printed higher low. Blocker: too new / split crowd (V1, V3, V6).  
   CA `7LzqNy43XFUJuRJiDZiNErcAVpu6b23Z1P44oMcDecc5`
 - 22:28Z WINSTON (DIP, $413,031 mcap, $25,930 5m vol): PASS at conviction 3, PASS: WINSTON is a 48.9% dip in a 19-ticker field with the theme at 0.71x pace, no catalyst, and the first resistance only 1.19x away. The bottom-buy gate fails. Passing. (V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-11-30T22:34:49Z (paper trading, never real money)
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 - 21:58Z STEADY (DIP, $392,418 mcap, $3,378 5m vol): PASS at conviction 3, PASS — STEADY is a DIP with no catalyst, a story the radar doesn't name, and no printed higher low. Blocker "dead story" plus "no higher low". Clean holders don't fix that. (V1, V6)  
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 21:53Z Echo (MIGRATED, $51,347 mcap, $2,388 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.62x hourly, theme at 0.25x across 22 copies). Echo is the leader of a dying dog field, not a breakout. (V6, V1)  
-  CA `HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump`
-- 21:39Z Pineapple (MIGRATED, $43,889 mcap, $15,222 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `EnvgNkJwKFY2FGXsQmyA9RHYdUynAseJRRqnBT3Mpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -137,12 +137,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 14, ran 1, dumped 10, flat 3, open 0 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- bundles over the line: blocked 11, ran 2, dumped 5, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 2, dumped 6, flat 3, open 0 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- other: blocked 10, ran 5, dumped 5, flat 0, open 0 (mixed)
+- other: blocked 11, ran 5, dumped 5, flat 0, open 1 (mixed)
   - ran: alidade up to 1.69x  
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 Meta: fresh animal and creature mascots on pump.fun/pumpswap, plus a cluster of "Winston" copies that is a right-token trap until the original is found. Animal launches under an hour old are rising: FIONA ($14.5k cap, $31k 5m, tied to the Fiona the hippo charity story) and SHEP ($13k cap, $39k 5m), with DERP Cat ($116k cap) real but only $6k on 5m. The Winston name is the biggest volume cluster (WINSTON 8xhL, $153k cap, $70k 5m, 65% buys, plus three copies at $2k to $16k), so it is heating but unproven. Old tokens are fading: BRUH ($13.7M cap, $782 5m at 569h), LUNA ($64 5m), Jab (-92% on the hour), and venue (zero buys). The meta_summary's PUMPCAT and DOG figures don't appear in scan_movers, so I'm not using them. Setups to research, no conviction yet: FUGGLER ($35k cap, $90k 5m, 0.1h old, passes the MIGRATED cap and volume rules, but a launch-age 5m spike needs a bundle check first, V13), WINSTON 8xhL only after the original is confirmed (V3), and FIONA only if its volume holds as it nears bond. Holder, dev and bundle checks still have to run on each of these.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- geeg: $737,324 1h vol, $154,986 mcap, +374% 1h  
-  CA `FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump`
 - ISHI-GO: $361,676 1h vol, $38,811 mcap, +36% 1h  
   CA `7LzqNy43XFUJuRJiDZiNErcAVpu6b23Z1P44oMcDecc5`
 - WINSTON: $273,434 1h vol, $413,031 mcap, +4% 1h  
   CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
 - ILLAMA: $185,593 1h vol, $332,654 mcap, +827% 1h  
   CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- FUGGLER: $157,991 1h vol, $20,360 mcap, -31% 1h  
-  CA `FUGGLER5Pq6YjdvtXYi3fN1NRjRkRf1HfH4y3ryixNfa`
+- jersen: $89,184 1h vol, $79,329 mcap, +167% 1h  
+  CA `7zRnaDnNFYhz8DbNeFmC3D9qscBDunTXSvPZL3n5pump`
+- SHEP: $84,787 1h vol, $2,325 mcap, +10% 1h  
+  CA `NHHKFwAfdL8DJYeJ83jS9nfRCXhXdbYnw4Xx6K3pump`
