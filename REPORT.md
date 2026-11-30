@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T11:59:41Z (paper trading, never real money)
+Updated 2026-11-30T12:14:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 377 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 4669 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 36 coins being followed, 4670 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T11:59:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:58Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 12:14Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:08Z Y29pbg (FINAL_STRETCH, $15,972 mcap, $19,637 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `6mot2jQjTfAA8ieHjYGf38yjQq9ceaE2gB7yX3JUpump`
+- 11:59Z tremps (no setup, $27,290 mcap, $34,535 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump`
 - 11:57Z XSTR (MIGRATED, $50,705 mcap, $43,610 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 78.2% of supply (>20%) (V17)  
   CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
 - 11:54Z STEADY (MIGRATED, $700,131 mcap, $2,762 5m vol): PASS at conviction 3, PASS: first resistance is only 1.22x away and 5m flow is $2.8k. Target too close (V6, V1).  
@@ -92,10 +96,6 @@ Updated 2026-11-30T11:59:41Z (paper trading, never real money)
   CA `CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump`
 - 11:01Z DIGS (MIGRATED, $275,716 mcap, $2,516 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
-- 10:55Z Smug (FINAL_STRETCH, $23,818 mcap, $7,253 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
-  CA `9YTkBST3LzjFMXNUj93cJF3YbKMxvdXyF9rTKW3Npump`
-- 10:54Z ANTS (MIGRATED, $203,087 mcap, $5,424 5m vol): PASS at conviction 2, PASS: ANTS is 16% buys on 5m at 0.89x pace, 83% off its 24h peak, and a crowded echo ticker. Flow is dead, not turning. (V1, V6)  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
   - ran: GROKTIMUS up to 1.55x  
     CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- top 10 over 25%: blocked 25, ran 6, dumped 15, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 26, ran 6, dumped 15, flat 3, open 2 (saving losses: keep it)
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
   - ran: offer up to 1.85x  
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- other: blocked 13, ran 5, dumped 7, flat 0, open 1 (mixed)
+- other: blocked 14, ran 6, dumped 7, flat 0, open 1 (mixed)
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
   - ran: alidade up to 1.69x  
@@ -145,7 +145,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- RugCheck danger: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 7, ran 2, dumped 5, flat 0, open 0 (saving losses: keep it)
   - ran: Bedlington up to 1.61x  
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
   - ran: LINEAGTAVI up to 1.54x  
@@ -191,13 +191,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 Trencher: The live meta is fresh pump.fun internet-joke and anime-crypto names under about an hour old. ABTC (Anime Bitcoin) is +207% in 1h on $18.6k 5m volume at 61% buys, and What If has $10.4k 5m at 54% buys on a $40.8k cap, 0.6h old, on pumpswap. Rising: that joke-name cluster, with ABTC and What If the only two carrying real 5m volume. SUKI is +454% in 1h but only $436 5m, and Dead Internet Theory is cooling (-28% in 1h, 47% buys). Fading: the Santa/holiday names (Santa Coin $134 5m, SANTA MONTANA $0 5m) and the legacy names (XRP1000, Steady, MoonBoy, Cartoon Money, all under $600 5m), with BRUH getting buyers but flat volume. Setups to research: What If, since it clears the MIGRATED screen (age ≤12h, cap ≥$30k, 5m ≥$10k), and ABTC only as a pullback play if volume holds, not chased at +207%. RIKU, BRRR and hodlr from the crawler aren't in scan_movers, so I'm treating those figures as unverified and not using them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- If: $142,619 1h vol, $40,823 mcap, +34% 1h  
-  CA `H3xb2N5B9MJeBr6GyphFEqMVASsgTKBJx9DoaY92pump`
-- RIKU: $121,287 1h vol, $29,304 mcap, -72% 1h  
-  CA `CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump`
-- BRUH: $96,436 1h vol, $16,833,440 mcap, -9% 1h  
+- tremps: $112,767 1h vol, $35,127 mcap, +22% 1h  
+  CA `BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump`
+- BRUH: $97,561 1h vol, $17,224,578 mcap, -7% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- RIKU: $93,982 1h vol, $29,644 mcap, -69% 1h  
+  CA `CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump`
 - XSTR: $88,045 1h vol, $52,414 mcap, +78% 1h  
   CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
-- ANTS: $75,676 1h vol, $154,521 mcap, -3% 1h  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
+- Y29pbg: $78,829 1h vol, $17,509 mcap, +501% 1h  
+  CA `6mot2jQjTfAA8ieHjYGf38yjQq9ceaE2gB7yX3JUpump`
