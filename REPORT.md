@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T17:47:09Z (paper trading, never real money)
+Updated 2026-11-30T18:02:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 365 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 4701 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 363 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 4705 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T17:47:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:46Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 18:01Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:57Z INF (MIGRATED, $297,767 mcap, $95,009 5m vol): REJECT, Top 10 hold 34.3% ex-pool (>25%) (V13)  
+  CA `3XnLx5WUgARZjjKeRp1Gg6PbSU3EZ5JauqVSBLBHpump`
+- 17:53Z XRP1000 (MIGRATED, $199,201 mcap, $3,458 5m vol): REJECT, Top 10 hold 30.3% ex-pool (>25%) (V13)  
+  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 - 17:43Z GIVE (FINAL_STRETCH, $15,351 mcap, $1,993 5m vol): REJECT, 5m volume $1,993 is dead (<$2,000) (V1)  
   CA `B35sJ2J4Zfsgjam3bfGJZHndgcWLKPZe3P7F9etxpump`
 - 17:34Z CBUCKS (MIGRATED, $5,897,056 mcap, $3,662 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-11-30T17:47:09Z (paper trading, never real money)
   CA `4XHMfX9qrQx2zodkC4UtRLnwBPkgg4BTxSAqSb9epump`
 - 17:12Z DELIA (MIGRATED, $33,248 mcap, $4,107 5m vol): PASS at conviction 2, PASS. Flow is at 0.09x its hourly pace, the drop is 77% off the peak, and the theme is at 0.02x pace. Blocker: "flow below pace" and "dead story." (V1, V6, V3)  
   CA `3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6`
-- 16:53Z Biscuit (MIGRATED, $90,994 mcap, $3,750 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump`
-- 16:49Z chris (FINAL_STRETCH, $17,290 mcap, $2,533 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
-  CA `Fe3q2LFJxNNxmavugUYZB1ooEf1w1z9SXhWw9gaxuMp8`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
   - ran: HALO up to 1.63x  
     CA `DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK`
-- flow below pace: blocked 26, ran 4, dumped 20, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 26, ran 5, dumped 20, flat 1, open 0 (saving losses: keep it)
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
   - ran: GROKTIMUS up to 1.55x  
@@ -137,23 +137,23 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 14, ran 1, dumped 10, flat 2, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- other: blocked 12, ran 5, dumped 7, flat 0, open 0 (mixed)
+- other: blocked 11, ran 5, dumped 6, flat 0, open 0 (mixed)
   - ran: alidade up to 1.69x  
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
   - ran: BTC up to 2.14x  
     CA `BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump`
-- thin 5m volume: blocked 9, ran 2, dumped 5, flat 1, open 1 (saving losses: keep it)
-  - ran: offer up to 1.85x  
-    CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-  - ran: NPC up to 1.62x  
-    CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
 - bundles over the line: blocked 8, ran 2, dumped 3, flat 1, open 2 (mixed)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
+- thin 5m volume: blocked 8, ran 2, dumped 5, flat 1, open 0 (saving losses: keep it)
+  - ran: offer up to 1.85x  
+    CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
+  - ran: NPC up to 1.62x  
+    CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
 - RugCheck danger: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
@@ -209,11 +209,11 @@ Setups to research, no conviction yet: OHSHIT, the cleanest volume-and-buyers re
 ## Moving most in its scans, last 30 min (1h volume)
 - OHSHIT: $980,763 1h vol, $30,177 mcap, -0% 1h  
   CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
-- Santadia: $398,096 1h vol, $285,487 mcap, +700% 1h  
-  CA `CpeKiZFMPQNVSjGPFuwJ3nXhreg1LJ8MbgJxHUdDpump`
-- Yumi: $201,511 1h vol, $165,746 mcap, +383% 1h  
-  CA `3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump`
-- QSHIELD: $97,919 1h vol, $2,187 mcap, -76% 1h  
+- INF: $461,335 1h vol, $296,282 mcap, +224% 1h  
+  CA `3XnLx5WUgARZjjKeRp1Gg6PbSU3EZ5JauqVSBLBHpump`
+- QSHIELD: $97,927 1h vol, $2,174 mcap, -77% 1h  
   CA `4o6zjsnovqZUwqpqM3QzvrbeLMq9TaM8dDW8zLtapump`
 - GIVE: $71,016 1h vol, $15,779 mcap, +491% 1h  
   CA `B35sJ2J4Zfsgjam3bfGJZHndgcWLKPZe3P7F9etxpump`
+- SI: $64,827 1h vol, $2,043 mcap, -42% 1h  
+  CA `HEsCgLgJFMER973Az23Bc2e2sakDKYq6fNU5kBtqpump`
