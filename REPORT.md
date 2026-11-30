@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T11:14:06Z (paper trading, never real money)
+Updated 2026-11-30T11:29:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 377 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 4662 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 376 routine calls and 0 plan-limit hits in 48h
+- Watch log: 34 coins being followed, 4664 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-11-30T11:14:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:13Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 11:28Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 11:07Z RIKU (MIGRATED, $83,238 mcap, $7,561 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 24.0% of supply (>20%) (V17)  
@@ -195,11 +195,11 @@ Trenches are thin, not dead. The fresh pump.fun jokes and internet-meme names la
 ## Moving most in its scans, last 30 min (1h volume)
 - RIKU: $153,470 1h vol, $81,892 mcap, +35% 1h  
   CA `CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump`
-- ANTS: $74,658 1h vol, $185,949 mcap, -5% 1h  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- Smug: $46,544 1h vol, $23,100 mcap, +845% 1h  
-  CA `9YTkBST3LzjFMXNUj93cJF3YbKMxvdXyF9rTKW3Npump`
+- BRUH: $33,466 1h vol, $19,386,819 mcap, +5% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - DIGS: $32,576 1h vol, $282,859 mcap, +3% 1h  
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
-- BRUH: $26,010 1h vol, $18,752,153 mcap, +2% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- DIT: $14,584 1h vol, $23,303 mcap, -24% 1h  
+  CA `GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ`
+- SUKI: $9,004 1h vol, $10,813 mcap, +436% 1h  
+  CA `doMZeDDNTf3LUHLDvPow73zCwyazMnQTAZtrwgRpump`
