@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T17:17:05Z (paper trading, never real money)
+Updated 2026-11-30T17:32:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 361 routine calls and 0 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 4698 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 364 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 4698 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-30T17:17:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:16Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 17:31Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:29Z Yumi (MIGRATED, $165,746 mcap, $10,561 5m vol): PASS at conviction 2, PASS: flow below pace, and it's a 34-minute-old migration still off its bond spike. Blocker "flow below pace" (V1, V6).  
+  CA `3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump`
+- 17:28Z DIGS (MIGRATED, $302,487 mcap, $2,387 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
+- 17:21Z Santadia (MIGRATED, $285,487 mcap, $7,082 5m vol): PASS at conviction 3, PASS: Santadia flow is 0.21x its hourly pace, 1h old, and up 700% in an hour. That's a launch spike, not a base. Blockers: "flow below pace", "too new", "chasing spike". (V1, V6)  
+  CA `CpeKiZFMPQNVSjGPFuwJ3nXhreg1LJ8MbgJxHUdDpump`
+- 17:20Z WINTER (FINAL_STRETCH, $19,290 mcap, $4,634 5m vol): PASS at conviction 3, PASS: spike retrace, not a base. Blocker "chasing spike" and "no higher low". Right-token check also unconfirmed. (V1, V3, V6)  
+  CA `4XHMfX9qrQx2zodkC4UtRLnwBPkgg4BTxSAqSb9epump`
 - 17:12Z DELIA (MIGRATED, $33,248 mcap, $4,107 5m vol): PASS at conviction 2, PASS. Flow is at 0.09x its hourly pace, the drop is 77% off the peak, and the theme is at 0.02x pace. Blocker: "flow below pace" and "dead story." (V1, V6, V3)  
   CA `3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6`
 - 16:53Z Biscuit (MIGRATED, $90,994 mcap, $3,750 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -88,39 +96,31 @@ Updated 2026-11-30T17:17:05Z (paper trading, never real money)
   CA `476v6bpad6TLSUz2hRh1pWRnpx5f9sKCXxH7MRbzpump`
 - 16:36Z Santadia (MIGRATED, $261,667 mcap, $141,295 5m vol): REJECT, Top 10 hold 35.8% ex-pool (>25%) (V13)  
   CA `CpeKiZFMPQNVSjGPFuwJ3nXhreg1LJ8MbgJxHUdDpump`
-- 16:27Z DELIA (MIGRATED, $50,403 mcap, $22,116 5m vol): PASS at conviction 3, PASS: flow below pace on a MIGRATED coin 18 minutes old, no printed higher low, and a 7.3% bundle cluster. Blocker "flow below pace" (V1, V6).  
-  CA `3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6`
-- 16:23Z DODOS (MIGRATED, $43,261 mcap, $151,641 5m vol): PASS at conviction 2, PASS: chasing spike, too new. DODOS is up 90% in 5m, sitting at its high, under an hour off migration, and no higher low has printed. Blocker "chasing spike" (V1, V6).  
-  CA `HwXp2unPV5wN1n3g6y5uWX15XgG9SJZXNgph5SCfpump`
-- 16:17Z CBUCKS (MIGRATED, $5,436,816 mcap, $2,407 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 16:07Z Biscuit (MIGRATED, $52,018 mcap, $44,594 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 77.8% of supply (>20%) (V17)  
-  CA `CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 36, ran 6, dumped 30, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 6, dumped 30, flat 0, open 1 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- near the high / chasing: blocked 34, ran 8, dumped 24, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 8, dumped 24, flat 2, open 1 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- top 10 over 25%: blocked 27, ran 5, dumped 16, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 26, ran 5, dumped 15, flat 2, open 4 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: Charm up to 1.74x  
     CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
   - ran: HALO up to 1.63x  
     CA `DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK`
-- flow below pace: blocked 25, ran 4, dumped 20, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 26, ran 4, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
   - ran: GROKTIMUS up to 1.55x  
@@ -201,11 +201,11 @@ Not quiet. The meta in the trenches right now is fresh pump.fun launches riding 
 ## Moving most in its scans, last 30 min (1h volume)
 - DELIA: $524,357 1h vol, $31,812 mcap, -42% 1h  
   CA `3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6`
-- Biscuit: $309,655 1h vol, $90,994 mcap, +211% 1h  
-  CA `CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump`
-- DODOS: $292,225 1h vol, $6,949 mcap, -76% 1h  
-  CA `HwXp2unPV5wN1n3g6y5uWX15XgG9SJZXNgph5SCfpump`
-- QSHIELD: $94,326 1h vol, $5,673 mcap, -39% 1h  
+- Santadia: $398,096 1h vol, $285,487 mcap, +700% 1h  
+  CA `CpeKiZFMPQNVSjGPFuwJ3nXhreg1LJ8MbgJxHUdDpump`
+- Yumi: $201,511 1h vol, $165,746 mcap, +383% 1h  
+  CA `3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump`
+- QSHIELD: $97,915 1h vol, $2,199 mcap, -76% 1h  
   CA `4o6zjsnovqZUwqpqM3QzvrbeLMq9TaM8dDW8zLtapump`
-- SI: $63,302 1h vol, $3,663 mcap, +4% 1h  
-  CA `HEsCgLgJFMER973Az23Bc2e2sakDKYq6fNU5kBtqpump`
+- GIVE: $64,860 1h vol, $8,384 mcap, +214% 1h  
+  CA `B35sJ2J4Zfsgjam3bfGJZHndgcWLKPZe3P7F9etxpump`
