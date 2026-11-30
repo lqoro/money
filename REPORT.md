@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T22:49:50Z (paper trading, never real money)
+Updated 2026-11-30T23:04:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 351 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 4750 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 352 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 4752 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T22:49:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:48Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 23:04Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:04Z PQC (MIGRATED, $38,555 mcap, $42,211 5m vol): PASS at conviction 3, PASS — 7-minute-old pumpswap coin that spiked to $53k and is still bleeding off it, with 5m volume at 4.2x its hourly pace and no printed higher low. Chasing a spike, too new, and the story is unverified. (V1, V6)  
+  CA `7H7JvvgJunnQk1btm4RxJjJ5F4w5rp72DvMEyLGDpump`
+- 22:52Z XORA (FINAL_STRETCH, $16,971 mcap, $27,684 5m vol): PASS at conviction 2, PASS — five minutes old, up 717% on the 5m, and an AI-agent coin off a 2.8-day-old site with no GitHub. Blocker: "too new / sniping" with a spike chase. Farm until proven otherwise (V1, V3, V13).  
+  CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
 - 22:45Z Uribo (no setup, $13,635 mcap, $6,617 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `9KWBaXowwwomDud6UvGifKpVEzS9wofW4fyzHP9pump`
 - 22:38Z Echo (MIGRATED, $57,108 mcap, $6,167 5m vol): PASS at conviction 3, PASS — bottom buy with no catalyst, 5m flow $6.2k under the $10k bar, and the first resistance is only 1.33x away. Echo is a vamp-field leader with clean holders, but the story is not paid for yet (V1, V3, V6).  
@@ -92,10 +96,6 @@ Updated 2026-11-30T22:49:50Z (paper trading, never real money)
   CA `D4arhKPx8DcS8LA6GPSmCp1tJ3rMMkinvah3KH6spump`
 - 22:04Z geeg (DIP, $154,986 mcap, $34,977 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
   CA `FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump`
-- 22:00Z DIGS (MIGRATED, $311,715 mcap, $3,666 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
-- 21:58Z STEADY (DIP, $392,418 mcap, $3,378 5m vol): PASS at conviction 3, PASS — STEADY is a DIP with no catalyst, a story the radar doesn't name, and no printed higher low. Blocker "dead story" plus "no higher low". Clean holders don't fix that. (V1, V6)  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- too new / sniping: blocked 32, ran 7, dumped 25, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 8, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump`
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
-- flow below pace: blocked 28, ran 3, dumped 22, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 27, ran 3, dumped 21, flat 1, open 2 (saving losses: keep it)
   - ran: GROKTIMUS up to 1.55x  
     CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
   - ran: MoonJak up to 1.53x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- other: blocked 11, ran 5, dumped 5, flat 0, open 1 (mixed)
+- other: blocked 11, ran 5, dumped 6, flat 0, open 0 (mixed)
   - ran: alidade up to 1.69x  
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
@@ -194,16 +194,16 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: fresh animal and creature mascots on pump.fun/pumpswap, plus a cluster of "Winston" copies that is a right-token trap until the original is found. Animal launches under an hour old are rising: FIONA ($14.5k cap, $31k 5m, tied to the Fiona the hippo charity story) and SHEP ($13k cap, $39k 5m), with DERP Cat ($116k cap) real but only $6k on 5m. The Winston name is the biggest volume cluster (WINSTON 8xhL, $153k cap, $70k 5m, 65% buys, plus three copies at $2k to $16k), so it is heating but unproven. Old tokens are fading: BRUH ($13.7M cap, $782 5m at 569h), LUNA ($64 5m), Jab (-92% on the hour), and venue (zero buys). The meta_summary's PUMPCAT and DOG figures don't appear in scan_movers, so I'm not using them. Setups to research, no conviction yet: FUGGLER ($35k cap, $90k 5m, 0.1h old, passes the MIGRATED cap and volume rules, but a launch-age 5m spike needs a bundle check first, V13), WINSTON 8xhL only after the original is confirmed (V3), and FIONA only if its volume holds as it nears bond. Holder, dev and bundle checks still have to run on each of these.
+Meta: fresh animal mascots and people-name jokes on pumpswap, not the Trump dinner and record-low stories, which don't show up in the movers at all. ILLAMA (Infinite Llama, $333k cap, $69k 5m, 76% buys, 0.2h old, +827% 1h), Echo dog ($57k cap, $6k 5m, 73% buys) and jersen "jewsen huang" ($79k cap, $39k 5m, 66% buys, a Jensen Huang parody) carry the animal and name themes, and XORA Agent ($17k cap, $28k 5m, 57% buys, 0.1h old) is the one AI-name entry with real flow. Under-an-hour launches with real 5m volume are rising; EMMA (43h, -27%) and Pineapple (-36%) are fading, and SHEP, HOLD, OG and FUGGLER have under $2k of 5m volume, so they're dead right now (FUGGLER is $13k here, not the $35k in the summary). Setups to research, no conviction yet: Echo dog on a dip while its 5m volume holds; jersen only after confirming the original against vamps; XORA only after a bundle check, since it's 0.1h old; ILLAMA is too extended to chase, so only a pullback with volume holding. WINSTON ($413k, 81h, 65% buys, +3.6% 1h) is the Winston cluster, so find the original before touching any copy. Holder, dev and bundle checks still have to run on each, and this is hot and early, not quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ISHI-GO: $361,676 1h vol, $38,811 mcap, +36% 1h  
-  CA `7LzqNy43XFUJuRJiDZiNErcAVpu6b23Z1P44oMcDecc5`
-- WINSTON: $273,434 1h vol, $413,031 mcap, +4% 1h  
-  CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
-- ILLAMA: $185,593 1h vol, $332,654 mcap, +827% 1h  
-  CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- jersen: $89,184 1h vol, $79,329 mcap, +167% 1h  
-  CA `7zRnaDnNFYhz8DbNeFmC3D9qscBDunTXSvPZL3n5pump`
-- SHEP: $84,787 1h vol, $2,325 mcap, +10% 1h  
-  CA `NHHKFwAfdL8DJYeJ83jS9nfRCXhXdbYnw4Xx6K3pump`
+- CS: $232,888 1h vol, $189,451 mcap, +52% 1h  
+  CA `skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump`
+- PQC: $120,471 1h vol, $38,555 mcap, +2% 1h  
+  CA `7H7JvvgJunnQk1btm4RxJjJ5F4w5rp72DvMEyLGDpump`
+- BOX: $51,209 1h vol, $2,262 mcap, +9% 1h  
+  CA `6rKqjuSzJPbSDyca7tb1Ky1idxRq5xDhsaMXmdCZpump`
+- HOLD: $44,050 1h vol, $2,127 mcap, +3% 1h  
+  CA `59H6wNszNoh861tmFNUuBg9Rm7rCW5h3bSK2F7EQpump`
+- Archive : $42,416 1h vol, $14,926 mcap, +638% 1h  
+  CA `7p3PwAaLg61szQfu3s4SepduVFXFAPNLjWXpUZzFpump`
