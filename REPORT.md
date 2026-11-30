@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T14:30:36Z (paper trading, never real money)
+Updated 2026-11-30T14:45:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 377 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 4686 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 375 routine calls and 0 plan-limit hits in 48h
+- Watch log: 42 coins being followed, 4687 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-11-30T14:30:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:30Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 14:44Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 14:26Z INFINITE (MIGRATED, $226,089 mcap, $21,992 5m vol): PASS at conviction 2, PASS: chasing spike, not the leader in a 25-copy vamp field, no higher low yet. Blockers: "chasing spike" + "split crowd" + "no higher low" (V1, V6, V13).  
@@ -106,27 +106,27 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- near the high / chasing: blocked 37, ran 7, dumped 27, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 37, ran 8, dumped 27, flat 2, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- flow below pace: blocked 27, ran 4, dumped 21, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 27, ran 4, dumped 22, flat 1, open 0 (saving losses: keep it)
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
   - ran: GROKTIMUS up to 1.55x  
     CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- top 10 over 25%: blocked 26, ran 6, dumped 16, flat 2, open 2 (saving losses: keep it)
-  - ran: GROKSIE up to 1.56x  
-    CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
+- top 10 over 25%: blocked 25, ran 5, dumped 16, flat 2, open 2 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: Charm up to 1.74x  
     CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
+  - ran: HALO up to 1.63x  
+    CA `DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK`
 - falling knife (code): blocked 16, ran 6, dumped 10, flat 0, open 0 (mixed)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
@@ -156,7 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: NPC up to 1.62x  
     CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
-- bundles over the line: blocked 6, ran 1, dumped 1, flat 1, open 3 (too few played out to judge)
+- bundles over the line: blocked 6, ran 1, dumped 2, flat 1, open 2 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
 
@@ -196,16 +196,16 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is fresh-launch churn on PumpSwap: sub-hour coins with short, generic names (SUMI, RED, Neil, Lie, hi) are pulling the big 5m volume at $30-50k caps with 54-64% buy ratios. Rising: the RED cluster (two RED tokens, 0.1-0.2h old, $67-82k 5m volume) and SUMI ($84k 5m at a $32k cap), but RED shares its name across two CAs, so it's a vamp risk and the original has to be identified first. Fading: last hour's launches that already dumped (CHILLOKIT down 96% to a $1.8k cap with zero 5m volume, XSTR down 98%, pump.fun Neil down 55%, hi down 76%) and legacy names (BRUH, DIGS under $3k 5m). No Trump, dinner or holiday coin is in the movers, so the news isn't driving the trenches, and the crawler's CHILLOKIT ($81k cap) and ZAZU figures don't match scan, so I'm ignoring them. Setups to research, not buys yet: SUMI and the 50k RED CA, with holders, bundles and original-vs-vamp checks run before any size; conviction is not set until those come back. Paper only, not financial advice.
+Trencher, meta read from scan_movers. The trenches are running on fresh launches with short generic names (SUMI, RED, Neil, Haku, 1492, Decembear), mostly under $15k caps and 1.5 hours old or less. Those launches get the flow for an hour and then dump: SUMI is down 97% with zero 5m volume, RED is down 76%, and Decembear is down 92%. The one name with real pop-culture weight is INFINITE (FORTNITE INFINITE), 12 minutes old at a $226k cap with $22k of 5m volume and 81% buys. The seasonal sub-theme is thin: Decembear is the only December name in the movers, and it's fading. Legacy names (DIGS, MoonBoy, CS16, PEPE) are fading. The crawler's SUMI and RED volume figures don't match scan, so I'm using scan numbers only. The news (Trump dinner, WLFI, prediction markets) isn't driving the movers at all. Setups to research now, with no conviction until checks return: INFINITE first, with an original-vs-vamp check against other Fortnite-named tokens; 1492 only after a bundle check, since $11k of 5m volume on a $7k cap is suspicious. SUMI and RED are dead or vamp-risk, not setups. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SUMI: $563,032 1h vol, $1,824 mcap, -95% 1h  
-  CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
-- INFINITE: $197,120 1h vol, $40,897 mcap, +42% 1h  
-  CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
 - INFINITE: $191,929 1h vol, $226,089 mcap, +337% 1h  
   CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
-- Blade: $102,788 1h vol, $82,239 mcap, +176% 1h  
-  CA `3mPV9JpPfK63wv8ZXsqHKwTqBirk5Wg7qdJoqmxxpump`
-- RED: $50,940 1h vol, $8,054 mcap, -37% 1h  
-  CA `AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump`
+- SUMI: $61,903 1h vol, $1,822 mcap, -97% 1h  
+  CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
+- BELLS: $61,378 1h vol, $22,566 mcap, +337% 1h  
+  CA `HSmVCgRGrK4A1ADrzzFUkczJBP2JrWrUXsB1YzzSpump`
+- 1492: $58,432 1h vol, $7,256 mcap, -7% 1h  
+  CA `GKdvtNjaCHgyPh7vqaGXrAqnx5xb9vUpj97U8xBrpump`
+- Decembear: $53,491 1h vol, $2,412 mcap, -92% 1h  
+  CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
