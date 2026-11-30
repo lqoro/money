@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T01:08:52Z (paper trading, never real money)
+Updated 2026-11-30T01:24:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 385 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 4554 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 384 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 4559 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T01:08:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:08Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 01:23Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:20Z Dogetimus (MIGRATED, $878,351 mcap, $9,309 5m vol): PASS at conviction 3, PASS: flow below pace (5m $9.3k at 0.59x hourly), no printed higher low, and the site doesn't show this CA. Blocker "flow below pace". Let it ride the radar. (V1, V6, V13)  
+  CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
+- 01:11Z GROKTIMUS (DIP, $427,173 mcap, $2,331 5m vol): PASS at conviction 3, PASS: DIP with no live flow and a theme nobody is arriving at. 5m is $2.3k at 0.62x pace, and the family is at 0.57x. Crowded ticker, RugCheck dark, site is 0.3 days old. Blocker: theme pace below 1x (V1, V6, V13).  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 - 01:05Z STEADY (MIGRATED, $513,333 mcap, $2,353 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - 01:05Z PORN (MIGRATED, $51,090 mcap, $16,988 5m vol): PASS at conviction 3, PASS: no printed higher low on a 17-minute-old pump.swap coin still bleeding off its spike (-19% in 5m), and the porn theme is 22 copies at 0.61x pace. Blocker "too new" / "no higher low" (V1, V6).  
@@ -92,10 +96,6 @@ Updated 2026-11-30T01:08:52Z (paper trading, never real money)
   CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
 - 00:25Z GROKTIMUS (DIP, $384,599 mcap, $6,115 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 00:19Z PORN (FINAL_STRETCH, $22,317 mcap, $11,322 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump`
-- 00:15Z Commotitty (MIGRATED, $204,685 mcap, $13,155 5m vol): REJECT, Top 10 hold 53.4% ex-pool (>25%) (V13)  
-  CA `CoEw3jmo3MRUcqMUPGLwdJEuStR9wwQV3knU8Fs4pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -104,14 +104,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- near the high / chasing: blocked 35, ran 7, dumped 27, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 34, ran 7, dumped 26, flat 1, open 0 (saving losses: keep it)
   - ran: fsjal up to 1.57x  
     CA `28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
-- flow below pace: blocked 30, ran 3, dumped 22, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 31, ran 4, dumped 22, flat 2, open 3 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
-- falling knife / no higher low: blocked 18, ran 1, dumped 12, flat 3, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 17, ran 1, dumped 12, flat 2, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - other: blocked 15, ran 5, dumped 9, flat 1, open 0 (mixed)
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
-- falling knife (code): blocked 14, ran 5, dumped 8, flat 0, open 1 (mixed)
+- falling knife (code): blocked 13, ran 4, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
@@ -199,9 +199,9 @@ The scan_movers list says the trenches are running fresh pump.fun and PumpSwap l
   CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
 - Commotitty: $200,649 1h vol, $189,805 mcap, +436% 1h  
   CA `CoEw3jmo3MRUcqMUPGLwdJEuStR9wwQV3knU8Fs4pump`
-- ben: $178,218 1h vol, $3,406 mcap, -88% 1h  
+- Dogetimus: $190,368 1h vol, $878,351 mcap, +162% 1h  
+  CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
+- ben: $179,097 1h vol, $2,323 mcap, -92% 1h  
   CA `28L3dMxHoqXeENe9EMqVwGXThuuQJWYEGt2CeWuSpump`
-- fuck: $163,865 1h vol, $126,463 mcap, +13% 1h  
-  CA `4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump`
 - PORN: $91,418 1h vol, $51,090 mcap, +11% 1h  
   CA `3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump`
