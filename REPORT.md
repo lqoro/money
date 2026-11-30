@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T07:12:26Z (paper trading, never real money)
+Updated 2026-11-30T07:27:39Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 400 routine calls and 0 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 4613 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 397 routine calls and 0 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 4614 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-30T07:12:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:11Z: 11 coins, 11 with pairs, 0 passed the market filters, 0 researched
+- 07:27Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:25Z DUCK (DIP, $96,410 mcap, $2,833 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
+  CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
+- 07:21Z CHRISTMAS (FINAL_STRETCH, $19,623 mcap, $9,304 5m vol): PASS at conviction 4, PASS: 26-minute-old pump up 702% in a 22-copy Christmas vamp field, 5m volume $9.3k under the $10k bar, top 10 at 18%. Too new and chasing. (V1, V3, V6)  
+  CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
+- 07:19Z afk (FINAL_STRETCH, $16,473 mcap, $20,799 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
+  CA `2jvAyUhfv6FvGqvURFHUVoJqWSD2R7JDrJcoo67xpump`
 - 07:10Z NPC (MIGRATED, $31,847 mcap, $4,192 5m vol): PASS at conviction 2, PASS: chasing spike. NPC is up 38.5% on 5m, sitting at 0.5x its hourly flow, 77% off a $140k peak, and it isn't the leader of an 8-copy vamp field (V1, V3, V6).  
   CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
 - 07:09Z TITS (no setup, $14,560 mcap, $10,582 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -90,37 +96,31 @@ Updated 2026-11-30T07:12:26Z (paper trading, never real money)
   CA `QPohpL69CLgy93jZk6y18cdqrz24itrun8UhuyRpump`
 - 06:25Z Retard (FINAL_STRETCH, $23,967 mcap, $30,482 5m vol): PASS at conviction 3, PASS: chasing spike in a 19-copy "retard" field, 8 minutes old, no higher low. Blockers: chasing spike, too new, split crowd. Come back on a retrace (V1, V6, V13).  
   CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
-- 06:20Z ANTS (DIP, $1,072,086 mcap, $5,007 5m vol): PASS at conviction 2, PASS: flow below pace (0.67x), sellers 3.4x buyers over the hour, and the Anthropic-IPO meme isn't on the radar. Bottom buy with no live catalyst. Farm-adjacent, not a trade. (V1, V6)  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- 06:05Z Miner (MIGRATED, $33,479 mcap, $11,519 5m vol): PASS at conviction 2, PASS: too new, not the leader of a 22-copy coal/miner field, and the first resistance is only 1.21x away. Blocker: "target too close." Passing. (V1, V6, V13)  
-  CA `4MVguQ3RCrn3DVwkk1JMyXLd7jXNtCMKMV8LEmQjpump`
-- 05:56Z STEADY (MIGRATED, $678,055 mcap, $9,581 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, first target only 1.26x away, and 27 copies of the ticker. Steady is a thin launchpad story on a 2-day-old domain (V1, V6, V13).  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 4, dumped 34, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 4, dumped 34, flat 0, open 1 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- near the high / chasing: blocked 37, ran 7, dumped 27, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 37, ran 7, dumped 28, flat 1, open 1 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- flow below pace: blocked 32, ran 5, dumped 24, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 31, ran 5, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 23, ran 5, dumped 15, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 24, ran 5, dumped 16, flat 3, open 0 (saving losses: keep it)
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
   - ran: offer up to 1.85x  
@@ -130,14 +130,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 18, ran 1, dumped 12, flat 3, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- falling knife (code): blocked 15, ran 5, dumped 10, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 5, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- other: blocked 14, ran 5, dumped 8, flat 0, open 1 (mixed)
+- other: blocked 13, ran 5, dumped 8, flat 0, open 0 (mixed)
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
   - ran: alidade up to 1.69x  
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 Meta: fresh pump.fun one-word and joke-name launches are the only thing pulling real 5-minute volume and buyers. Retard Coin ($24.6k cap, $32k 5m, 61% buys, 6 min old) and cyber ($16.3k cap, $42.6k 5m, 63% buys, 6 min old) are the cleanest, with The Coal Miner ($37k cap, $14.9k 5m, 62% buys) third. Rising: plain-word and character names. Fading: brand and news names (TikTok -14%, Peepleware -54%, Anthropic flat at a $1M cap with 34% buys) and tiny copies (miner, Coin, Haku, CEJAS) with almost no 5m volume. The Trump dinner headlines are not in the trenches, since no Trump coin is on the movers. The crawler summary is wrong on AIB and Haku. AIB is a $2.1k cap with zero 5m volume and -99.8% over 1h, not the $710k parabolic setup. Haku is $7.8k with 35% buys, and DUCK and NPC are not on scan_movers at all. Setups to research, not buy: Retard Coin and cyber, both minutes old, so holder, bundle and dev checks come first. Any probe would be at 5-6 conviction with a stop near -30% and initials at 2x. This is not a quiet market, because there is real volume. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- DUCK: $106,625 1h vol, $96,410 mcap, -39% 1h  
+  CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
+- cyber: $101,159 1h vol, $3,996 mcap, -22% 1h  
+  CA `QPohpL69CLgy93jZk6y18cdqrz24itrun8UhuyRpump`
 - NPC: $95,832 1h vol, $30,809 mcap, -53% 1h  
   CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
 - ANTS: $80,930 1h vol, $920,581 mcap, -18% 1h  
   CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- Miner: $77,992 1h vol, $16,447 mcap, -9% 1h  
-  CA `4MVguQ3RCrn3DVwkk1JMyXLd7jXNtCMKMV8LEmQjpump`
-- Retard: $77,067 1h vol, $2,184 mcap, -93% 1h  
+- Retard: $77,357 1h vol, $2,721 mcap, -91% 1h  
   CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
-- Steve: $57,551 1h vol, $2,817 mcap, +14% 1h  
-  CA `DFRwPMHhfoCwmaaZr2m63b1HN44xgqE5brHtYshUpump`
