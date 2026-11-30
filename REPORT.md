@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T05:57:06Z (paper trading, never real money)
+Updated 2026-11-30T06:12:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 402 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 4600 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 403 routine calls and 0 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 4601 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-30T05:57:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:56Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 06:11Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:05Z Miner (MIGRATED, $33,479 mcap, $11,519 5m vol): PASS at conviction 2, PASS: too new, not the leader of a 22-copy coal/miner field, and the first resistance is only 1.21x away. Blocker: "target too close." Passing. (V1, V6, V13)  
+  CA `4MVguQ3RCrn3DVwkk1JMyXLd7jXNtCMKMV8LEmQjpump`
 - 05:56Z STEADY (MIGRATED, $678,055 mcap, $9,581 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, first target only 1.26x away, and 27 copies of the ticker. Steady is a thin launchpad story on a 2-day-old domain (V1, V6, V13).  
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - 05:54Z DUCK (MIGRATED, $144,316 mcap, $48,385 5m vol): PASS at conviction 3, PASS: no catalyst, 5m flow below pace and falling, and the entry sits far above the printed higher low. Mid-range falling knife in a 14-copy duck field (V1, V6, V13).  
@@ -94,12 +96,10 @@ Updated 2026-11-30T05:57:06Z (paper trading, never real money)
   CA `2ivZ5tAGejZ8kABgEN22jNcFeXBZ64MSfFdYV8MFiTTK`
 - 05:09Z AIB (MIGRATED, $742,572 mcap, $128,552 5m vol): REJECT, Top 10 hold 44.9% ex-pool (>25%) (V13)  
   CA `bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump`
-- 05:08Z DUCK (FINAL_STRETCH, $21,043 mcap, $8,440 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
-  CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 3, dumped 35, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 3, dumped 35, flat 0, open 1 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
@@ -154,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 9, ran 1, dumped 5, flat 1, open 2 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- crowd leaving / fading volume: blocked 7, ran 0, dumped 5, flat 0, open 2 (saving losses: keep it)
+- crowd leaving / fading volume: blocked 7, ran 0, dumped 6, flat 0, open 1 (saving losses: keep it)
 
 ## Daily review (2026-11-29, claude-opus-5-5)
 Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8% net on the simple plan, and costs averaged 9.6%. Before costs that is about +0.8%, which is a coin flip that the $10 fees then eat. The best bucket is FINAL_STRETCH: n=34, 38.2% ran, -3.3% net (about +6.7% before costs). That is one day and 34 coins. The standard error is around ±5 points, so it can't be told apart from zero or from the other setups. The second question has no answer, because the routine model made 0 would-buys in 24h. It said PASS on all 142 coins that reached it, so there are no picks to compare against the coins it passed on. Those 142 passes did slightly worse (-9.9% net) than the 71 coins the code checklist rejected (-5.9%), but the gap is inside the noise.
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 Meta, from scan_movers: fresh pump.fun and pumpswap launches under 3 hours old with one-word joke names. Rising: animals and "ordinary" joke names, Rubber Duck (DUCK, $20k cap, +207% 1h, 57% buys), Normal People Coin (NPC, $10.5k cap, +263% 1h, $11.6k 5m) and Hakucoin (Haku, $11.7k cap, +251% 1h, $11.4k 5m, 61% buys). Fading: holiday and launchpad names, HOLDMAS (-93%, 33% buys), Peepleware (-73%) and Bear In Bear (-87%). The Trump dinner and TRUMP headlines are not in the trenches: no Trump-named coin is on the movers, so the news is noise here. The crawler's summary is wrong on several points: Horses, Dogetimus, PNC, ALICE and BRUH $72k are not in scan_movers, and "The last coin" is $61k cap with $3.6k 5m, not $9.2k. Setups to look at: "Ani is Back" (AIB, pumpswap, $710k cap, $142k 5m, 62% buys, +1869% 1h, 0.2h old) is the only coin clearing the volume and buyer bars, but it is parabolic and minutes old, so research holders and bundles before any probe. Haku clears the volume and buyer bars at a $12k cap, but it is a 42-minute-old bonding-curve launch; watch it. DUCK is the closest animal play and needs 5m volume above $10k with buyers holding. Not quiet, but no clean buy yet. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- AIB: $1,011,105 1h vol, $2,127 mcap, -94% 1h  
+- AIB: $670,152 1h vol, $2,127 mcap, -100% 1h  
   CA `bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump`
 - DUCK: $656,874 1h vol, $150,232 mcap, +387% 1h  
   CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
-- q-chain: $122,553 1h vol, $20,769 mcap, +121% 1h  
-  CA `5VwKnRsXesjS5qiDdmgZTJB6gsdxBTH5oPQ8eXdPpump`
 - NPC: $102,473 1h vol, $50,375 mcap, +69% 1h  
   CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
-- Haku: $95,920 1h vol, $8,845 mcap, +71% 1h  
-  CA `9khA5Jx87UYN4FBUTqEpwizUv83VQaXYa7JzFaFkpump`
+- CEJAS: $66,057 1h vol, $4,780 mcap, +88% 1h  
+  CA `Acr3vAWdqoQTCJv5QrtfsopQTcD56rAhGaLcBEKrpump`
+- Coin: $65,465 1h vol, $10,216 mcap, -83% 1h  
+  CA `HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump`
