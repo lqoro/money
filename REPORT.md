@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T08:58:13Z (paper trading, never real money)
+Updated 2026-11-30T09:13:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 390 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 4635 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 389 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 4637 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-11-30T08:58:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:57Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 09:12Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 08:37Z ANTS (MIGRATED, $218,172 mcap, $5,349 5m vol): PASS at conviction 2, PASS — flow below pace and a falling knife. Down 92% from its 24h peak, sellers lead (48% buys on 5m, 494 buys vs 1,187 sells in 1h), and no higher low has printed. Blockers: "flow below pace", "falling knife / no higher low", "dead story". (V1, V6)  
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 The movers show an internet-native, jokey meta on fresh pump.fun launches. Three coins carry real flow: PUMPLIFE ($33.5k cap, $5.0k 5m, 65% buys, +490% 1h, 1.1h old), NPC ($57.8k, $3.7k 5m, 66% buys, +108% 1h, 2.9h old) and DIT (Dead Internet Theory, $35.5k, $2.6k 5m, 52% buys, 1.2h old), all riding self-aware internet and launchpad jokes. Holiday and animal coins are fading in the scan: CHRISTMAS is -95% in 1h with $34 of 5m volume, Santa has $157 of 5m, and Coal Miner is -58%. I went with scan_movers over the crawler, which had CHRISTMAS at +702%. Old brand and large coins (BRUH, STEADY, MoonBoy, XRP1000) are volume echoes, not trenches. Setups to research, not buy: PUMPLIFE (bonding curve, strongest buyer ratio) and NPC (already migrated, needs its 5m to reach the $10k bar). Neither clears $10k 5m yet, so any probe after holder, dev and bundle checks would be conviction 5-6 with a -30% stop and initials at 2x. This is not a quiet market. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DIT: $97,286 1h vol, $35,473 mcap, +34% 1h  
-  CA `GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ`
-- ANTS: $75,475 1h vol, $219,562 mcap, -26% 1h  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- PNC: $38,693 1h vol, $2,139 mcap, -12% 1h  
-  CA `8yiEG7y7o9CxTPjKX3quC1ZRWpFRJcNXVwpKdbzApump`
-- TANGO: $35,827 1h vol, $9,124 mcap, +277% 1h  
-  CA `5uSfuivtiLPPENqcsjxEpfeBVX3hUnhZ3ZHSXdiBNqGC`
-- BRUH: $27,780 1h vol, $20,505,200 mcap, +7% 1h  
+- BRUH: $31,068 1h vol, $19,953,368 mcap, +1% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- TANGO: $25,595 1h vol, $9,328 mcap, +121% 1h  
+  CA `5uSfuivtiLPPENqcsjxEpfeBVX3hUnhZ3ZHSXdiBNqGC`
+- hodlr: $23,985 1h vol, $7,402 mcap, +104% 1h  
+  CA `H7ZkwjP4aXT1pztYkGKAuk24JxJtWjqWvk4kBGydpump`
+- PUMPLIFE: $23,957 1h vol, $7,249 mcap, -84% 1h  
+  CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
+- afk: $14,388 1h vol, $6,040 mcap, -54% 1h  
+  CA `2jvAyUhfv6FvGqvURFHUVoJqWSD2R7JDrJcoo67xpump`
