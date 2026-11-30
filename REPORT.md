@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-29T23:53:06Z (paper trading, never real money)
+Updated 2026-11-30T00:08:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 388 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 4857 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 389 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 4544 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-29T23:53:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:52Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 00:08Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:07Z WOJAK (DIP, $1,522,782 mcap, $2,701 5m vol): PASS at conviction 3, PASS: WOJAK is a dead-story DIP with no catalyst, a 4% single bundle, and a 5m flow of $2.7k. Blocker: "dead story" plus "big cap, no room". (V1, V6, V13)  
+  CA `8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump`
 - 23:49Z Dogetimus (DIP, $590,152 mcap, $22,327 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
   CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
 - 23:40Z GROKTIMUS (MIGRATED, $591,297 mcap, $39,291 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,8 +96,6 @@ Updated 2026-11-29T23:53:06Z (paper trading, never real money)
   CA `EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump`
 - 23:06Z Sigma (FINAL_STRETCH, $14,486 mcap, $19,243 5m vol): PASS at conviction 2, PASS — +78% in 5m on 7.2x hourly pace, a 17-copy "sigma" vamp field, and no radar mention. That's a spike in a crowd, not a setup. (V1, V6, V13)  
   CA `5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE`
-- 23:03Z Dogetimus (MIGRATED, $484,032 mcap, $93,564 5m vol): REJECT, Top 10 hold 40.5% ex-pool (>25%) (V13)  
-  CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 28, ran 7, dumped 16, flat 0, open 5 (saving losses: keep it)
+- top 10 over 25%: blocked 28, ran 7, dumped 17, flat 0, open 4 (saving losses: keep it)
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
   - ran: Groo up to 1.59x  
@@ -135,21 +135,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
-- falling knife (code): blocked 14, ran 4, dumped 9, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 4, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- RugCheck danger: blocked 11, ran 3, dumped 7, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 11, ran 3, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: Snowball up to 1.56x  
     CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
   - ran: Bedlington up to 1.61x  
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
-- thin 5m volume: blocked 9, ran 1, dumped 6, flat 0, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 6, flat 0, open 3 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
 - RugCheck didn't load: blocked 6, ran 1, dumped 3, flat 1, open 1 (saving losses: keep it)
@@ -197,11 +197,11 @@ The meta right now is fresh launches, not old stories. The coins with real 5m fl
 ## Moving most in its scans, last 30 min (1h volume)
 - Dogetimus: $808,809 1h vol, $532,432 mcap, +30% 1h  
   CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
+- Kimchi: $615,609 1h vol, $1,420 mcap, -100% 1h  
+  CA `99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump`
 - GROKTIMUS: $413,557 1h vol, $586,040 mcap, +86% 1h  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- Sigma: $285,697 1h vol, $26,184 mcap, -18% 1h  
+- Sigma: $308,263 1h vol, $18,393 mcap, -42% 1h  
   CA `5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE`
-- ELEMENT: $153,602 1h vol, $30,021 mcap, +299% 1h  
-  CA `4BoHVjBbBrPWCyiAEuqgMv3bHDcupk9NmgPJ1MSEvaRi`
-- SENT: $84,982 1h vol, $2,190 mcap, -66% 1h  
-  CA `BmtFA8CuW6FPW6JYnfdmC2V3YSaWAe9j4iSsP6Cppump`
+- USD: $264,480 1h vol, $10,025 mcap, -92% 1h  
+  CA `t6oqQHFx8cNxi9istRKVwru4kEMs4ZTzSosM2yv1USD`
