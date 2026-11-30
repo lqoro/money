@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T16:16:20Z (paper trading, never real money)
+Updated 2026-11-30T16:31:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 367 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 4692 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 365 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 4693 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-30T16:16:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:15Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 16:31Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:27Z DELIA (MIGRATED, $50,403 mcap, $22,116 5m vol): PASS at conviction 3, PASS: flow below pace on a MIGRATED coin 18 minutes old, no printed higher low, and a 7.3% bundle cluster. Blocker "flow below pace" (V1, V6).  
+  CA `3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6`
+- 16:23Z DODOS (MIGRATED, $43,261 mcap, $151,641 5m vol): PASS at conviction 2, PASS: chasing spike, too new. DODOS is up 90% in 5m, sitting at its high, under an hour off migration, and no higher low has printed. Blocker "chasing spike" (V1, V6).  
+  CA `HwXp2unPV5wN1n3g6y5uWX15XgG9SJZXNgph5SCfpump`
+- 16:17Z CBUCKS (MIGRATED, $5,436,816 mcap, $2,407 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 16:07Z Biscuit (MIGRATED, $52,018 mcap, $44,594 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 77.8% of supply (>20%) (V17)  
   CA `CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump`
 - 16:05Z SOLMAN (FINAL_STRETCH, $18,140 mcap, $2,202 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
@@ -90,23 +96,17 @@ Updated 2026-11-30T16:16:20Z (paper trading, never real money)
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 - 15:40Z INFINITE (MIGRATED, $288,825 mcap, $33,125 5m vol): PASS at conviction 3, PASS — 5m flow is 0.37x the coin's hourly pace and the theme is at 0.46x across 16 copies, with no catalyst. Blocker: flow below pace. (V1, V6, V13)  
   CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
-- 15:12Z INFINITE (MIGRATED, $828,041 mcap, $21,568 5m vol): PASS at conviction 2, PASS: chasing spike, and it's not the vamp leader. INFINITE (GfrVn3…) has $21.6k 5m against $97.8k on the other INFINITE CA, and it's sitting 3% off a fresh peak after a +28% candle. (V1, V6, V13)  
-  CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
-- 15:09Z SOLMAN (FINAL_STRETCH, $19,750 mcap, $3,333 5m vol): REJECT, Top 10 hold 32.7% ex-pool (>25%) (V13)  
-  CA `GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump`
-- 15:07Z SLOP (MIGRATED, $48,996 mcap, $22,125 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
-  CA `Bmg5a2f4qWkkftSavq9w4fdn1aNkEnKERguLm7bKdyRj`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 6, dumped 31, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 6, dumped 32, flat 0, open 1 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- near the high / chasing: blocked 35, ran 8, dumped 25, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 34, ran 8, dumped 24, flat 2, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
   - ran: HALO up to 1.63x  
     CA `DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK`
-- flow below pace: blocked 24, ran 3, dumped 19, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 4, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
   - ran: GROKTIMUS up to 1.55x  
@@ -149,14 +149,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
-- bundles over the line: blocked 8, ran 3, dumped 2, flat 1, open 2 (cost more winners than it saved: loosen it)
+- bundles over the line: blocked 8, ran 3, dumped 2, flat 2, open 1 (cost more winners than it saved: loosen it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
   - ran: Biscuit up to 1.55x  
     CA `CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump`
-- thin 5m volume: blocked 8, ran 2, dumped 4, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 2, dumped 4, flat 2, open 0 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: NPC up to 1.62x  
@@ -201,13 +201,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 Trencher: The meta is pop-culture gaming and internet jokes. The Trump dinner and WLFI news is not in these movers. Rising: FORTNITE INFINITE (scan: $289k cap, $33k 5m volume, 62% buys, +38% over 1h, 1.6h old) and ctrl+c/ctrl+v ($12k cap, $23k 5m volume, 65% buys, 6 minutes old), a keyboard-shortcut joke the crowd is still arriving on. Fading: the shock-joke names (IBRL, Hakucoin, Hesenu, BellsCoin, Sukicoin) with near-zero 5m volume, the AI-named ANTS (-96% in 1h, zero 5m volume) and Artifcial Instinct, and the Christmas names Santa and Decembear, which show no 5m flow. Setups to research, no conviction yet: INFINITE first, with an original-vs-vamp check against other Fortnite-named tokens, and an exit plan (initials at 2x, stop where the thesis breaks). ctrl+c/ctrl+v only after a second 5m window confirms the flow, since a six-minute launch with an hour's volume in five minutes is a spike, not a trend. The crawler's SUMI, RED, 1492 and Neil are not in scan_movers, so I'm not using their numbers. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- INFINITE: $359,046 1h vol, $20,310 mcap, -96% 1h  
-  CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
-- PEELY: $126,566 1h vol, $1,469 mcap, -97% 1h  
-  CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- bort: $109,695 1h vol, $13,894 mcap, +482% 1h  
+- DELIA: $297,907 1h vol, $50,403 mcap, +76% 1h  
+  CA `3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6`
+- DODOS: $185,221 1h vol, $43,261 mcap, +47% 1h  
+  CA `HwXp2unPV5wN1n3g6y5uWX15XgG9SJZXNgph5SCfpump`
+- bort: $137,127 1h vol, $8,159 mcap, +242% 1h  
   CA `3EcZ4qGp6wCKpZxnrCz2zHuafoPS1dGsTx9Q1ttMpump`
-- NAT: $104,539 1h vol, $4,392 mcap, +43% 1h  
+- NAT: $110,334 1h vol, $5,531 mcap, +80% 1h  
   CA `Ado7uiRsDtmqvBDSyU67Hzr3U4fqEkXhuaYuAziYpump`
 - Biscuit: $79,714 1h vol, $55,137 mcap, +88% 1h  
   CA `CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump`
