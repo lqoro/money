@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T18:02:19Z (paper trading, never real money)
+Updated 2026-11-30T18:17:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 363 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 4705 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 361 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 4706 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-11-30T18:02:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:01Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 18:16Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:14Z Antisocial (FINAL_STRETCH, $16,966 mcap, $9,871 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `CmfpcXKdJfKrHo7ZsyjHz9x4V8iwwiiw7vANqFyupump`
+- 18:14Z Yumi (DIP, $187,813 mcap, $12,356 5m vol): PASS at conviction 3, PASS: no catalyst and theme volume at 0.94x, under the 1x bottom-buy gate, in a field of 8 same-ticker copies. A cat with paid DexScreener and clean holders is still not a story I can name. (V1, V6, V13)  
+  CA `3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump`
+- 18:13Z DIGS (MIGRATED, $307,168 mcap, $2,284 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
+- 18:10Z AI (MIGRATED, $56,671 mcap, $4,900 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 80.9% of supply (>20%) (V17)  
+  CA `HWSq1pVasQdJtLTWaDSo1mytdWVBAbtRnXq9yRCkpump`
+- 18:05Z Chadmas (MIGRATED, $149,808 mcap, $37,628 5m vol): PASS at conviction 3, PASS: chasing spike. Up 77% on 5m at 11x the hourly pace, with sells (320) outnumbering buys (240) into the move, and no printed higher low above the $7.3e-5 hourly low. Top 10 at 21% and ten same-ticker copies. Wait for the retrace (V1, V6).  
+  CA `ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump`
 - 17:57Z INF (MIGRATED, $297,767 mcap, $95,009 5m vol): REJECT, Top 10 hold 34.3% ex-pool (>25%) (V13)  
   CA `3XnLx5WUgARZjjKeRp1Gg6PbSU3EZ5JauqVSBLBHpump`
 - 17:53Z XRP1000 (MIGRATED, $199,201 mcap, $3,458 5m vol): REJECT, Top 10 hold 30.3% ex-pool (>25%) (V13)  
@@ -86,41 +96,31 @@ Updated 2026-11-30T18:02:19Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 17:32Z OHSHIT (no setup, $27,556 mcap, $21,809 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
-- 17:29Z Yumi (MIGRATED, $165,746 mcap, $10,561 5m vol): PASS at conviction 2, PASS: flow below pace, and it's a 34-minute-old migration still off its bond spike. Blocker "flow below pace" (V1, V6).  
-  CA `3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump`
-- 17:28Z DIGS (MIGRATED, $302,487 mcap, $2,387 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
-- 17:21Z Santadia (MIGRATED, $285,487 mcap, $7,082 5m vol): PASS at conviction 3, PASS: Santadia flow is 0.21x its hourly pace, 1h old, and up 700% in an hour. That's a launch spike, not a base. Blockers: "flow below pace", "too new", "chasing spike". (V1, V6)  
-  CA `CpeKiZFMPQNVSjGPFuwJ3nXhreg1LJ8MbgJxHUdDpump`
-- 17:20Z WINTER (FINAL_STRETCH, $19,290 mcap, $4,634 5m vol): PASS at conviction 3, PASS: spike retrace, not a base. Blocker "chasing spike" and "no higher low". Right-token check also unconfirmed. (V1, V3, V6)  
-  CA `4XHMfX9qrQx2zodkC4UtRLnwBPkgg4BTxSAqSb9epump`
-- 17:12Z DELIA (MIGRATED, $33,248 mcap, $4,107 5m vol): PASS at conviction 2, PASS. Flow is at 0.09x its hourly pace, the drop is 77% off the peak, and the theme is at 0.02x pace. Blocker: "flow below pace" and "dead story." (V1, V6, V3)  
-  CA `3gZmTYQwXBLj9cH1DCbH6xrv2xchP7DvpwoxnLx1z3q6`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 6, dumped 30, flat 0, open 1 (saving losses: keep it)
-  - ran: twizzy up to 1.53x  
-    CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
-  - ran: KarenBench up to 1.99x  
-    CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-  - ran: Instagram  up to 1.55x  
-    CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- near the high / chasing: blocked 35, ran 8, dumped 25, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 36, ran 8, dumped 25, flat 2, open 1 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- top 10 over 25%: blocked 26, ran 5, dumped 15, flat 2, open 4 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 6, dumped 29, flat 0, open 1 (saving losses: keep it)
+  - ran: twizzy up to 1.53x  
+    CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
+  - ran: KarenBench up to 1.99x  
+    CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
+  - ran: Instagram  up to 1.55x  
+    CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
+- top 10 over 25%: blocked 27, ran 6, dumped 15, flat 2, open 4 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: Charm up to 1.74x  
     CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
   - ran: HALO up to 1.63x  
     CA `DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK`
-- flow below pace: blocked 26, ran 5, dumped 20, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 25, ran 4, dumped 20, flat 1, open 0 (saving losses: keep it)
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
   - ran: GROKTIMUS up to 1.55x  
@@ -144,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
   - ran: BTC up to 2.14x  
     CA `BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump`
-- bundles over the line: blocked 8, ran 2, dumped 3, flat 1, open 2 (mixed)
+- bundles over the line: blocked 9, ran 2, dumped 3, flat 1, open 3 (mixed)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
@@ -207,13 +207,13 @@ Not quiet. Three themes are carrying volume and buyers right now, all fresh pump
 Setups to research, no conviction yet: OHSHIT, the cleanest volume-and-buyers read on the list, as a probe only with a stop below the 5m low. Yumi, the best buy ratio at 88% but the 5m is only $10.6k, so it needs holder and bundle checks before anything. Santadia only with a tight stop, since it is up 700% in an hour. Not the crawler's Trump/WLFI stories: none of them show up in the movers, so I'm not anchoring on them. Holder, dev and bundle checks run on each coin before any entry; their absence here is not a reason to call anything dead.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- OHSHIT: $980,763 1h vol, $30,177 mcap, -0% 1h  
-  CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
 - INF: $461,335 1h vol, $296,282 mcap, +224% 1h  
   CA `3XnLx5WUgARZjjKeRp1Gg6PbSU3EZ5JauqVSBLBHpump`
+- Yumi: $173,478 1h vol, $202,188 mcap, +67% 1h  
+  CA `3aLEnF6X2NdVmbRmoMNotnuWB1FHi6XVpfFbNGPLpump`
 - QSHIELD: $97,927 1h vol, $2,174 mcap, -77% 1h  
   CA `4o6zjsnovqZUwqpqM3QzvrbeLMq9TaM8dDW8zLtapump`
-- GIVE: $71,016 1h vol, $15,779 mcap, +491% 1h  
-  CA `B35sJ2J4Zfsgjam3bfGJZHndgcWLKPZe3P7F9etxpump`
+- AI: $74,129 1h vol, $56,671 mcap, +93% 1h  
+  CA `HWSq1pVasQdJtLTWaDSo1mytdWVBAbtRnXq9yRCkpump`
 - SI: $64,827 1h vol, $2,043 mcap, -42% 1h  
   CA `HEsCgLgJFMER973Az23Bc2e2sakDKYq6fNU5kBtqpump`
