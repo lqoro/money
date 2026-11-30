@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T15:00:43Z (paper trading, never real money)
+Updated 2026-11-30T15:15:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 373 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 4687 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 372 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 4687 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-30T15:00:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:00Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 15:15Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:12Z INFINITE (MIGRATED, $828,041 mcap, $21,568 5m vol): PASS at conviction 2, PASS: chasing spike, and it's not the vamp leader. INFINITE (GfrVn3…) has $21.6k 5m against $97.8k on the other INFINITE CA, and it's sitting 3% off a fresh peak after a +28% candle. (V1, V6, V13)  
+  CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
+- 15:09Z SOLMAN (FINAL_STRETCH, $19,750 mcap, $3,333 5m vol): REJECT, Top 10 hold 32.7% ex-pool (>25%) (V13)  
+  CA `GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump`
+- 15:07Z SLOP (MIGRATED, $48,996 mcap, $22,125 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
+  CA `Bmg5a2f4qWkkftSavq9w4fdn1aNkEnKERguLm7bKdyRj`
 - 15:00Z DIGS (MIGRATED, $262,944 mcap, $2,113 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 - 14:59Z GROKTIMUS (MIGRATED, $38,628 mcap, $3,836 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
@@ -90,12 +96,6 @@ Updated 2026-11-30T15:00:43Z (paper trading, never real money)
   CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
 - 14:25Z Santa (MIGRATED, $150,335 mcap, $2,882 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 70.8% of supply (>20%) (V17)  
   CA `CcpN5RXTEjbRqbtuHoxyiMZorzsghbfpeyYQjSvTgS27`
-- 14:18Z CBUCKS (MIGRATED, $5,573,377 mcap, $13,036 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 14:14Z DIGS (MIGRATED, $279,385 mcap, $2,482 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
-- 14:09Z Blade (MIGRATED, $82,239 mcap, $9,721 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 80.0% of supply (>20%) (V17)  
-  CA `3mPV9JpPfK63wv8ZXsqHKwTqBirk5Wg7qdJoqmxxpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- near the high / chasing: blocked 35, ran 8, dumped 25, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 7, dumped 25, flat 2, open 1 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
+- top 10 over 25%: blocked 26, ran 5, dumped 16, flat 2, open 3 (saving losses: keep it)
+  - ran: offer up to 1.85x  
+    CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
+  - ran: Charm up to 1.74x  
+    CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
+  - ran: HALO up to 1.63x  
+    CA `DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK`
 - flow below pace: blocked 26, ran 4, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
@@ -120,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
   - ran: GROKTIMUS up to 1.55x  
     CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- top 10 over 25%: blocked 25, ran 5, dumped 16, flat 2, open 2 (saving losses: keep it)
-  - ran: offer up to 1.85x  
-    CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-  - ran: Charm up to 1.74x  
-    CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
-  - ran: HALO up to 1.63x  
-    CA `DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK`
 - falling knife (code): blocked 16, ran 6, dumped 10, flat 0, open 0 (mixed)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
@@ -144,9 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
   - ran: BTC up to 2.14x  
     CA `BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump`
-- RugCheck danger: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
-  - ran: Bedlington up to 1.61x  
-    CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
+- RugCheck danger: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
   - ran: SUMI up to 2.46x  
@@ -156,9 +154,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: NPC up to 1.62x  
     CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
-- bundles over the line: blocked 7, ran 1, dumped 2, flat 1, open 3 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 2, dumped 2, flat 1, open 2 (mixed)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
+  - ran: PEELY up to 1.61x  
+    CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
 
 ## Daily review (2026-11-30, claude-opus-5-5)
 Nothing has a positive edge after costs. All 189 settled coins average -8.8% net, and round-trip cost averages 9.8%, so before costs the market slice made about +1%. Fees take all of it. Even the best bucket, FINAL_STRETCH, is -3.2% net on n=26. With an exit of 1.5x or a -20% stop and ~10% cost, you break even only if about 43% of entries reach 1.5x before the stop. FINAL_STRETCH reached 38.5% (10/26), with a rough 95% range of 20–59%, so nobody can call it either way yet. The routine model logged zero would-buys out of 117 coins it researched, so there is nothing to compare against the coins it passed on. Its passes (-10.6% net, median peak 1.17x) did worse than the coins the checklist rejected (-5.8%, median peak 1.41x). That gap is inside the noise and mixes different setups, so it says nothing about the model's judgment yet.
@@ -201,11 +201,11 @@ Trencher, meta read from scan_movers. The trenches are running on fresh launches
 ## Moving most in its scans, last 30 min (1h volume)
 - INFINITE: $1,652,717 1h vol, $284,086 mcap, +888% 1h  
   CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
-- Blade: $186,380 1h vol, $1,434 mcap, -96% 1h  
+- INFINITE: $500,241 1h vol, $855,985 mcap, +1554% 1h  
+  CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
+- Blade: $102,018 1h vol, $1,434 mcap, -98% 1h  
   CA `3mPV9JpPfK63wv8ZXsqHKwTqBirk5Wg7qdJoqmxxpump`
-- IBRL: $91,607 1h vol, $13,157 mcap, +240% 1h  
+- IBRL: $101,214 1h vol, $5,956 mcap, +54% 1h  
   CA `7iPsikmHp37C7CZbTte1RhBJx63t3QmMpirrrfyFfasg`
 - PEELY: $73,739 1h vol, $62,463 mcap, +113% 1h  
   CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- 1492: $63,966 1h vol, $2,108 mcap, -73% 1h  
-  CA `GKdvtNjaCHgyPh7vqaGXrAqnx5xb9vUpj97U8xBrpump`
