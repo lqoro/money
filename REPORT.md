@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T02:55:09Z (paper trading, never real money)
+Updated 2026-11-30T03:10:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 390 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 4573 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 61 coins being followed, 4576 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-30T02:55:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:54Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 03:09Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:07Z X (FINAL_STRETCH, $18,203 mcap, $5,715 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
+  CA `8Z4xgU5Tx4s4DuhjUZMEJJVxYUJ2XWd8QSyCKJazfu7G`
+- 03:06Z fuck (DIP, $155,301 mcap, $2,241 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.22x the hour's pace, under 0.6x)  
+  CA `4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump`
+- 02:55Z Instagram  (MIGRATED, $39,926 mcap, $17,462 5m vol): PASS at conviction 3, PASS: 11-minute-old migration still bleeding off a $52k spike, no printed higher low, and 5m volume at 4.7x its hourly pace is chasing. RugCheck is dark and the meta isn't on my radar. Blocker: too new. (V1, V6)  
+  CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
 - 02:49Z HEPE (MIGRATED, $44,399 mcap, $8,529 5m vol): PASS at conviction 2, PASS: too new, theme dead at 0.09x pace, and 5m flow under $10k with sellers ahead. Vamp-field copy with no catalyst (V1, V3, V6).  
   CA `HypWz898g3NkrHrGtVAeHDUgmBssCv2rc1h7Yx9Kpump`
 - 02:48Z XRP1000 (MIGRATED, $227,803 mcap, $2,556 5m vol): PASS at conviction 3, PASS. XRP1000 is a 19-copy vamp field with 5m flow at 0.34x its theme pace, and sellers outnumber buyers 55 to 13 in the last 5 minutes. Blocker: flow below pace. (V1, V3, V6)  
@@ -90,20 +96,16 @@ Updated 2026-11-30T02:55:09Z (paper trading, never real money)
   CA `AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump`
 - 02:32Z MoonJak (MIGRATED, $293,394 mcap, $8,675 5m vol): PASS at conviction 3, PASS: target too close. The prior high is only 1.12x away, the 5m is down 6% with no breakout, and the site doesn't show this CA on a 10-hour-old domain (V6, V13).  
   CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
-- 02:32Z Dogetimus (MIGRATED, $4,070,687 mcap, $80,015 5m vol): PASS at conviction 3, PASS: chasing a spike, 9.6% off a $4.5M high after a +40% five-minute candle, with no printed higher low and the first resistance only 1.1x away. Blockers: chasing spike, no higher low, target too close, big cap no room (V1, V6).  
-  CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
-- 02:25Z ALICE (FINAL_STRETCH, $17,866 mcap, $6,384 5m vol): PASS at conviction 2, PASS: up 103% in 5 minutes on $6k of volume, a saw-tooth chart, nine copies of the same joke and no socials. That's a spike with no catalyst to chase (V1, V6, V13).  
-  CA `93kWMeM85ZhUF7tnwMcdhUbmCiuxwgbeZ5n3ZTwypump`
-- 02:20Z fuck (DIP, $211,863 mcap, $10,661 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
-  CA `4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 40, ran 2, dumped 35, flat 0, open 3 (saving losses: keep it)
+- too new / sniping: blocked 41, ran 4, dumped 36, flat 0, open 1 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
+  - ran: Peepleware up to 1.77x  
+    CA `9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump`
 - near the high / chasing: blocked 37, ran 6, dumped 30, flat 1, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
@@ -118,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 25, ran 7, dumped 15, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 24, ran 7, dumped 14, flat 1, open 2 (saving losses: keep it)
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
   - ran: Groo up to 1.59x  
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
-- falling knife / no higher low: blocked 18, ran 1, dumped 13, flat 2, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 18, ran 1, dumped 14, flat 2, open 1 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - other: blocked 14, ran 5, dumped 8, flat 1, open 0 (mixed)
@@ -135,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
-- falling knife (code): blocked 14, ran 5, dumped 8, flat 0, open 1 (mixed)
+- falling knife (code): blocked 13, ran 5, dumped 7, flat 0, open 1 (mixed)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
@@ -149,10 +151,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
-- thin 5m volume: blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 7, ran 1, dumped 5, flat 0, open 1 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- RugCheck didn't load: blocked 6, ran 1, dumped 3, flat 1, open 1 (saving losses: keep it)
+- RugCheck didn't load: blocked 7, ran 1, dumped 3, flat 1, open 2 (saving losses: keep it)
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
 
@@ -195,13 +197,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 The meta right now is fresh pump.fun and PumpSwap launches riding shock or joke names, plus an early holiday angle. "fuck" (fish + duck), PORN and ALICE (Gigantic Horse Pussy, +153% in 1h on $7.6k of 5m volume, 64% buys) carry the crude-name theme, CHRISTMAS (76% buys, $6.8k cap) and ELF (The Elf on the Shelf, six minutes old, $6.6k 5m) carry the holiday theme, and DAWG (dog + aura) is a thin dog/animal thread. Currency and ticker parodies are fading: lolcoin -32% in 1h, Dirtycoin -42% on 17% buys, HERD -84%, MIM -99.7%, and XRP1000 is 30 hours old with $885 of 5m. Trump is loud in the headlines, but no TRUMP-linked coin is in the movers, so I'm not treating that story as the meta. The closest setups to research are ALICE ($7.6k 5m, 64% buys) and PORN ($8.9k 5m, 57% buys, 1.2h old, -40% in 1h), but neither clears the $10k 5-minute volume bar yet, so they need volume to come up first. Christmas is the timing play since holiday metas arrive early (V5), but CHRISTMAS is too thin to trade. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Dogetimus: $416,720 1h vol, $4,070,687 mcap, +184% 1h  
-  CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
-- BRUH: $310,963 1h vol, $16,860,950 mcap, +24% 1h  
+- BRUH: $329,841 1h vol, $18,140,223 mcap, +23% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- PNC: $263,812 1h vol, $115,485 mcap, +105% 1h  
-  CA `AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump`
-- 30: $141,875 1h vol, $7,474 mcap, -93% 1h  
-  CA `9gkkMxxfz6Xyj8a2Sj98cJgMMS1Por8z3ou59ghRpump`
+- fuck: $123,416 1h vol, $155,301 mcap, -45% 1h  
+  CA `4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump`
 - HEPE: $96,819 1h vol, $44,399 mcap, +50% 1h  
   CA `HypWz898g3NkrHrGtVAeHDUgmBssCv2rc1h7Yx9Kpump`
+- 30: $89,015 1h vol, $7,217 mcap, -89% 1h  
+  CA `9gkkMxxfz6Xyj8a2Sj98cJgMMS1Por8z3ou59ghRpump`
+- Instagram : $45,068 1h vol, $39,926 mcap, +28% 1h  
+  CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
