@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T20:03:33Z (paper trading, never real money)
+Updated 2026-11-30T20:18:39Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 352 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 4722 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 350 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 4726 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-11-30T20:03:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:03Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 20:17Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 19:50Z DOG (MIGRATED, $593,967 mcap, $103,954 5m vol): REJECT, Top 10 hold 28.7% ex-pool (>25%) (V13)  
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- too new / sniping: blocked 32, ran 7, dumped 25, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 31, ran 7, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
@@ -199,11 +199,11 @@ The meta is animal mascots on fresh pump.fun launches. Catman (HQ94wK, $19.6k ca
 ## Moving most in its scans, last 30 min (1h volume)
 - DOG: $614,058 1h vol, $593,967 mcap, +556% 1h  
   CA `5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump`
-- ILLAMA: $135,234 1h vol, $1,332 mcap, -100% 1h  
-  CA `Gs1SpSnaVLMSHWGCwxF9y5PTPKHJn2FiZPVTMgASpump`
-- VIRAL: $66,871 1h vol, $2,051 mcap, -93% 1h  
-  CA `AKMcBWUpaD5W3cRmBvzAQdaF9D9bZWEsf84pwHhjpump`
-- Catman: $51,976 1h vol, $19,633 mcap, +723% 1h  
-  CA `HQ94wKt5ytgQpsoWaHPegGXUGx5z5qwwss6RxbZ2pump`
-- coin: $51,708 1h vol, $2,009 mcap, -94% 1h  
+- STEADY: $81,674 1h vol, $462,418 mcap, +13% 1h  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
+- PUMPLIFE: $60,735 1h vol, $3,174 mcap, -49% 1h  
+  CA `GuWa9pAih6YNSVwx4vypR1ufjcPL3toTsDQEFvt7pump`
+- coin: $51,909 1h vol, $1,595 mcap, -95% 1h  
   CA `PLUSveJdMuZ2CLuPHSpWQcJWT7H6886s598Uv3h8RYq`
+- guy: $39,163 1h vol, $1,974 mcap, -15% 1h  
+  CA `A1CiGCaxToGSLjtTnpAz4meb5d4tPRaC8ugV28TApump`
