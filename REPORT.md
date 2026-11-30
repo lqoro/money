@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T10:28:45Z (paper trading, never real money)
+Updated 2026-11-30T10:43:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 382 routine calls and 0 plan-limit hits in 48h
-- Watch log: 39 coins being followed, 4654 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 379 routine calls and 0 plan-limit hits in 48h
+- Watch log: 37 coins being followed, 4657 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-30T10:28:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:28Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 10:43Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 10:43Z XRP1000 (MIGRATED, $264,630 mcap, $2,275 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
+  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 - 10:22Z RIKU (MIGRATED, $96,835 mcap, $16,959 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 22.9% of supply (>20%) (V17)  
   CA `CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump`
 - 10:15Z DIGS (MIGRATED, $274,093 mcap, $2,506 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -94,33 +96,31 @@ Updated 2026-11-30T10:28:45Z (paper trading, never real money)
   CA `GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ`
 - 08:27Z NPC (DIP, $57,804 mcap, $3,730 5m vol): PASS at conviction 3, PASS — DIP on a theme the radar doesn't name, no catalyst, $3.7k 5m under the $10k bar, 8 same-theme copies. Dead-story bounce with no structure to buy (V1, V6, V13).  
   CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
-- 08:05Z afk (FINAL_STRETCH, $19,028 mcap, $4,272 5m vol): PASS at conviction 3, PASS: afk is a 1-hour-old pump.fun copy in a 21-coin field, 5m flow at 0.4x its hourly pace, and no catalyst. Blocker: flow below pace. (V1, V6)  
-  CA `2jvAyUhfv6FvGqvURFHUVoJqWSD2R7JDrJcoo67xpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 39, ran 5, dumped 33, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 6, dumped 33, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- near the high / chasing: blocked 35, ran 7, dumped 26, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 7, dumped 26, flat 2, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- flow below pace: blocked 29, ran 4, dumped 24, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 26, ran 4, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
   - ran: GROKTIMUS up to 1.55x  
     CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- top 10 over 25%: blocked 23, ran 6, dumped 14, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 24, ran 6, dumped 14, flat 3, open 1 (saving losses: keep it)
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
   - ran: offer up to 1.85x  
@@ -190,16 +190,16 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is jokey internet and launchpad memes on fresh pump.fun launches, but the trenches are thin, not dead: only RIKU ($58.5k cap, $21.4k 5m, 51% buys, 0.2h old) clears the $10k 5m bar. Rising with buyers: RIKU, hodlr ($6.6k cap, 75% buys, +83% 1h, but only $343 5m), DIT (Dead Internet Theory, $34k cap, $2.1k 5m, 58% buys, +18% 1h) and afk ($8.2k cap, 78% buys, $415 5m). Fading: PUMPLIFE (-92% 1h, 33% buys, $26 5m), Retard and ECLYON with zero 5m buys, and Santa, a holiday coin at $1.3k 5m that is flat on the hour. Old names (ANTS, BRUH, MoonBoy, STEADY, XRP1000) are volume echoes, not trenches. Research only, not buys yet: RIKU first, with a -30% stop, initials at 2x and conviction 5 until holder, dev and bundle checks run; DIT second, below the $10k bar, so no probe. The crawler's PUMPLIFE ($5k 5m) and NPC/CHRISTMAS figures do not appear in scan_movers, so I am not using them. Paper only, not financial advice.
+Trenches are thin, not dead. The fresh pump.fun jokes and internet-meme names launched in the last few hours (RIKU, BRRR, SUKI, TANGO, afk, hodlr, DIT) are where new money is landing, while the old AI and news tickers (ANTS, DIGS), the holiday coin (Santa) and legacy names (BRUH, XRP1000, STEADY, MoonBoy) are volume echoes, not the trenches. Only RIKU clears the $10k 5m bar ($16,959 5m, 58% buys, $96.8k cap, 0.9h old, +219% in 1h) and fits the MIGRATED setup; BRRR ($4.3k 5m, 43% buys), SUKI (25% buys), DIT ($1.5k 5m, flat on the hour), afk (zero 5m buys), TANGO and hodlr (down 34% on the hour) are fading or below the bar. RIKU is research only, not a buy: +219% in an hour is a chase, so I'd wait for a pullback that holds volume, with a -30% stop from entry, initials at 2x, and conviction 5 until holder, dev and bundle checks run. The crawler summary's figures for RIKU, hodlr, DIT and afk don't match scan_movers, so I'm using scan_movers numbers and treating the crawler's as unverified; the Trump dinner headlines are news, not trench activity. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - RIKU: $259,122 1h vol, $96,835 mcap, +219% 1h  
   CA `CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump`
-- ANTS: $77,996 1h vol, $164,537 mcap, -25% 1h  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- BRRR: $72,722 1h vol, $4,468 mcap, +85% 1h  
+- BRRR: $76,360 1h vol, $6,383 mcap, +165% 1h  
   CA `4J37TUQeMUud4RamtzJ9M7pdBThDbGW5Ai1vCdEf5JcN`
 - DIGS: $32,690 1h vol, $274,093 mcap, -0% 1h  
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
-- BRUH: $30,181 1h vol, $18,668,379 mcap, -1% 1h  
+- BRUH: $30,395 1h vol, $18,624,861 mcap, -0% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- DIT: $21,861 1h vol, $36,507 mcap, -12% 1h  
+  CA `GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ`
