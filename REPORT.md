@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T11:29:21Z (paper trading, never real money)
+Updated 2026-11-30T11:44:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 376 routine calls and 0 plan-limit hits in 48h
-- Watch log: 34 coins being followed, 4664 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 34 coins being followed, 4666 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T11:29:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:28Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 11:43Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:40Z ANTS (MIGRATED, $150,199 mcap, $6,456 5m vol): PASS at conviction 2, PASS — 88% off its 24h peak, sellers 4,133 to 513 buys in the hour, and the coin is still bleeding into its hourly low. Falling knife, and the story isn't on the radar. Blocker: "falling knife / no higher low". (V1, V6)  
+  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
+- 11:38Z If (DIP, $40,823 mcap, $11,382 5m vol): REJECT, Dev holds 5.2% (>1%) (V13, V17)  
+  CA `H3xb2N5B9MJeBr6GyphFEqMVASsgTKBJx9DoaY92pump`
 - 11:07Z RIKU (MIGRATED, $83,238 mcap, $7,561 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 24.0% of supply (>20%) (V17)  
   CA `CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump`
 - 11:01Z DIGS (MIGRATED, $275,716 mcap, $2,516 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -92,10 +96,6 @@ Updated 2026-11-30T11:29:21Z (paper trading, never real money)
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 - 10:08Z ANTS (MIGRATED, $171,245 mcap, $6,184 5m vol): PASS at conviction 2, PASS — ANTS is 86% off its $2.4M peak, with 2,447 sells to 537 buys in the last hour and price pinned at the hourly low. No higher low printed, and the theme's pace is 0.95x, so the bottom-buy gate blocks it too. (V1, V6, V13)  
   CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- 09:36Z RIKU (MIGRATED, $58,542 mcap, $21,425 5m vol): PASS at conviction 2, PASS: chasing spike. RIKU is up 67% on 5m with 4.7x hourly pace, 11 minutes old, no higher low, and 28 copies of the same ticker. Blocker "chasing spike" (V1, V6).  
-  CA `CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump`
-- 09:35Z DIT (MIGRATED, $34,218 mcap, $2,125 5m vol): PASS at conviction 3, PASS. Dip gate fails on theme volume (0.01x pace), peak under the $70k floor, saw-tooth chart and a 25-copy vamp field. Not a bottom buy. (V1, V6, V13)  
-  CA `GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -190,16 +190,16 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trenches are thin, not dead. The fresh pump.fun jokes and internet-meme names launched in the last few hours (RIKU, BRRR, SUKI, TANGO, afk, hodlr, DIT) are where new money is landing, while the old AI and news tickers (ANTS, DIGS), the holiday coin (Santa) and legacy names (BRUH, XRP1000, STEADY, MoonBoy) are volume echoes, not the trenches. Only RIKU clears the $10k 5m bar ($16,959 5m, 58% buys, $96.8k cap, 0.9h old, +219% in 1h) and fits the MIGRATED setup; BRRR ($4.3k 5m, 43% buys), SUKI (25% buys), DIT ($1.5k 5m, flat on the hour), afk (zero 5m buys), TANGO and hodlr (down 34% on the hour) are fading or below the bar. RIKU is research only, not a buy: +219% in an hour is a chase, so I'd wait for a pullback that holds volume, with a -30% stop from entry, initials at 2x, and conviction 5 until holder, dev and bundle checks run. The crawler summary's figures for RIKU, hodlr, DIT and afk don't match scan_movers, so I'm using scan_movers numbers and treating the crawler's as unverified; the Trump dinner headlines are news, not trench activity. Paper only, not financial advice.
+Trencher: The live meta is fresh pump.fun internet-joke and anime-crypto names under about an hour old. ABTC (Anime Bitcoin) is +207% in 1h on $18.6k 5m volume at 61% buys, and What If has $10.4k 5m at 54% buys on a $40.8k cap, 0.6h old, on pumpswap. Rising: that joke-name cluster, with ABTC and What If the only two carrying real 5m volume. SUKI is +454% in 1h but only $436 5m, and Dead Internet Theory is cooling (-28% in 1h, 47% buys). Fading: the Santa/holiday names (Santa Coin $134 5m, SANTA MONTANA $0 5m) and the legacy names (XRP1000, Steady, MoonBoy, Cartoon Money, all under $600 5m), with BRUH getting buyers but flat volume. Setups to research: What If, since it clears the MIGRATED screen (age ≤12h, cap ≥$30k, 5m ≥$10k), and ABTC only as a pullback play if volume holds, not chased at +207%. RIKU, BRRR and hodlr from the crawler aren't in scan_movers, so I'm treating those figures as unverified and not using them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- RIKU: $153,470 1h vol, $81,892 mcap, +35% 1h  
-  CA `CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump`
-- BRUH: $33,466 1h vol, $19,386,819 mcap, +5% 1h  
+- If: $142,619 1h vol, $40,823 mcap, +34% 1h  
+  CA `H3xb2N5B9MJeBr6GyphFEqMVASsgTKBJx9DoaY92pump`
+- ANTS: $75,676 1h vol, $154,521 mcap, -3% 1h  
+  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
+- ABTC: $60,765 1h vol, $9,517 mcap, +161% 1h  
+  CA `9s5nGzvxpDo35ZXfKnwS4GK8pJwypAU9xNhQsGBipe5J`
+- BRUH: $53,203 1h vol, $18,069,871 mcap, -2% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- DIGS: $32,576 1h vol, $282,859 mcap, +3% 1h  
-  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
-- DIT: $14,584 1h vol, $23,303 mcap, -24% 1h  
-  CA `GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ`
-- SUKI: $9,004 1h vol, $10,813 mcap, +436% 1h  
-  CA `doMZeDDNTf3LUHLDvPow73zCwyazMnQTAZtrwgRpump`
+- Smug: $52,871 1h vol, $3,822 mcap, -87% 1h  
+  CA `9YTkBST3LzjFMXNUj93cJF3YbKMxvdXyF9rTKW3Npump`
