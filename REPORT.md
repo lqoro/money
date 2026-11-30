@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T07:42:54Z (paper trading, never real money)
+Updated 2026-11-30T07:58:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 396 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 4617 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 62 coins being followed, 4621 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T07:42:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:42Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 07:57Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:52Z ANTS (MIGRATED, $312,599 mcap, $5,588 5m vol): PASS at conviction 2, PASS. ANTS is 88% off its $2.67M peak, flow is at 0.55x its hourly pace, and the Anthropic brand meme is fading. Blocker: "flow below pace" plus the bottom-buy narrative gate. (V1, V6)  
+  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
+- 07:47Z PUMPLIFE (FINAL_STRETCH, $15,576 mcap, $9,081 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
+  CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
 - 07:25Z DUCK (DIP, $96,410 mcap, $2,833 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
   CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
 - 07:21Z CHRISTMAS (FINAL_STRETCH, $19,623 mcap, $9,304 5m vol): PASS at conviction 4, PASS: 26-minute-old pump up 702% in a 22-copy Christmas vamp field, 5m volume $9.3k under the $10k bar, top 10 at 18%. Too new and chasing. (V1, V3, V6)  
@@ -92,10 +96,6 @@ Updated 2026-11-30T07:42:54Z (paper trading, never real money)
   CA `GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump`
 - 06:40Z DUCK (MIGRATED, $145,194 mcap, $5,366 5m vol): PASS at conviction 3, PASS: DUCK flow is 0.18x its hourly pace, no printed higher low, and the duck theme is 0.41x pace with no catalyst. Blockers: "flow below pace", "no higher low", bottom-buy gate. (V1, V6)  
   CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
-- 06:32Z cyber (FINAL_STRETCH, $17,153 mcap, $40,940 5m vol): PASS at conviction 2, PASS: "cyber" is a 4-minute-old pump.fun launch up 236% in 5m, one of 22 same-ticker copies with no radar mention. Too new, chasing spike, vamp field (V1, V6, V13).  
-  CA `QPohpL69CLgy93jZk6y18cdqrz24itrun8UhuyRpump`
-- 06:25Z Retard (FINAL_STRETCH, $23,967 mcap, $30,482 5m vol): PASS at conviction 3, PASS: chasing spike in a 19-copy "retard" field, 8 minutes old, no higher low. Blockers: chasing spike, too new, split crowd. Come back on a retrace (V1, V6, V13).  
-  CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,21 +113,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- flow below pace: blocked 31, ran 5, dumped 24, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 30, ran 5, dumped 23, flat 2, open 0 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 24, ran 5, dumped 16, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 25, ran 6, dumped 16, flat 3, open 0 (saving losses: keep it)
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: Charm up to 1.74x  
     CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
-- falling knife / no higher low: blocked 18, ran 1, dumped 13, flat 3, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 17, ran 1, dumped 12, flat 3, open 1 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - falling knife (code): blocked 16, ran 5, dumped 10, flat 0, open 1 (saving losses: keep it)
@@ -151,10 +151,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
-- thin 5m volume: blocked 9, ran 1, dumped 5, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- crowd leaving / fading volume: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
+- RugCheck didn't load: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
+  - ran: Fortnite2 up to 1.61x  
+    CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
 
 ## Daily review (2026-11-29, claude-opus-5-5)
 Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8% net on the simple plan, and costs averaged 9.6%. Before costs that is about +0.8%, which is a coin flip that the $10 fees then eat. The best bucket is FINAL_STRETCH: n=34, 38.2% ran, -3.3% net (about +6.7% before costs). That is one day and 34 coins. The standard error is around ±5 points, so it can't be told apart from zero or from the other setups. The second question has no answer, because the routine model made 0 would-buys in 24h. It said PASS on all 142 coins that reached it, so there are no picks to compare against the coins it passed on. Those 142 passes did slightly worse (-9.9% net) than the 71 coins the code checklist rejected (-5.9%), but the gap is inside the noise.
@@ -195,13 +197,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 Meta right now: fresh, jokey, one-off pump.fun launches with real 5-minute flow, plus a Christmas/holiday wave. Rising: afk ($16.9k cap, $22.2k 5m, 62% buys, +516% 1h, 0.3h old) and TITS ($16.5k, $10k 5m, +399% 1h, but only 46% buys), and CHRISTMAS ($19.6k, $9.3k 5m, 60% buys, +702% 1h, 0.4h old) is the only holiday coin with real volume (viralmas is the same theme at $2k with $1 of 5m volume). Fading: animal and character coins (DUCK -39% 1h, NPC -53%, Retard -92% with zero 5m volume), tiny copies (Coal, Miner, Tribe), and brand names (ANTS/Anthropic at $920k with 30% buys and 568h old, TikTok -65%). Setups to research, not buy: afk and CHRISTMAS, both under an hour old, so holder, dev and bundle checks come first; any probe would be conviction 5-6, stop -30%, initials at 2x, and TITS stays on watch until buys hold above 50%. The crawler summary doesn't match scan_movers (Retard is $2.5k with no 5m volume, cyber is $5.3k with $520 5m, Coal Miner is $11.3k not $37k) and it wrongly says DUCK and NPC are absent, so I'm trusting the scan; no Trump coin is on the movers, so the dinner headlines aren't in the trenches. This is not a quiet market. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DUCK: $106,625 1h vol, $96,410 mcap, -39% 1h  
-  CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
-- afk: $62,054 1h vol, $16,860 mcap, +516% 1h  
-  CA `2jvAyUhfv6FvGqvURFHUVoJqWSD2R7JDrJcoo67xpump`
-- Steve: $57,648 1h vol, $2,882 mcap, +17% 1h  
+- ANTS: $120,554 1h vol, $311,554 mcap, -66% 1h  
+  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
+- TITS: $52,208 1h vol, $4,316 mcap, -73% 1h  
+  CA `8jD5ZCYtFUFgq8KfXr5kbgkPHQxuJkFuvUiDhCh6pump`
+- PUMPLIFE: $47,276 1h vol, $16,711 mcap, +379% 1h  
+  CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
+- BRUH: $41,591 1h vol, $18,763,981 mcap, -10% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- Steve: $37,477 1h vol, $2,383 mcap, -72% 1h  
   CA `DFRwPMHhfoCwmaaZr2m63b1HN44xgqE5brHtYshUpump`
-- Retard: $52,622 1h vol, $2,533 mcap, -92% 1h  
-  CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
-- cyber: $48,050 1h vol, $2,632 mcap, -83% 1h  
-  CA `QPohpL69CLgy93jZk6y18cdqrz24itrun8UhuyRpump`
