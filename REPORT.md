@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T14:15:34Z (paper trading, never real money)
+Updated 2026-11-30T14:30:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 379 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 4684 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 377 routine calls and 0 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 4686 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-30T14:15:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:14Z: 11 coins, 11 with pairs, 1 passed the market filters, 1 researched
+- 14:30Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:26Z INFINITE (MIGRATED, $226,089 mcap, $21,992 5m vol): PASS at conviction 2, PASS: chasing spike, not the leader in a 25-copy vamp field, no higher low yet. Blockers: "chasing spike" + "split crowd" + "no higher low" (V1, V6, V13).  
+  CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
+- 14:25Z Santa (MIGRATED, $150,335 mcap, $2,882 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 70.8% of supply (>20%) (V17)  
+  CA `CcpN5RXTEjbRqbtuHoxyiMZorzsghbfpeyYQjSvTgS27`
+- 14:18Z CBUCKS (MIGRATED, $5,573,377 mcap, $13,036 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 14:14Z DIGS (MIGRATED, $279,385 mcap, $2,482 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 - 14:09Z Blade (MIGRATED, $82,239 mcap, $9,721 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 80.0% of supply (>20%) (V17)  
@@ -90,23 +96,17 @@ Updated 2026-11-30T14:15:34Z (paper trading, never real money)
   CA `GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump`
 - 13:24Z SUMI (MIGRATED, $32,399 mcap, $83,856 5m vol): REJECT, LP only 71% burned/locked (V2, V3, V6)  
   CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
-- 13:19Z RED (MIGRATED, $50,259 mcap, $82,192 5m vol): PASS at conviction 2, PASS. RED is a 3-minute-old pumpswap copy that just spiked +69% in 5m with 12x its hourly volume, inside a 27-coin same-name field. Chasing, too new, split crowd. (V1, V6, V13)  
-  CA `Hg6SxZMsTfJSLZ9VUmXjE9H29fQ8e19UPScteBf5Qe8k`
-- 13:18Z DIGS (MIGRATED, $286,505 mcap, $2,697 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
-- 13:18Z RED (MIGRATED, $30,643 mcap, $61,736 5m vol): PASS at conviction 2, PASS: too new, falling knife, peak under $70k, no catalyst. Blockers: "too new", "dead story", "no higher low". Clean holders don't make it a buy. (V1, V6, V13)  
-  CA `AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 39, ran 6, dumped 33, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 6, dumped 32, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- near the high / chasing: blocked 38, ran 7, dumped 29, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 37, ran 7, dumped 27, flat 2, open 1 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
   - ran: GROKTIMUS up to 1.55x  
     CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- top 10 over 25%: blocked 26, ran 6, dumped 16, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 26, ran 6, dumped 16, flat 2, open 2 (saving losses: keep it)
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
   - ran: offer up to 1.85x  
@@ -156,7 +156,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: NPC up to 1.62x  
     CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
-- crowd leaving / fading volume: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 6, ran 1, dumped 1, flat 1, open 3 (too few played out to judge)
+  - ran: XSTR up to 2.39x  
+    CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
 
 ## Daily review (2026-11-30, claude-opus-5-5)
 Nothing has a positive edge after costs. All 189 settled coins average -8.8% net, and round-trip cost averages 9.8%, so before costs the market slice made about +1%. Fees take all of it. Even the best bucket, FINAL_STRETCH, is -3.2% net on n=26. With an exit of 1.5x or a -20% stop and ~10% cost, you break even only if about 43% of entries reach 1.5x before the stop. FINAL_STRETCH reached 38.5% (10/26), with a rough 95% range of 20–59%, so nobody can call it either way yet. The routine model logged zero would-buys out of 117 coins it researched, so there is nothing to compare against the coins it passed on. Its passes (-10.6% net, median peak 1.17x) did worse than the coins the checklist rejected (-5.8%, median peak 1.41x). That gap is inside the noise and mixes different setups, so it says nothing about the model's judgment yet.
@@ -197,13 +199,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 The meta is fresh-launch churn on PumpSwap: sub-hour coins with short, generic names (SUMI, RED, Neil, Lie, hi) are pulling the big 5m volume at $30-50k caps with 54-64% buy ratios. Rising: the RED cluster (two RED tokens, 0.1-0.2h old, $67-82k 5m volume) and SUMI ($84k 5m at a $32k cap), but RED shares its name across two CAs, so it's a vamp risk and the original has to be identified first. Fading: last hour's launches that already dumped (CHILLOKIT down 96% to a $1.8k cap with zero 5m volume, XSTR down 98%, pump.fun Neil down 55%, hi down 76%) and legacy names (BRUH, DIGS under $3k 5m). No Trump, dinner or holiday coin is in the movers, so the news isn't driving the trenches, and the crawler's CHILLOKIT ($81k cap) and ZAZU figures don't match scan, so I'm ignoring them. Setups to research, not buys yet: SUMI and the 50k RED CA, with holders, bundles and original-vs-vamp checks run before any size; conviction is not set until those come back. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SUMI: $810,610 1h vol, $1,934 mcap, -93% 1h  
+- SUMI: $563,032 1h vol, $1,824 mcap, -95% 1h  
   CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
 - INFINITE: $197,120 1h vol, $40,897 mcap, +42% 1h  
   CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
-- RED: $185,618 1h vol, $2,195 mcap, -93% 1h  
-  CA `Hg6SxZMsTfJSLZ9VUmXjE9H29fQ8e19UPScteBf5Qe8k`
-- RED: $161,570 1h vol, $9,021 mcap, -83% 1h  
-  CA `AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump`
+- INFINITE: $191,929 1h vol, $226,089 mcap, +337% 1h  
+  CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
 - Blade: $102,788 1h vol, $82,239 mcap, +176% 1h  
   CA `3mPV9JpPfK63wv8ZXsqHKwTqBirk5Wg7qdJoqmxxpump`
+- RED: $50,940 1h vol, $8,054 mcap, -37% 1h  
+  CA `AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump`
