@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T20:18:39Z (paper trading, never real money)
+Updated 2026-11-30T20:33:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 350 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 4726 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 349 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 4729 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-30T20:18:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:17Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 20:33Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:29Z DIGS (MIGRATED, $339,316 mcap, $2,472 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 - 19:50Z DOG (MIGRATED, $593,967 mcap, $103,954 5m vol): REJECT, Top 10 hold 28.7% ex-pool (>25%) (V13)  
   CA `5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump`
 - 19:44Z DIGS (MIGRATED, $313,926 mcap, $3,083 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -94,8 +96,6 @@ Updated 2026-11-30T20:18:39Z (paper trading, never real money)
   CA `3XnLx5WUgARZjjKeRp1Gg6PbSU3EZ5JauqVSBLBHpump`
 - 18:37Z BlastBall (FINAL_STRETCH, $19,073 mcap, $8,289 5m vol): PASS at conviction 3, PASS — up 50% in one 5m candle, a single 7.1% bundle cluster and four coins sharing the ticker. Chasing a spike, not buying a structure (V1, V3, V13).  
   CA `Ho7Utqva27zjoC29HFtxWBribANswhHny1zhza1tpump`
-- 18:32Z Alon (FINAL_STRETCH, $23,483 mcap, $35,164 5m vol): PASS at conviction 2, PASS: chasing spike, not the vamp leader, top 10 at 24%, 11 minutes old. Blockers: "chasing spike" and "split crowd." (V1, V6, V13)  
-  CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- top 10 over 25%: blocked 27, ran 4, dumped 18, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 27, ran 4, dumped 18, flat 4, open 1 (saving losses: keep it)
   - ran: Charm up to 1.74x  
     CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
   - ran: HALO up to 1.63x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 14, ran 1, dumped 9, flat 3, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- bundles over the line: blocked 9, ran 2, dumped 4, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 9, ran 2, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 The meta is animal mascots on fresh pump.fun launches. Catman (HQ94wK, $19.6k cap, $38k 5m, 58% buys, minutes old) and PUMPLIFE (GuWa9p, $16.8k cap, $47.5k 5m, 68% buys, brand new) are the only coins with real 5m flow and buyers leaning in. The Alon dogs (3FvPSy and AisoMA), Infinite Llama, Jet Dog and George are the same idea fading, with 1h drops of -56% to -98% and 5m volume near zero on most. Joke-name coins (Q, coin + coin, AI, VIRAL) are fading the same way, and the mature $300k-plus coins (DIGS, STEADY) are flat, so this is rotation, not a new run. The crawler's summary doesn't match the scan: it cites INF and a $26.7k Alon that aren't in these movers, and reads AisoMA at $45k when the scan shows $2.7k with $6 of 5m volume. I'm anchoring on the scan, not the write-up, and the Trump/WLFI headlines aren't in the flow at all. Setups to research, no conviction yet: Catman and PUMPLIFE only. Both are minutes-old bonding-curve coins, which is closer to the gambling V1 warned about, so at most a probe if holder, bundle and dev checks come back clean, with a stop under the launch low (V1, V6, V13). Don't buy the Alon by name; with two live CAs it's a right-token trap (V3).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DOG: $614,058 1h vol, $593,967 mcap, +556% 1h  
-  CA `5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump`
-- STEADY: $81,674 1h vol, $462,418 mcap, +13% 1h  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- PUMPLIFE: $60,735 1h vol, $3,174 mcap, -49% 1h  
-  CA `GuWa9pAih6YNSVwx4vypR1ufjcPL3toTsDQEFvt7pump`
-- coin: $51,909 1h vol, $1,595 mcap, -95% 1h  
+- coin: $51,912 1h vol, $1,591 mcap, -95% 1h  
   CA `PLUSveJdMuZ2CLuPHSpWQcJWT7H6886s598Uv3h8RYq`
-- guy: $39,163 1h vol, $1,974 mcap, -15% 1h  
+- Catman: $48,145 1h vol, $2,635 mcap, -93% 1h  
+  CA `HQ94wKt5ytgQpsoWaHPegGXUGx5z5qwwss6RxbZ2pump`
+- guy: $39,166 1h vol, $1,977 mcap, -15% 1h  
   CA `A1CiGCaxToGSLjtTnpAz4meb5d4tPRaC8ugV28TApump`
+- STEADY: $38,462 1h vol, $420,046 mcap, +9% 1h  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
+- DIGS: $38,175 1h vol, $339,316 mcap, +13% 1h  
+  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
