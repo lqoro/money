@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T04:56:13Z (paper trading, never real money)
+Updated 2026-11-30T05:11:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 397 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 4589 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 70 coins being followed, 4592 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-30T04:56:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:55Z: 10 coins, 10 with pairs, 0 passed the market filters, 0 researched
+- 05:10Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:09Z TikTok (MIGRATED, $33,728 mcap, $4,226 5m vol): PASS at conviction 2, PASS — 91% off a $373k peak with no printed higher low, 5m flow at $4.2k under the $10k bar, and no TikTok story on the radar. Falling knife, and a vamp field. (V1, V6)  
+  CA `2ivZ5tAGejZ8kABgEN22jNcFeXBZ64MSfFdYV8MFiTTK`
+- 05:09Z AIB (MIGRATED, $742,572 mcap, $128,552 5m vol): REJECT, Top 10 hold 44.9% ex-pool (>25%) (V13)  
+  CA `bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump`
+- 05:08Z DUCK (FINAL_STRETCH, $21,043 mcap, $8,440 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
+  CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
 - 04:50Z PNC (DIP, $132,440 mcap, $21,101 5m vol): PASS at conviction 4, PASS: Porncoin (PNC) is a clean-holder DIP on a fading crude-joke theme with no catalyst. Owner bottom-buy rule blocks it (V1, V13).  
   CA `AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump`
 - 04:49Z ANTS (DIP, $892,034 mcap, $2,606 5m vol): PASS at conviction 4, PASS: mid-range. The entry sits about 15% above the printed higher low, the Anthropic IPO news is a month old, and 5m flow is $2.6k. Wait for a retrace (V1, V6).  
@@ -90,12 +96,6 @@ Updated 2026-11-30T04:56:13Z (paper trading, never real money)
   CA `R9Gr9oUoJYPSoudnAgWDQX1HY3Cbv3LQujToNE6pump`
 - 04:27Z Horses (FINAL_STRETCH, $16,919 mcap, $8,247 5m vol): REJECT, Top 10 hold 30.2% ex-pool (>25%) (V13)  
   CA `74JnRnZcEXSsDCFxJYeMN5NXMH3F6u6LTQX9YC3tpump`
-- 04:18Z Bian (FINAL_STRETCH, $17,223 mcap, $3,471 5m vol): REJECT, Top 10 hold 31.5% ex-pool (>25%) (V13)  
-  CA `5ZWWCJz2QNMYPFWXra3tCpxy3r4aTkP8jw75Aq49pump`
-- 04:17Z HOLDMAS (FINAL_STRETCH, $15,461 mcap, $6,466 5m vol): PASS at conviction 3, PASS: chasing spike, 7 copies of the ticker, top 10 at 22.4%. Blocker: chasing spike. Let it retrace and print a higher low, or move on. (V1, V6, V13)  
-  CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
-- 04:16Z Peepleware (DIP, $87,870 mcap, $11,294 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
-  CA `9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 23, ran 6, dumped 14, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 25, ran 6, dumped 14, flat 2, open 3 (saving losses: keep it)
   - ran: Groo up to 1.59x  
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- falling knife / no higher low: blocked 17, ran 1, dumped 12, flat 3, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 18, ran 1, dumped 12, flat 3, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - falling knife (code): blocked 15, ran 5, dumped 9, flat 0, open 1 (mixed)
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 Meta, read from the movers: the trenches are running fresh pump.fun launches under an hour old, with animal names (Horses, Dogetimus, fish+duck) and one holiday name (HOLDMAS) getting buyers at 56-63%, while the crude-joke cluster is fading (PNC -51% 1h, "fuck" -32%, ALICE -37%, all near 50% buys). Rising: animal and holiday names. Fading: crude and shock names. The crawler's summary overstates both (its ALICE +153%, PNC 22% buys and BRUH $72k 5m don't match scan_movers), so I trust the scan. Nothing is a clean buy: no coin is over $10k 5m with buys above 55% and an intact 1h trend. The closest is The last coin (Coin, $55.5k cap, 0.9h old, $9.2k 5m, 56% buys, +91% 1h), which I'd watch for 5m above $10k with buyers holding. PNC and Peepleware clear the volume bar but have flat or falling buyers, so PASS on them. Horses and HOLDMAS are bonding-curve launches under 20 minutes old, which is New Pairs territory I don't snipe, so I'd only look if they migrate. Not quiet, but no setup yet. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Coin: $515,617 1h vol, $55,552 mcap, +91% 1h  
-  CA `HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump`
+- AIB: $428,914 1h vol, $709,630 mcap, +1869% 1h  
+  CA `bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump`
 - PNC: $219,077 1h vol, $107,173 mcap, -42% 1h  
   CA `AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump`
-- Dogetimus: $145,079 1h vol, $1,671 mcap, -100% 1h  
+- Dogetimus: $107,532 1h vol, $1,620 mcap, -100% 1h  
   CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
-- Calloor: $81,648 1h vol, $3,949 mcap, -91% 1h  
-  CA `8G4zKptxSX72dQV24FxpxWTRj4JgpWsZ3mD5xiZSpump`
-- ABR: $75,823 1h vol, $2,714,371,425 mcap, +6% 1h  
-  CA `R9Gr9oUoJYPSoudnAgWDQX1HY3Cbv3LQujToNE6pump`
+- Peepleware: $105,309 1h vol, $28,950 mcap, -72% 1h  
+  CA `9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump`
+- BIB: $82,670 1h vol, $9,088 mcap, -69% 1h  
+  CA `8XqqgdXjtAZiyCrgaBtxNTfnjQ5eGgUpwr7a1YfFpump`
