@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T16:01:13Z (paper trading, never real money)
+Updated 2026-11-30T16:16:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 366 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 4690 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 367 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 4692 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-30T16:01:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:00Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 16:15Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:07Z Biscuit (MIGRATED, $52,018 mcap, $44,594 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 77.8% of supply (>20%) (V17)  
+  CA `CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump`
+- 16:05Z SOLMAN (FINAL_STRETCH, $18,140 mcap, $2,202 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
+  CA `GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump`
+- 16:02Z CASHBULL (MIGRATED, $114,727 mcap, $22,698 5m vol): PASS at conviction 3, PASS: chasing spike, no printed higher low, and no bottom-buy catalyst. A 5m candle up 33% at 9.5x hourly pace is a spike, not a pullback. Blockers: "chasing spike", "no higher low", "no catalyst". (V1, V6)  
+  CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
 - 15:55Z ctrl+c (FINAL_STRETCH, $15,900 mcap, $7,191 5m vol): PASS at conviction 3, PASS. Not the leader of its ticker field, and it's 15 minutes old and 5x off its hourly low. Blocker: "split crowd" (V1, V3).  
   CA `FuxboMEWNuWZnZGUEGUa3UkvvK7fc9zrbFxb89X6pump`
 - 15:53Z XRP1000 (MIGRATED, $172,961 mcap, $2,121 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
@@ -90,12 +96,6 @@ Updated 2026-11-30T16:01:13Z (paper trading, never real money)
   CA `GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump`
 - 15:07Z SLOP (MIGRATED, $48,996 mcap, $22,125 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
   CA `Bmg5a2f4qWkkftSavq9w4fdn1aNkEnKERguLm7bKdyRj`
-- 15:00Z DIGS (MIGRATED, $262,944 mcap, $2,113 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
-- 14:59Z GROKTIMUS (MIGRATED, $38,628 mcap, $3,836 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
-  CA `4w6xduGkKNwWsxHPmGPe7ES94qRu5k52tgPZFQJZpump`
-- 14:59Z PEELY (MIGRATED, $55,453 mcap, $27,928 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 79.4% of supply (>20%) (V17)  
-  CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- near the high / chasing: blocked 34, ran 7, dumped 25, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 8, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- top 10 over 25%: blocked 26, ran 5, dumped 16, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 25, ran 5, dumped 15, flat 2, open 3 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: Charm up to 1.74x  
@@ -149,16 +149,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
+- bundles over the line: blocked 8, ran 3, dumped 2, flat 1, open 2 (cost more winners than it saved: loosen it)
+  - ran: XSTR up to 2.39x  
+    CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
+  - ran: PEELY up to 1.61x  
+    CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
+  - ran: Biscuit up to 1.55x  
+    CA `CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump`
 - thin 5m volume: blocked 8, ran 2, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: NPC up to 1.62x  
     CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
-- bundles over the line: blocked 7, ran 2, dumped 2, flat 1, open 2 (mixed)
-  - ran: XSTR up to 2.39x  
-    CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
-  - ran: PEELY up to 1.61x  
-    CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
 
 ## Daily review (2026-11-30, claude-opus-5-5)
 Nothing has a positive edge after costs. All 189 settled coins average -8.8% net, and round-trip cost averages 9.8%, so before costs the market slice made about +1%. Fees take all of it. Even the best bucket, FINAL_STRETCH, is -3.2% net on n=26. With an exit of 1.5x or a -20% stop and ~10% cost, you break even only if about 43% of entries reach 1.5x before the stop. FINAL_STRETCH reached 38.5% (10/26), with a rough 95% range of 20–59%, so nobody can call it either way yet. The routine model logged zero would-buys out of 117 coins it researched, so there is nothing to compare against the coins it passed on. Its passes (-10.6% net, median peak 1.17x) did worse than the coins the checklist rejected (-5.8%, median peak 1.41x). That gap is inside the noise and mixes different setups, so it says nothing about the model's judgment yet.
@@ -199,13 +201,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 Trencher: The meta is pop-culture gaming and internet jokes. The Trump dinner and WLFI news is not in these movers. Rising: FORTNITE INFINITE (scan: $289k cap, $33k 5m volume, 62% buys, +38% over 1h, 1.6h old) and ctrl+c/ctrl+v ($12k cap, $23k 5m volume, 65% buys, 6 minutes old), a keyboard-shortcut joke the crowd is still arriving on. Fading: the shock-joke names (IBRL, Hakucoin, Hesenu, BellsCoin, Sukicoin) with near-zero 5m volume, the AI-named ANTS (-96% in 1h, zero 5m volume) and Artifcial Instinct, and the Christmas names Santa and Decembear, which show no 5m flow. Setups to research, no conviction yet: INFINITE first, with an original-vs-vamp check against other Fortnite-named tokens, and an exit plan (initials at 2x, stop where the thesis breaks). ctrl+c/ctrl+v only after a second 5m window confirms the flow, since a six-minute launch with an hour's volume in five minutes is a spike, not a trend. The crawler's SUMI, RED, 1492 and Neil are not in scan_movers, so I'm not using their numbers. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- INFINITE: $1,068,209 1h vol, $288,825 mcap, +38% 1h  
-  CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
 - INFINITE: $359,046 1h vol, $20,310 mcap, -96% 1h  
   CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
-- PEELY: $148,841 1h vol, $1,474 mcap, -97% 1h  
+- PEELY: $126,566 1h vol, $1,469 mcap, -97% 1h  
   CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- SLOP: $116,929 1h vol, $8,297 mcap, -72% 1h  
-  CA `Bmg5a2f4qWkkftSavq9w4fdn1aNkEnKERguLm7bKdyRj`
-- ctrl+c: $48,291 1h vol, $15,236 mcap, +181% 1h  
-  CA `FuxboMEWNuWZnZGUEGUa3UkvvK7fc9zrbFxb89X6pump`
+- bort: $109,695 1h vol, $13,894 mcap, +482% 1h  
+  CA `3EcZ4qGp6wCKpZxnrCz2zHuafoPS1dGsTx9Q1ttMpump`
+- NAT: $104,539 1h vol, $4,392 mcap, +43% 1h  
+  CA `Ado7uiRsDtmqvBDSyU67Hzr3U4fqEkXhuaYuAziYpump`
+- Biscuit: $79,714 1h vol, $55,137 mcap, +88% 1h  
+  CA `CDR9H8Jg45qVtwWJdyvorGiwUydy3eNByiENVc2apump`
