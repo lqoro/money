@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T20:49:00Z (paper trading, never real money)
+Updated 2026-11-30T21:04:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 348 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 4729 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 51 coins being followed, 4734 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T20:49:00Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:48Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 21:03Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:58Z SOLMAN (FINAL_STRETCH, $25,638 mcap, $2,177 5m vol): PASS at conviction 3, PASS: SOLMAN has $2.2k of 5m flow, a 4.24% bundle cluster and no narrative behind it. Blocker: "flow below the $10k bar" (V1, V6, V13).  
+  CA `GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump`
+- 20:52Z STEADY (DIP, $517,945 mcap, $2,955 5m vol): PASS at conviction 3, PASS — DIP with no catalyst, sellers in control (5m buys 18%), and the story is a flat launchpad brand, not a meta. Blocker: no bottom-buy catalyst / dead story. (V1, V6)  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - 20:47Z CBUCKS (MIGRATED, $5,930,495 mcap, $3,276 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 20:47Z WINSTON (MIGRATED, $58,664 mcap, $30,930 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 83.1% of supply (>20%) (V17)  
@@ -92,14 +96,10 @@ Updated 2026-11-30T20:49:00Z (paper trading, never real money)
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 - 19:39Z Catman (FINAL_STRETCH, $17,227 mcap, $37,408 5m vol): PASS at conviction 2, PASS: chasing spike. 5m is +69% at 9x hourly pace, Catman is not the cat-field leader (CATMAN is), and there's no catalyst for a bottom buy (V1, V6).  
   CA `HQ94wKt5ytgQpsoWaHPegGXUGx5z5qwwss6RxbZ2pump`
-- 19:24Z STEADY (DIP, $337,913 mcap, $7,640 5m vol): PASS at conviction 2, PASS: dead story, no catalyst, no higher low. A platform's own token with a 3-day-old site and 8 copies of its name. Farm-shaped until proven otherwise (V1, V3, V13).  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 19:23Z PUMPLIFE (FINAL_STRETCH, $16,800 mcap, $47,541 5m vol): PASS at conviction 2, PASS. Two-minute-old pump.fun coin up 170% in 5m at 12x its hourly pace, with no printed higher low and no catalyst. Chasing spike, and a bottom-buy with no story (V1, V6).  
-  CA `GuWa9pAih6YNSVwx4vypR1ufjcPL3toTsDQEFvt7pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 37, ran 8, dumped 26, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 36, ran 9, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- falling knife / no higher low: blocked 14, ran 1, dumped 9, flat 3, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 13, ran 1, dumped 9, flat 3, open 0 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - bundles over the line: blocked 10, ran 2, dumped 4, flat 2, open 2 (saving losses: keep it)
@@ -154,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
-- thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: NPC up to 1.62x  
     CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
 
@@ -194,16 +194,16 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is animal mascots on fresh pump.fun launches. Catman (HQ94wK, $19.6k cap, $38k 5m, 58% buys, minutes old) and PUMPLIFE (GuWa9p, $16.8k cap, $47.5k 5m, 68% buys, brand new) are the only coins with real 5m flow and buyers leaning in. The Alon dogs (3FvPSy and AisoMA), Infinite Llama, Jet Dog and George are the same idea fading, with 1h drops of -56% to -98% and 5m volume near zero on most. Joke-name coins (Q, coin + coin, AI, VIRAL) are fading the same way, and the mature $300k-plus coins (DIGS, STEADY) are flat, so this is rotation, not a new run. The crawler's summary doesn't match the scan: it cites INF and a $26.7k Alon that aren't in these movers, and reads AisoMA at $45k when the scan shows $2.7k with $6 of 5m volume. I'm anchoring on the scan, not the write-up, and the Trump/WLFI headlines aren't in the flow at all. Setups to research, no conviction yet: Catman and PUMPLIFE only. Both are minutes-old bonding-curve coins, which is closer to the gambling V1 warned about, so at most a probe if holder, bundle and dev checks come back clean, with a stop under the launch low (V1, V6, V13). Don't buy the Alon by name; with two live CAs it's a right-token trap (V3).
+Meta in the scan is animal mascots on fresh pumpswap launches. PUMPCAT ($84k cap, $68k 5m, 84% buys, 0.3h old) and DERP Cat ($197k cap, $17k 5m, 74% buys, 0.4h old) are the live ones. The dog names are fading: DOG is down 99.7% on the hour with zero 5m volume, and Aki and guy are near zero too. Second, two "Winston" tokens (about $58k and $23k, both minutes old) are trading, so that's a right-token trap until I find the original (V3). Mature STEADY and DIGS are flat, and the Trump headlines have no coins in this flow, so I'm not calling them a meta. Setups to research, no conviction yet: PUMPCAT and DERP Cat under the MIGRATED rules (age under 12h, mcap over $30k, 5m volume over $10k) (V1, V6). Holder, dev and bundle checks still have to run, and an 84% buy ratio this early could be bundled buying (V13). If they clear, any probe gets a stop under the launch low.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - PUMPCAT: $453,913 1h vol, $83,651 mcap, -8% 1h  
   CA `HFzG1RQysCUJWun91JHvAub4HeWPQJiwv2UAjdQ6pump`
-- DOG: $132,753 1h vol, $1,420 mcap, -100% 1h  
-  CA `5t9bbEq4S1kwwC4XLcaJLKPYsCgr9K97ZTYPf3Hnpump`
-- DERP: $75,436 1h vol, $196,784 mcap, +466% 1h  
-  CA `FTbU9ouTeyXK7jS3GDWksjNjoRgX1Rv967VcQdsjpump`
-- WINSTON: $67,637 1h vol, $57,893 mcap, +99% 1h  
-  CA `8xhLyxsXr1qQSomDUGYcPvZWRgrQKRbvZtr9GJ5Kpump`
-- Winston: $55,228 1h vol, $22,978 mcap, -20% 1h  
+- Winston: $138,622 1h vol, $16,124 mcap, -44% 1h  
   CA `ARgaupqFXhoMggUX5M1NknScnJqNZrsmvVFXwnNupump`
+- Echo: $106,762 1h vol, $31,833 mcap, +636% 1h  
+  CA `HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump`
+- Call: $95,283 1h vol, $31,473 mcap, +879% 1h  
+  CA `CkGNQLiFkSX1zfhEawASbByKQ6UaRh1dFq8B4yD7pump`
+- BRUH: $77,531 1h vol, $15,076,119 mcap, +2% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
