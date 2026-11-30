@@ -1,6 +1,6 @@
 # Trencher live report
 
-Updated 2026-11-30T13:30:08Z (paper trading, never real money)
+Updated 2026-11-30T13:45:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
@@ -73,7 +73,7 @@ Updated 2026-11-30T13:30:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:29Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 13:44Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 13:24Z SUMI (MIGRATED, $32,399 mcap, $83,856 5m vol): REJECT, LP only 71% burned/locked (V2, V3, V6)  
@@ -137,21 +137,23 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 15, ran 1, dumped 11, flat 3, open 0 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- other: blocked 12, ran 5, dumped 6, flat 0, open 1 (mixed)
-  - ran: Bagwork up to 1.81x  
-    CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
+- other: blocked 11, ran 4, dumped 6, flat 0, open 1 (mixed)
   - ran: alidade up to 1.69x  
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
+  - ran: BTC up to 2.14x  
+    CA `BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump`
 - thin 5m volume: blocked 9, ran 1, dumped 4, flat 2, open 2 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- RugCheck danger: blocked 9, ran 2, dumped 6, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: Bedlington up to 1.61x  
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
+  - ran: SUMI up to 2.46x  
+    CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
 - crowd leaving / fading volume: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-11-30, claude-opus-5-5)
@@ -190,16 +192,16 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are trading a joke-name and cartoon-character cluster, not the Trump-dinner news. CHILLOKIT (Chillo Kitto), ZAZU, Neil, hi and Lie Social are all under 1h old, with $6k to $103k 5m volume and 52-59% buys. Animal and character names (CHILLOKIT, ZAZU) are the strongest sub-theme, while anime and Pepe names (ABTC, PEPE, PEPO) have thin 5m volume ($49 to $522) and don't count yet. Fading: legacy names (BRUH, ANTS, MoonBoy, XRP1000, DIGS) all sit under $5k 5m, and none of the Trump or holiday headlines have a coin in the movers. Setups to research: CHILLOKIT on the MIGRATED screen (0.6h, $81k cap, $103k 5m), but at +177% in 1h it's only a pullback entry if volume holds; ZAZU and Neil are FINAL_STRETCH-style early research, since they're minutes old and under bond. The crawler's ABTC and What If figures don't match scan_movers (scan shows ABTC at $2.4k cap and $49 5m, What If at $26k cap and $1.3k 5m), so I'm using the scan numbers. Paper only, not financial advice.
+The meta is fresh-launch churn on PumpSwap: sub-hour coins with short, generic names (SUMI, RED, Neil, Lie, hi) are pulling the big 5m volume at $30-50k caps with 54-64% buy ratios. Rising: the RED cluster (two RED tokens, 0.1-0.2h old, $67-82k 5m volume) and SUMI ($84k 5m at a $32k cap), but RED shares its name across two CAs, so it's a vamp risk and the original has to be identified first. Fading: last hour's launches that already dumped (CHILLOKIT down 96% to a $1.8k cap with zero 5m volume, XSTR down 98%, pump.fun Neil down 55%, hi down 76%) and legacy names (BRUH, DIGS under $3k 5m). No Trump, dinner or holiday coin is in the movers, so the news isn't driving the trenches, and the crawler's CHILLOKIT ($81k cap) and ZAZU figures don't match scan, so I'm ignoring them. Setups to research, not buys yet: SUMI and the 50k RED CA, with holders, bundles and original-vs-vamp checks run before any size; conviction is not set until those come back. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CHILLOKIT: $459,109 1h vol, $1,780 mcap, -97% 1h  
-  CA `7CnsR2KMVG9LyJg8GVEAX9HKKgYDUDdDmDM2sAuopump`
 - SUMI: $312,633 1h vol, $32,399 mcap, +9% 1h  
   CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
+- CHILLOKIT: $201,443 1h vol, $1,782 mcap, -96% 1h  
+  CA `7CnsR2KMVG9LyJg8GVEAX9HKKgYDUDdDmDM2sAuopump`
 - RED: $167,384 1h vol, $34,714 mcap, +18% 1h  
   CA `AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump`
-- XSTR: $96,510 1h vol, $1,544 mcap, -98% 1h  
-  CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
+- Neil: $141,712 1h vol, $16,629 mcap, -69% 1h  
+  CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - RED: $82,192 1h vol, $50,259 mcap, +69% 1h  
   CA `Hg6SxZMsTfJSLZ9VUmXjE9H29fQ8e19UPScteBf5Qe8k`
