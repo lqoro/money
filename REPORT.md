@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T05:26:19Z (paper trading, never real money)
+Updated 2026-11-30T05:41:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 398 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 4596 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 400 routine calls and 0 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 4598 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T05:26:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:26Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 05:40Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:35Z ANTS (DIP, $1,116,656 mcap, $11,385 5m vol): PASS at conviction 3, PASS: ANTS is clean on holders (top 10 1.9%, dev 0%, bundles 0%), but 5m flow is 9% buys (111 buys vs 1,160 sells). Sellers are leaving, not arriving. Blocker: "sellers in control." (V1, V6, V13)  
+  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
+- 05:30Z q-chain (FINAL_STRETCH, $20,769 mcap, $5,649 5m vol): PASS at conviction 2, PASS — no live narrative (chain/quantum theme at 0.05x its hourly pace across 13 copies), 5m flow $5.6k under the $10k bar after a +27% spike, and the "L2" is a 7-hour-old site with no GitHub. Blocker: "dead story" + "chasing spike" + "LARP". (V1, V6, V13)  
+  CA `5VwKnRsXesjS5qiDdmgZTJB6gsdxBTH5oPQ8eXdPpump`
 - 05:23Z ALICE (FINAL_STRETCH, $21,619 mcap, $3,367 5m vol): PASS at conviction 2, PASS: ALICE is the leader of an 11-copy crude-joke field whose meta is fading, with $3.4k on the 5m and a saw-tooth chart. Blocker: fading narrative and thin flow (V1, V6, V13).  
   CA `93kWMeM85ZhUF7tnwMcdhUbmCiuxwgbeZ5n3ZTwypump`
 - 05:14Z Coin (DIP, $61,070 mcap, $3,588 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
@@ -92,10 +96,6 @@ Updated 2026-11-30T05:26:19Z (paper trading, never real money)
   CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
 - 04:37Z ALICE (FINAL_STRETCH, $16,145 mcap, $2,601 5m vol): PASS at conviction 3, PASS: crude-name copy in a fading cluster, 5m flow $2.6k under the $10k bar, no X to check, and a 35% pullback with no catalyst. Blocker: "bottom buy, story not rising." (V1, V6, V13)  
   CA `93kWMeM85ZhUF7tnwMcdhUbmCiuxwgbeZ5n3ZTwypump`
-- 04:35Z q-chain (FINAL_STRETCH, $17,945 mcap, $51,297 5m vol): PASS at conviction 2, PASS: a 3-minute-old pump.fun "quantum L2" with a 5-hour-old domain, an all-"Planned" roadmap and no GitHub. That's a LARP story, and the CA isn't on its own site. (V1, V3, V6)  
-  CA `5VwKnRsXesjS5qiDdmgZTJB6gsdxBTH5oPQ8eXdPpump`
-- 04:29Z Coin (DIP, $55,552 mcap, $9,160 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
-  CA `HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- flow below pace: blocked 30, ran 4, dumped 22, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 31, ran 5, dumped 22, flat 2, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
@@ -154,9 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- LARP / no product: blocked 7, ran 1, dumped 3, flat 1, open 2 (saving losses: keep it)
-  - ran: SMOOTH up to 1.74x  
-    CA `2n5tTb5UXKABFXYRxDEjtDpWFh5ZFk7oRcNLDML5pump`
+- crowd leaving / fading volume: blocked 7, ran 0, dumped 5, flat 0, open 2 (saving losses: keep it)
 
 ## Daily review (2026-11-29, claude-opus-5-5)
 Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8% net on the simple plan, and costs averaged 9.6%. Before costs that is about +0.8%, which is a coin flip that the $10 fees then eat. The best bucket is FINAL_STRETCH: n=34, 38.2% ran, -3.3% net (about +6.7% before costs). That is one day and 34 coins. The standard error is around ±5 points, so it can't be told apart from zero or from the other setups. The second question has no answer, because the routine model made 0 would-buys in 24h. It said PASS on all 142 coins that reached it, so there are no picks to compare against the coins it passed on. Those 142 passes did slightly worse (-9.9% net) than the 71 coins the code checklist rejected (-5.9%), but the gap is inside the noise.
@@ -194,16 +192,16 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, read from the movers: the trenches are running fresh pump.fun launches under an hour old, with animal names (Horses, Dogetimus, fish+duck) and one holiday name (HOLDMAS) getting buyers at 56-63%, while the crude-joke cluster is fading (PNC -51% 1h, "fuck" -32%, ALICE -37%, all near 50% buys). Rising: animal and holiday names. Fading: crude and shock names. The crawler's summary overstates both (its ALICE +153%, PNC 22% buys and BRUH $72k 5m don't match scan_movers), so I trust the scan. Nothing is a clean buy: no coin is over $10k 5m with buys above 55% and an intact 1h trend. The closest is The last coin (Coin, $55.5k cap, 0.9h old, $9.2k 5m, 56% buys, +91% 1h), which I'd watch for 5m above $10k with buyers holding. PNC and Peepleware clear the volume bar but have flat or falling buyers, so PASS on them. Horses and HOLDMAS are bonding-curve launches under 20 minutes old, which is New Pairs territory I don't snipe, so I'd only look if they migrate. Not quiet, but no setup yet. Paper only, not financial advice.
+Meta, from scan_movers: fresh pump.fun and pumpswap launches under 3 hours old with one-word joke names. Rising: animals and "ordinary" joke names, Rubber Duck (DUCK, $20k cap, +207% 1h, 57% buys), Normal People Coin (NPC, $10.5k cap, +263% 1h, $11.6k 5m) and Hakucoin (Haku, $11.7k cap, +251% 1h, $11.4k 5m, 61% buys). Fading: holiday and launchpad names, HOLDMAS (-93%, 33% buys), Peepleware (-73%) and Bear In Bear (-87%). The Trump dinner and TRUMP headlines are not in the trenches: no Trump-named coin is on the movers, so the news is noise here. The crawler's summary is wrong on several points: Horses, Dogetimus, PNC, ALICE and BRUH $72k are not in scan_movers, and "The last coin" is $61k cap with $3.6k 5m, not $9.2k. Setups to look at: "Ani is Back" (AIB, pumpswap, $710k cap, $142k 5m, 62% buys, +1869% 1h, 0.2h old) is the only coin clearing the volume and buyer bars, but it is parabolic and minutes old, so research holders and bundles before any probe. Haku clears the volume and buyer bars at a $12k cap, but it is a 42-minute-old bonding-curve launch; watch it. DUCK is the closest animal play and needs 5m volume above $10k with buyers holding. Not quiet, but no clean buy yet. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- AIB: $428,914 1h vol, $709,630 mcap, +1869% 1h  
-  CA `bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump`
 - Coin: $202,935 1h vol, $61,070 mcap, -20% 1h  
   CA `HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump`
-- q-chain: $108,708 1h vol, $6,907 mcap, -27% 1h  
+- q-chain: $122,553 1h vol, $20,769 mcap, +121% 1h  
   CA `5VwKnRsXesjS5qiDdmgZTJB6gsdxBTH5oPQ8eXdPpump`
-- Dogetimus: $93,627 1h vol, $1,620 mcap, -100% 1h  
-  CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
-- BIB: $87,248 1h vol, $4,077 mcap, -86% 1h  
+- Haku: $97,831 1h vol, $7,793 mcap, +133% 1h  
+  CA `9khA5Jx87UYN4FBUTqEpwizUv83VQaXYa7JzFaFkpump`
+- BIB: $88,399 1h vol, $3,613 mcap, -88% 1h  
   CA `8XqqgdXjtAZiyCrgaBtxNTfnjQ5eGgUpwr7a1YfFpump`
+- ANTS: $74,376 1h vol, $1,142,794 mcap, +38% 1h  
+  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
