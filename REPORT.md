@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T09:43:39Z (paper trading, never real money)
+Updated 2026-11-30T09:58:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 388 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 4643 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 386 routine calls and 0 plan-limit hits in 48h
+- Watch log: 45 coins being followed, 4645 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-11-30T09:43:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:42Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 09:58Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 09:36Z RIKU (MIGRATED, $58,542 mcap, $21,425 5m vol): PASS at conviction 2, PASS: chasing spike. RIKU is up 67% on 5m with 4.7x hourly pace, 11 minutes old, no higher low, and 28 copies of the same ticker. Blocker "chasing spike" (V1, V6).  
@@ -113,13 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- flow below pace: blocked 31, ran 5, dumped 23, flat 1, open 2 (saving losses: keep it)
-  - ran: SPSC up to 1.58x  
-    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
+- flow below pace: blocked 30, ran 4, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
+  - ran: GROKTIMUS up to 1.55x  
+    CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 - top 10 over 25%: blocked 23, ran 6, dumped 14, flat 3, open 0 (saving losses: keep it)
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
@@ -127,9 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: Charm up to 1.74x  
     CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
-- falling knife / no higher low: blocked 15, ran 1, dumped 11, flat 3, open 0 (saving losses: keep it)
-  - ran: SPSC up to 1.58x  
-    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - falling knife (code): blocked 15, ran 5, dumped 9, flat 0, open 1 (mixed)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
@@ -137,6 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
+- falling knife / no higher low: blocked 14, ran 0, dumped 11, flat 3, open 0 (saving losses: keep it)
 - other: blocked 12, ran 5, dumped 7, flat 0, open 0 (mixed)
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
@@ -144,16 +142,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
-- RugCheck danger: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
-  - ran: Snowball up to 1.56x  
-    CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
+- thin 5m volume: blocked 9, ran 1, dumped 4, flat 3, open 1 (saving losses: keep it)
+  - ran: offer up to 1.85x  
+    CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
+- RugCheck danger: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: Bedlington up to 1.61x  
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
-- thin 5m volume: blocked 9, ran 1, dumped 4, flat 3, open 1 (saving losses: keep it)
-  - ran: offer up to 1.85x  
-    CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
 - RugCheck didn't load: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
@@ -197,13 +193,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 The meta is jokey internet and launchpad memes on fresh pump.fun launches, but the trenches are thin, not dead: only RIKU ($58.5k cap, $21.4k 5m, 51% buys, 0.2h old) clears the $10k 5m bar. Rising with buyers: RIKU, hodlr ($6.6k cap, 75% buys, +83% 1h, but only $343 5m), DIT (Dead Internet Theory, $34k cap, $2.1k 5m, 58% buys, +18% 1h) and afk ($8.2k cap, 78% buys, $415 5m). Fading: PUMPLIFE (-92% 1h, 33% buys, $26 5m), Retard and ECLYON with zero 5m buys, and Santa, a holiday coin at $1.3k 5m that is flat on the hour. Old names (ANTS, BRUH, MoonBoy, STEADY, XRP1000) are volume echoes, not trenches. Research only, not buys yet: RIKU first, with a -30% stop, initials at 2x and conviction 5 until holder, dev and bundle checks run; DIT second, below the $10k bar, so no probe. The crawler's PUMPLIFE ($5k 5m) and NPC/CHRISTMAS figures do not appear in scan_movers, so I am not using them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ANTS: $70,526 1h vol, $211,764 mcap, -1% 1h  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
 - RIKU: $54,488 1h vol, $58,542 mcap, +93% 1h  
   CA `CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump`
-- BRUH: $47,035 1h vol, $18,567,282 mcap, -7% 1h  
+- BRUH: $47,014 1h vol, $18,639,543 mcap, -9% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- hodlr: $29,041 1h vol, $4,350 mcap, +20% 1h  
+- hodlr: $29,419 1h vol, $3,900 mcap, +7% 1h  
   CA `H7ZkwjP4aXT1pztYkGKAuk24JxJtWjqWvk4kBGydpump`
-- PUMPLIFE: $25,797 1h vol, $3,778 mcap, -92% 1h  
-  CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
+- DIT: $21,072 1h vol, $34,218 mcap, +18% 1h  
+  CA `GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ`
+- XRP1000: $8,365 1h vol, $188,497 mcap, +13% 1h  
+  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
