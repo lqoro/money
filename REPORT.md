@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T14:45:36Z (paper trading, never real money)
+Updated 2026-11-30T15:00:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 375 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 4687 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 373 routine calls and 0 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 4687 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-11-30T14:45:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:44Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 15:00Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 15:00Z DIGS (MIGRATED, $262,944 mcap, $2,113 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
+- 14:59Z GROKTIMUS (MIGRATED, $38,628 mcap, $3,836 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
+  CA `4w6xduGkKNwWsxHPmGPe7ES94qRu5k52tgPZFQJZpump`
+- 14:59Z PEELY (MIGRATED, $55,453 mcap, $27,928 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 79.4% of supply (>20%) (V17)  
+  CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
+- 14:54Z MoonBoy (DIP, $616,372 mcap, $2,222 5m vol): PASS at conviction 3, PASS: falling knife with no higher low, and the story is fading. Blocker: "no higher low" (V1, V6).  
+  CA `GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump`
+- 14:54Z INFINITE (MIGRATED, $290,230 mcap, $86,743 5m vol): PASS at conviction 3, PASS: chasing a spike that has no higher low, 5m flow under pace, too new, top 10 at 15.9%. Blockers: chasing spike, too new, flow below pace, no higher low (V1, V6).  
+  CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
 - 14:26Z INFINITE (MIGRATED, $226,089 mcap, $21,992 5m vol): PASS at conviction 2, PASS: chasing spike, not the leader in a 25-copy vamp field, no higher low yet. Blockers: "chasing spike" + "split crowd" + "no higher low" (V1, V6, V13).  
   CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
 - 14:25Z Santa (MIGRATED, $150,335 mcap, $2,882 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 70.8% of supply (>20%) (V17)  
@@ -86,34 +96,24 @@ Updated 2026-11-30T14:45:36Z (paper trading, never real money)
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 - 14:09Z Blade (MIGRATED, $82,239 mcap, $9,721 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 80.0% of supply (>20%) (V17)  
   CA `3mPV9JpPfK63wv8ZXsqHKwTqBirk5Wg7qdJoqmxxpump`
-- 14:09Z INFINITE (MIGRATED, $40,897 mcap, $197,120 5m vol): PASS at conviction 1, PASS: FORTNITE INFINITE is a 4-minute-old spike at its own high, +42% on 5m at 12x hourly pace, with no printed higher low and a 51% buy share. Blocker: "chasing spike" plus "too new" (V1, V6).  
-  CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
-- 14:07Z ANTS (MIGRATED, $124,776 mcap, $2,026 5m vol): PASS at conviction 2, PASS: ANTS is 90% off its 24h peak with 5m flow at 0.49x its hourly pace and sellers 5:1 in the hour. That's a falling knife with no catalyst, not a DIP. (blocker: flow below pace / dead story)  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- 13:57Z Decembear (FINAL_STRETCH, $16,761 mcap, $20,292 5m vol): PASS at conviction 2, PASS. Decembear is 11 minutes old, up 86% on 5m at 4.6x its hourly pace, with 15 same-name copies and no socials. That's a spike into a crowd split across copies. Blockers: "too new" and "chasing spike" (V1, V6, V13).  
-  CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
-- 13:47Z MoonBoy (DIP, $689,232 mcap, $2,162 5m vol): PASS at conviction 2, PASS: MoonBoy is a DIP with no catalyst, a "Coming soon" site six days old, a 19-copy ticker, and sellers ahead on 5m (6 buys to 10 sells). Bottom-buy rule fails (V6, V13).  
-  CA `GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump`
-- 13:24Z SUMI (MIGRATED, $32,399 mcap, $83,856 5m vol): REJECT, LP only 71% burned/locked (V2, V3, V6)  
-  CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 6, dumped 32, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 6, dumped 30, flat 0, open 1 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- near the high / chasing: blocked 37, ran 8, dumped 27, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 8, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- flow below pace: blocked 27, ran 4, dumped 22, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 26, ran 4, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- falling knife / no higher low: blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 14, ran 1, dumped 10, flat 2, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - other: blocked 11, ran 4, dumped 6, flat 0, open 1 (mixed)
@@ -156,7 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: NPC up to 1.62x  
     CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
-- bundles over the line: blocked 6, ran 1, dumped 2, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 1, dumped 2, flat 1, open 3 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
 
@@ -199,13 +199,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 Trencher, meta read from scan_movers. The trenches are running on fresh launches with short generic names (SUMI, RED, Neil, Haku, 1492, Decembear), mostly under $15k caps and 1.5 hours old or less. Those launches get the flow for an hour and then dump: SUMI is down 97% with zero 5m volume, RED is down 76%, and Decembear is down 92%. The one name with real pop-culture weight is INFINITE (FORTNITE INFINITE), 12 minutes old at a $226k cap with $22k of 5m volume and 81% buys. The seasonal sub-theme is thin: Decembear is the only December name in the movers, and it's fading. Legacy names (DIGS, MoonBoy, CS16, PEPE) are fading. The crawler's SUMI and RED volume figures don't match scan, so I'm using scan numbers only. The news (Trump dinner, WLFI, prediction markets) isn't driving the movers at all. Setups to research now, with no conviction until checks return: INFINITE first, with an original-vs-vamp check against other Fortnite-named tokens; 1492 only after a bundle check, since $11k of 5m volume on a $7k cap is suspicious. SUMI and RED are dead or vamp-risk, not setups. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- INFINITE: $191,929 1h vol, $226,089 mcap, +337% 1h  
-  CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
-- SUMI: $61,903 1h vol, $1,822 mcap, -97% 1h  
-  CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
-- BELLS: $61,378 1h vol, $22,566 mcap, +337% 1h  
-  CA `HSmVCgRGrK4A1ADrzzFUkczJBP2JrWrUXsB1YzzSpump`
-- 1492: $58,432 1h vol, $7,256 mcap, -7% 1h  
+- INFINITE: $1,652,717 1h vol, $284,086 mcap, +888% 1h  
+  CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
+- Blade: $186,380 1h vol, $1,434 mcap, -96% 1h  
+  CA `3mPV9JpPfK63wv8ZXsqHKwTqBirk5Wg7qdJoqmxxpump`
+- IBRL: $91,607 1h vol, $13,157 mcap, +240% 1h  
+  CA `7iPsikmHp37C7CZbTte1RhBJx63t3QmMpirrrfyFfasg`
+- PEELY: $73,739 1h vol, $62,463 mcap, +113% 1h  
+  CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
+- 1492: $63,966 1h vol, $2,108 mcap, -73% 1h  
   CA `GKdvtNjaCHgyPh7vqaGXrAqnx5xb9vUpj97U8xBrpump`
-- Decembear: $53,491 1h vol, $2,412 mcap, -92% 1h  
-  CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
