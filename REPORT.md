@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T06:42:15Z (paper trading, never real money)
+Updated 2026-11-30T06:57:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 400 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 4606 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 399 routine calls and 0 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 4608 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-11-30T06:42:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:41Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:56Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:40Z DUCK (MIGRATED, $145,194 mcap, $5,366 5m vol): PASS at conviction 3, PASS: DUCK flow is 0.18x its hourly pace, no printed higher low, and the duck theme is 0.41x pace with no catalyst. Blockers: "flow below pace", "no higher low", bottom-buy gate. (V1, V6)  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- flow below pace: blocked 33, ran 5, dumped 24, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 33, ran 5, dumped 25, flat 2, open 1 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
@@ -197,11 +197,11 @@ Meta: fresh pump.fun one-word and joke-name launches are the only thing pulling 
 ## Moving most in its scans, last 30 min (1h volume)
 - DUCK: $359,654 1h vol, $145,194 mcap, +19% 1h  
   CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
-- NPC: $310,567 1h vol, $21,219 mcap, -32% 1h  
+- NPC: $275,888 1h vol, $24,287 mcap, -57% 1h  
   CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
-- ANTS: $89,008 1h vol, $1,052,905 mcap, +9% 1h  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- CEJAS: $67,616 1h vol, $3,740 mcap, +47% 1h  
-  CA `Acr3vAWdqoQTCJv5QrtfsopQTcD56rAhGaLcBEKrpump`
-- Retard: $50,845 1h vol, $24,578 mcap, +590% 1h  
-  CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
+- Miner: $128,043 1h vol, $8,665 mcap, -71% 1h  
+  CA `4MVguQ3RCrn3DVwkk1JMyXLd7jXNtCMKMV8LEmQjpump`
+- cyber: $42,572 1h vol, $16,313 mcap, +220% 1h  
+  CA `QPohpL69CLgy93jZk6y18cdqrz24itrun8UhuyRpump`
+- viralmas: $40,194 1h vol, $8,656 mcap, +323% 1h  
+  CA `6o54xJNZWUxJTer5fTQHTqNViB8oGTySFkorxP9tpump`
