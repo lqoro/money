@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T18:47:58Z (paper trading, never real money)
+Updated 2026-11-30T19:02:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 363 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 4711 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 360 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 4715 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-30T18:47:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:46Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 19:01Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:58Z DIGS (MIGRATED, $304,133 mcap, $2,003 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 - 18:43Z INF (MIGRATED, $150,661 mcap, $22,031 5m vol): PASS at conviction 1, PASS, falling knife. Down 83% from an $870k peak, 5m flow at 0.27x pace, and 22 same-ticker copies with no meta behind it. (V1, V6)  
   CA `3XnLx5WUgARZjjKeRp1Gg6PbSU3EZ5JauqVSBLBHpump`
 - 18:37Z BlastBall (FINAL_STRETCH, $19,073 mcap, $8,289 5m vol): PASS at conviction 3, PASS — up 50% in one 5m candle, a single 7.1% bundle cluster and four coins sharing the ticker. Chasing a spike, not buying a structure (V1, V3, V13).  
@@ -94,33 +96,31 @@ Updated 2026-11-30T18:47:58Z (paper trading, never real money)
   CA `HWSq1pVasQdJtLTWaDSo1mytdWVBAbtRnXq9yRCkpump`
 - 18:05Z Chadmas (MIGRATED, $149,808 mcap, $37,628 5m vol): PASS at conviction 3, PASS: chasing spike. Up 77% on 5m at 11x the hourly pace, with sells (320) outnumbering buys (240) into the move, and no printed higher low above the $7.3e-5 hourly low. Top 10 at 21% and ten same-ticker copies. Wait for the retrace (V1, V6).  
   CA `ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump`
-- 17:57Z INF (MIGRATED, $297,767 mcap, $95,009 5m vol): REJECT, Top 10 hold 34.3% ex-pool (>25%) (V13)  
-  CA `3XnLx5WUgARZjjKeRp1Gg6PbSU3EZ5JauqVSBLBHpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 7, dumped 31, flat 0, open 0 (saving losses: keep it)
-  - ran: twizzy up to 1.53x  
-    CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
-  - ran: KarenBench up to 1.99x  
-    CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-  - ran: Instagram  up to 1.55x  
-    CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- near the high / chasing: blocked 37, ran 8, dumped 25, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 37, ran 8, dumped 26, flat 2, open 1 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- top 10 over 25%: blocked 26, ran 5, dumped 16, flat 2, open 3 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 7, dumped 30, flat 0, open 0 (saving losses: keep it)
+  - ran: twizzy up to 1.53x  
+    CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
+  - ran: KarenBench up to 1.99x  
+    CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
+  - ran: Instagram  up to 1.55x  
+    CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
+- top 10 over 25%: blocked 26, ran 5, dumped 16, flat 3, open 2 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: Charm up to 1.74x  
     CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
   - ran: HALO up to 1.63x  
     CA `DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK`
-- flow below pace: blocked 25, ran 3, dumped 20, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 25, ran 3, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: GROKTIMUS up to 1.55x  
     CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
   - ran: MoonJak up to 1.53x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 14, ran 1, dumped 10, flat 2, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- other: blocked 11, ran 5, dumped 6, flat 0, open 0 (mixed)
+- other: blocked 10, ran 5, dumped 5, flat 0, open 0 (mixed)
   - ran: alidade up to 1.69x  
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
@@ -196,24 +196,16 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher, meta read off scan_movers (paper only, not financial advice).
-
-Not quiet. Three themes are carrying volume and buyers right now, all fresh pump.fun launches under about 1.5 hours old:
-
-1. Holiday/seasonal names are the strongest flow. Santadia (Santa Claudia, $285k cap, $7k 5m, 74% buys, +700% 1h) and Yumi ($166k cap, $10.6k 5m, 88% buys, +383% 1h) lead. Advent Calendar-style names are dead, so the theme is alive in the names with flow, not in every holiday ticker. Fading: GIVE (GivingTuesday, $16k cap, $2k 5m, 65% buys) is still bid but thin.
-2. Fresh joke and meme names with buy-heavy 5m flow. OHSHIT ($30k cap, $23.4k 5m, 58% buys, 24 minutes old) is the biggest 5m volume on the list, and Nothing and bort show mixed flow. Peely and QSHIELD have zero or near-zero 5m volume and are fading.
-3. Old-meme and animal-style coins with 5m volume are mostly rotation, not new momentum. WINTER, chris, wifout and DIGS are all down or flat on 1h, with 5m flow that is either thin or split.
-
-Setups to research, no conviction yet: OHSHIT, the cleanest volume-and-buyers read on the list, as a probe only with a stop below the 5m low. Yumi, the best buy ratio at 88% but the 5m is only $10.6k, so it needs holder and bundle checks before anything. Santadia only with a tight stop, since it is up 700% in an hour. Not the crawler's Trump/WLFI stories: none of them show up in the movers, so I'm not anchoring on them. Holder, dev and bundle checks run on each coin before any entry; their absence here is not a reason to call anything dead.
+Meta read off scan_movers (paper only, not financial advice). Live flow is in fresh pump.fun and pumpswap joke tokens under about an hour old, led by two "Alon" dog-mascot coins (3FvPSy...: $26.7k cap, $35.9k 5m, +572% 1h, 64% buys; AisoMA...: $45k cap, $98k 5m, 55% buys), plus BlastBall ($19k cap, $8.3k 5m, 64% buys) and INF (Infinity, $151k cap, $22k 5m, 87% buys, 0.9h old). Two live "Alon" CAs at once is a right-token trap (V3, V13), so pick by chart and volume, not by name. Cat coins are fading (bluntcat $97 5m, SCATS $73, KYC $119), ADVENT is at $41 5m, and old coins like CBUCKS, MOSTO and RSA-2048 show 1h volume with nothing in 5m, which is rotation. The crawler's meta_summary does not match the data: OHSHIT is $9.3k cap, $520 5m, 30% buys and -86% 1h, a dump, not the cleanest read; Santadia, Yumi, GIVE and the Trump/WLFI stories are not in the movers, so I am not anchoring on them. Setups to research, no conviction yet: INF as a probe only if holder, bundle and dev checks come back clean, with a stop below its recent 5m low (V1, V6); and the pump.fun Alon (3FvPSy) only if its 5m reaches about $10k and the checks clear.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - INF: $980,149 1h vol, $150,661 mcap, +65% 1h  
   CA `3XnLx5WUgARZjjKeRp1Gg6PbSU3EZ5JauqVSBLBHpump`
-- Alon: $98,270 1h vol, $45,359 mcap, +51% 1h  
-  CA `AisoMAxA9ej4idBsBXW2NcREaCp72Y8T4DTxQSZnpump`
-- OHSHIT: $92,138 1h vol, $9,302 mcap, -86% 1h  
-  CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
+- AI: $150,065 1h vol, $1,411 mcap, -95% 1h  
+  CA `HWSq1pVasQdJtLTWaDSo1mytdWVBAbtRnXq9yRCkpump`
+- Chadmas: $63,904 1h vol, $199,294 mcap, +156% 1h  
+  CA `ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump`
 - Alon: $63,611 1h vol, $26,682 mcap, +572% 1h  
   CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
-- BlastBall: $37,626 1h vol, $19,073 mcap, +819% 1h  
-  CA `Ho7Utqva27zjoC29HFtxWBribANswhHny1zhza1tpump`
+- Antisocial: $57,291 1h vol, $2,110 mcap, -30% 1h  
+  CA `CmfpcXKdJfKrHo7ZsyjHz9x4V8iwwiiw7vANqFyupump`
