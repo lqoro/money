@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T19:02:59Z (paper trading, never real money)
+Updated 2026-11-30T19:18:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 360 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 4715 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 356 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 4716 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-30T19:02:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:01Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 19:17Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:03Z ILLAMA (MIGRATED, $435,634 mcap, $64,773 5m vol): REJECT, Top 10 hold 41.0% ex-pool (>25%) (V13)  
+  CA `Gs1SpSnaVLMSHWGCwxF9y5PTPKHJn2FiZPVTMgASpump`
 - 18:58Z DIGS (MIGRATED, $304,133 mcap, $2,003 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 - 18:43Z INF (MIGRATED, $150,661 mcap, $22,031 5m vol): PASS at conviction 1, PASS, falling knife. Down 83% from an $870k peak, 5m flow at 0.27x pace, and 22 same-ticker copies with no meta behind it. (V1, V6)  
@@ -94,8 +96,6 @@ Updated 2026-11-30T19:02:59Z (paper trading, never real money)
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 - 18:10Z AI (MIGRATED, $56,671 mcap, $4,900 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 80.9% of supply (>20%) (V17)  
   CA `HWSq1pVasQdJtLTWaDSo1mytdWVBAbtRnXq9yRCkpump`
-- 18:05Z Chadmas (MIGRATED, $149,808 mcap, $37,628 5m vol): PASS at conviction 3, PASS: chasing spike. Up 77% on 5m at 11x the hourly pace, with sells (320) outnumbering buys (240) into the move, and no printed higher low above the $7.3e-5 hourly low. Top 10 at 21% and ten same-ticker copies. Wait for the retrace (V1, V6).  
-  CA `ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- too new / sniping: blocked 37, ran 7, dumped 30, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 7, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- top 10 over 25%: blocked 26, ran 5, dumped 16, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 27, ran 5, dumped 17, flat 3, open 2 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: Charm up to 1.74x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- falling knife / no higher low: blocked 14, ran 1, dumped 10, flat 2, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 13, ran 1, dumped 9, flat 2, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - other: blocked 10, ran 5, dumped 5, flat 0, open 0 (mixed)
@@ -199,13 +199,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 Meta read off scan_movers (paper only, not financial advice). Live flow is in fresh pump.fun and pumpswap joke tokens under about an hour old, led by two "Alon" dog-mascot coins (3FvPSy...: $26.7k cap, $35.9k 5m, +572% 1h, 64% buys; AisoMA...: $45k cap, $98k 5m, 55% buys), plus BlastBall ($19k cap, $8.3k 5m, 64% buys) and INF (Infinity, $151k cap, $22k 5m, 87% buys, 0.9h old). Two live "Alon" CAs at once is a right-token trap (V3, V13), so pick by chart and volume, not by name. Cat coins are fading (bluntcat $97 5m, SCATS $73, KYC $119), ADVENT is at $41 5m, and old coins like CBUCKS, MOSTO and RSA-2048 show 1h volume with nothing in 5m, which is rotation. The crawler's meta_summary does not match the data: OHSHIT is $9.3k cap, $520 5m, 30% buys and -86% 1h, a dump, not the cleanest read; Santadia, Yumi, GIVE and the Trump/WLFI stories are not in the movers, so I am not anchoring on them. Setups to research, no conviction yet: INF as a probe only if holder, bundle and dev checks come back clean, with a stop below its recent 5m low (V1, V6); and the pump.fun Alon (3FvPSy) only if its 5m reaches about $10k and the checks clear.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- INF: $980,149 1h vol, $150,661 mcap, +65% 1h  
-  CA `3XnLx5WUgARZjjKeRp1Gg6PbSU3EZ5JauqVSBLBHpump`
-- AI: $150,065 1h vol, $1,411 mcap, -95% 1h  
-  CA `HWSq1pVasQdJtLTWaDSo1mytdWVBAbtRnXq9yRCkpump`
+- Alon: $288,426 1h vol, $7,603 mcap, -75% 1h  
+  CA `AisoMAxA9ej4idBsBXW2NcREaCp72Y8T4DTxQSZnpump`
+- ILLAMA: $273,148 1h vol, $468,853 mcap, +1224% 1h  
+  CA `Gs1SpSnaVLMSHWGCwxF9y5PTPKHJn2FiZPVTMgASpump`
+- Q: $133,400 1h vol, $9,645 mcap, -67% 1h  
+  CA `ARLZKFJmuhfaSSZ5H1L1N2HGcz9mz2Lo7FeCN5k5pump`
+- Alon: $125,221 1h vol, $5,415 mcap, -87% 1h  
+  CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
 - Chadmas: $63,904 1h vol, $199,294 mcap, +156% 1h  
   CA `ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump`
-- Alon: $63,611 1h vol, $26,682 mcap, +572% 1h  
-  CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
-- Antisocial: $57,291 1h vol, $2,110 mcap, -30% 1h  
-  CA `CmfpcXKdJfKrHo7ZsyjHz9x4V8iwwiiw7vANqFyupump`
