@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T12:44:51Z (paper trading, never real money)
+Updated 2026-11-30T12:59:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 378 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 4674 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 379 routine calls and 0 plan-limit hits in 48h
+- Watch log: 40 coins being followed, 4675 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-30T12:44:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:44Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 12:59Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:56Z tremps (DIP, $40,963 mcap, $5,916 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.31x the hour's pace, under 0.6x)  
+  CA `BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump`
+- 12:54Z Neil (FINAL_STRETCH, $17,690 mcap, $10,774 5m vol): PASS at conviction 3, PASS: Neilcoin is a 23-copy "neil" field, not its leader, and it spiked 480% off its hourly low, then gave back 42% from a $30k peak that never reached the $70k dip floor. No catalyst and no printed higher low. Blocker: "no catalyst" / "split crowd" (V1, V3, V6).  
+  CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
+- 12:52Z XRP1000 (MIGRATED, $196,899 mcap, $4,851 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
+  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
+- 12:47Z 悟 (FINAL_STRETCH, $24,466 mcap, $24,522 5m vol): PASS at conviction 3, PASS: chasing spike, +42% on 5m at 4.9x hourly pace, 10% off a $27k peak with no story behind it. Let it come back or let it die. (V1, V6)  
+  CA `GSEX2Rb2zfM16GdqwDgC1Pm4rPE13otaqivxLoDgpump`
 - 12:38Z hi (FINAL_STRETCH, $16,546 mcap, $7,407 5m vol): PASS at conviction 3, PASS: "hi" is 21 copies of one word, up 592% in an hour and 6% off its peak with no printed higher low. Chasing a vamp field (V1, V3, V6).  
   CA `AwRP7ufm3bfXJmCdx9JCvixgxrxfnpzKFjbDxsdMpump`
 - 12:32Z DIGS (MIGRATED, $286,862 mcap, $1,935 5m vol): REJECT, 5m volume $1,935 is dead (<$2,000) (V1)  
@@ -88,25 +96,17 @@ Updated 2026-11-30T12:44:51Z (paper trading, never real money)
   CA `HqKamkX8kzCDAjpQXF6wVJXogSEVfKrzagTfTLXUp3J8`
 - 12:08Z Y29pbg (FINAL_STRETCH, $15,972 mcap, $19,637 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `6mot2jQjTfAA8ieHjYGf38yjQq9ceaE2gB7yX3JUpump`
-- 11:59Z tremps (no setup, $27,290 mcap, $34,535 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump`
-- 11:57Z XSTR (MIGRATED, $50,705 mcap, $43,610 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 78.2% of supply (>20%) (V17)  
-  CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
-- 11:54Z STEADY (MIGRATED, $700,131 mcap, $2,762 5m vol): PASS at conviction 3, PASS: first resistance is only 1.22x away and 5m flow is $2.8k. Target too close (V6, V1).  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 11:47Z DIGS (MIGRATED, $274,123 mcap, $2,614 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 37, ran 7, dumped 27, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 38, ran 7, dumped 28, flat 2, open 1 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- too new / sniping: blocked 37, ran 5, dumped 32, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
@@ -127,15 +127,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
   - ran: Charm up to 1.74x  
     CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
-- falling knife (code): blocked 15, ran 6, dumped 9, flat 0, open 0 (mixed)
+- falling knife (code): blocked 16, ran 6, dumped 9, flat 0, open 1 (mixed)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- falling knife / no higher low: blocked 14, ran 0, dumped 11, flat 3, open 0 (saving losses: keep it)
-- other: blocked 13, ran 6, dumped 6, flat 0, open 1 (mixed)
+- falling knife / no higher low: blocked 15, ran 0, dumped 11, flat 3, open 1 (saving losses: keep it)
+- other: blocked 12, ran 5, dumped 6, flat 0, open 1 (mixed)
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
   - ran: alidade up to 1.69x  
@@ -193,11 +193,11 @@ The trenches are trading a joke-name and cartoon-character cluster, not the Trum
 ## Moving most in its scans, last 30 min (1h volume)
 - CHILLOKIT: $989,398 1h vol, $81,259 mcap, +177% 1h  
   CA `7CnsR2KMVG9LyJg8GVEAX9HKKgYDUDdDmDM2sAuopump`
-- XSTR: $303,482 1h vol, $1,519 mcap, -95% 1h  
+- XSTR: $236,916 1h vol, $1,512 mcap, -97% 1h  
   CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
-- PEPO: $142,604 1h vol, $6,957 mcap, -80% 1h  
-  CA `77zVw8p1F8mBXuTyotwP1JJ3FjgYHhySuZ49BKQfpump`
-- If: $88,369 1h vol, $26,392 mcap, -33% 1h  
-  CA `H3xb2N5B9MJeBr6GyphFEqMVASsgTKBJx9DoaY92pump`
-- BRUH: $86,990 1h vol, $15,665,331 mcap, -14% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- tremps: $226,231 1h vol, $40,963 mcap, +43% 1h  
+  CA `BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump`
+- CS16: $133,886 1h vol, $161,676 mcap, +28% 1h  
+  CA `PwHLtUjn3bkTyq53AcVjrsxnoQHUjXgoivXptNrpump`
+- Y29pbg: $123,813 1h vol, $6,007 mcap, +76% 1h  
+  CA `6mot2jQjTfAA8ieHjYGf38yjQq9ceaE2gB7yX3JUpump`
