@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T15:46:00Z (paper trading, never real money)
+Updated 2026-11-30T16:01:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 368 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 4690 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 366 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 4690 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-30T15:46:00Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:45Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 16:00Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:55Z ctrl+c (FINAL_STRETCH, $15,900 mcap, $7,191 5m vol): PASS at conviction 3, PASS. Not the leader of its ticker field, and it's 15 minutes old and 5x off its hourly low. Blocker: "split crowd" (V1, V3).  
+  CA `FuxboMEWNuWZnZGUEGUa3UkvvK7fc9zrbFxb89X6pump`
+- 15:53Z XRP1000 (MIGRATED, $172,961 mcap, $2,121 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
+  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
+- 15:46Z DIGS (MIGRATED, $261,834 mcap, $2,412 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 - 15:40Z INFINITE (MIGRATED, $288,825 mcap, $33,125 5m vol): PASS at conviction 3, PASS — 5m flow is 0.37x the coin's hourly pace and the theme is at 0.46x across 16 copies, with no catalyst. Blocker: flow below pace. (V1, V6, V13)  
   CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
 - 15:12Z INFINITE (MIGRATED, $828,041 mcap, $21,568 5m vol): PASS at conviction 2, PASS: chasing spike, and it's not the vamp leader. INFINITE (GfrVn3…) has $21.6k 5m against $97.8k on the other INFINITE CA, and it's sitting 3% off a fresh peak after a +28% candle. (V1, V6, V13)  
@@ -90,16 +96,10 @@ Updated 2026-11-30T15:46:00Z (paper trading, never real money)
   CA `4w6xduGkKNwWsxHPmGPe7ES94qRu5k52tgPZFQJZpump`
 - 14:59Z PEELY (MIGRATED, $55,453 mcap, $27,928 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 79.4% of supply (>20%) (V17)  
   CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- 14:54Z MoonBoy (DIP, $616,372 mcap, $2,222 5m vol): PASS at conviction 3, PASS: falling knife with no higher low, and the story is fading. Blocker: "no higher low" (V1, V6).  
-  CA `GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump`
-- 14:54Z INFINITE (MIGRATED, $290,230 mcap, $86,743 5m vol): PASS at conviction 3, PASS: chasing a spike that has no higher low, 5m flow under pace, too new, top 10 at 15.9%. Blockers: chasing spike, too new, flow below pace, no higher low (V1, V6).  
-  CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
-- 14:26Z INFINITE (MIGRATED, $226,089 mcap, $21,992 5m vol): PASS at conviction 2, PASS: chasing spike, not the leader in a 25-copy vamp field, no higher low yet. Blockers: "chasing spike" + "split crowd" + "no higher low" (V1, V6, V13).  
-  CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 36, ran 6, dumped 30, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 6, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
   - ran: HALO up to 1.63x  
     CA `DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK`
-- flow below pace: blocked 25, ran 3, dumped 20, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 3, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
   - ran: GROKTIMUS up to 1.55x  
@@ -201,11 +201,11 @@ Trencher: The meta is pop-culture gaming and internet jokes. The Trump dinner an
 ## Moving most in its scans, last 30 min (1h volume)
 - INFINITE: $1,068,209 1h vol, $288,825 mcap, +38% 1h  
   CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
-- PEELY: $219,073 1h vol, $1,448 mcap, -95% 1h  
+- INFINITE: $359,046 1h vol, $20,310 mcap, -96% 1h  
+  CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
+- PEELY: $148,841 1h vol, $1,474 mcap, -97% 1h  
   CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- IBRL: $106,287 1h vol, $4,062 mcap, +5% 1h  
-  CA `7iPsikmHp37C7CZbTte1RhBJx63t3QmMpirrrfyFfasg`
-- BELLS: $29,896 1h vol, $5,980 mcap, -79% 1h  
-  CA `HSmVCgRGrK4A1ADrzzFUkczJBP2JrWrUXsB1YzzSpump`
-- Haku: $26,487 1h vol, $8,722 mcap, -12% 1h  
-  CA `6afpj3eGucMNforJjvXZ8QtCX9uLr6ityeKXkNAJfK8m`
+- SLOP: $116,929 1h vol, $8,297 mcap, -72% 1h  
+  CA `Bmg5a2f4qWkkftSavq9w4fdn1aNkEnKERguLm7bKdyRj`
+- ctrl+c: $48,291 1h vol, $15,236 mcap, +181% 1h  
+  CA `FuxboMEWNuWZnZGUEGUa3UkvvK7fc9zrbFxb89X6pump`
