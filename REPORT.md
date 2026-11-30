@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T01:39:06Z (paper trading, never real money)
+Updated 2026-11-30T01:54:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 383 routine calls and 0 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 4562 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 386 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 4565 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-30T01:39:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:38Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 01:53Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:48Z Commotitty (MIGRATED, $342,255 mcap, $10,166 5m vol): PASS at conviction 3, PASS: first resistance is 1.2x away, 5m flow is under pace and down 7%, and 11 coins share the ticker. Shallow band with no breakout (V1, V6).  
+  CA `CoEw3jmo3MRUcqMUPGLwdJEuStR9wwQV3knU8Fs4pump`
+- 01:48Z PNC (MIGRATED, $72,487 mcap, $14,167 5m vol): PASS at conviction 4, PASS: target too close. The prior high at $80.8k is only 1.11x from $72.5k, and the coin is 32 minutes old with RugCheck unloaded in a 17-copy ticker field. (V1, V6, V13)  
+  CA `AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump`
+- 01:47Z 30 (MIGRATED, $89,175 mcap, $120,993 5m vol): PASS at conviction 2, PASS — chasing spike: 5m candle +34.6% at 6.4x hourly pace, 13 min old, no printed higher low, and a 21-copy "dirty" field with RugCheck blind. Wait for a retrace (V1, V6).  
+  CA `9gkkMxxfz6Xyj8a2Sj98cJgMMS1Por8z3ou59ghRpump`
+- 01:46Z MoonJak (MIGRATED, $287,675 mcap, $6,511 5m vol): PASS at conviction 3, PASS: target too close. The first resistance, the $329.7k peak, is only 1.15x from $287.7k. The site doesn't show this CA, and the domain is about 10 hours old. (V1, V3, V6)  
+  CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
 - 01:38Z lolcoin (FINAL_STRETCH, $23,752 mcap, $41,401 5m vol): PASS at conviction 3, PASS: chasing a 408% 5m candle inside a 22-copy name field, with no holder data and no story. Blocker: "chasing spike" (V1, V3, V6).  
   CA `2xg3of6DLQToC7BtEvJmqskNijbPNCQCDvHyzwuspump`
 - 01:35Z fuck (MIGRATED, $294,153 mcap, $28,992 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.86x the hourly average) and no printed higher low. 19 copies of the same riff, with this coin not clearly the leader. Farm-shaped field. (V1, V6)  
@@ -88,29 +96,21 @@ Updated 2026-11-30T01:39:06Z (paper trading, never real money)
   CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
 - 01:11Z GROKTIMUS (DIP, $427,173 mcap, $2,331 5m vol): PASS at conviction 3, PASS: DIP with no live flow and a theme nobody is arriving at. 5m is $2.3k at 0.62x pace, and the family is at 0.57x. Crowded ticker, RugCheck dark, site is 0.3 days old. Blocker: theme pace below 1x (V1, V6, V13).  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 01:05Z STEADY (MIGRATED, $513,333 mcap, $2,353 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 01:05Z PORN (MIGRATED, $51,090 mcap, $16,988 5m vol): PASS at conviction 3, PASS: no printed higher low on a 17-minute-old pump.swap coin still bleeding off its spike (-19% in 5m), and the porn theme is 22 copies at 0.61x pace. Blocker "too new" / "no higher low" (V1, V6).  
-  CA `3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump`
-- 01:01Z Commotitty (MIGRATED, $181,011 mcap, $14,213 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme volume under pace, flow under pace, holders unverified. Eleven coins share the name, so this is a crowd, not the original. (V1, V6, V13)  
-  CA `CoEw3jmo3MRUcqMUPGLwdJEuStR9wwQV3knU8Fs4pump`
-- 01:00Z MoonJak (MIGRATED, $212,592 mcap, $5,527 5m vol): PASS at conviction 3, PASS. Flow at 0.15x pace, no printed higher low, and a bottom buy on a theme with no catalyst. Blocker: "flow below pace" (V1, V6).  
-  CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 2, dumped 35, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 2, dumped 35, flat 0, open 2 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- near the high / chasing: blocked 36, ran 7, dumped 27, flat 1, open 1 (saving losses: keep it)
-  - ran: fsjal up to 1.57x  
-    CA `28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump`
+- near the high / chasing: blocked 35, ran 6, dumped 28, flat 1, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
+  - ran: CAT up to 1.69x  
+    CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
 - flow below pace: blocked 31, ran 4, dumped 22, flat 2, open 3 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
@@ -199,9 +199,9 @@ The meta is Wojak, doge and AI-name riffs launching on pump.fun and PumpSwap, an
   CA `4nTd5yajwEZxmQ9KBWBBScpcEoo6r4SX6gymRWnipump`
 - fuck: $406,335 1h vol, $294,153 mcap, +153% 1h  
   CA `4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump`
-- Dogetimus: $190,368 1h vol, $878,351 mcap, +162% 1h  
-  CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
-- TOYS: $139,278 1h vol, $16,340 mcap, -43% 1h  
-  CA `CMfGCUAbxAQsxJXPYJKK8cyPS91DXUXSajtmRSAfpump`
-- ben: $98,365 1h vol, $2,222 mcap, -95% 1h  
-  CA `28L3dMxHoqXeENe9EMqVwGXThuuQJWYEGt2CeWuSpump`
+- 30: $236,778 1h vol, $91,851 mcap, +205% 1h  
+  CA `9gkkMxxfz6Xyj8a2Sj98cJgMMS1Por8z3ou59ghRpump`
+- PNC: $139,574 1h vol, $72,487 mcap, +144% 1h  
+  CA `AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump`
+- Commotitty: $138,778 1h vol, $362,576 mcap, +63% 1h  
+  CA `CoEw3jmo3MRUcqMUPGLwdJEuStR9wwQV3knU8Fs4pump`
