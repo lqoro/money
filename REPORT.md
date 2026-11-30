@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T10:43:58Z (paper trading, never real money)
+Updated 2026-11-30T10:59:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 379 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 4657 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 380 routine calls and 0 plan-limit hits in 48h
+- Watch log: 37 coins being followed, 4659 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T10:43:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:43Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 10:58Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:55Z Smug (FINAL_STRETCH, $23,818 mcap, $7,253 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
+  CA `9YTkBST3LzjFMXNUj93cJF3YbKMxvdXyF9rTKW3Npump`
+- 10:54Z ANTS (MIGRATED, $203,087 mcap, $5,424 5m vol): PASS at conviction 2, PASS: ANTS is 16% buys on 5m at 0.89x pace, 83% off its 24h peak, and a crowded echo ticker. Flow is dead, not turning. (V1, V6)  
+  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
 - 10:43Z XRP1000 (MIGRATED, $264,630 mcap, $2,275 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
   CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 - 10:22Z RIKU (MIGRATED, $96,835 mcap, $16,959 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 22.9% of supply (>20%) (V17)  
@@ -92,10 +96,6 @@ Updated 2026-11-30T10:43:58Z (paper trading, never real money)
   CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
 - 08:37Z ANTS (MIGRATED, $218,172 mcap, $5,349 5m vol): PASS at conviction 2, PASS — flow below pace and a falling knife. Down 92% from its 24h peak, sellers lead (48% buys on 5m, 494 buys vs 1,187 sells in 1h), and no higher low has printed. Blockers: "flow below pace", "falling knife / no higher low", "dead story". (V1, V6)  
   CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- 08:29Z DIT (MIGRATED, $35,473 mcap, $2,629 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.32x hourly), no printed higher low, and a 25-copy vamp field splits the crowd. Pass on the flow. (V1, V6)  
-  CA `GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ`
-- 08:27Z NPC (DIP, $57,804 mcap, $3,730 5m vol): PASS at conviction 3, PASS — DIP on a theme the radar doesn't name, no catalyst, $3.7k 5m under the $10k bar, 8 same-theme copies. Dead-story bounce with no structure to buy (V1, V6, V13).  
-  CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- flow below pace: blocked 26, ran 4, dumped 21, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 27, ran 4, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
   - ran: GROKTIMUS up to 1.55x  
     CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- top 10 over 25%: blocked 24, ran 6, dumped 14, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 25, ran 6, dumped 14, flat 3, open 2 (saving losses: keep it)
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
   - ran: offer up to 1.85x  
@@ -193,13 +193,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 Trenches are thin, not dead. The fresh pump.fun jokes and internet-meme names launched in the last few hours (RIKU, BRRR, SUKI, TANGO, afk, hodlr, DIT) are where new money is landing, while the old AI and news tickers (ANTS, DIGS), the holiday coin (Santa) and legacy names (BRUH, XRP1000, STEADY, MoonBoy) are volume echoes, not the trenches. Only RIKU clears the $10k 5m bar ($16,959 5m, 58% buys, $96.8k cap, 0.9h old, +219% in 1h) and fits the MIGRATED setup; BRRR ($4.3k 5m, 43% buys), SUKI (25% buys), DIT ($1.5k 5m, flat on the hour), afk (zero 5m buys), TANGO and hodlr (down 34% on the hour) are fading or below the bar. RIKU is research only, not a buy: +219% in an hour is a chase, so I'd wait for a pullback that holds volume, with a -30% stop from entry, initials at 2x, and conviction 5 until holder, dev and bundle checks run. The crawler summary's figures for RIKU, hodlr, DIT and afk don't match scan_movers, so I'm using scan_movers numbers and treating the crawler's as unverified; the Trump dinner headlines are news, not trench activity. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- RIKU: $259,122 1h vol, $96,835 mcap, +219% 1h  
-  CA `CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump`
 - BRRR: $76,360 1h vol, $6,383 mcap, +165% 1h  
   CA `4J37TUQeMUud4RamtzJ9M7pdBThDbGW5Ai1vCdEf5JcN`
-- DIGS: $32,690 1h vol, $274,093 mcap, -0% 1h  
-  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
-- BRUH: $30,395 1h vol, $18,624,861 mcap, -0% 1h  
+- ANTS: $74,658 1h vol, $185,949 mcap, -5% 1h  
+  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
+- Smug: $46,544 1h vol, $23,100 mcap, +845% 1h  
+  CA `9YTkBST3LzjFMXNUj93cJF3YbKMxvdXyF9rTKW3Npump`
+- BRUH: $27,826 1h vol, $18,567,563 mcap, -0% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- DIT: $21,861 1h vol, $36,507 mcap, -12% 1h  
+- DIT: $20,036 1h vol, $27,796 mcap, +19% 1h  
   CA `GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ`
