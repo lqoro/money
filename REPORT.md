@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T08:43:11Z (paper trading, never real money)
+Updated 2026-11-30T08:58:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 393 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 4630 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 390 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 4635 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-11-30T08:43:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:42Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 08:57Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 08:37Z ANTS (MIGRATED, $218,172 mcap, $5,349 5m vol): PASS at conviction 2, PASS — flow below pace and a falling knife. Down 92% from its 24h peak, sellers lead (48% buys on 5m, 494 buys vs 1,187 sells in 1h), and no higher low has printed. Blockers: "flow below pace", "falling knife / no higher low", "dead story". (V1, V6)  
@@ -199,11 +199,11 @@ The movers show an internet-native, jokey meta on fresh pump.fun launches. Three
 ## Moving most in its scans, last 30 min (1h volume)
 - DIT: $97,286 1h vol, $35,473 mcap, +34% 1h  
   CA `GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ`
-- PUMPLIFE: $89,557 1h vol, $33,553 mcap, +490% 1h  
-  CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
 - ANTS: $75,475 1h vol, $219,562 mcap, -26% 1h  
   CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- PNC: $38,692 1h vol, $2,142 mcap, -12% 1h  
+- PNC: $38,693 1h vol, $2,139 mcap, -12% 1h  
   CA `8yiEG7y7o9CxTPjKX3quC1ZRWpFRJcNXVwpKdbzApump`
-- TANGO: $31,585 1h vol, $9,285 mcap, +284% 1h  
+- TANGO: $35,827 1h vol, $9,124 mcap, +277% 1h  
   CA `5uSfuivtiLPPENqcsjxEpfeBVX3hUnhZ3ZHSXdiBNqGC`
+- BRUH: $27,780 1h vol, $20,505,200 mcap, +7% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
