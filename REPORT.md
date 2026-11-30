@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T09:28:28Z (paper trading, never real money)
+Updated 2026-11-30T09:43:39Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 390 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 4640 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 388 routine calls and 0 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 4643 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T09:28:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:27Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 09:42Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:36Z RIKU (MIGRATED, $58,542 mcap, $21,425 5m vol): PASS at conviction 2, PASS: chasing spike. RIKU is up 67% on 5m with 4.7x hourly pace, 11 minutes old, no higher low, and 28 copies of the same ticker. Blocker "chasing spike" (V1, V6).  
+  CA `CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump`
+- 09:35Z DIT (MIGRATED, $34,218 mcap, $2,125 5m vol): PASS at conviction 3, PASS. Dip gate fails on theme volume (0.01x pace), peak under the $70k floor, saw-tooth chart and a 25-copy vamp field. Not a bottom buy. (V1, V6, V13)  
+  CA `GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ`
 - 09:23Z ANTS (MIGRATED, $211,764 mcap, $4,177 5m vol): PASS at conviction 2, PASS. Falling knife with sellers 10:1 in the last 5m, no printed higher low, and a theme at 0.71x pace. (V1, V6)  
   CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
 - 08:37Z ANTS (MIGRATED, $218,172 mcap, $5,349 5m vol): PASS at conviction 2, PASS — flow below pace and a falling knife. Down 92% from its 24h peak, sellers lead (48% buys on 5m, 494 buys vs 1,187 sells in 1h), and no higher low has printed. Blockers: "flow below pace", "falling knife / no higher low", "dead story". (V1, V6)  
@@ -92,14 +96,10 @@ Updated 2026-11-30T09:28:28Z (paper trading, never real money)
   CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
 - 07:25Z DUCK (DIP, $96,410 mcap, $2,833 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
   CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
-- 07:21Z CHRISTMAS (FINAL_STRETCH, $19,623 mcap, $9,304 5m vol): PASS at conviction 4, PASS: 26-minute-old pump up 702% in a 22-copy Christmas vamp field, 5m volume $9.3k under the $10k bar, top 10 at 18%. Too new and chasing. (V1, V3, V6)  
-  CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
-- 07:19Z afk (FINAL_STRETCH, $16,473 mcap, $20,799 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `2jvAyUhfv6FvGqvURFHUVoJqWSD2R7JDrJcoo67xpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 5, dumped 33, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 5, dumped 33, flat 0, open 1 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- flow below pace: blocked 32, ran 5, dumped 24, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 31, ran 5, dumped 23, flat 1, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
@@ -194,16 +194,16 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The movers show an internet-native, jokey meta on fresh pump.fun launches. Three coins carry real flow: PUMPLIFE ($33.5k cap, $5.0k 5m, 65% buys, +490% 1h, 1.1h old), NPC ($57.8k, $3.7k 5m, 66% buys, +108% 1h, 2.9h old) and DIT (Dead Internet Theory, $35.5k, $2.6k 5m, 52% buys, 1.2h old), all riding self-aware internet and launchpad jokes. Holiday and animal coins are fading in the scan: CHRISTMAS is -95% in 1h with $34 of 5m volume, Santa has $157 of 5m, and Coal Miner is -58%. I went with scan_movers over the crawler, which had CHRISTMAS at +702%. Old brand and large coins (BRUH, STEADY, MoonBoy, XRP1000) are volume echoes, not trenches. Setups to research, not buy: PUMPLIFE (bonding curve, strongest buyer ratio) and NPC (already migrated, needs its 5m to reach the $10k bar). Neither clears $10k 5m yet, so any probe after holder, dev and bundle checks would be conviction 5-6 with a -30% stop and initials at 2x. This is not a quiet market. Paper only, not financial advice.
+The meta is jokey internet and launchpad memes on fresh pump.fun launches, but the trenches are thin, not dead: only RIKU ($58.5k cap, $21.4k 5m, 51% buys, 0.2h old) clears the $10k 5m bar. Rising with buyers: RIKU, hodlr ($6.6k cap, 75% buys, +83% 1h, but only $343 5m), DIT (Dead Internet Theory, $34k cap, $2.1k 5m, 58% buys, +18% 1h) and afk ($8.2k cap, 78% buys, $415 5m). Fading: PUMPLIFE (-92% 1h, 33% buys, $26 5m), Retard and ECLYON with zero 5m buys, and Santa, a holiday coin at $1.3k 5m that is flat on the hour. Old names (ANTS, BRUH, MoonBoy, STEADY, XRP1000) are volume echoes, not trenches. Research only, not buys yet: RIKU first, with a -30% stop, initials at 2x and conviction 5 until holder, dev and bundle checks run; DIT second, below the $10k bar, so no probe. The crawler's PUMPLIFE ($5k 5m) and NPC/CHRISTMAS figures do not appear in scan_movers, so I am not using them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - ANTS: $70,526 1h vol, $211,764 mcap, -1% 1h  
   CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- BRUH: $47,372 1h vol, $18,728,862 mcap, -5% 1h  
+- RIKU: $54,488 1h vol, $58,542 mcap, +93% 1h  
+  CA `CST6aiTeqZ5kGNHTMDQycevNhGtkdmRuMngFA2AHpump`
+- BRUH: $47,035 1h vol, $18,567,282 mcap, -7% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- hodlr: $26,767 1h vol, $5,409 mcap, +49% 1h  
+- hodlr: $29,041 1h vol, $4,350 mcap, +20% 1h  
   CA `H7ZkwjP4aXT1pztYkGKAuk24JxJtWjqWvk4kBGydpump`
-- PUMPLIFE: $25,741 1h vol, $3,860 mcap, -92% 1h  
+- PUMPLIFE: $25,797 1h vol, $3,778 mcap, -92% 1h  
   CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
-- DIT: $21,210 1h vol, $50,029 mcap, +98% 1h  
-  CA `GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ`
