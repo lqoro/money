@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T00:53:39Z (paper trading, never real money)
+Updated 2026-11-30T01:08:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 385 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 4552 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 58 coins being followed, 4554 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-30T00:53:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:52Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 01:08Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:05Z STEADY (MIGRATED, $513,333 mcap, $2,353 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
+- 01:05Z PORN (MIGRATED, $51,090 mcap, $16,988 5m vol): PASS at conviction 3, PASS: no printed higher low on a 17-minute-old pump.swap coin still bleeding off its spike (-19% in 5m), and the porn theme is 22 copies at 0.61x pace. Blocker "too new" / "no higher low" (V1, V6).  
+  CA `3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump`
+- 01:01Z Commotitty (MIGRATED, $181,011 mcap, $14,213 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme volume under pace, flow under pace, holders unverified. Eleven coins share the name, so this is a crowd, not the original. (V1, V6, V13)  
+  CA `CoEw3jmo3MRUcqMUPGLwdJEuStR9wwQV3knU8Fs4pump`
+- 01:00Z MoonJak (MIGRATED, $212,592 mcap, $5,527 5m vol): PASS at conviction 3, PASS. Flow at 0.15x pace, no printed higher low, and a bottom buy on a theme with no catalyst. Blocker: "flow below pace" (V1, V6).  
+  CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
 - 00:49Z fuck (MIGRATED, $126,463 mcap, $10,276 5m vol): PASS at conviction 3, PASS: flow below pace (0.75x hourly), not the vamp leader in a 19-copy field, and no printed higher low. Blocker: "flow below pace". (V1, V3, V6)  
   CA `4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump`
 - 00:46Z TOYS (MIGRATED, $52,939 mcap, $24,133 5m vol): PASS at conviction 2, PASS — chasing a 40% five-minute spike 3% off an 8-minute-old high, sellers 2:1 (398 buys / 745 sells on 5m), no printed higher low, and 17 copies of the ticker. Blocker: chasing spike. (V1, V6, V13)  
@@ -88,54 +96,46 @@ Updated 2026-11-30T00:53:39Z (paper trading, never real money)
   CA `3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump`
 - 00:15Z Commotitty (MIGRATED, $204,685 mcap, $13,155 5m vol): REJECT, Top 10 hold 53.4% ex-pool (>25%) (V13)  
   CA `CoEw3jmo3MRUcqMUPGLwdJEuStR9wwQV3knU8Fs4pump`
-- 00:15Z MoonJak (MIGRATED, $229,935 mcap, $67,478 5m vol): REJECT, Top 10 hold 31.2% ex-pool (>25%) (V13)  
-  CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
-- 00:07Z WOJAK (DIP, $1,522,782 mcap, $2,701 5m vol): PASS at conviction 3, PASS: WOJAK is a dead-story DIP with no catalyst, a 4% single bundle, and a 5m flow of $2.7k. Blocker: "dead story" plus "big cap, no room". (V1, V6, V13)  
-  CA `8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump`
-- 23:49Z Dogetimus (DIP, $590,152 mcap, $22,327 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
-  CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
-- 23:40Z GROKTIMUS (MIGRATED, $591,297 mcap, $39,291 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 2, dumped 35, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 2, dumped 34, flat 0, open 1 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- near the high / chasing: blocked 36, ran 7, dumped 26, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 7, dumped 27, flat 1, open 0 (saving losses: keep it)
   - ran: fsjal up to 1.57x  
     CA `28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
-- flow below pace: blocked 30, ran 3, dumped 22, flat 4, open 1 (saving losses: keep it)
+- flow below pace: blocked 30, ran 3, dumped 22, flat 3, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 29, ran 8, dumped 16, flat 0, open 5 (saving losses: keep it)
+- top 10 over 25%: blocked 26, ran 7, dumped 15, flat 0, open 4 (saving losses: keep it)
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
   - ran: Groo up to 1.59x  
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
-- falling knife / no higher low: blocked 19, ran 1, dumped 12, flat 4, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 18, ran 1, dumped 12, flat 3, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- other: blocked 17, ran 5, dumped 10, flat 2, open 0 (saving losses: keep it)
+- other: blocked 15, ran 5, dumped 9, flat 1, open 0 (mixed)
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
   - ran: alidade up to 1.69x  
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
-- falling knife (code): blocked 14, ran 4, dumped 8, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 5, dumped 8, flat 0, open 1 (mixed)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
@@ -149,10 +149,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
-- thin 5m volume: blocked 10, ran 1, dumped 6, flat 1, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 1, dumped 6, flat 0, open 2 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- RugCheck didn't load: blocked 6, ran 1, dumped 3, flat 2, open 0 (saving losses: keep it)
+- RugCheck didn't load: blocked 6, ran 1, dumped 3, flat 1, open 1 (saving losses: keep it)
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
 
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 The scan_movers list says the trenches are running fresh pump.fun and PumpSwap launches under 2 hours old, not quiet: MoonWojak ($247k cap, $73k 5m, 92% buys, +655% in 1h) and Commotitty ($205k cap, $13k 5m, 66% buys) are the volume, with PORN ($10k 5m, 56% buys) and Groktimus ($382k cap, but only $6k 5m, below the $10k bar) as joke and AI-name riffs. Old-meme and Wojak riffs and AI-name jokes are rising, while currency parody is fading: USD is at $6k cap with $1.2k 5m and -92% in 1h, SENT has zero 5m volume, and Kimchi has $2 of 5m volume. The crawler's numbers for USD ($62k 5m) and Kimchi ($371k cap, $115k 5m) don't match scan_movers, so I'm discarding them; Dogetimus, go birds, MoonDoge and the bears are not in the scan at all, so they are unverified. The only setup that clears my volume and age lines is MoonWojak (0.2h old, $247k cap, $73k 5m), and at +655% it's a pullback-only watch: enter only after a 40-50% dip with 5m volume still above $10k, initials at 2x, stop about -30% from entry. Commotitty is second, conviction 5 at most until its holders and bundles come back clean. PORN and Groktimus are watch-only until they reach the $10k 5m bar with clean holders, and any pass names its blocker. Holder, dev and bundle checks are still pending on every coin. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GROKTIMUS: $496,543 1h vol, $382,249 mcap, +40% 1h  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- Dogetimus: $216,976 1h vol, $468,523 mcap, -4% 1h  
-  CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
-- ben: $165,900 1h vol, $13,587 mcap, -53% 1h  
+- MoonJak: $452,323 1h vol, $212,592 mcap, +550% 1h  
+  CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
+- Commotitty: $200,649 1h vol, $189,805 mcap, +436% 1h  
+  CA `CoEw3jmo3MRUcqMUPGLwdJEuStR9wwQV3knU8Fs4pump`
+- ben: $178,218 1h vol, $3,406 mcap, -88% 1h  
   CA `28L3dMxHoqXeENe9EMqVwGXThuuQJWYEGt2CeWuSpump`
 - fuck: $163,865 1h vol, $126,463 mcap, +13% 1h  
   CA `4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump`
-- TOYS: $78,028 1h vol, $52,939 mcap, +85% 1h  
-  CA `CMfGCUAbxAQsxJXPYJKK8cyPS91DXUXSajtmRSAfpump`
+- PORN: $91,418 1h vol, $51,090 mcap, +11% 1h  
+  CA `3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump`
