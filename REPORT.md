@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T22:19:45Z (paper trading, never real money)
+Updated 2026-11-30T22:34:49Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 350 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 4745 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 351 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 4747 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-30T22:19:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:19Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 22:34Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:32Z ISHI-GO (DIP, $37,155 mcap, $54,195 5m vol): PASS at conviction 2, PASS — 18 minutes old, 56% off an $85k spike, 27 copies in the "ishi" field, sellers ahead on 5m, and no printed higher low. Blocker: too new / split crowd (V1, V3, V6).  
+  CA `7LzqNy43XFUJuRJiDZiNErcAVpu6b23Z1P44oMcDecc5`
+- 22:28Z WINSTON (DIP, $413,031 mcap, $25,930 5m vol): PASS at conviction 3, PASS: WINSTON is a 48.9% dip in a 19-ticker field with the theme at 0.71x pace, no catalyst, and the first resistance only 1.19x away. The bottom-buy gate fails. Passing. (V6, V13)  
+  CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
+- 22:27Z jersen (MIGRATED, $79,329 mcap, $39,466 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.5% of supply (>20%) (V17)  
+  CA `7zRnaDnNFYhz8DbNeFmC3D9qscBDunTXSvPZL3n5pump`
+- 22:24Z ILLAMA (MIGRATED, $332,654 mcap, $69,263 5m vol): REJECT, Top 10 hold 36.2% ex-pool (>25%) (V13)  
+  CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
 - 22:14Z DREAM (FINAL_STRETCH, $15,108 mcap, $1,931 5m vol): REJECT, 5m volume $1,931 is dead (<$2,000) (V1)  
   CA `D4arhKPx8DcS8LA6GPSmCp1tJ3rMMkinvah3KH6spump`
 - 22:04Z geeg (DIP, $154,986 mcap, $34,977 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
@@ -88,14 +96,6 @@ Updated 2026-11-30T22:19:45Z (paper trading, never real money)
   CA `HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump`
 - 21:39Z Pineapple (MIGRATED, $43,889 mcap, $15,222 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
   CA `EnvgNkJwKFY2FGXsQmyA9RHYdUynAseJRRqnBT3Mpump`
-- 21:38Z FUGGLER (MIGRATED, $40,459 mcap, $86,689 5m vol): PASS at conviction 2, PASS: 3-minute-old fan coin, 8 copies of the same name, and a +37% spike on 12x pace. The site doesn't even show this CA. Blocker "too new" plus "chasing spike" (V1, V6, V13).  
-  CA `FUGGLER5Pq6YjdvtXYi3fN1NRjRkRf1HfH4y3ryixNfa`
-- 21:33Z CBUCKS (MIGRATED, $6,029,825 mcap, $2,563 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 21:33Z FIONA (no setup, $10,788 mcap, $25,881 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `DcSWUJfSTZAQHGzZngn9C3DzWEFPYwgdG1JDsNdHpump`
-- 21:33Z WINSTON (MIGRATED, $147,420 mcap, $56,125 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `8xhLyxsXr1qQSomDUGYcPvZWRgrQKRbvZtr9GJ5Kpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,28 +106,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- too new / sniping: blocked 31, ran 7, dumped 24, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 7, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- top 10 over 25%: blocked 28, ran 3, dumped 20, flat 4, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 3, dumped 20, flat 4, open 2 (saving losses: keep it)
   - ran: HALO up to 1.63x  
     CA `DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK`
   - ran: WOLF21 up to 1.67x  
     CA `9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump`
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
-- flow below pace: blocked 27, ran 3, dumped 22, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 28, ran 3, dumped 22, flat 1, open 2 (saving losses: keep it)
   - ran: GROKTIMUS up to 1.55x  
     CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
-- falling knife (code): blocked 17, ran 6, dumped 10, flat 0, open 1 (mixed)
+- falling knife (code): blocked 17, ran 6, dumped 11, flat 0, open 0 (mixed)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 14, ran 1, dumped 10, flat 3, open 0 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- bundles over the line: blocked 10, ran 2, dumped 5, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 2, dumped 5, flat 2, open 2 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
@@ -199,11 +199,11 @@ Meta: fresh animal and creature mascots on pump.fun/pumpswap, plus a cluster of 
 ## Moving most in its scans, last 30 min (1h volume)
 - geeg: $737,324 1h vol, $154,986 mcap, +374% 1h  
   CA `FFGYqqDdULAQfjg1uUm1usfE8fJSLyKnVBpqZsPGpump`
-- SHEP: $84,210 1h vol, $3,256 mcap, +54% 1h  
-  CA `NHHKFwAfdL8DJYeJ83jS9nfRCXhXdbYnw4Xx6K3pump`
-- FIONA: $73,035 1h vol, $4,273 mcap, +46% 1h  
-  CA `DcSWUJfSTZAQHGzZngn9C3DzWEFPYwgdG1JDsNdHpump`
-- PQCWALLET: $60,395 1h vol, $3,720 mcap, -89% 1h  
-  CA `742zTjjBihdBrhzG1QNbJVyTGAwwz2soYnfCbSYPpump`
-- Echo: $46,210 1h vol, $51,347 mcap, +2% 1h  
-  CA `HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump`
+- ISHI-GO: $361,676 1h vol, $38,811 mcap, +36% 1h  
+  CA `7LzqNy43XFUJuRJiDZiNErcAVpu6b23Z1P44oMcDecc5`
+- WINSTON: $273,434 1h vol, $413,031 mcap, +4% 1h  
+  CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
+- ILLAMA: $185,593 1h vol, $332,654 mcap, +827% 1h  
+  CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
+- FUGGLER: $157,991 1h vol, $20,360 mcap, -31% 1h  
+  CA `FUGGLER5Pq6YjdvtXYi3fN1NRjRkRf1HfH4y3ryixNfa`
