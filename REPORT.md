@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T05:11:14Z (paper trading, never real money)
+Updated 2026-11-30T05:26:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 397 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 4592 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 398 routine calls and 0 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 4596 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T05:11:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:10Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 05:26Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:23Z ALICE (FINAL_STRETCH, $21,619 mcap, $3,367 5m vol): PASS at conviction 2, PASS: ALICE is the leader of an 11-copy crude-joke field whose meta is fading, with $3.4k on the 5m and a saw-tooth chart. Blocker: fading narrative and thin flow (V1, V6, V13).  
+  CA `93kWMeM85ZhUF7tnwMcdhUbmCiuxwgbeZ5n3ZTwypump`
+- 05:14Z Coin (DIP, $61,070 mcap, $3,588 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
+  CA `HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump`
 - 05:09Z TikTok (MIGRATED, $33,728 mcap, $4,226 5m vol): PASS at conviction 2, PASS — 91% off a $373k peak with no printed higher low, 5m flow at $4.2k under the $10k bar, and no TikTok story on the radar. Falling knife, and a vamp field. (V1, V6)  
   CA `2ivZ5tAGejZ8kABgEN22jNcFeXBZ64MSfFdYV8MFiTTK`
 - 05:09Z AIB (MIGRATED, $742,572 mcap, $128,552 5m vol): REJECT, Top 10 hold 44.9% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-11-30T05:11:14Z (paper trading, never real money)
   CA `5VwKnRsXesjS5qiDdmgZTJB6gsdxBTH5oPQ8eXdPpump`
 - 04:29Z Coin (DIP, $55,552 mcap, $9,160 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
   CA `HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump`
-- 04:27Z ABR (MIGRATED, $2,736,613,916 mcap, $7,650 5m vol): PASS at conviction 2, PASS. ABR is a $2.7B cap sitting at its high with 5m flow under the bar and its own theme's crowd leaving. Blockers: chasing, big cap no room, flow below $10k. (V1, V6, V13)  
-  CA `R9Gr9oUoJYPSoudnAgWDQX1HY3Cbv3LQujToNE6pump`
-- 04:27Z Horses (FINAL_STRETCH, $16,919 mcap, $8,247 5m vol): REJECT, Top 10 hold 30.2% ex-pool (>25%) (V13)  
-  CA `74JnRnZcEXSsDCFxJYeMN5NXMH3F6u6LTQX9YC3tpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 25, ran 6, dumped 14, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 25, ran 7, dumped 15, flat 3, open 0 (saving losses: keep it)
   - ran: Groo up to 1.59x  
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
   - ran: GROKSIE up to 1.56x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 18, ran 1, dumped 12, flat 3, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- falling knife (code): blocked 15, ran 5, dumped 9, flat 0, open 1 (mixed)
+- falling knife (code): blocked 15, ran 5, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
@@ -199,11 +199,11 @@ Meta, read from the movers: the trenches are running fresh pump.fun launches und
 ## Moving most in its scans, last 30 min (1h volume)
 - AIB: $428,914 1h vol, $709,630 mcap, +1869% 1h  
   CA `bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump`
-- PNC: $219,077 1h vol, $107,173 mcap, -42% 1h  
-  CA `AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump`
-- Dogetimus: $107,532 1h vol, $1,620 mcap, -100% 1h  
+- Coin: $202,935 1h vol, $61,070 mcap, -20% 1h  
+  CA `HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump`
+- q-chain: $108,708 1h vol, $6,907 mcap, -27% 1h  
+  CA `5VwKnRsXesjS5qiDdmgZTJB6gsdxBTH5oPQ8eXdPpump`
+- Dogetimus: $93,627 1h vol, $1,620 mcap, -100% 1h  
   CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
-- Peepleware: $105,309 1h vol, $28,950 mcap, -72% 1h  
-  CA `9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump`
-- BIB: $82,670 1h vol, $9,088 mcap, -69% 1h  
+- BIB: $87,248 1h vol, $4,077 mcap, -86% 1h  
   CA `8XqqgdXjtAZiyCrgaBtxNTfnjQ5eGgUpwr7a1YfFpump`
