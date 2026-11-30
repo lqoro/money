@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T04:10:49Z (paper trading, never real money)
+Updated 2026-11-30T04:25:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 395 routine calls and 0 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 4584 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 68 coins being followed, 4584 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-30T04:10:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:10Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 04:25Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:18Z Bian (FINAL_STRETCH, $17,223 mcap, $3,471 5m vol): REJECT, Top 10 hold 31.5% ex-pool (>25%) (V13)  
+  CA `5ZWWCJz2QNMYPFWXra3tCpxy3r4aTkP8jw75Aq49pump`
+- 04:17Z HOLDMAS (FINAL_STRETCH, $15,461 mcap, $6,466 5m vol): PASS at conviction 3, PASS: chasing spike, 7 copies of the ticker, top 10 at 22.4%. Blocker: chasing spike. Let it retrace and print a higher low, or move on. (V1, V6, V13)  
+  CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
+- 04:16Z Peepleware (DIP, $87,870 mcap, $11,294 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
+  CA `9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump`
 - 04:08Z STEADY (MIGRATED, $591,139 mcap, $2,199 5m vol): PASS at conviction 3, PASS: STEADY is not the flow leader of its 11-copy "steady" field, 5m flow is $2.2k against a $10k bar, and sellers own the hour (191 sells vs 48 buys). Blocker: split crowd, flow under the bar. Farm-shaped until proven otherwise. (V1, V3, V6)  
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - 04:07Z MoonBoy (DIP, $709,909 mcap, $4,781 5m vol): PASS at conviction 2, PASS: MoonBoy is a DIP with no story. Blocker "no catalyst" (bottom-buy owner rule). Site says "Coming soon", domain is 6 days old, and the CA isn't on it. (V3, V13)  
@@ -90,12 +96,6 @@ Updated 2026-11-30T04:10:49Z (paper trading, never real money)
   CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - 03:44Z Coin (MIGRATED, $66,940 mcap, $59,496 5m vol): PASS at conviction 2, PASS: the coin's own site says it's the last one before the team retires, deletes its wallets and walks away. That's an exit-liquidity pitch with no structure yet (V1, V7, V13).  
   CA `HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump`
-- 03:35Z HEPE (DIP, $98,833 mcap, $33,457 5m vol): PASS at conviction 4, PASS: bottom buy with no catalyst, theme pace 0.67x, and a 1-hour-old pump still bleeding off its spike. Vamp leader, not a dip. (V1, V6)  
-  CA `HypWz898g3NkrHrGtVAeHDUgmBssCv2rc1h7Yx9Kpump`
-- 03:32Z Calloor (FINAL_STRETCH, $24,399 mcap, $19,913 5m vol): PASS at conviction 2, PASS: 16-copy "calloor" vamp field, and the leader by 5m volume is CALLOOR, not this coin. Split crowd (V1, V3).  
-  CA `8G4zKptxSX72dQV24FxpxWTRj4JgpWsZ3mD5xiZSpump`
-- 03:31Z Peepleware (MIGRATED, $138,845 mcap, $12,568 5m vol): PASS at conviction 3, PASS — 5m flow is 21% buys (248 vs 940 sells) at 0.74x hourly pace, no printed higher low, and it's a launchpad clone with a domain one day old. Blocker: "flow below pace" (V1, V6, V13).  
-  CA `9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,28 +106,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- near the high / chasing: blocked 36, ran 6, dumped 29, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 37, ran 6, dumped 29, flat 1, open 1 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- flow below pace: blocked 32, ran 4, dumped 23, flat 2, open 3 (saving losses: keep it)
+- flow below pace: blocked 31, ran 4, dumped 22, flat 2, open 3 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 24, ran 7, dumped 14, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 24, ran 7, dumped 12, flat 2, open 3 (mixed)
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
   - ran: Groo up to 1.59x  
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
-- falling knife / no higher low: blocked 17, ran 1, dumped 12, flat 3, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 17, ran 1, dumped 13, flat 3, open 0 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
 - other: blocked 14, ran 5, dumped 8, flat 1, open 0 (mixed)
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
   - ran: QUANT up to 2.45x  
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
-- falling knife (code): blocked 14, ran 5, dumped 7, flat 0, open 2 (mixed)
+- falling knife (code): blocked 14, ran 5, dumped 8, flat 0, open 1 (mixed)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
   - ran: Fortnite2 up to 1.61x  
@@ -154,9 +154,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- LARP / no product: blocked 7, ran 1, dumped 2, flat 1, open 3 (saving losses: keep it)
+- LARP / no product: blocked 7, ran 2, dumped 2, flat 1, open 2 (mixed)
   - ran: SMOOTH up to 1.74x  
     CA `2n5tTb5UXKABFXYRxDEjtDpWFh5ZFk7oRcNLDML5pump`
+  - ran: Coin up to 2.17x  
+    CA `HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump`
 
 ## Daily review (2026-11-29, claude-opus-5-5)
 Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8% net on the simple plan, and costs averaged 9.6%. Before costs that is about +0.8%, which is a coin flip that the $10 fees then eat. The best bucket is FINAL_STRETCH: n=34, 38.2% ran, -3.3% net (about +6.7% before costs). That is one day and 34 coins. The standard error is around ±5 points, so it can't be told apart from zero or from the other setups. The second question has no answer, because the routine model made 0 would-buys in 24h. It said PASS on all 142 coins that reached it, so there are no picks to compare against the coins it passed on. Those 142 passes did slightly worse (-9.9% net) than the 71 coins the code checklist rejected (-5.9%), but the gap is inside the noise.
@@ -197,13 +199,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 Meta, read from scan_movers and not the news: crude or shock joke names and early holiday names are the live themes, and the Trump headlines don't appear in the movers at all. The crude names are fading on sellers: PNC (Porncoin, $94k cap, 51% buys, $8.4k 5m, -30% 1h) and "fuck" (fish + duck, 22% buys, -45% 1h) are bleeding, while ALICE shows 88% buys but only $641 in 5m, so it's a flicker, not flow. The holiday theme is the one rising with buyers: CHRISTMAS (+101% 1h, 62% buys, $2.1k 5m) and ELF (60% buys after a -42% hour, but $38 in 5m), though both are thin. Nothing in the movers clears the $10k 5-minute bar except BRUH ($72k 5m, $22M cap, 551h old, 45% buys), an old coin with real volume and no fresh setup, so the only setup I'd watch is PNC if its 5m volume climbs past $10k with buyers coming back; CHRISTMAS only if its volume reaches $10k. The crawler's ALICE (+153%, $7.6k 5m), PORN and ELF age figures don't match scan_movers, so I used scan_movers, and the fading claims for lolcoin, Dirtycoin, HERD and MIM are unconfirmed by the scan. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BRUH: $298,940 1h vol, $21,540,052 mcap, +9% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - PNC: $256,865 1h vol, $67,591 mcap, -51% 1h  
   CA `AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump`
-- Coin: $171,788 1h vol, $66,940 mcap, +131% 1h  
-  CA `HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump`
+- Peepleware: $217,763 1h vol, $87,870 mcap, -20% 1h  
+  CA `9zb9J8bePzGzuJdA57PpUpVqMbNSoGhCUrFoN3Y3pump`
+- BRUH: $214,208 1h vol, $21,532,521 mcap, +16% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- HEPE: $207,554 1h vol, $1,556 mcap, -99% 1h  
+  CA `HypWz898g3NkrHrGtVAeHDUgmBssCv2rc1h7Yx9Kpump`
 - Dogetimus: $116,845 1h vol, $2,077,900 mcap, -30% 1h  
   CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
-- fuck: $72,700 1h vol, $112,292 mcap, -32% 1h  
-  CA `4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump`
