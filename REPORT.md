@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T00:08:16Z (paper trading, never real money)
+Updated 2026-11-30T00:23:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 389 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 4544 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 386 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 4546 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-30T00:08:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:08Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 00:22Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:19Z PORN (FINAL_STRETCH, $22,317 mcap, $11,322 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump`
+- 00:15Z Commotitty (MIGRATED, $204,685 mcap, $13,155 5m vol): REJECT, Top 10 hold 53.4% ex-pool (>25%) (V13)  
+  CA `CoEw3jmo3MRUcqMUPGLwdJEuStR9wwQV3knU8Fs4pump`
+- 00:15Z MoonJak (MIGRATED, $229,935 mcap, $67,478 5m vol): REJECT, Top 10 hold 31.2% ex-pool (>25%) (V13)  
+  CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
 - 00:07Z WOJAK (DIP, $1,522,782 mcap, $2,701 5m vol): PASS at conviction 3, PASS: WOJAK is a dead-story DIP with no catalyst, a 4% single bundle, and a 5m flow of $2.7k. Blocker: "dead story" plus "big cap, no room". (V1, V6, V13)  
   CA `8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump`
 - 23:49Z Dogetimus (DIP, $590,152 mcap, $22,327 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
@@ -90,12 +96,6 @@ Updated 2026-11-30T00:08:16Z (paper trading, never real money)
   CA `t6oqQHFx8cNxi9istRKVwru4kEMs4ZTzSosM2yv1USD`
 - 23:18Z Kimchi (MIGRATED, $371,336 mcap, $114,641 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
   CA `99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump`
-- 23:17Z STEADY (MIGRATED, $520,335 mcap, $2,211 5m vol): PASS at conviction 3, PASS: bottom buy on a copy-theme with no catalyst, no printed higher low, and a 2-day-old domain selling a launchpad. Blocker: "bottom buy, no live narrative." (V1, V3, V6)  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 23:11Z PumpMas (DIP, $154,170 mcap, $6,212 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump`
-- 23:06Z Sigma (FINAL_STRETCH, $14,486 mcap, $19,243 5m vol): PASS at conviction 2, PASS — +78% in 5m on 7.2x hourly pace, a 17-copy "sigma" vamp field, and no radar mention. That's a spike in a crowd, not a setup. (V1, V6, V13)  
-  CA `5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -111,20 +111,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
-- flow below pace: blocked 30, ran 3, dumped 22, flat 3, open 2 (saving losses: keep it)
-  - ran: SPSC up to 1.58x  
-    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-  - ran: John up to 1.61x  
-    CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
-  - ran: NELSON up to 1.67x  
-    CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 28, ran 7, dumped 17, flat 0, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 30, ran 7, dumped 16, flat 0, open 7 (saving losses: keep it)
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
   - ran: Groo up to 1.59x  
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
+- flow below pace: blocked 29, ran 3, dumped 21, flat 3, open 2 (saving losses: keep it)
+  - ran: SPSC up to 1.58x  
+    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
+  - ran: John up to 1.61x  
+    CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
+  - ran: NELSON up to 1.67x  
+    CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
 - falling knife / no higher low: blocked 19, ran 1, dumped 12, flat 3, open 3 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 The meta right now is fresh launches, not old stories. The coins with real 5m flow are almost all under an hour old, on pump.fun, PumpSwap and Meteora DBC. Two themes show up across several of them: money/currency parody (USD at $62k 5m and 55% buys, SENT at $61k 5m and 64% buys) and dog/doge jokes (Dogetimus up 1353% in 1h on $103k 5m, while the older dog tail, DIP and MoonDoge, is fading). Animal and mascot names are fading in this scan: go birds is down to $2.9k 5m against $34k over 1h, the 4 Mizoram Bears and Vibe Inu have no 5m volume, and MoonDoge is down 98%. Setups I'd look at: USD is the cleanest fit for the MIGRATED lines (0.8h old, $45k cap, $62k 5m). Kimchi ($371k cap, $115k 5m, 76% buys) and Dogetimus are runners I'd only enter on a 40-50% pullback with 5m volume still above $10k, initials at 2x. Spud, DOGGO, XRP1000 and SOLBROS from the crawler text are not in scan_movers, so I'm treating them as unverified. SENT and Sigma are pump.fun names under $16k, too early for my lines. Holder, dev and bundle checks are still pending on every coin above. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Dogetimus: $808,809 1h vol, $532,432 mcap, +30% 1h  
-  CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
-- Kimchi: $615,609 1h vol, $1,420 mcap, -100% 1h  
+- Kimchi: $415,363 1h vol, $1,466 mcap, -100% 1h  
   CA `99L93DzUYVtE8nxtf2ttqGEyCKyRKzbKdXom6KgSpump`
-- GROKTIMUS: $413,557 1h vol, $586,040 mcap, +86% 1h  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- Sigma: $308,263 1h vol, $18,393 mcap, -42% 1h  
+- Sigma: $243,463 1h vol, $5,762 mcap, -70% 1h  
   CA `5PEAaLJF38odJB6NJLNb5PS8u6pp2H8AcKeBdekK6mHE`
-- USD: $264,480 1h vol, $10,025 mcap, -92% 1h  
+- PORN: $198,394 1h vol, $23,379 mcap, +480% 1h  
+  CA `3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump`
+- MoonJak: $168,759 1h vol, $246,739 mcap, +655% 1h  
+  CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
+- USD: $147,732 1h vol, $6,146 mcap, -92% 1h  
   CA `t6oqQHFx8cNxi9istRKVwru4kEMs4ZTzSosM2yv1USD`
