@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T15:30:54Z (paper trading, never real money)
+Updated 2026-11-30T15:46:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 370 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 4688 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 368 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 4690 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-11-30T15:30:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:30Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 15:45Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:40Z INFINITE (MIGRATED, $288,825 mcap, $33,125 5m vol): PASS at conviction 3, PASS — 5m flow is 0.37x the coin's hourly pace and the theme is at 0.46x across 16 copies, with no catalyst. Blocker: flow below pace. (V1, V6, V13)  
+  CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
 - 15:12Z INFINITE (MIGRATED, $828,041 mcap, $21,568 5m vol): PASS at conviction 2, PASS: chasing spike, and it's not the vamp leader. INFINITE (GfrVn3…) has $21.6k 5m against $97.8k on the other INFINITE CA, and it's sitting 3% off a fresh peak after a +28% candle. (V1, V6, V13)  
   CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
 - 15:09Z SOLMAN (FINAL_STRETCH, $19,750 mcap, $3,333 5m vol): REJECT, Top 10 hold 32.7% ex-pool (>25%) (V13)  
@@ -94,19 +96,17 @@ Updated 2026-11-30T15:30:54Z (paper trading, never real money)
   CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
 - 14:26Z INFINITE (MIGRATED, $226,089 mcap, $21,992 5m vol): PASS at conviction 2, PASS: chasing spike, not the leader in a 25-copy vamp field, no higher low yet. Blockers: "chasing spike" + "split crowd" + "no higher low" (V1, V6, V13).  
   CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
-- 14:25Z Santa (MIGRATED, $150,335 mcap, $2,882 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 70.8% of supply (>20%) (V17)  
-  CA `CcpN5RXTEjbRqbtuHoxyiMZorzsghbfpeyYQjSvTgS27`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 6, dumped 31, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 6, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-- near the high / chasing: blocked 35, ran 7, dumped 26, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 34, ran 7, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EjRPomZvdVPkUvsy6yAVqKRBRhx9X5N5kVAex52j8u7j`
   - ran: HALO up to 1.63x  
     CA `DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK`
-- flow below pace: blocked 24, ran 3, dumped 20, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 25, ran 3, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
   - ran: GROKTIMUS up to 1.55x  
@@ -196,16 +196,16 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher, meta read from scan_movers. The trenches are running on fresh launches with short generic names (SUMI, RED, Neil, Haku, 1492, Decembear), mostly under $15k caps and 1.5 hours old or less. Those launches get the flow for an hour and then dump: SUMI is down 97% with zero 5m volume, RED is down 76%, and Decembear is down 92%. The one name with real pop-culture weight is INFINITE (FORTNITE INFINITE), 12 minutes old at a $226k cap with $22k of 5m volume and 81% buys. The seasonal sub-theme is thin: Decembear is the only December name in the movers, and it's fading. Legacy names (DIGS, MoonBoy, CS16, PEPE) are fading. The crawler's SUMI and RED volume figures don't match scan, so I'm using scan numbers only. The news (Trump dinner, WLFI, prediction markets) isn't driving the movers at all. Setups to research now, with no conviction until checks return: INFINITE first, with an original-vs-vamp check against other Fortnite-named tokens; 1492 only after a bundle check, since $11k of 5m volume on a $7k cap is suspicious. SUMI and RED are dead or vamp-risk, not setups. Paper only, not financial advice.
+Trencher: The meta is pop-culture gaming and internet jokes. The Trump dinner and WLFI news is not in these movers. Rising: FORTNITE INFINITE (scan: $289k cap, $33k 5m volume, 62% buys, +38% over 1h, 1.6h old) and ctrl+c/ctrl+v ($12k cap, $23k 5m volume, 65% buys, 6 minutes old), a keyboard-shortcut joke the crowd is still arriving on. Fading: the shock-joke names (IBRL, Hakucoin, Hesenu, BellsCoin, Sukicoin) with near-zero 5m volume, the AI-named ANTS (-96% in 1h, zero 5m volume) and Artifcial Instinct, and the Christmas names Santa and Decembear, which show no 5m flow. Setups to research, no conviction yet: INFINITE first, with an original-vs-vamp check against other Fortnite-named tokens, and an exit plan (initials at 2x, stop where the thesis breaks). ctrl+c/ctrl+v only after a second 5m window confirms the flow, since a six-minute launch with an hour's volume in five minutes is a spike, not a trend. The crawler's SUMI, RED, 1492 and Neil are not in scan_movers, so I'm not using their numbers. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- INFINITE: $500,241 1h vol, $855,985 mcap, +1554% 1h  
-  CA `GfrVn3DjWvKSZYJRg2mBuqPbwuqoqgwYSvy5UMsEpump`
-- IBRL: $106,088 1h vol, $4,457 mcap, +15% 1h  
+- INFINITE: $1,068,209 1h vol, $288,825 mcap, +38% 1h  
+  CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
+- PEELY: $219,073 1h vol, $1,448 mcap, -95% 1h  
+  CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
+- IBRL: $106,287 1h vol, $4,062 mcap, +5% 1h  
   CA `7iPsikmHp37C7CZbTte1RhBJx63t3QmMpirrrfyFfasg`
-- 1492: $63,998 1h vol, $2,048 mcap, -74% 1h  
-  CA `GKdvtNjaCHgyPh7vqaGXrAqnx5xb9vUpj97U8xBrpump`
-- SLOP: $53,306 1h vol, $40,363 mcap, +38% 1h  
-  CA `Bmg5a2f4qWkkftSavq9w4fdn1aNkEnKERguLm7bKdyRj`
-- SOLMAN: $47,500 1h vol, $19,669 mcap, +828% 1h  
-  CA `GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump`
+- BELLS: $29,896 1h vol, $5,980 mcap, -79% 1h  
+  CA `HSmVCgRGrK4A1ADrzzFUkczJBP2JrWrUXsB1YzzSpump`
+- Haku: $26,487 1h vol, $8,722 mcap, -12% 1h  
+  CA `6afpj3eGucMNforJjvXZ8QtCX9uLr6ityeKXkNAJfK8m`
