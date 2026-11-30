@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T08:28:08Z (paper trading, never real money)
+Updated 2026-11-30T08:43:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 393 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 4626 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 57 coins being followed, 4630 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T08:28:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:27Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 08:42Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:37Z ANTS (MIGRATED, $218,172 mcap, $5,349 5m vol): PASS at conviction 2, PASS — flow below pace and a falling knife. Down 92% from its 24h peak, sellers lead (48% buys on 5m, 494 buys vs 1,187 sells in 1h), and no higher low has printed. Blockers: "flow below pace", "falling knife / no higher low", "dead story". (V1, V6)  
+  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
+- 08:29Z DIT (MIGRATED, $35,473 mcap, $2,629 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.32x hourly), no printed higher low, and a 25-copy vamp field splits the crowd. Pass on the flow. (V1, V6)  
+  CA `GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ`
 - 08:27Z NPC (DIP, $57,804 mcap, $3,730 5m vol): PASS at conviction 3, PASS — DIP on a theme the radar doesn't name, no catalyst, $3.7k 5m under the $10k bar, 8 same-theme copies. Dead-story bounce with no structure to buy (V1, V6, V13).  
   CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
 - 08:05Z afk (FINAL_STRETCH, $19,028 mcap, $4,272 5m vol): PASS at conviction 3, PASS: afk is a 1-hour-old pump.fun copy in a 21-coin field, 5m flow at 0.4x its hourly pace, and no catalyst. Blocker: flow below pace. (V1, V6)  
@@ -92,14 +96,10 @@ Updated 2026-11-30T08:28:08Z (paper trading, never real money)
   CA `2jvAyUhfv6FvGqvURFHUVoJqWSD2R7JDrJcoo67xpump`
 - 07:10Z NPC (MIGRATED, $31,847 mcap, $4,192 5m vol): PASS at conviction 2, PASS: chasing spike. NPC is up 38.5% on 5m, sitting at 0.5x its hourly flow, 77% off a $140k peak, and it isn't the leader of an 8-copy vamp field (V1, V3, V6).  
   CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
-- 07:09Z TITS (no setup, $14,560 mcap, $10,582 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `8jD5ZCYtFUFgq8KfXr5kbgkPHQxuJkFuvUiDhCh6pump`
-- 07:06Z ANTS (DIP, $920,581 mcap, $5,420 5m vol): PASS at conviction 3, PASS — ANTS is a 66%-off brand-name dip with sellers at 70% of 5m flow and the theme at 0.8x pace. The owner's bottom-buy gate fails on narrative and volume. Blocker: "dead story" / flow below pace (V1, V6).  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 39, ran 5, dumped 34, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 5, dumped 33, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- flow below pace: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
@@ -194,16 +194,16 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now: fresh, jokey, one-off pump.fun launches with real 5-minute flow, plus a Christmas/holiday wave. Rising: afk ($16.9k cap, $22.2k 5m, 62% buys, +516% 1h, 0.3h old) and TITS ($16.5k, $10k 5m, +399% 1h, but only 46% buys), and CHRISTMAS ($19.6k, $9.3k 5m, 60% buys, +702% 1h, 0.4h old) is the only holiday coin with real volume (viralmas is the same theme at $2k with $1 of 5m volume). Fading: animal and character coins (DUCK -39% 1h, NPC -53%, Retard -92% with zero 5m volume), tiny copies (Coal, Miner, Tribe), and brand names (ANTS/Anthropic at $920k with 30% buys and 568h old, TikTok -65%). Setups to research, not buy: afk and CHRISTMAS, both under an hour old, so holder, dev and bundle checks come first; any probe would be conviction 5-6, stop -30%, initials at 2x, and TITS stays on watch until buys hold above 50%. The crawler summary doesn't match scan_movers (Retard is $2.5k with no 5m volume, cyber is $5.3k with $520 5m, Coal Miner is $11.3k not $37k) and it wrongly says DUCK and NPC are absent, so I'm trusting the scan; no Trump coin is on the movers, so the dinner headlines aren't in the trenches. This is not a quiet market. Paper only, not financial advice.
+The movers show an internet-native, jokey meta on fresh pump.fun launches. Three coins carry real flow: PUMPLIFE ($33.5k cap, $5.0k 5m, 65% buys, +490% 1h, 1.1h old), NPC ($57.8k, $3.7k 5m, 66% buys, +108% 1h, 2.9h old) and DIT (Dead Internet Theory, $35.5k, $2.6k 5m, 52% buys, 1.2h old), all riding self-aware internet and launchpad jokes. Holiday and animal coins are fading in the scan: CHRISTMAS is -95% in 1h with $34 of 5m volume, Santa has $157 of 5m, and Coal Miner is -58%. I went with scan_movers over the crawler, which had CHRISTMAS at +702%. Old brand and large coins (BRUH, STEADY, MoonBoy, XRP1000) are volume echoes, not trenches. Setups to research, not buy: PUMPLIFE (bonding curve, strongest buyer ratio) and NPC (already migrated, needs its 5m to reach the $10k bar). Neither clears $10k 5m yet, so any probe after holder, dev and bundle checks would be conviction 5-6 with a -30% stop and initials at 2x. This is not a quiet market. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DIT: $133,426 1h vol, $28,963 mcap, -1% 1h  
+- DIT: $97,286 1h vol, $35,473 mcap, +34% 1h  
   CA `GSsAE9jooVAm6fVFKifASNXCTsf2BJsAWsQRT6uomXtQ`
-- afk: $126,724 1h vol, $19,022 mcap, +595% 1h  
-  CA `2jvAyUhfv6FvGqvURFHUVoJqWSD2R7JDrJcoo67xpump`
-- PNC: $38,652 1h vol, $2,156 mcap, -11% 1h  
+- PUMPLIFE: $89,557 1h vol, $33,553 mcap, +490% 1h  
+  CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
+- ANTS: $75,475 1h vol, $219,562 mcap, -26% 1h  
+  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
+- PNC: $38,692 1h vol, $2,142 mcap, -12% 1h  
   CA `8yiEG7y7o9CxTPjKX3quC1ZRWpFRJcNXVwpKdbzApump`
-- CHRISTMAS: $36,695 1h vol, $1,653 mcap, -95% 1h  
-  CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
-- BRUH: $30,557 1h vol, $19,694,383 mcap, +2% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- TANGO: $31,585 1h vol, $9,285 mcap, +284% 1h  
+  CA `5uSfuivtiLPPENqcsjxEpfeBVX3hUnhZ3ZHSXdiBNqGC`
