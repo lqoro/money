@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T23:35:08Z (paper trading, never real money)
+Updated 2026-11-30T23:50:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 352 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 4758 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 351 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 4760 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-11-30T23:35:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:34Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 23:49Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 23:32Z Archive  (FINAL_STRETCH, $16,850 mcap, $2,177 5m vol): PASS at conviction 2, PASS: $2.2k 5m flow on a $17k pump.fun coin, one-coin theme, 4.2% bundle cluster, and a saw-tooth 15m chart. Blocker: flow. (V1, V13)  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump`
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
-- flow below pace: blocked 25, ran 3, dumped 20, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 25, ran 3, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
@@ -199,11 +199,11 @@ Meta: fresh animal mascots and people-name jokes on pumpswap, not the Trump dinn
 ## Moving most in its scans, last 30 min (1h volume)
 - Winston: $698,508 1h vol, $400,106 mcap, +334% 1h  
   CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
-- ILLAMA: $372,539 1h vol, $370,011 mcap, +931% 1h  
-  CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- WINSTON: $210,195 1h vol, $294,818 mcap, -44% 1h  
-  CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
-- CS: $145,437 1h vol, $347,402 mcap, +105% 1h  
-  CA `skAhvoRth1tfy8T8q5LmiA8JxijkmbJyYRPqdD8pump`
+- PQC: $248,714 1h vol, $2,305 mcap, -94% 1h  
+  CA `7H7JvvgJunnQk1btm4RxJjJ5F4w5rp72DvMEyLGDpump`
+- XORA: $211,493 1h vol, $21,730 mcap, -22% 1h  
+  CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
+- NOTHING: $161,211 1h vol, $19,295 mcap, -40% 1h  
+  CA `5HDifnvypwqEFd7t7vqZsg3SSJHmjpC6FANUYjPQpump`
 - MOG: $126,594 1h vol, $77,776 mcap, +172% 1h  
   CA `V2FzvgXW835YfvMC5af1y4nFLJApje3yNoED6uRpump`
