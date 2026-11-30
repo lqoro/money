@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T13:45:23Z (paper trading, never real money)
+Updated 2026-11-30T14:00:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 378 routine calls and 0 plan-limit hits in 48h
-- Watch log: 39 coins being followed, 4681 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 379 routine calls and 0 plan-limit hits in 48h
+- Watch log: 39 coins being followed, 4683 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T13:45:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:44Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 13:59Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:57Z Decembear (FINAL_STRETCH, $16,761 mcap, $20,292 5m vol): PASS at conviction 2, PASS. Decembear is 11 minutes old, up 86% on 5m at 4.6x its hourly pace, with 15 same-name copies and no socials. That's a spike into a crowd split across copies. Blockers: "too new" and "chasing spike" (V1, V6, V13).  
+  CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
+- 13:47Z MoonBoy (DIP, $689,232 mcap, $2,162 5m vol): PASS at conviction 2, PASS: MoonBoy is a DIP with no catalyst, a "Coming soon" site six days old, a 19-copy ticker, and sellers ahead on 5m (6 buys to 10 sells). Bottom-buy rule fails (V6, V13).  
+  CA `GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump`
 - 13:24Z SUMI (MIGRATED, $32,399 mcap, $83,856 5m vol): REJECT, LP only 71% burned/locked (V2, V3, V6)  
   CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
 - 13:19Z RED (MIGRATED, $50,259 mcap, $82,192 5m vol): PASS at conviction 2, PASS. RED is a 3-minute-old pumpswap copy that just spiked +69% in 5m with 12x its hourly volume, inside a 27-coin same-name field. Chasing, too new, split crowd. (V1, V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-11-30T13:45:23Z (paper trading, never real money)
   CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - 12:52Z XRP1000 (MIGRATED, $196,899 mcap, $4,851 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
   CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
-- 12:47Z 悟 (FINAL_STRETCH, $24,466 mcap, $24,522 5m vol): PASS at conviction 3, PASS: chasing spike, +42% on 5m at 4.9x hourly pace, 10% off a $27k peak with no story behind it. Let it come back or let it die. (V1, V6)  
-  CA `GSEX2Rb2zfM16GdqwDgC1Pm4rPE13otaqivxLoDgpump`
-- 12:38Z hi (FINAL_STRETCH, $16,546 mcap, $7,407 5m vol): PASS at conviction 3, PASS: "hi" is 21 copies of one word, up 592% in an hour and 6% off its peak with no printed higher low. Chasing a vamp field (V1, V3, V6).  
-  CA `AwRP7ufm3bfXJmCdx9JCvixgxrxfnpzKFjbDxsdMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- too new / sniping: blocked 37, ran 5, dumped 32, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 5, dumped 32, flat 0, open 1 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- falling knife / no higher low: blocked 15, ran 1, dumped 11, flat 3, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - other: blocked 11, ran 4, dumped 6, flat 0, open 1 (mixed)
@@ -144,9 +144,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
   - ran: BTC up to 2.14x  
     CA `BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump`
-- thin 5m volume: blocked 9, ran 1, dumped 4, flat 2, open 2 (saving losses: keep it)
-  - ran: offer up to 1.85x  
-    CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
 - RugCheck danger: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: Bedlington up to 1.61x  
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
@@ -154,6 +151,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
+- thin 5m volume: blocked 8, ran 1, dumped 4, flat 1, open 2 (saving losses: keep it)
+  - ran: offer up to 1.85x  
+    CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
 - crowd leaving / fading volume: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-11-30, claude-opus-5-5)
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 The meta is fresh-launch churn on PumpSwap: sub-hour coins with short, generic names (SUMI, RED, Neil, Lie, hi) are pulling the big 5m volume at $30-50k caps with 54-64% buy ratios. Rising: the RED cluster (two RED tokens, 0.1-0.2h old, $67-82k 5m volume) and SUMI ($84k 5m at a $32k cap), but RED shares its name across two CAs, so it's a vamp risk and the original has to be identified first. Fading: last hour's launches that already dumped (CHILLOKIT down 96% to a $1.8k cap with zero 5m volume, XSTR down 98%, pump.fun Neil down 55%, hi down 76%) and legacy names (BRUH, DIGS under $3k 5m). No Trump, dinner or holiday coin is in the movers, so the news isn't driving the trenches, and the crawler's CHILLOKIT ($81k cap) and ZAZU figures don't match scan, so I'm ignoring them. Setups to research, not buys yet: SUMI and the 50k RED CA, with holders, bundles and original-vs-vamp checks run before any size; conviction is not set until those come back. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SUMI: $312,633 1h vol, $32,399 mcap, +9% 1h  
-  CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
-- CHILLOKIT: $201,443 1h vol, $1,782 mcap, -96% 1h  
-  CA `7CnsR2KMVG9LyJg8GVEAX9HKKgYDUDdDmDM2sAuopump`
-- RED: $167,384 1h vol, $34,714 mcap, +18% 1h  
-  CA `AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump`
-- Neil: $141,712 1h vol, $16,629 mcap, -69% 1h  
+- Neil: $158,092 1h vol, $13,595 mcap, -74% 1h  
   CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- RED: $82,192 1h vol, $50,259 mcap, +69% 1h  
-  CA `Hg6SxZMsTfJSLZ9VUmXjE9H29fQ8e19UPScteBf5Qe8k`
+- ANTS: $57,593 1h vol, $110,248 mcap, -19% 1h  
+  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
+- Decembear: $52,728 1h vol, $16,761 mcap, +279% 1h  
+  CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
+- BRUH: $35,484 1h vol, $15,469,193 mcap, -4% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- tremps: $34,182 1h vol, $23,129 mcap, -25% 1h  
+  CA `BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump`
