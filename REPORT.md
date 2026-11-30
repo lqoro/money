@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T05:41:30Z (paper trading, never real money)
+Updated 2026-11-30T05:57:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 400 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 4598 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 402 routine calls and 0 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 4600 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-11-30T05:41:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:40Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 05:56Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 05:56Z STEADY (MIGRATED, $678,055 mcap, $9,581 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, first target only 1.26x away, and 27 copies of the ticker. Steady is a thin launchpad story on a 2-day-old domain (V1, V6, V13).  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
+- 05:54Z DUCK (MIGRATED, $144,316 mcap, $48,385 5m vol): PASS at conviction 3, PASS: no catalyst, 5m flow below pace and falling, and the entry sits far above the printed higher low. Mid-range falling knife in a 14-copy duck field (V1, V6, V13).  
+  CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
+- 05:53Z NPC (MIGRATED, $50,375 mcap, $24,225 5m vol): PASS at conviction 3, PASS: NPC is the theme leader, but the entry is mid-range and the first resistance is only 1.26x away. Blockers: "mid-range", "target too close", "no catalyst" (V1, V6).  
+  CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
 - 05:35Z ANTS (DIP, $1,116,656 mcap, $11,385 5m vol): PASS at conviction 3, PASS: ANTS is clean on holders (top 10 1.9%, dev 0%, bundles 0%), but 5m flow is 9% buys (111 buys vs 1,160 sells). Sellers are leaving, not arriving. Blocker: "sellers in control." (V1, V6, V13)  
   CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
 - 05:30Z q-chain (FINAL_STRETCH, $20,769 mcap, $5,649 5m vol): PASS at conviction 2, PASS — no live narrative (chain/quantum theme at 0.05x its hourly pace across 13 copies), 5m flow $5.6k under the $10k bar after a +27% spike, and the "L2" is a 7-hour-old site with no GitHub. Blocker: "dead story" + "chasing spike" + "LARP". (V1, V6, V13)  
@@ -90,12 +96,6 @@ Updated 2026-11-30T05:41:30Z (paper trading, never real money)
   CA `bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump`
 - 05:08Z DUCK (FINAL_STRETCH, $21,043 mcap, $8,440 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
   CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
-- 04:50Z PNC (DIP, $132,440 mcap, $21,101 5m vol): PASS at conviction 4, PASS: Porncoin (PNC) is a clean-holder DIP on a fading crude-joke theme with no catalyst. Owner bottom-buy rule blocks it (V1, V13).  
-  CA `AjLd4CDE3K8L5AaSvqgb8BbeD1fsYiw3tn7M7VHJpump`
-- 04:49Z ANTS (DIP, $892,034 mcap, $2,606 5m vol): PASS at conviction 4, PASS: mid-range. The entry sits about 15% above the printed higher low, the Anthropic IPO news is a month old, and 5m flow is $2.6k. Wait for a retrace (V1, V6).  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- 04:37Z ALICE (FINAL_STRETCH, $16,145 mcap, $2,601 5m vol): PASS at conviction 3, PASS: crude-name copy in a fading cluster, 5m flow $2.6k under the $10k bar, no X to check, and a 35% pullback with no catalyst. Blocker: "bottom buy, story not rising." (V1, V6, V13)  
-  CA `93kWMeM85ZhUF7tnwMcdhUbmCiuxwgbeZ5n3ZTwypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- flow below pace: blocked 31, ran 5, dumped 22, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 24, flat 2, open 1 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
   - ran: NELSON up to 1.67x  
     CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- top 10 over 25%: blocked 25, ran 7, dumped 15, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 24, ran 6, dumped 15, flat 3, open 0 (saving losses: keep it)
   - ran: Groo up to 1.59x  
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
   - ran: GROKSIE up to 1.56x  
@@ -130,6 +130,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 18, ran 1, dumped 12, flat 3, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
+- other: blocked 15, ran 5, dumped 8, flat 1, open 1 (mixed)
+  - ran: Bagwork up to 1.81x  
+    CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
+  - ran: alidade up to 1.69x  
+    CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
+  - ran: QUANT up to 2.45x  
+    CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
 - falling knife (code): blocked 15, ran 5, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.55x  
     CA `6wypr7QfYzmN3aQ7JnCXLgBWCQZDJ2uGGHuw3Kq7pump`
@@ -137,13 +144,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
-- other: blocked 14, ran 5, dumped 8, flat 1, open 0 (mixed)
-  - ran: Bagwork up to 1.81x  
-    CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
-  - ran: alidade up to 1.69x  
-    CA `GMazirEF2qizHL3CfwvoLtVuodG66pX44AZRLDetpump`
-  - ran: QUANT up to 2.45x  
-    CA `7iTmo8wJZdUKqCixBhThWszTju98NNyyqaYBv5jbpump`
 - RugCheck danger: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: Snowball up to 1.56x  
     CA `9TKbd3VFaMSXsEAicD9JVQWpWwAoLi4fSgWmZL2cpump`
@@ -151,7 +151,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
-- thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 1, dumped 5, flat 1, open 2 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
 - crowd leaving / fading volume: blocked 7, ran 0, dumped 5, flat 0, open 2 (saving losses: keep it)
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. All 215 settled coins averaged -8.8
 Meta, from scan_movers: fresh pump.fun and pumpswap launches under 3 hours old with one-word joke names. Rising: animals and "ordinary" joke names, Rubber Duck (DUCK, $20k cap, +207% 1h, 57% buys), Normal People Coin (NPC, $10.5k cap, +263% 1h, $11.6k 5m) and Hakucoin (Haku, $11.7k cap, +251% 1h, $11.4k 5m, 61% buys). Fading: holiday and launchpad names, HOLDMAS (-93%, 33% buys), Peepleware (-73%) and Bear In Bear (-87%). The Trump dinner and TRUMP headlines are not in the trenches: no Trump-named coin is on the movers, so the news is noise here. The crawler's summary is wrong on several points: Horses, Dogetimus, PNC, ALICE and BRUH $72k are not in scan_movers, and "The last coin" is $61k cap with $3.6k 5m, not $9.2k. Setups to look at: "Ani is Back" (AIB, pumpswap, $710k cap, $142k 5m, 62% buys, +1869% 1h, 0.2h old) is the only coin clearing the volume and buyer bars, but it is parabolic and minutes old, so research holders and bundles before any probe. Haku clears the volume and buyer bars at a $12k cap, but it is a 42-minute-old bonding-curve launch; watch it. DUCK is the closest animal play and needs 5m volume above $10k with buyers holding. Not quiet, but no clean buy yet. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Coin: $202,935 1h vol, $61,070 mcap, -20% 1h  
-  CA `HWp3aPwBXECQVmhBNA1kZ7HJ5W8qhmDGYdfaduHLpump`
+- AIB: $1,011,105 1h vol, $2,127 mcap, -94% 1h  
+  CA `bniSmZQNKoeN37tsEz7XEwywqDohrHToAdnr8xKpump`
+- DUCK: $656,874 1h vol, $150,232 mcap, +387% 1h  
+  CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
 - q-chain: $122,553 1h vol, $20,769 mcap, +121% 1h  
   CA `5VwKnRsXesjS5qiDdmgZTJB6gsdxBTH5oPQ8eXdPpump`
-- Haku: $97,831 1h vol, $7,793 mcap, +133% 1h  
+- NPC: $102,473 1h vol, $50,375 mcap, +69% 1h  
+  CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
+- Haku: $95,920 1h vol, $8,845 mcap, +71% 1h  
   CA `9khA5Jx87UYN4FBUTqEpwizUv83VQaXYa7JzFaFkpump`
-- BIB: $88,399 1h vol, $3,613 mcap, -88% 1h  
-  CA `8XqqgdXjtAZiyCrgaBtxNTfnjQ5eGgUpwr7a1YfFpump`
-- ANTS: $74,376 1h vol, $1,142,794 mcap, +38% 1h  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
