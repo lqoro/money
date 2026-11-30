@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T00:38:28Z (paper trading, never real money)
+Updated 2026-11-30T00:53:39Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 385 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 4550 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 56 coins being followed, 4552 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-11-30T00:38:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:38Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 00:52Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:49Z fuck (MIGRATED, $126,463 mcap, $10,276 5m vol): PASS at conviction 3, PASS: flow below pace (0.75x hourly), not the vamp leader in a 19-copy field, and no printed higher low. Blocker: "flow below pace". (V1, V3, V6)  
+  CA `4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump`
+- 00:46Z TOYS (MIGRATED, $52,939 mcap, $24,133 5m vol): PASS at conviction 2, PASS — chasing a 40% five-minute spike 3% off an 8-minute-old high, sellers 2:1 (398 buys / 745 sells on 5m), no printed higher low, and 17 copies of the ticker. Blocker: chasing spike. (V1, V6, V13)  
+  CA `CMfGCUAbxAQsxJXPYJKK8cyPS91DXUXSajtmRSAfpump`
 - 00:35Z Dogetimus (DIP, $498,326 mcap, $6,607 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.37x the hour's pace, under 0.6x)  
   CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
 - 00:25Z GROKTIMUS (DIP, $384,599 mcap, $6,115 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
@@ -92,10 +96,6 @@ Updated 2026-11-30T00:38:28Z (paper trading, never real money)
   CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
 - 23:40Z GROKTIMUS (MIGRATED, $591,297 mcap, $39,291 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 23:39Z Smell (FINAL_STRETCH, $20,107 mcap, $22,422 5m vol): PASS at conviction 3, PASS: 14-minute-old pump.fun coin up 752% in an hour, with a 44% 5m candle and no printed higher low. That's a spike, not a pullback. Blocker: chasing spike (V1, V6).  
-  CA `AFDaGYQ9ZBhrkdjusNjMbYTzKB4DNFGnbCygeQH6pump`
-- 23:26Z SBB (DIP, $124,071 mcap, $8,678 5m vol): PASS at conviction 3, PASS: SBB is a 13-minute-old DIP with no printed higher low, zero buzz and no catalyst. Blockers: "no higher low", "dead story". Holders are clean, but holders don't make a bottom buy (V1, V6).  
-  CA `eyQ3pBUJrM4nUzNQqoY6yoGvjDyJFGEtDinvibncSBB`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -104,13 +104,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-- near the high / chasing: blocked 35, ran 7, dumped 26, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 36, ran 7, dumped 26, flat 2, open 1 (saving losses: keep it)
   - ran: fsjal up to 1.57x  
     CA `28GQ3Mg66RGTA47jVvukvdfhKXgrYJ7rRF4zoNhipump`
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
+- flow below pace: blocked 30, ran 3, dumped 22, flat 4, open 1 (saving losses: keep it)
+  - ran: SPSC up to 1.58x  
+    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
+  - ran: John up to 1.61x  
+    CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
+  - ran: NELSON up to 1.67x  
+    CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
 - top 10 over 25%: blocked 29, ran 8, dumped 16, flat 0, open 5 (saving losses: keep it)
   - ran: MEMES up to 1.72x  
     CA `HpN63T13XBcp2xmM6yRkGPB5HMwxtXTghCQjooS8pump`
@@ -118,17 +125,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9QWaXqTJ8VxKwbxP3T36vdpXDv1SPEEEUCzxhm8Mpump`
   - ran: GROKSIE up to 1.56x  
     CA `5jjJWZfTTaZtG74zSpiEZbMBHNM2jieHEXM2UZvapump`
-- flow below pace: blocked 29, ran 3, dumped 22, flat 3, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 19, ran 1, dumped 12, flat 4, open 2 (saving losses: keep it)
   - ran: SPSC up to 1.58x  
     CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-  - ran: John up to 1.61x  
-    CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
-  - ran: NELSON up to 1.67x  
-    CA `8o9YbJHdhhpJgyPoWDRZBqvJkKCiKZYuVkW6Qpccpump`
-- falling knife / no higher low: blocked 19, ran 1, dumped 12, flat 3, open 3 (saving losses: keep it)
-  - ran: SPSC up to 1.58x  
-    CA `EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump`
-- other: blocked 17, ran 5, dumped 10, flat 1, open 1 (saving losses: keep it)
+- other: blocked 17, ran 5, dumped 10, flat 2, open 0 (saving losses: keep it)
   - ran: Bagwork up to 1.81x  
     CA `5qDeCs9MkTAhk6q76XvKrZgimoQdJowuSWbjSZKvpump`
   - ran: alidade up to 1.69x  
@@ -149,10 +149,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
-- thin 5m volume: blocked 10, ran 1, dumped 6, flat 0, open 3 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 6, flat 1, open 2 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- RugCheck didn't load: blocked 6, ran 1, dumped 3, flat 1, open 1 (saving losses: keep it)
+- RugCheck didn't load: blocked 6, ran 1, dumped 3, flat 2, open 0 (saving losses: keep it)
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
 
@@ -199,9 +199,9 @@ The scan_movers list says the trenches are running fresh pump.fun and PumpSwap l
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 - Dogetimus: $216,976 1h vol, $468,523 mcap, -4% 1h  
   CA `7Qc8aXhbXgRkoyVJb1scVhGFVJiGGtZBU69kEevMpump`
-- PORN: $198,394 1h vol, $23,379 mcap, +480% 1h  
-  CA `3y4NQGCrAVHfHeBK1j7wkt1TJW2ATj7teMbDbQxepump`
-- MoonJak: $168,759 1h vol, $246,739 mcap, +655% 1h  
-  CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
-- USD: $147,732 1h vol, $6,146 mcap, -92% 1h  
-  CA `t6oqQHFx8cNxi9istRKVwru4kEMs4ZTzSosM2yv1USD`
+- ben: $165,900 1h vol, $13,587 mcap, -53% 1h  
+  CA `28L3dMxHoqXeENe9EMqVwGXThuuQJWYEGt2CeWuSpump`
+- fuck: $163,865 1h vol, $126,463 mcap, +13% 1h  
+  CA `4tE4fQb2C4pFRG4H3SrfjKY3kUkEWUqN5GETbrrLpump`
+- TOYS: $78,028 1h vol, $52,939 mcap, +85% 1h  
+  CA `CMfGCUAbxAQsxJXPYJKK8cyPS91DXUXSajtmRSAfpump`
