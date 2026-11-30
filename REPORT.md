@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T14:00:32Z (paper trading, never real money)
+Updated 2026-11-30T14:15:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 379 routine calls and 0 plan-limit hits in 48h
-- Watch log: 39 coins being followed, 4683 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 42 coins being followed, 4684 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-30T14:00:32Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:59Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 14:14Z: 11 coins, 11 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 14:14Z DIGS (MIGRATED, $279,385 mcap, $2,482 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
+- 14:09Z Blade (MIGRATED, $82,239 mcap, $9,721 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 80.0% of supply (>20%) (V17)  
+  CA `3mPV9JpPfK63wv8ZXsqHKwTqBirk5Wg7qdJoqmxxpump`
+- 14:09Z INFINITE (MIGRATED, $40,897 mcap, $197,120 5m vol): PASS at conviction 1, PASS: FORTNITE INFINITE is a 4-minute-old spike at its own high, +42% on 5m at 12x hourly pace, with no printed higher low and a 51% buy share. Blocker: "chasing spike" plus "too new" (V1, V6).  
+  CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
+- 14:07Z ANTS (MIGRATED, $124,776 mcap, $2,026 5m vol): PASS at conviction 2, PASS: ANTS is 90% off its 24h peak with 5m flow at 0.49x its hourly pace and sellers 5:1 in the hour. That's a falling knife with no catalyst, not a DIP. (blocker: flow below pace / dead story)  
+  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
 - 13:57Z Decembear (FINAL_STRETCH, $16,761 mcap, $20,292 5m vol): PASS at conviction 2, PASS. Decembear is 11 minutes old, up 86% on 5m at 4.6x its hourly pace, with 15 same-name copies and no socials. That's a spike into a crowd split across copies. Blockers: "too new" and "chasing spike" (V1, V6, V13).  
   CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
 - 13:47Z MoonBoy (DIP, $689,232 mcap, $2,162 5m vol): PASS at conviction 2, PASS: MoonBoy is a DIP with no catalyst, a "Coming soon" site six days old, a 19-copy ticker, and sellers ahead on 5m (6 buys to 10 sells). Bottom-buy rule fails (V6, V13).  
@@ -88,17 +96,16 @@ Updated 2026-11-30T14:00:32Z (paper trading, never real money)
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 - 13:18Z RED (MIGRATED, $30,643 mcap, $61,736 5m vol): PASS at conviction 2, PASS: too new, falling knife, peak under $70k, no catalyst. Blockers: "too new", "dead story", "no higher low". Clean holders don't make it a buy. (V1, V6, V13)  
   CA `AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump`
-- 13:11Z ANTS (MIGRATED, $148,754 mcap, $4,488 5m vol): PASS at conviction 2, PASS — flow below pace, sellers 3.6:1 in the hour, and 88% off the high is past the deep-dip line. Blocker: "flow below pace" (V1, V6).  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- 12:56Z tremps (DIP, $40,963 mcap, $5,916 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.31x the hour's pace, under 0.6x)  
-  CA `BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump`
-- 12:54Z Neil (FINAL_STRETCH, $17,690 mcap, $10,774 5m vol): PASS at conviction 3, PASS: Neilcoin is a 23-copy "neil" field, not its leader, and it spiked 480% off its hourly low, then gave back 42% from a $30k peak that never reached the $70k dip floor. No catalyst and no printed higher low. Blocker: "no catalyst" / "split crowd" (V1, V3, V6).  
-  CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- 12:52Z XRP1000 (MIGRATED, $196,899 mcap, $4,851 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
-  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
+- too new / sniping: blocked 39, ran 6, dumped 33, flat 0, open 0 (saving losses: keep it)
+  - ran: twizzy up to 1.53x  
+    CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
+  - ran: KarenBench up to 1.99x  
+    CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
+  - ran: Instagram  up to 1.55x  
+    CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
 - near the high / chasing: blocked 38, ran 7, dumped 29, flat 2, open 0 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
@@ -106,13 +113,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- too new / sniping: blocked 38, ran 5, dumped 32, flat 0, open 1 (saving losses: keep it)
-  - ran: twizzy up to 1.53x  
-    CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
-  - ran: KarenBench up to 1.99x  
-    CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
-  - ran: Instagram  up to 1.55x  
-    CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
 - flow below pace: blocked 27, ran 4, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: John up to 1.61x  
     CA `EvN4RDyoqUTpCcrvz5QTAdHVqypgxV4MCR77Bfnjpump`
@@ -151,9 +151,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
-- thin 5m volume: blocked 8, ran 1, dumped 4, flat 1, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 2, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
+  - ran: NPC up to 1.62x  
+    CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
 - crowd leaving / fading volume: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-11-30, claude-opus-5-5)
@@ -195,13 +197,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 The meta is fresh-launch churn on PumpSwap: sub-hour coins with short, generic names (SUMI, RED, Neil, Lie, hi) are pulling the big 5m volume at $30-50k caps with 54-64% buy ratios. Rising: the RED cluster (two RED tokens, 0.1-0.2h old, $67-82k 5m volume) and SUMI ($84k 5m at a $32k cap), but RED shares its name across two CAs, so it's a vamp risk and the original has to be identified first. Fading: last hour's launches that already dumped (CHILLOKIT down 96% to a $1.8k cap with zero 5m volume, XSTR down 98%, pump.fun Neil down 55%, hi down 76%) and legacy names (BRUH, DIGS under $3k 5m). No Trump, dinner or holiday coin is in the movers, so the news isn't driving the trenches, and the crawler's CHILLOKIT ($81k cap) and ZAZU figures don't match scan, so I'm ignoring them. Setups to research, not buys yet: SUMI and the 50k RED CA, with holders, bundles and original-vs-vamp checks run before any size; conviction is not set until those come back. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Neil: $158,092 1h vol, $13,595 mcap, -74% 1h  
-  CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- ANTS: $57,593 1h vol, $110,248 mcap, -19% 1h  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- Decembear: $52,728 1h vol, $16,761 mcap, +279% 1h  
-  CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
-- BRUH: $35,484 1h vol, $15,469,193 mcap, -4% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- tremps: $34,182 1h vol, $23,129 mcap, -25% 1h  
-  CA `BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump`
+- SUMI: $810,610 1h vol, $1,934 mcap, -93% 1h  
+  CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
+- INFINITE: $197,120 1h vol, $40,897 mcap, +42% 1h  
+  CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
+- RED: $185,618 1h vol, $2,195 mcap, -93% 1h  
+  CA `Hg6SxZMsTfJSLZ9VUmXjE9H29fQ8e19UPScteBf5Qe8k`
+- RED: $161,570 1h vol, $9,021 mcap, -83% 1h  
+  CA `AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump`
+- Blade: $102,788 1h vol, $82,239 mcap, +176% 1h  
+  CA `3mPV9JpPfK63wv8ZXsqHKwTqBirk5Wg7qdJoqmxxpump`
