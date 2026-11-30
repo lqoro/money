@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-11-30T13:15:07Z (paper trading, never real money)
+Updated 2026-11-30T13:30:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 380 routine calls and 0 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 4678 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 378 routine calls and 0 plan-limit hits in 48h
+- Watch log: 39 coins being followed, 4681 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-11-30T13:15:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:14Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 13:29Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:24Z SUMI (MIGRATED, $32,399 mcap, $83,856 5m vol): REJECT, LP only 71% burned/locked (V2, V3, V6)  
+  CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
+- 13:19Z RED (MIGRATED, $50,259 mcap, $82,192 5m vol): PASS at conviction 2, PASS. RED is a 3-minute-old pumpswap copy that just spiked +69% in 5m with 12x its hourly volume, inside a 27-coin same-name field. Chasing, too new, split crowd. (V1, V6, V13)  
+  CA `Hg6SxZMsTfJSLZ9VUmXjE9H29fQ8e19UPScteBf5Qe8k`
+- 13:18Z DIGS (MIGRATED, $286,505 mcap, $2,697 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
+- 13:18Z RED (MIGRATED, $30,643 mcap, $61,736 5m vol): PASS at conviction 2, PASS: too new, falling knife, peak under $70k, no catalyst. Blockers: "too new", "dead story", "no higher low". Clean holders don't make it a buy. (V1, V6, V13)  
+  CA `AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump`
 - 13:11Z ANTS (MIGRATED, $148,754 mcap, $4,488 5m vol): PASS at conviction 2, PASS — flow below pace, sellers 3.6:1 in the hour, and 88% off the high is past the deep-dip line. Blocker: "flow below pace" (V1, V6).  
   CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
 - 12:56Z tremps (DIP, $40,963 mcap, $5,916 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.31x the hour's pace, under 0.6x)  
@@ -88,14 +96,6 @@ Updated 2026-11-30T13:15:07Z (paper trading, never real money)
   CA `GSEX2Rb2zfM16GdqwDgC1Pm4rPE13otaqivxLoDgpump`
 - 12:38Z hi (FINAL_STRETCH, $16,546 mcap, $7,407 5m vol): PASS at conviction 3, PASS: "hi" is 21 copies of one word, up 592% in an hour and 6% off its peak with no printed higher low. Chasing a vamp field (V1, V3, V6).  
   CA `AwRP7ufm3bfXJmCdx9JCvixgxrxfnpzKFjbDxsdMpump`
-- 12:32Z DIGS (MIGRATED, $286,862 mcap, $1,935 5m vol): REJECT, 5m volume $1,935 is dead (<$2,000) (V1)  
-  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
-- 12:32Z CHILLOKIT (MIGRATED, $81,259 mcap, $103,131 5m vol): REJECT, LP only 54% burned/locked (V2, V3, V6)  
-  CA `7CnsR2KMVG9LyJg8GVEAX9HKKgYDUDdDmDM2sAuopump`
-- 12:25Z ANTS (MIGRATED, $126,972 mcap, $4,065 5m vol): PASS at conviction 2, PASS: ANTS is 90% off its 24h peak, outside the 10–60% MIGRATED zone, with 5m flow at 0.72x pace and sellers ahead. Bottom-buy gate fails on the theme pace. (V1, V6)  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- 12:24Z ZAZU (FINAL_STRETCH, $19,551 mcap, $46,411 5m vol): PASS at conviction 3, PASS: chasing spike. ZAZU is up 587% in 5m, 12x its hourly pace, and has no printed higher low on a 5-minute-old coin. Blocker: "chasing spike" (V1, V6).  
-  CA `HqKamkX8kzCDAjpQXF6wVJXogSEVfKrzagTfTLXUp3J8`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 5, dumped 32, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 9, ran 1, dumped 4, flat 2, open 2 (saving losses: keep it)
   - ran: offer up to 1.85x  
     CA `B4RqTTJu9beiXiZHVPmHQhQ24Vk5bdsG6q8pVgUvpump`
-- RugCheck danger: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 9, ran 2, dumped 6, flat 0, open 1 (saving losses: keep it)
   - ran: Bedlington up to 1.61x  
     CA `6sZYmvbTzXyLe7jr2om3Vmo6UPryLmQUko1Hgj89pump`
   - ran: LINEAGTAVI up to 1.54x  
@@ -193,13 +193,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 The trenches are trading a joke-name and cartoon-character cluster, not the Trump-dinner news. CHILLOKIT (Chillo Kitto), ZAZU, Neil, hi and Lie Social are all under 1h old, with $6k to $103k 5m volume and 52-59% buys. Animal and character names (CHILLOKIT, ZAZU) are the strongest sub-theme, while anime and Pepe names (ABTC, PEPE, PEPO) have thin 5m volume ($49 to $522) and don't count yet. Fading: legacy names (BRUH, ANTS, MoonBoy, XRP1000, DIGS) all sit under $5k 5m, and none of the Trump or holiday headlines have a coin in the movers. Setups to research: CHILLOKIT on the MIGRATED screen (0.6h, $81k cap, $103k 5m), but at +177% in 1h it's only a pullback entry if volume holds; ZAZU and Neil are FINAL_STRETCH-style early research, since they're minutes old and under bond. The crawler's ABTC and What If figures don't match scan_movers (scan shows ABTC at $2.4k cap and $49 5m, What If at $26k cap and $1.3k 5m), so I'm using the scan numbers. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- tremps: $226,231 1h vol, $40,963 mcap, +43% 1h  
-  CA `BcjHFnDv8uw32RQhLPrkezBPNajQoJJHi7dnbeHmpump`
-- XSTR: $142,164 1h vol, $1,509 mcap, -98% 1h  
+- CHILLOKIT: $459,109 1h vol, $1,780 mcap, -97% 1h  
+  CA `7CnsR2KMVG9LyJg8GVEAX9HKKgYDUDdDmDM2sAuopump`
+- SUMI: $312,633 1h vol, $32,399 mcap, +9% 1h  
+  CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
+- RED: $167,384 1h vol, $34,714 mcap, +18% 1h  
+  CA `AGWk4iqkVamdzUXNqnceK3t5Mwifc1F47ZCrvxcopump`
+- XSTR: $96,510 1h vol, $1,544 mcap, -98% 1h  
   CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
-- CS16: $110,977 1h vol, $149,809 mcap, +21% 1h  
-  CA `PwHLtUjn3bkTyq53AcVjrsxnoQHUjXgoivXptNrpump`
-- ANTS: $67,580 1h vol, $148,754 mcap, +7% 1h  
-  CA `ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump`
-- Neil: $67,403 1h vol, $17,690 mcap, +482% 1h  
-  CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
+- RED: $82,192 1h vol, $50,259 mcap, +69% 1h  
+  CA `Hg6SxZMsTfJSLZ9VUmXjE9H29fQ8e19UPScteBf5Qe8k`
