@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T13:10:44Z (paper trading, never real money)
+Updated 2026-12-01T13:25:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 340 routine calls and 10 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 4523 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 342 routine calls and 10 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 4530 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-01T13:10:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:10Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 13:24Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:23Z FI (MIGRATED, $1,037,297 mcap, $11,427 5m vol): PASS at conviction 3, PASS: target too close. The prior high is 1.11x away, and the entry is 18% above the printed higher low. Fortnite isn't on the radar, and web buzz is zero. (V1, V6)  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- 13:21Z SICLA (MIGRATED, $1,111,621 mcap, $6,354 5m vol): PASS at conviction 2, PASS. Flow below pace (5m is 0.42x the hour), $6.3k 5m under the $10k gate, and the site doesn't carry this CA. Same SI story that already cost me on SIS (V1, V13).  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
+- 13:15Z BAG (MIGRATED, $127,587 mcap, $102,654 5m vol): PASS at conviction 3, PASS: 13-minute-old copy in a 26-coin field, spiking at 4.1x hourly pace with no printed higher low. Blocker "chasing spike" plus "too new" (V1, V6).  
+  CA `4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4`
 - 13:07Z GROKTIMUS (DIP, $1,057,107 mcap, $2,579 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.55x the hour's pace, under 0.6x)  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 - 13:06Z capytrade (FINAL_STRETCH, $16,604 mcap, $14,704 5m vol): PASS at conviction 2, PASS: no narrative behind a 20-copy "capytrade" field, and it just spiked 355% in an hour. Blocker "no breakout" and "chasing spike." Fresh copycat flow, not a story. (V1, V6, V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-01T13:10:44Z (paper trading, never real money)
   CA `FcLgkciaZJf9zJXWySgap28H3PXTcNGtY4itPkVpSTRA`
 - 12:37Z BMONTRA (FINAL_STRETCH, $23,405 mcap, $5,986 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `64NiU9FkJtxC1MPcTMYLEy27VdWZ7vNX9xH9taCTpump`
-- 12:37Z FI (MIGRATED, $938,312 mcap, $8,297 5m vol): PASS at conviction 3, PASS: 24 copies of the fortnite inu idea, 5m flow at 0.85x pace with $8.3k, and the prior high is only 1.19x away. Blocker: "flow below pace" (V1, V6).  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- 12:36Z SICLA (MIGRATED, $1,173,332 mcap, $63,493 5m vol): PASS at conviction 3, PASS. Above $1M with the first resistance only 1.43x away, the project site doesn't show this CA, and sells still beat buys. Blocker: "big cap, no room." (V6, V13)  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- 12:22Z GROKTIMUS (DIP, $894,541 mcap, $9,185 5m vol): PASS at conviction 3, PASS: no catalyst, narrative not rising, and the "Elon" story is a fan site with a 2-day-old domain. Blocker: "no catalyst" on a DIP. (V1, V13)  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
   - ran: HOLDMAS up to 1.77x  
     CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
-- too new / sniping: blocked 33, ran 7, dumped 26, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 7, dumped 26, flat 0, open 1 (saving losses: keep it)
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
   - ran: Retard up to 1.73x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-- flow below pace: blocked 21, ran 3, dumped 16, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 22, ran 3, dumped 16, flat 0, open 3 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 The meta right now is fresh pump.fun launches that spike on attention and then die. Only TTerminal (Toly Terminal, 0.2h old, $55k cap, $45k 5m volume, 68% buys, +84% 1h) clears the $10k gate with buyers on top, so it's the one name worth a research pass: check Similar Tokens for the original, run holder, dev and bundle checks, and set a stop under the launch-spike low. Person and ecosystem names are the rising theme (Toly Terminal, Solana Man, Uncle Jimbo at 62% buys and +180% 1h), but Solana Man ($83 5m) and Jimbo ($3.3k 5m) are too thin to act on yet. Grok is fading: GROKTIMUS is down 39% in an hour at $895k, though it still has 70% buys on $8.9k 5m. Holiday (XMAS inu, $429 5m on a 303h-old coin) and animal coins (STUMP, $1 5m) are dead, Trump is absent from the scan despite loud headlines, and Bibi is a political-figure name with no volume, so it's a pass. The crawler's AQUA, FI, GATEBREAKER and SICLA claims don't appear in this scan, so I'm treating them as unverified and not as setups.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TTerminal: $173,597 1h vol, $1,515 mcap, -95% 1h  
+- BAG: $299,416 1h vol, $127,587 mcap, +324% 1h  
+  CA `4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4`
+- PUMPTRA: $254,789 1h vol, $7,885 mcap, -71% 1h  
+  CA `FcLgkciaZJf9zJXWySgap28H3PXTcNGtY4itPkVpSTRA`
+- SICLA: $182,539 1h vol, $1,111,621 mcap, +118% 1h  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
+- FI: $121,265 1h vol, $1,040,324 mcap, +13% 1h  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- TTerminal: $115,764 1h vol, $1,491 mcap, -97% 1h  
   CA `9d23VgKaXKdLYnxCMF4UJGfeJbeH59RBABfRzMB6pump`
-- SI: $74,305 1h vol, $7,228 mcap, +64% 1h  
-  CA `DaZJJtUNRTcbsp1zFT6JisdXf6uiyHxRdmKv8V7xpump`
-- GROKTIMUS: $56,852 1h vol, $1,065,172 mcap, +42% 1h  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- capytrade: $53,911 1h vol, $15,648 mcap, +329% 1h  
-  CA `FSLz1FvnMvpP9Z4uxSXm2LokXqth27Q4Q3iYjdngpump`
-- JIMBO: $28,753 1h vol, $3,319 mcap, -79% 1h  
-  CA `Fb4k2Fru1fPXRRMx1zLyip9EP8m7FctUrq5Z72cdpump`
