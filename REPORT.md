@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T00:50:37Z (paper trading, never real money)
+Updated 2026-12-01T01:05:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 352 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 4385 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 63 coins being followed, 4387 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-01T00:50:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:49Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 01:04Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:59Z Larpinu (DIP, $104,430 mcap, $8,891 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
+  CA `27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump`
+- 00:59Z pork (DIP, $134,390 mcap, $33,522 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.34x the hour's pace, under 0.6x)  
+  CA `5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump`
+- 00:59Z shift (MIGRATED, $32,773 mcap, $43,341 5m vol): PASS at conviction 2, PASS: shift is a 6-minute-old pumpswap copy that just spiked +81% in 5m, with one 10% bundle cluster inside a 27-copy field. Chasing, too new, split crowd (V1, V3, V6).  
+  CA `36TC49PTPZ7phBARfsZG71HWWsf6evserdWYAevkpump`
+- 00:54Z LMSM (MIGRATED, $32,418 mcap, $4,855 5m vol): PASS at conviction 2, PASS: too new, no higher low, and the $4.9k 5m is under the $10k bar. A 1-minute-old pump.fun launch with a 0-day domain. Blockers: "too new", "no higher low", "chasing" (V1, V6, V13).  
+  CA `8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump`
+- 00:50Z Winston (MIGRATED, $68,017 mcap, $34,568 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
 - 00:44Z WINSTON (MIGRATED, $183,859 mcap, $7,862 5m vol): PASS at conviction 3, PASS — falling knife, 77% off the high with flow under pace, no higher low, and the theme is cooling (0.54x). Blocker: "flow below pace" plus "no higher low". (V1, V6, V13)  
   CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
 - 00:43Z GROKTIMUS (MIGRATED, $2,101,632 mcap, $4,521 5m vol): PASS at conviction 3, PASS: sitting 1.5% under its high at $2.1M with 5m flow at 0.72x pace and 15 copies of the ticker. Chasing a fan-meme pump (V1, V6, V13).  
@@ -86,33 +96,23 @@ Updated 2026-12-01T00:50:37Z (paper trading, never real money)
   CA `GjKWAiecr2EYGTaBkERowwGBZyrW9JZS3ogHDBo3tXHr`
 - 00:14Z Larpinu (DIP, $90,170 mcap, $11,018 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
   CA `27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump`
-- 00:12Z pork (MIGRATED, $67,814 mcap, $121,246 5m vol): PASS at conviction 3, PASS: 7-minute-old "pork" is one of 17 copies, PORK leads the field, and it's up 34% in 5m with no printed higher low. Chasing a spike in a vamp field (V1, V3, V6).  
-  CA `5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump`
-- 00:10Z SNGGLE (MIGRATED, $44,633 mcap, $22,265 5m vol): REJECT, Dev holds 1.6% (>1%) (V13, V17)  
-  CA `6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump`
-- 00:08Z Echo (DIP, $39,629 mcap, $2,239 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
-  CA `HZHJEp4PLYEruwTq2ZqEQKvG51cfvDf1UykMFX1dpump`
-- 00:05Z Winston (MIGRATED, $760,351 mcap, $38,845 5m vol): PASS at conviction 3, PASS: chasing spike, 5m +51% on a MIGRATED coin with flow at 0.73x pace in a 14-copy vamp field. Wait for a retrace and a held higher low. (V1, V6, V13)  
-  CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
-- 23:58Z WINSTON (DIP, $243,558 mcap, $2,680 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.14x the hour's pace, under 0.6x)  
-  CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 39, ran 10, dumped 26, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 38, ran 9, dumped 26, flat 2, open 1 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- too new / sniping: blocked 32, ran 8, dumped 24, flat 0, open 0 (saving losses: keep it)
-  - ran: twizzy up to 1.53x  
-    CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
+- too new / sniping: blocked 33, ran 7, dumped 24, flat 0, open 2 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
+  - ran: Retard up to 1.73x  
+    CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
 - top 10 over 25%: blocked 30, ran 4, dumped 21, flat 4, open 1 (saving losses: keep it)
   - ran: HALO up to 1.63x  
     CA `DLE9poGg9PDrSbVELY6ujacG1YDf5dMt21YqdpDBoVEK`
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump`
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
-- flow below pace: blocked 26, ran 3, dumped 20, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 25, ran 3, dumped 19, flat 1, open 2 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 17, ran 4, dumped 12, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 4, dumped 12, flat 0, open 2 (saving losses: keep it)
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 13, ran 1, dumped 8, flat 3, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- bundles over the line: blocked 12, ran 2, dumped 6, flat 3, open 1 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 2, dumped 6, flat 3, open 0 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
@@ -149,11 +149,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump`
   - ran: OHSHIT up to 2.04x  
     CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
-- RugCheck danger: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 10, ran 3, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
+  - ran: Winston up to 2.35x  
+    CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
 - thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: NPC up to 1.62x  
     CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
@@ -194,16 +196,16 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is fresh pump.fun/pumpswap launches under about 2 hours old, carrying joke and self-referential names (Larpinu, Nothing Burger, How Cooked?, The Meme Archive) plus Echo dog as the only animal mascot with real buyers, and XORA Agent as the one AI-name entry. Rising: Larpinu ($89k cap, $19.7k 5m, 64% buys, but +199% in 1h, so extended) and Echo dog ($43k cap, $4.3k 5m, 74% buys, -21% 1h). Fading or dead: the quantum-resistant entry PQC (-94% 1h, $136 5m), the Jensen parody jersen ($0 5m), and older tickers like XRP1000, XMAS and BRUH with no flow; the Trump dinner and record-low headlines are not in the movers, so they are not the meta right now. Setups to research, none at conviction yet: Echo dog only on a dip if 5m volume holds toward the $10k benchmark, Larpinu only on a pullback with buyers still above 50%, NOTHING only on a bounce that keeps 5m volume, and XORA ($2.9k 5m, 0.9h old) only after a bundle check. Holder, dev and bundle checks still have to run on each before any size. The crawler's meta_summary names (ILLAMA, WINSTON, EMMA, FUGGLER and others) and figures don't match scan_movers, so I'm using the scan numbers and treating those names as unverified.
+Meta, read from the movers: fresh pump.fun/pumpswap launches under about 3 hours old with joke or random names are where the volume is (V1). The ones getting real buyers have 58-68% buy ratios (Trench Arcade, Fireball, Myron Cat In The Hat). Animal mascots are a thin second theme (Echo dog at 71% buys, Myron cat), and Grok/AI names are a third (Groktimus at a $2.1M cap, XORA Agent fresh and fading), which matches the Grok-themed coin in the headlines. Fading: Nothing Burger, The Meme Archive and MOG have no real 5m flow. The Trump dinner and record-low news isn't in the movers, so I'm not calling it the meta. Setups to research, none at conviction yet: Echo dog on a dip if 5m volume holds; Trench Arcade only on a pullback with buyers above 50%, since it's up 303% in an hour; lowercase Winston ($27k 5m, 89% buys) only after a bundle check. Winston is -71% in an hour and shares its name with a separate $182k WINSTON, so treat it as a vamp risk. Holder, dev and bundle checks are still open on every one of these. Only Winston clears the $10k 5m bar.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- pork: $1,187,935 1h vol, $133,360 mcap, +328% 1h  
+  CA `5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump`
+- Larpinu: $275,094 1h vol, $84,464 mcap, -44% 1h  
+  CA `27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump`
+- Winston: $259,167 1h vol, $73,654 mcap, -71% 1h  
+  CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
+- SNGGLE: $153,254 1h vol, $1,855 mcap, -93% 1h  
+  CA `6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump`
 - WINSTON: $143,176 1h vol, $182,345 mcap, -27% 1h  
   CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
-- GROKTIMUS: $75,617 1h vol, $2,084,915 mcap, +11% 1h  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- FIREBALL: $45,478 1h vol, $7,654 mcap, +194% 1h  
-  CA `7vP5E7cemBPkYqs5A9d1dJSrJXiHM3wkyczWcXWsfire`
-- AoOni: $36,153 1h vol, $2,078 mcap, -9% 1h  
-  CA `3k1xaPk4zB4gL4WPjfPuiGcjQwjqUnJ8grcnhRLQpump`
-- COOKED: $34,274 1h vol, $2,832 mcap, +6% 1h  
-  CA `Gb9Xorp7uGPPyAwM5vvs7gMaXNPdhPcCFNgywRwrpump`
