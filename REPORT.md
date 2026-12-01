@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T14:11:18Z (paper trading, never real money)
+Updated 2026-12-01T14:26:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 341 routine calls and 10 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4540 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 338 routine calls and 10 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 4542 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-01T14:11:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:10Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 14:25Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:19Z DIGS (MIGRATED, $339,977 mcap, $3,170 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
+- 14:16Z BAG (DIP, $57,629 mcap, $4,575 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.25x the hour's pace, under 0.6x)  
+  CA `EZ719j2WJ99FhNVeyg9ZgVMZxbRMDiervWxS7exWpump`
 - 14:08Z FI (MIGRATED, $1,144,559 mcap, $8,658 5m vol): PASS at conviction 3, PASS. Fortnite Inu is sitting at its 15-minute high after a spike off the 0.00089 low, with 5m flow at 0.77x pace and $8.7k on the 5m. Blocker: chasing, plus flow below pace. (V1, V6)  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - 14:07Z SICLA (MIGRATED, $1,194,936 mcap, $3,872 5m vol): PASS at conviction 3, PASS: 5m flow is $3.9k at 0.59x pace, under the $10k gate, and the team's own site doesn't show this CA yet. Parody coin with no catalyst (V6, V13).  
@@ -92,10 +96,6 @@ Updated 2026-12-01T14:11:18Z (paper trading, never real money)
   CA `ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump`
 - 13:23Z FI (MIGRATED, $1,037,297 mcap, $11,427 5m vol): PASS at conviction 3, PASS: target too close. The prior high is 1.11x away, and the entry is 18% above the printed higher low. Fortnite isn't on the radar, and web buzz is zero. (V1, V6)  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- 13:21Z SICLA (MIGRATED, $1,111,621 mcap, $6,354 5m vol): PASS at conviction 2, PASS. Flow below pace (5m is 0.42x the hour), $6.3k 5m under the $10k gate, and the site doesn't carry this CA. Same SI story that already cost me on SIS (V1, V13).  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- 13:15Z BAG (MIGRATED, $127,587 mcap, $102,654 5m vol): PASS at conviction 3, PASS: 13-minute-old copy in a 26-coin field, spiking at 4.1x hourly pace with no printed higher low. Blocker "chasing spike" plus "too new" (V1, V6).  
-  CA `4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,6 +120,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
+- falling knife (code): blocked 23, ran 2, dumped 20, flat 0, open 1 (saving losses: keep it)
+  - ran: BOPZOP up to 1.55x  
+    CA `2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX`
+  - ran: DUCK up to 1.69x  
+    CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
 - flow below pace: blocked 22, ran 3, dumped 16, flat 1, open 2 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
@@ -127,11 +132,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 22, ran 2, dumped 18, flat 0, open 2 (saving losses: keep it)
-  - ran: BOPZOP up to 1.55x  
-    CA `2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX`
-  - ran: DUCK up to 1.69x  
-    CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
 - RugCheck danger: blocked 15, ran 3, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
@@ -139,14 +139,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
-- bundles over the line: blocked 14, ran 2, dumped 10, flat 2, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 14, ran 1, dumped 8, flat 4, open 1 (saving losses: keep it)
+  - ran: Neil up to 2.03x  
+    CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
+- bundles over the line: blocked 13, ran 2, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- falling knife / no higher low: blocked 14, ran 1, dumped 8, flat 4, open 1 (saving losses: keep it)
-  - ran: Neil up to 2.03x  
-    CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: OHSHIT up to 2.04x  
     CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
@@ -197,11 +197,11 @@ Meta, read from scan_movers: the real flow is in pump.fun and pumpswap launches 
 ## Moving most in its scans, last 30 min (1h volume)
 - BAG: $562,438 1h vol, $67,236 mcap, +124% 1h  
   CA `4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4`
+- 페페: $229,501 1h vol, $14,136 mcap, -55% 1h  
+  CA `ELdqPyV3mvA1Qvii2PEbjMV7LtBSqmT7igRRYuF9pump`
+- BAG: $221,427 1h vol, $54,780 mcap, +115% 1h  
+  CA `EZ719j2WJ99FhNVeyg9ZgVMZxbRMDiervWxS7exWpump`
 - FI: $135,041 1h vol, $1,144,559 mcap, +16% 1h  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- BAG: $130,307 1h vol, $2,086 mcap, -94% 1h  
-  CA `6qzRLH2QzgrawVoN3pxarr75vcAgYSejqE67y19KNue2`
-- SICLA: $79,320 1h vol, $1,194,936 mcap, -8% 1h  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- GROKTIMUS: $62,577 1h vol, $949,614 mcap, -5% 1h  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- CATMAN: $87,781 1h vol, $12,655 mcap, -59% 1h  
+  CA `BcMhKqMW6X4yaXQ4F4NForddtQB3ngh8k3jFs6TRpump`
