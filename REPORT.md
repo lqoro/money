@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T10:39:10Z (paper trading, never real money)
+Updated 2026-12-01T10:54:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 346 routine calls and 10 plan-limit hits in 48h
-- Watch log: 79 coins being followed, 4494 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 347 routine calls and 10 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 4501 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-01T10:39:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:38Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 10:53Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:50Z GROKTIMUS (DIP, $1,110,499 mcap, $2,916 5m vol): PASS at conviction 2, PASS: bottom buy on a fading story with no catalyst, and $2.9k 5m flow. Blocker "dead story". (V1, V13)  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- 10:43Z MUUNGKEY (MIGRATED, $161,781 mcap, $14,300 5m vol): PASS at conviction 4, PASS, no breakout. MUUNGKEY is the clean leader of a 7-copy field, but it's 23% off its high and falling right now (5m -10.8%), and the entry is 39% above the printed higher low. Wait. (V1, V6)  
+  CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
+- 10:39Z Mochi (no setup, $14,326 mcap, $2,718 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
 - 10:35Z KYBER (FINAL_STRETCH, $17,139 mcap, $24,000 5m vol): PASS at conviction 2, PASS: too new, 5m candle up 331% and 12-coin vamp field with no radar story. Blocker "chasing spike" (V1, V6, V13).  
   CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
 - 10:32Z GATEBREAKE (MIGRATED, $215,083 mcap, $83,598 5m vol): REJECT, LP only 58% burned/locked (V2, V3, V6)  
@@ -90,16 +96,10 @@ Updated 2026-12-01T10:39:10Z (paper trading, never real money)
   CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
 - 10:10Z Phoenix (FINAL_STRETCH, $19,420 mcap, $32,674 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
   CA `3KKnTefhgAf3E2L765AZX9oaHFqhXs5rxhfi11NJa7Dy`
-- 10:04Z GROKTIMUS (DIP, $1,023,554 mcap, $2,507 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 09:57Z MUUNGKEY (MIGRATED, $141,355 mcap, $17,130 5m vol): PASS at conviction 4, PASS: the tape is decent, but the entry is mid-range and the theme is at 0.97x pace with a fading joke-animal story. Blockers: mid-range entry and bottom-buy rule. (V1, V6)  
-  CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
-- 09:46Z GATEBREAKE (MIGRATED, $68,642 mcap, $90,210 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 27.5% of supply (>20%) (V17)  
-  CA `CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 34, ran 6, dumped 24, flat 1, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 6, dumped 24, flat 1, open 4 (saving losses: keep it)
   - ran: USAID up to 1.74x  
     CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
   - ran: birds up to 1.5x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- flow below pace: blocked 25, ran 3, dumped 18, flat 0, open 4 (saving losses: keep it)
+- flow below pace: blocked 25, ran 3, dumped 19, flat 0, open 3 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
@@ -135,26 +135,26 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 14, ran 1, dumped 9, flat 3, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- RugCheck danger: blocked 13, ran 3, dumped 9, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
-- bundles over the line: blocked 11, ran 2, dumped 7, flat 2, open 0 (saving losses: keep it)
-  - ran: XSTR up to 2.39x  
-    CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
-  - ran: PEELY up to 1.61x  
-    CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- other: blocked 11, ran 4, dumped 7, flat 0, open 0 (mixed)
+- other: blocked 12, ran 5, dumped 7, flat 0, open 0 (mixed)
   - ran: SHADOWFAX up to 1.77x  
     CA `DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump`
   - ran: OHSHIT up to 2.04x  
     CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
-- crowd leaving / fading volume: blocked 7, ran 0, dumped 6, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 2, dumped 7, flat 2, open 0 (saving losses: keep it)
+  - ran: XSTR up to 2.39x  
+    CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
+  - ran: PEELY up to 1.61x  
+    CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
+- crowd leaving / fading volume: blocked 8, ran 0, dumped 6, flat 0, open 2 (saving losses: keep it)
 
 ## Daily review (2026-11-30, claude-opus-5-5)
 Nothing has a positive edge after costs. All 189 settled coins average -8.8% net, and round-trip cost averages 9.8%, so before costs the market slice made about +1%. Fees take all of it. Even the best bucket, FINAL_STRETCH, is -3.2% net on n=26. With an exit of 1.5x or a -20% stop and ~10% cost, you break even only if about 43% of entries reach 1.5x before the stop. FINAL_STRETCH reached 38.5% (10/26), with a rough 95% range of 20–59%, so nobody can call it either way yet. The routine model logged zero would-buys out of 117 coins it researched, so there is nothing to compare against the coins it passed on. Its passes (-10.6% net, median peak 1.17x) did worse than the coins the checklist rejected (-5.8%, median peak 1.41x). That gap is inside the noise and mixes different setups, so it says nothing about the model's judgment yet.
@@ -199,9 +199,9 @@ The tape is fresh pump.fun launches under about 3 hours old with playful, cute o
   CA `CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump`
 - LB01: $173,796 1h vol, $63,341 mcap, +112% 1h  
   CA `Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj`
-- FOLD: $122,213 1h vol, $1,612 mcap, -99% 1h  
-  CA `7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump`
-- snowfall: $77,316 1h vol, $9,979 mcap, -81% 1h  
-  CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- Mochi: $73,035 1h vol, $10,966 mcap, +139% 1h  
+- MUUNGKEY: $143,752 1h vol, $161,781 mcap, +32% 1h  
+  CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
+- Mochi: $77,924 1h vol, $16,804 mcap, +266% 1h  
   CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
+- FOLD: $58,376 1h vol, $1,598 mcap, -99% 1h  
+  CA `7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump`
