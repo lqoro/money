@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T22:15:41Z (paper trading, never real money)
+Updated 2026-12-01T22:30:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 349 routine calls and 20 plan-limit hits in 48h
-- Watch log: 82 coins being followed, 4631 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 352 routine calls and 20 plan-limit hits in 48h
+- Watch log: 80 coins being followed, 4637 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-01T22:15:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:15Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 22:29Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:27Z GROKTIMUS (MIGRATED, $80,384 mcap, $11,287 5m vol): PASS at conviction 2, PASS: 96.5% off the 24h peak with the Grok story fading and no fresh catalyst. A bottom buy with nothing under it. Blocker: "bottom buy, no live narrative" (V1, V6, V13).  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- 22:26Z OFFCUT (MIGRATED, $161,961 mcap, $22,452 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.58x the hourly pace, down 16% on the 5m). Copycat-field leader on a 1-day-old domain whose site doesn't show this CA. Wait. (V1, V6, V13)  
+  CA `Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
+- 22:18Z GOAT (FINAL_STRETCH, $17,353 mcap, $32,600 5m vol): PASS at conviction 3, PASS: GOAT is a 9-minute-old pump.fun copy in a 14-coin goat field, up 9x off its low in the last hour and 22% off a peak printed six minutes ago. No printed higher low, no named catalyst. Chasing the spike (V1, V6).  
+  CA `4L28B7KC4sbepXRWxGMz5qxZhUreDKxQkFmhuxgjpump`
+- 22:17Z DELULU (MIGRATED, $601,005 mcap, $89,424 5m vol): REJECT, RugCheck danger: Single holder ownership 50.22%  
+  CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
 - 22:10Z FI (MIGRATED, $911,155 mcap, $3,165 5m vol): PASS at conviction 2, PASS: bottom buy with no live theme. Fortnite/inu pace is 0.6x, SI leads the 28-copy field, 5m flow is $3.2k (under $10k), and the domain is 1.2 days old. Blocker: "dead story" / split crowd (V1, V3, V6).  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - 22:08Z AI (DIP, $64,066 mcap, $6,046 5m vol): PASS at conviction 2, PASS: Amazon Inu is a copy in a 5-coin field, not the leader, with flow under pace and no catalyst. Blocker: "split crowd" (SI leads). (V1, V3, V6)  
@@ -88,14 +96,6 @@ Updated 2026-12-01T22:15:41Z (paper trading, never real money)
   CA `ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump`
 - 21:54Z DIGS (MIGRATED, $348,701 mcap, $2,581 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
-- 21:53Z Chadmas (MIGRATED, $229,737 mcap, $4,023 5m vol): PASS at conviction 3, PASS: 5m flow is an 8.3x spike, the first resistance is only 1.14x away, and the holiday story is bleeding. Six same-name copies and a 4-day-old domain. (V1, V6, V13)  
-  CA `ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump`
-- 21:51Z cleudia (MIGRATED, $325,475 mcap, $42,472 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
-  CA `7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump`
-- 21:46Z SI (MIGRATED, $87,663 mcap, $9,720 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.4% of supply (>20%) (V17)  
-  CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
-- 21:46Z SICLA (MIGRATED, $1,815,066 mcap, $3,589 5m vol): PASS at conviction 3, PASS: flow at 0.17x pace on $3.6k 5m, theme at 0.29x, and the site doesn't show this CA. A copy in a crowd of 19. (V1, V13)  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
-- top 10 over 25%: blocked 32, ran 5, dumped 24, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 5, dumped 24, flat 3, open 0 (saving losses: keep it)
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-- near the high / chasing: blocked 27, ran 5, dumped 20, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 4, dumped 21, flat 2, open 0 (saving losses: keep it)
   - ran: birds up to 1.5x  
     CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
   - ran: HOLDMAS up to 1.77x  
     CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
-- flow below pace: blocked 21, ran 4, dumped 14, flat 0, open 3 (saving losses: keep it)
+- flow below pace: blocked 22, ran 4, dumped 15, flat 0, open 3 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
@@ -139,12 +139,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- bundles over the line: blocked 15, ran 2, dumped 10, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- RugCheck danger: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
   - ran: Winston up to 2.35x  
@@ -154,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- crowd leaving / fading volume: blocked 8, ran 0, dumped 7, flat 0, open 1 (saving losses: keep it)
+- crowd leaving / fading volume: blocked 9, ran 0, dumped 7, flat 0, open 2 (saving losses: keep it)
 
 ## Daily review (2026-12-01, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net on the simple plan, and every setup and every stage is negative. Before costs the price result is about -1.1% (−11.0 net plus 9.9 cost), so it is basically zero. The roughly 10% round-trip cost on a $10 buy is what loses the money, and it fits the $18.83 fees vs $6.96 price split from the 22 real trades. With 193 samples the overall loss is solid (about −11 ± 4 at 95%), but splits under n=40 (DIP 23, FINAL_STRETCH 34) are noise. The routine model made zero would-buys in 24h, so its buys can't be compared with its passes. The coins it passed on ran a bit more often than the ones the checklist failed (23.5% vs 18.3%), but net was the same (−10.8 vs −10.4), and that 5-point gap is within noise.
@@ -192,16 +192,16 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is a launch burst, not a sustained theme: nearly all 5m flow sits in coins under about 1.3h old, and the older migrated names (SICLA, DIGS, JIMMY, BRUH) are quiet with sellers in control. Three clusters show up. Animal and joke tickers are rising: SHEEP is +1150% on 1h with $56k 5m and 62% buys, and NotThisAgain is +338% on 66% buys but only $3.1k 5m. Grok-named Groktimus has a new CA 0.3h old at $58k cap, $21k 5m and 63% buys, while the 47h-old CA is down 75%, so same name, two contracts. Holiday names are fading despite the crawler's "+339%" XMASS claim, which the scan contradicts: XMASS is down 99% to a $1.4k cap, DEGEN SANTA has 80% buys on only $304 5m, and Broke Santa has $79 5m. Christmas is 24 days out and the holiday cluster is already bleeding, so Vic's early-meta rule cuts against chasing it now. Kota (0 buys) and charity are fading tribute names. Setups to research: SHEEP on FINAL_STRETCH, since it's near bond with real flow, but its 5m volume equals its cap in six minutes, so probe at most and only if the bundle and top-50 checks clear; and the new Groktimus CA on the MIGRATED gate (cap over $30k, 5m over $10k, age under 12h), after confirming it's the right contract, with the stop under the launch low. Not setups: XMASS, because the web summary's $162k cap and $15.6k 5m don't match the scan, and I don't trade on web text. Unverified: the Trump-dinner headlines (not a scan driver), GIFTMAS and TOY (not in the scan), and A/ACC and SIE (not in the scan at all).
+Meta: a launch burst, not a sustained theme. Almost all the 5m flow sits in coins under about 1.6h old, led by word and joke tickers: cleudia (78% buys), HOE (68%), GOAT (62%), and DELULU (flat at 49%). Rising: fresh viral-word and joke names. Fading: the Grok and holiday names (Groktimus's 0.3h CA is at $1.5k with zero 5m volume, MOGMAS $33 on 5m, NotThisAgain 0% buys), and the older migrated names (JIMMY 39% buys, BRUH, DIGS) are quiet with sellers in control. The web's Groktimus ($58k cap) and XMASS numbers don't match the scan, so I'm ignoring them, and SHEEP and the Trump-dinner headlines aren't in the scan at all. Setups to research, not buy: cleudia passes the MIGRATED gate (cap $340k, 5m $54k, 78% buys), but it's 12 minutes old and up 261% in an hour, so only if the idea, holder and bundle checks come back clean, with a stop under the launch low. DELULU passes the gate at $74k 5m, but it's up 1729% in an hour with balanced buys, so it's exit liquidity unless buyers return above roughly 55-60%. HOE is $8.3k 5m, just under the $10k gate, so watch it. GOAT's $31.7k 5m is twice its $16k cap, which smells like churn, so verify before anything.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- cleudia: $522,950 1h vol, $340,452 mcap, +261% 1h  
-  CA `7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump`
-- SICLA: $259,351 1h vol, $1,815,066 mcap, +127% 1h  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- GROKTIMUS: $168,204 1h vol, $1,486 mcap, -97% 1h  
+- DELULU: $487,714 1h vol, $594,404 mcap, +1729% 1h  
+  CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
+- OFFCUT: $468,219 1h vol, $151,196 mcap, +371% 1h  
+  CA `Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
+- SHEEP: $360,935 1h vol, $6,592 mcap, -95% 1h  
+  CA `GKnRLKTbkh4Y3jSSqZK5ng61Xh6piu912G1TjFWmpump`
+- GROKTIMUS: $112,104 1h vol, $1,515 mcap, -98% 1h  
   CA `B8Tx7wxj466Y4bCJFiEc5JixuCByKuLkRrJrjm1fpump`
-- SI: $123,655 1h vol, $87,663 mcap, +186% 1h  
-  CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
 - AI: $106,765 1h vol, $64,066 mcap, -38% 1h  
   CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
