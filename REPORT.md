@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T09:39:04Z (paper trading, never real money)
+Updated 2026-12-01T09:54:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 350 routine calls and 10 plan-limit hits in 48h
-- Watch log: 81 coins being followed, 4481 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 347 routine calls and 10 plan-limit hits in 48h
+- Watch log: 80 coins being followed, 4484 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-01T09:39:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:38Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 09:53Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:46Z GATEBREAKE (MIGRATED, $68,642 mcap, $90,210 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 27.5% of supply (>20%) (V17)  
+  CA `CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump`
+- 09:45Z LB01 (no setup, $14,818 mcap, $17,145 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj`
 - 09:35Z CBUCKS (MIGRATED, $6,031,281 mcap, $9,699 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 09:34Z FI (MIGRATED, $1,012,641 mcap, $5,432 5m vol): PASS at conviction 3, PASS: chasing a 9% dip under a $1.1M peak, 5m flow at 0.79x pace, first resistance only 1.1x away, and a 0.7-day-old domain in a 25-copy vamp field. (V1, V3, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-01T09:39:04Z (paper trading, never real money)
   CA `H5e6QUx9QCZXu3kkpDY1rv7mmsGvFkfRAZwTxKENpump`
 - 09:19Z GROKTIMUS (DIP, $1,032,536 mcap, $3,406 5m vol): PASS at conviction 3, PASS — DIP with no catalyst, theme at 0.76x pace, 5m flow at 0.64x, and 19 copies of the Grok name. Blocker: "dead story" plus owner bottom-buy gate. (V1, V13)  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 09:13Z XMAS (MIGRATED, $443,574 mcap, $5,355 5m vol): PASS at conviction 2, PASS: chasing. XMAS sits at its 24h high (-1.3%) after +438% in 24h, 5m flow is sell-heavy (76 buys vs 133 sells), and this isn't the leader of a 28-copy field. (V1, V6, V13)  
-  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
-- 09:12Z MUUNGKEY (MIGRATED, $134,572 mcap, $9,887 5m vol): PASS at conviction 3, PASS: flow below pace (0.82x), no printed higher low, and it's a bottom-type buy with a fading theme and no catalyst. Five copies of the ticker in the field. (V1, V6, V13)  
-  CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
   - ran: HOLDMAS up to 1.77x  
     CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
-- too new / sniping: blocked 34, ran 6, dumped 27, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 6, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
   - ran: Retard up to 1.73x  
@@ -127,9 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 21, ran 3, dumped 16, flat 0, open 2 (saving losses: keep it)
-  - ran: Epstein up to 1.87x  
-    CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
+- falling knife (code): blocked 20, ran 2, dumped 16, flat 0, open 2 (saving losses: keep it)
   - ran: BOPZOP up to 1.55x  
     CA `2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX`
   - ran: DUCK up to 1.69x  
@@ -137,6 +135,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 14, ran 1, dumped 8, flat 3, open 2 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
+- bundles over the line: blocked 12, ran 2, dumped 7, flat 2, open 1 (saving losses: keep it)
+  - ran: XSTR up to 2.39x  
+    CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
+  - ran: PEELY up to 1.61x  
+    CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
+- other: blocked 12, ran 4, dumped 7, flat 0, open 1 (mixed)
+  - ran: SHADOWFAX up to 1.77x  
+    CA `DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump`
+  - ran: OHSHIT up to 2.04x  
+    CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
+  - ran: Haruka  up to 3.35x  
+    CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
 - RugCheck danger: blocked 12, ran 3, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
@@ -144,18 +154,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
-- bundles over the line: blocked 11, ran 2, dumped 7, flat 2, open 0 (saving losses: keep it)
-  - ran: XSTR up to 2.39x  
-    CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
-  - ran: PEELY up to 1.61x  
-    CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- other: blocked 11, ran 4, dumped 7, flat 0, open 0 (mixed)
-  - ran: SHADOWFAX up to 1.77x  
-    CA `DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump`
-  - ran: OHSHIT up to 2.04x  
-    CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
-  - ran: Haruka  up to 3.35x  
-    CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
 - crowd leaving / fading volume: blocked 7, ran 0, dumped 6, flat 0, open 1 (saving losses: keep it)
 
 ## Daily review (2026-11-30, claude-opus-5-5)
@@ -197,13 +195,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 The trenches are trading launch-age novelty on pump.fun right now: sub-two-hour coins with playful or seasonal names are taking the volume and the buyers. QUANT ($20k 5m, 61% buys, 6 min old) and snowfall ($11.9k 5m, 62% buys, 12 min old) are the clearest examples, but both are up 400%+ in the hour, so they're research-only until holder, dev and bundle checks run, and any entry needs a pullback and a stop where the thesis breaks. MUUNGKEY ($9.9k 5m, 72% buys, 2.2h old, $135k cap) is the most organic-looking mover but sits just under the volume gate, so it's a watch. Fading: real-person and cause coins (Haruka, -69% 1h, $1k 5m), animal and brand joke coins (catwifblunt at $25 5m, Orange -67% 1h), and older cartoon and AI names (CBUCKS with zero buys in 5m, GROKTIMUS $3.4k 5m on $1M). Nothing in the movers is Trump-themed, so the dinner headlines aren't what the tape is trading. The crawler's meta_summary names coins (FOLD, KRUSTY, PIGOGO, KarenBench) that aren't in this scan, so I'm not using them.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- GATEBREAKE: $375,540 1h vol, $75,882 mcap, +149% 1h  
+  CA `CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump`
+- snowfall: $188,230 1h vol, $18,543 mcap, -42% 1h  
+  CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
 - FOLD: $184,090 1h vol, $74,303 mcap, -34% 1h  
   CA `7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump`
-- MUUNGKEY: $144,988 1h vol, $134,572 mcap, +43% 1h  
-  CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
 - xoxa: $91,572 1h vol, $110,882 mcap, -14% 1h  
   CA `7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump`
 - FI: $83,417 1h vol, $1,000,219 mcap, +31% 1h  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- Haruka : $72,873 1h vol, $14,051 mcap, -61% 1h  
-  CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
