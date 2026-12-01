@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T08:38:30Z (paper trading, never real money)
+Updated 2026-12-01T08:53:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 346 routine calls and 10 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 4470 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 350 routine calls and 10 plan-limit hits in 48h
+- Watch log: 81 coins being followed, 4470 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-01T08:38:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:38Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 08:53Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:49Z FI (MIGRATED, $964,962 mcap, $4,897 5m vol): PASS at conviction 3, PASS: 7% off a $1.04M high, 5m flow at 0.77x pace, first resistance only 1.08x away. Chasing a near-top coin in a fading game-brand story (V1, V6).  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- 08:48Z SICLA (MIGRATED, $1,330,524 mcap, $3,524 5m vol): PASS at conviction 2, PASS: flow at 0.72x pace, 5m $3.5k under the $10k gate, a $1.3M coin 20% off a story that's fading. Blockers: flow below pace, no breakout, theme pace 0.72x. Not a bottom buy. (V1, V6)  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
+- 08:46Z xoxa (MIGRATED, $161,273 mcap, $7,507 5m vol): PASS at conviction 3, PASS. xoxa is 1.26x from its high, sits in the shallow band with 5m flow under the $10k gate, and has no story behind it. Blocker: "target too close" (V1, V6).  
+  CA `7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump`
+- 08:43Z FOLD (DIP, $79,938 mcap, $8,605 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
+  CA `7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump`
+- 08:40Z JIMMY (MIGRATED, $474,304 mcap, $3,464 5m vol): PASS at conviction 3, PASS: no printed higher low, a 5.1% bundle cluster inside a 21-copy JIMMY field, and no live story behind it. Blockers: "no higher low", "split crowd", "bottom buy: no catalyst" (V1, V6, V13).  
+  CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
 - 08:36Z BRUH (DIP, $12,766,728 mcap, $2,582 5m vol): PASS at conviction 2, PASS: $12.8M mcap, sellers in control (40% buys), no catalyst, and a 15-copy ticker field. Big cap, no room. (V1, V6)  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 08:34Z GROKTIMUS (DIP, $1,020,050 mcap, $2,767 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.41x the hour's pace, under 0.6x)  
@@ -86,16 +96,6 @@ Updated 2026-12-01T08:38:30Z (paper trading, never real money)
   CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
 - 08:17Z XMAS (MIGRATED, $210,886 mcap, $2,543 5m vol): PASS at conviction 3, PASS — no printed higher low, 9% off a $233k peak, and it's one of 28 same-ticker copies with the theme pacing 0.77x. Not the leader (FI is). (V1, V6, V13)  
   CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
-- 08:16Z Haruka  (no setup, $13,584 mcap, $20,005 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
-- 08:03Z FI (MIGRATED, $742,917 mcap, $3,297 5m vol): PASS at conviction 3, PASS: flow below pace (0.57x hourly), 5m $3.3k under the $10k gate, no printed higher low, and no catalyst for a bottom buy. Clean holders don't fix a dead tape (V1, V6).  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- 08:02Z SICLA (MIGRATED, $1,279,214 mcap, $2,979 5m vol): PASS at conviction 2, PASS: 5m flow is $2,979 at 0.67x pace, under the $10k gate. It's 23% off a $1.67M peak with no breakout, and the first resistance is only 1.30x away. The SI theme is fading. Blocker: "flow below pace". (V1, V6)  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- 08:00Z xoxa (MIGRATED, $104,876 mcap, $5,500 5m vol): PASS at conviction 4, PASS: flow below pace. xoxa has clean holders (top 10 at 6.9%, zero bundles), but 5m volume is $5.5k at 0.7x its hourly pace, its theme runs at 0.67x, and no catalyst has printed. Blocker: "flow below pace" (V1, V6).  
-  CA `7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump`
-- 07:59Z KRUSTY (DIP, $135,888 mcap, $4,061 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
-  CA `6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,21 +120,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- flow below pace: blocked 22, ran 4, dumped 15, flat 0, open 3 (saving losses: keep it)
+- flow below pace: blocked 21, ran 3, dumped 15, flat 0, open 3 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 20, ran 3, dumped 14, flat 0, open 3 (saving losses: keep it)
+- falling knife (code): blocked 21, ran 3, dumped 16, flat 0, open 2 (saving losses: keep it)
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
   - ran: BOPZOP up to 1.55x  
     CA `2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX`
   - ran: DUCK up to 1.69x  
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
-- falling knife / no higher low: blocked 13, ran 2, dumped 8, flat 3, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 14, ran 2, dumped 8, flat 3, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
   - ran: XMAS up to 1.54x  
@@ -151,7 +151,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
-- other: blocked 10, ran 3, dumped 7, flat 0, open 0 (saving losses: keep it)
+- other: blocked 11, ran 3, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: SHADOWFAX up to 1.77x  
     CA `DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump`
   - ran: OHSHIT up to 2.04x  
@@ -201,13 +201,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 The meta is launch-age momentum, not a story. The only movers clearing the $10k 5m gate are under 30 minutes old: FOLD ($22k 5m, $82k cap, 64% buys, +167% 1h), catwifblunt ($11.7k 5m at 6 min old) and Haruka ($24k 5m at 6 min old). Person-name and AI-named coins are fading (KarenBench $45 5m at -69%, SI Claudia $2.8k 5m on $1.29M), cartoon and game brands are fading (KRUSTY $4k 5m and -42% 1h, Fortnite Inu $3.3k 5m on $743k), and a long tail of $2-6k caps with under $500 5m and sell-heavy flow is dead (PIGOGO, Mirumi, Memepaid, Rajabik). None of the movers are Trump-themed, so the dinner and record-low headlines are not what the tape is trading. The crawler's KRUSTY and PIGOGO setups fail on scan data (KRUSTY is below the volume gate, PIGOGO is a $2k coin with one-sided buys), so I'm dropping both. Research FOLD now: it is 24 minutes old, on pumpswap, and clears the volume gate, but it has already run +167% in an hour, so any entry needs a stop where the thesis breaks and an exit if 5m volume falls under $10k, and no conviction is assigned until holder, dev and bundle checks come back. catwifblunt and Haruka are under 10 minutes old, so I'm watching only; Haruka is named for a real person's cause, so check for political or real-person issues first, and confirm catwifblunt's token against the original before anything else.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- FOLD: $281,957 1h vol, $80,125 mcap, +85% 1h  
+  CA `7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump`
 - Orange: $156,235 1h vol, $51,959 mcap, -2% 1h  
   CA `3nzDZjx3oF1A9kDhij2St7VX6GwyqgMUFNB56z58pump`
 - MUUNGKEY: $149,412 1h vol, $94,018 mcap, +50% 1h  
   CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
-- Luna: $89,909 1h vol, $6,131 mcap, +145% 1h  
-  CA `G8mBCUDBq7AxXhXwrjSjmNmVyUTd9aCbDBh7jvJfpump`
+- xoxa: $85,474 1h vol, $155,692 mcap, +49% 1h  
+  CA `7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump`
 - GROKTIMUS: $81,925 1h vol, $1,038,806 mcap, -17% 1h  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- wif: $50,597 1h vol, $2,472 mcap, -11% 1h  
-  CA `CGKAZKWmVzXMEPoTQCtAi6cBKpk7iZ3wADMopwe2pump`
