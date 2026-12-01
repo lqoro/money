@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T15:12:04Z (paper trading, never real money)
+Updated 2026-12-01T15:27:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 342 routine calls and 10 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4552 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 343 routine calls and 10 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 4556 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-01T15:12:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:11Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 15:26Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:25Z GROKTIMUS (MIGRATED, $581,685 mcap, $2,119 5m vol): PASS at conviction 3, PASS: flow below pace, 5m $2.1k, bottom-buy gate failed, and the 75% drawdown is past the deep cap. Same-name copies on Solana. (V1, V6, V13)  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- 15:22Z BRUH (DIP, $9,363,421 mcap, $27,311 5m vol): PASS at conviction 3, PASS: $9.4M cap, nearest resistance only 1.23x up, no printed higher low, and no rising story or catalyst for a bottom buy. Clean holders don't fix that. (V1, V6)  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 15:08Z SI (MIGRATED, $30,176 mcap, $70,688 5m vol): PASS at conviction 2, PASS — four minutes old, sells outrun buys 1,226 to 946, and no higher low can exist yet. Too new, and no catalyst. (V1, V6)  
   CA `4d3hHcbE3r5tcddJPYKjZEK6vjLdhuF1vB59NmQbRBKm`
 - 15:06Z pDOGE (FINAL_STRETCH, $19,655 mcap, $7,339 5m vol): PASS at conviction 2, PASS: pDOGE is a 21-copy doge vamp field, still on the bonding curve, with no catalyst and no live story. Blocker "vamp field" plus "dip gate: peak under $70k." (V1, V6)  
@@ -92,14 +96,10 @@ Updated 2026-12-01T15:12:04Z (paper trading, never real money)
   CA `t2hPsyZ9mCR1BVQKj9Bga5AxTJrUS9st6GJ7531pump`
 - 14:39Z GROKTIMUS (MIGRATED, $516,945 mcap, $2,612 5m vol): PASS at conviction 2, PASS: 78% off the $2.3M peak, 5m flow at 0.49x pace, no higher low printed, and the story is a fan-made meme on a Musk quote from two days ago. Falling knife (V1, V6).  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 14:36Z BRUH (DIP, $11,586,440 mcap, $12,039 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, no narrative rising, and first resistance only 1.39x away at $11.6M. Blockers: "big cap, no room" plus the bottom-buy owner rule. Clean holders don't fix that. (V1, V6, V13)  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- 14:33Z Elf (FINAL_STRETCH, $25,305 mcap, $13,008 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `HU8wgj7bwLcjQoZtvhXwiZaCx784q33a3yzp6Dfspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 33, ran 7, dumped 23, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 7, dumped 23, flat 3, open 0 (saving losses: keep it)
   - ran: USAID up to 1.74x  
     CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
   - ran: birds up to 1.5x  
@@ -139,14 +139,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: Elf up to 1.62x  
     CA `HU8wgj7bwLcjQoZtvhXwiZaCx784q33a3yzp6Dfspump`
+- falling knife / no higher low: blocked 14, ran 1, dumped 8, flat 3, open 2 (saving losses: keep it)
+  - ran: Neil up to 2.03x  
+    CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - bundles over the line: blocked 13, ran 2, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- falling knife / no higher low: blocked 13, ran 1, dumped 8, flat 3, open 1 (saving losses: keep it)
-  - ran: Neil up to 2.03x  
-    CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: OHSHIT up to 2.04x  
     CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 Meta, read from the movers: the flow is in sub-hour pump.fun/pumpswap launches with animal, inu, holiday and pop-culture-joke names, and it's thin, not quiet. Only Bonnie clears $10k on 5m, and that's churn ($64k 5m on a $5.2k cap, -83% 1h). Rising: BAG, both live CAs (4g7EmE4E... at $67k, EZ719j... at $55k, each about +120% 1h on roughly 50% buys), and Santa Hat Cult (HAT, +128% 1h, but a $5.8k cap and $2.7k 5m). Fading: the Montra family (BMONTRA -84%, Pumptra -86%, 14% and 36% buys), CATMAN (-59%), Pepe (-44%) and the older people-name coin Jimmy Rustles (185h old, 25% buys). Setups to look at now: BAG 4g7EmE4E... is the only one with the right shape (pumpswap, above $30k, 1h old), but its scan 5m is $7.0k, under the $10k gate, so it's research, not an entry until volume clears. Treat EZ719j... as a same-ticker copy until the original is confirmed. FI (13h, $1.1M, $8.7k 5m) and SICLA (10h, $1.2M, $3.9k 5m) fail the 12h age and $10k gates, so they're passes for now. I'm ignoring the crawler's Trump-dinner headlines and its $103k BAG 5m figure, since neither matches the scan.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FI: $129,848 1h vol, $1,095,723 mcap, +0% 1h  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- BRUH: $215,959 1h vol, $9,370,608 mcap, -8% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- Elf: $127,175 1h vol, $28,495 mcap, -6% 1h  
+  CA `HU8wgj7bwLcjQoZtvhXwiZaCx784q33a3yzp6Dfspump`
 - pDOGE: $125,373 1h vol, $20,382 mcap, +402% 1h  
   CA `C8LRCRwsdyvRk4L18gcsYRPMZcCL6G98dkCCCNGNpump`
-- CATMAN: $112,608 1h vol, $5,105 mcap, -84% 1h  
-  CA `BcMhKqMW6X4yaXQ4F4NForddtQB3ngh8k3jFs6TRpump`
-- SICLA: $96,973 1h vol, $1,442,628 mcap, +24% 1h  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- Bonnie: $71,890 1h vol, $2,011 mcap, -93% 1h  
-  CA `99aqtEUCP6FM84zGHd5QJK664LF3YGp1cjEuActNpump`
+- PR: $112,174 1h vol, $10,375 mcap, -56% 1h  
+  CA `8if22BoTncd4Cfoz4UgTixfDtKQPGmdSPQwNZ1qGcrow`
+- Forge: $73,590 1h vol, $6,810 mcap, +114% 1h  
+  CA `FF2VDBkM61ahMspg7CCMsq5f3ZC4PCqpHvLakixQpump`
