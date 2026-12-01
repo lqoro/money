@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T05:52:22Z (paper trading, never real money)
+Updated 2026-12-01T06:07:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 346 routine calls and 10 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 4434 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 343 routine calls and 10 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 4437 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-01T05:52:22Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:51Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 06:06Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:05Z BRUH (DIP, $12,942,055 mcap, $4,395 5m vol): PASS at conviction 3, PASS: BRUH is a $12.9M bottom buy with no named catalyst, no printed higher low, $4.4k on 5m, and 13 same-ticker copies. Blocked by the bottom-buy rule (V1, V13).  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 05:47Z FI (MIGRATED, $935,024 mcap, $3,293 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.52x hourly) and no printed higher low. The 15m closes fell from 0.00096 to 0.00048 after the 30-minute-old peak. Vamp field of 27 on a 0.47x theme. (V1, V6)  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - 05:46Z SICLA (MIGRATED, $1,218,653 mcap, $6,151 5m vol): PASS at conviction 2, PASS: 5m flow at 0.22x the hourly pace and $6.2k on the 5m, under the $10k bar. Parody coin, CA not on its own site, 0.1-day-old domain. Farm until proven otherwise. (V1, V3, V6, V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-01T05:52:22Z (paper trading, never real money)
   CA `4CCYCJGatapEu82ptEnCGT4CNDYxWb9j1dyU9QfFpump`
 - 05:38Z WINSTON (MIGRATED, $226,056 mcap, $3,647 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
-- 05:37Z MUGFOLD (MIGRATED, $93,504 mcap, $8,325 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX`
   - ran: DUCK up to 1.69x  
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
-- falling knife / no higher low: blocked 15, ran 1, dumped 9, flat 4, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 16, ran 1, dumped 9, flat 4, open 2 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - other: blocked 13, ran 3, dumped 9, flat 0, open 1 (saving losses: keep it)
@@ -207,5 +207,5 @@ Meta: animal and cartoon mascots carry the volume (PEGE frog, RURU kangaroo, KRU
   CA `8JDn5TSGvXPwkkbW9sT2Cm8AqBn713RFiy5nXJxipump`
 - MUGFOLD: $135,282 1h vol, $98,784 mcap, -7% 1h  
   CA `DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump`
-- GROKTIMUS: $80,307 1h vol, $1,382,641 mcap, -23% 1h  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- FI: $76,082 1h vol, $935,024 mcap, +8% 1h  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
