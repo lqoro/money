@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T11:39:51Z (paper trading, never real money)
+Updated 2026-12-01T11:55:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 344 routine calls and 10 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 4510 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 74 coins being followed, 4512 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-01T11:39:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:39Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 11:54Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:51Z FI (MIGRATED, $933,941 mcap, $9,477 5m vol): PASS at conviction 4, PASS: 5m volume $9.5k is under the $10k gate, there's no printed higher low, and the prior high is only 1.19x away. A joke coin in a 24-copy field with a 0.8-day-old website domain (V1, V3, V6).  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- 11:50Z SICLA (DIP, $698,053 mcap, $12,147 5m vol): PASS at conviction 2, PASS: no catalyst, no printed higher low, and the story is a parody with the CA not on its own site. Blockers "no catalyst" and "no higher low." Second SI-character coin in a row to lose its story (V1, V5, V6).  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
 - 11:36Z GROKTIMUS (MIGRATED, $1,468,352 mcap, $2,694 5m vol): PASS at conviction 3, PASS: 5m flow is $2.7k at 0.45x its hourly pace, the entry sits 42% above the printed higher low, and the Grok meta is fading. Blocker: flow below pace (V1, V6, V13).  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 - 11:34Z Bibi (FINAL_STRETCH, $17,236 mcap, $28,516 5m vol): PASS at conviction 2, PASS. Bibi is one of 17 copies of the same ticker, it is not the theme leader, and it is up 552% in 5m with no printed higher low. Vamp field, spike chase, no story (V1, V3, V6).  
@@ -92,14 +96,10 @@ Updated 2026-12-01T11:39:51Z (paper trading, never real money)
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - 11:04Z SICLA (DIP, $606,120 mcap, $3,538 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.56x the hour's pace, under 0.6x)  
   CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- 10:50Z GROKTIMUS (DIP, $1,110,499 mcap, $2,916 5m vol): PASS at conviction 2, PASS: bottom buy on a fading story with no catalyst, and $2.9k 5m flow. Blocker "dead story". (V1, V13)  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 10:43Z MUUNGKEY (MIGRATED, $161,781 mcap, $14,300 5m vol): PASS at conviction 4, PASS, no breakout. MUUNGKEY is the clean leader of a 7-copy field, but it's 23% off its high and falling right now (5m -10.8%), and the entry is 39% above the printed higher low. Wait. (V1, V6)  
-  CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 37, ran 6, dumped 24, flat 1, open 6 (saving losses: keep it)
+- near the high / chasing: blocked 36, ran 6, dumped 25, flat 1, open 4 (saving losses: keep it)
   - ran: USAID up to 1.74x  
     CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
   - ran: birds up to 1.5x  
@@ -120,19 +120,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- flow below pace: blocked 23, ran 3, dumped 17, flat 0, open 3 (saving losses: keep it)
+- flow below pace: blocked 23, ran 3, dumped 18, flat 0, open 2 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 22, ran 2, dumped 18, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 21, ran 2, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: BOPZOP up to 1.55x  
     CA `2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX`
   - ran: DUCK up to 1.69x  
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
-- falling knife / no higher low: blocked 13, ran 1, dumped 8, flat 3, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 15, ran 1, dumped 8, flat 3, open 3 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - RugCheck danger: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 The tape is mostly fresh pump.fun launches (under about 2h old), and most of them spike and dump: GATEBREAKER is down 98% on $572 of 5m volume, KYBER is down 80%, SICLA is down 44%, and Orange has zero 5m buys. Two themes are actually drawing buyers: new pump.fun memes (AQUA, two CAs under one name, 0.1h old, $27k and $26k 5m volume, 56-62% buys; the duplicate name means vamp or copy until proven otherwise) and a pop-culture joke in Fortnite Inu (FI, $1.03M cap, 68% buys, +18% 1h, but only $6.9k 5m, under the $10k gate). Holiday is fading (XMAS inu, 302h old, $511 5m), the justice-themed Haruka has dead volume, and nothing Trump-themed is on the scan even though the crawler's dinner headlines are loud, so the news isn't what's trading. Setups to research: AQUA, only after confirming which CA is the original (Similar Tokens) and passing holder, dev and bundle checks, with a stop below the launch-spike low; FI as a watch until 5m volume clears $10k. MUUNGKEY and Mochi appear only in the crawler's notes, not the scan, so their numbers are unverified and I'm not treating them as setups.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GATEBREAKE: $790,174 1h vol, $2,234 mcap, -99% 1h  
+- GATEBREAKE: $534,580 1h vol, $2,162 mcap, -98% 1h  
   CA `CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump`
 - MUUNGKEY: $179,517 1h vol, $151,057 mcap, -18% 1h  
   CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
-- LB01: $148,797 1h vol, $46,356 mcap, -9% 1h  
-  CA `Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj`
-- GROKTIMUS: $72,591 1h vol, $1,429,929 mcap, +30% 1h  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- KYBER: $67,539 1h vol, $11,950 mcap, -73% 1h  
+- FI: $107,341 1h vol, $946,205 mcap, -0% 1h  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- SICLA: $102,973 1h vol, $689,307 mcap, +5% 1h  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
+- KYBER: $72,658 1h vol, $12,011 mcap, -73% 1h  
   CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
