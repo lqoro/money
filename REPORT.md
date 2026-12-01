@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T16:42:53Z (paper trading, never real money)
+Updated 2026-12-01T16:58:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 342 routine calls and 10 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 4574 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 340 routine calls and 10 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 4576 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-01T16:42:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:42Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 16:57Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 16:36Z DIGS (MIGRATED, $372,393 mcap, $2,294 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -99,13 +99,6 @@ Updated 2026-12-01T16:42:53Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 32, ran 4, dumped 23, flat 2, open 3 (saving losses: keep it)
-  - ran: PUMPLIFE up to 1.55x  
-    CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
-  - ran: ILLAMA up to 1.96x  
-    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-  - ran: EMMA up to 1.51x  
-    CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
 - too new / sniping: blocked 32, ran 8, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
@@ -113,6 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
+- top 10 over 25%: blocked 31, ran 4, dumped 22, flat 2, open 3 (saving losses: keep it)
+  - ran: PUMPLIFE up to 1.55x  
+    CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
+  - ran: ILLAMA up to 1.96x  
+    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
+  - ran: EMMA up to 1.51x  
+    CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
 - near the high / chasing: blocked 31, ran 6, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: USAID up to 1.74x  
     CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 Trencher: The movers show a thin market, not a dead one. Two themes repeat: holiday/animal jokes (Elf on the shelf, Kitty, pDOGE, Mogmas) and AI-named tickers (abcdefg, Groktimus), plus a few older migrated coins with buy pressure (CBUCKS, FI, SICLA). Rising: Elf (+19% 1h, 55% buys, $37k cap, 1.7h old) and SICLA (+21% 1h, 55% buys). Fading: both AI names (abcdefg -72% with $59 5m volume, Groktimus -47% 1h) and Mogmas (dead on 5m). Nothing clears the $10k 5m gate, so it's a PASS on entries right now. Watch CBUCKS ($9.9k 5m, 86% buys, but 56 days old at $5.3M) and FI ($8.1k 5m, 66% buys, $1.2M cap) for a clean break over $10k with buy ratio holding above 60%, and Elf only if its 5m volume gets past $10k at the $37k cap (initials at 2x, stop -30%). The crawler summary's pDOGE, Kitty and abcdefg numbers don't match the scan (Kitty is -4.8% 1h, not +389%), so I'm using the scan figures.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SICLA: $146,719 1h vol, $1,679,804 mcap, +21% 1h  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- FI: $122,516 1h vol, $1,183,572 mcap, +9% 1h  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- Elf: $61,164 1h vol, $37,268 mcap, +19% 1h  
-  CA `HU8wgj7bwLcjQoZtvhXwiZaCx784q33a3yzp6Dfspump`
-- miu: $57,869 1h vol, $15,411 mcap, -51% 1h  
+- PFC: $55,293 1h vol, $20,004 mcap, -35% 1h  
+  CA `8dqDUyLorLowmvoZkTaqH4GZGy7kjgJC2sAizLhCDfHU`
+- miu: $54,937 1h vol, $13,068 mcap, -64% 1h  
   CA `Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6`
-- GROKTIMUS: $52,357 1h vol, $313,203 mcap, -47% 1h  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- DIGS: $41,776 1h vol, $372,627 mcap, -5% 1h  
+  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
+- WHOOP: $41,662 1h vol, $2,782 mcap, +36% 1h  
+  CA `HMmoYuxoLnRFybxC4eQcADPiTCF5DTBS9YQ7cQTB4fun`
+- BATTLE: $41,572 1h vol, $44,352 mcap, +45% 1h  
+  CA `8psfjWzZQBLa7vGpBDkYN8EnLbrG1u4GhjKKXpMDpump`
