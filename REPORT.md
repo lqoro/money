@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T13:41:02Z (paper trading, never real money)
+Updated 2026-12-01T13:56:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 340 routine calls and 10 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 4530 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 69 coins being followed, 4535 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-01T13:41:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:40Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 13:55Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:53Z GROKTIMUS (DIP, $949,614 mcap, $6,468 5m vol): PASS at conviction 3, PASS — DIP with no catalyst I can verify, 21 same-ticker copies, and 5m flow under $10k. The Musk quote on its site is the team talking about itself. (V1, V6, V13)  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- 13:46Z AIWRLD (MIGRATED, $45,703 mcap, $5,709 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 29.4% of supply (>20%) (V17)  
+  CA `EWmfdf4YPREJufPnxydUeYQMLiHW7NwX3EFd2xE5nSrP`
 - 13:30Z BAG (MIGRATED, $71,679 mcap, $15,354 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 78.4% of supply (>20%) (V17)  
   CA `EZ719j2WJ99FhNVeyg9ZgVMZxbRMDiervWxS7exWpump`
 - 13:30Z 페페 (no setup, $29,265 mcap, $24,619 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -92,14 +96,10 @@ Updated 2026-12-01T13:41:02Z (paper trading, never real money)
   CA `FSLz1FvnMvpP9Z4uxSXm2LokXqth27Q4Q3iYjdngpump`
 - 12:56Z JIMMY (MIGRATED, $553,744 mcap, $2,134 5m vol): PASS at conviction 3, PASS: target too close. First resistance is the $665k 24h peak, only 1.2x from $554k, and the 5m tape is sellers 18 to 13 at a 0.42 buy share. Blockers: "target too close", "flow below pace" on the buy side, and no live story. Farm-shaped crowd (V1, V6, V13).  
   CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
-- 12:45Z SOLMAN (MIGRATED, $33,572 mcap, $2,037 5m vol): PASS at conviction 3, PASS — first resistance is only 1.15x away, the 5m flow is a spike, and the theme has a 5.3% bundle cluster across 16 copies. Blocker: target too close (V1, V6).  
-  CA `GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump`
-- 12:39Z TLOAF (MIGRATED, $58,736 mcap, $91,398 5m vol): REJECT, LP only 84% burned/locked (V2, V3, V6)  
-  CA `ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 36, ran 6, dumped 26, flat 1, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 6, dumped 25, flat 2, open 2 (saving losses: keep it)
   - ran: USAID up to 1.74x  
     CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
   - ran: birds up to 1.5x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
-- top 10 over 25%: blocked 31, ran 4, dumped 23, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 30, ran 4, dumped 22, flat 3, open 1 (saving losses: keep it)
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-- flow below pace: blocked 22, ran 3, dumped 16, flat 0, open 3 (saving losses: keep it)
+- flow below pace: blocked 22, ran 3, dumped 16, flat 1, open 2 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
@@ -139,21 +139,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
-- falling knife / no higher low: blocked 14, ran 1, dumped 8, flat 3, open 2 (saving losses: keep it)
-  - ran: Neil up to 2.03x  
-    CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- bundles over the line: blocked 13, ran 2, dumped 8, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 2, dumped 9, flat 2, open 1 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- other: blocked 13, ran 5, dumped 8, flat 0, open 0 (mixed)
-  - ran: SHADOWFAX up to 1.77x  
-    CA `DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump`
+- falling knife / no higher low: blocked 14, ran 1, dumped 8, flat 4, open 1 (saving losses: keep it)
+  - ran: Neil up to 2.03x  
+    CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
+- other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: OHSHIT up to 2.04x  
     CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
+  - ran: snowfall up to 2.16x  
+    CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
 - crowd leaving / fading volume: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-01, claude-opus-5-5)
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 Meta, read from scan_movers: the real flow is in pump.fun and pumpswap launches under a day old, with animal, "Inu" and meme-name tickers. Rising: fresh launches with live 5m volume, BAG (Baer and Ghost, $103k 5m, 57% buys, +324% 1h, $128k cap) and capytrade ($14.9k 5m on a $15.6k cap, 51% buys). Fading or dead: the Montra family (BMONTRA -70%, 24% buys), GROKTIMUS ($2.9k 5m on $1.07M, buy side thinning), and older coins under $10k 5m (Tiger Loaf -95%, Pumptra -71%, Mogyear, Jimbo). The crawler summary contradicts the scan on TTerminal and Jimbo (scan: TTerminal $1.5k cap, zero 5m volume; Jimbo $35 5m), so I trust the scan numbers and treat the crawler's Solana Man, AQUA, GATEBREAKER and SICLA-as-setup claims as unverified. Setups to research: BAG (CA 4g7EmE4E...) fits the MIGRATED lane (0.2h old, above $30k cap, above $10k 5m); a second same-ticker BAG CA (6qzRLH...) is a dead copy, so confirm the right token first. Conviction 5, probe-size only, with the stop under the launch-spike low, until holder, dev and bundle checks come back clean. capytrade is a watch, not a buy: it's still on the pump.fun curve at $15.6k, far from bond, and at 0.2h it carries heavy bundle risk. FI is a pass: 12.4h old is past the 12h MIGRATED window and $9.9k 5m misses the $10k gate. This is not a quiet scan; the movers show active flow, but it is concentrated in a few fresh coins.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TLOAF: $718,053 1h vol, $1,862 mcap, -96% 1h  
+- TLOAF: $477,404 1h vol, $1,854 mcap, -98% 1h  
   CA `ALZ5qeUraPC7pCdBp2XEu31k9sPXYp5PAimp3HD7pump`
-- BAG: $299,416 1h vol, $127,587 mcap, +324% 1h  
-  CA `4g7EmE4EnfiGde11HjPA3C4t8WKR4oW6VDcezP4aqhr4`
-- PUMPTRA: $211,286 1h vol, $6,887 mcap, -86% 1h  
-  CA `FcLgkciaZJf9zJXWySgap28H3PXTcNGtY4itPkVpSTRA`
-- SICLA: $182,539 1h vol, $1,111,621 mcap, +118% 1h  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- BAG: $129,951 1h vol, $2,136 mcap, -93% 1h  
+- BAG: $130,233 1h vol, $2,295 mcap, -93% 1h  
   CA `6qzRLH2QzgrawVoN3pxarr75vcAgYSejqE67y19KNue2`
+- BAG: $99,108 1h vol, $68,178 mcap, +128% 1h  
+  CA `EZ719j2WJ99FhNVeyg9ZgVMZxbRMDiervWxS7exWpump`
+- capytrade: $80,450 1h vol, $3,851 mcap, +6% 1h  
+  CA `FSLz1FvnMvpP9Z4uxSXm2LokXqth27Q4Q3iYjdngpump`
+- PUMPTRA: $68,296 1h vol, $5,076 mcap, -89% 1h  
+  CA `FcLgkciaZJf9zJXWySgap28H3PXTcNGtY4itPkVpSTRA`
