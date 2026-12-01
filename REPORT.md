@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T10:54:14Z (paper trading, never real money)
+Updated 2026-12-01T11:09:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 347 routine calls and 10 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 4501 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 346 routine calls and 10 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 4502 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-01T10:54:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:53Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 11:08Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:05Z FI (MIGRATED, $1,032,024 mcap, $8,713 5m vol): PASS at conviction 3, PASS — Fortnite Inu sits 7% off its $1.11M high (chasing), the first resistance is only 1.08x away, and the hour's sellers are 3.5x the buyers. Blocker: "chasing". (V1, V6)  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- 11:04Z SICLA (DIP, $606,120 mcap, $3,538 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.56x the hour's pace, under 0.6x)  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
 - 10:50Z GROKTIMUS (DIP, $1,110,499 mcap, $2,916 5m vol): PASS at conviction 2, PASS: bottom buy on a fading story with no catalyst, and $2.9k 5m flow. Blocker "dead story". (V1, V13)  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 - 10:43Z MUUNGKEY (MIGRATED, $161,781 mcap, $14,300 5m vol): PASS at conviction 4, PASS, no breakout. MUUNGKEY is the clean leader of a 7-copy field, but it's 23% off its high and falling right now (5m -10.8%), and the entry is 39% above the printed higher low. Wait. (V1, V6)  
@@ -92,21 +96,17 @@ Updated 2026-12-01T10:54:14Z (paper trading, never real money)
   CA `AAFoA9EbEW8xcX8kcnJRc6dggGadXvNBfpGEdXcgNx7H`
 - 10:20Z FI (MIGRATED, $889,167 mcap, $3,952 5m vol): PASS at conviction 4, PASS: 5m flow at 0.75x the hourly pace, 20% off the high in a 24-copy Fortnite-inu field whose theme runs at 0.76x. Blockers: "flow below pace", "no breakout", "split crowd" (V1, V3, V6).  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- 10:19Z SICLA (MIGRATED, $1,278,757 mcap, $3,141 5m vol): PASS at conviction 3, PASS. Flow is at 0.6x its hourly pace, the peak is only 1.3x away, the site is a template with no CA, and nothing in the radar is carrying the SI story. (V1, V6, V13)  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- 10:10Z Phoenix (FINAL_STRETCH, $19,420 mcap, $32,674 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `3KKnTefhgAf3E2L765AZX9oaHFqhXs5rxhfi11NJa7Dy`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 35, ran 6, dumped 24, flat 1, open 4 (saving losses: keep it)
+- near the high / chasing: blocked 36, ran 6, dumped 24, flat 1, open 5 (saving losses: keep it)
   - ran: USAID up to 1.74x  
     CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
   - ran: birds up to 1.5x  
     CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
   - ran: HOLDMAS up to 1.77x  
     CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
-- too new / sniping: blocked 33, ran 6, dumped 26, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 7, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
   - ran: Retard up to 1.73x  
@@ -120,19 +120,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- flow below pace: blocked 25, ran 3, dumped 19, flat 0, open 3 (saving losses: keep it)
+- flow below pace: blocked 24, ran 3, dumped 18, flat 0, open 3 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 20, ran 2, dumped 17, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 21, ran 2, dumped 17, flat 0, open 2 (saving losses: keep it)
   - ran: BOPZOP up to 1.55x  
     CA `2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX`
   - ran: DUCK up to 1.69x  
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
-- falling knife / no higher low: blocked 14, ran 1, dumped 9, flat 3, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 13, ran 1, dumped 8, flat 3, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - RugCheck danger: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 The tape is fresh pump.fun launches under about 3 hours old with playful, cute or pop names (Mochi, Phoenix, BOUNCER, MUUNGKEY), and the most organic-looking flow is a brand joke, Fortnite Inu (FI, $879k cap, 78% buys, +6.6% in 1h). The same launch shape is already collapsing: FOLD (-98%, zero 5m buys), xoxa (-98%), snowfall (-81%) and QUANT (-52%) spiked and dumped within the hour, and Phoenix and BOUNCER (+550% in 1h on $15-17k caps, under 50% buys on the 5m) look like pump-and-dump, so they're PASS until two-sided flow shows. Fading: older AI names (GROKTIMUS, 36h old, 5m volume down to $2.5k on a $1M cap), Orange (-51%) and WINSTON (93h, 31% buys). Nothing Trump-themed is moving, so the dinner headlines aren't what the tape is trading. Setup to research: MUUNGKEY ($132k cap, $19.7k 5m, 74% buys, 3h old, -20% 1h) is the only mover clearing the $10k 5m gate with real buying; if holder, dev and bundle checks come back clean, look for a pullback entry with a stop below the thesis. Mochi ($8.4k cap, 62% buys, +83% 1h) is a watch until its 5m volume clears $10k. Data note: the crawler's meta_summary disagrees with the scan on several numbers (QUANT, snowfall, Haruka, MUUNGKEY volume, Orange) and says FOLD isn't in the scan when it is; I used the scan_movers figures.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GATEBREAKE: $1,504,204 1h vol, $215,083 mcap, +607% 1h  
-  CA `CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump`
-- LB01: $173,796 1h vol, $63,341 mcap, +112% 1h  
-  CA `Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj`
 - MUUNGKEY: $143,752 1h vol, $161,781 mcap, +32% 1h  
   CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
 - Mochi: $77,924 1h vol, $16,804 mcap, +266% 1h  
   CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
-- FOLD: $58,376 1h vol, $1,598 mcap, -99% 1h  
-  CA `7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump`
+- SICLA: $74,418 1h vol, $606,120 mcap, -44% 1h  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
+- FI: $64,558 1h vol, $1,032,024 mcap, +18% 1h  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- Phoenix: $51,930 1h vol, $2,170 mcap, -58% 1h  
+  CA `3KKnTefhgAf3E2L765AZX9oaHFqhXs5rxhfi11NJa7Dy`
