@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T22:00:36Z (paper trading, never real money)
+Updated 2026-12-01T22:15:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 346 routine calls and 20 plan-limit hits in 48h
-- Watch log: 80 coins being followed, 4629 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 349 routine calls and 20 plan-limit hits in 48h
+- Watch log: 82 coins being followed, 4631 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-01T22:00:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:59Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 22:15Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:10Z FI (MIGRATED, $911,155 mcap, $3,165 5m vol): PASS at conviction 2, PASS: bottom buy with no live theme. Fortnite/inu pace is 0.6x, SI leads the 28-copy field, 5m flow is $3.2k (under $10k), and the domain is 1.2 days old. Blocker: "dead story" / split crowd (V1, V3, V6).  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- 22:08Z AI (DIP, $64,066 mcap, $6,046 5m vol): PASS at conviction 2, PASS: Amazon Inu is a copy in a 5-coin field, not the leader, with flow under pace and no catalyst. Blocker: "split crowd" (SI leads). (V1, V3, V6)  
+  CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
+- 22:07Z BRUH (DIP, $9,538,188 mcap, $2,390 5m vol): PASS at conviction 2, PASS: big cap, no room. BRUH is a $9.5M migrated parody with $2.4k 5m flow and no breakout printing. Clean holders don't make up for that. (V1, V6)  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- 22:04Z JIMMY (DIP, $239,035 mcap, $5,508 5m vol): PASS at conviction 3, PASS: JIMMY is a 59.5% dip with no printed higher low, a dead story and a bottom-buy gate it fails. Blocker: "no higher low" (V1, V6).  
+  CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
 - 21:57Z HOE (MIGRATED, $195,356 mcap, $7,115 5m vol): REJECT, Top 10 hold 43.9% ex-pool (>25%) (V13)  
   CA `ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump`
 - 21:54Z DIGS (MIGRATED, $348,701 mcap, $2,581 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -88,14 +96,6 @@ Updated 2026-12-01T22:00:36Z (paper trading, never real money)
   CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
 - 21:46Z SICLA (MIGRATED, $1,815,066 mcap, $3,589 5m vol): PASS at conviction 3, PASS: flow at 0.17x pace on $3.6k 5m, theme at 0.29x, and the site doesn't show this CA. A copy in a crowd of 19. (V1, V13)  
   CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- 21:42Z FADE (no setup, $14,367 mcap, $28,655 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `Hyj49DHzj5B2VmMPfVgTernFQzm4p3GCgBhdmpwXpump`
-- 21:41Z SHEEP (DIP, $89,301 mcap, $36,378 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
-  CA `GKnRLKTbkh4Y3jSSqZK5ng61Xh6piu912G1TjFWmpump`
-- 21:40Z OFFCUT (FINAL_STRETCH, $22,524 mcap, $12,366 5m vol): PASS at conviction 3, PASS: chasing spike. OFFCUT is up 50% on the 5m and 932% on the hour with no story behind it. Name, one X account, and a day-old site. Passing (V1, V6, V13).  
-  CA `Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
-- 21:32Z stonker (MIGRATED, $54,911 mcap, $60,701 5m vol): PASS at conviction 2, PASS — 8 minutes old, down 99.9% from a $42M peak in about 18 minutes, one of 16 copies splitting the crowd. Blocker: too new, no printed higher low. That's a rug curve, not a dip (V1, V6, V13).  
-  CA `Fj1Ynt5nqHKtFoHumWPezuthvmfVtuqcNDybrCC4nCpm`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
-- top 10 over 25%: blocked 32, ran 5, dumped 23, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 5, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
@@ -120,19 +120,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
-- flow below pace: blocked 22, ran 4, dumped 14, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 21, ran 4, dumped 14, flat 0, open 3 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 21, ran 2, dumped 17, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 21, ran 2, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: DUCK up to 1.69x  
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
-- other: blocked 18, ran 6, dumped 11, flat 0, open 1 (mixed)
+- other: blocked 19, ran 6, dumped 11, flat 0, open 2 (mixed)
   - ran: OHSHIT up to 2.04x  
     CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
   - ran: Haruka  up to 3.35x  
@@ -151,12 +151,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-- falling knife / no higher low: blocked 11, ran 1, dumped 7, flat 3, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- thin 5m volume: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
-  - ran: NPC up to 1.62x  
-    CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
+- crowd leaving / fading volume: blocked 8, ran 0, dumped 7, flat 0, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-01, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net on the simple plan, and every setup and every stage is negative. Before costs the price result is about -1.1% (−11.0 net plus 9.9 cost), so it is basically zero. The roughly 10% round-trip cost on a $10 buy is what loses the money, and it fits the $18.83 fees vs $6.96 price split from the 22 real trades. With 193 samples the overall loss is solid (about −11 ± 4 at 95%), but splits under n=40 (DIP 23, FINAL_STRETCH 34) are noise. The routine model made zero would-buys in 24h, so its buys can't be compared with its passes. The coins it passed on ran a bit more often than the ones the checklist failed (23.5% vs 18.3%), but net was the same (−10.8 vs −10.4), and that 5-point gap is within noise.
@@ -197,13 +195,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 The meta is a launch burst, not a sustained theme: nearly all 5m flow sits in coins under about 1.3h old, and the older migrated names (SICLA, DIGS, JIMMY, BRUH) are quiet with sellers in control. Three clusters show up. Animal and joke tickers are rising: SHEEP is +1150% on 1h with $56k 5m and 62% buys, and NotThisAgain is +338% on 66% buys but only $3.1k 5m. Grok-named Groktimus has a new CA 0.3h old at $58k cap, $21k 5m and 63% buys, while the 47h-old CA is down 75%, so same name, two contracts. Holiday names are fading despite the crawler's "+339%" XMASS claim, which the scan contradicts: XMASS is down 99% to a $1.4k cap, DEGEN SANTA has 80% buys on only $304 5m, and Broke Santa has $79 5m. Christmas is 24 days out and the holiday cluster is already bleeding, so Vic's early-meta rule cuts against chasing it now. Kota (0 buys) and charity are fading tribute names. Setups to research: SHEEP on FINAL_STRETCH, since it's near bond with real flow, but its 5m volume equals its cap in six minutes, so probe at most and only if the bundle and top-50 checks clear; and the new Groktimus CA on the MIGRATED gate (cap over $30k, 5m over $10k, age under 12h), after confirming it's the right contract, with the stop under the launch low. Not setups: XMASS, because the web summary's $162k cap and $15.6k 5m don't match the scan, and I don't trade on web text. Unverified: the Trump-dinner headlines (not a scan driver), GIFTMAS and TOY (not in the scan), and A/ACC and SIE (not in the scan at all).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SHEEP: $770,341 1h vol, $86,876 mcap, +193% 1h  
-  CA `GKnRLKTbkh4Y3jSSqZK5ng61Xh6piu912G1TjFWmpump`
 - cleudia: $522,950 1h vol, $340,452 mcap, +261% 1h  
   CA `7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump`
 - SICLA: $259,351 1h vol, $1,815,066 mcap, +127% 1h  
   CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- GROKTIMUS: $245,561 1h vol, $1,494 mcap, -95% 1h  
+- GROKTIMUS: $168,204 1h vol, $1,486 mcap, -97% 1h  
   CA `B8Tx7wxj466Y4bCJFiEc5JixuCByKuLkRrJrjm1fpump`
 - SI: $123,655 1h vol, $87,663 mcap, +186% 1h  
   CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
+- AI: $106,765 1h vol, $64,066 mcap, -38% 1h  
+  CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
