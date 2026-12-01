@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T21:00:09Z (paper trading, never real money)
+Updated 2026-12-01T21:15:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 346 routine calls and 20 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 4615 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 345 routine calls and 20 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 4619 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-01T21:00:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:59Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 21:15Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:09Z NotThisAgain (no setup, $13,798 mcap, $3,027 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `3wxV9pxXYHEh2Do7SaaRm3V9e7aMQzQJusuCfBTupump`
+- 21:09Z GROKTIMUS (MIGRATED, $57,808 mcap, $20,936 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 78.2% of supply (>20%) (V17)  
+  CA `B8Tx7wxj466Y4bCJFiEc5JixuCByKuLkRrJrjm1fpump`
+- 21:08Z DIGS (MIGRATED, $351,918 mcap, $2,801 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
+- 21:00Z SICLA (DIP, $786,319 mcap, $5,156 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.25x the hour's pace, under 0.6x)  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
 - 20:57Z JIMMY (DIP, $298,091 mcap, $6,063 5m vol): PASS at conviction 4, PASS: no printed higher low, no catalyst, and a 3.4x 5m spike on $6k is a bounce attempt, not a base. Blocker "no higher low" (V1, V6).  
   CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
 - 20:56Z SHEEP (FINAL_STRETCH, $29,085 mcap, $56,304 5m vol): PASS at conviction 2, PASS: chasing a 5-minute-old pump.fun copy up 1150% on 12x pace, with no printed higher low, top 10 at 17.2%, and a 23-copy sheep field. (V1, V6, V13)  
@@ -88,14 +96,6 @@ Updated 2026-12-01T21:00:09Z (paper trading, never real money)
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - 20:31Z A/ACC (FINAL_STRETCH, $16,547 mcap, $3,506 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
   CA `2hUCaeNknAQeQXoeiBRmGR8urVekSj9MocnpNiEPpump`
-- 20:28Z FI (MIGRATED, $921,268 mcap, $9,805 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- 20:28Z XMASS (DIP, $168,285 mcap, $12,479 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.58x the hour's pace, under 0.6x)  
-  CA `2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump`
-- 20:24Z GROKTIMUS (MIGRATED, $337,766 mcap, $1,820 5m vol): REJECT, 5m volume $1,820 is dead (<$2,000) (V1)  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 20:23Z DIGS (MIGRATED, $361,527 mcap, $2,795 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,19 +127,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 20, ran 2, dumped 18, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 20, ran 3, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: DUCK up to 1.69x  
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
+  - ran: SICLA up to 2.69x  
+    CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
-- other: blocked 15, ran 6, dumped 9, flat 0, open 0 (mixed)
+- other: blocked 16, ran 6, dumped 9, flat 0, open 1 (mixed)
   - ran: OHSHIT up to 2.04x  
     CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- bundles over the line: blocked 13, ran 2, dumped 9, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 2, dumped 9, flat 1, open 2 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
@@ -151,10 +153,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-- falling knife / no higher low: blocked 12, ran 1, dumped 6, flat 2, open 3 (saving losses: keep it)
+- falling knife / no higher low: blocked 12, ran 1, dumped 6, flat 3, open 2 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- thin 5m volume: blocked 9, ran 1, dumped 5, flat 1, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 1, dumped 5, flat 2, open 1 (saving losses: keep it)
   - ran: NPC up to 1.62x  
     CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
 
@@ -197,13 +199,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 The trenches are running a launch-burst meta, not a sustained one: almost all the 5m flow is in coins under about 1.3h old, while the older migrated names (SICLA, FI, CBUCKS, GROKTIMUS) are sellers' territory. Three themes repeat across several movers: holiday (XMASS, +339% 1h, 92% buys; BULLCEMBER, a December pun, down 82% with sellers in control), animal and joke tickers (duh cat fading at 33% buys, Autistic Goat Inu down to $27 of 5m), and tribute or charity names (charity, Justice For Kota), which both spiked and are now bleeding. Rising: XMASS, A/ACC (+364% 1h on a $13k cap, but only $4.1k 5m) and SIE (+488% 1h, $2.2k 5m); fading: charity, Kota, Bullcember, ADA (12% buys) and the older migrated cohort. The Trump-dinner headlines don't appear as a scan coin, so I'm not treating them as a driver, and the crawler's GIFTMAS and TOY aren't in this scan, so they stay unverified. The one setup I'd research is XMASS on the MIGRATED gate (cap $162k, 5m $15.6k, age 1h), at probe size with conviction 5; its 92% buy ratio on a one-hour-old coin is the first thing the bundle check has to clear, and the stop goes where the thesis breaks. Everything else is below gate (charity and Kota under $30k cap, A/ACC and SIE under $10k 5m), so those are watch-only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DI: $756,591 1h vol, $7,714 mcap, -99% 1h  
-  CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-- charity: $407,588 1h vol, $2,416 mcap, -98% 1h  
-  CA `8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump`
-- FI: $121,866 1h vol, $847,166 mcap, +7% 1h  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- A/ACC: $67,146 1h vol, $16,887 mcap, +503% 1h  
-  CA `2hUCaeNknAQeQXoeiBRmGR8urVekSj9MocnpNiEPpump`
-- AI: $62,432 1h vol, $71,027 mcap, +167% 1h  
-  CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
+- SICLA: $240,273 1h vol, $740,431 mcap, -22% 1h  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
+- XMASS: $158,214 1h vol, $1,408 mcap, -99% 1h  
+  CA `2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump`
+- GROKTIMUS: $89,992 1h vol, $57,808 mcap, +94% 1h  
+  CA `B8Tx7wxj466Y4bCJFiEc5JixuCByKuLkRrJrjm1fpump`
+- GROKTIMUS: $61,897 1h vol, $92,396 mcap, -75% 1h  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- SHEEP: $56,304 1h vol, $29,085 mcap, +1150% 1h  
+  CA `GKnRLKTbkh4Y3jSSqZK5ng61Xh6piu912G1TjFWmpump`
