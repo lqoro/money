@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T02:21:15Z (paper trading, never real money)
+Updated 2026-12-01T02:36:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 354 routine calls and 0 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 4392 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 357 routine calls and 0 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 4393 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-01T02:21:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:20Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 02:35Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:32Z Upcember (FINAL_STRETCH, $22,446 mcap, $30,508 5m vol): PASS at conviction 3, PASS. Chasing spike: +71% on 5m, 10% off a $25k peak, no printed higher low, in a 13-copy "upcember" field with a 6.3% bundle cluster (V1, V6, V13).  
+  CA `6Sfv6ZyaZfp5MnaGVUjbB32s1rC7uVX8KdbsGehApump`
+- 02:26Z LMSM (MIGRATED, $196,607 mcap, $14,791 5m vol): PASS at conviction 3, PASS — 5m flow is 0.43x the hourly pace, the first resistance is only 1.22x away, and the 15m candles show the chart falling about 60%. No printed higher low, no breakout. Vamp field with a fresh site domain that doesn't show the CA. Blocker: flow below pace. (V1, V3, V6)  
+  CA `8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump`
+- 02:23Z Nailong (FINAL_STRETCH, $15,116 mcap, $8,316 5m vol): PASS at conviction 4, PASS. Chasing a spike in a 12-copy Nailong field, no catalyst, and the CA isn't confirmed as the official one. Blocker: "chasing spike" (V1, V6).  
+  CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
+- 02:23Z FI (MIGRATED, $687,016 mcap, $34,456 5m vol): PASS at conviction 3, PASS: chasing. FI is 9.4% off a $758k high after a +36% 5m candle at 3.7x hourly pace, and the gaming theme is at 0.52x pace. Blockers: "chasing", "chasing spike", "theme pace". (V1, V6)  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - 02:14Z GROKTIMUS (MIGRATED, $1,708,941 mcap, $2,226 5m vol): PASS at conviction 2, PASS: flow below pace. GROKTIMUS 5m is $2.2k at 0.41x its hourly pace, and the theme is 20 copies at 0.72x. No higher low printed. Farm-shaped flow, not a bottom. (V1, V6)  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 - 02:12Z PEGE (MIGRATED, $422,331 mcap, $56,942 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
@@ -88,18 +96,10 @@ Updated 2026-12-01T02:21:15Z (paper trading, never real money)
   CA `2ch2ysLBLi2C4omSHiJxJ8XHq36AavUQcoqwaGNmpump`
 - 01:58Z SOLMAN (MIGRATED, $30,951 mcap, $2,969 5m vol): PASS at conviction 2, PASS: "too new" and "split crowd". SOLMAN is a 5-minute-old copy in a 16-coin "man/solman" field, with no printed higher low and 5m flow far under the $10k bar. (V1, V3, V6)  
   CA `GypauPHXHwqFMp2RhPKBvTq9qqmYUbBXvUSmsXbgpump`
-- 01:48Z STEADY (DIP, $469,428 mcap, $1,796 5m vol): REJECT, 5m volume $1,796 is dead (<$2,000) (V1)  
-  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
-- 01:45Z pork (DIP, $93,547 mcap, $26,628 5m vol): PASS at conviction 2, PASS: pork is a copy in a 10-coin ticker field, not the leader, and it's bottom-fishing with no catalyst and no printed higher low. Falling 35% on 5m right now. (V1, V6, V13)  
-  CA `5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump`
-- 01:41Z WINSTON (MIGRATED, $163,602 mcap, $5,076 5m vol): PASS at conviction 2, PASS: bottom buy on a fading theme, 17 copies share the ticker, and no printed higher low. The -80% is not a base yet (V1, V13).  
-  CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
-- 01:40Z LMSM (MIGRATED, $217,018 mcap, $53,863 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 37, ran 8, dumped 26, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 39, ran 8, dumped 26, flat 2, open 3 (saving losses: keep it)
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- flow below pace: blocked 24, ran 3, dumped 18, flat 0, open 3 (saving losses: keep it)
+- flow below pace: blocked 25, ran 4, dumped 18, flat 0, open 3 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
@@ -199,13 +199,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 Meta: fresh pump.fun/pumpswap joke launches, with flow in four coins: Fortnite Infinite ($118k 5m, 50% buys), Gargantuan Monkey ($55k 5m, 6 min old on the bonding curve), LMSM ($54k 5m, +609% in 1h) and pork ($31k 5m, -37% in 1h). Two themes repeat: gaming (Fortnite Inu and Infinite, both under 30 min old) and animals (monkey, pig, Echo dog), though Echo dog has only $1.5k 5m. Grok/AI is thin (Groktimus is $2.0M, 27h old, $3.9k 5m). Fading: shift, native, hold, NYAN, Trench Arcade and Fireball all sit under $600 on 5m, and the Trump dinner news isn't in the flow, so I'm not calling it the meta. Correction to the crawler: Winston is $5.5k 5m, 51% buys, -2% in 1h (not $27k, 89%, -71%), and Trench Arcade is -30% in 1h (not +303%), so neither passes the $10k bar. Setups to research, none at conviction: pork on a pullback only if 5m flow holds and it's a real DIP (peak unknown, so unconfirmed); Fortnite Infinite as the gaming-theme test (50% buys means no edge yet); LMSM only after a pullback, since chasing a 6x hour is becoming exit liquidity. Holder, dev and bundle checks are open on all of these; Bubba is too fresh to do more than watch.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- INFINITE: $552,955 1h vol, $1,867 mcap, -100% 1h  
+  CA `91P1bLfpAhLVtZF4kuwGgKM3qiUZNMCNkZpVPKMcpump`
 - PEGE: $546,368 1h vol, $403,251 mcap, +335% 1h  
   CA `3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump`
-- Bubba: $99,119 1h vol, $2,793 mcap, -91% 1h  
-  CA `8RbtcTDA59a2oQ8Feja7yR6obrjHZkVh8goen55jpump`
+- LMSM: $415,268 1h vol, $204,954 mcap, +8% 1h  
+  CA `8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump`
+- FI: $111,922 1h vol, $687,016 mcap, +138% 1h  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - GROKTIMUS: $65,585 1h vol, $1,708,941 mcap, -17% 1h  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- Foid: $59,019 1h vol, $37,545 mcap, +29% 1h  
-  CA `2ch2ysLBLi2C4omSHiJxJ8XHq36AavUQcoqwaGNmpump`
-- der: $46,206 1h vol, $18,723 mcap, +180% 1h  
-  CA `EhjFw3uP8jiB3iG8v8gdPDPDbRqp8HFPP38qsn1opump`
