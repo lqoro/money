@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T04:36:50Z (paper trading, never real money)
+Updated 2026-12-01T04:51:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 348 routine calls and 6 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 4421 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 347 routine calls and 8 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 4423 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,29 +73,29 @@ Updated 2026-12-01T04:36:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:36Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 04:50Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
-- 04:35Z Billie (FINAL_STRETCH, $20,474 mcap, $26,920 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `2u42KokGTmPvjGoVKWcdZUWMe6Wfxi4uMadnkJZNpump`
-- 04:34Z GROKTIMUS (MIGRATED, $1,837,663 mcap, $3,842 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 04:49Z GROKTIMUS (MIGRATED, $1,888,419 mcap, $4,658 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 04:31Z FI (MIGRATED, $907,349 mcap, $4,697 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 04:49Z MUGFOLD (MIGRATED, $90,352 mcap, $8,927 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump`
+- 04:49Z PEGE (MIGRATED, $1,175,764 mcap, $9,214 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump`
+- 04:47Z FI (MIGRATED, $868,686 mcap, $5,452 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- 04:28Z GROKTIMUS (MIGRATED, $1,776,974 mcap, $4,619 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 04:47Z SNOOPY (FINAL_STRETCH, $17,951 mcap, $7,511 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
+  CA `9WikdN7ktBF92gVeLuw7R7Xq8yEn5VWTNYSz61Nkpump`
+- 04:44Z GROKTIMUS (MIGRATED, $1,857,421 mcap, $4,817 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 04:27Z RUG (MIGRATED, $40,837 mcap, $2,154 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `FvUt8mzXUUQHES4yYnwidvVtUzZwUH3BLR2jcEteRUG`
-- 04:26Z FI (MIGRATED, $792,728 mcap, $3,652 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 04:44Z MUGFOLD (MIGRATED, $88,884 mcap, $10,039 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump`
+- 04:44Z PEGE (MIGRATED, $1,220,660 mcap, $14,620 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump`
+- 04:42Z FI (MIGRATED, $876,405 mcap, $5,453 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- 04:25Z Shawty (FINAL_STRETCH, $18,673 mcap, $36,571 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump`
-- 04:23Z GROKTIMUS (MIGRATED, $1,645,681 mcap, $4,410 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 04:22Z RUG (MIGRATED, $42,479 mcap, $2,159 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `FvUt8mzXUUQHES4yYnwidvVtUzZwUH3BLR2jcEteRUG`
-- 04:21Z FI (MIGRATED, $729,535 mcap, $4,733 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- 04:40Z jack (DIP, $70,311 mcap, $6,843 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.41x the hour's pace, under 0.6x)  
+  CA `G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,28 +106,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
-- near the high / chasing: blocked 34, ran 6, dumped 25, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 6, dumped 24, flat 2, open 1 (saving losses: keep it)
   - ran: USAID up to 1.74x  
     CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
   - ran: birds up to 1.5x  
     CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
   - ran: HOLDMAS up to 1.77x  
     CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
-- top 10 over 25%: blocked 30, ran 3, dumped 21, flat 4, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 3, dumped 21, flat 4, open 3 (saving losses: keep it)
   - ran: WOLF21 up to 1.67x  
     CA `9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump`
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- flow below pace: blocked 22, ran 3, dumped 17, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 21, ran 3, dumped 16, flat 0, open 2 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 18, ran 3, dumped 14, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 19, ran 3, dumped 14, flat 0, open 2 (saving losses: keep it)
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
   - ran: BOPZOP up to 1.55x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 16, ran 1, dumped 9, flat 4, open 2 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- other: blocked 14, ran 3, dumped 10, flat 0, open 1 (saving losses: keep it)
+- other: blocked 13, ran 3, dumped 9, flat 0, open 1 (saving losses: keep it)
   - ran: BTC up to 2.14x  
     CA `BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump`
   - ran: SHADOWFAX up to 1.77x  
@@ -149,14 +149,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- RugCheck danger: blocked 12, ran 3, dumped 8, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 12, ran 3, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
-- thin 5m volume: blocked 9, ran 1, dumped 6, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 6, flat 1, open 2 (saving losses: keep it)
   - ran: NPC up to 1.62x  
     CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
 
@@ -199,13 +199,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 The meta is split, not one story. The trenches are running a frog/animal pump (Pepe Doge, PEGE, 1h old, $1.0M mcap, +264% in 1h, $111k 5m, 72% buys) and a fresh-launch calendar joke (Upcember, 12 min old, $21k mcap, $30k 5m, 59% buys, still on the pump.fun curve). Gaming and AI are fading: Fortnite Infinite is down 99.6% in 1h with zero 5m volume on the scan, Groktimus has 22% buys, EMMA AI is $117 on 5m, and the person-name coins (Elon Boca, Solana Man, Jimmy) are all under $3k on 5m. The crawler's Infinite ($118k 5m) and Winston figures don't match this scan, and its pork, LMSM and monkey coins aren't in it, so I'm not using them. Setups to research, no entries yet: PEGE only on a pullback that holds 5m volume above $10k with buyers stepping back in, with the stop under the pullback low; Upcember as a Final Stretch watch for the pre-bond dump, where 5m volume at about 1.5x market cap is a bundle-or-farm question to answer before any buy (V13). Holder, dev and bundle checks are open on both.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SICLA: $689,324 1h vol, $499,738 mcap, +1253% 1h  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
+- jack: $200,467 1h vol, $66,372 mcap, -47% 1h  
+  CA `G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump`
+- RURU: $164,300 1h vol, $11,324 mcap, +208% 1h  
+  CA `Ay7BAakJaqHLUjkubC15ic2Dh8hFWi5pFD8nN9Kppump`
+- MUGFOLD: $150,203 1h vol, $91,757 mcap, +201% 1h  
+  CA `DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump`
 - Shawty: $118,200 1h vol, $18,673 mcap, +608% 1h  
   CA `9Hy6aDD8atAoie2zXQK7SbxycjDb1pTqW1a5pj1tpump`
-- LMSM: $114,548 1h vol, $70,010 mcap, +127% 1h  
-  CA `8JDn5TSGvXPwkkbW9sT2Cm8AqBn713RFiy5nXJxipump`
-- RETURDED: $89,122 1h vol, $4,767 mcap, +120% 1h  
-  CA `AnBTkYPJ4nT3PEx54MSV71rNc6fXZ5MvDfxWYCFJpump`
-- SHT: $77,813 1h vol, $8,304 mcap, -81% 1h  
-  CA `DcNQ31ZUJn1MQZAqMPbB6BKiUAjFTSJ5eGmYHP9Dpump`
-- GROKTIMUS: $77,562 1h vol, $1,824,244 mcap, +3% 1h  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
