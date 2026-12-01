@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T01:20:48Z (paper trading, never real money)
+Updated 2026-12-01T01:35:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 351 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 4387 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 65 coins being followed, 4389 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-01T01:20:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:19Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 01:34Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:29Z GROKTIMUS (MIGRATED, $2,022,717 mcap, $3,928 5m vol): PASS at conviction 3, PASS. Flow below pace and the first resistance is only 1.15x away. Blocker: "flow below pace" (and "target too close"). Let it come back to me. (V1, V6)  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- 01:28Z Bubba (FINAL_STRETCH, $21,878 mcap, $44,835 5m vol): PASS at conviction 3, PASS: Bubba is a 3-minute-old pump.fun launch with no radar mention, no catalyst and a vamp field of 8. Too new, no story. (too new / sniping)  
+  CA `8RbtcTDA59a2oQ8Feja7yR6obrjHZkVh8goen55jpump`
+- 01:23Z quanty (FINAL_STRETCH, $21,066 mcap, $49,979 5m vol): PASS at conviction 2, PASS: chasing spike. Up 741% on the 5m at 12x its hourly pace, with a website that shows another CA and AI claims but no GitHub. Wait for a retrace and a printed higher low, or move on. (V1, V6, V13)  
+  CA `GEwrL9tyt3fTyHHar41oKPcMpYnhzbhsE8N6fecTpump`
 - 01:06Z JIMMY (MIGRATED, $552,663 mcap, $3,314 5m vol): PASS at conviction 3, PASS: no printed higher low, and JIMMY is the leader of an 18-copy ticker field with a 5.1% bundle cluster. Flow is at pace, but there's no story and no breakout. (V1, V3, V13)  
   CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
 - 00:59Z Larpinu (DIP, $104,430 mcap, $8,891 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
@@ -90,23 +96,17 @@ Updated 2026-12-01T01:20:48Z (paper trading, never real money)
   CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
 - 00:44Z WINSTON (MIGRATED, $183,859 mcap, $7,862 5m vol): PASS at conviction 3, PASS — falling knife, 77% off the high with flow under pace, no higher low, and the theme is cooling (0.54x). Blocker: "flow below pace" plus "no higher low". (V1, V6, V13)  
   CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
-- 00:43Z GROKTIMUS (MIGRATED, $2,101,632 mcap, $4,521 5m vol): PASS at conviction 3, PASS: sitting 1.5% under its high at $2.1M with 5m flow at 0.72x pace and 15 copies of the ticker. Chasing a fan-meme pump (V1, V6, V13).  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 00:32Z MYRON (no setup, $13,403 mcap, $2,356 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `2Zjk8YB9YuWsv3hRFu8uzPcp4hZMyMpMVXntSDnJ8FHN`
-- 00:18Z PORK (FINAL_STRETCH, $19,826 mcap, $41,801 5m vol): PASS at conviction 2, PASS — vamp field, not the leader, and it's chasing a +197% spike off a 6-minute-old launch. The pumpswap "pork" has more 5m volume and mcap. Blockers: "split crowd", "chasing spike", "target too close". (V1, V6)  
-  CA `GjKWAiecr2EYGTaBkERowwGBZyrW9JZS3ogHDBo3tXHr`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 38, ran 9, dumped 26, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 38, ran 9, dumped 25, flat 2, open 2 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- too new / sniping: blocked 33, ran 8, dumped 25, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 8, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: Instagram  up to 1.55x  
@@ -199,13 +199,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 Meta, read from the movers: fresh pump.fun/pumpswap launches under about 3 hours old with joke or random names are where the volume is (V1). The ones getting real buyers have 58-68% buy ratios (Trench Arcade, Fireball, Myron Cat In The Hat). Animal mascots are a thin second theme (Echo dog at 71% buys, Myron cat), and Grok/AI names are a third (Groktimus at a $2.1M cap, XORA Agent fresh and fading), which matches the Grok-themed coin in the headlines. Fading: Nothing Burger, The Meme Archive and MOG have no real 5m flow. The Trump dinner and record-low news isn't in the movers, so I'm not calling it the meta. Setups to research, none at conviction yet: Echo dog on a dip if 5m volume holds; Trench Arcade only on a pullback with buyers above 50%, since it's up 303% in an hour; lowercase Winston ($27k 5m, 89% buys) only after a bundle check. Winston is -71% in an hour and shares its name with a separate $182k WINSTON, so treat it as a vamp risk. Holder, dev and bundle checks are still open on every one of these. Only Winston clears the $10k 5m bar.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- pork: $1,187,935 1h vol, $133,360 mcap, +328% 1h  
-  CA `5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump`
-- Larpinu: $275,094 1h vol, $84,464 mcap, -44% 1h  
-  CA `27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump`
-- Winston: $259,167 1h vol, $73,654 mcap, -71% 1h  
-  CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
-- PORK: $101,080 1h vol, $3,352 mcap, -66% 1h  
-  CA `GjKWAiecr2EYGTaBkERowwGBZyrW9JZS3ogHDBo3tXHr`
-- shift: $86,989 1h vol, $32,773 mcap, -26% 1h  
-  CA `36TC49PTPZ7phBARfsZG71HWWsf6evserdWYAevkpump`
+- hold: $91,428 1h vol, $8,242 mcap, +283% 1h  
+  CA `GLZHEBXcN7gzLcCE3zpEfr7jYUpDchhoMoa1fypPpump`
+- GROKTIMUS: $90,110 1h vol, $2,022,717 mcap, +3% 1h  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- Bubba: $55,096 1h vol, $27,272 mcap, +1156% 1h  
+  CA `8RbtcTDA59a2oQ8Feja7yR6obrjHZkVh8goen55jpump`
+- quanty: $50,038 1h vol, $21,399 mcap, +755% 1h  
+  CA `GEwrL9tyt3fTyHHar41oKPcMpYnhzbhsE8N6fecTpump`
+- WINSTON: $46,415 1h vol, $188,211 mcap, +13% 1h  
+  CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
