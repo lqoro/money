@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T00:20:18Z (paper trading, never real money)
+Updated 2026-12-01T00:35:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 354 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 4381 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 351 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 4383 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-01T00:20:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:19Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 00:34Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:32Z MYRON (no setup, $13,403 mcap, $2,356 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `2Zjk8YB9YuWsv3hRFu8uzPcp4hZMyMpMVXntSDnJ8FHN`
 - 00:18Z PORK (FINAL_STRETCH, $19,826 mcap, $41,801 5m vol): PASS at conviction 2, PASS — vamp field, not the leader, and it's chasing a +197% spike off a 6-minute-old launch. The pumpswap "pork" has more 5m volume and mcap. Blockers: "split crowd", "chasing spike", "target too close". (V1, V6)  
   CA `GjKWAiecr2EYGTaBkERowwGBZyrW9JZS3ogHDBo3tXHr`
 - 00:14Z Larpinu (DIP, $90,170 mcap, $11,018 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
@@ -94,12 +96,10 @@ Updated 2026-12-01T00:20:18Z (paper trading, never real money)
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 - 23:32Z Archive  (FINAL_STRETCH, $16,850 mcap, $2,177 5m vol): PASS at conviction 2, PASS: $2.2k 5m flow on a $17k pump.fun coin, one-coin theme, 4.2% bundle cluster, and a saw-tooth 15m chart. Blocker: flow. (V1, V13)  
   CA `7p3PwAaLg61szQfu3s4SepduVFXFAPNLjWXpUZzFpump`
-- 23:28Z Larpinu (MIGRATED, $89,190 mcap, $19,714 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.0% of supply (>20%) (V17)  
-  CA `27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 39, ran 9, dumped 25, flat 2, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 39, ran 10, dumped 26, flat 2, open 1 (saving losses: keep it)
   - ran: KarenBench up to 1.99x  
     CA `38F5qx3tSkwSxA4TSxbWZ4UkW1tAxiCvbXLYjdgHpump`
   - ran: ZEN up to 2.28x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump`
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
-- flow below pace: blocked 25, ran 3, dumped 21, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 24, ran 3, dumped 20, flat 1, open 0 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 18, ran 4, dumped 12, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 4, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- other: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
+- other: blocked 10, ran 3, dumped 6, flat 0, open 1 (saving losses: keep it)
   - ran: BTC up to 2.14x  
     CA `BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump`
   - ran: SHADOWFAX up to 1.77x  
@@ -201,9 +201,9 @@ The meta is fresh pump.fun/pumpswap launches under about 2 hours old, carrying j
   CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
 - Larpinu: $266,411 1h vol, $90,170 mcap, +70% 1h  
   CA `27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump`
-- WINSTON: $230,369 1h vol, $250,644 mcap, -36% 1h  
-  CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
 - pork: $201,383 1h vol, $64,779 mcap, +108% 1h  
   CA `5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump`
-- NOTHING: $136,912 1h vol, $12,305 mcap, +120% 1h  
-  CA `5HDifnvypwqEFd7t7vqZsg3SSJHmjpC6FANUYjPQpump`
+- SNGGLE: $121,845 1h vol, $44,633 mcap, +35% 1h  
+  CA `6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump`
+- MOG: $88,432 1h vol, $5,888 mcap, -87% 1h  
+  CA `V2FzvgXW835YfvMC5af1y4nFLJApje3yNoED6uRpump`
