@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T03:51:36Z (paper trading, never real money)
+Updated 2026-12-01T04:06:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 355 routine calls and 2 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 4412 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 351 routine calls and 3 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 4416 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,29 +73,29 @@ Updated 2026-12-01T03:51:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:50Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 04:05Z: 7 coins, 6 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 04:05Z FI (MIGRATED, $670,883 mcap, $7,477 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- 04:02Z GROKTIMUS (MIGRATED, $1,554,222 mcap, $11,221 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- 04:00Z FI (MIGRATED, $783,554 mcap, $5,944 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- 03:57Z GROKTIMUS (MIGRATED, $1,413,386 mcap, $3,552 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- 03:57Z RURU (no setup, $15,018 mcap, $14,471 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `Ay7BAakJaqHLUjkubC15ic2Dh8hFWi5pFD8nN9Kppump`
+- 03:54Z FI (MIGRATED, $764,433 mcap, $7,523 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- 03:54Z jack (DIP, $82,584 mcap, $22,265 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.53x the hour's pace, under 0.6x)  
+  CA `G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump`
+- 03:53Z SICLA (MIGRATED, $644,924 mcap, $201,509 5m vol): REJECT, Top 10 hold 49.6% ex-pool (>25%) (V13)  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
+- 03:51Z GROKTIMUS (MIGRATED, $1,507,140 mcap, $10,689 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 - 03:49Z jack (MIGRATED, $114,006 mcap, $13,007 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump`
-- 03:48Z PEGE (MIGRATED, $927,880 mcap, $7,712 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump`
-- 03:46Z GROKTIMUS (MIGRATED, $1,711,116 mcap, $3,471 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 03:44Z EMMA (MIGRATED, $76,592 mcap, $2,953 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
-  CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-- 03:44Z jack (MIGRATED, $122,296 mcap, $17,585 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump`
-- 03:43Z PEGE (MIGRATED, $1,050,449 mcap, $7,828 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump`
-- 03:38Z jack (MIGRATED, $107,370 mcap, $10,198 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump`
-- 03:37Z SHT (no setup, $29,982 mcap, $29,224 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `DcNQ31ZUJn1MQZAqMPbB6BKiUAjFTSJ5eGmYHP9Dpump`
-- 03:33Z jack (MIGRATED, $89,148 mcap, $8,608 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump`
-- 03:32Z SHT (MIGRATED, $44,692 mcap, $25,865 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `DcNQ31ZUJn1MQZAqMPbB6BKiUAjFTSJ5eGmYHP9Dpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
-- top 10 over 25%: blocked 29, ran 3, dumped 21, flat 4, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 30, ran 3, dumped 21, flat 4, open 2 (saving losses: keep it)
   - ran: WOLF21 up to 1.67x  
     CA `9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump`
   - ran: PUMPLIFE up to 1.55x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 17, ran 3, dumped 13, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 3, dumped 13, flat 0, open 2 (saving losses: keep it)
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
   - ran: BOPZOP up to 1.55x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 16, ran 1, dumped 9, flat 4, open 2 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- other: blocked 13, ran 3, dumped 9, flat 0, open 1 (saving losses: keep it)
+- other: blocked 14, ran 3, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: BTC up to 2.14x  
     CA `BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump`
   - ran: SHADOWFAX up to 1.77x  
@@ -199,13 +199,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 The meta is split, not one story. The trenches are running a frog/animal pump (Pepe Doge, PEGE, 1h old, $1.0M mcap, +264% in 1h, $111k 5m, 72% buys) and a fresh-launch calendar joke (Upcember, 12 min old, $21k mcap, $30k 5m, 59% buys, still on the pump.fun curve). Gaming and AI are fading: Fortnite Infinite is down 99.6% in 1h with zero 5m volume on the scan, Groktimus has 22% buys, EMMA AI is $117 on 5m, and the person-name coins (Elon Boca, Solana Man, Jimmy) are all under $3k on 5m. The crawler's Infinite ($118k 5m) and Winston figures don't match this scan, and its pork, LMSM and monkey coins aren't in it, so I'm not using them. Setups to research, no entries yet: PEGE only on a pullback that holds 5m volume above $10k with buyers stepping back in, with the stop under the pullback low; Upcember as a Final Stretch watch for the pre-bond dump, where 5m volume at about 1.5x market cap is a bundle-or-farm question to answer before any buy (V13). Holder, dev and bundle checks are open on both.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- jack: $481,781 1h vol, $114,006 mcap, +283% 1h  
+- jack: $505,778 1h vol, $82,584 mcap, +178% 1h  
   CA `G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump`
+- SICLA: $381,298 1h vol, $644,924 mcap, +1645% 1h  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
 - PEGE: $296,650 1h vol, $937,555 mcap, +8% 1h  
   CA `3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump`
 - SHT: $184,142 1h vol, $32,317 mcap, +4% 1h  
   CA `DcNQ31ZUJn1MQZAqMPbB6BKiUAjFTSJ5eGmYHP9Dpump`
-- BRUH: $90,912 1h vol, $12,561,735 mcap, -4% 1h  
+- BRUH: $89,901 1h vol, $12,528,527 mcap, -4% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- GROKTIMUS: $42,824 1h vol, $1,679,833 mcap, -1% 1h  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
