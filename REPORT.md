@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T06:37:45Z (paper trading, never real money)
+Updated 2026-12-01T06:52:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 345 routine calls and 10 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 4443 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 341 routine calls and 10 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 4446 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-01T06:37:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:36Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:52Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:33Z FI (MIGRATED, $790,871 mcap, $3,750 5m vol): PASS at conviction 2, PASS: 5m flow is at 0.73x pace with 12% buys, no printed higher low, and it's one of 26 same-theme copies. Blocker: "flow below pace." (V1, V6)  
@@ -99,13 +99,6 @@ Updated 2026-12-01T06:37:45Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 34, ran 6, dumped 28, flat 0, open 0 (saving losses: keep it)
-  - ran: Instagram  up to 1.55x  
-    CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
-  - ran: Retard up to 1.73x  
-    CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
-  - ran: CHRISTMAS up to 1.87x  
-    CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
 - near the high / chasing: blocked 32, ran 6, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: USAID up to 1.74x  
     CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
@@ -113,6 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
   - ran: HOLDMAS up to 1.77x  
     CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
+- too new / sniping: blocked 32, ran 6, dumped 26, flat 0, open 0 (saving losses: keep it)
+  - ran: Instagram  up to 1.55x  
+    CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
+  - ran: Retard up to 1.73x  
+    CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
+  - ran: CHRISTMAS up to 1.87x  
+    CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
 - top 10 over 25%: blocked 30, ran 3, dumped 22, flat 4, open 1 (saving losses: keep it)
   - ran: WOLF21 up to 1.67x  
     CA `9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump`
@@ -205,7 +205,7 @@ Meta right now: fresh-launch joke coins under about three hours old (mascots, ca
   CA `8JDn5TSGvXPwkkbW9sT2Cm8AqBn713RFiy5nXJxipump`
 - MUGFOLD: $110,924 1h vol, $108,102 mcap, +1% 1h  
   CA `DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump`
-- KRUSTY: $69,926 1h vol, $1,965 mcap, -94% 1h  
-  CA `4CCYCJGatapEu82ptEnCGT4CNDYxWb9j1dyU9QfFpump`
-- GROKTIMUS: $64,768 1h vol, $1,241,723 mcap, -17% 1h  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- SICLA: $63,481 1h vol, $1,295,632 mcap, +12% 1h  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
+- FI: $61,293 1h vol, $790,871 mcap, -17% 1h  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
