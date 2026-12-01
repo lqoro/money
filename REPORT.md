@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T20:44:57Z (paper trading, never real money)
+Updated 2026-12-01T21:00:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 346 routine calls and 20 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 4613 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 77 coins being followed, 4615 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-01T20:44:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:44Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 20:59Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:57Z JIMMY (DIP, $298,091 mcap, $6,063 5m vol): PASS at conviction 4, PASS: no printed higher low, no catalyst, and a 3.4x 5m spike on $6k is a bounce attempt, not a base. Blocker "no higher low" (V1, V6).  
+  CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
+- 20:56Z SHEEP (FINAL_STRETCH, $29,085 mcap, $56,304 5m vol): PASS at conviction 2, PASS: chasing a 5-minute-old pump.fun copy up 1150% on 12x pace, with no printed higher low, top 10 at 17.2%, and a 23-copy sheep field. (V1, V6, V13)  
+  CA `GKnRLKTbkh4Y3jSSqZK5ng61Xh6piu912G1TjFWmpump`
 - 20:39Z FI (MIGRATED, $800,294 mcap, $7,958 5m vol): PASS at conviction 2, PASS. Fortnite Inu is the 2nd-tier copy in a 31-coin field, 5m flow is at 0.79x its hourly pace and no higher low has printed. Blockers: flow below pace, no higher low, not the vamp leader, failed bottom-buy gate (V1, V6, V13).  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - 20:37Z AI (MIGRATED, $67,748 mcap, $33,175 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-01T20:44:57Z (paper trading, never real money)
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 - 20:23Z DIGS (MIGRATED, $361,527 mcap, $2,795 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
-- 20:23Z FI (MIGRATED, $988,451 mcap, $11,154 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- 20:23Z XMASS (MIGRATED, $199,597 mcap, $18,029 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,28 +106,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
-- top 10 over 25%: blocked 32, ran 5, dumped 22, flat 1, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 6, dumped 23, flat 1, open 2 (saving losses: keep it)
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-- near the high / chasing: blocked 27, ran 5, dumped 20, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 6, dumped 20, flat 2, open 0 (saving losses: keep it)
   - ran: birds up to 1.5x  
     CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
   - ran: HOLDMAS up to 1.77x  
     CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
-- flow below pace: blocked 22, ran 4, dumped 16, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 21, ran 4, dumped 15, flat 0, open 2 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 20, ran 2, dumped 17, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 20, ran 2, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: DUCK up to 1.69x  
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
   - ran: PURRPS up to 1.8x  
@@ -151,7 +151,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-- falling knife / no higher low: blocked 12, ran 1, dumped 7, flat 2, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 12, ran 1, dumped 6, flat 2, open 3 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - thin 5m volume: blocked 9, ran 1, dumped 5, flat 1, open 2 (saving losses: keep it)
@@ -199,11 +199,11 @@ The trenches are running a launch-burst meta, not a sustained one: almost all th
 ## Moving most in its scans, last 30 min (1h volume)
 - DI: $756,591 1h vol, $7,714 mcap, -99% 1h  
   CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-- charity: $580,019 1h vol, $3,651 mcap, -88% 1h  
+- charity: $407,588 1h vol, $2,416 mcap, -98% 1h  
   CA `8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump`
-- XMASS: $256,309 1h vol, $168,285 mcap, +109% 1h  
-  CA `2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump`
-- SICLA: $133,661 1h vol, $1,072,174 mcap, -23% 1h  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
 - FI: $121,866 1h vol, $847,166 mcap, +7% 1h  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- A/ACC: $67,146 1h vol, $16,887 mcap, +503% 1h  
+  CA `2hUCaeNknAQeQXoeiBRmGR8urVekSj9MocnpNiEPpump`
+- AI: $62,432 1h vol, $71,027 mcap, +167% 1h  
+  CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
