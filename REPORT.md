@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T23:00:56Z (paper trading, never real money)
+Updated 2026-12-01T23:16:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 355 routine calls and 20 plan-limit hits in 48h
-- Watch log: 88 coins being followed, 4638 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 356 routine calls and 20 plan-limit hits in 48h
+- Watch log: 85 coins being followed, 4645 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-01T23:00:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:59Z: 10 coins, 10 with pairs, 0 passed the market filters, 0 researched
+- 23:15Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:13Z BRUH (DIP, $9,204,498 mcap, $2,702 5m vol): PASS at conviction 2, PASS: BRUH is a $9.2M parody coin with $2.7k of 5m flow, no catalyst, no printed higher low, and first resistance about 4% up. Blocker: big cap, no room. (V1, V6)  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- 23:11Z OFFCUT (DIP, $76,935 mcap, $6,656 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.31x the hour's pace, under 0.6x)  
+  CA `Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
+- 23:04Z AI (DIP, $88,386 mcap, $2,957 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme at 0.86x pace, and it isn't the theme leader. Jagged chart and $3k 5m. Blocker: "no catalyst / theme not pacing" (owner bottom-buy rule, V1, V3, V6).  
+  CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
+- 23:03Z DELULU (DIP, $346,499 mcap, $13,946 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.23x the hour's pace, under 0.6x)  
+  CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
 - 22:58Z NAIWA (FINAL_STRETCH, $19,841 mcap, $7,504 5m vol): PASS at conviction 2, PASS — NAIWA is up 93% in 5m and 704% in an hour, 17 minutes old, with 21 copies of its theme and a 6.2% bundle cluster. Chasing spike, split crowd, flow under the $10k gate. Farm-shaped. (V1, V3, V6)  
   CA `547vDzvKbEemKgR6fAzPpy7SJa5boDEeQgV7yNX1pump`
 - 22:55Z FI (DIP, $454,224 mcap, $7,104 5m vol): PASS at conviction 2, PASS: DIP with no printed higher low, sellers at 66% of 5m trades, and a 27-copy fortnite/inu field where SI leads. The story isn't on the radar. (V1, V3, V6)  
@@ -88,25 +96,17 @@ Updated 2026-12-01T23:00:56Z (paper trading, never real money)
   CA `ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump`
 - 22:38Z FOMOGUY (MIGRATED, $43,698 mcap, $69,711 5m vol): PASS at conviction 3, PASS: too new, no printed higher low, and no catalyst for a bottom buy. This is one of 26 copies of a word-meme with no story behind it. (V1, V3, V6)  
   CA `DZnjidkvybowMjkwTJFGfEgcJ1b7WAjzv4oKi9X4pump`
-- 22:37Z cleudia (DIP, $261,048 mcap, $22,131 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.25x the hour's pace, under 0.6x)  
-  CA `7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump`
-- 22:33Z SI (DIP, $78,694 mcap, $20,589 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
-- 22:32Z SICLA (MIGRATED, $1,521,255 mcap, $7,860 5m vol): PASS at conviction 3, PASS — no printed higher low, 5m flow $7.9k under the $10k gate, and nothing pushing a bottom buy at $1.5M. Fan parody coin with its CA not on its own site. (V1, V6, V13)  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- 22:27Z GROKTIMUS (MIGRATED, $80,384 mcap, $11,287 5m vol): PASS at conviction 2, PASS: 96.5% off the 24h peak with the Grok story fading and no fresh catalyst. A bottom buy with nothing under it. Blocker: "bottom buy, no live narrative" (V1, V6, V13).  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 7, dumped 28, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 7, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
   - ran: Retard up to 1.73x  
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
-- top 10 over 25%: blocked 30, ran 5, dumped 22, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 5, dumped 22, flat 2, open 0 (saving losses: keep it)
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
@@ -120,12 +120,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
-- falling knife (code): blocked 23, ran 2, dumped 19, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 25, ran 2, dumped 20, flat 0, open 3 (saving losses: keep it)
   - ran: DUCK up to 1.69x  
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
-- flow below pace: blocked 20, ran 4, dumped 14, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 20, ran 4, dumped 13, flat 0, open 3 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
@@ -144,17 +144,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- RugCheck danger: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 13, ran 1, dumped 6, flat 2, open 4 (saving losses: keep it)
+  - ran: Neil up to 2.03x  
+    CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
+- RugCheck danger: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-- falling knife / no higher low: blocked 12, ran 1, dumped 6, flat 2, open 3 (saving losses: keep it)
-  - ran: Neil up to 2.03x  
-    CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- crowd leaving / fading volume: blocked 8, ran 0, dumped 7, flat 0, open 1 (saving losses: keep it)
+- crowd leaving / fading volume: blocked 7, ran 0, dumped 6, flat 0, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-01, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net on the simple plan, and every setup and every stage is negative. Before costs the price result is about -1.1% (−11.0 net plus 9.9 cost), so it is basically zero. The roughly 10% round-trip cost on a $10 buy is what loses the money, and it fits the $18.83 fees vs $6.96 price split from the 22 real trades. With 193 samples the overall loss is solid (about −11 ± 4 at 95%), but splits under n=40 (DIP 23, FINAL_STRETCH 34) are noise. The routine model made zero would-buys in 24h, so its buys can't be compared with its passes. The coins it passed on ran a bit more often than the ones the checklist failed (23.5% vs 18.3%), but net was the same (−10.8 vs −10.4), and that 5-point gap is within noise.
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 Meta: a launch burst, not a sustained theme. Almost all the 5m flow sits in coins under about 1.6h old, led by word and joke tickers: cleudia (78% buys), HOE (68%), GOAT (62%), and DELULU (flat at 49%). Rising: fresh viral-word and joke names. Fading: the Grok and holiday names (Groktimus's 0.3h CA is at $1.5k with zero 5m volume, MOGMAS $33 on 5m, NotThisAgain 0% buys), and the older migrated names (JIMMY 39% buys, BRUH, DIGS) are quiet with sellers in control. The web's Groktimus ($58k cap) and XMASS numbers don't match the scan, so I'm ignoring them, and SHEEP and the Trump-dinner headlines aren't in the scan at all. Setups to research, not buy: cleudia passes the MIGRATED gate (cap $340k, 5m $54k, 78% buys), but it's 12 minutes old and up 261% in an hour, so only if the idea, holder and bundle checks come back clean, with a stop under the launch low. DELULU passes the gate at $74k 5m, but it's up 1729% in an hour with balanced buys, so it's exit liquidity unless buyers return above roughly 55-60%. HOE is $8.3k 5m, just under the $10k gate, so watch it. GOAT's $31.7k 5m is twice its $16k cap, which smells like churn, so verify before anything.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- cleudia: $1,056,615 1h vol, $288,582 mcap, +206% 1h  
-  CA `7Rp6tjXN3ts73uvXDPukgQANs4K6teq1HEYAfxSypump`
-- SI: $264,578 1h vol, $79,486 mcap, +44% 1h  
-  CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
-- FOMOGUY: $207,594 1h vol, $43,698 mcap, +44% 1h  
-  CA `DZnjidkvybowMjkwTJFGfEgcJ1b7WAjzv4oKi9X4pump`
+- DELULU: $724,907 1h vol, $308,298 mcap, +849% 1h  
+  CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
+- OFFCUT: $257,283 1h vol, $76,935 mcap, -30% 1h  
+  CA `Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
 - 2027: $197,199 1h vol, $41,925 mcap, +40% 1h  
   CA `7qAXni5VokjjPRJrPtLKTdBCdtWX6t97cpr13JhSvabh`
-- HOE: $136,995 1h vol, $166,603 mcap, +17% 1h  
-  CA `ArL13zdU7gZcTama8aDQHyEaFMbYBeCauvcp9kmXpump`
+- FI: $107,657 1h vol, $454,224 mcap, -52% 1h  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- Erosion: $78,551 1h vol, $14,875 mcap, +508% 1h  
+  CA `5Bg1tYuLtWkrkC6GJsx3YeRR9AfMnzh3CwfeenaGm4zZ`
