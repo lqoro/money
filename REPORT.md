@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T19:59:27Z (paper trading, never real money)
+Updated 2026-12-01T20:14:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 346 routine calls and 19 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 4604 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 347 routine calls and 20 plan-limit hits in 48h
+- Watch log: 78 coins being followed, 4607 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,29 +73,29 @@ Updated 2026-12-01T19:59:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:58Z: 1 coins, 1 with pairs, 1 passed the market filters, 1 researched
+- 20:13Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
-- 19:58Z SICLA (DIP, $1,061,525 mcap, $4,395 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- 19:56Z FI (MIGRATED, $963,031 mcap, $8,088 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 20:12Z FI (MIGRATED, $948,724 mcap, $7,734 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- 19:56Z XMASS (MIGRATED, $236,518 mcap, $17,847 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 20:12Z XMASS (MIGRATED, $188,294 mcap, $17,242 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump`
-- 19:53Z SICLA (DIP, $1,179,811 mcap, $4,398 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 20:09Z SICLA (DIP, $1,236,688 mcap, $8,588 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- 19:51Z FI (MIGRATED, $1,000,566 mcap, $8,609 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 20:08Z GROKTIMUS (MIGRATED, $374,127 mcap, $2,686 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- 20:07Z FI (MIGRATED, $1,021,284 mcap, $7,644 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- 19:51Z XMASS (MIGRATED, $193,613 mcap, $20,384 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 20:07Z XMASS (MIGRATED, $195,503 mcap, $19,192 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump`
-- 19:48Z SICLA (DIP, $1,104,597 mcap, $7,846 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 20:05Z charity (MIGRATED, $45,607 mcap, $109,725 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump`
+- 20:04Z CBUCKS (MIGRATED, $5,173,360 mcap, $2,767 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 20:04Z SICLA (DIP, $898,463 mcap, $16,735 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- 19:46Z FI (MIGRATED, $879,204 mcap, $7,544 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 20:02Z FI (MIGRATED, $1,014,117 mcap, $9,955 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- 19:46Z XMASS (MIGRATED, $229,795 mcap, $14,413 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump`
-- 19:43Z SICLA (DIP, $1,046,311 mcap, $9,668 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -132,13 +132,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
-- RugCheck danger: blocked 15, ran 3, dumped 12, flat 0, open 0 (saving losses: keep it)
-  - ran: SUMI up to 2.46x  
-    CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
-  - ran: Winston up to 2.35x  
-    CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
-  - ran: DI up to 1.6x  
-    CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
 - other: blocked 15, ran 6, dumped 9, flat 0, open 0 (mixed)
   - ran: OHSHIT up to 2.04x  
     CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
@@ -146,6 +139,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
+- RugCheck danger: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
+  - ran: SUMI up to 2.46x  
+    CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
+  - ran: Winston up to 2.35x  
+    CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
+  - ran: DI up to 1.6x  
+    CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
 - bundles over the line: blocked 13, ran 2, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 Trencher: The meta right now is a launch burst of Christmas-gifting and cute-animal joke coins, and nearly all of the flow is in the first minutes. GIFTMAS ($38.5k cap, $83.8k 5m, 57% buys, 0.1h old) and TOY ($56.8k cap, $79k 5m, 53% buys, under 1h old) on PumpSwap lead it, with FSG (goat, +555% 1h), RoundHead and highcat still on the pump.fun curve. Fading: AI-named GROKTIMUS (+95% 1h but only $2.1k 5m on a $613k cap), the older migrated SICLA and FI (buy ratios 0.44 and 0.35, sellers in control), WHOOP ($3 of 5m volume), and the Trump-dinner headlines, which read as falling interest rather than a live driver. The only setups I'd look at are GIFTMAS and TOY, and only as MIGRATED-gate watches (age under 12h, cap over $30k, 5m over $10k) at probe size, conviction 5, and only if holder and bundle checks come back clean; both are minutes old, so the flow is the most likely to be bundled. FSG and RoundHead are far below bond, so they're research notes, not entries. This isn't quiet, since the movers carry roughly $80k of 5m flow, but none of it is older than an hour, so I'm reading it as a launch-burst meta, not a sustained one. Crawler summary figures didn't match the scan, so I used the scan numbers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DI: $246,804 1h vol, $502,150 mcap, +155% 1h  
-  CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-- XMASS: $245,034 1h vol, $236,518 mcap, +539% 1h  
+- charity: $562,475 1h vol, $15,843 mcap, -50% 1h  
+  CA `8qe7mX3Dt9ZdYe4NrizF9s6bvpVj2CDJ9N9FZGdXpump`
+- XMASS: $314,971 1h vol, $162,330 mcap, +339% 1h  
   CA `2Xg4PGv4G4d83mRjpWayGZcz59WvHEgnbQUiW5fepump`
-- FI: $122,466 1h vol, $963,031 mcap, +20% 1h  
+- FI: $117,771 1h vol, $964,615 mcap, +24% 1h  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- ADA: $103,606 1h vol, $15,939 mcap, -50% 1h  
-  CA `6RaLz2mWcA7JqANaB6rLNoP4UR4pfw7AnHT864oipump`
-- bosu: $85,055 1h vol, $8,806 mcap, +152% 1h  
+- bosu: $96,896 1h vol, $11,851 mcap, +239% 1h  
   CA `bosuzTrcM1LELm7imgm94KaTyxQipNampN5omDwaFg7`
+- Kota: $90,502 1h vol, $13,891 mcap, -54% 1h  
+  CA `5eLRxKKf6hC2udXW7xoKrxtNfEQqxy2Ho9tgDYePrfRX`
