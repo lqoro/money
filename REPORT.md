@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T00:35:27Z (paper trading, never real money)
+Updated 2026-12-01T00:50:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 351 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 4383 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 352 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 4385 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-01T00:35:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:34Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 00:49Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:44Z WINSTON (MIGRATED, $183,859 mcap, $7,862 5m vol): PASS at conviction 3, PASS — falling knife, 77% off the high with flow under pace, no higher low, and the theme is cooling (0.54x). Blocker: "flow below pace" plus "no higher low". (V1, V6, V13)  
+  CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
+- 00:43Z GROKTIMUS (MIGRATED, $2,101,632 mcap, $4,521 5m vol): PASS at conviction 3, PASS: sitting 1.5% under its high at $2.1M with 5m flow at 0.72x pace and 15 copies of the ticker. Chasing a fan-meme pump (V1, V6, V13).  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 - 00:32Z MYRON (no setup, $13,403 mcap, $2,356 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `2Zjk8YB9YuWsv3hRFu8uzPcp4hZMyMpMVXntSDnJ8FHN`
 - 00:18Z PORK (FINAL_STRETCH, $19,826 mcap, $41,801 5m vol): PASS at conviction 2, PASS — vamp field, not the leader, and it's chasing a +197% spike off a 6-minute-old launch. The pumpswap "pork" has more 5m volume and mcap. Blockers: "split crowd", "chasing spike", "target too close". (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-01T00:35:27Z (paper trading, never real money)
   CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
 - 23:58Z WINSTON (DIP, $243,558 mcap, $2,680 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.14x the hour's pace, under 0.6x)  
   CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
-- 23:57Z GROKTIMUS (MIGRATED, $1,835,271 mcap, $8,408 5m vol): PASS at conviction 3, PASS: chasing, 7% off the high, above $1M with the peak only 1.08x away. Blocker "chasing" + "big cap, no room". Fan-meme wearing Musk's name with no catalyst. (V1, V6)  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 23:32Z Archive  (FINAL_STRETCH, $16,850 mcap, $2,177 5m vol): PASS at conviction 2, PASS: $2.2k 5m flow on a $17k pump.fun coin, one-coin theme, 4.2% bundle cluster, and a saw-tooth 15m chart. Blocker: flow. (V1, V13)  
-  CA `7p3PwAaLg61szQfu3s4SepduVFXFAPNLjWXpUZzFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9MKiwpbgDFt8A6AByJ2s4QiokdtSGAeSSd17U5Mzpump`
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
-- too new / sniping: blocked 33, ran 8, dumped 25, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 8, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: twizzy up to 1.53x  
     CA `5MMjWXUunevwcrrgRpoT1m9S6MFx4jVo335GaqWYpump`
   - ran: KarenBench up to 1.99x  
@@ -120,21 +120,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump`
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
-- flow below pace: blocked 24, ran 3, dumped 20, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 26, ran 3, dumped 20, flat 1, open 2 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 18, ran 4, dumped 13, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 4, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: Fortnite2 up to 1.61x  
     CA `Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw`
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
   - ran: BOPZOP up to 1.55x  
     CA `2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX`
-- falling knife / no higher low: blocked 14, ran 1, dumped 9, flat 3, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 13, ran 1, dumped 8, flat 3, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - bundles over the line: blocked 12, ran 2, dumped 6, flat 3, open 1 (saving losses: keep it)
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 The meta is fresh pump.fun/pumpswap launches under about 2 hours old, carrying joke and self-referential names (Larpinu, Nothing Burger, How Cooked?, The Meme Archive) plus Echo dog as the only animal mascot with real buyers, and XORA Agent as the one AI-name entry. Rising: Larpinu ($89k cap, $19.7k 5m, 64% buys, but +199% in 1h, so extended) and Echo dog ($43k cap, $4.3k 5m, 74% buys, -21% 1h). Fading or dead: the quantum-resistant entry PQC (-94% 1h, $136 5m), the Jensen parody jersen ($0 5m), and older tickers like XRP1000, XMAS and BRUH with no flow; the Trump dinner and record-low headlines are not in the movers, so they are not the meta right now. Setups to research, none at conviction yet: Echo dog only on a dip if 5m volume holds toward the $10k benchmark, Larpinu only on a pullback with buyers still above 50%, NOTHING only on a bounce that keeps 5m volume, and XORA ($2.9k 5m, 0.9h old) only after a bundle check. Holder, dev and bundle checks still have to run on each before any size. The crawler's meta_summary names (ILLAMA, WINSTON, EMMA, FUGGLER and others) and figures don't match scan_movers, so I'm using the scan numbers and treating those names as unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Winston: $641,344 1h vol, $739,716 mcap, +137% 1h  
-  CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
-- Larpinu: $266,411 1h vol, $90,170 mcap, +70% 1h  
-  CA `27LTFyEQXrG6PKkTMWnGrwfDDU88ZafpZEGn6Ayfpump`
-- pork: $201,383 1h vol, $64,779 mcap, +108% 1h  
-  CA `5C4KKKoqkaaxwsWcBTW3G2zrStqzrVwoztgySTmLpump`
-- SNGGLE: $121,845 1h vol, $44,633 mcap, +35% 1h  
-  CA `6HKKe3gRf7dhNxTbtfHrqp8T7JfWBXyCYYxVVkzcpump`
-- MOG: $88,432 1h vol, $5,888 mcap, -87% 1h  
-  CA `V2FzvgXW835YfvMC5af1y4nFLJApje3yNoED6uRpump`
+- WINSTON: $143,176 1h vol, $182,345 mcap, -27% 1h  
+  CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
+- GROKTIMUS: $75,617 1h vol, $2,084,915 mcap, +11% 1h  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- FIREBALL: $45,478 1h vol, $7,654 mcap, +194% 1h  
+  CA `7vP5E7cemBPkYqs5A9d1dJSrJXiHM3wkyczWcXWsfire`
+- AoOni: $36,153 1h vol, $2,078 mcap, -9% 1h  
+  CA `3k1xaPk4zB4gL4WPjfPuiGcjQwjqUnJ8grcnhRLQpump`
+- COOKED: $34,274 1h vol, $2,832 mcap, +6% 1h  
+  CA `Gb9Xorp7uGPPyAwM5vvs7gMaXNPdhPcCFNgywRwrpump`
