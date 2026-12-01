@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T11:24:50Z (paper trading, never real money)
+Updated 2026-12-01T11:39:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 342 routine calls and 10 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 4506 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 344 routine calls and 10 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 4510 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-01T11:24:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:24Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 11:39Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:36Z GROKTIMUS (MIGRATED, $1,468,352 mcap, $2,694 5m vol): PASS at conviction 3, PASS: 5m flow is $2.7k at 0.45x its hourly pace, the entry sits 42% above the printed higher low, and the Grok meta is fading. Blocker: flow below pace (V1, V6, V13).  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- 11:34Z Bibi (FINAL_STRETCH, $17,236 mcap, $28,516 5m vol): PASS at conviction 2, PASS. Bibi is one of 17 copies of the same ticker, it is not the theme leader, and it is up 552% in 5m with no printed higher low. Vamp field, spike chase, no story (V1, V3, V6).  
+  CA `BayhZPkZ4hF4cnXXsT2kiZqxeZ6VD4FKxzyjMZy4pump`
+- 11:28Z MUUNGKEY (MIGRATED, $151,057 mcap, $13,024 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and no live narrative behind a bottom-style buy. MUUNGKEY is one of 12 copies of a crowded ticker. (V1, V6, V13)  
+  CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
+- 11:25Z MOGYEAR (MIGRATED, $42,690 mcap, $2,178 5m vol): REJECT, Top 10 hold 31.7% ex-pool (>25%) (V13)  
+  CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
 - 11:24Z AQUA (FINAL_STRETCH, $15,845 mcap, $27,638 5m vol): PASS at conviction 2, PASS: 6 minutes old, up 55% in 5m, 12 copies of the ticker, and the "website" is a People.com Pantone article. Blocker: too new / chasing spike (V1, V6, V13).  
   CA `Jw4kb5a4FwtstKqCcfsiiyw9iaoH8H7RPXP445mpump`
 - 11:16Z LB01 (DIP, $46,356 mcap, $4,357 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.35x the hour's pace, under 0.6x)  
@@ -88,32 +96,24 @@ Updated 2026-12-01T11:24:50Z (paper trading, never real money)
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 - 10:43Z MUUNGKEY (MIGRATED, $161,781 mcap, $14,300 5m vol): PASS at conviction 4, PASS, no breakout. MUUNGKEY is the clean leader of a 7-copy field, but it's 23% off its high and falling right now (5m -10.8%), and the entry is 39% above the printed higher low. Wait. (V1, V6)  
   CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
-- 10:39Z Mochi (no setup, $14,326 mcap, $2,718 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
-- 10:35Z KYBER (FINAL_STRETCH, $17,139 mcap, $24,000 5m vol): PASS at conviction 2, PASS: too new, 5m candle up 331% and 12-coin vamp field with no radar story. Blocker "chasing spike" (V1, V6, V13).  
-  CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
-- 10:32Z GATEBREAKE (MIGRATED, $215,083 mcap, $83,598 5m vol): REJECT, LP only 58% burned/locked (V2, V3, V6)  
-  CA `CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump`
-- 10:31Z LB01 (MIGRATED, $63,341 mcap, $18,721 5m vol): PASS at conviction 3, PASS: sellers own the tape right now (5m buys 39%, 1h 3079 buys vs 4908 sells), theme pace is 0.91x, and the AI-in-GTA story is a 12-hour-old LARP shell in a 16-copy vamp field. Blocker: "flow below pace" plus "bottom buy needs theme pace 1x and a real catalyst." (V1, V6, V13)  
-  CA `Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 36, ran 6, dumped 24, flat 1, open 5 (saving losses: keep it)
+- near the high / chasing: blocked 37, ran 6, dumped 24, flat 1, open 6 (saving losses: keep it)
   - ran: USAID up to 1.74x  
     CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
   - ran: birds up to 1.5x  
     CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
   - ran: HOLDMAS up to 1.77x  
     CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
-- too new / sniping: blocked 34, ran 7, dumped 26, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 7, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
   - ran: Retard up to 1.73x  
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
-- top 10 over 25%: blocked 31, ran 4, dumped 23, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 5, dumped 23, flat 3, open 1 (saving losses: keep it)
   - ran: WOLF21 up to 1.67x  
     CA `9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump`
   - ran: PUMPLIFE up to 1.55x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 22, ran 2, dumped 17, flat 0, open 3 (saving losses: keep it)
+- falling knife (code): blocked 22, ran 2, dumped 18, flat 0, open 2 (saving losses: keep it)
   - ran: BOPZOP up to 1.55x  
     CA `2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX`
   - ran: DUCK up to 1.69x  
@@ -192,16 +192,16 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The tape is fresh pump.fun launches under about 3 hours old with playful, cute or pop names (Mochi, Phoenix, BOUNCER, MUUNGKEY), and the most organic-looking flow is a brand joke, Fortnite Inu (FI, $879k cap, 78% buys, +6.6% in 1h). The same launch shape is already collapsing: FOLD (-98%, zero 5m buys), xoxa (-98%), snowfall (-81%) and QUANT (-52%) spiked and dumped within the hour, and Phoenix and BOUNCER (+550% in 1h on $15-17k caps, under 50% buys on the 5m) look like pump-and-dump, so they're PASS until two-sided flow shows. Fading: older AI names (GROKTIMUS, 36h old, 5m volume down to $2.5k on a $1M cap), Orange (-51%) and WINSTON (93h, 31% buys). Nothing Trump-themed is moving, so the dinner headlines aren't what the tape is trading. Setup to research: MUUNGKEY ($132k cap, $19.7k 5m, 74% buys, 3h old, -20% 1h) is the only mover clearing the $10k 5m gate with real buying; if holder, dev and bundle checks come back clean, look for a pullback entry with a stop below the thesis. Mochi ($8.4k cap, 62% buys, +83% 1h) is a watch until its 5m volume clears $10k. Data note: the crawler's meta_summary disagrees with the scan on several numbers (QUANT, snowfall, Haruka, MUUNGKEY volume, Orange) and says FOLD isn't in the scan when it is; I used the scan_movers figures.
+The tape is mostly fresh pump.fun launches (under about 2h old), and most of them spike and dump: GATEBREAKER is down 98% on $572 of 5m volume, KYBER is down 80%, SICLA is down 44%, and Orange has zero 5m buys. Two themes are actually drawing buyers: new pump.fun memes (AQUA, two CAs under one name, 0.1h old, $27k and $26k 5m volume, 56-62% buys; the duplicate name means vamp or copy until proven otherwise) and a pop-culture joke in Fortnite Inu (FI, $1.03M cap, 68% buys, +18% 1h, but only $6.9k 5m, under the $10k gate). Holiday is fading (XMAS inu, 302h old, $511 5m), the justice-themed Haruka has dead volume, and nothing Trump-themed is on the scan even though the crawler's dinner headlines are loud, so the news isn't what's trading. Setups to research: AQUA, only after confirming which CA is the original (Similar Tokens) and passing holder, dev and bundle checks, with a stop below the launch-spike low; FI as a watch until 5m volume clears $10k. MUUNGKEY and Mochi appear only in the crawler's notes, not the scan, so their numbers are unverified and I'm not treating them as setups.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GATEBREAKE: $1,271,761 1h vol, $2,494 mcap, -98% 1h  
+- GATEBREAKE: $790,174 1h vol, $2,234 mcap, -99% 1h  
   CA `CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump`
+- MUUNGKEY: $179,517 1h vol, $151,057 mcap, -18% 1h  
+  CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
 - LB01: $148,797 1h vol, $46,356 mcap, -9% 1h  
   CA `Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj`
-- SICLA: $74,418 1h vol, $606,120 mcap, -44% 1h  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- FI: $64,558 1h vol, $1,032,024 mcap, +18% 1h  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- KYBER: $64,419 1h vol, $8,741 mcap, -80% 1h  
+- GROKTIMUS: $72,591 1h vol, $1,429,929 mcap, +30% 1h  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- KYBER: $67,539 1h vol, $11,950 mcap, -73% 1h  
   CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
