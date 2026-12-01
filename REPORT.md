@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T03:21:30Z (paper trading, never real money)
+Updated 2026-12-01T03:36:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 357 routine calls and 1 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 4405 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 356 routine calls and 1 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 4410 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-01T03:21:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:20Z: 9 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 03:35Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:33Z jack (MIGRATED, $89,148 mcap, $8,608 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump`
+- 03:32Z SHT (MIGRATED, $44,692 mcap, $25,865 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `DcNQ31ZUJn1MQZAqMPbB6BKiUAjFTSJ5eGmYHP9Dpump`
+- 03:28Z jack (DIP, $79,489 mcap, $29,820 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump`
+- 03:27Z SHT (MIGRATED, $48,547 mcap, $99,726 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `DcNQ31ZUJn1MQZAqMPbB6BKiUAjFTSJ5eGmYHP9Dpump`
 - 03:17Z ELBOCA (MIGRATED, $111,429 mcap, $2,074 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump`
 - 03:17Z Upcember (FINAL_STRETCH, $16,405 mcap, $9,496 5m vol): PASS, PASS — brain unavailable, not trading blind.  
@@ -88,14 +96,6 @@ Updated 2026-12-01T03:21:30Z (paper trading, never real money)
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 03:00Z GROKTIMUS (MIGRATED, $1,791,169 mcap, $2,614 5m vol): PASS at conviction 2, PASS: flow below pace and the first resistance is only 1.3x away. Groktimus is a crowded Optimus-quote meme, and the story is fading. (V1, V6, V13)  
   CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 02:58Z WINSTON (MIGRATED, $211,372 mcap, $2,811 5m vol): PASS at conviction 2, PASS: WINSTON is 74% off its $808k peak with no catalyst, a 1.17x first target, and $2.8k of 5m flow. The story is a cat meme with zero mentions, and the dip rules and the MIGRATED zone rules both block it. Blockers: "drawdown beyond band", "narrative not rising", "target too close". (V1, V6, V13)  
-  CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
-- 02:58Z PEGE (MIGRATED, $1,173,305 mcap, $98,515 5m vol): PASS at conviction 4, PASS: target too close and no structure near price. The first resistance ($1.38M high) is only 1.17x away on a $1.17M coin, and the nearest printed base is about 130% below entry. Pepe copy in a 5-coin field, +320% in 1h (V1, V6).  
-  CA `3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump`
-- 02:56Z JIMMY (MIGRATED, $567,678 mcap, $2,124 5m vol): PASS at conviction 3, PASS — 19 coins share the JIMMY ticker and the leader carries a 5.1% bundle cluster inside that field, and it isn't breaking out, it's drifting (split crowd, no breakout). That's a pass (V1, V3, V13).  
-  CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
-- 02:32Z Upcember (FINAL_STRETCH, $22,446 mcap, $30,508 5m vol): PASS at conviction 3, PASS. Chasing spike: +71% on 5m, 10% off a $25k peak, no printed higher low, in a 13-copy "upcember" field with a 6.3% bundle cluster (V1, V6, V13).  
-  CA `6Sfv6ZyaZfp5MnaGVUjbB32s1rC7uVX8KdbsGehApump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX`
   - ran: DUCK up to 1.69x  
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
-- falling knife / no higher low: blocked 16, ran 1, dumped 9, flat 3, open 3 (saving losses: keep it)
+- falling knife / no higher low: blocked 16, ran 1, dumped 9, flat 4, open 2 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - other: blocked 12, ran 3, dumped 7, flat 0, open 2 (saving losses: keep it)
@@ -199,13 +199,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 The meta is split, not one story. The trenches are running a frog/animal pump (Pepe Doge, PEGE, 1h old, $1.0M mcap, +264% in 1h, $111k 5m, 72% buys) and a fresh-launch calendar joke (Upcember, 12 min old, $21k mcap, $30k 5m, 59% buys, still on the pump.fun curve). Gaming and AI are fading: Fortnite Infinite is down 99.6% in 1h with zero 5m volume on the scan, Groktimus has 22% buys, EMMA AI is $117 on 5m, and the person-name coins (Elon Boca, Solana Man, Jimmy) are all under $3k on 5m. The crawler's Infinite ($118k 5m) and Winston figures don't match this scan, and its pork, LMSM and monkey coins aren't in it, so I'm not using them. Setups to research, no entries yet: PEGE only on a pullback that holds 5m volume above $10k with buyers stepping back in, with the stop under the pullback low; Upcember as a Final Stretch watch for the pre-bond dump, where 5m volume at about 1.5x market cap is a bundle-or-farm question to answer before any buy (V13). Holder, dev and bundle checks are open on both.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PEGE: $1,109,503 1h vol, $1,015,376 mcap, +264% 1h  
-  CA `3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump`
+- jack: $435,251 1h vol, $89,148 mcap, +200% 1h  
+  CA `G3CvZq9PoZoyPbQCznprPJrUGidNC8KyBNt6wrbxpump`
 - LMSM: $178,086 1h vol, $138,391 mcap, -18% 1h  
   CA `8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump`
+- SHT: $148,108 1h vol, $44,692 mcap, +44% 1h  
+  CA `DcNQ31ZUJn1MQZAqMPbB6BKiUAjFTSJ5eGmYHP9Dpump`
 - Upcember: $124,892 1h vol, $16,474 mcap, +490% 1h  
   CA `6Sfv6ZyaZfp5MnaGVUjbB32s1rC7uVX8KdbsGehApump`
 - FI: $119,951 1h vol, $893,975 mcap, +95% 1h  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- BRUH: $68,613 1h vol, $13,021,533 mcap, -6% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
