@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T07:23:03Z (paper trading, never real money)
+Updated 2026-12-01T07:38:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 343 routine calls and 10 plan-limit hits in 48h
-- Watch log: 79 coins being followed, 4451 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 342 routine calls and 10 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 4456 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-01T07:23:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:22Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 07:37Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 07:18Z FI (MIGRATED, $844,954 mcap, $5,609 5m vol): PASS at conviction 3, PASS: no breakout, 5m flow under the $10k gate, sellers dominate the hour, 25-copy theme field, and a 14-hour-old domain. Blocker: "no breakout". (V1, V6, V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-01T07:23:03Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 33, ran 6, dumped 26, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 6, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
   - ran: Retard up to 1.73x  
@@ -137,13 +137,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 15, ran 1, dumped 9, flat 4, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- other: blocked 12, ran 3, dumped 8, flat 0, open 1 (saving losses: keep it)
-  - ran: BTC up to 2.14x  
-    CA `BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump`
-  - ran: SHADOWFAX up to 1.77x  
-    CA `DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump`
-  - ran: OHSHIT up to 2.04x  
-    CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
 - RugCheck danger: blocked 12, ran 3, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: LINEAGTAVI up to 1.54x  
     CA `DsXq3uztUZ1xuEEWPW5MR4VuPkDGqkAvhSbNJ2Y2pump`
@@ -156,6 +149,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
+- other: blocked 11, ran 3, dumped 7, flat 0, open 1 (saving losses: keep it)
+  - ran: BTC up to 2.14x  
+    CA `BymAiEbkUQAarfhb761H9j3G9mBxrSJ9s9rekbSgpump`
+  - ran: SHADOWFAX up to 1.77x  
+    CA `DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump`
+  - ran: OHSHIT up to 2.04x  
+    CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
 - thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: NPC up to 1.62x  
     CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
@@ -196,7 +196,7 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now: fresh-launch joke coins under about three hours old (mascots, cartoon animals, name jokes like KarenBench), but on the 5m most have stopped trading. KRUSTY, RURU and SNOOPY are down 48-92% in the hour, and ELF and MOG show zero 5m volume, so cartoon and animal mascots are fading. Person-name coins are split: Jimmy Rustles and Emma AI are near zero on 5m, while KarenBench is alive ($47k cap, $21.6k 5m, 57% buys). The only mover that clears the $10k 5m gate is KarenBench, but it is six minutes old, so it is research only: stop below its launch low, with holder and bundle checks first and conviction around 4, which means PASS for now. The crawler's LMSM, MUGFOLD and PEGE are not on the scan, and its KRUSTY numbers ($97k cap, $199k 5m) contradict the scan ($2.4k cap, $193 5m), so I'm treating all of those as unverified and not setups. The trenches are quiet on 5m, so the call is PASS on every entry until something past a one-minute launch shows real flow.
+Meta right now is fresh cartoon and mascot pump.fun-style launches with real flow: KRUSTY (2h old, pumpswap, $163k cap, $12k 5m, 57% buys, +44% 1h) and PIGOGO (12 min old, $95k cap, $14k 5m, 57% buys, +211% 1h) both clear the $10k 5m gate, and Rajabik and Mirumi show the same launch-pump shape at lower caps. Person-name and AI-named coins are fading: KarenBench is at $300 5m and -71% 1h, Emma AI at $73 5m, and SI Claudia and Groktimus are down to $3-5k 5m on $1.3-1.5M caps. The crawler's meta_summary contradicts scan_movers on KRUSTY, KarenBench and caps, so I'm using the scan figures and treating the crawler's numbers as unverified. Setups to research now: KRUSTY, the more established of the two, and PIGOGO, which is a young launch pump and fragile; holder, dev and bundle checks still have to run on both, and if they come back clean, KRUSTY is a probe-sized candidate (conviction 5-6) with the stop at its pre-pump base and an exit if 5m volume drops under $10k. Rajabik and anything under about 10 minutes old are too new for me to touch, so I only watch them. This is not a quiet market: several movers clear the volume gate, and the constraint is cap and age, not flow.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - KRUSTY: $295,335 1h vol, $163,223 mcap, +44% 1h  
@@ -205,7 +205,7 @@ Meta right now: fresh-launch joke coins under about three hours old (mascots, ca
   CA `DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump`
 - xoxa: $85,485 1h vol, $85,608 mcap, +180% 1h  
   CA `7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump`
-- KarenBench: $72,926 1h vol, $9,144 mcap, -71% 1h  
-  CA `9o1UbHorQQCsguFF4LCb7xc5EaAzETUPjqcTFAh2pump`
 - FI: $63,561 1h vol, $786,606 mcap, -2% 1h  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- SICLA: $61,515 1h vol, $1,510,680 mcap, +8% 1h  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
