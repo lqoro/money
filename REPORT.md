@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T06:07:34Z (paper trading, never real money)
+Updated 2026-12-01T06:22:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 343 routine calls and 10 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 4437 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 345 routine calls and 10 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 4442 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-01T06:07:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:06Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 06:22Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:18Z GROKTIMUS (DIP, $1,241,723 mcap, $3,583 5m vol): PASS at conviction 3, PASS: 5m flow at 0.66x the hourly pace, first resistance only ~1.07x away, and it's a $1.24M cap with no room. The crowd went to the 19 copies, not the original (V1, V6, V13).  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- 06:17Z KarenBench (MIGRATED, $47,269 mcap, $19,461 5m vol): PASS at conviction 3, PASS — chasing spike: 5m volume is 7.8x the hourly pace and the 5m candle is up 206%, with no printed higher low, no socials and no radar mention in a 23-copy vamp field. Blocker: "chasing spike" (V1, V6, V3).  
+  CA `9o1UbHorQQCsguFF4LCb7xc5EaAzETUPjqcTFAh2pump`
 - 06:05Z BRUH (DIP, $12,942,055 mcap, $4,395 5m vol): PASS at conviction 3, PASS: BRUH is a $12.9M bottom buy with no named catalyst, no printed higher low, $4.4k on 5m, and 13 same-ticker copies. Blocked by the bottom-buy rule (V1, V13).  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 05:47Z FI (MIGRATED, $935,024 mcap, $3,293 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.52x hourly) and no printed higher low. The 15m closes fell from 0.00096 to 0.00048 after the 30-minute-old peak. Vamp field of 27 on a 0.47x theme. (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-01T06:07:34Z (paper trading, never real money)
   CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
 - 05:41Z FI (MIGRATED, $960,254 mcap, $5,299 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- 05:40Z KRUSTY (MIGRATED, $33,010 mcap, $13,122 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `4CCYCJGatapEu82ptEnCGT4CNDYxWb9j1dyU9QfFpump`
-- 05:38Z WINSTON (MIGRATED, $226,056 mcap, $3,647 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- flow below pace: blocked 23, ran 3, dumped 15, flat 0, open 5 (saving losses: keep it)
+- flow below pace: blocked 24, ran 3, dumped 16, flat 0, open 5 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
@@ -196,16 +196,16 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: animal and cartoon mascots carry the volume (PEGE frog, RURU kangaroo, KRUSTY cartoon, MUGFOLD object), with a fresh-launch joke wave behind them. Person-name coins (Elon Boca, Jimmy Rustles, Billie, Shawty) and dead rugs (WALL, RETURDED, RUG) are near zero on 5m volume, so that theme is fading. The Trump gala and WLFI headlines are not on any mover, so I'm not trading that story. Gaming is mixed: Fortnite Inu is up 31% in 1h at 71% buys, and the crawler's Fortnite Infinite and Winston figures don't match this scan, so I'm ignoring them. Setups to research, no entries yet: LMSM ($82k mcap, $22.6k 5m, 56% buys) and MUGFOLD ($118k, $11.5k 5m, 55% buys) clear the volume gate, with the stop under the first pullback low. PEGE is $1.24M with only $8.2k on 5m, so it needs 10k+ before it's a setup; the crawler's +264% and $111k 5m don't match the scan. KRUSTY is a red flag: $199k of 5m volume on a $97k cap, all of its 1h volume in one 5-minute window, which is a farm or bundle question (V13) before anything else. Holder, dev and bundle checks are still open on every name.
+Meta right now: fresh-launch joke coins under about three hours old (mascots, cartoon animals, name jokes like KarenBench), but on the 5m most have stopped trading. KRUSTY, RURU and SNOOPY are down 48-92% in the hour, and ELF and MOG show zero 5m volume, so cartoon and animal mascots are fading. Person-name coins are split: Jimmy Rustles and Emma AI are near zero on 5m, while KarenBench is alive ($47k cap, $21.6k 5m, 57% buys). The only mover that clears the $10k 5m gate is KarenBench, but it is six minutes old, so it is research only: stop below its launch low, with holder and bundle checks first and conviction around 4, which means PASS for now. The crawler's LMSM, MUGFOLD and PEGE are not on the scan, and its KRUSTY numbers ($97k cap, $199k 5m) contradict the scan ($2.4k cap, $193 5m), so I'm treating all of those as unverified and not setups. The trenches are quiet on 5m, so the call is PASS on every entry until something past a one-minute launch shows real flow.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KRUSTY: $1,207,401 1h vol, $269,259 mcap, +788% 1h  
-  CA `6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump`
-- SICLA: $333,695 1h vol, $1,212,697 mcap, +85% 1h  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- LMSM: $247,530 1h vol, $121,954 mcap, +103% 1h  
-  CA `8JDn5TSGvXPwkkbW9sT2Cm8AqBn713RFiy5nXJxipump`
-- MUGFOLD: $135,282 1h vol, $98,784 mcap, -7% 1h  
-  CA `DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump`
-- FI: $76,082 1h vol, $935,024 mcap, +8% 1h  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- KRUSTY: $69,767 1h vol, $2,383 mcap, -92% 1h  
+  CA `4CCYCJGatapEu82ptEnCGT4CNDYxWb9j1dyU9QfFpump`
+- GROKTIMUS: $64,768 1h vol, $1,241,723 mcap, -17% 1h  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- ELF: $33,320 1h vol, $2,312 mcap, -17% 1h  
+  CA `8NJV8DizLxKhjbFqaYEDTXuHj28BZvWGYVCSrwJMpump`
+- KarenBench: $31,992 1h vol, $46,874 mcap, +60% 1h  
+  CA `9o1UbHorQQCsguFF4LCb7xc5EaAzETUPjqcTFAh2pump`
+- MOG: $17,011 1h vol, $2,088 mcap, -4% 1h  
+  CA `HHFVADKRiqV3ZbjqVJfHTCG8oJEn9VLuPF9oywzbpump`
