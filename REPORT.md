@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T03:06:29Z (paper trading, never real money)
+Updated 2026-12-01T03:21:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 355 routine calls and 0 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 4400 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 357 routine calls and 1 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 4405 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-01T03:06:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:05Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 03:20Z: 9 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:17Z ELBOCA (MIGRATED, $111,429 mcap, $2,074 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `4NgxkTkpWMa6rztKpdRLGNsRBbNyxx12kn97MvPwpump`
+- 03:17Z Upcember (FINAL_STRETCH, $16,405 mcap, $9,496 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `6Sfv6ZyaZfp5MnaGVUjbB32s1rC7uVX8KdbsGehApump`
+- 03:12Z LMSM (DIP, $127,424 mcap, $13,555 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump`
+- 03:09Z FI (MIGRATED, $876,049 mcap, $8,486 5m vol): PASS at conviction 3, PASS: chasing a fresh high after a +91% hour, 5m flow under pace, and a fading gaming meta. Blockers: "chasing", "flow below pace", "dead story". (V1, V6)  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - 03:01Z BRUH (DIP, $13,051,523 mcap, $3,202 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.56x the hour's pace, under 0.6x)  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 03:00Z GROKTIMUS (MIGRATED, $1,791,169 mcap, $2,614 5m vol): PASS at conviction 2, PASS: flow below pace and the first resistance is only 1.3x away. Groktimus is a crowded Optimus-quote meme, and the story is fading. (V1, V6, V13)  
@@ -88,18 +96,10 @@ Updated 2026-12-01T03:06:29Z (paper trading, never real money)
   CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
 - 02:32Z Upcember (FINAL_STRETCH, $22,446 mcap, $30,508 5m vol): PASS at conviction 3, PASS. Chasing spike: +71% on 5m, 10% off a $25k peak, no printed higher low, in a 13-copy "upcember" field with a 6.3% bundle cluster (V1, V6, V13).  
   CA `6Sfv6ZyaZfp5MnaGVUjbB32s1rC7uVX8KdbsGehApump`
-- 02:26Z LMSM (MIGRATED, $196,607 mcap, $14,791 5m vol): PASS at conviction 3, PASS — 5m flow is 0.43x the hourly pace, the first resistance is only 1.22x away, and the 15m candles show the chart falling about 60%. No printed higher low, no breakout. Vamp field with a fresh site domain that doesn't show the CA. Blocker: flow below pace. (V1, V3, V6)  
-  CA `8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump`
-- 02:23Z Nailong (FINAL_STRETCH, $15,116 mcap, $8,316 5m vol): PASS at conviction 4, PASS. Chasing a spike in a 12-copy Nailong field, no catalyst, and the CA isn't confirmed as the official one. Blocker: "chasing spike" (V1, V6).  
-  CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
-- 02:23Z FI (MIGRATED, $687,016 mcap, $34,456 5m vol): PASS at conviction 3, PASS: chasing. FI is 9.4% off a $758k high after a +36% 5m candle at 3.7x hourly pace, and the gaming theme is at 0.52x pace. Blockers: "chasing", "chasing spike", "theme pace". (V1, V6)  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- 02:14Z GROKTIMUS (MIGRATED, $1,708,941 mcap, $2,226 5m vol): PASS at conviction 2, PASS: flow below pace. GROKTIMUS 5m is $2.2k at 0.41x its hourly pace, and the theme is 20 copies at 0.72x. No higher low printed. Farm-shaped flow, not a bottom. (V1, V6)  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 37, ran 8, dumped 26, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 36, ran 8, dumped 25, flat 2, open 1 (saving losses: keep it)
   - ran: CAT up to 1.69x  
     CA `9DNMh8nuMLNdR8PhJs7f9nCbU9dL4W8NgYcgNYiCpump`
   - ran: DIGGIT up to 1.65x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- flow below pace: blocked 25, ran 4, dumped 19, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 24, ran 3, dumped 18, flat 0, open 3 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
@@ -201,11 +201,11 @@ The meta is split, not one story. The trenches are running a frog/animal pump (P
 ## Moving most in its scans, last 30 min (1h volume)
 - PEGE: $1,109,503 1h vol, $1,015,376 mcap, +264% 1h  
   CA `3SGauSDD9jduJyAnsCHk4x3ssE1DXRn8vFePCmhSpump`
-- der: $108,734 1h vol, $4,454 mcap, -33% 1h  
-  CA `EhjFw3uP8jiB3iG8v8gdPDPDbRqp8HFPP38qsn1opump`
+- LMSM: $178,086 1h vol, $138,391 mcap, -18% 1h  
+  CA `8i7J5P5uix5qEaaWFBaTZJFFrpCh3uNt2SHxiZFfpump`
+- Upcember: $124,892 1h vol, $16,474 mcap, +490% 1h  
+  CA `6Sfv6ZyaZfp5MnaGVUjbB32s1rC7uVX8KdbsGehApump`
+- FI: $119,951 1h vol, $893,975 mcap, +95% 1h  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - BRUH: $68,613 1h vol, $13,021,533 mcap, -6% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- GROKTIMUS: $39,861 1h vol, $1,791,169 mcap, +5% 1h  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- WINSTON: $38,068 1h vol, $211,372 mcap, +18% 1h  
-  CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
