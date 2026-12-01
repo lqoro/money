@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T07:38:11Z (paper trading, never real money)
+Updated 2026-12-01T07:53:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 342 routine calls and 10 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 4456 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 346 routine calls and 10 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 4460 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-01T07:38:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:37Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 07:52Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:49Z Luna (FINAL_STRETCH, $18,128 mcap, $9,993 5m vol): REJECT, Top 10 hold 28.9% ex-pool (>25%) (V13)  
+  CA `G8mBCUDBq7AxXhXwrjSjmNmVyUTd9aCbDBh7jvJfpump`
+- 07:48Z GROKTIMUS (DIP, $1,235,891 mcap, $5,657 5m vol): PASS at conviction 2, PASS: GROKTIMUS is a DIP with no catalyst, and the story is fading. Bottom-buy gate blocked. Blocker "dead story." (V1, V6, V13)  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- 07:47Z Orange (MIGRATED, $67,067 mcap, $7,438 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.63x the hourly pace, $7.4k, under the $10k gate) in a 14-copy vamp field with a theme at 0.29x pace. The site shows a different CA and an AI claim with no GitHub. (V1, V3, V6)  
+  CA `3nzDZjx3oF1A9kDhij2St7VX6GwyqgMUFNB56z58pump`
+- 07:44Z JIMMY (MIGRATED, $526,169 mcap, $2,681 5m vol): PASS at conviction 2, PASS: bottom-buy gate failed. Narrative fading, no catalyst, 5m flow $2.7k under the $10k gate, and a 3.7x spike with no higher low. Blocker: "no breakout" / "chasing spike". (V1, V6, V13)  
+  CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
+- 07:41Z MUUNGKEY (MIGRATED, $96,876 mcap, $14,336 5m vol): PASS at conviction 3, PASS: chasing spike, 7% off the high, and no real story behind it. The 5m is up 34% and the first resistance is 7% away. (V1, V6)  
+  CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
 - 07:18Z FI (MIGRATED, $844,954 mcap, $5,609 5m vol): PASS at conviction 3, PASS: no breakout, 5m flow under the $10k gate, sellers dominate the hour, 25-copy theme field, and a 14-hour-old domain. Blocker: "no breakout". (V1, V6, V13)  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - 07:17Z SICLA (MIGRATED, $1,519,285 mcap, $2,629 5m vol): PASS at conviction 3, PASS: SICLA is 8.8% off its high, 5m flow is at half pace and under the $10k gate, and the site doesn't show the CA. Blocker: "chasing" plus "flow below pace". (V1, V6, V13)  
@@ -86,19 +96,16 @@ Updated 2026-12-01T07:38:11Z (paper trading, never real money)
   CA `7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump`
 - 07:14Z MUGFOLD (DIP, $95,000 mcap, $7,188 5m vol): PASS at conviction 3, PASS: MUGFOLD is a falling knife. Price is under its hourly low with no higher low, and the theme runs at 0.74x pace with no catalyst. (V1, V6)  
   CA `DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump`
-- 07:13Z KRUSTY (DIP, $163,223 mcap, $12,015 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
-  CA `6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump`
-- 07:11Z WINSTON (MIGRATED, $197,549 mcap, $5,553 5m vol): PASS at conviction 3, PASS: 75% off an $807k peak on a cat meta that's fading, $5.5k of 5m flow under the $10k gate, and a 13-copy field with a bundle cluster. Blocker: dead story / split crowd. (V1, V3, V6, V13)  
-  CA `7Y2CVbnqZRvR5RUvEJ9RQ73fZEfv7ybNcysytAepump`
-- 07:03Z GROKTIMUS (DIP, $1,304,561 mcap, $4,762 5m vol): PASS at conviction 3, PASS: big cap, no room, and no catalyst for a bottom buy. Fan meme, 21 copies, domain 1.5 days old. (V1, V6, V13)  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
-- 06:53Z PIGOGO (MIGRATED, $87,361 mcap, $17,990 5m vol): PASS at conviction 3, PASS. Chasing spike: PIGOGO is up 31% on the last 5m at 3.75x its hourly pace, 22% off a peak set 6 minutes ago, with no printed higher low. The site says "CA Coming soon" and doesn't show this contract. (V1, V3, V6)  
-  CA `H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump`
-- 06:33Z FI (MIGRATED, $790,871 mcap, $3,750 5m vol): PASS at conviction 2, PASS: 5m flow is at 0.73x pace with 12% buys, no printed higher low, and it's one of 26 same-theme copies. Blocker: "flow below pace." (V1, V6)  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
+- near the high / chasing: blocked 34, ran 6, dumped 26, flat 1, open 1 (saving losses: keep it)
+  - ran: USAID up to 1.74x  
+    CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
+  - ran: birds up to 1.5x  
+    CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
+  - ran: HOLDMAS up to 1.77x  
+    CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
 - too new / sniping: blocked 33, ran 6, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
@@ -106,35 +113,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
-- near the high / chasing: blocked 32, ran 6, dumped 25, flat 1, open 0 (saving losses: keep it)
-  - ran: USAID up to 1.74x  
-    CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
-  - ran: birds up to 1.5x  
-    CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
-  - ran: HOLDMAS up to 1.77x  
-    CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
-- top 10 over 25%: blocked 30, ran 4, dumped 22, flat 4, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 4, dumped 22, flat 4, open 1 (saving losses: keep it)
   - ran: WOLF21 up to 1.67x  
     CA `9JeNYUpKjJ5cGWq6RySLyTFAQB21HqiecpXrDoXEpump`
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- flow below pace: blocked 22, ran 3, dumped 14, flat 0, open 5 (saving losses: keep it)
+- flow below pace: blocked 23, ran 3, dumped 14, flat 0, open 6 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 20, ran 3, dumped 14, flat 0, open 3 (saving losses: keep it)
+- falling knife (code): blocked 20, ran 3, dumped 15, flat 0, open 2 (saving losses: keep it)
   - ran: Epstein up to 1.87x  
     CA `5TEXzcU9yJwctS2n8aLFLBKwE6dZp3M8SmiY6vd7pump`
   - ran: BOPZOP up to 1.55x  
     CA `2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX`
   - ran: DUCK up to 1.69x  
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
-- falling knife / no higher low: blocked 15, ran 1, dumped 9, flat 4, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 14, ran 1, dumped 9, flat 3, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - RugCheck danger: blocked 12, ran 3, dumped 9, flat 0, open 0 (saving losses: keep it)
@@ -199,13 +199,13 @@ Nothing has a positive edge after costs. All 189 settled coins average -8.8% net
 Meta right now is fresh cartoon and mascot pump.fun-style launches with real flow: KRUSTY (2h old, pumpswap, $163k cap, $12k 5m, 57% buys, +44% 1h) and PIGOGO (12 min old, $95k cap, $14k 5m, 57% buys, +211% 1h) both clear the $10k 5m gate, and Rajabik and Mirumi show the same launch-pump shape at lower caps. Person-name and AI-named coins are fading: KarenBench is at $300 5m and -71% 1h, Emma AI at $73 5m, and SI Claudia and Groktimus are down to $3-5k 5m on $1.3-1.5M caps. The crawler's meta_summary contradicts scan_movers on KRUSTY, KarenBench and caps, so I'm using the scan figures and treating the crawler's numbers as unverified. Setups to research now: KRUSTY, the more established of the two, and PIGOGO, which is a young launch pump and fragile; holder, dev and bundle checks still have to run on both, and if they come back clean, KRUSTY is a probe-sized candidate (conviction 5-6) with the stop at its pre-pump base and an exit if 5m volume drops under $10k. Rajabik and anything under about 10 minutes old are too new for me to touch, so I only watch them. This is not a quiet market: several movers clear the volume gate, and the constraint is cap and age, not flow.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KRUSTY: $295,335 1h vol, $163,223 mcap, +44% 1h  
-  CA `6dsryDSxzioGoqnPqqbJeqqF3dDk5DpzqsFnntujpump`
-- MUGFOLD: $116,672 1h vol, $95,000 mcap, -11% 1h  
-  CA `DKR9X6x3vNykvYwmakEVDuMiFJQn5RqfndpmLVp6pump`
-- xoxa: $85,485 1h vol, $85,608 mcap, +180% 1h  
-  CA `7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump`
-- FI: $63,561 1h vol, $786,606 mcap, -2% 1h  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- SICLA: $61,515 1h vol, $1,510,680 mcap, +8% 1h  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
+- PIGOGO: $194,286 1h vol, $1,977 mcap, -97% 1h  
+  CA `H4JxFw816cH3XhRHBZPBhceaCKmphq3doDuEkahHpump`
+- Orange: $142,292 1h vol, $67,067 mcap, +146% 1h  
+  CA `3nzDZjx3oF1A9kDhij2St7VX6GwyqgMUFNB56z58pump`
+- MUUNGKEY: $124,050 1h vol, $96,876 mcap, +220% 1h  
+  CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
+- GROKTIMUS: $57,547 1h vol, $1,235,891 mcap, +1% 1h  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- Mirumi: $54,410 1h vol, $2,866 mcap, -90% 1h  
+  CA `hZNL4q5VJnT2xKMeFPZni7U9gzHZRsRdGxPGvDSpump`
