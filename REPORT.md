@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T14:57:08Z (paper trading, never real money)
+Updated 2026-12-01T15:12:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 342 routine calls and 10 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 4551 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 67 coins being followed, 4552 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-01T14:57:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:56Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 15:11Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:08Z SI (MIGRATED, $30,176 mcap, $70,688 5m vol): PASS at conviction 2, PASS — four minutes old, sells outrun buys 1,226 to 946, and no higher low can exist yet. Too new, and no catalyst. (V1, V6)  
+  CA `4d3hHcbE3r5tcddJPYKjZEK6vjLdhuF1vB59NmQbRBKm`
+- 15:06Z pDOGE (FINAL_STRETCH, $19,655 mcap, $7,339 5m vol): PASS at conviction 2, PASS: pDOGE is a 21-copy doge vamp field, still on the bonding curve, with no catalyst and no live story. Blocker "vamp field" plus "dip gate: peak under $70k." (V1, V6)  
+  CA `C8LRCRwsdyvRk4L18gcsYRPMZcCL6G98dkCCCNGNpump`
+- 15:04Z DIGS (MIGRATED, $337,875 mcap, $2,501 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
+- 15:03Z STEADY (DIP, $325,407 mcap, $3,180 5m vol): PASS at conviction 3, PASS: no printed higher low, $3.2k 5m on a $325k cap, no catalyst, and the story isn't on the radar. A dead bounce on a platform's own token. (V1, V6)  
+  CA `AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT`
 - 14:54Z FI (MIGRATED, $1,095,723 mcap, $10,467 5m vol): PASS at conviction 3, PASS: prior high is only 1.15x away, flow is at 0.97x pace, no higher low has printed, and nobody on the radar is talking about fortnite/inu. Over $1M with no room. (V1, V6)  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - 14:53Z SICLA (MIGRATED, $1,485,675 mcap, $3,298 5m vol): PASS at conviction 2, PASS: flow below pace, no breakout, target too close. A parody rebrand with its CA still TBA on the site. (V1, V6, V13)  
@@ -88,25 +96,17 @@ Updated 2026-12-01T14:57:08Z (paper trading, never real money)
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 14:33Z Elf (FINAL_STRETCH, $25,305 mcap, $13,008 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `HU8wgj7bwLcjQoZtvhXwiZaCx784q33a3yzp6Dfspump`
-- 14:19Z DIGS (MIGRATED, $339,977 mcap, $3,170 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
-- 14:16Z BAG (DIP, $57,629 mcap, $4,575 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.25x the hour's pace, under 0.6x)  
-  CA `EZ719j2WJ99FhNVeyg9ZgVMZxbRMDiervWxS7exWpump`
-- 14:08Z FI (MIGRATED, $1,144,559 mcap, $8,658 5m vol): PASS at conviction 3, PASS. Fortnite Inu is sitting at its 15-minute high after a spike off the 0.00089 low, with 5m flow at 0.77x pace and $8.7k on the 5m. Blocker: chasing, plus flow below pace. (V1, V6)  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- 14:07Z SICLA (MIGRATED, $1,194,936 mcap, $3,872 5m vol): PASS at conviction 3, PASS: 5m flow is $3.9k at 0.59x pace, under the $10k gate, and the team's own site doesn't show this CA yet. Parody coin with no catalyst (V6, V13).  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 34, ran 6, dumped 24, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 7, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: USAID up to 1.74x  
     CA `6KR6dDCF6EVNG5SngWJoNJzUq1HxAi5UgzhtD83npump`
   - ran: birds up to 1.5x  
     CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
   - ran: HOLDMAS up to 1.77x  
     CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
-- too new / sniping: blocked 31, ran 7, dumped 24, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 7, dumped 24, flat 0, open 1 (saving losses: keep it)
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
   - ran: Retard up to 1.73x  
@@ -144,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- falling knife / no higher low: blocked 13, ran 1, dumped 8, flat 4, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 13, ran 1, dumped 8, flat 3, open 1 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
@@ -197,11 +197,11 @@ Meta, read from the movers: the flow is in sub-hour pump.fun/pumpswap launches w
 ## Moving most in its scans, last 30 min (1h volume)
 - FI: $129,848 1h vol, $1,095,723 mcap, +0% 1h  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- pDOGE: $112,854 1h vol, $7,427 mcap, +83% 1h  
+- pDOGE: $125,373 1h vol, $20,382 mcap, +402% 1h  
   CA `C8LRCRwsdyvRk4L18gcsYRPMZcCL6G98dkCCCNGNpump`
-- CATMAN: $107,422 1h vol, $7,470 mcap, -76% 1h  
+- CATMAN: $112,608 1h vol, $5,105 mcap, -84% 1h  
   CA `BcMhKqMW6X4yaXQ4F4NForddtQB3ngh8k3jFs6TRpump`
 - SICLA: $96,973 1h vol, $1,442,628 mcap, +24% 1h  
   CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- BRUH: $90,367 1h vol, $11,689,759 mcap, +10% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- Bonnie: $71,890 1h vol, $2,011 mcap, -93% 1h  
+  CA `99aqtEUCP6FM84zGHd5QJK664LF3YGp1cjEuActNpump`
