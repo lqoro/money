@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-01T09:54:06Z (paper trading, never real money)
+Updated 2026-12-01T10:09:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 347 routine calls and 10 plan-limit hits in 48h
-- Watch log: 80 coins being followed, 4484 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 345 routine calls and 10 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 4489 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-01T09:54:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:53Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 10:08Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:04Z GROKTIMUS (DIP, $1,023,554 mcap, $2,507 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
+- 09:57Z MUUNGKEY (MIGRATED, $141,355 mcap, $17,130 5m vol): PASS at conviction 4, PASS: the tape is decent, but the entry is mid-range and the theme is at 0.97x pace with a fading joke-animal story. Blockers: mid-range entry and bottom-buy rule. (V1, V6)  
+  CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
 - 09:46Z GATEBREAKE (MIGRATED, $68,642 mcap, $90,210 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 27.5% of supply (>20%) (V17)  
   CA `CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump`
 - 09:45Z LB01 (no setup, $14,818 mcap, $17,145 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -92,10 +96,6 @@ Updated 2026-12-01T09:54:06Z (paper trading, never real money)
   CA `7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump`
 - 09:29Z FOLD (DIP, $78,294 mcap, $7,556 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
   CA `7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump`
-- 09:24Z QUANT (FINAL_STRETCH, $17,170 mcap, $19,957 5m vol): PASS at conviction 2, PASS: chasing spike. QUANT is up 304% on 5m, 10x its hourly pace, six minutes old, and the top 10 hold 21%. No catalyst to buy into. (V1, V6, V13)  
-  CA `H5e6QUx9QCZXu3kkpDY1rv7mmsGvFkfRAZwTxKENpump`
-- 09:19Z GROKTIMUS (DIP, $1,032,536 mcap, $3,406 5m vol): PASS at conviction 3, PASS — DIP with no catalyst, theme at 0.76x pace, 5m flow at 0.64x, and 19 copies of the Grok name. Blocker: "dead story" plus owner bottom-buy gate. (V1, V13)  
-  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9PGt6yqAW8XJPeBdfMzc2zxPqQeijGgyTahpK2Bppump`
   - ran: HOLDMAS up to 1.77x  
     CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
-- too new / sniping: blocked 34, ran 6, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 6, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
   - ran: Retard up to 1.73x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-- falling knife (code): blocked 20, ran 2, dumped 16, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 20, ran 2, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: BOPZOP up to 1.55x  
     CA `2woXqTQ8GwzwRvheTKYpuJGHFfufxNm4sPDSg6UWyfoX`
   - ran: DUCK up to 1.69x  
@@ -135,12 +135,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 14, ran 1, dumped 8, flat 3, open 2 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- bundles over the line: blocked 12, ran 2, dumped 7, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 12, ran 3, dumped 7, flat 2, open 0 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- other: blocked 12, ran 4, dumped 7, flat 0, open 1 (mixed)
+  - ran: GATEBREAKE up to 1.55x  
+    CA `CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump`
+- other: blocked 12, ran 5, dumped 7, flat 0, open 0 (mixed)
   - ran: SHADOWFAX up to 1.77x  
     CA `DCk3qbcPP6oJ9DfGWJzGkraZb66YEg8ZfaFenRZQpump`
   - ran: OHSHIT up to 2.04x  
@@ -197,11 +199,11 @@ The trenches are trading launch-age novelty on pump.fun right now: sub-two-hour 
 ## Moving most in its scans, last 30 min (1h volume)
 - GATEBREAKE: $375,540 1h vol, $75,882 mcap, +149% 1h  
   CA `CiPW8uAEpCjModvotGtEJ3fLLVfY5RQBEcUnT4Kcpump`
-- snowfall: $188,230 1h vol, $18,543 mcap, -42% 1h  
+- MUUNGKEY: $214,116 1h vol, $132,195 mcap, -20% 1h  
+  CA `9MXb2p3FwokbSNnugEZniB6E6ggqmvrQDCNdyWBBpump`
+- snowfall: $200,268 1h vol, $17,562 mcap, -45% 1h  
   CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- FOLD: $184,090 1h vol, $74,303 mcap, -34% 1h  
-  CA `7oqaBfBJ1eQtYvPRV2mE8CGcQ9gLM7JMtWAVv2E5pump`
-- xoxa: $91,572 1h vol, $110,882 mcap, -14% 1h  
-  CA `7zrK5g6gpstyhRaUiSxx9tekyXqYN1k2gYCNptX1pump`
-- FI: $83,417 1h vol, $1,000,219 mcap, +31% 1h  
-  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- Mochi: $55,081 1h vol, $7,947 mcap, +73% 1h  
+  CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
+- GROKTIMUS: $52,614 1h vol, $1,023,554 mcap, +8% 1h  
+  CA `569Mcff7sfW4C1JryZN67YUYjNfE6zMhX1Sx4co8pump`
