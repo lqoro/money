@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T23:44:57Z (paper trading, never real money)
+Updated 2026-12-02T23:59:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 388 routine calls and 20 plan-limit hits in 48h
-- Watch log: 82 coins being followed, 4495 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 81 coins being followed, 4497 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-02T23:44:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:44Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 23:59Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:49Z Omni (MIGRATED, $40,105 mcap, $20,363 5m vol): PASS at conviction 3, PASS: no higher low, no catalyst, 7 same-ticker copies, and the project site doesn't show this CA. Blocker: "no higher low" (V1, V6).  
+  CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
 - 23:43Z XMAS (DIP, $340,932 mcap, $2,712 5m vol): PASS at conviction 2, PASS: no printed higher low. The newest 15m close (0.000348) is a new low at the hour's low, sellers hold 63% of 5m, and it's one of 26 "xmas" copies with no catalyst. (V1, V3, V6)  
   CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
 - 23:38Z TRENCHPAL (MIGRATED, $50,710 mcap, $7,403 5m vol): REJECT, Dev holds 1.7% (>1%) (V13, V17)  
@@ -94,8 +96,6 @@ Updated 2026-12-02T23:44:57Z (paper trading, never real money)
   CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
 - 23:13Z AGI (DIP, $54,440 mcap, $10,099 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.05x the hour's pace, under 0.6x)  
   CA `sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT`
-- 23:02Z GIGAPILL (MIGRATED, $121,311 mcap, $21,381 5m vol): PASS at conviction 3, PASS — chasing spike. GIGAPILL's last 5m candle is up 35.5%, and the theme's clean leader is still a spike, not a higher low. Blocker: "chasing spike" (V1, V6).  
-  CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -148,8 +148,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
   - ran: Mochi up to 1.66x  
     CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
-- bundles over the line: blocked 15, ran 0, dumped 12, flat 2, open 1 (saving losses: keep it)
-- falling knife / no higher low: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
+  - ran: JEW up to 1.57x  
+    CA `3P8K5aRGn43ZkTRzoPRTrdZxw7N9n75q5tUNAEUVpump`
+- falling knife / no higher low: blocked 11, ran 1, dumped 6, flat 2, open 2 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
 - thin 5m volume: blocked 7, ran 2, dumped 3, flat 2, open 0 (mixed)
@@ -194,16 +196,16 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta from the raw scan_movers: the live volume is young Solana riffs on the Soratan name, with Soratan ($291k cap, $70k 5m, 58% buys, 1.2h old) and Sola-tan ($33k cap, $29k 5m, 53% buys, 0.4h old) as the only coins with real volume and buyers on fresh launches. The Buffett/Trump finance-satire lane is fading: BFT's Legacy still does $12.6k 5m with 53% buys, but CBUCKS and BRUH are weeks-old coins with $2.5k and $864 on the 5m, and the Trump headlines are about an old coin, not the trench. Animal jokes are thin (CatBoy $3.8k 5m on a $1.6M cap, Neko $3.6k on $39k, Stupid Inu $394 5m), and the duplicate-name "The Jew" pair, BTV (-94% in 1h) and AICOIN (-63%) are dead or dumping. Setups to research, not chase: Soratan only on a pullback after its +902% hour, Sola-tan only if its $29k-on-$33k 5m churn looks organic, and BFT's Legacy only if 5m volume holds into a dip; I'm ignoring the crawler's Forge, Term and TERMINUS figures because they aren't in the raw scan. Holder, dev and bundle checks run on each before any entry. PAPER only, not financial advice.
+Not quiet. The raw scan_movers show two live themes: fresh 0-1h launches with buy-heavy 5m flow (Omni 61% buys on $20.6k 5m at a $39.5k cap, Trenchpal 58% on $7.9k at $45.7k, woblie 72% on $2k at $9.3k) and the "-tan" character riff, where Soratan ($14k 5m, 65% buys, 3.1h old, +40% in 1h) still has buyers while Sola-tan is fading ($1.4k 5m against $157k 1h volume). The Trump/Buffett finance-satire lane is fading: BFT's Legacy has zero 5m volume, 0% buys and -98.5% in 1h, and BRUH is 619h old at an $8.6M cap with $1.4k on the 5m. Animal coins (CatBoy, Neko, Stupid Inu) are not in the raw scan, so I'm not calling them a theme. The crawler's meta summary doesn't match the raw data (Soratan is $76k cap and $14k 5m, not $291k and $70k; Sola-tan is $1.4k 5m, not $29k; BFT's Legacy has no $12.6k 5m), so I'm using the raw numbers. Setups to research, not buy: Soratan only on a pullback if its buy ratio holds, and Omni or Trenchpal only as sub-1h launch research, since holder, dev and bundle checks come first and that age carries high rug risk. SOLANA (Vamp69LarpPairFeesDrill) is a LARP vamp on a chain-name ticker, so I'm skipping it. PAPER only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Sola-tan: $253,528 1h vol, $26,405 mcap, -23% 1h  
-  CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
-- JEW: $199,575 1h vol, $58,570 mcap, -1% 1h  
-  CA `3P8K5aRGn43ZkTRzoPRTrdZxw7N9n75q5tUNAEUVpump`
 - Soratan: $163,481 1h vol, $76,391 mcap, +40% 1h  
   CA `AwrZr57FnmSq4zr2Ui6emZpw2rAQ8Jk19467q7BCpump`
-- Neko: $109,883 1h vol, $31,204 mcap, -9% 1h  
-  CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
-- CatBoy: $92,642 1h vol, $189,227 mcap, -88% 1h  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- GIGAPILL: $145,419 1h vol, $1,336 mcap, -98% 1h  
+  CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
+- Sola-tan: $116,916 1h vol, $22,804 mcap, -58% 1h  
+  CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
+- Omni: $109,149 1h vol, $39,529 mcap, +39% 1h  
+  CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
+- TRENCHPAL: $59,315 1h vol, $45,745 mcap, +67% 1h  
+  CA `4hEsU2vkR8hEaosNRDScqCunMfXyGNNpxJoMdEGEpump`
