@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T12:08:03Z (paper trading, never real money)
+Updated 2026-12-02T12:23:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 380 routine calls and 20 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 4365 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 68 coins being followed, 4369 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-02T12:08:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:07Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 12:22Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:12Z Social (DIP, $32,069 mcap, $5,755 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.37x the hour's pace, under 0.6x)  
+  CA `3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump`
+- 12:11Z CBUCKS (DIP, $4,479,901 mcap, $4,683 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 12:07Z CatBoy (MIGRATED, $2,261,991 mcap, $4,309 5m vol): PASS at conviction 2, PASS: chasing and no room. CatBoy is 8.8% off its $2.48M high, with 5m flow at 0.68x pace, $4.3k of 5m volume and no story on the radar. Blocker: "chasing" (V1, V6).  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 12:05Z BIBBLOOP (MIGRATED, $120,995 mcap, $9,542 5m vol): PASS at conviction 2, PASS: 73.6% off the high, 5m flow at 0.74x pace and under the $10k bar, and the ticker is an 18-copy field with no catalyst. Blocker: flow below pace (V1, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-02T12:08:03Z (paper trading, never real money)
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 11:19Z BIBBLOOP (MIGRATED, $128,492 mcap, $11,915 5m vol): PASS at conviction 3, PASS — flow at 0.9x hourly pace, no printed higher low, 72% off the high (past the 70% DIP ceiling), and no catalyst. The site is 6.8 days old and doesn't show this CA. (V1, V6, V13)  
   CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- 11:16Z GENNYKIT (FINAL_STRETCH, $18,945 mcap, $11,386 5m vol): PASS at conviction 3, PASS — chasing spike: up 66% on 5m at 5.5x hourly pace, sitting near its own peak in an 11-copy GENNYKIT field with no story behind it. (V1, V6, V13)  
-  CA `GDgQBFNei9BQTN9X8R7XPhPsc4Z4XJojKNGuXzhupump`
-- 11:09Z MI (MIGRATED, $37,693 mcap, $43,147 5m vol): PASS at conviction 2, PASS — Meme Inu is a 3-minute-old pump.fun launch up 25% on its last 5m candle at 12x its hourly pace, sitting 10.7% under a peak only 1.12x away, in a 22-copy "inu" field the radar calls dead. Blocker: chasing spike. (V1, V6)  
-  CA `7H21fv86vCKmxKzr44HNV9E5XY61UuBWkdBa8arGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
-- top 10 over 25%: blocked 31, ran 7, dumped 22, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 6, dumped 21, flat 0, open 2 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
@@ -127,20 +127,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- flow below pace: blocked 23, ran 5, dumped 15, flat 0, open 3 (saving losses: keep it)
-  - ran: INFINITE up to 1.53x  
-    CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
-  - ran: ILLAMA up to 1.96x  
-    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-  - ran: FI up to 1.54x  
-    CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- falling knife (code): blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 3, dumped 20, flat 0, open 1 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
+- flow below pace: blocked 23, ran 6, dumped 15, flat 0, open 2 (saving losses: keep it)
+  - ran: INFINITE up to 1.53x  
+    CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
+  - ran: ILLAMA up to 1.96x  
+    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
+  - ran: FI up to 1.54x  
+    CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - RugCheck danger: blocked 20, ran 5, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
@@ -201,11 +201,11 @@ The trenches are running fresh pump.fun launches in one "kit" naming family (Jel
 ## Moving most in its scans, last 30 min (1h volume)
 - Jellykit: $705,763 1h vol, $1,259,503 mcap, +49% 1h  
   CA `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
-- MI: $306,862 1h vol, $2,033 mcap, -93% 1h  
-  CA `7H21fv86vCKmxKzr44HNV9E5XY61UuBWkdBa8arGpump`
+- Social: $188,801 1h vol, $36,423 mcap, +11% 1h  
+  CA `3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump`
+- BEL-0: $165,327 1h vol, $4,222 mcap, -86% 1h  
+  CA `2X5bmuDhLLgSXVcrsRonVZc4QHTVkiT1g836a3R6TJjw`
 - BIBBLOOP: $155,543 1h vol, $120,995 mcap, -1% 1h  
   CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- BEL-0: $153,279 1h vol, $12,848 mcap, -59% 1h  
-  CA `2X5bmuDhLLgSXVcrsRonVZc4QHTVkiT1g836a3R6TJjw`
-- JELLYKIT: $82,132 1h vol, $18,348 mcap, -49% 1h  
-  CA `6fZGmytn9TRPUwMYAxehRNpbo7AFDsKGT7dsGBpupump`
+- MI: $143,351 1h vol, $2,032 mcap, -96% 1h  
+  CA `7H21fv86vCKmxKzr44HNV9E5XY61UuBWkdBa8arGpump`
