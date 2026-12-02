@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T04:48:42Z (paper trading, never real money)
+Updated 2026-12-02T05:03:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 360 routine calls and 20 plan-limit hits in 48h
-- Watch log: 97 coins being followed, 4256 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 95 coins being followed, 4260 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-02T04:48:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:47Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 05:03Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:59Z POINTLESS (DIP, $155,652 mcap, $5,211 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.08x the hour's pace, under 0.6x)  
+  CA `BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump`
+- 04:58Z xia (MIGRATED, $42,667 mcap, $27,742 5m vol): PASS at conviction 2, PASS: 3.5 minutes old, up 40% in 5m, 3.7% off its high, and one of 12 copies of the ticker. Blocker: too new, chasing spike, split crowd (V1, V6, V13).  
+  CA `A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump`
 - 04:45Z CBUCKS (DIP, $4,700,340 mcap, $3,562 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 04:43Z R.I.P-Buffett (MIGRATED, $619,917 mcap, $8,409 5m vol): PASS at conviction 2, PASS — 4% off the high, no printed higher low, and BUFFETT is the field leader, not this coin. Chasing a parabolic run into a 17-copy crowd (V1, V6, V13).  
@@ -92,28 +96,24 @@ Updated 2026-12-02T04:48:42Z (paper trading, never real money)
   CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
 - 04:13Z POINTLESS (MIGRATED, $242,121 mcap, $51,517 5m vol): REJECT, Dev holds 38.4% (>1%) (V13, V17)  
   CA `BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump`
-- 04:10Z APPLE (FINAL_STRETCH, $18,084 mcap, $27,133 5m vol): PASS at conviction 3, PASS — 22-copy APPLE vamp field, a 9.8% bundle cluster sits inside it, and the coin is 9 minutes old with no socials. Split crowd. Blocker: "split crowd" (V1, V3, V13).  
-  CA `3gFVLUysp8cujGsa9FW6iympwiVmLs41uNEDaKt5pump`
-- 03:57Z jdvanish (FINAL_STRETCH, $16,028 mcap, $3,643 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
-  CA `2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 7, dumped 30, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 7, dumped 30, flat 0, open 2 (saving losses: keep it)
   - ran: Retard up to 1.73x  
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
   - ran: Decembear up to 1.59x  
     CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
-- top 10 over 25%: blocked 31, ran 7, dumped 21, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 8, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-- near the high / chasing: blocked 26, ran 3, dumped 19, flat 1, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 4, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
   - ran: Nailong up to 1.59x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- falling knife (code): blocked 23, ran 4, dumped 19, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 4, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: DUCK up to 1.69x  
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
   - ran: PURRPS up to 1.8x  
@@ -203,13 +203,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 The meta is thin. The real volume in scan_movers sits in two coins: POINTLESS (POINTLESS COIN, $253k cap, $57.5k 5m, 77% buys, +161% in 1h) and APPLE (Golden Apple, $16.8k cap, $24k 5m, 61% buys, about 6 minutes old), both joke names with buyers stepping in. The holiday names (CHRISTMAS, XMAS, NAUGHTY, FUNNY) are dead on 5m volume at roughly $75 to $108, and PigeonWifCigar42 and Tonic are down 76% and 93% in an hour, so the animal and holiday cluster is fading. The crawler's Buffett, CatBoy, Inu and MUNGER claims don't appear in this scan, so I'm treating them as unverified and not setups. Setups I'd research: POINTLESS only as a pullback after the spike, and only if 5m volume holds at a fraction of its hourly pace, with the stop under the pre-pump base and conviction capped at a probe (5 to 6) until holder and bundle checks come back. APPLE I'd watch, not buy, since it's minutes old and I don't chase fresh pairs. No $TRUMP mover is showing up in the trenches despite the dinner headlines.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- POINTLESS: $783,381 1h vol, $155,652 mcap, +61% 1h  
+  CA `BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump`
 - BUFFETT: $477,505 1h vol, $292,664 mcap, +213% 1h  
   CA `FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump`
 - BUFFET: $151,150 1h vol, $229,750 mcap, -38% 1h  
   CA `8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump`
+- APPLE: $89,301 1h vol, $3,269 mcap, -35% 1h  
+  CA `3gFVLUysp8cujGsa9FW6iympwiVmLs41uNEDaKt5pump`
 - R.I.P-Buffett: $72,707 1h vol, $619,917 mcap, +343% 1h  
   CA `9dAgTkaZueD6FvNebDPSJEzG3dUSLcYLoKUgPKJVpump`
-- CatBoy: $50,884 1h vol, $1,922,219 mcap, +15% 1h  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- RIP.BUFFETT: $49,027 1h vol, $105,196 mcap, +246% 1h  
-  CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
