@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T13:39:19Z (paper trading, never real money)
+Updated 2026-12-02T13:54:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 383 routine calls and 20 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 4387 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 65 coins being followed, 4389 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-02T13:39:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:38Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 13:53Z: 17 coins, 16 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 13:53Z CBUCKS (DIP, $4,225,897 mcap, $4,380 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 13:53Z BRUH (DIP, $8,727,382 mcap, $2,176 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- 13:45Z SIE (FINAL_STRETCH, $15,522 mcap, $5,814 5m vol): PASS at conviction 3, PASS: chasing spike. Up 74% in 5m and 641% in 1h, 22 minutes old, no printed higher low, website doesn't show this CA and the domain is 1.6 days old. Farm pattern until proven otherwise (V1, V3, V6).  
+  CA `FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump`
 - 13:39Z CatBoy (MIGRATED, $2,211,645 mcap, $2,053 5m vol): PASS at conviction 2, PASS: CatBoy is a $2.2M migrated coin with 5m flow at 0.22x its hourly pace, no printed higher low, and a 4-copy ticker field with the theme at 0.26x pace. Blockers: flow below pace, no breakout, big cap no room, theme not rising. (V1, V6, V13)  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 13:32Z ดุบ่ (DIP, $47,433 mcap, $117,646 5m vol): PASS at conviction 2, PASS — "too new": Jiew spiked to $151k and is down 57% in the last 5 minutes at $47k, with no higher low printed. It's also not the leader of its 12-copy field. Falling knife (V1, V6, V13).  
@@ -90,16 +96,10 @@ Updated 2026-12-02T13:39:19Z (paper trading, never real money)
   CA `29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp`
 - 12:51Z BIBBLOOP (DIP, $140,077 mcap, $16,051 5m vol): PASS at conviction 3, PASS: bottom buy with no live story. Blocker: no catalyst, narrative not rising, theme pace 0.87x (V1, V13).  
   CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- 12:47Z CULT (FINAL_STRETCH, $15,517 mcap, $8,928 5m vol): PASS at conviction 2, PASS: chasing spike. CULT is up 145% on its last 5m candle after a 480% hour, with a 22.6% top-10 and a website that doesn't show this CA. Blocker "chasing spike" (V1, V6, V13).  
-  CA `EWWtHwfywLVvgdfkAbtH3hmVupaEwsfwvDvSK8vWpump`
-- 12:46Z CKIT (FINAL_STRETCH, $14,872 mcap, $15,040 5m vol): PASS at conviction 3, PASS. Chasing spike, 14 minutes old, no printed higher low, and the site is a 0-day-old tools directory. Wait and see. (V1, V6, V13)  
-  CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
-- 12:46Z ดุบ่ (MIGRATED, $33,283 mcap, $39,927 5m vol): PASS at conviction 3, PASS — 2 minutes out of a fresh pump.fun migration, 19.5% off a $41k peak that's only 1.24x away, no higher low printed, and it's a copy in a 7-coin ดุบ่ vamp field, not the leader. Blocker: split crowd. (V1, V3, V6)  
-  CA `9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 6, dumped 31, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 7, dumped 31, flat 1, open 0 (saving losses: keep it)
   - ran: Decembear up to 1.59x  
     CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
   - ran: Alon up to 2.09x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- flow below pace: blocked 21, ran 5, dumped 14, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 21, ran 5, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
@@ -154,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
-- falling knife / no higher low: blocked 9, ran 1, dumped 4, flat 4, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
 
@@ -199,11 +199,11 @@ Meta from scan_movers: flow is thin and concentrated. Only two coins clear the $
 ## Moving most in its scans, last 30 min (1h volume)
 - ดุบ่: $1,242,108 1h vol, $47,433 mcap, +57% 1h  
   CA `9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump`
-- BIBBLOOP: $152,913 1h vol, $2,369 mcap, -98% 1h  
-  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
 - CatBoy: $114,599 1h vol, $2,190,815 mcap, +6% 1h  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- BIBBLOOP: $112,284 1h vol, $2,212 mcap, -98% 1h  
+  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
 - GROKIA: $97,445 1h vol, $58,140 mcap, +100% 1h  
   CA `4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump`
-- VAMP: $45,347 1h vol, $36,816 mcap, +129% 1h  
-  CA `29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp`
+- SKYDOGE: $58,516 1h vol, $3,328 mcap, -13% 1h  
+  CA `BVhN33JHPfEzpyWj7oeBxs2iRSc1o6ArNJYNjhiCeSt6`
