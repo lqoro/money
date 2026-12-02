@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T08:20:49Z (paper trading, never real money)
+Updated 2026-12-02T08:35:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 368 routine calls and 20 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4327 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 367 routine calls and 20 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 4330 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-02T08:20:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:20Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 08:35Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:30Z RAWR (DIP, $60,985 mcap, $8,038 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.56x the hour's pace, under 0.6x)  
+  CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
 - 08:19Z CatBoy (MIGRATED, $2,115,093 mcap, $4,804 5m vol): PASS at conviction 3, PASS: CatBoy, $2.1M cap, 1.13x to its high, price under the hourly low, and the CA isn't on its own site. Blocker: target too close. (V1, V6)  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 08:18Z BIBBLOOP (MIGRATED, $251,661 mcap, $20,473 5m vol): PASS at conviction 3, PASS: no catalyst, no narrative, 10 copies of the ticker, and it's 15% above its printed higher low. Blocker: "no catalyst / dead story." (V1, V6, V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-02T08:20:49Z (paper trading, never real money)
   CA `FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump`
 - 07:34Z CatBoy (MIGRATED, $2,047,136 mcap, $5,844 5m vol): PASS at conviction 2, PASS: target too close (peak is 1.17x away), flow below pace, no printed higher low. Shallow-band coin, not a breakout. (V1, V6)  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- 07:33Z BIBBLOOP (MIGRATED, $165,373 mcap, $10,217 5m vol): PASS at conviction 3, PASS — no breakout. BIBBLOOP is 11.9% off its high, but it's falling on 5m (-7.5%) with flow at 0.97x pace, not pushing into the high. Zero buzz and a 6.7-day-old site that doesn't show this CA. (V1, V6)  
-  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 5, dumped 30, flat 1, open 1 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 5, dumped 31, flat 1, open 0 (saving losses: keep it)
   - ran: Decembear up to 1.59x  
     CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
   - ran: Alon up to 2.09x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- falling knife (code): blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 25, ran 3, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- flow below pace: blocked 23, ran 6, dumped 15, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 22, ran 6, dumped 14, flat 0, open 2 (saving losses: keep it)
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
@@ -158,9 +158,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- thin 5m volume: blocked 10, ran 2, dumped 5, flat 2, open 1 (saving losses: keep it)
-  - ran: NPC up to 1.62x  
-    CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
+- thin 5m volume: blocked 9, ran 1, dumped 5, flat 2, open 1 (saving losses: keep it)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
 
@@ -200,16 +198,16 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is live, not quiet. The scan (not the crawler, whose figures don't match) shows volume concentrated in fresh pump.fun launches with real buyers, plus two fading themes. Fresh joke names carry the flow: BILL (6 min old, $54k cap, $54.6k 5m, 57% buys) and 2027 ($16k cap, $14.6k 5m, +561% 1h) are rising, while Archer is dead at $1 of 5m volume. The Buffett tribute is splitting: RIP.BUFFETT is up 396% in an hour on only $2k of 5m volume, while BUFFET (-51%) and HOLD (-60%) are fading. Animal and inu names are thinning (XMAS, HOGE, AI all low 5m volume), and Trump has headlines but no mover in the scan. Setups to research as probes only: BILL and 2027 on a pullback if 5m volume stays above $10k (very fresh, high bundle risk); LAURA ($224k cap, $27k 5m, 72% buys) and Appix0 ($289k cap, $15.6k 5m) on a pullback from the spike, stop below the pre-spike base. PIMP and RIP.BUFFETT fail the $10k volume bar right now, so they wait.
+The meta is live, and it's fresh pump.fun joke tickers, not news. BILL, SHARE, EMBER, BIBBLOOP and Appix0 are all under about 4 hours old and carry real 5-minute volume ($3k to $58k) with 58-70% buys; these are the rising ones. Fading: the Buffett tribute (BUFFET on $2k of 5m volume, HOLD down 58% on $59 of 5m) and the animal/inu legacy coins (XMAS, HOGE, CatBoy), which show thin 5m volume and flat or negative 1h moves. RAWR (Emo Trump) is flat on $8.7k, and Trump has headlines but no mover in this scan. Setups to research as probes: BIBBLOOP ($252k cap, $20.5k 5m, 70% buys, +96% 1h) and Appix0 ($591k cap, $58k 5m, 58% buys) on a pullback that holds volume, with the stop below the pre-spike base. BILL and EMBER are rising but their 5m volume ($7.3k and $7.6k) fails the $10k bar right now, so they wait. The crawler's figures don't match scan_movers (BILL $54k vs $77k, 2027 +561% vs -88.6%, Appix0 $289k vs $591k), so I used the scan numbers. Holder, dev and bundle checks have not run on any of these yet, so everything here is unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Appix0: $647,955 1h vol, $591,417 mcap, +57% 1h  
   CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
-- BILL: $223,168 1h vol, $77,344 mcap, +164% 1h  
-  CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
 - BIBBLOOP: $183,630 1h vol, $251,661 mcap, +96% 1h  
   CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- 2027: $118,735 1h vol, $13,830 mcap, -58% 1h  
+- RAWR: $173,892 1h vol, $62,842 mcap, +1% 1h  
+  CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
+- 2027: $128,228 1h vol, $3,732 mcap, -89% 1h  
   CA `J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump`
 - CatBoy: $56,079 1h vol, $2,115,093 mcap, -0% 1h  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
