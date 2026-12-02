@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T21:13:53Z (paper trading, never real money)
+Updated 2026-12-02T21:28:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 396 routine calls and 20 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 4470 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 392 routine calls and 20 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 4471 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-02T21:13:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:13Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 21:27Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 21:13Z LEAN (FINAL_STRETCH, $25,262 mcap, $21,118 5m vol): PASS at conviction 2, PASS. Lean SVM is a 1,071%-in-an-hour pump.fun wrapper around a "post-quantum blockchain" claim with a 2.4-day-old domain, no GitHub, and a site that doesn't show this CA. Blocker: LARP tech plus chasing spike, in an 11-copy vamp field (V1, V3, V13).  
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
-- near the high / chasing: blocked 32, ran 7, dumped 23, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 7, dumped 24, flat 1, open 0 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
@@ -134,13 +134,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- flow below pace: blocked 24, ran 7, dumped 16, flat 0, open 1 (saving losses: keep it)
-  - ran: ILLAMA up to 1.96x  
-    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-  - ran: FI up to 1.54x  
-    CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-  - ran: CHRISTMAS up to 1.53x  
-    CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
 - RugCheck danger: blocked 24, ran 5, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
@@ -148,6 +141,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
+- flow below pace: blocked 23, ran 7, dumped 15, flat 0, open 1 (saving losses: keep it)
+  - ran: ILLAMA up to 1.96x  
+    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
+  - ran: FI up to 1.54x  
+    CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+  - ran: CHRISTMAS up to 1.53x  
+    CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
 - bundles over the line: blocked 16, ran 0, dumped 14, flat 1, open 1 (saving losses: keep it)
 - falling knife / no higher low: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
@@ -197,12 +197,12 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Meta from the raw scan, not the news: casino, Trump/Buffett-named and news-named coins are the only themes pulling real buyers, while joke and charity launches are dying. CASINU ($175k cap, 93% buys, $5.8k 5m, +163% 1h) has the cleanest flow, but its 5m is still under the $10k bar, so it's a watch until volume follows. BFT's Legacy (Buffett-named, $175k cap, +225% 1h, $3.8k 5m) and Stocking ($17k cap, $8.5k 5m, +676% 1h) show momentum but are parabolic, so research only and don't chase. CHARITY, SON, SNOWFALL, PLATO and Anything have near-zero 5m flow and are down 70-90% on the hour, so that theme is fading, and RETURN and SHIP at +1100% 1h with zero 5m volume aren't live flow. The crawler's SPLPerp, Mmmmm, GROKAMI and Speed Inu figures aren't in the raw scan, so I'm ignoring them. Research order: CASINU, then Stocking, then BLACKOUT ($336k cap, $7.3k 5m, 53% buys, calmer), each with holder, dev and bundle checks before any entry. PAPER only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SNOWFALL: $151,763 1h vol, $10,085 mcap, -67% 1h  
+- SNOWFALL: $158,616 1h vol, $25,929 mcap, -15% 1h  
   CA `22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump`
 - TERMINUS: $111,237 1h vol, $117,747 mcap, +297% 1h  
   CA `6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR`
-- PLATO: $87,608 1h vol, $5,426 mcap, -85% 1h  
-  CA `DpcJdsauLci4kakFX5E5C7bisptCoMVmpch3weJFpump`
+- SI: $88,503 1h vol, $27,551 mcap, -2% 1h  
+  CA `5om1juwYRkchGW5RYGZYNRTbwZ31EyTKEowWDAnmAe9w`
 - CASINU: $85,432 1h vol, $1,438 mcap, -99% 1h  
   CA `56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump`
 - CatBoy: $84,001 1h vol, $1,515,818 mcap, -26% 1h  
