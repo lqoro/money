@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T16:41:27Z (paper trading, never real money)
+Updated 2026-12-02T16:56:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 383 routine calls and 20 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 4423 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 62 coins being followed, 4424 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-02T16:41:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:40Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 16:56Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:49Z BLACKOUT (MIGRATED, $230,974 mcap, $5,230 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
+- 16:43Z AICOIN (MIGRATED, $41,518 mcap, $28,335 5m vol): REJECT, RugCheck danger: Low Liquidity $203.60  
+  CA `7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump`
+- 16:41Z Buffett (MIGRATED, $38,086 mcap, $21,671 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `4io8C96ujY34MuCWLD8tb6m2Syxgp5nX4cgXeV1Upump`
 - 16:40Z CatBoy (MIGRATED, $1,840,366 mcap, $3,330 5m vol): PASS at conviction 3, PASS: no higher low. The 15m closes are printing lower lows, the first resistance is only 1.23x away, and 5m sells beat buys 670 to 521. Blockers: "no higher low", "target too close", "no catalyst" (V1, V6).  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 16:28Z BUFFETT (MIGRATED, $97,830 mcap, $47,728 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -90,12 +96,6 @@ Updated 2026-12-02T16:41:27Z (paper trading, never real money)
   CA `FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump`
 - 16:05Z BRUH (DIP, $10,734,433 mcap, $3,870 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.25x the hour's pace, under 0.6x)  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- 15:58Z AICOIN (MIGRATED, $50,554 mcap, $21,447 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.4% of supply (>20%) (V17)  
-  CA `7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump`
-- 15:54Z CatBoy (MIGRATED, $2,077,188 mcap, $5,128 5m vol): PASS at conviction 3, PASS: no printed higher low, $2.08M cap with the first resistance only 1.38x away, and the team's site says "CA TBA" on a 0.7-day-old domain. (V1, V3, V6)  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- 15:43Z pumpv2 (no setup, $29,505 mcap, $14,942 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `9jNEeuEN9Q1AEuZz5CZnvFz8ZBFr8t8gvhLHds2Fpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
-- top 10 over 25%: blocked 31, ran 6, dumped 23, flat 1, open 1 (saving losses: keep it)
-  - ran: ILLAMA up to 1.96x  
-    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-  - ran: EMMA up to 1.51x  
-    CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-  - ran: MOGYEAR up to 1.97x  
-    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
 - near the high / chasing: blocked 31, ran 6, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
@@ -120,6 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
+- top 10 over 25%: blocked 30, ran 6, dumped 22, flat 1, open 1 (saving losses: keep it)
+  - ran: ILLAMA up to 1.96x  
+    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
+  - ran: EMMA up to 1.51x  
+    CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
+  - ran: MOGYEAR up to 1.97x  
+    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
 - falling knife (code): blocked 25, ran 3, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
@@ -134,6 +134,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
+- RugCheck danger: blocked 24, ran 6, dumped 17, flat 0, open 1 (saving losses: keep it)
+  - ran: Winston up to 2.35x  
+    CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
+  - ran: DI up to 1.6x  
+    CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
+  - ran: DELULU up to 1.58x  
+    CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
 - flow below pace: blocked 22, ran 4, dumped 16, flat 0, open 2 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
@@ -141,16 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
-- RugCheck danger: blocked 22, ran 6, dumped 15, flat 0, open 1 (saving losses: keep it)
-  - ran: Winston up to 2.35x  
-    CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
-  - ran: DI up to 1.6x  
-    CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-  - ran: DELULU up to 1.58x  
-    CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-- bundles over the line: blocked 18, ran 1, dumped 14, flat 2, open 1 (saving losses: keep it)
-  - ran: AICOIN up to 1.54x  
-    CA `7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump`
+- bundles over the line: blocked 16, ran 0, dumped 13, flat 2, open 1 (saving losses: keep it)
 - falling knife / no higher low: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
@@ -194,16 +192,16 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta is fresh joke and character names launched in the last couple of hours, and most of that churn is dumping: Blueberry (-95% 1h) and PERIJOVE (-98% 1h) each pushed $136k-160k of 1h volume on $1.5k caps, and Elf, Tradition, DONATE and AUTO are down 52-82%, so this theme is fading (V1, V6). Buyers are on animal and person-tribute names: Tèhi the Pygmy Hippo ($18.8k cap, 64% buys) and Warren Buffett Legacy ($55k cap, +83% 1h, 52% buys) are rising, but their 5m volume is only $1k and $2.8k, under the $10k floor, so they fail the volume rule right now (V6, V13). Trump is fading: the headlines are about the $TRUMP memecoin at record lows and no Trump token shows in the movers, and the only holiday name, Elf on the Shelf, is down 82% while CHARITY has zero 5m buys. The one setup that fits the V6 numbers is Bruhvengers (BRUH): $10.7M cap, $29k 5m volume, 56% buys, about 25 days old; research it at conviction 4 and run the holder, dev, bundle and similar-token checks before anything else. The crawler's PERIJOVE ($140k cap, +365%) and Tèhi (+540%) figures don't match the scan, so I'm ignoring them; Moon, SIE, Grokia and Jiew aren't in the scan at all, so they stay unverified.
+Meta right now is the Warren Buffett tribute cluster. Three CAs in the movers carry it: BUFFETT ($97k cap, +225% 1h, 83% buys, $55k 5m), Warren Buffett ($34k cap, $19k 5m), and Warren Buffett Legacy ($110k cap, only $3.7k 5m). All are 0.1 to 1.3h old, and it's the only theme with real volume and buyers stacked on it, so it's rising. Same name on three CAs means a vamp fight, so the first job is finding the original. Charity-flavored and duplicate-ticker launches ride along: KINDNESS COIN ($52k cap, $48k 5m, 57% buys, +71%) and BALUN, which has two pump.fun CAs and the $70k-5m one at $16k cap, +414%. Treat BALUN as a wrong-token trap until the CA is pinned. Fading: fresh joke launches pumpv2 (-94%, zero 5m buys), Win (-63%), SALT (-71%) and MEME (-52%), all under $1k 5m, so I won't touch that churn. Setups to research now: BUFFETT (AYqrdN...) and KINDNESS COIN (AvasxE...), both fitting the migrated rule ($30k+ cap, $10k+ 5m), then the BALUN $70k-5m CA (Gq5eW...) only after it passes the original check. Holder, dev and bundle checks run on each when I research it. Trump and holiday names aren't moving in the scan. Bruhvengers isn't in the movers, so it doesn't count here. The Buffett death headlines and Warren cap spikes are unverified web text; I'm trading the name's attention, not the news.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- pumpv2: $141,028 1h vol, $1,688 mcap, -94% 1h  
-  CA `9jNEeuEN9Q1AEuZz5CZnvFz8ZBFr8t8gvhLHds2Fpump`
-- BALUN: $110,557 1h vol, $15,729 mcap, +414% 1h  
-  CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
+- BLACKOUT: $399,924 1h vol, $230,974 mcap, +481% 1h  
+  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
+- AICOIN: $331,519 1h vol, $41,518 mcap, +4% 1h  
+  CA `7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump`
+- BRUH: $117,437 1h vol, $9,638,793 mcap, -11% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- Buffett: $93,946 1h vol, $34,305 mcap, +17% 1h  
+  CA `4io8C96ujY34MuCWLD8tb6m2Syxgp5nX4cgXeV1Upump`
 - BUFFETT: $89,049 1h vol, $96,952 mcap, +225% 1h  
   CA `AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump`
-- KINDNESS: $79,009 1h vol, $51,956 mcap, +71% 1h  
-  CA `AvasxEyFZ9vY7UYt8e483JFYonDzij9Bv67K3iZXJaRp`
-- R.I.P-Buffett: $71,610 1h vol, $110,551 mcap, +114% 1h  
-  CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
