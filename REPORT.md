@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T09:51:42Z (paper trading, never real money)
+Updated 2026-12-02T10:06:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 370 routine calls and 20 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 4342 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 372 routine calls and 20 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 4344 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-02T09:51:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:50Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 10:05Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 10:05Z BUFFET (MIGRATED, $86,685 mcap, $4,070 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump`
+- 10:04Z GREMLIN (MIGRATED, $32,875 mcap, $2,844 5m vol): REJECT, Top 10 hold 36.3% ex-pool (>25%) (V13)  
+  CA `5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU`
+- 09:59Z EPEP (FINAL_STRETCH, $19,271 mcap, $35,228 5m vol): PASS at conviction 3, PASS: EPEP is a copy in a 17-coin EPEP field, not the leader by 5m flow, and it's up 186% in 5 minutes. Split crowd and chasing spike (V1, V3, V6).  
+  CA `5brMMZ46BWUyFWmkvLowTfvfUG7m6vZ9ZP1PaKkdpump`
+- 09:56Z LAURA (DIP, $211,426 mcap, $2,131 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump`
+- 09:54Z EPEP (FINAL_STRETCH, $19,022 mcap, $12,962 5m vol): PASS at conviction 2, PASS: chasing spike. EPEP is up 57% on 5m at 4.5x its hourly pace, 11 minutes old, one of 17 copies of the same name. Wait for the retrace and a printed higher low (V1, V6).  
+  CA `9ag8CbvcSkM76gJdFGvueReA8Wtim8ARXMoKcrfepump`
 - 09:50Z CatBoy (MIGRATED, $2,200,471 mcap, $1,894 5m vol): REJECT, 5m volume $1,894 is dead (<$2,000) (V1)  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 09:49Z BIBBLOOP (MIGRATED, $289,541 mcap, $8,326 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and a bottom buy with no catalyst on a fading theme. Blocker "flow below pace". (V1, V6)  
@@ -86,41 +96,31 @@ Updated 2026-12-02T09:51:42Z (paper trading, never real money)
   CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
 - 09:38Z Jellykit (MIGRATED, $288,480 mcap, $36,787 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
-- 09:35Z HOGE (MIGRATED, $541,783 mcap, $4,399 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 33.0% of supply (>20%) (V17)  
-  CA `FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump`
-- 09:31Z Moohan (MIGRATED, $48,200 mcap, $61,082 5m vol): PASS at conviction 3, PASS: not the leader of a 22-copy MOOHAN field, and it's chasing a 7-minute-old spike with no higher low printed. Blocker: split crowd. (V1, V3, V6)  
-  CA `Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump`
-- 09:16Z RAWR (DIP, $55,145 mcap, $7,621 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
-- 09:09Z OSHI (MIGRATED, $78,307 mcap, $2,429 5m vol): REJECT, Top 10 hold 44.4% ex-pool (>25%) (V13)  
-  CA `76t3j57hjGon1eHNkQK56cnWuWrmMdD6527MutE7oshi`
-- 09:07Z MooKha (no setup, $13,675 mcap, $15,582 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `qDtutoGHzzwhmySyBsoZd84AwDd4sNjqu5hQ2tcpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 5, dumped 31, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 5, dumped 32, flat 1, open 0 (saving losses: keep it)
   - ran: Decembear up to 1.59x  
     CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
   - ran: Alon up to 2.09x  
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
-- top 10 over 25%: blocked 31, ran 7, dumped 22, flat 1, open 1 (saving losses: keep it)
-  - ran: ILLAMA up to 1.96x  
-    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-  - ran: EMMA up to 1.51x  
-    CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-  - ran: MOGYEAR up to 1.97x  
-    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
-- near the high / chasing: blocked 31, ran 6, dumped 22, flat 0, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 7, dumped 23, flat 0, open 2 (saving losses: keep it)
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- falling knife (code): blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 6, dumped 22, flat 1, open 2 (saving losses: keep it)
+  - ran: ILLAMA up to 1.96x  
+    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
+  - ran: EMMA up to 1.51x  
+    CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
+  - ran: MOGYEAR up to 1.97x  
+    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
+- falling knife (code): blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- RugCheck danger: blocked 18, ran 5, dumped 12, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 5, dumped 12, flat 0, open 2 (saving losses: keep it)
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
   - ran: Winston up to 2.35x  
@@ -207,7 +207,7 @@ The trenches are trading fresh, tiny pump.fun character launches, not the news. 
   CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
 - BIBBLOOP: $206,773 1h vol, $279,267 mcap, -35% 1h  
   CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- Moohan: $113,103 1h vol, $48,200 mcap, +59% 1h  
-  CA `Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump`
-- EPEP: $50,467 1h vol, $12,172 mcap, +286% 1h  
+- RAWR: $133,554 1h vol, $1,604 mcap, -97% 1h  
+  CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
+- EPEP: $100,095 1h vol, $17,078 mcap, +442% 1h  
   CA `5brMMZ46BWUyFWmkvLowTfvfUG7m6vZ9ZP1PaKkdpump`
