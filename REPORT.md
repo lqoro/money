@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T09:36:36Z (paper trading, never real money)
+Updated 2026-12-02T09:51:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 368 routine calls and 20 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 4339 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 370 routine calls and 20 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 4342 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-02T09:36:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:36Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 09:50Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 09:50Z CatBoy (MIGRATED, $2,200,471 mcap, $1,894 5m vol): REJECT, 5m volume $1,894 is dead (<$2,000) (V1)  
+  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- 09:49Z BIBBLOOP (MIGRATED, $289,541 mcap, $8,326 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and a bottom buy with no catalyst on a fading theme. Blocker "flow below pace". (V1, V6)  
+  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
+- 09:40Z XRP1000 (no setup, $69,771 mcap, $2,182 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump`
+- 09:38Z Appix0 (MIGRATED, $137,604 mcap, $23,323 5m vol): PASS at conviction 2, PASS — chasing a +43% 5m spike, 84% off an $890k peak, a name-copy of 10 tickers with no story behind it, and a 0.8-day-old site that doesn't show this CA. Blockers: chasing spike, no higher low, no catalyst. (V1, V3, V6, V13)  
+  CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
+- 09:38Z Jellykit (MIGRATED, $288,480 mcap, $36,787 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
 - 09:35Z HOGE (MIGRATED, $541,783 mcap, $4,399 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 33.0% of supply (>20%) (V17)  
   CA `FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump`
 - 09:31Z Moohan (MIGRATED, $48,200 mcap, $61,082 5m vol): PASS at conviction 3, PASS: not the leader of a 22-copy MOOHAN field, and it's chasing a 7-minute-old spike with no higher low printed. Blocker: split crowd. (V1, V3, V6)  
@@ -86,16 +96,6 @@ Updated 2026-12-02T09:36:36Z (paper trading, never real money)
   CA `76t3j57hjGon1eHNkQK56cnWuWrmMdD6527MutE7oshi`
 - 09:07Z MooKha (no setup, $13,675 mcap, $15,582 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `qDtutoGHzzwhmySyBsoZd84AwDd4sNjqu5hQ2tcpump`
-- 09:06Z CatBoy (MIGRATED, $2,092,092 mcap, $3,132 5m vol): PASS at conviction 2, PASS: flow below pace, first resistance only 1.14x away, and the CA isn't on the team's own site. Blocker: "flow below pace". (V1, V6, V13)  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- 09:03Z BIBBLOOP (MIGRATED, $290,857 mcap, $8,352 5m vol): PASS at conviction 3, PASS: flow below pace (0.55x theme, 5m $8.3k), no printed higher low, 13 copies of the ticker, and a 6.7-day-old site that doesn't show this CA. Saw-tooth chop after a 900% day, not a base (V1, V6, V13).  
-  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- 08:57Z GREMLIN (FINAL_STRETCH, $16,488 mcap, $6,580 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
-  CA `5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU`
-- 08:52Z Appix0 (DIP, $283,416 mcap, $8,432 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.24x the hour's pace, under 0.6x)  
-  CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
-- 08:49Z BILL (DIP, $53,814 mcap, $5,966 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
-  CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,35 +106,35 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
-- top 10 over 25%: blocked 32, ran 7, dumped 22, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 7, dumped 22, flat 1, open 1 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
   - ran: MOGYEAR up to 1.97x  
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
-- near the high / chasing: blocked 30, ran 6, dumped 22, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 6, dumped 22, flat 0, open 3 (saving losses: keep it)
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- falling knife (code): blocked 25, ran 3, dumped 22, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- flow below pace: blocked 22, ran 6, dumped 15, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 22, ran 5, dumped 15, flat 0, open 2 (saving losses: keep it)
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- other: blocked 21, ran 6, dumped 13, flat 2, open 0 (saving losses: keep it)
+- other: blocked 22, ran 6, dumped 14, flat 2, open 0 (saving losses: keep it)
   - ran: OHSHIT up to 2.04x  
     CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
   - ran: Haruka  up to 3.35x  
@@ -153,16 +153,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-- falling knife / no higher low: blocked 10, ran 3, dumped 3, flat 4, open 0 (mixed)
+- thin 5m volume: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
+  - ran: boofet up to 1.58x  
+    CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
+- falling knife / no higher low: blocked 9, ran 2, dumped 3, flat 4, open 0 (mixed)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-  - ran: BIBBLOOP up to 1.64x  
-    CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
-  - ran: boofet up to 1.58x  
-    CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
 
 ## Daily review (2026-12-01, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net on the simple plan, and every setup and every stage is negative. Before costs the price result is about -1.1% (−11.0 net plus 9.9 cost), so it is basically zero. The roughly 10% round-trip cost on a $10 buy is what loses the money, and it fits the $18.83 fees vs $6.96 price split from the 22 real trades. With 193 samples the overall loss is solid (about −11 ± 4 at 95%), but splits under n=40 (DIP 23, FINAL_STRETCH 34) are noise. The routine model made zero would-buys in 24h, so its buys can't be compared with its passes. The coins it passed on ran a bit more often than the ones the checklist failed (23.5% vs 18.3%), but net was the same (−10.8 vs −10.4), and that 5-point gap is within noise.
@@ -203,13 +201,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 The trenches are trading fresh, tiny pump.fun character launches, not the news. Moohan (6 min old, $48k cap, $61k 5m, 55% buys, +59% 1h) and MooKha (6 min old, $15k cap, $17k 5m, 61% buys, +503% 1h) have the volume and buyers, and QLABS is up 196% 1h on $4.5k 5m. The two "Moo" names look like one cluster, so check for a vamp before anything else. The Trump and Buffett names are the news-driven group and they're fading: RAWR is -22% 1h, RIP.BUFFETT is -99.6% on $34 of 5m, and BUFFET's 90% buy ratio sits on only $1.5k of 5m volume. The old animal/inu coins (XMAS, HOGE, CatBoy, AI) show thin or flat 5m volume and aren't moving. Setups to research, not buy yet: Moohan is the only one clearing both the $10k 5m bar and buy-majority on a migrated pair, so it's a probe candidate at most after holder, dev and bundle checks, with the stop below the launch base. MooKha is parabolic and only interesting on a pullback that holds volume. BIBBLOOP has $181k of 1h volume, but its scan 5m ($8.4k) fails the bar right now, so it waits. Holder, dev and bundle checks are unverified for all of these. The crawler's figures conflict with scan_movers for BIBBLOOP and Appix0; I used the scan numbers, and Appix0 isn't in the scan at all.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Jellykit: $651,125 1h vol, $280,060 mcap, +339% 1h  
+  CA `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
+- Appix0: $291,472 1h vol, $137,604 mcap, -49% 1h  
+  CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
+- BIBBLOOP: $206,773 1h vol, $279,267 mcap, -35% 1h  
+  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
 - Moohan: $113,103 1h vol, $48,200 mcap, +59% 1h  
   CA `Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump`
-- RAWR: $106,628 1h vol, $55,145 mcap, -23% 1h  
-  CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
-- BILL: $61,084 1h vol, $17,429 mcap, -74% 1h  
-  CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
-- Float: $33,893 1h vol, $2,098 mcap, -38% 1h  
-  CA `8R1Zy5kuJYbwREg8Tn8vbCki8WBRWs6LJXoo3tgnpump`
-- MooKha: $28,018 1h vol, $15,319 mcap, +503% 1h  
-  CA `qDtutoGHzzwhmySyBsoZd84AwDd4sNjqu5hQ2tcpump`
+- EPEP: $50,467 1h vol, $12,172 mcap, +286% 1h  
+  CA `5brMMZ46BWUyFWmkvLowTfvfUG7m6vZ9ZP1PaKkdpump`
