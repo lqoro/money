@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T15:25:38Z (paper trading, never real money)
+Updated 2026-12-02T15:40:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 383 routine calls and 20 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 4405 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 384 routine calls and 20 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 4409 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-02T15:25:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:25Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 15:39Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:37Z R.I.P-Buffett (MIGRATED, $54,887 mcap, $3,445 5m vol): PASS at conviction 2, PASS: chasing (3.3% off a 1h-old peak after an 83% run), flow at 0.67x pace, no higher low, one of 24 copies of the same name. (V1, V6, V13)  
+  CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
+- 15:28Z WRAPPED (DIP, $43,238 mcap, $2,907 5m vol): PASS at conviction 2, PASS: the bigger WRAPPED is the leader, this one is a copy with 0.34x theme pace and $2.9k 5m. Blocker: "split crowd" and "bottom buy, no rising theme" (V1, V3, V6).  
+  CA `7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ`
 - 15:19Z BRUH (DIP, $10,668,519 mcap, $29,059 5m vol): PASS at conviction 4, PASS — $10.7M cap, 3.4% under its 24h high, first resistance only 1.03x away. Clean holders don't turn a chase into a trade (V1, V6).  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 15:10Z CHARITY (MIGRATED, $36,792 mcap, $8,476 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,10 +96,6 @@ Updated 2026-12-02T15:25:38Z (paper trading, never real money)
   CA `7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ`
 - 14:40Z PJ.2.1 (MIGRATED, $139,704 mcap, $32,736 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 97.5% of supply (>20%) (V17)  
   CA `7rwvvXVRJPWLKhVvkkaqkd7P27voWDyY2Xww6dHPpump`
-- 14:34Z BRUH (DIP, $10,153,368 mcap, $12,746 5m vol): PASS at conviction 3, PASS — $10.2M cap, first resistance (24h high) only 1.15x away, 5m flow at 0.75x pace on a fan-made parody with one mention. Target too close (V1, V6).  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- 14:30Z SIE (MIGRATED, $108,205 mcap, $22,642 5m vol): PASS at conviction 2, PASS — too new: 41 min old, bleeding -20% on 5m 18 min off its peak, theme pace 0.41x, one of 7 SI-ticker copies. Blocker: "too new" (V1, V6, V13).  
-  CA `FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,13 +120,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
   - ran: MOGYEAR up to 1.97x  
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
-- falling knife (code): blocked 25, ran 3, dumped 22, flat 0, open 0 (saving losses: keep it)
-  - ran: PURRPS up to 1.8x  
-    CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
-  - ran: SI up to 2.8x  
-    CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
-  - ran: Warren up to 1.61x  
-    CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
 - other: blocked 24, ran 6, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: OHSHIT up to 2.04x  
     CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
@@ -134,13 +127,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- flow below pace: blocked 23, ran 5, dumped 16, flat 1, open 1 (saving losses: keep it)
-  - ran: INFINITE up to 1.53x  
-    CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
+- falling knife (code): blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
+  - ran: PURRPS up to 1.8x  
+    CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
+  - ran: SI up to 2.8x  
+    CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
+  - ran: Warren up to 1.61x  
+    CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
+- flow below pace: blocked 23, ran 4, dumped 16, flat 1, open 2 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+  - ran: CHRISTMAS up to 1.53x  
+    CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
 - RugCheck danger: blocked 21, ran 5, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 The meta is fresh novelty characters and silly names under about an hour old, and the news is not driving it. PERIJOVE ($140k cap, $33k 5m, 62% buys, +365% 1h), Moon ($19k cap, $36k 5m, 58% buys, age 0), Tèhi the Pygmy Hippo ($14k cap, $3k 5m, 62% buys, +540% 1h) and SIE ($107k cap, $18k 5m, 64% buys) are the coins with real volume and buyers, and animals and joke names run through them. Fading: Trump is loud in headlines but absent from the movers, SI and ARS are down 74-94% with near-zero buys, and Tradition is -81%. XMAS Inu is the only holiday name and it is flat at $675k, so any Christmas front-run is probably already priced. Setups to research, not buy: PERIJOVE and Moon first, Tèhi if it holds. Grokia and Jiew from the crawler are not in scan_movers, and the crawler's SIE figures ($5.3k) don't match the scan, so I'm using the scan numbers only. Conviction is 4 on each until holder, dev, bundle and similar-token checks run. PERIJOVE's 1h volume is about 2x its cap, the same wash/bundle flag as Jiew, so that's the first thing I'd check (V6, V13).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GROKIA: $447,336 1h vol, $2,100 mcap, -99% 1h  
-  CA `4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump`
 - BRUH: $251,821 1h vol, $10,668,519 mcap, +3% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - PJ.2.1: $136,472 1h vol, $1,675 mcap, -98% 1h  
   CA `7rwvvXVRJPWLKhVvkkaqkd7P27voWDyY2Xww6dHPpump`
-- Blueberry: $82,804 1h vol, $62,784 mcap, +115% 1h  
-  CA `5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump`
-- CHARITY: $49,588 1h vol, $5,169 mcap, +156% 1h  
-  CA `AUvCVJn6tVbNHrKTkJP9PjSyfuhJ8iUPi5ijDbqopump`
+- pumpv2: $69,142 1h vol, $9,187 mcap, -3% 1h  
+  CA `9jNEeuEN9Q1AEuZz5CZnvFz8ZBFr8t8gvhLHds2Fpump`
+- R.I.P-Buffett: $61,866 1h vol, $55,200 mcap, +83% 1h  
+  CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
+- WRAPPED: $58,426 1h vol, $43,394 mcap, +29% 1h  
+  CA `7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ`
