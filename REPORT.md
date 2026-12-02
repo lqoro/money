@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T05:49:25Z (paper trading, never real money)
+Updated 2026-12-02T06:04:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 361 routine calls and 20 plan-limit hits in 48h
-- Watch log: 89 coins being followed, 4273 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 88 coins being followed, 4277 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-02T05:49:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:48Z: 9 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 06:03Z: 7 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 06:03Z CatBoy (MIGRATED, $1,716,090 mcap, $4,206 5m vol): PASS at conviction 3, PASS — $1.7M cap with no room: first resistance is 1.31x away, 5m flow is 0.98x pace with sellers ahead (47% buys), and the site doesn't show this CA on a 0.2-day-old domain. Blocker: big cap, no room. (V1, V3, V6)  
+  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- 06:02Z BIBBLOOP (MIGRATED, $59,034 mcap, $5,822 5m vol): PASS at conviction 3, PASS: BIBBLOOP has no story, no catalyst, theme flow at 0.22x pace, and a 6-day-old site that doesn't show this CA. Watch only. (V1, V3, V6)  
+  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
+- 05:52Z Appix0 (MIGRATED, $101,586 mcap, $16,175 5m vol): PASS at conviction 2, PASS: chasing spike. Last 5m candle is +88%, Appix0 is 13.5% off a spike peak with no printed higher low, and it's a 7-copy field where CAN has more 5m volume. Domain is 0.6 days old and doesn't show this CA. (V1, V3, V6, V13)  
+  CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
 - 05:47Z CAN (MIGRATED, $65,725 mcap, $30,299 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 76.9% of supply (>20%) (V17)  
   CA `Ar3n9AukJDU46XXXXwFShJnVeVerZqRzNEKpbZ3Spump`
 - 05:41Z HOLD (FINAL_STRETCH, $23,594 mcap, $50,780 5m vol): PASS at conviction 3, PASS: HOLD is about 4 minutes old, its 12x "pace" is just launch volume, and it's one of 8 Berkshire copies with no X and no catalyst. Blocker: "too new" plus "split crowd" (V1, V3, V6).  
@@ -90,16 +96,10 @@ Updated 2026-12-02T05:49:25Z (paper trading, never real money)
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 05:17Z BIBBLOOP (MIGRATED, $68,375 mcap, $7,840 5m vol): PASS at conviction 3, PASS: 36 minutes old and still off a 3.0e-5 to 8.3e-5 spike, only 1.17x to its own high, and not the 5m leader of a two-copy field. Blockers: too new, target too close, split crowd. (V1, V3, V6)  
   CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- 04:59Z POINTLESS (DIP, $155,652 mcap, $5,211 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.08x the hour's pace, under 0.6x)  
-  CA `BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump`
-- 04:58Z xia (MIGRATED, $42,667 mcap, $27,742 5m vol): PASS at conviction 2, PASS: 3.5 minutes old, up 40% in 5m, 3.7% off its high, and one of 12 copies of the ticker. Blocker: too new, chasing spike, split crowd (V1, V6, V13).  
-  CA `A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump`
-- 04:45Z CBUCKS (DIP, $4,700,340 mcap, $3,562 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 41, ran 7, dumped 32, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 40, ran 8, dumped 31, flat 0, open 1 (saving losses: keep it)
   - ran: Retard up to 1.73x  
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
@@ -113,13 +113,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-- near the high / chasing: blocked 26, ran 4, dumped 20, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 5, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
+- flow below pace: blocked 24, ran 6, dumped 16, flat 0, open 2 (saving losses: keep it)
+  - ran: INFINITE up to 1.53x  
+    CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
+  - ran: ILLAMA up to 1.96x  
+    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
+  - ran: FI up to 1.54x  
+    CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - falling knife (code): blocked 24, ran 4, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: DUCK up to 1.69x  
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
@@ -127,13 +134,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
-- flow below pace: blocked 23, ran 6, dumped 16, flat 0, open 1 (saving losses: keep it)
-  - ran: INFINITE up to 1.53x  
-    CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
-  - ran: ILLAMA up to 1.96x  
-    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-  - ran: FI up to 1.54x  
-    CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - other: blocked 21, ran 6, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: OHSHIT up to 2.04x  
     CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
@@ -203,13 +203,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 Meta is thin but not quiet. The scan_movers volume sits in three clusters: a Warren Buffett tribute group (BUFFETT $85k cap, $6.2k 5m, 88% buys, -8% 1h; BUFFET $251k cap, $6.7k 5m, 70% buys, -3% 1h), joke-word names with live buyers (POINTLESS $156k cap, $5.2k 5m, 86% buys, +61% 1h; BIBBLOOP $68k cap, $7.8k 5m, 65% buys, +136% 1h, 0.6h old), and a dog/Inu cluster that is fading (Stupid Inu -88%, Inu and Amazon Inu near zero 5m, CatBoy at $1.86M with $5.2k 5m and sliding). The Buffett tribute clones are dead (RIP.BUFFETT -98%, R.I.P-Buffett -99%, zero buys), so attention is on the names that look like originals, which makes the right-token check the first job. The crawler summary's holiday, APPLE and PigeonWifCigar claims are not in scan_movers, and its POINTLESS figures ($253k cap, $57.5k 5m) don't match the scan, so I'm using scan numbers only. $TRUMP is in the headlines but has no mover in the trenches. Setups to research: BUFFET on a pullback as a probe (5-6 max), stop below the pre-spike base; POINTLESS only on a pullback if 5m volume holds; BIBBLOOP watch only. Nothing clears the $10k 5m bar, so every entry is a probe at most, and the Buffett attention is news with a clock.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BUFFETT: $832,434 1h vol, $85,589 mcap, -8% 1h  
-  CA `FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump`
 - CAN: $120,835 1h vol, $71,501 mcap, +136% 1h  
   CA `Ar3n9AukJDU46XXXXwFShJnVeVerZqRzNEKpbZ3Spump`
-- xia: $115,091 1h vol, $25,823 mcap, -16% 1h  
+- xia: $120,087 1h vol, $19,822 mcap, -35% 1h  
   CA `A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump`
-- POINTLESS: $63,464 1h vol, $1,477 mcap, -98% 1h  
-  CA `BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump`
-- RIP.BUFFETT: $62,200 1h vol, $1,504 mcap, -99% 1h  
-  CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
+- BIBBLOOP: $112,629 1h vol, $59,034 mcap, -8% 1h  
+  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
+- Appix0: $80,093 1h vol, $101,586 mcap, +234% 1h  
+  CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
+- CatBoy: $51,543 1h vol, $1,716,090 mcap, -9% 1h  
+  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
