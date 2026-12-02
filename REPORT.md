@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T10:52:01Z (paper trading, never real money)
+Updated 2026-12-02T11:07:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 376 routine calls and 20 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 4353 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 375 routine calls and 20 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 4355 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-02T10:52:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:50Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 11:06Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:42Z Social (FINAL_STRETCH, $15,163 mcap, $41,413 5m vol): PASS at conviction 3, PASS: 4-minute-old pump.fun coin, up 126% in 5m, in an 18-copy "social" field with no printed higher low. Chasing a spike, and the site is 0 days old (V1, V3, V6, V13).  
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
-- near the high / chasing: blocked 33, ran 7, dumped 24, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 7, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
-- top 10 over 25%: blocked 31, ran 6, dumped 23, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 30, ran 6, dumped 22, flat 1, open 1 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 The meta is fresh pump.fun launches with real money in them, not the news. Hold (12 min old, $18.6k 5m on a $16.6k cap, 60% buys), Jellykit ($23.6k 5m on a $527k cap, 60% buys, +54% 1h) and BIBBLOOP ($16.9k 5m, 78% buys, but -67% 1h) are the only movers clearing the $10k 5m bar. The news names are fading: RAWR is at a $1.6k cap with zero 5m volume and -96% 1h, and BUFFET has $3.6k 5m on 93% buys and is -13% 1h, so the Trump dinner and Buffett headlines aren't moving the trenches. The old animal/inu group is dead, not dipping: XMAS $553 5m, HOGE $203 5m, XRP1000 $7 5m. I'm discarding the crawler's "Moo" cluster figures because scan_movers has Moohan at a $1.5k cap with zero 5m volume and -95% 1h, so I'm not treating that cluster as live. Setups to research, not buy yet: Jellykit first (best flow on a coin that isn't in its launch minutes), BIBBLOOP only on a bounce that holds volume, and Hold only as a small probe if holder, dev and bundle checks come back clean, with the stop under the launch base because it's up 697% and parabolic.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Appix0: $662,031 1h vol, $332,937 mcap, +23% 1h  
-  CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
-- Jellykit: $609,399 1h vol, $527,536 mcap, +54% 1h  
-  CA `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
-- BIBBLOOP: $257,076 1h vol, $107,737 mcap, -67% 1h  
-  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- EPEP: $110,385 1h vol, $7,372 mcap, +6% 1h  
+- GREMLIN: $42,353 1h vol, $8,208 mcap, -75% 1h  
+  CA `5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU`
+- Social: $41,413 1h vol, $15,163 mcap, +126% 1h  
+  CA `3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump`
+- EPEP: $37,749 1h vol, $5,635 mcap, -60% 1h  
   CA `5brMMZ46BWUyFWmkvLowTfvfUG7m6vZ9ZP1PaKkdpump`
-- RAWR: $87,407 1h vol, $1,593 mcap, -96% 1h  
-  CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
+- EDITOOR: $34,382 1h vol, $13,146 mcap, +111% 1h  
+  CA `6krwyS3PNgVsi3AbmVHELKX9GiQgq4dvViZ3XPhkpump`
+- ATLAS: $25,786 1h vol, $2,788 mcap, +4% 1h  
+  CA `45AE1z2ff1fEPVfAzJXkj45mpxNqirHeG9wPJLPrpump`
