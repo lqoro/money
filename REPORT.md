@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T03:02:39Z (paper trading, never real money)
+Updated 2026-12-02T03:17:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 364 routine calls and 20 plan-limit hits in 48h
-- Watch log: 107 coins being followed, 4227 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 367 routine calls and 20 plan-limit hits in 48h
+- Watch log: 109 coins being followed, 4230 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-02T03:02:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:01Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 03:16Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:11Z R.I.P-Buffett (MIGRATED, $59,490 mcap, $14,514 5m vol): PASS at conviction 2, PASS: chasing, vamp field, too new. Buffett clone 3.7% off a 0.3h-old peak, not the field leader. (V1, V13)  
+  CA `9dAgTkaZueD6FvNebDPSJEzG3dUSLcYLoKUgPKJVpump`
+- 03:06Z OFFCUT (DIP, $66,714 mcap, $2,393 5m vol): PASS at conviction 3, PASS: no catalyst, no printed higher low, 5m flow under $10k with sellers ahead. Blocker: "no catalyst" and "no higher low". A 1.3-day-old domain with no CA is a farm sign (V3, V13).  
+  CA `Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
+- 03:06Z SICLA (DIP, $767,572 mcap, $6,178 5m vol): PASS at conviction 3, PASS: SICLA is a 67%-off DIP with no printed higher low, no catalyst, and a theme at 0.99x pace on a dead SI story. Blockers: "no higher low", "no catalyst", "theme under 1x". (DIP rules, V1, V13)  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
+- 03:04Z POKE (no setup, $27,396 mcap, $10,760 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `8ZZq9NQjZ1hcte7M4KP1JQLz3MDe1TJTUpwL1T45pump`
+- 03:04Z BUFFET (MIGRATED, $455,426 mcap, $420,380 5m vol): REJECT, Dev holds 2.5% (>1%) (V13, V17)  
+  CA `8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump`
 - 03:01Z CatBoy (MIGRATED, $1,979,670 mcap, $49,930 5m vol): PASS at conviction 2, PASS. Chasing a spike at $1.98M with flow at 50/50 and the story fading. Blocker: "chasing spike" (V1, V6).  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 02:58Z Inu (MIGRATED, $30,319 mcap, $48,311 5m vol): PASS at conviction 3, PASS: chasing spike, too new, split crowd. Four minutes old, up 32% on 5m at 12x pace, and it isn't the leader of an 18-copy field. (V1, V6)  
@@ -86,40 +96,23 @@ Updated 2026-12-02T03:02:39Z (paper trading, never real money)
   CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
 - 02:33Z BUFFETT (MIGRATED, $243,254 mcap, $19,223 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump`
-- 02:22Z GROKIA (MIGRATED, $66,628 mcap, $4,353 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 70.2% of supply (>20%) (V17)  
-  CA `J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump`
-- 02:20Z SICLA (DIP, $1,069,781 mcap, $3,721 5m vol): PASS at conviction 2, PASS — DIP with no live flow (5m at 0.68x pace, under the 0.7x gate), a dead "SI" story I already lost on with SIS, and a site that doesn't show the CA. Blockers: "flow below pace", "dead story", "no catalyst". (V1, V6, V13)  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- 02:19Z IFO (DIP, $69,490 mcap, $9,247 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
-  CA `AH5cEJyA4EqGXjSN6HqHengGYfhjDz74Zvos54Atpump`
-- 02:17Z XmAss (DIP, $295,168 mcap, $18,625 5m vol): PASS at conviction 2, PASS: blocker "no catalyst" + "no higher low". Christmas copy field, sawtooth chart, no bottom-buy case. (V13, V6, V1)  
-  CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- 02:15Z Forever (MIGRATED, $169,290 mcap, $46,208 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 21.2% of supply (>20%) (V17)  
-  CA `E8cEaZfMmAfapcf1dPWYNQkJnuQJY8CVJiKbhiZcpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 7, dumped 29, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 8, dumped 29, flat 0, open 2 (saving losses: keep it)
   - ran: Retard up to 1.73x  
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
   - ran: Decembear up to 1.59x  
     CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
-- top 10 over 25%: blocked 32, ran 6, dumped 23, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 6, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-- falling knife (code): blocked 26, ran 4, dumped 22, flat 0, open 0 (saving losses: keep it)
-  - ran: DUCK up to 1.69x  
-    CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
-  - ran: PURRPS up to 1.8x  
-    CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
-  - ran: SI up to 2.8x  
-    CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
 - near the high / chasing: blocked 26, ran 4, dumped 19, flat 2, open 1 (saving losses: keep it)
   - ran: HOLDMAS up to 1.77x  
     CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
@@ -134,14 +127,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
-- other: blocked 20, ran 6, dumped 12, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 4, dumped 20, flat 0, open 0 (saving losses: keep it)
+  - ran: DUCK up to 1.69x  
+    CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
+  - ran: PURRPS up to 1.8x  
+    CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
+  - ran: SI up to 2.8x  
+    CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
+- other: blocked 21, ran 6, dumped 13, flat 0, open 2 (saving losses: keep it)
   - ran: OHSHIT up to 2.04x  
     CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- bundles over the line: blocked 16, ran 2, dumped 11, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 16, ran 2, dumped 11, flat 2, open 1 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
@@ -153,12 +153,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-- falling knife / no higher low: blocked 11, ran 2, dumped 5, flat 2, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 11, ran 2, dumped 4, flat 2, open 3 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- crowd leaving / fading volume: blocked 9, ran 0, dumped 7, flat 0, open 2 (saving losses: keep it)
+- crowd leaving / fading volume: blocked 8, ran 0, dumped 6, flat 0, open 2 (saving losses: keep it)
 
 ## Daily review (2026-12-01, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net on the simple plan, and every setup and every stage is negative. Before costs the price result is about -1.1% (−11.0 net plus 9.9 cost), so it is basically zero. The roughly 10% round-trip cost on a $10 buy is what loses the money, and it fits the $18.83 fees vs $6.96 price split from the 22 real trades. With 193 samples the overall loss is solid (about −11 ± 4 at 95%), but splits under n=40 (DIP 23, FINAL_STRETCH 34) are noise. The routine model made zero would-buys in 24h, so its buys can't be compared with its passes. The coins it passed on ran a bit more often than the ones the checklist failed (23.5% vs 18.3%), but net was the same (−10.8 vs −10.4), and that 5-point gap is within noise.
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 Not quiet. The movers show four themes. Rising: holiday names (ChristmAss +42%, $295k cap, $18.6k 5m, 95% buys) and generic "forever / it's over" meme-speak (Forever +101% in 1h, $169k cap, $46k 5m, 62% buys). Fading: Buffett/Munger clones (MUNGER -99.7%, BUFFETTPAD -92%, only woren boofet +32% holds), cats and animals (OKCAT -52%, 21% buys), and santa/gift names (-54% and -78%). Setups to research: (1) Forever, a pullback that holds 5m volume, stop under the pre-pump base, conviction capped at 5 until holder and bundle checks clear. (2) ChristmAss, probe-size only, since 95% buys in 5 minutes looks like bots until proven otherwise. (3) Fortnite Inu ($514k, 25h old, $6.5k 5m), watch only for now because volume is thin for the cap. Warren Currency comes from the crawler, not the scan, so it is unverified. Passing on OKCAT, GIFT, SANTA, MUNGER and the fresh pump.fun launches.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BUFFETT: $1,175,537 1h vol, $243,254 mcap, +162% 1h  
-  CA `G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump`
-- PWC42: $136,783 1h vol, $39,084 mcap, +31% 1h  
-  CA `FWbLDtgFR2cQr6JnZLwnLs3PZfGZKVe6sXPdPPxCBuqQ`
+- BUFFET: $469,359 1h vol, $435,212 mcap, +294% 1h  
+  CA `8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump`
 - CatBoy: $118,447 1h vol, $1,979,670 mcap, +83% 1h  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- PQB: $90,660 1h vol, $6,179 mcap, -87% 1h  
-  CA `54JFD3gVokTwG8RQ4UoownHtGxv9MHFpt5jwxeyngmUD`
-- BUFFETTPAD: $65,951 1h vol, $1,711 mcap, -94% 1h  
-  CA `6AvxCBayxjdK6o2ij9Mtmyo2MPne9u49jRFfBbbapump`
+- SICLA: $72,966 1h vol, $767,572 mcap, -29% 1h  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
+- Inu: $48,311 1h vol, $30,319 mcap, +32% 1h  
+  CA `CDJjWMg3kLBimVRZZWswDb4WPTs4k1f1DyFMkaNqbonk`
+- POKE: $40,293 1h vol, $30,121 mcap, -35% 1h  
+  CA `8ZZq9NQjZ1hcte7M4KP1JQLz3MDe1TJTUpwL1T45pump`
