@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T00:31:33Z (paper trading, never real money)
+Updated 2026-12-02T00:46:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 363 routine calls and 20 plan-limit hits in 48h
-- Watch log: 89 coins being followed, 4196 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 367 routine calls and 20 plan-limit hits in 48h
+- Watch log: 94 coins being followed, 4199 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,61 +73,61 @@ Updated 2026-12-02T00:31:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:30Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 00:45Z: 8 coins, 8 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 00:45Z XmAss (MIGRATED, $194,598 mcap, $21,509 5m vol): REJECT, Top 10 hold 38.4% ex-pool (>25%) (V13)  
+  CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
+- 00:44Z RIPBUFFETT (MIGRATED, $93,218 mcap, $2,512 5m vol): PASS at conviction 3, PASS: chasing. RIP Warren Buffett is 2.7% off its $95.8k high after +124% in an hour, and 5m flow is only 0.47x the hourly pace on $2.5k volume. It's also not the leader of a 27-copy field. (V1, V6)  
+  CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
+- 00:44Z Forever (MIGRATED, $49,596 mcap, $24,473 5m vol): PASS at conviction 3, PASS: two minutes old, up 47% on 5m at 12x the hourly pace, no printed higher low, and a 17.6% bundle cluster. Blockers: too new, chasing spike, no higher low. (V1, V6, V13)  
+  CA `E8cEaZfMmAfapcf1dPWYNQkJnuQJY8CVJiKbhiZcpump`
+- 00:42Z OFFCUT (DIP, $65,296 mcap, $10,679 5m vol): PASS at conviction 2, PASS — OFFCUT is a DIP in a 14-copy "offcut" field with no catalyst, no printed higher low, and a 1.2-day-old site. Blocker: no catalyst on a bottom buy (V1, V3, V6).  
+  CA `Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
+- 00:40Z DIGS (MIGRATED, $308,219 mcap, $2,549 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
+- 00:39Z pumpshire (FINAL_STRETCH, $18,311 mcap, $31,973 5m vol): PASS at conviction 2, PASS — two minutes old, up 788% on 5m, no socials, no catalyst, no higher low. That's a chase on a fresh curve coin (V1, V13).  
+  CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
+- 00:38Z dip (FINAL_STRETCH, $15,517 mcap, $16,536 5m vol): PASS at conviction 2, PASS. Eight minutes old, 18% off a peak that's barely a peak, one of 22 copies, and no catalyst. Not a DIP, and the name is a slur. (V1, V6, V13)  
+  CA `49QyM8GAYLGmiEcbXWWsdUEPNvYXihjU2UcPRZCHGRMm`
+- 00:37Z CatBoy (MIGRATED, $464,107 mcap, $93,589 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 00:27Z FI (DIP, $522,277 mcap, $4,622 5m vol): PASS at conviction 2, PASS: DIP with no catalyst, theme flow at 0.58x pace, and 5m volume under $10k in a 25-copy Fortnite field. Blocker: bottom-buy gate and flow below pace. (V1, V6, V13)  
   CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
 - 00:26Z Warren (MIGRATED, $547,229 mcap, $118,993 5m vol): PASS at conviction 3, PASS: chasing a +97% 5m candle 9% off the high, in a 24-copy Buffett-clone field with a 7.6% bundle cluster. Blocker: chasing spike. (V1, V3, V6)  
   CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- 00:21Z BUFFETTCOIN (DIP, $219,339 mcap, $25,939 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.17x the hour's pace, under 0.6x)  
-  CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- 00:18Z hashes (FINAL_STRETCH, $25,446 mcap, $13,549 5m vol): PASS at conviction 3, PASS — chasing a +47% 5m spike after a ~10x hour, no printed higher low, bundles at 4.2% and a 0.1-day-old "quantum-safe" site with no code behind it. Blocker: chasing spike. (V1, V3, V6, V13)  
-  CA `F2JgK7gXAXqPMVgzpWzvrhLSoohmqadp2my9tEbhpump`
-- 00:15Z CBUCKS (MIGRATED, $5,100,709 mcap, $3,288 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 00:12Z BUFFETT (MIGRATED, $351,736 mcap, $88,920 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
-  CA `FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump`
-- 00:04Z SICLA (DIP, $1,057,736 mcap, $8,336 5m vol): PASS at conviction 3, PASS — DIP with no catalyst, theme pace 0.71x, 22 copies of the ticker, sellers still in control, and a site that doesn't show the CA. The SI story already printed and dumped on SIS. (V1, V6, V13)  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
-- 00:04Z BUFFET (MIGRATED, $30,767 mcap, $20,985 5m vol): PASS at conviction 3, PASS: split crowd. BUFFET is not the leader of a 28-copy Buffett field, has no printed higher low, and has no catalyst for a bottom buy. (V1, V3, V13)  
-  CA `AjksovuWbHXwknSqGfqoMF3ZRHnkawJEpkB2UspWpump`
-- 23:59Z RIPBUFFETT (MIGRATED, $47,910 mcap, $8,594 5m vol): PASS at conviction 3, PASS: chasing. Four percent off a 26-minute-old high on a 3.3x volume spike, with the Buffett theme at 0.4x pace and a bigger copy (BUFFETTCOIN) carrying the flow (V1, V6).  
-  CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- 23:57Z OFFCUT (DIP, $78,572 mcap, $5,729 5m vol): PASS at conviction 3, PASS: flow below pace. OFFCUT is a DIP with 5m flow at 0.68x its hourly pace (gate is 0.7x), no catalyst, and a 13-copy same-ticker field. Blocker: "flow below pace" (V1, V3, V6).  
-  CA `Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 36, ran 7, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 8, dumped 30, flat 0, open 1 (saving losses: keep it)
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
   - ran: Retard up to 1.73x  
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
-- top 10 over 25%: blocked 30, ran 5, dumped 23, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 5, dumped 23, flat 1, open 3 (saving losses: keep it)
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-- near the high / chasing: blocked 28, ran 3, dumped 22, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 3, dumped 21, flat 2, open 1 (saving losses: keep it)
   - ran: HOLDMAS up to 1.77x  
     CA `BLwKNANhasAnxSSBTy5ZxGMT9vs2M8WRXvt9CEUgpump`
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
-- falling knife (code): blocked 25, ran 3, dumped 21, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 25, ran 3, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: DUCK up to 1.69x  
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
-- flow below pace: blocked 24, ran 6, dumped 17, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 23, ran 4, dumped 17, flat 0, open 2 (saving losses: keep it)
   - ran: MoonJak up to 1.53x  
     CA `AUDb2U3FS2QVd986GArQJDuua3neTjiQShz84Lh6pump`
   - ran: INFINITE up to 1.53x  
@@ -153,7 +153,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-- falling knife / no higher low: blocked 11, ran 1, dumped 6, flat 2, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 12, ran 1, dumped 6, flat 2, open 3 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
 - crowd leaving / fading volume: blocked 8, ran 0, dumped 7, flat 0, open 1 (saving losses: keep it)
@@ -201,9 +201,9 @@ Meta: one dominant cluster, tribute-style names built on Warren Buffett. 8 of th
   CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
 - Warren: $1,021,392 1h vol, $510,572 mcap, +1642% 1h  
   CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- BUFFETT: $459,892 1h vol, $351,736 mcap, +277% 1h  
-  CA `FofZKxGv2bhNkzsaP6BWz4tv9FztPCcWaspZdSWBpump`
-- BUFFET: $143,771 1h vol, $30,767 mcap, +0% 1h  
-  CA `AjksovuWbHXwknSqGfqoMF3ZRHnkawJEpkB2UspWpump`
-- SICLA: $136,106 1h vol, $1,147,531 mcap, -29% 1h  
-  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
+- CatBoy: $578,525 1h vol, $514,063 mcap, +450% 1h  
+  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- OFFCUT: $105,975 1h vol, $67,236 mcap, +29% 1h  
+  CA `Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
+- XmAss: $98,352 1h vol, $205,521 mcap, +473% 1h  
+  CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
