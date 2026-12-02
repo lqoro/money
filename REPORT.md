@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T11:37:37Z (paper trading, never real money)
+Updated 2026-12-02T11:52:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 381 routine calls and 20 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 4360 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 378 routine calls and 20 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 4362 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-02T11:37:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:37Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 11:51Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 11:34Z ILAUNCH (MIGRATED, $39,255 mcap, $3,807 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
@@ -99,7 +99,7 @@ Updated 2026-12-02T11:37:37Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 5, dumped 32, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 5, dumped 31, flat 1, open 0 (saving losses: keep it)
   - ran: Decembear up to 1.59x  
     CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
   - ran: Alon up to 2.09x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
   - ran: MOGYEAR up to 1.97x  
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
-- other: blocked 24, ran 6, dumped 15, flat 2, open 1 (saving losses: keep it)
+- other: blocked 24, ran 6, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: OHSHIT up to 2.04x  
     CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
   - ran: Haruka  up to 3.35x  
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 The trenches are running fresh pump.fun launches in one "kit" naming family (Jellykit, GennyKit), with Meme Inu as a launch-minute spike, while the news narratives are fading. No Trump, Buffett or dinner coin shows up in scan_movers, and the crawler's Hold, RAWR and BUFFET figures don't match the scan, so I'm discarding its numbers and using scan_movers. Fading fast: Appix0 -98% 1h, Editoor -93%, Atlas -75%, Gremlin -47%, BIBBLOOP -44%, and CatBoy has flat volume at $2.1M. The duplicate JELLYKIT (6fZG...pump, $18k cap, -41% 1h) looks like a vamp, so I'm skipping it. Setups to research, not buy yet: the original Jellykit (As3rx...pump, $753k cap, $30.6k 5m, 59% buys, 3.4h old, outside the launch minutes) is the cleanest candidate, and I'd only probe it if holder, dev, bundle and similar-token checks come back clean. GennyKit ($11.4k 5m on an $18k cap, +591% 1h, 12 min old) and Meme Inu (51k 5m on a $37k cap, 6 min old) are launch churn; I'd only look again after they age and show a pullback that holds volume. Warren ($2.6k 5m) is a pass on volume. This isn't a quiet market, but the flow is concentrated in one family, so a single failed check kills the thesis.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Jellykit: $827,804 1h vol, $752,576 mcap, +53% 1h  
-  CA `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
-- JELLYKIT: $300,442 1h vol, $18,094 mcap, -41% 1h  
+- JELLYKIT: $119,606 1h vol, $20,788 mcap, -44% 1h  
   CA `6fZGmytn9TRPUwMYAxehRNpbo7AFDsKGT7dsGBpupump`
-- Appix0: $238,509 1h vol, $8,777 mcap, -98% 1h  
-  CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
-- Warren: $169,054 1h vol, $40,566 mcap, +322% 1h  
-  CA `HRPzFNK7FBQKNJqNRL8ERFbUcMR7BjX9f3dY9Ph3i9jo`
-- BIBBLOOP: $155,496 1h vol, $128,492 mcap, -44% 1h  
-  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
+- Social: $100,743 1h vol, $17,388 mcap, +159% 1h  
+  CA `3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump`
+- Hanukkah: $53,443 1h vol, $2,982 mcap, +3% 1h  
+  CA `FcjP3GCZYyWVUgGXtAXP686AG6C8wUpqTY1BZPEopump`
+- EDITOOR: $43,172 1h vol, $2,038 mcap, -93% 1h  
+  CA `6krwyS3PNgVsi3AbmVHELKX9GiQgq4dvViZ3XPhkpump`
+- GREMLIN: $26,734 1h vol, $7,127 mcap, -71% 1h  
+  CA `5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU`
