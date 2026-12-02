@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T23:14:47Z (paper trading, never real money)
+Updated 2026-12-02T23:29:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 388 routine calls and 20 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 4491 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 386 routine calls and 20 plan-limit hits in 48h
+- Watch log: 80 coins being followed, 4493 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-02T23:14:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:13Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 23:29Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:25Z JEW (MIGRATED, $58,318 mcap, $19,044 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `3P8K5aRGn43ZkTRzoPRTrdZxw7N9n75q5tUNAEUVpump`
+- 23:24Z CatBoy (MIGRATED, $186,176 mcap, $2,511 5m vol): PASS at conviction 2, PASS: CatBoy is 93.5% off its $2.86M high, outside the 10–60% MIGRATED zone. 5m flow is 0.33x pace, the theme is at 0.38x pace, and the site says "CA TBA." Blocker: flow below pace, plus no bottom-buy catalyst (V1, V6, V13).  
+  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- 23:23Z BLACKOUT (MIGRATED, $364,804 mcap, $2,557 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
+- 23:21Z Neko (MIGRATED, $31,204 mcap, $3,069 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
 - 23:13Z AGI (DIP, $54,440 mcap, $10,099 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.05x the hour's pace, under 0.6x)  
   CA `sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT`
 - 23:02Z GIGAPILL (MIGRATED, $121,311 mcap, $21,381 5m vol): PASS at conviction 3, PASS — chasing spike. GIGAPILL's last 5m candle is up 35.5%, and the theme's clean leader is still a spike, not a higher low. Blocker: "chasing spike" (V1, V6).  
@@ -88,14 +96,6 @@ Updated 2026-12-02T23:14:47Z (paper trading, never real money)
   CA `3P8K5aRGn43ZkTRzoPRTrdZxw7N9n75q5tUNAEUVpump`
 - 22:39Z CatBoy (DIP, $1,617,430 mcap, $3,614 5m vol): PASS at conviction 3, PASS: DIP with no catalyst, no printed higher low, and sellers still leading the hour. Blocker: "dead story" for the cat theme. (V1, V6, V13)  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- 22:38Z BLACKOUT (MIGRATED, $360,722 mcap, $2,598 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
-  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
-- 22:35Z Neko (MIGRATED, $37,783 mcap, $3,694 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
-- 22:35Z BFT's Legacy (MIGRATED, $48,526 mcap, $12,156 5m vol): PASS at conviction 3, PASS: chasing a 16-minute-old spike at 4.5x its hourly pace, no higher low, and the Buffett story is fading. Blocker: chasing. (V1, V6)  
-  CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
-- 22:28Z AGI (MIGRATED, $38,390 mcap, $11,428 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
-  CA `sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,28 +113,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- top 10 over 25%: blocked 31, ran 5, dumped 24, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 30, ran 5, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
   - ran: MOGYEAR up to 1.97x  
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
-- falling knife (code): blocked 27, ran 3, dumped 22, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 26, ran 3, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- RugCheck danger: blocked 26, ran 7, dumped 19, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 26, ran 6, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-- flow below pace: blocked 24, ran 6, dumped 17, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 6, dumped 16, flat 0, open 2 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
@@ -148,8 +148,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
   - ran: Mochi up to 1.66x  
     CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
-- bundles over the line: blocked 15, ran 0, dumped 13, flat 2, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 10, ran 1, dumped 7, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 15, ran 0, dumped 12, flat 2, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
 - thin 5m volume: blocked 7, ran 2, dumped 3, flat 2, open 0 (mixed)
@@ -199,11 +199,11 @@ Meta from the raw scan_movers: the live volume is young Solana riffs on the Sora
 ## Moving most in its scans, last 30 min (1h volume)
 - AGI: $2,540,475 1h vol, $53,640 mcap, +83% 1h  
   CA `sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT`
-- JEW: $502,226 1h vol, $1,955 mcap, -96% 1h  
+- JEW: $308,431 1h vol, $1,900 mcap, -97% 1h  
   CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
-- Sola-tan: $187,518 1h vol, $33,461 mcap, +13% 1h  
-  CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
+- JEW: $199,575 1h vol, $58,570 mcap, -1% 1h  
+  CA `3P8K5aRGn43ZkTRzoPRTrdZxw7N9n75q5tUNAEUVpump`
 - GIGAPILL: $168,382 1h vol, $131,649 mcap, +271% 1h  
   CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
-- BTV: $145,093 1h vol, $1,797 mcap, -94% 1h  
-  CA `GkmTFsMwjiTiAcoCfxwr3dPhrKE1oBBAA4TATkQppump`
+- Neko: $109,883 1h vol, $31,204 mcap, -9% 1h  
+  CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
