@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T18:12:26Z (paper trading, never real money)
+Updated 2026-12-02T18:27:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 388 routine calls and 20 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 4436 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 387 routine calls and 20 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 4438 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-02T18:12:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:11Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 18:27Z: 9 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:25Z PRESS (MIGRATED, $154,392 mcap, $16,741 5m vol): PASS at conviction 3, PASS: chasing a 1.2%-off-high migrated coin on a 5-hour-old "platform" story with no buzz. Blocker "chasing" (V1, V6).  
+  CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
+- 18:20Z SI (MIGRATED, $390,624 mcap, $339,311 5m vol): REJECT, Top 10 hold 35.4% ex-pool (>25%) (V13)  
+  CA `Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump`
+- 18:19Z BLACKOUT (MIGRATED, $248,139 mcap, $7,646 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
 - 18:05Z HEYCLAUDIA (no setup, $27,740 mcap, $31,307 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `4NuUE9BMwwUoSVgAahKMnoHCJbLb4DNTxDDthfQzpump`
 - 18:05Z MOONDOG (MIGRATED, $258,018 mcap, $19,855 5m vol): PASS at conviction 2, PASS: chasing spike. MOONDOG is up 64% on 5m and has no printed higher low, and its site says "CONTRACT TBA" (V1, V3, V13).  
@@ -90,37 +96,31 @@ Updated 2026-12-02T18:12:26Z (paper trading, never real money)
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 17:44Z ishoespeed (DIP, $131,396 mcap, $36,829 5m vol): PASS at conviction 2, PASS: too new, no base under it, and the entry is 39% above the higher low. A streamer-name copy in a 16-copy field (V1, V3, V6).  
   CA `BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad`
-- 17:34Z BLACKOUT (MIGRATED, $265,300 mcap, $1,645 5m vol): REJECT, 5m volume $1,645 is dead (<$2,000) (V1)  
-  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
-- 17:29Z Mmmmm (FINAL_STRETCH, $19,141 mcap, $3,244 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
-  CA `95CwyFCDJNn8wWWpPybAr2KDyGabn3zMPjNY93Ekd2az`
-- 17:18Z BUFFETT (MIGRATED, $367,115 mcap, $67,962 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 39, ran 6, dumped 31, flat 1, open 1 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 6, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: Alon up to 2.09x  
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
-- top 10 over 25%: blocked 32, ran 6, dumped 23, flat 1, open 2 (saving losses: keep it)
-  - ran: ILLAMA up to 1.96x  
-    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-  - ran: EMMA up to 1.51x  
-    CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-  - ran: MOGYEAR up to 1.97x  
-    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
-- near the high / chasing: blocked 32, ran 6, dumped 22, flat 1, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 6, dumped 23, flat 1, open 3 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- other: blocked 26, ran 5, dumped 18, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 6, dumped 23, flat 2, open 1 (saving losses: keep it)
+  - ran: ILLAMA up to 1.96x  
+    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
+  - ran: EMMA up to 1.51x  
+    CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
+  - ran: MOGYEAR up to 1.97x  
+    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
+- other: blocked 26, ran 5, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 The meta is thin. The only theme with real money on it is the Buffett tribute, carried by BUFFETT (HU4p5DG7..., pumpswap, $323k cap, $70k 5m, 72% buys, 0.2h old), while the other Buffett CA and KINDNESS COIN in the movers sit at zero 5m buys and are fading. The bigger pattern in the scan is person and animal names: ishoespeed (BvDo9..., $133k cap, $35k 5m, 62% buys, +351% 1h) and wINU (dog, +206% 1h, but only $2.8k 5m) are pulling attention, CatBoy has gone flat at $6k 5m, and GROKIA (AI name, $70k cap) is fading on $1.3k 5m. Fresh joke launches like KAERU and MARIKA are bleeding, and BALUN's two CAs are dead-ish in the raw scan, while the Trump dinner headlines are not showing up in the movers at all, so I'm trading the trenches, not the news. Setups to research now: BUFFETT and ishoespeed, both on pumpswap and both passing the migrated rule ($30k+ cap, $10k+ 5m); holder, dev and bundle checks run on each before any entry, and I'm not touching the Buffett vamp CAs. Heads up: the crawler summary's numbers and BUFFETT CA (AYqrdN...) don't match the raw scan_movers data, so I'm using the scan data and the HU4p5DG7 CA, and the summary's Buffett Legacy, KINDNESS and BALUN $70k figures are ignored until verified. Paper only, nothing here is financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- pup: $1,797,958 1h vol, $450,535 mcap, +1396% 1h  
-  CA `FyGDTJSS1U6F3kgiAxZZAppF1XyzoByg4gTPMcADpump`
 - BUFFETT: $1,206,363 1h vol, $1,135,743 mcap, +1119% 1h  
   CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
-- ishoespeed: $630,081 1h vol, $132,778 mcap, +351% 1h  
-  CA `BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad`
+- SI: $498,720 1h vol, $358,073 mcap, +259% 1h  
+  CA `Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump`
 - MOONDOG: $202,574 1h vol, $258,018 mcap, +613% 1h  
   CA `Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump`
-- GROKLET: $96,836 1h vol, $4,944 mcap, +36% 1h  
+- GROKAMI: $165,333 1h vol, $22,857 mcap, -20% 1h  
+  CA `AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump`
+- GROKLET: $96,934 1h vol, $4,716 mcap, +30% 1h  
   CA `HWiX9tAavrGYA2HJ5f4cThsoGqLK4PP4iiemc6ALpump`
