@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T11:52:40Z (paper trading, never real money)
+Updated 2026-12-02T12:08:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 378 routine calls and 20 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 4362 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 380 routine calls and 20 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 4365 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-02T11:52:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:51Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 12:07Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 12:07Z CatBoy (MIGRATED, $2,261,991 mcap, $4,309 5m vol): PASS at conviction 2, PASS: chasing and no room. CatBoy is 8.8% off its $2.48M high, with 5m flow at 0.68x pace, $4.3k of 5m volume and no story on the radar. Blocker: "chasing" (V1, V6).  
+  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- 12:05Z BIBBLOOP (MIGRATED, $120,995 mcap, $9,542 5m vol): PASS at conviction 2, PASS: 73.6% off the high, 5m flow at 0.74x pace and under the $10k bar, and the ticker is an 18-copy field with no catalyst. Blocker: flow below pace (V1, V6).  
+  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
+- 11:54Z Jellykit (MIGRATED, $1,235,758 mcap, $37,464 5m vol): PASS at conviction 3, PASS: flow below pace, and the 1.5x target is too close to a $1.5M peak. The Jellykit meta is a launch-minute kit family that's fading. (V1, V6)  
+  CA `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
 - 11:34Z ILAUNCH (MIGRATED, $39,255 mcap, $3,807 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
   CA `F6UES7eSmZdvTWurr3fZaXNasHEEPKNUd4tpvca5DZM`
 - 11:27Z Social (FINAL_STRETCH, $17,388 mcap, $2,708 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-02T11:52:40Z (paper trading, never real money)
   CA `GDgQBFNei9BQTN9X8R7XPhPsc4Z4XJojKNGuXzhupump`
 - 11:09Z MI (MIGRATED, $37,693 mcap, $43,147 5m vol): PASS at conviction 2, PASS — Meme Inu is a 3-minute-old pump.fun launch up 25% on its last 5m candle at 12x its hourly pace, sitting 10.7% under a peak only 1.12x away, in a 22-copy "inu" field the radar calls dead. Blocker: chasing spike. (V1, V6)  
   CA `7H21fv86vCKmxKzr44HNV9E5XY61UuBWkdBa8arGpump`
-- 11:08Z Jellykit (MIGRATED, $752,576 mcap, $30,582 5m vol): PASS at conviction 3, PASS. Clean holders, but 5m flow is 0.44x pace, there's no printed higher low, and the theme is too thin for a bottom buy. Blocker: flow below pace (V1, V6).  
-  CA `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
-- 10:42Z Social (FINAL_STRETCH, $15,163 mcap, $41,413 5m vol): PASS at conviction 3, PASS: 4-minute-old pump.fun coin, up 126% in 5m, in an 18-copy "social" field with no printed higher low. Chasing a spike, and the site is 0 days old (V1, V3, V6, V13).  
-  CA `3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump`
-- 10:36Z CatBoy (MIGRATED, $2,253,716 mcap, $4,482 5m vol): PASS at conviction 3, PASS — $2.25M CatBoy, buy share 0.47 with sells over buys, 6.4% off a $2.41M high and the first resistance is 1.07x away. Blockers: "chasing", "target too close", "flow below pace", "big cap, no room", "split crowd" (5 same-ticker copies). (V1, V6, V13)  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- flow below pace: blocked 23, ran 6, dumped 15, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 23, ran 5, dumped 15, flat 0, open 3 (saving losses: keep it)
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
@@ -141,16 +141,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- RugCheck danger: blocked 20, ran 5, dumped 13, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 5, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-- bundles over the line: blocked 18, ran 2, dumped 12, flat 3, open 1 (saving losses: keep it)
-  - ran: XSTR up to 2.39x  
-    CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
+- bundles over the line: blocked 17, ran 1, dumped 12, flat 3, open 1 (saving losses: keep it)
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
 - falling knife / no higher low: blocked 10, ran 2, dumped 4, flat 4, open 0 (saving losses: keep it)
@@ -201,13 +199,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 The trenches are running fresh pump.fun launches in one "kit" naming family (Jellykit, GennyKit), with Meme Inu as a launch-minute spike, while the news narratives are fading. No Trump, Buffett or dinner coin shows up in scan_movers, and the crawler's Hold, RAWR and BUFFET figures don't match the scan, so I'm discarding its numbers and using scan_movers. Fading fast: Appix0 -98% 1h, Editoor -93%, Atlas -75%, Gremlin -47%, BIBBLOOP -44%, and CatBoy has flat volume at $2.1M. The duplicate JELLYKIT (6fZG...pump, $18k cap, -41% 1h) looks like a vamp, so I'm skipping it. Setups to research, not buy yet: the original Jellykit (As3rx...pump, $753k cap, $30.6k 5m, 59% buys, 3.4h old, outside the launch minutes) is the cleanest candidate, and I'd only probe it if holder, dev, bundle and similar-token checks come back clean. GennyKit ($11.4k 5m on an $18k cap, +591% 1h, 12 min old) and Meme Inu (51k 5m on a $37k cap, 6 min old) are launch churn; I'd only look again after they age and show a pullback that holds volume. Warren ($2.6k 5m) is a pass on volume. This isn't a quiet market, but the flow is concentrated in one family, so a single failed check kills the thesis.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- JELLYKIT: $119,606 1h vol, $20,788 mcap, -44% 1h  
+- Jellykit: $705,763 1h vol, $1,259,503 mcap, +49% 1h  
+  CA `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
+- MI: $306,862 1h vol, $2,033 mcap, -93% 1h  
+  CA `7H21fv86vCKmxKzr44HNV9E5XY61UuBWkdBa8arGpump`
+- BIBBLOOP: $155,543 1h vol, $120,995 mcap, -1% 1h  
+  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
+- BEL-0: $153,279 1h vol, $12,848 mcap, -59% 1h  
+  CA `2X5bmuDhLLgSXVcrsRonVZc4QHTVkiT1g836a3R6TJjw`
+- JELLYKIT: $82,132 1h vol, $18,348 mcap, -49% 1h  
   CA `6fZGmytn9TRPUwMYAxehRNpbo7AFDsKGT7dsGBpupump`
-- Social: $100,743 1h vol, $17,388 mcap, +159% 1h  
-  CA `3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump`
-- Hanukkah: $53,443 1h vol, $2,982 mcap, +3% 1h  
-  CA `FcjP3GCZYyWVUgGXtAXP686AG6C8wUpqTY1BZPEopump`
-- EDITOOR: $43,172 1h vol, $2,038 mcap, -93% 1h  
-  CA `6krwyS3PNgVsi3AbmVHELKX9GiQgq4dvViZ3XPhkpump`
-- GREMLIN: $26,734 1h vol, $7,127 mcap, -71% 1h  
-  CA `5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU`
