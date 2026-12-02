@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T15:55:57Z (paper trading, never real money)
+Updated 2026-12-02T16:11:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 384 routine calls and 20 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 4413 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 383 routine calls and 20 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 4417 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-02T15:55:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:55Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 16:10Z: 9 coins, 8 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 16:10Z HOGE (DIP, $296,828 mcap, $8,534 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 33.1% of supply (>20%) (V17)  
+  CA `FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump`
+- 16:05Z BRUH (DIP, $10,734,433 mcap, $3,870 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.25x the hour's pace, under 0.6x)  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- 15:58Z AICOIN (MIGRATED, $50,554 mcap, $21,447 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.4% of supply (>20%) (V17)  
+  CA `7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump`
 - 15:54Z CatBoy (MIGRATED, $2,077,188 mcap, $5,128 5m vol): PASS at conviction 3, PASS: no printed higher low, $2.08M cap with the first resistance only 1.38x away, and the team's site says "CA TBA" on a 0.7-day-old domain. (V1, V3, V6)  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 15:43Z pumpv2 (no setup, $29,505 mcap, $14,942 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -90,12 +96,6 @@ Updated 2026-12-02T15:55:57Z (paper trading, never real money)
   CA `CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump`
 - 15:09Z CatBoy (MIGRATED, $2,095,961 mcap, $2,224 5m vol): PASS at conviction 2, PASS. CatBoy is $2.1M with 5m flow at 0.7x pace, sellers ahead of buyers, and no printed higher low. Blocker: flow below pace. (V1, V6)  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- 14:59Z DD (MIGRATED, $70,569 mcap, $3,638 5m vol): REJECT, Dev holds 3.3% (>1%) (V13, V17)  
-  CA `GgVeJehA6qdN6cVrZSS4NfvAAYTmTausrthiyA4Spump`
-- 14:56Z Blueberry (MIGRATED, $62,784 mcap, $5,328 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 78.4% of supply (>20%) (V17)  
-  CA `5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump`
-- 14:46Z TÈHI (FINAL_STRETCH, $23,610 mcap, $3,214 5m vol): PASS at conviction 3, PASS: chasing spike, 5m +35% into a 958% hourly run, and the hippo theme is at 0.22x pace. Blocker: "chasing spike" (V1, V6).  
-  CA `BqqMCxdiV8MPSnYSnTZieooZzrd7YnG4vA7mVw3wpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
-- near the high / chasing: blocked 32, ran 7, dumped 23, flat 1, open 1 (saving losses: keep it)
-  - ran: CASHBULL up to 1.56x  
-    CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
+- near the high / chasing: blocked 31, ran 6, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
+  - ran: RIPBUFFETT up to 1.86x  
+    CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
 - top 10 over 25%: blocked 30, ran 6, dumped 22, flat 1, open 1 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
@@ -120,21 +120,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
   - ran: MOGYEAR up to 1.97x  
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
-- other: blocked 25, ran 6, dumped 16, flat 2, open 1 (saving losses: keep it)
-  - ran: OHSHIT up to 2.04x  
-    CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
-  - ran: Haruka  up to 3.35x  
-    CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
-  - ran: snowfall up to 2.16x  
-    CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- falling knife (code): blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 25, ran 3, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- flow below pace: blocked 22, ran 4, dumped 16, flat 0, open 2 (saving losses: keep it)
+- other: blocked 25, ran 6, dumped 17, flat 2, open 0 (saving losses: keep it)
+  - ran: OHSHIT up to 2.04x  
+    CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
+  - ran: Haruka  up to 3.35x  
+    CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
+  - ran: snowfall up to 2.16x  
+    CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
+- flow below pace: blocked 22, ran 5, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: FI up to 1.54x  
@@ -148,7 +148,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-- bundles over the line: blocked 17, ran 0, dumped 14, flat 3, open 0 (saving losses: keep it)
+- bundles over the line: blocked 18, ran 1, dumped 14, flat 2, open 1 (saving losses: keep it)
+  - ran: AICOIN up to 1.54x  
+    CA `7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump`
 - thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
@@ -195,13 +197,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Meta is fresh joke and character names launched in the last couple of hours, and most of that churn is dumping: Blueberry (-95% 1h) and PERIJOVE (-98% 1h) each pushed $136k-160k of 1h volume on $1.5k caps, and Elf, Tradition, DONATE and AUTO are down 52-82%, so this theme is fading (V1, V6). Buyers are on animal and person-tribute names: Tèhi the Pygmy Hippo ($18.8k cap, 64% buys) and Warren Buffett Legacy ($55k cap, +83% 1h, 52% buys) are rising, but their 5m volume is only $1k and $2.8k, under the $10k floor, so they fail the volume rule right now (V6, V13). Trump is fading: the headlines are about the $TRUMP memecoin at record lows and no Trump token shows in the movers, and the only holiday name, Elf on the Shelf, is down 82% while CHARITY has zero 5m buys. The one setup that fits the V6 numbers is Bruhvengers (BRUH): $10.7M cap, $29k 5m volume, 56% buys, about 25 days old; research it at conviction 4 and run the holder, dev, bundle and similar-token checks before anything else. The crawler's PERIJOVE ($140k cap, +365%) and Tèhi (+540%) figures don't match the scan, so I'm ignoring them; Moon, SIE, Grokia and Jiew aren't in the scan at all, so they stay unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Blueberry: $84,042 1h vol, $1,481 mcap, -97% 1h  
+- BRUH: $188,409 1h vol, $10,717,349 mcap, +14% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- AICOIN: $106,862 1h vol, $50,554 mcap, +74% 1h  
+  CA `7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump`
+- CHARITY: $83,147 1h vol, $3,843 mcap, -87% 1h  
+  CA `CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump`
+- Blueberry: $64,424 1h vol, $1,456 mcap, -98% 1h  
   CA `5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump`
-- R.I.P-Buffett: $61,866 1h vol, $55,200 mcap, +83% 1h  
-  CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
-- WRAPPED: $58,426 1h vol, $43,394 mcap, +29% 1h  
-  CA `7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ`
-- Win: $51,608 1h vol, $4,883 mcap, +60% 1h  
-  CA `9a5dtyVvXy9goDk6on7ewmSsnudN5yFCrLnx2L2spump`
-- CHARITY: $51,167 1h vol, $2,051 mcap, +2% 1h  
-  CA `AUvCVJn6tVbNHrKTkJP9PjSyfuhJ8iUPi5ijDbqopump`
+- MEME: $49,339 1h vol, $5,705 mcap, +27% 1h  
+  CA `6oc6n3Ry72KFjZk9UHcNZPiK6kAft7szgZSYDotjSrzU`
