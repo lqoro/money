@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T05:34:19Z (paper trading, never real money)
+Updated 2026-12-02T05:49:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 361 routine calls and 20 plan-limit hits in 48h
-- Watch log: 91 coins being followed, 4269 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 89 coins being followed, 4273 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-02T05:34:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:34Z: 7 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 05:48Z: 9 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:47Z CAN (MIGRATED, $65,725 mcap, $30,299 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 76.9% of supply (>20%) (V17)  
+  CA `Ar3n9AukJDU46XXXXwFShJnVeVerZqRzNEKpbZ3Spump`
+- 05:41Z HOLD (FINAL_STRETCH, $23,594 mcap, $50,780 5m vol): PASS at conviction 3, PASS: HOLD is about 4 minutes old, its 12x "pace" is just launch volume, and it's one of 8 Berkshire copies with no X and no catalyst. Blocker: "too new" plus "split crowd" (V1, V3, V6).  
+  CA `Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump`
 - 05:27Z BUFFETT (MIGRATED, $87,804 mcap, $5,624 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump`
 - 05:25Z OFFCUT (DIP, $86,604 mcap, $2,292 5m vol): PASS at conviction 2, PASS: no catalyst, a 1.4-day-old domain, and a 7.3% bundle cluster on a $2.3k 5m with two bigger same-ticker coins. Blocker: "dead story" (V1, V3, V13).  
@@ -92,14 +96,10 @@ Updated 2026-12-02T05:34:19Z (paper trading, never real money)
   CA `A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump`
 - 04:45Z CBUCKS (DIP, $4,700,340 mcap, $3,562 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 04:43Z R.I.P-Buffett (MIGRATED, $619,917 mcap, $8,409 5m vol): PASS at conviction 2, PASS — 4% off the high, no printed higher low, and BUFFETT is the field leader, not this coin. Chasing a parabolic run into a 17-copy crowd (V1, V6, V13).  
-  CA `9dAgTkaZueD6FvNebDPSJEzG3dUSLcYLoKUgPKJVpump`
-- 04:42Z BUFFETT (MIGRATED, $304,710 mcap, $335,177 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 40, ran 7, dumped 32, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 41, ran 7, dumped 32, flat 0, open 2 (saving losses: keep it)
   - ran: Retard up to 1.73x  
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
@@ -141,6 +141,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
+- bundles over the line: blocked 17, ran 2, dumped 11, flat 2, open 2 (saving losses: keep it)
+  - ran: XSTR up to 2.39x  
+    CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
+  - ran: PEELY up to 1.61x  
+    CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
 - RugCheck danger: blocked 17, ran 5, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
@@ -148,11 +153,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-- bundles over the line: blocked 16, ran 2, dumped 11, flat 2, open 1 (saving losses: keep it)
-  - ran: XSTR up to 2.39x  
-    CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
-  - ran: PEELY up to 1.61x  
-    CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
 - falling knife / no higher low: blocked 10, ran 2, dumped 3, flat 4, open 1 (mixed)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
@@ -205,11 +205,11 @@ Meta is thin but not quiet. The scan_movers volume sits in three clusters: a War
 ## Moving most in its scans, last 30 min (1h volume)
 - BUFFETT: $832,434 1h vol, $85,589 mcap, -8% 1h  
   CA `FUdPXLEE86J6xoppCDgxRrCLgxHzzzGY4QkmK6kCpump`
-- RIP.BUFFETT: $80,626 1h vol, $1,505 mcap, -98% 1h  
+- CAN: $120,835 1h vol, $71,501 mcap, +136% 1h  
+  CA `Ar3n9AukJDU46XXXXwFShJnVeVerZqRzNEKpbZ3Spump`
+- xia: $115,091 1h vol, $25,823 mcap, -16% 1h  
+  CA `A9HwEvn65sNC9gqChTqztv9paNPor2zZ6b1D4Lw6pump`
+- POINTLESS: $63,464 1h vol, $1,477 mcap, -98% 1h  
+  CA `BZ3tMRgBkNaTCD52qLLAd8WFtMUnm7eR3vn5PXJWpump`
+- RIP.BUFFETT: $62,200 1h vol, $1,504 mcap, -99% 1h  
   CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- R.I.P-Buffett: $76,193 1h vol, $1,695 mcap, -100% 1h  
-  CA `9dAgTkaZueD6FvNebDPSJEzG3dUSLcYLoKUgPKJVpump`
-- BIBBLOOP: $63,401 1h vol, $68,375 mcap, +136% 1h  
-  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- BUFFET: $54,045 1h vol, $251,194 mcap, -3% 1h  
-  CA `8Gk4uEN4gNWmfvgRXaryy2irZ8cRG6ainR7MHd26pump`
