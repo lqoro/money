@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T07:05:13Z (paper trading, never real money)
+Updated 2026-12-02T07:20:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 362 routine calls and 20 plan-limit hits in 48h
-- Watch log: 80 coins being followed, 4298 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 361 routine calls and 20 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 4304 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-02T07:05:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:04Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 07:19Z: 8 coins, 7 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 07:19Z BILL (MIGRATED, $54,383 mcap, $54,562 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, no narrative behind it, and 7 minutes old in a 17-copy field. Blocker "bottom buy: no catalyst" (V1, V6, V13).  
+  CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
+- 07:05Z RIP.BUFFETT (MIGRATED, $248,166 mcap, $1,873 5m vol): REJECT, 5m volume $1,873 is dead (<$2,000) (V1)  
+  CA `CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump`
 - 07:03Z LAURA (DIP, $223,873 mcap, $27,201 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
   CA `7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump`
 - 06:59Z RAWR (MIGRATED, $85,800 mcap, $9,822 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 76.9% of supply (>20%) (V17)  
@@ -92,14 +96,10 @@ Updated 2026-12-02T07:05:13Z (paper trading, never real money)
   CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
 - 06:26Z HOLD (MIGRATED, $60,580 mcap, $14,659 5m vol): PASS at conviction 3, PASS. Flow below pace (5m at 0.84x hourly), no printed higher low, and the Buffett tribute is fading around a brand-new site that doesn't show this CA. Blocker: "flow below pace". (V1, V6)  
   CA `Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump`
-- 06:26Z Archer (FINAL_STRETCH, $18,371 mcap, $15,499 5m vol): REJECT, Top 10 hold 28.8% ex-pool (>25%) (V13)  
-  CA `63qNWuASxbnZbs6wJJV4tcXnLfgVsauqcdZDBrTGpump`
-- 06:20Z RIP.BUFFETT (MIGRATED, $83,310 mcap, $7,771 5m vol): PASS at conviction 3, PASS. Chasing a 24-minute-old spike with no higher low, and the social link is a CNN news account, not the team. Blocker: chasing. (V1, V6)  
-  CA `CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 6, dumped 30, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 6, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
   - ran: Decembear up to 1.59x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-- near the high / chasing: blocked 29, ran 6, dumped 21, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 5, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
   - ran: Nailong up to 1.59x  
@@ -134,14 +134,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
-- other: blocked 21, ran 6, dumped 13, flat 1, open 1 (saving losses: keep it)
+- other: blocked 20, ran 6, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: OHSHIT up to 2.04x  
     CA `Gxnwtfd6txHR5bVmCKcuLGUeFf8iaWu7fCuWU8cxpump`
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- bundles over the line: blocked 19, ran 3, dumped 12, flat 3, open 1 (saving losses: keep it)
+- bundles over the line: blocked 19, ran 3, dumped 13, flat 3, open 0 (saving losses: keep it)
   - ran: HOGE up to 2.03x  
     CA `FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump`
   - ran: XSTR up to 2.39x  
@@ -155,16 +155,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
+- thin 5m volume: blocked 11, ran 2, dumped 6, flat 2, open 1 (saving losses: keep it)
+  - ran: NPC up to 1.62x  
+    CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
+  - ran: boofet up to 1.58x  
+    CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
 - falling knife / no higher low: blocked 10, ran 2, dumped 4, flat 4, open 0 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- thin 5m volume: blocked 10, ran 2, dumped 6, flat 2, open 0 (saving losses: keep it)
-  - ran: NPC up to 1.62x  
-    CA `F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump`
-  - ran: boofet up to 1.58x  
-    CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
 
 ## Daily review (2026-12-01, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net on the simple plan, and every setup and every stage is negative. Before costs the price result is about -1.1% (−11.0 net plus 9.9 cost), so it is basically zero. The roughly 10% round-trip cost on a $10 buy is what loses the money, and it fits the $18.83 fees vs $6.96 price split from the 22 real trades. With 193 samples the overall loss is solid (about −11 ± 4 at 95%), but splits under n=40 (DIP 23, FINAL_STRETCH 34) are noise. The routine model made zero would-buys in 24h, so its buys can't be compared with its passes. The coins it passed on ran a bit more often than the ones the checklist failed (23.5% vs 18.3%), but net was the same (−10.8 vs −10.4), and that 5-point gap is within noise.
@@ -207,11 +207,11 @@ The meta is live, not quiet. scan_movers shows real volume in three clusters. (1
 ## Moving most in its scans, last 30 min (1h volume)
 - LAURA: $978,652 1h vol, $223,873 mcap, +185% 1h  
   CA `7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump`
-- Appix0: $393,295 1h vol, $266,199 mcap, +568% 1h  
-  CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
+- HOLD: $159,016 1h vol, $26,349 mcap, -68% 1h  
+  CA `Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump`
 - RAWR: $126,735 1h vol, $87,215 mcap, +189% 1h  
   CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
-- BIBBLOOP: $112,369 1h vol, $83,406 mcap, +39% 1h  
-  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- PIMP: $77,799 1h vol, $12,843 mcap, +157% 1h  
-  CA `ANzBTCwwmyDovDKZfbMvPzpYHyUbLWK8sCAnbKQVpump`
+- BILL: $84,510 1h vol, $54,383 mcap, +86% 1h  
+  CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
+- RIP.BUFFETT: $79,269 1h vol, $248,497 mcap, +396% 1h  
+  CA `CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump`
