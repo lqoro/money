@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T14:24:48Z (paper trading, never real money)
+Updated 2026-12-02T14:39:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 382 routine calls and 20 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4394 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 383 routine calls and 20 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 4395 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-02T14:24:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:24Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 14:38Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:34Z BRUH (DIP, $10,153,368 mcap, $12,746 5m vol): PASS at conviction 3, PASS — $10.2M cap, first resistance (24h high) only 1.15x away, 5m flow at 0.75x pace on a fan-made parody with one mention. Target too close (V1, V6).  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- 14:30Z SIE (MIGRATED, $108,205 mcap, $22,642 5m vol): PASS at conviction 2, PASS — too new: 41 min old, bleeding -20% on 5m 18 min off its peak, theme pace 0.41x, one of 7 SI-ticker copies. Blocker: "too new" (V1, V6, V13).  
+  CA `FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump`
 - 14:24Z CatBoy (MIGRATED, $2,064,019 mcap, $6,355 5m vol): PASS at conviction 3, PASS — bottom buy with no catalyst and no printed higher low, and the prior high is only 1.38x away. Trade the next one. (V1, V6, V13)  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 14:14Z Moon (FINAL_STRETCH, $18,705 mcap, $34,836 5m vol): PASS at conviction 2, PASS: chasing spike. Moon is 2.6 minutes old, up 545% on 5m at 12x its hourly pace, with no higher low printed and 16 copies in the "moon" field (V1, V6).  
@@ -92,14 +96,10 @@ Updated 2026-12-02T14:24:48Z (paper trading, never real money)
   CA `7rwvvXVRJPWLKhVvkkaqkd7P27voWDyY2Xww6dHPpump`
 - 13:53Z CBUCKS (DIP, $4,225,897 mcap, $4,380 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 13:53Z BRUH (DIP, $8,727,382 mcap, $2,176 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- 13:45Z SIE (FINAL_STRETCH, $15,522 mcap, $5,814 5m vol): PASS at conviction 3, PASS: chasing spike. Up 74% in 5m and 641% in 1h, 22 minutes old, no printed higher low, website doesn't show this CA and the domain is 1.6 days old. Farm pattern until proven otherwise (V1, V3, V6).  
-  CA `FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 39, ran 6, dumped 32, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 5, dumped 32, flat 1, open 1 (saving losses: keep it)
   - ran: Alon up to 2.09x  
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- flow below pace: blocked 21, ran 5, dumped 15, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 22, ran 5, dumped 15, flat 0, open 2 (saving losses: keep it)
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
@@ -148,9 +148,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-- bundles over the line: blocked 18, ran 1, dumped 11, flat 4, open 2 (saving losses: keep it)
+- bundles over the line: blocked 17, ran 2, dumped 12, flat 3, open 0 (saving losses: keep it)
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
+  - ran: PJ.2.1 up to 1.88x  
+    CA `7rwvvXVRJPWLKhVvkkaqkd7P27voWDyY2Xww6dHPpump`
 - thin 5m volume: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
@@ -199,11 +201,11 @@ Meta from scan_movers: flow is thin and concentrated. Only two coins clear the $
 ## Moving most in its scans, last 30 min (1h volume)
 - GROKIA: $1,019,352 1h vol, $88,507 mcap, +204% 1h  
   CA `4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump`
-- ดุบ่: $329,948 1h vol, $2,272 mcap, -95% 1h  
-  CA `9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump`
-- WRAPPED: $157,034 1h vol, $86,213 mcap, +181% 1h  
-  CA `7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ`
-- PJ.2.1: $109,203 1h vol, $77,263 mcap, +157% 1h  
-  CA `7rwvvXVRJPWLKhVvkkaqkd7P27voWDyY2Xww6dHPpump`
-- OpenFile: $77,679 1h vol, $61,056 mcap, +102% 1h  
-  CA `9kgauePNk7Dk3ZprM84hfAu7fifdWkcJPMZn9iLGpump`
+- SIE: $288,337 1h vol, $107,026 mcap, +121% 1h  
+  CA `FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump`
+- BRUH: $203,128 1h vol, $10,153,368 mcap, +20% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- Tradition: $153,138 1h vol, $5,421 mcap, -81% 1h  
+  CA `Bp2yV1YM8qiom1hatjsJ57RRTK3TcubrLGz44HBGpump`
+- DONATE: $63,467 1h vol, $9,663 mcap, +74% 1h  
+  CA `4Fm4zFnZfZrLv9VDZ3G4QLUbRpsNPnQknZWFTnrcpump`
