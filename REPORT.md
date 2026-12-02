@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T01:47:05Z (paper trading, never real money)
+Updated 2026-12-02T02:02:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 372 routine calls and 20 plan-limit hits in 48h
-- Watch log: 105 coins being followed, 4215 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 368 routine calls and 20 plan-limit hits in 48h
+- Watch log: 106 coins being followed, 4216 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-02T01:47:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:46Z: 9 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 02:01Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:58Z FI (DIP, $513,783 mcap, $6,498 5m vol): PASS at conviction 4, PASS: mid-range, not a bottom buy. Holders are clean, but the bounce sits about 65% above its printed higher low, the theme runs at 0.93x pace, and the site is 1.4 days old (V6, V3).  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+- 01:47Z BUFFETT (MIGRATED, $311,475 mcap, $91,071 5m vol): REJECT, Top 10 hold 28.5% ex-pool (>25%) (V13)  
+  CA `G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump`
 - 01:45Z PQB (no setup, $25,505 mcap, $68,542 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `54JFD3gVokTwG8RQ4UoownHtGxv9MHFpt5jwxeyngmUD`
 - 01:43Z R.I.P-Buffett (MIGRATED, $216,745 mcap, $5,094 5m vol): REJECT, Top 10 hold 30.7% ex-pool (>25%) (V13)  
@@ -92,28 +96,24 @@ Updated 2026-12-02T01:47:05Z (paper trading, never real money)
   CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
 - 01:30Z RIPBUFFETT (MIGRATED, $465,674 mcap, $9,537 5m vol): PASS at conviction 2, PASS: chasing, 5.6% off a +1430% 24h spike, and the Buffett field is 22 copies with Warren leading. Blocker: "chasing" (V1, V6).  
   CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- 01:29Z Forever (MIGRATED, $207,975 mcap, $60,060 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 21.2% of supply (>20%) (V17)  
-  CA `E8cEaZfMmAfapcf1dPWYNQkJnuQJY8CVJiKbhiZcpump`
-- 01:26Z DIGS (MIGRATED, $306,845 mcap, $2,373 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 40, ran 8, dumped 31, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 8, dumped 30, flat 0, open 1 (saving losses: keep it)
   - ran: Instagram  up to 1.55x  
     CA `6QLbK2hMLStw3JNCRUKEUyLqUFC5V2r6gMqSGcoopump`
   - ran: Retard up to 1.73x  
     CA `4CwyVzRtVc1oVJvADFhDkgr947MPH4USrEeUT3UZpump`
   - ran: CHRISTMAS up to 1.87x  
     CA `AvvmGvMrjKxNfoYoRW6Fk1XkFisEMkrZvujgdvfhpump`
-- top 10 over 25%: blocked 31, ran 7, dumped 22, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 8, dumped 22, flat 1, open 1 (saving losses: keep it)
   - ran: PUMPLIFE up to 1.55x  
     CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-- flow below pace: blocked 26, ran 4, dumped 18, flat 0, open 4 (saving losses: keep it)
+- flow below pace: blocked 26, ran 4, dumped 17, flat 0, open 5 (saving losses: keep it)
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
@@ -141,11 +141,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- bundles over the line: blocked 16, ran 2, dumped 11, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 16, ran 3, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
+  - ran: IFO up to 1.54x  
+    CA `AH5cEJyA4EqGXjSN6HqHengGYfhjDz74Zvos54Atpump`
 - RugCheck danger: blocked 15, ran 5, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
@@ -153,10 +155,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-- falling knife / no higher low: blocked 11, ran 1, dumped 6, flat 2, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 1, dumped 5, flat 2, open 2 (saving losses: keep it)
   - ran: Neil up to 2.03x  
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
-- crowd leaving / fading volume: blocked 9, ran 0, dumped 7, flat 0, open 2 (saving losses: keep it)
+- crowd leaving / fading volume: blocked 8, ran 0, dumped 6, flat 0, open 2 (saving losses: keep it)
 
 ## Daily review (2026-12-01, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net on the simple plan, and every setup and every stage is negative. Before costs the price result is about -1.1% (−11.0 net plus 9.9 cost), so it is basically zero. The roughly 10% round-trip cost on a $10 buy is what loses the money, and it fits the $18.83 fees vs $6.96 price split from the 22 real trades. With 193 samples the overall loss is solid (about −11 ± 4 at 95%), but splits under n=40 (DIP 23, FINAL_STRETCH 34) are noise. The routine model made zero would-buys in 24h, so its buys can't be compared with its passes. The coins it passed on ran a bit more often than the ones the checklist failed (23.5% vs 18.3%), but net was the same (−10.8 vs −10.4), and that 5-point gap is within noise.
@@ -197,13 +199,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 Trencher: The trenches are running Warren Buffett and investor-name clones (RIP Warren Buffett/BUFFETT, BUFFETTCOIN, MungerCoin, R.I.P-Buffett, woren boofet, Warren Currency), with a second theme of cute cat and animal launches (OKCAT, CatBoy, DUMBO) and a third of joke and pop-culture names (Automated Memecoin Factory, Fortnite Inu). Rising: the fresh name clones under an hour old, with OKCAT at 0.0h and +170%, boofet +309% and R.I.P-Buffett +259% in an hour. Fading: BUFFETTCOIN -84%, BUFFETT -44%, the old migrated coins (BRUH at $8.8M with $876 of 5m volume, CBUCKS at 1,350h), and Amazon Inu, whose scan shows +73% in 1h. The crawler's meta summary contradicts the scan (it gives RIP Warren Buffett a $352k cap, $89k 5m and +277%, and says Amazon Inu is -57%), so I'm trusting the scan numbers and treating the summary as unreliable. The Trump dinner and holiday news isn't in the movers, so I'm not trading off it. Setups to research: Warren Currency (Raydium, 1.9h old, $514k cap, $27k 5m, 64% buys, +33% in 1h) passes the MIGRATED gate; buy only on a pullback that holds volume, with the stop under the pre-pump base and conviction capped at 5 until holder and bundle checks come back clean. R.I.P-Buffett ($109k, $25k 5m) is a pullback-only watch after a +259% hour. MungerCoin is a pass for now, since its 5m buys are 45% and sellers lead. Also a pass: OKCAT and the other fresh pump.fun launches, which are too young and far from bond, and AMCF, which has only $2.7k of 5m volume. The Buffett names are a real person with an unverified death angle and a dozen copycats, so the original is whichever holds the volume (V1, V3, V6).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CatBoy: $639,788 1h vol, $605,676 mcap, +82% 1h  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- Forever: $525,640 1h vol, $203,858 mcap, +503% 1h  
-  CA `E8cEaZfMmAfapcf1dPWYNQkJnuQJY8CVJiKbhiZcpump`
-- XmAss: $250,812 1h vol, $81,940 mcap, -56% 1h  
-  CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
+- MUNGER: $805,041 1h vol, $2,044 mcap, -99% 1h  
+  CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
+- BUFFETT: $491,303 1h vol, $311,475 mcap, +235% 1h  
+  CA `G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump`
 - IFO: $159,821 1h vol, $51,277 mcap, -29% 1h  
   CA `AH5cEJyA4EqGXjSN6HqHengGYfhjDz74Zvos54Atpump`
 - R.I.P-Buffett: $124,619 1h vol, $216,745 mcap, +167% 1h  
   CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
+- FI: $82,288 1h vol, $513,783 mcap, +37% 1h  
+  CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
