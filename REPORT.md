@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T22:14:14Z (paper trading, never real money)
+Updated 2026-12-02T22:29:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 392 routine calls and 20 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 4478 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 78 coins being followed, 4482 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-02T22:14:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:13Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 22:28Z: 4 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 22:28Z AGI (MIGRATED, $38,390 mcap, $11,428 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
+  CA `sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT`
+- 22:27Z CBUCKS (DIP, $4,024,617 mcap, $2,529 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 22:27Z Soratan (MIGRATED, $291,292 mcap, $69,757 5m vol): PASS at conviction 3, PASS: target too close. The $354k peak is only 1.22x from $291k, there's no printed higher low after a +902% hour, and it isn't clearly the field leader. (V1, V3, V6)  
+  CA `6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR`
+- 22:23Z boomer (MIGRATED, $70,724 mcap, $7,106 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
+  CA `6o1CUpyRqTbuop8Sx7vjS8e2yLiiv6USdx1P9cLChPP4`
 - 22:07Z JEW (MIGRATED, $33,611 mcap, $38,168 5m vol): PASS at conviction 2, PASS — three minutes old, 12x its hourly 5m pace, no higher low, and 27 copies of the same word. Blocker: "too new" + "chasing spike" + "split crowd". (V1, V6)  
   CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
 - 21:58Z LEAN (FINAL_STRETCH, $21,468 mcap, $3,516 5m vol): PASS at conviction 2, PASS: LEAN is a 2.5-day-old LARP with 12 same-name copies, flow at 0.43x its pace and the "Lean SVM" theme at 0.19x. Dead story. (V1, V3, V6)  
@@ -88,14 +96,6 @@ Updated 2026-12-02T22:14:14Z (paper trading, never real money)
   CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
 - 21:51Z TERMINUS (MIGRATED, $264,167 mcap, $54,258 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR`
-- 21:46Z AICOIN (DIP, $84,668 mcap, $0 5m vol): REJECT, 5m volume $0 is dead (<$2,000) (V1)  
-  CA `8urKpZ1V67EfCk3HX4kTyueB25gGm52WhohYs3GdV7CD`
-- 21:41Z CBUCKS (DIP, $3,515,170 mcap, $6,386 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 21:41Z Soratan (MIGRATED, $88,756 mcap, $36,032 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR`
-- 21:38Z Forge (MIGRATED, $291,290 mcap, $22,525 5m vol): REJECT, Top 10 hold 43.2% ex-pool (>25%) (V13)  
-  CA `3UVpoMHoRefnytKiDE6TbLNaFZojEa62e7TP3twHpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
-- top 10 over 25%: blocked 31, ran 6, dumped 23, flat 1, open 1 (saving losses: keep it)
-  - ran: ILLAMA up to 1.96x  
-    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
+- top 10 over 25%: blocked 31, ran 5, dumped 23, flat 1, open 2 (saving losses: keep it)
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
   - ran: MOGYEAR up to 1.97x  
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
+  - ran: duh up to 1.65x  
+    CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
 - near the high / chasing: blocked 31, ran 7, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
@@ -120,13 +120,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- flow below pace: blocked 25, ran 7, dumped 16, flat 0, open 2 (saving losses: keep it)
-  - ran: ILLAMA up to 1.96x  
-    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-  - ran: FI up to 1.54x  
-    CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-  - ran: CHRISTMAS up to 1.53x  
-    CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
 - other: blocked 25, ran 5, dumped 18, flat 2, open 0 (saving losses: keep it)
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
@@ -141,15 +134,22 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- RugCheck danger: blocked 25, ran 6, dumped 18, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 25, ran 5, dumped 18, flat 0, open 2 (saving losses: keep it)
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-- bundles over the line: blocked 15, ran 0, dumped 13, flat 2, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 24, ran 6, dumped 16, flat 0, open 2 (saving losses: keep it)
+  - ran: FI up to 1.54x  
+    CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+  - ran: CHRISTMAS up to 1.53x  
+    CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
+  - ran: BUFFETTCOIN up to 1.66x  
+    CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
+- bundles over the line: blocked 14, ran 0, dumped 12, flat 2, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 9, ran 1, dumped 5, flat 2, open 1 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
 - thin 5m volume: blocked 8, ran 2, dumped 4, flat 2, open 0 (saving losses: keep it)
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Meta from the raw movers, not the news: fresh launches under an hour old are where the real money is, led by Forge (92% buys, $25k 5m on a $322k cap), Soratan (62% buys, $28k 5m) and Term (six minutes old, $19k 5m). Animal jokes are in the list but thin (CatBoy 45% buys and $1.7k 5m, Stupid Inu $1k 5m), and the Buffett/Trump-news names are fading (BFT's Legacy is -99% with zero 5m volume, and no Trump coin is in the movers). The crawler's CASINU, Stocking and BLACKOUT figures don't match the raw scan, so I'm not using them. Dead on the 5m: frub, COTY, WRAPPED and CALLOUT, all under $3k cap with about $100 of volume each. Setups to research, not chase: Forge first and Soratan second, each with holder, dev and bundle checks before any entry; TERMINUS has $60k 5m but is +778% in an hour, so only on a pullback. PAPER only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TERMINUS: $457,177 1h vol, $260,337 mcap, +778% 1h  
-  CA `6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR`
-- SI: $111,602 1h vol, $36,174 mcap, +29% 1h  
-  CA `5om1juwYRkchGW5RYGZYNRTbwZ31EyTKEowWDAnmAe9w`
-- CatBoy: $104,899 1h vol, $1,788,915 mcap, +19% 1h  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- GIGAPILL: $103,863 1h vol, $3,653 mcap, -32% 1h  
+- Soratan: $521,948 1h vol, $291,292 mcap, +902% 1h  
+  CA `6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR`
+- Forge: $147,749 1h vol, $1,392 mcap, -96% 1h  
+  CA `3UVpoMHoRefnytKiDE6TbLNaFZojEa62e7TP3twHpump`
+- BTV: $139,458 1h vol, $3,703 mcap, -88% 1h  
+  CA `GkmTFsMwjiTiAcoCfxwr3dPhrKE1oBBAA4TATkQppump`
+- GIGAPILL: $103,911 1h vol, $3,557 mcap, -34% 1h  
   CA `GN7uALnCyJDFrwqqQueuLUzm3B2iddZKtEsVSeCrmXKs`
-- LEAN: $99,228 1h vol, $21,375 mcap, +891% 1h  
-  CA `LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf`
+- COTY: $41,123 1h vol, $2,113 mcap, -14% 1h  
+  CA `BbqEgmYhqLMMFU4koZ2SG4wQoofQkbsawLTwoYvPpump`
