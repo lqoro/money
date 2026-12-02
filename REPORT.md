@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T16:56:43Z (paper trading, never real money)
+Updated 2026-12-02T17:11:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 383 routine calls and 20 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 4424 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 386 routine calls and 20 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 4426 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-02T16:56:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:56Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 17:11Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:10Z PVE (FINAL_STRETCH, $18,647 mcap, $4,776 5m vol): PASS at conviction 3, PASS: stair-step pump on a 24-copy "all held" vamp field, 5m flow $4.8k under $10k, and no story to hold it (V1, V13).  
+  CA `647cdm8RAxJdohzsP7ichDUev8WBkP7Rfv3LHbTCpump`
+- 17:03Z pup (MIGRATED, $35,729 mcap, $2,448 5m vol): PASS at conviction 3, PASS — one-minute-old "pup" with 12x hourly-pace volume on a single candle, no printed higher low, $0 liquidity reported, and 21 same-ticker copies. Blocker: chasing spike / too new (V1, V6, V13).  
+  CA `FyGDTJSS1U6F3kgiAxZZAppF1XyzoByg4gTPMcADpump`
+- 16:59Z ishoespeed (MIGRATED, $66,277 mcap, $43,756 5m vol): PASS at conviction 3, PASS: blocker "chasing spike". +67% on the last 5m candle at 4.9x hourly pace, sitting on its own high 12 minutes after migration with no printed higher low. The name is also copy #1 of 10 in a vamp field. (V1, V6)  
+  CA `BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad`
 - 16:49Z BLACKOUT (MIGRATED, $230,974 mcap, $5,230 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
   CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
 - 16:43Z AICOIN (MIGRATED, $41,518 mcap, $28,335 5m vol): REJECT, RugCheck danger: Low Liquidity $203.60  
@@ -90,23 +96,17 @@ Updated 2026-12-02T16:56:43Z (paper trading, never real money)
   CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
 - 16:19Z BALUN (FINAL_STRETCH, $15,729 mcap, $69,576 5m vol): PASS at conviction 2, PASS: six minutes old, 30 copies of "balun" in the field, top 10 at 23.7%, zero radar mentions and no catalyst. Too new to trade (V1, V6, V13).  
   CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
-- 16:17Z KINDNESS (MIGRATED, $54,117 mcap, $64,657 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
-  CA `AvasxEyFZ9vY7UYt8e483JFYonDzij9Bv67K3iZXJaRp`
-- 16:10Z HOGE (DIP, $296,828 mcap, $8,534 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 33.1% of supply (>20%) (V17)  
-  CA `FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump`
-- 16:05Z BRUH (DIP, $10,734,433 mcap, $3,870 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.25x the hour's pace, under 0.6x)  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 6, dumped 31, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 7, dumped 31, flat 1, open 0 (saving losses: keep it)
   - ran: Alon up to 2.09x  
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
-- near the high / chasing: blocked 31, ran 6, dumped 23, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 7, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-- flow below pace: blocked 22, ran 4, dumped 16, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 22, ran 5, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: FI up to 1.54x  
@@ -149,12 +149,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
 - bundles over the line: blocked 16, ran 0, dumped 13, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 1, dumped 5, flat 2, open 1 (saving losses: keep it)
+  - ran: boofet up to 1.58x  
+    CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
 - falling knife / no higher low: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- thin 5m volume: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
-  - ran: boofet up to 1.58x  
-    CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
 
 ## Daily review (2026-12-02, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% under the simple plan, against an estimated 9.8% round-trip cost, so before costs the result is about -0.3%: a coin flip that the fees then lose. All three setups sit between -8.8% and -10.7% net and roughly 0% gross. The spread of outcomes gives a standard error of about 2 points on the full set and about 5 points on FINAL_STRETCH (n=34). Duplicate rows also make the real sample smaller than 247. No setup can be told apart from another, and none is close to the roughly +10 points of gross edge needed just to break even at $10 size. The would-buy question can't be answered because the routine model made zero would-buys in 24h. The 131 coins it passed on did no worse than the 104 checklist failures (-8.4% vs -10.7% net, inside the noise). It passed on every one of the top 5 runners, including RIPBUFFETT logged three times at 8.7x–81.7x.
@@ -199,9 +199,9 @@ Meta right now is the Warren Buffett tribute cluster. Three CAs in the movers ca
   CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
 - AICOIN: $331,519 1h vol, $41,518 mcap, +4% 1h  
   CA `7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump`
-- BRUH: $117,437 1h vol, $9,638,793 mcap, -11% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- Buffett: $93,946 1h vol, $34,305 mcap, +17% 1h  
-  CA `4io8C96ujY34MuCWLD8tb6m2Syxgp5nX4cgXeV1Upump`
-- BUFFETT: $89,049 1h vol, $96,952 mcap, +225% 1h  
-  CA `AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump`
+- BALUN: $232,619 1h vol, $11,223 mcap, -61% 1h  
+  CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
+- KINDNESS: $186,520 1h vol, $17,802 mcap, -42% 1h  
+  CA `AvasxEyFZ9vY7UYt8e483JFYonDzij9Bv67K3iZXJaRp`
+- ishoespeed: $111,114 1h vol, $59,824 mcap, +103% 1h  
+  CA `BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad`
