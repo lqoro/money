@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T08:35:54Z (paper trading, never real money)
+Updated 2026-12-02T08:51:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 367 routine calls and 20 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 4330 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 66 coins being followed, 4332 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-02T08:35:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:35Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 08:50Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:49Z BILL (DIP, $53,814 mcap, $5,966 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
+  CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
+- 08:41Z XMAS (MIGRATED, $665,797 mcap, $2,018 5m vol): PASS at conviction 2, PASS: 1.7% off the high, $2k on the 5m, and a 29-copy field where AI leads. Blocker: chasing / split crowd / no catalyst (V1, V13).  
+  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
+- 08:41Z AI (DIP, $79,101 mcap, $3,255 5m vol): PASS at conviction 3, PASS: Amazon Inu, no catalyst, 5m is a spike on $3k of volume, and the structure isn't printed. Blocker: chasing spike plus no narrative. Name ain't a story. (V1, V6)  
+  CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
 - 08:30Z RAWR (DIP, $60,985 mcap, $8,038 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.56x the hour's pace, under 0.6x)  
   CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
 - 08:19Z CatBoy (MIGRATED, $2,115,093 mcap, $4,804 5m vol): PASS at conviction 3, PASS: CatBoy, $2.1M cap, 1.13x to its high, price under the hourly low, and the CA isn't on its own site. Blocker: target too close. (V1, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-02T08:35:54Z (paper trading, never real money)
   CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
 - 07:52Z RIP.BUFFETT (MIGRATED, $308,145 mcap, $2,024 5m vol): PASS at conviction 2, PASS: chasing a stair-step spike at its high, 5m flow $2k at 0.82x pace, no higher low, and it's a copy of BUFFET (V1, V6, V13).  
   CA `CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump`
-- 07:44Z RAWR (MIGRATED, $74,185 mcap, $7,458 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 99.5% of supply (>20%) (V17)  
-  CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
-- 07:34Z HOGE (MIGRATED, $404,442 mcap, $2,268 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 33.0% of supply (>20%) (V17)  
-  CA `FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump`
-- 07:34Z CatBoy (MIGRATED, $2,047,136 mcap, $5,844 5m vol): PASS at conviction 2, PASS: target too close (peak is 1.17x away), flow below pace, no printed higher low. Shallow-band coin, not a breakout. (V1, V6)  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,21 +113,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
   - ran: MOGYEAR up to 1.97x  
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
-- near the high / chasing: blocked 29, ran 6, dumped 21, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 6, dumped 21, flat 0, open 3 (saving losses: keep it)
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- falling knife (code): blocked 25, ran 3, dumped 21, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 25, ran 3, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- flow below pace: blocked 22, ran 6, dumped 14, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 21, ran 5, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- bundles over the line: blocked 19, ran 2, dumped 12, flat 3, open 2 (saving losses: keep it)
+- bundles over the line: blocked 19, ran 2, dumped 13, flat 3, open 1 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
@@ -158,7 +158,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- thin 5m volume: blocked 9, ran 1, dumped 5, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
 
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 The meta is live, and it's fresh pump.fun joke tickers, not news. BILL, SHARE, EMBER, BIBBLOOP and Appix0 are all under about 4 hours old and carry real 5-minute volume ($3k to $58k) with 58-70% buys; these are the rising ones. Fading: the Buffett tribute (BUFFET on $2k of 5m volume, HOLD down 58% on $59 of 5m) and the animal/inu legacy coins (XMAS, HOGE, CatBoy), which show thin 5m volume and flat or negative 1h moves. RAWR (Emo Trump) is flat on $8.7k, and Trump has headlines but no mover in this scan. Setups to research as probes: BIBBLOOP ($252k cap, $20.5k 5m, 70% buys, +96% 1h) and Appix0 ($591k cap, $58k 5m, 58% buys) on a pullback that holds volume, with the stop below the pre-spike base. BILL and EMBER are rising but their 5m volume ($7.3k and $7.6k) fails the $10k bar right now, so they wait. The crawler's figures don't match scan_movers (BILL $54k vs $77k, 2027 +561% vs -88.6%, Appix0 $289k vs $591k), so I used the scan numbers. Holder, dev and bundle checks have not run on any of these yet, so everything here is unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Appix0: $647,955 1h vol, $591,417 mcap, +57% 1h  
-  CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
-- BIBBLOOP: $183,630 1h vol, $251,661 mcap, +96% 1h  
-  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
 - RAWR: $173,892 1h vol, $62,842 mcap, +1% 1h  
   CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
-- 2027: $128,228 1h vol, $3,732 mcap, -89% 1h  
+- BILL: $102,217 1h vol, $53,814 mcap, -23% 1h  
+  CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
+- 2027: $86,956 1h vol, $3,608 mcap, -91% 1h  
   CA `J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump`
-- CatBoy: $56,079 1h vol, $2,115,093 mcap, -0% 1h  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- SHARE: $48,879 1h vol, $2,442 mcap, +15% 1h  
+  CA `yvkyd8hqhnrKaLCHdqxf1vEL5mC5mERLDS96oNDpump`
+- RIP.BUFFETT: $47,678 1h vol, $1,548 mcap, -99% 1h  
+  CA `CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump`
