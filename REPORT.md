@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T10:36:55Z (paper trading, never real money)
+Updated 2026-12-02T10:52:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 376 routine calls and 20 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 4349 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 71 coins being followed, 4353 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-02T10:36:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:36Z: 5 coins, 5 with pairs, 2 passed the market filters, 2 researched
+- 10:50Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:42Z Social (FINAL_STRETCH, $15,163 mcap, $41,413 5m vol): PASS at conviction 3, PASS: 4-minute-old pump.fun coin, up 126% in 5m, in an 18-copy "social" field with no printed higher low. Chasing a spike, and the site is 0 days old (V1, V3, V6, V13).  
+  CA `3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump`
 - 10:36Z CatBoy (MIGRATED, $2,253,716 mcap, $4,482 5m vol): PASS at conviction 3, PASS — $2.25M CatBoy, buy share 0.47 with sells over buys, 6.4% off a $2.41M high and the first resistance is 1.07x away. Blockers: "chasing", "target too close", "flow below pace", "big cap, no room", "split crowd" (5 same-ticker copies). (V1, V6, V13)  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 10:36Z Warren (MIGRATED, $78,085 mcap, $33,798 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,8 +96,6 @@ Updated 2026-12-02T10:36:55Z (paper trading, never real money)
   CA `5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU`
 - 09:59Z EPEP (FINAL_STRETCH, $19,271 mcap, $35,228 5m vol): PASS at conviction 3, PASS: EPEP is a copy in a 17-coin EPEP field, not the leader by 5m flow, and it's up 186% in 5 minutes. Split crowd and chasing spike (V1, V3, V6).  
   CA `5brMMZ46BWUyFWmkvLowTfvfUG7m6vZ9ZP1PaKkdpump`
-- 09:56Z LAURA (DIP, $211,426 mcap, $2,131 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
-- near the high / chasing: blocked 32, ran 7, dumped 24, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 7, dumped 24, flat 0, open 2 (saving losses: keep it)
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
   - ran: Nailong up to 1.59x  
@@ -207,7 +207,7 @@ The meta is fresh pump.fun launches with real money in them, not the news. Hold 
   CA `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
 - BIBBLOOP: $257,076 1h vol, $107,737 mcap, -67% 1h  
   CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- Moohan: $111,948 1h vol, $1,544 mcap, -95% 1h  
-  CA `Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump`
+- EPEP: $110,385 1h vol, $7,372 mcap, +6% 1h  
+  CA `5brMMZ46BWUyFWmkvLowTfvfUG7m6vZ9ZP1PaKkdpump`
 - RAWR: $87,407 1h vol, $1,593 mcap, -96% 1h  
   CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
