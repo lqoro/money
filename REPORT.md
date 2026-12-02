@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T02:17:27Z (paper trading, never real money)
+Updated 2026-12-02T02:32:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 369 routine calls and 20 plan-limit hits in 48h
-- Watch log: 107 coins being followed, 4219 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 367 routine calls and 20 plan-limit hits in 48h
+- Watch log: 107 coins being followed, 4222 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-02T02:17:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:16Z: 6 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 02:32Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:22Z GROKIA (MIGRATED, $66,628 mcap, $4,353 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 70.2% of supply (>20%) (V17)  
+  CA `J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump`
+- 02:20Z SICLA (DIP, $1,069,781 mcap, $3,721 5m vol): PASS at conviction 2, PASS — DIP with no live flow (5m at 0.68x pace, under the 0.7x gate), a dead "SI" story I already lost on with SIS, and a site that doesn't show the CA. Blockers: "flow below pace", "dead story", "no catalyst". (V1, V6, V13)  
+  CA `9FCtZNTw99wDGQ7yMqyL3nMW53c15c8xAxfphnAEpump`
+- 02:19Z IFO (DIP, $69,490 mcap, $9,247 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
+  CA `AH5cEJyA4EqGXjSN6HqHengGYfhjDz74Zvos54Atpump`
 - 02:17Z XmAss (DIP, $295,168 mcap, $18,625 5m vol): PASS at conviction 2, PASS: blocker "no catalyst" + "no higher low". Christmas copy field, sawtooth chart, no bottom-buy case. (V13, V6, V1)  
   CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
 - 02:15Z Forever (MIGRATED, $169,290 mcap, $46,208 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 21.2% of supply (>20%) (V17)  
@@ -90,12 +96,6 @@ Updated 2026-12-02T02:17:27Z (paper trading, never real money)
   CA `G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump`
 - 01:45Z PQB (no setup, $25,505 mcap, $68,542 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `54JFD3gVokTwG8RQ4UoownHtGxv9MHFpt5jwxeyngmUD`
-- 01:43Z R.I.P-Buffett (MIGRATED, $216,745 mcap, $5,094 5m vol): REJECT, Top 10 hold 30.7% ex-pool (>25%) (V13)  
-  CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
-- 01:38Z OFFCUT (DIP, $80,068 mcap, $2,753 5m vol): PASS at conviction 2, PASS: OFFCUT is a dead-story DIP with no catalyst, theme flow at 0.72x pace, no higher low, and a 1.2-day-old site that doesn't show the CA. Walk on. (V1, V3, V6)  
-  CA `Debu7uyAvPXCugLVR9p8UPfhnP3iMiEw63dJJfBNpump`
-- 01:37Z GROKIA (MIGRATED, $46,961 mcap, $4,760 5m vol): PASS at conviction 2, PASS: bottom buy with no catalyst, a 22-copy vamp field, and a 10.6% bundle cluster. Blocker: dead story, theme pace 0.64x. (V1, V3, V6)  
-  CA `J52GVyKvp7gyDnuxeg5N1MQozzYTEGRA3UcfTWhkpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
-- falling knife (code): blocked 25, ran 4, dumped 20, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 26, ran 4, dumped 20, flat 0, open 2 (saving losses: keep it)
   - ran: DUCK up to 1.69x  
     CA `7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump`
   - ran: PURRPS up to 1.8x  
@@ -141,13 +141,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- bundles over the line: blocked 16, ran 3, dumped 10, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 16, ran 2, dumped 11, flat 1, open 2 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-  - ran: IFO up to 1.54x  
-    CA `AH5cEJyA4EqGXjSN6HqHengGYfhjDz74Zvos54Atpump`
 - RugCheck danger: blocked 15, ran 5, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
@@ -196,16 +194,16 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The trenches are running Warren Buffett and investor-name clones (RIP Warren Buffett/BUFFETT, BUFFETTCOIN, MungerCoin, R.I.P-Buffett, woren boofet, Warren Currency), with a second theme of cute cat and animal launches (OKCAT, CatBoy, DUMBO) and a third of joke and pop-culture names (Automated Memecoin Factory, Fortnite Inu). Rising: the fresh name clones under an hour old, with OKCAT at 0.0h and +170%, boofet +309% and R.I.P-Buffett +259% in an hour. Fading: BUFFETTCOIN -84%, BUFFETT -44%, the old migrated coins (BRUH at $8.8M with $876 of 5m volume, CBUCKS at 1,350h), and Amazon Inu, whose scan shows +73% in 1h. The crawler's meta summary contradicts the scan (it gives RIP Warren Buffett a $352k cap, $89k 5m and +277%, and says Amazon Inu is -57%), so I'm trusting the scan numbers and treating the summary as unreliable. The Trump dinner and holiday news isn't in the movers, so I'm not trading off it. Setups to research: Warren Currency (Raydium, 1.9h old, $514k cap, $27k 5m, 64% buys, +33% in 1h) passes the MIGRATED gate; buy only on a pullback that holds volume, with the stop under the pre-pump base and conviction capped at 5 until holder and bundle checks come back clean. R.I.P-Buffett ($109k, $25k 5m) is a pullback-only watch after a +259% hour. MungerCoin is a pass for now, since its 5m buys are 45% and sellers lead. Also a pass: OKCAT and the other fresh pump.fun launches, which are too young and far from bond, and AMCF, which has only $2.7k of 5m volume. The Buffett names are a real person with an unverified death angle and a dozen copycats, so the original is whichever holds the volume (V1, V3, V6).
+Not quiet. The movers show four themes. Rising: holiday names (ChristmAss +42%, $295k cap, $18.6k 5m, 95% buys) and generic "forever / it's over" meme-speak (Forever +101% in 1h, $169k cap, $46k 5m, 62% buys). Fading: Buffett/Munger clones (MUNGER -99.7%, BUFFETTPAD -92%, only woren boofet +32% holds), cats and animals (OKCAT -52%, 21% buys), and santa/gift names (-54% and -78%). Setups to research: (1) Forever, a pullback that holds 5m volume, stop under the pre-pump base, conviction capped at 5 until holder and bundle checks clear. (2) ChristmAss, probe-size only, since 95% buys in 5 minutes looks like bots until proven otherwise. (3) Fortnite Inu ($514k, 25h old, $6.5k 5m), watch only for now because volume is thin for the cap. Warren Currency comes from the crawler, not the scan, so it is unverified. Passing on OKCAT, GIFT, SANTA, MUNGER and the fresh pump.fun launches.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BUFFETT: $491,303 1h vol, $311,475 mcap, +235% 1h  
-  CA `G5JSfQP1HJHfiY6MZ5FpaJRNPFoJiZ1TayWJjA5Apump`
-- MUNGER: $423,925 1h vol, $1,556 mcap, -100% 1h  
-  CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
 - Forever: $403,554 1h vol, $169,290 mcap, +101% 1h  
   CA `E8cEaZfMmAfapcf1dPWYNQkJnuQJY8CVJiKbhiZcpump`
+- IFO: $227,040 1h vol, $69,490 mcap, -20% 1h  
+  CA `AH5cEJyA4EqGXjSN6HqHengGYfhjDz74Zvos54Atpump`
+- PQB: $216,883 1h vol, $7,558 mcap, -74% 1h  
+  CA `54JFD3gVokTwG8RQ4UoownHtGxv9MHFpt5jwxeyngmUD`
 - XmAss: $164,144 1h vol, $295,168 mcap, +42% 1h  
   CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- OKCAT: $117,099 1h vol, $3,290 mcap, -52% 1h  
-  CA `5czTDnXLpQDBjSgpR1A9uMCCcopazs74QUnSKwMJpump`
+- MUNGER: $141,487 1h vol, $1,592 mcap, -100% 1h  
+  CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
