@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T12:53:27Z (paper trading, never real money)
+Updated 2026-12-02T13:08:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 383 routine calls and 20 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 4376 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 69 coins being followed, 4379 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-02T12:53:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:52Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 13:08Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:04Z SKYDOGE (FINAL_STRETCH, $18,109 mcap, $16,939 5m vol): PASS at conviction 2, PASS: chasing spike. SKYDOGE is 4 minutes old, up 374% on its 5m candle at 12x hourly pace, with no socials, no X and no story. Top 10 at 21.8%. Wait for a retrace and a printed higher low, or skip it (V1, V6).  
+  CA `BVhN33JHPfEzpyWj7oeBxs2iRSc1o6ArNJYNjhiCeSt6`
 - 12:53Z CatBoy (MIGRATED, $2,163,292 mcap, $3,194 5m vol): PASS at conviction 3, PASS: flow at 0.44x pace, and the first resistance is only 1.21x away at the $2.61M peak. Blockers: "flow below pace", "target too close" (V1, V6).  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 12:51Z VAMP (MIGRATED, $35,902 mcap, $9,934 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
@@ -94,26 +96,24 @@ Updated 2026-12-02T12:53:27Z (paper trading, never real money)
   CA `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
 - 12:31Z SI (FINAL_STRETCH, $24,290 mcap, $2,719 5m vol): REJECT, RugCheck danger: Single holder ownership 41.95%  
   CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
-- 12:23Z JOHN (MIGRATED, $48,484 mcap, $12,642 5m vol): PASS at conviction 2, PASS: chasing spike, split crowd. JOHN is one of 19 copies and 7% of the field's 5m flow, and its last 5m candle is up 44%. Wait for a retrace and a printed higher low (V1, V6).  
-  CA `BtXaHgwgbMNZuiopvmygaJdAe4YqEMR72B2eNCvppump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 5, dumped 31, flat 1, open 1 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 6, dumped 31, flat 1, open 1 (saving losses: keep it)
   - ran: Decembear up to 1.59x  
     CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
   - ran: Alon up to 2.09x  
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
-- near the high / chasing: blocked 32, ran 7, dumped 23, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 7, dumped 24, flat 0, open 1 (saving losses: keep it)
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
-- top 10 over 25%: blocked 30, ran 6, dumped 21, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 30, ran 6, dumped 22, flat 0, open 2 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- falling knife (code): blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
@@ -151,27 +151,27 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 17, ran 1, dumped 12, flat 3, open 1 (saving losses: keep it)
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- falling knife / no higher low: blocked 11, ran 2, dumped 4, flat 4, open 1 (saving losses: keep it)
-  - ran: Neil up to 2.03x  
-    CA `J3RDKatNJZ8EB53TCW9x8QnedH92NE5zhm1um3Kgpump`
+- falling knife / no higher low: blocked 10, ran 2, dumped 4, flat 4, open 0 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
+  - ran: ดุบ่ up to 2.11x  
+    CA `9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump`
 - thin 5m volume: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
 
-## Daily review (2026-12-01, claude-opus-5-5)
-Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net on the simple plan, and every setup and every stage is negative. Before costs the price result is about -1.1% (−11.0 net plus 9.9 cost), so it is basically zero. The roughly 10% round-trip cost on a $10 buy is what loses the money, and it fits the $18.83 fees vs $6.96 price split from the 22 real trades. With 193 samples the overall loss is solid (about −11 ± 4 at 95%), but splits under n=40 (DIP 23, FINAL_STRETCH 34) are noise. The routine model made zero would-buys in 24h, so its buys can't be compared with its passes. The coins it passed on ran a bit more often than the ones the checklist failed (23.5% vs 18.3%), but net was the same (−10.8 vs −10.4), and that 5-point gap is within noise.
-- finding: Break-even math: with 1.5x take-profit, −20% stop and 9.9% cost, a winner nets about +40 and a loser about −30, so you need about 43% winners. Observed: 20.2% ran and 61.7% dumped (n=193). No setup gets within 20 points of that.
-- finding: MIGRATED (n=136): 21.3% ran, 59.6% dumped, median peak 1.2x, net −10.0%. It's the biggest bucket and is costs-bound like everything else.
-- finding: FINAL_STRETCH (n=34) is the worst: 79.4% dumped, net −16.6%, hit 2x 11.8%. Consistent with V1's warning that most never bond.
-- finding: DIP (n=23) has the best net, −8.8%, and the highest median peak at 1.31x, but only 4.3% hit 2x (1 coin). Small dips, rarely runners. n is too small to rank it above MIGRATED.
-- finding: All 5 top runners are MIGRATED coins aged under 15 minutes at log time (1 to 15 min), mcap $32k–$403k: INFINITE 12.96x, LMSM 6.66x, geeg 5.40x, PEGE 4.43x, INFINITE (second CA) 3.79x. The model passed on 4 of them and the checklist blocked the fifth. This is the right tail picked after the fact. The 'too new / sniping' block (33 coins, 7 ran, 25 dumped) shows young coins mostly die too.
-- idea to test: Fresh migration: setup=MIGRATED AND age_hours ≤ 0.25 AND 30k ≤ mcap ≤ 250k AND checklist passed. Compare net against all MIGRATED under both exit plans. This idea comes from the survivor list, so it has to stand up on the full week, not just the top 5.
-- idea to test: Exit plan variant: on MIGRATED, sell at 2x (or sell half at 2x and trail the rest) with a −20% stop, versus the 1.5x/−20% plan. Use the order of high and low in the samples, not just max_x. Break-even needs about 25% of coins hitting 2x before the stop.
-- idea to test: Cost gate: only count coins whose estimated round-trip cost is ≤ 5–6% (liquidity or pool depth as the proxy). Check whether the cheap-to-trade part of the pool has a positive net. If even that part is negative, the problem is the $10 size, not coin selection.
-- idea to test: Drop FINAL_STRETCH entirely (setup != FINAL_STRETCH). Check whether the remaining pool's net improves on the week's data (24h result: −16.6% vs −10.0%).
-- idea to test: V6 recon floor: setup=MIGRATED AND mcap ≥ 70k AND 5m volume ≥ 10k versus mcap 30–70k. Tests whether the guide's $70k floor separates outcomes.
+## Daily review (2026-12-02, claude-opus-5-5)
+Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% under the simple plan, against an estimated 9.8% round-trip cost, so before costs the result is about -0.3%: a coin flip that the fees then lose. All three setups sit between -8.8% and -10.7% net and roughly 0% gross. The spread of outcomes gives a standard error of about 2 points on the full set and about 5 points on FINAL_STRETCH (n=34). Duplicate rows also make the real sample smaller than 247. No setup can be told apart from another, and none is close to the roughly +10 points of gross edge needed just to break even at $10 size. The would-buy question can't be answered because the routine model made zero would-buys in 24h. The 131 coins it passed on did no worse than the 104 checklist failures (-8.4% vs -10.7% net, inside the noise). It passed on every one of the top 5 runners, including RIPBUFFETT logged three times at 8.7x–81.7x.
+- finding: Costs are the whole loss. Overall: n=247, 23.1% ran, 59.9% dumped, net -10.1%, cost 9.8%, so about -0.3% before costs. This matches the live record (22 trades, $18.83 of the $25.79 loss was fees and slippage). At $10 a trade, the fixed fees take more than the price action does.
+- finding: The setup results agree with the simple-plan arithmetic (0.50×ran − 0.20×dumped ≈ gross). FINAL_STRETCH: n=34, 29.4% ran, 67.6% dumped, about +1.2% gross, -8.8% net. DIP: n=44, 22.7% ran, 52.3% dumped, about +0.9% gross, -8.9% net. MIGRATED: n=169, 21.9% ran, 60.4% dumped, about -0.9% gross, -10.7% net. FINAL_STRETCH runs more often, but it also dumps the most. On 34 rows that is noise.
+- finding: Break-even is far off. At about 10% cost and about 60% dumped, the 1.5x/-20% plan needs a run rate near 44%. The best bucket is at 29%.
+- finding: The routine model's passes did not beat the checklist rejects. brain PASS: n=131, 25.2% ran, 22.9% hit 2x, 61.1% dumped, net -8.4%. Checklist failed: n=104, 22.1% ran, 19.2% hit 2x, 54.8% dumped, net -10.7%. The checklist split doesn't separate outcomes in this window either. The hard lines stay anyway; they are there to avoid rugs, not to raise the average.
+- finding: The fat tail came from one meta: 4 of the top 5 runners were Buffett-death coins. RIPBUFFETT (DS9s…) was logged 3 times, at 49.5k mcap aged 0.43h (81.7x), 93k aged 1.19h (43.4x) and 465k aged 1.95h (8.7x). R.I.P-Buffett (9dAg…) did 11.8x from 59.5k. Even the 465k entry ran. The copycats were mixed: BUFFET dumped to 0.44x, Warren reached 1.61x, boofet 1.58x. The brain said PASS on all of them, and the summary doesn't say why.
+- idea to test: Cost gate (test first, it is the biggest lever): only count coins whose estimated round-trip cost is at or below 5% at the planned size. Compare ran%, dumped% and net against the rest to see whether deeper pools keep their run rate.
+- idea to test: Size sensitivity: re-run the simple plan with the cost model at $20 and $30 per buy. If the fees are mostly fixed, net should improve by several points; if the pools are thin, slippage will eat it. This is only a test; it doesn't raise risk per conviction.
+- idea to test: Runner exit, compared with 1.5x sell-all on the same rows: sell half at 2x, trail the rest at -40% from peak, hard stop -20%, time stop at 6h. Report it with and without the Buffett CAs so one meta can't carry the result.
+- idea to test: Fresh-migration window: setup=MIGRATED AND age ≤ 2h AND mcap 30k–150k AND 5m volume ≥ $10k AND buy ratio ≥ 0.55 AND checklist passed. Compare with MIGRATED rows older than 2h.
+- idea to test: FINAL_STRETCH flow filter: setup=FINAL_STRETCH AND 5m volume ≥ $10k AND flow ratio ≥ 1.0 (5m pace at or above the hourly pace) AND buy ratio ≥ 0.55. Test whether the 29% run rate holds and whether dumps fall below 50%.
 
 ## Rules it changed from results and skips
 - 11-02 23:38Z tightened: DIP gate: flow at least 0.7x the hourly pace plus a printed higher low (DIPs 0 for 5 (-$6.70), every one bought before the higher low held (HEXN x2, SIS, Something, Leverhedge). The code line is now aligned to the owner's 0.7x.)
@@ -203,9 +203,9 @@ Meta: scan_movers shows three themes, one rising and two fading. Rising: pump.fu
   CA `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
 - BIBBLOOP: $221,787 1h vol, $140,077 mcap, +46% 1h  
   CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- BEL-0: $115,220 1h vol, $2,645 mcap, -93% 1h  
-  CA `2X5bmuDhLLgSXVcrsRonVZc4QHTVkiT1g836a3R6TJjw`
-- JOHN: $92,464 1h vol, $42,536 mcap, +31% 1h  
-  CA `BtXaHgwgbMNZuiopvmygaJdAe4YqEMR72B2eNCvppump`
 - CatBoy: $87,771 1h vol, $2,163,292 mcap, +6% 1h  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- Social: $79,911 1h vol, $11,595 mcap, -84% 1h  
+  CA `3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump`
+- CKIT: $40,399 1h vol, $15,097 mcap, +488% 1h  
+  CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
