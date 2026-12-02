@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T22:29:26Z (paper trading, never real money)
+Updated 2026-12-02T22:44:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 392 routine calls and 20 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 4482 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 82 coins being followed, 4484 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-02T22:29:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:28Z: 4 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 22:43Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:42Z AICOIN (DIP, $54,872 mcap, $3,681 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.34x the hour's pace, under 0.6x)  
+  CA `8urKpZ1V67EfCk3HX4kTyueB25gGm52WhohYs3GdV7CD`
+- 22:40Z JEW (MIGRATED, $78,529 mcap, $8,721 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 76.7% of supply (>20%) (V17)  
+  CA `3P8K5aRGn43ZkTRzoPRTrdZxw7N9n75q5tUNAEUVpump`
+- 22:39Z CatBoy (DIP, $1,617,430 mcap, $3,614 5m vol): PASS at conviction 3, PASS: DIP with no catalyst, no printed higher low, and sellers still leading the hour. Blocker: "dead story" for the cat theme. (V1, V6, V13)  
+  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- 22:38Z BLACKOUT (MIGRATED, $360,722 mcap, $2,598 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
+- 22:35Z Neko (MIGRATED, $37,783 mcap, $3,694 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
+- 22:35Z BFT's Legacy (MIGRATED, $48,526 mcap, $12,156 5m vol): PASS at conviction 3, PASS: chasing a 16-minute-old spike at 4.5x its hourly pace, no higher low, and the Buffett story is fading. Blocker: chasing. (V1, V6)  
+  CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
 - 22:28Z AGI (MIGRATED, $38,390 mcap, $11,428 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
   CA `sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT`
 - 22:27Z CBUCKS (DIP, $4,024,617 mcap, $2,529 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
@@ -84,42 +96,44 @@ Updated 2026-12-02T22:29:26Z (paper trading, never real money)
   CA `6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR`
 - 22:23Z boomer (MIGRATED, $70,724 mcap, $7,106 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
   CA `6o1CUpyRqTbuop8Sx7vjS8e2yLiiv6USdx1P9cLChPP4`
-- 22:07Z JEW (MIGRATED, $33,611 mcap, $38,168 5m vol): PASS at conviction 2, PASS — three minutes old, 12x its hourly 5m pace, no higher low, and 27 copies of the same word. Blocker: "too new" + "chasing spike" + "split crowd". (V1, V6)  
-  CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
-- 21:58Z LEAN (FINAL_STRETCH, $21,468 mcap, $3,516 5m vol): PASS at conviction 2, PASS: LEAN is a 2.5-day-old LARP with 12 same-name copies, flow at 0.43x its pace and the "Lean SVM" theme at 0.19x. Dead story. (V1, V3, V6)  
-  CA `LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf`
-- 21:54Z CatBoy (MIGRATED, $1,788,915 mcap, $2,416 5m vol): PASS at conviction 2, PASS: flow below pace (5m $2.4k, 0.28x the hourly average), sellers ahead 562 to 495, and the cat theme runs at 0.37x pace. No bottom buy on a fading story (V1, V6).  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- 21:54Z SI (MIGRATED, $37,946 mcap, $5,062 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `5om1juwYRkchGW5RYGZYNRTbwZ31EyTKEowWDAnmAe9w`
-- 21:52Z BLACKOUT (MIGRATED, $313,234 mcap, $2,290 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
-  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
-- 21:51Z TERMINUS (MIGRATED, $264,167 mcap, $54,258 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 39, ran 5, dumped 33, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 6, dumped 32, flat 0, open 0 (saving losses: keep it)
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
-- top 10 over 25%: blocked 31, ran 5, dumped 23, flat 1, open 2 (saving losses: keep it)
-  - ran: EMMA up to 1.51x  
-    CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-  - ran: MOGYEAR up to 1.97x  
-    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
-  - ran: duh up to 1.65x  
-    CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
-- near the high / chasing: blocked 31, ran 7, dumped 23, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 7, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
+- top 10 over 25%: blocked 31, ran 5, dumped 24, flat 1, open 1 (saving losses: keep it)
+  - ran: EMMA up to 1.51x  
+    CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
+  - ran: MOGYEAR up to 1.97x  
+    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
+  - ran: duh up to 1.65x  
+    CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
+- falling knife (code): blocked 26, ran 3, dumped 21, flat 0, open 2 (saving losses: keep it)
+  - ran: PURRPS up to 1.8x  
+    CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
+  - ran: SI up to 2.8x  
+    CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
+  - ran: Warren up to 1.61x  
+    CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
+- RugCheck danger: blocked 26, ran 6, dumped 19, flat 0, open 1 (saving losses: keep it)
+  - ran: Winston up to 2.35x  
+    CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
+  - ran: DI up to 1.6x  
+    CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
+  - ran: DELULU up to 1.58x  
+    CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
 - other: blocked 25, ran 5, dumped 18, flat 2, open 0 (saving losses: keep it)
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
@@ -127,20 +141,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
   - ran: Mochi up to 1.66x  
     CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
-- falling knife (code): blocked 25, ran 3, dumped 21, flat 0, open 1 (saving losses: keep it)
-  - ran: PURRPS up to 1.8x  
-    CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
-  - ran: SI up to 2.8x  
-    CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
-  - ran: Warren up to 1.61x  
-    CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- RugCheck danger: blocked 25, ran 5, dumped 18, flat 0, open 2 (saving losses: keep it)
-  - ran: Winston up to 2.35x  
-    CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
-  - ran: DI up to 1.6x  
-    CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-  - ran: DELULU up to 1.58x  
-    CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
 - flow below pace: blocked 24, ran 6, dumped 16, flat 0, open 2 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
@@ -148,11 +148,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- bundles over the line: blocked 14, ran 0, dumped 12, flat 2, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 9, ran 1, dumped 5, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 15, ran 0, dumped 12, flat 2, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- thin 5m volume: blocked 8, ran 2, dumped 4, flat 2, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 7, ran 2, dumped 3, flat 2, open 0 (mixed)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
@@ -199,11 +199,11 @@ Meta from the raw movers, not the news: fresh launches under an hour old are whe
 ## Moving most in its scans, last 30 min (1h volume)
 - Soratan: $521,948 1h vol, $291,292 mcap, +902% 1h  
   CA `6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR`
-- Forge: $147,749 1h vol, $1,392 mcap, -96% 1h  
-  CA `3UVpoMHoRefnytKiDE6TbLNaFZojEa62e7TP3twHpump`
-- BTV: $139,458 1h vol, $3,703 mcap, -88% 1h  
+- BTV: $141,150 1h vol, $1,922 mcap, -94% 1h  
   CA `GkmTFsMwjiTiAcoCfxwr3dPhrKE1oBBAA4TATkQppump`
-- GIGAPILL: $103,911 1h vol, $3,557 mcap, -34% 1h  
-  CA `GN7uALnCyJDFrwqqQueuLUzm3B2iddZKtEsVSeCrmXKs`
-- COTY: $41,123 1h vol, $2,113 mcap, -14% 1h  
-  CA `BbqEgmYhqLMMFU4koZ2SG4wQoofQkbsawLTwoYvPpump`
+- AICOIN: $130,593 1h vol, $54,719 mcap, -63% 1h  
+  CA `8urKpZ1V67EfCk3HX4kTyueB25gGm52WhohYs3GdV7CD`
+- JEW: $128,882 1h vol, $78,529 mcap, +165% 1h  
+  CA `3P8K5aRGn43ZkTRzoPRTrdZxw7N9n75q5tUNAEUVpump`
+- Forge: $93,923 1h vol, $1,394 mcap, -99% 1h  
+  CA `3UVpoMHoRefnytKiDE6TbLNaFZojEa62e7TP3twHpump`
