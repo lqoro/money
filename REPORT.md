@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T19:27:43Z (paper trading, never real money)
+Updated 2026-12-02T19:42:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 393 routine calls and 20 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 4449 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 75 coins being followed, 4451 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-02T19:27:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:26Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 19:42Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:39Z 2027 (MIGRATED, $76,175 mcap, $4,247 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1`
+- 19:39Z CASINU (MIGRATED, $176,496 mcap, $16,070 5m vol): PASS at conviction 3, PASS — chasing spike. CASINU is up 25.6% on the last 5m and 388% on the hour, with no higher low printed. The website shows "CA TBA," not this contract. Vamp field of 16. Wait for a retrace (V1, V6).  
+  CA `56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump`
+- 19:37Z BLACKOUT (MIGRATED, $288,785 mcap, $3,068 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
+- 19:31Z SPLPerp (FINAL_STRETCH, $20,201 mcap, $4,837 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
+  CA `FUU45D2zEkGznGkr7bhP2ReiyeLgiHTwTi1YMmjwperp`
 - 19:23Z Mmmmm (MIGRATED, $85,869 mcap, $11,634 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 90.7% of supply (>20%) (V17)  
   CA `D3yefJ1n4FaaPSdYw4X7sikvvsgwxdk1zfajkdt9pump`
 - 19:17Z CatBoy (MIGRATED, $2,114,954 mcap, $1,732 5m vol): REJECT, 5m volume $1,732 is dead (<$2,000) (V1)  
@@ -88,14 +96,6 @@ Updated 2026-12-02T19:27:43Z (paper trading, never real money)
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 19:06Z SI (MIGRATED, $436,412 mcap, $14,841 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
   CA `Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump`
-- 19:03Z HOLD (FINAL_STRETCH, $20,618 mcap, $55,890 5m vol): PASS at conviction 2, PASS: blocker "split crowd". HOLD is a 6-copy vamp field, this CA isn't the volume leader, and it's ~4 minutes old and up 118% on 5m. Not a buy (V1, V3, V6).  
-  CA `9Kt91JdPFEMywBf5TrxqAmqNb41GftJKca2vf9Lqpump`
-- 18:56Z TOY (FINAL_STRETCH, $20,181 mcap, $42,395 5m vol): PASS at conviction 3, PASS — 3-minute-old TOY, up 866%, sitting 3.8% under its own peak, one of 22 same-ticker copies. That's a spike in a vamp field, not a setup (V1, V3, V6).  
-  CA `51ornwFWNXxgXe8o2vUaVA2iGBnnJeh13xWjWayRpump`
-- 18:50Z MUSKDI (MIGRATED, $57,755 mcap, $2,318 5m vol): PASS at conviction 2, PASS: chasing a spike at the top of a 35-minute-old migration, 5m flow at 0.62x pace, and five same-name copies splitting the crowd. Farm-shaped until proven otherwise. (V1, V6, V13)  
-  CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
-- 18:48Z TAILINU (MIGRATED, $233,845 mcap, $14,802 5m vol): PASS at conviction 3, PASS: flow below pace (0.79x theme hourly), no printed higher low, no catalyst. Seven copies, 15.2% top-10, and a site five hours old. (V1, V6, V13)  
-  CA `CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,20 +106,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
-- near the high / chasing: blocked 32, ran 6, dumped 23, flat 1, open 2 (saving losses: keep it)
-  - ran: Nailong up to 1.59x  
-    CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
-  - ran: AI up to 1.64x  
-    CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
-  - ran: RIPBUFFETT up to 1.86x  
-    CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- top 10 over 25%: blocked 31, ran 6, dumped 22, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 7, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
   - ran: MOGYEAR up to 1.97x  
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
+- near the high / chasing: blocked 32, ran 7, dumped 22, flat 1, open 2 (saving losses: keep it)
+  - ran: Nailong up to 1.59x  
+    CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
+  - ran: AI up to 1.64x  
+    CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
+  - ran: RIPBUFFETT up to 1.86x  
+    CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
 - other: blocked 26, ran 5, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- RugCheck danger: blocked 24, ran 6, dumped 18, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 24, ran 5, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Meta from the raw scan_movers data: dog/inu animal names and Grok/AI-name coins are where the volume and buyers are, while fresh joke launches are fading. Inu coins are rising: Speed Inu (SI, pumpswap, $358k cap, $293k 5m, 62% buys, +259% 1h) and Tailinu ($252k cap, 75% buys, $12.7k 5m). The Grok cluster is mixed: GROKAMI (9myCG..., pumpswap, $83k cap, $43.6k 5m, 58% buys) is live, GROKLET is dead, and GORK (pumpfun, $12.6k cap, $50k 5m) is too new to call; several CAs sharing one name is a vamp pattern to check. Charitypump.com shows $67k 5m on a $16k cap, but all of it landed in the last 5 minutes, which looks like bot or wash flow until proven otherwise, and Titcoin, Appy and CatBoy (flat at $2.1M) are fading. The crawler's BUFFETT, ishoespeed and KINDNESS figures don't appear in the raw scan, so I'm ignoring them, and no Trump-dinner coin is on the movers, so I'm trading the trenches, not the news. Setups to research, with holder, dev and bundle checks before any entry: SI first, then Tailinu and GROKAMI 9myCG; GORK and charitypump are New Pairs-range and too thin to size. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SI: $730,540 1h vol, $451,997 mcap, +353% 1h  
-  CA `Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump`
 - Mmmmm: $214,789 1h vol, $85,930 mcap, +205% 1h  
   CA `D3yefJ1n4FaaPSdYw4X7sikvvsgwxdk1zfajkdt9pump`
-- PRESS: $199,220 1h vol, $243,070 mcap, +114% 1h  
-  CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
-- MOONDOG: $168,225 1h vol, $1,393 mcap, -99% 1h  
-  CA `Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump`
-- GROKAMI: $158,477 1h vol, $25,684 mcap, -4% 1h  
-  CA `AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump`
+- CASINU: $189,081 1h vol, $176,496 mcap, +388% 1h  
+  CA `56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump`
+- GROKAMI: $147,570 1h vol, $14,882 mcap, -86% 1h  
+  CA `9myCGHyL53dbfFtoq2r8coNsTTHeqYMo39UFiCn34QKx`
+- GORK: $115,740 1h vol, $3,184 mcap, -90% 1h  
+  CA `7f3rqWBEZT6BhAZvhd7oXsTXjA3bBqZX2yJP3v7Rpump`
+- charitypump: $108,651 1h vol, $2,188 mcap, -61% 1h  
+  CA `9RDrQtW5Sit8F5QwXL627cbQhVSydMmbmj1epg1oYBed`
