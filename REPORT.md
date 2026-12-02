@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T22:59:40Z (paper trading, never real money)
+Updated 2026-12-02T23:14:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 391 routine calls and 20 plan-limit hits in 48h
-- Watch log: 81 coins being followed, 4486 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 388 routine calls and 20 plan-limit hits in 48h
+- Watch log: 78 coins being followed, 4491 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-02T22:59:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:59Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 23:13Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 23:13Z AGI (DIP, $54,440 mcap, $10,099 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.05x the hour's pace, under 0.6x)  
+  CA `sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT`
+- 23:02Z GIGAPILL (MIGRATED, $121,311 mcap, $21,381 5m vol): PASS at conviction 3, PASS — chasing spike. GIGAPILL's last 5m candle is up 35.5%, and the theme's clean leader is still a spike, not a higher low. Blocker: "chasing spike" (V1, V6).  
+  CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
 - 22:50Z Sola-tan (DIP, $35,226 mcap, $28,566 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
 - 22:42Z AICOIN (DIP, $54,872 mcap, $3,681 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.34x the hour's pace, under 0.6x)  
@@ -92,21 +96,17 @@ Updated 2026-12-02T22:59:40Z (paper trading, never real money)
   CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
 - 22:28Z AGI (MIGRATED, $38,390 mcap, $11,428 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
   CA `sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT`
-- 22:27Z CBUCKS (DIP, $4,024,617 mcap, $2,529 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 22:27Z Soratan (MIGRATED, $291,292 mcap, $69,757 5m vol): PASS at conviction 3, PASS: target too close. The $354k peak is only 1.22x from $291k, there's no printed higher low after a +902% hour, and it isn't clearly the field leader. (V1, V3, V6)  
-  CA `6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 5, dumped 32, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
-- near the high / chasing: blocked 32, ran 8, dumped 23, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 9, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
@@ -120,20 +120,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
-- RugCheck danger: blocked 27, ran 7, dumped 19, flat 0, open 1 (saving losses: keep it)
-  - ran: Winston up to 2.35x  
-    CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
-  - ran: DI up to 1.6x  
-    CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-  - ran: DELULU up to 1.58x  
-    CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-- falling knife (code): blocked 26, ran 3, dumped 22, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 27, ran 3, dumped 22, flat 0, open 2 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
+- RugCheck danger: blocked 26, ran 7, dumped 19, flat 0, open 0 (saving losses: keep it)
+  - ran: Winston up to 2.35x  
+    CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
+  - ran: DI up to 1.6x  
+    CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
+  - ran: DELULU up to 1.58x  
+    CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
 - flow below pace: blocked 24, ran 6, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Meta from the raw scan_movers: the live volume is young Solana riffs on the Soratan name, with Soratan ($291k cap, $70k 5m, 58% buys, 1.2h old) and Sola-tan ($33k cap, $29k 5m, 53% buys, 0.4h old) as the only coins with real volume and buyers on fresh launches. The Buffett/Trump finance-satire lane is fading: BFT's Legacy still does $12.6k 5m with 53% buys, but CBUCKS and BRUH are weeks-old coins with $2.5k and $864 on the 5m, and the Trump headlines are about an old coin, not the trench. Animal jokes are thin (CatBoy $3.8k 5m on a $1.6M cap, Neko $3.6k on $39k, Stupid Inu $394 5m), and the duplicate-name "The Jew" pair, BTV (-94% in 1h) and AICOIN (-63%) are dead or dumping. Setups to research, not chase: Soratan only on a pullback after its +902% hour, Sola-tan only if its $29k-on-$33k 5m churn looks organic, and BFT's Legacy only if 5m volume holds into a dip; I'm ignoring the crawler's Forge, Term and TERMINUS figures because they aren't in the raw scan. Holder, dev and bundle checks run on each before any entry. PAPER only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- JEW: $655,758 1h vol, $2,029 mcap, -93% 1h  
+- AGI: $2,540,475 1h vol, $53,640 mcap, +83% 1h  
+  CA `sHiQskn8o5xCbbM7kadnoTZg6TDdCHxeaXUb1DEG5hT`
+- JEW: $502,226 1h vol, $1,955 mcap, -96% 1h  
   CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
 - Sola-tan: $187,518 1h vol, $33,461 mcap, +13% 1h  
   CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
-- BTV: $145,043 1h vol, $1,850 mcap, -94% 1h  
+- GIGAPILL: $168,382 1h vol, $131,649 mcap, +271% 1h  
+  CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
+- BTV: $145,093 1h vol, $1,797 mcap, -94% 1h  
   CA `GkmTFsMwjiTiAcoCfxwr3dPhrKE1oBBAA4TATkQppump`
-- AICOIN: $130,593 1h vol, $54,719 mcap, -63% 1h  
-  CA `8urKpZ1V67EfCk3HX4kTyueB25gGm52WhohYs3GdV7CD`
-- JEW: $128,882 1h vol, $78,529 mcap, +165% 1h  
-  CA `3P8K5aRGn43ZkTRzoPRTrdZxw7N9n75q5tUNAEUVpump`
