@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T19:12:41Z (paper trading, never real money)
+Updated 2026-12-02T19:27:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 395 routine calls and 20 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 4448 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 393 routine calls and 20 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 4449 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-02T19:12:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:11Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 19:26Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:23Z Mmmmm (MIGRATED, $85,869 mcap, $11,634 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 90.7% of supply (>20%) (V17)  
+  CA `D3yefJ1n4FaaPSdYw4X7sikvvsgwxdk1zfajkdt9pump`
+- 19:17Z CatBoy (MIGRATED, $2,114,954 mcap, $1,732 5m vol): REJECT, 5m volume $1,732 is dead (<$2,000) (V1)  
+  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 19:11Z PRESS (MIGRATED, $243,070 mcap, $14,024 5m vol): PASS at conviction 3, PASS: chasing. PRESS is sitting 1.2% under its 24h high after a ~3.6x run off the hourly low, with no printed higher low and a 0.3-day-old "platform" coin in a crowd of same-ticker copies. Farm-shaped until proven otherwise (V1, V6, V13).  
   CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
 - 19:09Z Anything (MIGRATED, $91,723 mcap, $128,889 5m vol): PASS at conviction 3, PASS — 5.5 minutes old, up 95% on 5m, no higher low printed, and the checklist's own warnings (LARP tech claim, top 10 at 20.4%, four copies of the ticker). Blockers: too new, chasing spike, no higher low (V1, V6, V13).  
@@ -92,21 +96,17 @@ Updated 2026-12-02T19:12:41Z (paper trading, never real money)
   CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
 - 18:48Z TAILINU (MIGRATED, $233,845 mcap, $14,802 5m vol): PASS at conviction 3, PASS: flow below pace (0.79x theme hourly), no printed higher low, no catalyst. Seven copies, 15.2% top-10, and a site five hours old. (V1, V6, V13)  
   CA `CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump`
-- 18:45Z charitypump (FINAL_STRETCH, $15,341 mcap, $66,012 5m vol): PASS at conviction 3, PASS: charitypump is a 3-minute-old pump.fun coin up 175% in 5m on 12x pace, with no printed higher low, no buzz, and a site that says "CA: soon". Blocker "chasing spike". (V1, V3, V6)  
-  CA `9RDrQtW5Sit8F5QwXL627cbQhVSydMmbmj1epg1oYBed`
-- 18:44Z GROKAMI (MIGRATED, $82,966 mcap, $43,608 5m vol): PASS at conviction 3, PASS: too new, a bottom-buy with no catalyst, and a 20-copy Grok vamp field. The spike is still bleeding off (V1, V6).  
-  CA `9myCGHyL53dbfFtoq2r8coNsTTHeqYMo39UFiCn34QKx`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 40, ran 5, dumped 33, flat 1, open 1 (saving losses: keep it)
+- too new / sniping: blocked 40, ran 5, dumped 34, flat 1, open 0 (saving losses: keep it)
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
-- near the high / chasing: blocked 33, ran 6, dumped 23, flat 1, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 6, dumped 23, flat 1, open 2 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
@@ -149,14 +149,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
 - bundles over the line: blocked 16, ran 0, dumped 12, flat 2, open 2 (saving losses: keep it)
-- falling knife / no higher low: blocked 9, ran 1, dumped 4, flat 2, open 2 (saving losses: keep it)
-  - ran: XmAss up to 2.07x  
-    CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- thin 5m volume: blocked 9, ran 2, dumped 4, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 2, dumped 4, flat 2, open 2 (saving losses: keep it)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
     CA `647cdm8RAxJdohzsP7ichDUev8WBkP7Rfv3LHbTCpump`
+- falling knife / no higher low: blocked 9, ran 1, dumped 4, flat 2, open 2 (saving losses: keep it)
+  - ran: XmAss up to 2.07x  
+    CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
 
 ## Daily review (2026-12-02, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% under the simple plan, against an estimated 9.8% round-trip cost, so before costs the result is about -0.3%: a coin flip that the fees then lose. All three setups sit between -8.8% and -10.7% net and roughly 0% gross. The spread of outcomes gives a standard error of about 2 points on the full set and about 5 points on FINAL_STRETCH (n=34). Duplicate rows also make the real sample smaller than 247. No setup can be told apart from another, and none is close to the roughly +10 points of gross edge needed just to break even at $10 size. The would-buy question can't be answered because the routine model made zero would-buys in 24h. The 131 coins it passed on did no worse than the 104 checklist failures (-8.4% vs -10.7% net, inside the noise). It passed on every one of the top 5 runners, including RIPBUFFETT logged three times at 8.7x–81.7x.
@@ -199,11 +199,11 @@ Meta from the raw scan_movers data: dog/inu animal names and Grok/AI-name coins 
 ## Moving most in its scans, last 30 min (1h volume)
 - SI: $730,540 1h vol, $451,997 mcap, +353% 1h  
   CA `Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump`
-- GROKAMI: $506,126 1h vol, $82,966 mcap, +192% 1h  
-  CA `9myCGHyL53dbfFtoq2r8coNsTTHeqYMo39UFiCn34QKx`
-- TAILINU: $223,487 1h vol, $251,614 mcap, +57% 1h  
-  CA `CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump`
+- Mmmmm: $214,789 1h vol, $85,930 mcap, +205% 1h  
+  CA `D3yefJ1n4FaaPSdYw4X7sikvvsgwxdk1zfajkdt9pump`
 - PRESS: $199,220 1h vol, $243,070 mcap, +114% 1h  
   CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
 - MOONDOG: $168,225 1h vol, $1,393 mcap, -99% 1h  
   CA `Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump`
+- GROKAMI: $158,477 1h vol, $25,684 mcap, -4% 1h  
+  CA `AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump`
