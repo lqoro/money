@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T07:35:25Z (paper trading, never real money)
+Updated 2026-12-02T07:50:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 366 routine calls and 20 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 4314 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 365 routine calls and 20 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 4321 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-02T07:35:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:35Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 07:49Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:44Z RAWR (MIGRATED, $74,185 mcap, $7,458 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 99.5% of supply (>20%) (V17)  
+  CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
 - 07:34Z HOGE (MIGRATED, $404,442 mcap, $2,268 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 33.0% of supply (>20%) (V17)  
   CA `FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump`
 - 07:34Z CatBoy (MIGRATED, $2,047,136 mcap, $5,844 5m vol): PASS at conviction 2, PASS: target too close (peak is 1.17x away), flow below pace, no printed higher low. Shallow-band coin, not a breakout. (V1, V6)  
@@ -94,26 +96,24 @@ Updated 2026-12-02T07:35:25Z (paper trading, never real money)
   CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
 - 07:05Z RIP.BUFFETT (MIGRATED, $248,166 mcap, $1,873 5m vol): REJECT, 5m volume $1,873 is dead (<$2,000) (V1)  
   CA `CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump`
-- 07:03Z LAURA (DIP, $223,873 mcap, $27,201 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
-  CA `7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 5, dumped 30, flat 1, open 1 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 6, dumped 30, flat 1, open 0 (saving losses: keep it)
   - ran: Decembear up to 1.59x  
     CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
   - ran: Alon up to 2.09x  
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
-- top 10 over 25%: blocked 30, ran 7, dumped 21, flat 2, open 0 (saving losses: keep it)
-  - ran: PUMPLIFE up to 1.55x  
-    CA `VA7CMNchpvwUbbixKWUWUBnPMLLhVa2yCeYokcqpump`
+- top 10 over 25%: blocked 29, ran 6, dumped 21, flat 2, open 0 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-- near the high / chasing: blocked 29, ran 5, dumped 21, flat 0, open 3 (saving losses: keep it)
+  - ran: MOGYEAR up to 1.97x  
+    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
+- near the high / chasing: blocked 29, ran 6, dumped 21, flat 0, open 2 (saving losses: keep it)
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
   - ran: Nailong up to 1.59x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- bundles over the line: blocked 19, ran 2, dumped 13, flat 3, open 1 (saving losses: keep it)
+- bundles over the line: blocked 19, ran 2, dumped 12, flat 3, open 2 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
@@ -205,11 +205,11 @@ The meta is live, not quiet. The scan (not the crawler, whose figures don't matc
 ## Moving most in its scans, last 30 min (1h volume)
 - Appix0: $515,965 1h vol, $289,007 mcap, +89% 1h  
   CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
-- DAYBREAK: $152,577 1h vol, $16,266 mcap, -46% 1h  
+- LAURA: $242,428 1h vol, $113,520 mcap, -65% 1h  
+  CA `7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump`
+- RAWR: $214,532 1h vol, $74,185 mcap, +44% 1h  
+  CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
+- DAYBREAK: $133,987 1h vol, $4,309 mcap, -88% 1h  
   CA `ACTqstZDPxh91xXs6ZpBi345iSv7h6URMn364q3mpump`
 - HOGE: $131,484 1h vol, $404,442 mcap, +134% 1h  
   CA `FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump`
-- BIBBLOOP: $125,874 1h vol, $165,373 mcap, +88% 1h  
-  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- BILL: $84,510 1h vol, $54,383 mcap, +86% 1h  
-  CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
