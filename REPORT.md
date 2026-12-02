@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T17:42:06Z (paper trading, never real money)
+Updated 2026-12-02T17:57:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 384 routine calls and 20 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 4432 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 387 routine calls and 20 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 4433 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-02T17:42:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:41Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 17:56Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:49Z pup (DIP, $480,632 mcap, $166,510 5m vol): PASS at conviction 4, PASS: 18-copy "pup" field, 46% off an $891k spike under an hour old, theme at 0.7x pace with no catalyst. Blocker: "too new" plus bottom-buy rule failed. Clean holders don't waive that (V1, V6, V13).  
+  CA `FyGDTJSS1U6F3kgiAxZZAppF1XyzoByg4gTPMcADpump`
+- 17:46Z CatBoy (MIGRATED, $2,087,582 mcap, $6,150 5m vol): PASS at conviction 3, PASS: no catalyst for a bottom buy, 5m flow is $6.2k under the $10k gate, and the first resistance is about 1.09x away. Clean holders don't fix that (V1, V6, V3).  
+  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- 17:44Z ishoespeed (DIP, $131,396 mcap, $36,829 5m vol): PASS at conviction 2, PASS: too new, no base under it, and the entry is 39% above the higher low. A streamer-name copy in a 16-copy field (V1, V3, V6).  
+  CA `BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad`
 - 17:34Z BLACKOUT (MIGRATED, $265,300 mcap, $1,645 5m vol): REJECT, 5m volume $1,645 is dead (<$2,000) (V1)  
   CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
 - 17:29Z Mmmmm (FINAL_STRETCH, $19,141 mcap, $3,244 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
@@ -90,30 +96,24 @@ Updated 2026-12-02T17:42:06Z (paper trading, never real money)
   CA `647cdm8RAxJdohzsP7ichDUev8WBkP7Rfv3LHbTCpump`
 - 17:03Z pup (MIGRATED, $35,729 mcap, $2,448 5m vol): PASS at conviction 3, PASS — one-minute-old "pup" with 12x hourly-pace volume on a single candle, no printed higher low, $0 liquidity reported, and 21 same-ticker copies. Blocker: chasing spike / too new (V1, V6, V13).  
   CA `FyGDTJSS1U6F3kgiAxZZAppF1XyzoByg4gTPMcADpump`
-- 16:59Z ishoespeed (MIGRATED, $66,277 mcap, $43,756 5m vol): PASS at conviction 3, PASS: blocker "chasing spike". +67% on the last 5m candle at 4.9x hourly pace, sitting on its own high 12 minutes after migration with no printed higher low. The name is also copy #1 of 10 in a vamp field. (V1, V6)  
-  CA `BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad`
-- 16:49Z BLACKOUT (MIGRATED, $230,974 mcap, $5,230 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
-  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
-- 16:43Z AICOIN (MIGRATED, $41,518 mcap, $28,335 5m vol): REJECT, RugCheck danger: Low Liquidity $203.60  
-  CA `7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 7, dumped 30, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 6, dumped 30, flat 1, open 2 (saving losses: keep it)
   - ran: Alon up to 2.09x  
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
-- top 10 over 25%: blocked 32, ran 6, dumped 23, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 7, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
   - ran: MOGYEAR up to 1.97x  
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
-- near the high / chasing: blocked 32, ran 7, dumped 22, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 6, dumped 22, flat 1, open 2 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
   - ran: Mochi up to 1.66x  
     CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
-- RugCheck danger: blocked 23, ran 5, dumped 17, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 5, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
@@ -149,7 +149,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
 - bundles over the line: blocked 16, ran 0, dumped 13, flat 2, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 10, ran 2, dumped 5, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 2, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
@@ -194,16 +194,16 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now is the Warren Buffett tribute cluster. Three CAs in the movers carry it: BUFFETT ($97k cap, +225% 1h, 83% buys, $55k 5m), Warren Buffett ($34k cap, $19k 5m), and Warren Buffett Legacy ($110k cap, only $3.7k 5m). All are 0.1 to 1.3h old, and it's the only theme with real volume and buyers stacked on it, so it's rising. Same name on three CAs means a vamp fight, so the first job is finding the original. Charity-flavored and duplicate-ticker launches ride along: KINDNESS COIN ($52k cap, $48k 5m, 57% buys, +71%) and BALUN, which has two pump.fun CAs and the $70k-5m one at $16k cap, +414%. Treat BALUN as a wrong-token trap until the CA is pinned. Fading: fresh joke launches pumpv2 (-94%, zero 5m buys), Win (-63%), SALT (-71%) and MEME (-52%), all under $1k 5m, so I won't touch that churn. Setups to research now: BUFFETT (AYqrdN...) and KINDNESS COIN (AvasxE...), both fitting the migrated rule ($30k+ cap, $10k+ 5m), then the BALUN $70k-5m CA (Gq5eW...) only after it passes the original check. Holder, dev and bundle checks run on each when I research it. Trump and holiday names aren't moving in the scan. Bruhvengers isn't in the movers, so it doesn't count here. The Buffett death headlines and Warren cap spikes are unverified web text; I'm trading the name's attention, not the news.
+The meta is thin. The only theme with real money on it is the Buffett tribute, carried by BUFFETT (HU4p5DG7..., pumpswap, $323k cap, $70k 5m, 72% buys, 0.2h old), while the other Buffett CA and KINDNESS COIN in the movers sit at zero 5m buys and are fading. The bigger pattern in the scan is person and animal names: ishoespeed (BvDo9..., $133k cap, $35k 5m, 62% buys, +351% 1h) and wINU (dog, +206% 1h, but only $2.8k 5m) are pulling attention, CatBoy has gone flat at $6k 5m, and GROKIA (AI name, $70k cap) is fading on $1.3k 5m. Fresh joke launches like KAERU and MARIKA are bleeding, and BALUN's two CAs are dead-ish in the raw scan, while the Trump dinner headlines are not showing up in the movers at all, so I'm trading the trenches, not the news. Setups to research now: BUFFETT and ishoespeed, both on pumpswap and both passing the migrated rule ($30k+ cap, $10k+ 5m); holder, dev and bundle checks run on each before any entry, and I'm not touching the Buffett vamp CAs. Heads up: the crawler summary's numbers and BUFFETT CA (AYqrdN...) don't match the raw scan_movers data, so I'm using the scan data and the HU4p5DG7 CA, and the summary's Buffett Legacy, KINDNESS and BALUN $70k figures are ignored until verified. Paper only, nothing here is financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BUFFETT: $735,566 1h vol, $565,014 mcap, +1792% 1h  
-  CA `AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump`
-- BUFFETT: $533,124 1h vol, $323,223 mcap, +247% 1h  
-  CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
+- pup: $1,797,958 1h vol, $450,535 mcap, +1396% 1h  
+  CA `FyGDTJSS1U6F3kgiAxZZAppF1XyzoByg4gTPMcADpump`
+- ishoespeed: $630,081 1h vol, $132,778 mcap, +351% 1h  
+  CA `BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad`
 - BLACKOUT: $106,449 1h vol, $266,675 mcap, +16% 1h  
   CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
-- Buffett: $95,441 1h vol, $2,872 mcap, -93% 1h  
-  CA `4io8C96ujY34MuCWLD8tb6m2Syxgp5nX4cgXeV1Upump`
-- KAERU: $83,004 1h vol, $3,149 mcap, -89% 1h  
+- wINU: $86,664 1h vol, $6,797 mcap, +134% 1h  
+  CA `7m5AEv186wX2igC7bpBRces2ACsiNYmUMeEfEDTBwQQv`
+- KAERU: $83,210 1h vol, $2,836 mcap, -90% 1h  
   CA `EonPPqGHQswiG6pVuBDpfhMGrBfJz8ugCAPNsNrEpump`
