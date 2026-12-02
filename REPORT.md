@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T16:11:05Z (paper trading, never real money)
+Updated 2026-12-02T16:26:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 383 routine calls and 20 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 4417 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 384 routine calls and 20 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 4419 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-02T16:11:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:10Z: 9 coins, 8 with pairs, 1 passed the market filters, 1 researched
+- 16:25Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:23Z R.I.P-Buffett (MIGRATED, $110,551 mcap, $4,527 5m vol): PASS at conviction 3, PASS: chasing. It's 2.6% off a peak that came after a +133% hour, no higher low has printed, 5m flow is 0.72x pace, and 24 coins are copying the same Buffett name. (V1, V6, V13)  
+  CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
+- 16:19Z BALUN (FINAL_STRETCH, $15,729 mcap, $69,576 5m vol): PASS at conviction 2, PASS: six minutes old, 30 copies of "balun" in the field, top 10 at 23.7%, zero radar mentions and no catalyst. Too new to trade (V1, V6, V13).  
+  CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
+- 16:17Z KINDNESS (MIGRATED, $54,117 mcap, $64,657 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
+  CA `AvasxEyFZ9vY7UYt8e483JFYonDzij9Bv67K3iZXJaRp`
 - 16:10Z HOGE (DIP, $296,828 mcap, $8,534 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 33.1% of supply (>20%) (V17)  
   CA `FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump`
 - 16:05Z BRUH (DIP, $10,734,433 mcap, $3,870 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.25x the hour's pace, under 0.6x)  
@@ -90,22 +96,23 @@ Updated 2026-12-02T16:11:05Z (paper trading, never real money)
   CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
 - 15:28Z WRAPPED (DIP, $43,238 mcap, $2,907 5m vol): PASS at conviction 2, PASS: the bigger WRAPPED is the leader, this one is a copy with 0.34x theme pace and $2.9k 5m. Blocker: "split crowd" and "bottom buy, no rising theme" (V1, V3, V6).  
   CA `7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ`
-- 15:19Z BRUH (DIP, $10,668,519 mcap, $29,059 5m vol): PASS at conviction 4, PASS — $10.7M cap, 3.4% under its 24h high, first resistance only 1.03x away. Clean holders don't turn a chase into a trade (V1, V6).  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- 15:10Z CHARITY (MIGRATED, $36,792 mcap, $8,476 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump`
-- 15:09Z CatBoy (MIGRATED, $2,095,961 mcap, $2,224 5m vol): PASS at conviction 2, PASS. CatBoy is $2.1M with 5m flow at 0.7x pace, sellers ahead of buyers, and no printed higher low. Blocker: flow below pace. (V1, V6)  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 5, dumped 32, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 5, dumped 31, flat 1, open 1 (saving losses: keep it)
   - ran: Alon up to 2.09x  
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
+- top 10 over 25%: blocked 31, ran 6, dumped 22, flat 1, open 2 (saving losses: keep it)
+  - ran: ILLAMA up to 1.96x  
+    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
+  - ran: EMMA up to 1.51x  
+    CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
+  - ran: MOGYEAR up to 1.97x  
+    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
 - near the high / chasing: blocked 31, ran 6, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
@@ -113,13 +120,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- top 10 over 25%: blocked 30, ran 6, dumped 22, flat 1, open 1 (saving losses: keep it)
-  - ran: ILLAMA up to 1.96x  
-    CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
-  - ran: EMMA up to 1.51x  
-    CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-  - ran: MOGYEAR up to 1.97x  
-    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
 - falling knife (code): blocked 25, ran 3, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- flow below pace: blocked 22, ran 5, dumped 16, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 22, ran 4, dumped 16, flat 0, open 2 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: FI up to 1.54x  
@@ -199,11 +199,11 @@ Meta is fresh joke and character names launched in the last couple of hours, and
 ## Moving most in its scans, last 30 min (1h volume)
 - BRUH: $188,409 1h vol, $10,717,349 mcap, +14% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- BALUN: $110,557 1h vol, $15,729 mcap, +414% 1h  
+  CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
 - AICOIN: $106,862 1h vol, $50,554 mcap, +74% 1h  
   CA `7cCDK5WV2qgdNgSeVhVnJSFeyD4EwyTJdh2nsNhMpump`
 - CHARITY: $83,147 1h vol, $3,843 mcap, -87% 1h  
   CA `CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump`
-- Blueberry: $64,424 1h vol, $1,456 mcap, -98% 1h  
-  CA `5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump`
-- MEME: $49,339 1h vol, $5,705 mcap, +27% 1h  
-  CA `6oc6n3Ry72KFjZk9UHcNZPiK6kAft7szgZSYDotjSrzU`
+- KINDNESS: $79,009 1h vol, $51,956 mcap, +71% 1h  
+  CA `AvasxEyFZ9vY7UYt8e483JFYonDzij9Bv67K3iZXJaRp`
