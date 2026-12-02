@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T13:54:20Z (paper trading, never real money)
+Updated 2026-12-02T14:09:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 383 routine calls and 20 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 4389 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 380 routine calls and 20 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 4391 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-02T13:54:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:53Z: 17 coins, 16 with pairs, 1 passed the market filters, 1 researched
+- 14:09Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:06Z OpenFile (MIGRATED, $60,382 mcap, $18,265 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 70.5% of supply (>20%) (V17)  
+  CA `9kgauePNk7Dk3ZprM84hfAu7fifdWkcJPMZn9iLGpump`
+- 13:57Z WRAPPED (MIGRATED, $86,213 mcap, $27,267 5m vol): REJECT, Dev holds 1.8% (>1%) (V13, V17)  
+  CA `7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ`
+- 13:54Z PJ.2.1 (MIGRATED, $75,627 mcap, $28,884 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 80.4% of supply (>20%) (V17)  
+  CA `7rwvvXVRJPWLKhVvkkaqkd7P27voWDyY2Xww6dHPpump`
 - 13:53Z CBUCKS (DIP, $4,225,897 mcap, $4,380 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 13:53Z BRUH (DIP, $8,727,382 mcap, $2,176 5m vol): PASS, PASS — brain unavailable, not trading blind.  
@@ -90,22 +96,16 @@ Updated 2026-12-02T13:54:20Z (paper trading, never real money)
   CA `4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump`
 - 13:04Z SKYDOGE (FINAL_STRETCH, $18,109 mcap, $16,939 5m vol): PASS at conviction 2, PASS: chasing spike. SKYDOGE is 4 minutes old, up 374% on its 5m candle at 12x hourly pace, with no socials, no X and no story. Top 10 at 21.8%. Wait for a retrace and a printed higher low, or skip it (V1, V6).  
   CA `BVhN33JHPfEzpyWj7oeBxs2iRSc1o6ArNJYNjhiCeSt6`
-- 12:53Z CatBoy (MIGRATED, $2,163,292 mcap, $3,194 5m vol): PASS at conviction 3, PASS: flow at 0.44x pace, and the first resistance is only 1.21x away at the $2.61M peak. Blockers: "flow below pace", "target too close" (V1, V6).  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- 12:51Z VAMP (MIGRATED, $35,902 mcap, $9,934 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
-  CA `29KwvQ2RTikPu4onn575HsM9uUFiEEnWeEQbKoEavamp`
-- 12:51Z BIBBLOOP (DIP, $140,077 mcap, $16,051 5m vol): PASS at conviction 3, PASS: bottom buy with no live story. Blocker: no catalyst, narrative not rising, theme pace 0.87x (V1, V13).  
-  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 39, ran 7, dumped 31, flat 1, open 0 (saving losses: keep it)
-  - ran: Decembear up to 1.59x  
-    CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
+- too new / sniping: blocked 38, ran 6, dumped 31, flat 1, open 0 (saving losses: keep it)
   - ran: Alon up to 2.09x  
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
+  - ran: KYBER up to 2.42x  
+    CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
 - near the high / chasing: blocked 32, ran 7, dumped 24, flat 1, open 0 (saving losses: keep it)
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-- bundles over the line: blocked 17, ran 1, dumped 12, flat 4, open 0 (saving losses: keep it)
+- bundles over the line: blocked 19, ran 1, dumped 12, flat 4, open 2 (saving losses: keep it)
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
 - thin 5m volume: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Meta from scan_movers: flow is thin and concentrated. Only two coins clear the $10k 5-minute bar with a buy lean: Grokia (AI/Grok name, $58k cap, $67k 5m, 83% buys, 12 min old) and Jiew (novelty name, $47k cap, $118k 5m, 65% buys, 48 min old, about $1.24M traded in the last hour, roughly 26x its market cap, which looks like bundled or wash volume until checked). Fading or dead: kit clones (CKIT shows 0% buys and -91% 1h in the scan; Jellykit is a -22% vamp), Buffett-style names (Warren Currency at $384 5m), and the Trump news, which is absent from the movers while its headlines are about a declining coin. SIE ($5.3k 5m, +378% 1h, 60% buys, 12 min old) is one to watch if it clears $10k. Setups to research, not buy: Grokia and Jiew, each needing holder, dev, bundle and similar-token checks before any size; conviction is about 4, below the buy line, because both are minutes old. The crawler's summary figures for CKIT, JOHN and SI don't match scan_movers (for example JOHN is $2.3k cap and $12 5m in the scan, not $42.5k and $11.6k), so I'm using the scan numbers and treating the summary as unreliable.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ดุบ่: $1,242,108 1h vol, $47,433 mcap, +57% 1h  
-  CA `9cR9ZDLUjFsgWUSV2sPniq86xcddXqxpWsm94qoxpump`
-- CatBoy: $114,599 1h vol, $2,190,815 mcap, +6% 1h  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- BIBBLOOP: $112,284 1h vol, $2,212 mcap, -98% 1h  
-  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- GROKIA: $97,445 1h vol, $58,140 mcap, +100% 1h  
-  CA `4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump`
-- SKYDOGE: $58,516 1h vol, $3,328 mcap, -13% 1h  
+- WRAPPED: $157,034 1h vol, $86,213 mcap, +181% 1h  
+  CA `7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ`
+- PJ.2.1: $109,203 1h vol, $77,263 mcap, +157% 1h  
+  CA `7rwvvXVRJPWLKhVvkkaqkd7P27voWDyY2Xww6dHPpump`
+- OpenFile: $77,679 1h vol, $61,056 mcap, +102% 1h  
+  CA `9kgauePNk7Dk3ZprM84hfAu7fifdWkcJPMZn9iLGpump`
+- ARS: $49,422 1h vol, $4,540 mcap, -86% 1h  
+  CA `Dx5g7Qh1994QYyyEdCdzHepPc7q6GC7T7nrh2swppump`
+- SKYDOGE: $40,045 1h vol, $3,344 mcap, -77% 1h  
   CA `BVhN33JHPfEzpyWj7oeBxs2iRSc1o6ArNJYNjhiCeSt6`
