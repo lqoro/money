@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T21:59:04Z (paper trading, never real money)
+Updated 2026-12-02T22:14:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 391 routine calls and 20 plan-limit hits in 48h
-- Watch log: 80 coins being followed, 4475 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 392 routine calls and 20 plan-limit hits in 48h
+- Watch log: 78 coins being followed, 4478 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-02T21:59:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:58Z: 10 coins, 8 with pairs, 1 passed the market filters, 1 researched
+- 22:13Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:07Z JEW (MIGRATED, $33,611 mcap, $38,168 5m vol): PASS at conviction 2, PASS — three minutes old, 12x its hourly 5m pace, no higher low, and 27 copies of the same word. Blocker: "too new" + "chasing spike" + "split crowd". (V1, V6)  
+  CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
 - 21:58Z LEAN (FINAL_STRETCH, $21,468 mcap, $3,516 5m vol): PASS at conviction 2, PASS: LEAN is a 2.5-day-old LARP with 12 same-name copies, flow at 0.43x its pace and the "Lean SVM" theme at 0.19x. Dead story. (V1, V3, V6)  
   CA `LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf`
 - 21:54Z CatBoy (MIGRATED, $1,788,915 mcap, $2,416 5m vol): PASS at conviction 2, PASS: flow below pace (5m $2.4k, 0.28x the hourly average), sellers ahead 562 to 495, and the cat theme runs at 0.37x pace. No bottom buy on a fading story (V1, V6).  
@@ -94,19 +96,17 @@ Updated 2026-12-02T21:59:04Z (paper trading, never real money)
   CA `6JAnNqj9K6hvMCMCwkcnmLpuiacX43CCF5EKsRT2KbfR`
 - 21:38Z Forge (MIGRATED, $291,290 mcap, $22,525 5m vol): REJECT, Top 10 hold 43.2% ex-pool (>25%) (V13)  
   CA `3UVpoMHoRefnytKiDE6TbLNaFZojEa62e7TP3twHpump`
-- 21:31Z SNOWFALL (MIGRATED, $37,842 mcap, $9,295 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
-  CA `22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 5, dumped 33, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 5, dumped 33, flat 0, open 1 (saving losses: keep it)
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
-- top 10 over 25%: blocked 31, ran 6, dumped 22, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 6, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
@@ -120,14 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- falling knife (code): blocked 26, ran 3, dumped 22, flat 0, open 1 (saving losses: keep it)
-  - ran: PURRPS up to 1.8x  
-    CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
-  - ran: SI up to 2.8x  
-    CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
-  - ran: Warren up to 1.61x  
-    CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- flow below pace: blocked 25, ran 7, dumped 15, flat 0, open 3 (saving losses: keep it)
+- flow below pace: blocked 25, ran 7, dumped 16, flat 0, open 2 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: FI up to 1.54x  
@@ -141,6 +134,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
   - ran: Mochi up to 1.66x  
     CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
+- falling knife (code): blocked 25, ran 3, dumped 21, flat 0, open 1 (saving losses: keep it)
+  - ran: PURRPS up to 1.8x  
+    CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
+  - ran: SI up to 2.8x  
+    CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
+  - ran: Warren up to 1.61x  
+    CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
 - RugCheck danger: blocked 25, ran 6, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
@@ -148,15 +148,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-- bundles over the line: blocked 15, ran 0, dumped 13, flat 1, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 9, ran 2, dumped 4, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 15, ran 0, dumped 13, flat 2, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
+  - ran: XmAss up to 2.07x  
+    CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
+- thin 5m volume: blocked 8, ran 2, dumped 4, flat 2, open 0 (saving losses: keep it)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
     CA `647cdm8RAxJdohzsP7ichDUev8WBkP7Rfv3LHbTCpump`
-- falling knife / no higher low: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
-  - ran: XmAss up to 2.07x  
-    CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
 
 ## Daily review (2026-12-02, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% under the simple plan, against an estimated 9.8% round-trip cost, so before costs the result is about -0.3%: a coin flip that the fees then lose. All three setups sit between -8.8% and -10.7% net and roughly 0% gross. The spread of outcomes gives a standard error of about 2 points on the full set and about 5 points on FINAL_STRETCH (n=34). Duplicate rows also make the real sample smaller than 247. No setup can be told apart from another, and none is close to the roughly +10 points of gross edge needed just to break even at $10 size. The would-buy question can't be answered because the routine model made zero would-buys in 24h. The 131 coins it passed on did no worse than the 104 checklist failures (-8.4% vs -10.7% net, inside the noise). It passed on every one of the top 5 runners, including RIPBUFFETT logged three times at 8.7x–81.7x.
@@ -199,11 +199,11 @@ Meta from the raw movers, not the news: fresh launches under an hour old are whe
 ## Moving most in its scans, last 30 min (1h volume)
 - TERMINUS: $457,177 1h vol, $260,337 mcap, +778% 1h  
   CA `6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR`
-- SNOWFALL: $175,696 1h vol, $37,842 mcap, +24% 1h  
-  CA `22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump`
 - SI: $111,602 1h vol, $36,174 mcap, +29% 1h  
   CA `5om1juwYRkchGW5RYGZYNRTbwZ31EyTKEowWDAnmAe9w`
 - CatBoy: $104,899 1h vol, $1,788,915 mcap, +19% 1h  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- GIGAPILL: $103,863 1h vol, $3,653 mcap, -32% 1h  
+  CA `GN7uALnCyJDFrwqqQueuLUzm3B2iddZKtEsVSeCrmXKs`
 - LEAN: $99,228 1h vol, $21,375 mcap, +891% 1h  
   CA `LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf`
