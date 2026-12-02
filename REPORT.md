@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T17:57:20Z (paper trading, never real money)
+Updated 2026-12-02T18:12:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 387 routine calls and 20 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 4433 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 388 routine calls and 20 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 4436 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-02T17:57:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:56Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 18:11Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:05Z HEYCLAUDIA (no setup, $27,740 mcap, $31,307 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `4NuUE9BMwwUoSVgAahKMnoHCJbLb4DNTxDDthfQzpump`
+- 18:05Z MOONDOG (MIGRATED, $258,018 mcap, $19,855 5m vol): PASS at conviction 2, PASS: chasing spike. MOONDOG is up 64% on 5m and has no printed higher low, and its site says "CONTRACT TBA" (V1, V3, V13).  
+  CA `Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump`
+- 18:04Z BUFFETT (MIGRATED, $1,135,743 mcap, $51,129 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.51x hourly), theme at 0.55x, no printed higher low, same-ticker crowd, 2-hour-old domain on a "RIP Warren Buffett" death-meme. Blocker: flow below pace. (V1, V3, V6, V13)  
+  CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
+- 18:02Z TAILINU (MIGRATED, $208,443 mcap, $19,754 5m vol): REJECT, Top 10 hold 44.5% ex-pool (>25%) (V13)  
+  CA `CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump`
 - 17:49Z pup (DIP, $480,632 mcap, $166,510 5m vol): PASS at conviction 4, PASS: 18-copy "pup" field, 46% off an $891k spike under an hour old, theme at 0.7x pace with no catalyst. Blocker: "too new" plus bottom-buy rule failed. Clean holders don't waive that (V1, V6, V13).  
   CA `FyGDTJSS1U6F3kgiAxZZAppF1XyzoByg4gTPMcADpump`
 - 17:46Z CatBoy (MIGRATED, $2,087,582 mcap, $6,150 5m vol): PASS at conviction 3, PASS: no catalyst for a bottom buy, 5m flow is $6.2k under the $10k gate, and the first resistance is about 1.09x away. Clean holders don't fix that (V1, V6, V3).  
@@ -88,38 +96,37 @@ Updated 2026-12-02T17:57:20Z (paper trading, never real money)
   CA `95CwyFCDJNn8wWWpPybAr2KDyGabn3zMPjNY93Ekd2az`
 - 17:18Z BUFFETT (MIGRATED, $367,115 mcap, $67,962 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
-- 17:14Z meme (FINAL_STRETCH, $14,876 mcap, $7,697 5m vol): PASS at conviction 2, PASS: "i like the meme" is a 15-minute-old joke launch with no story behind it, and the radar already flags fresh joke launches as churn. Blocker: no narrative, plus top 10 at 22% (V1, V6, V13).  
-  CA `28Pihdmjq1dWkzG1PmuX6vvThMrz5L2tJa4eZ3J6pump`
-- 17:13Z BUFFETT (MIGRATED, $558,309 mcap, $74,765 5m vol): PASS at conviction 3, PASS: chasing spike. The 5m candle is up 31% into a 0.9h-old migration, with no printed higher low and a team site that doesn't show this CA (V1, V6, V13).  
-  CA `AYqrdNmsp2o3EDp37ut9aRdkTx9K8ikvEq4BxDqTpump`
-- 17:10Z PVE (FINAL_STRETCH, $18,647 mcap, $4,776 5m vol): PASS at conviction 3, PASS: stair-step pump on a 24-copy "all held" vamp field, 5m flow $4.8k under $10k, and no story to hold it (V1, V13).  
-  CA `647cdm8RAxJdohzsP7ichDUev8WBkP7Rfv3LHbTCpump`
-- 17:03Z pup (MIGRATED, $35,729 mcap, $2,448 5m vol): PASS at conviction 3, PASS — one-minute-old "pup" with 12x hourly-pace volume on a single candle, no printed higher low, $0 liquidity reported, and 21 same-ticker copies. Blocker: chasing spike / too new (V1, V6, V13).  
-  CA `FyGDTJSS1U6F3kgiAxZZAppF1XyzoByg4gTPMcADpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 39, ran 6, dumped 30, flat 1, open 2 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 6, dumped 31, flat 1, open 1 (saving losses: keep it)
   - ran: Alon up to 2.09x  
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
-- top 10 over 25%: blocked 32, ran 7, dumped 23, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 6, dumped 23, flat 1, open 2 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
   - ran: MOGYEAR up to 1.97x  
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
-- near the high / chasing: blocked 31, ran 6, dumped 22, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 6, dumped 22, flat 1, open 3 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
+- other: blocked 26, ran 5, dumped 18, flat 2, open 1 (saving losses: keep it)
+  - ran: Haruka  up to 3.35x  
+    CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
+  - ran: snowfall up to 2.16x  
+    CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
+  - ran: Mochi up to 1.66x  
+    CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
 - falling knife (code): blocked 25, ran 3, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
@@ -127,13 +134,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- other: blocked 25, ran 5, dumped 18, flat 2, open 0 (saving losses: keep it)
-  - ran: Haruka  up to 3.35x  
-    CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
-  - ran: snowfall up to 2.16x  
-    CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-  - ran: Mochi up to 1.66x  
-    CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
 - RugCheck danger: blocked 23, ran 5, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
@@ -141,14 +141,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-- flow below pace: blocked 21, ran 5, dumped 15, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 22, ran 5, dumped 15, flat 0, open 2 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
-- bundles over the line: blocked 16, ran 0, dumped 13, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 15, ran 0, dumped 12, flat 2, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 2, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
@@ -199,11 +199,11 @@ The meta is thin. The only theme with real money on it is the Buffett tribute, c
 ## Moving most in its scans, last 30 min (1h volume)
 - pup: $1,797,958 1h vol, $450,535 mcap, +1396% 1h  
   CA `FyGDTJSS1U6F3kgiAxZZAppF1XyzoByg4gTPMcADpump`
+- BUFFETT: $1,206,363 1h vol, $1,135,743 mcap, +1119% 1h  
+  CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
 - ishoespeed: $630,081 1h vol, $132,778 mcap, +351% 1h  
   CA `BvDo9voZGZhZ4CkLMsPwJ7tyoTfv2gTnDxzYEbnuM9Ad`
-- BLACKOUT: $106,449 1h vol, $266,675 mcap, +16% 1h  
-  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
-- wINU: $86,664 1h vol, $6,797 mcap, +134% 1h  
-  CA `7m5AEv186wX2igC7bpBRces2ACsiNYmUMeEfEDTBwQQv`
-- KAERU: $83,210 1h vol, $2,836 mcap, -90% 1h  
-  CA `EonPPqGHQswiG6pVuBDpfhMGrBfJz8ugCAPNsNrEpump`
+- MOONDOG: $202,574 1h vol, $258,018 mcap, +613% 1h  
+  CA `Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump`
+- GROKLET: $96,836 1h vol, $4,944 mcap, +36% 1h  
+  CA `HWiX9tAavrGYA2HJ5f4cThsoGqLK4PP4iiemc6ALpump`
