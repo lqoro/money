@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T10:06:45Z (paper trading, never real money)
+Updated 2026-12-02T10:21:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 372 routine calls and 20 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 4344 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 371 routine calls and 20 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 4346 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-02T10:06:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:05Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 10:21Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:05Z BUFFET (MIGRATED, $86,685 mcap, $4,070 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- flow below pace: blocked 22, ran 5, dumped 15, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 22, ran 5, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
     CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
-- RugCheck danger: blocked 19, ran 5, dumped 12, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 5, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: SUMI up to 2.46x  
     CA `A8S9fxEkm1Fy17HUT13xNnKvUuSDk5JMn4XkNgfgpump`
   - ran: Winston up to 2.35x  
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 The trenches are trading fresh, tiny pump.fun character launches, not the news. Moohan (6 min old, $48k cap, $61k 5m, 55% buys, +59% 1h) and MooKha (6 min old, $15k cap, $17k 5m, 61% buys, +503% 1h) have the volume and buyers, and QLABS is up 196% 1h on $4.5k 5m. The two "Moo" names look like one cluster, so check for a vamp before anything else. The Trump and Buffett names are the news-driven group and they're fading: RAWR is -22% 1h, RIP.BUFFETT is -99.6% on $34 of 5m, and BUFFET's 90% buy ratio sits on only $1.5k of 5m volume. The old animal/inu coins (XMAS, HOGE, CatBoy, AI) show thin or flat 5m volume and aren't moving. Setups to research, not buy yet: Moohan is the only one clearing both the $10k 5m bar and buy-majority on a migrated pair, so it's a probe candidate at most after holder, dev and bundle checks, with the stop below the launch base. MooKha is parabolic and only interesting on a pullback that holds volume. BIBBLOOP has $181k of 1h volume, but its scan 5m ($8.4k) fails the bar right now, so it waits. Holder, dev and bundle checks are unverified for all of these. The crawler's figures conflict with scan_movers for BIBBLOOP and Appix0; I used the scan numbers, and Appix0 isn't in the scan at all.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Jellykit: $651,125 1h vol, $280,060 mcap, +339% 1h  
-  CA `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
-- Appix0: $291,472 1h vol, $137,604 mcap, -49% 1h  
-  CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
-- BIBBLOOP: $206,773 1h vol, $279,267 mcap, -35% 1h  
-  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
-- RAWR: $133,554 1h vol, $1,604 mcap, -97% 1h  
+- Moohan: $179,499 1h vol, $1,580 mcap, -95% 1h  
+  CA `Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump`
+- RAWR: $116,325 1h vol, $1,603 mcap, -97% 1h  
   CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
 - EPEP: $100,095 1h vol, $17,078 mcap, +442% 1h  
   CA `5brMMZ46BWUyFWmkvLowTfvfUG7m6vZ9ZP1PaKkdpump`
+- TKIT: $54,351 1h vol, $5,303 mcap, -82% 1h  
+  CA `BLBnoxDChN6qvXKpPihiUV5wQTA9e6M6deYehPAupump`
+- GREMLIN: $45,495 1h vol, $33,539 mcap, +14% 1h  
+  CA `5nEcemgJ8Dn9iiCed8wjHoKGw82UNA3tCWZT98YsbnCU`
