@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T20:58:42Z (paper trading, never real money)
+Updated 2026-12-02T21:13:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 395 routine calls and 20 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 4467 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 396 routine calls and 20 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 4470 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-02T20:58:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:58Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 21:13Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 21:13Z LEAN (FINAL_STRETCH, $25,262 mcap, $21,118 5m vol): PASS at conviction 2, PASS. Lean SVM is a 1,071%-in-an-hour pump.fun wrapper around a "post-quantum blockchain" claim with a 2.4-day-old domain, no GitHub, and a site that doesn't show this CA. Blocker: LARP tech plus chasing spike, in an 11-copy vamp field (V1, V3, V13).  
+  CA `LEANkAgR1udvU4U8nqPCncEwKgZzQvjpNbKsYx4GbVf`
+- 21:11Z 2027 (MIGRATED, $56,296 mcap, $2,026 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1`
+- 21:10Z BRUH (DIP, $8,912,244 mcap, $2,368 5m vol): PASS at conviction 2, PASS — $8.9M cap, 17% buys on 5m with $2.4k volume, and a parody meme with no catalyst on the radar. Dead story, no higher low. Blockers: dead story, flow below pace on buys, no higher low. (V1, V6, V13)  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- 21:07Z BLACKOUT (MIGRATED, $326,878 mcap, $2,949 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
+- 21:06Z TERMINUS (MIGRATED, $104,931 mcap, $47,295 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR`
 - 20:58Z CatBoy (DIP, $1,510,642 mcap, $2,711 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 20:56Z CBUCKS (DIP, $3,862,429 mcap, $3,571 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
@@ -86,16 +96,6 @@ Updated 2026-12-02T20:58:42Z (paper trading, never real money)
   CA `BmBMyZaqD94Y9WC9H1AJjw1J8dKFbp86vxr3neHGpump`
 - 20:35Z Stocking (FINAL_STRETCH, $17,378 mcap, $8,465 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
   CA `72WEd2cppzgfUDVjYJpz2FYomENyAZqQTyLPwk6kpump`
-- 20:25Z 2027 (MIGRATED, $85,903 mcap, $2,555 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1`
-- 20:24Z CASINU (DIP, $169,056 mcap, $6,209 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.30x the hour's pace, under 0.6x)  
-  CA `56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump`
-- 20:22Z BLACKOUT (MIGRATED, $352,843 mcap, $6,572 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
-  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
-- 20:16Z SPLPerp (DIP, $52,654 mcap, $2,864 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.12x the hour's pace, under 0.6x)  
-  CA `FUU45D2zEkGznGkr7bhP2ReiyeLgiHTwTi1YMmjwperp`
-- 20:12Z CatBoy (DIP, $1,702,906 mcap, $2,020 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
-- near the high / chasing: blocked 31, ran 7, dumped 22, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 7, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- top 10 over 25%: blocked 30, ran 6, dumped 22, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 6, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
@@ -134,14 +134,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- flow below pace: blocked 23, ran 7, dumped 16, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 24, ran 7, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
-- RugCheck danger: blocked 23, ran 5, dumped 17, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 24, ran 5, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Meta from the raw scan, not the news: casino, Trump/Buffett-named and news-named coins are the only themes pulling real buyers, while joke and charity launches are dying. CASINU ($175k cap, 93% buys, $5.8k 5m, +163% 1h) has the cleanest flow, but its 5m is still under the $10k bar, so it's a watch until volume follows. BFT's Legacy (Buffett-named, $175k cap, +225% 1h, $3.8k 5m) and Stocking ($17k cap, $8.5k 5m, +676% 1h) show momentum but are parabolic, so research only and don't chase. CHARITY, SON, SNOWFALL, PLATO and Anything have near-zero 5m flow and are down 70-90% on the hour, so that theme is fading, and RETURN and SHIP at +1100% 1h with zero 5m volume aren't live flow. The crawler's SPLPerp, Mmmmm, GROKAMI and Speed Inu figures aren't in the raw scan, so I'm ignoring them. Research order: CASINU, then Stocking, then BLACKOUT ($336k cap, $7.3k 5m, 53% buys, calmer), each with holder, dev and bundle checks before any entry. PAPER only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PLATO: $404,570 1h vol, $6,348 mcap, -87% 1h  
-  CA `DpcJdsauLci4kakFX5E5C7bisptCoMVmpch3weJFpump`
-- PLATO: $202,415 1h vol, $3,184 mcap, -93% 1h  
-  CA `4hHSicBRAxNLcSVqaghfg7GVwqNK2294UMjNwD9Zpump`
-- SNOWFALL: $137,285 1h vol, $5,289 mcap, -83% 1h  
+- SNOWFALL: $151,763 1h vol, $10,085 mcap, -67% 1h  
   CA `22QLkaa8ojmW2gq681VTAAeVKPMHwk4w56CVzXCNpump`
+- TERMINUS: $111,237 1h vol, $117,747 mcap, +297% 1h  
+  CA `6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR`
+- PLATO: $87,608 1h vol, $5,426 mcap, -85% 1h  
+  CA `DpcJdsauLci4kakFX5E5C7bisptCoMVmpch3weJFpump`
+- CASINU: $85,432 1h vol, $1,438 mcap, -99% 1h  
+  CA `56nT8aTrM5zSTfUUix66no3NdY6EoXZmQwjnKGT9pump`
 - CatBoy: $84,001 1h vol, $1,515,818 mcap, -26% 1h  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- CHARITY: $74,151 1h vol, $2,190 mcap, -73% 1h  
-  CA `5yH5nW9UQDw2EVKiEdHN6Scbun8B6Xzta2xAXpS5pump`
