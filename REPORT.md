@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T07:50:28Z (paper trading, never real money)
+Updated 2026-12-02T08:05:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 365 routine calls and 20 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4321 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 364 routine calls and 20 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 4322 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-02T07:50:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:49Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 08:05Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:04Z BILL (MIGRATED, $77,344 mcap, $7,304 5m vol): REJECT, Top 10 hold 28.8% ex-pool (>25%) (V13)  
+  CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
+- 07:52Z RIP.BUFFETT (MIGRATED, $308,145 mcap, $2,024 5m vol): PASS at conviction 2, PASS: chasing a stair-step spike at its high, 5m flow $2k at 0.82x pace, no higher low, and it's a copy of BUFFET (V1, V6, V13).  
+  CA `CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump`
 - 07:44Z RAWR (MIGRATED, $74,185 mcap, $7,458 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 99.5% of supply (>20%) (V17)  
   CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
 - 07:34Z HOGE (MIGRATED, $404,442 mcap, $2,268 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 33.0% of supply (>20%) (V17)  
@@ -92,21 +96,17 @@ Updated 2026-12-02T07:50:28Z (paper trading, never real money)
   CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
 - 07:22Z Appix0 (DIP, $280,589 mcap, $32,173 5m vol): PASS at conviction 3, PASS — DIP on a 0.7-day-old site with no CA and a 0.68x theme pace, no catalyst, no printed higher low. Blocker: "dead story" plus bottom-buy rule. Clean holders don't fix that. (V1, V13)  
   CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
-- 07:19Z BILL (MIGRATED, $54,383 mcap, $54,562 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, no narrative behind it, and 7 minutes old in a 17-copy field. Blocker "bottom buy: no catalyst" (V1, V6, V13).  
-  CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
-- 07:05Z RIP.BUFFETT (MIGRATED, $248,166 mcap, $1,873 5m vol): REJECT, 5m volume $1,873 is dead (<$2,000) (V1)  
-  CA `CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 6, dumped 30, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 5, dumped 30, flat 1, open 0 (saving losses: keep it)
   - ran: Decembear up to 1.59x  
     CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
   - ran: Alon up to 2.09x  
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
-- top 10 over 25%: blocked 29, ran 6, dumped 21, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 30, ran 6, dumped 21, flat 2, open 1 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- flow below pace: blocked 24, ran 6, dumped 16, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 24, ran 6, dumped 15, flat 0, open 3 (saving losses: keep it)
   - ran: INFINITE up to 1.53x  
     CA `daKZvBEvEvtnX5nhHjoNiuSTWQu5EFWBEJDPkZnm7or`
   - ran: ILLAMA up to 1.96x  
@@ -203,13 +203,13 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 The meta is live, not quiet. The scan (not the crawler, whose figures don't match) shows volume concentrated in fresh pump.fun launches with real buyers, plus two fading themes. Fresh joke names carry the flow: BILL (6 min old, $54k cap, $54.6k 5m, 57% buys) and 2027 ($16k cap, $14.6k 5m, +561% 1h) are rising, while Archer is dead at $1 of 5m volume. The Buffett tribute is splitting: RIP.BUFFETT is up 396% in an hour on only $2k of 5m volume, while BUFFET (-51%) and HOLD (-60%) are fading. Animal and inu names are thinning (XMAS, HOGE, AI all low 5m volume), and Trump has headlines but no mover in the scan. Setups to research as probes only: BILL and 2027 on a pullback if 5m volume stays above $10k (very fresh, high bundle risk); LAURA ($224k cap, $27k 5m, 72% buys) and Appix0 ($289k cap, $15.6k 5m) on a pullback from the spike, stop below the pre-spike base. PIMP and RIP.BUFFETT fail the $10k volume bar right now, so they wait.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Appix0: $515,965 1h vol, $289,007 mcap, +89% 1h  
-  CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
-- LAURA: $242,428 1h vol, $113,520 mcap, -65% 1h  
-  CA `7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump`
+- BILL: $223,168 1h vol, $77,344 mcap, +164% 1h  
+  CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
 - RAWR: $214,532 1h vol, $74,185 mcap, +44% 1h  
   CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
-- DAYBREAK: $133,987 1h vol, $4,309 mcap, -88% 1h  
-  CA `ACTqstZDPxh91xXs6ZpBi345iSv7h6URMn364q3mpump`
-- HOGE: $131,484 1h vol, $404,442 mcap, +134% 1h  
-  CA `FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump`
+- LAURA: $62,771 1h vol, $154,298 mcap, -57% 1h  
+  CA `7fpujBUuKvTumBnZFBVcf7ppEepaUAde2mbWXhzApump`
+- RIP.BUFFETT: $29,802 1h vol, $311,331 mcap, +36% 1h  
+  CA `CKMnqSHcKPya18jhPJ1HxUGCfZ2aTgZqun4SHgXRpump`
+- HOLD: $23,739 1h vol, $7,610 mcap, -70% 1h  
+  CA `Ai8AhTWXzEnfVGTPs7hKJoNkVV2PHp9r9qqAdjoupump`
