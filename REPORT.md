@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T18:57:38Z (paper trading, never real money)
+Updated 2026-12-02T19:12:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 391 routine calls and 20 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 4447 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 395 routine calls and 20 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 4448 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-02T18:57:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:56Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 19:11Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:11Z PRESS (MIGRATED, $243,070 mcap, $14,024 5m vol): PASS at conviction 3, PASS: chasing. PRESS is sitting 1.2% under its 24h high after a ~3.6x run off the hourly low, with no printed higher low and a 0.3-day-old "platform" coin in a crowd of same-ticker copies. Farm-shaped until proven otherwise (V1, V6, V13).  
+  CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
+- 19:09Z Anything (MIGRATED, $91,723 mcap, $128,889 5m vol): PASS at conviction 3, PASS — 5.5 minutes old, up 95% on 5m, no higher low printed, and the checklist's own warnings (LARP tech claim, top 10 at 20.4%, four copies of the ticker). Blockers: too new, chasing spike, no higher low (V1, V6, V13).  
+  CA `G7XKxzFotnBDhScoy26QKk2fvVxaBgPunUmZaWmjpump`
+- 19:08Z BRUH (DIP, $9,026,647 mcap, $3,202 5m vol): PASS at conviction 3, PASS: no printed higher low, the first resistance is only 1.25x away at a $9M cap, and it's one of 8 copies with no catalyst. Blocker: "target too close" (V1, V6).  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- 19:06Z SI (MIGRATED, $436,412 mcap, $14,841 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
+  CA `Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump`
+- 19:03Z HOLD (FINAL_STRETCH, $20,618 mcap, $55,890 5m vol): PASS at conviction 2, PASS: blocker "split crowd". HOLD is a 6-copy vamp field, this CA isn't the volume leader, and it's ~4 minutes old and up 118% on 5m. Not a buy (V1, V3, V6).  
+  CA `9Kt91JdPFEMywBf5TrxqAmqNb41GftJKca2vf9Lqpump`
 - 18:56Z TOY (FINAL_STRETCH, $20,181 mcap, $42,395 5m vol): PASS at conviction 3, PASS — 3-minute-old TOY, up 866%, sitting 3.8% under its own peak, one of 22 same-ticker copies. That's a spike in a vamp field, not a setup (V1, V3, V6).  
   CA `51ornwFWNXxgXe8o2vUaVA2iGBnnJeh13xWjWayRpump`
 - 18:50Z MUSKDI (MIGRATED, $57,755 mcap, $2,318 5m vol): PASS at conviction 2, PASS: chasing a spike at the top of a 35-minute-old migration, 5m flow at 0.62x pace, and five same-name copies splitting the crowd. Farm-shaped until proven otherwise. (V1, V6, V13)  
@@ -86,34 +96,24 @@ Updated 2026-12-02T18:57:38Z (paper trading, never real money)
   CA `9RDrQtW5Sit8F5QwXL627cbQhVSydMmbmj1epg1oYBed`
 - 18:44Z GROKAMI (MIGRATED, $82,966 mcap, $43,608 5m vol): PASS at conviction 3, PASS: too new, a bottom-buy with no catalyst, and a 20-copy Grok vamp field. The spike is still bleeding off (V1, V6).  
   CA `9myCGHyL53dbfFtoq2r8coNsTTHeqYMo39UFiCn34QKx`
-- 18:43Z HIKU (FINAL_STRETCH, $17,773 mcap, $6,525 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
-  CA `BRxrvgh47A9uLc1o5kQ3GcP3bSAUnmMyXH4YuimE2UqV`
-- 18:43Z 2027 (MIGRATED, $38,065 mcap, $8,252 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1`
-- 18:38Z Mmmmm (MIGRATED, $70,845 mcap, $10,293 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 72.2% of supply (>20%) (V17)  
-  CA `D3yefJ1n4FaaPSdYw4X7sikvvsgwxdk1zfajkdt9pump`
-- 18:38Z GROKAMI (MIGRATED, $36,745 mcap, $12,221 5m vol): PASS at conviction 2, PASS: chasing spike, flow below pace, and a 16% bundle cluster inside a 21-copy GROKAMI field. Blockers: "chasing spike", "flow below pace", "split crowd". (V1, V3, V6)  
-  CA `AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump`
-- 18:35Z Mmmmm (MIGRATED, $31,788 mcap, $4,701 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `95CwyFCDJNn8wWWpPybAr2KDyGabn3zMPjNY93Ekd2az`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 5, dumped 32, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 40, ran 5, dumped 33, flat 1, open 1 (saving losses: keep it)
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
-- near the high / chasing: blocked 33, ran 6, dumped 22, flat 1, open 4 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 6, dumped 23, flat 1, open 3 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- top 10 over 25%: blocked 32, ran 6, dumped 22, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 6, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
   - ran: Mochi up to 1.66x  
     CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
-- flow below pace: blocked 25, ran 6, dumped 15, flat 0, open 4 (saving losses: keep it)
+- flow below pace: blocked 25, ran 6, dumped 16, flat 0, open 3 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: FI up to 1.54x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- RugCheck danger: blocked 24, ran 5, dumped 18, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 24, ran 6, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
@@ -149,14 +149,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
 - bundles over the line: blocked 16, ran 0, dumped 12, flat 2, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 9, ran 1, dumped 4, flat 2, open 2 (saving losses: keep it)
+  - ran: XmAss up to 2.07x  
+    CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
 - thin 5m volume: blocked 9, ran 2, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
     CA `647cdm8RAxJdohzsP7ichDUev8WBkP7Rfv3LHbTCpump`
-- falling knife / no higher low: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
-  - ran: XmAss up to 2.07x  
-    CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
 
 ## Daily review (2026-12-02, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% under the simple plan, against an estimated 9.8% round-trip cost, so before costs the result is about -0.3%: a coin flip that the fees then lose. All three setups sit between -8.8% and -10.7% net and roughly 0% gross. The spread of outcomes gives a standard error of about 2 points on the full set and about 5 points on FINAL_STRETCH (n=34). Duplicate rows also make the real sample smaller than 247. No setup can be told apart from another, and none is close to the roughly +10 points of gross edge needed just to break even at $10 size. The would-buy question can't be answered because the routine model made zero would-buys in 24h. The 131 coins it passed on did no worse than the 104 checklist failures (-8.4% vs -10.7% net, inside the noise). It passed on every one of the top 5 runners, including RIPBUFFETT logged three times at 8.7x–81.7x.
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Meta from the raw scan_movers data: dog/inu animal names and Grok/AI-name coins are where the volume and buyers are, while fresh joke launches are fading. Inu coins are rising: Speed Inu (SI, pumpswap, $358k cap, $293k 5m, 62% buys, +259% 1h) and Tailinu ($252k cap, 75% buys, $12.7k 5m). The Grok cluster is mixed: GROKAMI (9myCG..., pumpswap, $83k cap, $43.6k 5m, 58% buys) is live, GROKLET is dead, and GORK (pumpfun, $12.6k cap, $50k 5m) is too new to call; several CAs sharing one name is a vamp pattern to check. Charitypump.com shows $67k 5m on a $16k cap, but all of it landed in the last 5 minutes, which looks like bot or wash flow until proven otherwise, and Titcoin, Appy and CatBoy (flat at $2.1M) are fading. The crawler's BUFFETT, ishoespeed and KINDNESS figures don't appear in the raw scan, so I'm ignoring them, and no Trump-dinner coin is on the movers, so I'm trading the trenches, not the news. Setups to research, with holder, dev and bundle checks before any entry: SI first, then Tailinu and GROKAMI 9myCG; GORK and charitypump are New Pairs-range and too thin to size. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SI: $730,540 1h vol, $451,997 mcap, +353% 1h  
+  CA `Fpgb1DYdckDavGYn5qdHygj35wx3yTgeFcnwcp1Xpump`
 - GROKAMI: $506,126 1h vol, $82,966 mcap, +192% 1h  
   CA `9myCGHyL53dbfFtoq2r8coNsTTHeqYMo39UFiCn34QKx`
-- MOONDOG: $292,014 1h vol, $1,394 mcap, -98% 1h  
-  CA `Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump`
 - TAILINU: $223,487 1h vol, $251,614 mcap, +57% 1h  
   CA `CpE8YoD6XcjEDrmx8bsDW6yeVekX9JGVLvugCdq7pump`
-- GROKAMI: $220,588 1h vol, $36,745 mcap, +28% 1h  
-  CA `AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump`
-- HEYCLAUDIA: $112,230 1h vol, $4,865 mcap, -84% 1h  
-  CA `4NuUE9BMwwUoSVgAahKMnoHCJbLb4DNTxDDthfQzpump`
+- PRESS: $199,220 1h vol, $243,070 mcap, +114% 1h  
+  CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
+- MOONDOG: $168,225 1h vol, $1,393 mcap, -99% 1h  
+  CA `Cx5GUbRNhtwux8P8YCRD5wfmnUeUKuvss7yPQAKBpump`
