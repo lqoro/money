@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T14:55:16Z (paper trading, never real money)
+Updated 2026-12-02T15:10:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 382 routine calls and 20 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4399 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 383 routine calls and 20 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 4403 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-02T14:55:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:54Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 15:09Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 15:09Z CatBoy (MIGRATED, $2,095,961 mcap, $2,224 5m vol): PASS at conviction 2, PASS. CatBoy is $2.1M with 5m flow at 0.7x pace, sellers ahead of buyers, and no printed higher low. Blocker: flow below pace. (V1, V6)  
+  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- 14:59Z DD (MIGRATED, $70,569 mcap, $3,638 5m vol): REJECT, Dev holds 3.3% (>1%) (V13, V17)  
+  CA `GgVeJehA6qdN6cVrZSS4NfvAAYTmTausrthiyA4Spump`
+- 14:56Z Blueberry (MIGRATED, $62,784 mcap, $5,328 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 78.4% of supply (>20%) (V17)  
+  CA `5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump`
 - 14:46Z TÈHI (FINAL_STRETCH, $23,610 mcap, $3,214 5m vol): PASS at conviction 3, PASS: chasing spike, 5m +35% into a 958% hourly run, and the hippo theme is at 0.22x pace. Blocker: "chasing spike" (V1, V6).  
   CA `BqqMCxdiV8MPSnYSnTZieooZzrd7YnG4vA7mVw3wpump`
 - 14:43Z WRAPPED (DIP, $49,231 mcap, $6,265 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
@@ -90,12 +96,6 @@ Updated 2026-12-02T14:55:16Z (paper trading, never real money)
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 14:14Z Moon (FINAL_STRETCH, $18,705 mcap, $34,836 5m vol): PASS at conviction 2, PASS: chasing spike. Moon is 2.6 minutes old, up 545% on 5m at 12x its hourly pace, with no higher low printed and 16 copies in the "moon" field (V1, V6).  
   CA `9RH8ur5SgFbWowT985sNoAAhWW49g4Labt5au19Mpump`
-- 14:10Z Elf (FINAL_STRETCH, $17,041 mcap, $2,862 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `HYgRRvvHHjwmT1nfnEcZ6DV8yHwqcPR9oaQKR84tpump`
-- 14:10Z GROKIA (DIP, $91,864 mcap, $37,204 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
-  CA `4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump`
-- 14:06Z OpenFile (MIGRATED, $60,382 mcap, $18,265 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 70.5% of supply (>20%) (V17)  
-  CA `9kgauePNk7Dk3ZprM84hfAu7fifdWkcJPMZn9iLGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -141,16 +141,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-- RugCheck danger: blocked 21, ran 5, dumped 15, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 5, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-- bundles over the line: blocked 17, ran 1, dumped 13, flat 3, open 0 (saving losses: keep it)
-  - ran: PEELY up to 1.61x  
-    CA `83SMZA7f53mqsrM11NMpSeshSj6dtczdrdCk6Whapump`
+- bundles over the line: blocked 17, ran 0, dumped 13, flat 3, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
@@ -197,13 +195,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 The meta is fresh novelty characters and silly names under about an hour old, and the news is not driving it. PERIJOVE ($140k cap, $33k 5m, 62% buys, +365% 1h), Moon ($19k cap, $36k 5m, 58% buys, age 0), Tèhi the Pygmy Hippo ($14k cap, $3k 5m, 62% buys, +540% 1h) and SIE ($107k cap, $18k 5m, 64% buys) are the coins with real volume and buyers, and animals and joke names run through them. Fading: Trump is loud in headlines but absent from the movers, SI and ARS are down 74-94% with near-zero buys, and Tradition is -81%. XMAS Inu is the only holiday name and it is flat at $675k, so any Christmas front-run is probably already priced. Setups to research, not buy: PERIJOVE and Moon first, Tèhi if it holds. Grokia and Jiew from the crawler are not in scan_movers, and the crawler's SIE figures ($5.3k) don't match the scan, so I'm using the scan numbers only. Conviction is 4 on each until holder, dev, bundle and similar-token checks run. PERIJOVE's 1h volume is about 2x its cap, the same wash/bundle flag as Jiew, so that's the first thing I'd check (V6, V13).
 
 ## Moving most in its scans, last 30 min (1h volume)
+- GROKIA: $447,336 1h vol, $2,100 mcap, -99% 1h  
+  CA `4VEDAJHYtTQ8e6StANNJTy3nEZVSrPgnrQjxfVeRpump`
 - PJ.2.1: $289,833 1h vol, $139,704 mcap, +365% 1h  
   CA `7rwvvXVRJPWLKhVvkkaqkd7P27voWDyY2Xww6dHPpump`
-- SIE: $288,337 1h vol, $107,026 mcap, +121% 1h  
-  CA `FiZoArfghnSgPHbzbTSFtBJnn9nWEYZc4uJAp8vmpump`
 - WRAPPED: $259,278 1h vol, $48,706 mcap, -20% 1h  
   CA `7MdsoQPNZ6WjwAGcyuwsha2JEzTGfuyveRxRZc83uACQ`
-- BRUH: $203,128 1h vol, $10,153,368 mcap, +20% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- Tradition: $160,732 1h vol, $5,034 mcap, -83% 1h  
-  CA `Bp2yV1YM8qiom1hatjsJ57RRTK3TcubrLGz44HBGpump`
+- CHARITY: $116,518 1h vol, $11,692 mcap, +470% 1h  
+  CA `CR12Hrevkhm3fSvpWRu4ECj43wLueCp1SmzeZF6xpump`
+- Blueberry: $82,804 1h vol, $62,784 mcap, +115% 1h  
+  CA `5iqGzA74B5e4hE94HqxSYYj9sx5A78fzjTbWkTxFpump`
