@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T09:21:32Z (paper trading, never real money)
+Updated 2026-12-02T09:36:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 369 routine calls and 20 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 4339 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 368 routine calls and 20 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 4339 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-02T09:21:32Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:21Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 09:36Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:35Z HOGE (MIGRATED, $541,783 mcap, $4,399 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 33.0% of supply (>20%) (V17)  
+  CA `FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump`
+- 09:31Z Moohan (MIGRATED, $48,200 mcap, $61,082 5m vol): PASS at conviction 3, PASS: not the leader of a 22-copy MOOHAN field, and it's chasing a 7-minute-old spike with no higher low printed. Blocker: split crowd. (V1, V3, V6)  
+  CA `Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump`
 - 09:16Z RAWR (DIP, $55,145 mcap, $7,621 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
 - 09:09Z OSHI (MIGRATED, $78,307 mcap, $2,429 5m vol): REJECT, Top 10 hold 44.4% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-02T09:21:32Z (paper trading, never real money)
   CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
 - 08:49Z BILL (DIP, $53,814 mcap, $5,966 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
   CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
-- 08:41Z XMAS (MIGRATED, $665,797 mcap, $2,018 5m vol): PASS at conviction 2, PASS: 1.7% off the high, $2k on the 5m, and a 29-copy field where AI leads. Blocker: chasing / split crowd / no catalyst (V1, V13).  
-  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
-- 08:41Z AI (DIP, $79,101 mcap, $3,255 5m vol): PASS at conviction 3, PASS: Amazon Inu, no catalyst, 5m is a spike on $3k of volume, and the structure isn't printed. Blocker: chasing spike plus no narrative. Name ain't a story. (V1, V6)  
-  CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3FvPSy9JionXbmVJq3cUJo9BRcEDz9U5vgFJeS52pump`
   - ran: XORA up to 2.03x  
     CA `BPNCGPfnMTSArNr6crkfCZCz2VtSq3dJeCtDqLoxpump`
-- top 10 over 25%: blocked 32, ran 6, dumped 22, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 7, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: ILLAMA up to 1.96x  
     CA `DLeZWYiNT27fkdb9EiccG1zVeiiL7JwZtmXKXmyLpump`
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
   - ran: MOGYEAR up to 1.97x  
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
-- near the high / chasing: blocked 29, ran 6, dumped 21, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 6, dumped 22, flat 0, open 2 (saving losses: keep it)
   - ran: CASHBULL up to 1.56x  
     CA `DpbR6Z5anp3rTGsjYBkUCbZjHb1T3W2SMjrsZrKppump`
   - ran: Nailong up to 1.59x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
-- bundles over the line: blocked 19, ran 2, dumped 12, flat 3, open 2 (saving losses: keep it)
+- bundles over the line: blocked 19, ran 2, dumped 13, flat 3, open 1 (saving losses: keep it)
   - ran: XSTR up to 2.39x  
     CA `AYjZuRK1sdEBE4NhvsD9vrh4FCJVyTWnjvBJGLUtpump`
   - ran: PEELY up to 1.61x  
@@ -200,16 +200,16 @@ Nothing has a positive after-cost edge. All 193 settled coins average -11.0% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is live, and it's fresh pump.fun joke tickers, not news. BILL, SHARE, EMBER, BIBBLOOP and Appix0 are all under about 4 hours old and carry real 5-minute volume ($3k to $58k) with 58-70% buys; these are the rising ones. Fading: the Buffett tribute (BUFFET on $2k of 5m volume, HOLD down 58% on $59 of 5m) and the animal/inu legacy coins (XMAS, HOGE, CatBoy), which show thin 5m volume and flat or negative 1h moves. RAWR (Emo Trump) is flat on $8.7k, and Trump has headlines but no mover in this scan. Setups to research as probes: BIBBLOOP ($252k cap, $20.5k 5m, 70% buys, +96% 1h) and Appix0 ($591k cap, $58k 5m, 58% buys) on a pullback that holds volume, with the stop below the pre-spike base. BILL and EMBER are rising but their 5m volume ($7.3k and $7.6k) fails the $10k bar right now, so they wait. The crawler's figures don't match scan_movers (BILL $54k vs $77k, 2027 +561% vs -88.6%, Appix0 $289k vs $591k), so I used the scan numbers. Holder, dev and bundle checks have not run on any of these yet, so everything here is unverified.
+The trenches are trading fresh, tiny pump.fun character launches, not the news. Moohan (6 min old, $48k cap, $61k 5m, 55% buys, +59% 1h) and MooKha (6 min old, $15k cap, $17k 5m, 61% buys, +503% 1h) have the volume and buyers, and QLABS is up 196% 1h on $4.5k 5m. The two "Moo" names look like one cluster, so check for a vamp before anything else. The Trump and Buffett names are the news-driven group and they're fading: RAWR is -22% 1h, RIP.BUFFETT is -99.6% on $34 of 5m, and BUFFET's 90% buy ratio sits on only $1.5k of 5m volume. The old animal/inu coins (XMAS, HOGE, CatBoy, AI) show thin or flat 5m volume and aren't moving. Setups to research, not buy yet: Moohan is the only one clearing both the $10k 5m bar and buy-majority on a migrated pair, so it's a probe candidate at most after holder, dev and bundle checks, with the stop below the launch base. MooKha is parabolic and only interesting on a pullback that holds volume. BIBBLOOP has $181k of 1h volume, but its scan 5m ($8.4k) fails the bar right now, so it waits. Holder, dev and bundle checks are unverified for all of these. The crawler's figures conflict with scan_movers for BIBBLOOP and Appix0; I used the scan numbers, and Appix0 isn't in the scan at all.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Appix0: $420,552 1h vol, $283,416 mcap, -41% 1h  
-  CA `7wvvpZ25wmaYv24RmwydCW6zw8Zeju8KgEvjh3WVpump`
-- BIBBLOOP: $181,174 1h vol, $290,857 mcap, +13% 1h  
-  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
+- Moohan: $113,103 1h vol, $48,200 mcap, +59% 1h  
+  CA `Chxj52UDqQfZBq54bdXs8pKTFMfpbnK2noHa43vBpump`
 - RAWR: $106,628 1h vol, $55,145 mcap, -23% 1h  
   CA `5Nz48zhrCtbsoUP7GMRmrYgGMm8f8pEZ7CGoAEb6pump`
-- EMBER: $78,250 1h vol, $15,856 mcap, -46% 1h  
-  CA `zjV6ABzHVsGZCXFZqtvizWJB19ubRorXgaLtQGupump`
-- CatBoy: $50,415 1h vol, $2,092,092 mcap, -2% 1h  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- BILL: $61,084 1h vol, $17,429 mcap, -74% 1h  
+  CA `NqivfDoKhGF5nJAcbuDNpLzfLhUEt12CPykcLg4pump`
+- Float: $33,893 1h vol, $2,098 mcap, -38% 1h  
+  CA `8R1Zy5kuJYbwREg8Tn8vbCki8WBRWs6LJXoo3tgnpump`
+- MooKha: $28,018 1h vol, $15,319 mcap, +503% 1h  
+  CA `qDtutoGHzzwhmySyBsoZd84AwDd4sNjqu5hQ2tcpump`
