@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-02T13:08:36Z (paper trading, never real money)
+Updated 2026-12-02T13:23:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 383 routine calls and 20 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 4379 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 380 routine calls and 20 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 4382 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-02T13:08:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:08Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 13:22Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 13:04Z SKYDOGE (FINAL_STRETCH, $18,109 mcap, $16,939 5m vol): PASS at conviction 2, PASS: chasing spike. SKYDOGE is 4 minutes old, up 374% on its 5m candle at 12x hourly pace, with no socials, no X and no story. Top 10 at 21.8%. Wait for a retrace and a printed higher low, or skip it (V1, V6).  
@@ -99,7 +99,7 @@ Updated 2026-12-02T13:08:36Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 39, ran 6, dumped 31, flat 1, open 1 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 6, dumped 30, flat 1, open 0 (saving losses: keep it)
   - ran: Decembear up to 1.59x  
     CA `6FigcSZhV5S5i75V51d13DPnZsmzmLmDVHgzYu1Jpump`
   - ran: Alon up to 2.09x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Meta: scan_movers shows three themes, one rising and two fading. Rising: pump.fun "kit" launches (CryptoKit CKIT at $12.8k cap, $11.4k 5m, 64% buys, 6 min old; Jellykit JELLYKIT is the vamp at 6fZG, -62% 1h, so skip it), plus Safemoon Inu (SI, +235% 1h, 75% buys, $2.8k 5m). Fading: the Trump/news narrative is absent from the movers, and fresh launches are dumping (iLaunch -94% 1h, BEL-0 -88%, Appix0 -69%, enc -68%). Buffett-style names (Warren Currency at $1.2k 5m, Berkshire Memeway at $0 5m) and Hanukkah ($21 5m) have dead or thin flow, so they are fading, not running. Setups to research, not buy: CKIT, which is the only kit clearing $10k 5m with a buy lean, and JOHN Stockman ($42.5k cap, $11.6k 5m, 50% buys, 0.3h old). Both are minutes old, so holder, dev, bundle and similar-token checks come first, and a failed check kills the idea. The crawler's Jellykit original (As3rx, $753k), GennyKit and Warren's $2.6k 5m do not appear in scan_movers, so I'm treating them as unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Jellykit: $497,572 1h vol, $1,263,853 mcap, -6% 1h  
-  CA `As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump`
-- BIBBLOOP: $221,787 1h vol, $140,077 mcap, +46% 1h  
-  CA `Gma2G6Uc6ciGzbHPeQLuXakeQv7ZDCpb8bHjU1cKpump`
 - CatBoy: $87,771 1h vol, $2,163,292 mcap, +6% 1h  
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- Social: $79,911 1h vol, $11,595 mcap, -84% 1h  
+- JOHN: $83,645 1h vol, $2,402 mcap, -95% 1h  
+  CA `BtXaHgwgbMNZuiopvmygaJdAe4YqEMR72B2eNCvppump`
+- SI: $50,025 1h vol, $28,042 mcap, -7% 1h  
+  CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
+- TURD: $36,773 1h vol, $4,533 mcap, +46% 1h  
+  CA `CgeYFMLuKkDwefF8928B6qj7JJnJNC6QaPSUoAuBpump`
+- Social: $26,806 1h vol, $12,408 mcap, -40% 1h  
   CA `3iRfra5DN9E8ywQZWPfMe9EMG2LntDHUARqkT2Vepump`
-- CKIT: $40,399 1h vol, $15,097 mcap, +488% 1h  
-  CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
