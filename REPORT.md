@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T18:24:03Z (paper trading, never real money)
+Updated 2026-12-03T18:39:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 354 routine calls and 10 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 4231 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 356 routine calls and 9 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 4234 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-03T18:24:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:23Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 18:39Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:36Z QLM (MIGRATED, $106,574 mcap, $7,679 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and QLM is a copy in a 25-coin quantum field led by QEPE. Blocker: "flow below pace" (V1, V6).  
+  CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
+- 18:34Z QEPE (MIGRATED, $610,524 mcap, $110,883 5m vol): PASS at conviction 3, PASS. Chasing a +30% 5m spike, 18 minutes old, no printed higher low, and the site doesn't show this CA. Blockers: "chasing spike", "no higher low". (V1, V3, V6)  
+  CA `81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump`
+- 18:32Z MARS (DIP, $514,351 mcap, $2,061 5m vol): PASS at conviction 2, PASS: no printed higher low, theme at 0.84x pace with no catalyst, and the flow is bot-sized. Blocker "no higher low" and "dead story" (V1, V3, V6).  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
+- 18:32Z QFUD (MIGRATED, $103,488 mcap, $3,060 5m vol): REJECT, Hack story ("breach" in the name or ticker): these tend to go down, owner rule  
+  CA `8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump`
 - 17:57Z SQI (MIGRATED, $36,439 mcap, $3,627 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
   CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
 - 17:56Z INO (DIP, $40,133 mcap, $5,606 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 21.9% of supply (>20%) (V17)  
@@ -88,14 +96,6 @@ Updated 2026-12-03T18:24:03Z (paper trading, never real money)
   CA `Gz7CTW3191cuZcdGhFJks1duyPUoaSf7hb8pCP7pump`
 - 17:50Z QLM (MIGRATED, $86,698 mcap, $10,360 5m vol): PASS at conviction 3, PASS: QLM is the leader of a dead field. 5m flow is 0.88x its hourly pace, the theme runs at 0.15x across 22 copies, there's no printed higher low, and the site is a 0.2-day-old AI joke with no code and no CA. Blocker: flow below pace. (V1, V6, V13)  
   CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
-- 17:49Z XBT (no setup, $12,851 mcap, $23,758 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `Ch7FE1SisXE5JXWPaBqwY8H7EqmVamnymHVY2E9WVyKA`
-- 17:47Z LMEOW (MIGRATED, $49,847 mcap, $17,733 5m vol): PASS at conviction 2, PASS: 90% off the $510k peak, no printed higher low, and a copy in a six-coin vamp field on a fading quantum-cat meta. That's a falling knife, not a dip (V1, V6, V13).  
-  CA `5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG`
-- 17:32Z QFUD (MIGRATED, $61,918 mcap, $1,697 5m vol): REJECT, Hack story ("breach" in the name or ticker): these tend to go down, owner rule  
-  CA `8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump`
-- 17:29Z 2027 (MIGRATED, $185,503 mcap, $3,320 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
   - ran: RIP.BUFFETT up to 2.77x  
     CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- top 10 over 25%: blocked 36, ran 4, dumped 29, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 36, ran 4, dumped 29, flat 2, open 1 (saving losses: keep it)
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
   - ran: jdvanish up to 1.75x  
     CA `2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump`
-- flow below pace: blocked 36, ran 9, dumped 24, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 36, ran 10, dumped 23, flat 1, open 2 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
-- too new / sniping: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 5, dumped 26, flat 0, open 1 (saving losses: keep it)
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3yMDbF2zcw2RRiL9QiyUyFm4Cnnn66doRPZ8tqoUpump`
   - ran: HAMSTER up to 1.63x  
     CA `AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump`
-- bundles over the line: blocked 18, ran 1, dumped 13, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 18, ran 1, dumped 14, flat 2, open 1 (saving losses: keep it)
   - ran: QI up to 1.81x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
 - falling knife / no higher low: blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
@@ -203,13 +203,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 Meta on the Solana movers is quantum-named pump.fun tokens (QTC, QLM, QMEOW, Quant, QMARKETS, SQI, QBTC), with a cat/meow hybrid sub-theme (QMEOW, LMEOW) and a Bitcoin-adjacent sub-theme (QBTC, BITCOPE, XBT). Most of the tape is under 2 hours old, so this is one story being copied, not a set of independent projects. Rising: XBT (age 0, $29.8k 5m, 0.62 buys, +649% 1h), Quant, SQL and INO. Fading: QBTC (-99.6% 1h at a $1.4k cap), QTC, BITCOPE, SHOEBILL, QMARKETS and ONE. Setups to research, not buy yet: QLM ($89k cap, $11.3k 5m, 0.53 buys, +24% 1h, age 1.4h, fits the MIGRATED profile of at least $30k cap and $10k 5m) and LMEOW ($198k cap, $9.9k 5m, 0.62 buys, -9% 1h, just under the $10k bar so it needs volume to return). The crawler's summary figures (QLM at 0.85 buys and +189%, QBTC at $282k 5m and a $418k cap) don't match the scan, so I'm using the scan numbers and treating that text as unreliable. Holder, dev and bundle checks still have to run on each before any entry; paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QTC: $192,159 1h vol, $25,139 mcap, -17% 1h  
+- QEPE: $797,348 1h vol, $686,370 mcap, +694% 1h  
+  CA `81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump`
+- QTC: $197,427 1h vol, $22,264 mcap, -26% 1h  
   CA `CkDfqTfdAioiQs2yRLpLpqpYMaRCwptFonrxKvwforeW`
-- QMEOW: $137,233 1h vol, $254,461 mcap, -12% 1h  
-  CA `qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump`
-- SHOEBILL: $127,394 1h vol, $8,789 mcap, -70% 1h  
+- SHOEBILL: $131,698 1h vol, $6,751 mcap, -77% 1h  
   CA `DqaaZpHxcYRCa9iGXX4EskAmCVdzToFCqBPVS3bDpump`
-- BITCOPE: $116,269 1h vol, $20,483 mcap, -51% 1h  
-  CA `8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump`
-- Quant: $103,311 1h vol, $11,730 mcap, +116% 1h  
-  CA `8a7AQJ2cKcstVecBML6QNXgvkPH6igW1PMU9MdzWpump`
+- QLM: $123,209 1h vol, $106,574 mcap, +22% 1h  
+  CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
+- LMEOW: $59,529 1h vol, $1,285 mcap, -99% 1h  
+  CA `7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump`
