@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T04:47:19Z (paper trading, never real money)
+Updated 2026-12-03T05:02:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 384 routine calls and 13 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 4074 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 384 routine calls and 11 plan-limit hits in 48h
+- Watch log: 79 coins being followed, 4075 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-03T04:47:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:46Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 05:02Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:57Z BLACKOUT (MIGRATED, $271,035 mcap, $2,513 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
+- 04:56Z BRUH (DIP, $9,776,781 mcap, $10,668 5m vol): PASS at conviction 3, PASS: $9.8M cap, the nearest prior high is only 1.16x up, and the story is a fan parody with no catalyst. Blockers: target too close, big cap with no room, no catalyst. (V1, V6, V13)  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- 04:47Z PQC (MIGRATED, $222,933 mcap, $30,537 5m vol): PASS at conviction 3, PASS: flow at 0.45x the hourly pace, no printed higher low, 51 minutes off the bond spike, and one of 20 same-ticker copies. Blockers: flow below pace, no higher low, too new, split crowd. (V1, V6, V13)  
+  CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
 - 04:44Z VAULT (DIP, $78,565 mcap, $4,933 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.48x the hour's pace, under 0.6x)  
   CA `Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump`
 - 04:42Z Epstein Files (MIGRATED, $98,966 mcap, $3,920 5m vol): PASS at conviction 3, PASS — at its high, up 282% in 1h, with no printed higher low, flow under pace and 17 copies of the ticker. Chasing a headline spike (V1, V6).  
@@ -90,16 +96,10 @@ Updated 2026-12-03T04:47:19Z (paper trading, never real money)
   CA `H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump`
 - 04:16Z S3ND (FINAL_STRETCH, $26,531 mcap, $6,276 5m vol): PASS at conviction 3, PASS: split crowd. S3ND is one of 9 copies of the "s3nd" word, its 6.6% bundle cluster sits in that field, and it's 48% off a spike with no printed higher low. The project site doesn't show this CA (V1, V3, V13).  
   CA `7ohrTMvMus53asker4tj6YX5P8Gw1AjHHDiLcRuspump`
-- 04:02Z PQC (MIGRATED, $38,518 mcap, $54,987 5m vol): PASS at conviction 3, PASS — 5m volume is 7.7x the hourly pace (chasing spike), the coin is 6 minutes old with no printed higher low, and it's one of 29 PQC copies. Blocker: "chasing spike". (V1, V6)  
-  CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
-- 04:00Z 2027 (MIGRATED, $125,281 mcap, $2,639 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1`
-- 04:00Z BRUH (DIP, $9,510,495 mcap, $4,158 5m vol): PASS at conviction 2, PASS: BRUH is a $9.5M parody coin with $4.2k of 5m flow, sellers at 114 to 60 buys over the hour, and zero buzz on the radar. Big cap, no room, no catalyst (V1, V6, V13).  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 40, ran 6, dumped 33, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 40, ran 5, dumped 33, flat 0, open 2 (saving losses: keep it)
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
   - ran: RIP.BUFFETT up to 2.77x  
     CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- top 10 over 25%: blocked 32, ran 6, dumped 24, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 6, dumped 23, flat 2, open 0 (saving losses: keep it)
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
   - ran: MOGYEAR up to 1.97x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
   - ran: MUNGER up to 1.63x  
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
-- other: blocked 22, ran 7, dumped 13, flat 2, open 0 (mixed)
+- other: blocked 23, ran 7, dumped 13, flat 2, open 1 (mixed)
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
@@ -199,11 +199,11 @@ Not quiet. The movers show a fresh pump.fun cat/joke launch lane and a space/med
 ## Moving most in its scans, last 30 min (1h volume)
 - MARS: $1,704,839 1h vol, $709,864 mcap, +621% 1h  
   CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
+- PQC: $814,541 1h vol, $197,441 mcap, +560% 1h  
+  CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
 - VAULT: $125,138 1h vol, $83,157 mcap, -26% 1h  
   CA `Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump`
+- S3ND: $79,903 1h vol, $6,301 mcap, -76% 1h  
+  CA `7ohrTMvMus53asker4tj6YX5P8Gw1AjHHDiLcRuspump`
 - Epstein Files: $56,527 1h vol, $98,966 mcap, +282% 1h  
   CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
-- PoWH: $55,039 1h vol, $20,606 mcap, +623% 1h  
-  CA `v6kY2sHhkcZXqBQupcUzSicwULudyx8EWAJgrbfpump`
-- LickCat: $49,717 1h vol, $11,956 mcap, -20% 1h  
-  CA `BCuKaQmvZf6uFPman2otzG62hoygA153dZ3ihrNLpump`
