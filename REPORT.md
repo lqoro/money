@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T03:31:35Z (paper trading, never real money)
+Updated 2026-12-03T03:46:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 380 routine calls and 19 plan-limit hits in 48h
-- Watch log: 83 coins being followed, 4053 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 381 routine calls and 19 plan-limit hits in 48h
+- Watch log: 81 coins being followed, 4057 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-03T03:31:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:30Z: 6 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 03:46Z: 5 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 03:46Z LickCat (FINAL_STRETCH, $17,362 mcap, $8,703 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `BCuKaQmvZf6uFPman2otzG62hoygA153dZ3ihrNLpump`
+- 03:41Z GRETA (FINAL_STRETCH, $18,372 mcap, $15,272 5m vol): PASS at conviction 2, PASS: chasing spike. 19 minutes old, up 579% in an hour and +37% on the last 5m candle, with 10 coins sharing the ticker and a 9% bundle cluster. Not a buy (V1, V6, V13).  
+  CA `DqbFmA2tjTQPKjDmjdjGjy4o53tgD11ehXqLqUXfpump`
 - 03:30Z AUDIOTWIN (MIGRATED, $112,467 mcap, $17,358 5m vol): REJECT, RugCheck danger: Single holder ownership 51.03%  
   CA `H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump`
 - 03:18Z BLACKOUT (MIGRATED, $330,279 mcap, $2,241 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
@@ -92,14 +96,10 @@ Updated 2026-12-03T03:31:35Z (paper trading, never real money)
   CA `XFWL2EK9HaFGzxN5TXuiYXTUPijfZsJk1FNQzMmLFBc`
 - 02:33Z BLACKOUT (MIGRATED, $344,216 mcap, $2,494 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
   CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
-- 02:29Z hCAT (MIGRATED, $40,514 mcap, $4,384 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 32.5% of supply (>20%) (V17)  
-  CA `EsSWyf6L2E45dmGMSY5ZUTShKjyd6hJ4hMy1fpWdnqah`
-- 02:27Z S-CLAUDIA (MIGRATED, $1,076,377 mcap, $16,568 5m vol): PASS at conviction 3, PASS: Santa Claudia is under an hour old, up 1077% in its first hour, and its 5m flow is 0.17x the hourly pace with a saw-tooth chart. Blocker "too new" plus "flow below pace". Holiday-lane pump, not a base (V1, V6, V13).  
-  CA `BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 6, dumped 31, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 6, dumped 31, flat 0, open 1 (saving losses: keep it)
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
   - ran: RIP.BUFFETT up to 2.77x  
     CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- top 10 over 25%: blocked 31, ran 6, dumped 23, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 6, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: EMMA up to 1.51x  
     CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
   - ran: MOGYEAR up to 1.97x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- RugCheck danger: blocked 27, ran 6, dumped 19, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 27, ran 6, dumped 20, flat 0, open 1 (saving losses: keep it)
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- other: blocked 24, ran 7, dumped 15, flat 2, open 0 (saving losses: keep it)
+- other: blocked 23, ran 7, dumped 14, flat 2, open 0 (saving losses: keep it)
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Not quiet, but thin. Most 1h leaders are fading on 5m: GROKLET (-77% 1h, $556 5m on $190k 1h), mop (-76%), CI (-68%, zero 5m buys), and Epstein Files 2.0 (-97%, zero 5m). The lanes still showing buyers are small cute-animal tokens (hCAT, Roth, Leash) and fresh pump.fun/pumpswap launches (SENTRY at 60% buys, Roth at 69%), while Grok-named tickers are fading (GROKIA is 26h old on $532 of 5m). The crawler's holiday and S-CLAUDIA story isn't in the raw scan, so I'm not counting it. Setup to research now: SENTRY (pumpswap, $31k cap, $15.6k 5m, 60% buys, 0.3h old), the only mover clearing the ~$10k 5m bar above a $30k cap; conviction 5, so a probe at most until holder, dev and bundle checks come back, initials at 2x, stop at -30%. hCAT is watch-only because its 5m is $4.4k, below the bar; Roth's $1.7k 5m is too thin. Paper only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- S-CLAUDIA: $384,507 1h vol, $1,791,073 mcap, +153% 1h  
-  CA `BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump`
-- QUANT: $125,830 1h vol, $31,914 mcap, +9% 1h  
-  CA `Cwa9VdnrNEwtCNPkxLFKbSe3GHCrQPtgoQzbFdECCBaa`
+- SENTRY: $162,405 1h vol, $13,141 mcap, -72% 1h  
+  CA `XFWL2EK9HaFGzxN5TXuiYXTUPijfZsJk1FNQzMmLFBc`
 - AUDIOTWIN: $106,095 1h vol, $102,505 mcap, +240% 1h  
   CA `H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump`
-- VAULT: $97,268 1h vol, $88,192 mcap, +90% 1h  
-  CA `Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump`
-- LickCat: $55,929 1h vol, $11,609 mcap, +356% 1h  
+- GRETA: $72,150 1h vol, $16,708 mcap, +518% 1h  
+  CA `DqbFmA2tjTQPKjDmjdjGjy4o53tgD11ehXqLqUXfpump`
+- LickCat: $71,730 1h vol, $18,260 mcap, +617% 1h  
   CA `BCuKaQmvZf6uFPman2otzG62hoygA153dZ3ihrNLpump`
+- CBUCKS: $38,507 1h vol, $3,063,759 mcap, -11% 1h  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
