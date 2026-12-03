@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T15:52:24Z (paper trading, never real money)
+Updated 2026-12-03T16:07:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 359 routine calls and 10 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 4204 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 358 routine calls and 10 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 4207 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-03T15:52:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:51Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 16:07Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:58Z CBUCKS (DIP, $3,632,826 mcap, $2,512 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 15:36Z TIME (MIGRATED, $68,569 mcap, $4,391 5m vol): PASS at conviction 2, PASS — TIME (OpenTimestamps) has live structure but no flow: 5m at $4.4k is 0.27x its hourly pace, the 5m candle just dropped to 3.1e-5, and the story isn't on the radar. Blocker: flow below pace. (V1, V6)  
   CA `4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump`
 - 15:36Z LMEOW (MIGRATED, $215,038 mcap, $10,626 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-03T15:52:24Z (paper trading, never real money)
   CA `3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump`
 - 15:00Z BPAD (DIP, $42,186 mcap, $3,386 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK`
-- 14:53Z BRUH (DIP, $7,674,487 mcap, $7,310 5m vol): PASS at conviction 3, PASS — BRUH is a $7.7M DIP with no printed higher low, 5m flow under $10k, and a theme at 0.93x pace. Blockers: no higher low, flow below pace, big cap no room. Clean holders aren't enough (V1, V6, V13).  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 38, ran 4, dumped 31, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 39, ran 4, dumped 32, flat 1, open 2 (saving losses: keep it)
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
   - ran: mop up to 1.51x  
     CA `3yMDbF2zcw2RRiL9QiyUyFm4Cnnn66doRPZ8tqoUpump`
-- bundles over the line: blocked 16, ran 0, dumped 13, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 16, ran 0, dumped 14, flat 2, open 0 (saving losses: keep it)
 - falling knife / no higher low: blocked 14, ran 2, dumped 10, flat 2, open 0 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
@@ -201,13 +201,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 Meta is quantum: PQC, QI, QC, qUSD, QAL and Quantum Intelligence are all under about 4h old and carry most of the new flow. The only one with real money behind it is PQC ($186k cap, $32.7k 5m, 84% buys), but it's up 458% in an hour, so it's a chase unless it pulls back and holds. Gold/animal pump.fun launches (goldcoin, jobcat, Gold Inu, down 31% to 59% in 1h) are the bleeding lane, and QAL and qUSD are fading on thin 5m. BRUH, CBUCKS and SLOP are old big caps running on old attention with $300 to $7k 5m, so they're not the trade. Setups to research: PQC on a pullback that holds (probe-sized conviction around 5, stop at -30%), and QI only after confirming the original, since scan's Raydium QI ($357k, $2k 5m) and pumpswap Quantum Intelligence ($61k, $645 5m) are different coins and the crawler's $72k/$14.1k QI isn't in this scan. Trump-dinner headlines have no mover behind them, so they're attention only. Paper only, nothing bought, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- LMEOW: $1,282,970 1h vol, $237,710 mcap, +424% 1h  
-  CA `5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG`
-- qOMPUTE: $434,290 1h vol, $160,949 mcap, +487% 1h  
-  CA `FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump`
-- PQC: $202,569 1h vol, $1,230 mcap, -99% 1h  
+- INO: $87,029 1h vol, $12,544 mcap, +565% 1h  
+  CA `9Um5baWstNQs2s96iMhob5N971Wzmy5VV2vnHna4pump`
+- BRUH: $80,395 1h vol, $7,252,041 mcap, -6% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- PQC: $60,420 1h vol, $1,256 mcap, -99% 1h  
   CA `3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump`
-- TIME: $191,666 1h vol, $68,569 mcap, +119% 1h  
-  CA `4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump`
-- LMEOW: $95,613 1h vol, $215,038 mcap, +557% 1h  
-  CA `7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump`
+- BPAD: $31,814 1h vol, $34,422 mcap, -22% 1h  
+  CA `6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK`
+- QC: $18,183 1h vol, $20,182 mcap, +1% 1h  
+  CA `3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump`
