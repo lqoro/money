@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T22:26:24Z (paper trading, never real money)
+Updated 2026-12-03T22:41:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 367 routine calls and 2 plan-limit hits in 48h
-- Watch log: 80 coins being followed, 4279 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 363 routine calls and 2 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 4284 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-03T22:26:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:26Z: 6 coins, 5 with pairs, 2 passed the market filters, 2 researched
+- 22:40Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:39Z FALQ (MIGRATED, $36,373 mcap, $4,825 5m vol): REJECT, Dev holds 3.6% (>1%) (V13, V17)  
+  CA `Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump`
+- 22:39Z XCADE (DIP, $31,667 mcap, $6,857 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
+  CA `F1yhaYZLXMeJktqeKhFaU7zCQatBiv7RREHLsfrx61fw`
 - 22:26Z MARS (MIGRATED, $1,144,568 mcap, $2,769 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
 - 22:26Z JH-Hearing (MIGRATED, $204,754 mcap, $4,431 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
@@ -92,10 +96,6 @@ Updated 2026-12-03T22:26:24Z (paper trading, never real money)
   CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
 - 22:01Z BTC (MIGRATED, $33,382 mcap, $3,132 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `8X6CwAe68vz1CniVQ6n8DnWy4kdtmJgKShfsYLUoEQX6`
-- 22:01Z QEPE (MIGRATED, $2,148,803 mcap, $11,673 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
-- 21:56Z QEPE (MIGRATED, $1,769,326 mcap, $8,144 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
-- top 10 over 25%: blocked 37, ran 3, dumped 30, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 37, ran 3, dumped 31, flat 3, open 0 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.97x  
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
   - ran: jdvanish up to 1.75x  
     CA `2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump`
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
-- too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
   - ran: SI up to 2.15x  
     CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
-- falling knife (code): blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 22, ran 2, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
@@ -199,13 +199,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 The trenches are trading one theme: quantum-named pump.fun launches. QEPE, SQI, SHOT, QUBIT, QCOIN and CRYPTOGRAPHY all sit in the volume list, most under about 2 hours old. Rising now: CRYPTOGRAPHY (+325% 1h, $14.6k cap, $11.2k 5m, 63% buys), with QCOIN (+782%) and SHOT (+641%) running from tiny caps, which is a chase. Fading hard: TIMMY (-96%), ELF (-89%), OP_CAT (-89%), BTC (-56%) and SQI (-29%, $613 5m). The crawler's Post-Quantum Stonks and Post-Quantum Cat CAs don't appear in scan_movers, and its Quantum Pepe figures (-98%, +1453%) contradict the scan (+66% 1h), so they stay unverified. Research first: CRYPTOGRAPHY is the only mover that clears the ~$10k 5m bar at a small cap; the rest are chases or fading. Holder, dev and bundle checks still run on each before any size. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TIMMY: $217,219 1h vol, $1,466 mcap, -96% 1h  
-  CA `3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump`
+- XCADE: $210,145 1h vol, $31,667 mcap, -25% 1h  
+  CA `F1yhaYZLXMeJktqeKhFaU7zCQatBiv7RREHLsfrx61fw`
 - QEPE: $171,855 1h vol, $2,211,570 mcap, +66% 1h  
   CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
-- SI: $136,446 1h vol, $2,608 mcap, +33% 1h  
+- TIMMY: $159,156 1h vol, $1,433 mcap, -99% 1h  
+  CA `3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump`
+- PQS: $144,593 1h vol, $1,406 mcap, -100% 1h  
+  CA `3Fy1Knj7uppPGQRUWxQeZdTHSH3uWT1K9X6BnWrPpump`
+- SI: $136,664 1h vol, $2,215 mcap, +13% 1h  
   CA `DVbEPjo7Y4NGpyULTipT3uDm9XK1zJqhxQgH8RiUpump`
-- BTC: $95,871 1h vol, $26,045 mcap, -56% 1h  
-  CA `8X6CwAe68vz1CniVQ6n8DnWy4kdtmJgKShfsYLUoEQX6`
-- OP_CAT: $65,723 1h vol, $3,185 mcap, -89% 1h  
-  CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
