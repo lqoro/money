@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T12:36:00Z (paper trading, never real money)
+Updated 2026-12-03T12:51:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 370 routine calls and 10 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 4175 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 367 routine calls and 10 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 4176 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-03T12:36:00Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:35Z: 7 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 12:50Z: 9 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:49Z GI (FINAL_STRETCH, $16,317 mcap, $2,753 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz`
+- 12:49Z WOTS (FINAL_STRETCH, $14,943 mcap, $6,692 5m vol): PASS at conviction 3, PASS. Vamp field of four WOTS copies, 5m flow $6.7k under the $10k bar, top 10 at 20.7%, and the site doesn't show this CA. Blocker: split crowd. (V1, V3, V6)  
+  CA `Ajhbfwj3NPbkANJV5JxYV5pP1R4GQyyC3jFkuC26pump`
+- 12:36Z QOOMER (MIGRATED, $42,090 mcap, $5,548 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
+  CA `GhrLYUntHgCzYeh1enoDfYpexfqaiPj5FyxehB3JTc8f`
 - 12:34Z HOLD (no setup, $26,410 mcap, $20,579 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump`
 - 12:29Z QI (MIGRATED, $227,872 mcap, $20,943 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 84.1% of supply (>20%) (V17)  
@@ -90,30 +96,24 @@ Updated 2026-12-03T12:36:00Z (paper trading, never real money)
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 12:03Z KURO (FINAL_STRETCH, $18,061 mcap, $2,547 5m vol): REJECT, Dev holds 3.0% (>1%) (V13, V17)  
   CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
-- 12:03Z GI (FINAL_STRETCH, $22,256 mcap, $13,818 5m vol): PASS at conviction 3, PASS: chasing spike. GI is up 91% on 5m at 2.95x its hourly pace, and its last 15m candles saw-tooth from 1.65e-5 to 7.4e-6 to 1.26e-5 (V1, V6, V13).  
-  CA `32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz`
-- 11:56Z QI (MIGRATED, $73,778 mcap, $5,274 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
-  CA `CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx`
-- 11:49Z MUSKCLAW (MIGRATED, $78,085 mcap, $97,653 5m vol): REJECT, LP only 90% burned/locked (V2, V3, V6)  
-  CA `EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 38, ran 11, dumped 27, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 37, ran 11, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
   - ran: RIP.BUFFETT up to 2.77x  
     CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 5, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
-- top 10 over 25%: blocked 33, ran 4, dumped 26, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 34, ran 4, dumped 25, flat 1, open 4 (saving losses: keep it)
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
@@ -127,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- RugCheck danger: blocked 25, ran 6, dumped 19, flat 0, open 0 (saving losses: keep it)
-  - ran: DI up to 1.6x  
-    CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-  - ran: DELULU up to 1.58x  
-    CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-  - ran: MUNGER up to 1.63x  
-    CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
 - falling knife (code): blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
@@ -141,6 +134,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
+- RugCheck danger: blocked 23, ran 6, dumped 17, flat 0, open 0 (saving losses: keep it)
+  - ran: DI up to 1.6x  
+    CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
+  - ran: DELULU up to 1.58x  
+    CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
+  - ran: MUNGER up to 1.63x  
+    CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
 - other: blocked 21, ran 5, dumped 13, flat 2, open 1 (saving losses: keep it)
   - ran: miu up to 1.83x  
     CA `Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6`
@@ -148,11 +148,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EajySrRw5GCfRCRVPdPQDPXhfvsF3XeTegnQtBDMpump`
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
-- bundles over the line: blocked 16, ran 0, dumped 13, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 16, ran 1, dumped 13, flat 2, open 0 (saving losses: keep it)
+  - ran: QI up to 1.52x  
+    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
 - falling knife / no higher low: blocked 15, ran 1, dumped 10, flat 3, open 1 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- thin 5m volume: blocked 11, ran 3, dumped 5, flat 2, open 1 (mixed)
+- thin 5m volume: blocked 10, ran 3, dumped 4, flat 2, open 1 (mixed)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
@@ -199,13 +201,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Trencher here. The scan_movers show three lanes: person-named hype, dog/Inu jokes, and a quantum/PQC lane that is mostly fading. MUSKCLAW has the strongest flow (pumpswap, $82k cap, $81k 5m, 55% buys, +208% 1h, 0.3h old), and GI (Gold Inu, pump.fun, $22k cap, $13.8k 5m, 62% buys, +63% 1h) is the cleanest fresh Inu. The quantum names are dying on flow (QAL at $31 5m and -93% 1h; SOLQ, PQB and PqSC at $137 to $316 5m), with only the second QI CA (Raydium, $110k cap, $26k 5m, 74% buys) still getting real volume, and that ticker sits on two CAs so the original has to be confirmed first. The crawler's Quantcum setup isn't in the raw scan, and its PqSC figures ($67k cap, $12.2k 5m) don't match the scan ($38.7k cap, $137 5m), so I'm not using them. Paper-only research, nothing bought: MUSKCLAW as MIGRATED (conviction 5, stop -30%, initials at 2x, cut if 5m volume falls to half its hourly pace), and GI as FINAL_STRETCH (conviction 5, stop -30%, out if it stalls under bond for 45 min), each only after holder, dev and bundle checks clear. Trump-dinner headlines are about a declining coin, so they're attention, not a buy signal. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MUSKCLAW: $905,437 1h vol, $1,540 mcap, -96% 1h  
+- MUSKCLAW: $676,924 1h vol, $1,506 mcap, -98% 1h  
   CA `EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump`
-- QAL: $279,995 1h vol, $25,466 mcap, -45% 1h  
+- QAL: $207,197 1h vol, $19,628 mcap, -73% 1h  
   CA `EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump`
 - QI: $157,690 1h vol, $206,400 mcap, +657% 1h  
   CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
-- HOLD: $50,508 1h vol, $30,849 mcap, -31% 1h  
-  CA `6EJidhNDtvraPcgEjRQtSRXCpwwFJk4SZsqGogpEpump`
-- Quantcum: $49,427 1h vol, $12,698 mcap, -61% 1h  
-  CA `9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN`
+- GI: $68,907 1h vol, $16,444 mcap, +136% 1h  
+  CA `32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz`
+- BRUH: $50,694 1h vol, $8,695,907 mcap, -10% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
