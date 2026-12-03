@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T03:01:22Z (paper trading, never real money)
+Updated 2026-12-03T03:16:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 381 routine calls and 20 plan-limit hits in 48h
-- Watch log: 83 coins being followed, 4048 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 81 coins being followed, 4053 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-03T03:01:22Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:00Z: 7 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 03:15Z: 10 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:13Z VAULT (MIGRATED, $88,192 mcap, $68,408 5m vol): PASS at conviction 3, PASS: VAULT is 10 minutes old, up 52% on 5m at 8.4x pace, and has no printed higher low. Chasing a spike in a 17-copy field with a dead eBay "website" (V1, V6, V13).  
+  CA `Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump`
+- 03:12Z S-CLAUDIA (MIGRATED, $1,747,296 mcap, $61,017 5m vol): PASS at conviction 3, PASS — 19.8% off a 12-minute-old peak, 1.25x to that peak, mcap $1.75M, theme pace 0.77x. Target too close, big cap with no room. (V1, V6)  
+  CA `BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump`
+- 03:03Z QUANT (DIP, $31,914 mcap, $4,202 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
+  CA `Cwa9VdnrNEwtCNPkxLFKbSe3GHCrQPtgoQzbFdECCBaa`
 - 02:53Z CBUCKS (DIP, $3,161,332 mcap, $23,501 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 02:48Z SENTRY (MIGRATED, $30,792 mcap, $15,564 5m vol): PASS at conviction 3, PASS: SENTRY is a 18-minute-old migration bleeding off its spike, down 25% in 5m with no printed higher low, and no story behind it. Blocker: "too new" (V1, V6).  
@@ -90,12 +96,6 @@ Updated 2026-12-03T03:01:22Z (paper trading, never real money)
   CA `GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump`
 - 02:22Z STONKCAT (MIGRATED, $31,433 mcap, $39,467 5m vol): PASS at conviction 2, PASS: 3-minute-old migrated coin, one bundle cluster at 10.5% (3x the line), 7-copy vamp field, zero buzz. Blocker "too new" + "split crowd" (V1, V3, V6).  
   CA `GhLWCEAYLWegiAVtoL5Rmpy7FmxEX84nipJLyaTQ2jg6`
-- 02:13Z PUMP (MIGRATED, $36,145 mcap, $10,477 5m vol): PASS at conviction 3, PASS — chasing spike, mid-range entry, split crowd. 5m is +43% at 7.2x hourly pace, price sits about 2x above the 1.77e-5 hourly low with no printed higher low, and 14 same-ticker coins share the name. Top 10 at 23.4% and a 4.4% bundle cluster are warnings on top. (V1, V3, V6, V13)  
-  CA `8JJiRt2w7ZAQ9qpTsYPDYLQwv7RCda68YG42m4grpump`
-- 02:10Z AXIS (MIGRATED, $59,020 mcap, $2,852 5m vol): PASS at conviction 3, PASS — 5m flow at 0.19x the hourly pace, no printed higher low, and the axis theme is at 0.07x with nothing behind it. Blocker: flow below pace. (V1, V6)  
-  CA `DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS`
-- 02:02Z GROKIA (MIGRATED, $84,799 mcap, $56,534 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
-- near the high / chasing: blocked 32, ran 8, dumped 23, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 8, dumped 24, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
@@ -134,6 +134,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
   - ran: MUNGER up to 1.63x  
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
+- falling knife (code): blocked 25, ran 3, dumped 21, flat 0, open 1 (saving losses: keep it)
+  - ran: PURRPS up to 1.8x  
+    CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
+  - ran: SI up to 2.8x  
+    CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
+  - ran: Warren up to 1.61x  
+    CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
 - other: blocked 24, ran 7, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
@@ -141,13 +148,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
   - ran: Mochi up to 1.66x  
     CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
-- falling knife (code): blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
-  - ran: PURRPS up to 1.8x  
-    CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
-  - ran: SI up to 2.8x  
-    CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
-  - ran: Warren up to 1.61x  
-    CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
 - bundles over the line: blocked 17, ran 0, dumped 13, flat 2, open 2 (saving losses: keep it)
 - falling knife / no higher low: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Not quiet, but thin. Most 1h leaders are fading on 5m: GROKLET (-77% 1h, $556 5m on $190k 1h), mop (-76%), CI (-68%, zero 5m buys), and Epstein Files 2.0 (-97%, zero 5m). The lanes still showing buyers are small cute-animal tokens (hCAT, Roth, Leash) and fresh pump.fun/pumpswap launches (SENTRY at 60% buys, Roth at 69%), while Grok-named tickers are fading (GROKIA is 26h old on $532 of 5m). The crawler's holiday and S-CLAUDIA story isn't in the raw scan, so I'm not counting it. Setup to research now: SENTRY (pumpswap, $31k cap, $15.6k 5m, 60% buys, 0.3h old), the only mover clearing the ~$10k 5m bar above a $30k cap; conviction 5, so a probe at most until holder, dev and bundle checks come back, initials at 2x, stop at -30%. hCAT is watch-only because its 5m is $4.4k, below the bar; Roth's $1.7k 5m is too thin. Paper only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GROKLET: $190,258 1h vol, $6,811 mcap, -77% 1h  
-  CA `H89FpCTBk2Czdka6tMeGkXH4fR8bPCQyA2hbw8ySSTNK`
+- S-CLAUDIA: $384,507 1h vol, $1,791,073 mcap, +153% 1h  
+  CA `BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump`
 - SENTRY: $141,890 1h vol, $30,792 mcap, +6% 1h  
   CA `XFWL2EK9HaFGzxN5TXuiYXTUPijfZsJk1FNQzMmLFBc`
-- CI: $72,913 1h vol, $3,584 mcap, -71% 1h  
-  CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
-- mop: $51,174 1h vol, $3,362 mcap, -76% 1h  
-  CA `3yMDbF2zcw2RRiL9QiyUyFm4Cnnn66doRPZ8tqoUpump`
-- Epstein Files: $42,066 1h vol, $1,499 mcap, -98% 1h  
-  CA `8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump`
+- QUANT: $125,830 1h vol, $31,914 mcap, +9% 1h  
+  CA `Cwa9VdnrNEwtCNPkxLFKbSe3GHCrQPtgoQzbFdECCBaa`
+- VAULT: $97,268 1h vol, $88,192 mcap, +90% 1h  
+  CA `Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump`
+- STONKCAT: $80,077 1h vol, $6,440 mcap, -79% 1h  
+  CA `GhLWCEAYLWegiAVtoL5Rmpy7FmxEX84nipJLyaTQ2jg6`
