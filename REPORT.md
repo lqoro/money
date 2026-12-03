@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T00:30:11Z (paper trading, never real money)
+Updated 2026-12-03T00:45:22Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 391 routine calls and 20 plan-limit hits in 48h
-- Watch log: 84 coins being followed, 4012 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 390 routine calls and 20 plan-limit hits in 48h
+- Watch log: 80 coins being followed, 4018 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-03T00:30:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:29Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 00:45Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:35Z Omni (MIGRATED, $148,934 mcap, $39,385 5m vol): PASS at conviction 3, PASS — bottom buy with no catalyst, theme not on the radar, and this is a copy in a 12-coin Omni vamp field, not the leader. Blocker: bottom-buy gate. (V1, V3, V6)  
+  CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
+- 00:31Z GROKIA (MIGRATED, $79,798 mcap, $62,440 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump`
 - 00:29Z XMAS (MIGRATED, $424,327 mcap, $2,237 5m vol): PASS at conviction 3, PASS — XMAS 5m flow is $2.2k at 0.58x its hourly pace, and the "xmas" theme runs at 0.26x across 27 copies. No catalyst, no printed higher low, Christmas is fading. Blocker: flow below pace (V1, V6).  
   CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
 - 00:28Z POOCH (FINAL_STRETCH, $16,720 mcap, $20,368 5m vol): PASS at conviction 3, PASS: POOCH is up 47% on the 5m at 5.7x its hourly pace, 10 minutes old, with no printed higher low. Blocker: chasing spike. Watch for a retrace (V1, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-03T00:30:11Z (paper trading, never real money)
   CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
 - 00:09Z BLACKOUT (MIGRATED, $315,609 mcap, $4,233 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
   CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
-- 00:08Z FWIP (FINAL_STRETCH, $25,872 mcap, $6,158 5m vol): PASS at conviction 2, PASS: FWIP is up 34% on the 5m after a 15m dump, flow is at 0.65x pace, and nine same-ticker copies split the crowd. Chasing a spike with no socials (V1, V6, V13).  
-  CA `AzeZdSxF6g7BxDiemMmzKhfiSXXdoD3MALGqeJNR9Rrp`
-- 00:05Z CBUCKS (DIP, $3,391,504 mcap, $9,023 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,21 +127,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- RugCheck danger: blocked 26, ran 6, dumped 19, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 27, ran 7, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: Winston up to 2.35x  
     CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-- falling knife (code): blocked 26, ran 3, dumped 22, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 26, ran 3, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- other: blocked 24, ran 5, dumped 17, flat 2, open 0 (saving losses: keep it)
+- other: blocked 23, ran 5, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
@@ -149,11 +149,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Mochi up to 1.66x  
     CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
 - bundles over the line: blocked 15, ran 0, dumped 13, flat 2, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 11, ran 2, dumped 6, flat 2, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-  - ran: Omni up to 3.25x  
-    CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
 - thin 5m volume: blocked 7, ran 2, dumped 3, flat 2, open 0 (mixed)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
@@ -201,11 +199,11 @@ Not quiet. The raw scan_movers show two live themes: fresh 0-1h launches with bu
 ## Moving most in its scans, last 30 min (1h volume)
 - SOLANA: $514,520 1h vol, $61,621 mcap, +99% 1h  
   CA `GCCmxZZuJrnHahemJ1v22aQEZRZfJxR6V5be6VxSpump`
-- JEW: $213,635 1h vol, $52,948 mcap, +18% 1h  
-  CA `3P8K5aRGn43ZkTRzoPRTrdZxw7N9n75q5tUNAEUVpump`
-- FWIP: $115,391 1h vol, $25,559 mcap, +960% 1h  
-  CA `AzeZdSxF6g7BxDiemMmzKhfiSXXdoD3MALGqeJNR9Rrp`
+- Omni: $427,450 1h vol, $148,934 mcap, +1363% 1h  
+  CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
+- GROKIA: $181,976 1h vol, $79,798 mcap, +122% 1h  
+  CA `Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump`
+- POS: $98,425 1h vol, $12,314 mcap, +361% 1h  
+  CA `DvSm9ThyzWRXQr1QAXgtzsthsE9XhTtACDrXSsoMpump`
 - Soratan: $79,718 1h vol, $67,841 mcap, -27% 1h  
   CA `AwrZr57FnmSq4zr2Ui6emZpw2rAQ8Jk19467q7BCpump`
-- GIGAPILL: $75,756 1h vol, $1,334 mcap, -99% 1h  
-  CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
