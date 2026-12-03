@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T02:01:04Z (paper trading, never real money)
+Updated 2026-12-03T02:16:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 386 routine calls and 20 plan-limit hits in 48h
-- Watch log: 85 coins being followed, 4035 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 85 coins being followed, 4039 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-03T02:01:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:00Z: 6 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 02:15Z: 8 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:13Z PUMP (MIGRATED, $36,145 mcap, $10,477 5m vol): PASS at conviction 3, PASS — chasing spike, mid-range entry, split crowd. 5m is +43% at 7.2x hourly pace, price sits about 2x above the 1.77e-5 hourly low with no printed higher low, and 14 same-ticker coins share the name. Top 10 at 23.4% and a 4.4% bundle cluster are warnings on top. (V1, V3, V6, V13)  
+  CA `8JJiRt2w7ZAQ9qpTsYPDYLQwv7RCda68YG42m4grpump`
+- 02:10Z AXIS (MIGRATED, $59,020 mcap, $2,852 5m vol): PASS at conviction 3, PASS — 5m flow at 0.19x the hourly pace, no printed higher low, and the axis theme is at 0.07x with nothing behind it. Blocker: flow below pace. (V1, V6)  
+  CA `DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS`
+- 02:02Z GROKIA (MIGRATED, $84,799 mcap, $56,534 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump`
+- 02:01Z GROKLET (MIGRATED, $39,555 mcap, $15,171 5m vol): PASS at conviction 2, PASS: chasing spike, 41 seconds old, no printed higher low, and it's one of 20 same-ticker copies. Launch noise, not a setup (V1, V6).  
+  CA `H89FpCTBk2Czdka6tMeGkXH4fR8bPCQyA2hbw8ySSTNK`
 - 02:00Z mop (FINAL_STRETCH, $14,682 mcap, $5,231 5m vol): PASS at conviction 2, PASS: mop is not the leader of a 17-copy "mop" field, 5m flow is $5.2k (under the $10k bar), and top 10 hold 22.8%. Launch spike, no catalyst. Farm risk. (V1, V6, V13)  
   CA `3yMDbF2zcw2RRiL9QiyUyFm4Cnnn66doRPZ8tqoUpump`
 - 01:54Z CI (no setup, $14,509 mcap, $22,958 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -88,53 +96,45 @@ Updated 2026-12-03T02:01:04Z (paper trading, never real money)
   CA `EsSWyf6L2E45dmGMSY5ZUTShKjyd6hJ4hMy1fpWdnqah`
 - 01:41Z S-CLAUDIA (MIGRATED, $356,962 mcap, $53,557 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
   CA `BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump`
-- 01:40Z POOCH (MIGRATED, $77,772 mcap, $9,309 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 91.7% of supply (>20%) (V17)  
-  CA `GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump`
-- 01:36Z CBUCKS (DIP, $3,414,438 mcap, $4,215 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 01:25Z AXIS (DIP, $46,968 mcap, $39,031 5m vol): PASS at conviction 2, PASS — DIP with no catalyst, no printed higher low, and 5m flow falling 30% in the last candle. Vamp field, site doesn't show this CA, 7-day domain. Blocker: "dead story" / "no higher low". (V1, V6, V3, V13)  
-  CA `DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS`
-- 01:20Z Omni (MIGRATED, $211,137 mcap, $6,935 5m vol): PASS at conviction 2, PASS: Omni is flow below pace (0.32x hourly), sells outnumber buys, and it sits 8.5% off its high. Blocker: "flow below pace" plus "chasing". (V1, V6)  
-  CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 5, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
-- top 10 over 25%: blocked 32, ran 6, dumped 23, flat 1, open 2 (saving losses: keep it)
-  - ran: EMMA up to 1.51x  
-    CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
-  - ran: MOGYEAR up to 1.97x  
-    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
-  - ran: duh up to 1.65x  
-    CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
-- near the high / chasing: blocked 32, ran 9, dumped 23, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 9, dumped 23, flat 0, open 1 (saving losses: keep it)
   - ran: Nailong up to 1.59x  
     CA `7B7QjGuTRFQmYanVUo4pPgk5RViZ9WyCgo2QjsGxpump`
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- flow below pace: blocked 28, ran 7, dumped 18, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 7, dumped 23, flat 1, open 1 (saving losses: keep it)
+  - ran: EMMA up to 1.51x  
+    CA `5uuSiadvZCPZtCzy78ufJD8yw1hxH2JEDp1ychUHpump`
+  - ran: MOGYEAR up to 1.97x  
+    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
+  - ran: duh up to 1.65x  
+    CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
+- flow below pace: blocked 29, ran 8, dumped 18, flat 1, open 2 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- RugCheck danger: blocked 26, ran 6, dumped 19, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 26, ran 6, dumped 18, flat 0, open 2 (saving losses: keep it)
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
   - ran: MUNGER up to 1.63x  
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
-- other: blocked 25, ran 5, dumped 16, flat 2, open 2 (saving losses: keep it)
+- other: blocked 25, ran 7, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Not quiet, but it's a launch-and-spike market, not a narrative one. The raw scan_movers show three lanes: a holiday/Santa-named lane (S-CLAUDIA, +290% in 1h, 76% buys, $53.6k 5m on a $357k cap), a cute-animal lane (CI at a $15k cap with $21.6k 5m and 64% buys, hCAT at $36k with $16k 5m and 57% buys, POOCH weaker at 51%), and a news-reaction lane (Epstein Files 2.0 +117% at 53% buys; LIANG is flat at 48% buys and names a real person's tragedy, so treat it as high risk). Most of the rest is fading: weenie -90%, anon -94%, slopcloud -82% with zero 5m volume, the SOLANA vamp -55%, and 2027 with $1 of 5m volume. The crawler's summary does not match these raw rows (CBUCKS shows 64% buys, not 30%; GROKIA is 26h old at $69k with $680 of 5m, not a 0.2h launch; no Grok-named tickers appear in this scan), so I'm using the raw numbers. Research only, paper: S-CLAUDIA and hCAT are the only two that clear the roughly $10k 5m bar at a cap above $30k, so they're the candidates, and only after holder, dev and bundle checks come back clean; initials at 2x, stop at -30%. CI's 5m volume is bigger than its cap, which is a bot or bundle pattern, so it's a warning, not a buy.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- S-CLAUDIA: $511,743 1h vol, $356,962 mcap, +290% 1h  
-  CA `BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump`
-- POOCH: $207,983 1h vol, $77,772 mcap, +37% 1h  
-  CA `GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump`
-- weenie: $136,385 1h vol, $3,038 mcap, -90% 1h  
-  CA `Fdot2Woyj73V5KdZ9xD2uuSEDowWK59vFKkoopjDVufp`
-- 2027: $112,390 1h vol, $3,115 mcap, +29% 1h  
-  CA `45cu1NtoBLZ2kiFB2aQ1wAFZHRAx81EAWMQQuKf6pump`
+- GROKIA: $733,726 1h vol, $86,800 mcap, -71% 1h  
+  CA `Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump`
+- AXIS: $184,163 1h vol, $59,672 mcap, +104% 1h  
+  CA `DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS`
 - LIANG: $76,465 1h vol, $34,521 mcap, +12% 1h  
   CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+- mop: $66,357 1h vol, $14,682 mcap, +594% 1h  
+  CA `3yMDbF2zcw2RRiL9QiyUyFm4Cnnn66doRPZ8tqoUpump`
+- Epstein Files: $65,071 1h vol, $64,252 mcap, +117% 1h  
+  CA `8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump`
