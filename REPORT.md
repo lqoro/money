@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T05:47:54Z (paper trading, never real money)
+Updated 2026-12-03T06:03:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 380 routine calls and 10 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 4085 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 381 routine calls and 10 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 4086 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-03T05:47:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:47Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 06:02Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:48Z FLOXEN (MIGRATED, $91,738 mcap, $9,854 5m vol): PASS at conviction 3, PASS. FLOXEN is 40 minutes old, 11% under a $102k spike high, with no story behind it. Target too close, too new, no breakout. (V1, V6)  
+  CA `5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump`
 - 05:43Z Pixel (FINAL_STRETCH, $16,403 mcap, $3,031 5m vol): PASS at conviction 2, PASS — chasing a +28% five-minute spike at 0.4x its hourly flow, in a 13-copy same-name field with no X, no site and no story. Blocker: "chasing spike" (V1, V3, V6).  
   CA `AmwfTUgQ7w4BDiJFPZqapCFZJJP6z87Ruuh6HHDjpump`
 - 05:41Z BRUH (DIP, $11,470,137 mcap, $4,839 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.18x the hour's pace, under 0.6x)  
@@ -94,19 +96,17 @@ Updated 2026-12-03T05:47:54Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 04:57Z BLACKOUT (MIGRATED, $271,035 mcap, $2,513 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
   CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
-- 04:56Z BRUH (DIP, $9,776,781 mcap, $10,668 5m vol): PASS at conviction 3, PASS: $9.8M cap, the nearest prior high is only 1.16x up, and the story is a fan parody with no catalyst. Blockers: target too close, big cap with no room, no catalyst. (V1, V6, V13)  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 5, dumped 33, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 5, dumped 33, flat 0, open 1 (saving losses: keep it)
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
-- near the high / chasing: blocked 35, ran 8, dumped 24, flat 0, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 8, dumped 25, flat 0, open 2 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
-- flow below pace: blocked 29, ran 8, dumped 19, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 29, ran 8, dumped 20, flat 1, open 0 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
@@ -149,7 +149,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Mochi up to 1.66x  
     CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
 - bundles over the line: blocked 17, ran 0, dumped 15, flat 2, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 12, ran 1, dumped 8, flat 2, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 12, ran 1, dumped 8, flat 3, open 0 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
 - thin 5m volume: blocked 9, ran 2, dumped 4, flat 2, open 1 (saving losses: keep it)
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Not quiet. The trenches are running two lanes, and the space/planet lane is the one with real money behind it. MARS (Marscoin, $710k cap, $60k 5m, 75% buys, 0.8h old, +621% 1h) is the loudest coin in the scan, and PQC (Post-Quantum Cat, CA kQ7v…, $197k cap, $33.5k 5m, 60% buys, +560% 1h) combines a cat joke with a tech name and real volume. The cat/animal and headline-name lane is fading: LickCat (-76% 1h), GRETA (-50%) and the second PQC CA (-20%) are down on thin 5m flow, while Epstein Files 2.0 (+282% on $3.9k 5m) and VAULT ($83k cap, $5.7k 5m, 46% buys) are attention spikes without follow-through. Setups to research now are MARS and PQC (kQ7v…), conviction 5 at most as a probe, and only if the holder, dev and bundle checks come back clean. Do not chase: both are up 6-7x in an hour, so the entry is a pullback that holds, with a stop around -30% and initials at 2x (V1, V6). Also confirm the right PQC, because the second PQC CA (CUSR…, $23k cap) is a same-symbol copy (V3). The crawler's S3ND ($41k cap, $37.5k 5m) and VAULT ($126k cap, $19k 5m) figures don't match the raw scan, so I'm using the raw data: S3ND is $6.3k cap with $1.6k 5m and -77% 1h, which is dead under the $2k floor (V6), so it's a PASS. The crawler's MARS cap ($397k) also doesn't match the raw $710k; I'm using the raw number. Paper only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PQC: $904,790 1h vol, $214,649 mcap, -27% 1h  
-  CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
 - BRUH: $320,611 1h vol, $11,674,413 mcap, +27% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- MARS: $267,870 1h vol, $757,828 mcap, -31% 1h  
-  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
-- VAULT: $154,193 1h vol, $173,036 mcap, +65% 1h  
-  CA `Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump`
 - Pixel: $91,340 1h vol, $15,471 mcap, +560% 1h  
   CA `AmwfTUgQ7w4BDiJFPZqapCFZJJP6z87Ruuh6HHDjpump`
+- FLOXEN: $70,462 1h vol, $92,343 mcap, +217% 1h  
+  CA `5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump`
+- QUANT: $54,723 1h vol, $18,988 mcap, +78% 1h  
+  CA `Cwa9VdnrNEwtCNPkxLFKbSe3GHCrQPtgoQzbFdECCBaa`
+- BUFFVAULT: $28,159 1h vol, $122,769 mcap, +93% 1h  
+  CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
