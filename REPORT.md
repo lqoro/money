@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T09:34:43Z (paper trading, never real money)
+Updated 2026-12-03T09:49:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 369 routine calls and 10 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 4136 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 370 routine calls and 10 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 4138 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-03T09:34:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:33Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 09:49Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:42Z QOOMER (MIGRATED, $34,152 mcap, $1,488 5m vol): REJECT, 5m volume $1,488 is dead (<$2,000) (V1)  
+  CA `GhrLYUntHgCzYeh1enoDfYpexfqaiPj5FyxehB3JTc8f`
+- 09:41Z PQCMINE (FINAL_STRETCH, $14,556 mcap, $2,045 5m vol): PASS at conviction 2, PASS (blocker: split crowd). PQCMINE is the fourth name in a quantum vamp field, its site is two hours old and doesn't show this CA, and the chart is saw-tooth. (V3, V6, V13)  
+  CA `PQCmeGt3sd4cLMJVDFdjG667V2Fja2Z7FLCzTjVmine`
 - 09:30Z KAZUNON (MIGRATED, $136,566 mcap, $2,146 5m vol): PASS at conviction 2, PASS: flow below pace, no breakout, no catalyst on a 26% bottom. KAZUNON is one of eight same-name copies with a Telegram and no X. Clean holders don't save it. (V1, V6, V13)  
   CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
 - 09:17Z q/acc (MIGRATED, $256,980 mcap, $19,473 5m vol): PASS at conviction 2, PASS: q/acc is 8.9% off its high with 5m flow at 0.58x pace and a 5.7% bundle cluster. Chasing a meta leader into a thin hour (V1, V3, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-03T09:34:43Z (paper trading, never real money)
   CA `AKADJQJtqj8u1yrG9729dRMqnjoVqyNjTpMkZ89ipump`
 - 08:50Z FLOXEN (DIP, $59,001 mcap, $5,916 5m vol): PASS at conviction 2, PASS: "dead story" with no catalyst, a 0.68x flow gate, and no higher low. Clean holders don't save a DIP that has no attention coming back. (V1, V6)  
   CA `5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump`
-- 08:48Z pqchain (FINAL_STRETCH, $19,842 mcap, $32,950 5m vol): PASS at conviction 2, PASS: pqchain is a 3-minute-old pump.fun LARP, +127% on 5m at 12x its hourly pace, with no GitHub and a 0-day-old domain. Blockers: chasing spike, dead story, top 10 over 15%. (V1, V6, V13)  
-  CA `GkJ1Nc8uJ8h2pKFxXEfsUcVszhv9FAwohWRrzXxcpump`
-- 08:45Z PQCMINE (FINAL_STRETCH, $14,190 mcap, $2,468 5m vol): PASS at conviction 2, PASS: the "mine" site is 2.4 hours old, asks you to connect a wallet, and doesn't show this CA. Flow is $2.5k 5m with no printed higher low (V1, V13).  
-  CA `PQCmeGt3sd4cLMJVDFdjG667V2Fja2Z7FLCzTjVmine`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
-- near the high / chasing: blocked 37, ran 10, dumped 25, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 37, ran 11, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
-- flow below pace: blocked 30, ran 9, dumped 17, flat 1, open 3 (mixed)
+- flow below pace: blocked 30, ran 10, dumped 17, flat 1, open 2 (mixed)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
@@ -152,7 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 15, ran 1, dumped 9, flat 3, open 2 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- thin 5m volume: blocked 9, ran 3, dumped 4, flat 2, open 0 (mixed)
+- thin 5m volume: blocked 10, ran 3, dumped 4, flat 2, open 1 (mixed)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Meta right now is quantum-resistant names, and it's real flow, not a thin scan: pqchain ($35.7k 5m, 62% buys, $19k cap), QUANTA ($14.7k 5m, 60% buys, +675% 1h) and SOLQ ($10.7k 5m, 61% buys) all launched under an hour ago on the quantum/PQC idea, with PQCMINE ($2.5k 5m) as a weaker fourth. The web backs it as a live category (Quantum-Resistant trending, QRL and QTC on the list). Fading: the quantum copies with no flow (QUANTUM at 0 buys, QDAY at $64 5m) and the older names (BRUH at 628h, KAZUNON, FLOXEN, all flat on $1-5k 5m). Animals are a second, thinner lane: doomcat (82% buys, +589%, but only $1k 5m) and HAMSTER (fading, $115 5m). Setups to research: pqchain and SOLQ on the FINAL_STRETCH lane (pump.fun, under bond, 5m flow above $10k), stop at -30%, initials at 2x, and QUANTA only if its flow holds past the first spike. Those are fresh launches, so holder, dev and bundle checks decide everything. I'm not anchoring on the Trump dinner because no mover with volume carries it, and I'm ignoring the crawler's q/acc and PQC figures because they don't match the raw scan. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- q/acc: $407,063 1h vol, $268,259 mcap, +299% 1h  
-  CA `HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump`
-- QAL: $291,360 1h vol, $70,502 mcap, +158% 1h  
-  CA `EdAN6VRQKZ5AgBokhSTDwuFB4XtAbNfXGS17cRjzpump`
-- pqchain: $71,078 1h vol, $2,170 mcap, -75% 1h  
+- pqchain: $71,105 1h vol, $2,116 mcap, -76% 1h  
   CA `GkJ1Nc8uJ8h2pKFxXEfsUcVszhv9FAwohWRrzXxcpump`
-- PQB: $43,775 1h vol, $14,976 mcap, -12% 1h  
+- QUANTA: $63,483 1h vol, $7,550 mcap, +19% 1h  
+  CA `AKADJQJtqj8u1yrG9729dRMqnjoVqyNjTpMkZ89ipump`
+- QAGENT: $51,354 1h vol, $1,984 mcap, -85% 1h  
+  CA `HHW3NJgsCC2VQvRi7P7NGUUxqUQEDRwJHUcTg26bpump`
+- IRON: $48,117 1h vol, $6,974 mcap, +194% 1h  
+  CA `DznT1rpYB6rxn75qAN6n3BCoMqU9zep76mSaBWdwpump`
+- PQB: $33,409 1h vol, $15,818 mcap, +23% 1h  
   CA `HpRQLN9bAEXxBxccw6BuQpzKgdjs7BLy5uqWWZXppump`
-- MARS: $43,512 1h vol, $829,930 mcap, +52% 1h  
-  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
