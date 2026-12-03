@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T11:50:44Z (paper trading, never real money)
+Updated 2026-12-03T12:05:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 369 routine calls and 10 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 4163 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 64 coins being followed, 4164 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-03T11:50:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:50Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 12:05Z: 7 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:04Z BRUH (DIP, $9,535,593 mcap, $1,498 5m vol): REJECT, 5m volume $1,498 is dead (<$2,000) (V1)  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- 12:03Z KURO (FINAL_STRETCH, $18,061 mcap, $2,547 5m vol): REJECT, Dev holds 3.0% (>1%) (V13, V17)  
+  CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
+- 12:03Z GI (FINAL_STRETCH, $22,256 mcap, $13,818 5m vol): PASS at conviction 3, PASS: chasing spike. GI is up 91% on 5m at 2.95x its hourly pace, and its last 15m candles saw-tooth from 1.65e-5 to 7.4e-6 to 1.26e-5 (V1, V6, V13).  
+  CA `32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz`
+- 11:56Z QI (MIGRATED, $73,778 mcap, $5,274 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
+  CA `CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx`
 - 11:49Z MUSKCLAW (MIGRATED, $78,085 mcap, $97,653 5m vol): REJECT, LP only 90% burned/locked (V2, V3, V6)  
   CA `EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump`
 - 11:43Z QI (MIGRATED, $107,976 mcap, $26,143 5m vol): PASS at conviction 3, PASS: chasing spike and too new. Up 296% in 5m at 12x its hourly pace, minutes off the Raydium migration, no printed higher low. Blocker: "chasing spike" (V1, V6).  
@@ -88,39 +96,31 @@ Updated 2026-12-03T11:50:44Z (paper trading, never real money)
   CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
 - 11:10Z QI (MIGRATED, $83,265 mcap, $2,222 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
   CA `CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx`
-- 11:08Z BRUH (DIP, $9,030,307 mcap, $2,195 5m vol): PASS at conviction 2, PASS. Falling knife at $9M with lower lows, no higher low, $2k of 5m flow and a dead parody theme. Blockers: no higher low, flow below pace, big cap no room. (V1, V6)  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- 11:07Z GI (FINAL_STRETCH, $14,510 mcap, $6,407 5m vol): PASS at conviction 3, PASS: GI is a 26-copy "gold inu" vamp field with no catalyst I can find, and it's up 306% in an hour with top 10 at 19%. Blocker: no catalyst for a bottom-style buy. (V1, V6, V13)  
-  CA `32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz`
-- 11:06Z PqSC (MIGRATED, $68,438 mcap, $11,671 5m vol): PASS at conviction 3, PASS — too new (50 min old, still bleeding off a $97k spike), 5m flow at 0.96x pace, no printed higher low above the 9.38e-5 bounce high, and no catalyst on a 30% bottom-type buy in a crowded quantum field. (V1, V6, V13)  
-  CA `3vtDFGUGDCW195aYCJaetGNAZDB8PtGwMcA25sS8pump`
-- 10:59Z SOLQ (MIGRATED, $35,151 mcap, $2,396 5m vol): PASS at conviction 3, PASS: flow below pace, no higher low, 78% off a peak printed an hour ago, and the quantum theme is at 0.34x pace. Blocker: "flow below pace" (V1, V6).  
-  CA `kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 38, ran 4, dumped 32, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 5, dumped 32, flat 0, open 1 (saving losses: keep it)
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
-- near the high / chasing: blocked 37, ran 10, dumped 26, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 38, ran 11, dumped 26, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
   - ran: RIP.BUFFETT up to 2.77x  
     CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- top 10 over 25%: blocked 32, ran 4, dumped 24, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 4, dumped 25, flat 1, open 2 (saving losses: keep it)
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
   - ran: jdvanish up to 1.75x  
     CA `2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump`
-- flow below pace: blocked 30, ran 9, dumped 17, flat 1, open 3 (mixed)
+- flow below pace: blocked 30, ran 10, dumped 17, flat 1, open 2 (mixed)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
@@ -152,7 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 14, ran 1, dumped 10, flat 3, open 0 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- thin 5m volume: blocked 10, ran 3, dumped 5, flat 2, open 0 (mixed)
+- thin 5m volume: blocked 11, ran 3, dumped 5, flat 2, open 1 (mixed)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
@@ -201,11 +201,11 @@ The meta is quantum/PQC naming, but flow is concentrated in two fresh names: Qua
 ## Moving most in its scans, last 30 min (1h volume)
 - MUSKCLAW: $346,191 1h vol, $82,102 mcap, +208% 1h  
   CA `EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump`
-- Quantcum: $173,076 1h vol, $40,759 mcap, +57% 1h  
-  CA `9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN`
-- QAL: $134,503 1h vol, $12,558 mcap, -51% 1h  
+- QAL: $145,147 1h vol, $1,843 mcap, -93% 1h  
   CA `Gqnq57DZ1MDkPpHHJLwLUB1mqR8Y4yn9L5UCsP4ae7R`
 - QAL: $118,853 1h vol, $48,233 mcap, +85% 1h  
   CA `EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump`
-- MARS: $44,116 1h vol, $876,759 mcap, +87% 1h  
-  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
+- GI: $56,286 1h vol, $22,256 mcap, +63% 1h  
+  CA `32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz`
+- PqSC: $53,896 1h vol, $38,652 mcap, -60% 1h  
+  CA `3vtDFGUGDCW195aYCJaetGNAZDB8PtGwMcA25sS8pump`
