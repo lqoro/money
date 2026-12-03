@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T02:31:16Z (paper trading, never real money)
+Updated 2026-12-03T02:46:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 385 routine calls and 20 plan-limit hits in 48h
-- Watch log: 85 coins being followed, 4043 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 384 routine calls and 20 plan-limit hits in 48h
+- Watch log: 84 coins being followed, 4045 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-03T02:31:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:30Z: 5 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 02:46Z: 8 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:33Z BLACKOUT (MIGRATED, $344,216 mcap, $2,494 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
 - 02:29Z hCAT (MIGRATED, $40,514 mcap, $4,384 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 32.5% of supply (>20%) (V17)  
   CA `EsSWyf6L2E45dmGMSY5ZUTShKjyd6hJ4hMy1fpWdnqah`
 - 02:27Z S-CLAUDIA (MIGRATED, $1,076,377 mcap, $16,568 5m vol): PASS at conviction 3, PASS: Santa Claudia is under an hour old, up 1077% in its first hour, and its 5m flow is 0.17x the hourly pace with a saw-tooth chart. Blocker "too new" plus "flow below pace". Holiday-lane pump, not a base (V1, V6, V13).  
@@ -94,8 +96,6 @@ Updated 2026-12-03T02:31:16Z (paper trading, never real money)
   CA `H89FpCTBk2Czdka6tMeGkXH4fR8bPCQyA2hbw8ySSTNK`
 - 02:00Z mop (FINAL_STRETCH, $14,682 mcap, $5,231 5m vol): PASS at conviction 2, PASS: mop is not the leader of a 17-copy "mop" field, 5m flow is $5.2k (under the $10k bar), and top 10 hold 22.8%. Launch spike, no catalyst. Farm risk. (V1, V6, V13)  
   CA `3yMDbF2zcw2RRiL9QiyUyFm4Cnnn66doRPZ8tqoUpump`
-- 01:54Z CI (no setup, $14,509 mcap, $22,958 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -199,11 +199,11 @@ Not quiet, but it's a launch-and-spike market, not a narrative one. The raw scan
 ## Moving most in its scans, last 30 min (1h volume)
 - S-CLAUDIA: $1,158,506 1h vol, $1,076,377 mcap, +1077% 1h  
   CA `BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump`
-- GROKIA: $733,726 1h vol, $86,800 mcap, -71% 1h  
-  CA `Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump`
 - hCAT: $232,702 1h vol, $40,514 mcap, +36% 1h  
   CA `EsSWyf6L2E45dmGMSY5ZUTShKjyd6hJ4hMy1fpWdnqah`
 - POOCH: $216,577 1h vol, $85,680 mcap, +21% 1h  
   CA `GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump`
-- AXIS: $184,163 1h vol, $59,672 mcap, +104% 1h  
-  CA `DvEbmUkYXjQjAeLuACwULh78kUTN4HgGGjmeyVK2SuBS`
+- CI: $122,968 1h vol, $3,599 mcap, -2% 1h  
+  CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
+- SENTRY: $85,679 1h vol, $29,723 mcap, +2% 1h  
+  CA `XFWL2EK9HaFGzxN5TXuiYXTUPijfZsJk1FNQzMmLFBc`
