@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T20:10:09Z (paper trading, never real money)
+Updated 2026-12-03T20:25:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 360 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 4255 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 363 routine calls and 0 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 4257 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-03T20:10:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:09Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 20:25Z: 11 coins, 9 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 20:25Z QEPE (MIGRATED, $289,708 mcap, $78,350 5m vol): PASS at conviction 3, PASS: chasing. QEPE is 7% off its $313k high after a +21% 5m push, with no printed higher low and a 26-copy QEPE/pepe field. Blocker "chasing" (V1, V6).  
+  CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
+- 20:22Z SQI (MIGRATED, $184,707 mcap, $3,148 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
+  CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
+- 20:14Z QUANTITTY (MIGRATED, $129,560 mcap, $7,799 5m vol): PASS at conviction 2, PASS. Flow is at 0.77x its hourly pace, the theme is fading, and the site doesn't show the CA. Blocker: "flow below pace." (V1, V6, V13)  
+  CA `D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump`
+- 20:12Z PQC (MIGRATED, $114,595 mcap, $12,463 5m vol): PASS at conviction 2, PASS: chasing spike, and not the theme leader. PQC is up 30% in 5m with 1400 buys to 161 sells, while QAI holds the crowd (V1, V3, V6).  
+  CA `bxWxzuCxD5D1uzVp7wZ5PSp2JQriqrauD6FGfiDpump`
 - 20:08Z BUFFVAULT (MIGRATED, $71,128 mcap, $3,597 5m vol): PASS at conviction 2, PASS — BUFFVAULT is 4% off a 30-minute-old high with $3.6k 5m flow at 0.86x pace, one of 26 Buffett copies. Blocker: "chasing". (V1, V6, V13)  
   CA `F2DGmBK9LjENLgKL5G8ChyzqF9z6X6ZRQWVeKebbpump`
 - 20:07Z PQS (MIGRATED, $74,314 mcap, $3,885 5m vol): PASS at conviction 2, PASS: flow below pace, no higher low, and the chart fell 99.9% in 24h. This is a collapse, not a dip. (V1, V6)  
@@ -88,25 +96,17 @@ Updated 2026-12-03T20:10:09Z (paper trading, never real money)
   CA `9kad6cUo1azsKfZU89rubWsLsziPXq5UT6hR7Tb1pump`
 - 19:59Z Qlaudia (MIGRATED, $516,960 mcap, $11,905 5m vol): PASS at conviction 3, PASS: Qlaudia is sitting on its high after a +1067% hour, with flow under pace and no printed higher low. Blocker: "chasing". (V1, V6)  
   CA `FFECWRPTKViNTePwc8Rvuz95ExrfZbptKXe9jXK3pump`
-- 19:52Z 2FA (FINAL_STRETCH, $16,527 mcap, $32,400 5m vol): PASS at conviction 3, PASS: chasing spike. 2 Fucking Apes is up 749% on the 5m, 3 minutes old, with no socials. Blocker: chasing spike (V1, V6).  
-  CA `Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump`
-- 19:43Z SON (FINAL_STRETCH, $14,816 mcap, $2,074 5m vol): PASS at conviction 3, PASS: SON has no live story. The theme's volume runs at 0.06x its hourly pace, 5m flow is $2.1k, and the coin sits at its high (blocker: "dead story"). Passing (V1, V6, V13).  
-  CA `Dwwtk9hSTTA6FQePmv66qkECVY1zkwtMbLkddwMhpump`
-- 19:32Z QFUD (no setup, $1,444 mcap, $2 5m vol): REJECT, Hack story ("breach" in the name or ticker): these tend to go down, owner rule  
-  CA `8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump`
-- 19:29Z QUANTITTY (MIGRATED, $104,972 mcap, $10,041 5m vol): PASS at conviction 3, PASS: bottom buy on a copy-field coin with no catalyst, theme pace 0.69x, and a 5m candle up 75%. Also the site has no CA and was registered 8 hours ago. Farm risk (V3, V13, V1).  
-  CA `D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 40, ran 10, dumped 24, flat 1, open 5 (saving losses: keep it)
+- flow below pace: blocked 41, ran 11, dumped 26, flat 1, open 3 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
-- near the high / chasing: blocked 39, ran 12, dumped 26, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 41, ran 12, dumped 27, flat 0, open 2 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump`
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
-- too new / sniping: blocked 34, ran 5, dumped 27, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 5, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
@@ -196,16 +196,16 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is quantum-named pump.fun copies (QAI, SQI, QC, QI, QTC, QEPE, QMEOW, QMARKETS) with a cat sub-theme (CAT, QC, QMEOW), so it's one story being copied, not independent projects. Rising: QAI ($794k cap, $77.8k 5m, 0.60 buys, +725% 1h, about 12 minutes old), CAT ($21.7k, 0.87 buys, +966% 1h, on Meteora DBC rather than Pump.fun, so the new-pair rules don't map cleanly), and Red (Code Red, 215h old, +773% 1h, 0.81 buys), which shows dormant coins getting revived when the tape turns. Fading: QEPE and QMEOW (both -99% 1h), SQL (-97%), QTC (-51%), INO (-47%). Setups to research, not buy yet: QAI, only if the original is confirmed against vamps and a pullback holds, since a 12-minute-old token up 725% is exit-liquidity territory until checks say otherwise (V1, V6); and SQI ($80k cap, 0.68 buys, +137%), the closest fit to the MIGRATED profile, though its $2.9k 5m is under the $10k bar. QLM and LMEOW from the crawler text don't appear in the scan, so I'm not using them. Not quiet: the movers are active, but the volume sits in a few coins and most of the tape is decaying, so holder, dev and bundle checks decide each one. Paper only, not financial advice.
+The trenches are running one story: quantum-named pump.fun copies, with a cat/animal sub-theme riding the same tape (Qlaudia, Post-Quantum Cat, QAI, QWOG, 2FA). A second, smaller theme is a Buffett memorial coin (BUFFVAULT, +165% 1h at about 0.5h old, $74k cap), and the older animal coins are fading hard (QEPE -98%, QOGE -89%, QUANT -94%). Nearly every mover is under 2h old, most trade on PumpSwap, and the volume sits in a handful of coins, so this is a young, decaying tape, and the rising names are the quantum and cat copies. Setups to research, not buy yet: QAI ($202k cap, $16.4k 5m, 0.84 buys, +110% 1h) and Post-Quantum Cat ($115k cap, $11.3k 5m, 0.89 buys, +244% 1h), each only after the original is confirmed against vamps, since two different coins share the ticker PQC and that is a right-token problem before anything else. The crawler's QAI figures ($794k cap, 12 min old) and its CAT, Red and Meteora claims don't match this scan, so I'm ignoring them until verified; 2FA's 5m and 1h volume are identical, which looks off and needs checking. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - QAI: $1,073,552 1h vol, $202,297 mcap, +110% 1h  
   CA `78G4QaB9UJedwwYuvdVYU3NwPzNxSz95jdw7ZZzopump`
+- QEPE: $489,877 1h vol, $289,708 mcap, +233% 1h  
+  CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
+- QEPE: $341,527 1h vol, $1,375 mcap, -99% 1h  
+  CA `2MgBrmnVooswWRRZwGPBibK1NPKVZPnSkfd4oVPapump`
 - Qlaudia: $243,971 1h vol, $516,960 mcap, +1067% 1h  
   CA `FFECWRPTKViNTePwc8Rvuz95ExrfZbptKXe9jXK3pump`
 - PQC: $169,817 1h vol, $254,262 mcap, +12% 1h  
   CA `9kad6cUo1azsKfZU89rubWsLsziPXq5UT6hR7Tb1pump`
-- PQS: $136,926 1h vol, $74,775 mcap, -41% 1h  
-  CA `B4vMztqxWLa43R9GiuSuMPRAUzGtVE36tXGCB7XmSTNK`
-- SQI: $85,443 1h vol, $136,199 mcap, -8% 1h  
-  CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
