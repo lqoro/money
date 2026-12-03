@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T14:52:08Z (paper trading, never real money)
+Updated 2026-12-03T15:07:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 367 routine calls and 10 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 4195 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 364 routine calls and 10 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 4196 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-03T14:52:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:50Z: 6 coins, 5 with pairs, 2 passed the market filters, 2 researched
+- 15:06Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:00Z BPAD (DIP, $42,186 mcap, $3,386 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK`
+- 14:53Z BRUH (DIP, $7,674,487 mcap, $7,310 5m vol): PASS at conviction 3, PASS — BRUH is a $7.7M DIP with no printed higher low, 5m flow under $10k, and a theme at 0.93x pace. Blockers: no higher low, flow below pace, big cap no room. Clean holders aren't enough (V1, V6, V13).  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 14:51Z TIME (MIGRATED, $46,281 mcap, $14,204 5m vol): PASS at conviction 3, PASS: 20 minutes old, the last 5m candle is up 64%, and the first resistance is only 1.30x away. Three blockers, any one is enough. (V1, V6)  
   CA `4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump`
 - 14:50Z PQC (MIGRATED, $185,965 mcap, $32,679 5m vol): REJECT, Top 10 hold 37.6% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-03T14:52:08Z (paper trading, never real money)
   CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
 - 14:15Z goldcoin (DIP, $40,307 mcap, $2,531 5m vol): REJECT, Top 10 hold 32.0% ex-pool (>25%) (V13)  
   CA `4Y26WHURqnvryLmh5nmhh121aH9R4WvpNgjam4UPpump`
-- 14:15Z BPAD (MIGRATED, $49,871 mcap, $2,418 5m vol): PASS at conviction 2, PASS: flow at 0.38x pace, 5m $2.4k, no printed higher low, and a 16.9% bundle cluster. Blocker: flow below pace. (V1, V3, V6)  
-  CA `6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK`
-- 14:08Z BRUH (DIP, $8,396,275 mcap, $9,842 5m vol): PASS at conviction 3, PASS — no printed higher low: 15m closes walk down 0.00912, 0.00870, 0.00840 while 5m flow is 3.5x pace. Ten copies of the ticker and a 26-day-old domain. Farm-shaped spike, not a base. (V1, V6, V13)  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
   - ran: RIP.BUFFETT up to 2.77x  
     CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- top 10 over 25%: blocked 35, ran 4, dumped 28, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 36, ran 4, dumped 29, flat 1, open 2 (saving losses: keep it)
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
-- flow below pace: blocked 33, ran 10, dumped 19, flat 1, open 3 (mixed)
+- flow below pace: blocked 33, ran 10, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
   - ran: MUNGER up to 1.63x  
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
-- falling knife (code): blocked 23, ran 3, dumped 18, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
@@ -149,10 +149,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
 - bundles over the line: blocked 16, ran 0, dumped 13, flat 2, open 1 (saving losses: keep it)
-- falling knife / no higher low: blocked 16, ran 1, dumped 10, flat 3, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 15, ran 1, dumped 11, flat 2, open 1 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- thin 5m volume: blocked 11, ran 3, dumped 4, flat 2, open 2 (mixed)
+- thin 5m volume: blocked 10, ran 3, dumped 5, flat 1, open 1 (mixed)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
@@ -203,9 +203,9 @@ Meta: the freshest flow is quantum/post-quantum names (tardigrade, QI, qUSD, all
   CA `4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump`
 - goldcoin: $101,990 1h vol, $46,222 mcap, -39% 1h  
   CA `CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump`
+- BRUH: $94,043 1h vol, $7,674,487 mcap, -16% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - QI: $87,744 1h vol, $356,525 mcap, +31% 1h  
   CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
 - PQC: $79,591 1h vol, $185,965 mcap, +458% 1h  
   CA `3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump`
-- qUSD: $62,775 1h vol, $5,697 mcap, +67% 1h  
-  CA `22WxwbimaNPga6rBX8RXHoCMvSw1tVzMdnCZcZQxpump`
