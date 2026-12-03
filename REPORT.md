@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T11:05:20Z (paper trading, never real money)
+Updated 2026-12-03T11:20:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 369 routine calls and 10 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 4155 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 372 routine calls and 10 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 4156 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-03T11:05:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:05Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 11:20Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:10Z QI (MIGRATED, $83,265 mcap, $2,222 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
+  CA `CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx`
+- 11:08Z BRUH (DIP, $9,030,307 mcap, $2,195 5m vol): PASS at conviction 2, PASS. Falling knife at $9M with lower lows, no higher low, $2k of 5m flow and a dead parody theme. Blockers: no higher low, flow below pace, big cap no room. (V1, V6)  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- 11:07Z GI (FINAL_STRETCH, $14,510 mcap, $6,407 5m vol): PASS at conviction 3, PASS: GI is a 26-copy "gold inu" vamp field with no catalyst I can find, and it's up 306% in an hour with top 10 at 19%. Blocker: no catalyst for a bottom-style buy. (V1, V6, V13)  
+  CA `32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz`
+- 11:06Z PqSC (MIGRATED, $68,438 mcap, $11,671 5m vol): PASS at conviction 3, PASS — too new (50 min old, still bleeding off a $97k spike), 5m flow at 0.96x pace, no printed higher low above the 9.38e-5 bounce high, and no catalyst on a 30% bottom-type buy in a crowded quantum field. (V1, V6, V13)  
+  CA `3vtDFGUGDCW195aYCJaetGNAZDB8PtGwMcA25sS8pump`
 - 10:59Z SOLQ (MIGRATED, $35,151 mcap, $2,396 5m vol): PASS at conviction 3, PASS: flow below pace, no higher low, 78% off a peak printed an hour ago, and the quantum theme is at 0.34x pace. Blocker: "flow below pace" (V1, V6).  
   CA `kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ`
 - 10:46Z Quantcum (FINAL_STRETCH, $19,250 mcap, $15,188 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
@@ -88,14 +96,6 @@ Updated 2026-12-03T11:05:20Z (paper trading, never real money)
   CA `3vtDFGUGDCW195aYCJaetGNAZDB8PtGwMcA25sS8pump`
 - 10:14Z CBUCKS (DIP, $2,829,561 mcap, $11,396 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 10:13Z QI (MIGRATED, $115,406 mcap, $1,964 5m vol): REJECT, 5m volume $1,964 is dead (<$2,000) (V1)  
-  CA `CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx`
-- 10:13Z SOLQ (MIGRATED, $136,545 mcap, $13,303 5m vol): PASS at conviction 3, PASS. SOLQ is up 81% in 5 minutes and 394% in an hour, with no printed higher low and its first resistance only 1.18x away. That's chasing a spike into a 14-copy quantum field (V1, V6).  
-  CA `kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ`
-- 10:02Z q/acc (MIGRATED, $333,798 mcap, $40,838 5m vol): PASS at conviction 3, PASS: chasing spike (5m +37%), no printed higher low, sellers slightly ahead on 5m, bundle cluster 6.3%, and no project X or site to tie the CA to. Pass. (V1, V6, V13)  
-  CA `HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump`
-- 09:57Z NECTAR (FINAL_STRETCH, $21,365 mcap, $16,099 5m vol): PASS at conviction 3, PASS: spike chase. NECTAR is up 64% on the 5m and 855% on the hour, at 4.3x hourly pace, with no printed higher low. It's one word copied 11 times with no story behind it. (V1, V6)  
-  CA `Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,27 +113,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
-- top 10 over 25%: blocked 32, ran 6, dumped 24, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 33, ran 6, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: MOGYEAR up to 1.97x  
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
-- flow below pace: blocked 28, ran 9, dumped 16, flat 1, open 2 (mixed)
+- flow below pace: blocked 29, ran 9, dumped 17, flat 1, open 2 (mixed)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- falling knife (code): blocked 25, ran 3, dumped 21, flat 1, open 0 (saving losses: keep it)
-  - ran: PURRPS up to 1.8x  
-    CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
-  - ran: SI up to 2.8x  
-    CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
-  - ran: Warren up to 1.61x  
-    CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
 - RugCheck danger: blocked 24, ran 6, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
@@ -141,7 +134,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
   - ran: MUNGER up to 1.63x  
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
-- other: blocked 21, ran 5, dumped 13, flat 3, open 0 (saving losses: keep it)
+- falling knife (code): blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
+  - ran: PURRPS up to 1.8x  
+    CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
+  - ran: SI up to 2.8x  
+    CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
+  - ran: Warren up to 1.61x  
+    CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
+- other: blocked 20, ran 5, dumped 13, flat 2, open 0 (saving losses: keep it)
   - ran: miu up to 1.83x  
     CA `Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6`
   - ran: FSG up to 2.24x  
@@ -152,7 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 14, ran 1, dumped 10, flat 3, open 0 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- thin 5m volume: blocked 11, ran 3, dumped 6, flat 2, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 3, dumped 5, flat 2, open 0 (mixed)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
@@ -196,16 +196,16 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta from scan_movers, not the crawler. Quantum/PQC naming is the crowded theme (about 10 of 18 movers: q/acc, QAL, QI, QAGENT, QOOMER, QUANTA, PQB x2, PqSC, PQCMINE, SOLQ), but most of it has no flow. Only q/acc ($40.8k 5m, $334k cap) carries real volume, and its buys are 49%, so buyers aren't stepping in. The crawler's pqchain, QUANTA ($14.7k 5m) and SOLQ ($10.7k 5m) figures don't match the raw scan (QUANTA is $489 5m with 15% buys, SOLQ $1.7k, pqchain absent), so I'm discarding them. Fading: QAL (-99% 1h), QAGENT (-86%), IRON (-78%), EPEP (zero 5m buys); the quantum theme is rising on names, falling on flow. Second lane is fresh pump.fun launches with real flow: NECTAR ($21.7k cap, $16.4k 5m, 61% buys, +869% 1h, 0.4h old) is the only mover under bond with $10k+ 5m, so it's the one setup to research as FINAL_STRETCH, conviction 5 at most (no theme yet explains it), stop -30%, initials at 2x, probe-size only if holder and bundle checks come back clean. q/acc is a MIGRATED watch, not a buy until buys run ahead of sells. Paper only, not financial advice.
+The meta is quantum/PQC naming, but flow is concentrated in two fresh names: Quantcum (pump.fun, 0.3h old, $19k cap, $14.9k 5m, 66% buys, +881% 1h) and PqSC (pumpswap, $67k cap, $12.2k 5m, 64% buys). The other quantum names (SOLQ, QI, PQB, PQB Open Relay, PQCMINE) are fading on flow: 5m volume is $99 to $2.5k with buys at 21-47%. The second lane is fresh pump.fun launches with real flow, like GI (Gold Inu, 0.4h, $15k cap, $6.1k 5m, 56% buys, +324% 1h). The crawler's NECTAR call is wrong: the raw scan shows $7.1k cap, $2.1k 5m and -69% 1h, so I'm dropping it. Setups to research, paper only: Quantcum as FINAL_STRETCH (conviction 5, stop -30%, initials at 2x, out if it stalls under bond for 45 min) and PqSC as a MIGRATED watch (conviction 5, stop -30%, buy only if buys stay above sells on the next 5m). Holder, dev and bundle checks still have to clear before any entry. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- PqSC: $145,986 1h vol, $67,072 mcap, +63% 1h  
+  CA `3vtDFGUGDCW195aYCJaetGNAZDB8PtGwMcA25sS8pump`
 - SOLQ: $64,126 1h vol, $37,020 mcap, -41% 1h  
   CA `kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ`
-- QI: $52,977 1h vol, $71,428 mcap, -50% 1h  
+- GI: $51,003 1h vol, $15,128 mcap, +324% 1h  
+  CA `32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz`
+- QI: $42,560 1h vol, $83,265 mcap, -34% 1h  
   CA `CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx`
-- Quantcum: $49,417 1h vol, $19,147 mcap, +881% 1h  
-  CA `9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN`
-- MARS: $44,603 1h vol, $747,605 mcap, +8% 1h  
-  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
-- NECTAR: $40,303 1h vol, $7,147 mcap, -69% 1h  
-  CA `Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump`
+- BRUH: $35,469 1h vol, $9,030,307 mcap, -12% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
