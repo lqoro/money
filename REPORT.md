@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T21:26:07Z (paper trading, never real money)
+Updated 2026-12-03T21:41:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 371 routine calls and 0 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 4267 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 373 routine calls and 1 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 4274 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-03T21:26:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:25Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 21:40Z: 8 coins, 7 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 21:40Z JH-Hearing (MIGRATED, $114,565 mcap, $3,097 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `148WULbiLkgMj5Jufs6FhN47x2APMRwzPE86aiZkpump`
+- 21:35Z MARS (MIGRATED, $978,185 mcap, $1,932 5m vol): REJECT, 5m volume $1,932 is dead (<$2,000) (V1)  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
+- 21:32Z 2FA (DIP, $43,583 mcap, $2,110 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.23x the hour's pace, under 0.6x)  
+  CA `Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump`
+- 21:32Z TIMMY (MIGRATED, $107,493 mcap, $8,771 5m vol): PASS at conviction 3, PASS — TIMMY is up 63% on the 5m with no printed higher low, and it shares its ticker with three bigger copies. Chasing a spike in a vamp field (V1, V6).  
+  CA `3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump`
+- 21:31Z Qlaudia (MIGRATED, $363,548 mcap, $4,411 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and a vamp-field copy with its CA missing from its own site. Blocker: flow below pace. (V1, V6, V13)  
+  CA `FFECWRPTKViNTePwc8Rvuz95ExrfZbptKXe9jXK3pump`
+- 21:28Z OP_CAT (FINAL_STRETCH, $18,006 mcap, $15,647 5m vol): PASS at conviction 3, PASS: chasing spike. OP_CAT is up 113% in 5 minutes at 3x hourly pace, 13.7% off a 13-minute-old peak, with no printed higher low. Blocker: "chasing spike" (V1, V6).  
+  CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
 - 21:10Z QEPE (MIGRATED, $1,352,069 mcap, $14,489 5m vol): PASS at conviction 2, PASS — QEPE is one of 26 same-ticker copies, the 5m volume leader is PQS at 4x its flow, and this coin's flow is 0.16x its hourly pace. Blocker: flow below pace. Also big cap, no room (V6, V13).  
   CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
 - 21:07Z SQI (MIGRATED, $171,499 mcap, $2,337 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
@@ -84,29 +96,17 @@ Updated 2026-12-03T21:26:07Z (paper trading, never real money)
   CA `3Fy1Knj7uppPGQRUWxQeZdTHSH3uWT1K9X6BnWrPpump`
 - 21:00Z QUANTITTY (DIP, $114,499 mcap, $6,906 5m vol): PASS at conviction 2, PASS: QUANTITTY is a 22-copy quantum theme with 5m flow at 0.68x pace, a CA-TBA site on a 7-hour-old domain, and no catalyst. Blocker: flow below pace. (V1, V6, V13)  
   CA `D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump`
-- 20:57Z PQC (DIP, $121,477 mcap, $14,213 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme at 0.6x pace, and the site doesn't show this CA. Vamp field, not a dip. (V1, V3, V13)  
-  CA `bxWxzuCxD5D1uzVp7wZ5PSp2JQriqrauD6FGfiDpump`
-- 20:55Z JH-Hearing (MIGRATED, $60,808 mcap, $3,941 5m vol): PASS at conviction 3, PASS: chasing a +116% hour-old spike 3% off its $63k peak, in a 16-copy hearing field at 0.4x theme pace. Blockers: chasing, split crowd, too new, flow below pace (V1, V6, V13).  
-  CA `148WULbiLkgMj5Jufs6FhN47x2APMRwzPE86aiZkpump`
-- 20:55Z BTC (MIGRATED, $57,601 mcap, $12,518 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
-  CA `8X6CwAe68vz1CniVQ6n8DnWy4kdtmJgKShfsYLUoEQX6`
-- 20:54Z BUFFVAULT (MIGRATED, $195,910 mcap, $7,563 5m vol): PASS at conviction 3, PASS — chasing spike (+28% on 5m) and the prior high is only 1.15x away. Vault site is 0.9 days old and the 10-day reward is unverified (V1, V6, V13).  
-  CA `F2DGmBK9LjENLgKL5G8ChyzqF9z6X6ZRQWVeKebbpump`
-- 20:53Z PQS (MIGRATED, $36,657 mcap, $4,976 5m vol): PASS at conviction 2, PASS: the $60M peak is now $37k, a 99.9% collapse in 0.4h. That's a rug-shaped crash, not a dip. The site doesn't show this CA, the domain is 5 hours old, and 5 bigger coins share the ticker (V1, V3, V13).  
-  CA `B4vMztqxWLa43R9GiuSuMPRAUzGtVE36tXGCB7XmSTNK`
-- 20:52Z BTC (FINAL_STRETCH, $18,618 mcap, $13,108 5m vol): PASS at conviction 3, PASS: "bitcoin" ticker copy in a 23-coin field, a 5.3% bundle cluster inside it, and a 27% pullback off a +294% spike with no catalyst. Blocker: split crowd. (V1, V3, V6)  
-  CA `6mC42H42ibkiQr6XKn6DzSR9fjyVZod2XmiAT4Hmpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 41, ran 12, dumped 29, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 43, ran 13, dumped 29, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
   - ran: RIP.BUFFETT up to 2.77x  
     CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- flow below pace: blocked 39, ran 11, dumped 25, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 39, ran 10, dumped 25, flat 1, open 3 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: BUFFETTCOIN up to 1.66x  
@@ -120,13 +120,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump`
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
-- too new / sniping: blocked 34, ran 6, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
+- falling knife (code): blocked 22, ran 2, dumped 19, flat 0, open 1 (saving losses: keep it)
+  - ran: SI up to 2.8x  
+    CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
+  - ran: Warren up to 1.61x  
+    CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
 - RugCheck danger: blocked 22, ran 5, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
@@ -134,11 +139,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
   - ran: SI up to 2.15x  
     CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
-- falling knife (code): blocked 21, ran 2, dumped 19, flat 0, open 0 (saving losses: keep it)
-  - ran: SI up to 2.8x  
-    CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
-  - ran: Warren up to 1.61x  
-    CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
 - other: blocked 20, ran 4, dumped 13, flat 2, open 1 (saving losses: keep it)
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
@@ -152,7 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- thin 5m volume: blocked 10, ran 3, dumped 4, flat 2, open 1 (mixed)
+- thin 5m volume: blocked 11, ran 3, dumped 4, flat 2, open 2 (mixed)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
@@ -199,13 +199,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 The trenches are trading one theme: quantum-named pump.fun copies. Quantum Pepe, Post-Quantum Stonks, Quantitty, PQSafe, Quantum Sentinel, SUPER QUANTUM INU and Post-Quantum Cat fill the top of the volume list, and almost all of them are under about 3.5h old. A cat/dog sub-theme rides with it: Post-Quantum Cat still has 0.83 buys, while DogWifSantaHat is at 0.03 buys and dying. BUFFVAULT (Buffett memorial, 0.67 buys, $222k cap) is a smaller second theme. Setups to research, not buy yet: Post-Quantum Stonks on PumpSwap (CA 3Fy1Knj7uppPGQRUWxQeZdTHSH3uWT1K9X6BnWrPpump, $392k cap, $60.8k 5m, 0.69 buys) and Post-Quantum Cat (CA bxWxzuCxD5D1uzVp7wZ5PSp2JQriqrauD6FGfiDpump, $121k cap, $14.2k 5m, 0.83 buys). Both fit the MIGRATED range (under 12h, over $30k cap, over $10k 5m), but PQS appears three times in the scan under different CAs, so the right-token check comes first, and holder, dev and bundle checks run on each coin when I research it. Fading: ClownFlare (-88% 1h, 0.42 buys), Post Quantum Stonks on Raydium (-56%) and DogWifSantaHat. Quantum Pepe is +1453% in an hour, which makes it a chase, not a setup. The crawler's QAI, CAT and Red claims and its -98% on QEPE don't match this scan, so I'm ignoring them until verified. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QEPE: $1,111,059 1h vol, $1,352,069 mcap, +1453% 1h  
-  CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
-- PQS: $481,673 1h vol, $392,474 mcap, +319% 1h  
-  CA `3Fy1Knj7uppPGQRUWxQeZdTHSH3uWT1K9X6BnWrPpump`
-- ClownFlare: $162,948 1h vol, $3,440 mcap, -88% 1h  
-  CA `US89L73nrFbfssorTF8Yon9ZxKh5dzBY1WSwgMopump`
-- PQC: $162,489 1h vol, $121,477 mcap, +245% 1h  
-  CA `bxWxzuCxD5D1uzVp7wZ5PSp2JQriqrauD6FGfiDpump`
-- QUANTITTY: $121,722 1h vol, $109,306 mcap, -23% 1h  
-  CA `D17SxEVPaBHrKncB63VGkZaEdRJX55KEm6pjuXjdpump`
+- bunker: $205,935 1h vol, $3,132 mcap, -89% 1h  
+  CA `4LRJpvds12k36z9Uep1YaBwnzuNzhPVdm56Lkcx7RTRe`
+- BTC: $205,295 1h vol, $22,897 mcap, -16% 1h  
+  CA `8X6CwAe68vz1CniVQ6n8DnWy4kdtmJgKShfsYLUoEQX6`
+- TIMMY: $110,402 1h vol, $114,326 mcap, +263% 1h  
+  CA `3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump`
+- 2FA: $108,727 1h vol, $43,519 mcap, +20% 1h  
+  CA `Hqvn717SjNvrn76t4zWrVDJj28rmt2GkaVpY9gXTpump`
+- MARS: $85,507 1h vol, $982,795 mcap, +41% 1h  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
