@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T07:33:38Z (paper trading, never real money)
+Updated 2026-12-03T07:48:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 375 routine calls and 10 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 4112 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 372 routine calls and 10 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 4117 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-03T07:33:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:32Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 07:48Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:47Z q/acc (MIGRATED, $47,880 mcap, $43,404 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump`
 - 07:27Z MARS (MIGRATED, $774,276 mcap, $2,946 5m vol): PASS at conviction 2, PASS. Bottom buy with no catalyst, a 1.1x first resistance, a 0.2-day-old site and a 20-copy ticker field. Blocker: no catalyst / narrative not rising (V1, V13).  
   CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
 - 07:24Z CBUCKS (DIP, $2,953,420 mcap, $4,258 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
@@ -94,19 +96,17 @@ Updated 2026-12-03T07:33:38Z (paper trading, never real money)
   CA `5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump`
 - 06:34Z QLM (MIGRATED, $64,872 mcap, $36,225 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 77.2% of supply (>20%) (V17)  
   CA `HSLoovp5wLmqHbpstvMHDcKAPzEKMuXmyJ5Vd5vRpump`
-- 06:34Z SFC (no setup, $23,166 mcap, $41,335 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 39, ran 5, dumped 33, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 5, dumped 34, flat 0, open 0 (saving losses: keep it)
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
-- near the high / chasing: blocked 35, ran 9, dumped 25, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 10, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
-- flow below pace: blocked 30, ran 8, dumped 19, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 29, ran 8, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- falling knife (code): blocked 28, ran 3, dumped 21, flat 0, open 4 (saving losses: keep it)
+- falling knife (code): blocked 27, ran 3, dumped 21, flat 0, open 3 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
@@ -203,11 +203,11 @@ Thin, not quiet: only two movers clear the $10k 5-minute bar. The theme running 
 ## Moving most in its scans, last 30 min (1h volume)
 - SFC: $339,904 1h vol, $38,696 mcap, +24% 1h  
   CA `7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm`
-- PQC: $266,200 1h vol, $197,176 mcap, +125% 1h  
-  CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
 - QLM: $252,200 1h vol, $62,791 mcap, +64% 1h  
   CA `HSLoovp5wLmqHbpstvMHDcKAPzEKMuXmyJ5Vd5vRpump`
-- SAFE: $143,154 1h vol, $5,700 mcap, -87% 1h  
-  CA `BP83s6MzfcnkYuHABkKFi8pNPkcM1W6cbz8Mdftjpump`
 - FLOXEN: $113,524 1h vol, $83,681 mcap, +21% 1h  
   CA `5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump`
+- q/acc: $59,009 1h vol, $46,652 mcap, +74% 1h  
+  CA `HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump`
+- HASHPAD: $39,442 1h vol, $2,638 mcap, -36% 1h  
+  CA `6TxSgkRPJ78N76bR5KtKPWqqtMyhUFdqWCqkcbjQpump`
