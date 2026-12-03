@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T14:22:01Z (paper trading, never real money)
+Updated 2026-12-03T14:37:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 368 routine calls and 10 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 4187 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 366 routine calls and 10 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 4192 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-03T14:22:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:21Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 14:36Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 14:15Z goldcoin (DIP, $40,307 mcap, $2,531 5m vol): REJECT, Top 10 hold 32.0% ex-pool (>25%) (V13)  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- top 10 over 25%: blocked 34, ran 4, dumped 27, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 34, ran 4, dumped 28, flat 1, open 1 (saving losses: keep it)
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
-- falling knife (code): blocked 23, ran 3, dumped 18, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 23, ran 3, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
@@ -199,13 +199,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 Meta: the freshest flow is quantum/post-quantum names (tardigrade, QI, qUSD, all under 1.1h old), with gold/cat/animal pump.fun launches (goldcoin, Gold Inu, jobcat, PERPES) as a high-churn second lane that is mostly bleeding. Rising: qUSD, whose 5m pace runs about 2.6x its hourly pace, but it has only $8.9k 5m on a $12k cap. Fading: Quantumglow at -91% 1h, QAL with 17% buys, and the older BRUH, MARS, CBUCKS and SLOP on big caps with thin 5m volume. Setup to research: QI (pumpswap, $72k cap, $14.1k 5m, 55% buys, steady pace), the only mover clearing the $10k 5m bar. Confirm it is the original before anything, since "QI" is also Quantum Inu on Raydium. Conviction is 4 for now, so no entry until holders, dev and bundles clear; stop at -30%. The crawler's numbers don't match scan_movers (tardigrade's 5m is about 0.4x its hourly pace, not 6x; QAL is +8% 1h, not -65%; WOTS and MUSKCLAW aren't in the scan), so I used the scan. The Trump-dinner headlines have no $TRUMP mover behind them, so that is attention only. Paper only, nothing bought, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- tardigrade: $265,071 1h vol, $88,304 mcap, +171% 1h  
-  CA `Dijr4t3fVVgB3fUiMP4ckwgT1FfvAEczpGQaTmwopump`
-- goldcoin: $195,182 1h vol, $58,769 mcap, +128% 1h  
-  CA `CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump`
-- QI: $185,096 1h vol, $71,835 mcap, +176% 1h  
-  CA `FQftUUDNGYaBxMsnF4EABxpFiePrhzKRzYcQVauB8C5m`
-- Vague: $125,765 1h vol, $11,764 mcap, -57% 1h  
+- Vague: $130,962 1h vol, $16,236 mcap, -40% 1h  
   CA `HYnpWKb4rWz6X6zNX6yDKthP7fDFjDYpVDkDVzzApump`
-- qGlow: $81,389 1h vol, $2,500 mcap, -91% 1h  
+- BPAD: $75,655 1h vol, $49,871 mcap, +53% 1h  
+  CA `6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK`
+- qUSD: $58,159 1h vol, $8,461 mcap, +148% 1h  
+  CA `22WxwbimaNPga6rBX8RXHoCMvSw1tVzMdnCZcZQxpump`
+- goldcoin: $36,786 1h vol, $40,307 mcap, +13% 1h  
+  CA `4Y26WHURqnvryLmh5nmhh121aH9R4WvpNgjam4UPpump`
+- qGlow: $35,754 1h vol, $2,377 mcap, -89% 1h  
   CA `4HxNizDppT1Zhjust9PUBQsFW6EER5LVU8DkvnZ8iy37`
