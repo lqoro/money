@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T16:37:57Z (paper trading, never real money)
+Updated 2026-12-03T16:53:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 359 routine calls and 10 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 4212 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 360 routine calls and 10 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 4214 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-03T16:37:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:37Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 16:52Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:49Z MIRACLE (FINAL_STRETCH, $25,122 mcap, $10,562 5m vol): PASS at conviction 3, PASS. Chasing spike: up 115% in 5m and 1124% in the hour, 89.5% up the bond curve, 17 same-ticker coins in the field. This is a pump, not a setup (V1, V6, V13).  
+  CA `HuxXWs2oiMyQLbWsSL8iXdmS2xn9RbiUZ5ThAjDYLvav`
 - 16:37Z ZCAT (no setup, $29,891 mcap, $14,184 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
 - 16:31Z PQC Panic (MIGRATED, $53,605 mcap, $16,909 5m vol): PASS at conviction 3, PASS: chasing spike, 5m flow at 4.6x pace after a +19% candle, 1% off the high, no printed higher low, 0.27h old, quantum/PQC cluster fading. Blockers: "chasing spike", "too new", "no higher low". (V1, V6)  
@@ -94,11 +96,16 @@ Updated 2026-12-03T16:37:57Z (paper trading, never real money)
   CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
 - 16:16Z LMEOW (DIP, $250,064 mcap, $23,407 5m vol): PASS at conviction 4, PASS: LMEOW's theme is running at 0.54x its hourly pace across 7 copies, and no catalyst is on the radar. A bottom buy on a fading meme is a falling knife, and the checklist passing doesn't change that (V1, V6, V13).  
   CA `5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG`
-- 15:58Z CBUCKS (DIP, $3,632,826 mcap, $2,512 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
+- near the high / chasing: blocked 38, ran 11, dumped 26, flat 0, open 1 (saving losses: keep it)
+  - ran: AI up to 1.64x  
+    CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
+  - ran: RIPBUFFETT up to 1.86x  
+    CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
+  - ran: RIP.BUFFETT up to 2.77x  
+    CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
 - top 10 over 25%: blocked 37, ran 4, dumped 30, flat 1, open 2 (saving losses: keep it)
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
@@ -106,28 +113,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
   - ran: jdvanish up to 1.75x  
     CA `2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump`
-- flow below pace: blocked 37, ran 10, dumped 24, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 37, ran 10, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- near the high / chasing: blocked 37, ran 11, dumped 26, flat 0, open 0 (saving losses: keep it)
-  - ran: AI up to 1.64x  
-    CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
-  - ran: RIPBUFFETT up to 1.86x  
-    CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-  - ran: RIP.BUFFETT up to 2.77x  
-    CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- too new / sniping: blocked 34, ran 4, dumped 29, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
-- falling knife (code): blocked 24, ran 3, dumped 20, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
   - ran: mop up to 1.51x  
     CA `3yMDbF2zcw2RRiL9QiyUyFm4Cnnn66doRPZ8tqoUpump`
-- bundles over the line: blocked 17, ran 1, dumped 13, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 17, ran 1, dumped 14, flat 2, open 0 (saving losses: keep it)
   - ran: QI up to 1.81x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
 - falling knife / no higher low: blocked 14, ran 2, dumped 10, flat 2, open 0 (saving losses: keep it)
@@ -203,13 +203,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 The meta right now is fresh pump.fun personality launches, not quantum. The biggest 5-minute volume is Jensen Huang ($4.3k, 61% buys, 0.3h old) and It's Not Over ($3.5k, 47% buys, 0.6h old), but both are too new to trade, and I don't snipe new pairs (V1, V5). The quantum cluster is fading: PQC and qOMPUTE are down about 99% in an hour with zero 5m volume, qUSD is down 47% on $851, and QI is $182 on a $65k cap. The crawler's PQC story ($186k cap, +458%) doesn't match the scan, so I'm treating it as stale. BRUH and CBUCKS still show $1.5k to $2.5k of 5m volume, but buy ratios of 0.20 and 0.41 mean sellers are in control, and the animal and gold lanes are barely showing. Setup to research: Huang or INO only if it survives 30 to 60 minutes, holds its early high, clears the $10k 5m bar with buy ratio above 0.5, and passes holder and bundle checks. Conviction is 4 right now, so it's a PASS until then (V1, V6). Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- LMEOW: $389,829 1h vol, $242,231 mcap, +32% 1h  
-  CA `5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG`
 - ZCAT: $295,964 1h vol, $30,941 mcap, +10% 1h  
   CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
-- LMEOW: $205,106 1h vol, $204,301 mcap, +129% 1h  
-  CA `7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump`
 - QMEOW: $128,516 1h vol, $282,974 mcap, +723% 1h  
   CA `qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump`
 - INO: $96,280 1h vol, $2,658 mcap, +41% 1h  
   CA `9Um5baWstNQs2s96iMhob5N971Wzmy5VV2vnHna4pump`
+- Huang: $55,823 1h vol, $2,254 mcap, -21% 1h  
+  CA `96yAGbGgS24Wp9Sd9Ff73AsYCRJc4TNE2CcaEw29pump`
+- MIRACLE: $53,787 1h vol, $23,645 mcap, +1052% 1h  
+  CA `HuxXWs2oiMyQLbWsSL8iXdmS2xn9RbiUZ5ThAjDYLvav`
