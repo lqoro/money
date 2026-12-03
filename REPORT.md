@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T18:39:18Z (paper trading, never real money)
+Updated 2026-12-03T18:54:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 356 routine calls and 9 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 4234 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 355 routine calls and 8 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 4237 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-03T18:39:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:39Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 18:53Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 18:53Z SQI (MIGRATED, $66,419 mcap, $2,152 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
+  CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
 - 18:36Z QLM (MIGRATED, $106,574 mcap, $7,679 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and QLM is a copy in a 25-coin quantum field led by QEPE. Blocker: "flow below pace" (V1, V6).  
   CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
 - 18:34Z QEPE (MIGRATED, $610,524 mcap, $110,883 5m vol): PASS at conviction 3, PASS. Chasing a +30% 5m spike, 18 minutes old, no printed higher low, and the site doesn't show this CA. Blockers: "chasing spike", "no higher low". (V1, V3, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-03T18:39:18Z (paper trading, never real money)
   CA `7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump`
 - 17:50Z SQL (MIGRATED, $54,582 mcap, $5,204 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `Gz7CTW3191cuZcdGhFJks1duyPUoaSf7hb8pCP7pump`
-- 17:50Z QLM (MIGRATED, $86,698 mcap, $10,360 5m vol): PASS at conviction 3, PASS: QLM is the leader of a dead field. 5m flow is 0.88x its hourly pace, the theme runs at 0.15x across 22 copies, there's no printed higher low, and the site is a 0.2-day-old AI joke with no code and no CA. Blocker: flow below pace. (V1, V6, V13)  
-  CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
-- too new / sniping: blocked 32, ran 5, dumped 26, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3yMDbF2zcw2RRiL9QiyUyFm4Cnnn66doRPZ8tqoUpump`
   - ran: HAMSTER up to 1.63x  
     CA `AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump`
-- bundles over the line: blocked 18, ran 1, dumped 14, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 18, ran 1, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: QI up to 1.81x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
 - falling knife / no higher low: blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
@@ -205,11 +205,11 @@ Meta on the Solana movers is quantum-named pump.fun tokens (QTC, QLM, QMEOW, Qua
 ## Moving most in its scans, last 30 min (1h volume)
 - QEPE: $797,348 1h vol, $686,370 mcap, +694% 1h  
   CA `81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump`
-- QTC: $197,427 1h vol, $22,264 mcap, -26% 1h  
-  CA `CkDfqTfdAioiQs2yRLpLpqpYMaRCwptFonrxKvwforeW`
-- SHOEBILL: $131,698 1h vol, $6,751 mcap, -77% 1h  
-  CA `DqaaZpHxcYRCa9iGXX4EskAmCVdzToFCqBPVS3bDpump`
 - QLM: $123,209 1h vol, $106,574 mcap, +22% 1h  
   CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
-- LMEOW: $59,529 1h vol, $1,285 mcap, -99% 1h  
-  CA `7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump`
+- QMEOW: $87,555 1h vol, $1,264 mcap, -100% 1h  
+  CA `qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump`
+- SQI: $86,150 1h vol, $80,078 mcap, +137% 1h  
+  CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
+- QTC: $67,403 1h vol, $5,561 mcap, -84% 1h  
+  CA `CkDfqTfdAioiQs2yRLpLpqpYMaRCwptFonrxKvwforeW`
