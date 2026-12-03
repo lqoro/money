@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T06:33:11Z (paper trading, never real money)
+Updated 2026-12-03T06:48:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 379 routine calls and 10 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 4097 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 380 routine calls and 10 plan-limit hits in 48h
+- Watch log: 78 coins being followed, 4098 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-03T06:33:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:32Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 06:47Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:45Z Wheel (MIGRATED, $41,626 mcap, $3,187 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
+  CA `5MzF4oHZyG6uzyLDeXtoNb8JoTZLfVUvoFpDYPFvpump`
+- 06:34Z FLOXEN (MIGRATED, $84,037 mcap, $7,026 5m vol): PASS at conviction 3, PASS: FLOXEN has clean holders, but 5m flow is 0.74x pace, no higher low has printed, and the site is a 0.1-day-old swap page with no CA. Blocker: flow below pace. (V1, V6, V13)  
+  CA `5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump`
+- 06:34Z QLM (MIGRATED, $64,872 mcap, $36,225 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 77.2% of supply (>20%) (V17)  
+  CA `HSLoovp5wLmqHbpstvMHDcKAPzEKMuXmyJ5Vd5vRpump`
+- 06:34Z SFC (no setup, $23,166 mcap, $41,335 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm`
 - 06:27Z BRUH (DIP, $10,806,703 mcap, $2,673 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.17x the hour's pace, under 0.6x)  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 06:27Z SAFE (MIGRATED, $65,198 mcap, $64,759 5m vol): PASS at conviction 3, PASS: chasing spike on a 4-minute-old copy, and not the leader of its own vamp field. (V1, V6)  
@@ -88,45 +96,37 @@ Updated 2026-12-03T06:33:11Z (paper trading, never real money)
   CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
 - 06:18Z PQC (DIP, $182,540 mcap, $35,709 5m vol): PASS at conviction 2, PASS: DIP with no catalyst, 5m flow at 0.68x hourly pace, theme pace 0.86x, and a saw-tooth 15m chart in a 15-copy $PQC vamp field. Farm-shaped. (V1, V6, V13)  
   CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
-- 06:10Z QUANT (DIP, $30,675 mcap, $4,512 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
-  CA `Cwa9VdnrNEwtCNPkxLFKbSe3GHCrQPtgoQzbFdECCBaa`
-- 06:10Z MARS (DIP, $714,608 mcap, $3,289 5m vol): PASS at conviction 2, PASS: bottom buy on a thin, crowded theme with no catalyst. Theme volume is 0.81x its hourly pace, 5m flow is $3.3k (under the $10k bar), 15 copies share the name, and the site is 0.1 days old and doesn't show this CA (V1, V6, V13).  
-  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
-- 06:04Z BLACKOUT (DIP, $190,813 mcap, $11,447 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
-  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
-- 05:48Z FLOXEN (MIGRATED, $91,738 mcap, $9,854 5m vol): PASS at conviction 3, PASS. FLOXEN is 40 minutes old, 11% under a $102k spike high, with no story behind it. Target too close, too new, no breakout. (V1, V6)  
-  CA `5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 40, ran 5, dumped 33, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 40, ran 5, dumped 34, flat 0, open 1 (saving losses: keep it)
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
-- near the high / chasing: blocked 36, ran 9, dumped 25, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 36, ran 9, dumped 26, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
   - ran: RIP.BUFFETT up to 2.77x  
     CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- top 10 over 25%: blocked 31, ran 5, dumped 24, flat 1, open 1 (saving losses: keep it)
-  - ran: MOGYEAR up to 1.97x  
-    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
-  - ran: duh up to 1.65x  
-    CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
-  - ran: R.I.P-Buffett up to 1.97x  
-    CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
-- flow below pace: blocked 31, ran 8, dumped 21, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 32, ran 8, dumped 21, flat 1, open 2 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
+- top 10 over 25%: blocked 31, ran 5, dumped 25, flat 1, open 0 (saving losses: keep it)
+  - ran: MOGYEAR up to 1.97x  
+    CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
+  - ran: duh up to 1.65x  
+    CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
+  - ran: R.I.P-Buffett up to 1.97x  
+    CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
 - falling knife (code): blocked 26, ran 3, dumped 21, flat 0, open 2 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
@@ -141,14 +141,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
   - ran: MUNGER up to 1.63x  
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
-- other: blocked 23, ran 7, dumped 13, flat 2, open 1 (mixed)
+- other: blocked 24, ran 8, dumped 13, flat 2, open 1 (mixed)
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
   - ran: snowfall up to 2.16x  
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
   - ran: Mochi up to 1.66x  
     CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
-- bundles over the line: blocked 16, ran 0, dumped 14, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 17, ran 1, dumped 14, flat 2, open 0 (saving losses: keep it)
+  - ran: QLM up to 1.54x  
+    CA `HSLoovp5wLmqHbpstvMHDcKAPzEKMuXmyJ5Vd5vRpump`
 - falling knife / no higher low: blocked 12, ran 1, dumped 8, flat 3, open 0 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
@@ -205,7 +207,7 @@ Not quiet, but thin. The movers are mostly sub-$20k pet and creature launches (P
   CA `5vLhmAiCxPK9wfvoMxiRr3MVwra1rd8BdfCRRSappump`
 - BRUH: $191,097 1h vol, $10,806,703 mcap, -8% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- SAFE: $64,759 1h vol, $65,198 mcap, +51% 1h  
-  CA `BP83s6MzfcnkYuHABkKFi8pNPkcM1W6cbz8Mdftjpump`
-- QUANT: $58,552 1h vol, $30,675 mcap, -13% 1h  
-  CA `Cwa9VdnrNEwtCNPkxLFKbSe3GHCrQPtgoQzbFdECCBaa`
+- QLM: $115,294 1h vol, $64,872 mcap, +138% 1h  
+  CA `HSLoovp5wLmqHbpstvMHDcKAPzEKMuXmyJ5Vd5vRpump`
+- FLOXEN: $113,404 1h vol, $84,037 mcap, +14% 1h  
+  CA `5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump`
