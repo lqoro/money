@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T05:17:38Z (paper trading, never real money)
+Updated 2026-12-03T05:32:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 384 routine calls and 10 plan-limit hits in 48h
-- Watch log: 79 coins being followed, 4077 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 78 coins being followed, 4081 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-03T05:17:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:16Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 05:32Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 05:32Z PQC (DIP, $256,694 mcap, $45,098 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
+  CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
+- 05:29Z VAULT (MIGRATED, $148,851 mcap, $9,752 5m vol): PASS at conviction 2, PASS: 5m flow 0.78x pace on a MIGRATED coin, theme at 0.72x, and it's falling 15% in 5m, 12 min off a $230k peak. Blocker: flow below pace. (V1, V6)  
+  CA `Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump`
+- 05:23Z MARS (DIP, $757,828 mcap, $2,964 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.13x the hour's pace, under 0.6x)  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
 - 05:12Z QUANT (DIP, $37,088 mcap, $8,450 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
   CA `Cwa9VdnrNEwtCNPkxLFKbSe3GHCrQPtgoQzbFdECCBaa`
 - 05:03Z CBUCKS (DIP, $3,286,308 mcap, $5,668 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
@@ -90,16 +96,10 @@ Updated 2026-12-03T05:17:38Z (paper trading, never real money)
   CA `Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump`
 - 04:42Z Epstein Files (MIGRATED, $98,966 mcap, $3,920 5m vol): PASS at conviction 3, PASS — at its high, up 282% in 1h, with no printed higher low, flow under pace and 17 copies of the ticker. Chasing a headline spike (V1, V6).  
   CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
-- 04:37Z MARS (DIP, $709,864 mcap, $60,495 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.43x the hour's pace, under 0.6x)  
-  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
-- 04:28Z BUFFVAULT (MIGRATED, $57,469 mcap, $4,303 5m vol): PASS at conviction 2, PASS: 8.7% off its high is chasing, 5m flow is $4.3k against a $10k bar, and it's one of 17 copies with the leader (VAULT) elsewhere. Blockers: chasing, split crowd, too new. (V1, V6, V13)  
-  CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
-- 04:23Z PoWH (FINAL_STRETCH, $23,591 mcap, $33,090 5m vol): PASS at conviction 3, PASS — chasing spike. +176% on 5m at 7.5x hourly pace, 7 minutes old, no printed higher low. Vamp field of 9 with a different CA on the only "website". Blocker: chasing spike (V1, V6).  
-  CA `v6kY2sHhkcZXqBQupcUzSicwULudyx8EWAJgrbfpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 40, ran 6, dumped 33, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 6, dumped 33, flat 0, open 0 (saving losses: keep it)
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
-- flow below pace: blocked 28, ran 8, dumped 19, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 29, ran 8, dumped 19, flat 0, open 2 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- falling knife (code): blocked 26, ran 4, dumped 21, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 26, ran 3, dumped 21, flat 0, open 2 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Not quiet. The trenches are running two lanes, and the space/planet lane is the one with real money behind it. MARS (Marscoin, $710k cap, $60k 5m, 75% buys, 0.8h old, +621% 1h) is the loudest coin in the scan, and PQC (Post-Quantum Cat, CA kQ7v…, $197k cap, $33.5k 5m, 60% buys, +560% 1h) combines a cat joke with a tech name and real volume. The cat/animal and headline-name lane is fading: LickCat (-76% 1h), GRETA (-50%) and the second PQC CA (-20%) are down on thin 5m flow, while Epstein Files 2.0 (+282% on $3.9k 5m) and VAULT ($83k cap, $5.7k 5m, 46% buys) are attention spikes without follow-through. Setups to research now are MARS and PQC (kQ7v…), conviction 5 at most as a probe, and only if the holder, dev and bundle checks come back clean. Do not chase: both are up 6-7x in an hour, so the entry is a pullback that holds, with a stop around -30% and initials at 2x (V1, V6). Also confirm the right PQC, because the second PQC CA (CUSR…, $23k cap) is a same-symbol copy (V3). The crawler's S3ND ($41k cap, $37.5k 5m) and VAULT ($126k cap, $19k 5m) figures don't match the raw scan, so I'm using the raw data: S3ND is $6.3k cap with $1.6k 5m and -77% 1h, which is dead under the $2k floor (V6), so it's a PASS. The crawler's MARS cap ($397k) also doesn't match the raw $710k; I'm using the raw number. Paper only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PQC: $814,541 1h vol, $197,441 mcap, +560% 1h  
+- PQC: $904,790 1h vol, $214,649 mcap, -27% 1h  
   CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
-- S3ND: $45,283 1h vol, $6,292 mcap, -74% 1h  
-  CA `7ohrTMvMus53asker4tj6YX5P8Gw1AjHHDiLcRuspump`
-- BRUH: $44,312 1h vol, $9,776,781 mcap, +5% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- BUFFVAULT: $43,001 1h vol, $98,964 mcap, +120% 1h  
+- MARS: $267,870 1h vol, $757,828 mcap, -31% 1h  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
+- VAULT: $154,193 1h vol, $173,036 mcap, +65% 1h  
+  CA `Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump`
+- Epstein Files: $36,704 1h vol, $118,114 mcap, +36% 1h  
+  CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
+- BUFFVAULT: $29,234 1h vol, $105,705 mcap, +93% 1h  
   CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
-- PoWH: $31,764 1h vol, $1,732 mcap, -94% 1h  
-  CA `v6kY2sHhkcZXqBQupcUzSicwULudyx8EWAJgrbfpump`
