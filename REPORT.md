@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T06:48:15Z (paper trading, never real money)
+Updated 2026-12-03T07:03:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 380 routine calls and 10 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 4098 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 378 routine calls and 10 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 4105 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-03T06:48:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:47Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 07:02Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:45Z Wheel (MIGRATED, $41,626 mcap, $3,187 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
-- near the high / chasing: blocked 36, ran 9, dumped 26, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 9, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Not quiet, but thin. The movers are mostly sub-$20k pet and creature launches (Pixel "Tolys dog" at 15k cap, +560% 1h, 56% buys; QUANT "Quantum Ant" at 19k, +78%, 58% buys; the raw scan's PQC cat is -93% and dead), plus a fading celebrity-finance lane (BUFFVAULT at 123k, +93%, 70% buys but only $2k on 5m; Epstein Files 2.0 at +14% on $1.2k; BRUH at $11.7M, 625h old, $6k on 5m; CBUCKS -8%). Most of these are under the $10k 5-minute bar (V1, V6), so they're attention, not flow. The only coin with real volume is FLOXEN (92k cap, $10.4k 5m, 57% buys, +217% 1h, 0.7h old), so it's the one to research first: conviction 5 as a probe, only if holder, dev and bundle checks come back clean, stop around -30%, initials at 2x, and no chase after a 3x hour (V1). Fading: AI-named OpenAmika (0% buys), BLACKOUT (-10%) and S3ND (raw $5.1k cap, $14 on 5m, dead under the floor, so PASS). The crawler's MARS, PQC kQ7v and VAULT figures do not appear in the raw scan, so I'm not using them. Paper only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PQC: $636,651 1h vol, $170,444 mcap, -52% 1h  
-  CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
-- SAFE: $256,073 1h vol, $82,333 mcap, +86% 1h  
-  CA `5vLhmAiCxPK9wfvoMxiRr3MVwra1rd8BdfCRRSappump`
-- BRUH: $191,097 1h vol, $10,806,703 mcap, -8% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - QLM: $115,294 1h vol, $64,872 mcap, +138% 1h  
   CA `HSLoovp5wLmqHbpstvMHDcKAPzEKMuXmyJ5Vd5vRpump`
 - FLOXEN: $113,404 1h vol, $84,037 mcap, +14% 1h  
   CA `5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump`
+- SFC: $42,202 1h vol, $30,202 mcap, -3% 1h  
+  CA `7TiQsMTGfB4yxigJAZL928xk3sf4sDjoQZtY8Y5MN2hm`
+- BLACKOUT: $36,295 1h vol, $5,743 mcap, -98% 1h  
+  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
+- MARS: $31,701 1h vol, $742,116 mcap, +31% 1h  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
