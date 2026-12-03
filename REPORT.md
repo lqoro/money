@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T18:08:58Z (paper trading, never real money)
+Updated 2026-12-03T18:24:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 359 routine calls and 10 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 4228 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 354 routine calls and 10 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 4231 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-03T18:08:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:08Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 18:23Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 17:57Z SQI (MIGRATED, $36,439 mcap, $3,627 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
@@ -99,14 +99,7 @@ Updated 2026-12-03T18:08:58Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 38, ran 10, dumped 25, flat 1, open 2 (saving losses: keep it)
-  - ran: FI up to 1.54x  
-    CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-  - ran: CHRISTMAS up to 1.53x  
-    CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
-  - ran: BUFFETTCOIN up to 1.66x  
-    CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- near the high / chasing: blocked 38, ran 12, dumped 26, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 37, ran 12, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
@@ -120,7 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
   - ran: jdvanish up to 1.75x  
     CA `2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump`
-- too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 36, ran 9, dumped 24, flat 1, open 2 (saving losses: keep it)
+  - ran: FI up to 1.54x  
+    CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+  - ran: BUFFETTCOIN up to 1.66x  
+    CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
+  - ran: R.I.P-Buffett up to 1.53x  
+    CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
+- too new / sniping: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
@@ -200,16 +200,16 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta on the Solana movers is quantum-named pump.fun tokens with a cat ("meow") joke, and the quantum-cat hybrids lead the 5-minute tape. QBTC has the most 5m volume ($282k at 0.68 buys), but it is six minutes old at a $418k cap, too fresh to touch. QLM looks cleanest: $15k 5m, 0.85 buys, $100k cap, +189% over 1h. QMEOW is fading (+54% over 1h, but 0.33 buys on $10.5k 5m), and LMEOW (7y1u...) shows 0.75 buys on $11k 5m at a $214k cap. Quantum-adjacent QI, MARS, TIME and CBUCKS (0.29 buys at $4.2M) are fading. Duplicate names (two LMEOW, two SQLANA) are a vamp warning, so verify each CA against the original. The Trump dinner headlines and the crawler's PQC "$186k" story don't appear in the movers, so I'm treating them as stale for this meta. Research QLM first, then LMEOW 7y1u, needing holder, dev and bundle checks plus a buy ratio above 0.5 that holds. Conviction is about 4 to 5, so this is a watch, not a buy. Paper only, not financial advice.
+Meta on the Solana movers is quantum-named pump.fun tokens (QTC, QLM, QMEOW, Quant, QMARKETS, SQI, QBTC), with a cat/meow hybrid sub-theme (QMEOW, LMEOW) and a Bitcoin-adjacent sub-theme (QBTC, BITCOPE, XBT). Most of the tape is under 2 hours old, so this is one story being copied, not a set of independent projects. Rising: XBT (age 0, $29.8k 5m, 0.62 buys, +649% 1h), Quant, SQL and INO. Fading: QBTC (-99.6% 1h at a $1.4k cap), QTC, BITCOPE, SHOEBILL, QMARKETS and ONE. Setups to research, not buy yet: QLM ($89k cap, $11.3k 5m, 0.53 buys, +24% 1h, age 1.4h, fits the MIGRATED profile of at least $30k cap and $10k 5m) and LMEOW ($198k cap, $9.9k 5m, 0.62 buys, -9% 1h, just under the $10k bar so it needs volume to return). The crawler's summary figures (QLM at 0.85 buys and +189%, QBTC at $282k 5m and a $418k cap) don't match the scan, so I'm using the scan numbers and treating that text as unreliable. Holder, dev and bundle checks still have to run on each before any entry; paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QBTC: $233,498 1h vol, $1,345 mcap, -100% 1h  
-  CA `DkFDnFWQotBeCi5nGqg4S8D2xpYYCEY1hAJTXN4kpump`
-- SQL: $159,305 1h vol, $54,582 mcap, +113% 1h  
-  CA `Gz7CTW3191cuZcdGhFJks1duyPUoaSf7hb8pCP7pump`
-- BITCOPE: $151,990 1h vol, $18,186 mcap, -61% 1h  
+- QTC: $192,159 1h vol, $25,139 mcap, -17% 1h  
+  CA `CkDfqTfdAioiQs2yRLpLpqpYMaRCwptFonrxKvwforeW`
+- QMEOW: $137,233 1h vol, $254,461 mcap, -12% 1h  
+  CA `qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump`
+- SHOEBILL: $127,394 1h vol, $8,789 mcap, -70% 1h  
+  CA `DqaaZpHxcYRCa9iGXX4EskAmCVdzToFCqBPVS3bDpump`
+- BITCOPE: $116,269 1h vol, $20,483 mcap, -51% 1h  
   CA `8YyHwFYfkrZEySzPPgYhHUTQHRK4MHvzYfuVbMrCpump`
-- LMEOW: $146,186 1h vol, $51,214 mcap, -66% 1h  
-  CA `5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG`
-- QLM: $141,476 1h vol, $89,055 mcap, +24% 1h  
-  CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
+- Quant: $103,311 1h vol, $11,730 mcap, +116% 1h  
+  CA `8a7AQJ2cKcstVecBML6QNXgvkPH6igW1PMU9MdzWpump`
