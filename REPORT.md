@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T10:35:14Z (paper trading, never real money)
+Updated 2026-12-03T10:50:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 370 routine calls and 10 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 4148 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 368 routine calls and 10 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 4152 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-03T10:35:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:34Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 10:49Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:46Z Quantcum (FINAL_STRETCH, $19,250 mcap, $15,188 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
+  CA `9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN`
+- 10:40Z MARS (DIP, $747,605 mcap, $2,876 5m vol): PASS at conviction 3, PASS: no printed higher low, and the bottom-buy narrative gate fails. Blockers: "no higher low" and "no breakout"-style structure, plus a theme at 0.77x pace. (V1, V6, V13)  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
 - 10:27Z QOOMER (MIGRATED, $35,905 mcap, $3,881 5m vol): REJECT, Top 10 hold 28.5% ex-pool (>25%) (V13)  
   CA `GhrLYUntHgCzYeh1enoDfYpexfqaiPj5FyxehB3JTc8f`
 - 10:20Z PqSC (MIGRATED, $51,903 mcap, $28,840 5m vol): PASS at conviction 2, PASS. PqSC is 4 minutes old and up 25.8% on 5m at 12x its hourly pace, so this is a chase, and the first resistance ($61.9k peak) is only 1.19x away. It's also the 22nd copy in a quantum field led by q/acc. (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-03T10:35:14Z (paper trading, never real money)
   CA `Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump`
 - 09:55Z MARS (DIP, $660,946 mcap, $3,031 5m vol): PASS at conviction 3, PASS — 16 MARS copies, the site doesn't show this CA, and the bottom-buy rule blocks it: no live narrative, no printed higher low. Dead story. (V1, V6, V13)  
   CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
-- 09:42Z QOOMER (MIGRATED, $34,152 mcap, $1,488 5m vol): REJECT, 5m volume $1,488 is dead (<$2,000) (V1)  
-  CA `GhrLYUntHgCzYeh1enoDfYpexfqaiPj5FyxehB3JTc8f`
-- 09:41Z PQCMINE (FINAL_STRETCH, $14,556 mcap, $2,045 5m vol): PASS at conviction 2, PASS (blocker: split crowd). PQCMINE is the fourth name in a quantum vamp field, its site is two hours old and doesn't show this CA, and the chart is saw-tooth. (V3, V6, V13)  
-  CA `PQCmeGt3sd4cLMJVDFdjG667V2Fja2Z7FLCzTjVmine`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
   - ran: RIP.BUFFETT up to 2.77x  
     CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- too new / sniping: blocked 38, ran 5, dumped 32, flat 0, open 1 (saving losses: keep it)
-  - ran: KYBER up to 2.42x  
-    CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
+- too new / sniping: blocked 37, ran 4, dumped 32, flat 0, open 1 (saving losses: keep it)
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
-- top 10 over 25%: blocked 31, ran 5, dumped 22, flat 1, open 3 (saving losses: keep it)
+  - ran: BALUN up to 3.77x  
+    CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
+- top 10 over 25%: blocked 32, ran 5, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: MOGYEAR up to 1.97x  
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
-- flow below pace: blocked 28, ran 9, dumped 17, flat 1, open 1 (mixed)
+- flow below pace: blocked 27, ran 9, dumped 16, flat 1, open 1 (mixed)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
@@ -141,18 +141,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
   - ran: MUNGER up to 1.63x  
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
-- other: blocked 22, ran 6, dumped 13, flat 3, open 0 (saving losses: keep it)
-  - ran: Mochi up to 1.66x  
-    CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
+- other: blocked 21, ran 5, dumped 13, flat 3, open 0 (saving losses: keep it)
   - ran: miu up to 1.83x  
     CA `Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6`
   - ran: FSG up to 2.24x  
     CA `EajySrRw5GCfRCRVPdPQDPXhfvsF3XeTegnQtBDMpump`
+  - ran: CI up to 1.94x  
+    CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
 - bundles over the line: blocked 16, ran 0, dumped 14, flat 2, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 15, ran 1, dumped 11, flat 3, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 14, ran 1, dumped 10, flat 3, open 0 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
-- thin 5m volume: blocked 11, ran 3, dumped 5, flat 2, open 1 (mixed)
+- thin 5m volume: blocked 11, ran 3, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Meta from scan_movers, not the crawler. Quantum/PQC naming is the crowded theme (about 10 of 18 movers: q/acc, QAL, QI, QAGENT, QOOMER, QUANTA, PQB x2, PqSC, PQCMINE, SOLQ), but most of it has no flow. Only q/acc ($40.8k 5m, $334k cap) carries real volume, and its buys are 49%, so buyers aren't stepping in. The crawler's pqchain, QUANTA ($14.7k 5m) and SOLQ ($10.7k 5m) figures don't match the raw scan (QUANTA is $489 5m with 15% buys, SOLQ $1.7k, pqchain absent), so I'm discarding them. Fading: QAL (-99% 1h), QAGENT (-86%), IRON (-78%), EPEP (zero 5m buys); the quantum theme is rising on names, falling on flow. Second lane is fresh pump.fun launches with real flow: NECTAR ($21.7k cap, $16.4k 5m, 61% buys, +869% 1h, 0.4h old) is the only mover under bond with $10k+ 5m, so it's the one setup to research as FINAL_STRETCH, conviction 5 at most (no theme yet explains it), stop -30%, initials at 2x, probe-size only if holder and bundle checks come back clean. q/acc is a MIGRATED watch, not a buy until buys run ahead of sells. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SOLQ: $63,049 1h vol, $125,415 mcap, +354% 1h  
-  CA `kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ`
-- QI: $54,713 1h vol, $112,272 mcap, -30% 1h  
-  CA `CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx`
+- NECTAR: $56,213 1h vol, $19,151 mcap, -29% 1h  
+  CA `Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump`
+- Quantcum: $49,417 1h vol, $19,147 mcap, +881% 1h  
+  CA `9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN`
+- MARS: $44,603 1h vol, $747,605 mcap, +8% 1h  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
 - QOOMER: $43,146 1h vol, $35,905 mcap, +104% 1h  
   CA `GhrLYUntHgCzYeh1enoDfYpexfqaiPj5FyxehB3JTc8f`
-- PqSC: $30,515 1h vol, $50,625 mcap, +23% 1h  
-  CA `3vtDFGUGDCW195aYCJaetGNAZDB8PtGwMcA25sS8pump`
-- BRUH: $25,387 1h vol, $9,208,986 mcap, -9% 1h  
+- BRUH: $30,890 1h vol, $9,232,938 mcap, -9% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
