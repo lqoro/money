@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T15:37:21Z (paper trading, never real money)
+Updated 2026-12-03T15:52:24Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 362 routine calls and 10 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 4202 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 359 routine calls and 10 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 4204 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-03T15:37:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:37Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:51Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 15:36Z TIME (MIGRATED, $68,569 mcap, $4,391 5m vol): PASS at conviction 2, PASS — TIME (OpenTimestamps) has live structure but no flow: 5m at $4.4k is 0.27x its hourly pace, the 5m candle just dropped to 3.1e-5, and the story isn't on the radar. Blocker: flow below pace. (V1, V6)  
@@ -99,7 +99,7 @@ Updated 2026-12-03T15:37:21Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 38, ran 4, dumped 30, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 38, ran 4, dumped 31, flat 1, open 2 (saving losses: keep it)
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
   - ran: RIP.BUFFETT up to 2.77x  
     CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- flow below pace: blocked 35, ran 10, dumped 21, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 35, ran 10, dumped 22, flat 1, open 2 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
@@ -205,7 +205,7 @@ Meta is quantum: PQC, QI, QC, qUSD, QAL and Quantum Intelligence are all under a
   CA `5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG`
 - qOMPUTE: $434,290 1h vol, $160,949 mcap, +487% 1h  
   CA `FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump`
-- PQC: $256,396 1h vol, $1,230 mcap, -96% 1h  
+- PQC: $202,569 1h vol, $1,230 mcap, -99% 1h  
   CA `3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump`
 - TIME: $191,666 1h vol, $68,569 mcap, +119% 1h  
   CA `4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump`
