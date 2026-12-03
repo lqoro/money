@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T18:54:25Z (paper trading, never real money)
+Updated 2026-12-03T19:09:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 355 routine calls and 8 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 4237 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 353 routine calls and 6 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 4239 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-03T18:54:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:53Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 19:09Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:57Z QI (MIGRATED, $106,842 mcap, $2,274 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 88.0% of supply (>20%) (V17)  
+  CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
+- 18:56Z 2027 (DIP, $140,365 mcap, $7,958 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1`
 - 18:53Z SQI (MIGRATED, $66,419 mcap, $2,152 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
   CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
 - 18:36Z QLM (MIGRATED, $106,574 mcap, $7,679 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and QLM is a copy in a 25-coin quantum field led by QEPE. Blocker: "flow below pace" (V1, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-03T18:54:25Z (paper trading, never real money)
   CA `7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg`
 - 17:56Z QMEOW (DIP, $244,367 mcap, $8,180 5m vol): PASS at conviction 3, PASS: no printed higher low, the quantum theme is at 0.33x pace, and the site shows "CA TBA". Dead-cat chop, not a bottom. (V1, V3, V13)  
   CA `qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump`
-- 17:52Z LMEOW (DIP, $185,461 mcap, $12,136 5m vol): PASS at conviction 3, PASS: no printed higher low, price sitting at the hourly low, and the project's site doesn't show this CA. Blocker: "no higher low" plus "bottom buy, no catalyst". (V1, V3, V6)  
-  CA `7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump`
-- 17:50Z SQL (MIGRATED, $54,582 mcap, $5,204 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `Gz7CTW3191cuZcdGhFJks1duyPUoaSf7hb8pCP7pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
   - ran: RIP.BUFFETT up to 2.77x  
     CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- top 10 over 25%: blocked 36, ran 4, dumped 29, flat 2, open 1 (saving losses: keep it)
-  - ran: duh up to 1.65x  
-    CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
-  - ran: R.I.P-Buffett up to 1.97x  
-    CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
-  - ran: jdvanish up to 1.75x  
-    CA `2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump`
 - flow below pace: blocked 36, ran 10, dumped 23, flat 1, open 2 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
@@ -120,6 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
+- top 10 over 25%: blocked 35, ran 3, dumped 29, flat 2, open 1 (saving losses: keep it)
+  - ran: R.I.P-Buffett up to 1.97x  
+    CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
+  - ran: jdvanish up to 1.75x  
+    CA `2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump`
+  - ran: LIANG up to 1.68x  
+    CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
 - too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
@@ -127,16 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
-- RugCheck danger: blocked 24, ran 6, dumped 17, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 6, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
   - ran: MUNGER up to 1.63x  
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
-- falling knife (code): blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
-  - ran: PURRPS up to 1.8x  
-    CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
+- falling knife (code): blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
@@ -148,9 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3yMDbF2zcw2RRiL9QiyUyFm4Cnnn66doRPZ8tqoUpump`
   - ran: HAMSTER up to 1.63x  
     CA `AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump`
-- bundles over the line: blocked 18, ran 1, dumped 15, flat 2, open 0 (saving losses: keep it)
-  - ran: QI up to 1.81x  
-    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
+- bundles over the line: blocked 18, ran 0, dumped 15, flat 2, open 1 (saving losses: keep it)
 - falling knife / no higher low: blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
@@ -203,13 +199,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 Meta on the Solana movers is quantum-named pump.fun tokens (QTC, QLM, QMEOW, Quant, QMARKETS, SQI, QBTC), with a cat/meow hybrid sub-theme (QMEOW, LMEOW) and a Bitcoin-adjacent sub-theme (QBTC, BITCOPE, XBT). Most of the tape is under 2 hours old, so this is one story being copied, not a set of independent projects. Rising: XBT (age 0, $29.8k 5m, 0.62 buys, +649% 1h), Quant, SQL and INO. Fading: QBTC (-99.6% 1h at a $1.4k cap), QTC, BITCOPE, SHOEBILL, QMARKETS and ONE. Setups to research, not buy yet: QLM ($89k cap, $11.3k 5m, 0.53 buys, +24% 1h, age 1.4h, fits the MIGRATED profile of at least $30k cap and $10k 5m) and LMEOW ($198k cap, $9.9k 5m, 0.62 buys, -9% 1h, just under the $10k bar so it needs volume to return). The crawler's summary figures (QLM at 0.85 buys and +189%, QBTC at $282k 5m and a $418k cap) don't match the scan, so I'm using the scan numbers and treating that text as unreliable. Holder, dev and bundle checks still have to run on each before any entry; paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QEPE: $797,348 1h vol, $686,370 mcap, +694% 1h  
-  CA `81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump`
-- QLM: $123,209 1h vol, $106,574 mcap, +22% 1h  
-  CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
-- QMEOW: $87,555 1h vol, $1,264 mcap, -100% 1h  
-  CA `qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump`
 - SQI: $86,150 1h vol, $80,078 mcap, +137% 1h  
   CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
-- QTC: $67,403 1h vol, $5,561 mcap, -84% 1h  
+- QMEOW: $73,160 1h vol, $1,264 mcap, -99% 1h  
+  CA `qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump`
+- QTC: $39,379 1h vol, $4,709 mcap, -63% 1h  
   CA `CkDfqTfdAioiQs2yRLpLpqpYMaRCwptFonrxKvwforeW`
+- Red: $36,288 1h vol, $16,715 mcap, +835% 1h  
+  CA `8cg5AqsiGr5G98k26dXehcCJTYYfAYb43Aqdg5BQpump`
+- QC: $29,844 1h vol, $25,694 mcap, -20% 1h  
+  CA `3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump`
