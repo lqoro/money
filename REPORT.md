@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T04:17:04Z (paper trading, never real money)
+Updated 2026-12-03T04:32:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 384 routine calls and 16 plan-limit hits in 48h
-- Watch log: 82 coins being followed, 4064 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 384 routine calls and 14 plan-limit hits in 48h
+- Watch log: 80 coins being followed, 4068 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-03T04:17:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:15Z: 7 coins, 5 with pairs, 2 passed the market filters, 2 researched
+- 04:31Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:28Z BUFFVAULT (MIGRATED, $57,469 mcap, $4,303 5m vol): PASS at conviction 2, PASS: 8.7% off its high is chasing, 5m flow is $4.3k against a $10k bar, and it's one of 17 copies with the leader (VAULT) elsewhere. Blockers: chasing, split crowd, too new. (V1, V6, V13)  
+  CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
+- 04:23Z PoWH (FINAL_STRETCH, $23,591 mcap, $33,090 5m vol): PASS at conviction 3, PASS — chasing spike. +176% on 5m at 7.5x hourly pace, 7 minutes old, no printed higher low. Vamp field of 9 with a different CA on the only "website". Blocker: chasing spike (V1, V6).  
+  CA `v6kY2sHhkcZXqBQupcUzSicwULudyx8EWAJgrbfpump`
 - 04:16Z AUDIOTWIN (DIP, $71,392 mcap, $3,074 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
   CA `H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump`
 - 04:16Z S3ND (FINAL_STRETCH, $26,531 mcap, $6,276 5m vol): PASS at conviction 3, PASS: split crowd. S3ND is one of 9 copies of the "s3nd" word, its 6.6% bundle cluster sits in that field, and it's 48% off a spike with no printed higher low. The project site doesn't show this CA (V1, V3, V13).  
@@ -92,14 +96,10 @@ Updated 2026-12-03T04:17:04Z (paper trading, never real money)
   CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
 - 03:52Z MARS (MIGRATED, $394,407 mcap, $572,705 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
-- 03:46Z LickCat (FINAL_STRETCH, $17,362 mcap, $8,703 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `BCuKaQmvZf6uFPman2otzG62hoygA153dZ3ihrNLpump`
-- 03:41Z GRETA (FINAL_STRETCH, $18,372 mcap, $15,272 5m vol): PASS at conviction 2, PASS: chasing spike. 19 minutes old, up 579% in an hour and +37% on the last 5m candle, with 10 coins sharing the ticker and a 9% bundle cluster. Not a buy (V1, V6, V13).  
-  CA `DqbFmA2tjTQPKjDmjdjGjy4o53tgD11ehXqLqUXfpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 39, ran 6, dumped 32, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 41, ran 7, dumped 33, flat 0, open 1 (saving losses: keep it)
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
@@ -127,20 +127,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- RugCheck danger: blocked 27, ran 7, dumped 19, flat 0, open 1 (saving losses: keep it)
-  - ran: DI up to 1.6x  
-    CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-  - ran: DELULU up to 1.58x  
-    CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-  - ran: MUNGER up to 1.63x  
-    CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
-- falling knife (code): blocked 26, ran 3, dumped 22, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 26, ran 3, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
+- RugCheck danger: blocked 26, ran 7, dumped 18, flat 0, open 1 (saving losses: keep it)
+  - ran: DI up to 1.6x  
+    CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
+  - ran: DELULU up to 1.58x  
+    CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
+  - ran: MUNGER up to 1.63x  
+    CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
 - other: blocked 22, ran 7, dumped 13, flat 2, open 0 (mixed)
   - ran: Haruka  up to 3.35x  
     CA `DLesGgM3CobABAg8PfVYu94ZPQo16Sq5pKhe4SkGpump`
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Not quiet. The movers show a fresh pump.fun cat/joke launch lane and a space/media-name lane rising, with Raydium cute-animal tokens and news-named tokens fading. Rising: S3ND ($41k cap, $37.5k 5m, 60% buys, 12 min old), LickCat and GRETA (cat and milker names, +500-600% 1h, $9-15k 5m), MARS (planet name, $461k 5m on a $397k cap, 6 min old), and VAULT (game-media name, $126k cap, $19k 5m, 59% buys). Fading: Roth, hCAT and QUANT (-40 to -64% 1h, 5m volume in the hundreds to low thousands) and SENTRY (-68% 1h, $2.7k 5m); Epstein Files 2.0 is a headline name that spiked +85% on $3.9k 5m, so treat it as a news spike, and Mog's 1.0 buy ratio on $3 of 5m volume is noise. Setups to research now: S3ND first (conviction 5, probe at most, verify bond status and bundles, initials at 2x, stop -30%), then VAULT (conviction 4); MARS is watch-and-research only because volume is above cap six minutes after launch. The crawler's SENTRY figures ($31k cap, $15.6k 5m) and its GROKLET, mop and CI numbers do not match the raw scan, so I ignored them. Paper only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MARS: $583,773 1h vol, $397,179 mcap, +303% 1h  
-  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
-- VAULT: $355,996 1h vol, $125,935 mcap, +171% 1h  
-  CA `Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump`
 - S3ND: $129,724 1h vol, $26,531 mcap, +465% 1h  
   CA `7ohrTMvMus53asker4tj6YX5P8Gw1AjHHDiLcRuspump`
 - AUDIOTWIN: $94,138 1h vol, $71,392 mcap, +1% 1h  
   CA `H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump`
 - PQC: $89,708 1h vol, $41,327 mcap, +38% 1h  
   CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
+- GRETA: $77,095 1h vol, $3,225 mcap, -63% 1h  
+  CA `DqbFmA2tjTQPKjDmjdjGjy4o53tgD11ehXqLqUXfpump`
+- SENTRY: $56,958 1h vol, $4,686 mcap, -81% 1h  
+  CA `XFWL2EK9HaFGzxN5TXuiYXTUPijfZsJk1FNQzMmLFBc`
