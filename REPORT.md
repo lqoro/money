@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T22:56:39Z (paper trading, never real money)
+Updated 2026-12-03T23:11:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 362 routine calls and 2 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 4287 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 361 routine calls and 2 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 4293 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-03T22:56:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:55Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 23:11Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:08Z SI (MIGRATED, $32,913 mcap, $19,792 5m vol): PASS at conviction 3, PASS: too new, no catalyst, and no printed higher low. Bottom buy on a 10-minute-old vamp copy with no story behind it. (V1, V6)  
+  CA `7tm91Mepbgy3XXExs9PBqabhW7vTwKs5qJDnW86iqz3H`
+- 23:07Z SQI (MIGRATED, $161,514 mcap, $4,774 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
+  CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
 - 22:53Z FINE (MIGRATED, $46,102 mcap, $6,047 5m vol): PASS at conviction 2, PASS: chasing a spike. FINE is 5 minutes old, up 38% on 9.5x hourly pace, sitting at its high with no printed higher low, inside a 20-copy "this is fine" field (V1, V6).  
   CA `2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH`
 - 22:50Z Hoverboard (MIGRATED, $39,453 mcap, $11,060 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
@@ -91,10 +95,6 @@ Updated 2026-12-03T22:56:39Z (paper trading, never real money)
 - 22:39Z XCADE (DIP, $31,667 mcap, $6,857 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
   CA `F1yhaYZLXMeJktqeKhFaU7zCQatBiv7RREHLsfrx61fw`
 - 22:26Z MARS (MIGRATED, $1,144,568 mcap, $2,769 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
-- 22:26Z JH-Hearing (MIGRATED, $204,754 mcap, $4,431 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `148WULbiLkgMj5Jufs6FhN47x2APMRwzPE86aiZkpump`
-- 22:20Z MARS (MIGRATED, $1,192,974 mcap, $3,313 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
 
 ## What its skips did next (last 48h)
@@ -152,7 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- dev share over 1%: blocked 11, ran 1, dumped 7, flat 1, open 2 (saving losses: keep it)
+- dev share over 1%: blocked 11, ran 1, dumped 6, flat 1, open 3 (saving losses: keep it)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
 
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 The trenches are trading one theme: quantum-named pump.fun launches. QEPE, SQI, SHOT, QUBIT, QCOIN and CRYPTOGRAPHY all sit in the volume list, most under about 2 hours old. Rising now: CRYPTOGRAPHY (+325% 1h, $14.6k cap, $11.2k 5m, 63% buys), with QCOIN (+782%) and SHOT (+641%) running from tiny caps, which is a chase. Fading hard: TIMMY (-96%), ELF (-89%), OP_CAT (-89%), BTC (-56%) and SQI (-29%, $613 5m). The crawler's Post-Quantum Stonks and Post-Quantum Cat CAs don't appear in scan_movers, and its Quantum Pepe figures (-98%, +1453%) contradict the scan (+66% 1h), so they stay unverified. Research first: CRYPTOGRAPHY is the only mover that clears the ~$10k 5m bar at a small cap; the rest are chases or fading. Holder, dev and bundle checks still run on each before any size. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- XCADE: $210,145 1h vol, $31,667 mcap, -25% 1h  
-  CA `F1yhaYZLXMeJktqeKhFaU7zCQatBiv7RREHLsfrx61fw`
-- SI: $136,738 1h vol, $2,066 mcap, +6% 1h  
+- SI: $136,883 1h vol, $2,206 mcap, +13% 1h  
   CA `DVbEPjo7Y4NGpyULTipT3uDm9XK1zJqhxQgH8RiUpump`
 - OPCAT: $127,012 1h vol, $70,204 mcap, +141% 1h  
   CA `AK69uTxEuyQ95MN6MJTYATCY42qpb1xw3jQ3x8QZpump`
-- TIMMY: $115,169 1h vol, $1,433 mcap, -99% 1h  
-  CA `3jfkfmwdd7e9pqZWkgEFGoWX3NXbvEBFbxkBBVbgpump`
-- PQS: $97,547 1h vol, $1,369 mcap, -99% 1h  
+- SI: $86,485 1h vol, $32,913 mcap, -28% 1h  
+  CA `7tm91Mepbgy3XXExs9PBqabhW7vTwKs5qJDnW86iqz3H`
+- QCOIN: $84,731 1h vol, $21,952 mcap, -21% 1h  
+  CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
+- PQS: $71,624 1h vol, $1,360 mcap, -99% 1h  
   CA `3Fy1Knj7uppPGQRUWxQeZdTHSH3uWT1K9X6BnWrPpump`
