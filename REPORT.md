@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T19:09:43Z (paper trading, never real money)
+Updated 2026-12-03T19:24:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 353 routine calls and 6 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 4239 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 355 routine calls and 5 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 4244 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-03T19:09:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:09Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 19:24Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:19Z QAI (MIGRATED, $749,221 mcap, $68,603 5m vol): PASS at conviction 2, PASS — 13 minutes off the bond, up 34% on the 5m, 5.6% off the peak, and no higher low printed. Chasing a quantum copy field (V1, V6).  
+  CA `78G4QaB9UJedwwYuvdVYU3NwPzNxSz95jdw7ZZzopump`
+- 19:18Z MARS (DIP, $535,814 mcap, $2,156 5m vol): PASS at conviction 3, PASS: no catalyst, narrative not rising, and the site is a 0.6-day-old domain. Blocker "dead story" plus "no catalyst" (V1, V13).  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
 - 18:57Z QI (MIGRATED, $106,842 mcap, $2,274 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 88.0% of supply (>20%) (V17)  
   CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
 - 18:56Z 2027 (DIP, $140,365 mcap, $7,958 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,14 +96,10 @@ Updated 2026-12-03T19:09:43Z (paper trading, never real money)
   CA `8BkxYVoFXx8dKy6kwmebhMaCQHojrtjWzsHKENVTpump`
 - 17:57Z SQI (MIGRATED, $36,439 mcap, $3,627 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
   CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
-- 17:56Z INO (DIP, $40,133 mcap, $5,606 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 21.9% of supply (>20%) (V17)  
-  CA `7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg`
-- 17:56Z QMEOW (DIP, $244,367 mcap, $8,180 5m vol): PASS at conviction 3, PASS: no printed higher low, the quantum theme is at 0.33x pace, and the site shows "CA TBA". Dead-cat chop, not a bottom. (V1, V3, V13)  
-  CA `qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 37, ran 12, dumped 25, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 38, ran 12, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
@@ -139,7 +139,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- other: blocked 21, ran 4, dumped 14, flat 2, open 1 (saving losses: keep it)
+- other: blocked 21, ran 4, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
   - ran: mop up to 1.51x  
@@ -152,7 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- thin 5m volume: blocked 10, ran 3, dumped 4, flat 1, open 2 (mixed)
+- thin 5m volume: blocked 11, ran 3, dumped 4, flat 1, open 3 (mixed)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
@@ -196,16 +196,16 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta on the Solana movers is quantum-named pump.fun tokens (QTC, QLM, QMEOW, Quant, QMARKETS, SQI, QBTC), with a cat/meow hybrid sub-theme (QMEOW, LMEOW) and a Bitcoin-adjacent sub-theme (QBTC, BITCOPE, XBT). Most of the tape is under 2 hours old, so this is one story being copied, not a set of independent projects. Rising: XBT (age 0, $29.8k 5m, 0.62 buys, +649% 1h), Quant, SQL and INO. Fading: QBTC (-99.6% 1h at a $1.4k cap), QTC, BITCOPE, SHOEBILL, QMARKETS and ONE. Setups to research, not buy yet: QLM ($89k cap, $11.3k 5m, 0.53 buys, +24% 1h, age 1.4h, fits the MIGRATED profile of at least $30k cap and $10k 5m) and LMEOW ($198k cap, $9.9k 5m, 0.62 buys, -9% 1h, just under the $10k bar so it needs volume to return). The crawler's summary figures (QLM at 0.85 buys and +189%, QBTC at $282k 5m and a $418k cap) don't match the scan, so I'm using the scan numbers and treating that text as unreliable. Holder, dev and bundle checks still have to run on each before any entry; paper only, not financial advice.
+The meta is quantum-named pump.fun copies (QAI, SQI, QC, QI, QTC, QEPE, QMEOW, QMARKETS) with a cat sub-theme (CAT, QC, QMEOW), so it's one story being copied, not independent projects. Rising: QAI ($794k cap, $77.8k 5m, 0.60 buys, +725% 1h, about 12 minutes old), CAT ($21.7k, 0.87 buys, +966% 1h, on Meteora DBC rather than Pump.fun, so the new-pair rules don't map cleanly), and Red (Code Red, 215h old, +773% 1h, 0.81 buys), which shows dormant coins getting revived when the tape turns. Fading: QEPE and QMEOW (both -99% 1h), SQL (-97%), QTC (-51%), INO (-47%). Setups to research, not buy yet: QAI, only if the original is confirmed against vamps and a pullback holds, since a 12-minute-old token up 725% is exit-liquidity territory until checks say otherwise (V1, V6); and SQI ($80k cap, 0.68 buys, +137%), the closest fit to the MIGRATED profile, though its $2.9k 5m is under the $10k bar. QLM and LMEOW from the crawler text don't appear in the scan, so I'm not using them. Not quiet: the movers are active, but the volume sits in a few coins and most of the tape is decaying, so holder, dev and bundle checks decide each one. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SQI: $86,150 1h vol, $80,078 mcap, +137% 1h  
-  CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
+- QEPE: $748,789 1h vol, $1,401 mcap, -100% 1h  
+  CA `81wWEc8p5GhyRb8fomEkXtG5tHjG6PRyF67PfDfxpump`
+- QAI: $710,235 1h vol, $793,790 mcap, +725% 1h  
+  CA `78G4QaB9UJedwwYuvdVYU3NwPzNxSz95jdw7ZZzopump`
+- QLM: $90,042 1h vol, $1,354 mcap, -99% 1h  
+  CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
 - QMEOW: $73,160 1h vol, $1,264 mcap, -99% 1h  
   CA `qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump`
-- QTC: $39,379 1h vol, $4,709 mcap, -63% 1h  
-  CA `CkDfqTfdAioiQs2yRLpLpqpYMaRCwptFonrxKvwforeW`
-- Red: $36,288 1h vol, $16,715 mcap, +835% 1h  
+- Red: $39,350 1h vol, $15,743 mcap, +773% 1h  
   CA `8cg5AqsiGr5G98k26dXehcCJTYYfAYb43Aqdg5BQpump`
-- QC: $29,844 1h vol, $25,694 mcap, -20% 1h  
-  CA `3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump`
