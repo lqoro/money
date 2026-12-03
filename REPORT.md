@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T08:34:01Z (paper trading, never real money)
+Updated 2026-12-03T08:49:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 374 routine calls and 10 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 4129 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 371 routine calls and 10 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 4129 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-03T08:34:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:33Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 08:48Z: 7 coins, 6 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 08:48Z pqchain (FINAL_STRETCH, $19,842 mcap, $32,950 5m vol): PASS at conviction 2, PASS: pqchain is a 3-minute-old pump.fun LARP, +127% on 5m at 12x its hourly pace, with no GitHub and a 0-day-old domain. Blockers: chasing spike, dead story, top 10 over 15%. (V1, V6, V13)  
+  CA `GkJ1Nc8uJ8h2pKFxXEfsUcVszhv9FAwohWRrzXxcpump`
+- 08:45Z PQCMINE (FINAL_STRETCH, $14,190 mcap, $2,468 5m vol): PASS at conviction 2, PASS: the "mine" site is 2.4 hours old, asks you to connect a wallet, and doesn't show this CA. Flow is $2.5k 5m with no printed higher low (V1, V13).  
+  CA `PQCmeGt3sd4cLMJVDFdjG667V2Fja2Z7FLCzTjVmine`
 - 08:32Z QOOMER (MIGRATED, $40,528 mcap, $5,362 5m vol): PASS at conviction 3, PASS: 5m flow at 0.63x pace and QOOMER isn't the leader of a 23-copy qoomer field. Blocker "flow below pace". (V1, V6, V13)  
   CA `BohtV4nrSYwxe7CNHNRshKk6kEY1Bjcw4kDtXy9F1RFH`
 - 08:32Z q/acc (MIGRATED, $146,017 mcap, $52,369 5m vol): PASS at conviction 3, PASS: q/acc is 51 minutes old and still bleeding off a spike from a $6k-ish hourly low, with no printed base and no catalyst. Blockers: "too new" and "no catalyst" for a bottom buy. (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-03T08:34:01Z (paper trading, never real money)
   CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
 - 08:05Z FLOXEN (DIP, $43,173 mcap, $6,248 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme pace 0.76x, no printed higher low, and a swap-aggregator site 0.1 days old. Not a meme. (V1, V6, V13)  
   CA `5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump`
-- 07:49Z PQC (DIP, $251,892 mcap, $17,752 5m vol): PASS at conviction 3, PASS: flow at 0.67x pace on a DIP that needs 0.7x, and q/acc is the quantum field leader at 3x PQC's 5m volume. No catalyst, no confirmed higher low. Blocker: "flow below pace" (V1, V6).  
-  CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
-- 07:47Z q/acc (MIGRATED, $47,880 mcap, $43,404 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
-- near the high / chasing: blocked 36, ran 10, dumped 25, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 37, ran 10, dumped 25, flat 0, open 2 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
-- flow below pace: blocked 29, ran 8, dumped 18, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 29, ran 8, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
@@ -149,9 +149,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: miu up to 1.83x  
     CA `Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6`
 - bundles over the line: blocked 17, ran 0, dumped 14, flat 2, open 1 (saving losses: keep it)
-- falling knife / no higher low: blocked 14, ran 1, dumped 8, flat 3, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 15, ran 2, dumped 8, flat 3, open 2 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
+  - ran: FLOXEN up to 1.67x  
+    CA `5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump`
 - thin 5m volume: blocked 9, ran 3, dumped 4, flat 2, open 0 (mixed)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
@@ -205,7 +207,7 @@ Not quiet, but thin: only q/acc ($50.5k 5m) and PQC ($16.3k 5m) clear the $10k b
   CA `BohtV4nrSYwxe7CNHNRshKk6kEY1Bjcw4kDtXy9F1RFH`
 - QAL: $101,189 1h vol, $64,355 mcap, +129% 1h  
   CA `EdAN6VRQKZ5AgBokhSTDwuFB4XtAbNfXGS17cRjzpump`
-- FLOXEN: $98,020 1h vol, $43,173 mcap, -47% 1h  
-  CA `5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump`
-- QLM: $86,799 1h vol, $1,458 mcap, -98% 1h  
-  CA `HSLoovp5wLmqHbpstvMHDcKAPzEKMuXmyJ5Vd5vRpump`
+- MARS: $63,235 1h vol, $577,348 mcap, -25% 1h  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
+- HAMSTER: $49,725 1h vol, $14,422 mcap, +561% 1h  
+  CA `AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump`
