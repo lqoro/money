@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T03:16:30Z (paper trading, never real money)
+Updated 2026-12-03T03:31:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 381 routine calls and 20 plan-limit hits in 48h
-- Watch log: 81 coins being followed, 4053 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 380 routine calls and 19 plan-limit hits in 48h
+- Watch log: 83 coins being followed, 4053 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-03T03:16:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:15Z: 10 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 03:30Z: 6 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 03:30Z AUDIOTWIN (MIGRATED, $112,467 mcap, $17,358 5m vol): REJECT, RugCheck danger: Single holder ownership 51.03%  
+  CA `H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump`
+- 03:18Z BLACKOUT (MIGRATED, $330,279 mcap, $2,241 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
 - 03:13Z VAULT (MIGRATED, $88,192 mcap, $68,408 5m vol): PASS at conviction 3, PASS: VAULT is 10 minutes old, up 52% on 5m at 8.4x pace, and has no printed higher low. Chasing a spike in a 17-copy field with a dead eBay "website" (V1, V6, V13).  
   CA `Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump`
 - 03:12Z S-CLAUDIA (MIGRATED, $1,747,296 mcap, $61,017 5m vol): PASS at conviction 3, PASS — 19.8% off a 12-minute-old peak, 1.25x to that peak, mcap $1.75M, theme pace 0.77x. Target too close, big cap with no room. (V1, V6)  
@@ -92,14 +96,10 @@ Updated 2026-12-03T03:16:30Z (paper trading, never real money)
   CA `EsSWyf6L2E45dmGMSY5ZUTShKjyd6hJ4hMy1fpWdnqah`
 - 02:27Z S-CLAUDIA (MIGRATED, $1,076,377 mcap, $16,568 5m vol): PASS at conviction 3, PASS: Santa Claudia is under an hour old, up 1077% in its first hour, and its 5m flow is 0.17x the hourly pace with a saw-tooth chart. Blocker "too new" plus "flow below pace". Holiday-lane pump, not a base (V1, V6, V13).  
   CA `BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump`
-- 02:25Z POOCH (MIGRATED, $84,196 mcap, $24,285 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump`
-- 02:22Z STONKCAT (MIGRATED, $31,433 mcap, $39,467 5m vol): PASS at conviction 2, PASS: 3-minute-old migrated coin, one bundle cluster at 10.5% (3x the line), 7-copy vamp field, zero buzz. Blocker "too new" + "split crowd" (V1, V3, V6).  
-  CA `GhLWCEAYLWegiAVtoL5Rmpy7FmxEX84nipJLyaTQ2jg6`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 5, dumped 31, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 6, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
@@ -127,14 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- RugCheck danger: blocked 26, ran 6, dumped 19, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 27, ran 6, dumped 19, flat 0, open 2 (saving losses: keep it)
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
   - ran: MUNGER up to 1.63x  
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
-- falling knife (code): blocked 25, ran 3, dumped 21, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 25, ran 3, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
   - ran: Mochi up to 1.66x  
     CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
-- bundles over the line: blocked 17, ran 0, dumped 13, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 17, ran 0, dumped 15, flat 2, open 0 (saving losses: keep it)
 - falling knife / no higher low: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
@@ -199,11 +199,11 @@ Not quiet, but thin. Most 1h leaders are fading on 5m: GROKLET (-77% 1h, $556 5m
 ## Moving most in its scans, last 30 min (1h volume)
 - S-CLAUDIA: $384,507 1h vol, $1,791,073 mcap, +153% 1h  
   CA `BWabxsjy6CuB27AQ5F877XXnZjb2q6fwttMhezWjpump`
-- SENTRY: $141,890 1h vol, $30,792 mcap, +6% 1h  
-  CA `XFWL2EK9HaFGzxN5TXuiYXTUPijfZsJk1FNQzMmLFBc`
 - QUANT: $125,830 1h vol, $31,914 mcap, +9% 1h  
   CA `Cwa9VdnrNEwtCNPkxLFKbSe3GHCrQPtgoQzbFdECCBaa`
+- AUDIOTWIN: $106,095 1h vol, $102,505 mcap, +240% 1h  
+  CA `H9ahSiG37BpCxQPaNpG1j9AZmb1jSE5dwCBstL4Xpump`
 - VAULT: $97,268 1h vol, $88,192 mcap, +90% 1h  
   CA `Fer4PK9mCk5qspa4iNYZDoSTBqjucrZhhVzZ3Fqrpump`
-- STONKCAT: $80,077 1h vol, $6,440 mcap, -79% 1h  
-  CA `GhLWCEAYLWegiAVtoL5Rmpy7FmxEX84nipJLyaTQ2jg6`
+- LickCat: $55,929 1h vol, $11,609 mcap, +356% 1h  
+  CA `BCuKaQmvZf6uFPman2otzG62hoygA153dZ3ihrNLpump`
