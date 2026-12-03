@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T09:19:29Z (paper trading, never real money)
+Updated 2026-12-03T09:34:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 374 routine calls and 10 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4134 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 369 routine calls and 10 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 4136 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-03T09:19:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:19Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 09:33Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:30Z KAZUNON (MIGRATED, $136,566 mcap, $2,146 5m vol): PASS at conviction 2, PASS: flow below pace, no breakout, no catalyst on a 26% bottom. KAZUNON is one of eight same-name copies with a Telegram and no X. Clean holders don't save it. (V1, V6, V13)  
+  CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
 - 09:17Z q/acc (MIGRATED, $256,980 mcap, $19,473 5m vol): PASS at conviction 2, PASS: q/acc is 8.9% off its high with 5m flow at 0.58x pace and a 5.7% bundle cluster. Chasing a meta leader into a thin hour (V1, V3, V6).  
   CA `HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump`
 - 09:11Z QAL (DIP, $70,502 mcap, $9,229 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.38x the hour's pace, under 0.6x)  
@@ -94,12 +96,10 @@ Updated 2026-12-03T09:19:29Z (paper trading, never real money)
   CA `GkJ1Nc8uJ8h2pKFxXEfsUcVszhv9FAwohWRrzXxcpump`
 - 08:45Z PQCMINE (FINAL_STRETCH, $14,190 mcap, $2,468 5m vol): PASS at conviction 2, PASS: the "mine" site is 2.4 hours old, asks you to connect a wallet, and doesn't show this CA. Flow is $2.5k 5m with no printed higher low (V1, V13).  
   CA `PQCmeGt3sd4cLMJVDFdjG667V2Fja2Z7FLCzTjVmine`
-- 08:32Z QOOMER (MIGRATED, $40,528 mcap, $5,362 5m vol): PASS at conviction 3, PASS: 5m flow at 0.63x pace and QOOMER isn't the leader of a 23-copy qoomer field. Blocker "flow below pace". (V1, V6, V13)  
-  CA `BohtV4nrSYwxe7CNHNRshKk6kEY1Bjcw4kDtXy9F1RFH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 39, ran 6, dumped 33, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 6, dumped 32, flat 0, open 0 (saving losses: keep it)
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
-- flow below pace: blocked 30, ran 9, dumped 18, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 30, ran 9, dumped 17, flat 1, open 3 (mixed)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- falling knife (code): blocked 26, ran 3, dumped 22, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 25, ran 3, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
@@ -203,9 +203,9 @@ Meta right now is quantum-resistant names, and it's real flow, not a thin scan: 
   CA `HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump`
 - QAL: $291,360 1h vol, $70,502 mcap, +158% 1h  
   CA `EdAN6VRQKZ5AgBokhSTDwuFB4XtAbNfXGS17cRjzpump`
-- PQB: $144,146 1h vol, $10,440 mcap, -63% 1h  
+- pqchain: $71,078 1h vol, $2,170 mcap, -75% 1h  
+  CA `GkJ1Nc8uJ8h2pKFxXEfsUcVszhv9FAwohWRrzXxcpump`
+- PQB: $43,775 1h vol, $14,976 mcap, -12% 1h  
   CA `HpRQLN9bAEXxBxccw6BuQpzKgdjs7BLy5uqWWZXppump`
-- FLOXEN: $101,840 1h vol, $58,496 mcap, -2% 1h  
-  CA `5feGcGvfE8PdeboigSwGTMCZuPcwf2HGtEKEMKdxpump`
-- QUANTA: $61,954 1h vol, $18,374 mcap, +675% 1h  
-  CA `AKADJQJtqj8u1yrG9729dRMqnjoVqyNjTpMkZ89ipump`
+- MARS: $43,512 1h vol, $829,930 mcap, +52% 1h  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
