@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T00:45:22Z (paper trading, never real money)
+Updated 2026-12-03T01:00:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 390 routine calls and 20 plan-limit hits in 48h
-- Watch log: 80 coins being followed, 4018 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 81 coins being followed, 4023 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-03T00:45:22Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:45Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 00:59Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:58Z weenie (MIGRATED, $34,021 mcap, $13,962 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
+  CA `Fdot2Woyj73V5KdZ9xD2uuSEDowWK59vFKkoopjDVufp`
+- 00:56Z CatBoy (MIGRATED, $71,655 mcap, $4,225 5m vol): PASS at conviction 2, PASS — 97.5% off a $2.86M peak, down 30% on 5m, no printed higher low, no story behind it. Falling knife (V1, V6, V13).  
+  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
+- 00:55Z BLACKOUT (DIP, $237,028 mcap, $2,534 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
+- 00:54Z POOCH (MIGRATED, $77,219 mcap, $9,340 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 77.0% of supply (>20%) (V17)  
+  CA `GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump`
+- 00:54Z POS (FINAL_STRETCH, $17,958 mcap, $6,323 5m vol): PASS at conviction 3, PASS: 5m flow at 0.68x pace and $6.3k under the $10k bar, zero buzz, and a domain 2.4 hours old showing 2 stamped wallets. This is a launch spike, not a story (V1, V6, V13).  
+  CA `DvSm9ThyzWRXQr1QAXgtzsthsE9XhTtACDrXSsoMpump`
+- 00:51Z CBUCKS (DIP, $3,635,445 mcap, $6,321 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 00:35Z Omni (MIGRATED, $148,934 mcap, $39,385 5m vol): PASS at conviction 3, PASS — bottom buy with no catalyst, theme not on the radar, and this is a copy in a 12-coin Omni vamp field, not the leader. Blocker: bottom-buy gate. (V1, V3, V6)  
   CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
 - 00:31Z GROKIA (MIGRATED, $79,798 mcap, $62,440 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -84,22 +96,10 @@ Updated 2026-12-03T00:45:22Z (paper trading, never real money)
   CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
 - 00:28Z POOCH (FINAL_STRETCH, $16,720 mcap, $20,368 5m vol): PASS at conviction 3, PASS: POOCH is up 47% on the 5m at 5.7x its hourly pace, 10 minutes old, with no printed higher low. Blocker: chasing spike. Watch for a retrace (V1, V6).  
   CA `EWUHx9DrPszzt3hjCoawnWGC3mVVAoU9KqfHnQdXpump`
-- 00:22Z Soratan (DIP, $67,200 mcap, $6,939 5m vol): PASS at conviction 3, PASS — DIP with no catalyst, and the theme runs at 0.09x its hourly pace. Top 10 at 24.6%, one notch under the hard line, and a bigger same-ticker coin exists. Radar already said "research, don't buy." (V1, V6, V13)  
-  CA `AwrZr57FnmSq4zr2Ui6emZpw2rAQ8Jk19467q7BCpump`
-- 00:18Z SOLANA (DIP, $61,621 mcap, $7,420 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.17x the hour's pace, under 0.6x)  
-  CA `GCCmxZZuJrnHahemJ1v22aQEZRZfJxR6V5be6VxSpump`
-- 00:12Z BRUH (DIP, $8,600,883 mcap, $2,222 5m vol): PASS at conviction 3, PASS. BRUH is an $8.6M parody coin with $2.2k on the 5m, sellers at 393 to 93 buys in the last hour, and no catalyst for a bottom buy. (V1, V6, V13)  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- 00:11Z JEW (DIP, $53,315 mcap, $18,390 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `3P8K5aRGn43ZkTRzoPRTrdZxw7N9n75q5tUNAEUVpump`
-- 00:10Z CatBoy (MIGRATED, $152,351 mcap, $2,252 5m vol): PASS at conviction 2, PASS: CatBoy is 95% off its $2.86M peak with $2.3k of 5m flow at 0.58x pace, no printed higher low, and no catalyst. Blockers: drawdown, flow below pace, no higher low, bottom buy without catalyst (V1, V6, V13).  
-  CA `7u5N2a6aRjL3EpmvFp5LL7dNBHqeC6EAhZ6MMsUspump`
-- 00:09Z BLACKOUT (MIGRATED, $315,609 mcap, $4,233 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
-  CA `8svfExWi5beeCMEw7qJcyESWjGnstBtacJ4NjECzpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- too new / sniping: blocked 37, ran 5, dumped 31, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: KYBER up to 2.42x  
     CA `Bbf7uG4gT29dizTwWxuq2hBfuy7FpV9wjPbaboXhpump`
   - ran: pumpshire up to 1.61x  
@@ -120,21 +120,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-- flow below pace: blocked 27, ran 6, dumped 19, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 27, ran 6, dumped 18, flat 0, open 3 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- RugCheck danger: blocked 27, ran 7, dumped 19, flat 0, open 1 (saving losses: keep it)
-  - ran: Winston up to 2.35x  
-    CA `7SmWoBpeb1TmAqDsFy5zQkU1nvEJsGu16S3cbDFUpump`
+- RugCheck danger: blocked 27, ran 6, dumped 19, flat 0, open 2 (saving losses: keep it)
   - ran: DI up to 1.6x  
     CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
   - ran: DELULU up to 1.58x  
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-- falling knife (code): blocked 26, ran 3, dumped 23, flat 0, open 0 (saving losses: keep it)
+  - ran: MUNGER up to 1.63x  
+    CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
+- falling knife (code): blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
@@ -148,8 +148,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNKLwx7pgAvigMfFrpFySHqrERnTLwxtejCuZDoXpump`
   - ran: Mochi up to 1.66x  
     CA `8PyhAGhAHteFapBDD5pLyhMXvmBjQEHaGCF434fhpump`
-- bundles over the line: blocked 15, ran 0, dumped 13, flat 2, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 16, ran 0, dumped 13, flat 2, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 1, dumped 5, flat 2, open 2 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
 - thin 5m volume: blocked 7, ran 2, dumped 3, flat 2, open 0 (mixed)
@@ -194,16 +194,16 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet. The raw scan_movers show two live themes: fresh 0-1h launches with buy-heavy 5m flow (Omni 61% buys on $20.6k 5m at a $39.5k cap, Trenchpal 58% on $7.9k at $45.7k, woblie 72% on $2k at $9.3k) and the "-tan" character riff, where Soratan ($14k 5m, 65% buys, 3.1h old, +40% in 1h) still has buyers while Sola-tan is fading ($1.4k 5m against $157k 1h volume). The Trump/Buffett finance-satire lane is fading: BFT's Legacy has zero 5m volume, 0% buys and -98.5% in 1h, and BRUH is 619h old at an $8.6M cap with $1.4k on the 5m. Animal coins (CatBoy, Neko, Stupid Inu) are not in the raw scan, so I'm not calling them a theme. The crawler's meta summary doesn't match the raw data (Soratan is $76k cap and $14k 5m, not $291k and $70k; Sola-tan is $1.4k 5m, not $29k; BFT's Legacy has no $12.6k 5m), so I'm using the raw numbers. Setups to research, not buy: Soratan only on a pullback if its buy ratio holds, and Omni or Trenchpal only as sub-1h launch research, since holder, dev and bundle checks come first and that age carries high rug risk. SOLANA (Vamp69LarpPairFeesDrill) is a LARP vamp on a chain-name ticker, so I'm skipping it. PAPER only, not financial advice.
+Not quiet. The raw scan_movers show three rising lanes and one fading lane, and I'm using the raw numbers, not the crawler's summary, which doesn't match them. Rising: sub-1h pump.fun and Raydium launches with buy-heavy 5m flow (GROKIA 0.2h old, $62k 5m on an ~$80k cap at 70% buys; slopcloud 0.2h old, +503% in 1h at 55% buys; POS 0.8h at 62%), plus AI/Grok-named tickers riding the same launch lane, where 5m volume bigger than the cap looks like bots or bundles (V3, V13). Animals are split: CatBoy (24.6h, 88% buys) is -60% in 1h, and XMAS (339h) is flat. Fading: the Trump/finance-satire lane (CBUCKS at $3.6M, 30% buys, -6% in 1h; Trump-dinner headlines aren't showing up as volume), plus Sola-tan (-61%), AGI (-86%) and Trenchpal (-70% with $447 on 5m). Research-only setups: GROKIA or POS as probes at most, and only after holder, dev and bundle checks come back clean, with initials at 2x and a stop at -30%; CatBoy only on a pullback that holds 50%+ buys. PAPER only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SOLANA: $514,520 1h vol, $61,621 mcap, +99% 1h  
-  CA `GCCmxZZuJrnHahemJ1v22aQEZRZfJxR6V5be6VxSpump`
 - Omni: $427,450 1h vol, $148,934 mcap, +1363% 1h  
   CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
 - GROKIA: $181,976 1h vol, $79,798 mcap, +122% 1h  
   CA `Cm4jZ64kZLWUShpaG6aJfMSqPDQr56vxQQ8eGtPzpump`
-- POS: $98,425 1h vol, $12,314 mcap, +361% 1h  
+- POOCH: $131,107 1h vol, $77,219 mcap, +170% 1h  
+  CA `GMis4xYZsar56c9cpVnExcFyGRj9XpS5bCjwwiDepump`
+- POS: $112,366 1h vol, $19,464 mcap, +629% 1h  
   CA `DvSm9ThyzWRXQr1QAXgtzsthsE9XhTtACDrXSsoMpump`
-- Soratan: $79,718 1h vol, $67,841 mcap, -27% 1h  
-  CA `AwrZr57FnmSq4zr2Ui6emZpw2rAQ8Jk19467q7BCpump`
+- FWIP: $46,263 1h vol, $3,694 mcap, -80% 1h  
+  CA `AzeZdSxF6g7BxDiemMmzKhfiSXXdoD3MALGqeJNR9Rrp`
