@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T16:22:47Z (paper trading, never real money)
+Updated 2026-12-03T16:37:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 360 routine calls and 10 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4211 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 359 routine calls and 10 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 4212 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-03T16:22:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:22Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 16:37Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 16:37Z ZCAT (no setup, $29,891 mcap, $14,184 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
+- 16:31Z PQC Panic (MIGRATED, $53,605 mcap, $16,909 5m vol): PASS at conviction 3, PASS: chasing spike, 5m flow at 4.6x pace after a +19% candle, 1% off the high, no printed higher low, 0.27h old, quantum/PQC cluster fading. Blockers: "chasing spike", "too new", "no higher low". (V1, V6)  
+  CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
+- 16:29Z MARS (MIGRATED, $969,279 mcap, $2,380 5m vol): PASS at conviction 3, PASS: flow below pace, $2.4k on the 5m, and the Mars theme is at 0.73x its hourly pace. Fifteen copies and a half-day-old AI site with no GitHub. Blocker: "flow below pace" (V1, V6, V13).  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
+- 16:28Z INO (DIP, $32,185 mcap, $5,406 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 21.9% of supply (>20%) (V17)  
+  CA `7Fb2WgmR1Bv16m5ptxomcMtie68xafREpKs7AkYhqqxg`
+- 16:25Z BB84 (MIGRATED, $228,361 mcap, $1,924 5m vol): REJECT, 5m volume $1,924 is dead (<$2,000) (V1)  
+  CA `BB843oCDKgqZyQXiGfF5RAHF1ZYsEBQx8oxGq5dPZqHq`
+- 16:24Z QMEOW (MIGRATED, $301,712 mcap, $34,276 5m vol): REJECT, Top 10 hold 30.8% ex-pool (>25%) (V13)  
+  CA `qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump`
 - 16:21Z LMEOW (MIGRATED, $180,143 mcap, $12,518 5m vol): PASS at conviction 2, PASS: vamp-field copy, not the leader. The 10-copy LMEOW field has a bigger 5m-volume original, flow is below pace, and the bottom-buy gate fails. Blocker "split crowd" plus "flow below pace" (V1, V3, V13).  
   CA `7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump`
 - 16:16Z QI (MIGRATED, $48,145 mcap, $4,166 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 88.0% of supply (>20%) (V17)  
@@ -84,43 +96,31 @@ Updated 2026-12-03T16:22:47Z (paper trading, never real money)
   CA `5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG`
 - 15:58Z CBUCKS (DIP, $3,632,826 mcap, $2,512 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 15:36Z TIME (MIGRATED, $68,569 mcap, $4,391 5m vol): PASS at conviction 2, PASS — TIME (OpenTimestamps) has live structure but no flow: 5m at $4.4k is 0.27x its hourly pace, the 5m candle just dropped to 3.1e-5, and the story isn't on the radar. Blocker: flow below pace. (V1, V6)  
-  CA `4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump`
-- 15:36Z LMEOW (MIGRATED, $215,038 mcap, $10,626 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
-  CA `7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump`
-- 15:33Z MARS (MIGRATED, $1,440,601 mcap, $1,808 5m vol): REJECT, 5m volume $1,808 is dead (<$2,000) (V1)  
-  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
-- 15:31Z BCAT (MIGRATED, $42,024 mcap, $15,338 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
-  CA `D4tECuhQv2GVaNLVnwUNvUPphwtNHoHGJDHa1iCVi7aU`
-- 15:30Z QI (DIP, $172,276 mcap, $8,438 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 88.0% of supply (>20%) (V17)  
-  CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
-- 15:30Z LMEOW (DIP, $204,893 mcap, $35,062 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
-  CA `5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- flow below pace: blocked 37, ran 10, dumped 22, flat 1, open 4 (saving losses: keep it)
-  - ran: FI up to 1.54x  
-    CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
-  - ran: CHRISTMAS up to 1.53x  
-    CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
-  - ran: BUFFETTCOIN up to 1.66x  
-    CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- near the high / chasing: blocked 37, ran 11, dumped 25, flat 0, open 1 (saving losses: keep it)
-  - ran: AI up to 1.64x  
-    CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
-  - ran: RIPBUFFETT up to 1.86x  
-    CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
-  - ran: RIP.BUFFETT up to 2.77x  
-    CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- top 10 over 25%: blocked 36, ran 4, dumped 29, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 37, ran 4, dumped 30, flat 1, open 2 (saving losses: keep it)
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
   - ran: jdvanish up to 1.75x  
     CA `2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump`
-- too new / sniping: blocked 33, ran 4, dumped 29, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 37, ran 10, dumped 24, flat 1, open 2 (saving losses: keep it)
+  - ran: FI up to 1.54x  
+    CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
+  - ran: CHRISTMAS up to 1.53x  
+    CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
+  - ran: BUFFETTCOIN up to 1.66x  
+    CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
+- near the high / chasing: blocked 37, ran 11, dumped 26, flat 0, open 0 (saving losses: keep it)
+  - ran: AI up to 1.64x  
+    CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
+  - ran: RIPBUFFETT up to 1.86x  
+    CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
+  - ran: RIP.BUFFETT up to 2.77x  
+    CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
+- too new / sniping: blocked 34, ran 4, dumped 29, flat 0, open 1 (saving losses: keep it)
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
@@ -141,20 +141,22 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
   - ran: MUNGER up to 1.63x  
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
-- other: blocked 19, ran 4, dumped 13, flat 2, open 0 (saving losses: keep it)
+- other: blocked 20, ran 4, dumped 13, flat 2, open 1 (saving losses: keep it)
   - ran: FSG up to 2.24x  
     CA `EajySrRw5GCfRCRVPdPQDPXhfvsF3XeTegnQtBDMpump`
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
   - ran: mop up to 1.51x  
     CA `3yMDbF2zcw2RRiL9QiyUyFm4Cnnn66doRPZ8tqoUpump`
-- bundles over the line: blocked 16, ran 0, dumped 13, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 17, ran 1, dumped 13, flat 2, open 1 (saving losses: keep it)
+  - ran: QI up to 1.81x  
+    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
 - falling knife / no higher low: blocked 14, ran 2, dumped 10, flat 2, open 0 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- thin 5m volume: blocked 11, ran 3, dumped 5, flat 1, open 2 (mixed)
+- thin 5m volume: blocked 12, ran 3, dumped 6, flat 1, open 2 (saving losses: keep it)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
@@ -203,11 +205,11 @@ The meta right now is fresh pump.fun personality launches, not quantum. The bigg
 ## Moving most in its scans, last 30 min (1h volume)
 - LMEOW: $389,829 1h vol, $242,231 mcap, +32% 1h  
   CA `5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG`
+- ZCAT: $295,964 1h vol, $30,941 mcap, +10% 1h  
+  CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
 - LMEOW: $205,106 1h vol, $204,301 mcap, +129% 1h  
   CA `7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump`
-- BCAT: $110,794 1h vol, $14,690 mcap, -29% 1h  
-  CA `D4tECuhQv2GVaNLVnwUNvUPphwtNHoHGJDHa1iCVi7aU`
-- qOMPUTE: $102,577 1h vol, $1,716 mcap, -99% 1h  
-  CA `FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump`
-- INO: $92,750 1h vol, $8,925 mcap, +373% 1h  
+- QMEOW: $128,516 1h vol, $282,974 mcap, +723% 1h  
+  CA `qaEZm6riCwmftdrmgDcrGRMfExAc4W6FoEySUoPpump`
+- INO: $96,280 1h vol, $2,658 mcap, +41% 1h  
   CA `9Um5baWstNQs2s96iMhob5N971Wzmy5VV2vnHna4pump`
