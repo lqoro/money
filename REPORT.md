@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T15:22:18Z (paper trading, never real money)
+Updated 2026-12-03T15:37:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 364 routine calls and 10 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 4201 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 362 routine calls and 10 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 4202 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,32 +73,39 @@ Updated 2026-12-03T15:22:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:21Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 15:37Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:36Z TIME (MIGRATED, $68,569 mcap, $4,391 5m vol): PASS at conviction 2, PASS — TIME (OpenTimestamps) has live structure but no flow: 5m at $4.4k is 0.27x its hourly pace, the 5m candle just dropped to 3.1e-5, and the story isn't on the radar. Blocker: flow below pace. (V1, V6)  
+  CA `4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump`
+- 15:36Z LMEOW (MIGRATED, $215,038 mcap, $10,626 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
+  CA `7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump`
+- 15:33Z MARS (MIGRATED, $1,440,601 mcap, $1,808 5m vol): REJECT, 5m volume $1,808 is dead (<$2,000) (V1)  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
+- 15:31Z BCAT (MIGRATED, $42,024 mcap, $15,338 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
+  CA `D4tECuhQv2GVaNLVnwUNvUPphwtNHoHGJDHa1iCVi7aU`
+- 15:30Z QI (DIP, $172,276 mcap, $8,438 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 88.0% of supply (>20%) (V17)  
+  CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
+- 15:30Z LMEOW (DIP, $204,893 mcap, $35,062 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
+  CA `5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG`
+- 15:25Z qOMPUTE (MIGRATED, $160,949 mcap, $53,856 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump`
 - 15:21Z QC (FINAL_STRETCH, $22,619 mcap, $2,814 5m vol): PASS at conviction 3, PASS: 5m flow at 0.65x its hourly pace, +1043% in the last hour on a 0.75h-old pump.fun curve, and one of 23 "cat/quantum" copies with top 10 at 24.97%. That's a farm-shaped chase, not a setup (V1, V6, V13).  
   CA `3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump`
 - 15:00Z BPAD (DIP, $42,186 mcap, $3,386 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK`
 - 14:53Z BRUH (DIP, $7,674,487 mcap, $7,310 5m vol): PASS at conviction 3, PASS — BRUH is a $7.7M DIP with no printed higher low, 5m flow under $10k, and a theme at 0.93x pace. Blockers: no higher low, flow below pace, big cap no room. Clean holders aren't enough (V1, V6, V13).  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- 14:51Z TIME (MIGRATED, $46,281 mcap, $14,204 5m vol): PASS at conviction 3, PASS: 20 minutes old, the last 5m candle is up 64%, and the first resistance is only 1.30x away. Three blockers, any one is enough. (V1, V6)  
-  CA `4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump`
-- 14:50Z PQC (MIGRATED, $185,965 mcap, $32,679 5m vol): REJECT, Top 10 hold 37.6% ex-pool (>25%) (V13)  
-  CA `3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump`
-- 14:50Z SLOP (MIGRATED, $188,004 mcap, $2,471 5m vol): PASS at conviction 4, PASS: no higher low, and the slop narrative is fading with no catalyst. Crowded 24-copy ticker. (V1, V6, V13)  
-  CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- 14:45Z QI (MIGRATED, $356,041 mcap, $2,056 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 88.0% of supply (>20%) (V17)  
-  CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
-- 14:42Z goldcoin (DIP, $46,256 mcap, $3,935 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.46x the hour's pace, under 0.6x)  
-  CA `CFvJ6xX1TTKimV8ig723R8C48Ud3x8XQEk2gKVSFpump`
-- 14:39Z qOMPUTE (MIGRATED, $80,385 mcap, $34,182 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump`
-- 14:37Z MARS (MIGRATED, $1,256,620 mcap, $3,534 5m vol): PASS at conviction 2, PASS: MARS is 9% off its $1.39M high, the 5m flow is $3.5k under the $10k bar, and the project site doesn't show this CA. A chase on a fading theme, and I didn't need a web search to see it (V1, V6, V13).  
-  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
+- top 10 over 25%: blocked 38, ran 4, dumped 30, flat 1, open 3 (saving losses: keep it)
+  - ran: duh up to 1.65x  
+    CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
+  - ran: R.I.P-Buffett up to 1.97x  
+    CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
+  - ran: jdvanish up to 1.75x  
+    CA `2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump`
 - near the high / chasing: blocked 37, ran 11, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
@@ -106,55 +113,48 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
   - ran: RIP.BUFFETT up to 2.77x  
     CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- top 10 over 25%: blocked 36, ran 4, dumped 30, flat 1, open 1 (saving losses: keep it)
-  - ran: duh up to 1.65x  
-    CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
-  - ran: R.I.P-Buffett up to 1.97x  
-    CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
-  - ran: jdvanish up to 1.75x  
-    CA `2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump`
-- flow below pace: blocked 34, ran 10, dumped 21, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 35, ran 10, dumped 21, flat 1, open 3 (saving losses: keep it)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
     CA `Er82mfs7tXAQoDbWssA43QoFNAZ7TWQw4GMdAG2jpump`
   - ran: BUFFETTCOIN up to 1.66x  
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
-- too new / sniping: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 4, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: pumpshire up to 1.61x  
     CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
-- RugCheck danger: blocked 24, ran 7, dumped 17, flat 0, open 0 (saving losses: keep it)
-  - ran: DI up to 1.6x  
-    CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
-  - ran: DELULU up to 1.58x  
-    CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
-  - ran: MUNGER up to 1.63x  
-    CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
-- falling knife (code): blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 3, dumped 20, flat 0, open 1 (saving losses: keep it)
   - ran: PURRPS up to 1.8x  
     CA `GbuhekGvycxR6e5wCwMx9s8VwrZJt67UXDcT1M5Epump`
   - ran: SI up to 2.8x  
     CA `1CzTFc8HJrp3nsxwFySjiycHATyZAsJVkJnsALkpump`
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- other: blocked 20, ran 5, dumped 13, flat 2, open 0 (saving losses: keep it)
-  - ran: miu up to 1.83x  
-    CA `Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6`
+- RugCheck danger: blocked 24, ran 6, dumped 18, flat 0, open 0 (saving losses: keep it)
+  - ran: DI up to 1.6x  
+    CA `FA2cSNtL4W3dgbWK6NXuVzwJAtfNdRJnPEX5BFznpump`
+  - ran: DELULU up to 1.58x  
+    CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
+  - ran: MUNGER up to 1.63x  
+    CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
+- other: blocked 19, ran 4, dumped 13, flat 2, open 0 (saving losses: keep it)
   - ran: FSG up to 2.24x  
     CA `EajySrRw5GCfRCRVPdPQDPXhfvsF3XeTegnQtBDMpump`
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
+  - ran: mop up to 1.51x  
+    CA `3yMDbF2zcw2RRiL9QiyUyFm4Cnnn66doRPZ8tqoUpump`
 - bundles over the line: blocked 16, ran 0, dumped 13, flat 2, open 1 (saving losses: keep it)
-- falling knife / no higher low: blocked 15, ran 2, dumped 11, flat 2, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 14, ran 2, dumped 10, flat 2, open 0 (saving losses: keep it)
   - ran: XmAss up to 2.07x  
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- thin 5m volume: blocked 10, ran 3, dumped 5, flat 1, open 1 (mixed)
+- thin 5m volume: blocked 11, ran 3, dumped 5, flat 1, open 2 (mixed)
   - ran: boofet up to 1.58x  
     CA `72kEGEqtb7qib2j1YmQGLDkmYtroXL6fGTXNJDnXpump`
   - ran: PVE up to 1.64x  
@@ -201,13 +201,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 Meta is quantum: PQC, QI, QC, qUSD, QAL and Quantum Intelligence are all under about 4h old and carry most of the new flow. The only one with real money behind it is PQC ($186k cap, $32.7k 5m, 84% buys), but it's up 458% in an hour, so it's a chase unless it pulls back and holds. Gold/animal pump.fun launches (goldcoin, jobcat, Gold Inu, down 31% to 59% in 1h) are the bleeding lane, and QAL and qUSD are fading on thin 5m. BRUH, CBUCKS and SLOP are old big caps running on old attention with $300 to $7k 5m, so they're not the trade. Setups to research: PQC on a pullback that holds (probe-sized conviction around 5, stop at -30%), and QI only after confirming the original, since scan's Raydium QI ($357k, $2k 5m) and pumpswap Quantum Intelligence ($61k, $645 5m) are different coins and the crawler's $72k/$14.1k QI isn't in this scan. Trump-dinner headlines have no mover behind them, so they're attention only. Paper only, nothing bought, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BRUH: $94,043 1h vol, $7,674,487 mcap, -16% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- QC: $52,286 1h vol, $23,134 mcap, +1069% 1h  
-  CA `3v1zS9g7Uzt32tTmt6rPcH2abumx6U1S3RdhRGcUpump`
-- BPAD: $47,531 1h vol, $41,651 mcap, -5% 1h  
-  CA `6euiMba4aXULSgb8JDwhyqRd3UXqNe9kuA6fectKV9ZK`
-- goldcoin: $35,807 1h vol, $24,099 mcap, -31% 1h  
-  CA `4Y26WHURqnvryLmh5nmhh121aH9R4WvpNgjam4UPpump`
-- qUSD: $26,246 1h vol, $10,847 mcap, -41% 1h  
-  CA `22WxwbimaNPga6rBX8RXHoCMvSw1tVzMdnCZcZQxpump`
+- LMEOW: $1,282,970 1h vol, $237,710 mcap, +424% 1h  
+  CA `5PHwxowi88MhRLtHcVvCHBDaQK1uJhRzarrVC2PXn9LG`
+- qOMPUTE: $434,290 1h vol, $160,949 mcap, +487% 1h  
+  CA `FLGt5PDhhFJHtXMbpqoDFLwVSihpb28mDtXH8Jygpump`
+- PQC: $256,396 1h vol, $1,230 mcap, -96% 1h  
+  CA `3NLMY6CFK8L4BwsdBXEshppWe8mox3WpCebsxdkwpump`
+- TIME: $191,666 1h vol, $68,569 mcap, +119% 1h  
+  CA `4e9nAodLQ1uJSr7z3rUkruWa6fZsRkQAsgBr1USQpump`
+- LMEOW: $95,613 1h vol, $215,038 mcap, +557% 1h  
+  CA `7y1ug8Sroy5pjCw1mLcAKDZ1CY38FKFf4Cfp8rjDpump`
