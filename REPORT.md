@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T12:51:04Z (paper trading, never real money)
+Updated 2026-12-03T13:06:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 367 routine calls and 10 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 4176 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 366 routine calls and 10 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 4177 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-03T12:51:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:50Z: 9 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 13:05Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:51Z jobcat (FINAL_STRETCH, $19,635 mcap, $9,666 5m vol): PASS at conviction 2, PASS: jobcat is not the leader of an 11-copy vamp field, and its 5m flow is $9.7k, under the $10k bar. Split crowd. (V1, V3)  
+  CA `BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump`
 - 12:49Z GI (FINAL_STRETCH, $16,317 mcap, $2,753 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz`
 - 12:49Z WOTS (FINAL_STRETCH, $14,943 mcap, $6,692 5m vol): PASS at conviction 3, PASS. Vamp field of four WOTS copies, 5m flow $6.7k under the $10k bar, top 10 at 20.7%, and the site doesn't show this CA. Blocker: split crowd. (V1, V3, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-03T12:51:04Z (paper trading, never real money)
   CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
 - 12:04Z BRUH (DIP, $9,535,593 mcap, $1,498 5m vol): REJECT, 5m volume $1,498 is dead (<$2,000) (V1)  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- 12:03Z KURO (FINAL_STRETCH, $18,061 mcap, $2,547 5m vol): REJECT, Dev holds 3.0% (>1%) (V13, V17)  
-  CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 37, ran 11, dumped 26, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 36, ran 11, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
-- top 10 over 25%: blocked 34, ran 4, dumped 25, flat 1, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 34, ran 4, dumped 26, flat 1, open 3 (saving losses: keep it)
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6RGaPtSQSHCaqmU7k9sQZCVfTDqE5yyuqiJoi6tapump`
   - ran: MUNGER up to 1.63x  
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
-- other: blocked 21, ran 5, dumped 13, flat 2, open 1 (saving losses: keep it)
+- other: blocked 21, ran 5, dumped 14, flat 2, open 0 (saving losses: keep it)
   - ran: miu up to 1.83x  
     CA `Fb1PSWSuAzXQ7WhptrtAhK2tuaJKZJmpMfJx2GMKU5J6`
   - ran: FSG up to 2.24x  
@@ -162,18 +162,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: BUFFVAULT up to 1.56x  
     CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
 
-## Daily review (2026-12-02, claude-opus-5-5)
-Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% under the simple plan, against an estimated 9.8% round-trip cost, so before costs the result is about -0.3%: a coin flip that the fees then lose. All three setups sit between -8.8% and -10.7% net and roughly 0% gross. The spread of outcomes gives a standard error of about 2 points on the full set and about 5 points on FINAL_STRETCH (n=34). Duplicate rows also make the real sample smaller than 247. No setup can be told apart from another, and none is close to the roughly +10 points of gross edge needed just to break even at $10 size. The would-buy question can't be answered because the routine model made zero would-buys in 24h. The 131 coins it passed on did no worse than the 104 checklist failures (-8.4% vs -10.7% net, inside the noise). It passed on every one of the top 5 runners, including RIPBUFFETT logged three times at 8.7x–81.7x.
-- finding: Costs are the whole loss. Overall: n=247, 23.1% ran, 59.9% dumped, net -10.1%, cost 9.8%, so about -0.3% before costs. This matches the live record (22 trades, $18.83 of the $25.79 loss was fees and slippage). At $10 a trade, the fixed fees take more than the price action does.
-- finding: The setup results agree with the simple-plan arithmetic (0.50×ran − 0.20×dumped ≈ gross). FINAL_STRETCH: n=34, 29.4% ran, 67.6% dumped, about +1.2% gross, -8.8% net. DIP: n=44, 22.7% ran, 52.3% dumped, about +0.9% gross, -8.9% net. MIGRATED: n=169, 21.9% ran, 60.4% dumped, about -0.9% gross, -10.7% net. FINAL_STRETCH runs more often, but it also dumps the most. On 34 rows that is noise.
-- finding: Break-even is far off. At about 10% cost and about 60% dumped, the 1.5x/-20% plan needs a run rate near 44%. The best bucket is at 29%.
-- finding: The routine model's passes did not beat the checklist rejects. brain PASS: n=131, 25.2% ran, 22.9% hit 2x, 61.1% dumped, net -8.4%. Checklist failed: n=104, 22.1% ran, 19.2% hit 2x, 54.8% dumped, net -10.7%. The checklist split doesn't separate outcomes in this window either. The hard lines stay anyway; they are there to avoid rugs, not to raise the average.
-- finding: The fat tail came from one meta: 4 of the top 5 runners were Buffett-death coins. RIPBUFFETT (DS9s…) was logged 3 times, at 49.5k mcap aged 0.43h (81.7x), 93k aged 1.19h (43.4x) and 465k aged 1.95h (8.7x). R.I.P-Buffett (9dAg…) did 11.8x from 59.5k. Even the 465k entry ran. The copycats were mixed: BUFFET dumped to 0.44x, Warren reached 1.61x, boofet 1.58x. The brain said PASS on all of them, and the summary doesn't say why.
-- idea to test: Cost gate (test first, it is the biggest lever): only count coins whose estimated round-trip cost is at or below 5% at the planned size. Compare ran%, dumped% and net against the rest to see whether deeper pools keep their run rate.
-- idea to test: Size sensitivity: re-run the simple plan with the cost model at $20 and $30 per buy. If the fees are mostly fixed, net should improve by several points; if the pools are thin, slippage will eat it. This is only a test; it doesn't raise risk per conviction.
-- idea to test: Runner exit, compared with 1.5x sell-all on the same rows: sell half at 2x, trail the rest at -40% from peak, hard stop -20%, time stop at 6h. Report it with and without the Buffett CAs so one meta can't carry the result.
-- idea to test: Fresh-migration window: setup=MIGRATED AND age ≤ 2h AND mcap 30k–150k AND 5m volume ≥ $10k AND buy ratio ≥ 0.55 AND checklist passed. Compare with MIGRATED rows older than 2h.
-- idea to test: FINAL_STRETCH flow filter: setup=FINAL_STRETCH AND 5m volume ≥ $10k AND flow ratio ≥ 1.0 (5m pace at or above the hourly pace) AND buy ratio ≥ 0.55. Test whether the 29% run rate holds and whether dumps fall below 50%.
+## Daily review (2026-12-03, claude-opus-5-5)
+Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or -20%), all 221 settled coins averaged -9.4% net against a 9.7% estimated round trip, so before costs they were about flat (+0.3%). The best groups before costs were FINAL_STRETCH (+4.9%, n=31) and coins the model reviewed and passed on (+4.2%, n=102). Costs wipe out both, and n=31 from one day dominated by one news meta (Buffett coins) is too small to trust: the error band is about ±5 points. I can't say whether the model's buys beat its passes, because it logged zero would-buys in 24h. Its passes averaged -5.5% net versus -12.8% for coins the checklist blocked, and it passed on the three best runners it saw: pup 21.4x, PQC 12.3x and SIE 8.7x. As of today the answer is no edge.
+- finding: Costs decide everything. The average round trip is 9.7% for a $10 buy. A simple plan that wins +50% and loses -20% needs about a 43% win rate to break even at that cost. The best group's rate was 35.5% (FINAL_STRETCH).
+- finding: By setup: FINAL_STRETCH n=31, 35.5% ran, net -5.2% (+4.9% before costs). MIGRATED n=160, 30.0% ran, net -8.4% (+1.3% before costs). DIP n=30, 0% ran, 3.3% hit 2x, median peak 1.11x, net -19.0% (-10% before costs).
+- finding: DIP is the clearest failure in the data: 0 of 30 ran, 46.7% dumped and about 53% just sat flat and bled costs. The house rule that a deep dip on a strong narrative is still a buy has no support today.
+- finding: The checklist helps a little. Coins it blocked (n=119) netted -12.8% with 71.4% dumped. Coins that reached the model (n=102) netted -5.5% with 56.9% dumped. The 7-point gap is about 1.5–2 standard errors: suggestive, not proven. Both groups hit 2x at about the same rate (22.7% vs 21.6%), so the checklist cuts dumps, not upside.
+- finding: Peaks: the median peak is only 1.27x, yet 22.2% of all coins reached 2x at some point. The upside is a small fat tail. Because the 1.5x exit caps winners, the mean doesn't depend on a few outliers, but the plan also gives up most of that tail.
+- idea to test: Drop DIP as a setup if the week matches today: setup == DIP has ran% < 10% and net < -10% over n ≥ 100. If so, retire the setup rather than retune it.
+- idea to test: Cost-gated entry: only count candidates where the estimated round_trip_cost_pct ≤ 5%. Compare net% against the ungated group. Re-run the sim at $10, $25 and $50 notional to see whether fixed fees or pool slippage drives the cost.
+- idea to test: Base case for the week: setup in {FINAL_STRETCH, MIGRATED} AND checklist passed. Report net% by mcap bucket (<$50k, $50–150k, >$150k) and age bucket (<0.5h, 0.5–3h, >3h). Promote only a bucket with ran% ≥ 43% and n ≥ 50 that is positive after costs.
+- idea to test: Loosen flow below pace for testing: checklist passed except flow_ratio below pace, AND buy_ratio ≥ 0.55 AND 5m_volume ≥ $10k. Promote only if net% beats the base case.
+- idea to test: Test removing near the high / chasing: compare coins blocked only for drawdown_from_high < X against the base case. Drop the rule if net% isn't worse.
 
 ## Rules it changed from results and skips
 - 11-02 23:38Z tightened: DIP gate: flow at least 0.7x the hourly pace plus a printed higher low (DIPs 0 for 5 (-$6.70), every one bought before the higher low held (HEXN x2, SIS, Something, Leverhedge). The code line is now aligned to the owner's 0.7x.)
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Trencher here. The scan_movers show three lanes: person-named hype, dog/Inu jokes, and a quantum/PQC lane that is mostly fading. MUSKCLAW has the strongest flow (pumpswap, $82k cap, $81k 5m, 55% buys, +208% 1h, 0.3h old), and GI (Gold Inu, pump.fun, $22k cap, $13.8k 5m, 62% buys, +63% 1h) is the cleanest fresh Inu. The quantum names are dying on flow (QAL at $31 5m and -93% 1h; SOLQ, PQB and PqSC at $137 to $316 5m), with only the second QI CA (Raydium, $110k cap, $26k 5m, 74% buys) still getting real volume, and that ticker sits on two CAs so the original has to be confirmed first. The crawler's Quantcum setup isn't in the raw scan, and its PqSC figures ($67k cap, $12.2k 5m) don't match the scan ($38.7k cap, $137 5m), so I'm not using them. Paper-only research, nothing bought: MUSKCLAW as MIGRATED (conviction 5, stop -30%, initials at 2x, cut if 5m volume falls to half its hourly pace), and GI as FINAL_STRETCH (conviction 5, stop -30%, out if it stalls under bond for 45 min), each only after holder, dev and bundle checks clear. Trump-dinner headlines are about a declining coin, so they're attention, not a buy signal. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MUSKCLAW: $676,924 1h vol, $1,506 mcap, -98% 1h  
+- MUSKCLAW: $460,534 1h vol, $1,548 mcap, -98% 1h  
   CA `EHvkGqRkuxhF4TQVeCF1rZEkNXhbXbsYWJVgXLJqpump`
-- QAL: $207,197 1h vol, $19,628 mcap, -73% 1h  
+- QAL: $118,250 1h vol, $17,037 mcap, -74% 1h  
   CA `EyREnezwDqwvszHh6vot6pNCQEytA1svhsykTbjhpump`
-- QI: $157,690 1h vol, $206,400 mcap, +657% 1h  
-  CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
+- QuPad: $79,326 1h vol, $8,254 mcap, -0% 1h  
+  CA `81MTwGtQppzmuvZ7X3yjRRPsuTnVX35HT6oBWtdKpump`
 - GI: $68,907 1h vol, $16,444 mcap, +136% 1h  
   CA `32DXHBfRfnA2XyimbQPFdSrZhRbQKwRTajuCwmPsE1Hz`
-- BRUH: $50,694 1h vol, $8,695,907 mcap, -10% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- jobcat: $54,517 1h vol, $19,635 mcap, +812% 1h  
+  CA `BPdGcPUifTceGDjobvzZwEqE9x7AZW1ovBNioh4Mpump`
