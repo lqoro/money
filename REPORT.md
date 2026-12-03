@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-03T10:50:19Z (paper trading, never real money)
+Updated 2026-12-03T11:05:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 368 routine calls and 10 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 4152 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 369 routine calls and 10 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 4155 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-03T10:50:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:49Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 11:05Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:59Z SOLQ (MIGRATED, $35,151 mcap, $2,396 5m vol): PASS at conviction 3, PASS: flow below pace, no higher low, 78% off a peak printed an hour ago, and the quantum theme is at 0.34x pace. Blocker: "flow below pace" (V1, V6).  
+  CA `kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ`
 - 10:46Z Quantcum (FINAL_STRETCH, $19,250 mcap, $15,188 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
   CA `9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN`
 - 10:40Z MARS (DIP, $747,605 mcap, $2,876 5m vol): PASS at conviction 3, PASS: no printed higher low, and the bottom-buy narrative gate fails. Blockers: "no higher low" and "no breakout"-style structure, plus a theme at 0.77x pace. (V1, V6, V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-03T10:50:19Z (paper trading, never real money)
   CA `HZaqG2tQp82rWueMWVAAvsVdHZh1GUXzbKFqBAdLpump`
 - 09:57Z NECTAR (FINAL_STRETCH, $21,365 mcap, $16,099 5m vol): PASS at conviction 3, PASS: spike chase. NECTAR is up 64% on the 5m and 855% on the hour, at 4.3x hourly pace, with no printed higher low. It's one word copied 11 times with no story behind it. (V1, V6)  
   CA `Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump`
-- 09:55Z MARS (DIP, $660,946 mcap, $3,031 5m vol): PASS at conviction 3, PASS — 16 MARS copies, the site doesn't show this CA, and the bottom-buy rule blocks it: no live narrative, no printed higher low. Dead story. (V1, V6, V13)  
-  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 39, ran 10, dumped 28, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 38, ran 10, dumped 27, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
-- top 10 over 25%: blocked 32, ran 5, dumped 24, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 6, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: MOGYEAR up to 1.97x  
     CA `2rC8DDDcLAxQbuVDBZ8ig2ZdCdikFc3HGfgrPiWppump`
   - ran: duh up to 1.65x  
     CA `4uELySf2J2RWzPVTFFMxiqgoqeMqh6gWLhYzoaZ9pump`
   - ran: R.I.P-Buffett up to 1.97x  
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
-- flow below pace: blocked 27, ran 9, dumped 16, flat 1, open 1 (mixed)
+- flow below pace: blocked 28, ran 9, dumped 16, flat 1, open 2 (mixed)
   - ran: FI up to 1.54x  
     CA `MASNGHCenfnpkNqeZjDLFVUeHAwvLW2EYxcbppppump`
   - ran: CHRISTMAS up to 1.53x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 247 settled coins netted -10.1% unde
 Meta from scan_movers, not the crawler. Quantum/PQC naming is the crowded theme (about 10 of 18 movers: q/acc, QAL, QI, QAGENT, QOOMER, QUANTA, PQB x2, PqSC, PQCMINE, SOLQ), but most of it has no flow. Only q/acc ($40.8k 5m, $334k cap) carries real volume, and its buys are 49%, so buyers aren't stepping in. The crawler's pqchain, QUANTA ($14.7k 5m) and SOLQ ($10.7k 5m) figures don't match the raw scan (QUANTA is $489 5m with 15% buys, SOLQ $1.7k, pqchain absent), so I'm discarding them. Fading: QAL (-99% 1h), QAGENT (-86%), IRON (-78%), EPEP (zero 5m buys); the quantum theme is rising on names, falling on flow. Second lane is fresh pump.fun launches with real flow: NECTAR ($21.7k cap, $16.4k 5m, 61% buys, +869% 1h, 0.4h old) is the only mover under bond with $10k+ 5m, so it's the one setup to research as FINAL_STRETCH, conviction 5 at most (no theme yet explains it), stop -30%, initials at 2x, probe-size only if holder and bundle checks come back clean. q/acc is a MIGRATED watch, not a buy until buys run ahead of sells. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- NECTAR: $56,213 1h vol, $19,151 mcap, -29% 1h  
-  CA `Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump`
+- SOLQ: $64,126 1h vol, $37,020 mcap, -41% 1h  
+  CA `kozYrqNA4J915xX2nwBbTABsDqBNs7CF4VSxAP8RQQQ`
+- QI: $52,977 1h vol, $71,428 mcap, -50% 1h  
+  CA `CrAY1sDwb2i2Yjx1Y57vWTwkaM2UvV8jHKZWUw2KQ1Lx`
 - Quantcum: $49,417 1h vol, $19,147 mcap, +881% 1h  
   CA `9FLEBij6hnCshrrGpDJ1Qf5sBxdwHL5hhm36n4vp8fSN`
 - MARS: $44,603 1h vol, $747,605 mcap, +8% 1h  
   CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
-- QOOMER: $43,146 1h vol, $35,905 mcap, +104% 1h  
-  CA `GhrLYUntHgCzYeh1enoDfYpexfqaiPj5FyxehB3JTc8f`
-- BRUH: $30,890 1h vol, $9,232,938 mcap, -9% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- NECTAR: $40,303 1h vol, $7,147 mcap, -69% 1h  
+  CA `Hi9p3avAFagyfGqga8rv7XEuyKWXxU4zAPToVUN7pump`
