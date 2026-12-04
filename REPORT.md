@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T10:48:52Z (paper trading, never real money)
+Updated 2026-12-04T11:03:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 321 routine calls and 20 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 4007 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 45 coins being followed, 4010 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-04T10:48:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:48Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 11:03Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:50Z MUSK (MIGRATED, $39,775 mcap, $25,942 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
+  CA `4DMzszZyYK8SviZobYXvhpXNAMisEdTMaruTSLBspump`
 - 10:37Z Banger (MIGRATED, $60,583 mcap, $5,641 5m vol): PASS at conviction 3, PASS. Blocker: chasing. Bangercoin is 6.8% off its $65k peak after a +120% hour, 5m flow is $5.6k with sellers ahead (12 buys, 16 sells), and 24 copies share the name. Wait for a retrace and a printed higher low (V1, V6).  
   CA `A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump`
 - 10:35Z SI (MIGRATED, $42,808 mcap, $7,866 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 97.0% of supply (>20%) (V17)  
@@ -94,12 +96,10 @@ Updated 2026-12-04T10:48:52Z (paper trading, never real money)
   CA `8MqtV8Bag2myLZZzBxq1i484EkU8VseKTtDQJhn8pump`
 - 09:56Z Jesus (MIGRATED, $363,703 mcap, $5,366 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and a bottom buy with no rising story or catalyst. The "So Did Jesus" vamp leader is 0.47x its hourly 5m pace. (V1, V6)  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- 09:51Z Banger (MIGRATED, $64,972 mcap, $4,667 5m vol): PASS at conviction 2, PASS. Banger is at its own peak with $4.7k of 5m flow below pace, a 24-copy field and no higher low. Chasing, flow below pace, no higher low (V1, V6, V13).  
-  CA `A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 3, dumped 40, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 3, dumped 42, flat 2, open 1 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
@@ -199,11 +199,11 @@ The trenches are active, not quiet, but the meta is young and split. Rising: fre
 ## Moving most in its scans, last 30 min (1h volume)
 - SI: $334,978 1h vol, $42,808 mcap, +3% 1h  
   CA `6upYm27ntuqCpe9P6XvAaGR9PUCVCCHJb45ZPaeLpump`
-- CI: $67,179 1h vol, $3,438 mcap, +29% 1h  
-  CA `8MqtV8Bag2myLZZzBxq1i484EkU8VseKTtDQJhn8pump`
+- MUSK: $102,711 1h vol, $39,775 mcap, -15% 1h  
+  CA `4DMzszZyYK8SviZobYXvhpXNAMisEdTMaruTSLBspump`
 - Banger: $57,534 1h vol, $61,189 mcap, +122% 1h  
   CA `A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump`
-- Blindbench: $47,793 1h vol, $8,321 mcap, +0% 1h  
+- CI: $47,150 1h vol, $12,840 mcap, +63% 1h  
+  CA `8MqtV8Bag2myLZZzBxq1i484EkU8VseKTtDQJhn8pump`
+- Blindbench: $41,856 1h vol, $8,463 mcap, -49% 1h  
   CA `4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump`
-- חתול: $42,224 1h vol, $17,483 mcap, +398% 1h  
-  CA `Br4CDtgH1xtrro8urJ8CNv4mvxWMRvKBobHR14ocpump`
