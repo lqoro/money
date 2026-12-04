@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T22:55:14Z (paper trading, never real money)
+Updated 2026-12-04T23:10:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 306 routine calls and 20 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 4110 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 307 routine calls and 20 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 4116 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-04T22:55:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:54Z: 9 coins, 9 with pairs, 0 passed the market filters, 0 researched
+- 23:08Z: 9 coins, 9 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 23:09Z Jeff (MIGRATED, $64,463 mcap, $26,987 5m vol): PASS at conviction 3, PASS: Jeff is 42 minutes old, still bleeding off a +163% hour spike, with no printed higher low. Blockers: too new, no higher low, bottom-buy gate (no catalyst, theme pace 0.74x). Watch only. (V1, V6)  
+  CA `9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump`
+- 23:03Z Seg (DIP, $216,121 mcap, $3,403 5m vol): PASS at conviction 2, PASS: Seg is a DIP with no catalyst and its theme runs at 0.87x pace, below the 1x bottom-buy bar. Six same-ticker copies and a 0.4-day-old site. Farm-adjacent until proven otherwise. (V1, V13)  
+  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
 - 22:45Z QUANTUMGUY (FINAL_STRETCH, $14,885 mcap, $4,376 5m vol): PASS at conviction 3, PASS: dead quantum story, $4.4k 5m at 0.53x pace, 13 copies on the ticker, top 10 at 21%. Blocker: "dead story" plus "flow below pace". Skip. (V1, V6, V13)  
   CA `4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump`
 - 22:43Z LTCE (FINAL_STRETCH, $13,830 mcap, $1,935 5m vol): REJECT, 5m volume $1,935 is dead (<$2,000) (V1)  
@@ -92,10 +96,6 @@ Updated 2026-12-04T22:55:14Z (paper trading, never real money)
   CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
 - 21:53Z CHAD (MIGRATED, $109,856 mcap, $14,558 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
   CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
-- 21:40Z MQIM (MIGRATED, $42,661 mcap, $11,476 5m vol): PASS at conviction 3, PASS: too new, flow below pace, no higher low, first target 1.38x away. Blockers stack. Next. (V1, V6)  
-  CA `B4vzhX872TgMqKkAotBjE7Bsu3AAUDnFTjvjm7nUpump`
-- 21:09Z OPCAT (MIGRATED, $483,978 mcap, $17,193 5m vol): REJECT, Top 10 hold 30.8% ex-pool (>25%) (V13)  
-  CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,27 +106,25 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- flow below pace: blocked 40, ran 10, dumped 27, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 41, ran 10, dumped 27, flat 2, open 2 (saving losses: keep it)
   - ran: Omni up to 1.59x  
     CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
   - ran: Epstein Files up to 1.61x  
     CA `8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump`
   - ran: PQC up to 1.54x  
     CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
-- near the high / chasing: blocked 38, ran 7, dumped 30, flat 1, open 0 (saving losses: keep it)
-  - ran: GIGAPILL up to 1.68x  
-    CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
+- near the high / chasing: blocked 37, ran 6, dumped 30, flat 1, open 0 (saving losses: keep it)
   - ran: Epstein Files up to 1.52x  
     CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
   - ran: BUFFVAULT up to 1.56x  
     CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
-- too new / sniping: blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
+  - ran: KAZUNON up to 1.67x  
+    CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
+- too new / sniping: blocked 22, ran 2, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-  - ran: Jeff up to 1.71x  
-    CA `9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump`
 - falling knife (code): blocked 20, ran 1, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
@@ -201,13 +199,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 The meta is quantum, but mostly dying. Six-plus quantum-named coins are on the movers and most are bleeding (Qvault -96%, CHAD -98%, MQIM -82%, qBTC -60%, P2Q -51%). QUANTUMGUY ($9.5k cap, $5.8k 5m, 56% buys) is the only one still getting real flow, after a +439% hour. The live rotation is fresh pump.fun character and joke launches under an hour old: Jeff ($20.5k cap, $21k 5m, 64% buys) and MICEFIGHT ($16k cap, $7.1k 5m, 60% buys). Both are spiking hard, which is where pre-bond dumps and bundles live. Older coins with real buyers are Seg ($254k cap, 84% buys, but only $3.7k 5m) and STC ($943k cap, $11.8k 5m, 57% buys, down 41% in the hour). Setups to research, not buy: STC as a DIP candidate if 5m volume holds and buyers stay above 55% through a 40-50% correction; Jeff and MICEFIGHT only on watch, with 5m holding near $10k after the parabolic run, and holder, dev and bundle checks run first. Do not trust the crawler's MQIM read. It says $44.9k cap, $10.7k 5m, +48%, but the scan shows $6.7k cap, $172 5m, -82%, so MQIM is not a MIGRATED setup. The crawler's Burger, WALL, Terrainia and zQCAT figures also don't match the scan, so I'm treating its summary as unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CHAD: $170,951 1h vol, $1,406 mcap, -99% 1h  
+- Jeff: $235,470 1h vol, $64,350 mcap, +162% 1h  
+  CA `9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump`
+- CHAD: $133,088 1h vol, $1,370 mcap, -99% 1h  
   CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
-- STC: $115,068 1h vol, $942,965 mcap, -41% 1h  
-  CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
 - QUANTUMGUY: $100,009 1h vol, $14,885 mcap, +747% 1h  
   CA `4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump`
-- Qvault: $76,052 1h vol, $2,149 mcap, -96% 1h  
-  CA `BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump`
-- PDOG: $70,336 1h vol, $2,609 mcap, +2% 1h  
+- PDOG: $72,149 1h vol, $2,054 mcap, -20% 1h  
   CA `A1FXzGdNUqSWnNzpoC69PPthSZZCJcQ9eQjh6YG3ewSe`
+- Seg: $47,171 1h vol, $221,303 mcap, -7% 1h  
+  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
