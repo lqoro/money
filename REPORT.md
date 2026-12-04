@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T20:54:27Z (paper trading, never real money)
+Updated 2026-12-04T21:09:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 307 routine calls and 20 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 4090 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 309 routine calls and 20 plan-limit hits in 48h
+- Watch log: 83 coins being followed, 4091 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,40 +73,40 @@ Updated 2026-12-04T20:54:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:53Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 21:08Z: 9 coins, 9 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 21:09Z OPCAT (MIGRATED, $483,978 mcap, $17,193 5m vol): REJECT, Top 10 hold 30.8% ex-pool (>25%) (V13)  
+  CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
+- 21:07Z CHAD (MIGRATED, $91,886 mcap, $17,067 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
+  CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
+- 21:07Z Qvault (FINAL_STRETCH, $20,422 mcap, $40,718 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
+  CA `BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump`
+- 21:07Z STC (MIGRATED, $647,781 mcap, $103,916 5m vol): REJECT, Top 10 hold 38.0% ex-pool (>25%) (V13)  
+  CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
+- 21:03Z SNIFFER (FINAL_STRETCH, $15,910 mcap, $5,778 5m vol): PASS at conviction 2, PASS: SNIFFER is a 35%-off bond-curve bounce with no catalyst, a theme running at 0.86x pace, and a saw-tooth chart. Blocker: "no catalyst / theme pace below 1x." (V1, V6, V13)  
+  CA `37gNhrXaY6XskKLCdUHgC9zHKyEtNy5bywfYb1vopump`
+- 20:57Z NORESTOCK (MIGRATED, $88,526 mcap, $2,595 5m vol): REJECT, Top 10 hold 29.7% ex-pool (>25%) (V13)  
+  CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
+- 20:56Z BTC (MIGRATED, $75,762 mcap, $5,025 5m vol): PASS at conviction 2, PASS: flow below pace and chasing a spike, in a 21-copy holiday field that's fading. (V1, V6)  
+  CA `GYGoRnQccmqwfTJfeQSJ3tmY8uovP4ADK9vHWXTfpump`
 - 20:44Z WALL (FINAL_STRETCH, $16,134 mcap, $39,084 5m vol): PASS at conviction 3, PASS: WALL is 3 minutes old, up 181% in 5m, and its own site pays people to make callouts on a 0.1-day-old domain. Exit liquidity dressed as a game (V1, V5, V7).  
   CA `Gr6pg7eaeUF6v1tciFgtPa9d5QbzPsMRhSDXAoWDpump`
 - 20:41Z Jesusinu (MIGRATED, $111,360 mcap, $6,473 5m vol): PASS at conviction 3, PASS — 5m flow below hourly pace (0.79x), bottom-buy gate fails (theme pace 0.52x, no catalyst), and the site says "Contract TBA". Blocker: flow below pace. (V1, V3, V13)  
   CA `E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump`
 - 20:38Z CBUCKS (DIP, $2,545,523 mcap, $5,801 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 20:35Z Burger (MIGRATED, $53,982 mcap, $6,243 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump`
-- 20:26Z Unemployed (FINAL_STRETCH, $13,206 mcap, $5,475 5m vol): PASS at conviction 4, PASS — a pre-bond pump.fun copy in a 12-coin "unemployed" field, top 10 at 24.3% with $5.5k 5m under the $10k bar, and no story on the radar. Farm-shaped until proven otherwise. Blocker: copy field, no story (V1, V6, V13).  
-  CA `Ei4z1vLLJQUS32J9zA8XW92siB3VZ8oGDmu385MfKwGf`
-- 20:25Z JESUSINU (MIGRATED, $134,944 mcap, $5,315 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump`
-- 20:25Z ZERO (FINAL_STRETCH, $13,176 mcap, $7,960 5m vol): PASS at conviction 3, PASS: ZERO is one of 13 zero-named copies with a fading, unnamed narrative and no catalyst. Blocker: vamp field / no story.  
-  CA `6fmakKeWwdtcdVxAZ7URFUCR5Atvr924HfdDUDoPpump`
-- 20:23Z OPCAT (MIGRATED, $328,314 mcap, $6,488 5m vol): REJECT, Top 10 hold 30.2% ex-pool (>25%) (V13)  
-  CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
-- 20:22Z KERNEL (no setup, $10,688 mcap, $12,178 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `BsfUXVZDG8TbyZ4264q7h6HnfLR1QPYqSuBhKHjvpump`
-- 20:22Z CHAD (FINAL_STRETCH, $20,613 mcap, $29,091 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
-  CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 7, dumped 47, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 4, dumped 46, flat 1, open 6 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- flow below pace: blocked 40, ran 10, dumped 26, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 41, ran 11, dumped 26, flat 1, open 3 (saving losses: keep it)
   - ran: Omni up to 1.59x  
     CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
   - ran: Epstein Files up to 1.61x  
@@ -201,13 +201,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 The trenches are not quiet, but the volume is mostly fresh pump.fun churn: CHAD, KERNEL, ZERO, Unemployed and Burger are under two hours old, sit on $13k-$54k caps, and do $5k-$28k of 5m volume with buy ratios of 50-66%, so much of it is two-way trading and I don't snipe sub-hour launches (V1, V5). The religious/holiday jokes spiked and are now fading: Rabbi is -70% in the hour with zero 5m buys, Jesusinu is -68% with 71% buys on $4.4k of 5m, and Hanukkoin is -71%. Musk-name plays are alive but thin (NORESTOCK +84%, $2.8k 5m), while animal/character jokes (Terrainia -82%, Merchant -59%) and quantum (QCAT at $30 5m) are dead, so the crawler's quantum and "Jesusinu rising" reads don't match the scan and I'm using scan numbers. Setups to research, not buy yet: Jesusinu as a DIP candidate that needs 5m back above $10k with buyers holding above 55%, NORESTOCK only if its 5m clears $10k, and Chad Mansion as a FINAL_STRETCH watch, since its $28k 5m is real but at 49% buys it's churn until buyers lead. Holder, dev and bundle checks run when each one gets researched, so passing on the sub-hour launches is about age and flow, not about those checks.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Burger: $205,216 1h vol, $53,982 mcap, +123% 1h  
-  CA `HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump`
-- JESUSINU: $152,313 1h vol, $147,967 mcap, -68% 1h  
-  CA `EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump`
+- STC: $452,908 1h vol, $618,558 mcap, +651% 1h  
+  CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
+- CHAD: $162,419 1h vol, $93,041 mcap, +269% 1h  
+  CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
+- OPCAT: $153,631 1h vol, $483,978 mcap, +118% 1h  
+  CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
+- BTC: $138,161 1h vol, $75,762 mcap, +113% 1h  
+  CA `GYGoRnQccmqwfTJfeQSJ3tmY8uovP4ADK9vHWXTfpump`
 - Jesusinu: $99,217 1h vol, $114,476 mcap, +28% 1h  
   CA `E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump`
-- SNIFFER: $80,120 1h vol, $9,053 mcap, -26% 1h  
-  CA `37gNhrXaY6XskKLCdUHgC9zHKyEtNy5bywfYb1vopump`
-- OPCAT: $55,516 1h vol, $328,314 mcap, +53% 1h  
-  CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
