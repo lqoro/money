@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T17:22:13Z (paper trading, never real money)
+Updated 2026-12-04T17:37:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 309 routine calls and 20 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 4059 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 20 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 4060 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-04T17:22:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:21Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 17:37Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:34Z ARC (FINAL_STRETCH, $14,975 mcap, $5,751 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
+  CA `GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn`
+- 17:34Z ANSEM (MIGRATED, $133,303 mcap, $14,006 5m vol): REJECT, Top 10 hold 36.5% ex-pool (>25%) (V13)  
+  CA `37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump`
+- 17:33Z POINTLESS (MIGRATED, $126,681 mcap, $5,438 5m vol): PASS at conviction 2, PASS: POINTLESS flow is at 0.46x its hourly pace, the price is 53% above its printed higher low, and a 12-copy ticker has no story behind it. Blocker: "flow below pace" (V1, V6).  
+  CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
+- 17:30Z GOONER (DIP, $202,802 mcap, $1,850 5m vol): REJECT, 5m volume $1,850 is dead (<$2,000) (V1)  
+  CA `CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump`
+- 17:23Z Jesus (FINAL_STRETCH, $16,077 mcap, $8,393 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
+  CA `2Y7v2FgbZdMGTqd2QMsrMUncohN1BDQQUJ4QFK7Apump`
+- 17:22Z CIPHER (MIGRATED, $235,080 mcap, $2,252 5m vol): PASS at conviction 2, PASS: chasing. CIPHER is 3% off its high with 5m flow spiking at 3.8x pace and no printed higher low. The tech is a 0.7-day-old quantum "coming soon" page with no GitHub (V1, V6).  
+  CA `EPJ936uCRHTeowRc5wKvVLJoytWPUP76KiHiUozCiPH`
 - 17:12Z Pean (DIP, $222,490 mcap, $13,092 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.26x the hour's pace, under 0.6x)  
   CA `AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump`
 - 17:08Z SUZY (MIGRATED, $134,583 mcap, $11,420 5m vol): REJECT, Top 10 hold 47.8% ex-pool (>25%) (V13)  
@@ -84,36 +96,24 @@ Updated 2026-12-04T17:22:13Z (paper trading, never real money)
   CA `9BS9gdFNT6XL3sfivTzCXm1s8JhubRLHmK3AyQCcpump`
 - 17:06Z Seg (MIGRATED, $230,076 mcap, $5,018 5m vol): PASS at conviction 3, PASS — flow at 0.87x pace, no printed higher low, and a 29%-off-high bottom buy with no catalyst on a fading meme. Blocker: "flow below pace". (V1, V6)  
   CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
-- 17:05Z CHAIN (DIP, $180,347 mcap, $5,563 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.20x the hour's pace, under 0.6x)  
-  CA `6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump`
-- 17:01Z BRUH (MIGRATED, $2,778,979 mcap, $2,505 5m vol): PASS at conviction 3, PASS: 5m volume is $2.5k, well under the $10k bar, and the BRUH story is fading with no catalyst. A bottom buy needs a rising story. This one isn't. (V1, V6, V13)  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- 16:59Z SHORTME (MIGRATED, $90,822 mcap, $2,495 5m vol): REJECT, Dev holds 4.6% (>1%) (V13, V17)  
-  CA `JCHeY54hMRjrzfYnwLorUhpeV9MwhNarzu7H79h8pump`
-- 16:47Z TIMA (FINAL_STRETCH, $14,428 mcap, $3,625 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
-  CA `BRhqT2nnem41NCevPox4FKDtjdzcxNumRbgcS9gCpump`
-- 16:45Z GOONER (MIGRATED, $98,081 mcap, $3,625 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
-  CA `CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump`
-- 16:27Z Pean (MIGRATED, $293,286 mcap, $51,013 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 3, dumped 44, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 3, dumped 46, flat 2, open 2 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 41, ran 9, dumped 31, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 42, ran 9, dumped 31, flat 1, open 1 (saving losses: keep it)
   - ran: PRESS up to 2.29x  
     CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
   - ran: BFT's Legacy up to 2.2x  
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
   - ran: GIGAPILL up to 1.68x  
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
-- flow below pace: blocked 38, ran 9, dumped 25, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 39, ran 9, dumped 25, flat 1, open 4 (saving losses: keep it)
   - ran: BUFFETT up to 1.55x  
     CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
   - ran: MUSKDI up to 1.56x  
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- dev share over 1%: blocked 14, ran 4, dumped 8, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 14, ran 3, dumped 8, flat 1, open 2 (saving losses: keep it)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
   - ran: VAEL up to 2.73x  
@@ -198,16 +198,16 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are trading fresh, absurd-name pump.fun and pumpswap launches under about 6 hours old, with buy-heavy volume on animal/bean and novelty names: Pean (Pois Bean, $313k cap, $55.6k 5m, 76% buys, 6 min old), Seg and GoonerTube, plus PUMP CHAIN (+521% 1h, $13.8k 5m) riding the platform name. Holiday "-MAS" tickers are fading (SANTAHAT is at $343 5m), the Trump-dinner headlines aren't reaching the chart (no TRUMP coin in the movers, and the headlines say demand is down), and old gag coins like BRUH are bleeding (-62% 1h). Spike-and-dump is the trap: Seter, cooked, Swan and PUFF each did large 1h volume and now show near-zero 5m volume at -70% to -99%. The crawler's Seter, cooked and PUFF numbers don't match the scan, so I'm using the scan and treating the crawler figures as wrong. Setups to research: Pean fits the MIGRATED rules (V1). It's a conviction-5 probe only if holder, dev and bundle checks come back clean and it holds a pullback with buyers stepping back in; stop below the pre-run base, initials at 2x, and no chasing the 6-minute spike. Suzy ($56k cap, $14k 5m, 66% buys, -29% 1h) is a DIP watch if buyers hold, and SHORTME ($220k cap, $14.8k 5m, flat 1h) is the steady one, but neither is a buy yet. Cutebob and SATOSHI stay unverified and are not setups. Not financial advice.
+Meta: the trenches are trading fresh pump.fun and PumpSwap novelty launches, mostly under a few hours old. Animal, bean and character names (Pean, Suzy the hippo, Tima the jobless uncle, So Did Jesus) carry buy-heavy 5-minute flow, with 1h moves from +160% to +785%. That same spike-chasing is the trap. Fading: the holiday "-MAS" tickers and the Trump memecoin are off the movers, and Tima (-49% 1h) and QED (-85% 1h) are bleeding. The crawler's privacy/quantum and Trump-dinner stories are not on the chart, and its Pean, Suzy, Seter and PUFF figures don't match the scan, so I'm using the scan numbers. Research list, not buys: Pean (79% buys, $222k cap, $13k 5m, 0.9h old) under MIGRATED rules, a conviction-5 probe only if holder, dev and bundle checks come back clean and it holds a pullback with buyers returning; Suzy (93% buys, $124k cap, $13.5k 5m, +281% 1h) as a dip watch, not a chase; Zatoshi ($70k cap, $39.5k 5m, 0.2h old) as the volume leader to watch for a fade that holds. Holder, dev and bundle checks run on each coin when researched. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - VIDA: $927,305 1h vol, $636,938,911 mcap, +2% 1h  
   CA `13qp25B4TbLcFeYY1Rs27mug1fYKDmfCqkzfj9uwpump`
 - Pean: $604,106 1h vol, $222,490 mcap, +158% 1h  
   CA `AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump`
-- CHAIN: $328,612 1h vol, $180,347 mcap, -1% 1h  
-  CA `6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump`
-- SHORTME: $105,564 1h vol, $90,822 mcap, -62% 1h  
-  CA `JCHeY54hMRjrzfYnwLorUhpeV9MwhNarzu7H79h8pump`
+- POINTLESS: $142,353 1h vol, $137,677 mcap, +69% 1h  
+  CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
+- GOONER: $107,878 1h vol, $226,437 mcap, +456% 1h  
+  CA `CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump`
 - ZAT: $94,263 1h vol, $70,231 mcap, +164% 1h  
   CA `9BS9gdFNT6XL3sfivTzCXm1s8JhubRLHmK3AyQCcpump`
