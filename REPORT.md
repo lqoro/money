@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T12:19:27Z (paper trading, never real money)
+Updated 2026-12-04T12:34:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 316 routine calls and 20 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 4022 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 318 routine calls and 20 plan-limit hits in 48h
+- Watch log: 45 coins being followed, 4024 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-04T12:19:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:19Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 12:34Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:33Z Blindbench (FINAL_STRETCH, $15,697 mcap, $4,499 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
+  CA `4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump`
+- 12:31Z Decembear (FINAL_STRETCH, $17,912 mcap, $6,220 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `HtVL2iHmUJmminnSyxmLbsyZfmgrofSaZJEJgCxmpump`
+- 12:31Z PANDA (MIGRATED, $34,118 mcap, $11,407 5m vol): PASS at conviction 3, PASS: chasing spike, too new, split crowd. PANDA is 50 seconds old, up 26.5% on 5m at 12x the hourly pace, and only 11k of the theme's 320k 5m flow. That's a vamp field, not a leader (V1, V3, V6).  
+  CA `7BV9DhXgEuCQeEyiDqBXD2wFTemzAYDmaikvsdH1pump`
+- 12:22Z PQC (FINAL_STRETCH, $18,708 mcap, $17,543 5m vol): PASS at conviction 3, PASS: chasing spike, not the theme leader, no higher low. The 1h run is +457% off a $3k low, and MUSK is taking the quantum flow (V1, V3, V6).  
+  CA `BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu`
 - 12:07Z BOOGIE (FINAL_STRETCH, $22,864 mcap, $12,821 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
   CA `5HMGx4qqCsobXHmmUKkTgLkAYKXuzmY7GCpUXGGoyAso`
 - 12:02Z MUSK (MIGRATED, $70,457 mcap, $38,855 5m vol): PASS at conviction 3, PASS: chasing a 12-minute-old bond spike, no printed higher low, and the prior high sits only 1.2x away. Holders are clean, so this one's a watch, not a buy (V1, V6).  
@@ -88,14 +96,6 @@ Updated 2026-12-04T12:19:27Z (paper trading, never real money)
   CA `Hf7ahv1PbgxZBkg6p4cSGWxb19zBF2tnFSokUKFzpump`
 - 11:28Z Speter (MIGRATED, $40,553 mcap, $2,380 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
   CA `FirtzLWYUwoSPMZ5MQsSFfggzpH2vWD6KMwryV69pump`
-- 11:17Z jewdog (FINAL_STRETCH, $15,479 mcap, $17,093 5m vol): PASS at conviction 2, PASS — chasing a +61% five-minute spike on a copy, not the leader of a 10-coin jewdog field, and the name targets an ethnic group. Rug magnet. (V1, V6, V13)  
-  CA `5G5CJmKLYQJkgYf231C591W8dzvzquToEm8kSxj5pump`
-- 11:14Z QUANT (FINAL_STRETCH, $19,204 mcap, $2,212 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
-  CA `GaBJy2vfk2HNMmvmEX7bBcoyQudDXfkLYghNtNRepump`
-- 11:10Z RIZZMAS3 (MIGRATED, $32,018 mcap, $13,129 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump`
-- 11:10Z Lucy (MIGRATED, $71,263 mcap, $28,994 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
   - ran: MUSKDI up to 1.56x  
     CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
-- too new / sniping: blocked 29, ran 5, dumped 24, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 30, ran 5, dumped 24, flat 0, open 1 (saving losses: keep it)
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
@@ -132,13 +132,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- RugCheck danger: blocked 21, ran 7, dumped 14, flat 0, open 0 (saving losses: keep it)
-  - ran: SI up to 2.15x  
-    CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
+- RugCheck danger: blocked 21, ran 6, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: Neko up to 1.65x  
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
   - ran: Sola-tan up to 2.81x  
     CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
+  - ran: QCOIN up to 1.59x  
+    CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
 - falling knife (code): blocked 20, ran 1, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
@@ -194,16 +194,16 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are active, not quiet. The strongest cross-coin theme is holiday names: RIZZMAS3 (Christmas, $32k cap, $13k 5m, 60% buys, 0.3h old) and Hanukkat (Hanukkah, $5k cap, $74 5m, 0% buys, already dying). Jewcoin and jewdog carry the same faith angle but target an ethnic group, so I won't treat them as setups. The second theme is dog/Inu satire, and it's mostly fading: Simulation Inu is dead ($1.4k cap, $0 5m, -98% 1h), and CONVENTIONAL INU is $6.3k cap with $1.3k 5m, not the $17k cap and $15.3k 5m the crawler reported. Quantum and government names aren't in the movers, and older coins are bleeding (OP_CAT $451 5m, ACR at $3.2B on $648 5m). Setups to look at now: RIZZMAS3 is the only holiday coin clearing the $10k 5m bar, so it gets the full checklist; probe only if clean, initials at 2x, stop below the launch range, out if 5m falls under $5k. Lucy ($87k cap, $17k 5m, +211% 1h, 56% buys) has the strongest flow but no readable theme yet, so research before anything else.
+Not quiet. Two themes carry real money right now. Quantum is the strongest: The Quantum (MUSK, $72k cap, $23.8k 5m, 65% buys, +157% 1h) and Post Quantum Charizard (PQC, $18.8k cap, $17.1k 5m, 62% buys, +459% 1h), both about 12 minutes old and tied to the post-quantum/cryptography news and QTC/QRL trending. Meme chaos is second: BoogieCoin (BOOGIE, $23k cap, $16.5k 5m, 59% buys, +594% 1h, 0.5h old). Fading: holiday/faith names (RIZZMAS3 down 71% 1h on $1.5k 5m; jewdog at 0% buys and $78 5m, and the faith-targeting names are off-limits anyway), the Inu satire (CONVENTIONAL INU $368 5m, Simulation Inu $67 5m), and the Trump dinner story (no Trump coin in the movers). The crawler's numbers for RIZZMAS3 and CONVENTIONAL INU don't match the scan ($13k vs $1.5k 5m for RIZZMAS3), so I'm using the scanner's data and RIZZMAS3 fails the $10k bar. Setups to research now: MUSK and PQC are the only quantum coins clearing $10k 5m. They're already up 157% and 459% in an hour, so at most a probe (conviction 5) if holders and bundles come back clean, with initials at 2x, a stop below the launch range, and out if 5m falls under $5k. BOOGIE gets the same rules but needs a theme before I'd call it more than a flow trade. No holder, dev or bundle results yet, so nothing is bought until they're checked.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- JAM: $257,641 1h vol, $68,636 mcap, +147% 1h  
-  CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- Lucy: $177,964 1h vol, $75,121 mcap, +168% 1h  
-  CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
-- MUSK: $133,832 1h vol, $72,478 mcap, +157% 1h  
-  CA `DZ23m3Vv9e3N6hEitRyCiRGuyB1tC5J9zY3sLeRCpump`
-- RIZZMAS3: $107,111 1h vol, $20,532 mcap, -52% 1h  
-  CA `B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump`
 - BOOGIE: $69,184 1h vol, $23,096 mcap, +594% 1h  
   CA `5HMGx4qqCsobXHmmUKkTgLkAYKXuzmY7GCpUXGGoyAso`
+- RIZZMAS3: $68,739 1h vol, $18,174 mcap, -71% 1h  
+  CA `B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump`
+- PQC: $65,452 1h vol, $18,775 mcap, +459% 1h  
+  CA `BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu`
+- Decembear: $41,302 1h vol, $17,731 mcap, +690% 1h  
+  CA `HtVL2iHmUJmminnSyxmLbsyZfmgrofSaZJEJgCxmpump`
+- Suzy: $22,688 1h vol, $22,322 mcap, -23% 1h  
+  CA `A8CT7iyA1WCYo8w4kGNWbA42s22Z3zdpHxfavC5wpump`
