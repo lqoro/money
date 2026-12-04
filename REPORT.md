@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T12:04:13Z (paper trading, never real money)
+Updated 2026-12-04T12:19:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 318 routine calls and 20 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 4018 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 316 routine calls and 20 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 4022 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-04T12:04:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:03Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 12:19Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:07Z BOOGIE (FINAL_STRETCH, $22,864 mcap, $12,821 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
+  CA `5HMGx4qqCsobXHmmUKkTgLkAYKXuzmY7GCpUXGGoyAso`
 - 12:02Z MUSK (MIGRATED, $70,457 mcap, $38,855 5m vol): PASS at conviction 3, PASS: chasing a 12-minute-old bond spike, no printed higher low, and the prior high sits only 1.2x away. Holders are clean, so this one's a watch, not a buy (V1, V6).  
   CA `DZ23m3Vv9e3N6hEitRyCiRGuyB1tC5J9zY3sLeRCpump`
 - 11:56Z Lucy (MIGRATED, $75,121 mcap, $5,585 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,12 +96,10 @@ Updated 2026-12-04T12:04:13Z (paper trading, never real money)
   CA `B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump`
 - 11:10Z Lucy (MIGRATED, $71,263 mcap, $28,994 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
-- 10:50Z MUSK (MIGRATED, $39,775 mcap, $25,942 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
-  CA `4DMzszZyYK8SviZobYXvhpXNAMisEdTMaruTSLBspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 3, dumped 43, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 3, dumped 43, flat 2, open 2 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
@@ -132,20 +132,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- falling knife (code): blocked 21, ran 1, dumped 19, flat 1, open 0 (saving losses: keep it)
-  - ran: qOMPUTE up to 1.91x  
-    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- RugCheck danger: blocked 21, ran 6, dumped 14, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 7, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: SI up to 2.15x  
     CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
   - ran: Neko up to 1.65x  
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
   - ran: Sola-tan up to 2.81x  
     CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
+- falling knife (code): blocked 20, ran 1, dumped 18, flat 1, open 0 (saving losses: keep it)
+  - ran: qOMPUTE up to 1.91x  
+    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - falling knife / no higher low: blocked 15, ran 1, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- dev share over 1%: blocked 12, ran 2, dumped 8, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 12, ran 2, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
   - ran: VAEL up to 2.73x  
@@ -201,9 +201,9 @@ The trenches are active, not quiet. The strongest cross-coin theme is holiday na
   CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
 - Lucy: $177,964 1h vol, $75,121 mcap, +168% 1h  
   CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
-- RIZZMAS3: $135,441 1h vol, $12,633 mcap, -52% 1h  
-  CA `B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump`
 - MUSK: $133,832 1h vol, $72,478 mcap, +157% 1h  
   CA `DZ23m3Vv9e3N6hEitRyCiRGuyB1tC5J9zY3sLeRCpump`
-- COTUS: $52,833 1h vol, $59,114 mcap, +34% 1h  
-  CA `Hf7ahv1PbgxZBkg6p4cSGWxb19zBF2tnFSokUKFzpump`
+- RIZZMAS3: $107,111 1h vol, $20,532 mcap, -52% 1h  
+  CA `B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump`
+- BOOGIE: $69,184 1h vol, $23,096 mcap, +594% 1h  
+  CA `5HMGx4qqCsobXHmmUKkTgLkAYKXuzmY7GCpUXGGoyAso`
