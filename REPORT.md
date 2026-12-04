@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T21:54:53Z (paper trading, never real money)
+Updated 2026-12-04T22:10:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 307 routine calls and 20 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 4099 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 305 routine calls and 20 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 4103 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-04T21:54:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:54Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 22:08Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 21:53Z STC (DIP, $1,312,358 mcap, $8,288 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.11x the hour's pace, under 0.6x)  
@@ -99,14 +99,14 @@ Updated 2026-12-04T21:54:53Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 5, dumped 44, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 44, flat 1, open 2 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- flow below pace: blocked 41, ran 11, dumped 28, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 40, ran 11, dumped 27, flat 1, open 1 (saving losses: keep it)
   - ran: Omni up to 1.59x  
     CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
   - ran: Epstein Files up to 1.61x  
@@ -120,12 +120,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
   - ran: Epstein Files up to 1.52x  
     CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
-- falling knife (code): blocked 22, ran 1, dumped 19, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 22, ran 1, dumped 20, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- too new / sniping: blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
-  - ran: JEW up to 2.05x  
-    CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
+- too new / sniping: blocked 21, ran 2, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
@@ -207,7 +205,7 @@ The trenches are mostly dying, not quiet. Eight of the 15 scan movers are down 4
   CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
 - MQIM: $170,683 1h vol, $44,914 mcap, +48% 1h  
   CA `B4vzhX872TgMqKkAotBjE7Bsu3AAUDnFTjvjm7nUpump`
-- Qvault: $125,379 1h vol, $25,131 mcap, +1% 1h  
+- Qvault: $155,582 1h vol, $14,600 mcap, -41% 1h  
   CA `BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump`
-- Burger: $77,920 1h vol, $1,320 mcap, -97% 1h  
-  CA `HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump`
+- P2Q: $76,770 1h vol, $3,825 mcap, -44% 1h  
+  CA `4qWMuGL8ue6wThd9txVVm3yZjq5vJhGFWE4aaVjjpump`
