@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T06:31:41Z (paper trading, never real money)
+Updated 2026-12-04T06:46:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 335 routine calls and 20 plan-limit hits in 48h
-- Watch log: 81 coins being followed, 3943 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 333 routine calls and 20 plan-limit hits in 48h
+- Watch log: 79 coins being followed, 3945 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-04T06:31:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:31Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 06:45Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:23Z Emmy (MIGRATED, $1,590,909 mcap, $7,256 5m vol): PASS at conviction 3, PASS. Flow at 0.62x pace on a $1.6M migrated coin with no printed higher low, and the site doesn't show this CA. Blocker: flow below pace. (V1, V6, V13)  
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 44, ran 12, dumped 31, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 43, ran 11, dumped 31, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
-  - ran: DAYBREAK up to 2.07x  
-    CA `ACTqstZDPxh91xXs6ZpBi345iSv7h6URMn364q3mpump`
   - ran: 2027 up to 1.99x  
     CA `J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump`
+  - ran: PRESS up to 2.29x  
+    CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
 - flow below pace: blocked 35, ran 9, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 Meta, from the scan: the trenches are trading personality and joke names with a little quantum, not the animal cluster. ELON (The Orange Bull, $106k cap, $54k 5m, 65% buys, 18 min old) and So Did Jesus ($86k cap, $11k 5m, 58% buys) are the only names with real 5m flow and buyers, and both are joke-on-a-name plays. Quantum is alive in Emmy ($1.6M cap, $7.5k 5m, 70% buys, but -7% on the hour) and SQI, but QI's 5m is only $360 and SQI's is $2.9k, so the theme is thin and mostly fading. Animals are fading: Muskrats shows $23 of 5m volume and 12% buys, Vael 20% buys, Moo Suzy -89% on the hour; the crawler's Muskrats and q-pad figures ($27k and $16k caps) don't match the scan, so I trust the scan. Setups to research now: ELON for a full pass (dev, bundle and holder checks, initials at 2x, stop where the launch range breaks); Jesus only if its 5m holds above $10k; Emmy as a watch for volume returning. Trump-dinner and NSA headlines don't show up as coins in the scan, so they're unconfirmed as a driver.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ELON: $154,510 1h vol, $105,656 mcap, +272% 1h  
-  CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
 - Emmy: $141,099 1h vol, $1,600,122 mcap, -7% 1h  
   CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
-- Jesus: $126,721 1h vol, $86,264 mcap, +166% 1h  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - FSD: $58,299 1h vol, $54,845 mcap, +22% 1h  
   CA `Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump`
-- BOB: $38,035 1h vol, $18,672 mcap, -22% 1h  
-  CA `3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump`
+- notch: $32,845 1h vol, $10,181 mcap, +434% 1h  
+  CA `HVfi7UgahU4aGQMZ3BFN5t2WnwVyFWYoSpAkV37Wpump`
+- PQBTC: $30,497 1h vol, $25,722 mcap, -9% 1h  
+  CA `4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump`
+- MOOSUZY: $28,054 1h vol, $36,484 mcap, +34% 1h  
+  CA `GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump`
