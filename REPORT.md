@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T08:02:09Z (paper trading, never real money)
+Updated 2026-12-04T08:17:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 331 routine calls and 20 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3962 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 330 routine calls and 20 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 3967 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-04T08:02:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:01Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 08:16Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:12Z OPCAT (DIP, $130,141 mcap, $3,338 5m vol): PASS at conviction 3, PASS: bottom buy on a theme that isn't moving. Cat meta runs at 0.95x its hourly pace, no catalyst, and entry is ~89% above the higher low. (V1, V6, owner bottom-buy rule)  
+  CA `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh`
+- 08:06Z Schrödinger (MIGRATED, $175,543 mcap, $69,812 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 80.3% of supply (>20%) (V17)  
+  CA `9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump`
 - 07:55Z KROOBERT (MIGRATED, $77,653 mcap, $5,114 5m vol): PASS at conviction 3, PASS: target too close (the $91k peak is only 1.17x away), mid-range entry 30% above the printed higher low, and a 0.99h-old migration still bleeding off its spike. Copycat ticker with a CA the site doesn't show. (V1, V3, V6)  
   CA `5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump`
 - 07:55Z Emmy (MIGRATED, $132,987 mcap, $38,213 5m vol): PASS at conviction 2, PASS. Down 95% from a $2.55M peak with no printed higher low, the CA is "TBA" on its own site, and the quantum story is fading outside this coin. That's a crash, not a dip (V1, V3, V13).  
@@ -92,10 +96,6 @@ Updated 2026-12-04T08:02:09Z (paper trading, never real money)
   CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
 - 06:56Z ELON (MIGRATED, $118,152 mcap, $19,614 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.7% of supply (>20%) (V17)  
   CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- 06:54Z PQBTC (MIGRATED, $35,729 mcap, $4,657 5m vol): PASS at conviction 2, PASS: too new, no higher low, first resistance only 1.2x away, and the project links point at a real Bitcoin Core dev's X and GitHub Sponsors (V1, V3, V13).  
-  CA `4nt9EEzERkxcyErXp46rWNq6832yHgQ74ZqgR1Pupump`
-- 06:53Z Jesus (MIGRATED, $329,942 mcap, $45,364 5m vol): PASS at conviction 3, PASS: flow below pace (0.76x), no printed higher low, and no catalyst on a bottom buy. Joke-name copy in a 15-coin field that's cooling. (V1, V6)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 42, ran 9, dumped 31, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 42, ran 10, dumped 31, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: PRESS up to 2.29x  
     CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
   - ran: BFT's Legacy up to 2.2x  
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
-- flow below pace: blocked 35, ran 9, dumped 24, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 36, ran 10, dumped 25, flat 1, open 0 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
   - ran: BUFFETT up to 1.55x  
@@ -127,14 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
   - ran: JEW up to 2.05x  
     CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
-- falling knife (code): blocked 21, ran 1, dumped 19, flat 0, open 1 (saving losses: keep it)
-  - ran: qOMPUTE up to 1.91x  
-    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- bundles over the line: blocked 20, ran 2, dumped 17, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 21, ran 2, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+- falling knife (code): blocked 21, ran 1, dumped 19, flat 1, open 0 (saving losses: keep it)
+  - ran: qOMPUTE up to 1.91x  
+    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - RugCheck danger: blocked 19, ran 4, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: SI up to 2.15x  
     CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
   - ran: Sola-tan up to 2.81x  
     CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
-- falling knife / no higher low: blocked 16, ran 1, dumped 13, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 16, ran 1, dumped 14, flat 1, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
 - other: blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 The meta is joke-name personality plays with a thin quantum tail. ELON (The Orange Bull, $112k cap, $18k 5m, 61% buys, +84% 1h, about 1h old) is the one rising on real flow, and Emmy (quantum, $1.7M cap, $8.9k 5m, 63% buys) is holding but is -6% on the hour and its 5m sits just under the $10k bar. Quantum is fading outside Emmy: SQI does $2.5k on the 5m and QI about $213. Government-satire names (ACR at $3B, CBUCKS at $3.5M, Uncle Sam's Refund) and animals (Bob at $779 5m, Suzy at $385) are dead on volume, so they aren't the meta. Setups to research: ELON for a full pass, with initials at 2x and a stop below the launch range; Emmy as a watch only if its 5m clears $10k. The crawler's ELON and Jesus figures don't match the scan, so I used the scan, and Jesus isn't in the scan, so it isn't a setup.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Jesus: $362,169 1h vol, $332,237 mcap, -12% 1h  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - Emmy: $308,434 1h vol, $137,125 mcap, -92% 1h  
   CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
-- ELON: $246,687 1h vol, $1,414 mcap, -98% 1h  
-  CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- Banger: $65,306 1h vol, $30,541 mcap, +592% 1h  
+- Schrödinger: $217,589 1h vol, $165,333 mcap, +482% 1h  
+  CA `9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump`
+- Banger: $85,561 1h vol, $34,603 mcap, +683% 1h  
   CA `A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump`
 - KROOBERT: $56,853 1h vol, $74,381 mcap, +165% 1h  
   CA `5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump`
+- OPCAT: $33,080 1h vol, $130,141 mcap, +70% 1h  
+  CA `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh`
