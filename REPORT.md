@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T06:01:25Z (paper trading, never real money)
+Updated 2026-12-04T06:16:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 336 routine calls and 20 plan-limit hits in 48h
-- Watch log: 82 coins being followed, 3936 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 82 coins being followed, 3940 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-04T06:01:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:00Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 06:15Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:13Z SQI (MIGRATED, $165,531 mcap, $2,854 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
+  CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
+- 06:10Z ELON (MIGRATED, $94,507 mcap, $68,190 5m vol): PASS at conviction 3, PASS — chasing spike, too new, no higher low. Up 233% on the hour with 5m flow at 5.3x pace, sitting 5% off its 24h peak. That's a spike, not a base (V1, V6).  
+  CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+- 06:07Z Jesus (MIGRATED, $87,188 mcap, $21,569 5m vol): PASS at conviction 3, PASS: chasing. Jesus is 8% off a $95k high after a +169% hour, with no printed higher low and only 1.09x to the prior high. It's the leader of a 15-copy "did jesus" field, so the crowd is split (V1, V3, V6).  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 06:05Z SUZY (MIGRATED, $52,479 mcap, $4,170 5m vol): PASS at conviction 2, PASS: SUZY is up 45% on the 5m, sitting at its own high in a 20-copy suzy field, with more sells than buys. Chasing spike and split crowd (V1, V3, V6).  
+  CA `AUjM4bZpYBCSzsT4gLJUHfh61PJ4HnJXhCTenc15pump`
 - 05:54Z MOOSUZY (MIGRATED, $47,703 mcap, $2,436 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump`
 - 05:49Z SANTAGUY (FINAL_STRETCH, $24,649 mcap, $9,317 5m vol): PASS at conviction 2, PASS: chasing spike, sellers 3:1 into a parabolic candle, and a crowded ticker with no story behind it. Blocker: "chasing spike." (V1, V6, V13)  
@@ -88,25 +96,17 @@ Updated 2026-12-04T06:01:25Z (paper trading, never real money)
   CA `3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump`
 - 05:22Z Jesus (FINAL_STRETCH, $20,118 mcap, $6,750 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- 05:16Z GIFTMAS (MIGRATED, $92,512 mcap, $3,714 5m vol): PASS at conviction 3, PASS. Giftmas is a 20%-off-high bottom buy with a 4.3x volume spike, no printed higher low, no verified catalyst, and a website that is 7 hours old and doesn't show this CA. Blocker: chasing spike. (V1, V6, V13)  
-  CA `FDb8yi6J2kwJjj6SCwNDxLAcvhUn1VSqkMAMeXnGpump`
-- 05:15Z q-pad (FINAL_STRETCH, $14,355 mcap, $11,894 5m vol): PASS at conviction 2, PASS: chasing spike. 5m is up 69% at 4.6x the hourly pace, the coin is 9 minutes old, and the site is a 0-day domain with no code behind the quantum claim. Wait for the spike to retrace and a higher low to print (V1, V6).  
-  CA `AJd45AWijXBYkcjpp62g8UuLEaQcU1UfmhgrRYmCqpad`
-- 04:59Z CBUCKS (DIP, $3,768,236 mcap, $2,611 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 04:58Z QI (MIGRATED, $2,271,860 mcap, $2,844 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 4, dumped 40, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 3, dumped 40, flat 2, open 2 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 43, ran 11, dumped 30, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 44, ran 11, dumped 30, flat 0, open 3 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: DAYBREAK up to 2.07x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
   - ran: MUSKDI up to 1.56x  
     CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
-- too new / sniping: blocked 29, ran 4, dumped 25, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 30, ran 4, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 21, ran 1, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- RugCheck danger: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: SI up to 2.15x  
     CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
   - ran: Neko up to 1.65x  
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 Meta, as the scan shows it: fresh pump.fun animal and cat launches still carry most of the 5m flow, but that cluster is spiking and bleeding, not building. Muskrats ($27k cap, $40k 5m, 59% buys, about six minutes old) and q-pad ($16k cap, $12k 5m, 65% buys, +709% 1h) are the only fresh names with real flow; both are research-only, since q-pad is a spike and Muskrats must clear dev and bundle checks before any size. Animal names are fading in aggregate: Moo Suzy is -89% on the hour, BOB is -64% (the other Bob is -99%), and Darla and PYGME show only 22% and 17% buys on 5m. Quantum is the only theme with a mid-cap anchor: QI is at $2.2M with 69% buys but only $3.4k 5m, so it's thin. Giftmas ($93k, 58% buys) and Jesus ($20k, $6.7k 5m) sit below the $10k 5m bar, so they're watch-tier on volume alone, not because holder data is missing. The Trump-dinner and NSA/quantum headlines don't show up in the scan, so they're unconfirmed, and the crawler summary's PYGME, Darla and BOB caps ($49k, $21k, $64k) don't match the scan's own figures ($1.9k, $6.9k, $20k), so I'm trusting the scan. PASS on anything that fails the 5m bar; Muskrats is the only one worth a full research pass.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Emmy: $143,326 1h vol, $1,526,894 mcap, -19% 1h  
-  CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
-- Muskrats: $121,219 1h vol, $5,701 mcap, -87% 1h  
+- ELON: $154,510 1h vol, $105,656 mcap, +272% 1h  
+  CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+- Jesus: $126,721 1h vol, $86,264 mcap, +166% 1h  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- Muskrats: $121,504 1h vol, $5,229 mcap, -88% 1h  
   CA `249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump`
-- q-pad: $72,095 1h vol, $2,149 mcap, +11% 1h  
+- q-pad: $50,250 1h vol, $2,130 mcap, -75% 1h  
   CA `AJd45AWijXBYkcjpp62g8UuLEaQcU1UfmhgrRYmCqpad`
 - SANTAGUY: $48,810 1h vol, $24,649 mcap, +1208% 1h  
   CA `2ysS3jF4zFcYT4vCwg45DuV9yJDXpVqJDZY32cKRpump`
-- Bob: $40,884 1h vol, $1,656 mcap, -99% 1h  
-  CA `93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump`
