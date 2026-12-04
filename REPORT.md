@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T05:46:22Z (paper trading, never real money)
+Updated 2026-12-04T06:01:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 336 routine calls and 20 plan-limit hits in 48h
-- Watch log: 82 coins being followed, 3934 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 82 coins being followed, 3936 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-04T05:46:22Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:45Z: 10 coins, 10 with pairs, 0 passed the market filters, 0 researched
+- 06:00Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:54Z MOOSUZY (MIGRATED, $47,703 mcap, $2,436 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump`
+- 05:49Z SANTAGUY (FINAL_STRETCH, $24,649 mcap, $9,317 5m vol): PASS at conviction 2, PASS: chasing spike, sellers 3:1 into a parabolic candle, and a crowded ticker with no story behind it. Blocker: "chasing spike." (V1, V6, V13)  
+  CA `2ysS3jF4zFcYT4vCwg45DuV9yJDXpVqJDZY32cKRpump`
 - 05:37Z Emmy (MIGRATED, $1,526,894 mcap, $6,450 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.54x hourly), no printed higher low, and the CA isn't on the project's site. Quantum-dog cluster is bleeding, not building (V6, V13).  
   CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
 - 05:34Z FSD (MIGRATED, $50,386 mcap, $9,679 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 40.4% of supply (>20%) (V17)  
@@ -92,21 +96,17 @@ Updated 2026-12-04T05:46:22Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 04:58Z QI (MIGRATED, $2,271,860 mcap, $2,844 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump`
-- 04:52Z Emmy (MIGRATED, $1,839,296 mcap, $13,854 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.18x the hour, theme at 0.14x), target too close (peak is only 1.24x away), and the site doesn't show this CA. Holders and bundles are clean, but that doesn't make it a buy (V1, V6, V13).  
-  CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
-- 04:37Z MOOSUZY (DIP, $166,904 mcap, $6,239 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 3, dumped 40, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 4, dumped 40, flat 2, open 2 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 42, ran 11, dumped 29, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 43, ran 11, dumped 30, flat 0, open 2 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: DAYBREAK up to 2.07x  
@@ -130,16 +130,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 21, ran 1, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- bundles over the line: blocked 20, ran 1, dumped 17, flat 1, open 1 (saving losses: keep it)
-  - ran: QI up to 1.54x  
-    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
-- RugCheck danger: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: SI up to 2.15x  
     CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
   - ran: Neko up to 1.65x  
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
   - ran: Sola-tan up to 2.81x  
     CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
+- bundles over the line: blocked 19, ran 1, dumped 16, flat 1, open 1 (saving losses: keep it)
+  - ran: QI up to 1.54x  
+    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
 - other: blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
@@ -197,11 +197,11 @@ Meta, as the scan shows it: fresh pump.fun animal and cat launches still carry m
 ## Moving most in its scans, last 30 min (1h volume)
 - Emmy: $143,326 1h vol, $1,526,894 mcap, -19% 1h  
   CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
-- Muskrats: $119,370 1h vol, $6,024 mcap, -86% 1h  
+- Muskrats: $121,219 1h vol, $5,701 mcap, -87% 1h  
   CA `249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump`
-- Bob: $111,129 1h vol, $1,656 mcap, -99% 1h  
+- q-pad: $72,095 1h vol, $2,149 mcap, +11% 1h  
+  CA `AJd45AWijXBYkcjpp62g8UuLEaQcU1UfmhgrRYmCqpad`
+- SANTAGUY: $48,810 1h vol, $24,649 mcap, +1208% 1h  
+  CA `2ysS3jF4zFcYT4vCwg45DuV9yJDXpVqJDZY32cKRpump`
+- Bob: $40,884 1h vol, $1,656 mcap, -99% 1h  
   CA `93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump`
-- MOOSUZY: $66,147 1h vol, $28,175 mcap, -83% 1h  
-  CA `GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump`
-- BOB: $57,747 1h vol, $30,500 mcap, -45% 1h  
-  CA `3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump`
