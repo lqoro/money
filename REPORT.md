@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T21:24:35Z (paper trading, never real money)
+Updated 2026-12-04T21:39:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 307 routine calls and 20 plan-limit hits in 48h
-- Watch log: 81 coins being followed, 4093 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 77 coins being followed, 4097 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-04T21:24:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:23Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 21:39Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 21:09Z OPCAT (MIGRATED, $483,978 mcap, $17,193 5m vol): REJECT, Top 10 hold 30.8% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-04T21:24:35Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 5, dumped 47, flat 1, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 6, dumped 45, flat 1, open 3 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
@@ -201,13 +201,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 The trenches are not quiet, but the volume is mostly fresh pump.fun churn: CHAD, KERNEL, ZERO, Unemployed and Burger are under two hours old, sit on $13k-$54k caps, and do $5k-$28k of 5m volume with buy ratios of 50-66%, so much of it is two-way trading and I don't snipe sub-hour launches (V1, V5). The religious/holiday jokes spiked and are now fading: Rabbi is -70% in the hour with zero 5m buys, Jesusinu is -68% with 71% buys on $4.4k of 5m, and Hanukkoin is -71%. Musk-name plays are alive but thin (NORESTOCK +84%, $2.8k 5m), while animal/character jokes (Terrainia -82%, Merchant -59%) and quantum (QCAT at $30 5m) are dead, so the crawler's quantum and "Jesusinu rising" reads don't match the scan and I'm using scan numbers. Setups to research, not buy yet: Jesusinu as a DIP candidate that needs 5m back above $10k with buyers holding above 55%, NORESTOCK only if its 5m clears $10k, and Chad Mansion as a FINAL_STRETCH watch, since its $28k 5m is real but at 49% buys it's churn until buyers lead. Holder, dev and bundle checks run when each one gets researched, so passing on the sub-hour launches is about age and flow, not about those checks.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- STC: $452,908 1h vol, $618,558 mcap, +651% 1h  
-  CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
-- CHAD: $162,419 1h vol, $93,041 mcap, +269% 1h  
-  CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
-- OPCAT: $153,631 1h vol, $483,978 mcap, +118% 1h  
-  CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
-- Burger: $141,990 1h vol, $1,320 mcap, -98% 1h  
+- MQIM: $139,175 1h vol, $14,067 mcap, -54% 1h  
+  CA `B4vzhX872TgMqKkAotBjE7Bsu3AAUDnFTjvjm7nUpump`
+- WALL: $110,585 1h vol, $3,741 mcap, -86% 1h  
+  CA `Gr6pg7eaeUF6v1tciFgtPa9d5QbzPsMRhSDXAoWDpump`
+- Burger: $110,338 1h vol, $1,320 mcap, -98% 1h  
   CA `HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump`
-- BTC: $138,161 1h vol, $75,762 mcap, +113% 1h  
-  CA `GYGoRnQccmqwfTJfeQSJ3tmY8uovP4ADK9vHWXTfpump`
+- Unemployed: $32,635 1h vol, $1,978 mcap, -89% 1h  
+  CA `Ei4z1vLLJQUS32J9zA8XW92siB3VZ8oGDmu385MfKwGf`
+- MU: $31,350 1h vol, $1,865 mcap, +5% 1h  
+  CA `JDcTgkyPgrdDbJkAhoM2Hw1Z5mwSAuDPh4NgJnUjpump`
