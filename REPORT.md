@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T05:00:27Z (paper trading, never real money)
+Updated 2026-12-04T05:15:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 337 routine calls and 20 plan-limit hits in 48h
-- Watch log: 88 coins being followed, 3922 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 338 routine calls and 20 plan-limit hits in 48h
+- Watch log: 87 coins being followed, 3924 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-04T05:00:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:00Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 05:14Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 05:15Z q-pad (FINAL_STRETCH, $14,355 mcap, $11,894 5m vol): PASS at conviction 2, PASS: chasing spike. 5m is up 69% at 4.6x the hourly pace, the coin is 9 minutes old, and the site is a 0-day domain with no code behind the quantum claim. Wait for the spike to retrace and a higher low to print (V1, V6).  
+  CA `AJd45AWijXBYkcjpp62g8UuLEaQcU1UfmhgrRYmCqpad`
 - 04:59Z CBUCKS (DIP, $3,768,236 mcap, $2,611 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 04:58Z QI (MIGRATED, $2,271,860 mcap, $2,844 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-04T05:00:27Z (paper trading, never real money)
   CA `3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump`
 - 04:12Z QI (MIGRATED, $1,970,827 mcap, $2,047 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump`
-- 04:06Z Emmy (MIGRATED, $728,188 mcap, $37,227 5m vol): PASS at conviction 3, PASS — 5.8% off a fresh $773k peak, 5m flow at 0.6x the hourly pace, no printed higher low, and the quantum theme it rides is fading. Chasing a 0.3h-old spike (V1, V6).  
-  CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ACTqstZDPxh91xXs6ZpBi345iSv7h6URMn364q3mpump`
   - ran: 2027 up to 1.99x  
     CA `J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump`
-- flow below pace: blocked 35, ran 9, dumped 24, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 35, ran 9, dumped 25, flat 1, open 0 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
   - ran: BUFFETT up to 1.55x  
     CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
   - ran: MUSKDI up to 1.56x  
     CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
-- too new / sniping: blocked 29, ran 4, dumped 25, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 30, ran 4, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
@@ -197,11 +197,11 @@ The meta is cute animal and cat characters: Darla, Moo Suzy, BOB, Pygmecoin, FSD
 ## Moving most in its scans, last 30 min (1h volume)
 - Emmy: $908,493 1h vol, $1,866,049 mcap, +262% 1h  
   CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
-- BOB: $173,660 1h vol, $19,281 mcap, -68% 1h  
+- Bob: $643,547 1h vol, $1,652 mcap, -99% 1h  
+  CA `93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump`
+- BOB: $134,114 1h vol, $21,017 mcap, -62% 1h  
   CA `3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump`
-- PYGME: $155,558 1h vol, $2,825 mcap, -89% 1h  
+- VAEL: $82,861 1h vol, $29,048 mcap, -3% 1h  
+  CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
+- PYGME: $76,813 1h vol, $3,823 mcap, -91% 1h  
   CA `43nNqPpwqbgoiHpsCwg71KneX83Xq4o1Yh4gYFpBpump`
-- MOOSUZY: $113,701 1h vol, $166,732 mcap, -35% 1h  
-  CA `GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump`
-- panthrum: $70,749 1h vol, $4,052 mcap, -83% 1h  
-  CA `8UufSSX5w9Hdi7BxXF7sHaM8jeFnvsr5DJ85xXxCpump`
