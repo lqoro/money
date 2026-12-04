@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T00:12:18Z (paper trading, never real money)
+Updated 2026-12-04T00:27:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 357 routine calls and 3 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 4306 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 354 routine calls and 4 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 4306 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-04T00:12:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:11Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 00:26Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:23Z KROG (FINAL_STRETCH, $16,313 mcap, $14,189 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
+  CA `7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump`
+- 00:19Z qOMPUTE (DIP, $462,325 mcap, $2,023 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.04x the hour's pace, under 0.6x)  
+  CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
+- 00:14Z qOMPUTE (DIP, $423,241 mcap, $55,053 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
+- 00:13Z QLESS (DIP, $216,645 mcap, $15,123 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.22x the hour's pace, under 0.6x)  
+  CA `7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump`
+- 00:12Z SC (MIGRATED, $45,957 mcap, $4,436 5m vol): REJECT, Top 10 hold 32.2% ex-pool (>25%) (V13)  
+  CA `BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK`
 - 00:10Z FALQ (DIP, $36,415 mcap, $5,652 5m vol): REJECT, Dev holds 3.6% (>1%) (V13, V17)  
   CA `Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump`
 - 00:09Z qOMPUTE (MIGRATED, $1,171,580 mcap, $82,752 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
@@ -86,27 +96,17 @@ Updated 2026-12-04T00:12:18Z (paper trading, never real money)
   CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - 23:59Z BUFFVAULT (MIGRATED, $71,401 mcap, $3,471 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump`
-- 23:52Z SQI (MIGRATED, $183,691 mcap, $3,462 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
-  CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
-- 23:43Z SC (MIGRATED, $33,623 mcap, $8,548 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 24.5% of supply (>20%) (V17)  
-  CA `GZgFCKuf33hb3EMW3RyCGbvAFEE37JZHxKWtqWgUSTNK`
-- 23:32Z MARS (DIP, $885,477 mcap, $2,773 5m vol): PASS at conviction 3, PASS — 14 copies of the ticker, 5m flow at 0.82x hourly pace, no catalyst on the radar, and the site doesn't show this CA. Blocker: no catalyst (bottom-buy rule). (V1, V13)  
-  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
-- 23:31Z OPCAT (DIP, $57,291 mcap, $7,317 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
-  CA `AK69uTxEuyQ95MN6MJTYATCY42qpb1xw3jQ3x8QZpump`
-- 23:31Z HOPE (MIGRATED, $65,214 mcap, $53,734 5m vol): PASS at conviction 2, PASS: chasing spike. HOPE ran 5x off its hourly low in an hour, last 5m candle +47%, 5m volume 3.1x pace, and it's the 20-copy "hope" vamp field with no X, site or catalyst. Farm-shaped until proven otherwise (V1, V6, V13).  
-  CA `42sTZW34nXMicuHPmTd8RsSpMMqFhjibkDVs1viRAHw8`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- near the high / chasing: blocked 44, ran 13, dumped 31, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 42, ran 13, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIPBUFFETT up to 1.86x  
     CA `DS9sHSUWFmmgA7kGCAcx4dGebiejMJezttowTxykpump`
   - ran: RIP.BUFFETT up to 2.77x  
     CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
-- top 10 over 25%: blocked 39, ran 3, dumped 32, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 40, ran 3, dumped 32, flat 3, open 2 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.97x  
     CA `B9eCGgKjkoK97tPKiuTeoYzLDuUz6oeqBVFLheECpump`
   - ran: jdvanish up to 1.75x  
@@ -127,6 +127,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
+- falling knife (code): blocked 23, ran 1, dumped 21, flat 0, open 1 (saving losses: keep it)
+  - ran: Warren up to 1.61x  
+    CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
 - RugCheck danger: blocked 22, ran 5, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: MUNGER up to 1.63x  
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
@@ -134,9 +137,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
   - ran: Neko up to 1.65x  
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
-- falling knife (code): blocked 21, ran 1, dumped 20, flat 0, open 0 (saving losses: keep it)
-  - ran: Warren up to 1.61x  
-    CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
 - other: blocked 19, ran 4, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
@@ -150,9 +150,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C3JAbNhxgfW2fvLmTubdGTYMHmUmzdQSYW2CFYfUpump`
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- dev share over 1%: blocked 11, ran 1, dumped 7, flat 1, open 2 (saving losses: keep it)
+- dev share over 1%: blocked 11, ran 2, dumped 7, flat 1, open 1 (saving losses: keep it)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
+  - ran: SQI up to 1.64x  
+    CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
 
 ## Daily review (2026-12-03, claude-opus-5-5)
 Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or -20%), all 221 settled coins averaged -9.4% net against a 9.7% estimated round trip, so before costs they were about flat (+0.3%). The best groups before costs were FINAL_STRETCH (+4.9%, n=31) and coins the model reviewed and passed on (+4.2%, n=102). Costs wipe out both, and n=31 from one day dominated by one news meta (Buffett coins) is too small to trust: the error band is about ±5 points. I can't say whether the model's buys beat its passes, because it logged zero would-buys in 24h. Its passes averaged -5.5% net versus -12.8% for coins the checklist blocked, and it passed on the three best runners it saw: pup 21.4x, PQC 12.3x and SIE 8.7x. As of today the answer is no edge.
@@ -193,13 +195,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 Meta: quantum-named pump.fun launches are the trenches' theme. About 8 of the 16 movers are quantum-named (qOMPUTE, QLESS, QCOIN, PQM, PQS, PQL, PQBVault, Elon's Quantum Cat), all under about 2 hours old, and the theme is splitting into runners and corpses. Real flow is in qOMPUTE ($741k cap, $44k 5m, 57% buys, +597% 1h) and QLESS ($400k, $91k 5m, 68% buys, +347%), but both are late chases at 0.2h age, so research only. PQM ($15.8k cap, $12k 5m, 62% buys, +668% 1h) is the one small-cap mover that clears the ~$10k 5m bar, and Singularity Inu (SI, $33k cap, $19.8k 5m, 54% buys, -28% 1h) is a dip-with-volume candidate if buyers hold; the animal/pun theme is otherwise dying, with Santa Inu, JH-Hearing, PQS and PQL at -88 to -99% and zero 5m volume. Fading: Elon's Quantum Cat (30% buys, -31%) and QCOIN (-19%). The crawler's CRYPTOGRAPHY, SQI, SHOT and Quantum Pepe figures don't match scan_movers (SQI is not in the scan; SI is a different coin), so they stay unverified. Trump-dinner headlines aren't showing up in trench volume. Setups to research first: PQM and SI. Nothing gets size until holder, dev and bundle checks run. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- qOMPUTE: $1,073,924 1h vol, $1,217,888 mcap, +306% 1h  
-  CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- QLESS: $804,828 1h vol, $336,350 mcap, +276% 1h  
+- QLESS: $789,785 1h vol, $220,674 mcap, -21% 1h  
   CA `7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump`
-- SC: $73,391 1h vol, $39,928 mcap, +40% 1h  
-  CA `GZgFCKuf33hb3EMW3RyCGbvAFEE37JZHxKWtqWgUSTNK`
-- BUFFVAULT: $61,799 1h vol, $72,930 mcap, +151% 1h  
-  CA `AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump`
-- SI: $60,381 1h vol, $6,013 mcap, -80% 1h  
-  CA `7tm91Mepbgy3XXExs9PBqabhW7vTwKs5qJDnW86iqz3H`
+- qOMPUTE: $648,520 1h vol, $462,325 mcap, -40% 1h  
+  CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
+- HOPE: $365,948 1h vol, $18,072 mcap, -50% 1h  
+  CA `42sTZW34nXMicuHPmTd8RsSpMMqFhjibkDVs1viRAHw8`
+- SC: $228,226 1h vol, $48,365 mcap, +891% 1h  
+  CA `BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK`
+- OPCAT: $103,453 1h vol, $1,545 mcap, -98% 1h  
+  CA `AK69uTxEuyQ95MN6MJTYATCY42qpb1xw3jQ3x8QZpump`
