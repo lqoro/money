@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T00:27:28Z (paper trading, never real money)
+Updated 2026-12-04T00:42:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 354 routine calls and 4 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 4306 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 352 routine calls and 5 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 3867 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-04T00:27:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:26Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 00:41Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:37Z Schrodinger (MIGRATED, $216,819 mcap, $22,016 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `Cp9o8xDDTDo83vQH27vGHj2vLbv66TGz6EpSUvZtpump`
+- 00:34Z WOLF (MIGRATED, $56,446 mcap, $27,704 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `4V8HWs74NVRAsHHAoUeD26WwMS2kuEftzCrJ7Zhjpump`
+- 00:29Z WOLF (MIGRATED, $69,979 mcap, $23,790 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `4V8HWs74NVRAsHHAoUeD26WwMS2kuEftzCrJ7Zhjpump`
+- 00:28Z MARS (DIP, $756,028 mcap, $3,061 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
 - 00:23Z KROG (FINAL_STRETCH, $16,313 mcap, $14,189 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
   CA `7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump`
 - 00:19Z qOMPUTE (DIP, $462,325 mcap, $2,023 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.04x the hour's pace, under 0.6x)  
@@ -88,14 +96,6 @@ Updated 2026-12-04T00:27:28Z (paper trading, never real money)
   CA `BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK`
 - 00:10Z FALQ (DIP, $36,415 mcap, $5,652 5m vol): REJECT, Dev holds 3.6% (>1%) (V13, V17)  
   CA `Fp2Gh2eG6LzEdmVUhdi9abSSmW3tfMmtgJmJgcj2pump`
-- 00:09Z qOMPUTE (MIGRATED, $1,171,580 mcap, $82,752 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- 00:08Z QLESS (MIGRATED, $336,350 mcap, $13,580 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump`
-- 00:03Z qOMPUTE (MIGRATED, $1,031,405 mcap, $70,850 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- 23:59Z BUFFVAULT (MIGRATED, $71,401 mcap, $3,471 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `AXprSUbByX6KNqa647ugbyRoYnaKCYKJHtCYL1mwpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,17 +120,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4bv1Vy4rsEeJJywDi4Ho59otbrG24Wj4N1KhAU3Npump`
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
-- too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
-  - ran: pumpshire up to 1.61x  
-    CA `55WCm2xG7J9PaxiSVXZaD3ni7pwBe1R5Xs3Mz7XSpump`
+- too new / sniping: blocked 30, ran 4, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
-- falling knife (code): blocked 23, ran 1, dumped 21, flat 0, open 1 (saving losses: keep it)
+  - ran: JEW up to 2.05x  
+    CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
+- falling knife (code): blocked 23, ran 2, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: Warren up to 1.61x  
     CA `F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4`
-- RugCheck danger: blocked 22, ran 5, dumped 17, flat 0, open 0 (saving losses: keep it)
+  - ran: qOMPUTE up to 1.91x  
+    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
+- RugCheck danger: blocked 23, ran 5, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: MUNGER up to 1.63x  
     CA `8Ft1gh3U7Ef3JJkMrN1JHhFePPbfVzuCxHnKuX5spump`
   - ran: SI up to 2.15x  
@@ -199,9 +201,9 @@ Meta: quantum-named pump.fun launches are the trenches' theme. About 8 of the 16
   CA `7btVUeGQPnyLwFNkEpb7iiRffK9iXcmNGrmK5HKNpump`
 - qOMPUTE: $648,520 1h vol, $462,325 mcap, -40% 1h  
   CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- HOPE: $365,948 1h vol, $18,072 mcap, -50% 1h  
-  CA `42sTZW34nXMicuHPmTd8RsSpMMqFhjibkDVs1viRAHw8`
+- Schrodinger: $267,337 1h vol, $216,819 mcap, +256% 1h  
+  CA `Cp9o8xDDTDo83vQH27vGHj2vLbv66TGz6EpSUvZtpump`
 - SC: $228,226 1h vol, $48,365 mcap, +891% 1h  
   CA `BMRBCyYbgpnzLqY6iivcj6o4r4Ac7oFTEPX6ivpmSTNK`
-- OPCAT: $103,453 1h vol, $1,545 mcap, -98% 1h  
-  CA `AK69uTxEuyQ95MN6MJTYATCY42qpb1xw3jQ3x8QZpump`
+- WOLF: $203,726 1h vol, $24,353 mcap, -47% 1h  
+  CA `4V8HWs74NVRAsHHAoUeD26WwMS2kuEftzCrJ7Zhjpump`
