@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T10:03:10Z (paper trading, never real money)
+Updated 2026-12-04T10:18:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 323 routine calls and 20 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3999 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 45 coins being followed, 4004 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-04T10:03:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:02Z: 2 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 10:18Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:08Z PumpMas (MIGRATED, $88,673 mcap, $6,015 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
+  CA `EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump`
 - 10:02Z Blindbench (FINAL_STRETCH, $17,581 mcap, $7,123 5m vol): REJECT, Top 10 hold 28.7% ex-pool (>25%) (V13)  
   CA `4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump`
 - 09:58Z CI (FINAL_STRETCH, $17,175 mcap, $15,321 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-04T10:03:10Z (paper trading, never real money)
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 09:05Z Banger (MIGRATED, $39,329 mcap, $7,186 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump`
-- 08:24Z Jesus (DIP, $224,785 mcap, $7,676 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.51x the hour's pace, under 0.6x)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -201,9 +201,9 @@ The meta is thin and split, and the scan contradicts the crawler in places. Two 
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - SI: $117,954 1h vol, $80,813 mcap, +191% 1h  
   CA `6upYm27ntuqCpe9P6XvAaGR9PUCVCCHJb45ZPaeLpump`
+- SI: $92,757 1h vol, $23,161 mcap, -56% 1h  
+  CA `GCgWQ21gwAF7YejX6o4P7h51kswCiyP7rTbcMd187wtJ`
 - Banger: $60,941 1h vol, $64,972 mcap, +71% 1h  
   CA `A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump`
 - Blindbench: $50,048 1h vol, $17,516 mcap, +631% 1h  
   CA `4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump`
-- CI: $42,426 1h vol, $17,175 mcap, +543% 1h  
-  CA `8MqtV8Bag2myLZZzBxq1i484EkU8VseKTtDQJhn8pump`
