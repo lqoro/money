@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T16:36:52Z (paper trading, never real money)
+Updated 2026-12-04T16:51:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 314 routine calls and 20 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 4052 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 20 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 4055 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-04T16:36:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:36Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 16:50Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:47Z TIMA (FINAL_STRETCH, $14,428 mcap, $3,625 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
+  CA `BRhqT2nnem41NCevPox4FKDtjdzcxNumRbgcS9gCpump`
+- 16:45Z GOONER (MIGRATED, $98,081 mcap, $3,625 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump`
 - 16:27Z Pean (MIGRATED, $293,286 mcap, $51,013 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump`
 - 16:26Z CIPHER (MIGRATED, $230,099 mcap, $2,137 5m vol): PASS at conviction 2, PASS: flow below pace (0.63x hourly), 26% buys on 5m, no printed higher low, first resistance only 1.28x away, and the theme is at 0.63x pace so the bottom-buy gate fails. Website is 0.6 days old with no GitHub for its quantum claim (V1, V6, V13).  
@@ -92,10 +96,6 @@ Updated 2026-12-04T16:36:52Z (paper trading, never real money)
   CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
 - 16:02Z TIMA (FINAL_STRETCH, $14,528 mcap, $3,732 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
   CA `BRhqT2nnem41NCevPox4FKDtjdzcxNumRbgcS9gCpump`
-- 15:55Z SANTAHAT (FINAL_STRETCH, $17,253 mcap, $28,007 5m vol): PASS at conviction 2, PASS: chasing spike. SANTAHAT is 6 minutes old on the curve, up 57% on the 5m at 7.3x its hourly pace, and one of 27 copies of a holiday cult theme whose tails are fading. (V1, V6, V13)  
-  CA `Bp8sbDoCHbxy2aDn1gCNJD5uf1QHzDBwtnrADkD5pump`
-- 15:42Z CIPHER (MIGRATED, $195,910 mcap, $4,556 5m vol): PASS at conviction 3, PASS. Four hours old, up about 20x in an hour, now 34% off a wick spike with no printed higher low and a LARP site. Blocker: "no higher low" (V1, V6).  
-  CA `EPJ936uCRHTeowRc5wKvVLJoytWPUP76KiHiUozCiPH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
   - ran: GIGAPILL up to 1.68x  
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
-- flow below pace: blocked 39, ran 9, dumped 26, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 39, ran 10, dumped 26, flat 1, open 2 (saving losses: keep it)
   - ran: BUFFETT up to 1.55x  
     CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
   - ran: MUSKDI up to 1.56x  
@@ -127,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- RugCheck danger: blocked 21, ran 6, dumped 14, flat 0, open 1 (saving losses: keep it)
-  - ran: Neko up to 1.65x  
-    CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
-  - ran: Sola-tan up to 2.81x  
-    CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
-  - ran: QCOIN up to 1.59x  
-    CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
 - falling knife (code): blocked 20, ran 1, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
@@ -144,10 +137,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
+- RugCheck danger: blocked 19, ran 6, dumped 12, flat 0, open 1 (saving losses: keep it)
+  - ran: Neko up to 1.65x  
+    CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
+  - ran: Sola-tan up to 2.81x  
+    CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
+  - ran: QCOIN up to 1.59x  
+    CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
 - falling knife / no higher low: blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- dev share over 1%: blocked 13, ran 3, dumped 8, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 14, ran 3, dumped 8, flat 1, open 2 (saving losses: keep it)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
   - ran: VAEL up to 2.73x  
@@ -201,13 +201,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 The trenches are trading fresh, absurd-name pump.fun and pumpswap launches under about 6 hours old, with buy-heavy volume on animal/bean and novelty names: Pean (Pois Bean, $313k cap, $55.6k 5m, 76% buys, 6 min old), Seg and GoonerTube, plus PUMP CHAIN (+521% 1h, $13.8k 5m) riding the platform name. Holiday "-MAS" tickers are fading (SANTAHAT is at $343 5m), the Trump-dinner headlines aren't reaching the chart (no TRUMP coin in the movers, and the headlines say demand is down), and old gag coins like BRUH are bleeding (-62% 1h). Spike-and-dump is the trap: Seter, cooked, Swan and PUFF each did large 1h volume and now show near-zero 5m volume at -70% to -99%. The crawler's Seter, cooked and PUFF numbers don't match the scan, so I'm using the scan and treating the crawler figures as wrong. Setups to research: Pean fits the MIGRATED rules (V1). It's a conviction-5 probe only if holder, dev and bundle checks come back clean and it holds a pullback with buyers stepping back in; stop below the pre-run base, initials at 2x, and no chasing the 6-minute spike. Suzy ($56k cap, $14k 5m, 66% buys, -29% 1h) is a DIP watch if buyers hold, and SHORTME ($220k cap, $14.8k 5m, flat 1h) is the steady one, but neither is a buy yet. Cutebob and SATOSHI stay unverified and are not setups. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CHAIN: $641,454 1h vol, $280,100 mcap, +521% 1h  
-  CA `6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump`
+- VIDA: $898,607 1h vol, $627,944,138 mcap, +3% 1h  
+  CA `13qp25B4TbLcFeYY1Rs27mug1fYKDmfCqkzfj9uwpump`
 - Pean: $316,814 1h vol, $312,959 mcap, +263% 1h  
   CA `AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump`
-- Seg: $305,071 1h vol, $138,201 mcap, +294% 1h  
-  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
-- Seter: $255,730 1h vol, $1,350 mcap, -99% 1h  
+- Seter: $136,104 1h vol, $1,348 mcap, -98% 1h  
   CA `6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump`
-- cooked: $162,327 1h vol, $1,269 mcap, -99% 1h  
+- cooked: $105,180 1h vol, $1,285 mcap, -99% 1h  
   CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
+- SANTAHAT: $81,540 1h vol, $2,560 mcap, -48% 1h  
+  CA `BJUN7zKu4omdf3GAFHsZXABJucF2vrdkQvr7JDPDpump`
