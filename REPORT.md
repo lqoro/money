@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T19:53:41Z (paper trading, never real money)
+Updated 2026-12-04T20:08:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 305 routine calls and 20 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 4081 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 304 routine calls and 20 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 4083 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-04T19:53:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:53Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 20:07Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:07Z SNIFFER (FINAL_STRETCH, $14,628 mcap, $5,133 5m vol): PASS at conviction 2, PASS — the "sniffer" theme runs at 0.22x its hourly pace across 30 copies, with no catalyst and top 10 at 22.8%. Bottom buy on a dead story. (V1, V6, V13)  
+  CA `37gNhrXaY6XskKLCdUHgC9zHKyEtNy5bywfYb1vopump`
+- 19:55Z Jesusinu (MIGRATED, $32,584 mcap, $5,676 5m vol): PASS at conviction 2, PASS — flow below pace (0.35x the hour), a 79% drawdown that's already -48% on the 5m, and the site doesn't show this CA ("Contract TBA"). Falling knife with no higher low (V1, V6, V13).  
+  CA `E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump`
 - 19:50Z Burger (MIGRATED, $47,971 mcap, $5,274 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 78.9% of supply (>20%) (V17)  
   CA `HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump`
 - 19:48Z Merchant (MIGRATED, $51,050 mcap, $8,804 5m vol): PASS at conviction 2, PASS: bottom buy on a theme running at 0.14x its hourly pace, 5m flow at 0.53x pace and under $10k, and the name is an antisemitic dog-whistle meme. Blockers: flow below pace, theme volume, dead story (V1, V6, V13).  
@@ -92,20 +96,23 @@ Updated 2026-12-04T19:53:41Z (paper trading, never real money)
   CA `5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump`
 - 19:28Z Tesla Throne (MIGRATED, $87,124 mcap, $2,974 5m vol): PASS at conviction 3, PASS — at its high after +191% in an hour, 5m flow $2.97k (under the $10k floor, 0.74x pace), and 30 copies of the same name. Chasing a spike into a crowded field (V1, V6, V13).  
   CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
-- 19:25Z NORESTOCK (MIGRATED, $49,258 mcap, $2,942 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
-  CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- 19:10Z Jesusinu (MIGRATED, $130,678 mcap, $36,346 5m vol): REJECT, Top 10 hold 42.8% ex-pool (>25%) (V13)  
-  CA `E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 4, dumped 47, flat 1, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 4, dumped 46, flat 1, open 4 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
+- flow below pace: blocked 40, ran 10, dumped 24, flat 1, open 5 (saving losses: keep it)
+  - ran: Omni up to 1.59x  
+    CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
+  - ran: Epstein Files up to 1.61x  
+    CA `8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump`
+  - ran: PQC up to 1.54x  
+    CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
 - near the high / chasing: blocked 40, ran 8, dumped 31, flat 1, open 0 (saving losses: keep it)
   - ran: BFT's Legacy up to 2.2x  
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
@@ -113,14 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
   - ran: Epstein Files up to 1.52x  
     CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
-- flow below pace: blocked 38, ran 10, dumped 24, flat 1, open 3 (saving losses: keep it)
-  - ran: Omni up to 1.59x  
-    CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
-  - ran: Epstein Files up to 1.61x  
-    CA `8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump`
-  - ran: PQC up to 1.54x  
-    CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
-- falling knife (code): blocked 24, ran 1, dumped 21, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 1, dumped 22, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - bundles over the line: blocked 21, ran 4, dumped 16, flat 0, open 1 (saving losses: keep it)
@@ -203,11 +203,11 @@ Meta: the movers are almost all fresh pump.fun and PumpSwap launches under about
 ## Moving most in its scans, last 30 min (1h volume)
 - JESUSINU: $832,682 1h vol, $413,236 mcap, +342% 1h  
   CA `EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump`
-- HANUKKOIN: $289,120 1h vol, $55,719 mcap, -14% 1h  
-  CA `5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump`
 - Merchant: $197,997 1h vol, $51,050 mcap, +13% 1h  
   CA `3KaUQRdwEg4eRRd4E4RYSoX3JQNNZm6k7BTf4hWfpump`
-- Terrainia: $113,764 1h vol, $14,052 mcap, +254% 1h  
-  CA `G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn`
+- Jesusinu: $196,913 1h vol, $32,584 mcap, +5% 1h  
+  CA `E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump`
 - Burger: $70,768 1h vol, $47,604 mcap, +82% 1h  
   CA `HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump`
+- OPCAT: $66,852 1h vol, $214,768 mcap, -21% 1h  
+  CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
