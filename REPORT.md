@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T11:18:57Z (paper trading, never real money)
+Updated 2026-12-04T11:33:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 319 routine calls and 20 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 4012 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 318 routine calls and 20 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 4014 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-04T11:18:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:18Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 11:33Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:28Z Speter (MIGRATED, $40,553 mcap, $2,380 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
+  CA `FirtzLWYUwoSPMZ5MQsSFfggzpH2vWD6KMwryV69pump`
 - 11:17Z jewdog (FINAL_STRETCH, $15,479 mcap, $17,093 5m vol): PASS at conviction 2, PASS — chasing a +61% five-minute spike on a copy, not the leader of a 10-coin jewdog field, and the name targets an ethnic group. Rug magnet. (V1, V6, V13)  
   CA `5G5CJmKLYQJkgYf231C591W8dzvzquToEm8kSxj5pump`
 - 11:14Z QUANT (FINAL_STRETCH, $19,204 mcap, $2,212 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-04T11:18:57Z (paper trading, never real money)
   CA `Br4CDtgH1xtrro8urJ8CNv4mvxWMRvKBobHR14ocpump`
 - 10:25Z OPCAT (DIP, $155,813 mcap, $3,031 5m vol): PASS at conviction 3, PASS: blocker "dead story". OP_CAT is the volume leader of 10 copies on a quantum/OP_CAT tech theme the radar calls fading, with no catalyst, $3k 5m volume and top 10 at 24%. Bottom buys need a rising story (V1, V6, V13).  
   CA `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh`
-- 10:24Z JEW (FINAL_STRETCH, $15,690 mcap, $11,303 5m vol): PASS at conviction 2, PASS: split crowd. JEW is one of 27 same-ticker copies, a 5.6% bundle cluster sits inside that field, and the 5m is a +34% spike at 5x pace, so it's chasing (V1, V3, V13).  
-  CA `Bw5AEnpqicEHExFRNMrX7DmSuXwAgF1CENAA6LYypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 40, ran 8, dumped 29, flat 0, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 40, ran 8, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: PRESS up to 2.29x  
     CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
   - ran: BFT's Legacy up to 2.2x  
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 21, ran 1, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- RugCheck danger: blocked 20, ran 4, dumped 14, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 5, dumped 14, flat 0, open 2 (saving losses: keep it)
   - ran: SI up to 2.15x  
     CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
   - ran: Neko up to 1.65x  
@@ -150,7 +150,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
   - ran: VAEL up to 2.73x  
     CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
-- other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
+- other: blocked 11, ran 4, dumped 7, flat 0, open 0 (mixed)
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
   - ran: mop up to 1.51x  
@@ -194,16 +194,16 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are active, not quiet, but the meta is young and split. Rising: fresh pump.fun "Inu" dog-satire launches (CONVENTIONAL INU, Simulation Inu) and holiday/faith-name launches (Hanukkat, Jewcoin), with Hanukkah starting about now, so that may be an early front-run (V5). I wouldn't touch Jewcoin: its name targets an ethnic group, which is a reputational and rug-magnet risk. Fading: quantum names (Quantum Inu $196 on 5m, PQBTC $421), government/satire coins (SUZY $116, ACR $603 on a $3.2B cap), and older coins bleeding (OP_CAT -17% on 13h, PumpMas, BB84, FUNNY). Trump and the dinner are headlines; no mover rides them. Setups: CONVENTIONAL INU ($17k cap, $15.3k 5m, 57% buys, about 12 minutes old) gets the full checklist first; if it's clean, a probe with initials at 2x, a stop below the launch range, and out if 5m falls under about $5k (V1, V6). Blindbench ($7.1k 5m, 62% buys) and Hanukkat ($4.9k 5m) are research-only until 5m clears $10k. The crawler's numbers were wrong: Simulation Inu's 5m is $1.3k, not $22k, and only CONVENTIONAL INU and Jewcoin clear $10k on 5m, so Simulation Inu is out for now. Jesus, Banger and SCHR don't appear in the scan, so I'm not using them.
+The trenches are active, not quiet. The strongest cross-coin theme is holiday names: RIZZMAS3 (Christmas, $32k cap, $13k 5m, 60% buys, 0.3h old) and Hanukkat (Hanukkah, $5k cap, $74 5m, 0% buys, already dying). Jewcoin and jewdog carry the same faith angle but target an ethnic group, so I won't treat them as setups. The second theme is dog/Inu satire, and it's mostly fading: Simulation Inu is dead ($1.4k cap, $0 5m, -98% 1h), and CONVENTIONAL INU is $6.3k cap with $1.3k 5m, not the $17k cap and $15.3k 5m the crawler reported. Quantum and government names aren't in the movers, and older coins are bleeding (OP_CAT $451 5m, ACR at $3.2B on $648 5m). Setups to look at now: RIZZMAS3 is the only holiday coin clearing the $10k 5m bar, so it gets the full checklist; probe only if clean, initials at 2x, stop below the launch range, out if 5m falls under $5k. Lucy ($87k cap, $17k 5m, +211% 1h, 56% buys) has the strongest flow but no readable theme yet, so research before anything else.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MUSK: $102,711 1h vol, $39,775 mcap, -15% 1h  
-  CA `4DMzszZyYK8SviZobYXvhpXNAMisEdTMaruTSLBspump`
 - Lucy: $67,036 1h vol, $87,066 mcap, +211% 1h  
   CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
-- JEW: $56,160 1h vol, $7,416 mcap, +61% 1h  
-  CA `Bw5AEnpqicEHExFRNMrX7DmSuXwAgF1CENAA6LYypump`
-- CI: $52,003 1h vol, $7,068 mcap, -8% 1h  
+- CI: $51,570 1h vol, $6,339 mcap, -5% 1h  
   CA `8MqtV8Bag2myLZZzBxq1i484EkU8VseKTtDQJhn8pump`
 - RIZZMAS3: $47,269 1h vol, $32,018 mcap, +28% 1h  
   CA `B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump`
+- jewdog: $35,539 1h vol, $15,122 mcap, +259% 1h  
+  CA `5G5CJmKLYQJkgYf231C591W8dzvzquToEm8kSxj5pump`
+- חתול: $21,434 1h vol, $5,123 mcap, -65% 1h  
+  CA `Br4CDtgH1xtrro8urJ8CNv4mvxWMRvKBobHR14ocpump`
