@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T13:34:56Z (paper trading, never real money)
+Updated 2026-12-04T13:50:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 313 routine calls and 20 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 4030 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 311 routine calls and 20 plan-limit hits in 48h
+- Watch log: 49 coins being followed, 4032 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-04T13:34:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:34Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 13:49Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:48Z BRUH (DIP, $8,396,635 mcap, $1,751 5m vol): REJECT, 5m volume $1,751 is dead (<$2,000) (V1)  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- 13:48Z Suzy (MIGRATED, $59,247 mcap, $4,417 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 87.4% of supply (>20%) (V17)  
+  CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
+- 13:46Z SON (FINAL_STRETCH, $19,457 mcap, $18,220 5m vol): PASS at conviction 2, PASS: chasing spike in a 25-copy vamp field. It's up 492% on the hour, +88% on the 5m, and 4.7x its hourly pace, with a bundle cluster at 4.3% and top 10 at 21.9%. Blocker: "chasing spike". (V1, V3, V6)  
+  CA `8vQoWuqBz6HVJS9BiMtPmTUfVnb42eCNmf4yh7HHpump`
+- 13:45Z AEQUOR (MIGRATED, $38,756 mcap, $21,975 5m vol): PASS at conviction 2, PASS — 9-minute-old vamp of a bigger AEQUOR, spiking +31% on 4.8x pace with no higher low, on a LARP chain whose site is 7 hours old. Blockers: "chasing spike", "no higher low", "split crowd". (V1, V3, V6)  
+  CA `Gxye6BKMQT8ijUoN3ZafMZeCnbvM8VP646XtjtHFTray`
 - 13:32Z PumpMas (MIGRATED, $90,783 mcap, $3,512 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump`
 - 13:27Z Suzy (DIP, $336,597 mcap, $17,919 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.23x the hour's pace, under 0.6x)  
@@ -88,14 +96,6 @@ Updated 2026-12-04T13:34:56Z (paper trading, never real money)
   CA `B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump`
 - 12:41Z Lucy (MIGRATED, $45,132 mcap, $16,087 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
-- 12:41Z Suzy (MIGRATED, $318,069 mcap, $90,691 5m vol): PASS at conviction 3, PASS: 39% off a 19x bond spike with no printed higher low, in a 15-copy "suzy" field with zero buzz. Let it base. (V1, V6, V13)  
-  CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
-- 12:35Z Speter (MIGRATED, $91,117 mcap, $4,341 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
-  CA `FirtzLWYUwoSPMZ5MQsSFfggzpH2vWD6KMwryV69pump`
-- 12:33Z Blindbench (FINAL_STRETCH, $15,697 mcap, $4,499 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
-  CA `4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump`
-- 12:31Z Decembear (FINAL_STRETCH, $17,912 mcap, $6,220 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `HtVL2iHmUJmminnSyxmLbsyZfmgrofSaZJEJgCxmpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 40, ran 8, dumped 30, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 42, ran 8, dumped 30, flat 1, open 3 (saving losses: keep it)
   - ran: PRESS up to 2.29x  
     CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
   - ran: BFT's Legacy up to 2.2x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
-- bundles over the line: blocked 21, ran 2, dumped 18, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 22, ran 2, dumped 18, flat 1, open 1 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
@@ -199,11 +199,11 @@ Thin, not dead. Only one mover clears the $10k 5m bar. Most of the big 1h pumps 
 ## Moving most in its scans, last 30 min (1h volume)
 - Suzy: $953,924 1h vol, $339,810 mcap, +680% 1h  
   CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
-- PANDA: $98,617 1h vol, $1,869 mcap, -93% 1h  
-  CA `7BV9DhXgEuCQeEyiDqBXD2wFTemzAYDmaikvsdH1pump`
-- Decembear: $62,657 1h vol, $2,676 mcap, -90% 1h  
-  CA `HtVL2iHmUJmminnSyxmLbsyZfmgrofSaZJEJgCxmpump`
-- FULCRUM: $39,730 1h vol, $15,919 mcap, +577% 1h  
-  CA `5CEu8oeB9v41c3rQfm1sPkBb8AeRWt8biDWwfPj8pump`
-- RIZZMAS3: $38,730 1h vol, $36,775 mcap, +71% 1h  
-  CA `B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump`
+- Suzy: $79,465 1h vol, $55,794 mcap, +105% 1h  
+  CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
+- AEQUOR: $55,334 1h vol, $37,043 mcap, +36% 1h  
+  CA `Gxye6BKMQT8ijUoN3ZafMZeCnbvM8VP646XtjtHFTray`
+- SON: $50,386 1h vol, $22,147 mcap, +574% 1h  
+  CA `8vQoWuqBz6HVJS9BiMtPmTUfVnb42eCNmf4yh7HHpump`
+- BRUH: $40,825 1h vol, $8,416,077 mcap, +16% 1h  
+  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
