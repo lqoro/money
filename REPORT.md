@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T09:17:40Z (paper trading, never real money)
+Updated 2026-12-04T09:32:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 325 routine calls and 20 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3985 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 327 routine calls and 20 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3991 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-04T09:17:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:16Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 09:32Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:29Z OPCAT (DIP, $181,285 mcap, $2,651 5m vol): PASS at conviction 3, PASS: OP_CAT is a DIP at 44.5% off its $327k peak, but the cat theme runs at 0.68x its hourly pace, the owner's bottom-buy gate needs 1x, and no catalyst printed. Blocker: "theme volume below pace". (V1, V13)  
+  CA `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh`
+- 09:20Z SI (MIGRATED, $48,507 mcap, $20,988 5m vol): PASS at conviction 2, PASS: chasing spike, 8 minutes past migration, no higher low. Blocker "chasing spike" (5m volume 5.7x pace, 5m candle -16.5%). (V1, V6)  
+  CA `GCgWQ21gwAF7YejX6o4P7h51kswCiyP7rTbcMd187wtJ`
 - 09:10Z Jesus (MIGRATED, $444,222 mcap, $12,594 5m vol): PASS at conviction 3, PASS: flow below pace, no breakout, and a 11-copy "so did Jesus" field splits the crowd. Not a probe. (V1, V6)  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 09:05Z Banger (MIGRATED, $39,329 mcap, $7,186 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
@@ -92,28 +96,24 @@ Updated 2026-12-04T09:17:40Z (paper trading, never real money)
   CA `9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump`
 - 07:55Z KROOBERT (MIGRATED, $77,653 mcap, $5,114 5m vol): PASS at conviction 3, PASS: target too close (the $91k peak is only 1.17x away), mid-range entry 30% above the printed higher low, and a 0.99h-old migration still bleeding off its spike. Copycat ticker with a CA the site doesn't show. (V1, V3, V6)  
   CA `5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump`
-- 07:55Z Emmy (MIGRATED, $132,987 mcap, $38,213 5m vol): PASS at conviction 2, PASS. Down 95% from a $2.55M peak with no printed higher low, the CA is "TBA" on its own site, and the quantum story is fading outside this coin. That's a crash, not a dip (V1, V3, V13).  
-  CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
-- 07:45Z SQI (MIGRATED, $192,490 mcap, $3,742 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
-  CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 3, dumped 39, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 3, dumped 40, flat 1, open 1 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 41, ran 9, dumped 31, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 40, ran 8, dumped 31, flat 0, open 1 (saving losses: keep it)
   - ran: PRESS up to 2.29x  
     CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
   - ran: BFT's Legacy up to 2.2x  
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
   - ran: GIGAPILL up to 1.68x  
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
-- flow below pace: blocked 36, ran 10, dumped 24, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 36, ran 9, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
   - ran: BUFFETT up to 1.55x  
@@ -194,16 +194,16 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta is thin and mostly fading. The only mover clearing the $10k 5-minute bar is Schrödinger's Dog (SCHR, $165k cap, $71k 5m, 65% buys, +482% 1h, PumpSwap), a physics-pun personality name in its first hour. Two other themes are fading or dead on 5m: crypto-tech/quantum-Bitcoin names (OP_CAT with 33% buys on 5m, PQBTC down 22% on the hour) and animal/government-satire names (SUZY, BOB, FSD, and ACR at $3B with $600 on the 5m). Rising on smaller flow are Banger ($57k cap, $4.6k 5m, 65% buys) and Lucy (+110% 1h, 60% buys, about 12h old), neither clearing $10k yet. Setups to research now: SCHR for a full checklist pass, with initials at 2x and a stop below the launch range, sized as a probe if the checks come back unclean; Banger and Lucy for the same pass, but only buy if 5m volume clears $10k. Jesus (So Did Jesus) is down 34% on the hour with $7.7k on the 5m, so it is fading and not a setup. ELON and Emmy from the crawler are not in the scan, so I didn't use them.
+The meta is thin and split, and the scan contradicts the crawler in places. Two themes repeat across movers: fresh absurdist or pun names (Simulation Inu, Banger, Funny Money, Cartoon Money, Naughty List) and person or name coins (Lucy, Jesus). Quantum/crypto-tech names (PQBTC down 63% on the hour, QI, OP_CAT on only $2k of 5m volume) and government/animal satire (SUZY, ACR at $3B with $687 on 5m) are fading or dead. Only two movers clear $10k on 5m: Simulation Inu ($22k, 61% buys, $51k cap, about six minutes old) and Jesus (So Did Jesus, $12.6k, +83% on the hour, $444k cap, but only 50% buys on 5m). Setups to research now: Simulation Inu for a full checklist pass, initials at 2x, stop below the launch range, probe size if the checks come back unclean; Jesus for the same pass, with conviction kept low because the flow is split. The crawler's numbers don't match the scan: Jesus is up 83% not down 34%, Banger is $40k with 45% buys, Lucy has $102 on 5m not $7k, OP_CAT buys are 64% not 33%, and Schrödinger's Dog (SCHR) is not in the scan at all, so I can't use it. Trump and dinner headlines are news, not flow, and no mover is riding them.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Jesus: $189,704 1h vol, $444,222 mcap, +83% 1h  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- SI: $90,757 1h vol, $31,619 mcap, +123% 1h  
+- SI: $45,198 1h vol, $51,417 mcap, +21% 1h  
   CA `GCgWQ21gwAF7YejX6o4P7h51kswCiyP7rTbcMd187wtJ`
-- Schrödinger: $25,140 1h vol, $1,267 mcap, -97% 1h  
-  CA `9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump`
+- OPCAT: $21,824 1h vol, $181,285 mcap, +47% 1h  
+  CA `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh`
 - Banger: $17,692 1h vol, $39,864 mcap, -11% 1h  
   CA `A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump`
-- OPCAT: $17,121 1h vol, $120,815 mcap, -9% 1h  
-  CA `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh`
+- gantry: $11,058 1h vol, $5,774 mcap, -1% 1h  
+  CA `gantvf5v19wTrn6E6trASDnb2EtW5F7mJMELZMBw4h2`
