@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T23:25:21Z (paper trading, never real money)
+Updated 2026-12-04T23:40:22Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 309 routine calls and 20 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 4119 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 307 routine calls and 20 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 4123 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-04T23:25:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:25Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 23:39Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 23:24Z STC (MIGRATED, $616,252 mcap, $7,207 5m vol): PASS at conviction 2, PASS: flow below pace, 5m $7.2k under the $10k bar, and the 72% drawdown is past the DIP range. Dead-story parody coin in a 24-copy field. (V1, V6)  
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- flow below pace: blocked 42, ran 10, dumped 29, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 42, ran 10, dumped 30, flat 2, open 0 (saving losses: keep it)
   - ran: Omni up to 1.59x  
     CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
   - ran: Epstein Files up to 1.61x  
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 15, ran 1, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- dev share over 1%: blocked 14, ran 4, dumped 10, flat 0, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 13, ran 4, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
   - ran: VAEL up to 2.73x  
@@ -201,13 +201,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 The meta is quantum, but mostly dying. Six-plus quantum-named coins are on the movers and most are bleeding (Qvault -96%, CHAD -98%, MQIM -82%, qBTC -60%, P2Q -51%). QUANTUMGUY ($9.5k cap, $5.8k 5m, 56% buys) is the only one still getting real flow, after a +439% hour. The live rotation is fresh pump.fun character and joke launches under an hour old: Jeff ($20.5k cap, $21k 5m, 64% buys) and MICEFIGHT ($16k cap, $7.1k 5m, 60% buys). Both are spiking hard, which is where pre-bond dumps and bundles live. Older coins with real buyers are Seg ($254k cap, 84% buys, but only $3.7k 5m) and STC ($943k cap, $11.8k 5m, 57% buys, down 41% in the hour). Setups to research, not buy: STC as a DIP candidate if 5m volume holds and buyers stay above 55% through a 40-50% correction; Jeff and MICEFIGHT only on watch, with 5m holding near $10k after the parabolic run, and holder, dev and bundle checks run first. Do not trust the crawler's MQIM read. It says $44.9k cap, $10.7k 5m, +48%, but the scan shows $6.7k cap, $172 5m, -82%, so MQIM is not a MIGRATED setup. The crawler's Burger, WALL, Terrainia and zQCAT figures also don't match the scan, so I'm treating its summary as unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Jeff: $235,470 1h vol, $64,350 mcap, +162% 1h  
-  CA `9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump`
 - STC: $110,218 1h vol, $616,252 mcap, -29% 1h  
   CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
 - Swan: $77,057 1h vol, $19,924 mcap, +730% 1h  
   CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- MICEFIGHT: $59,624 1h vol, $2,889 mcap, -35% 1h  
+- MICEFIGHT: $42,002 1h vol, $2,128 mcap, -70% 1h  
   CA `4JkrvS6heDQvXMQE43NSEoquVimHaf2QQdfrUHPtFMNp`
-- CHAD: $47,277 1h vol, $1,246 mcap, -99% 1h  
-  CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
+- QUANTUMGUY: $39,704 1h vol, $9,770 mcap, -61% 1h  
+  CA `4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump`
+- ZERO: $29,407 1h vol, $14,404 mcap, +223% 1h  
+  CA `6fmakKeWwdtcdVxAZ7URFUCR5Atvr924HfdDUDoPpump`
