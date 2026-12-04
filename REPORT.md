@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T15:36:20Z (paper trading, never real money)
+Updated 2026-12-04T15:51:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 20 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 4043 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 311 routine calls and 20 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 4045 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-04T15:36:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:35Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:51Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:42Z CIPHER (MIGRATED, $195,910 mcap, $4,556 5m vol): PASS at conviction 3, PASS. Four hours old, up about 20x in an hour, now 34% off a wick spike with no printed higher low and a LARP site. Blocker: "no higher low" (V1, V6).  
+  CA `EPJ936uCRHTeowRc5wKvVLJoytWPUP76KiHiUozCiPH`
+- 15:41Z wANON (MIGRATED, $110,325 mcap, $24,197 5m vol): REJECT, Mint authority NOT revoked (V2, V3, V6)  
+  CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
+- 15:36Z Swan (MIGRATED, $34,009 mcap, $7,792 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
+  CA `2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump`
 - 15:31Z PUFF (FINAL_STRETCH, $15,354 mcap, $43,470 5m vol): PASS at conviction 3, PASS: 23-copy "puff" vamp field, no X, no socials, top 10 at 23.6%, and no catalyst for a bottom buy. Farm-shaped flow until proven otherwise (V1, V3, V6, V13).  
   CA `BR3LGgEqvuQLtBZLqLmSPgwweGTUsB2w7rw56mM5neFB`
 - 15:26Z Seter (MIGRATED, $84,131 mcap, $30,447 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -90,16 +96,10 @@ Updated 2026-12-04T15:36:20Z (paper trading, never real money)
   CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
 - 14:53Z Cutebob (DIP, $99,094 mcap, $19,744 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
   CA `J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump`
-- 14:51Z AEQUOR (DIP, $41,500 mcap, $2,902 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.22x the hour's pace, under 0.6x)  
-  CA `Gxye6BKMQT8ijUoN3ZafMZeCnbvM8VP646XtjtHFTray`
-- 14:51Z Swan (MIGRATED, $34,893 mcap, $13,423 5m vol): PASS at conviction 3, PASS: "The Black Swan" (Swan) is 3 minutes old, up 31.6% on the 5m after a spike, with sellers ahead 459 to 356. It's one of 19 black-swan copies. Blocker: "too new" plus "chasing spike" (V1, V6, V13).  
-  CA `2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump`
-- 14:37Z dickdog (FINAL_STRETCH, $17,982 mcap, $2,220 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
-  CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 3, dumped 44, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 3, dumped 44, flat 2, open 1 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
   - ran: MUSKDI up to 1.56x  
     CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
-- too new / sniping: blocked 26, ran 4, dumped 22, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 4, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
   - ran: JEW up to 2.05x  
@@ -130,19 +130,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 21, ran 1, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- bundles over the line: blocked 19, ran 2, dumped 15, flat 1, open 1 (saving losses: keep it)
-  - ran: QI up to 1.54x  
-    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
-  - ran: ELON up to 1.9x  
-    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- RugCheck danger: blocked 19, ran 5, dumped 13, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 6, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: Neko up to 1.65x  
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
   - ran: Sola-tan up to 2.81x  
     CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
-- falling knife / no higher low: blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 19, ran 3, dumped 15, flat 1, open 0 (saving losses: keep it)
+  - ran: QI up to 1.54x  
+    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
+  - ran: ELON up to 1.9x  
+    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+  - ran: cooked up to 2.2x  
+    CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
+- falling knife / no higher low: blocked 16, ran 1, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
 - dev share over 1%: blocked 12, ran 3, dumped 8, flat 1, open 0 (saving losses: keep it)
@@ -152,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
   - ran: dickdog up to 1.89x  
     CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
-- other: blocked 11, ran 4, dumped 7, flat 0, open 0 (mixed)
+- other: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
   - ran: mop up to 1.51x  
@@ -199,13 +201,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 The meta is fresh absurd-name pump.fun launches under about an hour old. Seter ($84k cap, $30k 5m, 75% buys, +214% 1h), PUFF ($15.7k cap, $36k 5m, 56% buys, +329% 1h) and cooked ($85k cap, $9.6k 5m, 51% buys) have the volume, while the holiday and dog-character tails are fading: RIZZMAS3 is -78% 1h on $613 5m, dickdog -54% on $296, and Frankie is flat on $371. No Trump or news-driven coin shows up in the movers, and old gag coins like BRUH (659h, -51% 1h) and CBUCKS (1413h, 27% buys) are bleeding, so the news isn't carrying the trenches. Setups to research, not buys yet: Seter and PUFF as conviction-5 probes if holder, dev and bundle checks come back clean, with stops below the launch range and initials at 2x. PUFF's volume-to-cap ratio is extreme and looks like a farm until proven otherwise, and it sits below bond, so Vic's 30-40k rule applies (V1, V13). Cutebob and SATOSHI from the crawler don't match the scan (SATOSHI is -72% 1h at an $11k cap, and Cutebob doesn't appear), so they stay unverified and aren't setups until the scanner confirms them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BRUH: $238,559 1h vol, $4,156,383 mcap, -51% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- Suzy: $228,492 1h vol, $65,593 mcap, -21% 1h  
-  CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
 - cooked: $150,918 1h vol, $85,038 mcap, +213% 1h  
   CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
-- SATOSHI: $93,206 1h vol, $11,085 mcap, -72% 1h  
-  CA `vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz`
-- dickdog: $84,590 1h vol, $12,803 mcap, -54% 1h  
+- Swan: $141,286 1h vol, $34,417 mcap, +30% 1h  
+  CA `2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump`
+- dickdog: $85,472 1h vol, $11,452 mcap, -59% 1h  
   CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
+- PUFF: $81,491 1h vol, $15,744 mcap, +329% 1h  
+  CA `BR3LGgEqvuQLtBZLqLmSPgwweGTUsB2w7rw56mM5neFB`
+- Seter: $70,308 1h vol, $84,131 mcap, +214% 1h  
+  CA `6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump`
