@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T14:35:41Z (paper trading, never real money)
+Updated 2026-12-04T14:50:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 20 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 4039 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 310 routine calls and 20 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 4039 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-04T14:35:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:35Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 14:50Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:37Z dickdog (FINAL_STRETCH, $17,982 mcap, $2,220 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
+  CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
 - 14:34Z BRUH (DIP, $8,751,879 mcap, $2,305 5m vol): PASS at conviction 2, PASS: chasing, flow below pace, no catalyst, $8.75M with no room. Blockers stacked. Fan parody on a dying meme tail (V1, V6, V13).  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 14:34Z Suzy (MIGRATED, $95,788 mcap, $11,957 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -94,8 +96,6 @@ Updated 2026-12-04T14:35:41Z (paper trading, never real money)
   CA `8vQoWuqBz6HVJS9BiMtPmTUfVnb42eCNmf4yh7HHpump`
 - 13:45Z AEQUOR (MIGRATED, $38,756 mcap, $21,975 5m vol): PASS at conviction 2, PASS — 9-minute-old vamp of a bigger AEQUOR, spiking +31% on 4.8x pace with no higher low, on a LARP chain whose site is 7 hours old. Blockers: "chasing spike", "no higher low", "split crowd". (V1, V3, V6)  
   CA `Gxye6BKMQT8ijUoN3ZafMZeCnbvM8VP646XtjtHFTray`
-- 13:32Z PumpMas (MIGRATED, $90,783 mcap, $3,512 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `EwUVBpdM5vw1CJHRMSLywzVjyQSJZpy6qboxEPBKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
   - ran: GIGAPILL up to 1.68x  
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
-- flow below pace: blocked 38, ran 10, dumped 24, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 37, ran 10, dumped 23, flat 1, open 3 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
   - ran: BUFFETT up to 1.55x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
-- bundles over the line: blocked 21, ran 2, dumped 17, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 20, ran 2, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
@@ -145,7 +145,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- dev share over 1%: blocked 12, ran 2, dumped 9, flat 1, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 13, ran 2, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
   - ran: VAEL up to 2.73x  
@@ -197,13 +197,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 Meta: fresh pump.fun character and gag-name launches, all under 2 hours old, are taking the volume. The news (Trump dinner, post-quantum, BTC crash) isn't reaching the trenches. Coins with real 5m volume and buyers: Cutebob ("Just a cute spongebob", $80k cap, $24.6k 5m, 63% buys, +187% 1h, 0.2h old) and SATOSHI ("We are all Satoshi", $36k cap, $27.7k 5m, 59% buys, +801% 1h, 0.3h old). Suzy HLX ($344k cap, $18.5k 5m, 52% buys, -10% 1h) and AEQUOR ($10.6k 5m, barely clears) sit behind them. Fading: SON (-83% 1h, 18% buys), PumpMas and RIZZMAS3 (-40% 1h on thin 5m), and ABBOTT (zero buys on $10 5m), so the holiday and gag-name tails are dying. The crawler summary contradicts its own scan on Suzy (it says +680% 1h and 61% buys; the scan says -10% and 52%), so I'm using scan numbers. Setups to research, not buys yet: Cutebob and SATOSHI as conviction-5 probes if holders, dev and bundles come back clean, with stops below the launch range and initials at 2x; Suzy HLX only as a second look. The SUZY ticker at $2.6k 5m fails the bar, and same-name Suzy coins are vamp risk. Nothing bought.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Suzy: $332,051 1h vol, $344,277 mcap, -10% 1h  
-  CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
-- AEQUOR: $211,232 1h vol, $28,580 mcap, +5% 1h  
-  CA `Gxye6BKMQT8ijUoN3ZafMZeCnbvM8VP646XtjtHFTray`
 - Suzy: $195,751 1h vol, $94,183 mcap, +125% 1h  
   CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- Cutebob: $147,573 1h vol, $79,888 mcap, +187% 1h  
-  CA `J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump`
-- SON: $130,254 1h vol, $4,603 mcap, -83% 1h  
+- AEQUOR: $186,472 1h vol, $29,252 mcap, -30% 1h  
+  CA `Gxye6BKMQT8ijUoN3ZafMZeCnbvM8VP646XtjtHFTray`
+- SON: $130,909 1h vol, $2,622 mcap, -91% 1h  
   CA `8vQoWuqBz6HVJS9BiMtPmTUfVnb42eCNmf4yh7HHpump`
+- Frankie: $101,206 1h vol, $8,874 mcap, -67% 1h  
+  CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
+- SATOSHI: $70,291 1h vol, $22,619 mcap, -48% 1h  
+  CA `vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz`
