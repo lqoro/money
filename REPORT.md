@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T23:40:22Z (paper trading, never real money)
+Updated 2026-12-04T23:55:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 307 routine calls and 20 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 4123 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 63 coins being followed, 4126 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-04T23:40:22Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:39Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 23:54Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:48Z Seg (DIP, $198,047 mcap, $3,713 5m vol): PASS at conviction 3, PASS: no narrative, no catalyst. Seg is a fan-made diary parody with six same-ticker copies and a 0.4-day-old domain. Blocker: bottom-buy owner rule. (V1, V6, V13)  
+  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
 - 23:24Z STC (MIGRATED, $616,252 mcap, $7,207 5m vol): PASS at conviction 2, PASS: flow below pace, 5m $7.2k under the $10k bar, and the 72% drawdown is past the DIP range. Dead-story parody coin in a 24-copy field. (V1, V6)  
   CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
 - 23:17Z Swan (FINAL_STRETCH, $19,501 mcap, $22,591 5m vol): PASS at conviction 3, PASS: parabolic spike, 16 minutes old and 84% to bond, with a vamp field and a top 10 at 22.9%. Blocker "chasing spike" (V1, V6).  
@@ -94,8 +96,6 @@ Updated 2026-12-04T23:40:22Z (paper trading, never real money)
   CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
 - 22:34Z MICEFIGHT (FINAL_STRETCH, $17,532 mcap, $5,990 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
   CA `4JkrvS6heDQvXMQE43NSEoquVimHaf2QQdfrUHPtFMNp`
-- 22:24Z Jeff (FINAL_STRETCH, $20,531 mcap, $21,192 5m vol): PASS at conviction 3, PASS: chasing spike, 11 minutes old and sitting on its own high after +95% in 5m and +840% in the hour. Vamp leader in a 14-copy "jeff" field with no radar mention (V1, V3, V6).  
-  CA `9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- flow below pace: blocked 42, ran 10, dumped 30, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 40, ran 10, dumped 29, flat 1, open 0 (saving losses: keep it)
   - ran: Omni up to 1.59x  
     CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
   - ran: Epstein Files up to 1.61x  
@@ -144,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- falling knife / no higher low: blocked 15, ran 1, dumped 13, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
 - dev share over 1%: blocked 13, ran 4, dumped 9, flat 0, open 0 (saving losses: keep it)
@@ -198,16 +198,16 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is quantum, but mostly dying. Six-plus quantum-named coins are on the movers and most are bleeding (Qvault -96%, CHAD -98%, MQIM -82%, qBTC -60%, P2Q -51%). QUANTUMGUY ($9.5k cap, $5.8k 5m, 56% buys) is the only one still getting real flow, after a +439% hour. The live rotation is fresh pump.fun character and joke launches under an hour old: Jeff ($20.5k cap, $21k 5m, 64% buys) and MICEFIGHT ($16k cap, $7.1k 5m, 60% buys). Both are spiking hard, which is where pre-bond dumps and bundles live. Older coins with real buyers are Seg ($254k cap, 84% buys, but only $3.7k 5m) and STC ($943k cap, $11.8k 5m, 57% buys, down 41% in the hour). Setups to research, not buy: STC as a DIP candidate if 5m volume holds and buyers stay above 55% through a 40-50% correction; Jeff and MICEFIGHT only on watch, with 5m holding near $10k after the parabolic run, and holder, dev and bundle checks run first. Do not trust the crawler's MQIM read. It says $44.9k cap, $10.7k 5m, +48%, but the scan shows $6.7k cap, $172 5m, -82%, so MQIM is not a MIGRATED setup. The crawler's Burger, WALL, Terrainia and zQCAT figures also don't match the scan, so I'm treating its summary as unverified.
+Meta from the scan, not the crawler: fresh pump.fun character launches under 20 minutes old are the live flow. Swan ($19.9k cap, $22.8k 5m, +730% 1h, 59% buys) and APE ($8.5k, $18.3k 5m, +344%, 55% buys) lead, with LAND and ZERO on the same pattern. Quantum is fading: Q/ACC is -94% with zero 5m buys, QUANTUMGUY is -79% on $438 5m, and zQCAT has $9 of 5m volume, so the crawler's "quantum still alive" read doesn't match the scan. Older coins with buyers are thin. STC ($616k cap, 79% buys, $7.2k 5m, -29% in 1h) is the only older name with real buyer share, and the Trump news is loud but no Trump coin is on the movers. Setups to research, not enter: STC as a dip if it corrects 40-50% with 5m volume holding near $10k and buys above 55%; Swan as a possible FINAL_STRETCH only if it climbs toward the ~34k bond with 5m volume at or above $10k and buys holding. APE, LAND and the other parabolic new pairs are not chased (V1, V5). Jeff isn't in the scan and MICEFIGHT is dead ($3 5m), so the crawler's figures for them are unverified and I'm not using them. Holder, dev and bundle checks run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- STC: $110,218 1h vol, $616,252 mcap, -29% 1h  
-  CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
-- Swan: $77,057 1h vol, $19,924 mcap, +730% 1h  
-  CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- MICEFIGHT: $42,002 1h vol, $2,128 mcap, -70% 1h  
-  CA `4JkrvS6heDQvXMQE43NSEoquVimHaf2QQdfrUHPtFMNp`
-- QUANTUMGUY: $39,704 1h vol, $9,770 mcap, -61% 1h  
+- Jeff: $141,717 1h vol, $10,570 mcap, -76% 1h  
+  CA `9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump`
+- APE: $58,501 1h vol, $8,675 mcap, +352% 1h  
+  CA `ggMqtd2GKGbgyVEoD8JHMrzKeNCiTY2RKxxp1huomZJ`
+- QUANTUMGUY: $44,746 1h vol, $8,347 mcap, -67% 1h  
   CA `4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump`
-- ZERO: $29,407 1h vol, $14,404 mcap, +223% 1h  
-  CA `6fmakKeWwdtcdVxAZ7URFUCR5Atvr924HfdDUDoPpump`
+- Seg: $42,255 1h vol, $198,047 mcap, -9% 1h  
+  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
+- psyop: $17,704 1h vol, $8,012 mcap, +89% 1h  
+  CA `GQ37yVF9TTw2rQyy9eM1rD2U3HGDeiop6fWn5gZ5pump`
