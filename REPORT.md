@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T16:06:40Z (paper trading, never real money)
+Updated 2026-12-04T16:21:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 20 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 4048 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 313 routine calls and 20 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 4049 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-04T16:06:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:05Z: 5 coins, 5 with pairs, 2 passed the market filters, 2 researched
+- 16:21Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:20Z Seg (MIGRATED, $138,201 mcap, $4,485 5m vol): PASS at conviction 2, PASS: flow below pace. Seg's 5m is $4.5k at 0.18x its hourly pace, and nothing is pushing it. The story is a one-coin parody with no catalyst. (V1, V6)  
+  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
+- 16:20Z CHAIN (MIGRATED, $290,320 mcap, $18,624 5m vol): PASS at conviction 2, PASS: flow below pace, no higher low, no catalyst on a bottom-ish buy. Eight tickers share "CHAIN" and the leader's 5m is 0.35x its hourly pace. (V1, V6, V13)  
+  CA `6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump`
+- 16:14Z SHORTME (MIGRATED, $219,995 mcap, $14,820 5m vol): REJECT, Dev holds 4.8% (>1%) (V13, V17)  
+  CA `JCHeY54hMRjrzfYnwLorUhpeV9MwhNarzu7H79h8pump`
 - 16:06Z BRUH (MIGRATED, $2,585,644 mcap, $3,985 5m vol): PASS at conviction 2, PASS: falling knife on a fading parody story. 72% off the 24h peak, 5m flow at 0.18x pace, no higher low, no catalyst. Blockers: "flow below pace", "no higher low", "dead story". (V1, V6)  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 16:05Z Suzy (DIP, $56,001 mcap, $13,816 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -90,16 +96,10 @@ Updated 2026-12-04T16:06:40Z (paper trading, never real money)
   CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
 - 15:36Z Swan (MIGRATED, $34,009 mcap, $7,792 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
   CA `2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump`
-- 15:31Z PUFF (FINAL_STRETCH, $15,354 mcap, $43,470 5m vol): PASS at conviction 3, PASS: 23-copy "puff" vamp field, no X, no socials, top 10 at 23.6%, and no catalyst for a bottom buy. Farm-shaped flow until proven otherwise (V1, V3, V6, V13).  
-  CA `BR3LGgEqvuQLtBZLqLmSPgwweGTUsB2w7rw56mM5neFB`
-- 15:26Z Seter (MIGRATED, $84,131 mcap, $30,447 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump`
-- 15:24Z cooked (MIGRATED, $85,038 mcap, $9,638 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 80.8% of supply (>20%) (V17)  
-  CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 3, dumped 45, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 3, dumped 44, flat 2, open 1 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
@@ -113,27 +113,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
   - ran: GIGAPILL up to 1.68x  
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
-- flow below pace: blocked 37, ran 10, dumped 24, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 39, ran 10, dumped 25, flat 1, open 3 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
   - ran: BUFFETT up to 1.55x  
     CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
   - ran: MUSKDI up to 1.56x  
     CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
-- too new / sniping: blocked 26, ran 4, dumped 21, flat 0, open 1 (saving losses: keep it)
-  - ran: BALUN up to 3.77x  
-    CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
+- too new / sniping: blocked 25, ran 3, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: JEW up to 2.05x  
     CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
-- bundles over the line: blocked 20, ran 3, dumped 15, flat 1, open 1 (saving losses: keep it)
-  - ran: QI up to 1.54x  
-    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-  - ran: cooked up to 2.2x  
-    CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
 - RugCheck danger: blocked 20, ran 6, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: Neko up to 1.65x  
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
@@ -144,10 +137,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 20, ran 1, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
+- bundles over the line: blocked 19, ran 3, dumped 15, flat 0, open 1 (saving losses: keep it)
+  - ran: QI up to 1.54x  
+    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
+  - ran: ELON up to 1.9x  
+    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+  - ran: cooked up to 2.2x  
+    CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
 - falling knife / no higher low: blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- dev share over 1%: blocked 12, ran 3, dumped 8, flat 1, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 13, ran 3, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
   - ran: VAEL up to 2.73x  
@@ -201,13 +201,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 The meta is fresh absurd-name pump.fun launches under about an hour old. Seter ($84k cap, $30k 5m, 75% buys, +214% 1h), PUFF ($15.7k cap, $36k 5m, 56% buys, +329% 1h) and cooked ($85k cap, $9.6k 5m, 51% buys) have the volume, while the holiday and dog-character tails are fading: RIZZMAS3 is -78% 1h on $613 5m, dickdog -54% on $296, and Frankie is flat on $371. No Trump or news-driven coin shows up in the movers, and old gag coins like BRUH (659h, -51% 1h) and CBUCKS (1413h, 27% buys) are bleeding, so the news isn't carrying the trenches. Setups to research, not buys yet: Seter and PUFF as conviction-5 probes if holder, dev and bundle checks come back clean, with stops below the launch range and initials at 2x. PUFF's volume-to-cap ratio is extreme and looks like a farm until proven otherwise, and it sits below bond, so Vic's 30-40k rule applies (V1, V13). Cutebob and SATOSHI from the crawler don't match the scan (SATOSHI is -72% 1h at an $11k cap, and Cutebob doesn't appear), so they stay unverified and aren't setups until the scanner confirms them.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- CHAIN: $641,454 1h vol, $280,100 mcap, +521% 1h  
+  CA `6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump`
+- Seter: $363,847 1h vol, $1,323 mcap, -95% 1h  
+  CA `6FVMR6o4TQPfeHV2Uk5mPZC4cDHYomRvJSvMhfe8pump`
+- Seg: $305,071 1h vol, $138,201 mcap, +294% 1h  
+  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
 - BRUH: $261,891 1h vol, $2,597,436 mcap, -62% 1h  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- Swan: $141,286 1h vol, $34,417 mcap, +30% 1h  
-  CA `2ep7xnDcxQ59zoFtdYKZ8GBjnjo8SxqubYetYSn7pump`
-- Suzy: $128,377 1h vol, $56,018 mcap, -29% 1h  
-  CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- SANTAHAT: $51,519 1h vol, $9,565 mcap, +93% 1h  
-  CA `BJUN7zKu4omdf3GAFHsZXABJucF2vrdkQvr7JDPDpump`
-- wANON: $49,945 1h vol, $94,986 mcap, +228% 1h  
-  CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
+- cooked: $221,447 1h vol, $1,276 mcap, -99% 1h  
+  CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
