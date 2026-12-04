@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T10:33:41Z (paper trading, never real money)
+Updated 2026-12-04T10:48:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 324 routine calls and 20 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 4006 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 321 routine calls and 20 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 4007 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-04T10:33:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:32Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 10:48Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:37Z Banger (MIGRATED, $60,583 mcap, $5,641 5m vol): PASS at conviction 3, PASS. Blocker: chasing. Bangercoin is 6.8% off its $65k peak after a +120% hour, 5m flow is $5.6k with sellers ahead (12 buys, 16 sells), and 24 copies share the name. Wait for a retrace and a printed higher low (V1, V6).  
+  CA `A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump`
+- 10:35Z SI (MIGRATED, $42,808 mcap, $7,866 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 97.0% of supply (>20%) (V17)  
+  CA `6upYm27ntuqCpe9P6XvAaGR9PUCVCCHJb45ZPaeLpump`
 - 10:27Z חתול (FINAL_STRETCH, $16,742 mcap, $5,151 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
   CA `Br4CDtgH1xtrro8urJ8CNv4mvxWMRvKBobHR14ocpump`
 - 10:25Z OPCAT (DIP, $155,813 mcap, $3,031 5m vol): PASS at conviction 3, PASS: blocker "dead story". OP_CAT is the volume leader of 10 copies on a quantum/OP_CAT tech theme the radar calls fading, with no catalyst, $3k 5m volume and top 10 at 24%. Bottom buys need a rising story (V1, V6, V13).  
@@ -92,10 +96,6 @@ Updated 2026-12-04T10:33:41Z (paper trading, never real money)
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 09:51Z Banger (MIGRATED, $64,972 mcap, $4,667 5m vol): PASS at conviction 2, PASS. Banger is at its own peak with $4.7k of 5m flow below pace, a 24-copy field and no higher low. Chasing, flow below pace, no higher low (V1, V6, V13).  
   CA `A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump`
-- 09:49Z SI (MIGRATED, $76,630 mcap, $41,852 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 59.1% of supply (>20%) (V17)  
-  CA `6upYm27ntuqCpe9P6XvAaGR9PUCVCCHJb45ZPaeLpump`
-- 09:29Z OPCAT (DIP, $181,285 mcap, $2,651 5m vol): PASS at conviction 3, PASS: OP_CAT is a DIP at 44.5% off its $327k peak, but the cat theme runs at 0.68x its hourly pace, the owner's bottom-buy gate needs 1x, and no catalyst printed. Blocker: "theme volume below pace". (V1, V13)  
-  CA `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 40, ran 8, dumped 31, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 41, ran 8, dumped 31, flat 0, open 2 (saving losses: keep it)
   - ran: PRESS up to 2.29x  
     CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
   - ran: BFT's Legacy up to 2.2x  
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 The trenches are active, not quiet, but the meta is young and split. Rising: fresh pump.fun "Inu" dog-satire launches (CONVENTIONAL INU, Simulation Inu) and holiday/faith-name launches (Hanukkat, Jewcoin), with Hanukkah starting about now, so that may be an early front-run (V5). I wouldn't touch Jewcoin: its name targets an ethnic group, which is a reputational and rug-magnet risk. Fading: quantum names (Quantum Inu $196 on 5m, PQBTC $421), government/satire coins (SUZY $116, ACR $603 on a $3.2B cap), and older coins bleeding (OP_CAT -17% on 13h, PumpMas, BB84, FUNNY). Trump and the dinner are headlines; no mover rides them. Setups: CONVENTIONAL INU ($17k cap, $15.3k 5m, 57% buys, about 12 minutes old) gets the full checklist first; if it's clean, a probe with initials at 2x, a stop below the launch range, and out if 5m falls under about $5k (V1, V6). Blindbench ($7.1k 5m, 62% buys) and Hanukkat ($4.9k 5m) are research-only until 5m clears $10k. The crawler's numbers were wrong: Simulation Inu's 5m is $1.3k, not $22k, and only CONVENTIONAL INU and Jewcoin clear $10k on 5m, so Simulation Inu is out for now. Jesus, Banger and SCHR don't appear in the scan, so I'm not using them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SI: $46,201 1h vol, $29,546 mcap, +36% 1h  
-  CA `GCgWQ21gwAF7YejX6o4P7h51kswCiyP7rTbcMd187wtJ`
+- SI: $334,978 1h vol, $42,808 mcap, +3% 1h  
+  CA `6upYm27ntuqCpe9P6XvAaGR9PUCVCCHJb45ZPaeLpump`
+- CI: $67,179 1h vol, $3,438 mcap, +29% 1h  
+  CA `8MqtV8Bag2myLZZzBxq1i484EkU8VseKTtDQJhn8pump`
+- Banger: $57,534 1h vol, $61,189 mcap, +122% 1h  
+  CA `A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump`
+- Blindbench: $47,793 1h vol, $8,321 mcap, +0% 1h  
+  CA `4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump`
 - חתול: $42,224 1h vol, $17,483 mcap, +398% 1h  
   CA `Br4CDtgH1xtrro8urJ8CNv4mvxWMRvKBobHR14ocpump`
-- ACR: $37,797 1h vol, $3,175,233,878 mcap, +5% 1h  
-  CA `c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump`
-- PerpsCard: $27,956 1h vol, $7,759 mcap, +308% 1h  
-  CA `8PjmXn5dVhTMczc7YWicWd6ZBsQHbrzdRtsLL5VUpump`
-- JEW: $27,208 1h vol, $14,738 mcap, +219% 1h  
-  CA `Bw5AEnpqicEHExFRNMrX7DmSuXwAgF1CENAA6LYypump`
