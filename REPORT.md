@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T14:05:16Z (paper trading, never real money)
+Updated 2026-12-04T14:20:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 20 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 4034 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 313 routine calls and 20 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 4036 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-04T14:05:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:05Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 14:19Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:12Z Suzy (DIP, $344,277 mcap, $18,454 5m vol): PASS at conviction 3, PASS: Suzy is the leader of an 11-copy vamp field, its 5m flow is 0.67x pace, and I found no catalyst for a bottom buy. Crowd is splitting, not arriving (V1, V3, V6).  
+  CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
+- 14:08Z Cutebob (MIGRATED, $79,888 mcap, $24,578 5m vol): PASS at conviction 3, PASS: no catalyst, and the peak is 6 minutes old with no printed higher low. The spongebob theme isn't on my radar. Wait for the bottom to print. (V1, V6)  
+  CA `J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump`
 - 14:04Z Frankie (FINAL_STRETCH, $13,707 mcap, $6,559 5m vol): PASS at conviction 2, PASS: chasing spike, no printed higher low, 7-copy Frankie field. Blocker: "chasing spike." (V1, V6)  
   CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
 - 13:48Z BRUH (DIP, $8,396,635 mcap, $1,751 5m vol): REJECT, 5m volume $1,751 is dead (<$2,000) (V1)  
@@ -92,10 +96,6 @@ Updated 2026-12-04T14:05:16Z (paper trading, never real money)
   CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
 - 13:10Z FULCRUM (FINAL_STRETCH, $14,956 mcap, $2,145 5m vol): PASS at conviction 3, PASS. FULCRUM is 0.4h old, 5m flow is $2.1k at 0.65x pace, and it ran about 5x off its hour low with no printed higher low. The site is a 0.7-day-old pump.fun leverage product with a house vault (V1, V6, V16).  
   CA `5CEu8oeB9v41c3rQfm1sPkBb8AeRWt8biDWwfPj8pump`
-- 13:02Z BRUH (DIP, $8,003,541 mcap, $5,735 5m vol): PASS at conviction 2, PASS — big cap, target too close: the 24h high ($9.27M mcap) is only 1.16x away, 5m flow is a 3x spike on $5.7k, and nothing outside the coin is holding the story up. Clean holders don't fix that (V1, V6).  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
-- 12:48Z RIZZMAS3 (DIP, $42,330 mcap, $3,159 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,43 +106,43 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 43, ran 8, dumped 31, flat 1, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 43, ran 9, dumped 32, flat 1, open 1 (saving losses: keep it)
   - ran: PRESS up to 2.29x  
     CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
   - ran: BFT's Legacy up to 2.2x  
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
   - ran: GIGAPILL up to 1.68x  
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
-- flow below pace: blocked 36, ran 10, dumped 24, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 37, ran 10, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
   - ran: BUFFETT up to 1.55x  
     CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
   - ran: MUSKDI up to 1.56x  
     CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
-- too new / sniping: blocked 27, ran 4, dumped 23, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 4, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
   - ran: JEW up to 2.05x  
     CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
-- bundles over the line: blocked 22, ran 2, dumped 18, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 21, ran 2, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- falling knife (code): blocked 20, ran 1, dumped 18, flat 1, open 0 (saving losses: keep it)
-  - ran: qOMPUTE up to 1.91x  
-    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- RugCheck danger: blocked 20, ran 5, dumped 13, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 5, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: Neko up to 1.65x  
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
   - ran: Sola-tan up to 2.81x  
     CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
-- falling knife / no higher low: blocked 15, ran 1, dumped 13, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 1, dumped 16, flat 1, open 0 (saving losses: keep it)
+  - ran: qOMPUTE up to 1.91x  
+    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
+- falling knife / no higher low: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
 - dev share over 1%: blocked 12, ran 2, dumped 9, flat 1, open 0 (saving losses: keep it)
@@ -197,13 +197,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 Thin, not dead. Only one mover clears the $10k 5m bar. Most of the big 1h pumps have already dumped 70-93% on near-zero 5m volume (PANDA, Decembear, COTUS, PQC, BOOGIE, Moo Cha Siu), which is the fading pattern (V1, V6). The one live name is Suzy (HLXa...pump): $340k cap, $16.9k 5m, 61% buys, +680% 1h, 0.9h old. Moo Cha Siu carries the same "Suzy" ticker at $491 5m and is probably a vamp (V1). Quantum is fading in the scan: PQC is a $5.3k cap with $34 5m, and I can't find MUSK or the $23k BOOGIE volume the crawler reported, so I'm discarding those numbers. The news is real but attention isn't following it. Trump dinner, holiday/faith names and the Inu jokes are fading or absent, and JEW at 25% buys is sellers, not a setup. Setup to research: Suzy only, as a probe at conviction 5 if holders and bundles come back clean. Take initials at 2x, stop below the launch range, and get out if 5m falls under $5k. FULCRUM ($2.1k 5m) fails the bar. Nothing bought yet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Suzy: $79,465 1h vol, $55,794 mcap, +105% 1h  
-  CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- AEQUOR: $55,334 1h vol, $37,043 mcap, +36% 1h  
-  CA `Gxye6BKMQT8ijUoN3ZafMZeCnbvM8VP646XtjtHFTray`
-- SON: $50,386 1h vol, $22,147 mcap, +574% 1h  
-  CA `8vQoWuqBz6HVJS9BiMtPmTUfVnb42eCNmf4yh7HHpump`
-- caveman: $41,722 1h vol, $9,270 mcap, +310% 1h  
+- Suzy: $332,051 1h vol, $344,277 mcap, -10% 1h  
+  CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
+- Cutebob: $147,573 1h vol, $79,888 mcap, +187% 1h  
+  CA `J5vNUrUDACEN8sUByWiFVzAAmB9sawdycfxk1SXdpump`
+- SATOSHI: $67,977 1h vol, $28,989 mcap, +634% 1h  
+  CA `vbwaGhEv9hY7LpP2KNRV6ujRXixvRcTnLLA5gwJz6Rz`
+- caveman: $55,687 1h vol, $3,103 mcap, +37% 1h  
   CA `28StQDpDpVbxjefXborBDbwXhWRiwtd4UhH1hzkwpump`
-- BRUH: $40,825 1h vol, $8,416,077 mcap, +16% 1h  
-  CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
+- SUZY: $37,544 1h vol, $6,721 mcap, +48% 1h  
+  CA `HZR5hKqSBbyuVpRLierG7YJfh8w4LroKHPcyrWUBpump`
