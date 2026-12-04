@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T18:07:36Z (paper trading, never real money)
+Updated 2026-12-04T18:22:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 308 routine calls and 20 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 4064 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 311 routine calls and 20 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 4065 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,33 +73,33 @@ Updated 2026-12-04T18:07:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:07Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 18:22Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:20Z ANSEM (MIGRATED, $91,989 mcap, $14,857 5m vol): PASS at conviction 3, PASS. ANSEM is down 26% in 5 minutes with no printed higher low, flow is under the hourly pace, and the ticker is a slur. Not a probe. (V1, V6, V13)  
+  CA `37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump`
+- 18:18Z Hanukkah (MIGRATED, $31,530 mcap, $28,389 5m vol): REJECT, Top 10 hold 28.8% ex-pool (>25%) (V13)  
+  CA `Ggec5nKaN6mohmd2XbMai5kijZwp9TG18zTLEkU1nGry`
+- 18:18Z POINTLESS (MIGRATED, $159,888 mcap, $3,675 5m vol): PASS at conviction 3, PASS — 5m flow at 0.53x hourly pace, $3.7k on the 5m, 13 copies of the ticker and no catalyst. Pointless is the right name for it (V1, V6).  
+  CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
+- 18:16Z CALLOOOR (FINAL_STRETCH, $14,507 mcap, $42,677 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `BYNoYEjprdxwSfFrpZB4Ei3pbFSk3AY9W9Exbwvpump`
+- 18:14Z SUZY (MIGRATED, $55,692 mcap, $4,424 5m vol): PASS at conviction 2, PASS: flow below pace (5m $4.4k, 0.55x hourly, under the $10k bar), theme at 0.48x, no catalyst, and a 0.2-day-old site that doesn't show the CA. Dip-watch only (V1, V3, V6).  
+  CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
+- 18:09Z PQC (FINAL_STRETCH, $18,101 mcap, $3,508 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
+  CA `BhguiqGhyYj765Y5nwBgaXFfsXRZwdCtfNoa5Q4bBS2a`
+- 18:08Z DAMIEN (MIGRATED, $176,163 mcap, $6,158 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `DH13TS4TWbiQfiFgdPQEKEo9QFH7jsegN58cyCfDpump`
 - 18:04Z POCAT (MIGRATED, $184,435 mcap, $14,369 5m vol): PASS at conviction 3, PASS — chasing spike: +33.6% on the last 5m candle and +472% on the hour, 23 minutes old, with no printed higher low. Blocked by "chasing spike" and "too new" (V1, V6).  
   CA `2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump`
 - 17:58Z Pean (MIGRATED, $162,855 mcap, $11,836 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump`
 - 17:52Z Seg (DIP, $178,328 mcap, $4,132 5m vol): PASS at conviction 3, PASS: Seg is a dip with no story behind it. Theme volume is 0.81x pace, not the 1x a bottom buy needs, and nothing outside the coin is calling it. Blocker: "dead story" (V1, V6).  
   CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
-- 17:50Z CHAIN (DIP, $201,939 mcap, $461 5m vol): REJECT, 5m volume $461 is dead (<$2,000) (V1)  
-  CA `6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump`
-- 17:47Z FALCON (MIGRATED, $65,947 mcap, $28,881 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.3% of supply (>20%) (V17)  
-  CA `5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump`
-- 17:34Z ARC (FINAL_STRETCH, $14,975 mcap, $5,751 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
-  CA `GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn`
-- 17:34Z ANSEM (MIGRATED, $133,303 mcap, $14,006 5m vol): REJECT, Top 10 hold 36.5% ex-pool (>25%) (V13)  
-  CA `37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump`
-- 17:33Z POINTLESS (MIGRATED, $126,681 mcap, $5,438 5m vol): PASS at conviction 2, PASS: POINTLESS flow is at 0.46x its hourly pace, the price is 53% above its printed higher low, and a 12-copy ticker has no story behind it. Blocker: "flow below pace" (V1, V6).  
-  CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
-- 17:30Z GOONER (DIP, $202,802 mcap, $1,850 5m vol): REJECT, 5m volume $1,850 is dead (<$2,000) (V1)  
-  CA `CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump`
-- 17:23Z Jesus (FINAL_STRETCH, $16,077 mcap, $8,393 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
-  CA `2Y7v2FgbZdMGTqd2QMsrMUncohN1BDQQUJ4QFK7Apump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 3, dumped 48, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 3, dumped 46, flat 2, open 1 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
@@ -113,41 +113,41 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
   - ran: GIGAPILL up to 1.68x  
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
-- flow below pace: blocked 38, ran 8, dumped 26, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 39, ran 9, dumped 26, flat 1, open 3 (saving losses: keep it)
   - ran: MUSKDI up to 1.56x  
     CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
   - ran: Omni up to 1.59x  
     CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
   - ran: Epstein Files up to 1.61x  
     CA `8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump`
-- too new / sniping: blocked 24, ran 3, dumped 20, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: JEW up to 2.05x  
     CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- bundles over the line: blocked 21, ran 4, dumped 16, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 21, ran 4, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- falling knife (code): blocked 21, ran 1, dumped 18, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 21, ran 1, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- RugCheck danger: blocked 19, ran 6, dumped 12, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 6, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: Neko up to 1.65x  
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
   - ran: Sola-tan up to 2.81x  
     CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
-- falling knife / no higher low: blocked 15, ran 1, dumped 13, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 16, ran 1, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- dev share over 1%: blocked 14, ran 4, dumped 8, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 15, ran 4, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
   - ran: VAEL up to 2.73x  
@@ -201,13 +201,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 Meta: the trenches are trading fresh pump.fun and PumpSwap novelty launches, mostly under a few hours old. Animal, bean and character names (Pean, Suzy the hippo, Tima the jobless uncle, So Did Jesus) carry buy-heavy 5-minute flow, with 1h moves from +160% to +785%. That same spike-chasing is the trap. Fading: the holiday "-MAS" tickers and the Trump memecoin are off the movers, and Tima (-49% 1h) and QED (-85% 1h) are bleeding. The crawler's privacy/quantum and Trump-dinner stories are not on the chart, and its Pean, Suzy, Seter and PUFF figures don't match the scan, so I'm using the scan numbers. Research list, not buys: Pean (79% buys, $222k cap, $13k 5m, 0.9h old) under MIGRATED rules, a conviction-5 probe only if holder, dev and bundle checks come back clean and it holds a pullback with buyers returning; Suzy (93% buys, $124k cap, $13.5k 5m, +281% 1h) as a dip watch, not a chase; Zatoshi ($70k cap, $39.5k 5m, 0.2h old) as the volume leader to watch for a fade that holds. Holder, dev and bundle checks run on each coin when researched. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- DAMIEN: $211,042 1h vol, $176,163 mcap, +468% 1h  
+  CA `DH13TS4TWbiQfiFgdPQEKEo9QFH7jsegN58cyCfDpump`
+- ANSEM: $199,133 1h vol, $100,863 mcap, -22% 1h  
+  CA `37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump`
 - Pean: $172,740 1h vol, $162,855 mcap, -68% 1h  
   CA `AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump`
 - POCAT: $164,879 1h vol, $184,435 mcap, +472% 1h  
   CA `2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump`
-- Satoshi: $134,267 1h vol, $24,234 mcap, -7% 1h  
+- Satoshi: $147,266 1h vol, $11,142 mcap, -57% 1h  
   CA `3N4mKfMgkzNkVZPmP8fUR2Tp3uNCJH7RQnevUd7Sis5u`
-- SUZY: $121,601 1h vol, $48,927 mcap, -63% 1h  
-  CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
-- PVE: $118,618 1h vol, $2,365 mcap, -92% 1h  
-  CA `ComS8CxjMCHSMHv9N82dzui89nnfhgDHfdZS9KDtpump`
