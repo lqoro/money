@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T04:30:11Z (paper trading, never real money)
+Updated 2026-12-04T04:45:22Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 339 routine calls and 20 plan-limit hits in 48h
-- Watch log: 89 coins being followed, 3917 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 337 routine calls and 20 plan-limit hits in 48h
+- Watch log: 88 coins being followed, 3919 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-04T04:30:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:29Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 04:44Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:37Z MOOSUZY (DIP, $166,904 mcap, $6,239 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump`
 - 04:26Z Bob (DIP, $257,771 mcap, $47,307 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 72.4% of supply (>20%) (V17)  
   CA `93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump`
 - 04:24Z VAEL (FINAL_STRETCH, $20,143 mcap, $3,121 5m vol): REJECT, Dev holds 3.1% (>1%) (V13, V17)  
@@ -94,8 +96,6 @@ Updated 2026-12-04T04:30:11Z (paper trading, never real money)
   CA `3t34C9mgw7gyQQ92J2YJzzvQZpYNb7eDGrXSqAvQpump`
 - 03:54Z SQI (MIGRATED, $164,147 mcap, $2,955 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
   CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
-- 03:52Z MOOSUZY (DIP, $191,591 mcap, $14,144 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 42, ran 12, dumped 30, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 40, ran 11, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
-  - ran: RIP.BUFFETT up to 2.77x  
-    CA `ASieCKyfyH9c3fCBj4RxvvnVeZJx27uNPPzuYwtXpump`
   - ran: DAYBREAK up to 2.07x  
     CA `ACTqstZDPxh91xXs6ZpBi345iSv7h6URMn364q3mpump`
-- flow below pace: blocked 35, ran 9, dumped 24, flat 1, open 1 (saving losses: keep it)
+  - ran: 2027 up to 1.99x  
+    CA `J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump`
+- flow below pace: blocked 35, ran 10, dumped 24, flat 1, open 0 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
   - ran: BUFFETT up to 1.55x  
     CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
   - ran: MUSKDI up to 1.56x  
     CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
-- too new / sniping: blocked 30, ran 4, dumped 25, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 30, ran 4, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
@@ -130,14 +130,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 22, ran 1, dumped 20, flat 0, open 1 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- RugCheck danger: blocked 22, ran 4, dumped 17, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 4, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: SI up to 2.15x  
     CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
   - ran: Neko up to 1.65x  
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
   - ran: Sola-tan up to 2.81x  
     CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
-- bundles over the line: blocked 20, ran 0, dumped 16, flat 1, open 3 (saving losses: keep it)
+- bundles over the line: blocked 20, ran 1, dumped 17, flat 1, open 1 (saving losses: keep it)
+  - ran: FSD up to 1.84x  
+    CA `Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump`
 - other: blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
@@ -148,9 +150,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- dev share over 1%: blocked 12, ran 1, dumped 8, flat 1, open 2 (saving losses: keep it)
+- dev share over 1%: blocked 12, ran 2, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
+  - ran: VAEL up to 2.73x  
+    CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
 
 ## Daily review (2026-12-03, claude-opus-5-5)
 Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or -20%), all 221 settled coins averaged -9.4% net against a 9.7% estimated round trip, so before costs they were about flat (+0.3%). The best groups before costs were FINAL_STRETCH (+4.9%, n=31) and coins the model reviewed and passed on (+4.2%, n=102). Costs wipe out both, and n=31 from one day dominated by one news meta (Buffett coins) is too small to trust: the error band is about ±5 points. I can't say whether the model's buys beat its passes, because it logged zero would-buys in 24h. Its passes averaged -5.5% net versus -12.8% for coins the checklist blocked, and it passed on the three best runners it saw: pup 21.4x, PQC 12.3x and SIE 8.7x. As of today the answer is no edge.
@@ -193,11 +197,11 @@ The meta is cute animal and cat characters: Darla, Moo Suzy, BOB, Pygmecoin, FSD
 ## Moving most in its scans, last 30 min (1h volume)
 - Bob: $895,076 1h vol, $257,771 mcap, +175% 1h  
   CA `93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump`
-- Emmy: $751,776 1h vol, $763,433 mcap, +651% 1h  
-  CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
-- QI: $223,587 1h vol, $1,976,022 mcap, -27% 1h  
-  CA `9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump`
-- MTC: $128,880 1h vol, $7,647 mcap, -83% 1h  
+- panthrum: $135,560 1h vol, $3,394 mcap, -94% 1h  
+  CA `8UufSSX5w9Hdi7BxXF7sHaM8jeFnvsr5DJ85xXxCpump`
+- MOOSUZY: $113,701 1h vol, $166,732 mcap, -35% 1h  
+  CA `GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump`
+- SATOSHI: $93,205 1h vol, $3,457 mcap, -58% 1h  
+  CA `EhWZBsCceTUyAv7S7d4XWBhGkQEeiuiToeLwaoXRpump`
+- MTC: $77,331 1h vol, $4,737 mcap, -87% 1h  
   CA `AFiKR5F7ivas9r6U44LrTgqKNVeTzKQw7JaLDQzKpump`
-- BOB: $112,722 1h vol, $63,681 mcap, +33% 1h  
-  CA `3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump`
