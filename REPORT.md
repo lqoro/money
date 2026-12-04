@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T19:08:19Z (paper trading, never real money)
+Updated 2026-12-04T19:23:24Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 305 routine calls and 20 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 4074 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 303 routine calls and 20 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 4075 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-04T19:08:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:08Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 19:22Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:10Z Jesusinu (MIGRATED, $130,678 mcap, $36,346 5m vol): REJECT, Top 10 hold 42.8% ex-pool (>25%) (V13)  
+  CA `E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump`
 - 19:03Z Merchant (DIP, $43,129 mcap, $17,053 5m vol): PASS at conviction 3, PASS: 18 minutes old, 46% off an 80k spike high with no printed higher low, zero buzz, and one of 20 copies. Too new, no story (V1, V6).  
   CA `3KaUQRdwEg4eRRd4E4RYSoX3JQNNZm6k7BTf4hWfpump`
 - 19:00Z CBUCKS (DIP, $2,971,325 mcap, $2,193 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
@@ -94,19 +96,17 @@ Updated 2026-12-04T19:08:19Z (paper trading, never real money)
   CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
 - 18:20Z ANSEM (MIGRATED, $91,989 mcap, $14,857 5m vol): PASS at conviction 3, PASS. ANSEM is down 26% in 5 minutes with no printed higher low, flow is under the hourly pace, and the ticker is a slur. Not a probe. (V1, V6, V13)  
   CA `37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump`
-- 18:18Z Hanukkah (MIGRATED, $31,530 mcap, $28,389 5m vol): REJECT, Top 10 hold 28.8% ex-pool (>25%) (V13)  
-  CA `Ggec5nKaN6mohmd2XbMai5kijZwp9TG18zTLEkU1nGry`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 3, dumped 45, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 3, dumped 46, flat 1, open 3 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 41, ran 8, dumped 30, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 41, ran 9, dumped 31, flat 1, open 0 (saving losses: keep it)
   - ran: BFT's Legacy up to 2.2x  
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
   - ran: GIGAPILL up to 1.68x  
@@ -120,16 +120,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump`
   - ran: PQC up to 1.54x  
     CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
-- too new / sniping: blocked 22, ran 3, dumped 18, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 22, ran 1, dumped 20, flat 1, open 0 (saving losses: keep it)
+  - ran: qOMPUTE up to 1.91x  
+    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
+- too new / sniping: blocked 21, ran 3, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: JEW up to 2.05x  
     CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- falling knife (code): blocked 22, ran 1, dumped 19, flat 1, open 1 (saving losses: keep it)
-  - ran: qOMPUTE up to 1.91x  
-    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - RugCheck danger: blocked 20, ran 6, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: Neko up to 1.65x  
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
@@ -203,11 +203,11 @@ Meta, from the movers: the trenches are pumping fresh pump.fun and PumpSwap laun
 ## Moving most in its scans, last 30 min (1h volume)
 - JESUSINU: $602,022 1h vol, $507,234 mcap, +442% 1h  
   CA `EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump`
-- HANUKKOIN: $261,841 1h vol, $54,879 mcap, +25% 1h  
-  CA `5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump`
-- POCAT: $258,281 1h vol, $147,992 mcap, +10% 1h  
-  CA `2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump`
+- MEMEHUB: $223,416 1h vol, $135,252 mcap, +9644% 1h  
+  CA `vQppG5zfyhmYdeLLPvueNMKw5SiVGAp4NJE1sccMEME`
 - Merchant: $194,607 1h vol, $46,187 mcap, -0% 1h  
   CA `3KaUQRdwEg4eRRd4E4RYSoX3JQNNZm6k7BTf4hWfpump`
-- KISS: $112,917 1h vol, $9,789 mcap, -79% 1h  
-  CA `uNSG5bhsu6NmksRne6ryRsx9MaFwtCG4mgvRX3vpump`
+- FALCON: $105,128 1h vol, $1,267 mcap, -98% 1h  
+  CA `5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump`
+- Terrainia: $104,425 1h vol, $7,156 mcap, +80% 1h  
+  CA `G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn`
