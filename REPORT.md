@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T20:08:53Z (paper trading, never real money)
+Updated 2026-12-04T20:24:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 304 routine calls and 20 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 4083 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 76 coins being followed, 4084 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-04T20:08:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:07Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 20:23Z: 8 coins, 8 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 20:23Z OPCAT (MIGRATED, $328,314 mcap, $6,488 5m vol): REJECT, Top 10 hold 30.2% ex-pool (>25%) (V13)  
+  CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
+- 20:22Z KERNEL (no setup, $10,688 mcap, $12,178 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `BsfUXVZDG8TbyZ4264q7h6HnfLR1QPYqSuBhKHjvpump`
+- 20:22Z CHAD (FINAL_STRETCH, $20,613 mcap, $29,091 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
+  CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
+- 20:11Z NORESTOCK (MIGRATED, $70,435 mcap, $2,594 5m vol): REJECT, Top 10 hold 29.6% ex-pool (>25%) (V13)  
+  CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
+- 20:11Z BTC (MIGRATED, $156,108 mcap, $13,336 5m vol): REJECT, Top 10 hold 31.1% ex-pool (>25%) (V13)  
+  CA `GYGoRnQccmqwfTJfeQSJ3tmY8uovP4ADK9vHWXTfpump`
 - 20:07Z SNIFFER (FINAL_STRETCH, $14,628 mcap, $5,133 5m vol): PASS at conviction 2, PASS — the "sniffer" theme runs at 0.22x its hourly pace across 30 copies, with no catalyst and top 10 at 22.8%. Bottom buy on a dead story. (V1, V6, V13)  
   CA `37gNhrXaY6XskKLCdUHgC9zHKyEtNy5bywfYb1vopump`
 - 19:55Z Jesusinu (MIGRATED, $32,584 mcap, $5,676 5m vol): PASS at conviction 2, PASS — flow below pace (0.35x the hour), a 79% drawdown that's already -48% on the 5m, and the site doesn't show this CA ("Contract TBA"). Falling knife with no higher low (V1, V6, V13).  
@@ -86,27 +96,17 @@ Updated 2026-12-04T20:08:53Z (paper trading, never real money)
   CA `3KaUQRdwEg4eRRd4E4RYSoX3JQNNZm6k7BTf4hWfpump`
 - 19:39Z JESUSINU (DIP, $399,829 mcap, $9,294 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.13x the hour's pace, under 0.6x)  
   CA `EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump`
-- 19:38Z OPCAT (MIGRATED, $214,428 mcap, $3,768 5m vol): REJECT, Top 10 hold 30.3% ex-pool (>25%) (V13)  
-  CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
-- 19:36Z Terrainia (FINAL_STRETCH, $14,434 mcap, $3,534 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn`
-- 19:33Z Rabbi (FINAL_STRETCH, $23,881 mcap, $51,879 5m vol): PASS at conviction 2, PASS: chasing spike. Up 218% on the 5m, 11x hourly pace, and it's one of 13 copies of the ticker without being the leader. Top 10 at 22%. Blocker: "chasing spike" (V1, V6, V13).  
-  CA `7ZJfSSop6M4BZ7v4dFBy9CGQHAoN8Fb53bsLk2xV5izf`
-- 19:29Z HANUKKOIN (DIP, $55,696 mcap, $5,635 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.23x the hour's pace, under 0.6x)  
-  CA `5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump`
-- 19:28Z Tesla Throne (MIGRATED, $87,124 mcap, $2,974 5m vol): PASS at conviction 3, PASS — at its high after +191% in an hour, 5m flow $2.97k (under the $10k floor, 0.74x pace), and 30 copies of the same name. Chasing a spike into a crowded field (V1, V6, V13).  
-  CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 4, dumped 46, flat 1, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 4, dumped 47, flat 1, open 5 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- flow below pace: blocked 40, ran 10, dumped 24, flat 1, open 5 (saving losses: keep it)
+- flow below pace: blocked 40, ran 11, dumped 26, flat 1, open 2 (saving losses: keep it)
   - ran: Omni up to 1.59x  
     CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
   - ran: Epstein Files up to 1.61x  
@@ -120,16 +120,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
   - ran: Epstein Files up to 1.52x  
     CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
-- falling knife (code): blocked 24, ran 1, dumped 22, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 23, ran 1, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- bundles over the line: blocked 21, ran 4, dumped 16, flat 0, open 1 (saving losses: keep it)
-  - ran: QI up to 1.54x  
-    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
-  - ran: ELON up to 1.9x  
-    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-  - ran: Suzy up to 1.56x  
-    CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
 - RugCheck danger: blocked 20, ran 6, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: Neko up to 1.65x  
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
@@ -144,7 +137,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- falling knife / no higher low: blocked 16, ran 1, dumped 14, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
+  - ran: QI up to 1.54x  
+    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
+  - ran: ELON up to 1.9x  
+    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+  - ran: Suzy up to 1.56x  
+    CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
+- falling knife / no higher low: blocked 15, ran 1, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
 - dev share over 1%: blocked 15, ran 4, dumped 10, flat 1, open 0 (saving losses: keep it)
@@ -154,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
   - ran: dickdog up to 1.89x  
     CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
-- other: blocked 8, ran 4, dumped 4, flat 0, open 0 (mixed)
+- other: blocked 9, ran 4, dumped 4, flat 0, open 1 (mixed)
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
   - ran: mop up to 1.51x  
@@ -201,13 +201,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 Meta: the movers are almost all fresh pump.fun and PumpSwap launches under about two hours old, and the volume sits in three themes. Religious and holiday jokes are split: Rabbi (+518% in the hour, $52k 5m on a $23.6k cap, six minutes old) and Jesusinu ($127k cap, $28.9k 5m, 68% buys, +309%) are rising, while Hanukkah coin (-51%, $720 5m) and So Did Jesus ($23 5m) are dead. Elon/Musk name plays (Tesla Throne +190%, NORESTOCK +93%) are real but thin at about $3.5k 5m each. Animal and character jokes (Terrainia +254%, 70% buys, $3.6k 5m) are the third group. Fading: Hanukkoin (-14% in the hour, 58% buys), DAMIEN (-99%), and Falcon-512 on $949 5m, so the quantum story is not showing up in the trenches. Setups to research, not buy: Jesusinu under MIGRATED rules, conviction 4 (pass unless holder, dev and bundle checks come back clean); Rabbi as a watch only, because $52k of 5m volume on a $23k cap looks like wash; Tesla Throne as a watch until its 5m clears $10k. I'm not naming goy or JEWISH as setups; slur-based names with zero 5m buys on JEWISH are not worth the risk. The crawler's Hanukkah figures ($31k cap, $28k 5m) don't match the scan ($10k, $720), so I'm using scan numbers. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- JESUSINU: $832,682 1h vol, $413,236 mcap, +342% 1h  
-  CA `EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump`
-- Merchant: $197,997 1h vol, $51,050 mcap, +13% 1h  
-  CA `3KaUQRdwEg4eRRd4E4RYSoX3JQNNZm6k7BTf4hWfpump`
 - Jesusinu: $196,913 1h vol, $32,584 mcap, +5% 1h  
   CA `E4AKbPcbSNnMcf271QFrQJfthpKYpxa1MRQj15LQpump`
-- Burger: $70,768 1h vol, $47,604 mcap, +82% 1h  
-  CA `HzRu91N93FKR3swwYvT1Pet8jcCri2EfwQQBRZQopump`
-- OPCAT: $66,852 1h vol, $214,768 mcap, -21% 1h  
-  CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
+- Rabbi: $128,297 1h vol, $3,761 mcap, -2% 1h  
+  CA `7ZJfSSop6M4BZ7v4dFBy9CGQHAoN8Fb53bsLk2xV5izf`
+- Terrainia: $82,514 1h vol, $14,197 mcap, -45% 1h  
+  CA `G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn`
+- CHAD: $71,078 1h vol, $21,812 mcap, +1158% 1h  
+  CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
+- HANUKKOIN: $65,626 1h vol, $12,901 mcap, -81% 1h  
+  CA `5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump`
