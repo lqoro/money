@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T18:22:44Z (paper trading, never real money)
+Updated 2026-12-04T18:38:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 311 routine calls and 20 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 4065 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 308 routine calls and 20 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 4070 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-04T18:22:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:22Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 18:37Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 18:20Z ANSEM (MIGRATED, $91,989 mcap, $14,857 5m vol): PASS at conviction 3, PASS. ANSEM is down 26% in 5 minutes with no printed higher low, flow is under the hourly pace, and the ticker is a slur. Not a probe. (V1, V6, V13)  
@@ -99,21 +99,21 @@ Updated 2026-12-04T18:22:44Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 3, dumped 46, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 3, dumped 45, flat 2, open 1 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 41, ran 9, dumped 31, flat 1, open 0 (saving losses: keep it)
-  - ran: PRESS up to 2.29x  
-    CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
+- near the high / chasing: blocked 40, ran 8, dumped 31, flat 1, open 0 (saving losses: keep it)
   - ran: BFT's Legacy up to 2.2x  
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
   - ran: GIGAPILL up to 1.68x  
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
-- flow below pace: blocked 39, ran 9, dumped 26, flat 1, open 3 (saving losses: keep it)
+  - ran: Epstein Files up to 1.52x  
+    CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
+- flow below pace: blocked 39, ran 11, dumped 26, flat 1, open 1 (saving losses: keep it)
   - ran: MUSKDI up to 1.56x  
     CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
   - ran: Omni up to 1.59x  
@@ -201,13 +201,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 Meta: the trenches are trading fresh pump.fun and PumpSwap novelty launches, mostly under a few hours old. Animal, bean and character names (Pean, Suzy the hippo, Tima the jobless uncle, So Did Jesus) carry buy-heavy 5-minute flow, with 1h moves from +160% to +785%. That same spike-chasing is the trap. Fading: the holiday "-MAS" tickers and the Trump memecoin are off the movers, and Tima (-49% 1h) and QED (-85% 1h) are bleeding. The crawler's privacy/quantum and Trump-dinner stories are not on the chart, and its Pean, Suzy, Seter and PUFF figures don't match the scan, so I'm using the scan numbers. Research list, not buys: Pean (79% buys, $222k cap, $13k 5m, 0.9h old) under MIGRATED rules, a conviction-5 probe only if holder, dev and bundle checks come back clean and it holds a pullback with buyers returning; Suzy (93% buys, $124k cap, $13.5k 5m, +281% 1h) as a dip watch, not a chase; Zatoshi ($70k cap, $39.5k 5m, 0.2h old) as the volume leader to watch for a fade that holds. Holder, dev and bundle checks run on each coin when researched. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- FALCON: $232,524 1h vol, $1,262 mcap, -95% 1h  
+  CA `5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump`
 - DAMIEN: $211,042 1h vol, $176,163 mcap, +468% 1h  
   CA `DH13TS4TWbiQfiFgdPQEKEo9QFH7jsegN58cyCfDpump`
 - ANSEM: $199,133 1h vol, $100,863 mcap, -22% 1h  
   CA `37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump`
-- Pean: $172,740 1h vol, $162,855 mcap, -68% 1h  
-  CA `AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump`
-- POCAT: $164,879 1h vol, $184,435 mcap, +472% 1h  
-  CA `2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump`
-- Satoshi: $147,266 1h vol, $11,142 mcap, -57% 1h  
+- Satoshi: $151,215 1h vol, $8,012 mcap, -69% 1h  
   CA `3N4mKfMgkzNkVZPmP8fUR2Tp3uNCJH7RQnevUd7Sis5u`
+- SUZY: $98,888 1h vol, $57,732 mcap, -62% 1h  
+  CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
