@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T01:43:02Z (paper trading, never real money)
+Updated 2026-12-04T01:58:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 340 routine calls and 11 plan-limit hits in 48h
-- Watch log: 83 coins being followed, 3875 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 341 routine calls and 12 plan-limit hits in 48h
+- Watch log: 84 coins being followed, 3877 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,33 +73,33 @@ Updated 2026-12-04T01:43:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:42Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 01:57Z: 7 coins, 7 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 01:57Z WUDOLPH (MIGRATED, $69,422 mcap, $3,875 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump`
+- 01:53Z Jordglob (MIGRATED, $210,114 mcap, $40,123 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump`
+- 01:51Z MARS (DIP, $707,960 mcap, $2,057 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
+- 01:51Z WUDOLPH (MIGRATED, $61,591 mcap, $20,760 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `AC5wyK4kKg4RxzaYa1jt1fgLhH7xNiHA9PJ67QJkpump`
+- 01:51Z QBIT (MIGRATED, $395,165 mcap, $212,238 5m vol): REJECT, Top 10 hold 37.4% ex-pool (>25%) (V13)  
+  CA `6maAJLxiSxgu3z9CgsgVPrka5J4U4qh1xyKNBPx6pump`
+- 01:47Z Jordglob (MIGRATED, $224,322 mcap, $35,125 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump`
+- 01:46Z MARS (DIP, $708,553 mcap, $2,637 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
 - 01:42Z Jordglob (MIGRATED, $238,199 mcap, $54,039 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump`
 - 01:37Z Jordglob (MIGRATED, $205,647 mcap, $63,879 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump`
 - 01:34Z RAIL (FINAL_STRETCH, $14,374 mcap, $3,385 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `5xgaeMerzXEeDUEm5x77hvSTJhSvVxxDjQ3QkLKppump`
-- 01:31Z Jordglob (MIGRATED, $214,377 mcap, $85,918 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump`
-- 01:30Z MARS (DIP, $738,139 mcap, $2,196 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
-- 01:29Z Ibex (DIP, $70,209 mcap, $3,083 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.12x the hour's pace, under 0.6x)  
-  CA `DYxYsFH17cSfyNyxmQjo8hgZiLrYmrkeEzC1mX6Mpump`
-- 01:26Z Jordglob (MIGRATED, $203,214 mcap, $133,798 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump`
-- 01:23Z Schrodinger (MIGRATED, $241,282 mcap, $5,116 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `Cp9o8xDDTDo83vQH27vGHj2vLbv66TGz6EpSUvZtpump`
-- 01:21Z Jordglob (MIGRATED, $217,670 mcap, $155,953 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump`
-- 01:16Z qOMPUTE (MIGRATED, $905,514 mcap, $2,263 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 42, ran 3, dumped 35, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 43, ran 3, dumped 35, flat 3, open 2 (saving losses: keep it)
   - ran: jdvanish up to 1.75x  
     CA `2NUD1H529kqQZ7iBbYWiZ9s7PX2MGwJ4S5Ds7qQMpump`
   - ran: LIANG up to 1.68x  
@@ -138,7 +138,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Sola-tan up to 2.81x  
     CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
 - bundles over the line: blocked 18, ran 0, dumped 17, flat 1, open 0 (saving losses: keep it)
-- other: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
+- other: blocked 17, ran 4, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
   - ran: mop up to 1.51x  
@@ -193,13 +193,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 Meta: quantum-named pump.fun launches are the trenches' theme. About 8 of the 16 movers are quantum-named (qOMPUTE, QLESS, QCOIN, PQM, PQS, PQL, PQBVault, Elon's Quantum Cat), all under about 2 hours old, and the theme is splitting into runners and corpses. Real flow is in qOMPUTE ($741k cap, $44k 5m, 57% buys, +597% 1h) and QLESS ($400k, $91k 5m, 68% buys, +347%), but both are late chases at 0.2h age, so research only. PQM ($15.8k cap, $12k 5m, 62% buys, +668% 1h) is the one small-cap mover that clears the ~$10k 5m bar, and Singularity Inu (SI, $33k cap, $19.8k 5m, 54% buys, -28% 1h) is a dip-with-volume candidate if buyers hold; the animal/pun theme is otherwise dying, with Santa Inu, JH-Hearing, PQS and PQL at -88 to -99% and zero 5m volume. Fading: Elon's Quantum Cat (30% buys, -31%) and QCOIN (-19%). The crawler's CRYPTOGRAPHY, SQI, SHOT and Quantum Pepe figures don't match scan_movers (SQI is not in the scan; SI is a different coin), so they stay unverified. Trump-dinner headlines aren't showing up in trench volume. Setups to research first: PQM and SI. Nothing gets size until holder, dev and bundle checks run. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Jordglob: $1,025,978 1h vol, $238,199 mcap, +737% 1h  
+- Jordglob: $1,123,165 1h vol, $189,810 mcap, +567% 1h  
   CA `AwkjRLtSeoJ3mjdxATSpkG2z9oW4JP9L9dheqTp2pump`
+- QBIT: $527,117 1h vol, $434,044 mcap, +325% 1h  
+  CA `6maAJLxiSxgu3z9CgsgVPrka5J4U4qh1xyKNBPx6pump`
 - Ibex: $300,179 1h vol, $70,209 mcap, -27% 1h  
   CA `DYxYsFH17cSfyNyxmQjo8hgZiLrYmrkeEzC1mX6Mpump`
-- Schrodinger: $123,344 1h vol, $241,282 mcap, +80% 1h  
-  CA `Cp9o8xDDTDo83vQH27vGHj2vLbv66TGz6EpSUvZtpump`
-- qOMPUTE: $48,148 1h vol, $905,514 mcap, +103% 1h  
-  CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- MARS: $35,452 1h vol, $694,806 mcap, -5% 1h  
-  CA `DunRxusqQj6xrqyaTEQ55hPVNPxpzYVobpGU5JFYpump`
+- KROG: $84,243 1h vol, $8,618 mcap, -76% 1h  
+  CA `7rTsETLqfAAwpqrBovtmJVmwNo8SCPKeovvT1LREpump`
+- IBEX: $52,547 1h vol, $1,668 mcap, -90% 1h  
+  CA `6qXpLfYMcNk7pzvABTxe7pFRE4f9P4cbTDobZiP7nCwu`
