@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T08:17:15Z (paper trading, never real money)
+Updated 2026-12-04T08:32:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 330 routine calls and 20 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3967 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 329 routine calls and 20 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 3972 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-04T08:17:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:16Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 08:31Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:24Z Jesus (DIP, $224,785 mcap, $7,676 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.51x the hour's pace, under 0.6x)  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 08:19Z Lucy (FINAL_STRETCH, $20,087 mcap, $1,539 5m vol): REJECT, 5m volume $1,539 is dead (<$2,000) (V1)  
+  CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
+- 08:19Z Banger (MIGRATED, $56,812 mcap, $4,543 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
+  CA `A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump`
 - 08:12Z OPCAT (DIP, $130,141 mcap, $3,338 5m vol): PASS at conviction 3, PASS: bottom buy on a theme that isn't moving. Cat meta runs at 0.95x its hourly pace, no catalyst, and entry is ~89% above the higher low. (V1, V6, owner bottom-buy rule)  
   CA `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh`
 - 08:06Z Schrödinger (MIGRATED, $175,543 mcap, $69,812 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 80.3% of supply (>20%) (V17)  
@@ -90,16 +96,10 @@ Updated 2026-12-04T08:17:15Z (paper trading, never real money)
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 07:26Z OPCAT (MIGRATED, $87,974 mcap, $7,270 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, 73% off the high, and buy share at 0.49 in a 14-copy cat field. Blocker: no catalyst / narrative not rising. (V1, V13)  
   CA `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh`
-- 07:09Z Emmy (MIGRATED, $1,720,580 mcap, $8,570 5m vol): PASS at conviction 3, PASS: flow at a third of pace, no printed higher low, and it's a $1.7M cap with a 32% pullback that isn't a DIP yet. The site doesn't even show this CA. (V1, V6, V13)  
-  CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
-- 06:59Z SQI (MIGRATED, $184,221 mcap, $2,458 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
-  CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
-- 06:56Z ELON (MIGRATED, $118,152 mcap, $19,614 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.7% of supply (>20%) (V17)  
-  CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 3, dumped 40, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 3, dumped 40, flat 2, open 2 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
@@ -113,28 +113,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
   - ran: BFT's Legacy up to 2.2x  
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
-- flow below pace: blocked 36, ran 10, dumped 25, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 35, ran 10, dumped 24, flat 1, open 0 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
   - ran: BUFFETT up to 1.55x  
     CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
   - ran: MUSKDI up to 1.56x  
     CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
-- too new / sniping: blocked 30, ran 5, dumped 25, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 5, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
   - ran: JEW up to 2.05x  
     CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
+- falling knife (code): blocked 22, ran 1, dumped 19, flat 1, open 1 (saving losses: keep it)
+  - ran: qOMPUTE up to 1.91x  
+    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - bundles over the line: blocked 21, ran 2, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- falling knife (code): blocked 21, ran 1, dumped 19, flat 1, open 0 (saving losses: keep it)
-  - ran: qOMPUTE up to 1.91x  
-    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - RugCheck danger: blocked 19, ran 4, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: SI up to 2.15x  
     CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
@@ -194,16 +194,16 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is joke-name personality plays with a thin quantum tail. ELON (The Orange Bull, $112k cap, $18k 5m, 61% buys, +84% 1h, about 1h old) is the one rising on real flow, and Emmy (quantum, $1.7M cap, $8.9k 5m, 63% buys) is holding but is -6% on the hour and its 5m sits just under the $10k bar. Quantum is fading outside Emmy: SQI does $2.5k on the 5m and QI about $213. Government-satire names (ACR at $3B, CBUCKS at $3.5M, Uncle Sam's Refund) and animals (Bob at $779 5m, Suzy at $385) are dead on volume, so they aren't the meta. Setups to research: ELON for a full pass, with initials at 2x and a stop below the launch range; Emmy as a watch only if its 5m clears $10k. The crawler's ELON and Jesus figures don't match the scan, so I used the scan, and Jesus isn't in the scan, so it isn't a setup.
+Meta is thin and mostly fading. The only mover clearing the $10k 5-minute bar is Schrödinger's Dog (SCHR, $165k cap, $71k 5m, 65% buys, +482% 1h, PumpSwap), a physics-pun personality name in its first hour. Two other themes are fading or dead on 5m: crypto-tech/quantum-Bitcoin names (OP_CAT with 33% buys on 5m, PQBTC down 22% on the hour) and animal/government-satire names (SUZY, BOB, FSD, and ACR at $3B with $600 on the 5m). Rising on smaller flow are Banger ($57k cap, $4.6k 5m, 65% buys) and Lucy (+110% 1h, 60% buys, about 12h old), neither clearing $10k yet. Setups to research now: SCHR for a full checklist pass, with initials at 2x and a stop below the launch range, sized as a probe if the checks come back unclean; Banger and Lucy for the same pass, but only buy if 5m volume clears $10k. Jesus (So Did Jesus) is down 34% on the hour with $7.7k on the 5m, so it is fading and not a setup. ELON and Emmy from the crawler are not in the scan, so I didn't use them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Emmy: $308,434 1h vol, $137,125 mcap, -92% 1h  
-  CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
 - Schrödinger: $217,589 1h vol, $165,333 mcap, +482% 1h  
   CA `9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump`
-- Banger: $85,561 1h vol, $34,603 mcap, +683% 1h  
-  CA `A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump`
-- KROOBERT: $56,853 1h vol, $74,381 mcap, +165% 1h  
-  CA `5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump`
+- Jesus: $182,142 1h vol, $224,785 mcap, -34% 1h  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - OPCAT: $33,080 1h vol, $130,141 mcap, +70% 1h  
   CA `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh`
+- BLOCH: $30,423 1h vol, $4,557 mcap, +91% 1h  
+  CA `E89wEvBSvTYVg6RAbt7HbeQ9BtMasJXJMKokKCZ7pump`
+- SNIFFER: $26,639 1h vol, $1,914 mcap, -11% 1h  
+  CA `CjjTuMvppjPDWvjPP7AtVgKj5LUtTbbvfBbZmCBYzjew`
