@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T05:31:11Z (paper trading, never real money)
+Updated 2026-12-04T05:46:22Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 336 routine calls and 20 plan-limit hits in 48h
-- Watch log: 84 coins being followed, 3930 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 82 coins being followed, 3934 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-04T05:31:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:30Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 05:45Z: 10 coins, 10 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:37Z Emmy (MIGRATED, $1,526,894 mcap, $6,450 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.54x hourly), no printed higher low, and the CA isn't on the project's site. Quantum-dog cluster is bleeding, not building (V6, V13).  
+  CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
+- 05:34Z FSD (MIGRATED, $50,386 mcap, $9,679 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 40.4% of supply (>20%) (V17)  
+  CA `Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump`
 - 05:30Z BOB (MIGRATED, $30,489 mcap, $6,261 5m vol): PASS at conviction 3, PASS: bottom buy on a dead Bob theme. Theme pace is 0.18x and the last 5m candle is up 34.5% off a 52% drawdown, so it's a spike with no higher low. Blockers: "dead story" and "chasing spike" (V1, V6, V13).  
   CA `3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump`
 - 05:22Z Jesus (FINAL_STRETCH, $20,118 mcap, $6,750 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-04T05:31:11Z (paper trading, never real money)
   CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
 - 04:37Z MOOSUZY (DIP, $166,904 mcap, $6,239 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump`
-- 04:26Z Bob (DIP, $257,771 mcap, $47,307 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 72.4% of supply (>20%) (V17)  
-  CA `93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump`
-- 04:24Z VAEL (FINAL_STRETCH, $20,143 mcap, $3,121 5m vol): REJECT, Dev holds 3.1% (>1%) (V13, V17)  
-  CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ACTqstZDPxh91xXs6ZpBi345iSv7h6URMn364q3mpump`
   - ran: 2027 up to 1.99x  
     CA `J49QhskHdYkE16kJyj7jPDu3X1YezKkF2Jva6F6Mpump`
-- flow below pace: blocked 35, ran 9, dumped 25, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 35, ran 9, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
   - ran: BUFFETT up to 1.55x  
@@ -131,8 +131,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - bundles over the line: blocked 20, ran 1, dumped 17, flat 1, open 1 (saving losses: keep it)
-  - ran: FSD up to 1.84x  
-    CA `Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump`
+  - ran: QI up to 1.54x  
+    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
 - RugCheck danger: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: SI up to 2.15x  
     CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 Meta, as the scan shows it: fresh pump.fun animal and cat launches still carry most of the 5m flow, but that cluster is spiking and bleeding, not building. Muskrats ($27k cap, $40k 5m, 59% buys, about six minutes old) and q-pad ($16k cap, $12k 5m, 65% buys, +709% 1h) are the only fresh names with real flow; both are research-only, since q-pad is a spike and Muskrats must clear dev and bundle checks before any size. Animal names are fading in aggregate: Moo Suzy is -89% on the hour, BOB is -64% (the other Bob is -99%), and Darla and PYGME show only 22% and 17% buys on 5m. Quantum is the only theme with a mid-cap anchor: QI is at $2.2M with 69% buys but only $3.4k 5m, so it's thin. Giftmas ($93k, 58% buys) and Jesus ($20k, $6.7k 5m) sit below the $10k 5m bar, so they're watch-tier on volume alone, not because holder data is missing. The Trump-dinner and NSA/quantum headlines don't show up in the scan, so they're unconfirmed, and the crawler summary's PYGME, Darla and BOB caps ($49k, $21k, $64k) don't match the scan's own figures ($1.9k, $6.9k, $20k), so I'm trusting the scan. PASS on anything that fails the 5m bar; Muskrats is the only one worth a full research pass.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Bob: $428,705 1h vol, $1,664 mcap, -99% 1h  
-  CA `93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump`
-- Muskrats: $103,461 1h vol, $11,607 mcap, -73% 1h  
+- Emmy: $143,326 1h vol, $1,526,894 mcap, -19% 1h  
+  CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
+- Muskrats: $119,370 1h vol, $6,024 mcap, -86% 1h  
   CA `249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump`
-- MOOSUZY: $101,912 1h vol, $20,284 mcap, -89% 1h  
+- Bob: $111,129 1h vol, $1,656 mcap, -99% 1h  
+  CA `93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump`
+- MOOSUZY: $66,147 1h vol, $28,175 mcap, -83% 1h  
   CA `GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump`
-- VAEL: $62,495 1h vol, $6,648 mcap, -86% 1h  
-  CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
 - BOB: $57,747 1h vol, $30,500 mcap, -45% 1h  
   CA `3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump`
