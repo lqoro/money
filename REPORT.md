@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T08:47:20Z (paper trading, never real money)
+Updated 2026-12-04T09:02:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 326 routine calls and 20 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3977 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 59 coins being followed, 3980 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-04T08:47:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:46Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 09:02Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 08:24Z Jesus (DIP, $224,785 mcap, $7,676 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.51x the hour's pace, under 0.6x)  
@@ -99,7 +99,7 @@ Updated 2026-12-04T08:47:20Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 3, dumped 41, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 3, dumped 40, flat 2, open 1 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
@@ -127,9 +127,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gq5eW7Mog4tAizybKLjdkZqtpp4XpWbVzCNEeBuvVnxz`
   - ran: JEW up to 2.05x  
     CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
-- falling knife (code): blocked 22, ran 1, dumped 19, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 22, ran 2, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
+  - ran: Jesus up to 2.06x  
+    CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - bundles over the line: blocked 21, ran 2, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
@@ -197,13 +199,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 Meta is thin and mostly fading. The only mover clearing the $10k 5-minute bar is Schrödinger's Dog (SCHR, $165k cap, $71k 5m, 65% buys, +482% 1h, PumpSwap), a physics-pun personality name in its first hour. Two other themes are fading or dead on 5m: crypto-tech/quantum-Bitcoin names (OP_CAT with 33% buys on 5m, PQBTC down 22% on the hour) and animal/government-satire names (SUZY, BOB, FSD, and ACR at $3B with $600 on the 5m). Rising on smaller flow are Banger ($57k cap, $4.6k 5m, 65% buys) and Lucy (+110% 1h, 60% buys, about 12h old), neither clearing $10k yet. Setups to research now: SCHR for a full checklist pass, with initials at 2x and a stop below the launch range, sized as a probe if the checks come back unclean; Banger and Lucy for the same pass, but only buy if 5m volume clears $10k. Jesus (So Did Jesus) is down 34% on the hour with $7.7k on the 5m, so it is fading and not a setup. ELON and Emmy from the crawler are not in the scan, so I didn't use them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Jesus: $182,142 1h vol, $224,785 mcap, -34% 1h  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- Emmy: $82,300 1h vol, $1,561 mcap, -100% 1h  
-  CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
-- SI: $69,921 1h vol, $10,562 mcap, +130% 1h  
+- Schrödinger: $156,773 1h vol, $1,267 mcap, -99% 1h  
+  CA `9DReGGDKtFHbiB3dBiTQLpuoEiSBcWMHFyMPCdZVpump`
+- SI: $76,277 1h vol, $9,410 mcap, +105% 1h  
   CA `GCgWQ21gwAF7YejX6o4P7h51kswCiyP7rTbcMd187wtJ`
-- KROOBERT: $47,911 1h vol, $1,515 mcap, -98% 1h  
+- OPCAT: $22,663 1h vol, $128,513 mcap, +20% 1h  
+  CA `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh`
+- KROOBERT: $21,754 1h vol, $1,497 mcap, -98% 1h  
   CA `5mY22SG46PY6nnawsqM6E4HL2fh1ECKNRqiEFd2Ppump`
-- BLOCH: $31,535 1h vol, $3,123 mcap, +31% 1h  
-  CA `E89wEvBSvTYVg6RAbt7HbeQ9BtMasJXJMKokKCZ7pump`
+- gantry: $20,442 1h vol, $7,112 mcap, +54% 1h  
+  CA `gantvf5v19wTrn6E6trASDnb2EtW5F7mJMELZMBw4h2`
