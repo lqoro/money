@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T23:10:15Z (paper trading, never real money)
+Updated 2026-12-04T23:25:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 307 routine calls and 20 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 4116 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 309 routine calls and 20 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 4119 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-04T23:10:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:08Z: 9 coins, 9 with pairs, 1 passed the market filters, 1 researched
+- 23:25Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:24Z STC (MIGRATED, $616,252 mcap, $7,207 5m vol): PASS at conviction 2, PASS: flow below pace, 5m $7.2k under the $10k bar, and the 72% drawdown is past the DIP range. Dead-story parody coin in a 24-copy field. (V1, V6)  
+  CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
+- 23:17Z Swan (FINAL_STRETCH, $19,501 mcap, $22,591 5m vol): PASS at conviction 3, PASS: parabolic spike, 16 minutes old and 84% to bond, with a vamp field and a top 10 at 22.9%. Blocker "chasing spike" (V1, V6).  
+  CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
+- 23:16Z ZERO (FINAL_STRETCH, $14,404 mcap, $4,783 5m vol): PASS at conviction 2, PASS — ZEROCOIN is the volume leader of a 10-copy "zero" vamp field, with 9.5% in bundle clusters, no ticker or CA calls, and zero buzz behind a 47.6% dip. Nothing is holding the story up. (V1, V3, V13)  
+  CA `6fmakKeWwdtcdVxAZ7URFUCR5Atvr924HfdDUDoPpump`
 - 23:09Z Jeff (MIGRATED, $64,463 mcap, $26,987 5m vol): PASS at conviction 3, PASS: Jeff is 42 minutes old, still bleeding off a +163% hour spike, with no printed higher low. Blockers: too new, no higher low, bottom-buy gate (no catalyst, theme pace 0.74x). Watch only. (V1, V6)  
   CA `9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump`
 - 23:03Z Seg (DIP, $216,121 mcap, $3,403 5m vol): PASS at conviction 2, PASS: Seg is a DIP with no catalyst and its theme runs at 0.87x pace, below the 1x bottom-buy bar. Six same-ticker copies and a 0.4-day-old site. Farm-adjacent until proven otherwise. (V1, V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-04T23:10:15Z (paper trading, never real money)
   CA `4JkrvS6heDQvXMQE43NSEoquVimHaf2QQdfrUHPtFMNp`
 - 22:24Z Jeff (FINAL_STRETCH, $20,531 mcap, $21,192 5m vol): PASS at conviction 3, PASS: chasing spike, 11 minutes old and sitting on its own high after +95% in 5m and +840% in the hour. Vamp leader in a 14-copy "jeff" field with no radar mention (V1, V3, V6).  
   CA `9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump`
-- 22:17Z Seg (MIGRATED, $247,416 mcap, $4,383 5m vol): PASS at conviction 3, PASS. Seg is a 0.96x-pace fan meme with no printed higher low, no catalyst, and six copies of its ticker. Blockers: "no higher low" and "bottom buy without catalyst" (V1, V6, V13).  
-  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
-- 21:53Z STC (DIP, $1,312,358 mcap, $8,288 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.11x the hour's pace, under 0.6x)  
-  CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
-- 21:53Z CHAD (MIGRATED, $109,856 mcap, $14,558 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
-  CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 44, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 45, flat 1, open 0 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- flow below pace: blocked 41, ran 10, dumped 27, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 42, ran 10, dumped 29, flat 2, open 1 (saving losses: keep it)
   - ran: Omni up to 1.59x  
     CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
   - ran: Epstein Files up to 1.61x  
@@ -120,14 +120,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
   - ran: KAZUNON up to 1.67x  
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
-- too new / sniping: blocked 22, ran 2, dumped 19, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- falling knife (code): blocked 20, ran 1, dumped 18, flat 1, open 0 (saving losses: keep it)
-  - ran: qOMPUTE up to 1.91x  
-    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
+  - ran: Swan up to 2.05x  
+    CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
 - bundles over the line: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
@@ -135,14 +134,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- RugCheck danger: blocked 19, ran 5, dumped 14, flat 0, open 0 (saving losses: keep it)
-  - ran: Neko up to 1.65x  
-    CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
+- falling knife (code): blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
+  - ran: qOMPUTE up to 1.91x  
+    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
+- RugCheck danger: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
-- falling knife / no higher low: blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
+  - ran: JAM up to 1.65x  
+    CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
+- falling knife / no higher low: blocked 15, ran 1, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
 - dev share over 1%: blocked 14, ran 4, dumped 10, flat 0, open 0 (saving losses: keep it)
@@ -201,11 +203,11 @@ The meta is quantum, but mostly dying. Six-plus quantum-named coins are on the m
 ## Moving most in its scans, last 30 min (1h volume)
 - Jeff: $235,470 1h vol, $64,350 mcap, +162% 1h  
   CA `9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump`
-- CHAD: $133,088 1h vol, $1,370 mcap, -99% 1h  
+- STC: $110,218 1h vol, $616,252 mcap, -29% 1h  
+  CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
+- Swan: $77,057 1h vol, $19,924 mcap, +730% 1h  
+  CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
+- MICEFIGHT: $59,624 1h vol, $2,889 mcap, -35% 1h  
+  CA `4JkrvS6heDQvXMQE43NSEoquVimHaf2QQdfrUHPtFMNp`
+- CHAD: $47,277 1h vol, $1,246 mcap, -99% 1h  
   CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
-- QUANTUMGUY: $100,009 1h vol, $14,885 mcap, +747% 1h  
-  CA `4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump`
-- PDOG: $72,149 1h vol, $2,054 mcap, -20% 1h  
-  CA `A1FXzGdNUqSWnNzpoC69PPthSZZCJcQ9eQjh6YG3ewSe`
-- Seg: $47,171 1h vol, $221,303 mcap, -7% 1h  
-  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
