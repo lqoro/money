@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T17:07:10Z (paper trading, never real money)
+Updated 2026-12-04T17:22:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 20 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 4055 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 309 routine calls and 20 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 4059 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-04T17:07:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:06Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 17:21Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:12Z Pean (DIP, $222,490 mcap, $13,092 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.26x the hour's pace, under 0.6x)  
+  CA `AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump`
+- 17:08Z SUZY (MIGRATED, $134,583 mcap, $11,420 5m vol): REJECT, Top 10 hold 47.8% ex-pool (>25%) (V13)  
+  CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
+- 17:08Z ZAT (MIGRATED, $64,856 mcap, $36,282 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 81.9% of supply (>20%) (V17)  
+  CA `9BS9gdFNT6XL3sfivTzCXm1s8JhubRLHmK3AyQCcpump`
 - 17:06Z Seg (MIGRATED, $230,076 mcap, $5,018 5m vol): PASS at conviction 3, PASS — flow at 0.87x pace, no printed higher low, and a 29%-off-high bottom buy with no catalyst on a fading meme. Blocker: "flow below pace". (V1, V6)  
   CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
 - 17:05Z CHAIN (DIP, $180,347 mcap, $5,563 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.20x the hour's pace, under 0.6x)  
@@ -90,23 +96,17 @@ Updated 2026-12-04T17:07:10Z (paper trading, never real money)
   CA `CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump`
 - 16:27Z Pean (MIGRATED, $293,286 mcap, $51,013 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump`
-- 16:26Z CIPHER (MIGRATED, $230,099 mcap, $2,137 5m vol): PASS at conviction 2, PASS: flow below pace (0.63x hourly), 26% buys on 5m, no printed higher low, first resistance only 1.28x away, and the theme is at 0.63x pace so the bottom-buy gate fails. Website is 0.6 days old with no GitHub for its quantum claim (V1, V6, V13).  
-  CA `EPJ936uCRHTeowRc5wKvVLJoytWPUP76KiHiUozCiPH`
-- 16:20Z Seg (MIGRATED, $138,201 mcap, $4,485 5m vol): PASS at conviction 2, PASS: flow below pace. Seg's 5m is $4.5k at 0.18x its hourly pace, and nothing is pushing it. The story is a one-coin parody with no catalyst. (V1, V6)  
-  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
-- 16:20Z CHAIN (MIGRATED, $290,320 mcap, $18,624 5m vol): PASS at conviction 2, PASS: flow below pace, no higher low, no catalyst on a bottom-ish buy. Eight tickers share "CHAIN" and the leader's 5m is 0.35x its hourly pace. (V1, V6, V13)  
-  CA `6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 3, dumped 44, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 3, dumped 44, flat 2, open 2 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 42, ran 9, dumped 32, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 41, ran 9, dumped 31, flat 1, open 0 (saving losses: keep it)
   - ran: PRESS up to 2.29x  
     CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
   - ran: BFT's Legacy up to 2.2x  
@@ -127,17 +127,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- falling knife (code): blocked 21, ran 1, dumped 18, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 22, ran 1, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- bundles over the line: blocked 19, ran 4, dumped 15, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- RugCheck danger: blocked 19, ran 6, dumped 12, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 6, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Neko up to 1.65x  
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
   - ran: Sola-tan up to 2.81x  
@@ -154,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
   - ran: dickdog up to 1.89x  
     CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
-- other: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
+- other: blocked 9, ran 4, dumped 5, flat 0, open 0 (mixed)
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
   - ran: mop up to 1.51x  
@@ -201,13 +201,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 The trenches are trading fresh, absurd-name pump.fun and pumpswap launches under about 6 hours old, with buy-heavy volume on animal/bean and novelty names: Pean (Pois Bean, $313k cap, $55.6k 5m, 76% buys, 6 min old), Seg and GoonerTube, plus PUMP CHAIN (+521% 1h, $13.8k 5m) riding the platform name. Holiday "-MAS" tickers are fading (SANTAHAT is at $343 5m), the Trump-dinner headlines aren't reaching the chart (no TRUMP coin in the movers, and the headlines say demand is down), and old gag coins like BRUH are bleeding (-62% 1h). Spike-and-dump is the trap: Seter, cooked, Swan and PUFF each did large 1h volume and now show near-zero 5m volume at -70% to -99%. The crawler's Seter, cooked and PUFF numbers don't match the scan, so I'm using the scan and treating the crawler figures as wrong. Setups to research: Pean fits the MIGRATED rules (V1). It's a conviction-5 probe only if holder, dev and bundle checks come back clean and it holds a pullback with buyers stepping back in; stop below the pre-run base, initials at 2x, and no chasing the 6-minute spike. Suzy ($56k cap, $14k 5m, 66% buys, -29% 1h) is a DIP watch if buyers hold, and SHORTME ($220k cap, $14.8k 5m, flat 1h) is the steady one, but neither is a buy yet. Cutebob and SATOSHI stay unverified and are not setups. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- VIDA: $927,092 1h vol, $631,637,223 mcap, +2% 1h  
+- VIDA: $927,305 1h vol, $636,938,911 mcap, +2% 1h  
   CA `13qp25B4TbLcFeYY1Rs27mug1fYKDmfCqkzfj9uwpump`
+- Pean: $604,106 1h vol, $222,490 mcap, +158% 1h  
+  CA `AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump`
 - CHAIN: $328,612 1h vol, $180,347 mcap, -1% 1h  
   CA `6wwwcmBGNFRg29yPQUKy9nuZBmPKDs5dRdAyRW8Rpump`
 - SHORTME: $105,564 1h vol, $90,822 mcap, -62% 1h  
   CA `JCHeY54hMRjrzfYnwLorUhpeV9MwhNarzu7H79h8pump`
-- GOONER: $73,523 1h vol, $101,779 mcap, +270% 1h  
-  CA `CN8tC8gLJeDR7npEh9RUx5oKZBw49rRVn51Sq2qApump`
-- Seg: $68,702 1h vol, $218,327 mcap, +56% 1h  
-  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
+- ZAT: $94,263 1h vol, $70,231 mcap, +164% 1h  
+  CA `9BS9gdFNT6XL3sfivTzCXm1s8JhubRLHmK3AyQCcpump`
