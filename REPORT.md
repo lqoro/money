@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T18:53:12Z (paper trading, never real money)
+Updated 2026-12-04T19:08:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 306 routine calls and 20 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 4073 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 305 routine calls and 20 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 4074 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-04T18:53:12Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:52Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 19:08Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:03Z Merchant (DIP, $43,129 mcap, $17,053 5m vol): PASS at conviction 3, PASS: 18 minutes old, 46% off an 80k spike high with no printed higher low, zero buzz, and one of 20 copies. Too new, no story (V1, V6).  
+  CA `3KaUQRdwEg4eRRd4E4RYSoX3JQNNZm6k7BTf4hWfpump`
+- 19:00Z CBUCKS (DIP, $2,971,325 mcap, $2,193 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 18:53Z JESUSINU (MIGRATED, $507,234 mcap, $328,564 5m vol): PASS at conviction 2, PASS — chasing a +27% five-minute spike, 4.6% off the high, with a project site that doesn't show this CA and a zero-day-old domain. Crowded ticker, no catalyst. Farm-shaped until proven otherwise (V1, V3, V13).  
+  CA `EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump`
 - 18:49Z POCAT (DIP, $147,992 mcap, $12,705 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
   CA `2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump`
 - 18:47Z Zpepe (MIGRATED, $61,957 mcap, $2,596 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-04T18:53:12Z (paper trading, never real money)
   CA `37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump`
 - 18:18Z Hanukkah (MIGRATED, $31,530 mcap, $28,389 5m vol): REJECT, Top 10 hold 28.8% ex-pool (>25%) (V13)  
   CA `Ggec5nKaN6mohmd2XbMai5kijZwp9TG18zTLEkU1nGry`
-- 18:18Z POINTLESS (MIGRATED, $159,888 mcap, $3,675 5m vol): PASS at conviction 3, PASS — 5m flow at 0.53x hourly pace, $3.7k on the 5m, 13 copies of the ticker and no catalyst. Pointless is the right name for it (V1, V6).  
-  CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
-- 18:16Z CALLOOOR (FINAL_STRETCH, $14,507 mcap, $42,677 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `BYNoYEjprdxwSfFrpZB4Ei3pbFSk3AY9W9Exbwvpump`
-- 18:14Z SUZY (MIGRATED, $55,692 mcap, $4,424 5m vol): PASS at conviction 2, PASS: flow below pace (5m $4.4k, 0.55x hourly, under the $10k bar), theme at 0.48x, no catalyst, and a 0.2-day-old site that doesn't show the CA. Dip-watch only (V1, V3, V6).  
-  CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 3, dumped 45, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 3, dumped 45, flat 1, open 3 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 40, ran 8, dumped 30, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 41, ran 8, dumped 30, flat 1, open 2 (saving losses: keep it)
   - ran: BFT's Legacy up to 2.2x  
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
   - ran: GIGAPILL up to 1.68x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump`
   - ran: PQC up to 1.54x  
     CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
-- too new / sniping: blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 3, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: JEW up to 2.05x  
     CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
   - ran: PQC Panic up to 1.84x  
@@ -201,13 +201,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 Meta, from the movers: the trenches are pumping fresh pump.fun and PumpSwap launches, mostly under two hours old, and the volume sits in a few themes. Holiday names are split: Hanukkah coin is still doing $28k on the 5-minute at a $31k cap, 11 hours old, 57% buys, +391% on the hour, while Hanukkoin is down 89% with 20% buys, so the holiday trade is turning into a fade. Animal and character jokes (Suzy the hippo, Callooor, DAMIEN) and Bitcoin/Satoshi name plays (gBTC +329%, Satoshi -69%) show the same spike-then-dump shape, and post-quantum names (PQC +467% on an $18k cap, Falcon-512 dead) fit the crawler's quantum story but only on thin volume. Setups to research, not buy: Hanukkah coin under MIGRATED rules, conviction 5 at most, and only if a pullback holds with buyers returning and the holder, dev and bundle checks come back clean; Callooor (pump.fun, $13k cap, $44k 5-minute, six minutes old) as a watch on whether its volume holds as it climbs toward bond; Suzy only as a dip watch, since its $6k 5-minute is below the $10k floor. The crawler's Pean, Zatoshi and Trump-dinner figures don't appear in the scan, so I'm using scan numbers and treating the crawler as attention only. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- JESUSINU: $602,022 1h vol, $507,234 mcap, +442% 1h  
+  CA `EyLykxEJvnBZBgHHDLF4Mqx9AaZcEwWSSBdGvuVspump`
 - HANUKKOIN: $261,841 1h vol, $54,879 mcap, +25% 1h  
   CA `5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump`
 - POCAT: $258,281 1h vol, $147,992 mcap, +10% 1h  
   CA `2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump`
-- FALCON: $159,055 1h vol, $1,267 mcap, -98% 1h  
-  CA `5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump`
-- KISS: $109,239 1h vol, $12,264 mcap, -74% 1h  
+- Merchant: $194,607 1h vol, $46,187 mcap, -0% 1h  
+  CA `3KaUQRdwEg4eRRd4E4RYSoX3JQNNZm6k7BTf4hWfpump`
+- KISS: $112,917 1h vol, $9,789 mcap, -79% 1h  
   CA `uNSG5bhsu6NmksRne6ryRsx9MaFwtCG4mgvRX3vpump`
-- gBTC: $87,072 1h vol, $6,738 mcap, +241% 1h  
-  CA `6Y1ujZLdNAd3Qf7AiQ8bkwZ2TFe39TiQkss3Z3xogBTC`
