@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T13:04:47Z (paper trading, never real money)
+Updated 2026-12-04T13:19:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 20 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 4028 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 313 routine calls and 20 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 4029 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-04T13:04:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:04Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 13:19Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:10Z FULCRUM (FINAL_STRETCH, $14,956 mcap, $2,145 5m vol): PASS at conviction 3, PASS. FULCRUM is 0.4h old, 5m flow is $2.1k at 0.65x pace, and it ran about 5x off its hour low with no printed higher low. The site is a 0.7-day-old pump.fun leverage product with a house vault (V1, V6, V16).  
+  CA `5CEu8oeB9v41c3rQfm1sPkBb8AeRWt8biDWwfPj8pump`
 - 13:02Z BRUH (DIP, $8,003,541 mcap, $5,735 5m vol): PASS at conviction 2, PASS — big cap, target too close: the 24h high ($9.27M mcap) is only 1.16x away, 5m flow is a 3x spike on $5.7k, and nothing outside the coin is holding the story up. Clean holders don't fix that (V1, V6).  
   CA `PgFtGGquvnv2zEkjG2N2QPvBTBrafuExGYEqahRpump`
 - 12:48Z RIZZMAS3 (DIP, $42,330 mcap, $3,159 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,8 +96,6 @@ Updated 2026-12-04T13:04:47Z (paper trading, never real money)
   CA `7BV9DhXgEuCQeEyiDqBXD2wFTemzAYDmaikvsdH1pump`
 - 12:22Z PQC (FINAL_STRETCH, $18,708 mcap, $17,543 5m vol): PASS at conviction 3, PASS: chasing spike, not the theme leader, no higher low. The 1h run is +457% off a $3k low, and MUSK is taking the quantum flow (V1, V3, V6).  
   CA `BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu`
-- 12:07Z BOOGIE (FINAL_STRETCH, $22,864 mcap, $12,821 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
-  CA `5HMGx4qqCsobXHmmUKkTgLkAYKXuzmY7GCpUXGGoyAso`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
   - ran: GIGAPILL up to 1.68x  
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
-- flow below pace: blocked 35, ran 10, dumped 22, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 36, ran 10, dumped 22, flat 1, open 3 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
   - ran: BUFFETT up to 1.55x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- RugCheck danger: blocked 20, ran 4, dumped 12, flat 0, open 4 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 5, dumped 13, flat 0, open 2 (saving losses: keep it)
   - ran: Neko up to 1.65x  
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
   - ran: Sola-tan up to 2.81x  
@@ -197,13 +197,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 Not quiet. Two themes carry real money right now. Quantum is the strongest: The Quantum (MUSK, $72k cap, $23.8k 5m, 65% buys, +157% 1h) and Post Quantum Charizard (PQC, $18.8k cap, $17.1k 5m, 62% buys, +459% 1h), both about 12 minutes old and tied to the post-quantum/cryptography news and QTC/QRL trending. Meme chaos is second: BoogieCoin (BOOGIE, $23k cap, $16.5k 5m, 59% buys, +594% 1h, 0.5h old). Fading: holiday/faith names (RIZZMAS3 down 71% 1h on $1.5k 5m; jewdog at 0% buys and $78 5m, and the faith-targeting names are off-limits anyway), the Inu satire (CONVENTIONAL INU $368 5m, Simulation Inu $67 5m), and the Trump dinner story (no Trump coin in the movers). The crawler's numbers for RIZZMAS3 and CONVENTIONAL INU don't match the scan ($13k vs $1.5k 5m for RIZZMAS3), so I'm using the scanner's data and RIZZMAS3 fails the $10k bar. Setups to research now: MUSK and PQC are the only quantum coins clearing $10k 5m. They're already up 157% and 459% in an hour, so at most a probe (conviction 5) if holders and bundles come back clean, with initials at 2x, a stop below the launch range, and out if 5m falls under $5k. BOOGIE gets the same rules but needs a theme before I'd call it more than a flow trade. No holder, dev or bundle results yet, so nothing is bought until they're checked.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Suzy: $447,654 1h vol, $320,779 mcap, +637% 1h  
-  CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
-- JAM: $327,321 1h vol, $1,501 mcap, -98% 1h  
-  CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- Lucy: $159,088 1h vol, $45,132 mcap, -50% 1h  
-  CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
-- COTUS: $108,098 1h vol, $8,768 mcap, -78% 1h  
+- PANDA: $98,470 1h vol, $2,118 mcap, -92% 1h  
+  CA `7BV9DhXgEuCQeEyiDqBXD2wFTemzAYDmaikvsdH1pump`
+- Decembear: $62,480 1h vol, $3,583 mcap, -87% 1h  
+  CA `HtVL2iHmUJmminnSyxmLbsyZfmgrofSaZJEJgCxmpump`
+- PQC: $42,149 1h vol, $5,452 mcap, -69% 1h  
+  CA `BY3hJm9HDTNhbHdqLw9NxxifyzErAwuiSuN2RqT5LTtu`
+- FULCRUM: $39,730 1h vol, $15,919 mcap, +577% 1h  
+  CA `5CEu8oeB9v41c3rQfm1sPkBb8AeRWt8biDWwfPj8pump`
+- COTUS: $36,953 1h vol, $6,964 mcap, -65% 1h  
   CA `Hf7ahv1PbgxZBkg6p4cSGWxb19zBF2tnFSokUKFzpump`
-- MUSK: $88,758 1h vol, $1,278 mcap, -98% 1h  
-  CA `DZ23m3Vv9e3N6hEitRyCiRGuyB1tC5J9zY3sLeRCpump`
