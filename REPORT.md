@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T11:33:58Z (paper trading, never real money)
+Updated 2026-12-04T11:49:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 318 routine calls and 20 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 4014 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 317 routine calls and 20 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 4016 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-04T11:33:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:33Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 11:48Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 11:28Z Speter (MIGRATED, $40,553 mcap, $2,380 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
   - ran: GIGAPILL up to 1.68x  
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
-- flow below pace: blocked 37, ran 9, dumped 24, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 37, ran 10, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
   - ran: BUFFETT up to 1.55x  
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 21, ran 1, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- RugCheck danger: blocked 21, ran 5, dumped 14, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 5, dumped 13, flat 0, open 2 (saving losses: keep it)
   - ran: SI up to 2.15x  
     CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
   - ran: Neko up to 1.65x  
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 The trenches are active, not quiet. The strongest cross-coin theme is holiday names: RIZZMAS3 (Christmas, $32k cap, $13k 5m, 60% buys, 0.3h old) and Hanukkat (Hanukkah, $5k cap, $74 5m, 0% buys, already dying). Jewcoin and jewdog carry the same faith angle but target an ethnic group, so I won't treat them as setups. The second theme is dog/Inu satire, and it's mostly fading: Simulation Inu is dead ($1.4k cap, $0 5m, -98% 1h), and CONVENTIONAL INU is $6.3k cap with $1.3k 5m, not the $17k cap and $15.3k 5m the crawler reported. Quantum and government names aren't in the movers, and older coins are bleeding (OP_CAT $451 5m, ACR at $3.2B on $648 5m). Setups to look at now: RIZZMAS3 is the only holiday coin clearing the $10k 5m bar, so it gets the full checklist; probe only if clean, initials at 2x, stop below the launch range, out if 5m falls under $5k. Lucy ($87k cap, $17k 5m, +211% 1h, 56% buys) has the strongest flow but no readable theme yet, so research before anything else.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Lucy: $67,036 1h vol, $87,066 mcap, +211% 1h  
-  CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
-- CI: $51,570 1h vol, $6,339 mcap, -5% 1h  
+- MUSK: $54,835 1h vol, $3,921 mcap, -83% 1h  
+  CA `4DMzszZyYK8SviZobYXvhpXNAMisEdTMaruTSLBspump`
+- CI: $52,568 1h vol, $5,944 mcap, +82% 1h  
   CA `8MqtV8Bag2myLZZzBxq1i484EkU8VseKTtDQJhn8pump`
-- RIZZMAS3: $47,269 1h vol, $32,018 mcap, +28% 1h  
-  CA `B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump`
-- jewdog: $35,539 1h vol, $15,122 mcap, +259% 1h  
-  CA `5G5CJmKLYQJkgYf231C591W8dzvzquToEm8kSxj5pump`
-- חתול: $21,434 1h vol, $5,123 mcap, -65% 1h  
-  CA `Br4CDtgH1xtrro8urJ8CNv4mvxWMRvKBobHR14ocpump`
+- COTUS: $35,374 1h vol, $27,760 mcap, +566% 1h  
+  CA `Hf7ahv1PbgxZBkg6p4cSGWxb19zBF2tnFSokUKFzpump`
+- JEW: $13,451 1h vol, $6,965 mcap, -1% 1h  
+  CA `Bw5AEnpqicEHExFRNMrX7DmSuXwAgF1CENAA6LYypump`
+- Blindbench: $12,076 1h vol, $5,830 mcap, -32% 1h  
+  CA `4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump`
