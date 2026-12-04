@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T09:32:43Z (paper trading, never real money)
+Updated 2026-12-04T09:47:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 327 routine calls and 20 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3991 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 324 routine calls and 20 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 3996 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-04T09:32:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:32Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 09:46Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 09:29Z OPCAT (DIP, $181,285 mcap, $2,651 5m vol): PASS at conviction 3, PASS: OP_CAT is a DIP at 44.5% off its $327k peak, but the cat theme runs at 0.68x its hourly pace, the owner's bottom-buy gate needs 1x, and no catalyst printed. Blocker: "theme volume below pace". (V1, V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-04T09:32:43Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 3, dumped 40, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 3, dumped 40, flat 2, open 0 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
@@ -145,7 +145,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 16, ran 1, dumped 14, flat 1, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- other: blocked 14, ran 4, dumped 10, flat 0, open 0 (saving losses: keep it)
+- other: blocked 13, ran 4, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
   - ran: mop up to 1.51x  
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 The meta is thin and split, and the scan contradicts the crawler in places. Two themes repeat across movers: fresh absurdist or pun names (Simulation Inu, Banger, Funny Money, Cartoon Money, Naughty List) and person or name coins (Lucy, Jesus). Quantum/crypto-tech names (PQBTC down 63% on the hour, QI, OP_CAT on only $2k of 5m volume) and government/animal satire (SUZY, ACR at $3B with $687 on 5m) are fading or dead. Only two movers clear $10k on 5m: Simulation Inu ($22k, 61% buys, $51k cap, about six minutes old) and Jesus (So Did Jesus, $12.6k, +83% on the hour, $444k cap, but only 50% buys on 5m). Setups to research now: Simulation Inu for a full checklist pass, initials at 2x, stop below the launch range, probe size if the checks come back unclean; Jesus for the same pass, with conviction kept low because the flow is split. The crawler's numbers don't match the scan: Jesus is up 83% not down 34%, Banger is $40k with 45% buys, Lucy has $102 on 5m not $7k, OP_CAT buys are 64% not 33%, and Schrödinger's Dog (SCHR) is not in the scan at all, so I can't use it. Trump and dinner headlines are news, not flow, and no mover is riding them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Jesus: $189,704 1h vol, $444,222 mcap, +83% 1h  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - SI: $45,198 1h vol, $51,417 mcap, +21% 1h  
   CA `GCgWQ21gwAF7YejX6o4P7h51kswCiyP7rTbcMd187wtJ`
 - OPCAT: $21,824 1h vol, $181,285 mcap, +47% 1h  
   CA `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh`
-- Banger: $17,692 1h vol, $39,864 mcap, -11% 1h  
-  CA `A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump`
-- gantry: $11,058 1h vol, $5,774 mcap, -1% 1h  
+- gantry: $8,793 1h vol, $2,112 mcap, -75% 1h  
   CA `gantvf5v19wTrn6E6trASDnb2EtW5F7mJMELZMBw4h2`
+- ACR: $8,119 1h vol, $3,042,616,438 mcap, +0% 1h  
+  CA `c4fsc8CVSWvzeinVt9NVu3chLvrqm7nX4bHgTrQpump`
+- SUZY: $5,638 1h vol, $21,128 mcap, -24% 1h  
+  CA `AUjM4bZpYBCSzsT4gLJUHfh61PJ4HnJXhCTenc15pump`
