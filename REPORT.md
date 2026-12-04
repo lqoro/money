@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T22:25:02Z (paper trading, never real money)
+Updated 2026-12-04T22:40:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 307 routine calls and 20 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 4106 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 305 routine calls and 20 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 4108 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-04T22:25:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:23Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 22:39Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:39Z STC (DIP, $1,001,215 mcap, $10,106 5m vol): PASS at conviction 3, PASS: a DIP on a 24-copy "shitcoin" joke field with no catalyst, the meta fading, and the site still says CA TBA. Blocked by the bottom-buy rule (V6, V13).  
+  CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
+- 22:34Z MICEFIGHT (FINAL_STRETCH, $17,532 mcap, $5,990 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
+  CA `4JkrvS6heDQvXMQE43NSEoquVimHaf2QQdfrUHPtFMNp`
 - 22:24Z Jeff (FINAL_STRETCH, $20,531 mcap, $21,192 5m vol): PASS at conviction 3, PASS: chasing spike, 11 minutes old and sitting on its own high after +95% in 5m and +840% in the hour. Vamp leader in a 14-copy "jeff" field with no radar mention (V1, V3, V6).  
   CA `9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump`
 - 22:17Z Seg (MIGRATED, $247,416 mcap, $4,383 5m vol): PASS at conviction 3, PASS. Seg is a 0.96x-pace fan meme with no printed higher low, no catalyst, and six copies of its ticker. Blockers: "no higher low" and "bottom buy without catalyst" (V1, V6, V13).  
@@ -92,14 +96,10 @@ Updated 2026-12-04T22:25:02Z (paper trading, never real money)
   CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
 - 21:07Z Qvault (FINAL_STRETCH, $20,422 mcap, $40,718 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
   CA `BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump`
-- 21:07Z STC (MIGRATED, $647,781 mcap, $103,916 5m vol): REJECT, Top 10 hold 38.0% ex-pool (>25%) (V13)  
-  CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
-- 21:03Z SNIFFER (FINAL_STRETCH, $15,910 mcap, $5,778 5m vol): PASS at conviction 2, PASS: SNIFFER is a 35%-off bond-curve bounce with no catalyst, a theme running at 0.86x pace, and a saw-tooth chart. Blocker: "no catalyst / theme pace below 1x." (V1, V6, V13)  
-  CA `37gNhrXaY6XskKLCdUHgC9zHKyEtNy5bywfYb1vopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 43, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 43, flat 1, open 2 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
@@ -113,21 +113,23 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump`
   - ran: PQC up to 1.54x  
     CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
-- near the high / chasing: blocked 39, ran 8, dumped 30, flat 1, open 0 (saving losses: keep it)
-  - ran: BFT's Legacy up to 2.2x  
-    CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
+- near the high / chasing: blocked 38, ran 7, dumped 30, flat 1, open 0 (saving losses: keep it)
   - ran: GIGAPILL up to 1.68x  
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
   - ran: Epstein Files up to 1.52x  
     CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
-- falling knife (code): blocked 22, ran 1, dumped 20, flat 1, open 0 (saving losses: keep it)
-  - ran: qOMPUTE up to 1.91x  
-    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- too new / sniping: blocked 22, ran 2, dumped 19, flat 0, open 1 (saving losses: keep it)
+  - ran: BUFFVAULT up to 1.56x  
+    CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
+- too new / sniping: blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+  - ran: Jeff up to 1.71x  
+    CA `9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump`
+- falling knife (code): blocked 21, ran 1, dumped 19, flat 1, open 0 (saving losses: keep it)
+  - ran: qOMPUTE up to 1.91x  
+    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - RugCheck danger: blocked 20, ran 6, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: Neko up to 1.65x  
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
@@ -142,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- falling knife / no higher low: blocked 16, ran 1, dumped 13, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
 - dev share over 1%: blocked 14, ran 4, dumped 10, flat 0, open 0 (saving losses: keep it)
@@ -199,13 +201,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 The trenches are mostly dying, not quiet. Eight of the 15 scan movers are down 40% or more in the hour, and most have 5m volume under $1k (V1, V6). The one live theme is quantum, carried only by MQIM: $44.9k cap, $10.7k 5m, 61% buys, +48% in the hour. zQCAT ($825 5m) and Schrödinger's Tokens (-91%) share the name but not the flow, so the crawler's quantum story is news, not what's trading. Fresh pump.fun joke launches are fading hardest (Burger -97%, Unemployed -89%, WALL -84%, Terrainia -90%). Setup to research, not buy: MQIM as a MIGRATED candidate (age 0.4h, pumpswap, cap over $30k, 5m over $10k fits the filter). It goes on watch until 5m holds above $10k across several cycles with buyers above 55%, and holder, dev and bundle checks run before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Qvault: $166,062 1h vol, $5,705 mcap, -77% 1h  
+- CHAD: $201,992 1h vol, $1,731 mcap, -98% 1h  
+  CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
+- STC: $115,068 1h vol, $942,965 mcap, -41% 1h  
+  CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
+- Qvault: $111,185 1h vol, $2,094 mcap, -96% 1h  
   CA `BvuoUwzsAJXFpSGBamKU1Ph4R2wYxm5X9LRpxQVTpump`
-- P2Q: $86,622 1h vol, $4,624 mcap, -32% 1h  
+- P2Q: $92,152 1h vol, $3,310 mcap, -51% 1h  
   CA `4qWMuGL8ue6wThd9txVVm3yZjq5vJhGFWE4aaVjjpump`
-- Seg: $54,301 1h vol, $254,491 mcap, +7% 1h  
-  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
-- PDOG: $49,599 1h vol, $8,622 mcap, +237% 1h  
-  CA `A1FXzGdNUqSWnNzpoC69PPthSZZCJcQ9eQjh6YG3ewSe`
-- qBTC: $45,547 1h vol, $2,492 mcap, -45% 1h  
-  CA `88ss4YZdeLLoU4hH6qtUTYwnqCgs3CzMWKJFTAUvpump`
+- QUANTUMGUY: $91,526 1h vol, $9,469 mcap, +439% 1h  
+  CA `4NTZdkXVUV2b2hoVW7gBhtGfUAieTZYYiWrdZnk6pump`
