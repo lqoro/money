@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T18:38:00Z (paper trading, never real money)
+Updated 2026-12-04T18:53:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 308 routine calls and 20 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 4070 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 306 routine calls and 20 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 4073 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-04T18:38:00Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:37Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 18:52Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:49Z POCAT (DIP, $147,992 mcap, $12,705 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
+  CA `2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump`
+- 18:47Z Zpepe (MIGRATED, $61,957 mcap, $2,596 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
+  CA `EFUXB51cysVms5T4Qc8h8xGJL8CVGLKv3UHgDSLsguYU`
+- 18:46Z WAGIES (FINAL_STRETCH, $13,538 mcap, $3,958 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
+  CA `BMX6L8s3TEEgEQzhHHByMJzYxpBLwbpio2mWzVzwRLQC`
+- 18:43Z HANUKKOIN (DIP, $54,879 mcap, $23,365 5m vol): PASS at conviction 3, PASS: Hanukkoin is the 22-copy holiday vamp field, the narrative is fading and no higher low has printed. Blockers: "no catalyst", "no higher low", "split crowd" (V1, V3, V6).  
+  CA `5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump`
+- 18:42Z Tesla Throne (MIGRATED, $53,544 mcap, $3,584 5m vol): PASS at conviction 2, PASS: at its high, 25 minutes out of bond, with 1.8x hourly flow on a 30-copy vamp field. Chasing spike, not a pullback (V1, V6, V13).  
+  CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
 - 18:20Z ANSEM (MIGRATED, $91,989 mcap, $14,857 5m vol): PASS at conviction 3, PASS. ANSEM is down 26% in 5 minutes with no printed higher low, flow is under the hourly pace, and the ticker is a slur. Not a probe. (V1, V6, V13)  
   CA `37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump`
 - 18:18Z Hanukkah (MIGRATED, $31,530 mcap, $28,389 5m vol): REJECT, Top 10 hold 28.8% ex-pool (>25%) (V13)  
@@ -86,55 +96,38 @@ Updated 2026-12-04T18:38:00Z (paper trading, never real money)
   CA `BYNoYEjprdxwSfFrpZB4Ei3pbFSk3AY9W9Exbwvpump`
 - 18:14Z SUZY (MIGRATED, $55,692 mcap, $4,424 5m vol): PASS at conviction 2, PASS: flow below pace (5m $4.4k, 0.55x hourly, under the $10k bar), theme at 0.48x, no catalyst, and a 0.2-day-old site that doesn't show the CA. Dip-watch only (V1, V3, V6).  
   CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
-- 18:09Z PQC (FINAL_STRETCH, $18,101 mcap, $3,508 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
-  CA `BhguiqGhyYj765Y5nwBgaXFfsXRZwdCtfNoa5Q4bBS2a`
-- 18:08Z DAMIEN (MIGRATED, $176,163 mcap, $6,158 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
-  CA `DH13TS4TWbiQfiFgdPQEKEo9QFH7jsegN58cyCfDpump`
-- 18:04Z POCAT (MIGRATED, $184,435 mcap, $14,369 5m vol): PASS at conviction 3, PASS — chasing spike: +33.6% on the last 5m candle and +472% on the hour, 23 minutes old, with no printed higher low. Blocked by "chasing spike" and "too new" (V1, V6).  
-  CA `2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump`
-- 17:58Z Pean (MIGRATED, $162,855 mcap, $11,836 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `AiPdDQr617q5b3h2mvMTc8McS6oRAGHQvY4qmkUMpump`
-- 17:52Z Seg (DIP, $178,328 mcap, $4,132 5m vol): PASS at conviction 3, PASS: Seg is a dip with no story behind it. Theme volume is 0.81x pace, not the 1x a bottom buy needs, and nothing outside the coin is calling it. Blocker: "dead story" (V1, V6).  
-  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 3, dumped 45, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 3, dumped 45, flat 2, open 2 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 40, ran 8, dumped 31, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 40, ran 8, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: BFT's Legacy up to 2.2x  
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
   - ran: GIGAPILL up to 1.68x  
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
   - ran: Epstein Files up to 1.52x  
     CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
-- flow below pace: blocked 39, ran 11, dumped 26, flat 1, open 1 (saving losses: keep it)
-  - ran: MUSKDI up to 1.56x  
-    CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
+- flow below pace: blocked 36, ran 10, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: Omni up to 1.59x  
     CA `3SGfcj3ij3JiziTYMw5kdMr6xeHXX9j9PvTxYXvcYxeU`
   - ran: Epstein Files up to 1.61x  
     CA `8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump`
-- too new / sniping: blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
+  - ran: PQC up to 1.54x  
+    CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
+- too new / sniping: blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: JEW up to 2.05x  
     CA `7zQJq9wkH76egyhpdvVgPXbGqSHvb8jcemNhHkDTpump`
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-- bundles over the line: blocked 21, ran 4, dumped 17, flat 0, open 0 (saving losses: keep it)
-  - ran: QI up to 1.54x  
-    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
-  - ran: ELON up to 1.9x  
-    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-  - ran: Suzy up to 1.56x  
-    CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- falling knife (code): blocked 21, ran 1, dumped 19, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 22, ran 1, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - RugCheck danger: blocked 20, ran 6, dumped 14, flat 0, open 0 (saving losses: keep it)
@@ -144,10 +137,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
-- falling knife / no higher low: blocked 16, ran 1, dumped 13, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
+  - ran: QI up to 1.54x  
+    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
+  - ran: ELON up to 1.9x  
+    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+  - ran: Suzy up to 1.56x  
+    CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
+- falling knife / no higher low: blocked 17, ran 1, dumped 15, flat 1, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- dev share over 1%: blocked 15, ran 4, dumped 9, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 15, ran 4, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
   - ran: VAEL up to 2.73x  
@@ -198,16 +198,16 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the trenches are trading fresh pump.fun and PumpSwap novelty launches, mostly under a few hours old. Animal, bean and character names (Pean, Suzy the hippo, Tima the jobless uncle, So Did Jesus) carry buy-heavy 5-minute flow, with 1h moves from +160% to +785%. That same spike-chasing is the trap. Fading: the holiday "-MAS" tickers and the Trump memecoin are off the movers, and Tima (-49% 1h) and QED (-85% 1h) are bleeding. The crawler's privacy/quantum and Trump-dinner stories are not on the chart, and its Pean, Suzy, Seter and PUFF figures don't match the scan, so I'm using the scan numbers. Research list, not buys: Pean (79% buys, $222k cap, $13k 5m, 0.9h old) under MIGRATED rules, a conviction-5 probe only if holder, dev and bundle checks come back clean and it holds a pullback with buyers returning; Suzy (93% buys, $124k cap, $13.5k 5m, +281% 1h) as a dip watch, not a chase; Zatoshi ($70k cap, $39.5k 5m, 0.2h old) as the volume leader to watch for a fade that holds. Holder, dev and bundle checks run on each coin when researched. Not financial advice.
+Meta, from the movers: the trenches are pumping fresh pump.fun and PumpSwap launches, mostly under two hours old, and the volume sits in a few themes. Holiday names are split: Hanukkah coin is still doing $28k on the 5-minute at a $31k cap, 11 hours old, 57% buys, +391% on the hour, while Hanukkoin is down 89% with 20% buys, so the holiday trade is turning into a fade. Animal and character jokes (Suzy the hippo, Callooor, DAMIEN) and Bitcoin/Satoshi name plays (gBTC +329%, Satoshi -69%) show the same spike-then-dump shape, and post-quantum names (PQC +467% on an $18k cap, Falcon-512 dead) fit the crawler's quantum story but only on thin volume. Setups to research, not buy: Hanukkah coin under MIGRATED rules, conviction 5 at most, and only if a pullback holds with buyers returning and the holder, dev and bundle checks come back clean; Callooor (pump.fun, $13k cap, $44k 5-minute, six minutes old) as a watch on whether its volume holds as it climbs toward bond; Suzy only as a dip watch, since its $6k 5-minute is below the $10k floor. The crawler's Pean, Zatoshi and Trump-dinner figures don't appear in the scan, so I'm using scan numbers and treating the crawler as attention only. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FALCON: $232,524 1h vol, $1,262 mcap, -95% 1h  
+- HANUKKOIN: $261,841 1h vol, $54,879 mcap, +25% 1h  
+  CA `5NhmmBESQvXF3yZvH6Xi76MRhheScbbam1KhrXTMpump`
+- POCAT: $258,281 1h vol, $147,992 mcap, +10% 1h  
+  CA `2EjeHswuXm2wkTchUw77ePyRRHtSBvbw3jowXXfspump`
+- FALCON: $159,055 1h vol, $1,267 mcap, -98% 1h  
   CA `5GA1XoMpXP4Nh4cXgrnxiotA8WZgNZAxbU3ykUBbpump`
-- DAMIEN: $211,042 1h vol, $176,163 mcap, +468% 1h  
-  CA `DH13TS4TWbiQfiFgdPQEKEo9QFH7jsegN58cyCfDpump`
-- ANSEM: $199,133 1h vol, $100,863 mcap, -22% 1h  
-  CA `37BC5bxsejGPqLEuDhtLuGjzGiF2ZsmQeWhKVt8wpump`
-- Satoshi: $151,215 1h vol, $8,012 mcap, -69% 1h  
-  CA `3N4mKfMgkzNkVZPmP8fUR2Tp3uNCJH7RQnevUd7Sis5u`
-- SUZY: $98,888 1h vol, $57,732 mcap, -62% 1h  
-  CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
+- KISS: $109,239 1h vol, $12,264 mcap, -74% 1h  
+  CA `uNSG5bhsu6NmksRne6ryRsx9MaFwtCG4mgvRX3vpump`
+- gBTC: $87,072 1h vol, $6,738 mcap, +241% 1h  
+  CA `6Y1ujZLdNAd3Qf7AiQ8bkwZ2TFe39TiQkss3Z3xogBTC`
