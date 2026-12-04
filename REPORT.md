@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T04:14:56Z (paper trading, never real money)
+Updated 2026-12-04T04:30:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 340 routine calls and 20 plan-limit hits in 48h
-- Watch log: 90 coins being followed, 3913 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 339 routine calls and 20 plan-limit hits in 48h
+- Watch log: 89 coins being followed, 3917 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-04T04:14:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:14Z: 11 coins, 11 with pairs, 1 passed the market filters, 1 researched
+- 04:29Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:26Z Bob (DIP, $257,771 mcap, $47,307 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 72.4% of supply (>20%) (V17)  
+  CA `93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump`
+- 04:24Z VAEL (FINAL_STRETCH, $20,143 mcap, $3,121 5m vol): REJECT, Dev holds 3.1% (>1%) (V13, V17)  
+  CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
+- 04:17Z FSD (FINAL_STRETCH, $18,369 mcap, $3,345 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 36.1% of supply (>20%) (V17)  
+  CA `Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump`
 - 04:14Z BOB (MIGRATED, $63,681 mcap, $23,897 5m vol): PASS at conviction 3, PASS: BOB is at its high 20 minutes after migration, with no printed higher low and no catalyst, and it's one of 10 "bob" copies. Chasing and too new (V1, V6).  
   CA `3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump`
 - 04:12Z QI (MIGRATED, $1,970,827 mcap, $2,047 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-04T04:14:56Z (paper trading, never real money)
   CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
 - 03:52Z MOOSUZY (DIP, $191,591 mcap, $14,144 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump`
-- 03:46Z panthrum (DIP, $45,303 mcap, $29,248 5m vol): PASS at conviction 3, PASS: panthrum has no catalyst and no story on the radar. It's a 40x spike retrace on a 3.8-day-old hedgehog site with no CA on it. Blocker: "no catalyst" (V1, V6, owner bottom-buy rule).  
-  CA `8UufSSX5w9Hdi7BxXF7sHaM8jeFnvsr5DJ85xXxCpump`
-- 03:46Z SATOSHI (FINAL_STRETCH, $22,254 mcap, $53,974 5m vol): PASS at conviction 2, PASS — chasing spike. 5m up 156%, volume 9.4x hourly pace, 7 minutes old, in a 25-copy vamp field with no X, no site and no radar story. Blocker: "chasing spike" (V1, V6, V13).  
-  CA `EhWZBsCceTUyAv7S7d4XWBhGkQEeiuiToeLwaoXRpump`
-- 03:45Z Tuktakpotato (MIGRATED, $34,688 mcap, $5,150 5m vol): PASS at conviction 3, PASS: no printed higher low, 5m buys under sells, no catalyst for a bottom buy, top 10 at 24.4%. A spike-and-dump candle pattern, not a base. (V1, V6, V13)  
-  CA `D1DrWsR5dBkYR4jd5BKFv3crsM7hcwWKDmCr6x3bpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 3, dumped 39, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 3, dumped 40, flat 2, open 2 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 42, ran 12, dumped 29, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 42, ran 12, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: RIP.BUFFETT up to 2.77x  
@@ -137,9 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8YVwnrqKTCgo6Fzy5YEVby6DEj3Dx2GhDeE8SfHDyTd9`
   - ran: Sola-tan up to 2.81x  
     CA `CiFyofnScZUZPL61x72eg4grWQavESSGLiYNQLU3dCit`
-- bundles over the line: blocked 19, ran 1, dumped 16, flat 1, open 1 (saving losses: keep it)
-  - ran: Bob up to 2.15x  
-    CA `93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump`
+- bundles over the line: blocked 20, ran 0, dumped 16, flat 1, open 3 (saving losses: keep it)
 - other: blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
@@ -147,10 +145,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3yMDbF2zcw2RRiL9QiyUyFm4Cnnn66doRPZ8tqoUpump`
   - ran: HAMSTER up to 1.63x  
     CA `AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump`
-- falling knife / no higher low: blocked 14, ran 1, dumped 11, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- dev share over 1%: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 12, ran 1, dumped 8, flat 1, open 2 (saving losses: keep it)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
 
@@ -190,16 +188,16 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta from scan_movers: animal/cute-character coins and graduated pumpswap runners carry the live flow, while the quantum-named coins and Elon-style names are fading. Darla (The Handstand Kitten, $19k cap, $11k 5m, 61% buys, +713% 1h, 1h old) is the one fresh animal coin with real volume, and Jordglob ($332k cap, $37k 5m, 67% buys, flat 1h, 2.2h old) is the cleanest holding flow on a migrated coin. LAC and SUZY show the pump-chase pattern (+306% and +387% 1h on 57% and 66% buys), so research only, not entries on the spike. Quantum is splitting: QBIT is -99.7% on $9 of 5m volume, SQI has about $1k of 5m volume, and s/acc and ZCOIN are at zero volume; Tesla Throne ($3.8k 5m) and MARS ($1.5k 5m on a $556k cap) fail the volume bar. The crawler's qOMPUTE, QLESS, PQM and SI figures aren't in this scan, so they stay unverified, and the crawler's claim that SQI isn't in the scan is wrong. Setups to research first: Darla, then Jordglob; holder, dev and bundle checks run on each before any size.
+The meta is cute animal and cat characters: Darla, Moo Suzy, BOB, Pygmecoin, FSD Magic Cat and MTC share animal names and a fresh pumpswap or pump.fun launch style under about 2 hours old, and that cluster carries most of the 5m volume and buy ratios. Quantum is splitting, not dead: Emmy the QuantumDog is taking $32k of 5m at 73% buys, while QI, Quantum Inu and the crawler's quantum names are bleeding. Elon/Tesla is fading (Tesla Throne at $0 5m, -99%), and the holiday cluster is early and thin (Wudolph 92% buys on $455 5m, Christmas Inu 7% buys). Research first: PYGME ($49k cap, $42k 5m, 60% buys, about 6 minutes old), Darla ($21k cap, $18k 5m, 59% buys) and BOB ($64k cap, $24k 5m, 62% buys, +33% 1h, the least chased); Emmy and Moo Suzy are +560% to +650% spikes, so research only, no entry on the spike. Everything here is minutes old, so holder, dev and bundle checks decide each one before any size, and the crawler's Jordglob, SQI and QBIT figures aren't in this scan, so they stay unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Bob: $895,076 1h vol, $257,771 mcap, +175% 1h  
+  CA `93tuDyJDQEtd8Hxr7BkxeHHA8JBoht7M6mgGVj5dpump`
 - Emmy: $751,776 1h vol, $763,433 mcap, +651% 1h  
   CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
-- panthrum: $328,744 1h vol, $45,303 mcap, +2842% 1h  
-  CA `8UufSSX5w9Hdi7BxXF7sHaM8jeFnvsr5DJ85xXxCpump`
-- MOOSUZY: $264,550 1h vol, $191,591 mcap, +562% 1h  
-  CA `GzheoRy2WDYmQpGeUmzAueawfJ6JxYuShh6yCaEopump`
-- LAC: $252,329 1h vol, $1,479 mcap, -99% 1h  
-  CA `ACFBojH44QPd4CVX7f3SqqvaCV7ozjcEs19JojKipump`
 - QI: $223,587 1h vol, $1,976,022 mcap, -27% 1h  
   CA `9xtn8md2dUVnbweTHaVGAD2TyNUayHDKHugv6H9npump`
+- MTC: $128,880 1h vol, $7,647 mcap, -83% 1h  
+  CA `AFiKR5F7ivas9r6U44LrTgqKNVeTzKQw7JaLDQzKpump`
+- BOB: $112,722 1h vol, $63,681 mcap, +33% 1h  
+  CA `3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump`
