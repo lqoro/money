@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T06:16:32Z (paper trading, never real money)
+Updated 2026-12-04T06:31:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 336 routine calls and 20 plan-limit hits in 48h
-- Watch log: 82 coins being followed, 3940 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 335 routine calls and 20 plan-limit hits in 48h
+- Watch log: 81 coins being followed, 3943 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-04T06:16:32Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:15Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:31Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:23Z Emmy (MIGRATED, $1,590,909 mcap, $7,256 5m vol): PASS at conviction 3, PASS. Flow at 0.62x pace on a $1.6M migrated coin with no printed higher low, and the site doesn't show this CA. Blocker: flow below pace. (V1, V6, V13)  
+  CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
+- 06:20Z FSD (MIGRATED, $61,402 mcap, $2,507 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 40.4% of supply (>20%) (V17)  
+  CA `Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump`
 - 06:13Z SQI (MIGRATED, $165,531 mcap, $2,854 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
   CA `9NrYqxtu8iunrtYABoKnYvqX3zxKziVrkBquCmm8pump`
 - 06:10Z ELON (MIGRATED, $94,507 mcap, $68,190 5m vol): PASS at conviction 3, PASS — chasing spike, too new, no higher low. Up 233% on the hour with 5m flow at 5.3x pace, sitting 5% off its 24h peak. That's a spike, not a base (V1, V6).  
@@ -92,21 +96,17 @@ Updated 2026-12-04T06:16:32Z (paper trading, never real money)
   CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
 - 05:34Z FSD (MIGRATED, $50,386 mcap, $9,679 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 40.4% of supply (>20%) (V17)  
   CA `Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump`
-- 05:30Z BOB (MIGRATED, $30,489 mcap, $6,261 5m vol): PASS at conviction 3, PASS: bottom buy on a dead Bob theme. Theme pace is 0.18x and the last 5m candle is up 34.5% off a 52% drawdown, so it's a spike with no higher low. Blockers: "dead story" and "chasing spike" (V1, V6, V13).  
-  CA `3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump`
-- 05:22Z Jesus (FINAL_STRETCH, $20,118 mcap, $6,750 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 3, dumped 40, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 3, dumped 40, flat 2, open 1 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 44, ran 11, dumped 30, flat 0, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 44, ran 12, dumped 31, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 1.64x  
     CA `ckwRoLEdVfFPXNNcKDHvQExg4cfJao9hnTDoFFwzwzJ`
   - ran: DAYBREAK up to 2.07x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
   - ran: MUSKDI up to 1.56x  
     CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
-- too new / sniping: blocked 30, ran 4, dumped 25, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 4, dumped 24, flat 0, open 1 (saving losses: keep it)
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
@@ -192,16 +192,16 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, as the scan shows it: fresh pump.fun animal and cat launches still carry most of the 5m flow, but that cluster is spiking and bleeding, not building. Muskrats ($27k cap, $40k 5m, 59% buys, about six minutes old) and q-pad ($16k cap, $12k 5m, 65% buys, +709% 1h) are the only fresh names with real flow; both are research-only, since q-pad is a spike and Muskrats must clear dev and bundle checks before any size. Animal names are fading in aggregate: Moo Suzy is -89% on the hour, BOB is -64% (the other Bob is -99%), and Darla and PYGME show only 22% and 17% buys on 5m. Quantum is the only theme with a mid-cap anchor: QI is at $2.2M with 69% buys but only $3.4k 5m, so it's thin. Giftmas ($93k, 58% buys) and Jesus ($20k, $6.7k 5m) sit below the $10k 5m bar, so they're watch-tier on volume alone, not because holder data is missing. The Trump-dinner and NSA/quantum headlines don't show up in the scan, so they're unconfirmed, and the crawler summary's PYGME, Darla and BOB caps ($49k, $21k, $64k) don't match the scan's own figures ($1.9k, $6.9k, $20k), so I'm trusting the scan. PASS on anything that fails the 5m bar; Muskrats is the only one worth a full research pass.
+Meta, from the scan: the trenches are trading personality and joke names with a little quantum, not the animal cluster. ELON (The Orange Bull, $106k cap, $54k 5m, 65% buys, 18 min old) and So Did Jesus ($86k cap, $11k 5m, 58% buys) are the only names with real 5m flow and buyers, and both are joke-on-a-name plays. Quantum is alive in Emmy ($1.6M cap, $7.5k 5m, 70% buys, but -7% on the hour) and SQI, but QI's 5m is only $360 and SQI's is $2.9k, so the theme is thin and mostly fading. Animals are fading: Muskrats shows $23 of 5m volume and 12% buys, Vael 20% buys, Moo Suzy -89% on the hour; the crawler's Muskrats and q-pad figures ($27k and $16k caps) don't match the scan, so I trust the scan. Setups to research now: ELON for a full pass (dev, bundle and holder checks, initials at 2x, stop where the launch range breaks); Jesus only if its 5m holds above $10k; Emmy as a watch for volume returning. Trump-dinner and NSA headlines don't show up as coins in the scan, so they're unconfirmed as a driver.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - ELON: $154,510 1h vol, $105,656 mcap, +272% 1h  
   CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+- Emmy: $141,099 1h vol, $1,600,122 mcap, -7% 1h  
+  CA `4CZuQ8DbAf7abPwuXCRA6gJxsQEyCHJrw3vhDahGpump`
 - Jesus: $126,721 1h vol, $86,264 mcap, +166% 1h  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- Muskrats: $121,504 1h vol, $5,229 mcap, -88% 1h  
-  CA `249i2W4nC5fSkmcKsqXWKi82SDmAec6KF2hHThZNpump`
-- q-pad: $50,250 1h vol, $2,130 mcap, -75% 1h  
-  CA `AJd45AWijXBYkcjpp62g8UuLEaQcU1UfmhgrRYmCqpad`
-- SANTAGUY: $48,810 1h vol, $24,649 mcap, +1208% 1h  
-  CA `2ysS3jF4zFcYT4vCwg45DuV9yJDXpVqJDZY32cKRpump`
+- FSD: $58,299 1h vol, $54,845 mcap, +22% 1h  
+  CA `Ab7qr3b7pTrwYGpfYFQTp149Y5wTButKCmJxNxjtpump`
+- BOB: $38,035 1h vol, $18,672 mcap, -22% 1h  
+  CA `3zudEWRr98dnuPvRigEv1rcL3UeA1W5T4Ho9V3fspump`
