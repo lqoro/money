@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-04T11:49:11Z (paper trading, never real money)
+Updated 2026-12-04T12:04:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 317 routine calls and 20 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 4016 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 318 routine calls and 20 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 4018 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-04T11:49:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:48Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 12:03Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:02Z MUSK (MIGRATED, $70,457 mcap, $38,855 5m vol): PASS at conviction 3, PASS: chasing a 12-minute-old bond spike, no printed higher low, and the prior high sits only 1.2x away. Holders are clean, so this one's a watch, not a buy (V1, V6).  
+  CA `DZ23m3Vv9e3N6hEitRyCiRGuyB1tC5J9zY3sLeRCpump`
+- 11:56Z Lucy (MIGRATED, $75,121 mcap, $5,585 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
+- 11:51Z JAM (MIGRATED, $67,860 mcap, $51,916 5m vol): REJECT, LP only 90% burned/locked (V2, V3, V6)  
+  CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
+- 11:50Z COTUS (MIGRATED, $61,839 mcap, $38,486 5m vol): PASS at conviction 2, PASS: COTUS is six minutes old, up 48% on the 5m at 9x its hourly pace, sitting on its high with no higher low. Chasing spike, and 15 other copies of the ticker (V1, V6).  
+  CA `Hf7ahv1PbgxZBkg6p4cSGWxb19zBF2tnFSokUKFzpump`
 - 11:28Z Speter (MIGRATED, $40,553 mcap, $2,380 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
   CA `FirtzLWYUwoSPMZ5MQsSFfggzpH2vWD6KMwryV69pump`
 - 11:17Z jewdog (FINAL_STRETCH, $15,479 mcap, $17,093 5m vol): PASS at conviction 2, PASS — chasing a +61% five-minute spike on a copy, not the leader of a 10-coin jewdog field, and the name targets an ethnic group. Rug magnet. (V1, V6, V13)  
@@ -88,39 +96,31 @@ Updated 2026-12-04T11:49:11Z (paper trading, never real money)
   CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
 - 10:50Z MUSK (MIGRATED, $39,775 mcap, $25,942 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
   CA `4DMzszZyYK8SviZobYXvhpXNAMisEdTMaruTSLBspump`
-- 10:37Z Banger (MIGRATED, $60,583 mcap, $5,641 5m vol): PASS at conviction 3, PASS. Blocker: chasing. Bangercoin is 6.8% off its $65k peak after a +120% hour, 5m flow is $5.6k with sellers ahead (12 buys, 16 sells), and 24 copies share the name. Wait for a retrace and a printed higher low (V1, V6).  
-  CA `A28Pp7bx9GxAEFTEb9Yn4582f2g1yvXYjaJjrzzpump`
-- 10:35Z SI (MIGRATED, $42,808 mcap, $7,866 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 97.0% of supply (>20%) (V17)  
-  CA `6upYm27ntuqCpe9P6XvAaGR9PUCVCCHJb45ZPaeLpump`
-- 10:27Z חתול (FINAL_STRETCH, $16,742 mcap, $5,151 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
-  CA `Br4CDtgH1xtrro8urJ8CNv4mvxWMRvKBobHR14ocpump`
-- 10:25Z OPCAT (DIP, $155,813 mcap, $3,031 5m vol): PASS at conviction 3, PASS: blocker "dead story". OP_CAT is the volume leader of 10 copies on a quantum/OP_CAT tech theme the radar calls fading, with no catalyst, $3k 5m volume and top 10 at 24%. Bottom buys need a rising story (V1, V6, V13).  
-  CA `9ebU8NAv26Sj5XpfVQc81pgfH33LizusJRYb81WYKXCh`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 3, dumped 42, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 3, dumped 43, flat 2, open 1 (saving losses: keep it)
   - ran: LIANG up to 1.68x  
     CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 40, ran 8, dumped 30, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 41, ran 8, dumped 30, flat 1, open 2 (saving losses: keep it)
   - ran: PRESS up to 2.29x  
     CA `12QViARZuCwnvpKxMf7LnWrHVrnwHoKNV8KJhH6wpump`
   - ran: BFT's Legacy up to 2.2x  
     CA `CErNiZYiLPJEtWd5GD4JTYbYMHgkoXAy8mvCHAxQpump`
   - ran: GIGAPILL up to 1.68x  
     CA `7pUEvMgHXN9osYrNQSQWXLZKYShafmnfrzWEE9Xrpump`
-- flow below pace: blocked 37, ran 10, dumped 24, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 36, ran 10, dumped 23, flat 1, open 2 (saving losses: keep it)
   - ran: R.I.P-Buffett up to 1.53x  
     CA `3RZeRUhQVALrP8uZ8X7VsobF49EzxDemdN4NCqqSpump`
   - ran: BUFFETT up to 1.55x  
     CA `HU4p5DG7Mh2f5YNr368SziociRYec5vQcDJNWFfopump`
   - ran: MUSKDI up to 1.56x  
     CA `7FTXtipUx2wjSSEwzAgHLRrKxEtJsEipX4qj4nfcpump`
-- too new / sniping: blocked 28, ran 5, dumped 23, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 5, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: CKIT up to 1.72x  
     CA `Gqr6EdyfKTxjVKGg2wMFEuWH4n45YtoFBWs5L4qupump`
   - ran: BALUN up to 3.77x  
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 21, ran 1, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- RugCheck danger: blocked 20, ran 5, dumped 13, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 6, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: SI up to 2.15x  
     CA `4CojtjxHuk2eCeokxPYkteyNHMnc8hpnEhLRUeRepump`
   - ran: Neko up to 1.65x  
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs. Under the simple plan (sell at 1.5x or 
 The trenches are active, not quiet. The strongest cross-coin theme is holiday names: RIZZMAS3 (Christmas, $32k cap, $13k 5m, 60% buys, 0.3h old) and Hanukkat (Hanukkah, $5k cap, $74 5m, 0% buys, already dying). Jewcoin and jewdog carry the same faith angle but target an ethnic group, so I won't treat them as setups. The second theme is dog/Inu satire, and it's mostly fading: Simulation Inu is dead ($1.4k cap, $0 5m, -98% 1h), and CONVENTIONAL INU is $6.3k cap with $1.3k 5m, not the $17k cap and $15.3k 5m the crawler reported. Quantum and government names aren't in the movers, and older coins are bleeding (OP_CAT $451 5m, ACR at $3.2B on $648 5m). Setups to look at now: RIZZMAS3 is the only holiday coin clearing the $10k 5m bar, so it gets the full checklist; probe only if clean, initials at 2x, stop below the launch range, out if 5m falls under $5k. Lucy ($87k cap, $17k 5m, +211% 1h, 56% buys) has the strongest flow but no readable theme yet, so research before anything else.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MUSK: $54,835 1h vol, $3,921 mcap, -83% 1h  
-  CA `4DMzszZyYK8SviZobYXvhpXNAMisEdTMaruTSLBspump`
-- CI: $52,568 1h vol, $5,944 mcap, +82% 1h  
-  CA `8MqtV8Bag2myLZZzBxq1i484EkU8VseKTtDQJhn8pump`
-- COTUS: $35,374 1h vol, $27,760 mcap, +566% 1h  
+- JAM: $257,641 1h vol, $68,636 mcap, +147% 1h  
+  CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
+- Lucy: $177,964 1h vol, $75,121 mcap, +168% 1h  
+  CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
+- RIZZMAS3: $135,441 1h vol, $12,633 mcap, -52% 1h  
+  CA `B5tVST6Y9xHAHkgSLBLpUgReHB6mjLUUMMZkbFg3pump`
+- MUSK: $133,832 1h vol, $72,478 mcap, +157% 1h  
+  CA `DZ23m3Vv9e3N6hEitRyCiRGuyB1tC5J9zY3sLeRCpump`
+- COTUS: $52,833 1h vol, $59,114 mcap, +34% 1h  
   CA `Hf7ahv1PbgxZBkg6p4cSGWxb19zBF2tnFSokUKFzpump`
-- JEW: $13,451 1h vol, $6,965 mcap, -1% 1h  
-  CA `Bw5AEnpqicEHExFRNMrX7DmSuXwAgF1CENAA6LYypump`
-- Blindbench: $12,076 1h vol, $5,830 mcap, -32% 1h  
-  CA `4vtjhBXSSVf8hgHf6H16vYBuTok3MvzB6gJRb4VBpump`
