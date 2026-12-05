@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T01:26:13Z (paper trading, never real money)
+Updated 2026-12-05T01:41:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 296 routine calls and 20 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 3810 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 51 coins being followed, 3816 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-05T01:26:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:25Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 01:41Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:27Z P=SSY (MIGRATED, $50,605 mcap, $2,456 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
+  CA `9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump`
+- 01:27Z QBIT (no setup, $10,965 mcap, $4,647 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `4ibkXxx1jFDDgcuEFJr6aeR8AWKFY5Abt1kQENPTpump`
 - 01:25Z QPANIC (MIGRATED, $356,500 mcap, $53,808 5m vol): PASS at conviction 3, PASS: 12 minutes old, down 16% in 5m, no printed higher low, 15-copy quantum field. Too new (V1, V6).  
   CA `EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump`
 - 01:13Z qCAT (MIGRATED, $31,769 mcap, $3,482 5m vol): PASS at conviction 2, PASS: qCAT is a 19-copy quantum crowd where it isn't the volume leader, with a 15.5% single bundle cluster and no printed higher low. Blocker "split crowd". (V1, V3)  
@@ -92,10 +96,6 @@ Updated 2026-12-05T01:26:13Z (paper trading, never real money)
   CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
 - 00:14Z APE (FINAL_STRETCH, $14,536 mcap, $1,686 5m vol): REJECT, 5m volume $1,686 is dead (<$2,000) (V1)  
   CA `ggMqtd2GKGbgyVEoD8JHMrzKeNCiTY2RKxxp1huomZJ`
-- 00:09Z STC (MIGRATED, $111,899 mcap, $3,431 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
-- 23:55Z peg (MIGRATED, $67,113 mcap, $21,391 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 76.7% of supply (>20%) (V17)  
-  CA `DEDocKzrkw6NKebe1P2PR4dzu5Fynz3RRx9tb4dVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,21 +120,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
   - ran: KAZUNON up to 1.67x  
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
-- bundles over the line: blocked 23, ran 4, dumped 17, flat 0, open 2 (saving losses: keep it)
+- bundles over the line: blocked 23, ran 4, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- too new / sniping: blocked 23, ran 3, dumped 19, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- RugCheck danger: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
@@ -154,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
   - ran: dickdog up to 1.89x  
     CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
-- other: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
+- other: blocked 11, ran 4, dumped 7, flat 0, open 0 (mixed)
   - ran: CI up to 1.94x  
     CA `8XmGkxLSWq4neFYT6a6iJFqwme5fR9AzNXZ89vewpump`
   - ran: mop up to 1.51x  
@@ -201,13 +201,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 Meta: fresh pump.fun character launches under an hour old are the only flow with real buyers right now. APE ($15.4k cap, 77% buys, +703% 1h, but only $2.1k 5m) and Quantum Friday (12/4, $5.3k cap, 75% buys, $883 5m) are the clearest examples, and Quantum Cat ($40.6k cap, 62% buys, $1.7k 5m) shows the quantum theme still alive but thin. Older coins are fading: Seg is the one name with age and some buying (10h, $242k cap, 65% buys, $4k 5m), BRUH is at 10% buys, LFranc has $21 of 5m volume, and the Trump news is loud but no Trump coin is on the movers. The crawler's meta_summary figures for Swan, ZERO, LAND, Q/ACC and STC don't reconcile with the scan rows (the scan shows Swan at $2.6k cap and $44 5m), so I'm using the scan numbers only. Setups to research, not enter: Seg, if 5m volume holds at or above $10k through a 40-50% correction with buys above 55%; APE, only as a FINAL_STRETCH watch if it climbs toward the ~34k bond with 5m at or above $10k and buys holding. APE fails the volume bar today, and the parabolic new pairs stay unchased (V1, V5). Holder, dev and bundle checks run on any coin before entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Jesus: $597,483 1h vol, $68,183 mcap, -61% 1h  
-  CA `5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump`
 - QPANIC: $550,560 1h vol, $353,818 mcap, +338% 1h  
   CA `EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump`
-- Tom: $107,686 1h vol, $62,856 mcap, +168% 1h  
-  CA `3RgEEW3pRicrCPXLw27KWJBzhr11Bg7eWaDZqU42pump`
-- P: $105,894 1h vol, $4,618 mcap, +109% 1h  
+- P: $121,205 1h vol, $2,268 mcap, +3% 1h  
   CA `DK84uj9xcssGRyqHcGNXpe6c61y6ppTcc2c7NdLKskKR`
-- Seg: $43,184 1h vol, $1,207 mcap, -100% 1h  
-  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
+- KSB: $78,038 1h vol, $2,333 mcap, -72% 1h  
+  CA `HrffULvNPSmJb3h69ZSvRQMJorjjJJoa37aQKzY6pump`
+- QBIT: $29,289 1h vol, $12,078 mcap, +666% 1h  
+  CA `4ibkXxx1jFDDgcuEFJr6aeR8AWKFY5Abt1kQENPTpump`
+- MURTIN: $28,463 1h vol, $8,475 mcap, -53% 1h  
+  CA `AY4YmeRncieZCeBnUXxDm4CgL5hp5vKtZ6RzDZNAmanX`
