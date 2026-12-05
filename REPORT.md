@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T04:28:01Z (paper trading, never real money)
+Updated 2026-12-05T04:43:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 292 routine calls and 20 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3845 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 291 routine calls and 20 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3847 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-05T04:28:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:27Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 04:42Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 04:42Z VOLTAGEMS (MIGRATED, $73,867 mcap, $8,002 5m vol): PASS at conviction 3, PASS. VOLTA GEMS is 1.7% off its high, 46 minutes old, and has tripled off its hourly low with no base. Chasing, too new, no higher low (V1, V6).  
+  CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
+- 04:35Z safecoin (MIGRATED, $179,336 mcap, $22,723 5m vol): REJECT, Top 10 hold 27.0% ex-pool (>25%) (V13)  
+  CA `CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r`
+- 04:31Z PQSB (MIGRATED, $84,721 mcap, $21,755 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
 - 04:26Z Potatude (DIP, $169,897 mcap, $10,866 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.46x the hour's pace, under 0.6x)  
   CA `572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump`
 - 04:24Z QAURA (MIGRATED, $2,965,769 mcap, $56,937 5m vol): PASS at conviction 3, PASS: big cap, no room. First resistance is 1.26x away, the CA isn't on the team's site, and this is a spike pullback, not a higher low. (V1, V6, V13)  
@@ -90,29 +96,16 @@ Updated 2026-12-05T04:28:01Z (paper trading, never real money)
   CA `CkzyBUQ59Zw6kZFZCcqdkvooTgqkw3V9sdZ3EGDQpump`
 - 04:03Z callout (FINAL_STRETCH, $13,215 mcap, $20,581 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `7tniSTzDWn1dYsWJVvv1NDV5s18MQkW82QBPkYQSpump`
-- 03:58Z P=NIS (DIP, $662,649 mcap, $10,733 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.48x the hour's pace, under 0.6x)  
-  CA `8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump`
-- 03:49Z safecoin (DIP, $49,874 mcap, $5,257 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
-  CA `CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r`
-- 03:46Z PQSB (MIGRATED, $55,567 mcap, $33,187 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.2% of supply (>20%) (V17)  
-  CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 6, dumped 47, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 6, dumped 47, flat 1, open 1 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- near the high / chasing: blocked 36, ran 6, dumped 29, flat 1, open 0 (saving losses: keep it)
-  - ran: Epstein Files up to 1.52x  
-    CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
-  - ran: BUFFVAULT up to 1.56x  
-    CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
-  - ran: KAZUNON up to 1.67x  
-    CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
 - flow below pace: blocked 35, ran 8, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: PQC up to 1.54x  
     CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
@@ -120,7 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
-- bundles over the line: blocked 23, ran 7, dumped 16, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 5, dumped 29, flat 1, open 0 (saving losses: keep it)
+  - ran: BUFFVAULT up to 1.56x  
+    CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
+  - ran: KAZUNON up to 1.67x  
+    CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
+  - ran: QMARKETS up to 1.63x  
+    CA `C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump`
+- bundles over the line: blocked 23, ran 6, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
@@ -134,16 +134,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- falling knife (code): blocked 20, ran 1, dumped 16, flat 1, open 2 (saving losses: keep it)
-  - ran: qOMPUTE up to 1.91x  
-    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- too new / sniping: blocked 19, ran 4, dumped 15, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
+- falling knife (code): blocked 19, ran 1, dumped 16, flat 1, open 1 (saving losses: keep it)
+  - ran: qOMPUTE up to 1.91x  
+    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - falling knife / no higher low: blocked 13, ran 1, dumped 9, flat 0, open 3 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
@@ -203,7 +203,7 @@ Not quiet. The movers show two themes: post-quantum Bitcoin names, and computer-
   CA `AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz`
 - Potatude: $286,500 1h vol, $169,897 mcap, +82% 1h  
   CA `572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump`
-- P=NIS: $268,244 1h vol, $662,649 mcap, +32% 1h  
-  CA `8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump`
-- NONCE: $230,581 1h vol, $47,322 mcap, +105% 1h  
-  CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
+- PQSB: $258,484 1h vol, $94,673 mcap, +302% 1h  
+  CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
+- QBTC: $223,252 1h vol, $597,689 mcap, -22% 1h  
+  CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
