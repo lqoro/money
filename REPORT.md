@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T06:59:37Z (paper trading, never real money)
+Updated 2026-12-05T07:14:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 291 routine calls and 20 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3863 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 290 routine calls and 20 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 3864 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-05T06:59:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:58Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 07:13Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:10Z XMAS (MIGRATED, $938,409 mcap, $2,141 5m vol): PASS at conviction 2, PASS: chasing the high on a 22-copy Christmas vamp field with sellers outnumbering buyers and a website that doesn't show this CA. Blockers: "chasing", "flow below pace", "no higher low". (V1, V6, V13)  
+  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
 - 06:59Z VOLTAGEMS (MIGRATED, $81,128 mcap, $5,146 5m vol): PASS at conviction 3, PASS — VOLTA GEMS is a MIGRATED bounce with 5m flow at 0.75x pace, no printed higher low, and a theme at 0.75x that isn't rising. A website named after the ticker, 8-day-old domain, no GitHub. Blocker: "flow below pace". (V1, V6)  
   CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
 - 06:49Z SAFEMOON (MIGRATED, $86,360 mcap, $10,302 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
@@ -94,19 +96,17 @@ Updated 2026-12-05T06:59:37Z (paper trading, never real money)
   CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
 - 06:02Z PQSB (DIP, $80,448 mcap, $7,899 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.46x the hour's pace, under 0.6x)  
   CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
-- 05:59Z QBTC (MIGRATED, $751,619 mcap, $2,812 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
-  CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 8, dumped 47, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 8, dumped 48, flat 1, open 1 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- flow below pace: blocked 37, ran 8, dumped 26, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 38, ran 8, dumped 26, flat 1, open 3 (saving losses: keep it)
   - ran: PQC up to 1.54x  
     CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
   - ran: KAZUNON up to 1.67x  
@@ -203,7 +203,7 @@ The movers say the meta is post-quantum Bitcoin riffs, with a smaller side of Bi
   CA `4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2`
 - PQSB: $223,074 1h vol, $80,740 mcap, +1% 1h  
   CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
-- PQC: $137,686 1h vol, $3,624 mcap, -86% 1h  
+- PQC: $141,723 1h vol, $2,654 mcap, -90% 1h  
   CA `EGdgTxG2ArTKwFvhezWt9ydUzM2H5AfnNeHNDWjCpump`
 - SAFEMOON: $87,288 1h vol, $91,839 mcap, +66% 1h  
   CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
