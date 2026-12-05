@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T04:58:24Z (paper trading, never real money)
+Updated 2026-12-05T05:13:29Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 290 routine calls and 20 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3849 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 291 routine calls and 20 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3851 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-05T04:58:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:57Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 05:12Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:10Z QAURA (MIGRATED, $2,490,107 mcap, $10,730 5m vol): PASS at conviction 3, PASS. QAURA is clean on holders, but 5m flow is 0.44x its hourly pace, buys trail sells, and at $2.49M there's no room for a probe. Blocker: flow below pace. (V1, V6)  
+  CA `DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump`
+- 05:04Z bro (DIP, $283,844 mcap, $14,555 5m vol): PASS at conviction 3, PASS: bro is a 66% dump with no catalyst, and its theme trades at 0.85x hourly pace. Bottom-buy gate blocks it. (V1, V6, V13)  
+  CA `AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz`
 - 04:52Z QBTC (DIP, $584,834 mcap, $1,811 5m vol): REJECT, 5m volume $1,811 is dead (<$2,000) (V1)  
   CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
 - 04:52Z NONCE (MIGRATED, $32,616 mcap, $13,557 5m vol): REJECT, RugCheck danger: Single holder ownership 62.54%  
@@ -92,10 +96,6 @@ Updated 2026-12-05T04:58:24Z (paper trading, never real money)
   CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
 - 04:26Z Potatude (DIP, $169,897 mcap, $10,866 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.46x the hour's pace, under 0.6x)  
   CA `572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump`
-- 04:24Z QAURA (MIGRATED, $2,965,769 mcap, $56,937 5m vol): PASS at conviction 3, PASS: big cap, no room. First resistance is 1.26x away, the CA isn't on the team's site, and this is a spike pullback, not a higher low. (V1, V6, V13)  
-  CA `DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump`
-- 04:18Z bro (DIP, $305,757 mcap, $40,953 5m vol): PASS at conviction 3, PASS — DIP with no catalyst and no confirmed higher low. Price sits about 40% above the printed low and the bounce high isn't reclaimed. "bro" is a joke coin with four copies, and the 4.6% bundle is over the 3-4% line. Blocker: no catalyst / bottom-buy rule. (V1, V3, V6, V13)  
-  CA `AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- flow below pace: blocked 35, ran 9, dumped 25, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 36, ran 8, dumped 25, flat 1, open 2 (saving losses: keep it)
   - ran: PQC up to 1.54x  
     CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
   - ran: KAZUNON up to 1.67x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
   - ran: QMARKETS up to 1.63x  
     CA `C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump`
-- RugCheck danger: blocked 23, ran 4, dumped 18, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 5, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- bundles over the line: blocked 22, ran 5, dumped 16, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 22, ran 6, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
@@ -141,14 +141,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- falling knife (code): blocked 19, ran 1, dumped 16, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- falling knife / no higher low: blocked 13, ran 2, dumped 9, flat 0, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 12, ran 1, dumped 9, flat 0, open 2 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-  - ran: QAURA up to 1.52x  
-    CA `DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump`
 - dev share over 1%: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
@@ -201,11 +199,11 @@ Not quiet: the movers show four themes. Post-quantum Bitcoin is split: PQSB ($95
 ## Moving most in its scans, last 30 min (1h volume)
 - NONCE: $367,850 1h vol, $32,616 mcap, +20% 1h  
   CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
-- PQSB: $258,484 1h vol, $94,673 mcap, +302% 1h  
-  CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
-- safecoin: $193,543 1h vol, $175,795 mcap, +127% 1h  
-  CA `CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r`
+- QAURA: $294,585 1h vol, $2,535,164 mcap, +4% 1h  
+  CA `DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump`
+- bro: $242,000 1h vol, $283,844 mcap, +30% 1h  
+  CA `AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz`
 - P=NIS: $173,262 1h vol, $657,262 mcap, -5% 1h  
   CA `8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump`
-- QBTC: $112,455 1h vol, $598,449 mcap, -40% 1h  
-  CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
+- Potatude: $145,597 1h vol, $14,158 mcap, -95% 1h  
+  CA `572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump`
