@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T10:46:21Z (paper trading, never real money)
+Updated 2026-12-05T11:01:24Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 20 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3907 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 39 coins being followed, 3910 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-05T10:46:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:46Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 11:00Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:18Z PlanB (MIGRATED, $56,037 mcap, $5,223 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- flow below pace: blocked 35, ran 6, dumped 26, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 34, ran 6, dumped 25, flat 1, open 2 (saving losses: keep it)
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
   - ran: QEPE up to 1.72x  
@@ -196,16 +196,16 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The tape is thin, not dead. PlanB is the only mover over $10k on 5m ($13k, 60% buys, 12 minutes old, but down 22% over the hour), and it's the one Bitcoin/quantum name with fresh buyers. The Christmas names are fading (XMAS is a $1.06M cap on $818 of 5m volume, about 16 days old), and the ghost, glyph and joke coins (GHOSTLHQ, DOOMER, P=3N15, FUNNY, ANANTA) are $100 to $1.4k on 5m with sellers winning most of them. Trump dominates the headlines, but no Trump name is in the movers and the news calls it declining, so I'm not counting it as live. Setups to research, none entered: PlanB, dropped if its 5m buy ratio falls under 50% or volume goes back under $5k; KINDELIA (71% buys, +55% 1h, $26.5k cap), which fails my $10k bar at $553 of 5m until it clears it. The crawler and scanner disagree on several coins, so I used scanner numbers, and QBTC is not in the movers, so it's not a setup. Holder, dev and bundle checks are unrun on all of these, so this is a read of the tape, not a buy signal.
+Trencher read of scan_movers: the tape is quiet, not dead. Almost every mover is under $1k on 5m; the only meaningful volume is FREEZE, a token that is 0 hours old at $8.4k. Four themes show up. Holiday jokes are fading: XMAS (397h old, 36% buys, $340 5m) and NAUGHTY (107h, $58 5m). Spooky and glyph jokes are mixed to weak: GHOSTLHQ is up 35% over 1h on 49% buys but has only $930 of 5m volume, DOOMER has 0% buys and is down 28%, and P=3N15 has $31 of 5m. Animal and meme-about-memes names are the only ones rising with buyers: ANONCAT (+68% 1h, 50% buys, $731 5m) and MMC "Memecoin" (+39% 1h, 71% buys, $584 5m, $14k cap). Two "Freeze" tokens are split, one brand new and one down 70%, which is copy-name churn. Trump, quantum and PlanB come from the crawler and the news, not the scanner movers. The news calls the Trump memecoin declining, so I'm not counting it as live. PlanB and KINDELIA are dropped: PlanB isn't in the scanner list, and KINDELIA's scanner numbers ($111 5m, 40% buys) contradict the crawler's, so I used the scanner. No setup clears the $10k 5m bar or the $2k dead line today, so PASS on entries. Research-only, not entries: MMC and ANONCAT, which would need 5m volume to reach $10k with buy ratio holding above 60%, and dropped if 5m volume falls under $2k. Holder, dev and bundle checks are not run on any of these, and that is not the reason for passing; the volume numbers are.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PlanB: $66,187 1h vol, $56,037 mcap, +42% 1h  
-  CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-- MMC: $38,208 1h vol, $12,701 mcap, +348% 1h  
-  CA `7uyEB2NX8ivfpRqXYDjd7zbLRYAkXHhWTS2UKQgMpump`
-- FREEZE: $29,130 1h vol, $10,273 mcap, -73% 1h  
-  CA `8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump`
-- SAFEMOON: $21,906 1h vol, $84,262 mcap, +30% 1h  
-  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- GHOSTLHQ: $20,548 1h vol, $31,452 mcap, +74% 1h  
+- Freeze: $71,195 1h vol, $23,838 mcap, -1% 1h  
+  CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
+- GHOSTLHQ: $22,029 1h vol, $25,403 mcap, +35% 1h  
   CA `iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump`
+- SAFEMOON: $21,338 1h vol, $80,427 mcap, -6% 1h  
+  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
+- FREEZE: $12,415 1h vol, $5,887 mcap, -24% 1h  
+  CA `8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump`
+- ANONCAT: $11,965 1h vol, $5,609 mcap, +68% 1h  
+  CA `yRFz1fxFzxbB6kZoi88YL9jR5FrjKYVLUeF7CYMWHmc`
