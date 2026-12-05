@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T15:48:54Z (paper trading, never real money)
+Updated 2026-12-05T16:03:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 258 routine calls and 20 plan-limit hits in 48h
-- Watch log: 32 coins being followed, 3947 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 20 plan-limit hits in 48h
+- Watch log: 32 coins being followed, 3948 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-05T15:48:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:48Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 16:03Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 16:03Z BTCTO (DIP, $48,139 mcap, $5,330 5m vol): PASS at conviction 2, PASS. Bottom-buy blocker: the bitcoin/CTO theme runs at 0.1x its hourly pace across 19 coins, and the radar calls it flat. Copy #22 of the ticker. (owner bottom-buy rule; V1, V13)  
+  CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
 - 15:43Z HEDGE (no setup, $23,026 mcap, $3,115 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM`
 - 15:17Z BTCTO (DIP, $41,398 mcap, $3,122 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.54x the hour's pace, under 0.6x)  
@@ -94,12 +96,10 @@ Updated 2026-12-05T15:48:54Z (paper trading, never real money)
   CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
 - 14:32Z BTCTO (DIP, $46,328 mcap, $5,822 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
   CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
-- 14:31Z Fluffball (FINAL_STRETCH, $15,007 mcap, $9,540 5m vol): PASS at conviction 3, PASS. One linked bundle cluster holds 12.7% and the crowd is 10 copies of "fluffball" with theme flow at 0.7x pace. Blockers: "bundle cluster" and "crowded theme". Nothing here is a fresh story. (V1, V3, V13)  
-  CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 43, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 7, dumped 44, flat 0, open 1 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
-- flow below pace: blocked 30, ran 6, dumped 22, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 31, ran 6, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
   - ran: QEPE up to 1.72x  
@@ -141,10 +141,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- falling knife (code): blocked 17, ran 1, dumped 15, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 1, dumped 14, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- other: blocked 11, ran 2, dumped 8, flat 0, open 1 (saving losses: keep it)
+- other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: ZCAT up to 1.53x  
     CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
   - ran: PlanB up to 1.61x  
@@ -190,16 +190,16 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, read from the scanner JSON and not the crawler summary: the live flow is fresh pump.fun names with cute or joke identities (HEDGE/Hedge Pad +311% 1h, 10.3k 5m, 61% buys, 18k mcap; Fluffball +504% 1h, 9.6k 5m, 59% buys, 14k mcap; both under an hour old) plus a Bitcoin/Satoshi naming cluster (BITCOIN CTO on pumpswap, 43k mcap, +64% 1h, 66% buys, but 5m volume of 5.5k is well below its hourly pace; Satoshi Coin on pumpswap, 83k mcap, 68% buys, +40% 1h). Fading: the SURVIVE pair (-83% and -82% 1h, 358 and 0 on 5m), the animal and joke names (Bobo, Doomer, Ghost Labs, Plan, Freeze), and the pump.fun Satoshi Nakamoto (dead). The crawler summary doesn't match its own scan (it lists BITCOIN CTO at $58k and $31k 5m, the scan says $43k and $5.5k; the 15 movers sum to about $33k on 5m, not $36k or $76k), and the 988 coin isn't in the feed at all, so I'm using scanner values only. The web headlines (Trump dinner, quantum) touch none of these coins, so I'm ignoring them. Setups to research, not buy: HEDGE and Fluffball on the curve, where the 5m volume is real but the coins are minutes old, so bundle and fresh-wallet checks decide it and the exit is 30-40k; BITCOIN CTO only after confirming it is the original Bitcoin CA and 5m volume climbs back toward $10k. SURVIVE and the animal names are PASS for now. This isn't quiet at the top (three coins are moving), but it is thin below that.
+Meta: fresh pump.fun character and fork names are the only thing getting real flow. AppleFork (12 min old, $5.4k 5m, 63% buys, +350% 1h, $8.8k mcap) leads, HEDGE is next ($3.1k 5m, $21k mcap, flat 1h), and Honey Badger (+314% 1h) is pumping into sellers with 37% buys on 5m. Fading hard: the fear/doom cluster (Fearcoin -67%, 988 -69%, Freeze -59%, HODL at $1 of 5m volume) and the old tokens (Doomer, Bobo, XMAS, Cartoon Money). The Bitcoin/Satoshi theme is flat, not rising: Satoshi Coin has 58% buys but $761 of 5m volume at $72k mcap, and BITCOIN CTO is not in the scanner JSON at all, so the crawler's $58k/$31k figures are unverified and I'm ignoring them. Setups to research, not buy: AppleFork only if I can identify the original and it isn't a vamp (Similar Tokens check), and HEDGE only if 5m volume climbs past $10k with buys holding above 50%; initials at 2x, stop at -30%, out at the 30-40k time stop, and holder, dev and bundle checks still have to run on each before any entry. It's thin, not quiet: three coins are moving, but the 15 movers total about $14k on 5m (the crawler said $33k), and nothing clears the $10k bar.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- FEAR: $198,254 1h vol, $8,674 mcap, -67% 1h  
+  CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
 - HEDGE: $113,710 1h vol, $21,395 mcap, -20% 1h  
   CA `7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM`
-- HODL: $38,507 1h vol, $1,837 mcap, -21% 1h  
-  CA `8jQDU8gnuS2iztzRGNDqakJ5ZXW5m6pS6uUALHjipump`
-- Satoshi: $36,610 1h vol, $75,846 mcap, -7% 1h  
+- BADGER: $84,200 1h vol, $12,232 mcap, +314% 1h  
+  CA `EiRTvQfuRCRGo8vGqVqegA1VKqN4dtWk2YequmuZrTbN`
+- BTCTO: $47,218 1h vol, $48,064 mcap, -17% 1h  
+  CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
+- Satoshi: $35,420 1h vol, $72,008 mcap, -7% 1h  
   CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
-- 988: $29,288 1h vol, $8,170 mcap, -65% 1h  
-  CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
-- Fluffball: $13,213 1h vol, $7,760 mcap, -47% 1h  
-  CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
