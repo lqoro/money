@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T15:33:53Z (paper trading, never real money)
+Updated 2026-12-05T15:48:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 259 routine calls and 20 plan-limit hits in 48h
-- Watch log: 31 coins being followed, 3947 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 258 routine calls and 20 plan-limit hits in 48h
+- Watch log: 32 coins being followed, 3947 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-05T15:33:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:33Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:48Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:43Z HEDGE (no setup, $23,026 mcap, $3,115 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM`
 - 15:17Z BTCTO (DIP, $41,398 mcap, $3,122 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.54x the hour's pace, under 0.6x)  
   CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
 - 15:14Z BADGER (FINAL_STRETCH, $16,528 mcap, $11,688 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-05T15:33:53Z (paper trading, never real money)
   CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
 - 14:31Z Fluffball (FINAL_STRETCH, $15,007 mcap, $9,540 5m vol): PASS at conviction 3, PASS. One linked bundle cluster holds 12.7% and the crowd is 10 copies of "fluffball" with theme flow at 0.7x pace. Blockers: "bundle cluster" and "crowded theme". Nothing here is a fresh story. (V1, V3, V13)  
   CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
-- 14:26Z PumpFork (FINAL_STRETCH, $13,636 mcap, $3,737 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `6tP7dhryMmms1QgLthm1YTZbGUCJGqR8NeRStVgZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
-- flow below pace: blocked 31, ran 6, dumped 23, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 30, ran 6, dumped 22, flat 2, open 0 (saving losses: keep it)
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
   - ran: QEPE up to 1.72x  
@@ -141,10 +141,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- falling knife (code): blocked 17, ran 1, dumped 14, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 1, dumped 15, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- other: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
+- other: blocked 11, ran 2, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: ZCAT up to 1.53x  
     CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
   - ran: PlanB up to 1.61x  
@@ -193,13 +193,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Meta, read from the scanner JSON and not the crawler summary: the live flow is fresh pump.fun names with cute or joke identities (HEDGE/Hedge Pad +311% 1h, 10.3k 5m, 61% buys, 18k mcap; Fluffball +504% 1h, 9.6k 5m, 59% buys, 14k mcap; both under an hour old) plus a Bitcoin/Satoshi naming cluster (BITCOIN CTO on pumpswap, 43k mcap, +64% 1h, 66% buys, but 5m volume of 5.5k is well below its hourly pace; Satoshi Coin on pumpswap, 83k mcap, 68% buys, +40% 1h). Fading: the SURVIVE pair (-83% and -82% 1h, 358 and 0 on 5m), the animal and joke names (Bobo, Doomer, Ghost Labs, Plan, Freeze), and the pump.fun Satoshi Nakamoto (dead). The crawler summary doesn't match its own scan (it lists BITCOIN CTO at $58k and $31k 5m, the scan says $43k and $5.5k; the 15 movers sum to about $33k on 5m, not $36k or $76k), and the 988 coin isn't in the feed at all, so I'm using scanner values only. The web headlines (Trump dinner, quantum) touch none of these coins, so I'm ignoring them. Setups to research, not buy: HEDGE and Fluffball on the curve, where the 5m volume is real but the coins are minutes old, so bundle and fresh-wallet checks decide it and the exit is 30-40k; BITCOIN CTO only after confirming it is the original Bitcoin CA and 5m volume climbs back toward $10k. SURVIVE and the animal names are PASS for now. This isn't quiet at the top (three coins are moving), but it is thin below that.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FEAR: $123,707 1h vol, $42,003 mcap, +88% 1h  
-  CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-- 988: $69,246 1h vol, $10,165 mcap, -87% 1h  
-  CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
-- BTCTO: $68,975 1h vol, $41,398 mcap, +14% 1h  
-  CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
-- BADGER: $43,699 1h vol, $16,286 mcap, +451% 1h  
-  CA `EiRTvQfuRCRGo8vGqVqegA1VKqN4dtWk2YequmuZrTbN`
-- Satoshi: $38,785 1h vol, $73,549 mcap, +34% 1h  
+- HEDGE: $113,710 1h vol, $21,395 mcap, -20% 1h  
+  CA `7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM`
+- HODL: $38,507 1h vol, $1,837 mcap, -21% 1h  
+  CA `8jQDU8gnuS2iztzRGNDqakJ5ZXW5m6pS6uUALHjipump`
+- Satoshi: $36,610 1h vol, $75,846 mcap, -7% 1h  
   CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
+- 988: $29,288 1h vol, $8,170 mcap, -65% 1h  
+  CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
+- Fluffball: $13,213 1h vol, $7,760 mcap, -47% 1h  
+  CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
