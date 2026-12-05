@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T13:47:50Z (paper trading, never real money)
+Updated 2026-12-05T14:02:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 20 plan-limit hits in 48h
-- Watch log: 29 coins being followed, 3936 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 20 plan-limit hits in 48h
+- Watch log: 28 coins being followed, 3939 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-05T13:47:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:46Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 14:02Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:53Z CBUCKS (DIP, $2,631,949 mcap, $3,711 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 13:53Z SURVIVE (FINAL_STRETCH, $11,926 mcap, $4,051 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
+  CA `ESBJEHZMnNRKsdde4RvhPMHvf73iSX3utaxViUNVpump`
 - 13:47Z BTCTO (MIGRATED, $59,234 mcap, $29,016 5m vol): PASS at conviction 3, PASS: 4% off a 15-minute-old migrated high, 5m spiking at 3.6x pace, and one of 13 copies with no printed higher low. Chasing, too new, crowded (V1, V6, V13).  
   CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
 - 13:43Z PlanB (MIGRATED, $56,780 mcap, $4,466 5m vol): PASS at conviction 4, PASS — chasing spike: last 5m candle is up 28%, and price sits about 74% above the printed higher low (3.26e-5), so it's mid-range. 5m flow leans to sellers (22 buys vs 31 sells). Crowded 17-copy field with no catalyst. (V1, V6, V13)  
@@ -92,28 +96,24 @@ Updated 2026-12-05T13:47:50Z (paper trading, never real money)
   CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
 - 13:07Z CBUCKS (DIP, $2,932,946 mcap, $3,224 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 12:55Z Satoshi (FINAL_STRETCH, $12,612 mcap, $22,086 5m vol): PASS at conviction 3, PASS — 7-minute-old bond-curve clone with no socials, no X, no site, a bottom-buy with a fading meta and no catalyst. Blocker: "no catalyst, narrative not rising." (V1, V6, V13)  
-  CA `FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump`
-- 12:47Z PlanB (DIP, $30,300 mcap, $2,574 5m vol): PASS at conviction 2, PASS: no catalyst for a bottom buy, 5m flow $2.6k under the $10k bar, and it's one of 18 "Plan" copies. Blocker: no catalyst / narrative not rising (V1, V13).  
-  CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 7, dumped 45, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 7, dumped 46, flat 0, open 2 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- flow below pace: blocked 32, ran 6, dumped 24, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 31, ran 6, dumped 23, flat 2, open 0 (saving losses: keep it)
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
   - ran: QEPE up to 1.72x  
     CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- near the high / chasing: blocked 31, ran 4, dumped 25, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 5, dumped 25, flat 1, open 0 (saving losses: keep it)
   - ran: QMARKETS up to 1.63x  
     CA `C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump`
   - ran: OP_CAT up to 2.4x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- too new / sniping: blocked 23, ran 4, dumped 17, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 5, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
@@ -147,9 +147,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- other: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
+- other: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: ZCAT up to 1.53x  
     CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
+  - ran: PlanB up to 1.61x  
+    CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 - thin 5m volume: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: LTCE up to 1.53x  
     CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
@@ -190,16 +192,16 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but thin. The 15 movers add up to about $36k on 5m, and one name carries more than half of it. The live theme is Bitcoin-OG naming: Satoshi Nakamoto on pump.fun ($13.4k mcap, $19.9k 5m, 61% buys, about six minutes old, +444% in an hour), the older Satoshi on pumpswap ($118k mcap, $5.6k 5m), and Plan ₿ ($2.9k 5m). Animal and joke names are fading or dead: Bobo the Bear $1.5k, Anonymous Cat about $3, Doomer $757, Cartoon Money with zero buys, XMAS at 30% buys on $1.2k, and Freeze, Funny Money and Kindelia all under $300 on 5m. The web doesn't explain the Satoshi bid. Its headlines (Trump dinner, Solana tokenization) touch none of the movers, so don't anchor on them. The setup to research, not buy, is the fresh pump.fun Satoshi Nakamoto: first confirm which Satoshi is the original (V1, V3), then run holder, dev and bundle checks, since a six-minute-old coin at +444% is where bundles hide. Drop it if 5m falls under $2k. The crawler's $8.5k total, its Satoshi -56% and its ANONCAT +68% don't match the scanner, so I used scanner numbers and discounted the crawler.
+Meta, from the scanner: Bitcoin-origin naming and survival slogans are where the volume and buyers are. BITCOIN CTO (pumpswap, $58k mcap, $31k 5m, 60% buys, 18 min old) carries the biggest flow on the list, and SURVIVE on pumpswap ($23k mcap, $16.9k 5m, 61% buys, +5% 1h) and 988 "Never Kill Yourself" ($63k mcap, $9.8k 5m, 65% buys, +175% 1h) show the survival theme. Fading: animal and joke names (Bobo $111 5m, Doomer $505, Kindelia $289, Ghost Labs $16, Life on Mars $332), plus the pump.fun Satoshi Nakamoto at $6.9k mcap with $1.1k 5m and -44% 1h, which is under the $2k dead line. Setups to research, not buy: BITCOIN CTO first, confirming it is the original Bitcoin token and not a vamp, then holder, dev and bundle checks; SURVIVE on pumpswap as the cleaner flow read, after confirming which SURVIVE CA is the original. 988 is strong but already up 175% in an hour, so I'd only look on a pullback with volume holding. The web headlines (Trump dinner, tokenization) touch none of these movers, so I'm not anchoring on them. I used scanner numbers: the 15 movers add up to about $76k on 5m, not the $36k in the crawler summary.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 988: $241,319 1h vol, $62,859 mcap, +175% 1h  
-  CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
 - BTCTO: $99,179 1h vol, $58,181 mcap, +165% 1h  
   CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
-- Satoshi: $79,532 1h vol, $5,524 mcap, +125% 1h  
-  CA `FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump`
-- Satoshi: $46,710 1h vol, $82,499 mcap, -36% 1h  
-  CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
+- SURVIVE: $95,608 1h vol, $7,218 mcap, -67% 1h  
+  CA `HtAJygwwbzgND8MQLAmYo9Z1pJEqvV9fLXotnSW2RPEK`
+- SURVIVE: $72,750 1h vol, $12,842 mcap, +432% 1h  
+  CA `ESBJEHZMnNRKsdde4RvhPMHvf73iSX3utaxViUNVpump`
 - Freeze: $30,433 1h vol, $30,008 mcap, -15% 1h  
   CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
+- PlanB: $20,933 1h vol, $56,780 mcap, +39% 1h  
+  CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
