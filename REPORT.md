@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T15:18:51Z (paper trading, never real money)
+Updated 2026-12-05T15:33:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 20 plan-limit hits in 48h
-- Watch log: 32 coins being followed, 3946 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 259 routine calls and 20 plan-limit hits in 48h
+- Watch log: 31 coins being followed, 3947 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-05T15:18:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:18Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 15:33Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 15:17Z BTCTO (DIP, $41,398 mcap, $3,122 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.54x the hour's pace, under 0.6x)  
@@ -99,20 +99,13 @@ Updated 2026-12-05T15:18:51Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 44, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 7, dumped 43, flat 0, open 2 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- flow below pace: blocked 32, ran 6, dumped 24, flat 2, open 0 (saving losses: keep it)
-  - ran: QLM up to 1.59x  
-    CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
-  - ran: QEPE up to 1.72x  
-    CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
-  - ran: Jesus up to 1.74x  
-    CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - near the high / chasing: blocked 32, ran 5, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: QMARKETS up to 1.63x  
     CA `C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump`
@@ -120,7 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
-- RugCheck danger: blocked 26, ran 5, dumped 21, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 31, ran 6, dumped 23, flat 2, open 0 (saving losses: keep it)
+  - ran: QLM up to 1.59x  
+    CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
+  - ran: QEPE up to 1.72x  
+    CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
+  - ran: Jesus up to 1.74x  
+    CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- RugCheck danger: blocked 25, ran 5, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- too new / sniping: blocked 22, ran 4, dumped 17, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 5, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
@@ -195,11 +195,11 @@ Meta, read from the scanner JSON and not the crawler summary: the live flow is f
 ## Moving most in its scans, last 30 min (1h volume)
 - FEAR: $123,707 1h vol, $42,003 mcap, +88% 1h  
   CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-- HEDGE: $116,244 1h vol, $17,897 mcap, +311% 1h  
-  CA `7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM`
-- 988: $81,273 1h vol, $8,980 mcap, -88% 1h  
+- 988: $69,246 1h vol, $10,165 mcap, -87% 1h  
   CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
 - BTCTO: $68,975 1h vol, $41,398 mcap, +14% 1h  
   CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
-- HOPE: $46,847 1h vol, $2,408 mcap, -88% 1h  
-  CA `AoFCsmzn3UebncW59z8pJWYd4QHLRiih4MWHpdMvY4Zx`
+- BADGER: $43,699 1h vol, $16,286 mcap, +451% 1h  
+  CA `EiRTvQfuRCRGo8vGqVqegA1VKqN4dtWk2YequmuZrTbN`
+- Satoshi: $38,785 1h vol, $73,549 mcap, +34% 1h  
+  CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
