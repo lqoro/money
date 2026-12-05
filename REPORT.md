@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T23:24:00Z (paper trading, never real money)
+Updated 2026-12-05T23:39:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 30 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 3991 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 30 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 3994 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-05T23:24:00Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:23Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 23:38Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:28Z MEMESTONK (MIGRATED, $2,190,140 mcap, $12,458 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
+  CA `CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump`
+- 23:25Z disclosed (FINAL_STRETCH, $15,676 mcap, $13,507 5m vol): PASS at conviction 3, PASS: chasing spike. The 5m is up 217% at 7.8x hourly pace, and the project's own site says the token hasn't launched and doesn't show this CA. (V1, V6, V13)  
+  CA `HMFzx3o2FQCFJARejR5Utb7PuzWjQgr5boV6PETTpump`
 - 23:20Z P=U55Y (MIGRATED, $112,788 mcap, $3,733 5m vol): PASS at conviction 1, PASS: P=U55Y is down 80% from its $560k peak, its theme runs at 0.71x pace, and the site says "CA TBA" for a coin that's already trading. A 0.4-day-old LARP site. Farm. (V1, V6, V13)  
   CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
 - 23:18Z 2BROKE (no setup, $2,050 mcap, $0 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -92,21 +96,17 @@ Updated 2026-12-05T23:24:00Z (paper trading, never real money)
   CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
 - 22:47Z worth (DIP, $33,216 mcap, $22,657 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 24.0% of supply (>20%) (V17)  
   CA `5rv5JjNxfVtzCy2fUUZRTZwrEe6VEZH49VxEE75vvZAR`
-- 22:43Z THICC (MIGRATED, $32,039 mcap, $2,770 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
-  CA `8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC`
-- 22:43Z MEMESTONK (MIGRATED, $1,935,877 mcap, $4,348 5m vol): REJECT, Top 10 hold 28.7% ex-pool (>25%) (V13)  
-  CA `CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 60, ran 8, dumped 48, flat 0, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 60, ran 9, dumped 47, flat 0, open 4 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- RugCheck danger: blocked 31, ran 4, dumped 26, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 4, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: Lucy up to 1.54x  
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
-- near the high / chasing: blocked 25, ran 3, dumped 19, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 3, dumped 17, flat 1, open 3 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
   - ran: PlanB up to 1.61x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Meta: the volume in scan_movers sits in quantum-themed names and self-referential pump.fun jokes. Quantum is live on QXM ($180k cap, $2.8k 5m, 55% buys) and QCHAN ($111k, 67% buys), but QLEP has zero 5m volume at a $1k cap, so the theme is real and the individual coins are mixed. Self-referential launches have the cleanest flow: JEET ($12k cap, $4.6k 5m, 60% buys, +383% in 1h) and PUMPPLOYED ($47k cap, $3k 5m, 56% buys), both under a day old. Cute animal and body jokes are fading (CUTEHOODCAT at $3 5m, LEET -87% in 1h, testicle at 48% buys), and MEMESTONK is a chase: its 5m volume is about 15% of its hourly pace after +83%. The Trump-dinner story is headline noise, since no $TRUMP appears in the movers, and the crawler's DAO figures don't match the scan, so I trust the scan. Setups to research now are JEET and QCHAN; none of these clears the $10k 5m bar, so they are research only until holder, dev and bundle checks run. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- D33P: $478,173 1h vol, $386,067 mcap, +393% 1h  
-  CA `9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump`
-- JEET: $71,936 1h vol, $12,269 mcap, +383% 1h  
-  CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
+- worth: $140,688 1h vol, $9,091 mcap, -62% 1h  
+  CA `5rv5JjNxfVtzCy2fUUZRTZwrEe6VEZH49VxEE75vvZAR`
+- MEMESTONK: $89,826 1h vol, $2,241,820 mcap, +40% 1h  
+  CA `CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump`
 - P=U55Y: $62,456 1h vol, $112,788 mcap, -74% 1h  
   CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
-- UNKN: $38,682 1h vol, $994,612 mcap, -28% 1h  
+- UNKN: $35,690 1h vol, $929,677 mcap, -39% 1h  
   CA `H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS`
-- QCHAN: $28,782 1h vol, $118,099 mcap, +16% 1h  
-  CA `BsdVq2Ycmk2qAYbazCJ29itaedRxkw6pvSqTTXfKpump`
+- QXM: $28,214 1h vol, $144,652 mcap, -35% 1h  
+  CA `HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump`
