@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T12:32:05Z (paper trading, never real money)
+Updated 2026-12-05T12:47:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 20 plan-limit hits in 48h
-- Watch log: 31 coins being followed, 3925 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 28 coins being followed, 3928 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-05T12:32:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:31Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 12:46Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 12:31Z Satoshi (DIP, $122,224 mcap, $5,156 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 30.7% of supply (>20%) (V17)  
@@ -99,7 +99,7 @@ Updated 2026-12-05T12:32:05Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 7, dumped 48, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 7, dumped 48, flat 0, open 1 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -144,9 +144,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 17, ran 1, dumped 15, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- other: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
-  - ran: ZCAT up to 1.53x  
-    CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
 - falling knife / no higher low: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
@@ -157,6 +154,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
   - ran: ARC up to 1.87x  
     CA `GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn`
+- other: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
+  - ran: ZCAT up to 1.53x  
+    CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
 
 ## Daily review (2026-12-04, claude-opus-5-5)
 No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after costs. Before costs it made about +1.7%, and the 9.7% average round-trip cost on a $10 buy wiped that out. FINAL_STRETCH is the only setup in the green, at +1.9% net on 33 coins. That's 15 of 33 hitting the target where break-even needs about 14.2, so it's one coin away from red. The standard error is about ±6 points, so it can't be told apart from zero, and even a full week (~230 such coins) won't confirm an edge this small. The routine model can't be graded: it made zero would-buys in 24h. Every coin it reviewed got PASS, so there's nothing to compare against. Those 91 passed coins did a little better than the 117 checklist failures (net -7.0% vs -7.8%, 2x rate 22% vs 12%), but that's noise, not a measured skill.
@@ -199,11 +199,11 @@ The tape is quiet, and the movers show it: across the 15 scanned coins, only Sat
 ## Moving most in its scans, last 30 min (1h volume)
 - Satoshi: $61,844 1h vol, $117,800 mcap, +77% 1h  
   CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
-- Freeze: $32,205 1h vol, $44,746 mcap, +144% 1h  
-  CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
-- SAFEMOON: $12,778 1h vol, $71,088 mcap, -14% 1h  
-  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- PlanB: $11,234 1h vol, $30,730 mcap, +22% 1h  
+- DOOMER: $28,258 1h vol, $45,388 mcap, +254% 1h  
+  CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
+- Bobo : $13,215 1h vol, $14,920 mcap, +81% 1h  
+  CA `DSdV6TmRaLDF13zCXwGWjWgBkUZ6j8KJ1o5PHcRqpWUr`
+- QSCRIBE: $9,695 1h vol, $6,597 mcap, +124% 1h  
+  CA `CjFpkUUtxoufYRYqzAsmumqWwqmTNV8mgatXuy9dpump`
+- PlanB: $8,949 1h vol, $32,600 mcap, +9% 1h  
   CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-- hedge: $6,540 1h vol, $1,694 mcap, -82% 1h  
-  CA `GUQqoqgKrhpKgHCib8k8NWNFJ2eGbXE11aCjSRD5pump`
