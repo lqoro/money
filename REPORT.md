@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T11:46:47Z (paper trading, never real money)
+Updated 2026-12-05T12:01:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 265 routine calls and 20 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3917 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 20 plan-limit hits in 48h
+- Watch log: 31 coins being followed, 3922 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-05T11:46:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:46Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 12:01Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:58Z DOOMER (MIGRATED, $36,883 mcap, $5,144 5m vol): PASS at conviction 3, PASS: chasing spike. DOOMER ran +350% off its $1.0e-5 hourly low, its last 5m candle is up 30.5% on 4x pace, and it's sitting 20% under a high it hasn't retested. The 23-copy field is crowded and the meta is quiet. (V1, V6, V13)  
+  CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
 - 11:45Z Satoshi (MIGRATED, $57,177 mcap, $3,350 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 30.3% of supply (>20%) (V17)  
   CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
 - 11:24Z hedge (FINAL_STRETCH, $13,631 mcap, $21,862 5m vol): PASS at conviction 3, PASS: 19 coins share the hedge name, the radar has never heard of this one, and it's up 484% in five minutes. That's a spike in a crowd, not a setup (V6, V13).  
@@ -94,8 +96,6 @@ Updated 2026-12-05T11:46:47Z (paper trading, never real money)
   CA `8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump`
 - 08:46Z PlanB (FINAL_STRETCH, $21,617 mcap, $3,334 5m vol): PASS at conviction 3, PASS. Bottom buy on a 1-coin-in-6 Bitcoin-riff ticker with no catalyst, 5m flow at 0.72x pace and theme volume at 0.69x. Blocker: "no catalyst / theme under pace" (V1, V6, V13).  
   CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-- 08:44Z QBTC (DIP, $761,819 mcap, $2,081 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.14x the hour's pace, under 0.6x)  
-  CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- near the high / chasing: blocked 29, ran 3, dumped 25, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 3, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: QMARKETS up to 1.63x  
     CA `C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump`
   - ran: OP_CAT up to 2.4x  
     CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
-- RugCheck danger: blocked 25, ran 5, dumped 20, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 24, ran 5, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
@@ -194,16 +194,16 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher read of scan_movers: the tape is quiet, not dead. Almost every mover is under $1k on 5m; the only meaningful volume is FREEZE, a token that is 0 hours old at $8.4k. Four themes show up. Holiday jokes are fading: XMAS (397h old, 36% buys, $340 5m) and NAUGHTY (107h, $58 5m). Spooky and glyph jokes are mixed to weak: GHOSTLHQ is up 35% over 1h on 49% buys but has only $930 of 5m volume, DOOMER has 0% buys and is down 28%, and P=3N15 has $31 of 5m. Animal and meme-about-memes names are the only ones rising with buyers: ANONCAT (+68% 1h, 50% buys, $731 5m) and MMC "Memecoin" (+39% 1h, 71% buys, $584 5m, $14k cap). Two "Freeze" tokens are split, one brand new and one down 70%, which is copy-name churn. Trump, quantum and PlanB come from the crawler and the news, not the scanner movers. The news calls the Trump memecoin declining, so I'm not counting it as live. PlanB and KINDELIA are dropped: PlanB isn't in the scanner list, and KINDELIA's scanner numbers ($111 5m, 40% buys) contradict the crawler's, so I used the scanner. No setup clears the $10k 5m bar or the $2k dead line today, so PASS on entries. Research-only, not entries: MMC and ANONCAT, which would need 5m volume to reach $10k with buy ratio holding above 60%, and dropped if 5m volume falls under $2k. Holder, dev and bundle checks are not run on any of these, and that is not the reason for passing; the volume numbers are.
+The tape is quiet, and the movers show it: across the 15 scanned coins, only Satoshi clears $2k of 5m volume ($3.35k), and the whole list adds up to about $8.5k on 5m, so nothing reaches the $10k bar. No theme is rising with real volume. Holiday and joke coins are fading (XMAS has 71% buys but $140 on 5m, CBUCKS has $0), the copy-name "Freeze" tokens are churn (403 and 895 on 5m, both under the dead line), and the animal and meme-about-memes names are thin (ANONCAT $46 on 5m, MMC down 75% in an hour on $22). Satoshi is the largest 5m volume but is down 56% in an hour with 5m well below its hourly pace, so it's a fading dump, not a setup. PASS on entries. Research-only: Satoshi, which would need 5m volume at $10k or more with buys above 60%, and is dropped if 5m falls under $2k. The crawler read doesn't match the raw scan (it cites ANONCAT +68%, MMC +39%, DOOMER -28%, FREEZE $8.4k, none of which the scanner shows), so I used the scanner numbers, and PlanB and KINDELIA are out for the same reason. Holder, dev and bundle checks were not run; the volume is the reason for the pass.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Satoshi: $163,334 1h vol, $57,177 mcap, -56% 1h  
   CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
-- Freeze: $120,195 1h vol, $16,901 mcap, -30% 1h  
+- Freeze: $97,103 1h vol, $14,597 mcap, -39% 1h  
   CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
-- PlanB: $22,888 1h vol, $30,246 mcap, -18% 1h  
+- PlanB: $16,709 1h vol, $29,914 mcap, +5% 1h  
   CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-- hedge: $21,862 1h vol, $13,631 mcap, +484% 1h  
-  CA `GUQqoqgKrhpKgHCib8k8NWNFJ2eGbXE11aCjSRD5pump`
-- GHOSTLHQ: $14,370 1h vol, $24,648 mcap, -7% 1h  
-  CA `iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump`
+- DOOMER: $15,375 1h vol, $36,659 mcap, +200% 1h  
+  CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
+- SAFEMOON: $13,725 1h vol, $82,356 mcap, +9% 1h  
+  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
