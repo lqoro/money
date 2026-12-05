@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T08:45:16Z (paper trading, never real money)
+Updated 2026-12-05T09:00:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 20 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 3877 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 20 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 3882 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-05T08:45:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:44Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 08:59Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:46Z PlanB (FINAL_STRETCH, $21,617 mcap, $3,334 5m vol): PASS at conviction 3, PASS. Bottom buy on a 1-coin-in-6 Bitcoin-riff ticker with no catalyst, 5m flow at 0.72x pace and theme volume at 0.69x. Blocker: "no catalyst / theme under pace" (V1, V6, V13).  
+  CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 - 08:44Z QBTC (DIP, $761,819 mcap, $2,081 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.14x the hour's pace, under 0.6x)  
   CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
 - 08:34Z GHOSTLHQ (FINAL_STRETCH, $13,482 mcap, $5,389 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-05T08:45:16Z (paper trading, never real money)
   CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
 - 07:45Z VOLTAGEMS (DIP, $67,971 mcap, $5,617 5m vol): PASS at conviction 3, PASS: no higher low. Price closed back under the last printed base on a theme running at 0.8x pace with no catalyst. Bottom-buy gate blocks it (V1, V6, V13).  
   CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
-- 07:39Z P=3N15 (MIGRATED, $33,322 mcap, $10,009 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 26.8% of supply (>20%) (V17)  
-  CA `BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- flow below pace: blocked 35, ran 6, dumped 26, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 36, ran 6, dumped 26, flat 1, open 3 (saving losses: keep it)
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
   - ran: QEPE up to 1.72x  
     CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- near the high / chasing: blocked 33, ran 3, dumped 29, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 3, dumped 27, flat 1, open 0 (saving losses: keep it)
   - ran: QMARKETS up to 1.63x  
     CA `C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump`
   - ran: OP_CAT up to 2.4x  
@@ -144,9 +144,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 20, ran 1, dumped 16, flat 1, open 2 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- falling knife / no higher low: blocked 12, ran 1, dumped 11, flat 0, open 0 (saving losses: keep it)
-  - ran: SLOP up to 1.56x  
-    CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
 - dev share over 1%: blocked 11, ran 4, dumped 7, flat 0, open 0 (mixed)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
@@ -154,6 +151,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
   - ran: dickdog up to 1.89x  
     CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
+- falling knife / no higher low: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
+  - ran: SLOP up to 1.56x  
+    CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
 - other: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: ZCAT up to 1.53x  
     CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
@@ -194,16 +194,16 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is Bitcoin-riff and quantum names, but only the ones still printing flow: PlanB (₿, 19k cap, $5k 5m, 71% buys, +371% 1h, under 1h old) and QBTC ($959k cap, $6.7k 5m running about 2.8x its hourly pace, 63% buys) are the live pair, while QSCRIBE (-66% 1h) and gBTC (13h old) are cooling. The PQ-named coins are mostly dead per scan_movers: PQSB at $1.5k cap with $0 5m, PQC at $9 5m. The crawler's summary had PQSB at $81k with $18k 5m and KINDELIA and SAFEMOON as up big, which the scanner contradicts, so I'm trusting scan_movers and treating the summary as wrong. Fading: the Christmas names ($XMAS at $533 5m, NAUGHTY at $93), the joke coins (FUNNY, SHITCOIN, ANANTA under $200 5m), and KINDELIA and SAFEMOON, both down about 43% on the hour. Setups to research: PlanB first (pump.fun, under bond), but its $5k 5m is below the $10k bar, so it's a watch until volume follows; P=3N15 is a fresh glyph name at exactly $10k 5m with a 0.6h age, though its 5m is only about a fifth of its hourly pace, so it's cooling; QBTC only if 5m holds above $10k. Holder, dev and bundle checks are not yet run on any of these. The Trump dinner headlines aren't in the movers, so I'm not building on them.
+Meta: the only theme with any flow is Bitcoin-riff and quantum (QBTC, PlanB, with gBTC and PQB as the dead tail), but the whole tape is quiet on a $10k 5-minute bar. The best 5m is GHOSTLHQ at $5.4k, and nothing in the movers clears $10k. Rising: PlanB (pump.fun, $21.6k cap, $3.3k 5m, 60% buys, +61% 1h, 1.8h old) is the freshest Bitcoin name with buyers stepping in. Fading: the Christmas names (XMAS $259 5m, SENDMAS -77% 1h), the joke coins (FUNNY $199 5m, ANANTA $9 5m) and most of the glyph/ghost names (P=3N15 -69% 1h). Setups to research, none entered: PlanB, only if its 5m climbs toward $10k; QBTC ($774k cap, $175k 1h but only $2.3k 5m), only if 5m rebuilds above $10k. GHOSTLHQ is +724% in about 36 minutes on a 0.6h-old pump.fun pair, which is a chase, not a setup. The crawler summary contradicts the scanner JSON on PQSB, SAFEMOON, XMAS and P=3N15 (PQSB isn't in the movers at all), so I trusted the scanner numbers; holder, dev and bundle checks are still unrun on all of these.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - QBTC: $175,214 1h vol, $774,202 mcap, -12% 1h  
   CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
 - VOLTAGEMS: $84,835 1h vol, $43,667 mcap, -48% 1h  
   CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
-- P=3N15: $54,350 1h vol, $11,567 mcap, -70% 1h  
-  CA `BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump`
-- PlanB: $53,854 1h vol, $23,042 mcap, +140% 1h  
+- PlanB: $55,490 1h vol, $21,617 mcap, +61% 1h  
   CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-- BURN: $39,849 1h vol, $15,170 mcap, -40% 1h  
+- BURN: $41,904 1h vol, $16,280 mcap, -35% 1h  
   CA `Hmqgt9EgJay7mcU8rsgnhrLvketWipBAZsaLfjGhcux7`
+- SAFEMOON: $32,998 1h vol, $83,697 mcap, +78% 1h  
+  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
