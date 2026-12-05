@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T12:47:18Z (paper trading, never real money)
+Updated 2026-12-05T13:02:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 20 plan-limit hits in 48h
-- Watch log: 28 coins being followed, 3928 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 264 routine calls and 20 plan-limit hits in 48h
+- Watch log: 28 coins being followed, 3930 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-05T12:47:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:46Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 13:02Z: 10 coins, 10 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:55Z Satoshi (FINAL_STRETCH, $12,612 mcap, $22,086 5m vol): PASS at conviction 3, PASS — 7-minute-old bond-curve clone with no socials, no X, no site, a bottom-buy with a fading meta and no catalyst. Blocker: "no catalyst, narrative not rising." (V1, V6, V13)  
+  CA `FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump`
+- 12:47Z PlanB (DIP, $30,300 mcap, $2,574 5m vol): PASS at conviction 2, PASS: no catalyst for a bottom buy, 5m flow $2.6k under the $10k bar, and it's one of 18 "Plan" copies. Blocker: no catalyst / narrative not rising (V1, V13).  
+  CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 - 12:31Z Satoshi (DIP, $122,224 mcap, $5,156 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 30.7% of supply (>20%) (V17)  
   CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
 - 12:13Z Freeze (MIGRATED, $38,541 mcap, $7,378 5m vol): REJECT, Top 10 hold 34.1% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-05T12:47:18Z (paper trading, never real money)
   CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
 - 10:18Z PlanB (MIGRATED, $56,037 mcap, $5,223 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
   CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-- 09:59Z SAFEMOON (MIGRATED, $74,049 mcap, $2,939 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
-  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- 09:32Z PlanB (MIGRATED, $30,907 mcap, $12,527 5m vol): PASS at conviction 3, PASS — PlanB is 14 minutes old and still bleeding off its bond spike (-36.6% from a $48.8k peak 18 min ago), with no printed higher low and no named catalyst. Too new, and the Bitcoin/quantum story is quiet on the tape. Blockers: "too new", "no higher low", "no catalyst". (V1, V6)  
-  CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 7, dumped 48, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 7, dumped 47, flat 0, open 0 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- near the high / chasing: blocked 30, ran 3, dumped 25, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 4, dumped 25, flat 1, open 0 (saving losses: keep it)
   - ran: QMARKETS up to 1.63x  
     CA `C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump`
   - ran: OP_CAT up to 2.4x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- bundles over the line: blocked 24, ran 5, dumped 18, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 24, ran 5, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
@@ -154,22 +154,22 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
   - ran: ARC up to 1.87x  
     CA `GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn`
-- other: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
+- other: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: ZCAT up to 1.53x  
     CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
 
-## Daily review (2026-12-04, claude-opus-5-5)
-No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after costs. Before costs it made about +1.7%, and the 9.7% average round-trip cost on a $10 buy wiped that out. FINAL_STRETCH is the only setup in the green, at +1.9% net on 33 coins. That's 15 of 33 hitting the target where break-even needs about 14.2, so it's one coin away from red. The standard error is about ±6 points, so it can't be told apart from zero, and even a full week (~230 such coins) won't confirm an edge this small. The routine model can't be graded: it made zero would-buys in 24h. Every coin it reviewed got PASS, so there's nothing to compare against. Those 91 passed coins did a little better than the 117 checklist failures (net -7.0% vs -7.8%, 2x rate 22% vs 12%), but that's noise, not a measured skill.
-- finding: Costs decide the result. Average round trip is 9.7% (9.1–9.9% by setup). With a +50% target and -20% stop, a trade nets about +40% or about -30%, so break-even needs about 43% of trades to hit 1.5x first. Overall only 30.2% did (n=232), for -8.0% net.
-- finding: MIGRATED, the bulk of the flow (n=175): 29.7% hit the target, 69.1% dumped, median peak 1.28x, net -8.6%. As a whole it has no edge after costs.
-- finding: DIP is the worst setup (n=24): 12.5% hit the target, net -16.8%. Yet 16.7% reached 2x at some point. So several dips hit -20% first and then recovered: the stop gets hit before the bounce. With 24 coins this is a hint, not a rule.
-- finding: FINAL_STRETCH (n=33): 45.5% hit the target, median peak 1.53x, 24.2% hit 2x, net +1.9%. The plan caps gains at 1.5x, so Jesus's 36x adds at most about +1.2 points to the average. The result isn't one outlier. It's just thin. Jesus at $20k mcap failed the checklist, so it was never tradable under current rules. Whether the +1.9% survives among checklist-passing coins is unknown, because there's no setup × stage breakdown.
-- finding: Blocks that clearly earn their keep (48h; hit rate = hit the target ÷ settled; base rate ~30%): top 10 >25%: 3/47 = 6%. Falling knife (code): 1/19 = 5%. Falling knife / no higher low: 1/15 = 7%. Bundles over the line: 2/21 = 10%. Too new / sniping: 4/29 = 14%. Near the high / chasing: 8/39 = 21%. Several of the dumped coins were rug-type moves to 0.02–0.06x (OpenFile, Blueberry, GROKIA, CatBoy, BLACKOUT).
-- idea to test: Rule A: FINAL_STRETCH AND checklist passed AND 5m volume ≥ $10k AND buy ratio ≥ 0.55. Run the simple plan and report the average net with a bootstrap 95% CI. Adopt only if the CI's lower bound is above 0 on the full week, not just a positive average.
-- idea to test: Cost filter: for every setup, keep only coins with estimated round-trip cost ≤ 5% (a pool liquidity threshold), then recompute the hit rate and net. If net only turns positive below some cost level, that's the real filter, not the narrative.
-- idea to test: Size check: recompute net at $10, $25 and $50 buy sizes with the same cost model. If the fixed fee is most of the 9.7%, the per-trade size is what's losing money, not coin selection. (The 22 real trades paid $18.83 in fees and slippage, about $0.86 each.)
-- idea to test: MIGRATED age split: compare age ≤ 1h against age > 1h, and mcap $30k–$300k against higher. Use all coins logged in each bucket, not only the top runners.
-- idea to test: DIP: either shelve it, or test drawdown 40–60% AND flow ratio ≥ 1.0 AND buy ratio ≥ 0.55, with a -30% stop at half size. Compare against the current -20% stop on the same coins, since the 2x-vs-target gap suggests early stop-outs. Drop DIP entirely if net stays below -5%.
+## Daily review (2026-12-05, claude-opus-5-5)
+Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8% net on the simple plan, and that result is solidly negative: the 95% interval is about ±4.7 points, so it isn't noise. Before costs the plan made about +3.6%; the 9.4% round-trip cost on a $10 buy turned that into a loss. The best setup was FINAL_STRETCH at -0.6% net (n=41), but its margin of error is about ±10 points and one day of coins all move with the same meta, so it is not an edge. DIP was clearly bad at -20.4% (n=18). The routine model's would-buys can't be scored because it made none: 0 would-buys out of 79 coins it reviewed. Passing on everything beat buying everything by 3.5 to 5.8 points. The coins it passed on (-3.5%) did slightly better than the ones the checklist blocked (-7.5%), but that 4-point gap is well inside the noise (about ±9.5 at 95%).
+- finding: Costs set the bar. With +50% wins, -20% losses and 9.4% round-trip cost, the plan only breaks even if about 42% of coins hit 1.5x before -20%. The overall rate was 33.5%, so gross was about +3.6% and net -5.8% (n=191). At a 5% cost the bar drops to about 36%. Cost is the biggest lever we have, bigger than any coin filter.
+- finding: FINAL_STRETCH (n=41): 41.5% ran, 58.5% dumped, median peak 1.41x, 26.8% hit 2x, net -0.6%. That ran rate sits almost exactly on the 42% break-even. It's the only setup worth checking against the full week, and it's not a buy signal.
+- finding: MIGRATED (n=132): 34.1% ran, 64.4% dumped, median peak 1.46x, net -5.5%. It's the bulk of the flow and loses money after costs.
+- finding: DIP (n=18): 11.1% ran, 83.3% dumped, median peak 1.18x, net -20.4%. Even with the small sample this is the clearest result of the day, and it agrees with the lessons from the 22 real trades. Most dips kept falling.
+- finding: Brain-passed (n=79): 36.7% ran, net -3.5%. Checklist-failed (n=112): 31.2% ran, net -7.5%. The brain passed on slightly better coins than the checklist blocked, but both groups lost after costs, so passing was right in aggregate. One known miss: Tesla Throne (6.3x) was a brain PASS. One coin is not a pattern.
+- idea to test: Cost gate: logged est_round_trip_cost_pct ≤ 5% (or a matching pool liquidity floor). Check whether the lower-cost group keeps a similar ran rate. If it does, the break-even bar drops from about 42% to 36%. This is the most promising thing to test.
+- idea to test: FINAL_STRETCH AND all checklist checks passed AND 5m volume ≥ $10k AND buy ratio ≥ 0.55. Only worth adopting if ran ≥ 45% with n ≥ 60 over the week, net of each coin's own cost.
+- idea to test: DIP: turn it off by default. Test it only as DIP AND drawdown 40–60% AND 5m volume ≥ 1h average pace (flow ratio ≥ 1.0) AND buy ratio ≥ 0.55. Expect it to stay negative. If it does, retire the setup for good.
+- idea to test: MIGRATED split by age: age < 1h vs 1–12h, same plan. The top-runner list hints at young coins, but the 'too new' skips argue against it. Let the week decide.
+- idea to test: MIGRATED split by market cap: $30–70k vs $70k–$11M (the V1 floor vs the V6 floor). Safecoin (30.6k) and Poop (40k) ran from the low band. Check whether that holds or just reflects which coins happened to make the top list.
 
 ## Rules it changed from results and skips
 - 11-02 23:38Z tightened: DIP gate: flow at least 0.7x the hourly pace plus a printed higher low (DIPs 0 for 5 (-$6.70), every one bought before the higher low held (HEXN x2, SIS, Something, Leverhedge). The code line is now aligned to the owner's 0.7x.)
@@ -194,16 +194,16 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The tape is quiet, and the movers show it: across the 15 scanned coins, only Satoshi clears $2k of 5m volume ($3.35k), and the whole list adds up to about $8.5k on 5m, so nothing reaches the $10k bar. No theme is rising with real volume. Holiday and joke coins are fading (XMAS has 71% buys but $140 on 5m, CBUCKS has $0), the copy-name "Freeze" tokens are churn (403 and 895 on 5m, both under the dead line), and the animal and meme-about-memes names are thin (ANONCAT $46 on 5m, MMC down 75% in an hour on $22). Satoshi is the largest 5m volume but is down 56% in an hour with 5m well below its hourly pace, so it's a fading dump, not a setup. PASS on entries. Research-only: Satoshi, which would need 5m volume at $10k or more with buys above 60%, and is dropped if 5m falls under $2k. The crawler read doesn't match the raw scan (it cites ANONCAT +68%, MMC +39%, DOOMER -28%, FREEZE $8.4k, none of which the scanner shows), so I used the scanner numbers, and PlanB and KINDELIA are out for the same reason. Holder, dev and bundle checks were not run; the volume is the reason for the pass.
+Not quiet, but thin. The 15 movers add up to about $36k on 5m, and one name carries more than half of it. The live theme is Bitcoin-OG naming: Satoshi Nakamoto on pump.fun ($13.4k mcap, $19.9k 5m, 61% buys, about six minutes old, +444% in an hour), the older Satoshi on pumpswap ($118k mcap, $5.6k 5m), and Plan ₿ ($2.9k 5m). Animal and joke names are fading or dead: Bobo the Bear $1.5k, Anonymous Cat about $3, Doomer $757, Cartoon Money with zero buys, XMAS at 30% buys on $1.2k, and Freeze, Funny Money and Kindelia all under $300 on 5m. The web doesn't explain the Satoshi bid. Its headlines (Trump dinner, Solana tokenization) touch none of the movers, so don't anchor on them. The setup to research, not buy, is the fresh pump.fun Satoshi Nakamoto: first confirm which Satoshi is the original (V1, V3), then run holder, dev and bundle checks, since a six-minute-old coin at +444% is where bundles hide. Drop it if 5m falls under $2k. The crawler's $8.5k total, its Satoshi -56% and its ANONCAT +68% don't match the scanner, so I used scanner numbers and discounted the crawler.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Satoshi: $61,844 1h vol, $117,800 mcap, +77% 1h  
-  CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
-- DOOMER: $28,258 1h vol, $45,388 mcap, +254% 1h  
+- Freeze: $52,968 1h vol, $23,348 mcap, +33% 1h  
+  CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
+- Satoshi: $49,711 1h vol, $13,393 mcap, +444% 1h  
+  CA `FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump`
+- DOOMER: $23,703 1h vol, $37,226 mcap, +2% 1h  
   CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- Bobo : $13,215 1h vol, $14,920 mcap, +81% 1h  
-  CA `DSdV6TmRaLDF13zCXwGWjWgBkUZ6j8KJ1o5PHcRqpWUr`
-- QSCRIBE: $9,695 1h vol, $6,597 mcap, +124% 1h  
-  CA `CjFpkUUtxoufYRYqzAsmumqWwqmTNV8mgatXuy9dpump`
-- PlanB: $8,949 1h vol, $32,600 mcap, +9% 1h  
+- SAFEMOON: $17,086 1h vol, $92,227 mcap, +19% 1h  
+  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
+- PlanB: $11,714 1h vol, $30,646 mcap, +11% 1h  
   CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
