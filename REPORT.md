@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T22:23:11Z (paper trading, never real money)
+Updated 2026-12-05T22:38:49Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 30 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3981 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 30 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 3983 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-05T22:23:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:22Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 22:38Z: 10 coins, 10 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 22:38Z QXM (MIGRATED, $180,528 mcap, $2,809 5m vol): PASS at conviction 3, PASS: flow at 0.72x its hourly pace, no printed higher low, and the quantum theme is at 0.37x. Passing on a 23-copy ticker field. (V1, V6)  
+  CA `HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump`
+- 22:36Z UNKN (MIGRATED, $1,357,191 mcap, $2,094 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 91.65%  
+  CA `H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS`
+- 22:34Z P=U55Y (MIGRATED, $452,262 mcap, $4,486 5m vol): PASS at conviction 2, PASS: no breakout. 5m is down 9.8%, sellers beat buyers 74 to 63, and the site says "CA TBA" instead of this contract. A joke name in a 26-copy field (V1, V6, V13).  
+  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
+- 22:32Z PUMPPLOYED (MIGRATED, $47,078 mcap, $2,963 5m vol): REJECT, Top 10 hold 28.8% ex-pool (>25%) (V13)  
+  CA `8cTT2xMmvxBbdf4biTBH7g8SXq46mVgLVEU9XShppump`
 - 22:17Z 2BROKE (no setup, $2,050 mcap, $0 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
 - 21:57Z MEMESTONK (MIGRATED, $1,903,981 mcap, $73,673 5m vol): REJECT, Top 10 hold 28.8% ex-pool (>25%) (V13)  
@@ -88,25 +96,17 @@ Updated 2026-12-05T22:23:11Z (paper trading, never real money)
   CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
 - 21:53Z QXM (MIGRATED, $220,314 mcap, $3,625 5m vol): PASS at conviction 3, PASS: 9% off its 243k high, 5m flow sell-heavy at 0.73x pace, and it's a copy in a 28-coin field that QLEP leads. Multiple blockers. (V1, V6, V13)  
   CA `HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump`
-- 21:50Z UNKN (DIP, $2,312,308 mcap, $10,062 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.38x the hour's pace, under 0.6x)  
-  CA `H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS`
-- 21:49Z P=U55Y (MIGRATED, $380,490 mcap, $2,980 5m vol): PASS at conviction 3, PASS — 26 copies of a joke ticker, 5m flow at 0.72x pace, no printed higher low, and the site still says "CA TBA". That's a vamp field with a parody website. (V1, V13)  
-  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
-- 21:40Z QLEP (DIP, $88,636 mcap, $3,924 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump`
-- 21:38Z DAO (FINAL_STRETCH, $12,978 mcap, $19,182 5m vol): PASS at conviction 3, PASS: bottom buy on a story with no catalyst, a 0.6-day-old domain, no GitHub behind the "post-quantum AI" claims, and a 9-copy same-name field. Blocker: "dead story" / no catalyst (V1, V6, V13).  
-  CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 9, dumped 48, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 60, ran 9, dumped 48, flat 0, open 3 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- RugCheck danger: blocked 30, ran 4, dumped 25, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 4, dumped 25, flat 0, open 2 (saving losses: keep it)
   - ran: Lucy up to 1.54x  
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
-- near the high / chasing: blocked 25, ran 3, dumped 19, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 3, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
   - ran: PlanB up to 1.61x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
-- falling knife (code): blocked 18, ran 1, dumped 16, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 1, dumped 15, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - thin 5m volume: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Meta right now is fresh pump.fun launches that spike and then lose flow, with two themes repeating across coins: quantum names (QLEP, QXM, QPAD) and cute/joke animal and body names (CUTEHOODCAT, testicle, Polybear, Bunkers, Fluffball). Rising: the youngest jokes with buy ratios above 0.5 and real 5m volume, like DAO ($18.2k 5m, 53% buys, $13.7k cap, 0.2h old) and CUTEHOODCAT ($4.2k 5m, 54% buys, $4.1k cap). Fading: coins whose 5m volume has collapsed well below their hourly pace (Migrated at $7 5m vs $27k 1h, Bunkers, Polybear, QPAD at 0 buys), and the Trump-dinner story is news, not flow since no $TRUMP shows in the movers. Research, not buys: DAO, MEMESTONK ($81.7k 5m, 75% buys, but +2600% in 1h at a $2M cap, so it's a chase unless it pulls back), and QLEP (the crawler's $143k cap and $10.6k 5m don't match scan_movers' $89k and $3.9k, so I trust the scan). Holder, dev and bundle checks still have to run on each, and a sub-hour launch like DAO is bundle bait until proven clean. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MEMESTONK: $1,214,763 1h vol, $1,964,271 mcap, +2603% 1h  
-  CA `CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump`
-- QCHAN: $147,778 1h vol, $107,150 mcap, -6% 1h  
-  CA `BsdVq2Ycmk2qAYbazCJ29itaedRxkw6pvSqTTXfKpump`
-- LEET: $87,778 1h vol, $12,559 mcap, -48% 1h  
+- DAO: $219,605 1h vol, $8,750 mcap, -63% 1h  
+  CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
+- UNKN: $111,568 1h vol, $1,357,191 mcap, -44% 1h  
+  CA `H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS`
+- LEET: $105,507 1h vol, $2,443 mcap, -90% 1h  
   CA `GmjYNc2qxrUsBe2o8xqB3wkXdCNZD9FFZn6TDogPpump`
-- testicle: $62,782 1h vol, $11,887 mcap, +194% 1h  
-  CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
-- QXM: $60,031 1h vol, $219,776 mcap, +16% 1h  
-  CA `HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump`
+- P=U55Y: $55,594 1h vol, $452,262 mcap, +28% 1h  
+  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
+- QLEP: $52,120 1h vol, $1,079 mcap, -99% 1h  
+  CA `EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump`
