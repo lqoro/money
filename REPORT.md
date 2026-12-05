@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T10:31:18Z (paper trading, never real money)
+Updated 2026-12-05T10:46:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 20 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3903 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 20 plan-limit hits in 48h
+- Watch log: 42 coins being followed, 3907 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-05T10:31:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:30Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 10:46Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:18Z PlanB (MIGRATED, $56,037 mcap, $5,223 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-05T10:31:18Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 8, dumped 49, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 8, dumped 50, flat 1, open 0 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -201,11 +201,11 @@ The tape is thin, not dead. PlanB is the only mover over $10k on 5m ($13k, 60% b
 ## Moving most in its scans, last 30 min (1h volume)
 - PlanB: $66,187 1h vol, $56,037 mcap, +42% 1h  
   CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-- FREEZE: $41,082 1h vol, $7,238 mcap, -79% 1h  
-  CA `8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump`
-- MMC: $36,883 1h vol, $13,372 mcap, +372% 1h  
+- MMC: $38,208 1h vol, $12,701 mcap, +348% 1h  
   CA `7uyEB2NX8ivfpRqXYDjd7zbLRYAkXHhWTS2UKQgMpump`
-- VOLTAGEMS: $28,212 1h vol, $1,299 mcap, -98% 1h  
-  CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
-- GHOSTLHQ: $26,961 1h vol, $34,963 mcap, +233% 1h  
+- FREEZE: $29,130 1h vol, $10,273 mcap, -73% 1h  
+  CA `8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump`
+- SAFEMOON: $21,906 1h vol, $84,262 mcap, +30% 1h  
+  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
+- GHOSTLHQ: $20,548 1h vol, $31,452 mcap, +74% 1h  
   CA `iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump`
