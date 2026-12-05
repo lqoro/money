@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T14:33:38Z (paper trading, never real money)
+Updated 2026-12-05T14:48:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 20 plan-limit hits in 48h
-- Watch log: 31 coins being followed, 3941 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 30 coins being followed, 3944 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-05T14:33:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:33Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 14:47Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:46Z XMAS (MIGRATED, $852,223 mcap, $2,125 5m vol): PASS at conviction 2, PASS: chasing a volume spike, mid-range, and the Christmas theme isn't on the radar. Blocker "chasing spike" (V1, V6).  
+  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
+- 14:43Z Satoshi (MIGRATED, $82,938 mcap, $2,758 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 31.0% of supply (>20%) (V17)  
+  CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
 - 14:32Z BTCTO (DIP, $46,328 mcap, $5,822 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
   CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
 - 14:31Z Fluffball (FINAL_STRETCH, $15,007 mcap, $9,540 5m vol): PASS at conviction 3, PASS. One linked bundle cluster holds 12.7% and the crowd is 10 copies of "fluffball" with theme flow at 0.7x pace. Blockers: "bundle cluster" and "crowded theme". Nothing here is a fresh story. (V1, V3, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-05T14:33:38Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 13:53Z SURVIVE (FINAL_STRETCH, $11,926 mcap, $4,051 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
   CA `ESBJEHZMnNRKsdde4RvhPMHvf73iSX3utaxViUNVpump`
-- 13:47Z BTCTO (MIGRATED, $59,234 mcap, $29,016 5m vol): PASS at conviction 3, PASS: 4% off a 15-minute-old migrated high, 5m spiking at 3.6x pace, and one of 13 copies with no printed higher low. Chasing, too new, crowded (V1, V6, V13).  
-  CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
-- 13:43Z PlanB (MIGRATED, $56,780 mcap, $4,466 5m vol): PASS at conviction 4, PASS — chasing spike: last 5m candle is up 28%, and price sits about 74% above the printed higher low (3.26e-5), so it's mid-range. 5m flow leans to sellers (22 buys vs 31 sells). Crowded 17-copy field with no catalyst. (V1, V6, V13)  
-  CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- near the high / chasing: blocked 31, ran 5, dumped 25, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 5, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: QMARKETS up to 1.63x  
     CA `C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump`
   - ran: OP_CAT up to 2.4x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- bundles over the line: blocked 23, ran 5, dumped 18, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 23, ran 5, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- falling knife (code): blocked 18, ran 1, dumped 15, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 1, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - falling knife / no higher low: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
@@ -197,11 +197,11 @@ Meta, from the scanner: Bitcoin-origin naming and survival slogans are where the
 ## Moving most in its scans, last 30 min (1h volume)
 - BTCTO: $238,246 1h vol, $43,285 mcap, +64% 1h  
   CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
-- 988: $233,219 1h vol, $70,797 mcap, +100% 1h  
-  CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
 - Fluffball: $114,425 1h vol, $14,438 mcap, +504% 1h  
   CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
-- SURVIVE: $103,826 1h vol, $3,569 mcap, -84% 1h  
+- HEDGE: $90,218 1h vol, $25,855 mcap, +494% 1h  
+  CA `7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM`
+- SURVIVE: $84,207 1h vol, $2,003 mcap, -52% 1h  
+  CA `ESBJEHZMnNRKsdde4RvhPMHvf73iSX3utaxViUNVpump`
+- SURVIVE: $71,027 1h vol, $4,276 mcap, -78% 1h  
   CA `HtAJygwwbzgND8MQLAmYo9Z1pJEqvV9fLXotnSW2RPEK`
-- HOPE: $25,076 1h vol, $33,344 mcap, +46% 1h  
-  CA `AoFCsmzn3UebncW59z8pJWYd4QHLRiih4MWHpdMvY4Zx`
