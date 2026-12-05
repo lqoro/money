@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T17:04:42Z (paper trading, never real money)
+Updated 2026-12-05T17:19:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 258 routine calls and 20 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 3949 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 255 routine calls and 20 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 3950 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-05T17:04:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:03Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 17:18Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:17Z Blep (MIGRATED, $30,981 mcap, $32,851 5m vol): PASS at conviction 2, PASS: too new and a split crowd. One of 22 Blep copies, and the other Blep (GBQF) has more 5m volume. Still bleeding off a spike that's 26 min old, no printed higher low, and 5m volume is above mcap, a farm flag (V1, V3, V6, V13).  
+  CA `5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump`
+- 17:15Z 2BROKE (no setup, $1,998 mcap, $0 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
+- 17:14Z LAURA (FINAL_STRETCH, $18,658 mcap, $10,199 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
+- 17:06Z BADGER (DIP, $57,490 mcap, $2,305 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
+  CA `81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH`
+- 17:06Z XMAS (MIGRATED, $764,268 mcap, $4,836 5m vol): PASS at conviction 3, PASS: XMAS is the leader of a 22-copy Christmas field, its 5m flow is a 5.2x spike with sellers winning 7 to 4, and the story is fading. Blockers: chasing spike, bottom-buy narrative, no working higher low (V1, V6, V13).  
+  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
 - 16:51Z Blep (MIGRATED, $48,803 mcap, $74,400 5m vol): PASS at conviction 3, PASS: 8 minutes old, up 69% on 5m at 8x its hourly pace, 27 copies of the same word, and no printed higher low. That's a spike still bleeding off its bond, not a base. Blocker: chasing spike (V1, V6).  
   CA `GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump`
 - 16:48Z BTCTO (DIP, $52,661 mcap, $2,562 5m vol): PASS at conviction 3, PASS: BITCOIN CTO is one of 22 same-ticker copies, the radar says the Bitcoin theme is flat, and there's no catalyst. Blocker: narrative not rising. (V1, V13)  
@@ -86,20 +96,10 @@ Updated 2026-12-05T17:04:42Z (paper trading, never real money)
   CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
 - 16:32Z QRASH (MIGRATED, $32,748 mcap, $4,659 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `9NrhKuTYpHhYXh4NjJ5HDA29LCVimpwAr6PgEPAQpump`
-- 16:26Z DOE (FINAL_STRETCH, $11,934 mcap, $21,368 5m vol): PASS at conviction 2, PASS: blocker "too new / chasing spike". Six minutes old, up 632% on 5m, and a copy of a generic name with no story behind it. Farm until proven otherwise (V1, V6, V13).  
-  CA `iiCzmr7iMXEFk3XquMfNbieoasJhSyByMWexBo9Hdoe`
-- 16:19Z Fluffball (FINAL_STRETCH, $12,138 mcap, $3,528 5m vol): PASS at conviction 2, PASS. Chasing a spike in a 13-copy vamp field with a 12.7% bundle cluster. Fluffball only has the 1h-high shape, not a story. (V1, V3, V6, V13)  
-  CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
-- 16:14Z 2BROKE (no setup, $2,010 mcap, $0 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
-- 16:03Z BTCTO (DIP, $48,139 mcap, $5,330 5m vol): PASS at conviction 2, PASS. Bottom-buy blocker: the bitcoin/CTO theme runs at 0.1x its hourly pace across 19 coins, and the radar calls it flat. Copy #22 of the ticker. (owner bottom-buy rule; V1, V13)  
-  CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
-- 15:43Z HEDGE (no setup, $23,026 mcap, $3,115 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 7, dumped 43, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 7, dumped 43, flat 0, open 2 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
-- flow below pace: blocked 30, ran 6, dumped 20, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 30, ran 6, dumped 21, flat 2, open 1 (saving losses: keep it)
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
   - ran: QEPE up to 1.72x  
@@ -127,6 +127,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
+- too new / sniping: blocked 24, ran 5, dumped 18, flat 0, open 1 (saving losses: keep it)
+  - ran: ELON up to 1.9x  
+    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+  - ran: Swan up to 2.05x  
+    CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
+  - ran: BRO up to 2.31x  
+    CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
 - bundles over the line: blocked 23, ran 5, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
@@ -134,14 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- too new / sniping: blocked 23, ran 4, dumped 18, flat 0, open 1 (saving losses: keep it)
-  - ran: ELON up to 1.9x  
-    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-  - ran: Swan up to 2.05x  
-    CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-  - ran: BRO up to 2.31x  
-    CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
-- falling knife (code): blocked 16, ran 1, dumped 14, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 1, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - other: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 The flow is in fresh PumpSwap graduates under 20 minutes old, not in a narrative: P=U55Y (0.3h old, $260k mcap, $14k 5m, 79% buys, +443% 1h), Blep (0.1h, $47k mcap, $78k 5m, 54% buys) and Quantum Crash (QRASH, $4.7k 5m, 53% buys), the only scan coin on the quantum theme the crawler is pushing. A second, smaller theme is the Bitcoin/Satoshi cluster (BTCTO, Electrum Inu, Satoshi Coin): $1.7k to $4.3k 5m with 59 to 75% buys on 2 to 7 hour old coins, a slow build rather than a pump. The fading side is fear/doom and Christmas or old tokens (Fearcoin 27% buys and -48% 1h, 988, Freeze, XMAS, Cooke, Cartoon Money at $89 5m), plus the AppleFork and HEDGE forks the crawler called leaders; the scanner has them at $71 and $60 of 5m, so I'm trusting the scanner over the crawler's numbers. It is not quiet: the 15 movers total about $108k of 5m volume, not $14k, and Blep alone is about 72% of it. Setups to research, not buy: P=U55Y and Blep both fit the Migrated bar (over $30k mcap, over $10k 5m, under 12h), but Blep's 5m volume running above its market cap is a farm flag until proven organic (V13); QRASH only if 5m clears $10k and it isn't a vamp of an original quantum coin. Holder, dev and bundle checks still run on each, with initials at 2x and a -30% stop.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- P=U55Y: $198,150 1h vol, $260,377 mcap, +443% 1h  
-  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
+- Blep: $225,915 1h vol, $41,735 mcap, +80% 1h  
+  CA `5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump`
 - Blep: $115,457 1h vol, $47,005 mcap, +104% 1h  
   CA `GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump`
-- BTCTO: $21,904 1h vol, $52,661 mcap, +47% 1h  
-  CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
-- EI: $19,403 1h vol, $16,032 mcap, +21% 1h  
-  CA `E7EgZwxwqAQ37mTSYeigLyxzifR4ciSXz9kaU5oQN4ZG`
-- Satoshi: $15,944 1h vol, $102,988 mcap, +26% 1h  
-  CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
+- DOE: $59,446 1h vol, $13,461 mcap, +725% 1h  
+  CA `iiCzmr7iMXEFk3XquMfNbieoasJhSyByMWexBo9Hdoe`
+- QRASH: $48,692 1h vol, $27,752 mcap, +22% 1h  
+  CA `9NrhKuTYpHhYXh4NjJ5HDA29LCVimpwAr6PgEPAQpump`
+- BADGER: $48,340 1h vol, $54,250 mcap, +172% 1h  
+  CA `81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH`
