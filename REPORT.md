@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T06:29:07Z (paper trading, never real money)
+Updated 2026-12-05T06:44:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 289 routine calls and 20 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3858 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 288 routine calls and 20 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 3860 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-05T06:29:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:28Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:43Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:41Z lockcoin (MIGRATED, $63,834 mcap, $7,000 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
+  CA `8GZD5K35eqRduQR1sHK2nf852X2VdQVvyDS4oYbkLocK`
+- 06:36Z gBTC (FINAL_STRETCH, $12,018 mcap, $4,923 5m vol): REJECT, Top 10 hold 36.9% ex-pool (>25%) (V13)  
+  CA `6Y1ujZLdNAd3Qf7AiQ8bkwZ2TFe39TiQkss3Z3xogBTC`
 - 06:13Z VOLTAGEMS (MIGRATED, $115,900 mcap, $6,018 5m vol): PASS at conviction 3, PASS: near the high with flow under pace, first resistance only 1.11x away, and a tool-brand LARP story. Blockers: chasing, flow below pace, target too close. (V1, V6, V13)  
   CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
 - 06:03Z SAFEMOON (DIP, $55,085 mcap, $5,761 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
@@ -92,35 +96,31 @@ Updated 2026-12-05T06:29:07Z (paper trading, never real money)
   CA `H3pHjETg4Hs522hyj1Bivxdo43dbJRCyXYsTJNazshit`
 - 05:52Z bro (DIP, $322,053 mcap, $17,245 5m vol): PASS at conviction 3, PASS — chasing a +30% five-minute candle on a bitcoin-riff theme the radar calls fading, no catalyst, and a 4.6% bundle cluster. Blocker: chasing spike + no rising narrative. (DIP, V1, V6, V13)  
   CA `AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz`
-- 05:28Z VOLTAGEMS (MIGRATED, $67,462 mcap, $5,916 5m vol): PASS at conviction 2, PASS: 5m flow at 0.73x its hourly pace, no printed higher low, and a bottom buy on a story my radar doesn't name. Blocker: flow below pace (V1, V6).  
-  CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
-- 05:20Z safecoin (MIGRATED, $143,189 mcap, $15,015 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
-  CA `CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 7, dumped 47, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 8, dumped 47, flat 1, open 1 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- flow below pace: blocked 36, ran 8, dumped 24, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 36, ran 8, dumped 25, flat 1, open 2 (saving losses: keep it)
   - ran: PQC up to 1.54x  
     CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
   - ran: KAZUNON up to 1.67x  
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
-- near the high / chasing: blocked 33, ran 4, dumped 27, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 4, dumped 28, flat 1, open 0 (saving losses: keep it)
   - ran: KAZUNON up to 1.67x  
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
   - ran: QMARKETS up to 1.63x  
     CA `C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump`
   - ran: OP_CAT up to 2.4x  
     CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
-- RugCheck danger: blocked 24, ran 5, dumped 19, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 25, ran 5, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
@@ -144,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- falling knife / no higher low: blocked 12, ran 1, dumped 9, flat 0, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 12, ran 1, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
 - dev share over 1%: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
@@ -199,13 +199,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 Meta: plain-word meme tickers are the only theme with live flow. safecoin ($153k cap, $15.4k 5m, 53% buys) and SHITCOIN ($8.7k cap, $12.3k 5m, 0.6h old, pump.fun) are the cleanest; VOLTA GEMS ($67k cap, $5.9k 5m) is under the $10k 5m floor, so watch only. Quantum/Bitcoin riffs are fading: QBTC has a $618k cap but $1.4k 5m, and PQB and gBTC are under $1k 5m. Computer-science jokes (i=nu at $31 5m) and the 1h-spike coins (NONCE -97%, Potatude at $1 5m) are dead. The crawler's Potatude ($170k), PQSB and QAURA figures don't appear in the scan, so I'm ignoring them. The Trump memecoin dinner and demand-down headlines aren't showing up in the movers. Setups to research: safecoin first, SHITCOIN as a high-risk probe, and VOLTA GEMS only if its 5m volume clears $10k. Holder, dev and bundle checks run on each before any entry, and none of them are verified yet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KINDELIA: $223,789 1h vol, $107,181 mcap, +352% 1h  
-  CA `4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2`
-- SAFEMOON: $213,013 1h vol, $55,085 mcap, +16% 1h  
-  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- PQSB: $208,281 1h vol, $81,953 mcap, -15% 1h  
-  CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
-- VOLTAGEMS: $82,827 1h vol, $117,361 mcap, +53% 1h  
-  CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
-- QBTC: $30,162 1h vol, $751,619 mcap, +16% 1h  
-  CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
+- SHITCOIN: $28,491 1h vol, $11,790 mcap, -56% 1h  
+  CA `H3pHjETg4Hs522hyj1Bivxdo43dbJRCyXYsTJNazshit`
+- lockcoin: $12,522 1h vol, $50,153 mcap, +100% 1h  
+  CA `8GZD5K35eqRduQR1sHK2nf852X2VdQVvyDS4oYbkLocK`
+- CSTONK: $10,118 1h vol, $1,393 mcap, -94% 1h  
+  CA `Bz7yaHKxWVGMu8dehNK8iNBWkRBtQsUdD5HEVgW9pump`
+- gBTC: $9,460 1h vol, $12,217 mcap, +104% 1h  
+  CA `6Y1ujZLdNAd3Qf7AiQ8bkwZ2TFe39TiQkss3Z3xogBTC`
+- PQB: $4,966 1h vol, $5,363 mcap, -28% 1h  
+  CA `63f2b9FdWAxL2SPqHQuThWi3q8vZkhbqqNvUN6Hc8dbP`
