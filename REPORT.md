@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T21:37:29Z (paper trading, never real money)
+Updated 2026-12-05T21:52:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 32 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3978 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 31 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 3979 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-05T21:37:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:36Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 21:51Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:50Z UNKN (DIP, $2,312,308 mcap, $10,062 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.38x the hour's pace, under 0.6x)  
+  CA `H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS`
+- 21:49Z P=U55Y (MIGRATED, $380,490 mcap, $2,980 5m vol): PASS at conviction 3, PASS — 26 copies of a joke ticker, 5m flow at 0.72x pace, no printed higher low, and the site still says "CA TBA". That's a vamp field with a parody website. (V1, V13)  
+  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
+- 21:40Z QLEP (DIP, $88,636 mcap, $3,924 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump`
+- 21:38Z DAO (FINAL_STRETCH, $12,978 mcap, $19,182 5m vol): PASS at conviction 3, PASS: bottom buy on a story with no catalyst, a 0.6-day-old domain, no GitHub behind the "post-quantum AI" claims, and a 9-copy same-name field. Blocker: "dead story" / no catalyst (V1, V6, V13).  
+  CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
 - 21:25Z PUMPPLOYED (FINAL_STRETCH, $18,957 mcap, $5,119 5m vol): PASS at conviction 2, PASS — chasing spike: up 778% in an hour and 24% in the last 5m on $5.1k of 5m volume, with no story behind it and top 10 at 25%. That's a pump, not a pullback (V1, V6).  
   CA `8cTT2xMmvxBbdf4biTBH7g8SXq46mVgLVEU9XShppump`
 - 21:20Z QCHAN (MIGRATED, $124,567 mcap, $13,526 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -88,14 +96,6 @@ Updated 2026-12-05T21:37:29Z (paper trading, never real money)
   CA `HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump`
 - 21:07Z Fluffball (DIP, $50,166 mcap, $7,749 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
-- 21:05Z UNKN (DIP, $2,079,828 mcap, $26,632 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.24x the hour's pace, under 0.6x)  
-  CA `H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS`
-- 21:04Z P=syop (DIP, $80,869 mcap, $4,788 5m vol): PASS at conviction 2, PASS. Blocker "no catalyst, narrative not rising." The theme is 14 same-ticker copies, the site is 2 hours old, and it shows a placeholder CA (V3, V13).  
-  CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
-- 21:03Z P=U55Y (MIGRATED, $404,764 mcap, $3,853 5m vol): PASS at conviction 2, PASS: 5m flow at 0.87x pace, no catalyst, 26-copy u55y field, and the project site still says CA "TBA". Meme joke with nothing behind it (V3, V13).  
-  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
-- 20:54Z QLEP (MIGRATED, $143,265 mcap, $10,587 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- RugCheck danger: blocked 32, ran 5, dumped 25, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 32, ran 6, dumped 24, flat 0, open 2 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
@@ -141,15 +141,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
-- falling knife (code): blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 1, dumped 15, flat 1, open 1 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
+- thin 5m volume: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
+  - ran: LTCE up to 1.53x  
+    CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
+  - ran: DAO up to 2.76x  
+    CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
 - other: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-- thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
-  - ran: LTCE up to 1.53x  
-    CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
 - dev share over 1%: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
   - ran: VAEL up to 2.73x  
     CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
@@ -197,13 +199,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Trenches are split. Live flow is in a quantum cluster and in fresh pump.fun graduates. Quantum Blep ($143k cap, $10.6k 5m volume, 90% buys, up 246% in 1h) is the only quantum name with real flow, while QESUS and A=NUS are down 97-99% in an hour. Among the under-2h launches, Migrated ($9.5k cap, $10.2k 5m, 54% buys) is holding flow, but Realcoin, Cluvuckold, Entropy and The Soycuck are down 74-89% in an hour. Fading: the old jokes and animals (MoonBoy, Lucy, Funny Money, OMNI, Cartoon Money) are running $0-$5k 5m volume with almost no buys, and the Trump-dinner story is news, not flow. Research queue, not buys: QLEP (original quantum coin or vamp, after a 3x hour?) and Migrated (is the pre-bond flow organic or a farm?). Corrections: the crawler's QESUS "$212k 5m" doesn't match scan_movers (0 5m volume), and QLEP's 5m volume is about 7% of its cap, not above it. Holder, dev and bundle checks still have to run on each before any entry. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MEMESTONK: $432,217 1h vol, $299,595 mcap, +312% 1h  
-  CA `CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump`
-- QXM: $406,162 1h vol, $173,827 mcap, +59% 1h  
-  CA `HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump`
-- Fluffball: $145,717 1h vol, $50,166 mcap, -54% 1h  
-  CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
-- Skew: $48,821 1h vol, $11,824 mcap, -4% 1h  
-  CA `skeweXGL2rigTXPVq4KQWMLBNYedkMQjewkreSwfYqS`
-- THICC: $35,054 1h vol, $19,483 mcap, -49% 1h  
-  CA `8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC`
+- UNKN: $316,551 1h vol, $2,312,308 mcap, -23% 1h  
+  CA `H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS`
+- QLEP: $66,352 1h vol, $88,636 mcap, +203% 1h  
+  CA `EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump`
+- DAO: $57,739 1h vol, $13,665 mcap, +757% 1h  
+  CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
+- P=U55Y: $49,664 1h vol, $381,915 mcap, -2% 1h  
+  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
+- CUTEHOODCAT: $39,409 1h vol, $4,121 mcap, +38% 1h  
+  CA `2xZwrm454Z2TkN81dkHJVppcV4XZFQ58cqogFKh7pump`
