@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T23:08:58Z (paper trading, never real money)
+Updated 2026-12-05T23:24:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 30 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3989 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 30 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 3991 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-05T23:08:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:08Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 23:23Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:20Z P=U55Y (MIGRATED, $112,788 mcap, $3,733 5m vol): PASS at conviction 1, PASS: P=U55Y is down 80% from its $560k peak, its theme runs at 0.71x pace, and the site says "CA TBA" for a coin that's already trading. A 0.4-day-old LARP site. Farm. (V1, V6, V13)  
+  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
+- 23:18Z 2BROKE (no setup, $2,050 mcap, $0 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
 - 23:08Z D33P (MIGRATED, $395,218 mcap, $42,267 5m vol): PASS at conviction 3, PASS: chasing a +29% 5m spike at the high, 14 minutes after migration, with no printed higher low and 21 copies of the same ticker. Blocker: chasing spike. (V1, V6)  
   CA `9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump`
 - 22:59Z QCHAN (MIGRATED, $122,373 mcap, $10,093 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,14 +96,10 @@ Updated 2026-12-05T23:08:58Z (paper trading, never real money)
   CA `8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC`
 - 22:43Z MEMESTONK (MIGRATED, $1,935,877 mcap, $4,348 5m vol): REJECT, Top 10 hold 28.7% ex-pool (>25%) (V13)  
   CA `CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump`
-- 22:42Z MRV (FINAL_STRETCH, $15,112 mcap, $2,245 5m vol): REJECT, Dev holds 2.7% (>1%) (V13, V17)  
-  CA `7Pd68FYRTemuaY2EDBP92wZk9GYAwCrrBBSaV8TVpump`
-- 22:40Z XMAS (MIGRATED, $1,169,767 mcap, $6,327 5m vol): PASS at conviction 3, PASS — at the high after a ~50% 15m spike, above $1M with no room, and no printed higher low. Chasing. (V1, V6)  
-  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 8, dumped 48, flat 0, open 5 (saving losses: keep it)
+- top 10 over 25%: blocked 60, ran 8, dumped 48, flat 0, open 4 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 26, ran 4, dumped 18, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 26, ran 5, dumped 17, flat 2, open 2 (saving losses: keep it)
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SUZY up to 1.95x  
@@ -149,7 +149,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
   - ran: DAO up to 2.76x  
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
-- dev share over 1%: blocked 8, ran 3, dumped 4, flat 0, open 1 (mixed)
+- dev share over 1%: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
   - ran: VAEL up to 2.73x  
     CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
   - ran: dickdog up to 1.89x  
@@ -201,11 +201,11 @@ Meta: the volume in scan_movers sits in quantum-themed names and self-referentia
 ## Moving most in its scans, last 30 min (1h volume)
 - D33P: $478,173 1h vol, $386,067 mcap, +393% 1h  
   CA `9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump`
-- MEMESTONK: $348,742 1h vol, $1,925,405 mcap, +83% 1h  
-  CA `CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump`
-- worth: $105,835 1h vol, $44,153 mcap, +84% 1h  
-  CA `5rv5JjNxfVtzCy2fUUZRTZwrEe6VEZH49VxEE75vvZAR`
 - JEET: $71,936 1h vol, $12,269 mcap, +383% 1h  
   CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
-- LEET: $71,794 1h vol, $3,470 mcap, -86% 1h  
-  CA `GmjYNc2qxrUsBe2o8xqB3wkXdCNZD9FFZn6TDogPpump`
+- P=U55Y: $62,456 1h vol, $112,788 mcap, -74% 1h  
+  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
+- UNKN: $38,682 1h vol, $994,612 mcap, -28% 1h  
+  CA `H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS`
+- QCHAN: $28,782 1h vol, $118,099 mcap, +16% 1h  
+  CA `BsdVq2Ycmk2qAYbazCJ29itaedRxkw6pvSqTTXfKpump`
