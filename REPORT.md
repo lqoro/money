@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T14:48:41Z (paper trading, never real money)
+Updated 2026-12-05T15:03:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 20 plan-limit hits in 48h
-- Watch log: 30 coins being followed, 3944 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 20 plan-limit hits in 48h
+- Watch log: 30 coins being followed, 3945 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-05T14:48:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:47Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 15:03Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:59Z HEDGE (FINAL_STRETCH, $18,041 mcap, $10,951 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM`
 - 14:46Z XMAS (MIGRATED, $852,223 mcap, $2,125 5m vol): PASS at conviction 2, PASS: chasing a volume spike, mid-range, and the Christmas theme isn't on the radar. Blocker "chasing spike" (V1, V6).  
   CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
 - 14:43Z Satoshi (MIGRATED, $82,938 mcap, $2,758 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 31.0% of supply (>20%) (V17)  
@@ -94,12 +96,10 @@ Updated 2026-12-05T14:48:41Z (paper trading, never real money)
   CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
 - 13:53Z CBUCKS (DIP, $2,631,949 mcap, $3,711 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 13:53Z SURVIVE (FINAL_STRETCH, $11,926 mcap, $4,051 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
-  CA `ESBJEHZMnNRKsdde4RvhPMHvf73iSX3utaxViUNVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 44, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 7, dumped 44, flat 0, open 1 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -144,9 +144,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 17, ran 1, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- falling knife / no higher low: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
-  - ran: SLOP up to 1.56x  
-    CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
 - other: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: ZCAT up to 1.53x  
     CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
@@ -155,6 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: LTCE up to 1.53x  
     CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
+- falling knife / no higher low: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-05, claude-opus-5-5)
 Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8% net on the simple plan, and that result is solidly negative: the 95% interval is about ±4.7 points, so it isn't noise. Before costs the plan made about +3.6%; the 9.4% round-trip cost on a $10 buy turned that into a loss. The best setup was FINAL_STRETCH at -0.6% net (n=41), but its margin of error is about ±10 points and one day of coins all move with the same meta, so it is not an edge. DIP was clearly bad at -20.4% (n=18). The routine model's would-buys can't be scored because it made none: 0 would-buys out of 79 coins it reviewed. Passing on everything beat buying everything by 3.5 to 5.8 points. The coins it passed on (-3.5%) did slightly better than the ones the checklist blocked (-7.5%), but that 4-point gap is well inside the noise (about ±9.5 at 95%).
@@ -192,16 +190,16 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, from the scanner: Bitcoin-origin naming and survival slogans are where the volume and buyers are. BITCOIN CTO (pumpswap, $58k mcap, $31k 5m, 60% buys, 18 min old) carries the biggest flow on the list, and SURVIVE on pumpswap ($23k mcap, $16.9k 5m, 61% buys, +5% 1h) and 988 "Never Kill Yourself" ($63k mcap, $9.8k 5m, 65% buys, +175% 1h) show the survival theme. Fading: animal and joke names (Bobo $111 5m, Doomer $505, Kindelia $289, Ghost Labs $16, Life on Mars $332), plus the pump.fun Satoshi Nakamoto at $6.9k mcap with $1.1k 5m and -44% 1h, which is under the $2k dead line. Setups to research, not buy: BITCOIN CTO first, confirming it is the original Bitcoin token and not a vamp, then holder, dev and bundle checks; SURVIVE on pumpswap as the cleaner flow read, after confirming which SURVIVE CA is the original. 988 is strong but already up 175% in an hour, so I'd only look on a pullback with volume holding. The web headlines (Trump dinner, tokenization) touch none of these movers, so I'm not anchoring on them. I used scanner numbers: the 15 movers add up to about $76k on 5m, not the $36k in the crawler summary.
+Meta, read from the scanner JSON and not the crawler summary: the live flow is fresh pump.fun names with cute or joke identities (HEDGE/Hedge Pad +311% 1h, 10.3k 5m, 61% buys, 18k mcap; Fluffball +504% 1h, 9.6k 5m, 59% buys, 14k mcap; both under an hour old) plus a Bitcoin/Satoshi naming cluster (BITCOIN CTO on pumpswap, 43k mcap, +64% 1h, 66% buys, but 5m volume of 5.5k is well below its hourly pace; Satoshi Coin on pumpswap, 83k mcap, 68% buys, +40% 1h). Fading: the SURVIVE pair (-83% and -82% 1h, 358 and 0 on 5m), the animal and joke names (Bobo, Doomer, Ghost Labs, Plan, Freeze), and the pump.fun Satoshi Nakamoto (dead). The crawler summary doesn't match its own scan (it lists BITCOIN CTO at $58k and $31k 5m, the scan says $43k and $5.5k; the 15 movers sum to about $33k on 5m, not $36k or $76k), and the 988 coin isn't in the feed at all, so I'm using scanner values only. The web headlines (Trump dinner, quantum) touch none of these coins, so I'm ignoring them. Setups to research, not buy: HEDGE and Fluffball on the curve, where the 5m volume is real but the coins are minutes old, so bundle and fresh-wallet checks decide it and the exit is 30-40k; BITCOIN CTO only after confirming it is the original Bitcoin CA and 5m volume climbs back toward $10k. SURVIVE and the animal names are PASS for now. This isn't quiet at the top (three coins are moving), but it is thin below that.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BTCTO: $238,246 1h vol, $43,285 mcap, +64% 1h  
-  CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
-- Fluffball: $114,425 1h vol, $14,438 mcap, +504% 1h  
-  CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
-- HEDGE: $90,218 1h vol, $25,855 mcap, +494% 1h  
+- HEDGE: $116,244 1h vol, $17,897 mcap, +311% 1h  
   CA `7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM`
-- SURVIVE: $84,207 1h vol, $2,003 mcap, -52% 1h  
-  CA `ESBJEHZMnNRKsdde4RvhPMHvf73iSX3utaxViUNVpump`
-- SURVIVE: $71,027 1h vol, $4,276 mcap, -78% 1h  
-  CA `HtAJygwwbzgND8MQLAmYo9Z1pJEqvV9fLXotnSW2RPEK`
+- 988: $107,019 1h vol, $9,970 mcap, -88% 1h  
+  CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
+- FEAR: $96,962 1h vol, $29,339 mcap, +31% 1h  
+  CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
+- HOPE: $51,457 1h vol, $2,400 mcap, -90% 1h  
+  CA `AoFCsmzn3UebncW59z8pJWYd4QHLRiih4MWHpdMvY4Zx`
+- HODL: $33,890 1h vol, $5,601 mcap, +140% 1h  
+  CA `8jQDU8gnuS2iztzRGNDqakJ5ZXW5m6pS6uUALHjipump`
