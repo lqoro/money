@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T07:29:46Z (paper trading, never real money)
+Updated 2026-12-05T07:44:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 288 routine calls and 20 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 3867 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 64 coins being followed, 3870 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-05T07:29:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:29Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 07:43Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:39Z P=3N15 (MIGRATED, $33,322 mcap, $10,009 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 26.8% of supply (>20%) (V17)  
+  CA `BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump`
+- 07:32Z gBTC (FINAL_STRETCH, $13,166 mcap, $2,549 5m vol): REJECT, Top 10 hold 37.0% ex-pool (>25%) (V13)  
+  CA `6Y1ujZLdNAd3Qf7AiQ8bkwZ2TFe39TiQkss3Z3xogBTC`
 - 07:10Z XMAS (MIGRATED, $938,409 mcap, $2,141 5m vol): PASS at conviction 2, PASS: chasing the high on a 22-copy Christmas vamp field with sellers outnumbering buyers and a website that doesn't show this CA. Blockers: "chasing", "flow below pace", "no higher low". (V1, V6, V13)  
   CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
 - 06:59Z VOLTAGEMS (MIGRATED, $81,128 mcap, $5,146 5m vol): PASS at conviction 3, PASS — VOLTA GEMS is a MIGRATED bounce with 5m flow at 0.75x pace, no printed higher low, and a theme at 0.75x that isn't rising. A website named after the ticker, 8-day-old domain, no GitHub. Blocker: "flow below pace". (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-05T07:29:46Z (paper trading, never real money)
   CA `6Y1ujZLdNAd3Qf7AiQ8bkwZ2TFe39TiQkss3Z3xogBTC`
 - 06:13Z VOLTAGEMS (MIGRATED, $115,900 mcap, $6,018 5m vol): PASS at conviction 3, PASS: near the high with flow under pace, first resistance only 1.11x away, and a tool-brand LARP story. Blockers: chasing, flow below pace, target too close. (V1, V6, V13)  
   CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
-- 06:03Z SAFEMOON (DIP, $55,085 mcap, $5,761 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
-  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- 06:02Z PQSB (DIP, $80,448 mcap, $7,899 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.46x the hour's pace, under 0.6x)  
-  CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- flow below pace: blocked 38, ran 8, dumped 26, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 38, ran 8, dumped 27, flat 1, open 2 (saving losses: keep it)
   - ran: PQC up to 1.54x  
     CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
   - ran: KAZUNON up to 1.67x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- bundles over the line: blocked 22, ran 5, dumped 17, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 23, ran 5, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
@@ -199,13 +199,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 The movers say the meta is post-quantum Bitcoin riffs, with a smaller side of Bitcoin-prefix names (gBTC, QBTC). PQSB (81k cap, $18k 5m, 62% buys, 3.3h old) and PQC (29k cap, $23k 5m, 58% buys, about 12 min old) carry the most real 5m flow in the theme. QBTC is fading: $837k cap but only $1.35k 5m. KINDELIA (+329% 1h) is the loudest mover, but its 5m volume is about a quarter of its hourly pace, so the spike is cooling. The joke coins (CSTONK, Cosmo, CTC, ANANTA) and PQB are dead. Setups to research: PQSB first as the cleanest, PQC as a small high-risk probe, and KINDELIA only if 5m volume rebuilds above $10k. SAFEMOON (92k cap, $11k 5m, +66% 1h) is a recycled-name check before anything else. Holder, dev and bundle checks are unverified on all of them, and the Trump dinner headlines don't show up in the movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PQC: $142,640 1h vol, $1,852 mcap, -93% 1h  
+- P=3N15: $544,228 1h vol, $33,322 mcap, +39% 1h  
+  CA `BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump`
+- KINDELIA: $141,555 1h vol, $22,760 mcap, -78% 1h  
+  CA `4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2`
+- PQSB: $128,357 1h vol, $1,582 mcap, -99% 1h  
+  CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
+- PQC: $106,418 1h vol, $1,995 mcap, -85% 1h  
   CA `EGdgTxG2ArTKwFvhezWt9ydUzM2H5AfnNeHNDWjCpump`
-- QBTC: $34,281 1h vol, $775,979 mcap, +11% 1h  
-  CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
-- lockcoin: $18,687 1h vol, $1,069 mcap, -96% 1h  
-  CA `8GZD5K35eqRduQR1sHK2nf852X2VdQVvyDS4oYbkLocK`
-- gBTC: $18,647 1h vol, $13,422 mcap, +36% 1h  
-  CA `6Y1ujZLdNAd3Qf7AiQ8bkwZ2TFe39TiQkss3Z3xogBTC`
-- XMAS: $12,997 1h vol, $938,409 mcap, +7% 1h  
-  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
+- SAFEMOON: $86,585 1h vol, $50,758 mcap, -40% 1h  
+  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
