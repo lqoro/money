@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T11:16:26Z (paper trading, never real money)
+Updated 2026-12-05T11:31:29Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 20 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3913 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 34 coins being followed, 3917 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-05T11:16:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:16Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 11:30Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:24Z hedge (FINAL_STRETCH, $13,631 mcap, $21,862 5m vol): PASS at conviction 3, PASS: 19 coins share the hedge name, the radar has never heard of this one, and it's up 484% in five minutes. That's a spike in a crowd, not a setup (V6, V13).  
+  CA `GUQqoqgKrhpKgHCib8k8NWNFJ2eGbXE11aCjSRD5pump`
 - 11:05Z SAFEMOON (MIGRATED, $82,948 mcap, $2,195 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
   CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
 - 10:18Z PlanB (MIGRATED, $56,037 mcap, $5,223 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-05T11:16:26Z (paper trading, never real money)
   CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
 - 08:34Z GHOSTLHQ (FINAL_STRETCH, $13,482 mcap, $5,389 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
   CA `iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump`
-- 08:31Z SAFEMOON (MIGRATED, $83,697 mcap, $2,273 5m vol): REJECT, Top 10 hold 27.0% ex-pool (>25%) (V13)  
-  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -151,12 +151,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
   - ran: dickdog up to 1.89x  
     CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
+- other: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
+  - ran: ZCAT up to 1.53x  
+    CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
 - falling knife / no higher low: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- other: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
-  - ran: ZCAT up to 1.53x  
-    CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
 
 ## Daily review (2026-12-04, claude-opus-5-5)
 No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after costs. Before costs it made about +1.7%, and the 9.7% average round-trip cost on a $10 buy wiped that out. FINAL_STRETCH is the only setup in the green, at +1.9% net on 33 coins. That's 15 of 33 hitting the target where break-even needs about 14.2, so it's one coin away from red. The standard error is about ±6 points, so it can't be told apart from zero, and even a full week (~230 such coins) won't confirm an edge this small. The routine model can't be graded: it made zero would-buys in 24h. Every coin it reviewed got PASS, so there's nothing to compare against. Those 91 passed coins did a little better than the 117 checklist failures (net -7.0% vs -7.8%, 2x rate 22% vs 12%), but that's noise, not a measured skill.
@@ -197,13 +197,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 Trencher read of scan_movers: the tape is quiet, not dead. Almost every mover is under $1k on 5m; the only meaningful volume is FREEZE, a token that is 0 hours old at $8.4k. Four themes show up. Holiday jokes are fading: XMAS (397h old, 36% buys, $340 5m) and NAUGHTY (107h, $58 5m). Spooky and glyph jokes are mixed to weak: GHOSTLHQ is up 35% over 1h on 49% buys but has only $930 of 5m volume, DOOMER has 0% buys and is down 28%, and P=3N15 has $31 of 5m. Animal and meme-about-memes names are the only ones rising with buyers: ANONCAT (+68% 1h, 50% buys, $731 5m) and MMC "Memecoin" (+39% 1h, 71% buys, $584 5m, $14k cap). Two "Freeze" tokens are split, one brand new and one down 70%, which is copy-name churn. Trump, quantum and PlanB come from the crawler and the news, not the scanner movers. The news calls the Trump memecoin declining, so I'm not counting it as live. PlanB and KINDELIA are dropped: PlanB isn't in the scanner list, and KINDELIA's scanner numbers ($111 5m, 40% buys) contradict the crawler's, so I used the scanner. No setup clears the $10k 5m bar or the $2k dead line today, so PASS on entries. Research-only, not entries: MMC and ANONCAT, which would need 5m volume to reach $10k with buy ratio holding above 60%, and dropped if 5m volume falls under $2k. Holder, dev and bundle checks are not run on any of these, and that is not the reason for passing; the volume numbers are.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Freeze: $97,873 1h vol, $23,656 mcap, -2% 1h  
+- Freeze: $109,014 1h vol, $17,775 mcap, -26% 1h  
   CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
-- PlanB: $60,232 1h vol, $22,862 mcap, -59% 1h  
+- PlanB: $46,866 1h vol, $25,872 mcap, -69% 1h  
   CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-- GHOSTLHQ: $22,063 1h vol, $17,436 mcap, -43% 1h  
+- hedge: $21,862 1h vol, $13,631 mcap, +484% 1h  
+  CA `GUQqoqgKrhpKgHCib8k8NWNFJ2eGbXE11aCjSRD5pump`
+- GHOSTLHQ: $20,087 1h vol, $18,373 mcap, -54% 1h  
   CA `iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump`
 - SAFEMOON: $19,677 1h vol, $82,036 mcap, +1% 1h  
   CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- ANONCAT: $14,890 1h vol, $7,662 mcap, +120% 1h  
-  CA `yRFz1fxFzxbB6kZoi88YL9jR5FrjKYVLUeF7CYMWHmc`
