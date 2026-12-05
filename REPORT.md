@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T10:16:05Z (paper trading, never real money)
+Updated 2026-12-05T10:31:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 20 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3900 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 20 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 3903 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-05T10:16:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:14Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 10:30Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:18Z PlanB (MIGRATED, $56,037 mcap, $5,223 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
+  CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 - 09:59Z SAFEMOON (MIGRATED, $74,049 mcap, $2,939 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
   CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
 - 09:32Z PlanB (MIGRATED, $30,907 mcap, $12,527 5m vol): PASS at conviction 3, PASS — PlanB is 14 minutes old and still bleeding off its bond spike (-36.6% from a $48.8k peak 18 min ago), with no printed higher low and no named catalyst. Too new, and the Bitcoin/quantum story is quiet on the tape. Blockers: "too new", "no higher low", "no catalyst". (V1, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-05T10:16:05Z (paper trading, never real money)
   CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
 - 08:30Z VOLTAGEMS (DIP, $43,667 mcap, $4,099 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.58x the hour's pace, under 0.6x)  
   CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
-- 07:57Z BURN (MIGRATED, $33,014 mcap, $9,267 5m vol): PASS at conviction 2, PASS: BURN is 2 minutes old, up 31% on its first 5m candle, with no printed higher low, and it carries a 5% token tax on every trade. Chasing spike, too new, and the round trip can't reach 1.5x. (V1, V6, V13)  
-  CA `Hmqgt9EgJay7mcU8rsgnhrLvketWipBAZsaLfjGhcux7`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 8, dumped 49, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 8, dumped 49, flat 1, open 1 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- too new / sniping: blocked 22, ran 5, dumped 17, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 21, ran 4, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
@@ -199,13 +199,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 The tape is thin, not dead. PlanB is the only mover over $10k on 5m ($13k, 60% buys, 12 minutes old, but down 22% over the hour), and it's the one Bitcoin/quantum name with fresh buyers. The Christmas names are fading (XMAS is a $1.06M cap on $818 of 5m volume, about 16 days old), and the ghost, glyph and joke coins (GHOSTLHQ, DOOMER, P=3N15, FUNNY, ANANTA) are $100 to $1.4k on 5m with sellers winning most of them. Trump dominates the headlines, but no Trump name is in the movers and the news calls it declining, so I'm not counting it as live. Setups to research, none entered: PlanB, dropped if its 5m buy ratio falls under 50% or volume goes back under $5k; KINDELIA (71% buys, +55% 1h, $26.5k cap), which fails my $10k bar at $553 of 5m until it clears it. The crawler and scanner disagree on several coins, so I used scanner numbers, and QBTC is not in the movers, so it's not a setup. Holder, dev and bundle checks are unrun on all of these, so this is a read of the tape, not a buy signal.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FREEZE: $109,085 1h vol, $7,437 mcap, -80% 1h  
+- PlanB: $66,187 1h vol, $56,037 mcap, +42% 1h  
+  CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
+- FREEZE: $41,082 1h vol, $7,238 mcap, -79% 1h  
   CA `8sKPkcx4vhmyDzqPxbAn66tcJ73phXm2N5RJUmAZpump`
-- VOLTAGEMS: $39,808 1h vol, $1,298 mcap, -97% 1h  
+- MMC: $36,883 1h vol, $13,372 mcap, +372% 1h  
+  CA `7uyEB2NX8ivfpRqXYDjd7zbLRYAkXHhWTS2UKQgMpump`
+- VOLTAGEMS: $28,212 1h vol, $1,299 mcap, -98% 1h  
   CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
-- GHOSTLHQ: $26,609 1h vol, $35,129 mcap, +252% 1h  
+- GHOSTLHQ: $26,961 1h vol, $34,963 mcap, +233% 1h  
   CA `iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump`
-- SAFEMOON: $18,212 1h vol, $74,049 mcap, +3% 1h  
-  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- XMAS: $9,219 1h vol, $1,092,662 mcap, +10% 1h  
-  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
