@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T07:14:44Z (paper trading, never real money)
+Updated 2026-12-05T07:29:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 290 routine calls and 20 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3864 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 288 routine calls and 20 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 3867 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-05T07:14:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:13Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 07:29Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 07:10Z XMAS (MIGRATED, $938,409 mcap, $2,141 5m vol): PASS at conviction 2, PASS: chasing the high on a 22-copy Christmas vamp field with sellers outnumbering buyers and a website that doesn't show this CA. Blockers: "chasing", "flow below pace", "no higher low". (V1, V6, V13)  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- falling knife (code): blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 1, dumped 15, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - falling knife / no higher low: blocked 12, ran 1, dumped 11, flat 0, open 0 (saving losses: keep it)
@@ -199,13 +199,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 The movers say the meta is post-quantum Bitcoin riffs, with a smaller side of Bitcoin-prefix names (gBTC, QBTC). PQSB (81k cap, $18k 5m, 62% buys, 3.3h old) and PQC (29k cap, $23k 5m, 58% buys, about 12 min old) carry the most real 5m flow in the theme. QBTC is fading: $837k cap but only $1.35k 5m. KINDELIA (+329% 1h) is the loudest mover, but its 5m volume is about a quarter of its hourly pace, so the spike is cooling. The joke coins (CSTONK, Cosmo, CTC, ANANTA) and PQB are dead. Setups to research: PQSB first as the cleanest, PQC as a small high-risk probe, and KINDELIA only if 5m volume rebuilds above $10k. SAFEMOON (92k cap, $11k 5m, +66% 1h) is a recycled-name check before anything else. Holder, dev and bundle checks are unverified on all of them, and the Trump dinner headlines don't show up in the movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KINDELIA: $797,889 1h vol, $101,571 mcap, +329% 1h  
-  CA `4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2`
-- PQSB: $223,074 1h vol, $80,740 mcap, +1% 1h  
-  CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
-- PQC: $141,723 1h vol, $2,654 mcap, -90% 1h  
+- PQC: $142,640 1h vol, $1,852 mcap, -93% 1h  
   CA `EGdgTxG2ArTKwFvhezWt9ydUzM2H5AfnNeHNDWjCpump`
-- SAFEMOON: $87,288 1h vol, $91,839 mcap, +66% 1h  
-  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- VOLTAGEMS: $82,010 1h vol, $81,128 mcap, -25% 1h  
-  CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
+- QBTC: $34,281 1h vol, $775,979 mcap, +11% 1h  
+  CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
+- lockcoin: $18,687 1h vol, $1,069 mcap, -96% 1h  
+  CA `8GZD5K35eqRduQR1sHK2nf852X2VdQVvyDS4oYbkLocK`
+- gBTC: $18,647 1h vol, $13,422 mcap, +36% 1h  
+  CA `6Y1ujZLdNAd3Qf7AiQ8bkwZ2TFe39TiQkss3Z3xogBTC`
+- XMAS: $12,997 1h vol, $938,409 mcap, +7% 1h  
+  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
