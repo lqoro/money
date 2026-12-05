@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T03:42:34Z (paper trading, never real money)
+Updated 2026-12-05T03:57:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 295 routine calls and 20 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3841 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 52 coins being followed, 3843 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-05T03:42:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:41Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 03:57Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:49Z safecoin (DIP, $49,874 mcap, $5,257 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
+  CA `CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r`
+- 03:46Z PQSB (MIGRATED, $55,567 mcap, $33,187 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.2% of supply (>20%) (V17)  
+  CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
+- 03:45Z QBTC (MIGRATED, $749,308 mcap, $59,163 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
+  CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
 - 03:42Z Potatude (MIGRATED, $161,453 mcap, $30,221 5m vol): PASS at conviction 3, PASS: chasing a +233% 5m spike, 1.19x to the prior high, sellers 3:1 on 5m, and no story behind a 12-copy ticker. Blocker: "chasing spike". (V1, V6, V13)  
   CA `572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump`
 - 03:39Z QESUS (MIGRATED, $152,534 mcap, $3,731 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -90,37 +96,31 @@ Updated 2026-12-05T03:42:34Z (paper trading, never real money)
   CA `3XmKyXgvGJZWiMBJ9eBTHet372Sad4MiXtvSkgE6pump`
 - 03:16Z i=nu (FINAL_STRETCH, $15,623 mcap, $26,744 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
   CA `Eb5rocqi7uKpfyNckxxLSmSrknRJsBbBeL65Dht2pump`
-- 03:13Z P=NIS (DIP, $696,908 mcap, $39,055 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.43x the hour's pace, under 0.6x)  
-  CA `8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump`
-- 03:03Z SQ276 (FINAL_STRETCH, $15,166 mcap, $14,464 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 32.4% of supply (>20%) (V17)  
-  CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
-- 03:03Z safecoin (MIGRATED, $31,280 mcap, $18,704 5m vol): REJECT, Top 10 hold 31.6% ex-pool (>25%) (V13)  
-  CA `CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 7, dumped 47, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 46, flat 1, open 1 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- flow below pace: blocked 36, ran 8, dumped 25, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 36, ran 9, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: PQC up to 1.54x  
     CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
   - ran: KAZUNON up to 1.67x  
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
-- near the high / chasing: blocked 36, ran 6, dumped 28, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 36, ran 7, dumped 28, flat 1, open 0 (saving losses: keep it)
   - ran: Epstein Files up to 1.52x  
     CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
   - ran: BUFFVAULT up to 1.56x  
     CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
   - ran: KAZUNON up to 1.67x  
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
-- bundles over the line: blocked 22, ran 5, dumped 16, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 23, ran 5, dumped 16, flat 0, open 2 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
@@ -134,6 +134,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
+- falling knife (code): blocked 20, ran 1, dumped 16, flat 1, open 2 (saving losses: keep it)
+  - ran: qOMPUTE up to 1.91x  
+    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - too new / sniping: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
@@ -141,9 +144,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- falling knife (code): blocked 19, ran 1, dumped 16, flat 1, open 1 (saving losses: keep it)
-  - ran: qOMPUTE up to 1.91x  
-    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - falling knife / no higher low: blocked 12, ran 1, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
@@ -194,16 +194,16 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet: the real flow is in two coins, not a theme. "bro" (AX9X...tLNL9Dgz, $355k cap, $113k 5m, 60% buys, +903% 1h, 0.4h old) and its copycat "BRO" (7k7N...ETCH, $95k cap, $69k 5m) are the same "bro, how do bitcoins work" joke under two CAs, so the right-token check comes first (V3, V13). The quantum names are fading hard: QPANIC, QBIT and Quantum Jesus show zero 5m volume and -62% to -99% 1h in the scan, so the crawler's "quantum is the strongest theme" call doesn't hold. Animal and character jokes (Tom, Doomo, crying cat, APE) are thin, with only Doomo at $1.8k 5m, and Trump is headlines without a coin on the movers. Setups to research, not enter: "bro" if 5m volume holds at or above $10k through a pullback with buys above 55%, and P=NIS ($632k cap, $319k 5m, 55% buys, -47.5% 1h) if its volume holds through its pullback. The crawler's figures didn't reconcile with the scan, so I used scan numbers only; holder, dev and bundle checks still run on each before any entry.
+Not quiet. The movers show two themes: post-quantum Bitcoin names, and computer-science and logic jokes (P=NP, P=SSY, Nonce Gates). The quantum theme is split. The originals with real flow are QBTC ($797k cap, $62k 5m, 67% buys) and PQSB ($55k cap, $33k 5m, 68% buys), while the copies QWOG, P=NP and QESUS show zero or near-zero 5m volume and are dying, so the crawler's "quantum is fading hard" and "strongest theme" calls are only half right (V1, V6). QAURA has $101k 5m at a $2M cap but only 34% buys, so it is being sold into and I'd pass it. The "bro how do bitcoins work" joke (bro, $141k cap, $27.8k 5m, 58% buys, -54% 1h) still has flow, and the crawler's copycat BRO and different figures are unverified, so I'm using scan numbers only. Setups to research: QBTC and PQSB first, and bro only if 5m volume holds at or above $10k through its pullback with buys above 55% (V1, V13). Holder, dev and bundle checks still run on each before any entry. Animal and character coins (Doomo, Potatude at 25% buys) are thin or selling, so they aren't a theme right now.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - bro: $1,337,894 1h vol, $141,129 mcap, -55% 1h  
   CA `AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz`
 - QAURA: $1,167,356 1h vol, $1,960,569 mcap, +2547% 1h  
   CA `DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump`
-- P=NIS: $1,094,554 1h vol, $696,908 mcap, -39% 1h  
-  CA `8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump`
 - QESUS: $762,577 1h vol, $152,534 mcap, -30% 1h  
   CA `P9RUpqaJiWdNbev9u7dHhajxtWFuqdLfg8vc7kmpump`
+- QBTC: $563,536 1h vol, $797,161 mcap, +761% 1h  
+  CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
 - Potatude: $258,431 1h vol, $161,651 mcap, +371% 1h  
   CA `572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump`
