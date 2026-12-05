@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T01:56:28Z (paper trading, never real money)
+Updated 2026-12-05T02:11:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 297 routine calls and 20 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3820 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 293 routine calls and 20 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3821 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-05T01:56:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:55Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 02:10Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:03Z Poop (MIGRATED, $50,255 mcap, $2,144 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
+  CA `9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw`
+- 02:01Z P=NP (MIGRATED, $323,929 mcap, $23,659 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
+  CA `56A4As1Ed5qkzHy1oTeNnd17YbrDeWFYri4aCNNqpump`
 - 01:54Z QESUS (MIGRATED, $267,343 mcap, $40,102 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump`
 - 01:42Z Jesus (MIGRATED, $43,962 mcap, $1,643 5m vol): REJECT, 5m volume $1,643 is dead (<$2,000) (V1)  
@@ -92,14 +96,10 @@ Updated 2026-12-05T01:56:28Z (paper trading, never real money)
   CA `EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump`
 - 01:13Z qCAT (MIGRATED, $31,769 mcap, $3,482 5m vol): PASS at conviction 2, PASS: qCAT is a 19-copy quantum crowd where it isn't the volume leader, with a 15.5% single bundle cluster and no printed higher low. Blocker "split crowd". (V1, V3)  
   CA `7iy7U61EYgaQz8RYTnCHJnPq275tFRXTJJPj5t6R3Cd9`
-- 00:56Z Tom (MIGRATED, $63,025 mcap, $10,086 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.1% of supply (>20%) (V17)  
-  CA `3RgEEW3pRicrCPXLw27KWJBzhr11Bg7eWaDZqU42pump`
-- 00:56Z Jesus (MIGRATED, $68,183 mcap, $12,729 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 29.3% of supply (>20%) (V17)  
-  CA `5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 6, dumped 45, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 45, flat 1, open 2 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -120,13 +120,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
-- too new / sniping: blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
-  - ran: PQC Panic up to 1.84x  
-    CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
-  - ran: ELON up to 1.9x  
-    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-  - ran: Swan up to 2.05x  
-    CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
 - bundles over the line: blocked 22, ran 4, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
@@ -134,7 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- RugCheck danger: blocked 21, ran 5, dumped 15, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
+  - ran: PQC Panic up to 1.84x  
+    CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
+  - ran: ELON up to 1.9x  
+    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+  - ran: Swan up to 2.05x  
+    CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
+- RugCheck danger: blocked 20, ran 5, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
@@ -154,13 +154,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
   - ran: dickdog up to 1.89x  
     CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
-- other: blocked 10, ran 3, dumped 7, flat 0, open 0 (saving losses: keep it)
-  - ran: mop up to 1.51x  
-    CA `3yMDbF2zcw2RRiL9QiyUyFm4Cnnn66doRPZ8tqoUpump`
-  - ran: HAMSTER up to 1.63x  
-    CA `AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump`
-  - ran: ZCAT up to 1.53x  
-    CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
+- thin 5m volume: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+  - ran: BUFFVAULT up to 1.56x  
+    CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
 
 ## Daily review (2026-12-04, claude-opus-5-5)
 No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after costs. Before costs it made about +1.7%, and the 9.7% average round-trip cost on a $10 buy wiped that out. FINAL_STRETCH is the only setup in the green, at +1.9% net on 33 coins. That's 15 of 33 hitting the target where break-even needs about 14.2, so it's one coin away from red. The standard error is about ±6 points, so it can't be told apart from zero, and even a full week (~230 such coins) won't confirm an edge this small. The routine model can't be graded: it made zero would-buys in 24h. Every coin it reviewed got PASS, so there's nothing to compare against. Those 91 passed coins did a little better than the 117 checklist failures (net -7.0% vs -7.8%, 2x rate 22% vs 12%), but that's noise, not a measured skill.
@@ -203,11 +199,11 @@ Meta right now: quantum names are the strongest theme in the movers, not the new
 ## Moving most in its scans, last 30 min (1h volume)
 - P=NIS: $2,583,101 1h vol, $1,069,417 mcap, +2129% 1h  
   CA `8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump`
+- QPANIC: $644,207 1h vol, $1,157 mcap, -99% 1h  
+  CA `EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump`
+- P=NP: $496,653 1h vol, $315,654 mcap, +251% 1h  
+  CA `56A4As1Ed5qkzHy1oTeNnd17YbrDeWFYri4aCNNqpump`
 - QESUS: $440,758 1h vol, $278,472 mcap, +290% 1h  
   CA `bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump`
 - Tom: $275,223 1h vol, $38,816 mcap, -15% 1h  
   CA `3RgEEW3pRicrCPXLw27KWJBzhr11Bg7eWaDZqU42pump`
-- Jesus: $127,677 1h vol, $43,962 mcap, -50% 1h  
-  CA `5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump`
-- P: $75,574 1h vol, $2,227 mcap, -70% 1h  
-  CA `DK84uj9xcssGRyqHcGNXpe6c61y6ppTcc2c7NdLKskKR`
