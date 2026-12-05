@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T20:21:50Z (paper trading, never real money)
+Updated 2026-12-05T20:36:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 247 routine calls and 32 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3969 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 245 routine calls and 32 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3972 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-05T20:21:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:21Z: 6 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 20:36Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:24Z Skew (FINAL_STRETCH, $17,878 mcap, $4,577 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
+  CA `skeweXGL2rigTXPVq4KQWMLBNYedkMQjewkreSwfYqS`
+- 20:23Z Fluffball (MIGRATED, $140,956 mcap, $31,899 5m vol): PASS at conviction 2, PASS — blocker "mid-range" and "split crowd": Fluffball is one of 16 copies, it's 33% above its printed higher low, and a 13.2% bundle cluster sits on top. Vamp field, no story. (V1, V3, V6)  
+  CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
 - 20:21Z QXM (MIGRATED, $127,973 mcap, $55,688 5m vol): REJECT, Dev holds 3.0% (>1%) (V13, V17)  
   CA `HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump`
 - 20:20Z THICC (MIGRATED, $47,362 mcap, $3,321 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
@@ -92,34 +96,23 @@ Updated 2026-12-05T20:21:50Z (paper trading, never real money)
   CA `B2yn4v4CEHnAjp6MMncyZ4LUNdxXBsmARn8bB3D1WaLs`
 - 20:13Z P=syop (DIP, $108,112 mcap, $4,695 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
-- 20:12Z P=U55Y (MIGRATED, $383,176 mcap, $4,075 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
-- 20:09Z QLEP (MIGRATED, $170,451 mcap, $13,504 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 9, dumped 45, flat 0, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 8, dumped 48, flat 0, open 2 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- RugCheck danger: blocked 30, ran 5, dumped 24, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 30, ran 5, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- near the high / chasing: blocked 29, ran 4, dumped 23, flat 2, open 0 (saving losses: keep it)
-  - ran: OP_CAT up to 2.4x  
-    CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
-  - ran: Frankie up to 1.75x  
-    CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
-  - ran: PlanB up to 1.61x  
-    CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 - flow below pace: blocked 28, ran 5, dumped 20, flat 2, open 1 (saving losses: keep it)
   - ran: QEPE up to 1.72x  
     CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
@@ -127,6 +120,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SUZY up to 1.95x  
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
+- near the high / chasing: blocked 27, ran 4, dumped 21, flat 2, open 0 (saving losses: keep it)
+  - ran: OP_CAT up to 2.4x  
+    CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
+  - ran: Frankie up to 1.75x  
+    CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
+  - ran: PlanB up to 1.61x  
+    CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 - bundles over the line: blocked 21, ran 5, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
@@ -151,7 +151,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
   - ran: ARC up to 1.87x  
     CA `GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn`
-- other: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+- other: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
@@ -205,12 +205,12 @@ Themes moving across several coins right now:
 Coins to research, not buy: QESUS (biggest 5m volume and buy ratio, but check whether it is the original quantum coin or a vamp), P=U55Y and Blep (both fit the Migrated bar, but Blep's 5m volume is above its market cap, which is a farm flag until proven organic). Holder, dev and bundle checks still have to run on each before any entry. Nothing here is a buy yet. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- A=NUS: $625,629 1h vol, $2,630 mcap, -97% 1h  
-  CA `3kQMBdVwGTFbWwvqNBDxLAPdaisA6eutWACnYN8Wpump`
-- QESUS: $570,904 1h vol, $1,124 mcap, -98% 1h  
+- QESUS: $353,133 1h vol, $1,097 mcap, -99% 1h  
   CA `4gMrgCFwS7nzWGyaU8jkfixp6ovMqGgK6excekUEpump`
 - Trev: $208,498 1h vol, $52,935 mcap, -42% 1h  
   CA `B2yn4v4CEHnAjp6MMncyZ4LUNdxXBsmARn8bB3D1WaLs`
+- Fluffball: $197,220 1h vol, $146,519 mcap, +535% 1h  
+  CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
 - QXM: $191,105 1h vol, $134,567 mcap, +322% 1h  
   CA `HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump`
 - QLEP: $127,546 1h vol, $170,451 mcap, +511% 1h  
