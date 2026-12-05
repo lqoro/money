@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T18:20:13Z (paper trading, never real money)
+Updated 2026-12-05T18:35:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 254 routine calls and 23 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3955 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 254 routine calls and 25 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3956 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,33 +73,33 @@ Updated 2026-12-05T18:20:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:19Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 18:34Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
-- 18:17Z Blep (MIGRATED, $210,910 mcap, $59,836 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 18:33Z QUANTONK (MIGRATED, $66,558 mcap, $3,652 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
+- 18:33Z Blep (MIGRATED, $190,425 mcap, $26,248 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump`
-- 18:16Z P=U55Y (MIGRATED, $386,866 mcap, $4,920 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 18:32Z P=U55Y (MIGRATED, $363,300 mcap, $5,022 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
-- 18:15Z 2BROKE (no setup, $2,106 mcap, $0 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
-- 18:12Z Blep (MIGRATED, $182,360 mcap, $32,248 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 18:30Z P=syop (MIGRATED, $123,440 mcap, $9,179 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
+  CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
+- 18:28Z QUANTONK (DIP, $100,427 mcap, $2,086 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
+- 18:28Z Blep (MIGRATED, $147,945 mcap, $38,922 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump`
-- 18:07Z Blep (MIGRATED, $125,091 mcap, $41,368 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+- 18:27Z P=U55Y (MIGRATED, $329,722 mcap, $5,540 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
+- 18:22Z Blep (MIGRATED, $150,551 mcap, $45,689 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
   CA `5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump`
-- 18:01Z Blep (MIGRATED, $108,434 mcap, $15,838 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump`
-- 18:01Z QROK (MIGRATED, $364,669 mcap, $151,754 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `DQYyeTngpqipsEme4WEx2TxVWtqoZLmumm4K2XHmpump`
-- 17:58Z maxi (FINAL_STRETCH, $19,038 mcap, $27,332 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
-  CA `3RA2PRP9D8QRPyTfmLaTLKsCK5s1gdJkieScV4fbpump`
-- 17:54Z P=PE (DIP, $135,203 mcap, $12,984 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `BucsMKRa8SNoWd9myiLuDR2i2JzJ6UBh3uEjawf2pump`
-- 17:43Z PERP (MIGRATED, $100,938 mcap, $17,901 5m vol): REJECT, Top 10 hold 48.2% ex-pool (>25%) (V13)  
-  CA `Dsbamie6Ln8NwtcvH2GsBEwe1AicJX2RKSDeNRR5pump`
+- 18:21Z P=U55Y (MIGRATED, $334,696 mcap, $4,449 5m vol): SKIP, passed the checklist, but the brain was paced or paused  
+  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
+- 18:21Z Blep (MIGRATED, $76,933 mcap, $24,353 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
+  CA `GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 8, dumped 44, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 8, dumped 44, flat 0, open 3 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- too new / sniping: blocked 23, ran 5, dumped 18, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 5, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 The flow is in fresh PumpSwap graduates under 20 minutes old, not in a narrative: P=U55Y (0.3h old, $260k mcap, $14k 5m, 79% buys, +443% 1h), Blep (0.1h, $47k mcap, $78k 5m, 54% buys) and Quantum Crash (QRASH, $4.7k 5m, 53% buys), the only scan coin on the quantum theme the crawler is pushing. A second, smaller theme is the Bitcoin/Satoshi cluster (BTCTO, Electrum Inu, Satoshi Coin): $1.7k to $4.3k 5m with 59 to 75% buys on 2 to 7 hour old coins, a slow build rather than a pump. The fading side is fear/doom and Christmas or old tokens (Fearcoin 27% buys and -48% 1h, 988, Freeze, XMAS, Cooke, Cartoon Money at $89 5m), plus the AppleFork and HEDGE forks the crawler called leaders; the scanner has them at $71 and $60 of 5m, so I'm trusting the scanner over the crawler's numbers. It is not quiet: the 15 movers total about $108k of 5m volume, not $14k, and Blep alone is about 72% of it. Setups to research, not buy: P=U55Y and Blep both fit the Migrated bar (over $30k mcap, over $10k 5m, under 12h), but Blep's 5m volume running above its market cap is a farm flag until proven organic (V13); QRASH only if 5m clears $10k and it isn't a vamp of an original quantum coin. Holder, dev and bundle checks still run on each, with initials at 2x and a -30% stop.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QROK: $521,137 1h vol, $364,669 mcap, +360% 1h  
-  CA `DQYyeTngpqipsEme4WEx2TxVWtqoZLmumm4K2XHmpump`
-- Blep: $430,918 1h vol, $185,432 mcap, +230% 1h  
+- Blep: $413,737 1h vol, $179,327 mcap, +265% 1h  
   CA `5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump`
-- P=PE: $125,360 1h vol, $135,203 mcap, +385% 1h  
-  CA `BucsMKRa8SNoWd9myiLuDR2i2JzJ6UBh3uEjawf2pump`
-- LAURA: $76,239 1h vol, $12,456 mcap, -73% 1h  
-  CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
-- P=U55Y: $70,496 1h vol, $387,675 mcap, -18% 1h  
+- Blep: $254,833 1h vol, $77,396 mcap, +91% 1h  
+  CA `GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump`
+- P=syop: $100,383 1h vol, $123,440 mcap, +339% 1h  
+  CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
+- PERP: $93,409 1h vol, $1,038 mcap, -99% 1h  
+  CA `Dsbamie6Ln8NwtcvH2GsBEwe1AicJX2RKSDeNRR5pump`
+- P=U55Y: $69,242 1h vol, $364,106 mcap, -12% 1h  
   CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
