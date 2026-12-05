@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T13:17:40Z (paper trading, never real money)
+Updated 2026-12-05T13:32:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 20 plan-limit hits in 48h
-- Watch log: 27 coins being followed, 3932 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 30 coins being followed, 3932 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-05T13:17:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:16Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 13:32Z: 1 coins, 1 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 13:32Z 988 (MIGRATED, $62,859 mcap, $9,777 5m vol): PASS at conviction 3, PASS — 5m flow is 0.49x the hourly pace and $9.8k on 5m is under the $10k bar, inside a 19-copy tag field. Blockers: "flow below pace" and "too new" (V1, V6).  
+  CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
+- 13:27Z Satoshi (MIGRATED, $85,715 mcap, $2,042 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 30.8% of supply (>20%) (V17)  
+  CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
+- 13:18Z XMAS (MIGRATED, $717,213 mcap, $1,727 5m vol): REJECT, 5m volume $1,727 is dead (<$2,000) (V1)  
+  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
 - 13:13Z 2BROKE (no setup, $2,249 mcap, $433 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
 - 13:07Z CBUCKS (DIP, $2,932,946 mcap, $3,224 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-05T13:17:40Z (paper trading, never real money)
   CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
 - 12:12Z SAFEMOON (DIP, $71,088 mcap, $2,929 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
   CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- 11:58Z DOOMER (MIGRATED, $36,883 mcap, $5,144 5m vol): PASS at conviction 3, PASS: chasing spike. DOOMER ran +350% off its $1.0e-5 hourly low, its last 5m candle is up 30.5% on 4x pace, and it's sitting 20% under a high it hasn't retested. The 23-copy field is crowded and the meta is quiet. (V1, V6, V13)  
-  CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- 11:45Z Satoshi (MIGRATED, $57,177 mcap, $3,350 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 30.3% of supply (>20%) (V17)  
-  CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
-- 11:24Z hedge (FINAL_STRETCH, $13,631 mcap, $21,862 5m vol): PASS at conviction 3, PASS: 19 coins share the hedge name, the radar has never heard of this one, and it's up 484% in five minutes. That's a spike in a crowd, not a setup (V6, V13).  
-  CA `GUQqoqgKrhpKgHCib8k8NWNFJ2eGbXE11aCjSRD5pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- flow below pace: blocked 33, ran 6, dumped 24, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 32, ran 6, dumped 24, flat 2, open 0 (saving losses: keep it)
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
   - ran: QEPE up to 1.72x  
@@ -127,14 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- bundles over the line: blocked 23, ran 5, dumped 18, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 23, ran 5, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- too new / sniping: blocked 21, ran 4, dumped 17, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 4, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Not quiet, but thin. The 15 movers add up to about $36k on 5m, and one name carries more than half of it. The live theme is Bitcoin-OG naming: Satoshi Nakamoto on pump.fun ($13.4k mcap, $19.9k 5m, 61% buys, about six minutes old, +444% in an hour), the older Satoshi on pumpswap ($118k mcap, $5.6k 5m), and Plan ₿ ($2.9k 5m). Animal and joke names are fading or dead: Bobo the Bear $1.5k, Anonymous Cat about $3, Doomer $757, Cartoon Money with zero buys, XMAS at 30% buys on $1.2k, and Freeze, Funny Money and Kindelia all under $300 on 5m. The web doesn't explain the Satoshi bid. Its headlines (Trump dinner, Solana tokenization) touch none of the movers, so don't anchor on them. The setup to research, not buy, is the fresh pump.fun Satoshi Nakamoto: first confirm which Satoshi is the original (V1, V3), then run holder, dev and bundle checks, since a six-minute-old coin at +444% is where bundles hide. Drop it if 5m falls under $2k. The crawler's $8.5k total, its Satoshi -56% and its ANONCAT +68% don't match the scanner, so I used scanner numbers and discounted the crawler.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Satoshi: $58,511 1h vol, $73,880 mcap, -31% 1h  
+- 988: $241,319 1h vol, $62,859 mcap, +175% 1h  
+  CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
+- Satoshi: $46,710 1h vol, $82,499 mcap, -36% 1h  
   CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
-- Freeze: $50,748 1h vol, $17,523 mcap, -49% 1h  
+- Freeze: $34,280 1h vol, $26,555 mcap, -34% 1h  
   CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
-- Satoshi: $49,711 1h vol, $13,393 mcap, +444% 1h  
-  CA `FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump`
-- SAFEMOON: $22,389 1h vol, $74,616 mcap, -2% 1h  
+- SAFEMOON: $21,965 1h vol, $75,655 mcap, +12% 1h  
   CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- DOOMER: $16,694 1h vol, $36,831 mcap, -2% 1h  
+- DOOMER: $16,490 1h vol, $43,456 mcap, +19% 1h  
   CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
