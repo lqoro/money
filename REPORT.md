@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T13:32:46Z (paper trading, never real money)
+Updated 2026-12-05T13:47:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 20 plan-limit hits in 48h
-- Watch log: 30 coins being followed, 3932 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 20 plan-limit hits in 48h
+- Watch log: 29 coins being followed, 3936 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-05T13:32:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:32Z: 1 coins, 1 with pairs, 1 passed the market filters, 1 researched
+- 13:46Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 13:47Z BTCTO (MIGRATED, $59,234 mcap, $29,016 5m vol): PASS at conviction 3, PASS: 4% off a 15-minute-old migrated high, 5m spiking at 3.6x pace, and one of 13 copies with no printed higher low. Chasing, too new, crowded (V1, V6, V13).  
+  CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
+- 13:43Z PlanB (MIGRATED, $56,780 mcap, $4,466 5m vol): PASS at conviction 4, PASS — chasing spike: last 5m candle is up 28%, and price sits about 74% above the printed higher low (3.26e-5), so it's mid-range. 5m flow leans to sellers (22 buys vs 31 sells). Crowded 17-copy field with no catalyst. (V1, V6, V13)  
+  CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
+- 13:40Z Freeze (MIGRATED, $30,008 mcap, $2,670 5m vol): REJECT, Top 10 hold 32.5% ex-pool (>25%) (V13)  
+  CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
 - 13:32Z 988 (MIGRATED, $62,859 mcap, $9,777 5m vol): PASS at conviction 3, PASS — 5m flow is 0.49x the hourly pace and $9.8k on 5m is under the $10k bar, inside a 19-copy tag field. Blockers: "flow below pace" and "too new" (V1, V6).  
   CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
 - 13:27Z Satoshi (MIGRATED, $85,715 mcap, $2,042 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 30.8% of supply (>20%) (V17)  
@@ -90,16 +96,10 @@ Updated 2026-12-05T13:32:46Z (paper trading, never real money)
   CA `FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump`
 - 12:47Z PlanB (DIP, $30,300 mcap, $2,574 5m vol): PASS at conviction 2, PASS: no catalyst for a bottom buy, 5m flow $2.6k under the $10k bar, and it's one of 18 "Plan" copies. Blocker: no catalyst / narrative not rising (V1, V13).  
   CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-- 12:31Z Satoshi (DIP, $122,224 mcap, $5,156 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 30.7% of supply (>20%) (V17)  
-  CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
-- 12:13Z Freeze (MIGRATED, $38,541 mcap, $7,378 5m vol): REJECT, Top 10 hold 34.1% ex-pool (>25%) (V13)  
-  CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
-- 12:12Z SAFEMOON (DIP, $71,088 mcap, $2,929 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
-  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 7, dumped 46, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 7, dumped 45, flat 0, open 2 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- near the high / chasing: blocked 30, ran 4, dumped 25, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 4, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: QMARKETS up to 1.63x  
     CA `C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump`
   - ran: OP_CAT up to 2.4x  
@@ -127,14 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- bundles over the line: blocked 23, ran 5, dumped 17, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 23, ran 5, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- too new / sniping: blocked 22, ran 4, dumped 17, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 4, dumped 17, flat 0, open 2 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
@@ -147,16 +147,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- dev share over 1%: blocked 10, ran 3, dumped 7, flat 0, open 0 (saving losses: keep it)
-  - ran: VAEL up to 2.73x  
-    CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
-  - ran: dickdog up to 1.89x  
-    CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
-  - ran: ARC up to 1.87x  
-    CA `GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn`
 - other: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: ZCAT up to 1.53x  
     CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
+- thin 5m volume: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+  - ran: LTCE up to 1.53x  
+    CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
 
 ## Daily review (2026-12-05, claude-opus-5-5)
 Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8% net on the simple plan, and that result is solidly negative: the 95% interval is about ±4.7 points, so it isn't noise. Before costs the plan made about +3.6%; the 9.4% round-trip cost on a $10 buy turned that into a loss. The best setup was FINAL_STRETCH at -0.6% net (n=41), but its margin of error is about ±10 points and one day of coins all move with the same meta, so it is not an edge. DIP was clearly bad at -20.4% (n=18). The routine model's would-buys can't be scored because it made none: 0 would-buys out of 79 coins it reviewed. Passing on everything beat buying everything by 3.5 to 5.8 points. The coins it passed on (-3.5%) did slightly better than the ones the checklist blocked (-7.5%), but that 4-point gap is well inside the noise (about ±9.5 at 95%).
@@ -199,11 +195,11 @@ Not quiet, but thin. The 15 movers add up to about $36k on 5m, and one name carr
 ## Moving most in its scans, last 30 min (1h volume)
 - 988: $241,319 1h vol, $62,859 mcap, +175% 1h  
   CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
+- BTCTO: $99,179 1h vol, $58,181 mcap, +165% 1h  
+  CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
+- Satoshi: $79,532 1h vol, $5,524 mcap, +125% 1h  
+  CA `FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump`
 - Satoshi: $46,710 1h vol, $82,499 mcap, -36% 1h  
   CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
-- Freeze: $34,280 1h vol, $26,555 mcap, -34% 1h  
+- Freeze: $30,433 1h vol, $30,008 mcap, -15% 1h  
   CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
-- SAFEMOON: $21,965 1h vol, $75,655 mcap, +12% 1h  
-  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- DOOMER: $16,490 1h vol, $43,456 mcap, +19% 1h  
-  CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
