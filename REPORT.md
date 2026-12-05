@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T12:16:50Z (paper trading, never real money)
+Updated 2026-12-05T12:32:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 20 plan-limit hits in 48h
-- Watch log: 30 coins being followed, 3925 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 31 coins being followed, 3925 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-05T12:16:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:16Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 12:31Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 12:31Z Satoshi (DIP, $122,224 mcap, $5,156 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 30.7% of supply (>20%) (V17)  
+  CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
 - 12:13Z Freeze (MIGRATED, $38,541 mcap, $7,378 5m vol): REJECT, Top 10 hold 34.1% ex-pool (>25%) (V13)  
   CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
 - 12:12Z SAFEMOON (DIP, $71,088 mcap, $2,929 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-05T12:16:50Z (paper trading, never real money)
   CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
 - 09:32Z PlanB (MIGRATED, $30,907 mcap, $12,527 5m vol): PASS at conviction 3, PASS — PlanB is 14 minutes old and still bleeding off its bond spike (-36.6% from a $48.8k peak 18 min ago), with no printed higher low and no named catalyst. Too new, and the Bitcoin/quantum story is quiet on the tape. Blockers: "too new", "no higher low", "no catalyst". (V1, V6)  
   CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-- 09:16Z VOLTAGEMS (DIP, $54,491 mcap, $3,508 5m vol): PASS at conviction 3, PASS — dip with no catalyst, theme flow at 0.77x pace, no printed higher low, and a dashboard-shaped story in a 15-copy field. Blocker: "dead story" (V1, V6, V13).  
-  CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 7, dumped 48, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 7, dumped 48, flat 0, open 2 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- bundles over the line: blocked 24, ran 6, dumped 18, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 24, ran 5, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
@@ -197,13 +197,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 The tape is quiet, and the movers show it: across the 15 scanned coins, only Satoshi clears $2k of 5m volume ($3.35k), and the whole list adds up to about $8.5k on 5m, so nothing reaches the $10k bar. No theme is rising with real volume. Holiday and joke coins are fading (XMAS has 71% buys but $140 on 5m, CBUCKS has $0), the copy-name "Freeze" tokens are churn (403 and 895 on 5m, both under the dead line), and the animal and meme-about-memes names are thin (ANONCAT $46 on 5m, MMC down 75% in an hour on $22). Satoshi is the largest 5m volume but is down 56% in an hour with 5m well below its hourly pace, so it's a fading dump, not a setup. PASS on entries. Research-only: Satoshi, which would need 5m volume at $10k or more with buys above 60%, and is dropped if 5m falls under $2k. The crawler read doesn't match the raw scan (it cites ANONCAT +68%, MMC +39%, DOOMER -28%, FREEZE $8.4k, none of which the scanner shows), so I used the scanner numbers, and PlanB and KINDELIA are out for the same reason. Holder, dev and bundle checks were not run; the volume is the reason for the pass.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- hedge: $47,282 1h vol, $1,711 mcap, -27% 1h  
-  CA `GUQqoqgKrhpKgHCib8k8NWNFJ2eGbXE11aCjSRD5pump`
+- Satoshi: $61,844 1h vol, $117,800 mcap, +77% 1h  
+  CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
 - Freeze: $32,205 1h vol, $44,746 mcap, +144% 1h  
   CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
-- DOOMER: $15,375 1h vol, $36,659 mcap, +200% 1h  
-  CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
 - SAFEMOON: $12,778 1h vol, $71,088 mcap, -14% 1h  
   CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- PlanB: $11,606 1h vol, $32,095 mcap, +48% 1h  
+- PlanB: $11,234 1h vol, $30,730 mcap, +22% 1h  
   CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
+- hedge: $6,540 1h vol, $1,694 mcap, -82% 1h  
+  CA `GUQqoqgKrhpKgHCib8k8NWNFJ2eGbXE11aCjSRD5pump`
