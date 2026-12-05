@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T14:18:33Z (paper trading, never real money)
+Updated 2026-12-05T14:33:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 20 plan-limit hits in 48h
-- Watch log: 30 coins being followed, 3939 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 20 plan-limit hits in 48h
+- Watch log: 31 coins being followed, 3941 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-05T14:18:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:17Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 14:33Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:32Z BTCTO (DIP, $46,328 mcap, $5,822 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
+  CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
+- 14:31Z Fluffball (FINAL_STRETCH, $15,007 mcap, $9,540 5m vol): PASS at conviction 3, PASS. One linked bundle cluster holds 12.7% and the crowd is 10 copies of "fluffball" with theme flow at 0.7x pace. Blockers: "bundle cluster" and "crowded theme". Nothing here is a fresh story. (V1, V3, V13)  
+  CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
+- 14:26Z PumpFork (FINAL_STRETCH, $13,636 mcap, $3,737 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `6tP7dhryMmms1QgLthm1YTZbGUCJGqR8NeRStVgZpump`
 - 14:18Z 988 (MIGRATED, $79,011 mcap, $6,793 5m vol): PASS at conviction 3, PASS: 988 is a MIGRATED dip with 5m flow at 0.35x its hourly pace and the theme at 0.37x. Blocker: "flow below pace". Crowd is leaving, not arriving (V1, V6).  
   CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
 - 14:16Z HOPE (MIGRATED, $35,208 mcap, $24,838 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -90,12 +96,6 @@ Updated 2026-12-05T14:18:33Z (paper trading, never real money)
   CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
 - 13:43Z PlanB (MIGRATED, $56,780 mcap, $4,466 5m vol): PASS at conviction 4, PASS — chasing spike: last 5m candle is up 28%, and price sits about 74% above the printed higher low (3.26e-5), so it's mid-range. 5m flow leans to sellers (22 buys vs 31 sells). Crowded 17-copy field with no catalyst. (V1, V6, V13)  
   CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-- 13:40Z Freeze (MIGRATED, $30,008 mcap, $2,670 5m vol): REJECT, Top 10 hold 32.5% ex-pool (>25%) (V13)  
-  CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
-- 13:32Z 988 (MIGRATED, $62,859 mcap, $9,777 5m vol): PASS at conviction 3, PASS — 5m flow is 0.49x the hourly pace and $9.8k on 5m is under the $10k bar, inside a 19-copy tag field. Blockers: "flow below pace" and "too new" (V1, V6).  
-  CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
-- 13:27Z Satoshi (MIGRATED, $85,715 mcap, $2,042 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 30.8% of supply (>20%) (V17)  
-  CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- flow below pace: blocked 31, ran 6, dumped 22, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 32, ran 6, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
   - ran: QEPE up to 1.72x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
-- RugCheck danger: blocked 25, ran 5, dumped 19, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 26, ran 5, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
@@ -134,14 +134,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- too new / sniping: blocked 22, ran 4, dumped 18, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 21, ran 4, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- falling knife (code): blocked 17, ran 1, dumped 15, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 1, dumped 15, flat 1, open 1 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - falling knife / no higher low: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Meta, from the scanner: Bitcoin-origin naming and survival slogans are where the volume and buyers are. BITCOIN CTO (pumpswap, $58k mcap, $31k 5m, 60% buys, 18 min old) carries the biggest flow on the list, and SURVIVE on pumpswap ($23k mcap, $16.9k 5m, 61% buys, +5% 1h) and 988 "Never Kill Yourself" ($63k mcap, $9.8k 5m, 65% buys, +175% 1h) show the survival theme. Fading: animal and joke names (Bobo $111 5m, Doomer $505, Kindelia $289, Ghost Labs $16, Life on Mars $332), plus the pump.fun Satoshi Nakamoto at $6.9k mcap with $1.1k 5m and -44% 1h, which is under the $2k dead line. Setups to research, not buy: BITCOIN CTO first, confirming it is the original Bitcoin token and not a vamp, then holder, dev and bundle checks; SURVIVE on pumpswap as the cleaner flow read, after confirming which SURVIVE CA is the original. 988 is strong but already up 175% in an hour, so I'd only look on a pullback with volume holding. The web headlines (Trump dinner, tokenization) touch none of these movers, so I'm not anchoring on them. I used scanner numbers: the 15 movers add up to about $76k on 5m, not the $36k in the crawler summary.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- BTCTO: $238,246 1h vol, $43,285 mcap, +64% 1h  
+  CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
 - 988: $233,219 1h vol, $70,797 mcap, +100% 1h  
   CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
-- SURVIVE: $101,144 1h vol, $3,885 mcap, -82% 1h  
-  CA `HtAJygwwbzgND8MQLAmYo9Z1pJEqvV9fLXotnSW2RPEK`
-- Fluffball: $88,929 1h vol, $8,934 mcap, +274% 1h  
+- Fluffball: $114,425 1h vol, $14,438 mcap, +504% 1h  
   CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
-- SURVIVE: $72,750 1h vol, $12,842 mcap, +432% 1h  
-  CA `ESBJEHZMnNRKsdde4RvhPMHvf73iSX3utaxViUNVpump`
+- SURVIVE: $103,826 1h vol, $3,569 mcap, -84% 1h  
+  CA `HtAJygwwbzgND8MQLAmYo9Z1pJEqvV9fLXotnSW2RPEK`
 - HOPE: $25,076 1h vol, $33,344 mcap, +46% 1h  
   CA `AoFCsmzn3UebncW59z8pJWYd4QHLRiih4MWHpdMvY4Zx`
