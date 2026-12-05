@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T21:07:12Z (paper trading, never real money)
+Updated 2026-12-05T21:22:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 32 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3975 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 63 coins being followed, 3978 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-05T21:07:12Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:06Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 21:21Z: 8 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:20Z QCHAN (MIGRATED, $124,567 mcap, $13,526 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `BsdVq2Ycmk2qAYbazCJ29itaedRxkw6pvSqTTXfKpump`
+- 21:17Z 2BROKE (no setup, $2,063 mcap, $0 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
+- 21:12Z MEMESTONK (MIGRATED, $299,595 mcap, $33,908 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump`
+- 21:08Z QXM (MIGRATED, $169,132 mcap, $4,320 5m vol): PASS at conviction 2, PASS: flow below pace (0.13x hourly, $4.3k 5m), theme at 0.31x, and QLEP is the quantum leader, not this one. Shallow-band meme with no volume behind it (V1, V6).  
+  CA `HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump`
+- 21:07Z Fluffball (DIP, $50,166 mcap, $7,749 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
 - 21:05Z UNKN (DIP, $2,079,828 mcap, $26,632 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.24x the hour's pace, under 0.6x)  
   CA `H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS`
 - 21:04Z P=syop (DIP, $80,869 mcap, $4,788 5m vol): PASS at conviction 2, PASS. Blocker "no catalyst, narrative not rising." The theme is 14 same-ticker copies, the site is 2 hours old, and it shows a placeholder CA (V3, V13).  
@@ -86,40 +96,30 @@ Updated 2026-12-05T21:07:12Z (paper trading, never real money)
   CA `EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump`
 - 20:24Z Skew (FINAL_STRETCH, $17,878 mcap, $4,577 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
   CA `skeweXGL2rigTXPVq4KQWMLBNYedkMQjewkreSwfYqS`
-- 20:23Z Fluffball (MIGRATED, $140,956 mcap, $31,899 5m vol): PASS at conviction 2, PASS — blocker "mid-range" and "split crowd": Fluffball is one of 16 copies, it's 33% above its printed higher low, and a 13.2% bundle cluster sits on top. Vamp field, no story. (V1, V3, V6)  
-  CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
-- 20:21Z QXM (MIGRATED, $127,973 mcap, $55,688 5m vol): REJECT, Dev holds 3.0% (>1%) (V13, V17)  
-  CA `HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump`
-- 20:20Z THICC (MIGRATED, $47,362 mcap, $3,321 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
-  CA `8c62WBM3tiPLAHA5opCoFwFiFMvrEvoEDwAzqqhLTHiC`
-- 20:19Z QPAD (no setup, $10,086 mcap, $28,685 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `dd5KBMwr7dRmy8ZevsqTFjEdkoHAaq3ay5wJVbTpump`
-- 20:19Z P=syop (DIP, $90,829 mcap, $4,863 5m vol): PASS at conviction 3, PASS — bottom buy blocked: theme pace 0.94x (needs 1x), no catalyst found, project site shows a placeholder EVM CA on a Solana token, domain about 2 hours old. Vamp field of 14. (V3, V13, owner bottom-buy rule)  
-  CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 8, dumped 47, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 8, dumped 48, flat 0, open 2 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- RugCheck danger: blocked 30, ran 5, dumped 24, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 32, ran 5, dumped 25, flat 0, open 2 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- flow below pace: blocked 26, ran 5, dumped 18, flat 2, open 1 (saving losses: keep it)
-  - ran: QEPE up to 1.72x  
-    CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
+- flow below pace: blocked 26, ran 4, dumped 18, flat 2, open 2 (saving losses: keep it)
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SUZY up to 1.95x  
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
+  - ran: POINTLESS up to 1.85x  
+    CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
 - near the high / chasing: blocked 26, ran 4, dumped 20, flat 2, open 0 (saving losses: keep it)
   - ran: OP_CAT up to 2.4x  
     CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- falling knife (code): blocked 20, ran 1, dumped 17, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 20, ran 1, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
 - too new / sniping: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
@@ -144,19 +144,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
-- dev share over 1%: blocked 9, ran 4, dumped 5, flat 0, open 0 (mixed)
-  - ran: VAEL up to 2.73x  
-    CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
-  - ran: dickdog up to 1.89x  
-    CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
-  - ran: ARC up to 1.87x  
-    CA `GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn`
 - other: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: LTCE up to 1.53x  
     CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
+- dev share over 1%: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
+  - ran: VAEL up to 2.73x  
+    CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
+  - ran: dickdog up to 1.89x  
+    CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
+  - ran: ARC up to 1.87x  
+    CA `GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn`
 
 ## Daily review (2026-12-05, claude-opus-5-5)
 Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8% net on the simple plan, and that result is solidly negative: the 95% interval is about ±4.7 points, so it isn't noise. Before costs the plan made about +3.6%; the 9.4% round-trip cost on a $10 buy turned that into a loss. The best setup was FINAL_STRETCH at -0.6% net (n=41), but its margin of error is about ±10 points and one day of coins all move with the same meta, so it is not an edge. DIP was clearly bad at -20.4% (n=18). The routine model's would-buys can't be scored because it made none: 0 would-buys out of 79 coins it reviewed. Passing on everything beat buying everything by 3.5 to 5.8 points. The coins it passed on (-3.5%) did slightly better than the ones the checklist blocked (-7.5%), but that 4-point gap is well inside the noise (about ±9.5 at 95%).
@@ -199,11 +199,11 @@ Trenches are split. Live flow is in a quantum cluster and in fresh pump.fun grad
 ## Moving most in its scans, last 30 min (1h volume)
 - UNKN: $1,310,158 1h vol, $2,171,821 mcap, +738% 1h  
   CA `H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS`
+- MEMESTONK: $432,217 1h vol, $299,595 mcap, +312% 1h  
+  CA `CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump`
+- QXM: $406,162 1h vol, $173,827 mcap, +59% 1h  
+  CA `HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump`
+- Fluffball: $145,717 1h vol, $50,166 mcap, -54% 1h  
+  CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
 - QLEP: $101,493 1h vol, $143,265 mcap, +246% 1h  
   CA `EAgxskLMC44SNXZFFbY4bsGhz8mN8tX3ABqQNBoxpump`
-- Realcoin: $93,242 1h vol, $3,012 mcap, -86% 1h  
-  CA `GMkABfKz8hBoGL8Xp7eGXqChXBBpwDK4uecVdNAAXW9f`
-- Trev: $59,269 1h vol, $22,469 mcap, -73% 1h  
-  CA `B2yn4v4CEHnAjp6MMncyZ4LUNdxXBsmARn8bB3D1WaLs`
-- P=syop: $57,978 1h vol, $83,596 mcap, -18% 1h  
-  CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
