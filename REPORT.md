@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T17:19:52Z (paper trading, never real money)
+Updated 2026-12-05T17:34:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 255 routine calls and 20 plan-limit hits in 48h
-- Watch log: 41 coins being followed, 3950 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 256 routine calls and 20 plan-limit hits in 48h
+- Watch log: 42 coins being followed, 3951 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-05T17:19:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:18Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 17:33Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:32Z QUANTONK (MIGRATED, $169,574 mcap, $3,998 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.33x its hourly average) and it's a vamp-field copy, not the theme leader. The site says "CA Coming soon" on a 0.3-day-old domain. (V1, V3, V6)  
+  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
+- 17:30Z P=U55Y (MIGRATED, $439,528 mcap, $3,988 5m vol): PASS at conviction 2, PASS: flow below pace ($3,988 5m, 0.41x the hour), 26-copy vamp field, and the site doesn't show the CA. Blocker: flow below pace. (V1, V6, V13)  
+  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
 - 17:17Z Blep (MIGRATED, $30,981 mcap, $32,851 5m vol): PASS at conviction 2, PASS: too new and a split crowd. One of 22 Blep copies, and the other Blep (GBQF) has more 5m volume. Still bleeding off a spike that's 26 min old, no printed higher low, and 5m volume is above mcap, a farm flag (V1, V3, V6, V13).  
   CA `5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump`
 - 17:15Z 2BROKE (no setup, $1,998 mcap, $0 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -92,42 +96,38 @@ Updated 2026-12-05T17:19:52Z (paper trading, never real money)
   CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
 - 16:45Z P=U55Y (MIGRATED, $247,089 mcap, $12,561 5m vol): PASS at conviction 3, PASS: chasing. Up 415% in an hour, 6% off a $263k high, no printed higher low, and 5m flow at 0.77x pace. The site hides the CA behind "TBA" on a 0-day domain. (V1, V6, V13)  
   CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
-- 16:42Z Satoshi (DIP, $103,672 mcap, $4,367 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 31.1% of supply (>20%) (V17)  
-  CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
-- 16:32Z QRASH (MIGRATED, $32,748 mcap, $4,659 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `9NrhKuTYpHhYXh4NjJ5HDA29LCVimpwAr6PgEPAQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 43, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 8, dumped 43, flat 0, open 1 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- near the high / chasing: blocked 32, ran 5, dumped 25, flat 1, open 1 (saving losses: keep it)
-  - ran: QMARKETS up to 1.63x  
-    CA `C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump`
-  - ran: OP_CAT up to 2.4x  
-    CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
-  - ran: Frankie up to 1.75x  
-    CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
-- flow below pace: blocked 30, ran 6, dumped 21, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 31, ran 6, dumped 21, flat 2, open 2 (saving losses: keep it)
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
   - ran: QEPE up to 1.72x  
     CA `9D45aLoVt6eVoRq7119kKp28Msg7AQh8E7T7VRZJpump`
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- RugCheck danger: blocked 26, ran 5, dumped 20, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 4, dumped 25, flat 1, open 1 (saving losses: keep it)
+  - ran: OP_CAT up to 2.4x  
+    CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
+  - ran: Frankie up to 1.75x  
+    CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
+  - ran: PlanB up to 1.61x  
+    CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
+- RugCheck danger: blocked 25, ran 5, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- too new / sniping: blocked 24, ran 5, dumped 18, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 24, ran 6, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
@@ -144,19 +144,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 17, ran 1, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- other: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
+- other: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-- dev share over 1%: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
-  - ran: VAEL up to 2.73x  
-    CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
-  - ran: dickdog up to 1.89x  
-    CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
-  - ran: ARC up to 1.87x  
-    CA `GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn`
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
   - ran: LTCE up to 1.53x  
     CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
+- falling knife / no higher low: blocked 8, ran 0, dumped 8, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-05, claude-opus-5-5)
 Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8% net on the simple plan, and that result is solidly negative: the 95% interval is about ±4.7 points, so it isn't noise. Before costs the plan made about +3.6%; the 9.4% round-trip cost on a $10 buy turned that into a loss. The best setup was FINAL_STRETCH at -0.6% net (n=41), but its margin of error is about ±10 points and one day of coins all move with the same meta, so it is not an edge. DIP was clearly bad at -20.4% (n=18). The routine model's would-buys can't be scored because it made none: 0 would-buys out of 79 coins it reviewed. Passing on everything beat buying everything by 3.5 to 5.8 points. The coins it passed on (-3.5%) did slightly better than the ones the checklist blocked (-7.5%), but that 4-point gap is well inside the noise (about ±9.5 at 95%).
@@ -199,11 +193,11 @@ The flow is in fresh PumpSwap graduates under 20 minutes old, not in a narrative
 ## Moving most in its scans, last 30 min (1h volume)
 - Blep: $225,915 1h vol, $41,735 mcap, +80% 1h  
   CA `5xpFkGq6bQ7YdBu55UNcqv75XUH3KMA5FqqtMgSupump`
-- Blep: $115,457 1h vol, $47,005 mcap, +104% 1h  
-  CA `GBQFgn3aJSmsG78wd1JYhhe5Nu2AdLiJqXQYeZeipump`
-- DOE: $59,446 1h vol, $13,461 mcap, +725% 1h  
-  CA `iiCzmr7iMXEFk3XquMfNbieoasJhSyByMWexBo9Hdoe`
-- QRASH: $48,692 1h vol, $27,752 mcap, +22% 1h  
+- QUANTONK: $147,726 1h vol, $164,250 mcap, +146% 1h  
+  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
+- P=U55Y: $117,905 1h vol, $439,528 mcap, +338% 1h  
+  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
+- QRASH: $52,463 1h vol, $1,237 mcap, -96% 1h  
   CA `9NrhKuTYpHhYXh4NjJ5HDA29LCVimpwAr6PgEPAQpump`
 - BADGER: $48,340 1h vol, $54,250 mcap, +172% 1h  
   CA `81sN5BCk2PC7HGZ2MtajbPyuUBZSASnnSMxAqyuRETCH`
