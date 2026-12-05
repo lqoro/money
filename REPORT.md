@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T13:02:26Z (paper trading, never real money)
+Updated 2026-12-05T13:17:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 264 routine calls and 20 plan-limit hits in 48h
-- Watch log: 28 coins being followed, 3930 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 20 plan-limit hits in 48h
+- Watch log: 27 coins being followed, 3932 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-05T13:02:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:02Z: 10 coins, 10 with pairs, 0 passed the market filters, 0 researched
+- 13:16Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:13Z 2BROKE (no setup, $2,249 mcap, $433 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
+- 13:07Z CBUCKS (DIP, $2,932,946 mcap, $3,224 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 12:55Z Satoshi (FINAL_STRETCH, $12,612 mcap, $22,086 5m vol): PASS at conviction 3, PASS — 7-minute-old bond-curve clone with no socials, no X, no site, a bottom-buy with a fading meta and no catalyst. Blocker: "no catalyst, narrative not rising." (V1, V6, V13)  
   CA `FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump`
 - 12:47Z PlanB (DIP, $30,300 mcap, $2,574 5m vol): PASS at conviction 2, PASS: no catalyst for a bottom buy, 5m flow $2.6k under the $10k bar, and it's one of 18 "Plan" copies. Blocker: no catalyst / narrative not rising (V1, V13).  
@@ -92,14 +96,10 @@ Updated 2026-12-05T13:02:26Z (paper trading, never real money)
   CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
 - 11:24Z hedge (FINAL_STRETCH, $13,631 mcap, $21,862 5m vol): PASS at conviction 3, PASS: 19 coins share the hedge name, the radar has never heard of this one, and it's up 484% in five minutes. That's a spike in a crowd, not a setup (V6, V13).  
   CA `GUQqoqgKrhpKgHCib8k8NWNFJ2eGbXE11aCjSRD5pump`
-- 11:05Z SAFEMOON (MIGRATED, $82,948 mcap, $2,195 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
-  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- 10:18Z PlanB (MIGRATED, $56,037 mcap, $5,223 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
-  CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 7, dumped 47, flat 0, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 7, dumped 46, flat 0, open 1 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- bundles over the line: blocked 24, ran 5, dumped 19, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 23, ran 5, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Not quiet, but thin. The 15 movers add up to about $36k on 5m, and one name carries more than half of it. The live theme is Bitcoin-OG naming: Satoshi Nakamoto on pump.fun ($13.4k mcap, $19.9k 5m, 61% buys, about six minutes old, +444% in an hour), the older Satoshi on pumpswap ($118k mcap, $5.6k 5m), and Plan ₿ ($2.9k 5m). Animal and joke names are fading or dead: Bobo the Bear $1.5k, Anonymous Cat about $3, Doomer $757, Cartoon Money with zero buys, XMAS at 30% buys on $1.2k, and Freeze, Funny Money and Kindelia all under $300 on 5m. The web doesn't explain the Satoshi bid. Its headlines (Trump dinner, Solana tokenization) touch none of the movers, so don't anchor on them. The setup to research, not buy, is the fresh pump.fun Satoshi Nakamoto: first confirm which Satoshi is the original (V1, V3), then run holder, dev and bundle checks, since a six-minute-old coin at +444% is where bundles hide. Drop it if 5m falls under $2k. The crawler's $8.5k total, its Satoshi -56% and its ANONCAT +68% don't match the scanner, so I used scanner numbers and discounted the crawler.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Freeze: $52,968 1h vol, $23,348 mcap, +33% 1h  
+- Satoshi: $58,511 1h vol, $73,880 mcap, -31% 1h  
+  CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
+- Freeze: $50,748 1h vol, $17,523 mcap, -49% 1h  
   CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
 - Satoshi: $49,711 1h vol, $13,393 mcap, +444% 1h  
   CA `FbfyCqdcn4yWptCe2tkYy8HcdaJ2naAwkpra2o1Mpump`
-- DOOMER: $23,703 1h vol, $37,226 mcap, +2% 1h  
-  CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- SAFEMOON: $17,086 1h vol, $92,227 mcap, +19% 1h  
+- SAFEMOON: $22,389 1h vol, $74,616 mcap, -2% 1h  
   CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- PlanB: $11,714 1h vol, $30,646 mcap, +11% 1h  
-  CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
+- DOOMER: $16,694 1h vol, $36,831 mcap, -2% 1h  
+  CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
