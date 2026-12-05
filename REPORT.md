@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T22:53:56Z (paper trading, never real money)
+Updated 2026-12-05T23:08:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 30 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 3987 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 30 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3989 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-05T22:53:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:53Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 23:08Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 23:08Z D33P (MIGRATED, $395,218 mcap, $42,267 5m vol): PASS at conviction 3, PASS: chasing a +29% 5m spike at the high, 14 minutes after migration, with no printed higher low and 21 copies of the same ticker. Blocker: chasing spike. (V1, V6)  
+  CA `9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump`
+- 22:59Z QCHAN (MIGRATED, $122,373 mcap, $10,093 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `BsdVq2Ycmk2qAYbazCJ29itaedRxkw6pvSqTTXfKpump`
+- 22:58Z LPQC (MIGRATED, $39,251 mcap, $3,233 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
+  CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
+- 22:57Z JEET (FINAL_STRETCH, $12,652 mcap, $4,556 5m vol): PASS at conviction 3, PASS: flow below pace in a 22-copy "early trader" field that's losing steam, on a 27-minute-old pump.fun launch with top 10 at 23.1%. Blocker: flow below pace / split crowd (V1, V3, V6).  
+  CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
 - 22:50Z testicle (FINAL_STRETCH, $19,711 mcap, $2,429 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
 - 22:47Z worth (DIP, $33,216 mcap, $22,657 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 24.0% of supply (>20%) (V17)  
@@ -88,18 +96,10 @@ Updated 2026-12-05T22:53:56Z (paper trading, never real money)
   CA `7Pd68FYRTemuaY2EDBP92wZk9GYAwCrrBBSaV8TVpump`
 - 22:40Z XMAS (MIGRATED, $1,169,767 mcap, $6,327 5m vol): PASS at conviction 3, PASS — at the high after a ~50% 15m spike, above $1M with no room, and no printed higher low. Chasing. (V1, V6)  
   CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
-- 22:38Z QXM (MIGRATED, $180,528 mcap, $2,809 5m vol): PASS at conviction 3, PASS: flow at 0.72x its hourly pace, no printed higher low, and the quantum theme is at 0.37x. Passing on a 23-copy ticker field. (V1, V6)  
-  CA `HwmurLFF9M1YxjMKQPKpnQirvVKTZxgoh9Pdo7H9pump`
-- 22:36Z UNKN (MIGRATED, $1,357,191 mcap, $2,094 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 91.65%  
-  CA `H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS`
-- 22:34Z P=U55Y (MIGRATED, $452,262 mcap, $4,486 5m vol): PASS at conviction 2, PASS: no breakout. 5m is down 9.8%, sellers beat buyers 74 to 63, and the site says "CA TBA" instead of this contract. A joke name in a 26-copy field (V1, V6, V13).  
-  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
-- 22:32Z PUMPPLOYED (MIGRATED, $47,078 mcap, $2,963 5m vol): REJECT, Top 10 hold 28.8% ex-pool (>25%) (V13)  
-  CA `8cTT2xMmvxBbdf4biTBH7g8SXq46mVgLVEU9XShppump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 60, ran 8, dumped 48, flat 0, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 8, dumped 48, flat 0, open 5 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 25, ran 4, dumped 18, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 26, ran 4, dumped 18, flat 2, open 2 (saving losses: keep it)
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SUZY up to 1.95x  
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
-- near the high / chasing: blocked 24, ran 3, dumped 19, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 3, dumped 19, flat 1, open 2 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
   - ran: PlanB up to 1.61x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- too new / sniping: blocked 19, ran 4, dumped 15, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
@@ -196,16 +196,16 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now is fresh pump.fun launches that spike and then lose flow, with two themes repeating across coins: quantum names (QLEP, QXM, QPAD) and cute/joke animal and body names (CUTEHOODCAT, testicle, Polybear, Bunkers, Fluffball). Rising: the youngest jokes with buy ratios above 0.5 and real 5m volume, like DAO ($18.2k 5m, 53% buys, $13.7k cap, 0.2h old) and CUTEHOODCAT ($4.2k 5m, 54% buys, $4.1k cap). Fading: coins whose 5m volume has collapsed well below their hourly pace (Migrated at $7 5m vs $27k 1h, Bunkers, Polybear, QPAD at 0 buys), and the Trump-dinner story is news, not flow since no $TRUMP shows in the movers. Research, not buys: DAO, MEMESTONK ($81.7k 5m, 75% buys, but +2600% in 1h at a $2M cap, so it's a chase unless it pulls back), and QLEP (the crawler's $143k cap and $10.6k 5m don't match scan_movers' $89k and $3.9k, so I trust the scan). Holder, dev and bundle checks still have to run on each, and a sub-hour launch like DAO is bundle bait until proven clean. Not financial advice.
+Meta: the volume in scan_movers sits in quantum-themed names and self-referential pump.fun jokes. Quantum is live on QXM ($180k cap, $2.8k 5m, 55% buys) and QCHAN ($111k, 67% buys), but QLEP has zero 5m volume at a $1k cap, so the theme is real and the individual coins are mixed. Self-referential launches have the cleanest flow: JEET ($12k cap, $4.6k 5m, 60% buys, +383% in 1h) and PUMPPLOYED ($47k cap, $3k 5m, 56% buys), both under a day old. Cute animal and body jokes are fading (CUTEHOODCAT at $3 5m, LEET -87% in 1h, testicle at 48% buys), and MEMESTONK is a chase: its 5m volume is about 15% of its hourly pace after +83%. The Trump-dinner story is headline noise, since no $TRUMP appears in the movers, and the crawler's DAO figures don't match the scan, so I trust the scan. Setups to research now are JEET and QCHAN; none of these clears the $10k 5m bar, so they are research only until holder, dev and bundle checks run. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- D33P: $478,173 1h vol, $386,067 mcap, +393% 1h  
+  CA `9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump`
 - MEMESTONK: $348,742 1h vol, $1,925,405 mcap, +83% 1h  
   CA `CqsfiKuJmC3TFFgM4uN3frQ6cphP2TMP5yXUbHpipump`
-- DAO: $168,969 1h vol, $10,533 mcap, -80% 1h  
-  CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
-- UNKN: $111,568 1h vol, $1,357,191 mcap, -44% 1h  
-  CA `H2xZNz84xkWYzJFpijvdpcekT27B3j2rVBmcqmVTBAGS`
-- LEET: $107,031 1h vol, $3,043 mcap, -87% 1h  
-  CA `GmjYNc2qxrUsBe2o8xqB3wkXdCNZD9FFZn6TDogPpump`
 - worth: $105,835 1h vol, $44,153 mcap, +84% 1h  
   CA `5rv5JjNxfVtzCy2fUUZRTZwrEe6VEZH49VxEE75vvZAR`
+- JEET: $71,936 1h vol, $12,269 mcap, +383% 1h  
+  CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
+- LEET: $71,794 1h vol, $3,470 mcap, -86% 1h  
+  CA `GmjYNc2qxrUsBe2o8xqB3wkXdCNZD9FFZn6TDogPpump`
