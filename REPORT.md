@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T02:26:47Z (paper trading, never real money)
+Updated 2026-12-05T02:42:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 292 routine calls and 20 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3828 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 45 coins being followed, 3831 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-05T02:26:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:26Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 02:40Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:27Z P=NIS (DIP, $631,916 mcap, $325,607 5m vol): PASS at conviction 3, PASS: price is falling through its hourly low (-40% on 5m, no higher low printed), and the story is just a ticker in an 11-copy "P=" field with no catalyst. Blocker: no higher low / bottom buy without catalyst. Wait. (V1, V6)  
+  CA `8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump`
 - 02:17Z QUANDOM (FINAL_STRETCH, $16,623 mcap, $17,000 5m vol): PASS at conviction 3, PASS — chasing spike: 5m candle +44.6%, no printed higher low, and a 7.9% bundle cluster in a 7-copy quantum field (V1, V6, V13).  
   CA `5Dq7hcoFSmptc9nqr2PcGqyrefawUUgeaRqeFzcwpump`
 - 02:12Z P=SSY (MIGRATED, $139,368 mcap, $10,171 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
@@ -94,19 +96,17 @@ Updated 2026-12-05T02:26:47Z (paper trading, never real money)
   CA `8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump`
 - 01:27Z P=SSY (MIGRATED, $50,605 mcap, $2,456 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
   CA `9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump`
-- 01:27Z QBIT (no setup, $10,965 mcap, $4,647 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `4ibkXxx1jFDDgcuEFJr6aeR8AWKFY5Abt1kQENPTpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 6, dumped 46, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 47, flat 1, open 0 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- near the high / chasing: blocked 35, ran 6, dumped 27, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 6, dumped 28, flat 1, open 0 (saving losses: keep it)
   - ran: Epstein Files up to 1.52x  
     CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
   - ran: BUFFVAULT up to 1.56x  
@@ -120,13 +120,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
-- bundles over the line: blocked 21, ran 4, dumped 17, flat 0, open 0 (saving losses: keep it)
-  - ran: QI up to 1.54x  
-    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
-  - ran: ELON up to 1.9x  
-    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-  - ran: Suzy up to 1.56x  
-    CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
 - too new / sniping: blocked 21, ran 3, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
@@ -134,13 +127,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- RugCheck danger: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
+- bundles over the line: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
+  - ran: QI up to 1.54x  
+    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
+  - ran: ELON up to 1.9x  
+    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+  - ran: Suzy up to 1.56x  
+    CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
 - falling knife (code): blocked 18, ran 1, dumped 16, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
@@ -197,13 +197,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 Meta right now: quantum names are the strongest theme in the movers, not the news. QPANIC ($354k cap, $30k 5m, 67% buys, 12 min old) and QBIT ($12k cap, +666% 1h, $4.5k 5m) carry the post-quantum idea, and the web confirms quantum-resistant as a live category. The second theme is fresh character and animal jokes (Tom at $39k with $31k 5m and 62% buys, Doomo, crying cat), but everything except Tom is thin under $1k 5m. Fading: older coins (Seg, 11h, zero 5m volume and -99.6% 1h; Christmas Coin; KSB at 8% buys), and Trump, which is loud in headlines but has no coin on the movers, so I'm not chasing the news. Setups to research, not enter: Tom, if 5m volume holds at or above $10k through a pullback with buys above 55%; QPANIC on a 40-50% correction that keeps 5m at or above $10k; P=NIS only if its $238k 5m holds through its pullback. Crawler figures for Seg and APE didn't reconcile with the scan, so I used scan numbers only. Holder, dev and bundle checks still run on each before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- P=NP: $496,653 1h vol, $315,654 mcap, +251% 1h  
-  CA `56A4As1Ed5qkzHy1oTeNnd17YbrDeWFYri4aCNNqpump`
-- QPANIC: $123,313 1h vol, $1,189 mcap, -100% 1h  
-  CA `EMNBJgNy8VFro69aqWFmRkdfNfiCqoWw8Amn3mhapump`
+- P=NIS: $1,741,558 1h vol, $631,916 mcap, -48% 1h  
+  CA `8qaUqpEvLPLL7Yy8Qrh9U3Bm2XfQgaHRRSc3iDe7pump`
+- QESUS: $265,518 1h vol, $1,097 mcap, -99% 1h  
+  CA `bM9htvSnpuqua8uUP8A4bkhAobaK6g2WZguaMtBpump`
 - QUANDOM: $78,604 1h vol, $15,892 mcap, +259% 1h  
   CA `5Dq7hcoFSmptc9nqr2PcGqyrefawUUgeaRqeFzcwpump`
 - P=SSY: $65,534 1h vol, $139,368 mcap, +245% 1h  
   CA `9BzvUx5Sho6ra2dxBdQHZtKt39nbJS4Cxfq9XG5Mpump`
-- Poop: $34,434 1h vol, $52,728 mcap, +100% 1h  
-  CA `9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw`
+- Jesus: $38,339 1h vol, $25,299 mcap, -45% 1h  
+  CA `5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump`
