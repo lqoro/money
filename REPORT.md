@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T08:14:56Z (paper trading, never real money)
+Updated 2026-12-05T08:30:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 287 routine calls and 20 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 3874 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 20 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3876 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-05T08:14:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:14Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 08:29Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 07:57Z BURN (MIGRATED, $33,014 mcap, $9,267 5m vol): PASS at conviction 2, PASS: BURN is 2 minutes old, up 31% on its first 5m candle, with no printed higher low, and it carries a 5% token tax on every trade. Chasing spike, too new, and the round trip can't reach 1.5x. (V1, V6, V13)  
@@ -154,9 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
   - ran: dickdog up to 1.89x  
     CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
-- other: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
-  - ran: HAMSTER up to 1.63x  
-    CA `AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump`
+- other: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: ZCAT up to 1.53x  
     CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
 
@@ -199,13 +197,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 The meta is Bitcoin-riff and quantum names, but only the ones still printing flow: PlanB (₿, 19k cap, $5k 5m, 71% buys, +371% 1h, under 1h old) and QBTC ($959k cap, $6.7k 5m running about 2.8x its hourly pace, 63% buys) are the live pair, while QSCRIBE (-66% 1h) and gBTC (13h old) are cooling. The PQ-named coins are mostly dead per scan_movers: PQSB at $1.5k cap with $0 5m, PQC at $9 5m. The crawler's summary had PQSB at $81k with $18k 5m and KINDELIA and SAFEMOON as up big, which the scanner contradicts, so I'm trusting scan_movers and treating the summary as wrong. Fading: the Christmas names ($XMAS at $533 5m, NAUGHTY at $93), the joke coins (FUNNY, SHITCOIN, ANANTA under $200 5m), and KINDELIA and SAFEMOON, both down about 43% on the hour. Setups to research: PlanB first (pump.fun, under bond), but its $5k 5m is below the $10k bar, so it's a watch until volume follows; P=3N15 is a fresh glyph name at exactly $10k 5m with a 0.6h age, though its 5m is only about a fifth of its hourly pace, so it's cooling; QBTC only if 5m holds above $10k. Holder, dev and bundle checks are not yet run on any of these. The Trump dinner headlines aren't in the movers, so I'm not building on them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- VOLTAGEMS: $78,538 1h vol, $67,971 mcap, -28% 1h  
-  CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
-- SAFEMOON: $67,777 1h vol, $56,347 mcap, -43% 1h  
-  CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
-- PlanB: $47,687 1h vol, $19,383 mcap, +371% 1h  
-  CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-- QSCRIBE: $36,649 1h vol, $3,944 mcap, -84% 1h  
+- P=3N15: $91,429 1h vol, $13,085 mcap, -71% 1h  
+  CA `BokbeXrEGkcCvr7nZm1Ve2hmH9rMdCt7x5JpkFoTpump`
+- QSCRIBE: $37,057 1h vol, $2,709 mcap, -89% 1h  
   CA `CjFpkUUtxoufYRYqzAsmumqWwqmTNV8mgatXuy9dpump`
-- KINDELIA: $32,015 1h vol, $28,229 mcap, -18% 1h  
+- GHOSTLHQ: $22,901 1h vol, $9,387 mcap, +474% 1h  
+  CA `iViPLHa1g7CLPUEZpVgKmWNwXpQFgwKfknzY5GYpump`
+- KINDELIA: $21,874 1h vol, $17,470 mcap, -26% 1h  
   CA `4fswDDowVF28Xw88PxAaqYbjyJSBHFi9F1GwRseaSSe2`
+- SENDMAS: $14,505 1h vol, $2,501 mcap, -70% 1h  
+  CA `Gt4ua3r1NZVGGbKSsjFfh3PavVMjfNsVGKT7okjgpump`
