@@ -1,12 +1,12 @@
 # Trencher live report
 
-Updated 2026-12-05T05:28:42Z (paper trading, never real money)
+Updated 2026-12-05T05:43:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 293 routine calls and 20 plan-limit hits in 48h
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 291 routine calls and 20 plan-limit hits in 48h
 - Watch log: 63 coins being followed, 3854 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
@@ -73,7 +73,7 @@ Updated 2026-12-05T05:28:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:28Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 05:42Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 05:28Z VOLTAGEMS (MIGRATED, $67,462 mcap, $5,916 5m vol): PASS at conviction 2, PASS: 5m flow at 0.73x its hourly pace, no printed higher low, and a bottom buy on a story my radar doesn't name. Blocker: flow below pace (V1, V6).  
@@ -99,27 +99,27 @@ Updated 2026-12-05T05:28:42Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 6, dumped 46, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 6, dumped 47, flat 1, open 1 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- flow below pace: blocked 37, ran 8, dumped 25, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 36, ran 8, dumped 24, flat 1, open 3 (saving losses: keep it)
   - ran: PQC up to 1.54x  
     CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
   - ran: KAZUNON up to 1.67x  
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
-- near the high / chasing: blocked 35, ran 5, dumped 29, flat 1, open 0 (saving losses: keep it)
-  - ran: BUFFVAULT up to 1.56x  
-    CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
+- near the high / chasing: blocked 33, ran 4, dumped 28, flat 1, open 0 (saving losses: keep it)
   - ran: KAZUNON up to 1.67x  
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
   - ran: QMARKETS up to 1.63x  
     CA `C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump`
+  - ran: OP_CAT up to 2.4x  
+    CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
 - RugCheck danger: blocked 24, ran 5, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- bundles over the line: blocked 22, ran 5, dumped 16, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 22, ran 5, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
@@ -154,9 +154,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
   - ran: dickdog up to 1.89x  
     CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
-- thin 5m volume: blocked 10, ran 1, dumped 7, flat 0, open 2 (saving losses: keep it)
-  - ran: BUFFVAULT up to 1.56x  
-    CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
+- other: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
+  - ran: HAMSTER up to 1.63x  
+    CA `AFZ8nS744vgTPtsS37qTCipu9Dh2oGfrTrFZeJmcpump`
+  - ran: ZCAT up to 1.53x  
+    CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
 
 ## Daily review (2026-12-04, claude-opus-5-5)
 No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after costs. Before costs it made about +1.7%, and the 9.7% average round-trip cost on a $10 buy wiped that out. FINAL_STRETCH is the only setup in the green, at +1.9% net on 33 coins. That's 15 of 33 hitting the target where break-even needs about 14.2, so it's one coin away from red. The standard error is about ±6 points, so it can't be told apart from zero, and even a full week (~230 such coins) won't confirm an edge this small. The routine model can't be graded: it made zero would-buys in 24h. Every coin it reviewed got PASS, so there's nothing to compare against. Those 91 passed coins did a little better than the 117 checklist failures (net -7.0% vs -7.8%, 2x rate 22% vs 12%), but that's noise, not a measured skill.
@@ -199,11 +201,11 @@ Not quiet: the movers show four themes. Post-quantum Bitcoin is split: PQSB ($95
 ## Moving most in its scans, last 30 min (1h volume)
 - QESUS: $373,181 1h vol, $247,637 mcap, +236% 1h  
   CA `4RSV5cUCemxy3CiSHdpB7oYM2fuJFfzS3UZVpQx3pump`
+- NONCE: $352,901 1h vol, $1,333 mcap, -98% 1h  
+  CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
 - PQSB: $352,398 1h vol, $133,515 mcap, +153% 1h  
   CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
-- QAURA: $294,585 1h vol, $2,535,164 mcap, +4% 1h  
-  CA `DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump`
-- bro: $242,000 1h vol, $283,844 mcap, +30% 1h  
-  CA `AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz`
 - safecoin: $204,523 1h vol, $153,277 mcap, +35% 1h  
   CA `CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r`
+- Potatude: $117,518 1h vol, $1,564 mcap, -99% 1h  
+  CA `572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump`
