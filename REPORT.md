@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T00:40:37Z (paper trading, never real money)
+Updated 2026-12-05T00:55:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 300 routine calls and 20 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3801 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 54 coins being followed, 3807 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-05T00:40:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:40Z: 9 coins, 9 with pairs, 0 passed the market filters, 0 researched
+- 00:54Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:48Z KSB (FINAL_STRETCH, $13,933 mcap, $19,148 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 22.9% of supply (>20%) (V17)  
+  CA `HrffULvNPSmJb3h69ZSvRQMJorjjJJoa37aQKzY6pump`
 - 00:33Z Seg (MIGRATED, $251,192 mcap, $4,306 5m vol): PASS at conviction 3, PASS — no catalyst and theme pace 0.99x fails the bottom-buy gate, 5m flow is $4.3k under the $10k bar, and it's mid-range below its pullback high. Clean holders, but nothing to buy yet (V1, V6, V13).  
   CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
 - 00:31Z LTCE (FINAL_STRETCH, $16,028 mcap, $1,899 5m vol): REJECT, 5m volume $1,899 is dead (<$2,000) (V1)  
@@ -94,8 +96,6 @@ Updated 2026-12-05T00:40:37Z (paper trading, never real money)
   CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
 - 23:16Z ZERO (FINAL_STRETCH, $14,404 mcap, $4,783 5m vol): PASS at conviction 2, PASS — ZEROCOIN is the volume leader of a 10-copy "zero" vamp field, with 9.5% in bundle clusters, no ticker or CA calls, and zero buzz behind a 47.6% dip. Nothing is holding the story up. (V1, V3, V13)  
   CA `6fmakKeWwdtcdVxAZ7URFUCR5Atvr924HfdDUDoPpump`
-- 23:09Z Jeff (MIGRATED, $64,463 mcap, $26,987 5m vol): PASS at conviction 3, PASS: Jeff is 42 minutes old, still bleeding off a +163% hour spike, with no printed higher low. Blockers: too new, no higher low, bottom-buy gate (no catalyst, theme pace 0.74x). Watch only. (V1, V6)  
-  CA `9Yihe6MfjYJd4w78CDYLFACkLDuYtomZWtynX7Ropump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,18 +106,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- flow below pace: blocked 37, ran 9, dumped 27, flat 1, open 0 (saving losses: keep it)
-  - ran: Epstein Files up to 1.61x  
-    CA `8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump`
-  - ran: PQC up to 1.54x  
-    CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
-  - ran: KAZUNON up to 1.67x  
-    CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
 - near the high / chasing: blocked 37, ran 6, dumped 30, flat 1, open 0 (saving losses: keep it)
   - ran: Epstein Files up to 1.52x  
     CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
   - ran: BUFFVAULT up to 1.56x  
     CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
+  - ran: KAZUNON up to 1.67x  
+    CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
+- flow below pace: blocked 36, ran 9, dumped 26, flat 1, open 0 (saving losses: keep it)
+  - ran: Epstein Files up to 1.61x  
+    CA `8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump`
+  - ran: PQC up to 1.54x  
+    CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
   - ran: KAZUNON up to 1.67x  
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
 - too new / sniping: blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- bundles over the line: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 21, ran 4, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: QI up to 1.54x  
     CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
   - ran: ELON up to 1.9x  
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
-- dev share over 1%: blocked 13, ran 4, dumped 9, flat 0, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: KURO up to 2.08x  
     CA `ENvhv8MaUaKypZA184qYRinwBk8g18tvHeXyotvCpump`
   - ran: VAEL up to 2.73x  
@@ -198,16 +198,16 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta from the scan, not the crawler: fresh pump.fun character launches under 20 minutes old are the live flow. Swan ($19.9k cap, $22.8k 5m, +730% 1h, 59% buys) and APE ($8.5k, $18.3k 5m, +344%, 55% buys) lead, with LAND and ZERO on the same pattern. Quantum is fading: Q/ACC is -94% with zero 5m buys, QUANTUMGUY is -79% on $438 5m, and zQCAT has $9 of 5m volume, so the crawler's "quantum still alive" read doesn't match the scan. Older coins with buyers are thin. STC ($616k cap, 79% buys, $7.2k 5m, -29% in 1h) is the only older name with real buyer share, and the Trump news is loud but no Trump coin is on the movers. Setups to research, not enter: STC as a dip if it corrects 40-50% with 5m volume holding near $10k and buys above 55%; Swan as a possible FINAL_STRETCH only if it climbs toward the ~34k bond with 5m volume at or above $10k and buys holding. APE, LAND and the other parabolic new pairs are not chased (V1, V5). Jeff isn't in the scan and MICEFIGHT is dead ($3 5m), so the crawler's figures for them are unverified and I'm not using them. Holder, dev and bundle checks run on each coin before any entry.
+Meta: fresh pump.fun character launches under an hour old are the only flow with real buyers right now. APE ($15.4k cap, 77% buys, +703% 1h, but only $2.1k 5m) and Quantum Friday (12/4, $5.3k cap, 75% buys, $883 5m) are the clearest examples, and Quantum Cat ($40.6k cap, 62% buys, $1.7k 5m) shows the quantum theme still alive but thin. Older coins are fading: Seg is the one name with age and some buying (10h, $242k cap, 65% buys, $4k 5m), BRUH is at 10% buys, LFranc has $21 of 5m volume, and the Trump news is loud but no Trump coin is on the movers. The crawler's meta_summary figures for Swan, ZERO, LAND, Q/ACC and STC don't reconcile with the scan rows (the scan shows Swan at $2.6k cap and $44 5m), so I'm using the scan numbers only. Setups to research, not enter: Seg, if 5m volume holds at or above $10k through a 40-50% correction with buys above 55%; APE, only as a FINAL_STRETCH watch if it climbs toward the ~34k bond with 5m at or above $10k and buys holding. APE fails the volume bar today, and the parabolic new pairs stay unchased (V1, V5). Holder, dev and bundle checks run on any coin before entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MURTIN: $177,889 1h vol, $9,389 mcap, -60% 1h  
+- MURTIN: $127,324 1h vol, $5,653 mcap, -88% 1h  
   CA `AY4YmeRncieZCeBnUXxDm4CgL5hp5vKtZ6RzDZNAmanX`
-- APE: $69,433 1h vol, $15,399 mcap, +703% 1h  
-  CA `ggMqtd2GKGbgyVEoD8JHMrzKeNCiTY2RKxxp1huomZJ`
+- KSB: $56,193 1h vol, $13,685 mcap, +381% 1h  
+  CA `HrffULvNPSmJb3h69ZSvRQMJorjjJJoa37aQKzY6pump`
+- Holders: $53,366 1h vol, $1,724 mcap, -93% 1h  
+  CA `a7ghCaFuqKDbAUYcMfs5LXzs7RnqcNkGKrUhQHNpump`
 - Seg: $51,944 1h vol, $242,224 mcap, +27% 1h  
   CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
-- Holders: $50,964 1h vol, $4,139 mcap, -82% 1h  
-  CA `a7ghCaFuqKDbAUYcMfs5LXzs7RnqcNkGKrUhQHNpump`
-- 12/4: $38,615 1h vol, $3,698 mcap, +61% 1h  
-  CA `6PuWgNbx4zXMSTLgzati5KQ6LyJK86dWa8bDMrEXpump`
+- peg: $51,560 1h vol, $1,397 mcap, -98% 1h  
+  CA `DEDocKzrkw6NKebe1P2PR4dzu5Fynz3RRx9tb4dVpump`
