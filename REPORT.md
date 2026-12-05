@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T05:43:43Z (paper trading, never real money)
+Updated 2026-12-05T05:58:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 291 routine calls and 20 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3854 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 293 routine calls and 20 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3856 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-05T05:43:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:42Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 05:58Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:55Z QAURA (MIGRATED, $3,014,228 mcap, $11,519 5m vol): PASS at conviction 2, PASS: QAURA is a $3.0M migrated coin with 5m flow at 0.69x pace and 35% buys. The first resistance is 1.24x away, and the quantum theme is at 0.06x pace. Blockers: target too close, flow below pace, big cap with no room. (V1, V6)  
+  CA `DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump`
+- 05:52Z SHITCOIN (FINAL_STRETCH, $13,965 mcap, $3,075 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
+  CA `H3pHjETg4Hs522hyj1Bivxdo43dbJRCyXYsTJNazshit`
+- 05:52Z bro (DIP, $322,053 mcap, $17,245 5m vol): PASS at conviction 3, PASS — chasing a +30% five-minute candle on a bitcoin-riff theme the radar calls fading, no catalyst, and a 4.6% bundle cluster. Blocker: chasing spike + no rising narrative. (DIP, V1, V6, V13)  
+  CA `AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz`
 - 05:28Z VOLTAGEMS (MIGRATED, $67,462 mcap, $5,916 5m vol): PASS at conviction 2, PASS: 5m flow at 0.73x its hourly pace, no printed higher low, and a bottom buy on a story my radar doesn't name. Blocker: flow below pace (V1, V6).  
   CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
 - 05:20Z safecoin (MIGRATED, $143,189 mcap, $15,015 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
@@ -90,16 +96,10 @@ Updated 2026-12-05T05:43:43Z (paper trading, never real money)
   CA `DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump`
 - 05:04Z bro (DIP, $283,844 mcap, $14,555 5m vol): PASS at conviction 3, PASS: bro is a 66% dump with no catalyst, and its theme trades at 0.85x hourly pace. Bottom-buy gate blocks it. (V1, V6, V13)  
   CA `AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz`
-- 04:52Z QBTC (DIP, $584,834 mcap, $1,811 5m vol): REJECT, 5m volume $1,811 is dead (<$2,000) (V1)  
-  CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
-- 04:52Z NONCE (MIGRATED, $32,616 mcap, $13,557 5m vol): REJECT, RugCheck danger: Single holder ownership 62.54%  
-  CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
-- 04:48Z Poop (DIP, $40,366 mcap, $3,774 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
-  CA `9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 6, dumped 47, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 7, dumped 47, flat 1, open 1 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
-- near the high / chasing: blocked 33, ran 4, dumped 28, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 34, ran 4, dumped 28, flat 1, open 1 (saving losses: keep it)
   - ran: KAZUNON up to 1.67x  
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
   - ran: QMARKETS up to 1.63x  
@@ -196,16 +196,16 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet: the movers show four themes. Post-quantum Bitcoin is split: PQSB ($95k cap, $27k 5m, 52% buys, +302% 1h) and QAURA ($3.0M cap, $59k 5m, 56% buys) still have flow, while QBTC has dropped to $1.7k 5m and QCOIN, QESUS, XBT and STS are near zero, so the quantum meme is fading except for its originals. Computer-science jokes (P=NIS, i=nu, STS) are mixed to dying, with i=nu at 23% buys. Animal and plain-name coins have the healthiest flow: Potatude ($170k cap, $10.9k 5m, 60% buys, +82% 1h) and "safecoin" ($176k cap, $23.7k 5m, 64% buys, +127% 1h), the cleanest buy-side numbers in the set, though I haven't verified it's the original. Setups to research: safecoin and Potatude first, PQSB second, and QAURA only as a late, larger-cap trade. Holder, dev and bundle checks still run on each before any entry. The crawler's QBTC and "bro" figures don't match the scan, so I'm using scan numbers only, and bro isn't in the movers at all.
+Meta: plain-word meme tickers are the only theme with live flow. safecoin ($153k cap, $15.4k 5m, 53% buys) and SHITCOIN ($8.7k cap, $12.3k 5m, 0.6h old, pump.fun) are the cleanest; VOLTA GEMS ($67k cap, $5.9k 5m) is under the $10k 5m floor, so watch only. Quantum/Bitcoin riffs are fading: QBTC has a $618k cap but $1.4k 5m, and PQB and gBTC are under $1k 5m. Computer-science jokes (i=nu at $31 5m) and the 1h-spike coins (NONCE -97%, Potatude at $1 5m) are dead. The crawler's Potatude ($170k), PQSB and QAURA figures don't appear in the scan, so I'm ignoring them. The Trump memecoin dinner and demand-down headlines aren't showing up in the movers. Setups to research: safecoin first, SHITCOIN as a high-risk probe, and VOLTA GEMS only if its 5m volume clears $10k. Holder, dev and bundle checks run on each before any entry, and none of them are verified yet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QESUS: $373,181 1h vol, $247,637 mcap, +236% 1h  
-  CA `4RSV5cUCemxy3CiSHdpB7oYM2fuJFfzS3UZVpQx3pump`
-- NONCE: $352,901 1h vol, $1,333 mcap, -98% 1h  
+- NONCE: $283,747 1h vol, $1,333 mcap, -97% 1h  
   CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
-- PQSB: $352,398 1h vol, $133,515 mcap, +153% 1h  
-  CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
-- safecoin: $204,523 1h vol, $153,277 mcap, +35% 1h  
-  CA `CYhqr7b3grdr69YtcEPJDZMcdGRMEqg7AiCdw5baSP6r`
-- Potatude: $117,518 1h vol, $1,564 mcap, -99% 1h  
-  CA `572jdVsax5m14p3Y3MpPPBTBFMsUPfbYGv4L3R5ppump`
+- QAURA: $198,090 1h vol, $3,017,837 mcap, +9% 1h  
+  CA `DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump`
+- bro: $189,427 1h vol, $296,069 mcap, +7% 1h  
+  CA `AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz`
+- SHITCOIN: $100,999 1h vol, $13,965 mcap, +300% 1h  
+  CA `H3pHjETg4Hs522hyj1Bivxdo43dbJRCyXYsTJNazshit`
+- HODL: $46,673 1h vol, $10,980 mcap, +242% 1h  
+  CA `HoDLAS7uDNLLUFmd6dAtfVUXF9C9JiW9ZWpxQfZ8M8jb`
