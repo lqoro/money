@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T00:55:50Z (paper trading, never real money)
+Updated 2026-12-05T01:10:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 300 routine calls and 20 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3807 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 296 routine calls and 20 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3809 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-05T00:55:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:54Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 01:10Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:56Z Tom (MIGRATED, $63,025 mcap, $10,086 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.1% of supply (>20%) (V17)  
+  CA `3RgEEW3pRicrCPXLw27KWJBzhr11Bg7eWaDZqU42pump`
+- 00:56Z Jesus (MIGRATED, $68,183 mcap, $12,729 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 29.3% of supply (>20%) (V17)  
+  CA `5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump`
 - 00:48Z KSB (FINAL_STRETCH, $13,933 mcap, $19,148 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 22.9% of supply (>20%) (V17)  
   CA `HrffULvNPSmJb3h69ZSvRQMJorjjJJoa37aQKzY6pump`
 - 00:33Z Seg (MIGRATED, $251,192 mcap, $4,306 5m vol): PASS at conviction 3, PASS — no catalyst and theme pace 0.99x fails the bottom-buy gate, 5m flow is $4.3k under the $10k bar, and it's mid-range below its pullback high. Clean holders, but nothing to buy yet (V1, V6, V13).  
@@ -92,10 +96,6 @@ Updated 2026-12-05T00:55:50Z (paper trading, never real money)
   CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
 - 23:24Z STC (MIGRATED, $616,252 mcap, $7,207 5m vol): PASS at conviction 2, PASS: flow below pace, 5m $7.2k under the $10k bar, and the 72% drawdown is past the DIP range. Dead-story parody coin in a 24-copy field. (V1, V6)  
   CA `63zPw33QVJCajjffFYQBUUmdMLXLHTi4XYuPuKWypump`
-- 23:17Z Swan (FINAL_STRETCH, $19,501 mcap, $22,591 5m vol): PASS at conviction 3, PASS: parabolic spike, 16 minutes old and 84% to bond, with a vamp field and a top 10 at 22.9%. Blocker "chasing spike" (V1, V6).  
-  CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- 23:16Z ZERO (FINAL_STRETCH, $14,404 mcap, $4,783 5m vol): PASS at conviction 2, PASS — ZEROCOIN is the volume leader of a 10-copy "zero" vamp field, with 9.5% in bundle clusters, no ticker or CA calls, and zero buzz behind a 47.6% dip. Nothing is holding the story up. (V1, V3, V13)  
-  CA `6fmakKeWwdtcdVxAZ7URFUCR5Atvr924HfdDUDoPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
-- near the high / chasing: blocked 37, ran 6, dumped 30, flat 1, open 0 (saving losses: keep it)
-  - ran: Epstein Files up to 1.52x  
-    CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
-  - ran: BUFFVAULT up to 1.56x  
-    CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
-  - ran: KAZUNON up to 1.67x  
-    CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
 - flow below pace: blocked 36, ran 9, dumped 26, flat 1, open 0 (saving losses: keep it)
   - ran: Epstein Files up to 1.61x  
     CA `8TafzKmaAxehAMmfFo1YxM4LooevqYWK7Xh95bVYpump`
@@ -120,6 +113,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `kQ7vLoHAyf8PMdBY92uZMdnHyioD9kHPj66hJGz9CBD`
   - ran: KAZUNON up to 1.67x  
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
+- near the high / chasing: blocked 35, ran 6, dumped 28, flat 1, open 0 (saving losses: keep it)
+  - ran: Epstein Files up to 1.52x  
+    CA `GiebZgFyrS29h5nhPbjaW9vh9oNkjh4nLVzef2Jupump`
+  - ran: BUFFVAULT up to 1.56x  
+    CA `7LP3qSnxvTyHbxsqTcURtNSmvNTfT69W3Ef8FFMepump`
+  - ran: KAZUNON up to 1.67x  
+    CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
+- bundles over the line: blocked 23, ran 4, dumped 17, flat 0, open 2 (saving losses: keep it)
+  - ran: QI up to 1.54x  
+    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
+  - ran: ELON up to 1.9x  
+    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+  - ran: Suzy up to 1.56x  
+    CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
 - too new / sniping: blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
@@ -127,14 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-- bundles over the line: blocked 21, ran 4, dumped 17, flat 0, open 0 (saving losses: keep it)
-  - ran: QI up to 1.54x  
-    CA `6BtodjPi4BaFPecCpKFxvSiwXLtsh4PmLJKUGqSycvi3`
-  - ran: ELON up to 1.9x  
-    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-  - ran: Suzy up to 1.56x  
-    CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- RugCheck danger: blocked 19, ran 4, dumped 15, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
@@ -144,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 18, ran 1, dumped 16, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- falling knife / no higher low: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 12, ran 1, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
 - dev share over 1%: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
@@ -201,13 +201,13 @@ No edge yet. Across 232 settled coins the simple plan lost 8.0% per trade after 
 Meta: fresh pump.fun character launches under an hour old are the only flow with real buyers right now. APE ($15.4k cap, 77% buys, +703% 1h, but only $2.1k 5m) and Quantum Friday (12/4, $5.3k cap, 75% buys, $883 5m) are the clearest examples, and Quantum Cat ($40.6k cap, 62% buys, $1.7k 5m) shows the quantum theme still alive but thin. Older coins are fading: Seg is the one name with age and some buying (10h, $242k cap, 65% buys, $4k 5m), BRUH is at 10% buys, LFranc has $21 of 5m volume, and the Trump news is loud but no Trump coin is on the movers. The crawler's meta_summary figures for Swan, ZERO, LAND, Q/ACC and STC don't reconcile with the scan rows (the scan shows Swan at $2.6k cap and $44 5m), so I'm using the scan numbers only. Setups to research, not enter: Seg, if 5m volume holds at or above $10k through a 40-50% correction with buys above 55%; APE, only as a FINAL_STRETCH watch if it climbs toward the ~34k bond with 5m at or above $10k and buys holding. APE fails the volume bar today, and the parabolic new pairs stay unchased (V1, V5). Holder, dev and bundle checks run on any coin before entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MURTIN: $127,324 1h vol, $5,653 mcap, -88% 1h  
-  CA `AY4YmeRncieZCeBnUXxDm4CgL5hp5vKtZ6RzDZNAmanX`
+- Jesus: $597,483 1h vol, $68,183 mcap, -61% 1h  
+  CA `5mvmiqDTDRu6UEyo3ux8MMsYZyd4SD77UiEJ4BHApump`
+- Tom: $107,686 1h vol, $62,856 mcap, +168% 1h  
+  CA `3RgEEW3pRicrCPXLw27KWJBzhr11Bg7eWaDZqU42pump`
+- P: $100,855 1h vol, $5,340 mcap, +142% 1h  
+  CA `DK84uj9xcssGRyqHcGNXpe6c61y6ppTcc2c7NdLKskKR`
 - KSB: $56,193 1h vol, $13,685 mcap, +381% 1h  
   CA `HrffULvNPSmJb3h69ZSvRQMJorjjJJoa37aQKzY6pump`
-- Holders: $53,366 1h vol, $1,724 mcap, -93% 1h  
-  CA `a7ghCaFuqKDbAUYcMfs5LXzs7RnqcNkGKrUhQHNpump`
-- Seg: $51,944 1h vol, $242,224 mcap, +27% 1h  
-  CA `9CrNpJLFyfGqPpSdaHde7drhredCd1x37PXtemvrpump`
-- peg: $51,560 1h vol, $1,397 mcap, -98% 1h  
-  CA `DEDocKzrkw6NKebe1P2PR4dzu5Fynz3RRx9tb4dVpump`
+- MURTIN: $55,127 1h vol, $7,467 mcap, -20% 1h  
+  CA `AY4YmeRncieZCeBnUXxDm4CgL5hp5vKtZ6RzDZNAmanX`
