@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T14:02:58Z (paper trading, never real money)
+Updated 2026-12-05T14:18:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 20 plan-limit hits in 48h
-- Watch log: 28 coins being followed, 3939 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 20 plan-limit hits in 48h
+- Watch log: 30 coins being followed, 3939 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-05T14:02:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:02Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 14:17Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 14:18Z 988 (MIGRATED, $79,011 mcap, $6,793 5m vol): PASS at conviction 3, PASS: 988 is a MIGRATED dip with 5m flow at 0.35x its hourly pace and the theme at 0.37x. Blocker: "flow below pace". Crowd is leaving, not arriving (V1, V6).  
+  CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
+- 14:16Z HOPE (MIGRATED, $35,208 mcap, $24,838 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `AoFCsmzn3UebncW59z8pJWYd4QHLRiih4MWHpdMvY4Zx`
+- 14:13Z 2BROKE (no setup, $2,127 mcap, $0 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
 - 13:53Z CBUCKS (DIP, $2,631,949 mcap, $3,711 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 13:53Z SURVIVE (FINAL_STRETCH, $11,926 mcap, $4,051 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-05T14:02:58Z (paper trading, never real money)
   CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
 - 13:27Z Satoshi (MIGRATED, $85,715 mcap, $2,042 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 30.8% of supply (>20%) (V17)  
   CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
-- 13:18Z XMAS (MIGRATED, $717,213 mcap, $1,727 5m vol): REJECT, 5m volume $1,727 is dead (<$2,000) (V1)  
-  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
-- 13:13Z 2BROKE (no setup, $2,249 mcap, $433 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
-- 13:07Z CBUCKS (DIP, $2,932,946 mcap, $3,224 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 7, dumped 46, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 44, flat 0, open 2 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- flow below pace: blocked 31, ran 6, dumped 23, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 31, ran 6, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
   - ran: QEPE up to 1.72x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
-- RugCheck danger: blocked 24, ran 5, dumped 19, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 25, ran 5, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: QCOIN up to 1.59x  
     CA `4r6hxQihr5RcNeJC7sYKm1XHAimtk3f2hbGNxBy1pump`
   - ran: Lucy up to 1.54x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- too new / sniping: blocked 23, ran 5, dumped 18, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 4, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: PQC Panic up to 1.84x  
     CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
   - ran: ELON up to 1.9x  
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Meta, from the scanner: Bitcoin-origin naming and survival slogans are where the volume and buyers are. BITCOIN CTO (pumpswap, $58k mcap, $31k 5m, 60% buys, 18 min old) carries the biggest flow on the list, and SURVIVE on pumpswap ($23k mcap, $16.9k 5m, 61% buys, +5% 1h) and 988 "Never Kill Yourself" ($63k mcap, $9.8k 5m, 65% buys, +175% 1h) show the survival theme. Fading: animal and joke names (Bobo $111 5m, Doomer $505, Kindelia $289, Ghost Labs $16, Life on Mars $332), plus the pump.fun Satoshi Nakamoto at $6.9k mcap with $1.1k 5m and -44% 1h, which is under the $2k dead line. Setups to research, not buy: BITCOIN CTO first, confirming it is the original Bitcoin token and not a vamp, then holder, dev and bundle checks; SURVIVE on pumpswap as the cleaner flow read, after confirming which SURVIVE CA is the original. 988 is strong but already up 175% in an hour, so I'd only look on a pullback with volume holding. The web headlines (Trump dinner, tokenization) touch none of these movers, so I'm not anchoring on them. I used scanner numbers: the 15 movers add up to about $76k on 5m, not the $36k in the crawler summary.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BTCTO: $99,179 1h vol, $58,181 mcap, +165% 1h  
-  CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
-- SURVIVE: $95,608 1h vol, $7,218 mcap, -67% 1h  
+- 988: $233,219 1h vol, $70,797 mcap, +100% 1h  
+  CA `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
+- SURVIVE: $101,144 1h vol, $3,885 mcap, -82% 1h  
   CA `HtAJygwwbzgND8MQLAmYo9Z1pJEqvV9fLXotnSW2RPEK`
+- Fluffball: $88,929 1h vol, $8,934 mcap, +274% 1h  
+  CA `4UvjtgjaukR7gnD6d74sxtnEjzrf3Nf7Y5RVfGTXYMzX`
 - SURVIVE: $72,750 1h vol, $12,842 mcap, +432% 1h  
   CA `ESBJEHZMnNRKsdde4RvhPMHvf73iSX3utaxViUNVpump`
-- Freeze: $30,433 1h vol, $30,008 mcap, -15% 1h  
-  CA `2xYB1aX1j4SygrTTn8rRVeGKaJJDFMXRgnFDPCTgpump`
-- PlanB: $20,933 1h vol, $56,780 mcap, +39% 1h  
-  CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
+- HOPE: $25,076 1h vol, $33,344 mcap, +46% 1h  
+  CA `AoFCsmzn3UebncW59z8pJWYd4QHLRiih4MWHpdMvY4Zx`
