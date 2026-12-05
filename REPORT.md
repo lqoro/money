@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T16:34:26Z (paper trading, never real money)
+Updated 2026-12-05T16:49:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 257 routine calls and 20 plan-limit hits in 48h
-- Watch log: 34 coins being followed, 3949 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 258 routine calls and 20 plan-limit hits in 48h
+- Watch log: 37 coins being followed, 3949 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-05T16:34:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:33Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 16:48Z: 2 coins, 2 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 16:48Z BTCTO (DIP, $52,661 mcap, $2,562 5m vol): PASS at conviction 3, PASS: BITCOIN CTO is one of 22 same-ticker copies, the radar says the Bitcoin theme is flat, and there's no catalyst. Blocker: narrative not rising. (V1, V13)  
+  CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
+- 16:45Z P=U55Y (MIGRATED, $247,089 mcap, $12,561 5m vol): PASS at conviction 3, PASS: chasing. Up 415% in an hour, 6% off a $263k high, no printed higher low, and 5m flow at 0.77x pace. The site hides the CA behind "TBA" on a 0-day domain. (V1, V6, V13)  
+  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
+- 16:42Z Satoshi (DIP, $103,672 mcap, $4,367 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 31.1% of supply (>20%) (V17)  
+  CA `4p8HC2BvjEzdo1BpBL35Vn1CA9jpuf9nQq1BVFc2pump`
 - 16:32Z QRASH (MIGRATED, $32,748 mcap, $4,659 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `9NrhKuTYpHhYXh4NjJ5HDA29LCVimpwAr6PgEPAQpump`
 - 16:26Z DOE (FINAL_STRETCH, $11,934 mcap, $21,368 5m vol): PASS at conviction 2, PASS: blocker "too new / chasing spike". Six minutes old, up 632% on 5m, and a copy of a generic name with no story behind it. Farm until proven otherwise (V1, V6, V13).  
@@ -90,12 +96,6 @@ Updated 2026-12-05T16:34:26Z (paper trading, never real money)
   CA `7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM`
 - 15:17Z BTCTO (DIP, $41,398 mcap, $3,122 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.54x the hour's pace, under 0.6x)  
   CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
-- 15:14Z BADGER (FINAL_STRETCH, $16,528 mcap, $11,688 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `EiRTvQfuRCRGo8vGqVqegA1VKqN4dtWk2YequmuZrTbN`
-- 15:14Z 2BROKE (no setup, $2,249 mcap, $209 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
-- 15:12Z FEAR (MIGRATED, $42,003 mcap, $11,522 5m vol): PASS at conviction 3, PASS: chasing spike. FEAR is up 77% on the 5m and 22 minutes old, with no printed higher low. The one clean thing is the holders (top 10 at 22%, dev and bundles 0). (V1, V6)  
-  CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
-- near the high / chasing: blocked 33, ran 5, dumped 25, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 5, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: QMARKETS up to 1.63x  
     CA `C3AT5ryBeXkfoAHPiW4J9fXWLLxGxaE6s5P4vL14pump`
   - ran: OP_CAT up to 2.4x  
     CA `dd6MjWERMzTQ36V9YUXEUFK3d5D3XaiVTt4vrQ1pump`
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
-- flow below pace: blocked 30, ran 6, dumped 21, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 31, ran 6, dumped 21, flat 2, open 2 (saving losses: keep it)
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
   - ran: QEPE up to 1.72x  
@@ -144,9 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 16, ran 1, dumped 14, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
-- other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
-  - ran: ZCAT up to 1.53x  
-    CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
+- other: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 - falling knife / no higher low: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
@@ -197,13 +195,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Meta: fresh pump.fun character and fork names are the only thing getting real flow. AppleFork (12 min old, $5.4k 5m, 63% buys, +350% 1h, $8.8k mcap) leads, HEDGE is next ($3.1k 5m, $21k mcap, flat 1h), and Honey Badger (+314% 1h) is pumping into sellers with 37% buys on 5m. Fading hard: the fear/doom cluster (Fearcoin -67%, 988 -69%, Freeze -59%, HODL at $1 of 5m volume) and the old tokens (Doomer, Bobo, XMAS, Cartoon Money). The Bitcoin/Satoshi theme is flat, not rising: Satoshi Coin has 58% buys but $761 of 5m volume at $72k mcap, and BITCOIN CTO is not in the scanner JSON at all, so the crawler's $58k/$31k figures are unverified and I'm ignoring them. Setups to research, not buy: AppleFork only if I can identify the original and it isn't a vamp (Similar Tokens check), and HEDGE only if 5m volume climbs past $10k with buys holding above 50%; initials at 2x, stop at -30%, out at the 30-40k time stop, and holder, dev and bundle checks still have to run on each before any entry. It's thin, not quiet: three coins are moving, but the 15 movers total about $14k on 5m (the crawler said $33k), and nothing clears the $10k bar.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FEAR: $40,519 1h vol, $6,098 mcap, -80% 1h  
-  CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-- HEDGE: $28,398 1h vol, $10,306 mcap, -56% 1h  
-  CA `7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM`
-- AppleFork: $25,339 1h vol, $5,586 mcap, +185% 1h  
-  CA `D1kHD9qpaBs7GAGTKRp3LxxJcAAk5yMMvPsAh5iDpump`
-- BADGER: $25,042 1h vol, $14,311 mcap, -39% 1h  
-  CA `EiRTvQfuRCRGo8vGqVqegA1VKqN4dtWk2YequmuZrTbN`
+- P=U55Y: $198,150 1h vol, $260,377 mcap, +443% 1h  
+  CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
 - QRASH: $24,827 1h vol, $32,748 mcap, +48% 1h  
   CA `9NrhKuTYpHhYXh4NjJ5HDA29LCVimpwAr6PgEPAQpump`
+- DOE: $21,944 1h vol, $13,553 mcap, +731% 1h  
+  CA `iiCzmr7iMXEFk3XquMfNbieoasJhSyByMWexBo9Hdoe`
+- BTCTO: $21,904 1h vol, $52,661 mcap, +47% 1h  
+  CA `Zxk9ExCpFbvjJcjjBs7y7ZbvqGGj9rS5gTa4Jn6pump`
+- HEDGE: $17,195 1h vol, $11,160 mcap, -58% 1h  
+  CA `7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM`
