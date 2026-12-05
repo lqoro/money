@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-05T06:13:51Z (paper trading, never real money)
+Updated 2026-12-05T06:29:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 293 routine calls and 20 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3857 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 289 routine calls and 20 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 3858 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-05T06:13:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:13Z: 11 coins, 11 with pairs, 1 passed the market filters, 1 researched
+- 06:28Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:13Z VOLTAGEMS (MIGRATED, $115,900 mcap, $6,018 5m vol): PASS at conviction 3, PASS: near the high with flow under pace, first resistance only 1.11x away, and a tool-brand LARP story. Blockers: chasing, flow below pace, target too close. (V1, V6, V13)  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
   - ran: QLM up to 1.59x  
     CA `9LGBWgXvAQTXirZ6RgpTe8YexwpXYVHXF7uWHJzDpump`
-- near the high / chasing: blocked 34, ran 4, dumped 28, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 4, dumped 27, flat 1, open 1 (saving losses: keep it)
   - ran: KAZUNON up to 1.67x  
     CA `958W85jQL8Rjm35MZUHQFwxbBMpXBz1Wd4ZoqHNpump`
   - ran: QMARKETS up to 1.63x  
@@ -127,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
-- too new / sniping: blocked 21, ran 4, dumped 16, flat 0, open 1 (saving losses: keep it)
-  - ran: PQC Panic up to 1.84x  
-    CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
-  - ran: ELON up to 1.9x  
-    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-  - ran: Swan up to 2.05x  
-    CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
 - falling knife (code): blocked 21, ran 1, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: qOMPUTE up to 1.91x  
     CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
@@ -144,6 +137,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
+- too new / sniping: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
+  - ran: PQC Panic up to 1.84x  
+    CA `225gTJWEszEgPQPLdaD6AQxfkbNitixWs35Ae3Umpump`
+  - ran: ELON up to 1.9x  
+    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+  - ran: Swan up to 2.05x  
+    CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
 - falling knife / no higher low: blocked 12, ran 1, dumped 9, flat 0, open 2 (saving losses: keep it)
   - ran: SLOP up to 1.56x  
     CA `SKa94xktNx5V9gd6mURuutmSf9rK41vr6MXXqLKpump`
@@ -205,7 +205,7 @@ Meta: plain-word meme tickers are the only theme with live flow. safecoin ($153k
   CA `E8YhnZMpLWLsfAzia1wKJpNs8KqXsAYwEqKacPzdpump`
 - PQSB: $208,281 1h vol, $81,953 mcap, -15% 1h  
   CA `DiuqGHDN5A8ov2XMEHzCZv7UXUtUGL7PUN7YgbWFpump`
-- QAURA: $198,090 1h vol, $3,017,837 mcap, +9% 1h  
-  CA `DCgFwoVGQjDLHYvbwUSNar1t31RJMLk6RLzuHFW9pump`
-- bro: $189,427 1h vol, $296,069 mcap, +7% 1h  
-  CA `AX9XjCfx5kTGRnketPWYCGjZ1BPFNowv7vXTpLNL9Dgz`
+- VOLTAGEMS: $82,827 1h vol, $117,361 mcap, +53% 1h  
+  CA `AVpQkrHppUY1BYiw38Zq9E5pTUkEaBtkTsNePLstpump`
+- QBTC: $30,162 1h vol, $751,619 mcap, +16% 1h  
+  CA `HuY8cSA6utZPU3LobnnbHyJFqcRSQpB5nJVoYTyRpump`
