@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T21:52:25Z (paper trading, never real money)
+Updated 2026-12-06T22:07:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 12 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 4068 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 12 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 4072 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-06T21:52:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:52Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 22:06Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:06Z NYSE (MIGRATED, $182,463 mcap, $5,815 5m vol): PASS at conviction 2, PASS — 5m flow at 0.71x pace and the candle is up 36% in five minutes, so this is a chase in a 14-copy vamp field. Blocker: "flow below pace" (V1, V6, V3).  
+  CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
+- 22:06Z LAURA (MIGRATED, $456,687 mcap, $69,456 5m vol): PASS at conviction 4, PASS: mid-range. Entry is 76% above the printed higher low near 0.00026, and the coin is 6 minutes past a peak with no bounce yet. Top 10 at 20.5%, and the site is about 2 hours old. (V1, V6)  
+  CA `3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump`
 - 21:50Z QROLL (DIP, $472,198 mcap, $2,324 5m vol): PASS at conviction 2, PASS: dead story, not a bottom buy. Quantum is fading, the site is a parody LARP that doesn't show this CA, and the theme runs at 0.64x pace. (V1, V13)  
   CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
 - 21:37Z QBTC (MIGRATED, $173,057 mcap, $2,190 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-06T21:52:25Z (paper trading, never real money)
   CA `6UmpTrfqxGx9LcjkuD3DuYoSKjrPxuSmPdDh7c9Wpump`
 - 21:05Z UNKNOWN (MIGRATED, $64,544 mcap, $30,244 5m vol): REJECT, Top 10 hold 30.1% ex-pool (>25%) (V13)  
   CA `6ErKKH2FAwAuCddkAXayz9qyevh1V5Wni3QS3fZ9TNs4`
-- 21:04Z QROLL (DIP, $530,230 mcap, $2,605 5m vol): PASS at conviction 3, PASS: no higher low, theme volume at 0.61x pace, and a parody LARP site. Blocker "flow below pace" plus "no higher low" (V1, V6, V13).  
-  CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
-- 21:02Z ELEVENPAY (MIGRATED, $77,324 mcap, $2,346 5m vol): REJECT, Dev holds 2.7% (>1%) (V13, V17)  
-  CA `5rQT1rty5qFFZuq5eUSY19kfbMtPYuDeAcM5QQU2pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 9, dumped 30, flat 1, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 9, dumped 31, flat 1, open 3 (saving losses: keep it)
   - ran: Poop up to 2.07x  
     CA `9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw`
   - ran: LAURA up to 2.07x  
@@ -125,12 +125,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- flow below pace: blocked 19, ran 2, dumped 13, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 20, ran 2, dumped 14, flat 3, open 1 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
-- falling knife (code): blocked 16, ran 1, dumped 12, flat 2, open 1 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
@@ -152,9 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- crowd leaving / fading volume: blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
-  - ran: P=syop up to 1.91x  
-    CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
+- falling knife / no higher low: blocked 7, ran 0, dumped 5, flat 1, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-06, claude-opus-5-5)
 Nothing has a positive after-cost edge yet. Before costs the whole filtered universe roughly breaks even (about -0.9% average). The estimated 9.3% round trip on a $10 buy turns that into -10.2%. The 1.5x / -20% plan only breaks even if about 42% of coins hit 1.5x before -20%, and only FINAL_STRETCH clears that: 44.1% of 34 coins, net +1.4%. With 34 samples the 95% range on that hit rate is roughly 27–61%, and one runner (Fluffball) is counted twice. Counted once, the net is about 0%, so it is noise. The routine model gave zero would-buys in 24h. It passed on all 67 coins it researched, including Fluffball (13x) and Blep (7x), so there is nothing to compare. Its passes (-10.6%) did no better than the coins the checklist failed (-8.3%).
@@ -195,13 +193,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 The live meta is brand and person parody plus AI-slop naming. LAURA (Laura Sats, $238k cap, $53k 5m, 58% buys, +37% in the hour) has the cleanest flow, and SLOP (slopcoin, $16.7k cap, $52k 5m, 64% buys, +191%) and microsoft ($7.9k cap, $14.5k 5m, +54%) ride the same joke lane, but both are under 30 minutes old and bundle-prone. Rising: LAURA, SLOP, microsoft, and NYSE (87% buys, but only $5.3k 5m and -23% in the hour). Fading: the quantum names (NON at zero 5m volume and -55%, QROLL 38% buys on $2.2k 5m), the doom cluster (DOOM, DOOMER, Houseshare, all near-zero 5m), and the Santa theme (GIFT -35%, 29% buys). The crawler's "quantum is the meta" and "USAID has flow" claims don't hold on the board: NON shows no 5m volume and USAID isn't in the scan at all, so I'm ignoring both. Setups to research, not buy yet: LAURA first (holder, bundle and dev checks, then a pullback that keeps flow, not a chase), THE UNKNOWN ($31.5k 5m, 50% buys, +88% on Raydium, if the buyers hold), and SLOP or microsoft only if they still clear $10k 5m after 30 minutes with buys above 55%. The board is not quiet, so this is a live setup list, not a sit-out.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- USAID: $600,440 1h vol, $3,194 mcap, -100% 1h  
+- LAURA: $491,477 1h vol, $456,687 mcap, +82% 1h  
+  CA `3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump`
+- USAID: $344,601 1h vol, $2,987 mcap, -100% 1h  
   CA `B43vdHnvtyB4b1jhBwFTAwCvG9apTM8QZtcwEufpump`
-- DOOM: $214,608 1h vol, $13,461 mcap, -43% 1h  
-  CA `ENJWvWhje5rgKTpuQQZQq1zQG8QKVmr7mWbZSH6npump`
 - s/acc: $190,368 1h vol, $49,718 mcap, +85% 1h  
   CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
-- ai/dec: $95,286 1h vol, $31,724 mcap, +258% 1h  
-  CA `95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump`
-- microsoft: $76,633 1h vol, $4,610 mcap, -10% 1h  
-  CA `9zB7kx8DP3cK5puSYEQkzqovFi7JUpm2FzxkD6tbpump`
+- NYSE: $98,120 1h vol, $182,463 mcap, +31% 1h  
+  CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
+- LATTICE: $67,844 1h vol, $8,183 mcap, -68% 1h  
+  CA `DvvZMJ3iPxX4g28AEssJRhWNbT4KzYAVZRgj8Sxbpump`
