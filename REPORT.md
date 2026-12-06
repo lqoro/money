@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T18:35:36Z (paper trading, never real money)
+Updated 2026-12-06T18:50:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 12 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 4052 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 44 coins being followed, 4052 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-06T18:35:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:34Z: 9 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 18:50Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:44Z ASTRO (FINAL_STRETCH, $13,913 mcap, $12,251 5m vol): PASS at conviction 2, PASS: ASTRO is a 43% fall off a $24.5k spike with no story behind it, and the top 10 hold 21.5%. Blocker: "dead story" and "no catalyst." (V1, V6, V13)  
+  CA `EDoPaNgRf3y9ZkR1XSdvPp17FJS3qTgiC2ihLP9Zpump`
+- 18:41Z QROLL (MIGRATED, $573,447 mcap, $2,314 5m vol): PASS at conviction 2, PASS. QROLL is a 40%-off-high MIGRATED bounce with $2.3k of 5m flow, a 0.47 buy share, and no printed higher low. The quantum theme is fading and the CA isn't on its own site. Blocker: flow below pace. (V1, V6, V13)  
+  CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
+- 18:39Z FOLD (DIP, $182,597 mcap, $2,049 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
+- 18:39Z abcdef (MIGRATED, $47,990 mcap, $25,181 5m vol): PASS at conviction 2, PASS: two minutes old, 6% off a peak it hasn't built a base under, and 7 copies on one meme with no leader. Blockers: "too new", "chasing", "no higher low", "split crowd" (V1, V3, V6).  
+  CA `EckU4xwxeQ6cmsoQ8QQ52hoVm1XgogjaUbvZV8jgpump`
 - 18:31Z PQC (MIGRATED, $432,992 mcap, $34,820 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump`
 - 18:22Z PushCoin (MIGRATED, $399,031 mcap, $73,228 5m vol): REJECT, Top 10 hold 29.3% ex-pool (>25%) (V13)  
@@ -88,25 +96,17 @@ Updated 2026-12-06T18:35:36Z (paper trading, never real money)
   CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
 - 17:46Z PQC (MIGRATED, $230,038 mcap, $69,703 5m vol): PASS at conviction 4, PASS — 10 minutes old, 14% off a spike that was up 188% in the hour, no printed higher low, and the first resistance is only 1.16x away. Clean holders, real flow, wrong structure. Wait (V1, V6).  
   CA `DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump`
-- 17:45Z QROLL (MIGRATED, $685,845 mcap, $4,858 5m vol): PASS at conviction 3, PASS — 5m flow at 0.76x pace and $4.9k on the 5m, theme at 0.82x pace, and the project's site doesn't show this CA. A bounce off a 0.000377 low isn't a printed higher low yet. Blocker: flow below pace. (V1, V3, V6)  
-  CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
-- 17:41Z QCard (FINAL_STRETCH, $17,820 mcap, $2,943 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
-  CA `GEvH6EK2hwcBYvPCtf2A3TL4g7nUw777EyanDPJ2pump`
-- 17:31Z NYSE (MIGRATED, $137,529 mcap, $11,110 5m vol): REJECT, Top 10 hold 53.0% ex-pool (>25%) (V13)  
-  CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
-- 17:26Z STARMAN (FINAL_STRETCH, $23,386 mcap, $53,769 5m vol): PASS at conviction 3, PASS — up 169% on the 5m at 11x the hourly pace with no printed higher low. That's a spike, not a pullback. Wait for the retrace (V1, V6).  
-  CA `CDPDcWa2WhkyEmF3VzNBTxxvRPWfS4GGyX4cU9sWm4xK`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 13, dumped 31, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 13, dumped 29, flat 1, open 2 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
     CA `G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn`
   - ran: OPCAT up to 1.58x  
     CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
-- too new / sniping: blocked 25, ran 5, dumped 18, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 26, ran 5, dumped 19, flat 0, open 2 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - other: blocked 14, ran 4, dumped 10, flat 0, open 0 (saving losses: keep it)
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
-- thin 5m volume: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
+- thin 5m volume: blocked 7, ran 3, dumped 3, flat 0, open 1 (mixed)
   - ran: LTCE up to 1.53x  
     CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
   - ran: DAO up to 2.76x  
@@ -199,11 +199,11 @@ Meta per scan_movers: fresh pump.fun/PumpSwap launches are the only coins with r
 ## Moving most in its scans, last 30 min (1h volume)
 - PQC: $702,646 1h vol, $415,277 mcap, +420% 1h  
   CA `DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump`
+- Optus: $492,474 1h vol, $14,229 mcap, -41% 1h  
+  CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
 - PushCoin: $470,345 1h vol, $399,031 mcap, +365% 1h  
   CA `7tFCQKaRTBfP2Fx824udboQeibJEQ8pbPyYNjGjdpump`
-- NYSE: $248,332 1h vol, $164,314 mcap, +34% 1h  
-  CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
-- PawsAI: $100,101 1h vol, $3,442 mcap, +46% 1h  
-  CA `3SQJ9DKZqGExzKPN9vHM4dtQrhwAePsxt53YR6ompump`
-- Hare: $77,056 1h vol, $60,840 mcap, +137% 1h  
-  CA `2X2NitajanV7fZ2CVTBApfpqe1LM72P3ZCUu62tspump`
+- QBTC: $58,243 1h vol, $164,350 mcap, +31% 1h  
+  CA `6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump`
+- ASTRO: $44,614 1h vol, $13,913 mcap, +188% 1h  
+  CA `EDoPaNgRf3y9ZkR1XSdvPp17FJS3qTgiC2ihLP9Zpump`
