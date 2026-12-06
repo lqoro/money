@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T09:44:55Z (paper trading, never real money)
+Updated 2026-12-06T10:00:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 12 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 4000 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 43 coins being followed, 4001 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-06T09:44:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:44Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 09:59Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:58Z RIZZMAS3 (FINAL_STRETCH, $13,760 mcap, $33,087 5m vol): PASS at conviction 3, PASS — chasing spike: up 68% in 5m at 11x the hourly pace, six minutes old, no printed higher low, and two bigger tokens share the ticker. Blocker "chasing spike" (V1, V6).  
+  CA `8sBkmvNB2fxy3neMyFGTxwXLMxXaTDmLvyLVmVtypump`
+- 09:52Z SI (MIGRATED, $75,160 mcap, $90,189 5m vol): PASS at conviction 4, PASS: chasing spike. SI is at 9.2x its hourly 5m pace, so this is a spike, not a higher-low pullback. Wait. (V1, V6)  
+  CA `EvXoDfXUH7MPiry3N8GckdLowTPiXbTg8H654YSCpump`
 - 09:44Z Pinu (DIP, $84,004 mcap, $5,023 5m vol): PASS at conviction 3, PASS — Pinu's dip is on a fading animal-riff theme with no catalyst, and the first resistance is only 1.19x away. Holders are clean, the story isn't. (V1, V6, V13)  
   CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
 - 09:37Z PMC (DIP, $644,603 mcap, $5,459 5m vol): PASS at conviction 3, PASS: 24 copies of the ticker, the theme is running at 0.32x pace, and there's no catalyst. The original is still hard to call from this data. (V1, V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-06T09:44:55Z (paper trading, never real money)
   CA `8VqJZncwh4vGszRdkLKEhh6DktgydJCvJ6Yj4845pump`
 - 08:18Z ELFONT (MIGRATED, $32,253 mcap, $29,374 5m vol): PASS at conviction 3, PASS: ELFONT is 2 minutes old, up 35% on the 5m, one of 10 copies of the same ticker, with no printed higher low. Blocker: "chasing spike" (V1, V6).  
   CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
-- 08:13Z Pinu (DIP, $139,470 mcap, $2,877 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.45x the hour's pace, under 0.6x)  
-  CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
-- 08:12Z insane (FINAL_STRETCH, $14,811 mcap, $19,279 5m vol): PASS at conviction 3, PASS: vamp field, not the leader. INSANE has more 5m flow and the radar names it, and this one is up 596% in an hour with no socials. Blocker "vamp field, not leader" (V1, V3).  
-  CA `6E5fvvGPJUEhFgjz58tEwppXFYTsqaMFoyHXj2FEahhd`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 11, dumped 41, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 11, dumped 40, flat 2, open 0 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 26, ran 4, dumped 18, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 25, ran 4, dumped 17, flat 3, open 1 (saving losses: keep it)
   - ran: SUZY up to 1.95x  
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- too new / sniping: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Not quiet, but the flow is thin and mostly fading. scan_movers has one real fresh flow, SCUM ($65k cap, $38k 5m, 67% buys, 0.4h old, +166% 1h), and most of the rest sits under $10k on the 5m. Four themes show up across several coins: (1) animal/pet riffs (ZEPE, POPDOG, POLYBEAR, Boom cat, wifmas, Pinu, PQC), mostly cooling at -74%, -92%, -91% and -42%; (2) quantum (QUANTONK, PQC), with 88% and 86% buy ratios but only $3.2k and $375 of 5m volume, which fits the crawler's post-quantum narrative but isn't money yet; (3) fresh absurd-name launches (insane, ELFONT) that spike and dump within the hour (-57%, -64%); (4) Trump-memecoin news, which the headlines describe as a declining narrative, with no Trump-named mover in the scan, so I'm not chasing it. The crawler's BOOM and wifmas numbers ($13k/$12.7k caps, $16-24k 5m) conflict with scan ($2k caps, zero 5m, -91%/-92%), so I'm treating its "live plays" as stale and not using them. Setups to research now, no entries: SCUM (it qualifies for the MIGRATED filter, but it's +166% in an hour, so it only counts as a pullback that holds above $10k 5m with buys above half); Pinu ($79k cap, -42% 1h, $7.3k 5m, a dip candidate only if volume rebuilds past $10k); QUANTONK ($105k cap, strong buy ratio, needs 5m back above $10k). Holder, dev and bundle checks run when each coin is researched, so their absence here is not a reason for a verdict.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SCUM: $383,766 1h vol, $1,323 mcap, -95% 1h  
+- SCUM: $287,841 1h vol, $1,427 mcap, -98% 1h  
   CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
-- ELFONT: $131,472 1h vol, $8,363 mcap, -89% 1h  
-  CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
+- SI: $117,006 1h vol, $75,160 mcap, +207% 1h  
+  CA `EvXoDfXUH7MPiry3N8GckdLowTPiXbTg8H654YSCpump`
 - PMC: $83,989 1h vol, $663,578 mcap, +16% 1h  
   CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
 - Pinu: $45,234 1h vol, $85,705 mcap, -15% 1h  
   CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
-- QUANTONK: $17,784 1h vol, $81,690 mcap, -15% 1h  
-  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
+- RIZZMAS3: $36,240 1h vol, $14,593 mcap, +630% 1h  
+  CA `8sBkmvNB2fxy3neMyFGTxwXLMxXaTDmLvyLVmVtypump`
