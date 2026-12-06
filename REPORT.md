@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T20:21:17Z (paper trading, never real money)
+Updated 2026-12-06T20:36:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 12 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 4057 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 231 routine calls and 12 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 4061 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-06T20:21:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:20Z: 11 coins, 10 with pairs, 0 passed the market filters, 0 researched
+- 20:35Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:34Z NYSE (DIP, $143,069 mcap, $6,115 5m vol): PASS at conviction 3, PASS. Parody DIP on a 12-copy ticker field, theme flow at 0.82x pace, no printed higher low, no catalyst. Blocker: "theme volume below pace" and "no catalyst" (V1, V3, V13).  
+  CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
+- 20:34Z LAURA (MIGRATED, $293,387 mcap, $62,054 5m vol): PASS at conviction 2, PASS: chasing a spike at 7% off a fresh high, 5m flow under pace, no printed higher low, and a 2-day-old redirect site. Blocker: chasing. (V1, V6)  
+  CA `3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump`
 - 20:09Z UNKNOWN (MIGRATED, $49,258 mcap, $3,910 5m vol): REJECT, Top 10 hold 31.9% ex-pool (>25%) (V13)  
   CA `6ErKKH2FAwAuCddkAXayz9qyevh1V5Wni3QS3fZ9TNs4`
 - 20:06Z USAID (MIGRATED, $431,129 mcap, $53,182 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
@@ -92,10 +96,6 @@ Updated 2026-12-06T20:21:17Z (paper trading, never real money)
   CA `EckU4xwxeQ6cmsoQ8QQ52hoVm1XgogjaUbvZV8jgpump`
 - 19:26Z QROLL (MIGRATED, $582,470 mcap, $2,056 5m vol): PASS at conviction 3, PASS — flow below pace (5m $2,056, 0.89x hourly), no printed higher low, and QROLL is not the leader of a 7-copy quantum vamp field. Clean holders don't fix that. (V1, V6)  
   CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
-- 19:25Z FOLD (DIP, $234,736 mcap, $1,221 5m vol): REJECT, 5m volume $1,221 is dead (<$2,000) (V1)  
-  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
-- 19:17Z PQC (DIP, $406,172 mcap, $4,539 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.17x the hour's pace, under 0.6x)  
-  CA `DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,11 +106,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
   - ran: CHAD up to 1.81x  
     CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
-- RugCheck danger: blocked 24, ran 2, dumped 21, flat 0, open 1 (saving losses: keep it)
-  - ran: NONCE up to 2.6x  
-    CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
-  - ran: Higher up to 2.34x  
-    CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - too new / sniping: blocked 24, ran 5, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
@@ -118,29 +113,36 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-- flow below pace: blocked 23, ran 2, dumped 16, flat 3, open 2 (saving losses: keep it)
-  - ran: JEET up to 1.68x  
-    CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
-  - ran: GNOCCHI up to 1.92x  
-    CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
-- near the high / chasing: blocked 22, ran 5, dumped 16, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 5, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- other: blocked 14, ran 4, dumped 10, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 23, ran 2, dumped 16, flat 3, open 2 (saving losses: keep it)
+  - ran: JEET up to 1.68x  
+    CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
+  - ran: GNOCCHI up to 1.92x  
+    CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
+- RugCheck danger: blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
+  - ran: NONCE up to 2.6x  
+    CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
+  - ran: Higher up to 2.34x  
+    CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
+  - ran: USAID up to 1.57x  
+    CA `B43vdHnvtyB4b1jhBwFTAwCvG9apTM8QZtcwEufpump`
+- falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
+  - ran: TENDIES up to 1.76x  
+    CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
+- other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
   - ran: Blip up to 1.66x  
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
-  - ran: TENDIES up to 1.76x  
-    CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- bundles over the line: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: SQ276 up to 2.36x  
     CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
   - ran: SCUM up to 1.58x  
@@ -192,16 +194,16 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher meta read, from scan_movers (crawler numbers ignored where they disagree). Four themes are moving: (1) quantum names, the biggest cluster but split: QBTC ($145k mcap, $16.6k 5m, 57% buys) is the live one, PQC spiked +718% on only $4.7k 5m, and FEPE and QCard are dead; (2) animal cats, Hare "The Runner" ($53k, +124% in the hour, $7.3k 5m, 47% buys) and QCAT ($40k, $7.9k 5m); (3) institution parodies, New York Slut Exchange ($147k, $5.6k 5m, 81% buys, flat hour) and Optus ($8.9k cap after $282k of hourly volume, 40% buys, a farm suspect); (4) fresh attention-named launches, Call It ($16.9k, $23.6k 5m, +874% in the hour, six minutes old) and attentionwhore ($25k, $5.5k 5m). Fading: PushCoin -99.6%, QCard -75%, ELEVENPAY with 0% buys, White Elephant, and the news narratives (Trump dinner, Blockworks) have no flow on the board. Setups to research, not buy: QBTC is the only name clearing both the $10k 5m bar and the 30k+ range, so it gets the full holder, bundle and dev check first; Hare and NYSE sit just under $10k 5m, so they're recheck-and-watch; Call It is too new and under 30k to be more than a hype check. The crawler said Hare and NYSE clear $10k and Optus is $39.5k; scan_movers says otherwise, so I used the scanner numbers.
+Trencher read, from scan_movers (crawler figures ignored where they conflict). The live flow is in fresh launches: NON (quantum-named, $7k cap, $13.8k 5m, 65% buys, +301% in the hour), VEE2 ($14k cap, $8.4k 5m, 73% buys) and ALGOPAD ($7.7k, 66% buys, +303%) are all under 15 minutes old and rising, so the theme is "new, buyers arriving" but it is young and bundle-prone. Quantum is the crawler's top narrative, but the board shows only NON with real flow; QBTC ($1.45k 5m) and QROLL ($2k 5m) are thin. Government-satire USAID ($355k, $74k 5m) has volume but 37% buys, so sellers are in control. Fading: Zanara, Tolean, MrBaby, CallCoin, Optus and attentionwhore are down 55–95% in the hour on near-zero 5m volume, and the Trump dinner and Blockworks news have no flow on the board. Setups to research, not buy: NON (full holder, bundle and dev check, recheck once it is 30+ minutes old); USAID only if buyers return above 50% on $10k+ 5m; THE UNKNOWN ($44.7k, +51%, but $4.3k 5m fails the $10k bar, so recheck). Quiet is not the call here: the movers are not quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- LAURA: $1,189,294 1h vol, $297,081 mcap, +641% 1h  
+  CA `3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump`
+- Zanara: $187,955 1h vol, $1,341 mcap, -98% 1h  
+  CA `E1euZXxmhJU67yQ1TkrDm4X3uSmwXJruqQWEgJZPpump`
 - USAID: $126,498 1h vol, $355,063 mcap, +46% 1h  
   CA `B43vdHnvtyB4b1jhBwFTAwCvG9apTM8QZtcwEufpump`
-- Tolean: $69,551 1h vol, $4,930 mcap, -80% 1h  
-  CA `7onpTdBZTq6JTe6VnXaEe84xdqfhZphbCDphsYo5orYz`
-- CALL: $55,262 1h vol, $1,826 mcap, -12% 1h  
-  CA `At62pQuy77dmy7NDatW5DzZdMc5WkcJX7GVezfghpump`
-- UNKNOWN: $30,082 1h vol, $44,717 mcap, +51% 1h  
-  CA `6ErKKH2FAwAuCddkAXayz9qyevh1V5Wni3QS3fZ9TNs4`
-- attentionho: $29,649 1h vol, $18,536 mcap, -34% 1h  
-  CA `9hrjmnLrou72rEkAHfxTbwybGEw9APmJ2t56hegYpump`
+- NYSE: $89,366 1h vol, $139,169 mcap, +14% 1h  
+  CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
+- marble: $74,803 1h vol, $1,971 mcap, +12% 1h  
+  CA `6CXBGPveFKZV2UZDGDHx6TfzV7xATVE6maeuRbXZpump`
