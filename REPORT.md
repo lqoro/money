@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T13:32:47Z (paper trading, never real money)
+Updated 2026-12-06T13:47:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 231 routine calls and 12 plan-limit hits in 48h
-- Watch log: 28 coins being followed, 4027 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 12 plan-limit hits in 48h
+- Watch log: 28 coins being followed, 4028 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T13:32:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:32Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 13:46Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:37Z Blip (DIP, $108,926 mcap, $80,150 5m vol): PASS at conviction 3, PASS — Blip is a spike that's already dumping: 5m is -57% after a 2.5e-4 spike, no catalyst, and the linked site is a debit-card company that doesn't show this CA. Blocker: "no catalyst" (V1, V6, V13).  
+  CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
 - 13:28Z MINT (MIGRATED, $53,502 mcap, $3,315 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
   CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
 - 13:04Z Thanos (DIP, $69,594 mcap, $12,548 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.48x the hour's pace, under 0.6x)  
@@ -94,8 +96,6 @@ Updated 2026-12-06T13:32:47Z (paper trading, never real money)
   CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - 10:49Z Dopameme (MIGRATED, $42,815 mcap, $7,207 5m vol): REJECT, Dev holds 16.5% (>1%) (V13, V17)  
   CA `HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump`
-- 10:37Z NABI (FINAL_STRETCH, $12,759 mcap, $12,861 5m vol): PASS at conviction 2, PASS: chasing spike in a 14-copy name field, and this isn't the theme leader. A name riff with no X, no site and no story. (V1, V3, V6)  
-  CA `GbYzh2wCThAThChQdXjRmV392gxHryhckNxhiDGEpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
   - ran: Tesla Throne up to 1.63x  
     CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
-- near the high / chasing: blocked 21, ran 5, dumped 15, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 5, dumped 14, flat 1, open 0 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
   - ran: PlanB up to 1.61x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 The meta is thin and short-lived: fresh, short, no-story joke tickers that have already migrated to PumpSwap, under about 5 hours old, at $70k–$110k market cap, are the only coins in scan_movers taking real 5-minute volume. Thanos Rot ($12.5k 5m, 57% buys, +179% 1h, $70k cap) and Blip ($25.1k 5m, 52% buys, $108k cap) are the two that clear the $10k bar, and both fit that joke-name style (V1, V6). Fading: the holiday animal coins (BOBO $116 5m, flat 1h), the "desk" tech names (Mint Desk $760 5m), and absurd tweet-style names (Fuck You Higher with zero 5m volume; Dopameme $109 5m after -15% 1h). No Trump-named coin is in the movers, so the news isn't driving this tape. Research only, no entry: Thanos Rot and Blip, each needing 5m volume to hold above $10k with buys staying above half, plus clean holder, dev and bundle checks (V6, V13). Data note: the crawler summary put Blip at $2.5k 5m and Dopameme at +186% 1h, which conflicts with scan_movers, so I used the scan figures.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Thanos: $311,352 1h vol, $69,594 mcap, +179% 1h  
-  CA `87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump`
-- mao: $52,675 1h vol, $7,427 mcap, +255% 1h  
+- Blip: $433,285 1h vol, $117,204 mcap, +74% 1h  
+  CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+- mao: $59,182 1h vol, $5,485 mcap, +162% 1h  
   CA `28WxqKEezfcYLu4yqBGYTTe55hKzWuADg47CAgW2pump`
 - MINT: $42,991 1h vol, $55,264 mcap, +10% 1h  
   CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
-- FOLD: $16,075 1h vol, $208,468 mcap, +20% 1h  
+- FOLD: $16,694 1h vol, $189,504 mcap, +0% 1h  
   CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
-- Dopameme: $10,959 1h vol, $19,598 mcap, -40% 1h  
-  CA `HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump`
+- FEPE: $15,673 1h vol, $174,021 mcap, -16% 1h  
+  CA `5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump`
