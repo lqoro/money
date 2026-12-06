@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T05:27:29Z (paper trading, never real money)
+Updated 2026-12-06T05:42:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 12 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3966 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 231 routine calls and 12 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 3969 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T05:27:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:26Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 05:42Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:41Z peat (FINAL_STRETCH, $12,108 mcap, $6,607 5m vol): REJECT, Top 10 hold 31.8% ex-pool (>25%) (V13)  
+  CA `peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk`
 - 05:11Z Pinu (MIGRATED, $60,226 mcap, $75,653 5m vol): PASS at conviction 3, PASS — chasing spike: +70% on 5m at 7.9x hourly pace, a 7-minute-old migration, and no printed higher low. One of 16 same-ticker copies, with no catalyst. Blockers: "chasing spike", "too new", "no higher low", "no catalyst" (V1, V6, V13).  
   CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
 - 05:03Z PMC (MIGRATED, $1,174,347 mcap, $3,029 5m vol): PASS at conviction 2, PASS: flow below pace (0.03x the hourly), no printed higher low, $1.17M with no room to the first target. Copy of a 23-coin field. (V1, V6, V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-06T05:27:29Z (paper trading, never real money)
   CA `5Sa6dUUcwmWPdqGMX4yDuLour7gh1VdbQ6npBNznaUiC`
 - 04:04Z qrBTC (DIP, $717,893 mcap, $3,610 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.04x the hour's pace, under 0.6x)  
   CA `DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump`
-- 04:04Z TEST (MIGRATED, $63,554 mcap, $32,825 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 76.7% of supply (>20%) (V17)  
-  CA `9iJ5HubdQyDS3Lt7iieMGMT7SPGgyt6G2n5D15AJpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 10, dumped 39, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 10, dumped 39, flat 2, open 2 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 29, ran 5, dumped 20, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 28, ran 5, dumped 19, flat 3, open 1 (saving losses: keep it)
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SUZY up to 1.95x  
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
-- near the high / chasing: blocked 25, ran 4, dumped 20, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 4, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
   - ran: PlanB up to 1.61x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
-- bundles over the line: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 17, ran 4, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Meta is split: one live lane, and most of the other spikes have already died. The live one is the joke/ape lane, led by Simon Says Ape (APE): 12 minutes old, $16k cap, $16.4k on 5m, 59% buys, the only mover with real 5m flow. Quantum (qrBTC, QUANTONK) has the story and the buy ratio (64% and 81%) but only about $1.1-1.2k on 5m, so it's holding a narrative, not pulling money. Cat, holiday and absurd-name launches (catsinbox, XMAS, Terminal, Testicular, capytrade) and PMC ($1.06M of 1h volume on $2.4k of 5m) are spikes with near-zero 5m now, so they're fading, not setups. Setup to research: APE as a FINAL_STRETCH candidate, but only after holder, dev and bundle checks, probe-sized with a stop below the pre-spike base, because a +755% hour is exit-liquidity risk. "guy" (the little guy, $5.3k 5m, 52% buys) is a weak second. The crawler's numbers for "guy" and QUANTONK conflict with the scan, so I used the scan figures.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PMC: $1,056,087 1h vol, $1,174,347 mcap, +249% 1h  
-  CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
-- Pinu: $114,784 1h vol, $60,226 mcap, +145% 1h  
-  CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
-- TEST: $80,167 1h vol, $1,308 mcap, -97% 1h  
-  CA `9iJ5HubdQyDS3Lt7iieMGMT7SPGgyt6G2n5D15AJpump`
-- guy: $37,715 1h vol, $71,145 mcap, +47% 1h  
+- APE: $114,126 1h vol, $3,194 mcap, +71% 1h  
+  CA `2QunToB7tACWwJFVoeMuLf1jHPF3vJgwJjwpXcSipump`
+- peat: $46,089 1h vol, $12,461 mcap, +620% 1h  
+  CA `peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk`
+- guy: $33,279 1h vol, $63,785 mcap, +22% 1h  
   CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
-- capytrade: $26,079 1h vol, $2,678 mcap, -79% 1h  
-  CA `GNQcmvWi9NwhvpxY7BzUEo59cLGRW8D7nUFKg4pApump`
+- YARL: $27,024 1h vol, $10,584 mcap, +258% 1h  
+  CA `FugDKLYUsfNbXnrh8VyWsZXbrfivWh9xMyLwETHApump`
+- QUANTONK: $21,588 1h vol, $262,915 mcap, -20% 1h  
+  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
