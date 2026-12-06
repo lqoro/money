@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T08:59:30Z (paper trading, never real money)
+Updated 2026-12-06T09:14:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 12 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3996 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 43 coins being followed, 3997 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-06T08:59:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:58Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 09:14Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 08:58Z Pinu (DIP, $78,890 mcap, $7,215 5m vol): PASS at conviction 3, PASS: Pinu is a 70% DIP with no catalyst, the narrative isn't rising, and there's no printed higher low. Blocker: bottom-buy owner rule (V1, V6, V13).  
@@ -113,13 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 27, ran 5, dumped 19, flat 3, open 0 (saving losses: keep it)
-  - ran: Jesus up to 1.74x  
-    CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- flow below pace: blocked 26, ran 4, dumped 19, flat 3, open 0 (saving losses: keep it)
   - ran: SUZY up to 1.95x  
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
+  - ran: Tesla Throne up to 1.63x  
+    CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
 - near the high / chasing: blocked 24, ran 5, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-- bundles over the line: blocked 16, ran 3, dumped 12, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 16, ran 4, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
   - ran: cooked up to 2.2x  
@@ -196,16 +196,16 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but the real 5m flow is concentrated in a few fresh pump.fun launches riding cat and dog-face animal riffs. BOOM ($13.4k cap, $23.9k 5m, 61% buys, 0.2h old) and the pump.fun wifmas ($12.7k cap, $15.9k 5m, 63% buys, 0.1h old) are the live plays, but both are up 500%+ in the hour, so I won't chase them. ZEPE (Pepe, 71% buys) and POPDOG (-47% 1h, $307 5m) are the same animal idea already cooling, and Quantum (qGlow at -89%, qrBTC at $825 5m), Xmas/holiday (XmasCooke $85 5m) and the absurd-name coins (catsinbox, PORTLESS, Casascius) are at near-zero volume and fading. Research only, no entry: BOOM and the pump.fun wifmas become pullback watches if 5m stays above $10k with buys holding after the spike, and ZEPE fails the MIGRATED 5m floor at $3.1k. The pumpswap wifmas (-90%) shares the name, so confirm the right CA first. POGE, Pinu and QUANTONK from the crawler are not in the scan data, so I'm not treating their numbers as confirmed.
+Not quiet, but the flow is thin and mostly fading. scan_movers has one real fresh flow, SCUM ($65k cap, $38k 5m, 67% buys, 0.4h old, +166% 1h), and most of the rest sits under $10k on the 5m. Four themes show up across several coins: (1) animal/pet riffs (ZEPE, POPDOG, POLYBEAR, Boom cat, wifmas, Pinu, PQC), mostly cooling at -74%, -92%, -91% and -42%; (2) quantum (QUANTONK, PQC), with 88% and 86% buy ratios but only $3.2k and $375 of 5m volume, which fits the crawler's post-quantum narrative but isn't money yet; (3) fresh absurd-name launches (insane, ELFONT) that spike and dump within the hour (-57%, -64%); (4) Trump-memecoin news, which the headlines describe as a declining narrative, with no Trump-named mover in the scan, so I'm not chasing it. The crawler's BOOM and wifmas numbers ($13k/$12.7k caps, $16-24k 5m) conflict with scan ($2k caps, zero 5m, -91%/-92%), so I'm treating its "live plays" as stale and not using them. Setups to research now, no entries: SCUM (it qualifies for the MIGRATED filter, but it's +166% in an hour, so it only counts as a pullback that holds above $10k 5m with buys above half); Pinu ($79k cap, -42% 1h, $7.3k 5m, a dip candidate only if volume rebuilds past $10k); QUANTONK ($105k cap, strong buy ratio, needs 5m back above $10k). Holder, dev and bundle checks run when each coin is researched, so their absence here is not a reason for a verdict.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- ELFONT: $377,047 1h vol, $13,560 mcap, -43% 1h  
+  CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
 - SCUM: $114,485 1h vol, $65,265 mcap, +166% 1h  
   CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
 - PMC: $78,657 1h vol, $635,153 mcap, +32% 1h  
   CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
-- insane: $61,957 1h vol, $11,938 mcap, -50% 1h  
+- insane: $63,200 1h vol, $10,312 mcap, -57% 1h  
   CA `6E5fvvGPJUEhFgjz58tEwppXFYTsqaMFoyHXj2FEahhd`
 - Pinu: $60,237 1h vol, $79,254 mcap, -42% 1h  
   CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
-- wifmas: $60,109 1h vol, $2,415 mcap, -93% 1h  
-  CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
