@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T05:57:48Z (paper trading, never real money)
+Updated 2026-12-06T06:12:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 12 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3973 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 12 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 3974 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-06T05:57:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:57Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 06:12Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:04Z qrBTC (DIP, $853,462 mcap, $2,522 5m vol): PASS at conviction 3, PASS: blocker "no catalyst". Bottom-buy rule fails on narrative and catalyst, and the project site doesn't show this CA. 18 same-theme copies. (V1, V3, V13)  
+  CA `DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump`
+- 06:00Z BOYSCLUB (FINAL_STRETCH, $13,341 mcap, $20,249 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
+  CA `3q2LVk7PRoMeuLJgvuU5iMrWfWkoNhFycBZn6UFQpump`
 - 05:56Z POGE (MIGRATED, $73,626 mcap, $24,766 5m vol): PASS at conviction 2, PASS — 6% off a $78k high right after a +209% hour, 24 copies of the ticker, theme at 0.55x pace. Chasing the crowd on the way out (V1, V6, V13).  
   CA `7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump`
 - 05:56Z Pinu (MIGRATED, $223,079 mcap, $62,872 5m vol): PASS at conviction 3, PASS — too new and too close. Up 809% in an hour, 52 minutes old, first resistance only 1.16x away and no base above the hourly low. Blockers: "too new", "target too close", "mid-range" (V1, V6).  
@@ -92,14 +96,10 @@ Updated 2026-12-06T05:57:48Z (paper trading, never real money)
   CA `2QunToB7tACWwJFVoeMuLf1jHPF3vJgwJjwpXcSipump`
 - 04:40Z guy (DIP, $53,780 mcap, $5,290 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
   CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
-- 04:18Z capytrade (no setup, $10,380 mcap, $23,794 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `GNQcmvWi9NwhvpxY7BzUEo59cLGRW8D7nUFKg4pApump`
-- 04:18Z PMC (MIGRATED, $861,060 mcap, $53,081 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
-  CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 10, dumped 39, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 11, dumped 40, flat 2, open 1 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -113,34 +113,34 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 29, ran 5, dumped 19, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 29, ran 5, dumped 20, flat 3, open 1 (saving losses: keep it)
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SUZY up to 1.95x  
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
-- near the high / chasing: blocked 23, ran 4, dumped 18, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 4, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- too new / sniping: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
-  - ran: ELON up to 1.9x  
-    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+- too new / sniping: blocked 18, ran 3, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
-- bundles over the line: blocked 17, ran 4, dumped 13, flat 0, open 0 (saving losses: keep it)
-  - ran: ELON up to 1.9x  
-    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+  - ran: FEAR up to 1.68x  
+    CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
+- bundles over the line: blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
   - ran: cooked up to 2.2x  
     CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
+  - ran: SQ276 up to 2.36x  
+    CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
 - falling knife (code): blocked 15, ran 1, dumped 12, flat 0, open 2 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
@@ -196,7 +196,7 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta is split: one live lane, and most of the other spikes have already died. The live one is the joke/ape lane, led by Simon Says Ape (APE): 12 minutes old, $16k cap, $16.4k on 5m, 59% buys, the only mover with real 5m flow. Quantum (qrBTC, QUANTONK) has the story and the buy ratio (64% and 81%) but only about $1.1-1.2k on 5m, so it's holding a narrative, not pulling money. Cat, holiday and absurd-name launches (catsinbox, XMAS, Terminal, Testicular, capytrade) and PMC ($1.06M of 1h volume on $2.4k of 5m) are spikes with near-zero 5m now, so they're fading, not setups. Setup to research: APE as a FINAL_STRETCH candidate, but only after holder, dev and bundle checks, probe-sized with a stop below the pre-spike base, because a +755% hour is exit-liquidity risk. "guy" (the little guy, $5.3k 5m, 52% buys) is a weak second. The crawler's numbers for "guy" and QUANTONK conflict with the scan, so I used the scan figures.
+The live lane is young pump.fun and PumpSwap launches with real 5m buying: POGE (Pepe Doge riff, 0.4h old, $24k 5m, 63% buys), Pinu ($63k 5m, 53% buys, 0.9h old, after a +809% hour), and BOYSCLUB and peat (0.1–0.4h old, $20k and $6k 5m). The quantum story (qrBTC, QUANTONK, 69–73% buys) is holding narrative but only $1–2k on 5m, so it isn't pulling new money. Fading: holiday XMAS ($943 5m, 38% buys), cat and absurd-name spikes like catsinbox (0% buys, -33% 1h) and copycat, APE (-64% 1h, $17 5m), and PMC ($7.8k 5m, -28% 1h) cooling after its spike. Setups to research: POGE as a MIGRATED candidate (73k cap, above the $30k floor, $24k 5m), probe-sized with a stop below the pre-spike base after holder, dev and bundle checks; Pinu only as a dip-buy if 5m volume holds, since a +809% hour is exit-liquidity risk. BOYSCLUB and peat are new-pair territory I won't snipe. The crawler's APE and "guy" figures conflict with the scan, so I used the scan numbers.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Pinu: $752,926 1h vol, $223,079 mcap, +809% 1h  
@@ -205,7 +205,7 @@ Meta is split: one live lane, and most of the other spikes have already died. Th
   CA `7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump`
 - PMC: $80,986 1h vol, $850,820 mcap, -28% 1h  
   CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
-- YARL: $53,419 1h vol, $2,308 mcap, -22% 1h  
+- YARL: $53,585 1h vol, $1,960 mcap, -34% 1h  
   CA `FugDKLYUsfNbXnrh8VyWsZXbrfivWh9xMyLwETHApump`
-- peat: $46,089 1h vol, $12,461 mcap, +620% 1h  
-  CA `peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk`
+- guy: $21,474 1h vol, $54,481 mcap, -15% 1h  
+  CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
