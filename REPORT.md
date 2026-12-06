@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T01:25:31Z (paper trading, never real money)
+Updated 2026-12-06T01:40:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 23 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3912 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 21 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3919 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T01:25:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:25Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 01:40Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:37Z XMAS (MIGRATED, $1,054,256 mcap, $2,717 5m vol): PASS at conviction 3, PASS — no breakout, flow below pace, sellers in control and it just broke its hourly low, in a 22-copy field whose site doesn't show the CA. (V1, V3, V13)  
+  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
 - 01:13Z SPEED (FINAL_STRETCH, $13,747 mcap, $17,346 5m vol): PASS at conviction 2, PASS — chasing spike: 5m candle up 73% at 5.9x the hourly pace, and a 5.7% bundle cluster sits inside a 26-copy same-ticker field with no X. Blockers: "chasing spike", "split crowd". (V1, V3, V6)  
   CA `8c2jmbi6c6NLJ8BQUz9AYq7mJ7Bbj8V7jFoVsnBrpump`
 - 00:58Z TENDIES (MIGRATED, $230,366 mcap, $6,165 5m vol): REJECT, Top 10 hold 35.2% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-06T01:25:31Z (paper trading, never real money)
   CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
 - 23:57Z TOLY (MIGRATED, $44,547 mcap, $43,971 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
   CA `At1XsJujTzdtss728tRnhWMoXUwjB5ndPW8SpxPApump`
-- 23:54Z LPQC (DIP, $67,552 mcap, $21,569 5m vol): REJECT, Top 10 hold 28.3% ex-pool (>25%) (V13)  
-  CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 9, dumped 44, flat 0, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 9, dumped 44, flat 0, open 3 (saving losses: keep it)
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 27, ran 5, dumped 20, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 28, ran 5, dumped 20, flat 2, open 1 (saving losses: keep it)
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SUZY up to 1.95x  
@@ -193,13 +193,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 The live meta is self-referential pump.fun and AI-wrapper jokes. CALLING ($89.9k cap, $47.7k 5m, 57% buys, +142% 1h, 0.3h old) and XWRAPPED ($11.7k, $4.1k 5m, 64% buys, +238% 1h) are the two with real money and buyers, while Will Smith AI (72% buys) is too thin at $633 of 5m volume. The quantum lane is fading in the scan, not rising. LPQC shows $65k cap, $1.8k 5m, 40% buys and -17% 1h, which contradicts the crawler's 56%, $21.8k and +100% figures, and TOLY ($4.3k cap, $11 5m, zero buys) is not the $36k/$46.8k coin the crawler described, so I'm trusting the scan. Animal and body jokes (CHICKEN, catwifhat, testicle, Fluffball) are dumping 70-90% on thin buys, so that lane is dead. Setups to research: CALLING only on a pullback that holds 5m volume near $40k+ with buys above 50%, out if 5m buys fall under 45%; XWRAPPED on a dip if buys hold above 55%; TENDIES ($231k, 34h old, $6.2k 5m, +171% 1h) is watch-only until 5m volume clears $10k. Holder, dev and bundle checks still have to run on each before any entry. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CALLING: $496,138 1h vol, $16,427 mcap, -59% 1h  
+- CALLING: $395,272 1h vol, $11,921 mcap, -84% 1h  
   CA `4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump`
-- TENDIES: $101,938 1h vol, $230,635 mcap, +171% 1h  
-  CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- worth: $68,424 1h vol, $33,996 mcap, -49% 1h  
-  CA `8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump`
-- EET: $65,259 1h vol, $37,682 mcap, -44% 1h  
+- XWRAPPED: $52,721 1h vol, $17,871 mcap, +243% 1h  
+  CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
+- EET: $50,236 1h vol, $34,985 mcap, -32% 1h  
   CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- CHICKEN: $40,821 1h vol, $5,139 mcap, -78% 1h  
+- worth: $46,240 1h vol, $88,164 mcap, +5% 1h  
+  CA `8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump`
+- CHICKEN: $42,486 1h vol, $1,903 mcap, -92% 1h  
   CA `FS91MzkJjhJaEcgbmz9KcLFeNFM73t6g2XKvNxaVpump`
