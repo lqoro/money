@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T12:16:21Z (paper trading, never real money)
+Updated 2026-12-06T12:31:24Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 12 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 4017 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 12 plan-limit hits in 48h
+- Watch log: 35 coins being followed, 4017 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-06T12:16:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:16Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 12:30Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:21Z MINT (MIGRATED, $33,321 mcap, $3,054 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
+  CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
+- 12:18Z Thanos (MIGRATED, $66,908 mcap, $44,103 5m vol): PASS at conviction 3, PASS: chasing a spike, 13 minutes old, no higher low, no story. Blocker: "chasing spike". (V1, V6)  
+  CA `87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump`
 - 12:06Z Blip (no setup, $12,143 mcap, $2,058 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
 - 11:38Z WILBUR (FINAL_STRETCH, $16,532 mcap, $7,727 5m vol): PASS at conviction 3, PASS: chasing spike, 5m up 65% in minutes. 17 copies of the same name with no catalyst and theme pace at 0.46x. The bottom-buy gate fails. (V1, V6, V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-06T12:16:21Z (paper trading, never real money)
   CA `8sBkmvNB2fxy3neMyFGTxwXLMxXaTDmLvyLVmVtypump`
 - 09:52Z SI (MIGRATED, $75,160 mcap, $90,189 5m vol): PASS at conviction 4, PASS: chasing spike. SI is at 9.2x its hourly 5m pace, so this is a spike, not a higher-low pullback. Wait. (V1, V6)  
   CA `EvXoDfXUH7MPiry3N8GckdLowTPiXbTg8H654YSCpump`
-- 09:44Z Pinu (DIP, $84,004 mcap, $5,023 5m vol): PASS at conviction 3, PASS — Pinu's dip is on a fading animal-riff theme with no catalyst, and the first resistance is only 1.19x away. Holders are clean, the story isn't. (V1, V6, V13)  
-  CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
-- 09:37Z PMC (DIP, $644,603 mcap, $5,459 5m vol): PASS at conviction 3, PASS: 24 copies of the ticker, the theme is running at 0.32x pace, and there's no catalyst. The original is still hard to call from this data. (V1, V13)  
-  CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 11, dumped 35, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 11, dumped 35, flat 2, open 1 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
   - ran: Tesla Throne up to 1.63x  
     CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
-- near the high / chasing: blocked 22, ran 5, dumped 16, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 5, dumped 15, flat 1, open 0 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
   - ran: PlanB up to 1.61x  
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 The tape is quiet and the movers say so: the best 5-minute volume in scan_movers is Blip at $2.5k, and nothing clears the $10k bar. The rising theme is short, funny, no-story joke tickers launched on pump.fun in the last ~1.5h: Blip ($13.5k cap, +372% 1h, 56% buys) and Dopameme ($32.9k cap, +186% 1h, 57% buys). That's two coins, so it's a thin pattern, not a confirmed meta. Fading: tech/quantum "desk" names (Singularity Desk -69%, Post Quantum Charizard at zero 5m volume and -23%), absurd tweet-style names (Fuck You Higher -92%, Fridge -44%), and the holiday animal coins (DEGEN RUDOLPH and Bobo the Bear flat, under $200 5m each). Setups to research, no entry: Blip (pump.fun, pre-migration style) and Dopameme (migrated style, under 12h old, above $30k cap). Each becomes a candidate only if 5m volume clears $10k with buys holding above half, and holder, dev and bundle checks come back clean. The crawler's Dopameme numbers ($7.6k 5m, $41k cap) don't match scan_movers, so I used the scan figures. No Trump-named coin is moving in the trenches, so the news isn't what's driving this tape.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Higher: $73,268 1h vol, $1,846 mcap, -93% 1h  
+- Thanos: $95,572 1h vol, $74,879 mcap, +200% 1h  
+  CA `87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump`
+- Higher: $73,503 1h vol, $1,653 mcap, -93% 1h  
   CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- Fridge: $39,453 1h vol, $2,562 mcap, -44% 1h  
+- WILBUR: $62,496 1h vol, $4,066 mcap, -79% 1h  
+  CA `EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB`
+- Fridge: $39,471 1h vol, $2,529 mcap, -45% 1h  
   CA `3tbkeBbEverNEkZJLsW7bbA7KjA3X6os3zHHPf3bpump`
 - Blip: $26,915 1h vol, $13,469 mcap, +372% 1h  
   CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- MINT: $19,430 1h vol, $19,121 mcap, -16% 1h  
-  CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
-- SINGULARITY: $18,159 1h vol, $1,896 mcap, -69% 1h  
-  CA `BMvFKiTviQ1QgTMYX2xRKxsC78KkcnDe2hAcRMJopump`
