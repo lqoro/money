@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T20:36:30Z (paper trading, never real money)
+Updated 2026-12-06T20:51:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 231 routine calls and 12 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 4061 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 12 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 4061 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-06T20:36:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:35Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 20:50Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:48Z DOOM (MIGRATED, $40,000 mcap, $56,592 5m vol): PASS at conviction 2, PASS: DOOM is 5 minutes old, up 55% in 5m at 12x its hourly pace and 3% off its own high. That's chasing a spike and too new to trade (V1, V6).  
+  CA `ENJWvWhje5rgKTpuQQZQq1zQG8QKVmr7mWbZSH6npump`
+- 20:43Z PEPP (MIGRATED, $33,399 mcap, $3,741 5m vol): REJECT, Top 10 hold 31.4% ex-pool (>25%) (V13)  
+  CA `Af5DtM4SAeTkvjJRgh21hN7YKMzSdxYkwpQAAw39pump`
+- 20:40Z ai/dec (no setup, $28,584 mcap, $4,674 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump`
 - 20:34Z NYSE (DIP, $143,069 mcap, $6,115 5m vol): PASS at conviction 3, PASS. Parody DIP on a 12-copy ticker field, theme flow at 0.82x pace, no printed higher low, no catalyst. Blocker: "theme volume below pace" and "no catalyst" (V1, V3, V13).  
   CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
 - 20:34Z LAURA (MIGRATED, $293,387 mcap, $62,054 5m vol): PASS at conviction 2, PASS: chasing a spike at 7% off a fresh high, 5m flow under pace, no printed higher low, and a 2-day-old redirect site. Blocker: chasing. (V1, V6)  
@@ -90,23 +96,17 @@ Updated 2026-12-06T20:36:30Z (paper trading, never real money)
   CA `5rQT1rty5qFFZuq5eUSY19kfbMtPYuDeAcM5QQU2pump`
 - 19:45Z marble (FINAL_STRETCH, $16,173 mcap, $7,505 5m vol): PASS at conviction 2, PASS. Bottom buy with no narrative, no catalyst, no higher low. A 9x pump that's already giving back. Farm-shaped. (V1, V6, V13)  
   CA `6CXBGPveFKZV2UZDGDHx6TfzV7xATVE6maeuRbXZpump`
-- 19:36Z Zanara (MIGRATED, $60,149 mcap, $46,766 5m vol): PASS at conviction 3, PASS — Zanara is up 136% on the hour and 31% on the last 5m at 5.2x its hourly pace. That's a spike, not a pullback, and no higher low has printed off the $2.5e-5 hourly low. Its only social link is a FIFA account, not its own X. Chasing, no structure, unverified community (V1, V6, V13).  
-  CA `E1euZXxmhJU67yQ1TkrDm4X3uSmwXJruqQWEgJZPpump`
-- 19:34Z abcdef (MIGRATED, $50,419 mcap, $18,423 5m vol): PASS at conviction 2, PASS: chasing a +57% 5m spike, 5m flow at 0.94x pace with sellers ahead (48% buys), and a 20-copy vamp field with no higher low. Blockers: "chasing spike", "flow below pace", "split crowd". (V1, V6, V13)  
-  CA `EckU4xwxeQ6cmsoQ8QQ52hoVm1XgogjaUbvZV8jgpump`
-- 19:26Z QROLL (MIGRATED, $582,470 mcap, $2,056 5m vol): PASS at conviction 3, PASS — flow below pace (5m $2,056, 0.89x hourly), no printed higher low, and QROLL is not the leader of a 7-copy quantum vamp field. Clean holders don't fix that. (V1, V6)  
-  CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 12, dumped 30, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 12, dumped 30, flat 1, open 4 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: OPCAT up to 1.58x  
     CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
   - ran: CHAD up to 1.81x  
     CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
-- too new / sniping: blocked 24, ran 5, dumped 19, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 24, ran 5, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
@@ -120,11 +120,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- flow below pace: blocked 23, ran 2, dumped 16, flat 3, open 2 (saving losses: keep it)
-  - ran: JEET up to 1.68x  
-    CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
-  - ran: GNOCCHI up to 1.92x  
-    CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
 - RugCheck danger: blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: NONCE up to 2.6x  
     CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
@@ -132,10 +127,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
   - ran: USAID up to 1.57x  
     CA `B43vdHnvtyB4b1jhBwFTAwCvG9apTM8QZtcwEufpump`
+- flow below pace: blocked 22, ran 2, dumped 15, flat 3, open 2 (saving losses: keep it)
+  - ran: JEET up to 1.68x  
+    CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
+  - ran: GNOCCHI up to 1.92x  
+    CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
 - falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
+- other: blocked 13, ran 5, dumped 8, flat 0, open 0 (mixed)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
@@ -199,11 +199,11 @@ Trencher read, from scan_movers (crawler figures ignored where they conflict). T
 ## Moving most in its scans, last 30 min (1h volume)
 - LAURA: $1,189,294 1h vol, $297,081 mcap, +641% 1h  
   CA `3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump`
-- Zanara: $187,955 1h vol, $1,341 mcap, -98% 1h  
+- Zanara: $109,757 1h vol, $1,320 mcap, -98% 1h  
   CA `E1euZXxmhJU67yQ1TkrDm4X3uSmwXJruqQWEgJZPpump`
-- USAID: $126,498 1h vol, $355,063 mcap, +46% 1h  
-  CA `B43vdHnvtyB4b1jhBwFTAwCvG9apTM8QZtcwEufpump`
 - NYSE: $89,366 1h vol, $139,169 mcap, +14% 1h  
   CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
-- marble: $74,803 1h vol, $1,971 mcap, +12% 1h  
-  CA `6CXBGPveFKZV2UZDGDHx6TfzV7xATVE6maeuRbXZpump`
+- ai/dec: $60,722 1h vol, $34,365 mcap, +36% 1h  
+  CA `95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump`
+- DOOM: $59,714 1h vol, $36,564 mcap, +42% 1h  
+  CA `ENJWvWhje5rgKTpuQQZQq1zQG8QKVmr7mWbZSH6npump`
