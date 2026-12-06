@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T07:43:54Z (paper trading, never real money)
+Updated 2026-12-06T07:58:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 12 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3982 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 44 coins being followed, 3986 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-06T07:43:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:42Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 07:58Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:52Z wifmas (FINAL_STRETCH, $12,657 mcap, $15,856 5m vol): PASS at conviction 3, PASS: chasing spike. wifmas is up 259% on 5m at 10.8x the hour's pace, 4% off a 6-minute-old high, and it's the leader of an 18-copy wif field the radar never named. Wait for a retrace and a printed higher low, if it survives the bond (V1, V6).  
+  CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
+- 07:52Z BOOM (FINAL_STRETCH, $16,801 mcap, $23,501 5m vol): PASS at conviction 3, PASS: 14 minutes old, up 885% in an hour from a $1.7k low, after an +85% five-minute candle. That's a spike, not a pullback, and the peak is only 1.27x away. Blockers: chasing spike, too new, target too close. (V1, V6)  
+  CA `2Y9n2ngPjrVkptTaCkra1EKDangmtxytgtvS11xYpump`
 - 07:31Z QUANTONK (MIGRATED, $150,800 mcap, $2,824 5m vol): PASS at conviction 3, PASS: QUANTONK's 5m flow is $2.8k at half the hourly pace, and the coin sits 81% off its $794k peak. That's outside the MIGRATED buy zone and past the DIP ceiling. The quantum theme is holding, not rising. (V1, V6)  
   CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
 - 07:28Z POGE (MIGRATED, $50,912 mcap, $8,650 5m vol): PASS at conviction 3, PASS: POGE's 5m flow is 0.32x its hourly pace, its theme is at 0.39x, and nothing has printed a higher low. Blocker: "flow below pace" (V1, V6).  
@@ -92,14 +96,10 @@ Updated 2026-12-06T07:43:54Z (paper trading, never real money)
   CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
 - 06:43Z POGE (MIGRATED, $74,410 mcap, $21,864 5m vol): PASS at conviction 3, PASS: chasing a +43% five-minute spike 6.6% off an $80k high, with the first resistance only 1.07x away and no printed higher low. Pepe copy in a 24-ticker field (V1, V6, V13).  
   CA `7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump`
-- 06:41Z Pinu (MIGRATED, $230,545 mcap, $22,024 5m vol): PASS at conviction 3, PASS: Pinu flow is 0.59x its hourly pace, and no higher low has printed. It's a pump-lane spike, not a pullback. (V1, V6)  
-  CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
-- 06:39Z ZEPE (MIGRATED, $39,648 mcap, $17,522 5m vol): PASS at conviction 3, PASS: chasing a spike at 8.4x pace, 6 minutes old, no higher low, 14-coin ticker field. Re-check if it prints a base above its low (V1, V6, V13).  
-  CA `64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 11, dumped 41, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 12, dumped 41, flat 2, open 0 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -120,13 +120,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
-- near the high / chasing: blocked 22, ran 4, dumped 17, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 4, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
+- too new / sniping: blocked 17, ran 3, dumped 13, flat 0, open 1 (saving losses: keep it)
+  - ran: Swan up to 2.05x  
+    CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
+  - ran: BRO up to 2.31x  
+    CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
+  - ran: FEAR up to 1.68x  
+    CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
 - bundles over the line: blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
@@ -134,13 +141,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
   - ran: SQ276 up to 2.36x  
     CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
-- too new / sniping: blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
-  - ran: Swan up to 2.05x  
-    CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-  - ran: BRO up to 2.31x  
-    CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
-  - ran: FEAR up to 1.68x  
-    CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
 - falling knife (code): blocked 16, ran 1, dumped 13, flat 0, open 2 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Not quiet. The movers have real 5m flow, but it's mostly young pump.fun/PumpSwap launches riding two themes. Pepe/dog-face animal riffs are the live one: POGE ($75k cap, $22.6k 5m, 59% buys, +107% 1h, 1.1h old) and Pinu ($231k, $22k 5m, 56% buys, +90% 1h), while POPDOG ($14k, -40% 1h) is the same idea already fading. Quantum is holding buyers but not much new money: QUANTONK ($149k, $13k 5m, 66% buys) is down 44% in the hour, and qrBTC ($710k) has only $2.8k 5m. Holiday, cat and absurd-name coins (XMAS, catsinbox, MoonBoy, PORTLESS) are at near-zero 5m volume and fading, and the Trump dinner headlines aren't showing up in the movers, so I'm not chasing them. Setups to research: POGE as a MIGRATED probe (already on PumpSwap, above the $30k floor) with a stop below its pre-spike base; QUANTONK as a DIP only if 5m buying holds near 66% on the next pull; Pinu only as a dip-buy after the +90% hour cools. The crawler's POGE and Pinu figures conflicted with the scan (it said +809% and $63k 5m), so I used the scan numbers, and holder, dev and bundle checks still run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- POGE: $326,472 1h vol, $47,198 mcap, -10% 1h  
-  CA `7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump`
-- Pinu: $245,848 1h vol, $151,083 mcap, -13% 1h  
-  CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
-- ZEPE: $168,075 1h vol, $38,129 mcap, -0% 1h  
-  CA `64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump`
-- PMC: $104,648 1h vol, $688,226 mcap, -30% 1h  
-  CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
-- POPDOG: $89,440 1h vol, $10,010 mcap, -58% 1h  
+- QUANTONK: $68,216 1h vol, $150,800 mcap, -35% 1h  
+  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
+- qGlow: $62,571 1h vol, $2,606 mcap, -89% 1h  
+  CA `Q7UQEB4CFirunVtnAfdEAhpwUyzvxVQxa2sQfiJpump`
+- BOOM: $49,111 1h vol, $13,444 mcap, +687% 1h  
+  CA `2Y9n2ngPjrVkptTaCkra1EKDangmtxytgtvS11xYpump`
+- wifmas: $38,805 1h vol, $3,140 mcap, -87% 1h  
+  CA `5MWcyCehoh8FurgnPq1vg1FNBamLJWfknSJ1acLMpump`
+- POPDOG: $20,703 1h vol, $8,586 mcap, -37% 1h  
   CA `BkZGxdv9BwMgmeS2Uc9qZy5ThYUUaqTjm4eWF923pump`
