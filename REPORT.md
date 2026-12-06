@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T17:50:14Z (paper trading, never real money)
+Updated 2026-12-06T18:05:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 12 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 4049 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 12 plan-limit hits in 48h
+- Watch log: 39 coins being followed, 4049 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T17:50:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:49Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 18:05Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:01Z Optus (MIGRATED, $33,267 mcap, $43,305 5m vol): PASS at conviction 2, PASS: too new, chasing a +37% 5m spike with no higher low, and the first resistance is only about 1.19x away. Vamp field of 11 (V1, V3, V13).  
+  CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
 - 17:46Z PQC (MIGRATED, $230,038 mcap, $69,703 5m vol): PASS at conviction 4, PASS — 10 minutes old, 14% off a spike that was up 188% in the hour, no printed higher low, and the first resistance is only 1.16x away. Clean holders, real flow, wrong structure. Wait (V1, V6).  
   CA `DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump`
 - 17:45Z QROLL (MIGRATED, $685,845 mcap, $4,858 5m vol): PASS at conviction 3, PASS — 5m flow at 0.76x pace and $4.9k on the 5m, theme at 0.82x pace, and the project's site doesn't show this CA. A bounce off a 0.000377 low isn't a printed higher low yet. Blocker: flow below pace. (V1, V3, V6)  
@@ -94,23 +96,23 @@ Updated 2026-12-06T17:50:14Z (paper trading, never real money)
   CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
 - 16:53Z Nasduck (MIGRATED, $62,848 mcap, $78,418 5m vol): PASS at conviction 3, PASS — Nasduck is up 26% in 5 minutes at 6.8x its hourly pace, 9 minutes old, with no higher low printed. Chasing a spike in a 19-copy field with no catalyst (V1, V6).  
   CA `HeR5M71LsaG12eZVejotWVizzkmsoopkxg7H61Zhpump`
-- 16:41Z FEPE (MIGRATED, $107,245 mcap, $2,250 5m vol): REJECT, Dev holds 8.1% (>1%) (V13, V17)  
-  CA `5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 13, dumped 31, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 13, dumped 33, flat 1, open 1 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
     CA `G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn`
   - ran: OPCAT up to 1.58x  
     CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
-- RugCheck danger: blocked 24, ran 2, dumped 22, flat 0, open 0 (saving losses: keep it)
-  - ran: NONCE up to 2.6x  
-    CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
-  - ran: Higher up to 2.34x  
-    CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
+- too new / sniping: blocked 24, ran 4, dumped 19, flat 0, open 1 (saving losses: keep it)
+  - ran: Swan up to 2.05x  
+    CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
+  - ran: BRO up to 2.31x  
+    CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
+  - ran: FEAR up to 1.68x  
+    CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
 - flow below pace: blocked 23, ran 4, dumped 15, flat 3, open 1 (saving losses: keep it)
   - ran: SUZY up to 1.95x  
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
@@ -118,13 +120,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
-- too new / sniping: blocked 23, ran 4, dumped 18, flat 0, open 1 (saving losses: keep it)
-  - ran: Swan up to 2.05x  
-    CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-  - ran: BRO up to 2.31x  
-    CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
-  - ran: FEAR up to 1.68x  
-    CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
+- RugCheck danger: blocked 23, ran 2, dumped 21, flat 0, open 0 (saving losses: keep it)
+  - ran: NONCE up to 2.6x  
+    CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
+  - ran: Higher up to 2.34x  
+    CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - near the high / chasing: blocked 21, ran 5, dumped 15, flat 1, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
@@ -199,11 +199,11 @@ Meta per scan_movers, not the crawler's summary: fresh pump.fun/PumpSwap launche
 ## Moving most in its scans, last 30 min (1h volume)
 - PQC: $427,296 1h vol, $250,214 mcap, +214% 1h  
   CA `DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump`
-- Nasduck: $249,241 1h vol, $9,527 mcap, -87% 1h  
+- ELEPHANT: $190,965 1h vol, $17,233 mcap, -60% 1h  
+  CA `GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump`
+- Nasduck: $141,524 1h vol, $9,784 mcap, -89% 1h  
   CA `HeR5M71LsaG12eZVejotWVizzkmsoopkxg7H61Zhpump`
+- PawsAI: $96,350 1h vol, $4,376 mcap, +86% 1h  
+  CA `3SQJ9DKZqGExzKPN9vHM4dtQrhwAePsxt53YR6ompump`
 - QROLL: $77,201 1h vol, $685,004 mcap, +17% 1h  
   CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
-- NYSE: $75,194 1h vol, $149,663 mcap, +370% 1h  
-  CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
-- STARMAN: $58,726 1h vol, $24,045 mcap, +574% 1h  
-  CA `CDPDcWa2WhkyEmF3VzNBTxxvRPWfS4GGyX4cU9sWm4xK`
