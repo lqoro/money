@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T00:40:09Z (paper trading, never real money)
+Updated 2026-12-06T00:55:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 27 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3904 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 26 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 3907 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-06T00:40:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:39Z: 6 coins, 6 with pairs, 2 passed the market filters, 2 researched
+- 00:54Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:53Z XWRAPPED (no setup, $11,615 mcap, $4,135 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
+- 00:40Z XMAS (MIGRATED, $1,156,254 mcap, $3,030 5m vol): PASS at conviction 3, PASS: blocker "chasing". XMAS sits 1.1% off its $1.18M peak with 5m flow at 46% buys, and 22 copies share the ticker. Wait for a pullback and a printed higher low. (V1, V6, V13)  
+  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
 - 00:39Z EET (MIGRATED, $54,990 mcap, $3,445 5m vol): PASS at conviction 2, PASS: 81% off a $289k peak, 5m flow at 0.26x pace, no printed higher low, and no story on the radar. Falling knife with nine copies of its ticker (V1, V6, V13).  
   CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
 - 00:39Z CALLING (MIGRATED, $78,894 mcap, $41,762 5m vol): PASS at conviction 3, PASS: chasing a spike, 15 minutes old, and one of 18 copies that the code doesn't rank as leader. No printed higher low. (V1, V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-06T00:40:09Z (paper trading, never real money)
   CA `9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump`
 - 23:53Z EET (DIP, $119,362 mcap, $15,305 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
   CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- 23:44Z worth (MIGRATED, $121,825 mcap, $8,921 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
-  CA `8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump`
-- 23:39Z MEMECOIN (FINAL_STRETCH, $14,032 mcap, $2,998 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3wsLhRLFoCZc4vxuMHS74A7P3cYaQUkdjRCAmBUcpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 27, ran 5, dumped 19, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 27, ran 5, dumped 20, flat 2, open 0 (saving losses: keep it)
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SUZY up to 1.95x  
@@ -142,15 +142,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
 - falling knife (code): blocked 15, ran 0, dumped 14, flat 1, open 0 (saving losses: keep it)
+- other: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+  - ran: PlanB up to 1.61x  
+    CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 - thin 5m volume: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: LTCE up to 1.53x  
     CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
   - ran: DAO up to 2.76x  
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
 - falling knife / no higher low: blocked 8, ran 0, dumped 8, flat 0, open 0 (saving losses: keep it)
-- other: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
-  - ran: PlanB up to 1.61x  
-    CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 
 ## Daily review (2026-12-05, claude-opus-5-5)
 Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8% net on the simple plan, and that result is solidly negative: the 95% interval is about ±4.7 points, so it isn't noise. Before costs the plan made about +3.6%; the 9.4% round-trip cost on a $10 buy turned that into a loss. The best setup was FINAL_STRETCH at -0.6% net (n=41), but its margin of error is about ±10 points and one day of coins all move with the same meta, so it is not an edge. DIP was clearly bad at -20.4% (n=18). The routine model's would-buys can't be scored because it made none: 0 would-buys out of 79 coins it reviewed. Passing on everything beat buying everything by 3.5 to 5.8 points. The coins it passed on (-3.5%) did slightly better than the ones the checklist blocked (-7.5%), but that 4-point gap is well inside the noise (about ±9.5 at 95%).
@@ -197,7 +197,7 @@ Meta: quantum/post-quantum and the "one life, worth an attempt" slogan lane are 
   CA `8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump`
 - CALLING: $146,295 1h vol, $89,880 mcap, +142% 1h  
   CA `4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump`
-- D33P: $97,625 1h vol, $1,136 mcap, -100% 1h  
+- D33P: $63,957 1h vol, $1,136 mcap, -99% 1h  
   CA `9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump`
-- chuchu: $52,152 1h vol, $9,035 mcap, -63% 1h  
-  CA `AQM21N4TEXt175x7REa1f85ddJzrvqoEEvPcZPupump`
+- TOLY: $63,503 1h vol, $4,327 mcap, -88% 1h  
+  CA `At1XsJujTzdtss728tRnhWMoXUwjB5ndPW8SpxPApump`
