@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T20:51:45Z (paper trading, never real money)
+Updated 2026-12-06T21:06:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 12 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 4061 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 12 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 4062 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-06T20:51:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:50Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 21:06Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:05Z UNKNOWN (MIGRATED, $64,544 mcap, $30,244 5m vol): REJECT, Top 10 hold 30.1% ex-pool (>25%) (V13)  
+  CA `6ErKKH2FAwAuCddkAXayz9qyevh1V5Wni3QS3fZ9TNs4`
+- 21:04Z QROLL (DIP, $530,230 mcap, $2,605 5m vol): PASS at conviction 3, PASS: no higher low, theme volume at 0.61x pace, and a parody LARP site. Blocker "flow below pace" plus "no higher low" (V1, V6, V13).  
+  CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
+- 21:02Z ELEVENPAY (MIGRATED, $77,324 mcap, $2,346 5m vol): REJECT, Dev holds 2.7% (>1%) (V13, V17)  
+  CA `5rQT1rty5qFFZuq5eUSY19kfbMtPYuDeAcM5QQU2pump`
+- 20:52Z USAID (MIGRATED, $854,993 mcap, $108,347 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
+  CA `B43vdHnvtyB4b1jhBwFTAwCvG9apTM8QZtcwEufpump`
+- 20:51Z QBTC (DIP, $130,235 mcap, $2,023 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
+  CA `6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump`
 - 20:48Z DOOM (MIGRATED, $40,000 mcap, $56,592 5m vol): PASS at conviction 2, PASS: DOOM is 5 minutes old, up 55% in 5m at 12x its hourly pace and 3% off its own high. That's chasing a spike and too new to trade (V1, V6).  
   CA `ENJWvWhje5rgKTpuQQZQq1zQG8QKVmr7mWbZSH6npump`
 - 20:43Z PEPP (MIGRATED, $33,399 mcap, $3,741 5m vol): REJECT, Top 10 hold 31.4% ex-pool (>25%) (V13)  
@@ -86,48 +96,36 @@ Updated 2026-12-06T20:51:45Z (paper trading, never real money)
   CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
 - 20:34Z LAURA (MIGRATED, $293,387 mcap, $62,054 5m vol): PASS at conviction 2, PASS: chasing a spike at 7% off a fresh high, 5m flow under pace, no printed higher low, and a 2-day-old redirect site. Blocker: chasing. (V1, V6)  
   CA `3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump`
-- 20:09Z UNKNOWN (MIGRATED, $49,258 mcap, $3,910 5m vol): REJECT, Top 10 hold 31.9% ex-pool (>25%) (V13)  
-  CA `6ErKKH2FAwAuCddkAXayz9qyevh1V5Wni3QS3fZ9TNs4`
-- 20:06Z USAID (MIGRATED, $431,129 mcap, $53,182 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
-  CA `B43vdHnvtyB4b1jhBwFTAwCvG9apTM8QZtcwEufpump`
-- 19:48Z NYSE (DIP, $122,490 mcap, $5,105 5m vol): PASS at conviction 3, PASS — DIP with no printed higher low, a 12-copy parody field, and a theme at 0.74x pace with no catalyst. A bottom buy on a fading story is a falling knife (V1, V6, V13).  
-  CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
-- 19:45Z ELEVENPAY (MIGRATED, $55,479 mcap, $2,495 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
-  CA `5rQT1rty5qFFZuq5eUSY19kfbMtPYuDeAcM5QQU2pump`
-- 19:45Z marble (FINAL_STRETCH, $16,173 mcap, $7,505 5m vol): PASS at conviction 2, PASS. Bottom buy with no narrative, no catalyst, no higher low. A 9x pump that's already giving back. Farm-shaped. (V1, V6, V13)  
-  CA `6CXBGPveFKZV2UZDGDHx6TfzV7xATVE6maeuRbXZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 12, dumped 30, flat 1, open 4 (saving losses: keep it)
-  - ran: NORESTOCK up to 1.51x  
-    CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
+- top 10 over 25%: blocked 46, ran 11, dumped 30, flat 1, open 4 (saving losses: keep it)
   - ran: OPCAT up to 1.58x  
     CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
   - ran: CHAD up to 1.81x  
     CA `Ho83h5LBWtTHpRWyBEnr3jJGV5ofTJTKgWqn3YMRpump`
-- too new / sniping: blocked 24, ran 5, dumped 18, flat 0, open 1 (saving losses: keep it)
+  - ran: Poop up to 2.07x  
+    CA `9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw`
+- too new / sniping: blocked 24, ran 5, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-- near the high / chasing: blocked 23, ran 5, dumped 16, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 5, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- RugCheck danger: blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 2, dumped 20, flat 0, open 1 (saving losses: keep it)
   - ran: NONCE up to 2.6x  
     CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-  - ran: USAID up to 1.57x  
-    CA `B43vdHnvtyB4b1jhBwFTAwCvG9apTM8QZtcwEufpump`
-- flow below pace: blocked 22, ran 2, dumped 15, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 20, ran 2, dumped 13, flat 3, open 2 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
@@ -197,13 +195,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 Trencher read, from scan_movers (crawler figures ignored where they conflict). The live flow is in fresh launches: NON (quantum-named, $7k cap, $13.8k 5m, 65% buys, +301% in the hour), VEE2 ($14k cap, $8.4k 5m, 73% buys) and ALGOPAD ($7.7k, 66% buys, +303%) are all under 15 minutes old and rising, so the theme is "new, buyers arriving" but it is young and bundle-prone. Quantum is the crawler's top narrative, but the board shows only NON with real flow; QBTC ($1.45k 5m) and QROLL ($2k 5m) are thin. Government-satire USAID ($355k, $74k 5m) has volume but 37% buys, so sellers are in control. Fading: Zanara, Tolean, MrBaby, CallCoin, Optus and attentionwhore are down 55–95% in the hour on near-zero 5m volume, and the Trump dinner and Blockworks news have no flow on the board. Setups to research, not buy: NON (full holder, bundle and dev check, recheck once it is 30+ minutes old); USAID only if buyers return above 50% on $10k+ 5m; THE UNKNOWN ($44.7k, +51%, but $4.3k 5m fails the $10k bar, so recheck). Quiet is not the call here: the movers are not quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- LAURA: $1,189,294 1h vol, $297,081 mcap, +641% 1h  
-  CA `3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump`
-- Zanara: $109,757 1h vol, $1,320 mcap, -98% 1h  
-  CA `E1euZXxmhJU67yQ1TkrDm4X3uSmwXJruqQWEgJZPpump`
-- NYSE: $89,366 1h vol, $139,169 mcap, +14% 1h  
-  CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
+- USAID: $835,971 1h vol, $854,993 mcap, +253% 1h  
+  CA `B43vdHnvtyB4b1jhBwFTAwCvG9apTM8QZtcwEufpump`
 - ai/dec: $60,722 1h vol, $34,365 mcap, +36% 1h  
   CA `95bfX2adsrL1g3CXcr64Dgwm9oVMzJkZRKcMUf3rpump`
 - DOOM: $59,714 1h vol, $36,564 mcap, +42% 1h  
   CA `ENJWvWhje5rgKTpuQQZQq1zQG8QKVmr7mWbZSH6npump`
+- UNKNOWN: $55,636 1h vol, $64,588 mcap, +88% 1h  
+  CA `6ErKKH2FAwAuCddkAXayz9qyevh1V5Wni3QS3fZ9TNs4`
+- NON: $30,019 1h vol, $3,500 mcap, +98% 1h  
+  CA `8nSR5NNQdXffXEQw8Bh8tS21HyM1D194myP8Jmpdpump`
