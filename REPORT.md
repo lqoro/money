@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T19:05:44Z (paper trading, never real money)
+Updated 2026-12-06T19:20:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 12 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 4053 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 48 coins being followed, 4054 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T19:05:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:04Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 19:20Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:17Z PQC (DIP, $406,172 mcap, $4,539 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.17x the hour's pace, under 0.6x)  
+  CA `DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump`
 - 19:03Z QBTC (DIP, $144,672 mcap, $16,603 5m vol): REJECT, Top 10 hold 28.9% ex-pool (>25%) (V13)  
   CA `6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump`
 - 19:03Z NYSE (MIGRATED, $147,144 mcap, $5,616 5m vol): PASS at conviction 2, PASS. Five-minute flow is 0.43x its hourly pace, there's no printed higher low, and one of twelve same-ticker copies is nothing I need to buy. Blocker: flow below pace. (V1, V6, V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-06T19:05:44Z (paper trading, never real money)
   CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
 - 18:39Z abcdef (MIGRATED, $47,990 mcap, $25,181 5m vol): PASS at conviction 2, PASS: two minutes old, 6% off a peak it hasn't built a base under, and 7 copies on one meme with no leader. Blockers: "too new", "chasing", "no higher low", "split crowd" (V1, V3, V6).  
   CA `EckU4xwxeQ6cmsoQ8QQ52hoVm1XgogjaUbvZV8jgpump`
-- 18:31Z PQC (MIGRATED, $432,992 mcap, $34,820 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-- flow below pace: blocked 24, ran 3, dumped 16, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 24, ran 3, dumped 17, flat 3, open 1 (saving losses: keep it)
   - ran: Tesla Throne up to 1.63x  
     CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
   - ran: JEET up to 1.68x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 1, dumped 11, flat 2, open 1 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - other: blocked 14, ran 4, dumped 10, flat 0, open 0 (saving losses: keep it)
@@ -197,7 +197,9 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 Meta per scan_movers: fresh pump.fun/PumpSwap launches are the only coins with real 5-minute flow, and nearly all the live names are under two hours old. Rising: animal mascots (Hare "The Runner", $61k mcap, $13.7k 5m, 61% buys, +137% in the hour; PawsAI, +79% but only $1.9k 5m) and institution parodies (New York Slut Exchange, $164k mcap, $16.8k 5m, 56% buys, +34%; Optus, $39.5k mcap with all of its hour's volume inside the last five minutes). Fading: Nasduck (-53%, $167 5m), White Elephant (-48%), FEPE (-61% at 49h) and Quanticular (-16%), so the quantum theme has no live flow on the board and the sub-hour and older names are bleeding. Setups to research, not buy: Hare and New York Slut Exchange clear the $10k 5m bar and the 30k-plus MIGRATED range, so they get full holder, bundle and dev checks, with Hare a dip-or-pass question after a 137% hour; Optus is a farm suspect until its volume spreads out. The crawler's Trump, QCard/QROLL and Blip figures don't appear on scan_movers, so I'm not counting them, and the meta_summary's Nasduck and White Elephant numbers don't match the scanner, so I used scan_movers only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Optus: $502,392 1h vol, $18,826 mcap, -23% 1h  
+- PQC: $321,689 1h vol, $411,938 mcap, +718% 1h  
+  CA `DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump`
+- Optus: $282,538 1h vol, $8,928 mcap, -87% 1h  
   CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
 - Hare: $191,209 1h vol, $53,010 mcap, +124% 1h  
   CA `2X2NitajanV7fZ2CVTBApfpqe1LM72P3ZCUu62tspump`
@@ -205,5 +207,3 @@ Meta per scan_movers: fresh pump.fun/PumpSwap launches are the only coins with r
   CA `EUKFw1AnVGRozDWmDrbjvvmvJbrfNgyNXmviYigepump`
 - NYSE: $158,005 1h vol, $147,144 mcap, +6% 1h  
   CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
-- ASTRO: $44,614 1h vol, $13,913 mcap, +188% 1h  
-  CA `EDoPaNgRf3y9ZkR1XSdvPp17FJS3qTgiC2ihLP9Zpump`
