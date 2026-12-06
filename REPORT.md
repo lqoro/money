@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T04:11:48Z (paper trading, never real money)
+Updated 2026-12-06T04:26:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 12 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3951 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 12 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3951 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-06T04:11:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:11Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 04:26Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:18Z capytrade (no setup, $10,380 mcap, $23,794 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `GNQcmvWi9NwhvpxY7BzUEo59cLGRW8D7nUFKg4pApump`
+- 04:18Z PMC (MIGRATED, $861,060 mcap, $53,081 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
+  CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
+- 04:15Z QUANTONK (DIP, $453,505 mcap, $2,591 5m vol): PASS at conviction 3, PASS: QUANTONK is a dip with no story behind it. Its quantum theme trades at 0.08x pace, qrBTC leads, and the site says "CA Coming soon" on a 0.8-day-old domain. Blocker: "dead story" plus "no catalyst" (V1, V6, V13).  
+  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
 - 04:06Z inbox (MIGRATED, $42,146 mcap, $20,883 5m vol): PASS at conviction 3, PASS: catsinbox is not the INBOX leader. It's a copy in a 6-coin field, the cat lane is fading, and nothing catalyzes it. Blocker: split crowd (V1, V3).  
   CA `5Sa6dUUcwmWPdqGMX4yDuLour7gh1VdbQ6npBNznaUiC`
 - 04:04Z qrBTC (DIP, $717,893 mcap, $3,610 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.04x the hour's pace, under 0.6x)  
@@ -90,16 +96,10 @@ Updated 2026-12-06T04:11:48Z (paper trading, never real money)
   CA `DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump`
 - 03:15Z TENDIES (MIGRATED, $304,989 mcap, $7,109 5m vol): REJECT, Top 10 hold 35.2% ex-pool (>25%) (V13)  
   CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- 02:59Z guy (MIGRATED, $46,897 mcap, $6,902 5m vol): PASS at conviction 3, PASS: no catalyst, no story on the radar, 26-copy "guy" field, top 10 at 24.9%. Blocker: no catalyst (bottom-buy rule). Lottery ticket with a vamp name (V1, V3, V13).  
-  CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
-- 02:54Z Terminal (FINAL_STRETCH, $12,335 mcap, $8,446 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
-  CA `termzuk23GVuXjCwPJyATngM7GLXg2uMfw5KxM6uNiY`
-- 02:47Z QUANTONK (MIGRATED, $584,474 mcap, $2,095 5m vol): PASS at conviction 3, PASS: quantum is fading on the radar, there's no catalyst, 5m flow is $2k, and the project site says "CA Coming soon" on a 0.7-day-old domain. Blocker: bottom buy with no rising narrative (V1, V13).  
-  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 10, dumped 38, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 10, dumped 38, flat 1, open 2 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 27, ran 5, dumped 19, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 28, ran 5, dumped 20, flat 3, open 0 (saving losses: keep it)
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SUZY up to 1.95x  
@@ -127,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- bundles over the line: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
-  - ran: ELON up to 1.9x  
-    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
-  - ran: Suzy up to 1.56x  
-    CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-  - ran: cooked up to 2.2x  
-    CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
 - too new / sniping: blocked 19, ran 4, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
@@ -141,10 +134,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
+- bundles over the line: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
+  - ran: ELON up to 1.9x  
+    CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
+  - ran: Suzy up to 1.56x  
+    CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
+  - ran: cooked up to 2.2x  
+    CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
 - falling knife (code): blocked 14, ran 1, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- other: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
+- other: blocked 11, ran 2, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
@@ -156,7 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- crowd leaving / fading volume: blocked 7, ran 1, dumped 3, flat 1, open 2 (saving losses: keep it)
+- crowd leaving / fading volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: P=syop up to 1.91x  
     CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
 
@@ -201,11 +201,11 @@ The meta is a busy but decaying trench, with post-quantum as the only lane still
 ## Moving most in its scans, last 30 min (1h volume)
 - qrBTC: $1,018,013 1h vol, $721,608 mcap, +650% 1h  
   CA `DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump`
+- PMC: $729,378 1h vol, $970,129 mcap, +970% 1h  
+  CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
+- copycat: $120,019 1h vol, $25,664 mcap, +2% 1h  
+  CA `qh6ozBjPKGMRQNFtyZwXim4yLkLAfDJBZJG7Cdmpump`
 - TEST: $94,270 1h vol, $54,738 mcap, +120% 1h  
   CA `9iJ5HubdQyDS3Lt7iieMGMT7SPGgyt6G2n5D15AJpump`
 - inbox: $88,772 1h vol, $39,725 mcap, +66% 1h  
   CA `5Sa6dUUcwmWPdqGMX4yDuLour7gh1VdbQ6npBNznaUiC`
-- guy: $87,332 1h vol, $77,368 mcap, +108% 1h  
-  CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
-- Mousetronauts: $76,702 1h vol, $3,344 mcap, -86% 1h  
-  CA `A7gfS9h1RJjfRc6RGJHhWytYKoFGd2zNFKw63YWnpump`
