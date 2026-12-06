@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T11:46:03Z (paper trading, never real money)
+Updated 2026-12-06T12:01:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 12 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 4012 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 12 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 4016 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-06T11:46:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:45Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 12:00Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 11:38Z WILBUR (FINAL_STRETCH, $16,532 mcap, $7,727 5m vol): PASS at conviction 3, PASS: chasing spike, 5m up 65% in minutes. 17 copies of the same name with no catalyst and theme pace at 0.46x. The bottom-buy gate fails. (V1, V6, V13)  
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn`
   - ran: OPCAT up to 1.58x  
     CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
-- RugCheck danger: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 30, ran 4, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: Lucy up to 1.54x  
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
-  - ran: JAM up to 1.65x  
-    CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
+  - ran: NONCE up to 2.6x  
+    CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
 - flow below pace: blocked 26, ran 4, dumped 18, flat 3, open 1 (saving losses: keep it)
   - ran: SUZY up to 1.95x  
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- too new / sniping: blocked 19, ran 4, dumped 15, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
@@ -201,11 +201,11 @@ The tape is thin: nothing in scan_movers clears $10k on the 5m. The top is Dopam
 ## Moving most in its scans, last 30 min (1h volume)
 - WILBUR: $93,363 1h vol, $16,532 mcap, +713% 1h  
   CA `EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB`
-- Dopameme: $45,303 1h vol, $19,264 mcap, -38% 1h  
-  CA `HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump`
-- SINGULARITY: $38,179 1h vol, $2,043 mcap, -16% 1h  
+- SINGULARITY: $38,252 1h vol, $1,897 mcap, -22% 1h  
   CA `BMvFKiTviQ1QgTMYX2xRKxsC78KkcnDe2hAcRMJopump`
-- Tweet: $36,425 1h vol, $2,204 mcap, -91% 1h  
-  CA `7bShtJ9PviUorQffcUrUaFKAeDCUJ75aiMW1kmVXpump`
-- Higher: $34,314 1h vol, $16,597 mcap, +289% 1h  
-  CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
+- Fridge: $37,317 1h vol, $4,457 mcap, -3% 1h  
+  CA `3tbkeBbEverNEkZJLsW7bbA7KjA3X6os3zHHPf3bpump`
+- Dopameme: $32,459 1h vol, $19,951 mcap, -45% 1h  
+  CA `HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump`
+- MINT: $19,759 1h vol, $16,222 mcap, -28% 1h  
+  CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
