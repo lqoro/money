@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T15:18:46Z (paper trading, never real money)
+Updated 2026-12-06T15:33:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 12 plan-limit hits in 48h
-- Watch log: 25 coins being followed, 4040 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 12 plan-limit hits in 48h
+- Watch log: 27 coins being followed, 4040 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-06T15:18:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:18Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:32Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:28Z QROLL (MIGRATED, $202,661 mcap, $16,345 5m vol): PASS at conviction 3, PASS: chasing spike. Up 26% on 5m at 6x hourly pace, no printed higher low, no named catalyst for a bottom buy. Quantum naming is thin. (V1, V6)  
+  CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
+- 15:27Z Fisch (FINAL_STRETCH, $20,493 mcap, $20,442 5m vol): PASS at conviction 3, PASS: this is a copy, not the leader, of a 23-coin "Ben Fisch" field, and it's up 30% in 5 minutes at 10 minutes old. Chasing a spike in a vamp field (V1, V3).  
+  CA `5Lc1jGP9kEsUjsNJuM4aWexepP8rgQ1oqceN8dQUgDHQ`
 - 15:14Z FEPE (DIP, $158,631 mcap, $3,091 5m vol): REJECT, Dev holds 8.1% (>1%) (V13, V17)  
   CA `5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump`
 - 15:10Z MINT (MIGRATED, $59,363 mcap, $6,324 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-06T15:18:46Z (paper trading, never real money)
   CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
 - 14:23Z Blip (DIP, $131,403 mcap, $8,341 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.26x the hour's pace, under 0.6x)  
   CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- 14:17Z PQSB (MIGRATED, $59,766 mcap, $6,440 5m vol): PASS at conviction 3, PASS: too new, chasing the spike, and the 5m flow is under the $10k bar. A quantum-theme copy at 0.3h old. Wait. (V1, V6)  
-  CA `HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump`
-- 13:37Z Blip (DIP, $108,926 mcap, $80,150 5m vol): PASS at conviction 3, PASS — Blip is a spike that's already dumping: 5m is -57% after a 2.5e-4 spike, no catalyst, and the linked site is a debit-card company that doesn't show this CA. Blocker: "no catalyst" (V1, V6, V13).  
-  CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn`
   - ran: OPCAT up to 1.58x  
     CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
-- RugCheck danger: blocked 26, ran 3, dumped 23, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 25, ran 3, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
   - ran: NONCE up to 2.6x  
@@ -120,30 +120,32 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
   - ran: Tesla Throne up to 1.63x  
     CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
-- near the high / chasing: blocked 19, ran 4, dumped 14, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 4, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- too new / sniping: blocked 19, ran 4, dumped 15, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-- falling knife (code): blocked 17, ran 1, dumped 13, flat 2, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 2, dumped 13, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- bundles over the line: blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
+  - ran: Blip up to 1.81x  
+    CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+- bundles over the line: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-  - ran: cooked up to 2.2x  
-    CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
   - ran: SQ276 up to 2.36x  
     CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
+  - ran: SCUM up to 1.58x  
+    CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
 - other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
@@ -196,16 +198,16 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The tape is quiet: no scan_movers coin clears $10k on 5-minute volume (the top is PQSB at $6.9k), and no Trump-named coin is moving. The one fresh theme is quantum/security naming. Practical Quantum Safe Bitcoin (PQSB, $60k cap, 0.3h old, $6.9k 5m, 56% buys, +138% 1h) leads it, while the older Pump Quantum Fepe is fading (-20% 1h, 29% buys, $149 5m). The post-quantum headlines explain the theme but aren't driving the flow. Animal and joke-character names (BOBO, Justice For Wilbur, Double Take) and money-joke names (CBUCKS, Funny Money, Dopameme) are fading with 5m volume in the hundreds of dollars, and Mint Desk has 67% buys but only $1.8k 5m. Research only, no entry: PQSB becomes a setup only if 5m volume crosses $10k with buys holding above half, and it needs a vamp check against Fepe and the original-token check first (V1, V6). The crawler's figures for Thanos Rot, Blip and Dopameme don't match scan_movers (Thanos is -98% 1h with zero 5m volume, and Blip isn't in the scan at all), so I'm ignoring them.
+Thin tape, not dead: four movers clear $4k on 5-minute volume (Blip $7.1k, Mint Desk $6.3k, PQSB $4.5k, owlintowel $4.1k), and none reach $10k. The live theme is quantum naming. PQSB is +111% in the hour at 50% buys, and the older Pump Quantum Fepe ($159k, 46h old) shows 84% buys at $3.1k 5m and only -11% in the hour, so they're a vamp-check pair and the original has to be settled first (V1, V6). Fading: animal and joke names (BOBO, Dopameme, FUNNY, MoonBoy, CBUCKS) have $0 to $600 of 5-minute volume, and the sub-$4k fresh launches (BNUT, Banana, owlintowel) are down 85 to 94% in the hour with 12 to 33% buys, the classic dump-after-launch shape (V13). Setups to research: FEPE as the quantum original if 5m volume climbs past $10k with buys holding above half, PQSB only once its 5m crosses $10k with buys above half, and Blip ($137k, 62% buys) as flow to check with no theme behind it yet. Trump is loud in the news, but no Trump-named coin is in the movers, so I'm not chasing it. The crawler's figures for PQSB, Mint Desk and Blip don't match scan_movers, so I used the scan numbers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BNUT: $215,892 1h vol, $1,321 mcap, -94% 1h  
-  CA `8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump`
-- PQSB: $204,812 1h vol, $49,194 mcap, +111% 1h  
-  CA `HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump`
 - Blip: $148,604 1h vol, $137,257 mcap, +3% 1h  
   CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- Banana: $84,944 1h vol, $2,188 mcap, -92% 1h  
+- BNUT: $147,854 1h vol, $1,348 mcap, -98% 1h  
+  CA `8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump`
+- Banana: $86,050 1h vol, $1,929 mcap, -93% 1h  
   CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
-- TOWL: $77,909 1h vol, $3,687 mcap, -85% 1h  
+- TOWL: $79,377 1h vol, $2,238 mcap, -91% 1h  
   CA `E3rsobwwG2KPNb2byVju4QFKmAJicCeCyLFECfrppump`
+- MINT: $54,532 1h vol, $59,363 mcap, -0% 1h  
+  CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
