@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T06:43:15Z (paper trading, never real money)
+Updated 2026-12-06T06:58:22Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 12 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3978 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 44 coins being followed, 3979 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-06T06:43:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:42Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 06:58Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:49Z qrBTC (DIP, $708,135 mcap, $2,728 5m vol): PASS at conviction 4, PASS: qrBTC is the 25-copy quantum field's follower, not its leader (QUANTONK leads), no printed higher low, and no catalyst for a bottom buy. Blocker: "split crowd" plus "no catalyst" (V1, V3, V13).  
+  CA `DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump`
+- 06:46Z QUANTONK (MIGRATED, $187,484 mcap, $10,939 5m vol): PASS at conviction 3, PASS — 76% off a $794k peak with no catalyst, and the project site says "CA coming soon." Blockers: out of zone, no catalyst. (V1, V6, V13)  
+  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
 - 06:43Z POGE (MIGRATED, $74,410 mcap, $21,864 5m vol): PASS at conviction 3, PASS: chasing a +43% five-minute spike 6.6% off an $80k high, with the first resistance only 1.07x away and no printed higher low. Pepe copy in a 24-ticker field (V1, V6, V13).  
   CA `7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump`
 - 06:41Z Pinu (MIGRATED, $230,545 mcap, $22,024 5m vol): PASS at conviction 3, PASS: Pinu flow is 0.59x its hourly pace, and no higher low has printed. It's a pump-lane spike, not a pullback. (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-06T06:43:15Z (paper trading, never real money)
   CA `7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump`
 - 05:56Z Pinu (MIGRATED, $223,079 mcap, $62,872 5m vol): PASS at conviction 3, PASS — too new and too close. Up 809% in an hour, 52 minutes old, first resistance only 1.16x away and no base above the hourly low. Blockers: "too new", "target too close", "mid-range" (V1, V6).  
   CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
-- 05:49Z PMC (MIGRATED, $850,820 mcap, $7,829 5m vol): PASS at conviction 2, PASS: 17 copies of the Pumpcoin name, top 10 at 18.9%, $7.8k on 5m, no printed higher low, and a bottom buy on a fading theme with no catalyst. The site is a 0.1-day-old "unofficial fan meme" that doesn't show this CA. (V6, V13)  
-  CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
-- 05:41Z peat (FINAL_STRETCH, $12,108 mcap, $6,607 5m vol): REJECT, Top 10 hold 31.8% ex-pool (>25%) (V13)  
-  CA `peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 29, ran 5, dumped 19, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 28, ran 5, dumped 18, flat 3, open 2 (saving losses: keep it)
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SUZY up to 1.95x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- too new / sniping: blocked 18, ran 3, dumped 14, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 17, ran 3, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
@@ -156,9 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- crowd leaving / fading volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
-  - ran: P=syop up to 1.91x  
-    CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
+- falling knife / no higher low: blocked 7, ran 0, dumped 5, flat 0, open 2 (saving losses: keep it)
 
 ## Daily review (2026-12-05, claude-opus-5-5)
 Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8% net on the simple plan, and that result is solidly negative: the 95% interval is about ±4.7 points, so it isn't noise. Before costs the plan made about +3.6%; the 9.4% round-trip cost on a $10 buy turned that into a loss. The best setup was FINAL_STRETCH at -0.6% net (n=41), but its margin of error is about ±10 points and one day of coins all move with the same meta, so it is not an edge. DIP was clearly bad at -20.4% (n=18). The routine model's would-buys can't be scored because it made none: 0 would-buys out of 79 coins it reviewed. Passing on everything beat buying everything by 3.5 to 5.8 points. The coins it passed on (-3.5%) did slightly better than the ones the checklist blocked (-7.5%), but that 4-point gap is well inside the noise (about ±9.5 at 95%).
@@ -205,7 +203,7 @@ The live lane is young pump.fun and PumpSwap launches with real 5m buying: POGE 
   CA `7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump`
 - PMC: $73,690 1h vol, $1,081,502 mcap, +20% 1h  
   CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
-- Casascius: $30,533 1h vol, $10,006 mcap, +94% 1h  
-  CA `6J2ge8rPWKsPkyLG4TaMZzBJq9U2rUfymi9AZi2spump`
-- peat: $27,786 1h vol, $12,775 mcap, -48% 1h  
-  CA `peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk`
+- POPDOG: $66,381 1h vol, $13,705 mcap, -42% 1h  
+  CA `BkZGxdv9BwMgmeS2Uc9qZy5ThYUUaqTjm4eWF923pump`
+- BOYSCLUB: $55,220 1h vol, $14,537 mcap, -44% 1h  
+  CA `3q2LVk7PRoMeuLJgvuU5iMrWfWkoNhFycBZn6UFQpump`
