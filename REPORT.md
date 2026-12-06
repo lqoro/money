@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T05:12:18Z (paper trading, never real money)
+Updated 2026-12-06T05:27:29Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 12 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3965 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 12 plan-limit hits in 48h
+- Watch log: 45 coins being followed, 3966 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-06T05:12:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:12Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 05:26Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 05:11Z Pinu (MIGRATED, $60,226 mcap, $75,653 5m vol): PASS at conviction 3, PASS — chasing spike: +70% on 5m at 7.9x hourly pace, a 7-minute-old migration, and no printed higher low. One of 16 same-ticker copies, with no catalyst. Blockers: "chasing spike", "too new", "no higher low", "no catalyst" (V1, V6, V13).  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
-- near the high / chasing: blocked 26, ran 4, dumped 20, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 4, dumped 20, flat 1, open 0 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- too new / sniping: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 19, ran 5, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
@@ -201,11 +201,11 @@ Meta is split: one live lane, and most of the other spikes have already died. Th
 ## Moving most in its scans, last 30 min (1h volume)
 - PMC: $1,056,087 1h vol, $1,174,347 mcap, +249% 1h  
   CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
-- copycat: $146,434 1h vol, $5,214 mcap, -79% 1h  
-  CA `qh6ozBjPKGMRQNFtyZwXim4yLkLAfDJBZJG7Cdmpump`
 - Pinu: $114,784 1h vol, $60,226 mcap, +145% 1h  
   CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
-- TEST: $102,075 1h vol, $1,308 mcap, -97% 1h  
+- TEST: $80,167 1h vol, $1,308 mcap, -97% 1h  
   CA `9iJ5HubdQyDS3Lt7iieMGMT7SPGgyt6G2n5D15AJpump`
-- capytrade: $96,652 1h vol, $2,730 mcap, -16% 1h  
+- guy: $37,715 1h vol, $71,145 mcap, +47% 1h  
+  CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
+- capytrade: $26,079 1h vol, $2,678 mcap, -79% 1h  
   CA `GNQcmvWi9NwhvpxY7BzUEo59cLGRW8D7nUFKg4pApump`
