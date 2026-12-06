@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T08:14:05Z (paper trading, never real money)
+Updated 2026-12-06T08:29:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 12 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3986 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 47 coins being followed, 3988 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T08:14:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:13Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 08:28Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:18Z ELFONT (MIGRATED, $32,253 mcap, $29,374 5m vol): PASS at conviction 3, PASS: ELFONT is 2 minutes old, up 35% on the 5m, one of 10 copies of the same ticker, with no printed higher low. Blocker: "chasing spike" (V1, V6).  
+  CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
 - 08:13Z Pinu (DIP, $139,470 mcap, $2,877 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.45x the hour's pace, under 0.6x)  
   CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
 - 08:12Z insane (FINAL_STRETCH, $14,811 mcap, $19,279 5m vol): PASS at conviction 3, PASS: vamp field, not the leader. INSANE has more 5m flow and the radar names it, and this one is up 596% in an hour with no socials. Blocker "vamp field, not leader" (V1, V3).  
@@ -94,8 +96,6 @@ Updated 2026-12-06T08:14:05Z (paper trading, never real money)
   CA `7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump`
 - 07:27Z Pinu (DIP, $147,234 mcap, $10,951 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.54x the hour's pace, under 0.6x)  
   CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
-- 07:25Z ZEPE (MIGRATED, $35,744 mcap, $7,217 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
-  CA `64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- too new / sniping: blocked 17, ran 3, dumped 13, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 3, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
@@ -156,7 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- crowd leaving / fading volume: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
+- crowd leaving / fading volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: P=syop up to 1.91x  
     CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
 
@@ -205,7 +205,7 @@ Not quiet, but the real 5m flow is concentrated in a few fresh pump.fun launches
   CA `64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump`
 - Pinu: $71,685 1h vol, $137,815 mcap, +3% 1h  
   CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
-- qGlow: $62,652 1h vol, $2,657 mcap, -89% 1h  
-  CA `Q7UQEB4CFirunVtnAfdEAhpwUyzvxVQxa2sQfiJpump`
-- POGE: $53,692 1h vol, $1,407 mcap, -97% 1h  
-  CA `7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump`
+- wifmas: $41,250 1h vol, $2,563 mcap, -90% 1h  
+  CA `5MWcyCehoh8FurgnPq1vg1FNBamLJWfknSJ1acLMpump`
+- insane: $36,551 1h vol, $15,193 mcap, +614% 1h  
+  CA `6E5fvvGPJUEhFgjz58tEwppXFYTsqaMFoyHXj2FEahhd`
