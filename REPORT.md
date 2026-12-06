@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T00:09:31Z (paper trading, never real money)
+Updated 2026-12-06T00:24:39Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 29 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 3899 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 73 coins being followed, 3901 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T00:09:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:08Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 00:24Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:19Z 2BROKE (no setup, $2,050 mcap, $0 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
 - 23:57Z TOLY (MIGRATED, $44,547 mcap, $43,971 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
   CA `At1XsJujTzdtss728tRnhWMoXUwjB5ndPW8SpxPApump`
 - 23:54Z LPQC (DIP, $67,552 mcap, $21,569 5m vol): REJECT, Top 10 hold 28.3% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-06T00:09:31Z (paper trading, never real money)
   CA `HMFzx3o2FQCFJARejR5Utb7PuzWjQgr5boV6PETTpump`
 - 23:20Z P=U55Y (MIGRATED, $112,788 mcap, $3,733 5m vol): PASS at conviction 1, PASS: P=U55Y is down 80% from its $560k peak, its theme runs at 0.71x pace, and the site says "CA TBA" for a coin that's already trading. A 0.4-day-old LARP site. Farm. (V1, V6, V13)  
   CA `4wTwrFaVzQbDPbnb3W68G9dA4YZBCURbt2QHEGPQpump`
-- 23:18Z 2BROKE (no setup, $2,050 mcap, $0 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 62, ran 9, dumped 49, flat 0, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 9, dumped 48, flat 0, open 4 (saving losses: keep it)
   - ran: XD up to 1.62x  
     CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
   - ran: QUBITS up to 1.58x  
@@ -141,24 +141,22 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
-- falling knife (code): blocked 17, ran 1, dumped 14, flat 1, open 1 (saving losses: keep it)
-  - ran: qOMPUTE up to 1.91x  
-    CA `ADJXyxwPGhM2RcG8v8brVKAwiP4VrvXiJrHpYkwQpump`
+- falling knife (code): blocked 16, ran 0, dumped 15, flat 1, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: LTCE up to 1.53x  
     CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
   - ran: DAO up to 2.76x  
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
-- dev share over 1%: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
+- other: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
+  - ran: PlanB up to 1.61x  
+    CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
+- dev share over 1%: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
   - ran: VAEL up to 2.73x  
     CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
   - ran: dickdog up to 1.89x  
     CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
   - ran: ARC up to 1.87x  
     CA `GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn`
-- other: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
-  - ran: PlanB up to 1.61x  
-    CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
 
 ## Daily review (2026-12-05, claude-opus-5-5)
 Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8% net on the simple plan, and that result is solidly negative: the 95% interval is about ±4.7 points, so it isn't noise. Before costs the plan made about +3.6%; the 9.4% round-trip cost on a $10 buy turned that into a loss. The best setup was FINAL_STRETCH at -0.6% net (n=41), but its margin of error is about ±10 points and one day of coins all move with the same meta, so it is not an edge. DIP was clearly bad at -20.4% (n=18). The routine model's would-buys can't be scored because it made none: 0 would-buys out of 79 coins it reviewed. Passing on everything beat buying everything by 3.5 to 5.8 points. The coins it passed on (-3.5%) did slightly better than the ones the checklist blocked (-7.5%), but that 4-point gap is well inside the noise (about ±9.5 at 95%).
@@ -199,13 +197,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Meta: quantum/post-quantum and the "one life, worth an attempt" slogan lane are the live themes, with self-referential pump.fun memecoin jokes warm and the old animal/body jokes fading. The scan wins over the crawler, which overstates QCHAN and JEET: the scan shows QCHAN at $1.4k cap with $84 of 5m volume and JEET at $1.8k with zero 5m buys, so both are dead, and the Trump dinner is headline noise with no $TRUMP in the movers. LPQC is the cleanest live quantum coin ($67.6k cap, $21.8k 5m, 56% buys, +100% 1h), "worth" (8Ug47...) is the hottest slogan coin ($122k cap, $8.9k 5m, 93% buys, but +324% in 1h), and MEMECOIN ($13.7k, $3.5k 5m, 62% buys, +540% 1h) and RISKYGIGA lead the self-referential lane. Fading: testicle (-54% 1h), Fluffball (14% buys), MEAT (-74%). Setups to research now: LPQC first, since its flow is the most organic; "worth" only on a dip that holds volume, because it's a chase; TOLY ($36k cap, $46.8k 5m, six minutes old) is watch-only until it settles. Holder, dev and bundle checks still have to run on each before any entry. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- D33P: $604,934 1h vol, $185,766 mcap, -27% 1h  
-  CA `9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump`
-- EET: $305,736 1h vol, $128,879 mcap, -44% 1h  
-  CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- worth: $94,607 1h vol, $121,825 mcap, +324% 1h  
-  CA `8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump`
 - LPQC: $63,507 1h vol, $67,597 mcap, +100% 1h  
   CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
 - QCHAN: $59,847 1h vol, $1,362 mcap, -99% 1h  
   CA `BsdVq2Ycmk2qAYbazCJ29itaedRxkw6pvSqTTXfKpump`
+- TOLY: $59,382 1h vol, $36,344 mcap, +60% 1h  
+  CA `At1XsJujTzdtss728tRnhWMoXUwjB5ndPW8SpxPApump`
+- FAG: $51,836 1h vol, $2,408 mcap, -42% 1h  
+  CA `8BEia1vUSTq2QdsUQStQbZjHnyTVB9dVdT6MXpoMpump`
+- testicle: $47,273 1h vol, $14,102 mcap, -62% 1h  
+  CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
