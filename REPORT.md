@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T14:33:15Z (paper trading, never real money)
+Updated 2026-12-06T14:48:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 12 plan-limit hits in 48h
-- Watch log: 26 coins being followed, 4035 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 12 plan-limit hits in 48h
+- Watch log: 25 coins being followed, 4036 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-06T14:33:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:32Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 14:47Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 14:30Z BNUT (MIGRATED, $80,362 mcap, $44,772 5m vol): PASS at conviction 4, PASS: chasing spike. BNUT is up 47% in 5m, 5.7x its hourly pace, and sitting 6% off a 16-minute-old high with no printed higher low. Blocker: "chasing spike" / "too new" (V1, V6).  
@@ -99,7 +99,7 @@ Updated 2026-12-06T14:33:15Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 12, dumped 34, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 13, dumped 34, flat 2, open 0 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-- falling knife (code): blocked 18, ran 1, dumped 14, flat 2, open 1 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 1, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - bundles over the line: blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
@@ -203,9 +203,9 @@ The tape is quiet: no scan_movers coin clears $10k on 5-minute volume (the top i
   CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
 - BNUT: $92,727 1h vol, $78,211 mcap, +210% 1h  
   CA `8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump`
-- PQSB: $65,235 1h vol, $59,878 mcap, +138% 1h  
-  CA `HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump`
 - MINT: $36,892 1h vol, $91,763 mcap, +47% 1h  
   CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
-- Banana: $18,089 1h vol, $21,830 mcap, +399% 1h  
-  CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
+- STRKMARKET: $20,449 1h vol, $13,838 mcap, +639% 1h  
+  CA `jp6VePbmeRvcY2NfUxGBuddidTbH8MMWvtBdo1Mstrk`
+- CHEESEBALL: $19,869 1h vol, $2,240 mcap, +8% 1h  
+  CA `28X3vuWJppgirZ3J8nyS9oA9Ds8oRAdfPPuBJQpUpump`
