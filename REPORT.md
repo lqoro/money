@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T13:47:52Z (paper trading, never real money)
+Updated 2026-12-06T14:03:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 12 plan-limit hits in 48h
-- Watch log: 28 coins being followed, 4028 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 26 coins being followed, 4030 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-06T13:47:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:46Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 14:02Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 13:37Z Blip (DIP, $108,926 mcap, $80,150 5m vol): PASS at conviction 3, PASS — Blip is a spike that's already dumping: 5m is -57% after a 2.5e-4 spike, no catalyst, and the linked site is a debit-card company that doesn't show this CA. Blocker: "no catalyst" (V1, V6, V13).  
@@ -201,11 +201,11 @@ The meta is thin and short-lived: fresh, short, no-story joke tickers that have 
 ## Moving most in its scans, last 30 min (1h volume)
 - Blip: $433,285 1h vol, $117,204 mcap, +74% 1h  
   CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- mao: $59,182 1h vol, $5,485 mcap, +162% 1h  
+- Thanos: $49,125 1h vol, $1,284 mcap, -98% 1h  
+  CA `87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump`
+- mao: $21,883 1h vol, $2,551 mcap, -37% 1h  
   CA `28WxqKEezfcYLu4yqBGYTTe55hKzWuADg47CAgW2pump`
-- MINT: $42,991 1h vol, $55,264 mcap, +10% 1h  
-  CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
-- FOLD: $16,694 1h vol, $189,504 mcap, +0% 1h  
+- FOLD: $18,015 1h vol, $192,395 mcap, -2% 1h  
   CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
-- FEPE: $15,673 1h vol, $174,021 mcap, -16% 1h  
+- FEPE: $13,553 1h vol, $188,312 mcap, -11% 1h  
   CA `5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump`
