@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T12:01:16Z (paper trading, never real money)
+Updated 2026-12-06T12:16:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 12 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 4016 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 33 coins being followed, 4017 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T12:01:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:00Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 12:16Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:06Z Blip (no setup, $12,143 mcap, $2,058 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
 - 11:38Z WILBUR (FINAL_STRETCH, $16,532 mcap, $7,727 5m vol): PASS at conviction 3, PASS: chasing spike, 5m up 65% in minutes. 17 copies of the same name with no catalyst and theme pace at 0.46x. The bottom-buy gate fails. (V1, V6, V13)  
   CA `EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB`
 - 11:23Z Higher (FINAL_STRETCH, $16,597 mcap, $12,419 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,12 +96,10 @@ Updated 2026-12-06T12:01:16Z (paper trading, never real money)
   CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
 - 09:37Z PMC (DIP, $644,603 mcap, $5,459 5m vol): PASS at conviction 3, PASS: 24 copies of the ticker, the theme is running at 0.32x pace, and there's no catalyst. The original is still hard to call from this data. (V1, V13)  
   CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
-- 08:58Z Pinu (DIP, $78,890 mcap, $7,215 5m vol): PASS at conviction 3, PASS: Pinu is a 70% DIP with no catalyst, the narrative isn't rising, and there's no printed higher low. Blocker: bottom-buy owner rule (V1, V6, V13).  
-  CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 11, dumped 36, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 11, dumped 35, flat 2, open 0 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
   - ran: Tesla Throne up to 1.63x  
     CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
-- near the high / chasing: blocked 23, ran 5, dumped 17, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 5, dumped 16, flat 1, open 0 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
   - ran: PlanB up to 1.61x  
@@ -144,11 +144,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
   - ran: SQ276 up to 2.36x  
     CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
-- other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
+- other: blocked 12, ran 3, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
+  - ran: Blip up to 1.59x  
+    CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
 - thin 5m volume: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
   - ran: LTCE up to 1.53x  
     CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
@@ -196,16 +198,16 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The tape is thin: nothing in scan_movers clears $10k on the 5m. The top is Dopameme at $7.6k, and most coins sit under $2k, so the movers themselves read quiet. Holiday rizz/MAS riffs (RIZZMAS3 at 21% buys and -65% 1h, SENDMAS at $1 of 5m volume), quantum riffs (QUANTONK at zero 5m volume and -98%), and absurd or tweet-named launches (The New X -89%, PORTLESS -90%, Shill Gates $10 on 5m) are fading or dumping, and no Trump-named coin is moving. The one theme with real flow is the dopamine-joke Dopameme ($41k cap, 58% buys, +69% 1h, 0.3h old), but that is one coin, so it is a meta candidate, not a confirmed trend. Setup to research, no entry: Dopameme, and only if 5m volume holds above $10k with buys above half after its holder, dev and bundle checks come back clean. The crawler's summary (SI at $90k 5m, RIZZMAS3 at $23k, Flare at $16k) doesn't match scan_movers (SI isn't in the list, RIZZMAS3 is $310, Flare is $1.8k), so I used the scan numbers and treat SI as unverified.
+The tape is quiet and the movers say so: the best 5-minute volume in scan_movers is Blip at $2.5k, and nothing clears the $10k bar. The rising theme is short, funny, no-story joke tickers launched on pump.fun in the last ~1.5h: Blip ($13.5k cap, +372% 1h, 56% buys) and Dopameme ($32.9k cap, +186% 1h, 57% buys). That's two coins, so it's a thin pattern, not a confirmed meta. Fading: tech/quantum "desk" names (Singularity Desk -69%, Post Quantum Charizard at zero 5m volume and -23%), absurd tweet-style names (Fuck You Higher -92%, Fridge -44%), and the holiday animal coins (DEGEN RUDOLPH and Bobo the Bear flat, under $200 5m each). Setups to research, no entry: Blip (pump.fun, pre-migration style) and Dopameme (migrated style, under 12h old, above $30k cap). Each becomes a candidate only if 5m volume clears $10k with buys holding above half, and holder, dev and bundle checks come back clean. The crawler's Dopameme numbers ($7.6k 5m, $41k cap) don't match scan_movers, so I used the scan figures. No Trump-named coin is moving in the trenches, so the news isn't what's driving this tape.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WILBUR: $93,363 1h vol, $16,532 mcap, +713% 1h  
-  CA `EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB`
-- SINGULARITY: $38,252 1h vol, $1,897 mcap, -22% 1h  
-  CA `BMvFKiTviQ1QgTMYX2xRKxsC78KkcnDe2hAcRMJopump`
-- Fridge: $37,317 1h vol, $4,457 mcap, -3% 1h  
+- Higher: $73,268 1h vol, $1,846 mcap, -93% 1h  
+  CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
+- Fridge: $39,453 1h vol, $2,562 mcap, -44% 1h  
   CA `3tbkeBbEverNEkZJLsW7bbA7KjA3X6os3zHHPf3bpump`
-- Dopameme: $32,459 1h vol, $19,951 mcap, -45% 1h  
-  CA `HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump`
-- MINT: $19,759 1h vol, $16,222 mcap, -28% 1h  
+- Blip: $26,915 1h vol, $13,469 mcap, +372% 1h  
+  CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+- MINT: $19,430 1h vol, $19,121 mcap, -16% 1h  
   CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
+- SINGULARITY: $18,159 1h vol, $1,896 mcap, -69% 1h  
+  CA `BMvFKiTviQ1QgTMYX2xRKxsC78KkcnDe2hAcRMJopump`
