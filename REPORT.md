@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T02:10:52Z (paper trading, never real money)
+Updated 2026-12-06T02:26:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 18 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3926 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 17 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3932 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-06T02:10:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:10Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 02:25Z: 9 coins, 7 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 02:25Z CHUCHU (DIP, $55,021 mcap, $23,669 5m vol): PASS at conviction 2, PASS: too new, no higher low, and a same-name vamp field with no verified CA. Blocker "too new". (V1, V6)  
+  CA `7Bcg2VehDntfFrpjB7nr4Y9S9daiZbSf6BZRuKvxpump`
+- 02:13Z guy (MIGRATED, $30,838 mcap, $2,252 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
 - 01:49Z worth (DIP, $53,233 mcap, $3,538 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, no printed higher low, and a jagged chart in an 11-copy vamp field. Blocker "no catalyst / no higher low." (V1, V3, V13)  
   CA `8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump`
 - 01:47Z EET (MIGRATED, $30,582 mcap, $3,310 5m vol): PASS at conviction 2, PASS: EET is an 89% dump with no story, $3.3k of 5m flow, and a 9.9% bundle cluster. Blocker: "dead story." (V1, V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-06T02:10:52Z (paper trading, never real money)
   CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - 00:53Z XWRAPPED (no setup, $11,615 mcap, $4,135 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
-- 00:40Z XMAS (MIGRATED, $1,156,254 mcap, $3,030 5m vol): PASS at conviction 3, PASS: blocker "chasing". XMAS sits 1.1% off its $1.18M peak with 5m flow at 46% buys, and 22 copies share the ticker. Wait for a pullback and a printed higher low. (V1, V6, V13)  
-  CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
-- 00:39Z EET (MIGRATED, $54,990 mcap, $3,445 5m vol): PASS at conviction 2, PASS: 81% off a $289k peak, 5m flow at 0.26x pace, no printed higher low, and no story on the radar. Falling knife with nine copies of its ticker (V1, V6, V13).  
-  CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- too new / sniping: blocked 19, ran 4, dumped 15, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
@@ -142,17 +142,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 9, ran 2, dumped 6, flat 0, open 1 (saving losses: keep it)
-  - ran: LTCE up to 1.53x  
-    CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
-  - ran: DAO up to 2.76x  
-    CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
 - other: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
 - falling knife / no higher low: blocked 8, ran 0, dumped 8, flat 0, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 2, dumped 5, flat 0, open 1 (saving losses: keep it)
+  - ran: LTCE up to 1.53x  
+    CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
+  - ran: DAO up to 2.76x  
+    CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
 
 ## Daily review (2026-12-05, claude-opus-5-5)
 Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8% net on the simple plan, and that result is solidly negative: the 95% interval is about ±4.7 points, so it isn't noise. Before costs the plan made about +3.6%; the 9.4% round-trip cost on a $10 buy turned that into a loss. The best setup was FINAL_STRETCH at -0.6% net (n=41), but its margin of error is about ±10 points and one day of coins all move with the same meta, so it is not an edge. DIP was clearly bad at -20.4% (n=18). The routine model's would-buys can't be scored because it made none: 0 would-buys out of 79 coins it reviewed. Passing on everything beat buying everything by 3.5 to 5.8 points. The coins it passed on (-3.5%) did slightly better than the ones the checklist blocked (-7.5%), but that 4-point gap is well inside the noise (about ±9.5 at 95%).
@@ -193,13 +193,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Trencher, Dec 5 2026. Meta per scan_movers: no single theme owns the trenches. Live flow is scattered one-offs: NUG (Nugget, raydium, 18 min old, $38k cap, $9.8k 5m, 61% buys), the cat lane (chuchu "catwifhat" CA AQM2..., +504% 1h on $5.9k 5m and 60% buys, while the other catwifhat CHUCHU at 18% buys is dead, so this looks like a vamp situation), and TENDIES ($303k, 35h old, $12.6k 5m, 60% buys, but only +7% on the hour). Fading: quantum (LPQC $53 on 5m, 33% buys), AI-wrapper jokes (XWRAPPED -47% 1h, Will Smith AI at $652 5m), and the holiday lane (XMAS 412h old, 37% buys). Dead: CALLING (-90% 1h, $725 5m, so the crawler's CALLING setup doesn't hold on scan numbers), SPEED, Lucy, CHICKEN, Fluffball. Research queue, nothing entered: NUG only if 5m volume stays above $10k with buys above 55% (out under 50%); chuchu only on a pullback that holds buys above 55%, after confirming which catwifhat is the original; TENDIES watch-only until 1h momentum returns. Holder, dev and bundle checks still have to run on each, and this is thin, scattered flow, not a quiet market. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TENDIES: $264,448 1h vol, $302,781 mcap, +7% 1h  
-  CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- CALLING: $81,796 1h vol, $9,015 mcap, -89% 1h  
+- CHUCHU: $284,348 1h vol, $55,021 mcap, +132% 1h  
+  CA `7Bcg2VehDntfFrpjB7nr4Y9S9daiZbSf6BZRuKvxpump`
+- chuchu: $41,186 1h vol, $10,332 mcap, +467% 1h  
+  CA `AQM21N4TEXt175x7REa1f85ddJzrvqoEEvPcZPupump`
+- MOGMAS: $37,585 1h vol, $4,947 mcap, +48% 1h  
+  CA `74TbccyagCPhqJmranNRVr3yFJFmbnrKSnn48ms2pump`
+- guy: $36,414 1h vol, $32,375 mcap, +103% 1h  
+  CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
+- CALLING: $28,156 1h vol, $9,463 mcap, -56% 1h  
   CA `4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump`
-- NUG: $53,153 1h vol, $38,147 mcap, -7% 1h  
-  CA `EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX`
-- EET: $38,488 1h vol, $30,582 mcap, -10% 1h  
-  CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- worth: $36,111 1h vol, $53,233 mcap, -0% 1h  
-  CA `8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump`
