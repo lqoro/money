@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T14:03:06Z (paper trading, never real money)
+Updated 2026-12-06T14:18:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 12 plan-limit hits in 48h
-- Watch log: 26 coins being followed, 4030 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 12 plan-limit hits in 48h
+- Watch log: 23 coins being followed, 4034 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T14:03:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:02Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 14:17Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:17Z PQSB (MIGRATED, $59,766 mcap, $6,440 5m vol): PASS at conviction 3, PASS: too new, chasing the spike, and the 5m flow is under the $10k bar. A quantum-theme copy at 0.3h old. Wait. (V1, V6)  
+  CA `HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump`
 - 13:37Z Blip (DIP, $108,926 mcap, $80,150 5m vol): PASS at conviction 3, PASS — Blip is a spike that's already dumping: 5m is -57% after a 2.5e-4 spike, no catalyst, and the linked site is a debit-card company that doesn't show this CA. Blocker: "no catalyst" (V1, V6, V13).  
   CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
 - 13:28Z MINT (MIGRATED, $53,502 mcap, $3,315 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-06T14:03:06Z (paper trading, never real money)
   CA `EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB`
 - 11:23Z Higher (FINAL_STRETCH, $16,597 mcap, $12,419 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- 10:49Z Dopameme (MIGRATED, $42,815 mcap, $7,207 5m vol): REJECT, Dev holds 16.5% (>1%) (V13, V17)  
-  CA `HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,30 +113,30 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- flow below pace: blocked 25, ran 4, dumped 17, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 4, dumped 16, flat 4, open 0 (saving losses: keep it)
   - ran: SUZY up to 1.95x  
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
   - ran: Tesla Throne up to 1.63x  
     CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
-- near the high / chasing: blocked 20, ran 5, dumped 14, flat 1, open 0 (saving losses: keep it)
-  - ran: Frankie up to 1.75x  
-    CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
+- near the high / chasing: blocked 19, ran 4, dumped 14, flat 1, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- falling knife (code): blocked 17, ran 1, dumped 14, flat 1, open 1 (saving losses: keep it)
-  - ran: TENDIES up to 1.76x  
-    CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- too new / sniping: blocked 17, ran 4, dumped 13, flat 0, open 0 (saving losses: keep it)
+  - ran: EET up to 1.6x  
+    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
+- too new / sniping: blocked 18, ran 4, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
+- falling knife (code): blocked 17, ran 1, dumped 14, flat 2, open 0 (saving losses: keep it)
+  - ran: TENDIES up to 1.76x  
+    CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - bundles over the line: blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
@@ -196,16 +196,16 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is thin and short-lived: fresh, short, no-story joke tickers that have already migrated to PumpSwap, under about 5 hours old, at $70k–$110k market cap, are the only coins in scan_movers taking real 5-minute volume. Thanos Rot ($12.5k 5m, 57% buys, +179% 1h, $70k cap) and Blip ($25.1k 5m, 52% buys, $108k cap) are the two that clear the $10k bar, and both fit that joke-name style (V1, V6). Fading: the holiday animal coins (BOBO $116 5m, flat 1h), the "desk" tech names (Mint Desk $760 5m), and absurd tweet-style names (Fuck You Higher with zero 5m volume; Dopameme $109 5m after -15% 1h). No Trump-named coin is in the movers, so the news isn't driving this tape. Research only, no entry: Thanos Rot and Blip, each needing 5m volume to hold above $10k with buys staying above half, plus clean holder, dev and bundle checks (V6, V13). Data note: the crawler summary put Blip at $2.5k 5m and Dopameme at +186% 1h, which conflicts with scan_movers, so I used the scan figures.
+The tape is quiet: no scan_movers coin clears $10k on 5-minute volume (the top is PQSB at $6.9k), and no Trump-named coin is moving. The one fresh theme is quantum/security naming. Practical Quantum Safe Bitcoin (PQSB, $60k cap, 0.3h old, $6.9k 5m, 56% buys, +138% 1h) leads it, while the older Pump Quantum Fepe is fading (-20% 1h, 29% buys, $149 5m). The post-quantum headlines explain the theme but aren't driving the flow. Animal and joke-character names (BOBO, Justice For Wilbur, Double Take) and money-joke names (CBUCKS, Funny Money, Dopameme) are fading with 5m volume in the hundreds of dollars, and Mint Desk has 67% buys but only $1.8k 5m. Research only, no entry: PQSB becomes a setup only if 5m volume crosses $10k with buys holding above half, and it needs a vamp check against Fepe and the original-token check first (V1, V6). The crawler's figures for Thanos Rot, Blip and Dopameme don't match scan_movers (Thanos is -98% 1h with zero 5m volume, and Blip isn't in the scan at all), so I'm ignoring them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Blip: $433,285 1h vol, $117,204 mcap, +74% 1h  
-  CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- Thanos: $49,125 1h vol, $1,284 mcap, -98% 1h  
+- PQSB: $65,235 1h vol, $59,878 mcap, +138% 1h  
+  CA `HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump`
+- MINT: $29,700 1h vol, $63,493 mcap, +15% 1h  
+  CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
+- Thanos: $24,828 1h vol, $1,268 mcap, -98% 1h  
   CA `87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump`
-- mao: $21,883 1h vol, $2,551 mcap, -37% 1h  
+- mao: $17,568 1h vol, $2,800 mcap, +38% 1h  
   CA `28WxqKEezfcYLu4yqBGYTTe55hKzWuADg47CAgW2pump`
-- FOLD: $18,015 1h vol, $192,395 mcap, -2% 1h  
+- FOLD: $14,970 1h vol, $225,663 mcap, +0% 1h  
   CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
-- FEPE: $13,553 1h vol, $188,312 mcap, -11% 1h  
-  CA `5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump`
