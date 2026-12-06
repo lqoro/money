@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T16:34:31Z (paper trading, never real money)
+Updated 2026-12-06T16:49:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 12 plan-limit hits in 48h
-- Watch log: 31 coins being followed, 4045 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 32 coins being followed, 4046 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-06T16:34:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:33Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 16:48Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:41Z FEPE (MIGRATED, $107,245 mcap, $2,250 5m vol): REJECT, Dev holds 8.1% (>1%) (V13, V17)  
+  CA `5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump`
+- 16:38Z Nasdanq (FINAL_STRETCH, $21,155 mcap, $12,863 5m vol): PASS at conviction 3, PASS — chasing spike on one of 14 "nasdanq" copies, and not the leader of that field. Up 463% in the hour, 67% on the 5m, 82% to bond with no radar mention. (V1, V6)  
+  CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
 - 16:16Z TEST (MIGRATED, $81,662 mcap, $16,928 5m vol): PASS at conviction 3, PASS: chasing. TEST is 7% off an $88k peak after a +41% 5m candle and 3.3x its hourly low. Wait for a retrace and a printed higher low. (V1, V6)  
   CA `AL9gLu3zdwynEoLYY8L4LGB7ymYYhviytUvCcKbzpump`
 - 16:13Z QROLL (MIGRATED, $577,859 mcap, $7,389 5m vol): PASS at conviction 2, PASS. Quantum Troll is a 39%-off spike with 5m flow at 0.62x its hourly pace and a 1-day-old site that doesn't show this CA. Blocker: flow below pace. (V1, V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-06T16:34:31Z (paper trading, never real money)
   CA `CXa1YCCaWf1MMpeA5xmfh7jXQxghzveoZZoFCDdGpump`
 - 15:54Z Dormice (FINAL_STRETCH, $12,971 mcap, $13,975 5m vol): PASS at conviction 3, PASS: DORMICE is a copy, not the leader. The same-name field has 13 coins and DORMICE leads it, and this one is 10 minutes old and up 51% on the 5m. Blocker: split crowd (V1, V3).  
   CA `2qva5fMsoUouFytjuMWxWuYdFpYA6Tn6jCyTuDS6pump`
-- 15:38Z FAIR (MIGRATED, $40,968 mcap, $16,558 5m vol): PASS at conviction 3, PASS: target too close. The prior high ($48.3k mcap) is only 1.18x from $41k, under the 1.3x floor. Also an 8-minute-old launchpad coin on a 0-day-old domain. (V1, V3, V6)  
-  CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
-- 15:28Z QROLL (MIGRATED, $202,661 mcap, $16,345 5m vol): PASS at conviction 3, PASS: chasing spike. Up 26% on 5m at 6x hourly pace, no printed higher low, no named catalyst for a bottom buy. Quantum naming is thin. (V1, V6)  
-  CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- near the high / chasing: blocked 20, ran 4, dumped 15, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 4, dumped 15, flat 1, open 1 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
@@ -154,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- dev share over 1%: blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 6, ran 1, dumped 4, flat 0, open 1 (saving losses: keep it)
   - ran: ARC up to 1.87x  
     CA `GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn`
 
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 The meta is fresh Pump.fun launches with real flow. The sub-hour coins are where the 5-minute volume is: SIMBA ($27k mcap, $34k 5m, 55% buys), Dormice ($14.8k, 60% buys), TEST ($17k 5m, 63%) and GNOCCHI ($13.6k 5m, 64%). The crawler's "none reach $10k" is wrong against scan_movers, since Blip alone did $54k. The second theme is quantum naming: QROLL (Quantum Troll, $578k, 78% buys, $7.4k 5m) and Quanticular ($22k, 74% buys) are the live ones. FEPE, the 47-hour-old original the crawler pointed to, is at $227 of 5m volume and 33% buys, so it's fading and can't anchor the theme yet. Setups to research: QROLL once its 5m clears $10k with buys holding above half; Blip ($373k, 63% buys, $54k 5m, +168% in the hour) as flow with no theme behind it yet; and SIMBA only after checking why its 5m volume is bigger than its market cap. Fading: Fisch (zero 5m buys), Dopameme, STRKMARKET, and PQSB (-97% in the hour). Trump is loud in the news but no Trump-named coin is moving, so I'm not chasing it. Holder and bundle checks still run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QROLL: $144,095 1h vol, $577,859 mcap, +241% 1h  
-  CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
-- FAIR: $103,080 1h vol, $5,833 mcap, -84% 1h  
-  CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
-- TEST: $96,525 1h vol, $81,662 mcap, +218% 1h  
-  CA `AL9gLu3zdwynEoLYY8L4LGB7ymYYhviytUvCcKbzpump`
-- SIMBA: $96,360 1h vol, $3,527 mcap, -86% 1h  
+- GNOCCHI: $232,032 1h vol, $19,827 mcap, -7% 1h  
+  CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
+- Clavicular: $153,090 1h vol, $1,293 mcap, -94% 1h  
+  CA `CXa1YCCaWf1MMpeA5xmfh7jXQxghzveoZZoFCDdGpump`
+- SIMBA: $98,949 1h vol, $3,549 mcap, -86% 1h  
   CA `4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump`
-- Fisch: $38,855 1h vol, $2,928 mcap, -79% 1h  
-  CA `5Lc1jGP9kEsUjsNJuM4aWexepP8rgQ1oqceN8dQUgDHQ`
+- Dormice: $67,565 1h vol, $1,889 mcap, +2% 1h  
+  CA `2qva5fMsoUouFytjuMWxWuYdFpYA6Tn6jCyTuDS6pump`
+- FAIR: $66,402 1h vol, $5,862 mcap, -93% 1h  
+  CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
