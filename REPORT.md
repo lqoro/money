@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T13:17:34Z (paper trading, never real money)
+Updated 2026-12-06T13:32:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 12 plan-limit hits in 48h
-- Watch log: 31 coins being followed, 4023 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 231 routine calls and 12 plan-limit hits in 48h
+- Watch log: 28 coins being followed, 4027 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T13:17:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:16Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 13:32Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:28Z MINT (MIGRATED, $53,502 mcap, $3,315 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
+  CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
 - 13:04Z Thanos (DIP, $69,594 mcap, $12,548 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.48x the hour's pace, under 0.6x)  
   CA `87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump`
 - 12:52Z Blip (MIGRATED, $104,416 mcap, $25,884 5m vol): PASS at conviction 2, PASS: the 5m is up 69%, so this is a spike, not a pullback, and the prior high is only 1.18x away. It's also one of 24 copies with a debit-card site on a 5-day-old domain that doesn't show the CA (V1, V3, V6).  
@@ -94,12 +96,10 @@ Updated 2026-12-06T13:17:34Z (paper trading, never real money)
   CA `HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump`
 - 10:37Z NABI (FINAL_STRETCH, $12,759 mcap, $12,861 5m vol): PASS at conviction 2, PASS: chasing spike in a 14-copy name field, and this isn't the theme leader. A name riff with no X, no site and no story. (V1, V3, V6)  
   CA `GbYzh2wCThAThChQdXjRmV392gxHryhckNxhiDGEpump`
-- 10:07Z SENDMAS (FINAL_STRETCH, $13,197 mcap, $3,109 5m vol): PASS at conviction 2, PASS: flow below pace, sellers 3.6:1 on the 5m, and no higher low. Spike, not a base. (V1, V6)  
-  CA `8jD3UzbyiB4W3uJw2A1DtNonTsgQXLhhJ294DcZFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 12, dumped 34, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 11, dumped 34, flat 2, open 1 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -201,11 +201,11 @@ The meta is thin and short-lived: fresh, short, no-story joke tickers that have 
 ## Moving most in its scans, last 30 min (1h volume)
 - Thanos: $311,352 1h vol, $69,594 mcap, +179% 1h  
   CA `87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump`
-- Blip: $143,747 1h vol, $107,524 mcap, +188% 1h  
-  CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- mao: $44,167 1h vol, $1,962 mcap, -6% 1h  
+- mao: $52,675 1h vol, $7,427 mcap, +255% 1h  
   CA `28WxqKEezfcYLu4yqBGYTTe55hKzWuADg47CAgW2pump`
-- MINT: $40,034 1h vol, $39,776 mcap, +81% 1h  
+- MINT: $42,991 1h vol, $55,264 mcap, +10% 1h  
   CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
-- Dopameme: $14,384 1h vol, $22,970 mcap, -15% 1h  
+- FOLD: $16,075 1h vol, $208,468 mcap, +20% 1h  
+  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
+- Dopameme: $10,959 1h vol, $19,598 mcap, -40% 1h  
   CA `HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump`
