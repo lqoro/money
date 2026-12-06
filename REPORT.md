@@ -1,12 +1,12 @@
 # Trencher live report
 
-Updated 2026-12-06T06:12:52Z (paper trading, never real money)
+Updated 2026-12-06T06:28:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 12 plan-limit hits in 48h
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 12 plan-limit hits in 48h
 - Watch log: 43 coins being followed, 3974 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
@@ -73,7 +73,7 @@ Updated 2026-12-06T06:12:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:12Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:27Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:04Z qrBTC (DIP, $853,462 mcap, $2,522 5m vol): PASS at conviction 3, PASS: blocker "no catalyst". Bottom-buy rule fails on narrative and catalyst, and the project site doesn't show this CA. 18 same-theme copies. (V1, V3, V13)  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- too new / sniping: blocked 18, ran 3, dumped 14, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 3, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 The live lane is young pump.fun and PumpSwap launches with real 5m buying: POGE (Pepe Doge riff, 0.4h old, $24k 5m, 63% buys), Pinu ($63k 5m, 53% buys, 0.9h old, after a +809% hour), and BOYSCLUB and peat (0.1–0.4h old, $20k and $6k 5m). The quantum story (qrBTC, QUANTONK, 69–73% buys) is holding narrative but only $1–2k on 5m, so it isn't pulling new money. Fading: holiday XMAS ($943 5m, 38% buys), cat and absurd-name spikes like catsinbox (0% buys, -33% 1h) and copycat, APE (-64% 1h, $17 5m), and PMC ($7.8k 5m, -28% 1h) cooling after its spike. Setups to research: POGE as a MIGRATED candidate (73k cap, above the $30k floor, $24k 5m), probe-sized with a stop below the pre-spike base after holder, dev and bundle checks; Pinu only as a dip-buy if 5m volume holds, since a +809% hour is exit-liquidity risk. BOYSCLUB and peat are new-pair territory I won't snipe. The crawler's APE and "guy" figures conflict with the scan, so I used the scan numbers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Pinu: $752,926 1h vol, $223,079 mcap, +809% 1h  
-  CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
-- POGE: $99,726 1h vol, $73,122 mcap, +206% 1h  
-  CA `7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump`
-- PMC: $80,986 1h vol, $850,820 mcap, -28% 1h  
-  CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
-- YARL: $53,585 1h vol, $1,960 mcap, -34% 1h  
+- YARL: $53,700 1h vol, $1,805 mcap, -39% 1h  
   CA `FugDKLYUsfNbXnrh8VyWsZXbrfivWh9xMyLwETHApump`
-- guy: $21,474 1h vol, $54,481 mcap, -15% 1h  
-  CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
+- Casascius: $26,033 1h vol, $8,918 mcap, +73% 1h  
+  CA `6J2ge8rPWKsPkyLG4TaMZzBJq9U2rUfymi9AZi2spump`
+- peat: $22,563 1h vol, $17,011 mcap, -31% 1h  
+  CA `peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk`
+- QUANTONK: $20,906 1h vol, $214,572 mcap, -37% 1h  
+  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
+- BOYSCLUB: $20,249 1h vol, $13,341 mcap, +497% 1h  
+  CA `3q2LVk7PRoMeuLJgvuU5iMrWfWkoNhFycBZn6UFQpump`
