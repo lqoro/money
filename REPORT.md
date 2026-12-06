@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T16:49:46Z (paper trading, never real money)
+Updated 2026-12-06T17:04:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 12 plan-limit hits in 48h
-- Watch log: 32 coins being followed, 4046 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 12 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 4047 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-06T16:49:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:48Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 17:04Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:59Z QROLL (DIP, $538,717 mcap, $5,584 5m vol): PASS at conviction 3, PASS: dead story, no catalyst, theme pace 0.72x and 5m flow 0.63x of hourly pace. Quantum-troll meme with a 1-day-old site that doesn't show the CA. Blockers: "dead story" and "no catalyst" (V1, V5, V13).  
+  CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
+- 16:53Z Nasduck (MIGRATED, $62,848 mcap, $78,418 5m vol): PASS at conviction 3, PASS — Nasduck is up 26% in 5 minutes at 6.8x its hourly pace, 9 minutes old, with no higher low printed. Chasing a spike in a 19-copy field with no catalyst (V1, V6).  
+  CA `HeR5M71LsaG12eZVejotWVizzkmsoopkxg7H61Zhpump`
 - 16:41Z FEPE (MIGRATED, $107,245 mcap, $2,250 5m vol): REJECT, Dev holds 8.1% (>1%) (V13, V17)  
   CA `5pw5jABqGauY2eM34yij1UxvX2r1HGtkqyWRuZF9pump`
 - 16:38Z Nasdanq (FINAL_STRETCH, $21,155 mcap, $12,863 5m vol): PASS at conviction 3, PASS — chasing spike on one of 14 "nasdanq" copies, and not the leader of that field. Up 463% in the hour, 67% on the 5m, 82% to bond with no radar mention. (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-06T16:49:46Z (paper trading, never real money)
   CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
 - 15:55Z Blip (MIGRATED, $364,752 mcap, $51,304 5m vol): PASS at conviction 4, PASS: target too close. First resistance (the $453k peak) is only 1.21x away, and Blip is -7.5% on 5m, not pushing into the high. Blocker "target too close". (V6, V1)  
   CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- 15:54Z Clavicular (MIGRATED, $66,357 mcap, $9,272 5m vol): PASS at conviction 2, PASS: 3.6% off a 18-minute-old spike, up 31% on the last 5m. That's chasing, not a pullback (V1, V6).  
-  CA `CXa1YCCaWf1MMpeA5xmfh7jXQxghzveoZZoFCDdGpump`
-- 15:54Z Dormice (FINAL_STRETCH, $12,971 mcap, $13,975 5m vol): PASS at conviction 3, PASS: DORMICE is a copy, not the leader. The same-name field has 13 coins and DORMICE leads it, and this one is 10 minutes old and up 51% on the 5m. Blocker: split crowd (V1, V3).  
-  CA `2qva5fMsoUouFytjuMWxWuYdFpYA6Tn6jCyTuDS6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -118,14 +118,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- near the high / chasing: blocked 21, ran 4, dumped 15, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 5, dumped 15, flat 1, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- too new / sniping: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 21, ran 4, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
@@ -154,9 +154,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- dev share over 1%: blocked 6, ran 1, dumped 4, flat 0, open 1 (saving losses: keep it)
-  - ran: ARC up to 1.87x  
-    CA `GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn`
+- crowd leaving / fading volume: blocked 7, ran 1, dumped 5, flat 0, open 1 (saving losses: keep it)
+  - ran: P=syop up to 1.91x  
+    CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
 
 ## Daily review (2026-12-06, claude-opus-5-5)
 Nothing has a positive after-cost edge yet. Before costs the whole filtered universe roughly breaks even (about -0.9% average). The estimated 9.3% round trip on a $10 buy turns that into -10.2%. The 1.5x / -20% plan only breaks even if about 42% of coins hit 1.5x before -20%, and only FINAL_STRETCH clears that: 44.1% of 34 coins, net +1.4%. With 34 samples the 95% range on that hit rate is roughly 27–61%, and one runner (Fluffball) is counted twice. Counted once, the net is about 0%, so it is noise. The routine model gave zero would-buys in 24h. It passed on all 67 coins it researched, including Fluffball (13x) and Blep (7x), so there is nothing to compare. Its passes (-10.6%) did no better than the coins the checklist failed (-8.3%).
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 The meta is fresh Pump.fun launches with real flow. The sub-hour coins are where the 5-minute volume is: SIMBA ($27k mcap, $34k 5m, 55% buys), Dormice ($14.8k, 60% buys), TEST ($17k 5m, 63%) and GNOCCHI ($13.6k 5m, 64%). The crawler's "none reach $10k" is wrong against scan_movers, since Blip alone did $54k. The second theme is quantum naming: QROLL (Quantum Troll, $578k, 78% buys, $7.4k 5m) and Quanticular ($22k, 74% buys) are the live ones. FEPE, the 47-hour-old original the crawler pointed to, is at $227 of 5m volume and 33% buys, so it's fading and can't anchor the theme yet. Setups to research: QROLL once its 5m clears $10k with buys holding above half; Blip ($373k, 63% buys, $54k 5m, +168% in the hour) as flow with no theme behind it yet; and SIMBA only after checking why its 5m volume is bigger than its market cap. Fading: Fisch (zero 5m buys), Dopameme, STRKMARKET, and PQSB (-97% in the hour). Trump is loud in the news but no Trump-named coin is moving, so I'm not chasing it. Holder and bundle checks still run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GNOCCHI: $232,032 1h vol, $19,827 mcap, -7% 1h  
+- Nasduck: $138,805 1h vol, $62,848 mcap, +42% 1h  
+  CA `HeR5M71LsaG12eZVejotWVizzkmsoopkxg7H61Zhpump`
+- TEST: $121,634 1h vol, $1,245 mcap, -95% 1h  
+  CA `AL9gLu3zdwynEoLYY8L4LGB7ymYYhviytUvCcKbzpump`
+- GNOCCHI: $117,889 1h vol, $8,239 mcap, -85% 1h  
   CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
-- Clavicular: $153,090 1h vol, $1,293 mcap, -94% 1h  
-  CA `CXa1YCCaWf1MMpeA5xmfh7jXQxghzveoZZoFCDdGpump`
-- SIMBA: $98,949 1h vol, $3,549 mcap, -86% 1h  
+- QROLL: $107,915 1h vol, $540,439 mcap, -21% 1h  
+  CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
+- SIMBA: $99,356 1h vol, $3,226 mcap, -87% 1h  
   CA `4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump`
-- Dormice: $67,565 1h vol, $1,889 mcap, +2% 1h  
-  CA `2qva5fMsoUouFytjuMWxWuYdFpYA6Tn6jCyTuDS6pump`
-- FAIR: $66,402 1h vol, $5,862 mcap, -93% 1h  
-  CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
