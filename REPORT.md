@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T08:29:16Z (paper trading, never real money)
+Updated 2026-12-06T08:44:29Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 12 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3988 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 12 plan-limit hits in 48h
+- Watch log: 42 coins being followed, 3994 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T08:29:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:28Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 08:44Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:34Z GINGERBREAD (FINAL_STRETCH, $16,748 mcap, $4,361 5m vol): PASS at conviction 2, PASS: chasing spike, blocker "chasing spike". 5m buys are 22% (192 buys vs 684 sells) on a coin up 915% in an hour and 2% off a six-minute-old peak. Farm-shaped flow (V1, V6, V13).  
+  CA `8VqJZncwh4vGszRdkLKEhh6DktgydJCvJ6Yj4845pump`
 - 08:18Z ELFONT (MIGRATED, $32,253 mcap, $29,374 5m vol): PASS at conviction 3, PASS: ELFONT is 2 minutes old, up 35% on the 5m, one of 10 copies of the same ticker, with no printed higher low. Blocker: "chasing spike" (V1, V6).  
   CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
 - 08:13Z Pinu (DIP, $139,470 mcap, $2,877 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.45x the hour's pace, under 0.6x)  
@@ -94,12 +96,10 @@ Updated 2026-12-06T08:29:16Z (paper trading, never real money)
   CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
 - 07:28Z POGE (MIGRATED, $50,912 mcap, $8,650 5m vol): PASS at conviction 3, PASS: POGE's 5m flow is 0.32x its hourly pace, its theme is at 0.39x, and nothing has printed a higher low. Blocker: "flow below pace" (V1, V6).  
   CA `7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump`
-- 07:27Z Pinu (DIP, $147,234 mcap, $10,951 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.54x the hour's pace, under 0.6x)  
-  CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 11, dumped 40, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 11, dumped 41, flat 2, open 0 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -120,21 +120,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
-- near the high / chasing: blocked 23, ran 5, dumped 17, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 5, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- too new / sniping: blocked 18, ran 3, dumped 14, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-- falling knife (code): blocked 17, ran 1, dumped 13, flat 0, open 3 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 1, dumped 14, flat 0, open 2 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - bundles over the line: blocked 15, ran 3, dumped 12, flat 0, open 0 (saving losses: keep it)
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Not quiet, but the real 5m flow is concentrated in a few fresh pump.fun launches riding cat and dog-face animal riffs. BOOM ($13.4k cap, $23.9k 5m, 61% buys, 0.2h old) and the pump.fun wifmas ($12.7k cap, $15.9k 5m, 63% buys, 0.1h old) are the live plays, but both are up 500%+ in the hour, so I won't chase them. ZEPE (Pepe, 71% buys) and POPDOG (-47% 1h, $307 5m) are the same animal idea already cooling, and Quantum (qGlow at -89%, qrBTC at $825 5m), Xmas/holiday (XmasCooke $85 5m) and the absurd-name coins (catsinbox, PORTLESS, Casascius) are at near-zero volume and fading. Research only, no entry: BOOM and the pump.fun wifmas become pullback watches if 5m stays above $10k with buys holding after the spike, and ZEPE fails the MIGRATED 5m floor at $3.1k. The pumpswap wifmas (-90%) shares the name, so confirm the right CA first. POGE, Pinu and QUANTONK from the crawler are not in the scan data, so I'm not treating their numbers as confirmed.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PMC: $113,346 1h vol, $480,148 mcap, -39% 1h  
-  CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
-- ZEPE: $111,492 1h vol, $44,856 mcap, -28% 1h  
-  CA `64gWKBd5VDyaaHpFodACNE2KWAb3W2GuF2NLmmx1pump`
-- Pinu: $71,685 1h vol, $137,815 mcap, +3% 1h  
-  CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
-- wifmas: $41,250 1h vol, $2,563 mcap, -90% 1h  
+- wifmas: $73,869 1h vol, $2,678 mcap, -89% 1h  
+  CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
+- GINGERBREAD: $46,407 1h vol, $15,662 mcap, +849% 1h  
+  CA `8VqJZncwh4vGszRdkLKEhh6DktgydJCvJ6Yj4845pump`
+- wifmas: $41,266 1h vol, $2,598 mcap, -89% 1h  
   CA `5MWcyCehoh8FurgnPq1vg1FNBamLJWfknSJ1acLMpump`
-- insane: $36,551 1h vol, $15,193 mcap, +614% 1h  
-  CA `6E5fvvGPJUEhFgjz58tEwppXFYTsqaMFoyHXj2FEahhd`
+- ELFONT: $29,374 1h vol, $32,253 mcap, +35% 1h  
+  CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
+- QUANTONK: $22,831 1h vol, $107,353 mcap, -33% 1h  
+  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
