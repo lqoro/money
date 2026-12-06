@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T10:15:13Z (paper trading, never real money)
+Updated 2026-12-06T10:30:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 12 plan-limit hits in 48h
-- Watch log: 41 coins being followed, 4004 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 12 plan-limit hits in 48h
+- Watch log: 38 coins being followed, 4007 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-06T10:15:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:14Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 10:29Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:07Z SENDMAS (FINAL_STRETCH, $13,197 mcap, $3,109 5m vol): PASS at conviction 2, PASS: flow below pace, sellers 3.6:1 on the 5m, and no higher low. Spike, not a base. (V1, V6)  
@@ -99,7 +99,7 @@ Updated 2026-12-06T10:15:13Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 11, dumped 39, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 11, dumped 38, flat 2, open 0 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
   - ran: Tesla Throne up to 1.63x  
     CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
-- near the high / chasing: blocked 23, ran 5, dumped 17, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 5, dumped 16, flat 1, open 0 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
   - ran: PlanB up to 1.61x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Not quiet, but thin: only three coins in scan_movers clear $10k on the 5m (SI $90k, RIZZMAS3 $23k, Flare $16k) and the rest sit under $3k. Rising: holiday "rizz" riffs (RIZZMAS3, 62% buys, 0.1h old, $14.6k cap, with the RIZZMAS2/3 family in the crawler), which fits the Christmas-style meta that front-runs early (V5), and animal riffs carried by Safe Inu (SI, $75k cap, $90k 5m, 67% buys, +207% 1h). Fading: pet riffs like ZEPE (-15%, $84 5m), quantum (QUANTONK at 88% buys on $989 5m, PQC at $38), and absurd-name launches that spike and dump (insane -47%, ELFONT $322 5m); Trump is called a declining narrative in the headlines and no Trump-named coin is moving. Setups to research, no entries: SI only on a pullback that holds above $10k 5m with buys above half, since +207% in an hour is not an entry (V1); RIZZMAS3 only after checking it is the original of the family and not a vamp (V1, V17). QUANTONK and Pinu ($2.8k 5m) stay on watch until 5m volume clears $10k. The crawler's SCUM ($65k, +166%) and Pinu/QUANTONK figures don't match scan_movers (SCUM is $1.3k, -99%, zero 5m), so I used the scan numbers and SCUM is out.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SCUM: $120,404 1h vol, $1,338 mcap, -99% 1h  
-  CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
-- SI: $117,006 1h vol, $75,160 mcap, +207% 1h  
-  CA `EvXoDfXUH7MPiry3N8GckdLowTPiXbTg8H654YSCpump`
+- Dopameme: $63,312 1h vol, $13,832 mcap, +537% 1h  
+  CA `HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump`
 - SENDMAS: $49,478 1h vol, $13,197 mcap, +698% 1h  
   CA `8jD3UzbyiB4W3uJw2A1DtNonTsgQXLhhJ294DcZFpump`
-- RIZZMAS3: $36,240 1h vol, $14,593 mcap, +630% 1h  
-  CA `8sBkmvNB2fxy3neMyFGTxwXLMxXaTDmLvyLVmVtypump`
-- フレア号: $15,734 1h vol, $9,711 mcap, +229% 1h  
+- フレア号: $46,166 1h vol, $3,523 mcap, +19% 1h  
   CA `7TMoUAPsi3Zzn1XViWvCLoRhLhii5bf8nDkZJUdFpump`
+- CURV: $14,137 1h vol, $24,227 mcap, +1261% 1h  
+  CA `81YswkVmBVYgZAGJWM7oZydhTXJyGN9X5fc6RUkacurv`
+- QUANTONK: $12,800 1h vol, $86,031 mcap, -11% 1h  
+  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
