@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T18:20:23Z (paper trading, never real money)
+Updated 2026-12-06T18:35:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 12 plan-limit hits in 48h
-- Watch log: 39 coins being followed, 4051 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 12 plan-limit hits in 48h
+- Watch log: 40 coins being followed, 4052 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-06T18:20:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:19Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 18:34Z: 9 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:31Z PQC (MIGRATED, $432,992 mcap, $34,820 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump`
+- 18:22Z PushCoin (MIGRATED, $399,031 mcap, $73,228 5m vol): REJECT, Top 10 hold 29.3% ex-pool (>25%) (V13)  
+  CA `7tFCQKaRTBfP2Fx824udboQeibJEQ8pbPyYNjGjdpump`
 - 18:17Z NYSE (MIGRATED, $164,314 mcap, $22,814 5m vol): PASS at conviction 3, PASS: NYSE is down 30% on its last 5m candle, 1h old and still bleeding off a $262k spike, with no printed higher low and no catalyst. Blockers: "too new" and "no higher low". The hard lines pass, so this is a timing pass, not a farm call. (V1, V6, V13)  
   CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
 - 18:09Z Hare (MIGRATED, $60,840 mcap, $13,748 5m vol): PASS at conviction 3, PASS: chasing. Hare is 5% off a 1h high after +137% in the hour, 17 minutes old, and no higher low has printed near price. Pump-shaped, not a pullback (V1, V6).  
@@ -92,27 +96,28 @@ Updated 2026-12-06T18:20:23Z (paper trading, never real money)
   CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
 - 17:26Z STARMAN (FINAL_STRETCH, $23,386 mcap, $53,769 5m vol): PASS at conviction 3, PASS — up 169% on the 5m at 11x the hourly pace with no printed higher low. That's a spike, not a pullback. Wait for the retrace (V1, V6).  
   CA `CDPDcWa2WhkyEmF3VzNBTxxvRPWfS4GGyX4cU9sWm4xK`
-- 17:21Z FOLD (DIP, $161,451 mcap, $1,838 5m vol): REJECT, 5m volume $1,838 is dead (<$2,000) (V1)  
-  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
-- 17:16Z ELEPHANT (MIGRATED, $59,979 mcap, $38,023 5m vol): PASS at conviction 2, PASS: too new, chasing a +116% 5m spike, and it's one of 17 copies of "white elephant" with no printed higher low. Blockers: "too new", "chasing spike", "no higher low". (V1, V6, V13)  
-  CA `GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 13, dumped 30, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 13, dumped 31, flat 1, open 1 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
     CA `G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn`
   - ran: OPCAT up to 1.58x  
     CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
-- too new / sniping: blocked 26, ran 4, dumped 19, flat 0, open 3 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 5, dumped 18, flat 0, open 2 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
+- RugCheck danger: blocked 23, ran 2, dumped 20, flat 0, open 1 (saving losses: keep it)
+  - ran: NONCE up to 2.6x  
+    CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
+  - ran: Higher up to 2.34x  
+    CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - flow below pace: blocked 22, ran 3, dumped 15, flat 3, open 1 (saving losses: keep it)
   - ran: Tesla Throne up to 1.63x  
     CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
@@ -120,11 +125,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
-- RugCheck danger: blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
-  - ran: NONCE up to 2.6x  
-    CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
-  - ran: Higher up to 2.34x  
-    CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - near the high / chasing: blocked 21, ran 5, dumped 15, flat 1, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
@@ -194,16 +194,16 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta per scan_movers, not the crawler's summary: fresh pump.fun/PumpSwap launches with heavy 5-minute flow are the only thing trading hard. Nasduck (63k mcap, $78k 5m, 56% buys) and White Elephant (60k mcap, $38k 5m, 65% buys) are both about 12 minutes old and are the strongest flow on the board, but 5m volume above market cap that fast looks like a farm until bundle and holder checks clear them. Quantum naming is split: QCard (5k mcap, $14k 5m, 57% buys, +185% in the hour) is the live fresh one, QROLL (540k mcap, $6.5k 5m, 69% buys) is under the $10k bar and down 21% in the hour, and Quanticular and QC are fading. The fading wave is the sub-hour names down 75-98% in the hour (GNOCCHI, TEST, Clavicular, FAIR, SIMBA). Setups to research, not buy: QCard and the Nasduck/White Elephant pair after holder, bundle and dev checks; QROLL only once its 5m clears $10k with buys holding above half; Blip (7.6k mcap, $5.6k 5m, 70% buys) is below the volume bar. The crawler's figures (SIMBA $27k, Blip $54k, TEST $17k 5m, FEPE) don't match scan_movers, so I'm ignoring them, and no Trump-named coin is moving.
+Meta per scan_movers: fresh pump.fun/PumpSwap launches are the only coins with real 5-minute flow, and nearly all the live names are under two hours old. Rising: animal mascots (Hare "The Runner", $61k mcap, $13.7k 5m, 61% buys, +137% in the hour; PawsAI, +79% but only $1.9k 5m) and institution parodies (New York Slut Exchange, $164k mcap, $16.8k 5m, 56% buys, +34%; Optus, $39.5k mcap with all of its hour's volume inside the last five minutes). Fading: Nasduck (-53%, $167 5m), White Elephant (-48%), FEPE (-61% at 49h) and Quanticular (-16%), so the quantum theme has no live flow on the board and the sub-hour and older names are bleeding. Setups to research, not buy: Hare and New York Slut Exchange clear the $10k 5m bar and the 30k-plus MIGRATED range, so they get full holder, bundle and dev checks, with Hare a dip-or-pass question after a 137% hour; Optus is a farm suspect until its volume spreads out. The crawler's Trump, QCard/QROLL and Blip figures don't appear on scan_movers, so I'm not counting them, and the meta_summary's Nasduck and White Elephant numbers don't match the scanner, so I used scan_movers only.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- PQC: $702,646 1h vol, $415,277 mcap, +420% 1h  
+  CA `DoHoFUfQsY5tKdeiPQhbeLit64WXoxNsvmhcB4Ctpump`
+- PushCoin: $470,345 1h vol, $399,031 mcap, +365% 1h  
+  CA `7tFCQKaRTBfP2Fx824udboQeibJEQ8pbPyYNjGjdpump`
 - NYSE: $248,332 1h vol, $164,314 mcap, +34% 1h  
   CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
-- ELEPHANT: $144,655 1h vol, $18,034 mcap, -48% 1h  
-  CA `GDNjBbNcbMvGiq1GPeT5Lv9WsQkZz4yooF6SVBSnpump`
-- STARMAN: $113,417 1h vol, $6,100 mcap, +71% 1h  
-  CA `CDPDcWa2WhkyEmF3VzNBTxxvRPWfS4GGyX4cU9sWm4xK`
-- PawsAI: $98,757 1h vol, $4,217 mcap, +79% 1h  
+- PawsAI: $100,101 1h vol, $3,442 mcap, +46% 1h  
   CA `3SQJ9DKZqGExzKPN9vHM4dtQrhwAePsxt53YR6ompump`
 - Hare: $77,056 1h vol, $60,840 mcap, +137% 1h  
   CA `2X2NitajanV7fZ2CVTBApfpqe1LM72P3ZCUu62tspump`
