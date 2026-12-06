@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T02:41:08Z (paper trading, never real money)
+Updated 2026-12-06T02:56:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 15 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3933 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 14 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 3934 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-06T02:41:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:40Z: 10 coins, 8 with pairs, 1 passed the market filters, 1 researched
+- 02:55Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:54Z Terminal (FINAL_STRETCH, $12,335 mcap, $8,446 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
+  CA `termzuk23GVuXjCwPJyATngM7GLXg2uMfw5KxM6uNiY`
+- 02:47Z QUANTONK (MIGRATED, $584,474 mcap, $2,095 5m vol): PASS at conviction 3, PASS: quantum is fading on the radar, there's no catalyst, 5m flow is $2k, and the project site says "CA Coming soon" on a 0.7-day-old domain. Blocker: bottom buy with no rising narrative (V1, V13).  
+  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
+- 02:44Z EET (MIGRATED, $46,637 mcap, $4,181 5m vol): PASS at conviction 3, PASS — 84% off the peak, no catalyst, one bundle at 9.9%, 10 same-ticker copies. The crowd left (V1, V3, V13).  
+  CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
+- 02:41Z Q6900 (FINAL_STRETCH, $20,593 mcap, $33,337 5m vol): PASS at conviction 2, PASS: Q6900 is a 4-minute-old pump.fun copy that's up 1123% on 5m at 12x its hourly pace, with a 1-day-old site and no catalyst. Chasing a spike in a vamp field (V1, V6, V13).  
+  CA `Fm4r41eXEBjHi6cipV8Az8QMzhfRjonrZGcxbtFXpump`
 - 02:40Z Haro (FINAL_STRETCH, $14,725 mcap, $4,524 5m vol): PASS at conviction 2, PASS — 22-minute-old pump.fun copy in a 9-coin field, up 26% on the last 5m candle and 211% on the hour, with no printed higher low and the peak only 7% away. Chasing, and no room to 1.3x (V1, V6, V13).  
   CA `GQPeQW8F5vkVjaek8UZkhz5hQqzuifWCjRRfq6Z5dyAk`
 - 02:35Z worth (MIGRATED, $86,288 mcap, $2,178 5m vol): PASS at conviction 2, PASS: flow at 0.59x pace, no printed higher low, and a 15m saw-tooth with a vamp field around it. Blocker "flow below pace" (V1, V6, V13).  
@@ -88,18 +96,10 @@ Updated 2026-12-06T02:41:08Z (paper trading, never real money)
   CA `7Bcg2VehDntfFrpjB7nr4Y9S9daiZbSf6BZRuKvxpump`
 - 02:13Z guy (MIGRATED, $30,838 mcap, $2,252 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
-- 01:49Z worth (DIP, $53,233 mcap, $3,538 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, no printed higher low, and a jagged chart in an 11-copy vamp field. Blocker "no catalyst / no higher low." (V1, V3, V13)  
-  CA `8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump`
-- 01:47Z EET (MIGRATED, $30,582 mcap, $3,310 5m vol): PASS at conviction 2, PASS: EET is an 89% dump with no story, $3.3k of 5m flow, and a 9.9% bundle cluster. Blocker: "dead story." (V1, V6, V13)  
-  CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- 01:45Z NUG (MIGRATED, $35,725 mcap, $9,628 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
-  CA `EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX`
-- 01:43Z TENDIES (MIGRATED, $323,792 mcap, $13,545 5m vol): REJECT, Top 10 hold 35.1% ex-pool (>25%) (V13)  
-  CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 7, dumped 42, flat 1, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 8, dumped 42, flat 1, open 3 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 28, ran 5, dumped 19, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 27, ran 5, dumped 18, flat 2, open 2 (saving losses: keep it)
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SUZY up to 1.95x  
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
-- near the high / chasing: blocked 25, ran 3, dumped 19, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 4, dumped 20, flat 1, open 2 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
   - ran: PlanB up to 1.61x  
@@ -147,11 +147,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
-- thin 5m volume: blocked 8, ran 2, dumped 5, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
   - ran: LTCE up to 1.53x  
     CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
   - ran: DAO up to 2.76x  
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
+  - ran: EET up to 1.6x  
+    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
 - dev share over 1%: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
   - ran: VAEL up to 2.73x  
     CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
@@ -201,11 +203,11 @@ Trencher, Dec 5 2026. Meta per scan_movers: no single theme owns the trenches. L
 ## Moving most in its scans, last 30 min (1h volume)
 - GBTC: $504,469 1h vol, $373,938 mcap, +329% 1h  
   CA `Au9ssNw7qNBKDV2owhphggiuWZMztcBomiH9kMqapump`
-- CHUCHU: $284,348 1h vol, $55,021 mcap, +132% 1h  
-  CA `7Bcg2VehDntfFrpjB7nr4Y9S9daiZbSf6BZRuKvxpump`
 - TENDIES: $120,749 1h vol, $244,452 mcap, -30% 1h  
   CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- NUG: $77,708 1h vol, $22,904 mcap, -12% 1h  
-  CA `EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX`
-- TRADER: $68,509 1h vol, $24,467 mcap, +1% 1h  
-  CA `28ok6PicBgLSE2oJZTP9QqJADCrN5XrRzerreckDpump`
+- worth: $44,574 1h vol, $88,654 mcap, +4% 1h  
+  CA `8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump`
+- chuchu: $43,950 1h vol, $9,732 mcap, +0% 1h  
+  CA `AQM21N4TEXt175x7REa1f85ddJzrvqoEEvPcZPupump`
+- MOGMAS: $39,177 1h vol, $1,873 mcap, -44% 1h  
+  CA `74TbccyagCPhqJmranNRVr3yFJFmbnrKSnn48ms2pump`
