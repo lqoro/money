@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T04:57:05Z (paper trading, never real money)
+Updated 2026-12-06T05:12:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 12 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3961 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 12 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 3965 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-06T04:57:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:56Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 05:12Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:11Z Pinu (MIGRATED, $60,226 mcap, $75,653 5m vol): PASS at conviction 3, PASS — chasing spike: +70% on 5m at 7.9x hourly pace, a 7-minute-old migration, and no printed higher low. One of 16 same-ticker copies, with no catalyst. Blockers: "chasing spike", "too new", "no higher low", "no catalyst" (V1, V6, V13).  
+  CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
+- 05:03Z PMC (MIGRATED, $1,174,347 mcap, $3,029 5m vol): PASS at conviction 2, PASS: flow below pace (0.03x the hourly), no printed higher low, $1.17M with no room to the first target. Copy of a 23-coin field. (V1, V6, V13)  
+  CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
 - 04:50Z APE (FINAL_STRETCH, $15,683 mcap, $16,949 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
   CA `2QunToB7tACWwJFVoeMuLf1jHPF3vJgwJjwpXcSipump`
 - 04:40Z guy (DIP, $53,780 mcap, $5,290 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
@@ -92,14 +96,10 @@ Updated 2026-12-06T04:57:05Z (paper trading, never real money)
   CA `DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump`
 - 04:04Z TEST (MIGRATED, $63,554 mcap, $32,825 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 76.7% of supply (>20%) (V17)  
   CA `9iJ5HubdQyDS3Lt7iieMGMT7SPGgyt6G2n5D15AJpump`
-- 03:44Z guy (MIGRATED, $80,083 mcap, $11,379 5m vol): PASS at conviction 3, PASS — "split crowd": one of 24 same-ticker "guy/little" copies, and not the 5m leader (qrBTC has 3x its volume). Top 10 at 24.8%. Farm-shaped field. (V1, V3, V6)  
-  CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
-- 03:25Z NUG (no setup, $26,854 mcap, $1,894 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 10, dumped 38, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 10, dumped 39, flat 1, open 2 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 28, ran 5, dumped 20, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 29, ran 5, dumped 20, flat 3, open 1 (saving losses: keep it)
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SUZY up to 1.95x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- too new / sniping: blocked 19, ran 4, dumped 15, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: ELON up to 1.9x  
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Swan up to 2.05x  
@@ -196,16 +196,16 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is a busy but decaying trench, with post-quantum as the only lane still holding both story and buyers. qrBTC ($722k cap, 74% buys on 5m) and QUANTONK ($539k cap, 12.7h old, 74% buys, but only $1.3k on 5m) are the quantum names moving, and the crawler's post-quantum headlines back that up. The fresh absurd-name pump.fun launches (Mousetronauts, Terminal, GBTC) spiked on the hour and now have near-zero 5m volume, and the holiday (XMAS, MOGMAS) and cat (chuchu) lanes are fading, so those are dumps, not setups. Trump dinner headlines are loud but no scan mover carries them. Setups: "guy" (the little guy, 2.8h, $77k cap, $11.9k 5m, 63% buys) is the only mover that clears the $10k 5m bar, but the crawler lists it at $48k cap and $7.5k 5m, so the numbers conflict and I'll re-pull before anything; QUANTONK is watch-only until 5m volume reclaims $10k with buys above 60%; qrBTC's 5m is under half its hourly pace, so no entry now. Holder, dev and bundle checks still have to run on each coin before any entry, and this is not financial advice.
+Meta is split: one live lane, and most of the other spikes have already died. The live one is the joke/ape lane, led by Simon Says Ape (APE): 12 minutes old, $16k cap, $16.4k on 5m, 59% buys, the only mover with real 5m flow. Quantum (qrBTC, QUANTONK) has the story and the buy ratio (64% and 81%) but only about $1.1-1.2k on 5m, so it's holding a narrative, not pulling money. Cat, holiday and absurd-name launches (catsinbox, XMAS, Terminal, Testicular, capytrade) and PMC ($1.06M of 1h volume on $2.4k of 5m) are spikes with near-zero 5m now, so they're fading, not setups. Setup to research: APE as a FINAL_STRETCH candidate, but only after holder, dev and bundle checks, probe-sized with a stop below the pre-spike base, because a +755% hour is exit-liquidity risk. "guy" (the little guy, $5.3k 5m, 52% buys) is a weak second. The crawler's numbers for "guy" and QUANTONK conflict with the scan, so I used the scan figures.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TEST: $210,925 1h vol, $1,308 mcap, -95% 1h  
-  CA `9iJ5HubdQyDS3Lt7iieMGMT7SPGgyt6G2n5D15AJpump`
-- copycat: $146,067 1h vol, $5,937 mcap, -76% 1h  
+- PMC: $1,056,087 1h vol, $1,174,347 mcap, +249% 1h  
+  CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
+- copycat: $146,434 1h vol, $5,214 mcap, -79% 1h  
   CA `qh6ozBjPKGMRQNFtyZwXim4yLkLAfDJBZJG7Cdmpump`
-- inbox: $122,535 1h vol, $16,011 mcap, -13% 1h  
-  CA `5Sa6dUUcwmWPdqGMX4yDuLour7gh1VdbQ6npBNznaUiC`
-- guy: $111,866 1h vol, $53,780 mcap, -26% 1h  
-  CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
-- APE: $70,341 1h vol, $15,972 mcap, +755% 1h  
-  CA `2QunToB7tACWwJFVoeMuLf1jHPF3vJgwJjwpXcSipump`
+- Pinu: $114,784 1h vol, $60,226 mcap, +145% 1h  
+  CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
+- TEST: $102,075 1h vol, $1,308 mcap, -97% 1h  
+  CA `9iJ5HubdQyDS3Lt7iieMGMT7SPGgyt6G2n5D15AJpump`
+- capytrade: $96,652 1h vol, $2,730 mcap, -16% 1h  
+  CA `GNQcmvWi9NwhvpxY7BzUEo59cLGRW8D7nUFKg4pApump`
