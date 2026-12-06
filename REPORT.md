@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T00:55:15Z (paper trading, never real money)
+Updated 2026-12-06T01:10:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 26 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3907 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 24 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 3909 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T00:55:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:54Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 01:10Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:58Z TENDIES (MIGRATED, $230,366 mcap, $6,165 5m vol): REJECT, Top 10 hold 35.2% ex-pool (>25%) (V13)  
+  CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - 00:53Z XWRAPPED (no setup, $11,615 mcap, $4,135 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
 - 00:40Z XMAS (MIGRATED, $1,156,254 mcap, $3,030 5m vol): PASS at conviction 3, PASS: blocker "chasing". XMAS sits 1.1% off its $1.18M peak with 5m flow at 46% buys, and 22 copies share the ticker. Wait for a pullback and a printed higher low. (V1, V6, V13)  
@@ -94,18 +96,16 @@ Updated 2026-12-06T00:55:15Z (paper trading, never real money)
   CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
 - 23:53Z D33P (DIP, $185,766 mcap, $9,116 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.18x the hour's pace, under 0.6x)  
   CA `9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump`
-- 23:53Z EET (DIP, $119,362 mcap, $15,305 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
-  CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 60, ran 9, dumped 47, flat 0, open 4 (saving losses: keep it)
-  - ran: XD up to 1.62x  
-    CA `2P3wTPT3NawZXrNigzkPe2hQs8a77FURACUttyEMpump`
+- top 10 over 25%: blocked 57, ran 8, dumped 44, flat 0, open 5 (saving losses: keep it)
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
+  - ran: Terrainia up to 2.1x  
+    CA `G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn`
 - RugCheck danger: blocked 32, ran 4, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: Lucy up to 1.54x  
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
@@ -141,10 +141,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
-- falling knife (code): blocked 15, ran 0, dumped 14, flat 1, open 0 (saving losses: keep it)
-- other: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 0, dumped 13, flat 1, open 0 (saving losses: keep it)
+- other: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
+  - ran: XWRAPPED up to 1.8x  
+    CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
 - thin 5m volume: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: LTCE up to 1.53x  
     CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
@@ -188,16 +190,16 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: quantum/post-quantum and the "one life, worth an attempt" slogan lane are the live themes, with self-referential pump.fun memecoin jokes warm and the old animal/body jokes fading. The scan wins over the crawler, which overstates QCHAN and JEET: the scan shows QCHAN at $1.4k cap with $84 of 5m volume and JEET at $1.8k with zero 5m buys, so both are dead, and the Trump dinner is headline noise with no $TRUMP in the movers. LPQC is the cleanest live quantum coin ($67.6k cap, $21.8k 5m, 56% buys, +100% 1h), "worth" (8Ug47...) is the hottest slogan coin ($122k cap, $8.9k 5m, 93% buys, but +324% in 1h), and MEMECOIN ($13.7k, $3.5k 5m, 62% buys, +540% 1h) and RISKYGIGA lead the self-referential lane. Fading: testicle (-54% 1h), Fluffball (14% buys), MEAT (-74%). Setups to research now: LPQC first, since its flow is the most organic; "worth" only on a dip that holds volume, because it's a chase; TOLY ($36k cap, $46.8k 5m, six minutes old) is watch-only until it settles. Holder, dev and bundle checks still have to run on each before any entry. Not financial advice.
+The live meta is self-referential pump.fun and AI-wrapper jokes. CALLING ($89.9k cap, $47.7k 5m, 57% buys, +142% 1h, 0.3h old) and XWRAPPED ($11.7k, $4.1k 5m, 64% buys, +238% 1h) are the two with real money and buyers, while Will Smith AI (72% buys) is too thin at $633 of 5m volume. The quantum lane is fading in the scan, not rising. LPQC shows $65k cap, $1.8k 5m, 40% buys and -17% 1h, which contradicts the crawler's 56%, $21.8k and +100% figures, and TOLY ($4.3k cap, $11 5m, zero buys) is not the $36k/$46.8k coin the crawler described, so I'm trusting the scan. Animal and body jokes (CHICKEN, catwifhat, testicle, Fluffball) are dumping 70-90% on thin buys, so that lane is dead. Setups to research: CALLING only on a pullback that holds 5m volume near $40k+ with buys above 50%, out if 5m buys fall under 45%; XWRAPPED on a dip if buys hold above 55%; TENDIES ($231k, 34h old, $6.2k 5m, +171% 1h) is watch-only until 5m volume clears $10k. Holder, dev and bundle checks still have to run on each before any entry. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- EET: $160,480 1h vol, $55,617 mcap, -59% 1h  
-  CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- worth: $151,619 1h vol, $52,874 mcap, -1% 1h  
-  CA `8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump`
-- CALLING: $146,295 1h vol, $89,880 mcap, +142% 1h  
-  CA `4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump`
-- D33P: $63,957 1h vol, $1,136 mcap, -99% 1h  
+- TENDIES: $101,938 1h vol, $230,635 mcap, +171% 1h  
+  CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
+- chuchu: $57,833 1h vol, $1,938 mcap, -92% 1h  
+  CA `AQM21N4TEXt175x7REa1f85ddJzrvqoEEvPcZPupump`
+- CHICKEN: $39,280 1h vol, $4,014 mcap, -83% 1h  
+  CA `FS91MzkJjhJaEcgbmz9KcLFeNFM73t6g2XKvNxaVpump`
+- D33P: $34,923 1h vol, $1,110 mcap, -99% 1h  
   CA `9muSfA64CXcLEo5bNxKMNRqek13VGbzXr5WNMmNDpump`
-- TOLY: $63,503 1h vol, $4,327 mcap, -88% 1h  
-  CA `At1XsJujTzdtss728tRnhWMoXUwjB5ndPW8SpxPApump`
+- XWRAPPED: $23,618 1h vol, $11,742 mcap, +238% 1h  
+  CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
