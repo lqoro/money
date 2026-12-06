@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T06:58:22Z (paper trading, never real money)
+Updated 2026-12-06T07:13:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 12 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3979 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 43 coins being followed, 3980 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-06T06:58:22Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:58Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 07:12Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:49Z qrBTC (DIP, $708,135 mcap, $2,728 5m vol): PASS at conviction 4, PASS: qrBTC is the 25-copy quantum field's follower, not its leader (QUANTONK leads), no printed higher low, and no catalyst for a bottom buy. Blocker: "split crowd" plus "no catalyst" (V1, V3, V13).  
@@ -113,21 +113,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 28, ran 5, dumped 18, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 28, ran 5, dumped 19, flat 3, open 1 (saving losses: keep it)
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SUZY up to 1.95x  
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
-- near the high / chasing: blocked 23, ran 4, dumped 17, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 5, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- too new / sniping: blocked 17, ran 3, dumped 13, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 17, ran 4, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
   - ran: SQ276 up to 2.36x  
     CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
-- falling knife (code): blocked 15, ran 1, dumped 12, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 1, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
@@ -194,16 +194,16 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The live lane is young pump.fun and PumpSwap launches with real 5m buying: POGE (Pepe Doge riff, 0.4h old, $24k 5m, 63% buys), Pinu ($63k 5m, 53% buys, 0.9h old, after a +809% hour), and BOYSCLUB and peat (0.1–0.4h old, $20k and $6k 5m). The quantum story (qrBTC, QUANTONK, 69–73% buys) is holding narrative but only $1–2k on 5m, so it isn't pulling new money. Fading: holiday XMAS ($943 5m, 38% buys), cat and absurd-name spikes like catsinbox (0% buys, -33% 1h) and copycat, APE (-64% 1h, $17 5m), and PMC ($7.8k 5m, -28% 1h) cooling after its spike. Setups to research: POGE as a MIGRATED candidate (73k cap, above the $30k floor, $24k 5m), probe-sized with a stop below the pre-spike base after holder, dev and bundle checks; Pinu only as a dip-buy if 5m volume holds, since a +809% hour is exit-liquidity risk. BOYSCLUB and peat are new-pair territory I won't snipe. The crawler's APE and "guy" figures conflict with the scan, so I used the scan numbers.
+Not quiet. The movers have real 5m flow, but it's mostly young pump.fun/PumpSwap launches riding two themes. Pepe/dog-face animal riffs are the live one: POGE ($75k cap, $22.6k 5m, 59% buys, +107% 1h, 1.1h old) and Pinu ($231k, $22k 5m, 56% buys, +90% 1h), while POPDOG ($14k, -40% 1h) is the same idea already fading. Quantum is holding buyers but not much new money: QUANTONK ($149k, $13k 5m, 66% buys) is down 44% in the hour, and qrBTC ($710k) has only $2.8k 5m. Holiday, cat and absurd-name coins (XMAS, catsinbox, MoonBoy, PORTLESS) are at near-zero 5m volume and fading, and the Trump dinner headlines aren't showing up in the movers, so I'm not chasing them. Setups to research: POGE as a MIGRATED probe (already on PumpSwap, above the $30k floor) with a stop below its pre-spike base; QUANTONK as a DIP only if 5m buying holds near 66% on the next pull; Pinu only as a dip-buy after the +90% hour cools. The crawler's POGE and Pinu figures conflicted with the scan (it said +809% and $63k 5m), so I used the scan numbers, and holder, dev and bundle checks still run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Pinu: $449,756 1h vol, $230,545 mcap, +90% 1h  
-  CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
-- POGE: $253,574 1h vol, $75,185 mcap, +107% 1h  
-  CA `7gVRRAdKxh9dEMLwsj5xoLrWCNjWoXDHac4FYnxEpump`
-- PMC: $73,690 1h vol, $1,081,502 mcap, +20% 1h  
-  CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
-- POPDOG: $66,381 1h vol, $13,705 mcap, -42% 1h  
+- POPDOG: $75,626 1h vol, $14,167 mcap, -40% 1h  
   CA `BkZGxdv9BwMgmeS2Uc9qZy5ThYUUaqTjm4eWF923pump`
-- BOYSCLUB: $55,220 1h vol, $14,537 mcap, -44% 1h  
+- QUANTONK: $41,275 1h vol, $148,818 mcap, -44% 1h  
+  CA `2z2dXiCVk4e6Y7zE7bNZhTBQK66AsUF2SqXqVko9pump`
+- peat: $38,081 1h vol, $4,946 mcap, -77% 1h  
+  CA `peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk`
+- BOYSCLUB: $19,729 1h vol, $2,831 mcap, -39% 1h  
   CA `3q2LVk7PRoMeuLJgvuU5iMrWfWkoNhFycBZn6UFQpump`
+- qrBTC: $19,346 1h vol, $710,419 mcap, -25% 1h  
+  CA `DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump`
