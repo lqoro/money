@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T13:02:20Z (paper trading, never real money)
+Updated 2026-12-06T13:17:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 12 plan-limit hits in 48h
-- Watch log: 30 coins being followed, 4023 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 12 plan-limit hits in 48h
+- Watch log: 31 coins being followed, 4023 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T13:02:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:02Z: 11 coins, 10 with pairs, 0 passed the market filters, 0 researched
+- 13:16Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:04Z Thanos (DIP, $69,594 mcap, $12,548 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.48x the hour's pace, under 0.6x)  
+  CA `87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump`
 - 12:52Z Blip (MIGRATED, $104,416 mcap, $25,884 5m vol): PASS at conviction 2, PASS: the 5m is up 69%, so this is a spike, not a pullback, and the prior high is only 1.18x away. It's also one of 24 copies with a debit-card site on a 5-day-old domain that doesn't show the CA (V1, V3, V6).  
   CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
 - 12:21Z MINT (MIGRATED, $33,321 mcap, $3,054 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-06T13:02:20Z (paper trading, never real money)
   CA `GbYzh2wCThAThChQdXjRmV392gxHryhckNxhiDGEpump`
 - 10:07Z SENDMAS (FINAL_STRETCH, $13,197 mcap, $3,109 5m vol): PASS at conviction 2, PASS: flow below pace, sellers 3.6:1 on the 5m, and no higher low. Spike, not a base. (V1, V6)  
   CA `8jD3UzbyiB4W3uJw2A1DtNonTsgQXLhhJ294DcZFpump`
-- 09:58Z RIZZMAS3 (FINAL_STRETCH, $13,760 mcap, $33,087 5m vol): PASS at conviction 3, PASS — chasing spike: up 68% in 5m at 11x the hourly pace, six minutes old, no printed higher low, and two bigger tokens share the ticker. Blocker "chasing spike" (V1, V6).  
-  CA `8sBkmvNB2fxy3neMyFGTxwXLMxXaTDmLvyLVmVtypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn`
   - ran: OPCAT up to 1.58x  
     CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
-- flow below pace: blocked 26, ran 4, dumped 18, flat 3, open 1 (saving losses: keep it)
-  - ran: SUZY up to 1.95x  
-    CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
-  - ran: POINTLESS up to 1.85x  
-    CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
-  - ran: Tesla Throne up to 1.63x  
-    CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
 - RugCheck danger: blocked 26, ran 3, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
@@ -120,6 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
+- flow below pace: blocked 25, ran 4, dumped 17, flat 3, open 1 (saving losses: keep it)
+  - ran: SUZY up to 1.95x  
+    CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
+  - ran: POINTLESS up to 1.85x  
+    CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
+  - ran: Tesla Throne up to 1.63x  
+    CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
 - near the high / chasing: blocked 21, ran 5, dumped 15, flat 1, open 0 (saving losses: keep it)
   - ran: Frankie up to 1.75x  
     CA `7JUnFE8Ei5gi1yZi5bWghnrShCDapNr4hPtGvrA32KTZ`
@@ -127,16 +127,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- too new / sniping: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 1, dumped 14, flat 1, open 1 (saving losses: keep it)
+  - ran: TENDIES up to 1.76x  
+    CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
+- too new / sniping: blocked 17, ran 4, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-- falling knife (code): blocked 16, ran 1, dumped 13, flat 1, open 1 (saving losses: keep it)
-  - ran: TENDIES up to 1.76x  
-    CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - bundles over the line: blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
@@ -196,16 +196,16 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The tape is quiet and the movers say so: the best 5-minute volume in scan_movers is Blip at $2.5k, and nothing clears the $10k bar. The rising theme is short, funny, no-story joke tickers launched on pump.fun in the last ~1.5h: Blip ($13.5k cap, +372% 1h, 56% buys) and Dopameme ($32.9k cap, +186% 1h, 57% buys). That's two coins, so it's a thin pattern, not a confirmed meta. Fading: tech/quantum "desk" names (Singularity Desk -69%, Post Quantum Charizard at zero 5m volume and -23%), absurd tweet-style names (Fuck You Higher -92%, Fridge -44%), and the holiday animal coins (DEGEN RUDOLPH and Bobo the Bear flat, under $200 5m each). Setups to research, no entry: Blip (pump.fun, pre-migration style) and Dopameme (migrated style, under 12h old, above $30k cap). Each becomes a candidate only if 5m volume clears $10k with buys holding above half, and holder, dev and bundle checks come back clean. The crawler's Dopameme numbers ($7.6k 5m, $41k cap) don't match scan_movers, so I used the scan figures. No Trump-named coin is moving in the trenches, so the news isn't what's driving this tape.
+The meta is thin and short-lived: fresh, short, no-story joke tickers that have already migrated to PumpSwap, under about 5 hours old, at $70k–$110k market cap, are the only coins in scan_movers taking real 5-minute volume. Thanos Rot ($12.5k 5m, 57% buys, +179% 1h, $70k cap) and Blip ($25.1k 5m, 52% buys, $108k cap) are the two that clear the $10k bar, and both fit that joke-name style (V1, V6). Fading: the holiday animal coins (BOBO $116 5m, flat 1h), the "desk" tech names (Mint Desk $760 5m), and absurd tweet-style names (Fuck You Higher with zero 5m volume; Dopameme $109 5m after -15% 1h). No Trump-named coin is in the movers, so the news isn't driving this tape. Research only, no entry: Thanos Rot and Blip, each needing 5m volume to hold above $10k with buys staying above half, plus clean holder, dev and bundle checks (V6, V13). Data note: the crawler summary put Blip at $2.5k 5m and Dopameme at +186% 1h, which conflicts with scan_movers, so I used the scan figures.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Thanos: $311,352 1h vol, $69,594 mcap, +179% 1h  
+  CA `87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump`
 - Blip: $143,747 1h vol, $107,524 mcap, +188% 1h  
   CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- mao: $37,931 1h vol, $6,153 mcap, +194% 1h  
+- mao: $44,167 1h vol, $1,962 mcap, -6% 1h  
   CA `28WxqKEezfcYLu4yqBGYTTe55hKzWuADg47CAgW2pump`
-- Dopameme: $17,009 1h vol, $27,387 mcap, +26% 1h  
+- MINT: $40,034 1h vol, $39,776 mcap, +81% 1h  
+  CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
+- Dopameme: $14,384 1h vol, $22,970 mcap, -15% 1h  
   CA `HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump`
-- WILBUR: $6,426 1h vol, $4,593 mcap, -21% 1h  
-  CA `EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB`
-- insane: $3,788 1h vol, $11,713 mcap, +155% 1h  
-  CA `6E5fvvGPJUEhFgjz58tEwppXFYTsqaMFoyHXj2FEahhd`
