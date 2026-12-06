@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T23:08:01Z (paper trading, never real money)
+Updated 2026-12-06T23:23:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 12 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 4080 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 12 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 4082 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T23:08:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:07Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 23:22Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:21Z QROLL (DIP, $545,143 mcap, $2,332 5m vol): PASS at conviction 3, PASS — no catalyst, theme volume thin, $2.3k 5m on a 15-copy quantum-troll field. Blocker: "no catalyst / dead story". Parody with no CA on its own site. (V1, V6, V13)  
+  CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
 - 22:58Z WBTC (MIGRATED, $447,543 mcap, $15,823 5m vol): PASS at conviction 2, PASS: flow below pace. 5m volume is 0.24x the hour's pace, the theme is 0.46x, and no higher low has printed after a +426% hour. Vamp field, site has no CA, domain is hours old. Wait. (V1, V6, V13)  
   CA `Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump`
 - 22:55Z QBTC (MIGRATED, $168,510 mcap, $2,181 5m vol): REJECT, Top 10 hold 28.3% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-06T23:08:01Z (paper trading, never real money)
   CA `DxTdzVQuedcXZYZEDsfnaZq28xNb5oHRd8b3veyDpump`
 - 22:13Z WBTC (MIGRATED, $485,871 mcap, $69,095 5m vol): PASS at conviction 2, PASS: chasing. WBTC is 3.6% off a $504k high after a +471% hour, with no printed higher low and a joke-token story that isn't on the radar (V1, V6).  
   CA `Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump`
-- 22:08Z Singularity (MIGRATED, $57,043 mcap, $66,581 5m vol): PASS at conviction 3, PASS: chasing spike, 4 minutes old, no higher low, sellers ahead of buyers, and the first resistance is only 1.11x away. Vamp-field noise (V1, V6, V13).  
-  CA `C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,18 +113,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- too new / sniping: blocked 24, ran 5, dumped 19, flat 0, open 0 (saving losses: keep it)
-  - ran: Swan up to 2.05x  
-    CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
-  - ran: BRO up to 2.31x  
-    CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
-  - ran: FEAR up to 1.68x  
-    CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
 - RugCheck danger: blocked 23, ran 2, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: NONCE up to 2.6x  
     CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
+- too new / sniping: blocked 22, ran 4, dumped 18, flat 0, open 0 (saving losses: keep it)
+  - ran: BRO up to 2.31x  
+    CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
+  - ran: FEAR up to 1.68x  
+    CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
+  - ran: ELFONT up to 2.27x  
+    CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
 - flow below pace: blocked 19, ran 2, dumped 13, flat 3, open 1 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
@@ -145,7 +145,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
-- thin 5m volume: blocked 9, ran 3, dumped 4, flat 0, open 2 (mixed)
+- thin 5m volume: blocked 8, ran 3, dumped 3, flat 0, open 2 (mixed)
   - ran: LTCE up to 1.53x  
     CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
   - ran: DAO up to 2.76x  
@@ -195,11 +195,11 @@ The board is live, not quiet, and it runs in three lanes: parody BTC tokens (WBT
 ## Moving most in its scans, last 30 min (1h volume)
 - WBTC: $798,050 1h vol, $447,543 mcap, +426% 1h  
   CA `Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump`
-- LAURA: $626,628 1h vol, $111,790 mcap, -56% 1h  
-  CA `3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump`
 - Singularity: $474,100 1h vol, $88,241 mcap, +244% 1h  
   CA `C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump`
-- NYSE: $74,794 1h vol, $73,964 mcap, -40% 1h  
-  CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
-- s/acc: $38,047 1h vol, $4,380 mcap, -78% 1h  
-  CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
+- COCK: $60,531 1h vol, $13,306 mcap, -46% 1h  
+  CA `9xvxhXrDStNvBwq4Qer8zTuMhz3Qfd8Woj7CygmwXwfb`
+- Method: $57,413 1h vol, $2,671 mcap, +15% 1h  
+  CA `CsDcpDpdMMqeYv4qpHBFRBVsyw73JtkC1mNryj2epump`
+- QROLL: $29,056 1h vol, $545,143 mcap, +19% 1h  
+  CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
