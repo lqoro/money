@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T03:11:31Z (paper trading, never real money)
+Updated 2026-12-06T03:26:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 12 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3939 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 12 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3942 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-06T03:11:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:10Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 03:25Z: 7 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 03:25Z NUG (no setup, $26,854 mcap, $1,894 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX`
+- 03:18Z qrBTC (MIGRATED, $947,076 mcap, $32,980 5m vol): REJECT, Dev holds 2.8% (>1%) (V13, V17)  
+  CA `DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump`
+- 03:15Z TENDIES (MIGRATED, $304,989 mcap, $7,109 5m vol): REJECT, Top 10 hold 35.2% ex-pool (>25%) (V13)  
+  CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - 02:59Z guy (MIGRATED, $46,897 mcap, $6,902 5m vol): PASS at conviction 3, PASS: no catalyst, no story on the radar, 26-copy "guy" field, top 10 at 24.9%. Blocker: no catalyst (bottom-buy rule). Lottery ticket with a vamp name (V1, V3, V13).  
   CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
 - 02:54Z Terminal (FINAL_STRETCH, $12,335 mcap, $8,446 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-06T03:11:31Z (paper trading, never real money)
   CA `GQPeQW8F5vkVjaek8UZkhz5hQqzuifWCjRRfq6Z5dyAk`
 - 02:35Z worth (MIGRATED, $86,288 mcap, $2,178 5m vol): PASS at conviction 2, PASS: flow at 0.59x pace, no printed higher low, and a 15m saw-tooth with a vamp field around it. Blocker "flow below pace" (V1, V6, V13).  
   CA `8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump`
-- 02:31Z GBTC (MIGRATED, $373,938 mcap, $154,961 5m vol): REJECT, Top 10 hold 38.6% ex-pool (>25%) (V13)  
-  CA `Au9ssNw7qNBKDV2owhphggiuWZMztcBomiH9kMqapump`
-- 02:29Z TENDIES (DIP, $239,637 mcap, $3,943 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.38x the hour's pace, under 0.6x)  
-  CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- 02:25Z CHUCHU (DIP, $55,021 mcap, $23,669 5m vol): PASS at conviction 2, PASS: too new, no higher low, and a same-name vamp field with no verified CA. Blocker "too new". (V1, V6)  
-  CA `7Bcg2VehDntfFrpjB7nr4Y9S9daiZbSf6BZRuKvxpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 8, dumped 41, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 10, dumped 41, flat 1, open 1 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
     CA `G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn`
   - ran: OPCAT up to 1.58x  
     CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
-- RugCheck danger: blocked 32, ran 4, dumped 28, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 4, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: Lucy up to 1.54x  
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
@@ -141,12 +141,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CtDJbQNBmw2YkBoeEHqAN8ipSxs3zzQXZbfFA5Eppump`
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
-- falling knife (code): blocked 14, ran 0, dumped 13, flat 0, open 1 (saving losses: keep it)
-- other: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
+  - ran: TENDIES up to 1.76x  
+    CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
+- other: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
+- dev share over 1%: blocked 8, ran 4, dumped 4, flat 0, open 0 (mixed)
+  - ran: VAEL up to 2.73x  
+    CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
+  - ran: dickdog up to 1.89x  
+    CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
+  - ran: ARC up to 1.87x  
+    CA `GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn`
 - thin 5m volume: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
   - ran: LTCE up to 1.53x  
     CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
@@ -154,13 +163,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- dev share over 1%: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
-  - ran: VAEL up to 2.73x  
-    CA `Fa9ASfq1oTMkC9yVwXjFbHPCcdnkFZHy9aZ9DE1qpump`
-  - ran: dickdog up to 1.89x  
-    CA `5J3YLbRgPqrbKPJj5YkhdCQarxXCZ9wB6ezPdbpzpump`
-  - ran: ARC up to 1.87x  
-    CA `GURDk6ek4cTUfEqwaw1dxKc2LDRUW2VyNmpz1W9Ximgn`
 
 ## Daily review (2026-12-05, claude-opus-5-5)
 Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8% net on the simple plan, and that result is solidly negative: the 95% interval is about ±4.7 points, so it isn't noise. Before costs the plan made about +3.6%; the 9.4% round-trip cost on a $10 buy turned that into a loss. The best setup was FINAL_STRETCH at -0.6% net (n=41), but its margin of error is about ±10 points and one day of coins all move with the same meta, so it is not an edge. DIP was clearly bad at -20.4% (n=18). The routine model's would-buys can't be scored because it made none: 0 would-buys out of 79 coins it reviewed. Passing on everything beat buying everything by 3.5 to 5.8 points. The coins it passed on (-3.5%) did slightly better than the ones the checklist blocked (-7.5%), but that 4-point gap is well inside the noise (about ±9.5 at 95%).
@@ -201,13 +203,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 Meta: no single story owns the trenches, and the scan shows three lanes plus one holdout. (1) Fresh pump.fun absurd-name launches under about 2h old are rising fast (Q6900 +1076% 1h on $37.6k 5m, Mousetronauts $42k 5m on a $6.8k cap, Terminal +627%, Haro +204%), but 5m volume roughly equal to the whole hour and 0.1h ages look like a bundle or farm pattern (V13), and these are new pairs I don't touch. (2) The Santa/holiday lane (MOGMAS, HOHOHO, XMAS) is a coherent theme that is fading: MOGMAS has $0 5m volume and is -47% 1h, HOHOHO has $93 5m. (3) The cat lane (chuchu, -46% 1h, 38% buys, $111 5m) is fading, and none of the scan movers is a Trump-dinner coin, so that news isn't showing up as volume. Quantum is the one lane that holds: QUANTONK is 11h old at $584k cap with 76% buys, but only $2.1k 5m. Setups: nothing clears all gates right now. Watch-only: QUANTONK (enter only if 5m volume gets above $10k with buys holding above 60%) and guy (migrated, $48k cap, 60% buys, $7.5k 5m, needs volume above $10k). This is a busy market but a thin one, not a quiet one. The crawler's NUG figures ($38k cap) disagree with the scan ($25k cap), so I'm trusting the scan. Holder, dev and bundle checks still have to run on anything before entry. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CHUCHU: $186,692 1h vol, $2,801 mcap, -95% 1h  
+- GBTC: $691,941 1h vol, $1,179 mcap, -99% 1h  
+  CA `Au9ssNw7qNBKDV2owhphggiuWZMztcBomiH9kMqapump`
+- qrBTC: $483,944 1h vol, $947,076 mcap, +884% 1h  
+  CA `DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump`
+- CHUCHU: $111,002 1h vol, $2,653 mcap, -96% 1h  
   CA `7Bcg2VehDntfFrpjB7nr4Y9S9daiZbSf6BZRuKvxpump`
-- Mousetronauts: $56,501 1h vol, $15,628 mcap, -35% 1h  
+- TENDIES: $74,911 1h vol, $290,252 mcap, +30% 1h  
+  CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
+- Mousetronauts: $72,491 1h vol, $7,103 mcap, -71% 1h  
   CA `A7gfS9h1RJjfRc6RGJHhWytYKoFGd2zNFKw63YWnpump`
-- guy: $50,914 1h vol, $48,455 mcap, +118% 1h  
-  CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
-- MOGMAS: $39,235 1h vol, $1,770 mcap, -47% 1h  
-  CA `74TbccyagCPhqJmranNRVr3yFJFmbnrKSnn48ms2pump`
-- Q6900: $37,577 1h vol, $19,799 mcap, +1076% 1h  
-  CA `Fm4r41eXEBjHi6cipV8Az8QMzhfRjonrZGcxbtFXpump`
