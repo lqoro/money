@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T01:40:44Z (paper trading, never real money)
+Updated 2026-12-06T01:55:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 21 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3919 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 20 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3923 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-06T01:40:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:40Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 01:55Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:49Z worth (DIP, $53,233 mcap, $3,538 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, no printed higher low, and a jagged chart in an 11-copy vamp field. Blocker "no catalyst / no higher low." (V1, V3, V13)  
+  CA `8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump`
+- 01:47Z EET (MIGRATED, $30,582 mcap, $3,310 5m vol): PASS at conviction 2, PASS: EET is an 89% dump with no story, $3.3k of 5m flow, and a 9.9% bundle cluster. Blocker: "dead story." (V1, V6, V13)  
+  CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
+- 01:45Z NUG (MIGRATED, $35,725 mcap, $9,628 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
+  CA `EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX`
+- 01:43Z TENDIES (MIGRATED, $323,792 mcap, $13,545 5m vol): REJECT, Top 10 hold 35.1% ex-pool (>25%) (V13)  
+  CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - 01:37Z XMAS (MIGRATED, $1,054,256 mcap, $2,717 5m vol): PASS at conviction 3, PASS — no breakout, flow below pace, sellers in control and it just broke its hourly low, in a 22-copy field whose site doesn't show the CA. (V1, V3, V13)  
   CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
 - 01:13Z SPEED (FINAL_STRETCH, $13,747 mcap, $17,346 5m vol): PASS at conviction 2, PASS — chasing spike: 5m candle up 73% at 5.9x the hourly pace, and a 5.7% bundle cluster sits inside a 26-copy same-ticker field with no X. Blockers: "chasing spike", "split crowd". (V1, V3, V6)  
@@ -88,32 +96,24 @@ Updated 2026-12-06T01:40:44Z (paper trading, never real money)
   CA `4jfRNGVvZCCe98hWLPtizGxMAGrCDCVgLzdBHgM2pump`
 - 00:39Z EET (MIGRATED, $54,990 mcap, $3,445 5m vol): PASS at conviction 2, PASS: 81% off a $289k peak, 5m flow at 0.26x pace, no printed higher low, and no story on the radar. Falling knife with nine copies of its ticker (V1, V6, V13).  
   CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- 00:39Z CALLING (MIGRATED, $78,894 mcap, $41,762 5m vol): PASS at conviction 3, PASS: chasing a spike, 15 minutes old, and one of 18 copies that the code doesn't rank as leader. No printed higher low. (V1, V6, V13)  
-  CA `4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump`
-- 00:31Z worth (DIP, $52,874 mcap, $9,021 5m vol): PASS at conviction 3, PASS: WORTH is a DIP that fails the bottom-buy owner rule. Theme pace 0.71x (needs 1x), no catalyst, no printed higher low, and it's a 0-day-old site showing "CA TBA" (V1, V3, V6).  
-  CA `8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump`
-- 00:19Z 2BROKE (no setup, $2,050 mcap, $0 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `AtMQhrw59gyfZKXTHty9jVhvTaAYsTd3YEbqCkW1pump`
-- 23:57Z TOLY (MIGRATED, $44,547 mcap, $43,971 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
-  CA `At1XsJujTzdtss728tRnhWMoXUwjB5ndPW8SpxPApump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 9, dumped 44, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 8, dumped 43, flat 1, open 3 (saving losses: keep it)
   - ran: QUBITS up to 1.58x  
     CA `2m9EQzaCtXHE9U8fzNPXnvjYBnCu5dtbsU1xAyYLpump`
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
     CA `G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn`
-- RugCheck danger: blocked 32, ran 4, dumped 28, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 33, ran 4, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: Lucy up to 1.54x  
     CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
   - ran: JAM up to 1.65x  
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 28, ran 5, dumped 20, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 27, ran 5, dumped 19, flat 2, open 1 (saving losses: keep it)
   - ran: Jesus up to 1.74x  
     CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SUZY up to 1.95x  
@@ -142,16 +142,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
 - falling knife (code): blocked 14, ran 0, dumped 13, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 2, dumped 6, flat 0, open 1 (saving losses: keep it)
+  - ran: LTCE up to 1.53x  
+    CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
+  - ran: DAO up to 2.76x  
+    CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
 - other: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
-- thin 5m volume: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
-  - ran: LTCE up to 1.53x  
-    CA `F9P2ZBWDrqprDdijQMWkY87FuEdLeDH1Eg2iBcFypump`
-  - ran: DAO up to 2.76x  
-    CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
 - falling knife / no higher low: blocked 8, ran 0, dumped 8, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-05, claude-opus-5-5)
@@ -193,13 +193,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 The live meta is self-referential pump.fun and AI-wrapper jokes. CALLING ($89.9k cap, $47.7k 5m, 57% buys, +142% 1h, 0.3h old) and XWRAPPED ($11.7k, $4.1k 5m, 64% buys, +238% 1h) are the two with real money and buyers, while Will Smith AI (72% buys) is too thin at $633 of 5m volume. The quantum lane is fading in the scan, not rising. LPQC shows $65k cap, $1.8k 5m, 40% buys and -17% 1h, which contradicts the crawler's 56%, $21.8k and +100% figures, and TOLY ($4.3k cap, $11 5m, zero buys) is not the $36k/$46.8k coin the crawler described, so I'm trusting the scan. Animal and body jokes (CHICKEN, catwifhat, testicle, Fluffball) are dumping 70-90% on thin buys, so that lane is dead. Setups to research: CALLING only on a pullback that holds 5m volume near $40k+ with buys above 50%, out if 5m buys fall under 45%; XWRAPPED on a dip if buys hold above 55%; TENDIES ($231k, 34h old, $6.2k 5m, +171% 1h) is watch-only until 5m volume clears $10k. Holder, dev and bundle checks still have to run on each before any entry. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CALLING: $395,272 1h vol, $11,921 mcap, -84% 1h  
+- TENDIES: $264,448 1h vol, $302,781 mcap, +7% 1h  
+  CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
+- CALLING: $249,636 1h vol, $11,133 mcap, -90% 1h  
   CA `4irjfx6Lomvz6ZBuZVxrR62ahyDB1RbyTuBBZUSTpump`
-- XWRAPPED: $52,721 1h vol, $17,871 mcap, +243% 1h  
+- NUG: $53,153 1h vol, $38,147 mcap, -7% 1h  
+  CA `EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX`
+- XWRAPPED: $39,124 1h vol, $10,381 mcap, -17% 1h  
   CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
-- EET: $50,236 1h vol, $34,985 mcap, -32% 1h  
+- EET: $38,488 1h vol, $30,582 mcap, -10% 1h  
   CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- worth: $46,240 1h vol, $88,164 mcap, +5% 1h  
-  CA `8Ug47bfLSUtUP8C1aNTUSetkD8zDR2D3hKPzEjUKpump`
-- CHICKEN: $42,486 1h vol, $1,903 mcap, -92% 1h  
-  CA `FS91MzkJjhJaEcgbmz9KcLFeNFM73t6g2XKvNxaVpump`
