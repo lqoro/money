@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T04:42:03Z (paper trading, never real money)
+Updated 2026-12-06T04:57:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 12 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3956 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 12 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3961 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T04:42:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:41Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 04:56Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:50Z APE (FINAL_STRETCH, $15,683 mcap, $16,949 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `2QunToB7tACWwJFVoeMuLf1jHPF3vJgwJjwpXcSipump`
 - 04:40Z guy (DIP, $53,780 mcap, $5,290 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
   CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
 - 04:18Z capytrade (no setup, $10,380 mcap, $23,794 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -94,12 +96,10 @@ Updated 2026-12-06T04:42:03Z (paper trading, never real money)
   CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
 - 03:25Z NUG (no setup, $26,854 mcap, $1,894 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `EwT5EVSerLpmJmNmKcojbf8WzT3k6fsNytAe1vR6CKdX`
-- 03:18Z qrBTC (MIGRATED, $947,076 mcap, $32,980 5m vol): REJECT, Dev holds 2.8% (>1%) (V13, V17)  
-  CA `DfXxGVgxPz2gLP4cya65bLNRVC2WSBXsGCeRYYiDpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 10, dumped 38, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 10, dumped 38, flat 1, open 3 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 The meta is a busy but decaying trench, with post-quantum as the only lane still holding both story and buyers. qrBTC ($722k cap, 74% buys on 5m) and QUANTONK ($539k cap, 12.7h old, 74% buys, but only $1.3k on 5m) are the quantum names moving, and the crawler's post-quantum headlines back that up. The fresh absurd-name pump.fun launches (Mousetronauts, Terminal, GBTC) spiked on the hour and now have near-zero 5m volume, and the holiday (XMAS, MOGMAS) and cat (chuchu) lanes are fading, so those are dumps, not setups. Trump dinner headlines are loud but no scan mover carries them. Setups: "guy" (the little guy, 2.8h, $77k cap, $11.9k 5m, 63% buys) is the only mover that clears the $10k 5m bar, but the crawler lists it at $48k cap and $7.5k 5m, so the numbers conflict and I'll re-pull before anything; QUANTONK is watch-only until 5m volume reclaims $10k with buys above 60%; qrBTC's 5m is under half its hourly pace, so no entry now. Holder, dev and bundle checks still have to run on each coin before any entry, and this is not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PMC: $729,378 1h vol, $970,129 mcap, +970% 1h  
-  CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
-- copycat: $141,967 1h vol, $5,673 mcap, -77% 1h  
+- TEST: $210,925 1h vol, $1,308 mcap, -95% 1h  
+  CA `9iJ5HubdQyDS3Lt7iieMGMT7SPGgyt6G2n5D15AJpump`
+- copycat: $146,067 1h vol, $5,937 mcap, -76% 1h  
   CA `qh6ozBjPKGMRQNFtyZwXim4yLkLAfDJBZJG7Cdmpump`
+- inbox: $122,535 1h vol, $16,011 mcap, -13% 1h  
+  CA `5Sa6dUUcwmWPdqGMX4yDuLour7gh1VdbQ6npBNznaUiC`
 - guy: $111,866 1h vol, $53,780 mcap, -26% 1h  
   CA `gyTSukXeqfo8Cjn7RuM4KCRH4cYWgBrxGodPiN1pump`
-- capytrade: $41,090 1h vol, $13,928 mcap, +328% 1h  
-  CA `GNQcmvWi9NwhvpxY7BzUEo59cLGRW8D7nUFKg4pApump`
-- Terminal: $35,973 1h vol, $1,960 mcap, -86% 1h  
-  CA `termzuk23GVuXjCwPJyATngM7GLXg2uMfw5KxM6uNiY`
+- APE: $70,341 1h vol, $15,972 mcap, +755% 1h  
+  CA `2QunToB7tACWwJFVoeMuLf1jHPF3vJgwJjwpXcSipump`
