@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T14:48:31Z (paper trading, never real money)
+Updated 2026-12-06T15:03:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 12 plan-limit hits in 48h
-- Watch log: 25 coins being followed, 4036 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 12 plan-limit hits in 48h
+- Watch log: 22 coins being followed, 4040 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T14:48:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:47Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 15:02Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 15:02Z PQSB (DIP, $47,601 mcap, $5,401 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
+  CA `HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump`
 - 14:30Z BNUT (MIGRATED, $80,362 mcap, $44,772 5m vol): PASS at conviction 4, PASS: chasing spike. BNUT is up 47% in 5m, 5.7x its hourly pace, and sitting 6% off a 16-minute-old high with no printed higher low. Blocker: "chasing spike" / "too new" (V1, V6).  
   CA `8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump`
 - 14:25Z Banana (FINAL_STRETCH, $21,830 mcap, $2,116 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-06T14:48:31Z (paper trading, never real money)
   CA `87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump`
 - 12:52Z Blip (MIGRATED, $104,416 mcap, $25,884 5m vol): PASS at conviction 2, PASS: the 5m is up 69%, so this is a spike, not a pullback, and the prior high is only 1.18x away. It's also one of 24 copies with a debit-card site on a 5-day-old domain that doesn't show the CA (V1, V3, V6).  
   CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- 12:21Z MINT (MIGRATED, $33,321 mcap, $3,054 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
-  CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,14 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- too new / sniping: blocked 19, ran 4, dumped 13, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-- falling knife (code): blocked 18, ran 1, dumped 15, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 1, dumped 13, flat 2, open 1 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - bundles over the line: blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 The tape is quiet: no scan_movers coin clears $10k on 5-minute volume (the top is PQSB at $6.9k), and no Trump-named coin is moving. The one fresh theme is quantum/security naming. Practical Quantum Safe Bitcoin (PQSB, $60k cap, 0.3h old, $6.9k 5m, 56% buys, +138% 1h) leads it, while the older Pump Quantum Fepe is fading (-20% 1h, 29% buys, $149 5m). The post-quantum headlines explain the theme but aren't driving the flow. Animal and joke-character names (BOBO, Justice For Wilbur, Double Take) and money-joke names (CBUCKS, Funny Money, Dopameme) are fading with 5m volume in the hundreds of dollars, and Mint Desk has 67% buys but only $1.8k 5m. Research only, no entry: PQSB becomes a setup only if 5m volume crosses $10k with buys holding above half, and it needs a vamp check against Fepe and the original-token check first (V1, V6). The crawler's figures for Thanos Rot, Blip and Dopameme don't match scan_movers (Thanos is -98% 1h with zero 5m volume, and Blip isn't in the scan at all), so I'm ignoring them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Blip: $391,911 1h vol, $120,941 mcap, -52% 1h  
-  CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- BNUT: $92,727 1h vol, $78,211 mcap, +210% 1h  
-  CA `8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump`
-- MINT: $36,892 1h vol, $91,763 mcap, +47% 1h  
-  CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
-- STRKMARKET: $20,449 1h vol, $13,838 mcap, +639% 1h  
+- PQSB: $204,812 1h vol, $49,194 mcap, +111% 1h  
+  CA `HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump`
+- STRKMARKET: $30,776 1h vol, $16,661 mcap, +789% 1h  
   CA `jp6VePbmeRvcY2NfUxGBuddidTbH8MMWvtBdo1Mstrk`
-- CHEESEBALL: $19,869 1h vol, $2,240 mcap, +8% 1h  
+- CHEESEBALL: $20,363 1h vol, $1,828 mcap, -12% 1h  
   CA `28X3vuWJppgirZ3J8nyS9oA9Ds8oRAdfPPuBJQpUpump`
+- FOLD: $12,003 1h vol, $225,804 mcap, +12% 1h  
+  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
+- MoonBoy: $5,077 1h vol, $439,726 mcap, +1% 1h  
+  CA `GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump`
