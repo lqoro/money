@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T14:18:08Z (paper trading, never real money)
+Updated 2026-12-06T14:33:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 12 plan-limit hits in 48h
-- Watch log: 23 coins being followed, 4034 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 12 plan-limit hits in 48h
+- Watch log: 26 coins being followed, 4035 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-06T14:18:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:17Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 14:32Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:30Z BNUT (MIGRATED, $80,362 mcap, $44,772 5m vol): PASS at conviction 4, PASS: chasing spike. BNUT is up 47% in 5m, 5.7x its hourly pace, and sitting 6% off a 16-minute-old high with no printed higher low. Blocker: "chasing spike" / "too new" (V1, V6).  
+  CA `8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump`
+- 14:25Z Banana (FINAL_STRETCH, $21,830 mcap, $2,116 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
+- 14:24Z MINT (MIGRATED, $89,854 mcap, $3,817 5m vol): REJECT, Top 10 hold 28.8% ex-pool (>25%) (V13)  
+  CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
+- 14:23Z Blip (DIP, $131,403 mcap, $8,341 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.26x the hour's pace, under 0.6x)  
+  CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
 - 14:17Z PQSB (MIGRATED, $59,766 mcap, $6,440 5m vol): PASS at conviction 3, PASS: too new, chasing the spike, and the 5m flow is under the $10k bar. A quantum-theme copy at 0.3h old. Wait. (V1, V6)  
   CA `HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump`
 - 13:37Z Blip (DIP, $108,926 mcap, $80,150 5m vol): PASS at conviction 3, PASS — Blip is a spike that's already dumping: 5m is -57% after a 2.5e-4 spike, no catalyst, and the linked site is a debit-card company that doesn't show this CA. Blocker: "no catalyst" (V1, V6, V13).  
@@ -88,18 +96,10 @@ Updated 2026-12-06T14:18:08Z (paper trading, never real money)
   CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
 - 12:21Z MINT (MIGRATED, $33,321 mcap, $3,054 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
   CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
-- 12:18Z Thanos (MIGRATED, $66,908 mcap, $44,103 5m vol): PASS at conviction 3, PASS: chasing a spike, 13 minutes old, no higher low, no story. Blocker: "chasing spike". (V1, V6)  
-  CA `87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump`
-- 12:06Z Blip (no setup, $12,143 mcap, $2,058 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- 11:38Z WILBUR (FINAL_STRETCH, $16,532 mcap, $7,727 5m vol): PASS at conviction 3, PASS: chasing spike, 5m up 65% in minutes. 17 copies of the same name with no catalyst and theme pace at 0.46x. The bottom-buy gate fails. (V1, V6, V13)  
-  CA `EMZ5xL615DpukgANo5D1aWiJtc4iysKEQya9UFfayAuB`
-- 11:23Z Higher (FINAL_STRETCH, $16,597 mcap, $12,419 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 11, dumped 34, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 12, dumped 34, flat 2, open 1 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -127,14 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- too new / sniping: blocked 18, ran 4, dumped 13, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 19, ran 4, dumped 13, flat 0, open 2 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-- falling knife (code): blocked 17, ran 1, dumped 14, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 1, dumped 14, flat 2, open 1 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - bundles over the line: blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 The tape is quiet: no scan_movers coin clears $10k on 5-minute volume (the top is PQSB at $6.9k), and no Trump-named coin is moving. The one fresh theme is quantum/security naming. Practical Quantum Safe Bitcoin (PQSB, $60k cap, 0.3h old, $6.9k 5m, 56% buys, +138% 1h) leads it, while the older Pump Quantum Fepe is fading (-20% 1h, 29% buys, $149 5m). The post-quantum headlines explain the theme but aren't driving the flow. Animal and joke-character names (BOBO, Justice For Wilbur, Double Take) and money-joke names (CBUCKS, Funny Money, Dopameme) are fading with 5m volume in the hundreds of dollars, and Mint Desk has 67% buys but only $1.8k 5m. Research only, no entry: PQSB becomes a setup only if 5m volume crosses $10k with buys holding above half, and it needs a vamp check against Fepe and the original-token check first (V1, V6). The crawler's figures for Thanos Rot, Blip and Dopameme don't match scan_movers (Thanos is -98% 1h with zero 5m volume, and Blip isn't in the scan at all), so I'm ignoring them.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Blip: $391,911 1h vol, $120,941 mcap, -52% 1h  
+  CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+- BNUT: $92,727 1h vol, $78,211 mcap, +210% 1h  
+  CA `8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump`
 - PQSB: $65,235 1h vol, $59,878 mcap, +138% 1h  
   CA `HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump`
-- MINT: $29,700 1h vol, $63,493 mcap, +15% 1h  
+- MINT: $36,892 1h vol, $91,763 mcap, +47% 1h  
   CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
-- Thanos: $24,828 1h vol, $1,268 mcap, -98% 1h  
-  CA `87p7c6M3cjJiGywxkvToZQfDY3wHvpfCcM8XCn6ppump`
-- mao: $17,568 1h vol, $2,800 mcap, +38% 1h  
-  CA `28WxqKEezfcYLu4yqBGYTTe55hKzWuADg47CAgW2pump`
-- FOLD: $14,970 1h vol, $225,663 mcap, +0% 1h  
-  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
+- Banana: $18,089 1h vol, $21,830 mcap, +399% 1h  
+  CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
