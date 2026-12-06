@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T10:00:02Z (paper trading, never real money)
+Updated 2026-12-06T10:15:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 12 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 4001 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 12 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 4004 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T10:00:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:59Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 10:14Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:07Z SENDMAS (FINAL_STRETCH, $13,197 mcap, $3,109 5m vol): PASS at conviction 2, PASS: flow below pace, sellers 3.6:1 on the 5m, and no higher low. Spike, not a base. (V1, V6)  
+  CA `8jD3UzbyiB4W3uJw2A1DtNonTsgQXLhhJ294DcZFpump`
 - 09:58Z RIZZMAS3 (FINAL_STRETCH, $13,760 mcap, $33,087 5m vol): PASS at conviction 3, PASS — chasing spike: up 68% in 5m at 11x the hourly pace, six minutes old, no printed higher low, and two bigger tokens share the ticker. Blocker "chasing spike" (V1, V6).  
   CA `8sBkmvNB2fxy3neMyFGTxwXLMxXaTDmLvyLVmVtypump`
 - 09:52Z SI (MIGRATED, $75,160 mcap, $90,189 5m vol): PASS at conviction 4, PASS: chasing spike. SI is at 9.2x its hourly 5m pace, so this is a spike, not a higher-low pullback. Wait. (V1, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-06T10:00:02Z (paper trading, never real money)
   CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
 - 08:34Z GINGERBREAD (FINAL_STRETCH, $16,748 mcap, $4,361 5m vol): PASS at conviction 2, PASS: chasing spike, blocker "chasing spike". 5m buys are 22% (192 buys vs 684 sells) on a coin up 915% in an hour and 2% off a six-minute-old peak. Farm-shaped flow (V1, V6, V13).  
   CA `8VqJZncwh4vGszRdkLKEhh6DktgydJCvJ6Yj4845pump`
-- 08:18Z ELFONT (MIGRATED, $32,253 mcap, $29,374 5m vol): PASS at conviction 3, PASS: ELFONT is 2 minutes old, up 35% on the 5m, one of 10 copies of the same ticker, with no printed higher low. Blocker: "chasing spike" (V1, V6).  
-  CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 11, dumped 40, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 11, dumped 39, flat 2, open 0 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2XQ1n52fZkNn3k3H3DvRrQMqmmoJ2ptwZ1FQP792pump`
   - ran: wANON up to 1.57x  
     CA `7ZxujMkusj9yZBE8rqtwx7euA5X5AidQTm7aQH877LoU`
-- flow below pace: blocked 25, ran 4, dumped 17, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 26, ran 4, dumped 17, flat 3, open 2 (saving losses: keep it)
   - ran: SUZY up to 1.95x  
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-- too new / sniping: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 19, ran 4, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
   - ran: BRO up to 2.31x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5z2jHgg98FfktAamFyLz3BZaKBc6G7Hjq6ZcggCqpump`
   - ran: SQ276 up to 2.36x  
     CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
-- falling knife (code): blocked 16, ran 1, dumped 13, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 1, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
@@ -156,7 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- crowd leaving / fading volume: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
+- crowd leaving / fading volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: P=syop up to 1.91x  
     CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
 
@@ -196,16 +196,16 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but the flow is thin and mostly fading. scan_movers has one real fresh flow, SCUM ($65k cap, $38k 5m, 67% buys, 0.4h old, +166% 1h), and most of the rest sits under $10k on the 5m. Four themes show up across several coins: (1) animal/pet riffs (ZEPE, POPDOG, POLYBEAR, Boom cat, wifmas, Pinu, PQC), mostly cooling at -74%, -92%, -91% and -42%; (2) quantum (QUANTONK, PQC), with 88% and 86% buy ratios but only $3.2k and $375 of 5m volume, which fits the crawler's post-quantum narrative but isn't money yet; (3) fresh absurd-name launches (insane, ELFONT) that spike and dump within the hour (-57%, -64%); (4) Trump-memecoin news, which the headlines describe as a declining narrative, with no Trump-named mover in the scan, so I'm not chasing it. The crawler's BOOM and wifmas numbers ($13k/$12.7k caps, $16-24k 5m) conflict with scan ($2k caps, zero 5m, -91%/-92%), so I'm treating its "live plays" as stale and not using them. Setups to research now, no entries: SCUM (it qualifies for the MIGRATED filter, but it's +166% in an hour, so it only counts as a pullback that holds above $10k 5m with buys above half); Pinu ($79k cap, -42% 1h, $7.3k 5m, a dip candidate only if volume rebuilds past $10k); QUANTONK ($105k cap, strong buy ratio, needs 5m back above $10k). Holder, dev and bundle checks run when each coin is researched, so their absence here is not a reason for a verdict.
+Not quiet, but thin: only three coins in scan_movers clear $10k on the 5m (SI $90k, RIZZMAS3 $23k, Flare $16k) and the rest sit under $3k. Rising: holiday "rizz" riffs (RIZZMAS3, 62% buys, 0.1h old, $14.6k cap, with the RIZZMAS2/3 family in the crawler), which fits the Christmas-style meta that front-runs early (V5), and animal riffs carried by Safe Inu (SI, $75k cap, $90k 5m, 67% buys, +207% 1h). Fading: pet riffs like ZEPE (-15%, $84 5m), quantum (QUANTONK at 88% buys on $989 5m, PQC at $38), and absurd-name launches that spike and dump (insane -47%, ELFONT $322 5m); Trump is called a declining narrative in the headlines and no Trump-named coin is moving. Setups to research, no entries: SI only on a pullback that holds above $10k 5m with buys above half, since +207% in an hour is not an entry (V1); RIZZMAS3 only after checking it is the original of the family and not a vamp (V1, V17). QUANTONK and Pinu ($2.8k 5m) stay on watch until 5m volume clears $10k. The crawler's SCUM ($65k, +166%) and Pinu/QUANTONK figures don't match scan_movers (SCUM is $1.3k, -99%, zero 5m), so I used the scan numbers and SCUM is out.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SCUM: $287,841 1h vol, $1,427 mcap, -98% 1h  
+- SCUM: $120,404 1h vol, $1,338 mcap, -99% 1h  
   CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
 - SI: $117,006 1h vol, $75,160 mcap, +207% 1h  
   CA `EvXoDfXUH7MPiry3N8GckdLowTPiXbTg8H654YSCpump`
-- PMC: $83,989 1h vol, $663,578 mcap, +16% 1h  
-  CA `GviMXQYgpdkTZJix1WDUxyhx8z8BoTMGfwWMis27pump`
-- Pinu: $45,234 1h vol, $85,705 mcap, -15% 1h  
-  CA `GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump`
+- SENDMAS: $49,478 1h vol, $13,197 mcap, +698% 1h  
+  CA `8jD3UzbyiB4W3uJw2A1DtNonTsgQXLhhJ294DcZFpump`
 - RIZZMAS3: $36,240 1h vol, $14,593 mcap, +630% 1h  
   CA `8sBkmvNB2fxy3neMyFGTxwXLMxXaTDmLvyLVmVtypump`
+- フレア号: $15,734 1h vol, $9,711 mcap, +229% 1h  
+  CA `7TMoUAPsi3Zzn1XViWvCLoRhLhii5bf8nDkZJUdFpump`
