@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T11:00:43Z (paper trading, never real money)
+Updated 2026-12-06T11:15:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 12 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 4009 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 12 plan-limit hits in 48h
+- Watch log: 36 coins being followed, 4011 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-06T11:00:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:00Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 11:14Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:49Z Dopameme (MIGRATED, $42,815 mcap, $7,207 5m vol): REJECT, Dev holds 16.5% (>1%) (V13, V17)  
@@ -99,7 +99,7 @@ Updated 2026-12-06T11:00:43Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 11, dumped 37, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 11, dumped 36, flat 2, open 0 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
@@ -196,16 +196,16 @@ Nothing has a positive after-cost edge yet. All 191 settled coins averaged -5.8%
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but thin: only three coins in scan_movers clear $10k on the 5m (SI $90k, RIZZMAS3 $23k, Flare $16k) and the rest sit under $3k. Rising: holiday "rizz" riffs (RIZZMAS3, 62% buys, 0.1h old, $14.6k cap, with the RIZZMAS2/3 family in the crawler), which fits the Christmas-style meta that front-runs early (V5), and animal riffs carried by Safe Inu (SI, $75k cap, $90k 5m, 67% buys, +207% 1h). Fading: pet riffs like ZEPE (-15%, $84 5m), quantum (QUANTONK at 88% buys on $989 5m, PQC at $38), and absurd-name launches that spike and dump (insane -47%, ELFONT $322 5m); Trump is called a declining narrative in the headlines and no Trump-named coin is moving. Setups to research, no entries: SI only on a pullback that holds above $10k 5m with buys above half, since +207% in an hour is not an entry (V1); RIZZMAS3 only after checking it is the original of the family and not a vamp (V1, V17). QUANTONK and Pinu ($2.8k 5m) stay on watch until 5m volume clears $10k. The crawler's SCUM ($65k, +166%) and Pinu/QUANTONK figures don't match scan_movers (SCUM is $1.3k, -99%, zero 5m), so I used the scan numbers and SCUM is out.
+The tape is thin: nothing in scan_movers clears $10k on the 5m. The top is Dopameme at $7.6k, and most coins sit under $2k, so the movers themselves read quiet. Holiday rizz/MAS riffs (RIZZMAS3 at 21% buys and -65% 1h, SENDMAS at $1 of 5m volume), quantum riffs (QUANTONK at zero 5m volume and -98%), and absurd or tweet-named launches (The New X -89%, PORTLESS -90%, Shill Gates $10 on 5m) are fading or dumping, and no Trump-named coin is moving. The one theme with real flow is the dopamine-joke Dopameme ($41k cap, 58% buys, +69% 1h, 0.3h old), but that is one coin, so it is a meta candidate, not a confirmed trend. Setup to research, no entry: Dopameme, and only if 5m volume holds above $10k with buys above half after its holder, dev and bundle checks come back clean. The crawler's summary (SI at $90k 5m, RIZZMAS3 at $23k, Flare at $16k) doesn't match scan_movers (SI isn't in the list, RIZZMAS3 is $310, Flare is $1.8k), so I used the scan numbers and treat SI as unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- フレア号: $68,247 1h vol, $10,845 mcap, +267% 1h  
+- フレア号: $50,486 1h vol, $8,074 mcap, -29% 1h  
   CA `7TMoUAPsi3Zzn1XViWvCLoRhLhii5bf8nDkZJUdFpump`
-- RIZZMAS3: $38,775 1h vol, $5,447 mcap, -78% 1h  
-  CA `8sBkmvNB2fxy3neMyFGTxwXLMxXaTDmLvyLVmVtypump`
-- SENDMAS: $33,948 1h vol, $1,911 mcap, -78% 1h  
-  CA `8jD3UzbyiB4W3uJw2A1DtNonTsgQXLhhJ294DcZFpump`
-- NABI: $26,008 1h vol, $14,792 mcap, +590% 1h  
-  CA `GbYzh2wCThAThChQdXjRmV392gxHryhckNxhiDGEpump`
+- Tweet: $35,193 1h vol, $2,719 mcap, -89% 1h  
+  CA `7bShtJ9PviUorQffcUrUaFKAeDCUJ75aiMW1kmVXpump`
 - Dopameme: $23,820 1h vol, $41,064 mcap, +69% 1h  
   CA `HaCBNGr9qRwopKTVp5vdY4ZpL1pPc87wvS9Nsmgkpump`
+- PORTLESS: $17,352 1h vol, $2,402 mcap, -90% 1h  
+  CA `9SSKspvoLhNuBYAUcjCsXPQfWDXtPWTe8XH86rSGpump`
+- SENDMAS: $15,054 1h vol, $1,916 mcap, -88% 1h  
+  CA `8jD3UzbyiB4W3uJw2A1DtNonTsgQXLhhJ294DcZFpump`
