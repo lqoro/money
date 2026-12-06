@@ -1,12 +1,12 @@
 # Trencher live report
 
-Updated 2026-12-06T16:19:17Z (paper trading, never real money)
+Updated 2026-12-06T16:34:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 12 plan-limit hits in 48h
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 12 plan-limit hits in 48h
 - Watch log: 31 coins being followed, 4045 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
@@ -73,7 +73,7 @@ Updated 2026-12-06T16:19:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:18Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 16:33Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 16:16Z TEST (MIGRATED, $81,662 mcap, $16,928 5m vol): PASS at conviction 3, PASS: chasing. TEST is 7% off an $88k peak after a +41% 5m candle and 3.3x its hourly low. Wait for a retrace and a printed higher low. (V1, V6)  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- near the high / chasing: blocked 20, ran 4, dumped 14, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 4, dumped 15, flat 1, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 16, ran 1, dumped 13, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- other: blocked 14, ran 4, dumped 9, flat 0, open 1 (saving losses: keep it)
+- other: blocked 14, ran 4, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
@@ -194,16 +194,16 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Thin tape, not dead: four movers clear $4k on 5-minute volume (Blip $7.1k, Mint Desk $6.3k, PQSB $4.5k, owlintowel $4.1k), and none reach $10k. The live theme is quantum naming. PQSB is +111% in the hour at 50% buys, and the older Pump Quantum Fepe ($159k, 46h old) shows 84% buys at $3.1k 5m and only -11% in the hour, so they're a vamp-check pair and the original has to be settled first (V1, V6). Fading: animal and joke names (BOBO, Dopameme, FUNNY, MoonBoy, CBUCKS) have $0 to $600 of 5-minute volume, and the sub-$4k fresh launches (BNUT, Banana, owlintowel) are down 85 to 94% in the hour with 12 to 33% buys, the classic dump-after-launch shape (V13). Setups to research: FEPE as the quantum original if 5m volume climbs past $10k with buys holding above half, PQSB only once its 5m crosses $10k with buys above half, and Blip ($137k, 62% buys) as flow to check with no theme behind it yet. Trump is loud in the news, but no Trump-named coin is in the movers, so I'm not chasing it. The crawler's figures for PQSB, Mint Desk and Blip don't match scan_movers, so I used the scan numbers.
+The meta is fresh Pump.fun launches with real flow. The sub-hour coins are where the 5-minute volume is: SIMBA ($27k mcap, $34k 5m, 55% buys), Dormice ($14.8k, 60% buys), TEST ($17k 5m, 63%) and GNOCCHI ($13.6k 5m, 64%). The crawler's "none reach $10k" is wrong against scan_movers, since Blip alone did $54k. The second theme is quantum naming: QROLL (Quantum Troll, $578k, 78% buys, $7.4k 5m) and Quanticular ($22k, 74% buys) are the live ones. FEPE, the 47-hour-old original the crawler pointed to, is at $227 of 5m volume and 33% buys, so it's fading and can't anchor the theme yet. Setups to research: QROLL once its 5m clears $10k with buys holding above half; Blip ($373k, 63% buys, $54k 5m, +168% in the hour) as flow with no theme behind it yet; and SIMBA only after checking why its 5m volume is bigger than its market cap. Fading: Fisch (zero 5m buys), Dopameme, STRKMARKET, and PQSB (-97% in the hour). Trump is loud in the news but no Trump-named coin is moving, so I'm not chasing it. Holder and bundle checks still run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Blip: $315,759 1h vol, $372,855 mcap, +168% 1h  
-  CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- GNOCCHI: $250,157 1h vol, $36,271 mcap, +46% 1h  
-  CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
 - QROLL: $144,095 1h vol, $577,859 mcap, +241% 1h  
   CA `Acta4Z1rzwyv8ZQxzmqAmjsSGfouJD5Z4EyP1LX8pump`
+- FAIR: $103,080 1h vol, $5,833 mcap, -84% 1h  
+  CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
 - TEST: $96,525 1h vol, $81,662 mcap, +218% 1h  
   CA `AL9gLu3zdwynEoLYY8L4LGB7ymYYhviytUvCcKbzpump`
-- Clavicular: $74,972 1h vol, $66,357 mcap, +158% 1h  
-  CA `CXa1YCCaWf1MMpeA5xmfh7jXQxghzveoZZoFCDdGpump`
+- SIMBA: $96,360 1h vol, $3,527 mcap, -86% 1h  
+  CA `4L2D34icuv3METF8jViBrmPB4Smd15sJzZiqjrqopump`
+- Fisch: $38,855 1h vol, $2,928 mcap, -79% 1h  
+  CA `5Lc1jGP9kEsUjsNJuM4aWexepP8rgQ1oqceN8dQUgDHQ`
