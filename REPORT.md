@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T15:49:02Z (paper trading, never real money)
+Updated 2026-12-06T16:04:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 12 plan-limit hits in 48h
-- Watch log: 26 coins being followed, 4042 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 12 plan-limit hits in 48h
+- Watch log: 28 coins being followed, 4044 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-06T15:49:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:48Z: 10 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 16:03Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:57Z GNOCCHI (DIP, $36,271 mcap, $13,630 5m vol): PASS at conviction 2, PASS: GNOCCHI is a DIP with no catalyst, 5m flow at 0.65x pace (under the 0.7x gate), and no printed higher low. Dead story, not a dip. (V1, V6, V13)  
+  CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
+- 15:55Z Blip (MIGRATED, $364,752 mcap, $51,304 5m vol): PASS at conviction 4, PASS: target too close. First resistance (the $453k peak) is only 1.21x away, and Blip is -7.5% on 5m, not pushing into the high. Blocker "target too close". (V6, V1)  
+  CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+- 15:54Z Clavicular (MIGRATED, $66,357 mcap, $9,272 5m vol): PASS at conviction 2, PASS: 3.6% off a 18-minute-old spike, up 31% on the last 5m. That's chasing, not a pullback (V1, V6).  
+  CA `CXa1YCCaWf1MMpeA5xmfh7jXQxghzveoZZoFCDdGpump`
+- 15:54Z Dormice (FINAL_STRETCH, $12,971 mcap, $13,975 5m vol): PASS at conviction 3, PASS: DORMICE is a copy, not the leader. The same-name field has 13 coins and DORMICE leads it, and this one is 10 minutes old and up 51% on the 5m. Blocker: split crowd (V1, V3).  
+  CA `2qva5fMsoUouFytjuMWxWuYdFpYA6Tn6jCyTuDS6pump`
 - 15:38Z FAIR (MIGRATED, $40,968 mcap, $16,558 5m vol): PASS at conviction 3, PASS: target too close. The prior high ($48.3k mcap) is only 1.18x from $41k, under the 1.3x floor. Also an 8-minute-old launchpad coin on a 0-day-old domain. (V1, V3, V6)  
   CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
 - 15:28Z QROLL (MIGRATED, $202,661 mcap, $16,345 5m vol): PASS at conviction 3, PASS: chasing spike. Up 26% on 5m at 6x hourly pace, no printed higher low, no named catalyst for a bottom buy. Quantum naming is thin. (V1, V6)  
@@ -88,36 +96,35 @@ Updated 2026-12-06T15:49:02Z (paper trading, never real money)
   CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
 - 15:08Z Blip (DIP, $137,257 mcap, $7,093 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
   CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- 15:02Z PQSB (DIP, $47,601 mcap, $5,401 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
-  CA `HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump`
-- 14:30Z BNUT (MIGRATED, $80,362 mcap, $44,772 5m vol): PASS at conviction 4, PASS: chasing spike. BNUT is up 47% in 5m, 5.7x its hourly pace, and sitting 6% off a 16-minute-old high with no printed higher low. Blocker: "chasing spike" / "too new" (V1, V6).  
-  CA `8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump`
-- 14:25Z Banana (FINAL_STRETCH, $21,830 mcap, $2,116 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
-- 14:24Z MINT (MIGRATED, $89,854 mcap, $3,817 5m vol): REJECT, Top 10 hold 28.8% ex-pool (>25%) (V13)  
-  CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 12, dumped 33, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 12, dumped 32, flat 2, open 1 (saving losses: keep it)
   - ran: NORESTOCK up to 1.51x  
     CA `9f8hKnnu4aJ3bfaX9ecaga1ozS23xRqbCxVmY18dpump`
   - ran: Terrainia up to 2.1x  
     CA `G8wbcMRsKFXSDY5HsJz2iPyeXJF382grsjjvsYPEtrrn`
   - ran: OPCAT up to 1.58x  
     CA `BJL6UgRceGFc5JVtX7EPrVQdCbertqNtyVdAFWyHETCH`
-- RugCheck danger: blocked 24, ran 2, dumped 22, flat 0, open 0 (saving losses: keep it)
-  - ran: NONCE up to 2.6x  
-    CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
-  - ran: Higher up to 2.34x  
-    CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- flow below pace: blocked 23, ran 4, dumped 15, flat 4, open 0 (saving losses: keep it)
+- flow below pace: blocked 24, ran 4, dumped 15, flat 4, open 1 (saving losses: keep it)
   - ran: SUZY up to 1.95x  
     CA `EzQJWeJZ6NcnWTfAiypKx4nJW3nbDnjucvq5H4Szpump`
   - ran: POINTLESS up to 1.85x  
     CA `J73LinR5EWVzsbN6YmH6ERsELZjP7Eqmx93X5155pump`
   - ran: Tesla Throne up to 1.63x  
     CA `Dkbos6U52J1Qoy2qi6hH5eaZ7HRMmmxuyMupNufApump`
+- RugCheck danger: blocked 24, ran 2, dumped 22, flat 0, open 0 (saving losses: keep it)
+  - ran: NONCE up to 2.6x  
+    CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
+  - ran: Higher up to 2.34x  
+    CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
+- near the high / chasing: blocked 20, ran 5, dumped 13, flat 1, open 1 (saving losses: keep it)
+  - ran: PlanB up to 1.61x  
+    CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
+  - ran: DOOMER up to 1.61x  
+    CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
+  - ran: EET up to 1.6x  
+    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
 - too new / sniping: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: Swan up to 2.05x  
     CA `8mG9RLPCf4xVwQrAe4RZ9Wu3uiCDcS6BGZiXRaKzpump`
@@ -125,18 +132,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-- near the high / chasing: blocked 19, ran 5, dumped 13, flat 1, open 0 (saving losses: keep it)
-  - ran: PlanB up to 1.61x  
-    CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-  - ran: DOOMER up to 1.61x  
-    CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-  - ran: EET up to 1.6x  
-    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- falling knife (code): blocked 17, ran 2, dumped 13, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 1, dumped 13, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-  - ran: Blip up to 1.81x  
-    CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
 - bundles over the line: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: Suzy up to 1.56x  
     CA `7NgmuLkA8Xo17rigj9xzUkUAFYDcKabH1vTscUk4pump`
@@ -144,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
-- other: blocked 12, ran 3, dumped 9, flat 0, open 0 (saving losses: keep it)
+- other: blocked 13, ran 3, dumped 9, flat 0, open 1 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
@@ -201,13 +199,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 Thin tape, not dead: four movers clear $4k on 5-minute volume (Blip $7.1k, Mint Desk $6.3k, PQSB $4.5k, owlintowel $4.1k), and none reach $10k. The live theme is quantum naming. PQSB is +111% in the hour at 50% buys, and the older Pump Quantum Fepe ($159k, 46h old) shows 84% buys at $3.1k 5m and only -11% in the hour, so they're a vamp-check pair and the original has to be settled first (V1, V6). Fading: animal and joke names (BOBO, Dopameme, FUNNY, MoonBoy, CBUCKS) have $0 to $600 of 5-minute volume, and the sub-$4k fresh launches (BNUT, Banana, owlintowel) are down 85 to 94% in the hour with 12 to 33% buys, the classic dump-after-launch shape (V13). Setups to research: FEPE as the quantum original if 5m volume climbs past $10k with buys holding above half, PQSB only once its 5m crosses $10k with buys above half, and Blip ($137k, 62% buys) as flow to check with no theme behind it yet. Trump is loud in the news, but no Trump-named coin is in the movers, so I'm not chasing it. The crawler's figures for PQSB, Mint Desk and Blip don't match scan_movers, so I used the scan numbers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GNOCCHI: $207,952 1h vol, $26,839 mcap, +8% 1h  
+- Blip: $315,759 1h vol, $372,855 mcap, +168% 1h  
+  CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+- GNOCCHI: $250,157 1h vol, $36,271 mcap, +46% 1h  
   CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
 - FAIR: $80,571 1h vol, $43,861 mcap, +107% 1h  
   CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
-- TOWL: $79,941 1h vol, $2,492 mcap, -90% 1h  
-  CA `E3rsobwwG2KPNb2byVju4QFKmAJicCeCyLFECfrppump`
-- PQSB: $58,043 1h vol, $1,315 mcap, -97% 1h  
-  CA `HgxcLkijvfGmUzinUiLUWLGKSF85zXmazztftC92pump`
-- BNUT: $46,730 1h vol, $1,380 mcap, -98% 1h  
-  CA `8AhqLbqkZwTdk4FhDtc4hME1nSxT3waXC6bdnH7tpump`
+- Clavicular: $74,972 1h vol, $66,357 mcap, +158% 1h  
+  CA `CXa1YCCaWf1MMpeA5xmfh7jXQxghzveoZZoFCDdGpump`
+- Dormice: $49,719 1h vol, $14,775 mcap, +701% 1h  
+  CA `2qva5fMsoUouFytjuMWxWuYdFpYA6Tn6jCyTuDS6pump`
