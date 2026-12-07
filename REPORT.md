@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T10:59:42Z (paper trading, never real money)
+Updated 2026-12-07T11:14:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 291 routine calls and 12 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 3957 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 292 routine calls and 12 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 3959 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-07T10:59:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:59Z: 4 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 11:13Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:10Z SCHROD (MIGRATED, $449,611 mcap, $2,239 5m vol): PASS at conviction 3, PASS: target too close (1.17x to the prior high), no printed higher low, and no story anyone is telling. A cat-qubit coin with a 10-hour-old site that doesn't show its own CA. Pass. (V1, V6)  
+  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
 - 10:59Z LAURA (MIGRATED, $177,033 mcap, $5,076 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
   CA `CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH`
 - 10:57Z LAURA (MIGRATED, $4,516,535 mcap, $2,890 5m vol): PASS at conviction 3, PASS. Flow is below pace (0.7x hourly, theme 0.56x), 5m is $2.9k against a $10k bar, and at $4.5M the first resistance is only 1.43x away. Four same-name copies, a half-day-old AI site with no GitHub. (V1, V6, V13)  
@@ -94,32 +96,30 @@ Updated 2026-12-07T10:59:42Z (paper trading, never real money)
   CA `C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump`
 - 10:25Z SCHROD (MIGRATED, $516,693 mcap, $2,137 5m vol): PASS at conviction 2, PASS — chasing. SCHROD is 2% off its high after a +62% run in about 4 hours, with no printed higher low and 5m flow at $2.1k. Its site says "CA coming soon", and the domain is 0.4 days old. Zero buzz. (V1, V3, V6)  
   CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- 10:13Z LAURA (MIGRATED, $180,779 mcap, $9,308 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
-  CA `CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 10, dumped 31, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 10, dumped 30, flat 3, open 1 (saving losses: keep it)
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- near the high / chasing: blocked 25, ran 7, dumped 15, flat 1, open 2 (saving losses: keep it)
-  - ran: PlanB up to 1.61x  
-    CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-  - ran: DOOMER up to 1.61x  
-    CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
-  - ran: EET up to 1.6x  
-    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- too new / sniping: blocked 25, ran 5, dumped 18, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 5, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
+- near the high / chasing: blocked 24, ran 7, dumped 16, flat 1, open 0 (saving losses: keep it)
+  - ran: PlanB up to 1.61x  
+    CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
+  - ran: DOOMER up to 1.61x  
+    CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
+  - ran: EET up to 1.6x  
+    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
 - flow below pace: blocked 20, ran 3, dumped 11, flat 3, open 3 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
@@ -193,8 +193,6 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 The meta on the board is name jokes and dog/animal characters, with a "Laura" name cluster and a Satoshi-name strand. The news cycle (Trump dinner, post-quantum, RWA) doesn't show up in the movers, so I'm ignoring it. Rising: Popdog (+372% 1h, $33k cap, 2.1h old, 62% buys), Laura Sats (+162% 1h, $181k cap, $7.2k 5m, 55% buys) and SHITCOIN/STC (+87% 1h, $77k cap, $32k 5m, 61% buys, 0.7h old). Fading: DoomCoin (-98%), TERELAC (-66%), Reusable Proof of Work (-57% with no 5m volume), TEST (zero 5m buys), SATINU (-8% with only $1.8k 5m at a $536k cap) and Forever Laura (-10% at $4.2M on $3k 5m). Only STC clears the $10k 5m bar, but $361k of 1h volume on a $77k cap is churn-heavy, so I'd rate conviction about 4 and PASS unless bundle, holder and dev checks come back clean; Laura Sats is the watch if its 5m crosses $10k, after a vamp check against Forever Laura, and Popdog is research only (under the $70k floor, too young). The board isn't quiet overall, since 1h volume is active, but 5m is thin. The crawler's summary numbers (SATINU +81%, Popdog $9.6k, RPOW +92%) don't match scan_movers, so I'm trusting the scan data.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- STC: $361,323 1h vol, $76,826 mcap, +87% 1h  
-  CA `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
 - Smug: $128,095 1h vol, $34,498 mcap, -25% 1h  
   CA `71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump`
 - TERELAC: $108,873 1h vol, $31,093 mcap, -63% 1h  
@@ -203,3 +201,5 @@ The meta on the board is name jokes and dog/animal characters, with a "Laura" na
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
 - LAURA: $49,562 1h vol, $4,516,535 mcap, +8% 1h  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- LAURA: $42,740 1h vol, $177,033 mcap, +42% 1h  
+  CA `CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH`
