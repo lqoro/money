@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T17:34:51Z (paper trading, never real money)
+Updated 2026-12-07T17:50:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 311 routine calls and 12 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 4038 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 11 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 4041 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-07T17:34:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:33Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 17:49Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:40Z SIRIUS (MIGRATED, $130,204 mcap, $9,143 5m vol): PASS at conviction 3, PASS: chasing spike, and a vamp field where AMC leads. A +39% 5m candle with 5m flow at 0.9x the theme pace doesn't earn a buy. (V1, V6)  
+  CA `DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump`
 - 17:32Z LAURA (MIGRATED, $1,966,092 mcap, $2,713 5m vol): PASS at conviction 3, PASS. LAURA is a dead pump, not a dip: it round-tripped from 0.0055 back to its 0.0019 base, 5m flow is 0.46x pace, and nothing is pulling the crowd back in. Blockers: "flow below pace", "bottom buy, no catalyst", "dead story". (V1, V6, V13)  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 17:28Z SHIP (FINAL_STRETCH, $19,425 mcap, $9,256 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
@@ -94,32 +96,30 @@ Updated 2026-12-07T17:34:51Z (paper trading, never real money)
   CA `E3XpoPGs9yMt54Qbjrof8h8YPpjC4RMpWR5h2bggpump`
 - 16:51Z INCARNA (MIGRATED, $72,486 mcap, $2,428 5m vol): PASS at conviction 2, PASS: INCARNA is the post-quantum LARP. 5m flow is 0.27x its hourly pace, no higher low, top 10 at 20.4%, and the theme is dead at 0.26x. No position.  
   CA `7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump`
-- 16:41Z GFT (FINAL_STRETCH, $16,089 mcap, $14,968 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
-  CA `5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 9, dumped 32, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 10, dumped 32, flat 3, open 0 (saving losses: keep it)
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- near the high / chasing: blocked 27, ran 5, dumped 19, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 6, dumped 19, flat 1, open 2 (saving losses: keep it)
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
   - ran: wifmas up to 2.91x  
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- flow below pace: blocked 26, ran 5, dumped 14, flat 4, open 3 (saving losses: keep it)
+- flow below pace: blocked 26, ran 6, dumped 15, flat 4, open 1 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
-  - ran: BITCOINER up to 2.31x  
-    CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
+  - ran: SCHROD up to 1.84x  
+    CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
 - too new / sniping: blocked 26, ran 5, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- RugCheck danger: blocked 20, ran 1, dumped 18, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
@@ -190,16 +190,16 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, from scan_movers: crypto-history and finance jokes are the strongest theme, with real 5m flow and buyers on HASHCASH (HASH, $61k cap, $30k 5m, 61% buys, +144% 1h) and Greater Fool Theory (GFT, $19k cap, $13k 5m, 58% buys, +730% 1h, about 12 min old). CATOSHI ($21k cap, 68% buys) has buyers but only about $1k 5m, so it's fading. The Justice For Poppy cause story has the biggest volume ($31k 5m, $207k cap on 6SjiDj8z...), but it's split across several same-name CAs, and one is down 92% in the hour. Animals are mixed: HERD (pumpfun, $21k cap, $5k 5m, 57% buys, +509% 1h) is alive, while Bitcoin Cat has zero 5m volume and is down 99% in the hour, which contradicts the crawler's "$219k, 89% buys" description. Quantum, Elon and celebrity names are fading (QUANTOSHI, COGE, CelebrityGPT all down 88-98% with almost no 5m flow). Setups to research, not buy yet: HASH, Poppy 6SjiDj8z... (confirm the right CA first, since the crawler's $48k figure doesn't match the scan's $207k), and HERD on pullbacks that hold 5m volume; GFT is chase territory at 12 minutes old. Holder, dev and bundle checks run on each before any entry. PASS on anything that fails them.
+Meta right now is cat and animal memes with real 5m flow, plus fresh finance and dev jokes. The cat theme has the most serious money: AMC (A Meme Cat, $227k cap, $24.7k 5m, 79% buys, 0.2h old) and SIRIUS (first bitcoin cat, $124k cap, $10.8k 5m, 76% buys). Second is fresh finance and dev humor: GFT (Greater Fool Theory, $33k cap, $19.9k 5m, 56% buys) and SHIP (GitShip, $19k cap, $9.3k 5m, +994% in 1h, 12 minutes old, still on pump.fun). Fading: the Quantum/Laura names (QAURA down 98.5% with zero 5m volume, Forever Laura down 46% on $2.8k 5m at a $2M cap), the Justice For Poppy copies split across two CAs (about $300-500 5m each), and Nakamoto and Suzy with almost no flow. Setups to research, not buy yet: SIRIUS or AMC on a pullback that holds 5m volume, after checking which cat is the original (similar tokens), holders, dev and bundles; GFT only on a dip that holds, since it is young and already up; SHIP is chase territory. The crawler's HASHCASH, CATOSHI, HERD and Bitcoin Cat claims do not appear in scan_movers, so I'm not using them as evidence. Nothing here is a buy until the checks run.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Poppy: $581,966 1h vol, $293,585 mcap, +46% 1h  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 - AMC: $397,449 1h vol, $227,368 mcap, +193% 1h  
   CA `HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump`
+- QAURA: $122,248 1h vol, $1,156 mcap, -100% 1h  
+  CA `E3XpoPGs9yMt54Qbjrof8h8YPpjC4RMpWR5h2bggpump`
 - GFT: $105,656 1h vol, $33,045 mcap, +26% 1h  
   CA `5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump`
-- XBT: $104,479 1h vol, $4,518 mcap, -85% 1h  
+- XBT: $105,481 1h vol, $4,287 mcap, -86% 1h  
   CA `DwQC3dG1fbDXq8CApDCxowbb2hVLaPn4evEWv22mbonk`
 - LAURA: $71,415 1h vol, $1,974,765 mcap, -46% 1h  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
