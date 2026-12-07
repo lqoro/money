@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T18:05:11Z (paper trading, never real money)
+Updated 2026-12-07T18:20:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 311 routine calls and 10 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 4043 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 313 routine calls and 9 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 4045 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-07T18:05:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:04Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 18:19Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:17Z LAURA (MIGRATED, $1,583,672 mcap, $6,147 5m vol): PASS at conviction 3, PASS: Forever Laura is 78.6% off its $7.39M peak with no printed higher low, a fading theme, and 5m flow under $10k. Blockers: no higher low, bottom-buy rule. Let it bounce or die (V1, V6).  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- 18:13Z GFT (MIGRATED, $75,508 mcap, $4,683 5m vol): PASS at conviction 2, PASS: GFT flow is 0.21x its hourly pace with $4.7k on the 5m, the CA isn't on its own site, and 13 copies share the theme. Blocker: "flow below pace." (V1, V3, V6)  
+  CA `5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump`
+- 18:08Z Lucy (MIGRATED, $71,341 mcap, $2,683 5m vol): PASS at conviction 3, PASS — 5m volume is 5.6x its hourly pace on a coin 20% off its high, with no catalyst and no printed higher low. Top 10 at 21% and one bundle cluster at 7.7%. Watch, don't chase (V1, V6, V13).  
+  CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
 - 17:40Z SIRIUS (MIGRATED, $130,204 mcap, $9,143 5m vol): PASS at conviction 3, PASS: chasing spike, and a vamp field where AMC leads. A +39% 5m candle with 5m flow at 0.9x the theme pace doesn't earn a buy. (V1, V6)  
   CA `DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump`
 - 17:32Z LAURA (MIGRATED, $1,966,092 mcap, $2,713 5m vol): PASS at conviction 3, PASS. LAURA is a dead pump, not a dip: it round-tripped from 0.0055 back to its 0.0019 base, 5m flow is 0.46x pace, and nothing is pulling the crowd back in. Blockers: "flow below pace", "bottom buy, no catalyst", "dead story". (V1, V6, V13)  
@@ -90,30 +96,24 @@ Updated 2026-12-07T18:05:11Z (paper trading, never real money)
   CA `B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump`
 - 17:11Z Poppy (MIGRATED, $293,585 mcap, $19,736 5m vol): PASS at conviction 3, PASS: flow at 0.41x hourly pace, no printed higher low, and the theme is at 0.33x pace across 15 copies. Blocker: "flow below pace" (V1, V6).  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- 16:57Z CATOSHI (FINAL_STRETCH, $20,796 mcap, $3,253 5m vol): PASS at conviction 3, PASS: the first resistance is only 1.17x away and 5m flow is a third of the $10k bar. Pass with target too close. (V1, V6)  
-  CA `C5wGDyBFLfjUxjRwA316VQTjYHWoPW49uNtUDNDupump`
-- 16:53Z QAURA (MIGRATED, $247,896 mcap, $190,668 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `E3XpoPGs9yMt54Qbjrof8h8YPpjC4RMpWR5h2bggpump`
-- 16:51Z INCARNA (MIGRATED, $72,486 mcap, $2,428 5m vol): PASS at conviction 2, PASS: INCARNA is the post-quantum LARP. 5m flow is 0.27x its hourly pace, no higher low, top 10 at 20.4%, and the theme is dead at 0.26x. No position.  
-  CA `7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 10, dumped 32, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 9, dumped 32, flat 3, open 0 (saving losses: keep it)
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- near the high / chasing: blocked 28, ran 6, dumped 20, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 29, ran 6, dumped 20, flat 1, open 2 (saving losses: keep it)
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
   - ran: wifmas up to 2.91x  
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- flow below pace: blocked 26, ran 6, dumped 15, flat 4, open 1 (saving losses: keep it)
+- flow below pace: blocked 27, ran 6, dumped 16, flat 4, open 1 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
@@ -193,13 +193,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 Meta right now is cat and animal memes with real 5m flow, plus fresh finance and dev jokes. The cat theme has the most serious money: AMC (A Meme Cat, $227k cap, $24.7k 5m, 79% buys, 0.2h old) and SIRIUS (first bitcoin cat, $124k cap, $10.8k 5m, 76% buys). Second is fresh finance and dev humor: GFT (Greater Fool Theory, $33k cap, $19.9k 5m, 56% buys) and SHIP (GitShip, $19k cap, $9.3k 5m, +994% in 1h, 12 minutes old, still on pump.fun). Fading: the Quantum/Laura names (QAURA down 98.5% with zero 5m volume, Forever Laura down 46% on $2.8k 5m at a $2M cap), the Justice For Poppy copies split across two CAs (about $300-500 5m each), and Nakamoto and Suzy with almost no flow. Setups to research, not buy yet: SIRIUS or AMC on a pullback that holds 5m volume, after checking which cat is the original (similar tokens), holders, dev and bundles; GFT only on a dip that holds, since it is young and already up; SHIP is chase territory. The crawler's HASHCASH, CATOSHI, HERD and Bitcoin Cat claims do not appear in scan_movers, so I'm not using them as evidence. Nothing here is a buy until the checks run.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SCOOPS: $48,680 1h vol, $40,128 mcap, +0% 1h  
-  CA `BnSiNQxikda3qpEpJ2D4jbo4cBpPC9isDcmDtXWgpump`
-- SIRIUS: $44,440 1h vol, $124,024 mcap, +194% 1h  
-  CA `DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump`
-- XBT: $33,224 1h vol, $3,253 mcap, -74% 1h  
-  CA `DwQC3dG1fbDXq8CApDCxowbb2hVLaPn4evEWv22mbonk`
-- Nakamoto: $30,658 1h vol, $3,645 mcap, -28% 1h  
+- AMC: $592,661 1h vol, $1,193 mcap, -98% 1h  
+  CA `HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump`
+- GFT: $271,131 1h vol, $75,508 mcap, +394% 1h  
+  CA `5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump`
+- SHIP: $58,005 1h vol, $16,693 mcap, +840% 1h  
+  CA `CgxhdzSNMcdCBUbRFQoEAyYQHTQPByyYugRmeQ9xpump`
+- LAURA: $57,605 1h vol, $1,583,672 mcap, -19% 1h  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- Nakamoto: $30,736 1h vol, $3,485 mcap, -31% 1h  
   CA `8jaq5zdFmKRWa649M3HwJpM4h1QqH4SVYZjkU63Rpump`
-- QAURA: $23,253 1h vol, $1,157 mcap, -99% 1h  
-  CA `E3XpoPGs9yMt54Qbjrof8h8YPpjC4RMpWR5h2bggpump`
