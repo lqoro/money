@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T01:09:07Z (paper trading, never real money)
+Updated 2026-12-07T01:24:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 12 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 3849 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 67 coins being followed, 3850 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-07T01:09:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:08Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 01:23Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:22Z IRL (MIGRATED, $184,124 mcap, $45,581 5m vol): PASS at conviction 3, PASS — 1.7% off a fresh peak after a +57% 5m candle, and one bundle cluster holds 5.1% inside a 26-copy same-ticker field. Chasing spike, split crowd (V1, V3, V6).  
+  CA `mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump`
+- 01:20Z BTC (DIP, $266,979 mcap, $4,498 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.08x the hour's pace, under 0.6x)  
+  CA `DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump`
 - 00:56Z SCHROD (MIGRATED, $198,594 mcap, $7,332 5m vol): PASS at conviction 2, PASS: SCHROD is 1.7% off a spike high, 41 min old, with 5m flow at 0.32x pace. Chasing, no higher low, and the project's site says the CA is "coming soon" (V1, V3, V6).  
   CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
 - 00:56Z USDC (MIGRATED, $152,786 mcap, $43,328 5m vol): PASS at conviction 2, PASS: chasing. Up 166% in the hour off a $37k low and sitting 7.8% under the peak, with no printed higher low. Also a copy of the USDC stablecoin's name and ticker. Blocker: "chasing" (V1, V3, V6).  
@@ -92,34 +96,23 @@ Updated 2026-12-07T01:09:07Z (paper trading, never real money)
   CA `mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump`
 - 00:34Z BTC (MIGRATED, $248,589 mcap, $37,578 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump`
-- 00:32Z FOLD (DIP, $151,435 mcap, $4,873 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
-- 00:32Z ECSTASY (MIGRATED, $43,524 mcap, $26,874 5m vol): PASS at conviction 2, PASS: no printed higher low, 5m flow at 0.68x pace, 74% off the high with no catalyst, and 19 copies splitting the crowd. A sawtooth farm-shaped chart. (V1, V6, V13)  
-  CA `HUWZbuhu3sa5ff8ss27k8EFxuhYTDzUvT3CSZEzxpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 10, dumped 32, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 11, dumped 33, flat 4, open 0 (saving losses: keep it)
   - ran: Poop up to 2.07x  
     CA `9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw`
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
-- near the high / chasing: blocked 26, ran 7, dumped 16, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 7, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- RugCheck danger: blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
-  - ran: NONCE up to 2.6x  
-    CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
-  - ran: Higher up to 2.34x  
-    CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-  - ran: BTC up to 2.91x  
-    CA `DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump`
 - too new / sniping: blocked 23, ran 4, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
@@ -127,14 +120,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
-- flow below pace: blocked 19, ran 3, dumped 13, flat 3, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 2, dumped 21, flat 0, open 0 (saving losses: keep it)
+  - ran: NONCE up to 2.6x  
+    CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
+  - ran: Higher up to 2.34x  
+    CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
+- flow below pace: blocked 18, ran 2, dumped 13, flat 3, open 0 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
-  - ran: IRL up to 1.85x  
-    CA `mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump`
-- falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 1, dumped 12, flat 2, open 1 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
@@ -144,12 +140,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
   - ran: Blip up to 1.66x  
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- falling knife / no higher low: blocked 8, ran 0, dumped 6, flat 1, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 7, ran 2, dumped 2, flat 1, open 2 (mixed)
   - ran: DAO up to 2.76x  
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
+- falling knife / no higher low: blocked 7, ran 0, dumped 6, flat 1, open 0 (saving losses: keep it)
 - bundles over the line: blocked 7, ran 2, dumped 5, flat 0, open 0 (saving losses: keep it)
   - ran: SQ276 up to 2.36x  
     CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
@@ -197,11 +193,11 @@ Not quiet. The scan has $43k of 5m volume on .ass (6 min old, 53% buys) and abou
 ## Moving most in its scans, last 30 min (1h volume)
 - LAURA: $988,200 1h vol, $1,674,452 mcap, +2292% 1h  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- BTC: $686,207 1h vol, $266,979 mcap, +238% 1h  
+  CA `DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump`
 - USDC: $529,451 1h vol, $144,698 mcap, +151% 1h  
   CA `atwFFYUoqv3gsbPMQRB3fHk5ANuYvRMux9wUHMSMf1T`
+- IRL: $277,564 1h vol, $184,124 mcap, +139% 1h  
+  CA `mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump`
 - SCHROD: $276,626 1h vol, $186,316 mcap, +244% 1h  
   CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- .ass: $219,681 1h vol, $2,073 mcap, -91% 1h  
-  CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
-- SAT: $116,819 1h vol, $71,556 mcap, +43% 1h  
-  CA `6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H`
