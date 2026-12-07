@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T18:50:28Z (paper trading, never real money)
+Updated 2026-12-07T19:05:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 6 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 4049 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 313 routine calls and 4 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 4052 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-07T18:50:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:49Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 19:05Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:03Z LAURA (MIGRATED, $1,049,287 mcap, $3,040 5m vol): PASS at conviction 2, PASS: LAURA is down 86% from a $7.4M peak with 5m flow at half its hourly pace and no catalyst I can find. Blocker: flow below pace. Its own site doesn't show the CA. A bottom with no reason to bounce is a farm (V1, V6, V13).  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- 19:02Z MIM (no setup, $29,359 mcap, $22,091 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
+- 19:01Z TITCOIN (FINAL_STRETCH, $22,408 mcap, $3,424 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
+  CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
+- 19:00Z QKey (no setup, $11,873 mcap, $25,343 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump`
+- 18:58Z SOLCAT (MIGRATED, $276,896 mcap, $53,594 5m vol): PASS at conviction 2, PASS: chasing. 3.4% off a peak that is 22 minutes old, after a +28% 5m candle, with no higher low printed and the website still says "CA: TBA" (V1, V6, V13).  
+  CA `6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump`
+- 18:52Z SANTAHAT (MIGRATED, $319,537 mcap, $64,119 5m vol): PASS at conviction 4, PASS. Santa Hat is a clean-holder Christmas copy with live flow, but it has no printed higher low and only 1.14x to its prior high. Blockers: "no higher low", "target too close". (V1, V6)  
+  CA `4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru`
 - 18:27Z VCITY (MIGRATED, $71,694 mcap, $2,994 5m vol): REJECT, Top 10 hold 36.1% ex-pool (>25%) (V13)  
   CA `12hGLWRaBgUNCXwLH76Ky6TMieatjvLSayLduoAopump`
 - 18:27Z PQC (MIGRATED, $292,450 mcap, $29,174 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -84,22 +96,10 @@ Updated 2026-12-07T18:50:28Z (paper trading, never real money)
   CA `DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump`
 - 18:20Z POCAT (MIGRATED, $128,434 mcap, $9,891 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `A9EgHqc8bPivm5rzkfAvgdZBD72dKVTGEbGfdt5Hpump`
-- 18:17Z LAURA (MIGRATED, $1,583,672 mcap, $6,147 5m vol): PASS at conviction 3, PASS: Forever Laura is 78.6% off its $7.39M peak with no printed higher low, a fading theme, and 5m flow under $10k. Blockers: no higher low, bottom-buy rule. Let it bounce or die (V1, V6).  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 18:13Z GFT (MIGRATED, $75,508 mcap, $4,683 5m vol): PASS at conviction 2, PASS: GFT flow is 0.21x its hourly pace with $4.7k on the 5m, the CA isn't on its own site, and 13 copies share the theme. Blocker: "flow below pace." (V1, V3, V6)  
-  CA `5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump`
-- 18:08Z Lucy (MIGRATED, $71,341 mcap, $2,683 5m vol): PASS at conviction 3, PASS — 5m volume is 5.6x its hourly pace on a coin 20% off its high, with no catalyst and no printed higher low. Top 10 at 21% and one bundle cluster at 7.7%. Watch, don't chase (V1, V6, V13).  
-  CA `J3YGucjN813yWeCER9FNKZhy8yLstFhitMn8CbAgpump`
-- 17:40Z SIRIUS (MIGRATED, $130,204 mcap, $9,143 5m vol): PASS at conviction 3, PASS: chasing spike, and a vamp field where AMC leads. A +39% 5m candle with 5m flow at 0.9x the theme pace doesn't earn a buy. (V1, V6)  
-  CA `DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump`
-- 17:32Z LAURA (MIGRATED, $1,966,092 mcap, $2,713 5m vol): PASS at conviction 3, PASS. LAURA is a dead pump, not a dip: it round-tripped from 0.0055 back to its 0.0019 base, 5m flow is 0.46x pace, and nothing is pulling the crowd back in. Blockers: "flow below pace", "bottom buy, no catalyst", "dead story". (V1, V6, V13)  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 17:28Z SHIP (FINAL_STRETCH, $19,425 mcap, $9,256 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
-  CA `CgxhdzSNMcdCBUbRFQoEAyYQHTQPByyYugRmeQ9xpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 9, dumped 32, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 9, dumped 32, flat 3, open 1 (saving losses: keep it)
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- flow below pace: blocked 28, ran 6, dumped 16, flat 4, open 2 (saving losses: keep it)
+- flow below pace: blocked 28, ran 6, dumped 15, flat 4, open 3 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- too new / sniping: blocked 26, ran 5, dumped 21, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 5, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
@@ -133,7 +133,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- other: blocked 11, ran 4, dumped 6, flat 0, open 1 (mixed)
+- other: blocked 13, ran 4, dumped 6, flat 0, open 3 (mixed)
   - ran: XWRAPPED up to 1.8x  
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
   - ran: Blip up to 1.66x  
@@ -193,13 +193,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 The trenches are trading cats, and quantum is the one story the crawler and the movers agree on. PQC (Post-Quantum Cat, $300k cap, $32k 5m, 75% buys, up 286% in 1h, 12 minutes old) leads, with POCAT (Poppy Cat, $133k, $9.3k 5m, 61% buys) and SIRIUS (first bitcoin cat, $78k, $7.5k 5m, 85% buys) behind it. The crawler's AMC and SIRIUS numbers ($227k and $124k caps) don't match scan_movers, where AMC is a $1.2k coin with zero 5m volume and down 98% in 1h, so I'm using the movers data and ignoring those figures. Fresh dev and AI jokes like Claus (Claude Claus, $11k cap, $35k 5m, six minutes old) and GitShip (SHIP, $14k, $477 5m) show up too, but Claus is launch-spike new-pair territory and I'd skip it. Research only, nothing is a buy yet: PQC on a pullback that holds 5m volume, after checking which cat is the original (similar tokens), holders, dev and bundles, since it's 12 minutes old and already up 286%; POCAT on a dip that keeps 5m above $10k; SIRIUS only if its 5m climbs back over $10k. Flow is real enough that this isn't a quiet market (V1, V6, V9).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PQC: $438,651 1h vol, $299,817 mcap, +286% 1h  
-  CA `HVbWGU6G7D7mBa8pQVT4xnkx5BgXKZ9pFvRFvrEppump`
-- SIRIUS: $129,445 1h vol, $78,476 mcap, +92% 1h  
-  CA `DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump`
-- POCAT: $88,091 1h vol, $132,896 mcap, +354% 1h  
-  CA `A9EgHqc8bPivm5rzkfAvgdZBD72dKVTGEbGfdt5Hpump`
-- myCoin: $78,409 1h vol, $2,225 mcap, +3% 1h  
+- SANTAHAT: $572,500 1h vol, $319,537 mcap, +134% 1h  
+  CA `4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru`
+- SOLCAT: $398,986 1h vol, $281,621 mcap, +418% 1h  
+  CA `6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump`
+- myCoin: $78,624 1h vol, $1,855 mcap, -14% 1h  
   CA `EKYPpJ5z7m92dyGwyVZcmvn1D1LTDGGiSFaVnYSDpump`
-- AMC: $63,745 1h vol, $1,238 mcap, -98% 1h  
-  CA `HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump`
+- QKey: $77,732 1h vol, $13,306 mcap, +100% 1h  
+  CA `DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump`
+- LAURA: $71,213 1h vol, $1,063,457 mcap, -46% 1h  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
