@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T08:58:43Z (paper trading, never real money)
+Updated 2026-12-07T09:13:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 278 routine calls and 12 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3936 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 280 routine calls and 12 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3939 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-07T08:58:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:57Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 09:13Z: 9 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:05Z TERELAC (MIGRATED, $77,502 mcap, $8,842 5m vol): PASS at conviction 3, PASS: TERELAC is down 76% from a $318k peak with no printed higher low, and its theme is pacing at 0.76x, so the bottom-buy rule blocks it. Blockers: "no higher low", "chasing" no, "narrative not rising". Not a probe. (V1, V6, V13)  
+  CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
+- 09:02Z DOOM (MIGRATED, $45,054 mcap, $34,839 5m vol): PASS at conviction 3, PASS: DOOM is nine minutes old, sitting 1.7% off its own peak on a 6x volume spike, with no printed higher low. Blocker: chasing spike. (V1, V6)  
+  CA `GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump`
 - 08:52Z Shrek (FINAL_STRETCH, $13,866 mcap, $3,708 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
   CA `CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump`
 - 08:47Z SATINU (DIP, $568,462 mcap, $6,209 5m vol): PASS at conviction 2, PASS: bottom buy with no catalyst, and the theme is at 0.76x pace. Top 10 at 15.6% and the site doesn't show this CA. Dog-meme crowd of 28. (DIP rule, V1, V6, V13)  
@@ -92,28 +96,24 @@ Updated 2026-12-07T08:58:43Z (paper trading, never real money)
   CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
 - 08:11Z Zhdun (MIGRATED, $33,065 mcap, $3,671 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and a 19-copy vamp field with no live theme behind it. Copy coin, no entry. (V1, V3, V6)  
   CA `DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump`
-- 08:06Z BI (MIGRATED, $33,036 mcap, $3,403 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
-- 08:01Z SATINU (MIGRATED, $467,190 mcap, $7,646 5m vol): PASS at conviction 3, PASS: bottom buy with no rising narrative, no catalyst, and 28 copies of the same name. Dog-meme dip on a fading theme (V1, V13). Blocker: "dead story".  
-  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 10, dumped 30, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 10, dumped 30, flat 3, open 1 (saving losses: keep it)
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- near the high / chasing: blocked 24, ran 7, dumped 15, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 7, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- too new / sniping: blocked 22, ran 5, dumped 17, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 5, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
   - ran: ELFONT up to 2.27x  
@@ -127,10 +127,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- RugCheck danger: blocked 20, ran 1, dumped 18, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- falling knife (code): blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
   - ran: MEME up to 1.63x  
@@ -195,7 +195,9 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 Meta, read off scan_movers: the live flow is fresh dog and animal pumps plus a few older pumpswap mid-caps getting bought after a dip. Bitcoin and Christmas jokes are fading (BI -92% in an hour, Bog and LAURA with almost no 5m volume, GIFTMAS dead). The strongest flow on the board is Popdog ($16k cap, $29k 5m, 56% buys, about six minutes old), which is a research candidate, not a buy, since its cap is under my migrated floor and it's too young to read. TERELAC is the setup I'd look at: $119k cap, -25% in the hour, 81% buys on the 5m, but only $7.5k 5m volume, so I'd wait for 5m volume above $10k with buys holding over 60%, then run holder, dev and bundle checks before any entry, with initials at 2x and the stop under the hour's low. SCHROD and Zhdun fit the same watch pattern but are both short of the volume bar. Crawler numbers don't match the scan (FISHBILL, SATINU and QUEEN aren't on the board, and TERELAC's $208k is its 1h volume), so I used scan numbers only; nothing here is a buy yet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FISHBILL: $222,607 1h vol, $1,598 mcap, -98% 1h  
+- TERELAC: $135,165 1h vol, $84,318 mcap, -42% 1h  
+  CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
+- FISHBILL: $115,120 1h vol, $1,598 mcap, -98% 1h  
   CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
 - Popdog: $100,525 1h vol, $49,389 mcap, +97% 1h  
   CA `C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump`
@@ -203,5 +205,3 @@ Meta, read off scan_movers: the live flow is fresh dog and animal pumps plus a f
   CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - Shrek: $78,904 1h vol, $13,861 mcap, +561% 1h  
   CA `CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump`
-- PumpFrog: $48,423 1h vol, $1,415,274 mcap, -4% 1h  
-  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
