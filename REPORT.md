@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T03:41:06Z (paper trading, never real money)
+Updated 2026-12-07T03:56:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 249 routine calls and 12 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3875 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 251 routine calls and 12 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 3876 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-07T03:41:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:40Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 03:56Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:54Z PumpFrog (MIGRATED, $1,529,826 mcap, $5,600 5m vol): PASS at conviction 2, PASS. Flow is below pace (0.76x hourly), 5m is $5.6k under the $10k bar, there's no printed higher low, and the site says "CA TBA". Crowded 23-copy field (V1, V6, V13).  
+  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
+- 03:54Z BITCOINER (MIGRATED, $432,161 mcap, $15,099 5m vol): PASS at conviction 3, PASS: flow below pace, no higher low, and not the 5m leader of its own ticker. Blockers: "flow below pace" / "no higher low" / "split crowd" (V1, V3, V6).  
+  CA `CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH`
+- 03:50Z Jesus (MIGRATED, $107,227 mcap, $4,817 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 36.1% of supply (>20%) (V17)  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 03:44Z SAT (FINAL_STRETCH, $17,076 mcap, $2,382 5m vol): PASS at conviction 3, PASS: flow below pace (0.56x hourly), 5m $2.4k under the $10k bar, and a sawtooth chart in a 19-copy cat field with no catalyst. Blocker "flow below pace". (V1, V6, V13)  
+  CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
+- 03:43Z BITCOINER (DIP, $91,184 mcap, $21,899 5m vol): PASS at conviction 3, PASS: chasing a +31% 5m spike on a bitcoiner theme running at 0.69x pace with no catalyst. Blockers: "chasing spike", "no catalyst / theme pace" (V1, V6).  
+  CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
 - 03:22Z LAURA (MIGRATED, $4,250,241 mcap, $2,209 5m vol): PASS at conviction 2, PASS. Flow is at 0.16x pace on $2.2k of 5m volume, the prior high is only 1.27x away, and it's a $4.25M coin with no room. The site is five hours old and claims AI with no code. Blockers: flow below pace, target too close, big cap no room (V1, V6).  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 03:13Z Cockroach (MIGRATED, $56,300 mcap, $3,019 5m vol): PASS at conviction 3, PASS: falling knife with no higher low, a dead meta name and 73.5% off the high. Blocker: "dead story". (V1, V6)  
@@ -86,20 +96,10 @@ Updated 2026-12-07T03:41:06Z (paper trading, never real money)
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
 - 03:08Z BITCOINER (MIGRATED, $397,307 mcap, $13,460 5m vol): PASS at conviction 4, PASS — bottom buy on a "Bitcoiner" theme running at 0.24x its own hourly pace across six copies, and this coin's 5m flow is 0.63x pace with no printed higher low. Blocker: theme volume, flow below pace (V1, V6, V13).  
   CA `CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH`
-- 02:57Z BITCOINER (MIGRATED, $65,007 mcap, $9,384 5m vol): PASS at conviction 3, PASS — flow at 0.43x hourly pace on $9.4k 5m, and this CA is not the leader of a three-copy BITCOINER field. Blocker: flow below pace, plus split crowd. (V1, V3, V6)  
-  CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- 02:56Z feetchain (FINAL_STRETCH, $20,933 mcap, $3,768 5m vol): PASS at conviction 3, PASS: feetchain is a 30-copy "feetchain" word vamp field, $3.8k 5m is under the $10k bar, and it's up 41% on the last 5m after a ~1,000% hour. Chasing a spike with no radar mention and no CA on its own site. (V1, V6, V13)  
-  CA `8h7utURBcRQNUKQk5jri3Wvks8bbhJLR4YxTMugcfeet`
-- 02:37Z LAURA (MIGRATED, $4,288,767 mcap, $15,238 5m vol): PASS at conviction 3, PASS: target too close (prior high is only 1.11x away), entry is 43% above the higher low, and at $4.3M there's no room. The site still says "CA TBA". (target too close / mid-range / big cap, no room)  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 02:36Z Believe (FINAL_STRETCH, $15,796 mcap, $12,499 5m vol): PASS at conviction 2, PASS: chasing spike, sellers in control (29% buys), and a 17-copy "believe" field with no catalyst. Not the leader. (V1, V6)  
-  CA `6YXaBFMXX3d5Yf69dSiR2n1FVRpZSJjgwX6Eq8mQpump`
-- 02:29Z Minecard (FINAL_STRETCH, $14,633 mcap, $8,163 5m vol): PASS at conviction 3, PASS: split crowd. Minecard is one of four same-name copies, and the leader is another CA. Top 10 at 23.8%, 5m flow $8k, no catalyst. Farm-shaped field. (V1, V3, V13)  
-  CA `2TGin2FAj4mhz4SuMEQVh4GBLRA6zp7dXuoK4ULxpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 10, dumped 33, flat 4, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 10, dumped 34, flat 4, open 0 (saving losses: keep it)
   - ran: Poop up to 2.07x  
     CA `9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw`
   - ran: LAURA up to 2.07x  
@@ -113,11 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- flow below pace: blocked 23, ran 2, dumped 14, flat 3, open 4 (saving losses: keep it)
+- flow below pace: blocked 24, ran 3, dumped 14, flat 3, open 4 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
+  - ran: BITCOINER up to 2.31x  
+    CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
 - RugCheck danger: blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: NONCE up to 2.6x  
     CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
@@ -140,10 +142,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
   - ran: Blip up to 1.66x  
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- falling knife / no higher low: blocked 6, ran 0, dumped 4, flat 1, open 1 (saving losses: keep it)
-- bundles over the line: blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 1, dumped 5, flat 0, open 1 (saving losses: keep it)
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
+- falling knife / no higher low: blocked 6, ran 0, dumped 4, flat 1, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 6, ran 2, dumped 2, flat 1, open 1 (mixed)
   - ran: DAO up to 2.76x  
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
@@ -189,13 +191,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 Meta, from scan_movers rather than the headlines: animal and bitcoin-joke parody is the strongest cluster. PumpFrog ($1.46M mcap, +1621% 1h), three BITCOINER CAs and the "autistic bitcoin cat" are all on pump.fun/pumpswap. The Trump-dinner news is not what the trenches are trading. Quantum (B00B5 "Quantum Boobs", 0xB00B5, SCHROD) is the second theme, but it is crude copies splitting one joke and mostly fading: B00B5 is -72% over 1h on $1.4k 5m. Rising on buyers: SCHROD ($383k, 75% buys, +58% 1h, but only $4.3k 5m), BITCOINER CiYj ($397k, 58% buys, $13.5k 5m, +18% 1h), and LAURA ($4.25M, 69% buys, but $2.2k 5m). Fading: Cockroach, NYSE (-63% 1h, 28% buys), Minecard, Prophecy, Believe. Setups to research, not buy: CiYj clears the $10k 5m bar, so check original-vs-copy (Similar tokens), holders and bundles, and look only at a pullback that keeps its buy ratio. PumpFrog is at $8.5k 5m with only 42% buys after a 16x hour, under my volume bar and chasing; watch it, don't chase. Crawler figures disagree with the scan (PumpFrog 55% vs 42% buys; CiYj -4.6% vs +17.7% 1h), so I'm using scan_movers numbers only. Unverified: the crawler's IRL, bertcoin and MINION are not in this scan, so they are not current.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- LAURA: $161,300 1h vol, $4,250,241 mcap, +10% 1h  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- SCHROD: $94,808 1h vol, $383,292 mcap, +58% 1h  
-  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- 0xB00B5: $70,099 1h vol, $5,630 mcap, -78% 1h  
+- BITCOINER: $279,350 1h vol, $94,650 mcap, +31% 1h  
+  CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
+- BITCOINER: $261,285 1h vol, $432,161 mcap, +16% 1h  
+  CA `CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH`
+- PumpFrog: $87,539 1h vol, $1,510,012 mcap, +10% 1h  
+  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
+- 0xB00B5: $71,498 1h vol, $4,489 mcap, -83% 1h  
   CA `AZjYocLo1SC2gaAXzazLbD1KQSbch5ts6kbPxUFpump`
-- SEED: $68,399 1h vol, $1,923 mcap, -12% 1h  
+- SEED: $68,414 1h vol, $1,899 mcap, -13% 1h  
   CA `Bf1GjDfoG5yh8xXh9sAXhkk4AFJy93HwV5tCtb7Bpump`
-- X: $59,308 1h vol, $3,059 mcap, -73% 1h  
-  CA `2vWpQTsZfvDjT5k5YAEHzpNmEq3UmomGLW9FqMPxpump`
