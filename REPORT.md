@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T01:54:33Z (paper trading, never real money)
+Updated 2026-12-07T02:09:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 241 routine calls and 12 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 3857 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 242 routine calls and 12 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 3858 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-07T01:54:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:54Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 02:08Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:05Z CALL (FINAL_STRETCH, $19,582 mcap, $3,495 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
+  CA `BaFjQmatcbrj1BXuLZx7AFT1ovTEJG5fSLTVU3HhCALL`
+- 02:04Z B00B5 (FINAL_STRETCH, $21,137 mcap, $43,126 5m vol): PASS at conviction 3, PASS: chasing spike. B00B5 is up 165% in 5m, 13x off its hour low, with a peak six minutes old and no printed higher low. Vamp leader in a 15-copy field, no X, top 10 at 21.8% (V1, V6, V13).  
+  CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
 - 01:52Z LAURA (MIGRATED, $3,004,129 mcap, $2,401 5m vol): PASS at conviction 2, PASS: flow below pace. $2.4k 5m at 0.04x the hourly pace on a $3.0M coin, Saylor parody with a 0.1-day-old domain and no CA on its own site. Blocker: "flow below pace" (V1, V6, V13).  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 01:41Z SCHROD (MIGRATED, $295,260 mcap, $8,313 5m vol): PASS at conviction 3, PASS: 9.9% off a $327k high after a +96% hour, no printed higher low I can verify, and the site doesn't show the CA. Chasing (V1, V6, V13).  
@@ -92,14 +96,10 @@ Updated 2026-12-07T01:54:33Z (paper trading, never real money)
   CA `DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump`
 - 00:56Z SCHROD (MIGRATED, $198,594 mcap, $7,332 5m vol): PASS at conviction 2, PASS: SCHROD is 1.7% off a spike high, 41 min old, with 5m flow at 0.32x pace. Chasing, no higher low, and the project's site says the CA is "coming soon" (V1, V3, V6).  
   CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- 00:56Z USDC (MIGRATED, $152,786 mcap, $43,328 5m vol): PASS at conviction 2, PASS: chasing. Up 166% in the hour off a $37k low and sitting 7.8% under the peak, with no printed higher low. Also a copy of the USDC stablecoin's name and ticker. Blocker: "chasing" (V1, V3, V6).  
-  CA `atwFFYUoqv3gsbPMQRB3fHk5ANuYvRMux9wUHMSMf1T`
-- 00:55Z LAURA (MIGRATED, $1,674,452 mcap, $164,767 5m vol): PASS at conviction 2, PASS: chasing a +89% 5m spike at 3.5% off the high, and it's a $1.67M coin with no printed higher low. Blockers: chasing, chasing spike, big cap no room. (V1, V6)  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 11, dumped 33, flat 4, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 10, dumped 32, flat 4, open 1 (saving losses: keep it)
   - ran: Poop up to 2.07x  
     CA `9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw`
   - ran: LAURA up to 2.07x  
@@ -113,12 +113,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- RugCheck danger: blocked 24, ran 2, dumped 21, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 2, dumped 20, flat 0, open 1 (saving losses: keep it)
   - ran: NONCE up to 2.6x  
     CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- too new / sniping: blocked 22, ran 5, dumped 17, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 5, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
@@ -193,11 +193,11 @@ The meta is split and thin, with flow in only three movers: IRL (~$46k 5m, 62% b
 ## Moving most in its scans, last 30 min (1h volume)
 - LAURA: $745,846 1h vol, $3,004,129 mcap, +132% 1h  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- USDC: $382,343 1h vol, $15,440 mcap, -87% 1h  
+- USDC: $231,716 1h vol, $15,209 mcap, -91% 1h  
   CA `atwFFYUoqv3gsbPMQRB3fHk5ANuYvRMux9wUHMSMf1T`
-- Cockroach: $86,051 1h vol, $72,830 mcap, -22% 1h  
-  CA `GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT`
+- IRL: $161,306 1h vol, $1,310 mcap, -98% 1h  
+  CA `mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump`
+- BTC: $132,168 1h vol, $1,320 mcap, -100% 1h  
+  CA `DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump`
 - SCHROD: $81,577 1h vol, $305,985 mcap, +95% 1h  
   CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- SANTA: $70,332 1h vol, $1,957 mcap, -36% 1h  
-  CA `EP6fR314fTFNiGL7cUWN1zrqtGNBmuyN7R1EUGkcrRQA`
