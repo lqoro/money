@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T13:02:33Z (paper trading, never real money)
+Updated 2026-12-07T13:17:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 300 routine calls and 12 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 3987 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 301 routine calls and 12 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3992 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-07T13:02:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:01Z: 6 coins, 6 with pairs, 2 passed the market filters, 2 researched
+- 13:17Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:13Z Smug (MIGRATED, $46,298 mcap, $8,023 5m vol): PASS at conviction 2, PASS: chasing spike. 5m is up 59% with 5m volume at 3.2x hourly pace, no printed higher low, and it's a 22-copy cat field. Blocker: "chasing spike" (V1, V6).  
+  CA `71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump`
 - 13:02Z PumpFrog (MIGRATED, $2,003,876 mcap, $4,009 5m vol): PASS at conviction 2, PASS. PumpFrog is a $2.0M coin with 5m flow at 0.83x its hourly pace, a first resistance only 1.19x away, and a site that doesn't show the CA. Blockers: flow below pace, target too close, big cap no room. (V1, V3, V6)  
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
 - 13:02Z Marcello (MIGRATED, $60,089 mcap, $20,501 5m vol): PASS at conviction 2, PASS — 17 minutes old, up 86% in the last 5 minutes at 4x its hourly pace, no printed higher low, and it's one of 24 copies of "The Artist" with no story on the radar. Chasing a spike (V1, V6, V13).  
@@ -94,8 +96,6 @@ Updated 2026-12-07T13:02:33Z (paper trading, never real money)
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
 - 12:10Z STC (MIGRATED, $76,831 mcap, $2,835 5m vol): PASS at conviction 3, PASS: flow below pace (0.31x hourly, $2.8k 5m), no printed higher low, no catalyst on a bottom buy. Crowded 19-copy shitcoin field. (V1, V6, V13)  
   CA `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
-- 11:56Z SCHROD (MIGRATED, $817,515 mcap, $6,620 5m vol): PASS at conviction 3, PASS: chasing. SCHROD is up 80% in an hour and sits 10% off its high with no pullback to buy, 5m flow is $6.6k under the $10k floor, and the site is 12 hours old and still says "CA coming soon" (V3, V6). Blocker: "chasing" with "no higher low" and "flow below floor".  
-  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- too new / sniping: blocked 25, ran 5, dumped 19, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 5, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
-- near the high / chasing: blocked 23, ran 5, dumped 16, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 5, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
   - ran: wifmas up to 2.91x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 19, ran 1, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- falling knife (code): blocked 16, ran 1, dumped 12, flat 2, open 1 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 1, dumped 13, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - other: blocked 11, ran 4, dumped 7, flat 0, open 0 (mixed)
@@ -140,16 +140,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
   - ran: FAIR up to 1.65x  
     CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
-- thin 5m volume: blocked 7, ran 2, dumped 3, flat 2, open 0 (mixed)
-  - ran: DAO up to 2.76x  
-    CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
-  - ran: EET up to 1.6x  
-    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
 - bundles over the line: blocked 6, ran 2, dumped 3, flat 0, open 1 (mixed)
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
+- thin 5m volume: blocked 6, ran 2, dumped 2, flat 2, open 0 (mixed)
+  - ran: DAO up to 2.76x  
+    CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
+  - ran: EET up to 1.6x  
+    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
 - dev share over 1%: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-07, claude-opus-5-5)
@@ -191,13 +191,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 The meta on scan_movers is fresh animal and crude-joke pump.fun launches, and attention rotates within hours. GYAT (Roe Deer, 0.8h old, $164k cap, $38.7k 5m, 68% buys, +533% 1h) and Bobo (0.6h old, $45.6k cap, $20.6k 5m, 61% buys) are carrying the volume, while Smug Cat (-62% 1h), PumpFrog ($3.7k 5m), Popdog and Zhdun are fading and TEST, Jesus and Hamunigiri are dead at 34h+ age. The Trump gala and RWA headlines are not in this flow (TRUMP isn't on the scan), so I'm not trading news here. Setups to research now are GYAT and Bobo as MIGRATED-style plays (pumpswap, under 12h old, mcap over $30k, 5m over $10k); GYAT's +533% hour is chase territory, so I'd only look at a pullback that holds 5m volume with buyers stepping back in, with a stop where the thesis breaks. The crawler's Bobo, STC and Smug Cat figures don't match scan_movers, so I used the scan, and holder, dev and bundle checks still have to run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GYAT: $555,330 1h vol, $163,965 mcap, +533% 1h  
-  CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
-- SCHROD: $71,622 1h vol, $987,569 mcap, +50% 1h  
-  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
+- Bobo: $88,083 1h vol, $7,845 mcap, -61% 1h  
+  CA `HjdQQYaXZ55auBS7aqV7bjavV6vwkHnhx191dkC4o57Q`
 - Marcello: $62,871 1h vol, $59,537 mcap, +134% 1h  
   CA `ABcmng4WpUDwTANfHDcN1gXaW7SqLfvieHuvQS4Lpump`
 - STC: $58,730 1h vol, $63,167 mcap, -25% 1h  
   CA `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
 - PumpFrog: $57,646 1h vol, $2,003,876 mcap, +1% 1h  
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
+- LAURA: $32,294 1h vol, $3,536,229 mcap, -15% 1h  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
