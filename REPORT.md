@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T23:23:06Z (paper trading, never real money)
+Updated 2026-12-07T23:38:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 325 routine calls and 0 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 4095 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 73 coins being followed, 4099 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-07T23:23:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:22Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 23:37Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:37Z calloutcoin (FINAL_STRETCH, $16,177 mcap, $12,767 5m vol): PASS at conviction 3, PASS: chasing spike, no story, top 10 at 24%. A call-channel name that's spiking 6.5x its pace is a farm until proven otherwise. (V1, V6, V7, V13)  
+  CA `DQ7PxdN6uSJqV9geRHzrBouZGG33dDQ1xca66cnGpump`
+- 23:32Z FIONA (MIGRATED, $218,820 mcap, $2,616 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 31.2% of supply (>20%) (V17)  
+  CA `B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump`
 - 23:16Z Washington (MIGRATED, $161,133 mcap, $44,881 5m vol): PASS at conviction 2, PASS: Washingtoncoin is a copy in a 23-coin "washington" field, not the 5m leader, 9 minutes past migration and 9% off its high. Blockers: "split crowd", "too new", "chasing". (V1, V3, V6)  
   CA `BXTYW9utwH773NmeVHMef1HPGJ7dK6vAeY28hxwQpump`
 - 23:13Z ZAP (DIP, $53,298 mcap, $4,731 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
@@ -92,35 +96,31 @@ Updated 2026-12-07T23:23:06Z (paper trading, never real money)
   CA `BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T`
 - 22:56Z QUANTANA (MIGRATED, $53,827 mcap, $2,392 5m vol): PASS at conviction 2, PASS: chasing a spike at the high with flow under pace and no higher low. Quantum meta is real, this coin is not the way in yet. (V1, V6)  
   CA `GjbAHfxzbpCTGF2ZQPKY8mkAxAi2L89DUG8ZEobHpump`
-- 22:51Z LAURA (MIGRATED, $1,212,542 mcap, $2,007 5m vol): PASS at conviction 2, PASS: flow below pace ($2.0k 5m at 0.38x hourly), 84% off a $7.4M peak, theme at 0.49x pace with no catalyst. Dead story, not a dip. (V1, V6)  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 22:41Z SNORP (FINAL_STRETCH, $16,911 mcap, $6,961 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
-  CA `FZPkheKpzj7BLhtZnpj58skvhfEDJ7uDvekM7J4Mpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 8, dumped 32, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 9, dumped 33, flat 1, open 1 (saving losses: keep it)
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
   - ran: Terminal up to 1.79x  
     CA `termzuk23GVuXjCwPJyATngM7GLXg2uMfw5KxM6uNiY`
-- near the high / chasing: blocked 34, ran 8, dumped 25, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 34, ran 8, dumped 24, flat 0, open 2 (saving losses: keep it)
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
   - ran: wifmas up to 2.91x  
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- too new / sniping: blocked 34, ran 6, dumped 27, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 6, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- flow below pace: blocked 30, ran 6, dumped 19, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 30, ran 6, dumped 20, flat 3, open 1 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
   - ran: FAIR up to 1.65x  
     CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
-- bundles over the line: blocked 6, ran 2, dumped 2, flat 2, open 0 (mixed)
+- bundles over the line: blocked 6, ran 2, dumped 2, flat 1, open 1 (mixed)
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
   - ran: FISHBILL up to 3.29x  
@@ -191,11 +191,11 @@ Trencher: No single theme is leading. The only thing spiking is fresh pump.fun l
 ## Moving most in its scans, last 30 min (1h volume)
 - washington: $398,269 1h vol, $71,230 mcap, +196% 1h  
   CA `H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump`
-- AXOLOTL: $308,866 1h vol, $43,755 mcap, +157% 1h  
-  CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
 - Washington: $289,818 1h vol, $32,750 mcap, +30% 1h  
   CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
 - Washington: $260,566 1h vol, $161,433 mcap, +174% 1h  
   CA `BXTYW9utwH773NmeVHMef1HPGJ7dK6vAeY28hxwQpump`
 - ZAP: $146,693 1h vol, $53,298 mcap, +3% 1h  
   CA `DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump`
+- SNORP: $54,551 1h vol, $8,364 mcap, -30% 1h  
+  CA `FZPkheKpzj7BLhtZnpj58skvhfEDJ7uDvekM7J4Mpump`
