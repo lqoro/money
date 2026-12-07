@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T09:29:00Z (paper trading, never real money)
+Updated 2026-12-07T09:44:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 12 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3942 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 12 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3944 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-07T09:29:00Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:28Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 09:43Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:33Z SATINU (DIP, $578,825 mcap, $5,652 5m vol): PASS at conviction 2, PASS: SATINU is one of 29 "inu" copies, its own site doesn't show this CA, and 5m flow is 0.61x pace with no catalyst. Blocker: flow below pace, narrative gate. (V6, V13)  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - 09:28Z LAURA (DIP, $90,337 mcap, $2,027 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
   CA `CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH`
 - 09:26Z LAURA (MIGRATED, $4,238,478 mcap, $2,499 5m vol): PASS at conviction 2, PASS: LAURA is $4.2M, 5m flow at 0.82x pace, and no printed higher low. Its Saylor "endorsement" is an unverified claim on the team's own site. Blocker: flow below pace. (V1, V6, V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-07T09:29:00Z (paper trading, never real money)
   CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - 08:44Z Popdog (MIGRATED, $47,484 mcap, $23,120 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump`
-- 08:40Z LAURA (MIGRATED, $4,233,172 mcap, $2,161 5m vol): PASS at conviction 2, PASS: flow below pace and a bottom buy on a theme at 0.51x its pace. Blocker: "flow below pace." (V1, V6)  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- too new / sniping: blocked 23, ran 5, dumped 17, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 5, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
   - ran: ELFONT up to 2.27x  
@@ -188,16 +188,16 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, read off scan_movers: the live flow is fresh dog and animal pumps plus a few older pumpswap mid-caps getting bought after a dip. Bitcoin and Christmas jokes are fading (BI -92% in an hour, Bog and LAURA with almost no 5m volume, GIFTMAS dead). The strongest flow on the board is Popdog ($16k cap, $29k 5m, 56% buys, about six minutes old), which is a research candidate, not a buy, since its cap is under my migrated floor and it's too young to read. TERELAC is the setup I'd look at: $119k cap, -25% in the hour, 81% buys on the 5m, but only $7.5k 5m volume, so I'd wait for 5m volume above $10k with buys holding over 60%, then run holder, dev and bundle checks before any entry, with initials at 2x and the stop under the hour's low. SCHROD and Zhdun fit the same watch pattern but are both short of the volume bar. Crawler numbers don't match the scan (FISHBILL, SATINU and QUEEN aren't on the board, and TERELAC's $208k is its 1h volume), so I used scan numbers only; nothing here is a buy yet.
+Trencher: The meta on the board is animals and Satoshi/Bitcoin-name jokes, with a fresh RPOW pump and a "Laura" name cluster as secondary themes. The Trump-dinner and Christmas stories from the feed don't show up as movers, so I'm not counting them. Rising: SATINU (+81% in 1h, 76% buys, $549k cap, $6.2k 5m) and RPOW (30 min old, +92% in 1h, $6.3k cap, but only $802 5m). Fading: FISHBILL (-97%, zero 5m buys), Inucoin and GOON (almost no 5m volume), and Forever Laura (-5% at $4.2M on $2.6k 5m). Nothing on the board clears the $10k 5m bar, so no buys yet; SATINU is the one to watch, with entry only if 5m volume clears $10k with buys holding above 60%, after holder, dev and bundle checks, initials at 2x, and a stop under its recent low. Popdog ($9.6k cap, 1.1h old, 63% buys) and RPOW are research candidates only, since both are under the migrated floor and too young to read.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TERELAC: $135,165 1h vol, $84,318 mcap, -42% 1h  
-  CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
-- DOOM: $68,162 1h vol, $45,054 mcap, +75% 1h  
-  CA `GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump`
-- FISHBILL: $61,544 1h vol, $1,598 mcap, -98% 1h  
-  CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
+- Popdog: $193,111 1h vol, $9,804 mcap, -76% 1h  
+  CA `C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump`
+- SATINU: $108,563 1h vol, $549,279 mcap, +81% 1h  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - PumpFrog: $60,689 1h vol, $1,647,033 mcap, +19% 1h  
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
 - MEME: $46,306 1h vol, $782,232 mcap, +31% 1h  
   CA `6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump`
+- RPOW: $43,427 1h vol, $6,844 mcap, +107% 1h  
+  CA `4j1pKtG6qinjX1QZ2p1RgJS2qXYbaXKm8QC24mvopump`
