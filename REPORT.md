@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T00:53:54Z (paper trading, never real money)
+Updated 2026-12-07T01:09:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 12 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3844 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 12 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 3849 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-07T00:53:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:53Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 01:08Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:56Z SCHROD (MIGRATED, $198,594 mcap, $7,332 5m vol): PASS at conviction 2, PASS: SCHROD is 1.7% off a spike high, 41 min old, with 5m flow at 0.32x pace. Chasing, no higher low, and the project's site says the CA is "coming soon" (V1, V3, V6).  
+  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
+- 00:56Z USDC (MIGRATED, $152,786 mcap, $43,328 5m vol): PASS at conviction 2, PASS: chasing. Up 166% in the hour off a $37k low and sitting 7.8% under the peak, with no printed higher low. Also a copy of the USDC stablecoin's name and ticker. Blocker: "chasing" (V1, V3, V6).  
+  CA `atwFFYUoqv3gsbPMQRB3fHk5ANuYvRMux9wUHMSMf1T`
+- 00:55Z LAURA (MIGRATED, $1,674,452 mcap, $164,767 5m vol): PASS at conviction 2, PASS: chasing a +89% 5m spike at 3.5% off the high, and it's a $1.67M coin with no printed higher low. Blockers: chasing, chasing spike, big cap no room. (V1, V6)  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 00:49Z Cockroach (DIP, $106,669 mcap, $6,069 5m vol): PASS at conviction 3, PASS: Cockroach is the leader of an 18-copy cockroach/cycle field running at 0.75x theme pace, with no catalyst, no printed higher low, and 5m sellers ahead of buyers (45% buys). Blocker: no catalyst, narrative not rising. Let it go (V1, V6, V13).  
   CA `GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT`
 - 00:46Z Singularity (MIGRATED, $36,401 mcap, $2,495 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-07T00:53:54Z (paper trading, never real money)
   CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
 - 00:32Z ECSTASY (MIGRATED, $43,524 mcap, $26,874 5m vol): PASS at conviction 2, PASS: no printed higher low, 5m flow at 0.68x pace, 74% off the high with no catalyst, and 19 copies splitting the crowd. A sawtooth farm-shaped chart. (V1, V6, V13)  
   CA `HUWZbuhu3sa5ff8ss27k8EFxuhYTDzUvT3CSZEzxpump`
-- 00:29Z WBTC (DIP, $310,362 mcap, $1,755 5m vol): REJECT, 5m volume $1,755 is dead (<$2,000) (V1)  
-  CA `Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump`
-- 00:23Z NYSE (MIGRATED, $176,960 mcap, $8,463 5m vol): PASS at conviction 3, PASS — blocker "no higher low": the peak printed about 6 minutes ago after a +80% hour, and the story has zero buzz. This is a spike bleeding off, not a dip to buy. (V1, V6)  
-  CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
-- 00:17Z .ass (MIGRATED, $30,912 mcap, $42,999 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
-- RugCheck danger: blocked 25, ran 3, dumped 22, flat 0, open 0 (saving losses: keep it)
-  - ran: NONCE up to 2.6x  
-    CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
-  - ran: Higher up to 2.34x  
-    CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-  - ran: BTC up to 2.91x  
-    CA `DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump`
-- near the high / chasing: blocked 24, ran 7, dumped 16, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 7, dumped 16, flat 1, open 2 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- too new / sniping: blocked 22, ran 4, dumped 18, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
+  - ran: NONCE up to 2.6x  
+    CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
+  - ran: Higher up to 2.34x  
+    CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
+  - ran: BTC up to 2.91x  
+    CA `DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump`
+- too new / sniping: blocked 23, ran 4, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: BRO up to 2.31x  
     CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
   - ran: FEAR up to 1.68x  
@@ -144,17 +144,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
   - ran: Blip up to 1.66x  
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- bundles over the line: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
-  - ran: SQ276 up to 2.36x  
-    CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
-  - ran: SCUM up to 1.58x  
-    CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
 - falling knife / no higher low: blocked 8, ran 0, dumped 6, flat 1, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 7, ran 2, dumped 2, flat 1, open 2 (mixed)
   - ran: DAO up to 2.76x  
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
+- bundles over the line: blocked 7, ran 2, dumped 5, flat 0, open 0 (saving losses: keep it)
+  - ran: SQ276 up to 2.36x  
+    CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
+  - ran: SCUM up to 1.58x  
+    CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
 
 ## Daily review (2026-12-06, claude-opus-5-5)
 Nothing has a positive after-cost edge yet. Before costs the whole filtered universe roughly breaks even (about -0.9% average). The estimated 9.3% round trip on a $10 buy turns that into -10.2%. The 1.5x / -20% plan only breaks even if about 42% of coins hit 1.5x before -20%, and only FINAL_STRETCH clears that: 44.1% of 34 coins, net +1.4%. With 34 samples the 95% range on that hit rate is roughly 27–61%, and one runner (Fluffball) is counted twice. Counted once, the net is about 0%, so it is noise. The routine model gave zero would-buys in 24h. It passed on all 67 coins it researched, including Fluffball (13x) and Blep (7x), so there is nothing to compare. Its passes (-10.6%) did no better than the coins the checklist failed (-8.3%).
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 Not quiet. The scan has $43k of 5m volume on .ass (6 min old, 53% buys) and about $10k on SAT, so the live lanes are crude or shock names and a cat coin. Quantum/Bitcoin parody (QROLL, QBTC) had the biggest 1h dollars, but its 5m flow has dried to $2.1k and $0.7k, so it's fading. Call-culture and AI-doom are dead on flow (CALL $74 5m, Method $0, DOOM $15, ai/dec $454), and the one-word joke lane is dying (COCK -78% 1h, GARY $121 5m). Research, not buy: .ass first, and only if buys hold above 55% and its age and holders check out; SAT next, once 5m clears $10k (it's at $9,980 with 59% buys, so not a pass yet). I'm dropping the crawler's WBTC and microsoft figures because neither matches the scan, and microsoft is a brand-name impersonation risk anyway (V3).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ECSTASY: $463,982 1h vol, $52,042 mcap, -33% 1h  
-  CA `HUWZbuhu3sa5ff8ss27k8EFxuhYTDzUvT3CSZEzxpump`
-- BTC: $344,000 1h vol, $248,589 mcap, +215% 1h  
-  CA `DwG2ggYUAfjzct7cAJwZ2DszJF38btb9sHYf4bvWpump`
-- IRL: $253,302 1h vol, $133,493 mcap, +195% 1h  
-  CA `mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump`
-- QAURA: $133,768 1h vol, $1,214 mcap, -100% 1h  
-  CA `9UZVhssVEckj7BHx7H7AW1W3godJgW8eU3Kd4Ygnpump`
-- WBTC: $131,990 1h vol, $312,753 mcap, -38% 1h  
-  CA `Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump`
+- LAURA: $988,200 1h vol, $1,674,452 mcap, +2292% 1h  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- USDC: $529,451 1h vol, $144,698 mcap, +151% 1h  
+  CA `atwFFYUoqv3gsbPMQRB3fHk5ANuYvRMux9wUHMSMf1T`
+- SCHROD: $276,626 1h vol, $186,316 mcap, +244% 1h  
+  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
+- .ass: $219,681 1h vol, $2,073 mcap, -91% 1h  
+  CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
+- SAT: $116,819 1h vol, $71,556 mcap, +43% 1h  
+  CA `6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H`
