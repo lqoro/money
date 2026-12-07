@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T22:07:24Z (paper trading, never real money)
+Updated 2026-12-07T22:22:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 322 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 4082 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 324 routine calls and 0 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 4085 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-07T22:07:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:07Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 22:22Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:21Z AXOLOTL (MIGRATED, $82,030 mcap, $48,334 5m vol): PASS at conviction 2, PASS: AXOLOTL is 32 minutes old, 19% off a 6-minute-old peak with no breakout and no printed higher low. One of 20 copies with a 4.6% bundle cluster inside the field. Too new (V1, V3, V6).  
+  CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
+- 22:12Z 2027 (MIGRATED, $131,283 mcap, $2,155 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1`
+- 22:09Z KYM (FINAL_STRETCH, $14,308 mcap, $16,260 5m vol): PASS at conviction 2, PASS: chasing spike. KYM is up 614% in 5m on 12x hourly pace, 3 minutes old and still on the bonding curve. Blocker: "chasing spike". (V1, V6)  
+  CA `5k1Lj7A7LgEpzbp5hjEhDXDoTHLcAddXz5rPXBmipump`
 - 22:06Z LAURA (MIGRATED, $1,368,868 mcap, $8,297 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 22:03Z AMC (MIGRATED, $146,968 mcap, $40,574 5m vol): PASS at conviction 3, PASS: chasing spike. Last 5m candle is +107% on an 8-minute-old migration, and the name is a brand lookalike on a 0.1-day-old domain. Farm-shaped. (V1, V3, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-07T22:07:24Z (paper trading, never real money)
   CA `4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump`
 - 21:31Z WORTH (MIGRATED, $249,872 mcap, $7,731 5m vol): PASS at conviction 3, PASS: WORTH is sitting on its high after a +120% bounce, with a +32% 5m candle and $7.7k of 5m flow. Chasing, no higher low (V1, V6).  
   CA `DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump`
-- 21:22Z STEVE (MIGRATED, $48,434 mcap, $35,748 5m vol): PASS at conviction 2, PASS: chasing a 6-minute-old spike in a 27-copy "steve" vamp field, no catalyst. Blockers: chasing spike, too new, split crowd. (V1, V6, V13)  
-  CA `6pYPgyJ46EHjDxbnjQg2stpZDjfNnrkiTPD4PShdpump`
-- 21:20Z LAURA (MIGRATED, $1,268,349 mcap, $1,667 5m vol): REJECT, 5m volume $1,667 is dead (<$2,000) (V1)  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 21:07Z USDC2 (FINAL_STRETCH, $18,463 mcap, $53,037 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `wrgJPd3eEWfLBXk36kPgpQ2EhAGfskVmBUiYyttpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,20 +106,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- near the high / chasing: blocked 32, ran 6, dumped 24, flat 0, open 2 (saving losses: keep it)
-  - ran: EET up to 1.6x  
-    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-  - ran: wifmas up to 2.91x  
-    CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
-  - ran: Nasdanq up to 1.71x  
-    CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- too new / sniping: blocked 32, ran 6, dumped 25, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 6, dumped 26, flat 0, open 2 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
+- near the high / chasing: blocked 32, ran 7, dumped 24, flat 0, open 1 (saving losses: keep it)
+  - ran: EET up to 1.6x  
+    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
+  - ran: wifmas up to 2.91x  
+    CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
+  - ran: Nasdanq up to 1.71x  
+    CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
 - flow below pace: blocked 31, ran 7, dumped 19, flat 3, open 2 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- RugCheck danger: blocked 20, ran 1, dumped 19, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 1, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
@@ -191,11 +191,11 @@ Scan_movers doesn't show a holiday meta anymore: Chadmas is at $2 of 5m volume a
 ## Moving most in its scans, last 30 min (1h volume)
 - AMC: $278,204 1h vol, $159,204 mcap, +169% 1h  
   CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
-- MIAOMIAO: $259,464 1h vol, $151,241 mcap, +70% 1h  
-  CA `BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw`
-- USDC2: $89,597 1h vol, $1,810 mcap, -28% 1h  
-  CA `wrgJPd3eEWfLBXk36kPgpQ2EhAGfskVmBUiYyttpump`
+- AXOLOTL: $217,092 1h vol, $77,992 mcap, +254% 1h  
+  CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
+- STEVE: $147,256 1h vol, $2,652 mcap, -92% 1h  
+  CA `6pYPgyJ46EHjDxbnjQg2stpZDjfNnrkiTPD4PShdpump`
 - 2027: $74,560 1h vol, $17,532 mcap, +776% 1h  
   CA `CUEMXmdmd238hEfQbJ2MYqpXzs5qQNCpHR1Lddvypump`
-- AXOLOTL: $71,266 1h vol, $19,730 mcap, -10% 1h  
-  CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
+- LAURA: $42,244 1h vol, $1,373,099 mcap, +4% 1h  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
