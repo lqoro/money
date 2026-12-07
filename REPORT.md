@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T19:05:36Z (paper trading, never real money)
+Updated 2026-12-07T19:20:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 313 routine calls and 4 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 4052 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 313 routine calls and 3 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 4054 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-07T19:05:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:05Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 19:19Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 19:19Z BTC (MIGRATED, $168,303 mcap, $14,206 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump`
+- 19:08Z MIM (FINAL_STRETCH, $14,244 mcap, $4,523 5m vol): PASS at conviction 3, PASS: split crowd. This MIM is 13 copies in a vamp field and not the leader. The pumpswap MIM at $32k has the volume ($29k 5m vs $4.5k here). Also $4.5k 5m is under the $10k bar (V1, V3, V6).  
+  CA `CLvXWViW9VJyQfkm8TjRognGBFdjDK9MqFNY5jNJykAE`
 - 19:03Z LAURA (MIGRATED, $1,049,287 mcap, $3,040 5m vol): PASS at conviction 2, PASS: LAURA is down 86% from a $7.4M peak with 5m flow at half its hourly pace and no catalyst I can find. Blocker: flow below pace. Its own site doesn't show the CA. A bottom with no reason to bounce is a farm (V1, V6, V13).  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 19:02Z MIM (no setup, $29,359 mcap, $22,091 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -92,10 +96,6 @@ Updated 2026-12-07T19:05:36Z (paper trading, never real money)
   CA `12hGLWRaBgUNCXwLH76Ky6TMieatjvLSayLduoAopump`
 - 18:27Z PQC (MIGRATED, $292,450 mcap, $29,174 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `HVbWGU6G7D7mBa8pQVT4xnkx5BgXKZ9pFvRFvrEppump`
-- 18:26Z SIRIUS (DIP, $78,476 mcap, $7,467 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme volume at 0.48x pace, and SIRIUS isn't the vamp leader (POCAT is). Holders are clean, but that doesn't make the story live. Blockers: "no catalyst" and "split crowd" (V1, V3, V6).  
-  CA `DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump`
-- 18:20Z POCAT (MIGRATED, $128,434 mcap, $9,891 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `A9EgHqc8bPivm5rzkfAvgdZBD72dKVTGEbGfdt5Hpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- flow below pace: blocked 28, ran 6, dumped 15, flat 4, open 3 (saving losses: keep it)
+- flow below pace: blocked 28, ran 6, dumped 16, flat 4, open 2 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
@@ -127,13 +127,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- RugCheck danger: blocked 20, ran 1, dumped 19, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 1, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- other: blocked 13, ran 4, dumped 6, flat 0, open 3 (mixed)
+- other: blocked 13, ran 6, dumped 6, flat 0, open 1 (mixed)
   - ran: XWRAPPED up to 1.8x  
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
   - ran: Blip up to 1.66x  
@@ -195,11 +195,11 @@ The trenches are trading cats, and quantum is the one story the crawler and the 
 ## Moving most in its scans, last 30 min (1h volume)
 - SANTAHAT: $572,500 1h vol, $319,537 mcap, +134% 1h  
   CA `4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru`
+- PQC: $513,558 1h vol, $1,134 mcap, -99% 1h  
+  CA `HVbWGU6G7D7mBa8pQVT4xnkx5BgXKZ9pFvRFvrEppump`
 - SOLCAT: $398,986 1h vol, $281,621 mcap, +418% 1h  
   CA `6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump`
-- myCoin: $78,624 1h vol, $1,855 mcap, -14% 1h  
-  CA `EKYPpJ5z7m92dyGwyVZcmvn1D1LTDGGiSFaVnYSDpump`
+- SIRIUS: $105,788 1h vol, $1,191 mcap, -99% 1h  
+  CA `DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump`
 - QKey: $77,732 1h vol, $13,306 mcap, +100% 1h  
   CA `DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump`
-- LAURA: $71,213 1h vol, $1,063,457 mcap, -46% 1h  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
