@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T12:30:27Z (paper trading, never real money)
+Updated 2026-12-07T12:45:39Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 297 routine calls and 12 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3979 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 300 routine calls and 12 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 3982 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-07T12:30:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:29Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 12:44Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:41Z SCHROD (MIGRATED, $982,902 mcap, $6,728 5m vol): PASS at conviction 2, PASS: chasing. SCHROD is 8.5% off a $1.07M high after a roughly 3x run off its low, with no printed higher low and $6.7k of 5m volume at 1.1x pace. Blocker: "chasing" (V1, V6).  
+  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
+- 12:34Z GYAT (MIGRATED, $163,965 mcap, $38,663 5m vol): PASS at conviction 3, PASS — flow below pace (0.84x hourly) on a +36% 5m spike with no printed higher low after a 9x hour. Chasing, in a 22-copy field. (V1, V6)  
+  CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
 - 12:22Z Bobo (MIGRATED, $43,536 mcap, $18,808 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
   CA `HjdQQYaXZ55auBS7aqV7bjavV6vwkHnhx191dkC4o57Q`
 - 12:16Z PumpFrog (MIGRATED, $2,136,398 mcap, $3,670 5m vol): PASS at conviction 2, PASS. PumpFrog is 10% off its high with 5m flow at 0.79x pace, $3.7k of 5m volume, and the high only 1.11x away in a 19-copy vamp field. The site doesn't even show the CA (V3, V6, V13).  
@@ -92,21 +96,17 @@ Updated 2026-12-07T12:30:27Z (paper trading, never real money)
   CA `HjdQQYaXZ55auBS7aqV7bjavV6vwkHnhx191dkC4o57Q`
 - 11:34Z Smug (MIGRATED, $38,939 mcap, $1,690 5m vol): REJECT, 5m volume $1,690 is dead (<$2,000) (V1)  
   CA `71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump`
-- 11:31Z PumpFrog (MIGRATED, $2,072,129 mcap, $3,744 5m vol): PASS at conviction 3, PASS. PumpFrog is a vamp of a bigger PUMPFROG, its 5m flow is at 0.74x pace, and the first resistance is only 1.15x away. Blocker: flow below pace. (V1, V6)  
-  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
-- 11:24Z STC (MIGRATED, $70,125 mcap, $5,080 5m vol): PASS at conviction 2, PASS: flow below pace. 5m is $5.1k, 0.21x the hourly average, and 19 copies share the ticker. Not a bottom buy either. (V1, V6, V13)  
-  CA `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 10, dumped 31, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 10, dumped 32, flat 3, open 0 (saving losses: keep it)
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- too new / sniping: blocked 25, ran 5, dumped 19, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 5, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
   - ran: ELFONT up to 2.27x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
   - ran: wifmas up to 2.91x  
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
-- flow below pace: blocked 21, ran 3, dumped 11, flat 3, open 4 (saving losses: keep it)
+- flow below pace: blocked 22, ran 4, dumped 12, flat 3, open 3 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
@@ -133,14 +133,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- other: blocked 13, ran 6, dumped 7, flat 0, open 0 (mixed)
+- other: blocked 12, ran 5, dumped 7, flat 0, open 0 (mixed)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
   - ran: Blip up to 1.66x  
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- thin 5m volume: blocked 7, ran 2, dumped 2, flat 2, open 1 (mixed)
+- thin 5m volume: blocked 7, ran 2, dumped 3, flat 2, open 0 (mixed)
   - ran: DAO up to 2.76x  
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
@@ -190,16 +190,16 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta on the scan is animals and crude jokes, not the news. Smug Cat (53% buys, +31%), PumpFrog ($4.1k 5m, 63% buys) and Schrodinger (80% buys) are holding volume, while Popdog (-54%) and Catcoin are fading, and SHITCOIN and Testicular are churning on thin 5m. Fresh pump.fun launches drive the 1h spikes: Bobo (6 min old, $17k cap, $22.7k 5m, 65% buys) is the only coin clearing the $10k 5m bar, and STC ($69k, 58% buys, $5.2k 5m, 1h churn of $286k) fails it. Bobo is a brand-new pair below bond, so I don't snipe it; it's a watch for a Final Stretch climb only if 5m holds above $10k with top-50 buying. STC is a PASS (conviction about 4) unless 5m crosses $10k with clean holders. The crawler's Laura and Popdog figures don't match scan_movers, so I ignored them, and the Trump and RWA news isn't showing up in the flow. The board isn't quiet, since 1h volume is active on several coins, but 5m is thin.
+The meta on scan_movers is fresh animal and crude-joke pump.fun launches, and attention rotates within hours. GYAT (Roe Deer, 0.8h old, $164k cap, $38.7k 5m, 68% buys, +533% 1h) and Bobo (0.6h old, $45.6k cap, $20.6k 5m, 61% buys) are carrying the volume, while Smug Cat (-62% 1h), PumpFrog ($3.7k 5m), Popdog and Zhdun are fading and TEST, Jesus and Hamunigiri are dead at 34h+ age. The Trump gala and RWA headlines are not in this flow (TRUMP isn't on the scan), so I'm not trading news here. Setups to research now are GYAT and Bobo as MIGRATED-style plays (pumpswap, under 12h old, mcap over $30k, 5m over $10k); GYAT's +533% hour is chase territory, so I'd only look at a pullback that holds 5m volume with buyers stepping back in, with a stop where the thesis breaks. The crawler's Bobo, STC and Smug Cat figures don't match scan_movers, so I used the scan, and holder, dev and bundle checks still have to run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- STC: $108,159 1h vol, $75,926 mcap, +1% 1h  
-  CA `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
+- GYAT: $555,330 1h vol, $163,965 mcap, +533% 1h  
+  CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
 - Bobo: $93,686 1h vol, $45,620 mcap, +81% 1h  
   CA `HjdQQYaXZ55auBS7aqV7bjavV6vwkHnhx191dkC4o57Q`
+- SCHROD: $71,622 1h vol, $987,569 mcap, +50% 1h  
+  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
 - PumpFrog: $55,953 1h vol, $2,136,398 mcap, +7% 1h  
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
-- Smug: $14,519 1h vol, $26,797 mcap, -36% 1h  
-  CA `71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump`
-- Suzy: $10,552 1h vol, $458,011 mcap, -5% 1h  
-  CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
+- LAURA: $31,790 1h vol, $3,537,202 mcap, -15% 1h  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
