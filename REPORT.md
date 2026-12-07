@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T08:13:32Z (paper trading, never real money)
+Updated 2026-12-07T08:28:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 276 routine calls and 12 plan-limit hits in 48h
-- Watch log: 82 coins being followed, 3924 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 75 coins being followed, 3932 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-07T08:13:32Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:13Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 08:27Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:19Z TERELAC (DIP, $119,007 mcap, $7,523 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.43x the hour's pace, under 0.6x)  
+  CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
 - 08:11Z Zhdun (MIGRATED, $33,065 mcap, $3,671 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and a 19-copy vamp field with no live theme behind it. Copy coin, no entry. (V1, V3, V6)  
   CA `DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump`
 - 08:06Z BI (MIGRATED, $33,036 mcap, $3,403 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,8 +96,6 @@ Updated 2026-12-07T08:13:32Z (paper trading, never real money)
   CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
 - 07:42Z PumpFrog (MIGRATED, $1,469,433 mcap, $4,097 5m vol): PASS at conviction 3, PASS — flow below pace (5m buy share 0.37, sellers 872 vs buys 511), first resistance is only 1.29x away at the $1.89M peak, and the site doesn't show this CA. Parody frog in a 17-copy field. (V1, V6, V13)  
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
-- 07:34Z TERELAC (MIGRATED, $207,795 mcap, $23,024 5m vol): PASS at conviction 3, PASS: bottom buy with no rising narrative and no catalyst. The chart is a saw-tooth and 5m is still down 21%. Blocker: "bottom buy, no catalyst" (V1, V13).  
-  CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,27 +113,27 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- flow below pace: blocked 22, ran 4, dumped 11, flat 2, open 5 (saving losses: keep it)
-  - ran: JEET up to 1.68x  
-    CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
-  - ran: GNOCCHI up to 1.92x  
-    CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
-  - ran: BITCOINER up to 2.31x  
-    CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- too new / sniping: blocked 22, ran 5, dumped 16, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 5, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
-- RugCheck danger: blocked 19, ran 1, dumped 17, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 21, ran 3, dumped 12, flat 2, open 4 (saving losses: keep it)
+  - ran: JEET up to 1.68x  
+    CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
+  - ran: GNOCCHI up to 1.92x  
+    CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
+  - ran: BITCOINER up to 2.31x  
+    CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
+- RugCheck danger: blocked 19, ran 1, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 1, dumped 12, flat 2, open 1 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- other: blocked 15, ran 6, dumped 8, flat 0, open 1 (mixed)
+- other: blocked 14, ran 5, dumped 8, flat 0, open 1 (mixed)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
@@ -205,13 +205,13 @@ Setups I'd look at, none bought yet:
 Trump, quantum and dinner headlines aren't in this flow. Not building on them. Crawler numbers unverified; I used the scan numbers. Hard-line blocks apply, nothing named for a hack.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- TERELAC: $207,871 1h vol, $119,007 mcap, -25% 1h  
+  CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
 - BI: $158,602 1h vol, $33,036 mcap, -92% 1h  
   CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
-- FISHBILL: $147,516 1h vol, $52,065 mcap, -31% 1h  
-  CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
+- GOON: $115,750 1h vol, $16,939 mcap, -32% 1h  
+  CA `2ZRumwPfWVmRzow8vmbirPYgY6jT5FQtAcEJHFuQUGjd`
 - SATINU: $108,986 1h vol, $467,190 mcap, -17% 1h  
   CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - Zhdun: $67,196 1h vol, $33,065 mcap, -5% 1h  
   CA `DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump`
-- LAURA: $54,316 1h vol, $4,044,986 mcap, +3% 1h  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
