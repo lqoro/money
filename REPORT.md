@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T11:14:46Z (paper trading, never real money)
+Updated 2026-12-07T11:29:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 292 routine calls and 12 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3959 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 73 coins being followed, 3964 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-07T11:14:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:13Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 11:29Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:24Z STC (MIGRATED, $70,125 mcap, $5,080 5m vol): PASS at conviction 2, PASS: flow below pace. 5m is $5.1k, 0.21x the hourly average, and 19 copies share the ticker. Not a bottom buy either. (V1, V6, V13)  
+  CA `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
 - 11:10Z SCHROD (MIGRATED, $449,611 mcap, $2,239 5m vol): PASS at conviction 3, PASS: target too close (1.17x to the prior high), no printed higher low, and no story anyone is telling. A cat-qubit coin with a 10-hour-old site that doesn't show its own CA. Pass. (V1, V6)  
   CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
 - 10:59Z LAURA (MIGRATED, $177,033 mcap, $5,076 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-07T11:14:46Z (paper trading, never real money)
   CA `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
 - 10:33Z Popdog (DIP, $33,982 mcap, $3,472 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump`
-- 10:25Z SCHROD (MIGRATED, $516,693 mcap, $2,137 5m vol): PASS at conviction 2, PASS — chasing. SCHROD is 2% off its high after a +62% run in about 4 hours, with no printed higher low and 5m flow at $2.1k. Its site says "CA coming soon", and the domain is 0.4 days old. Zero buzz. (V1, V3, V6)  
-  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- flow below pace: blocked 20, ran 3, dumped 11, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 21, ran 3, dumped 11, flat 3, open 4 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
@@ -130,10 +130,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 19, ran 1, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- falling knife (code): blocked 15, ran 1, dumped 11, flat 2, open 1 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- other: blocked 13, ran 5, dumped 8, flat 0, open 0 (mixed)
+- other: blocked 12, ran 5, dumped 7, flat 0, open 0 (mixed)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
@@ -193,13 +193,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 The meta on the board is name jokes and dog/animal characters, with a "Laura" name cluster and a Satoshi-name strand. The news cycle (Trump dinner, post-quantum, RWA) doesn't show up in the movers, so I'm ignoring it. Rising: Popdog (+372% 1h, $33k cap, 2.1h old, 62% buys), Laura Sats (+162% 1h, $181k cap, $7.2k 5m, 55% buys) and SHITCOIN/STC (+87% 1h, $77k cap, $32k 5m, 61% buys, 0.7h old). Fading: DoomCoin (-98%), TERELAC (-66%), Reusable Proof of Work (-57% with no 5m volume), TEST (zero 5m buys), SATINU (-8% with only $1.8k 5m at a $536k cap) and Forever Laura (-10% at $4.2M on $3k 5m). Only STC clears the $10k 5m bar, but $361k of 1h volume on a $77k cap is churn-heavy, so I'd rate conviction about 4 and PASS unless bundle, holder and dev checks come back clean; Laura Sats is the watch if its 5m crosses $10k, after a vamp check against Forever Laura, and Popdog is research only (under the $70k floor, too young). The board isn't quiet overall, since 1h volume is active, but 5m is thin. The crawler's summary numbers (SATINU +81%, Popdog $9.6k, RPOW +92%) don't match scan_movers, so I'm trusting the scan data.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Smug: $128,095 1h vol, $34,498 mcap, -25% 1h  
-  CA `71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump`
-- TERELAC: $108,873 1h vol, $31,093 mcap, -63% 1h  
-  CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
-- PumpFrog: $65,574 1h vol, $1,924,918 mcap, -2% 1h  
-  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
-- LAURA: $49,562 1h vol, $4,516,535 mcap, +8% 1h  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- LAURA: $42,740 1h vol, $177,033 mcap, +42% 1h  
-  CA `CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH`
+- STC: $285,776 1h vol, $68,669 mcap, +87% 1h  
+  CA `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
+- WIKIPEDIA: $76,626 1h vol, $2,949 mcap, +29% 1h  
+  CA `81SkoczVLTLrdxjbJGA6Edjuj6wwbQ11DXMgfYVhpump`
+- Catcoin: $35,257 1h vol, $5,872 mcap, +47% 1h  
+  CA `5ZSJWBukM4Syfk55WXt7eSGCDp5Q1Yt1SZVF27LBpump`
+- SCHROD: $25,679 1h vol, $455,755 mcap, -6% 1h  
+  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
+- Popdog: $15,606 1h vol, $12,822 mcap, -54% 1h  
+  CA `C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump`
