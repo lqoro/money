@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T15:03:25Z (paper trading, never real money)
+Updated 2026-12-07T15:18:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 308 routine calls and 12 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 4013 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 307 routine calls and 12 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 4016 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-07T15:03:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:02Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 15:17Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:09Z CelebrityGPT (MIGRATED, $67,930 mcap, $9,078 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 68.7% of supply (>20%) (V17)  
+  CA `BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump`
+- 15:05Z LAURA (MIGRATED, $4,892,675 mcap, $1,944 5m vol): REJECT, 5m volume $1,944 is dead (<$2,000) (V1)  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 14:56Z Jesus (DIP, $122,892 mcap, $5,695 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 36.7% of supply (>20%) (V17)  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 14:55Z LOU (DIP, $375,690 mcap, $16,462 5m vol): PASS at conviction 3, PASS: blocker "theme pace". No story, 0.62x theme pace, nothing printed to bottom-buy. Saw-tooth chart, not a DIP. (V1, V6, V13)  
@@ -92,27 +96,23 @@ Updated 2026-12-07T15:03:25Z (paper trading, never real money)
   CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
 - 13:58Z Smug (DIP, $46,780 mcap, $3,095 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.31x the hour's pace, under 0.6x)  
   CA `71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump`
-- 13:48Z PumpFrog (MIGRATED, $1,911,311 mcap, $5,537 5m vol): PASS at conviction 2, PASS: PumpFrog is a copy in an 18-coin vamp field, not the leader, with 5m flow under $10k and no CA on its own site. Blocker: "split crowd" (V1, V3).  
-  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
-- 13:45Z Schröders (MIGRATED, $35,955 mcap, $29,989 5m vol): PASS at conviction 2, PASS: a 6-minute-old copy in an 11-coin Schröders field, not the leader, and up 35% on 5m at 8x pace. Chasing spike, and the death zone is 36k. (V1, V6)  
-  CA `BxYf3ivtN4kxxQdK2rCbUqzgcucQLXQmrdNu9JaDpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 43, ran 10, dumped 30, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 10, dumped 29, flat 3, open 0 (saving losses: keep it)
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- too new / sniping: blocked 28, ran 6, dumped 22, flat 0, open 0 (saving losses: keep it)
-  - ran: FEAR up to 1.68x  
-    CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
+- too new / sniping: blocked 27, ran 5, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
+  - ran: B00B5 up to 2.5x  
+    CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
 - near the high / chasing: blocked 26, ran 5, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
@@ -140,17 +140,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
   - ran: FAIR up to 1.65x  
     CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
-- thin 5m volume: blocked 7, ran 2, dumped 2, flat 2, open 1 (mixed)
+- thin 5m volume: blocked 8, ran 2, dumped 2, flat 2, open 2 (mixed)
   - ran: DAO up to 2.76x  
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- dev share over 1%: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
-- bundles over the line: blocked 5, ran 2, dumped 2, flat 0, open 1 (mixed)
+- bundles over the line: blocked 6, ran 2, dumped 2, flat 0, open 2 (mixed)
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
+- dev share over 1%: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-07, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% net. Every setup was negative: MIGRATED -11.9% (n=139), FINAL_STRETCH -8.1% (n=26) and DIP -1.4% (n=21). Before costs the whole sample was about flat (-0.7%), so the 9.5% round-trip cost on a $10 buy causes almost all of the loss. To break even, the simple plan needs about 42% of coins to reach 1.5x, and only 24.7% did. DIP looks closest, but two of its 21 entries are the same coin (Blip), which ran 5-6x. Without those two, DIP is about -5.8%, so no one should trust it at this sample size. The routine model made zero would-buys, so we can't say whether its picks beat the coins it passed on. The coins it saw and passed on did -7.8% (n=114), against -13.9% for coins the checklist blocked (n=72). That gap is about 1.3 standard errors, so it is weak evidence at best. It also passed on the day's best runner, Blip, at 117k and 1.2h old.
@@ -191,13 +191,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 The meta is thin: the only coin with real 5-minute flow in scan_movers is SI-01 (Super intelligent Beauty, $60k cap, $11.45k 5m, 64% buys, 1.1h old), an AI/intelligence joke on pumpswap that fits the V1 and V6 migrated-coin rules. It's the one setup to research, but it's up 163% in the hour, so that's chase territory: wait for a pullback that holds volume, and run holder, dev and bundle checks before any entry. Celebrity-name launches are the second theme: IShowSpeed and Panora Nodes ran +198% and +399% in the hour but sit under $2k on 5m, which is dead under the hard line. Animal names (Bobo $169, QCAT $283 on 5m) and older joke coins (STC, PAYDAY, Jesus at 81h) are fading, and the news narratives (Trump, quantum, dinner) show no volume in the trenches at all. The crawler's numbers conflict with the scan, which I trust: HASH is 11% buys and $632 on 5m, not 67% buys and $19k, and LAURA is $2.4k on 5m, not $95k, and past the 12h age rule, so I'm dropping both as setups.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Pseudonymous: $1,251,048 1h vol, $2,317 mcap, -98% 1h  
+- Pseudonymous: $775,054 1h vol, $2,333 mcap, -99% 1h  
   CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
 - LOU: $269,698 1h vol, $375,690 mcap, +240% 1h  
   CA `2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump`
-- Xiaobai: $116,734 1h vol, $11,203 mcap, +274% 1h  
+- Xiaobai: $122,946 1h vol, $11,184 mcap, +273% 1h  
   CA `8MX4WTcBnzRwY2Fs7exiQxbdXEyYbsn91WUmpdR6XniF`
-- HASH: $43,922 1h vol, $3,402 mcap, +5% 1h  
-  CA `2TnnWPdJNJx5KFLvSwaYYtUpbYD3ovZVTD1ebTzJpump`
-- IShowSpeed: $43,387 1h vol, $5,285 mcap, -18% 1h  
-  CA `5zMGAidRjvxMt4dGAcHfAq15y5cgDw4DrTrocF3CBtkM`
+- SI-01: $75,467 1h vol, $1,371 mcap, -98% 1h  
+  CA `Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump`
+- CelebrityGPT: $73,103 1h vol, $67,121 mcap, +169% 1h  
+  CA `BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump`
