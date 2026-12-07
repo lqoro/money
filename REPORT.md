@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T21:06:43Z (paper trading, never real money)
+Updated 2026-12-07T21:21:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 321 routine calls and 0 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 4071 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 320 routine calls and 0 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 4072 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-07T21:06:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:06Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 21:21Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:20Z LAURA (MIGRATED, $1,268,349 mcap, $1,667 5m vol): REJECT, 5m volume $1,667 is dead (<$2,000) (V1)  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- 21:07Z USDC2 (FINAL_STRETCH, $18,463 mcap, $53,037 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `wrgJPd3eEWfLBXk36kPgpQ2EhAGfskVmBUiYyttpump`
 - 20:58Z Chadmas (MIGRATED, $248,220 mcap, $4,024 5m vol): PASS at conviction 4, PASS: chasing. 9.5% off a fresh $274k high on a 4.5x hourly-pace spike with no printed higher low. Holiday idea is fine, the entry isn't (V1, V6).  
   CA `ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump`
 - 20:56Z MIAOMIAO (DIP, $86,868 mcap, $11,808 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
@@ -92,21 +96,17 @@ Updated 2026-12-07T21:06:43Z (paper trading, never real money)
   CA `DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump`
 - 20:39Z XENA (FINAL_STRETCH, $14,314 mcap, $5,925 5m vol): PASS at conviction 3, PASS — seven copies of one ticker, the theme's 5m is at 0.36x its hourly pace, and the project site doesn't show this CA. A tribute with one cat, and no ticket to a real run (V1, V3, V13).  
   CA `AtL521ixP8hdvpmFWY3z1mAuff9dELwrYARiquV6pump`
-- 20:37Z SVQ (FINAL_STRETCH, $13,827 mcap, $22,067 5m vol): PASS at conviction 2, PASS: chasing spike. +165% on 5m, 9.7x hourly pace, 8 minutes old, 30% off a peak set six minutes ago. The story has zero mentions. (V1, V3, V6)  
-  CA `A9uG8tXPs8waB1zX9YWf2xA1LoX3wRQSy5THvPGKpump`
-- 20:34Z LAURA (MIGRATED, $1,345,396 mcap, $4,992 5m vol): PASS at conviction 3, PASS: LAURA is 82% off its $7.4M peak, which is past the 40–70% dip band, with 5m flow at $5k and no catalyst on the radar. Blocker: dead story. (V1, V6, V13)  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 9, dumped 30, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 9, dumped 30, flat 2, open 3 (saving losses: keep it)
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- flow below pace: blocked 33, ran 7, dumped 18, flat 4, open 4 (saving losses: keep it)
+- flow below pace: blocked 32, ran 7, dumped 17, flat 4, open 4 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
@@ -195,11 +195,11 @@ Meta: holiday and cats are the two themes with real flow in scan_movers. Most mo
 ## Moving most in its scans, last 30 min (1h volume)
 - MIAOMIAO: $734,449 1h vol, $86,868 mcap, +233% 1h  
   CA `BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw`
-- Capi: $515,975 1h vol, $4,499 mcap, -90% 1h  
+- Capi: $168,617 1h vol, $3,647 mcap, -98% 1h  
   CA `8MLPKrzMWioowMy24b4LqUmDx1tSWiBv125fvCVMpump`
-- WORTH: $176,353 1h vol, $123,147 mcap, +11% 1h  
-  CA `DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump`
-- Pikku: $159,253 1h vol, $46,426 mcap, +89% 1h  
-  CA `4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump`
-- MIAOMIAO: $146,828 1h vol, $3,966 mcap, -93% 1h  
-  CA `ESzEn8JHwdvj4jAhHWzS6HbfqX2ra4RZwwLwucHXpump`
+- SI: $90,355 1h vol, $1,129 mcap, -100% 1h  
+  CA `9BRY3Pzxcbow5WKDfBXoowV4fX1KGPxx4YD6YAB4pump`
+- STEVE: $89,698 1h vol, $11,514 mcap, +410% 1h  
+  CA `6pYPgyJ46EHjDxbnjQg2stpZDjfNnrkiTPD4PShdpump`
+- bob: $66,279 1h vol, $21,363 mcap, -11% 1h  
+  CA `7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump`
