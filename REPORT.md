@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T16:49:23Z (paper trading, never real money)
+Updated 2026-12-07T17:04:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 313 routine calls and 12 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 4032 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 58 coins being followed, 4035 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-07T16:49:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:48Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 17:03Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:57Z CATOSHI (FINAL_STRETCH, $20,796 mcap, $3,253 5m vol): PASS at conviction 3, PASS: the first resistance is only 1.17x away and 5m flow is a third of the $10k bar. Pass with target too close. (V1, V6)  
+  CA `C5wGDyBFLfjUxjRwA316VQTjYHWoPW49uNtUDNDupump`
+- 16:53Z QAURA (MIGRATED, $247,896 mcap, $190,668 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `E3XpoPGs9yMt54Qbjrof8h8YPpjC4RMpWR5h2bggpump`
+- 16:51Z INCARNA (MIGRATED, $72,486 mcap, $2,428 5m vol): PASS at conviction 2, PASS: INCARNA is the post-quantum LARP. 5m flow is 0.27x its hourly pace, no higher low, top 10 at 20.4%, and the theme is dead at 0.26x. No position.  
+  CA `7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump`
 - 16:41Z GFT (FINAL_STRETCH, $16,089 mcap, $14,968 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
   CA `5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump`
 - 16:39Z Chadmas (MIGRATED, $257,901 mcap, $2,219 5m vol): PASS at conviction 3, PASS. Chadmas sits 6% off its high with 5m flow at $2.2k and sellers ahead 18 to 7. The only catalyst is the team's own December calendar. Blocker: chasing, no higher low, no catalyst (V1, V6, V13).  
@@ -90,16 +96,10 @@ Updated 2026-12-07T16:49:23Z (paper trading, never real money)
   CA `3bXSExbxSVfsmk1KJzZhM7zgsHxGzrS2ofumeXJUpump`
 - 16:18Z HASH (DIP, $58,136 mcap, $31,250 5m vol): PASS at conviction 2, PASS: blocker "no catalyst, theme pace 0.96x". HASH is a DIP on a joke-name theme with nothing new behind it, and the bottom-buy gate fails. Copies everywhere, no story. (V1, V6, V13)  
   CA `6PockCsoXZWUfteUASsLkW7LpPVEPj8nXhB1B3ujpump`
-- 16:15Z FSG (MIGRATED, $36,050 mcap, $19,731 5m vol): REJECT, Top 10 hold 30.8% ex-pool (>25%) (V13)  
-  CA `GDcdtEnBEBqrMpMwpYXUtWfvEn28wCUF6BFUrrXgbonk`
-- 16:06Z INCARNA (MIGRATED, $64,183 mcap, $46,806 5m vol): PASS at conviction 2, PASS: chasing spike, no higher low, 4-minute-old coin with a 4-day-old domain selling post-quantum AI. Blockers: "chasing spike", "no higher low", "too new", "dead story". (V1, V3, V6)  
-  CA `7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump`
-- 16:00Z QUANTOSHI (MIGRATED, $81,050 mcap, $5,726 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
-  CA `EQXtvzvFmdgQBwNFSzgXptwEJxLMASMd6eTxbdHbpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 10, dumped 31, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 11, dumped 31, flat 3, open 1 (saving losses: keep it)
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
@@ -113,27 +113,27 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- too new / sniping: blocked 27, ran 5, dumped 22, flat 0, open 0 (saving losses: keep it)
-  - ran: ELFONT up to 2.27x  
-    CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
-  - ran: Optus up to 2.02x  
-    CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
-  - ran: B00B5 up to 2.5x  
-    CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- flow below pace: blocked 25, ran 6, dumped 13, flat 4, open 2 (saving losses: keep it)
+- flow below pace: blocked 26, ran 6, dumped 14, flat 4, open 2 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- RugCheck danger: blocked 18, ran 1, dumped 17, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 26, ran 5, dumped 21, flat 0, open 0 (saving losses: keep it)
+  - ran: ELFONT up to 2.27x  
+    CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
+  - ran: Optus up to 2.02x  
+    CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
+  - ran: B00B5 up to 2.5x  
+    CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
+- RugCheck danger: blocked 19, ran 1, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - falling knife (code): blocked 16, ran 1, dumped 13, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- other: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
+- other: blocked 11, ran 4, dumped 6, flat 0, open 1 (mixed)
   - ran: XWRAPPED up to 1.8x  
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
   - ran: Blip up to 1.66x  
@@ -193,13 +193,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 Meta, from scan_movers: crypto-history and finance jokes are the strongest theme, with real 5m flow and buyers on HASHCASH (HASH, $61k cap, $30k 5m, 61% buys, +144% 1h) and Greater Fool Theory (GFT, $19k cap, $13k 5m, 58% buys, +730% 1h, about 12 min old). CATOSHI ($21k cap, 68% buys) has buyers but only about $1k 5m, so it's fading. The Justice For Poppy cause story has the biggest volume ($31k 5m, $207k cap on 6SjiDj8z...), but it's split across several same-name CAs, and one is down 92% in the hour. Animals are mixed: HERD (pumpfun, $21k cap, $5k 5m, 57% buys, +509% 1h) is alive, while Bitcoin Cat has zero 5m volume and is down 99% in the hour, which contradicts the crawler's "$219k, 89% buys" description. Quantum, Elon and celebrity names are fading (QUANTOSHI, COGE, CelebrityGPT all down 88-98% with almost no 5m flow). Setups to research, not buy yet: HASH, Poppy 6SjiDj8z... (confirm the right CA first, since the crawler's $48k figure doesn't match the scan's $207k), and HERD on pullbacks that hold 5m volume; GFT is chase territory at 12 minutes old. Holder, dev and bundle checks run on each before any entry. PASS on anything that fails them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Poppy: $835,004 1h vol, $206,886 mcap, +795% 1h  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- POPPY: $458,482 1h vol, $11,251 mcap, -95% 1h  
+- QAURA: $399,043 1h vol, $247,896 mcap, +220% 1h  
+  CA `E3XpoPGs9yMt54Qbjrof8h8YPpjC4RMpWR5h2bggpump`
+- POPPY: $262,518 1h vol, $9,472 mcap, -96% 1h  
   CA `AdV7Hx6peVCheoD2Xm57kZzNNGsuERNkunGRdVCiPk2v`
-- POPPY: $256,850 1h vol, $33,736 mcap, +20% 1h  
-  CA `3bXSExbxSVfsmk1KJzZhM7zgsHxGzrS2ofumeXJUpump`
-- CelebrityGPT: $153,612 1h vol, $1,241 mcap, -98% 1h  
+- INCARNA: $108,197 1h vol, $72,486 mcap, +184% 1h  
+  CA `7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump`
+- CelebrityGPT: $107,389 1h vol, $1,232 mcap, -98% 1h  
   CA `BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump`
-- HERD: $70,540 1h vol, $20,693 mcap, +509% 1h  
-  CA `7jR4qmPb5NoC2rrPMn6yoNozw8b1K7GEznft8jANi3RR`
+- XBT: $65,032 1h vol, $8,048 mcap, -74% 1h  
+  CA `DwQC3dG1fbDXq8CApDCxowbb2hVLaPn4evEWv22mbonk`
