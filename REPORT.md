@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T13:32:46Z (paper trading, never real money)
+Updated 2026-12-07T13:47:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 302 routine calls and 12 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3995 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 306 routine calls and 12 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 3999 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-07T13:32:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:31Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 13:46Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:45Z Schröders (MIGRATED, $35,955 mcap, $29,989 5m vol): PASS at conviction 2, PASS: a 6-minute-old copy in an 11-coin Schröders field, not the leader, and up 35% on 5m at 8x pace. Chasing spike, and the death zone is 36k. (V1, V6)  
+  CA `BxYf3ivtN4kxxQdK2rCbUqzgcucQLXQmrdNu9JaDpump`
+- 13:40Z STC (DIP, $42,997 mcap, $3,325 5m vol): PASS at conviction 3, PASS: blocker "dead story" on a bottom buy. Theme is 0.91x pace, the coin is -63% off a $117k peak with no catalyst, and 18 copies share the name. Not a coin for a bottom buy. (V1, V6)  
+  CA `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
+- 13:37Z bun (FINAL_STRETCH, $13,432 mcap, $7,371 5m vol): PASS at conviction 2, PASS: chasing a spike in a 21-copy animal field with no catalyst and no socials. Blocker "chasing spike" (V1, V6, V13).  
+  CA `BXHDvz5jeBwH3nyvk4HHQRh6iyzKXHawjEtjtZAx5EqD`
+- 13:34Z LAURA (MIGRATED, $7,136,827 mcap, $83,158 5m vol): PASS at conviction 2, PASS — chasing at 3.4% off a $7.4M high, no room to the prior high (1.03x), and a Saylor endorsement that exists only on the team's own 0.6-day-old site. Blocker: "chasing" + "big cap, no room". (V1, V6, V13)  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- 13:33Z SI-01 (MIGRATED, $70,348 mcap, $9,313 5m vol): PASS at conviction 2, PASS — at the high, 0% off it, 18 minutes old, no printed higher low, and 7 same-ticker copies. Chasing a vamp field (V1, V6, V13).  
+  CA `Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump`
 - 13:27Z HASH (FINAL_STRETCH, $19,158 mcap, $17,606 5m vol): PASS at conviction 3, PASS: 14-copy hash field, 5m flow at 5.5x pace on a token 15 minutes old, and no printed higher low. Wait and see. (V1, V3, V6)  
   CA `2TnnWPdJNJx5KFLvSwaYYtUpbYD3ovZVTD1ebTzJpump`
 - 13:26Z SCHROD (MIGRATED, $191,629 mcap, $5,018 5m vol): PASS at conviction 2, PASS: 83.5% off its high with sellers leading the hour and no buzz. Falling knife, not a bottom. (V1, V6, V13)  
@@ -86,41 +96,31 @@ Updated 2026-12-07T13:32:46Z (paper trading, never real money)
   CA `71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump`
 - 13:02Z PumpFrog (MIGRATED, $2,003,876 mcap, $4,009 5m vol): PASS at conviction 2, PASS. PumpFrog is a $2.0M coin with 5m flow at 0.83x its hourly pace, a first resistance only 1.19x away, and a site that doesn't show the CA. Blockers: flow below pace, target too close, big cap no room. (V1, V3, V6)  
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
-- 13:02Z Marcello (MIGRATED, $60,089 mcap, $20,501 5m vol): PASS at conviction 2, PASS — 17 minutes old, up 86% in the last 5 minutes at 4x its hourly pace, no printed higher low, and it's one of 24 copies of "The Artist" with no story on the radar. Chasing a spike (V1, V6, V13).  
-  CA `ABcmng4WpUDwTANfHDcN1gXaW7SqLfvieHuvQS4Lpump`
-- 12:55Z STC (DIP, $60,393 mcap, $2,024 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.41x the hour's pace, under 0.6x)  
-  CA `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
-- 12:49Z LAURA (DIP, $3,465,783 mcap, $2,044 5m vol): PASS at conviction 2, PASS: bottom buy with its theme at 0.82x pace, no radar story, and a 0.6-day-old site that doesn't show the CA. Blocker: no theme pace (owner bottom-buy rule). (V1, V13)  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 12:41Z SCHROD (MIGRATED, $982,902 mcap, $6,728 5m vol): PASS at conviction 2, PASS: chasing. SCHROD is 8.5% off a $1.07M high after a roughly 3x run off its low, with no printed higher low and $6.7k of 5m volume at 1.1x pace. Blocker: "chasing" (V1, V6).  
-  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- 12:34Z GYAT (MIGRATED, $163,965 mcap, $38,663 5m vol): PASS at conviction 3, PASS — flow below pace (0.84x hourly) on a +36% 5m spike with no printed higher low after a 9x hour. Chasing, in a 22-copy field. (V1, V6)  
-  CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 10, dumped 32, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 10, dumped 31, flat 3, open 0 (saving losses: keep it)
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- too new / sniping: blocked 26, ran 5, dumped 20, flat 0, open 1 (saving losses: keep it)
-  - ran: FEAR up to 1.68x  
-    CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-  - ran: ELFONT up to 2.27x  
-    CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
-  - ran: Optus up to 2.02x  
-    CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
-- near the high / chasing: blocked 24, ran 5, dumped 16, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 5, dumped 17, flat 1, open 4 (saving losses: keep it)
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
   - ran: wifmas up to 2.91x  
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- flow below pace: blocked 21, ran 4, dumped 11, flat 3, open 3 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 5, dumped 21, flat 0, open 1 (saving losses: keep it)
+  - ran: FEAR up to 1.68x  
+    CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
+  - ran: ELFONT up to 2.27x  
+    CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
+  - ran: Optus up to 2.02x  
+    CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
+- flow below pace: blocked 21, ran 5, dumped 11, flat 3, open 2 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 19, ran 1, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- falling knife (code): blocked 16, ran 1, dumped 13, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - other: blocked 11, ran 4, dumped 7, flat 0, open 0 (mixed)
@@ -188,16 +188,16 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta on scan_movers is fresh animal and crude-joke pump.fun launches, and attention rotates within hours. GYAT (Roe Deer, 0.8h old, $164k cap, $38.7k 5m, 68% buys, +533% 1h) and Bobo (0.6h old, $45.6k cap, $20.6k 5m, 61% buys) are carrying the volume, while Smug Cat (-62% 1h), PumpFrog ($3.7k 5m), Popdog and Zhdun are fading and TEST, Jesus and Hamunigiri are dead at 34h+ age. The Trump gala and RWA headlines are not in this flow (TRUMP isn't on the scan), so I'm not trading news here. Setups to research now are GYAT and Bobo as MIGRATED-style plays (pumpswap, under 12h old, mcap over $30k, 5m over $10k); GYAT's +533% hour is chase territory, so I'd only look at a pullback that holds 5m volume with buyers stepping back in, with a stop where the thesis breaks. The crawler's Bobo, STC and Smug Cat figures don't match scan_movers, so I used the scan, and holder, dev and bundle checks still have to run on each coin before any entry.
+Trencher: The meta on scan_movers isn't the news. It's fresh pump.fun joke launches. HASH (0.2h old, $17.8k cap, $19k 5m, 67% buys), bun (0.3h, $7k 5m, 60% buys), Schröders (0.0h, $18.8k 5m, 59% buys) and IGNITE carry the new volume and buyers, and they're all under an hour old and still in the 30-40k death zone (V1). Animal names are fading: GYAT is at $2.5k, -99% on the hour, $189 on 5m; Bobo has $466 on 5m, BLOB $404, PISTACYO $85 with zero buys (V1: $300-500 is dead). Older pumpswap names still move money: Forever Laura is $6.1M, 12.8h old, $95k 5m, 66% buys, while SCHROD is bleeding (-82% on the hour, $5k 5m). Jesus, STC, PAYDAY and Giotate are dead on 5m. Setups to research, not buy yet: LAURA as a V6-range migrated pullback (just past the 12h rule, so a probe at most, stop where the thesis breaks), and HASH only if 5m volume holds and buyers step back in after the +444% hour, since that's chase territory. The crawler's GYAT and Bobo figures don't match scan_movers, so I used the scan. Holder, dev and bundle checks still have to run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GYAT: $723,830 1h vol, $3,011 mcap, -98% 1h  
+- GYAT: $616,532 1h vol, $2,477 mcap, -99% 1h  
   CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
+- LAURA: $465,858 1h vol, $6,099,352 mcap, +66% 1h  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - SCHROD: $96,971 1h vol, $191,629 mcap, -82% 1h  
   CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- Bobo: $46,872 1h vol, $8,141 mcap, -80% 1h  
-  CA `HjdQQYaXZ55auBS7aqV7bjavV6vwkHnhx191dkC4o57Q`
-- PAYDAY: $43,458 1h vol, $21,325 mcap, -14% 1h  
-  CA `3JQ7Em2jd7pb4i9wB2Hdftc3B9SqMAekcqRRL5Qupump`
-- Giotate: $42,881 1h vol, $1,901 mcap, -38% 1h  
-  CA `7XuxvQCF99LyCpHw988s4cFMZKEN1tBz1mVpojkYpump`
+- SI-01: $77,683 1h vol, $70,348 mcap, +178% 1h  
+  CA `Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump`
+- Marcello: $74,106 1h vol, $1,202 mcap, -96% 1h  
+  CA `ABcmng4WpUDwTANfHDcN1gXaW7SqLfvieHuvQS4Lpump`
