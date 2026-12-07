@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T18:35:22Z (paper trading, never real money)
+Updated 2026-12-07T18:50:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 7 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 4046 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 6 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 4049 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-07T18:35:22Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:34Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 18:49Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 18:27Z VCITY (MIGRATED, $71,694 mcap, $2,994 5m vol): REJECT, Top 10 hold 36.1% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-07T18:35:22Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 9, dumped 31, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 9, dumped 32, flat 3, open 0 (saving losses: keep it)
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
@@ -127,10 +127,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- RugCheck danger: blocked 21, ran 1, dumped 19, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - other: blocked 11, ran 4, dumped 6, flat 0, open 1 (mixed)
@@ -190,16 +190,16 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now is cat and animal memes with real 5m flow, plus fresh finance and dev jokes. The cat theme has the most serious money: AMC (A Meme Cat, $227k cap, $24.7k 5m, 79% buys, 0.2h old) and SIRIUS (first bitcoin cat, $124k cap, $10.8k 5m, 76% buys). Second is fresh finance and dev humor: GFT (Greater Fool Theory, $33k cap, $19.9k 5m, 56% buys) and SHIP (GitShip, $19k cap, $9.3k 5m, +994% in 1h, 12 minutes old, still on pump.fun). Fading: the Quantum/Laura names (QAURA down 98.5% with zero 5m volume, Forever Laura down 46% on $2.8k 5m at a $2M cap), the Justice For Poppy copies split across two CAs (about $300-500 5m each), and Nakamoto and Suzy with almost no flow. Setups to research, not buy yet: SIRIUS or AMC on a pullback that holds 5m volume, after checking which cat is the original (similar tokens), holders, dev and bundles; GFT only on a dip that holds, since it is young and already up; SHIP is chase territory. The crawler's HASHCASH, CATOSHI, HERD and Bitcoin Cat claims do not appear in scan_movers, so I'm not using them as evidence. Nothing here is a buy until the checks run.
+The trenches are trading cats, and quantum is the one story the crawler and the movers agree on. PQC (Post-Quantum Cat, $300k cap, $32k 5m, 75% buys, up 286% in 1h, 12 minutes old) leads, with POCAT (Poppy Cat, $133k, $9.3k 5m, 61% buys) and SIRIUS (first bitcoin cat, $78k, $7.5k 5m, 85% buys) behind it. The crawler's AMC and SIRIUS numbers ($227k and $124k caps) don't match scan_movers, where AMC is a $1.2k coin with zero 5m volume and down 98% in 1h, so I'm using the movers data and ignoring those figures. Fresh dev and AI jokes like Claus (Claude Claus, $11k cap, $35k 5m, six minutes old) and GitShip (SHIP, $14k, $477 5m) show up too, but Claus is launch-spike new-pair territory and I'd skip it. Research only, nothing is a buy yet: PQC on a pullback that holds 5m volume, after checking which cat is the original (similar tokens), holders, dev and bundles, since it's 12 minutes old and already up 286%; POCAT on a dip that keeps 5m above $10k; SIRIUS only if its 5m climbs back over $10k. Flow is real enough that this isn't a quiet market (V1, V6, V9).
 
 ## Moving most in its scans, last 30 min (1h volume)
 - PQC: $438,651 1h vol, $299,817 mcap, +286% 1h  
   CA `HVbWGU6G7D7mBa8pQVT4xnkx5BgXKZ9pFvRFvrEppump`
-- GFT: $271,131 1h vol, $75,508 mcap, +394% 1h  
-  CA `5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump`
 - SIRIUS: $129,445 1h vol, $78,476 mcap, +92% 1h  
   CA `DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump`
-- AMC: $97,748 1h vol, $1,245 mcap, -100% 1h  
-  CA `HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump`
 - POCAT: $88,091 1h vol, $132,896 mcap, +354% 1h  
   CA `A9EgHqc8bPivm5rzkfAvgdZBD72dKVTGEbGfdt5Hpump`
+- myCoin: $78,409 1h vol, $2,225 mcap, +3% 1h  
+  CA `EKYPpJ5z7m92dyGwyVZcmvn1D1LTDGGiSFaVnYSDpump`
+- AMC: $63,745 1h vol, $1,238 mcap, -98% 1h  
+  CA `HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump`
