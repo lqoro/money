@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T06:12:31Z (paper trading, never real money)
+Updated 2026-12-07T06:27:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 12 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 3901 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 12 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 3904 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-07T06:12:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:11Z: 4 coins, 4 with pairs, 2 passed the market filters, 2 researched
+- 06:26Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:24Z LAURA (MIGRATED, $4,699,231 mcap, $2,411 5m vol): PASS at conviction 2, PASS: 5m flow is at 0.51x pace on $2.4k, the theme runs 0.7x with no catalyst, and the first resistance is only 1.38x away on a $4.7M coin. Passing. (V1, V6, V13)  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- 06:20Z GINGERBREAD (FINAL_STRETCH, $16,622 mcap, $13,655 5m vol): PASS at conviction 3, PASS: sell-heavy pump.fun spike, 11 minutes old, 10 copies of the ticker, no catalyst. Blocker: "chasing spike" (V1, V6, V13).  
+  CA `8E5y9e8yu2VKE83eBYctupvDTUKE9FPEyrNxoPespump`
+- 06:20Z FISHBILL (MIGRATED, $102,193 mcap, $44,456 5m vol): PASS at conviction 3, PASS — split crowd. FISHBILL leads an 11-coin "bill/fishy" field, and its own bundle cluster holds 8% (18.8% across 5 networks). No catalyst I can verify behind a bottom-type buy 34% off the high. (V1, V3, V6)  
+  CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
+- 06:15Z QBTC (DIP, $157,747 mcap, $2,029 5m vol): PASS at conviction 3, PASS: bottom buy on a fading quantum theme (0.43x pace), 73% sellers on 5m, one 7.2% bundle. Blocker: no catalyst, narrative not rising. (V1, V6, V13)  
+  CA `6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump`
 - 06:12Z PumpFrog (MIGRATED, $1,479,017 mcap, $4,079 5m vol): PASS at conviction 3, PASS: 5m flow is $4k at 0.47x pace, the first resistance is 1.28x away, and it's a $1.48M coin with no room. Blocker: flow below pace, target too close, big cap no room. (V1, V6)  
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
 - 06:11Z MEME (DIP, $664,201 mcap, $7,849 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
@@ -88,14 +96,6 @@ Updated 2026-12-07T06:12:31Z (paper trading, never real money)
   CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
 - 05:52Z SOLmas (FINAL_STRETCH, $17,029 mcap, $8,948 5m vol): PASS at conviction 2, PASS. Sellers are 711 to 261 on 5m, the coin is up 878% in an hour, and there's no story behind it. That's a spike into a sell wall (V1, V6, V13).  
   CA `7Py3J8MmTZ1KqFAWDrdpwigw9wnn8JDzoSurXv7dpump`
-- 05:50Z BI (DIP, $489,742 mcap, $6,147 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.35x the hour's pace, under 0.6x)  
-  CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
-- 05:45Z SATINU (MIGRATED, $468,332 mcap, $12,992 5m vol): PASS at conviction 3, PASS — 70% off the $1.57M high with 5m flow at 0.16x the hourly pace, no printed higher low, a website that doesn't show this CA, and 28 copies of the ticker. Blocker: flow below pace. (V1, V6, V13)  
-  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
-- 05:39Z LAURA (MIGRATED, $5,214,438 mcap, $3,538 5m vol): PASS at conviction 2, PASS: $5.2M mcap, 5m flow $3.5k at 0.53x pace, first resistance only 1.24x away, and the site is a 0.3-day-old AI LARP that doesn't show this CA. (V1, V6, V13)  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 05:34Z FISHBILL (MIGRATED, $68,454 mcap, $7,960 5m vol): PASS at conviction 3, PASS: chasing spike, 2.5% off a 25-minute-old high, +51% on 5m, buys under sells. Blockers "chasing" and "chasing spike" (V1, V6).  
-  CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- near the high / chasing: blocked 27, ran 7, dumped 15, flat 1, open 4 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 8, dumped 15, flat 1, open 3 (mixed)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
+- too new / sniping: blocked 21, ran 4, dumped 16, flat 0, open 1 (saving losses: keep it)
+  - ran: FEAR up to 1.68x  
+    CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
+  - ran: ELFONT up to 2.27x  
+    CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
+  - ran: Optus up to 2.02x  
+    CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
 - flow below pace: blocked 20, ran 3, dumped 11, flat 2, open 4 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
@@ -120,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- too new / sniping: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
-  - ran: FEAR up to 1.68x  
-    CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-  - ran: ELFONT up to 2.27x  
-    CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
-  - ran: Optus up to 2.02x  
-    CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
 - RugCheck danger: blocked 19, ran 1, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 Meta: the bitcoin-parody cluster has the only 1h momentum with real flow, but it sits on one name. BI (pumpswap, $375k mcap, +375% 1h, 66% buys on $16.9k 5m) leads, while BITCOINER (-22% 1h, $5.3k 5m) and QBTC (only $18 on 5m despite $161k mcap) are fading or dead on volume. Animal coins are fading too: SAT is -38% and PAWS -54% on almost no 5m volume, and PumpFrog's $1.4M mcap is running on $4.9k 5m. The second theme is fresh pump.fun launches and generic names chasing flow: "survivor" (6 minutes old, $13.8k mcap, $34k 5m, 62% buys) and MEME "A Meme Coin" ($385k, $28k 5m, 59% buys, +449% 1h). Setups to research, not buy: BI only on a pullback that holds buys above about 60% on fresh 5m volume, after checking via Similar tokens that it is the original and that the CA matches; MEME only if it reclaims after a dip, since +449% in an hour draws vamps. Survivor is new-pair territory I don't trade, so PASS. The crawler's summary doesn't match scan_movers (it lists BI at $264k and LAURA, which isn't in the scan), so I used the scan numbers and treated the summary as unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SATINU: $1,004,730 1h vol, $468,332 mcap, +406% 1h  
-  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - MEME: $623,188 1h vol, $664,201 mcap, +130% 1h  
   CA `6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump`
-- BI: $211,070 1h vol, $489,742 mcap, +5% 1h  
-  CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
+- FISHBILL: $302,513 1h vol, $91,857 mcap, +89% 1h  
+  CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
 - TERELAC: $126,882 1h vol, $117,273 mcap, +245% 1h  
   CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
 - PumpFrog: $104,397 1h vol, $1,479,017 mcap, +7% 1h  
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
+- LAURA: $57,165 1h vol, $4,558,246 mcap, -25% 1h  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
