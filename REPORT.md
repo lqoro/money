@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T16:34:11Z (paper trading, never real money)
+Updated 2026-12-07T16:49:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 12 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 4028 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 313 routine calls and 12 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 4032 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-07T16:34:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:33Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 16:48Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:41Z GFT (FINAL_STRETCH, $16,089 mcap, $14,968 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
+  CA `5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump`
+- 16:39Z Chadmas (MIGRATED, $257,901 mcap, $2,219 5m vol): PASS at conviction 3, PASS. Chadmas sits 6% off its high with 5m flow at $2.2k and sellers ahead 18 to 7. The only catalyst is the team's own December calendar. Blocker: chasing, no higher low, no catalyst (V1, V6, V13).  
+  CA `ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump`
+- 16:35Z LAURA (DIP, $3,937,936 mcap, $3,455 5m vol): PASS at conviction 3, PASS: LAURA is a $3.9M DIP with no printed higher low, theme volume at 0.67x pace, and a 0.7-day-old LARP site. Blocker: "no catalyst" (V1, V13).  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 16:31Z HERD (FINAL_STRETCH, $20,693 mcap, $5,500 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
   CA `7jR4qmPb5NoC2rrPMn6yoNozw8b1K7GEznft8jANi3RR`
 - 16:25Z Poppy (MIGRATED, $205,099 mcap, $29,939 5m vol): PASS at conviction 3, PASS — 5m flow at 0.43x hourly pace, no printed higher low, theme at 0.49x across 16 coins, and top 10 hold 20.7%. Split crowd in a copy field. Blockers: "flow below pace", "no higher low", bottom-buy theme gate (V1, V3, V6).  
@@ -90,22 +96,23 @@ Updated 2026-12-07T16:34:11Z (paper trading, never real money)
   CA `7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump`
 - 16:00Z QUANTOSHI (MIGRATED, $81,050 mcap, $5,726 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
   CA `EQXtvzvFmdgQBwNFSzgXptwEJxLMASMd6eTxbdHbpump`
-- 15:54Z CelebrityGPT (MIGRATED, $75,561 mcap, $17,135 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 74.5% of supply (>20%) (V17)  
-  CA `BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump`
-- 15:53Z POPPY (MIGRATED, $278,703 mcap, $65,222 5m vol): PASS at conviction 4, PASS: flow below pace on a MIGRATED coin (5m at 0.85x the hourly pace) with no printed higher low. The story is real, but the money shape is only half there (V1, V6).  
-  CA `AdV7Hx6peVCheoD2Xm57kZzNNGsuERNkunGRdVCiPk2v`
-- 15:51Z doug (FINAL_STRETCH, $13,571 mcap, $3,341 5m vol): REJECT, Top 10 hold 41.3% ex-pool (>25%) (V13)  
-  CA `6BRFcHqYTH3DHdwBw826EFLdJMNH8uLcs9i8B5gopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 10, dumped 30, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 10, dumped 31, flat 3, open 2 (saving losses: keep it)
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
+- near the high / chasing: blocked 27, ran 5, dumped 19, flat 1, open 2 (saving losses: keep it)
+  - ran: EET up to 1.6x  
+    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
+  - ran: wifmas up to 2.91x  
+    CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
+  - ran: Nasdanq up to 1.71x  
+    CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
 - too new / sniping: blocked 27, ran 5, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
@@ -113,21 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- near the high / chasing: blocked 26, ran 5, dumped 19, flat 1, open 1 (saving losses: keep it)
-  - ran: EET up to 1.6x  
-    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-  - ran: wifmas up to 2.91x  
-    CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
-  - ran: Nasdanq up to 1.71x  
-    CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- flow below pace: blocked 25, ran 5, dumped 14, flat 4, open 2 (saving losses: keep it)
+- flow below pace: blocked 25, ran 6, dumped 13, flat 4, open 2 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- RugCheck danger: blocked 18, ran 1, dumped 16, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 18, ran 1, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - falling knife (code): blocked 16, ran 1, dumped 13, flat 2, open 0 (saving losses: keep it)
@@ -140,12 +140,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
   - ran: FAIR up to 1.65x  
     CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
-- thin 5m volume: blocked 8, ran 2, dumped 3, flat 3, open 0 (mixed)
+- thin 5m volume: blocked 7, ran 2, dumped 2, flat 3, open 0 (mixed)
   - ran: DAO up to 2.76x  
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- bundles over the line: blocked 6, ran 2, dumped 2, flat 0, open 2 (mixed)
+- bundles over the line: blocked 6, ran 2, dumped 3, flat 0, open 1 (mixed)
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
   - ran: FISHBILL up to 3.29x  
@@ -190,16 +190,16 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Animals and crypto-joke names are the meta. They're the only movers with buyers and real 5m volume: Bitcoin Cat (BCAT, $219k cap, $17.7k 5m, 89% buys, +620% in the hour), HERD and doug (pumpfun, $6k and $3.7k 5m, 61-62% buys), Xiaobai the Raccoon (thinner, 48% buys), and crypto-history jokes HASHCASH (HASH, $48k cap, $32k 5m, 64% buys) and Catoshi (CATOSHI, $19k cap but only $830 5m, fading). Celebrity and Elon names are dying on 5m: IShowSpeed at zero volume, Panora at 0% buys, Elon Quantum Coge at $97. The Trump, dinner and quantum headlines have no ticker with real flow in the movers. Setups to research, not buy yet: Poppy (CA 6SjiDj8z...TG1qu8, $48k cap, $36k 5m, 56% buys, about 12 min old) and HASH are migrated and inside the age and volume rules. BCAT has the cleanest flow but is chase territory after +620%, so only look on a pullback that holds volume. Poppy has a second CA with the same name at $4k, so confirm the right token first. HASH's crawler numbers (11% buys, $632 5m) contradict the scan's 64% and $32k, so re-check live before trusting either. Holder, dev and bundle checks run on each before any entry.
+Meta, from scan_movers: crypto-history and finance jokes are the strongest theme, with real 5m flow and buyers on HASHCASH (HASH, $61k cap, $30k 5m, 61% buys, +144% 1h) and Greater Fool Theory (GFT, $19k cap, $13k 5m, 58% buys, +730% 1h, about 12 min old). CATOSHI ($21k cap, 68% buys) has buyers but only about $1k 5m, so it's fading. The Justice For Poppy cause story has the biggest volume ($31k 5m, $207k cap on 6SjiDj8z...), but it's split across several same-name CAs, and one is down 92% in the hour. Animals are mixed: HERD (pumpfun, $21k cap, $5k 5m, 57% buys, +509% 1h) is alive, while Bitcoin Cat has zero 5m volume and is down 99% in the hour, which contradicts the crawler's "$219k, 89% buys" description. Quantum, Elon and celebrity names are fading (QUANTOSHI, COGE, CelebrityGPT all down 88-98% with almost no 5m flow). Setups to research, not buy yet: HASH, Poppy 6SjiDj8z... (confirm the right CA first, since the crawler's $48k figure doesn't match the scan's $207k), and HERD on pullbacks that hold 5m volume; GFT is chase territory at 12 minutes old. Holder, dev and bundle checks run on each before any entry. PASS on anything that fails them.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Poppy: $835,004 1h vol, $206,886 mcap, +795% 1h  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- HASH: $387,083 1h vol, $61,413 mcap, +144% 1h  
-  CA `6PockCsoXZWUfteUASsLkW7LpPVEPj8nXhB1B3ujpump`
+- POPPY: $458,482 1h vol, $11,251 mcap, -95% 1h  
+  CA `AdV7Hx6peVCheoD2Xm57kZzNNGsuERNkunGRdVCiPk2v`
 - POPPY: $256,850 1h vol, $33,736 mcap, +20% 1h  
   CA `3bXSExbxSVfsmk1KJzZhM7zgsHxGzrS2ofumeXJUpump`
-- BCAT: $73,532 1h vol, $1,142 mcap, -97% 1h  
-  CA `BpTDjUSXp8mhjcwbJsswF76F5iPm4aD298nYoPfhpump`
+- CelebrityGPT: $153,612 1h vol, $1,241 mcap, -98% 1h  
+  CA `BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump`
 - HERD: $70,540 1h vol, $20,693 mcap, +509% 1h  
   CA `7jR4qmPb5NoC2rrPMn6yoNozw8b1K7GEznft8jANi3RR`
