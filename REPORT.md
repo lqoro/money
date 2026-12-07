@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T17:50:06Z (paper trading, never real money)
+Updated 2026-12-07T18:05:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 11 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 4041 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 311 routine calls and 10 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 4043 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-07T17:50:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:49Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 18:04Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 17:40Z SIRIUS (MIGRATED, $130,204 mcap, $9,143 5m vol): PASS at conviction 3, PASS: chasing spike, and a vamp field where AMC leads. A +39% 5m candle with 5m flow at 0.9x the theme pace doesn't earn a buy. (V1, V6)  
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- near the high / chasing: blocked 28, ran 6, dumped 19, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 6, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
   - ran: wifmas up to 2.91x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- RugCheck danger: blocked 20, ran 1, dumped 19, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 1, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
@@ -193,13 +193,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 Meta right now is cat and animal memes with real 5m flow, plus fresh finance and dev jokes. The cat theme has the most serious money: AMC (A Meme Cat, $227k cap, $24.7k 5m, 79% buys, 0.2h old) and SIRIUS (first bitcoin cat, $124k cap, $10.8k 5m, 76% buys). Second is fresh finance and dev humor: GFT (Greater Fool Theory, $33k cap, $19.9k 5m, 56% buys) and SHIP (GitShip, $19k cap, $9.3k 5m, +994% in 1h, 12 minutes old, still on pump.fun). Fading: the Quantum/Laura names (QAURA down 98.5% with zero 5m volume, Forever Laura down 46% on $2.8k 5m at a $2M cap), the Justice For Poppy copies split across two CAs (about $300-500 5m each), and Nakamoto and Suzy with almost no flow. Setups to research, not buy yet: SIRIUS or AMC on a pullback that holds 5m volume, after checking which cat is the original (similar tokens), holders, dev and bundles; GFT only on a dip that holds, since it is young and already up; SHIP is chase territory. The crawler's HASHCASH, CATOSHI, HERD and Bitcoin Cat claims do not appear in scan_movers, so I'm not using them as evidence. Nothing here is a buy until the checks run.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- AMC: $397,449 1h vol, $227,368 mcap, +193% 1h  
-  CA `HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump`
-- QAURA: $122,248 1h vol, $1,156 mcap, -100% 1h  
-  CA `E3XpoPGs9yMt54Qbjrof8h8YPpjC4RMpWR5h2bggpump`
-- GFT: $105,656 1h vol, $33,045 mcap, +26% 1h  
-  CA `5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump`
-- XBT: $105,481 1h vol, $4,287 mcap, -86% 1h  
+- SCOOPS: $48,680 1h vol, $40,128 mcap, +0% 1h  
+  CA `BnSiNQxikda3qpEpJ2D4jbo4cBpPC9isDcmDtXWgpump`
+- SIRIUS: $44,440 1h vol, $124,024 mcap, +194% 1h  
+  CA `DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump`
+- XBT: $33,224 1h vol, $3,253 mcap, -74% 1h  
   CA `DwQC3dG1fbDXq8CApDCxowbb2hVLaPn4evEWv22mbonk`
-- LAURA: $71,415 1h vol, $1,974,765 mcap, -46% 1h  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- Nakamoto: $30,658 1h vol, $3,645 mcap, -28% 1h  
+  CA `8jaq5zdFmKRWa649M3HwJpM4h1QqH4SVYZjkU63Rpump`
+- QAURA: $23,253 1h vol, $1,157 mcap, -99% 1h  
+  CA `E3XpoPGs9yMt54Qbjrof8h8YPpjC4RMpWR5h2bggpump`
