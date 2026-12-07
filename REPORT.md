@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T11:44:56Z (paper trading, never real money)
+Updated 2026-12-07T12:00:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 295 routine calls and 12 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3967 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 71 coins being followed, 3972 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-07T11:44:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:44Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 11:59Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:56Z SCHROD (MIGRATED, $817,515 mcap, $6,620 5m vol): PASS at conviction 3, PASS: chasing. SCHROD is up 80% in an hour and sits 10% off its high with no pullback to buy, 5m flow is $6.6k under the $10k floor, and the site is 12 hours old and still says "CA coming soon" (V3, V6). Blocker: "chasing" with "no higher low" and "flow below floor".  
+  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
+- 11:53Z LAURA (MIGRATED, $4,037,162 mcap, $2,382 5m vol): PASS at conviction 3, PASS. 5m flow is $2.4k at 0.76x pace, price is under the last hour's low with no higher low, and the AI-tech story is a 0.5-day-old domain with no GitHub. Farm-shaped, not a buy (V1, V6, V13).  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- 11:48Z GYAT (no setup, $26,425 mcap, $39,839 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
 - 11:37Z Bobo (FINAL_STRETCH, $17,358 mcap, $22,735 5m vol): PASS at conviction 3, PASS: chasing spike, +345% in 5m at 12x hourly pace, 11 copies of the same name, top 10 at 23.9%. Wait for the retrace. (V1, V6, V13)  
   CA `HjdQQYaXZ55auBS7aqV7bjavV6vwkHnhx191dkC4o57Q`
 - 11:34Z Smug (MIGRATED, $38,939 mcap, $1,690 5m vol): REJECT, 5m volume $1,690 is dead (<$2,000) (V1)  
@@ -90,12 +96,6 @@ Updated 2026-12-07T11:44:56Z (paper trading, never real money)
   CA `CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH`
 - 10:57Z LAURA (MIGRATED, $4,516,535 mcap, $2,890 5m vol): PASS at conviction 3, PASS. Flow is below pace (0.7x hourly, theme 0.56x), 5m is $2.9k against a $10k bar, and at $4.5M the first resistance is only 1.43x away. Four same-name copies, a half-day-old AI site with no GitHub. (V1, V6, V13)  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 10:49Z Smug (MIGRATED, $31,049 mcap, $1,867 5m vol): REJECT, 5m volume $1,867 is dead (<$2,000) (V1)  
-  CA `71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump`
-- 10:48Z T37 (FINAL_STRETCH, $18,663 mcap, $18,722 5m vol): PASS at conviction 3, PASS. Nine minutes old, +47% on the 5m, 21 coins sharing the same ticker, and no story behind any of them. The only thing it has is a name. (V1, V3, V13)  
-  CA `DSKsi4GQpKhmNkVp5L3axoxxPX2b3mZs1Lr8xdVLQewj`
-- 10:46Z TERELAC (MIGRATED, $31,093 mcap, $3,085 5m vol): PASS at conviction 3, PASS: bottom buy with no theme volume behind it. 90% off the high, the ticker's pace is 0.34x, and 11 copies split the crowd (V1, V6, V13).  
-  CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- near the high / chasing: blocked 25, ran 7, dumped 16, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 6, dumped 16, flat 1, open 2 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-  - ran: DOOMER up to 1.61x  
-    CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
+  - ran: wifmas up to 2.91x  
+    CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
 - too new / sniping: blocked 25, ran 5, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
@@ -133,7 +133,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- other: blocked 12, ran 5, dumped 7, flat 0, open 0 (mixed)
+- other: blocked 13, ran 5, dumped 7, flat 0, open 1 (mixed)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
@@ -193,13 +193,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 The meta on the scan is animals and crude jokes, not the news. Smug Cat (53% buys, +31%), PumpFrog ($4.1k 5m, 63% buys) and Schrodinger (80% buys) are holding volume, while Popdog (-54%) and Catcoin are fading, and SHITCOIN and Testicular are churning on thin 5m. Fresh pump.fun launches drive the 1h spikes: Bobo (6 min old, $17k cap, $22.7k 5m, 65% buys) is the only coin clearing the $10k 5m bar, and STC ($69k, 58% buys, $5.2k 5m, 1h churn of $286k) fails it. Bobo is a brand-new pair below bond, so I don't snipe it; it's a watch for a Final Stretch climb only if 5m holds above $10k with top-50 buying. STC is a PASS (conviction about 4) unless 5m crosses $10k with clean holders. The crawler's Laura and Popdog figures don't match scan_movers, so I ignored them, and the Trump and RWA news isn't showing up in the flow. The board isn't quiet, since 1h volume is active on several coins, but 5m is thin.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- STC: $285,776 1h vol, $68,669 mcap, +87% 1h  
-  CA `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
-- WIKIPEDIA: $77,600 1h vol, $2,447 mcap, +7% 1h  
+- WIKIPEDIA: $77,831 1h vol, $2,089 mcap, -9% 1h  
   CA `81SkoczVLTLrdxjbJGA6Edjuj6wwbQ11DXMgfYVhpump`
-- T37: $62,682 1h vol, $14,519 mcap, -8% 1h  
-  CA `DSKsi4GQpKhmNkVp5L3axoxxPX2b3mZs1Lr8xdVLQewj`
+- SCHROD: $67,778 1h vol, $817,515 mcap, +81% 1h  
+  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
 - PumpFrog: $61,348 1h vol, $2,066,995 mcap, +6% 1h  
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
-- LAURA: $43,678 1h vol, $4,286,282 mcap, -8% 1h  
+- GYAT: $44,992 1h vol, $32,431 mcap, +25% 1h  
+  CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
+- LAURA: $37,440 1h vol, $4,037,162 mcap, -7% 1h  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
