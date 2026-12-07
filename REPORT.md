@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T02:40:24Z (paper trading, never real money)
+Updated 2026-12-07T02:55:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 248 routine calls and 12 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 3861 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 245 routine calls and 12 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 3866 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-07T02:40:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:39Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 02:55Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 02:37Z LAURA (MIGRATED, $4,288,767 mcap, $15,238 5m vol): PASS at conviction 3, PASS: target too close (prior high is only 1.11x away), entry is 43% above the higher low, and at $4.3M there's no room. The site still says "CA TBA". (target too close / mid-range / big cap, no room)  
@@ -99,41 +99,43 @@ Updated 2026-12-07T02:40:24Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 10, dumped 32, flat 4, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 11, dumped 33, flat 4, open 2 (saving losses: keep it)
   - ran: Poop up to 2.07x  
     CA `9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw`
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
-- near the high / chasing: blocked 25, ran 6, dumped 17, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 6, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- too new / sniping: blocked 23, ran 5, dumped 18, flat 0, open 0 (saving losses: keep it)
-  - ran: BRO up to 2.31x  
-    CA `7k7Nm2pVHePEpCJCcQgJatHrXYPpQ9KB4E5mN74iETCH`
-  - ran: FEAR up to 1.68x  
-    CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
-  - ran: ELFONT up to 2.27x  
-    CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
 - RugCheck danger: blocked 23, ran 2, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: NONCE up to 2.6x  
     CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- flow below pace: blocked 20, ran 2, dumped 12, flat 3, open 3 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 4, dumped 18, flat 0, open 0 (saving losses: keep it)
+  - ran: FEAR up to 1.68x  
+    CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
+  - ran: ELFONT up to 2.27x  
+    CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
+  - ran: Optus up to 2.02x  
+    CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
+- flow below pace: blocked 20, ran 3, dumped 13, flat 3, open 1 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
+  - ran: SCHROD up to 1.56x  
+    CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
 - falling knife (code): blocked 17, ran 1, dumped 14, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- other: blocked 12, ran 4, dumped 7, flat 0, open 1 (mixed)
+- other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
@@ -191,13 +193,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 Meta: bitcoin-name parody and quantum have real buyers right now, animals are split (PumpFrog hot, the rest dying), and the Trump-dinner news is not what the trenches are trading. Bitcoin: three BITCOINER CAs carry $15-48k 5m with 63-77% buys, but BottomCoin is -99% and RUNES is at $97 5m, so the copies are splitting the same money and one is likely the original. Quantum: B00B5 ("Quantum Boobs", $43k 5m, 58% buys, 6 min old, +925% in 1h) is hot but crude and minutes old, so PASS for now; QROLL is fading at $1k 5m with 34% buys, and SCHROD has 89% buys but only $7k 5m, under my volume bar. Setups to research, not buy: PumpFrog (ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump, $46k 5m, 55% buys) and the 1.3h-old BITCOINER (CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH, $15.7k 5m, -4.6% over 1h), only after holder, bundle and Similar-tokens checks and only on a pullback that holds its buy ratio. IRL, bertcoin and MINION from the crawler summary are not in this scan data, so I'm not treating them as current and they're unverified; dead names to avoid: BottomCoin, TTP, USDC dog, SAT, Cockroach, NYSE, RUNES.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BITCOINER: $951,919 1h vol, $385,153 mcap, -5% 1h  
-  CA `CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH`
-- PumpFrog: $480,057 1h vol, $506,392 mcap, +498% 1h  
-  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
-- BITCOINER: $419,150 1h vol, $287,278 mcap, +265% 1h  
-  CA `BwimdpWYXYF94ZitFjo38PTURnDrnjoyt7HTV4rXpump`
+- B00B5: $239,216 1h vol, $10,734 mcap, -57% 1h  
+  CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
 - LAURA: $159,311 1h vol, $4,340,430 mcap, +52% 1h  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - SCHROD: $111,195 1h vol, $245,021 mcap, -18% 1h  
   CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
+- X: $100,289 1h vol, $4,882 mcap, -15% 1h  
+  CA `2vWpQTsZfvDjT5k5YAEHzpNmEq3UmomGLW9FqMPxpump`
+- Minecard: $64,406 1h vol, $15,071 mcap, +416% 1h  
+  CA `2TGin2FAj4mhz4SuMEQVh4GBLRA6zp7dXuoK4ULxpump`
