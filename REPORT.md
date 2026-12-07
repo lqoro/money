@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T19:20:48Z (paper trading, never real money)
+Updated 2026-12-07T19:35:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 313 routine calls and 3 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 4054 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 1 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 4058 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-07T19:20:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:19Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 19:34Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:27Z BTC (MIGRATED, $111,326 mcap, $10,474 5m vol): REJECT, Top 10 hold 53.2% ex-pool (>25%) (V13)  
+  CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
+- 19:23Z CORNIQ (FINAL_STRETCH, $14,979 mcap, $7,404 5m vol): PASS at conviction 3, PASS: CORNIQ is a +30% 5m spike with $7.4k flow in a 4-copy vamp field, no catalyst, and the bottom-buy gate fails. Blocker: chasing spike / no catalyst (V1, V6, V13).  
+  CA `5zwnNZFPyVJCskVNN91qSmX56ghSbZejgUFRnpBGpump`
 - 19:19Z BTC (MIGRATED, $168,303 mcap, $14,206 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump`
 - 19:08Z MIM (FINAL_STRETCH, $14,244 mcap, $4,523 5m vol): PASS at conviction 3, PASS: split crowd. This MIM is 13 copies in a vamp field and not the leader. The pumpswap MIM at $32k has the volume ($29k 5m vs $4.5k here). Also $4.5k 5m is under the $10k bar (V1, V3, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-07T19:20:48Z (paper trading, never real money)
   CA `6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump`
 - 18:52Z SANTAHAT (MIGRATED, $319,537 mcap, $64,119 5m vol): PASS at conviction 4, PASS. Santa Hat is a clean-holder Christmas copy with live flow, but it has no printed higher low and only 1.14x to its prior high. Blockers: "no higher low", "target too close". (V1, V6)  
   CA `4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru`
-- 18:27Z VCITY (MIGRATED, $71,694 mcap, $2,994 5m vol): REJECT, Top 10 hold 36.1% ex-pool (>25%) (V13)  
-  CA `12hGLWRaBgUNCXwLH76Ky6TMieatjvLSayLduoAopump`
-- 18:27Z PQC (MIGRATED, $292,450 mcap, $29,174 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `HVbWGU6G7D7mBa8pQVT4xnkx5BgXKZ9pFvRFvrEppump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- near the high / chasing: blocked 28, ran 6, dumped 19, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 29, ran 6, dumped 19, flat 1, open 3 (saving losses: keep it)
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
   - ran: wifmas up to 2.91x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- RugCheck danger: blocked 21, ran 1, dumped 19, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
@@ -193,13 +193,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 The trenches are trading cats, and quantum is the one story the crawler and the movers agree on. PQC (Post-Quantum Cat, $300k cap, $32k 5m, 75% buys, up 286% in 1h, 12 minutes old) leads, with POCAT (Poppy Cat, $133k, $9.3k 5m, 61% buys) and SIRIUS (first bitcoin cat, $78k, $7.5k 5m, 85% buys) behind it. The crawler's AMC and SIRIUS numbers ($227k and $124k caps) don't match scan_movers, where AMC is a $1.2k coin with zero 5m volume and down 98% in 1h, so I'm using the movers data and ignoring those figures. Fresh dev and AI jokes like Claus (Claude Claus, $11k cap, $35k 5m, six minutes old) and GitShip (SHIP, $14k, $477 5m) show up too, but Claus is launch-spike new-pair territory and I'd skip it. Research only, nothing is a buy yet: PQC on a pullback that holds 5m volume, after checking which cat is the original (similar tokens), holders, dev and bundles, since it's 12 minutes old and already up 286%; POCAT on a dip that keeps 5m above $10k; SIRIUS only if its 5m climbs back over $10k. Flow is real enough that this isn't a quiet market (V1, V6, V9).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SANTAHAT: $572,500 1h vol, $319,537 mcap, +134% 1h  
-  CA `4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru`
-- PQC: $513,558 1h vol, $1,134 mcap, -99% 1h  
-  CA `HVbWGU6G7D7mBa8pQVT4xnkx5BgXKZ9pFvRFvrEppump`
-- SOLCAT: $398,986 1h vol, $281,621 mcap, +418% 1h  
-  CA `6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump`
-- SIRIUS: $105,788 1h vol, $1,191 mcap, -99% 1h  
+- SIRIUS: $87,791 1h vol, $1,187 mcap, -99% 1h  
   CA `DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump`
-- QKey: $77,732 1h vol, $13,306 mcap, +100% 1h  
-  CA `DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump`
+- MIM: $74,778 1h vol, $13,943 mcap, +220% 1h  
+  CA `CLvXWViW9VJyQfkm8TjRognGBFdjDK9MqFNY5jNJykAE`
+- BTC: $63,340 1h vol, $111,326 mcap, +283% 1h  
+  CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
+- BTC: $55,508 1h vol, $186,082 mcap, +524% 1h  
+  CA `En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump`
+- STARKD: $54,212 1h vol, $8,948 mcap, +427% 1h  
+  CA `b1tis8FhLM7vZinPaDLQ6rPY45PiQzrezmCXqYXpump`
