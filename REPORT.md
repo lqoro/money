@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T09:59:06Z (paper trading, never real money)
+Updated 2026-12-07T10:14:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 12 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 3948 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 12 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3950 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-07T09:59:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:58Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 10:13Z: 6 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 10:13Z LAURA (MIGRATED, $180,779 mcap, $9,308 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
+  CA `CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH`
+- 10:11Z LAURA (MIGRATED, $4,167,791 mcap, $2,947 5m vol): PASS at conviction 2, PASS: big cap, no room. Prior high is 1.08x away, the $6.48M peak is 1.55x, and the story is fading. The copy-coin is 12h old with an AI claim, and the CA isn't on its own site. (V1, V6, V13)  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- 10:05Z Jesus (MIGRATED, $99,297 mcap, $3,137 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 36.4% of supply (>20%) (V17)  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 09:59Z PumpFrog (MIGRATED, $1,989,691 mcap, $4,283 5m vol): PASS at conviction 2, PASS: flow below pace (5m $4.3k at 0.43x the hour), $2M cap with the prior peak only 1.2x away. Parody frog with no story. (V1, V6)  
+  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
 - 09:54Z Smug (MIGRATED, $49,295 mcap, $15,021 5m vol): PASS at conviction 3, PASS: Smug Cat is 23.5% off a 29-minute-old spike high, not pushing into it, with no printed higher low and no catalyst. Blockers: "no breakout", "too new", and the bottom-buy gate. (V1, V6)  
   CA `71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump`
 - 09:51Z TERELAC (MIGRATED, $56,350 mcap, $15,338 5m vol): PASS at conviction 2, PASS: 82% off the $318k high with no printed higher low, a 6-day-old site that doesn't show this CA, and 11 same-ticker copies. Falling knife (V1, V6, V13).  
@@ -88,25 +96,17 @@ Updated 2026-12-07T09:59:06Z (paper trading, never real money)
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 09:24Z MEME (DIP, $777,372 mcap, $2,019 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.52x the hour's pace, under 0.6x)  
   CA `6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump`
-- 09:14Z PumpFrog (MIGRATED, $1,638,164 mcap, $5,520 5m vol): PASS at conviction 3, PASS: $1.64M cap, first resistance (the $1.89M peak) only 1.15x away, and 5m buys are 48% with no breakout printing. Big cap, no room. Same-ticker crowd of 23 (V13).  
-  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
-- 09:05Z TERELAC (MIGRATED, $77,502 mcap, $8,842 5m vol): PASS at conviction 3, PASS: TERELAC is down 76% from a $318k peak with no printed higher low, and its theme is pacing at 0.76x, so the bottom-buy rule blocks it. Blockers: "no higher low", "chasing" no, "narrative not rising". Not a probe. (V1, V6, V13)  
-  CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
-- 09:02Z DOOM (MIGRATED, $45,054 mcap, $34,839 5m vol): PASS at conviction 3, PASS: DOOM is nine minutes old, sitting 1.7% off its own peak on a 6x volume spike, with no printed higher low. Blocker: chasing spike. (V1, V6)  
-  CA `GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump`
-- 08:52Z Shrek (FINAL_STRETCH, $13,866 mcap, $3,708 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
-  CA `CJqZWY8EYQDkXy9xs2TD4t2bodZ6kS18y1eKbxAnpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 11, dumped 30, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 10, dumped 30, flat 3, open 1 (saving losses: keep it)
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- too new / sniping: blocked 24, ran 5, dumped 18, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 24, ran 5, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
   - ran: ELFONT up to 2.27x  
@@ -140,17 +140,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
   - ran: Blip up to 1.66x  
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- bundles over the line: blocked 6, ran 2, dumped 3, flat 1, open 0 (mixed)
+- bundles over the line: blocked 6, ran 2, dumped 3, flat 0, open 1 (mixed)
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
+- crowd leaving / fading volume: blocked 6, ran 1, dumped 4, flat 0, open 1 (saving losses: keep it)
+  - ran: P=syop up to 1.91x  
+    CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
 - thin 5m volume: blocked 6, ran 2, dumped 2, flat 2, open 0 (mixed)
   - ran: DAO up to 2.76x  
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- dev share over 1%: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-06, claude-opus-5-5)
 Nothing has a positive after-cost edge yet. Before costs the whole filtered universe roughly breaks even (about -0.9% average). The estimated 9.3% round trip on a $10 buy turns that into -10.2%. The 1.5x / -20% plan only breaks even if about 42% of coins hit 1.5x before -20%, and only FINAL_STRETCH clears that: 44.1% of 34 coins, net +1.4%. With 34 samples the 95% range on that hit rate is roughly 27–61%, and one runner (Fluffball) is counted twice. Counted once, the net is about 0%, so it is noise. The routine model gave zero would-buys in 24h. It passed on all 67 coins it researched, including Fluffball (13x) and Blep (7x), so there is nothing to compare. Its passes (-10.6%) did no better than the coins the checklist failed (-8.3%).
@@ -191,13 +193,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 Trencher: The meta on the board is animals and Satoshi/Bitcoin-name jokes, with a fresh RPOW pump and a "Laura" name cluster as secondary themes. The Trump-dinner and Christmas stories from the feed don't show up as movers, so I'm not counting them. Rising: SATINU (+81% in 1h, 76% buys, $549k cap, $6.2k 5m) and RPOW (30 min old, +92% in 1h, $6.3k cap, but only $802 5m). Fading: FISHBILL (-97%, zero 5m buys), Inucoin and GOON (almost no 5m volume), and Forever Laura (-5% at $4.2M on $2.6k 5m). Nothing on the board clears the $10k 5m bar, so no buys yet; SATINU is the one to watch, with entry only if 5m volume clears $10k with buys holding above 60%, after holder, dev and bundle checks, initials at 2x, and a stop under its recent low. Popdog ($9.6k cap, 1.1h old, 63% buys) and RPOW are research candidates only, since both are under the migrated floor and too young to read.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DOOM: $257,120 1h vol, $1,350 mcap, -97% 1h  
+- DOOM: $193,694 1h vol, $1,343 mcap, -98% 1h  
   CA `GyTkD8cFCExDbuBRnnfMPHwumFRv2nCmFmYCQSCppump`
-- Popdog: $162,337 1h vol, $7,193 mcap, -82% 1h  
-  CA `C39jyGXQ2xxFhBDDALYKFGa4h6vDEeH4fKNeXhjXpump`
 - Smug: $152,390 1h vol, $51,776 mcap, +99% 1h  
   CA `71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump`
 - TERELAC: $140,877 1h vol, $56,698 mcap, -29% 1h  
   CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
-- SATINU: $108,563 1h vol, $549,279 mcap, +81% 1h  
-  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
+- PumpFrog: $118,669 1h vol, $1,985,874 mcap, +28% 1h  
+  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
+- LAURA: $39,940 1h vol, $180,779 mcap, +162% 1h  
+  CA `CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH`
