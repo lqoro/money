@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T22:37:41Z (paper trading, never real money)
+Updated 2026-12-07T22:52:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 325 routine calls and 0 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 4088 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 324 routine calls and 0 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 4091 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-07T22:37:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:36Z: 9 coins, 8 with pairs, 1 passed the market filters, 1 researched
+- 22:52Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:51Z LAURA (MIGRATED, $1,212,542 mcap, $2,007 5m vol): PASS at conviction 2, PASS: flow below pace ($2.0k 5m at 0.38x hourly), 84% off a $7.4M peak, theme at 0.49x pace with no catalyst. Dead story, not a dip. (V1, V6)  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- 22:41Z SNORP (FINAL_STRETCH, $16,911 mcap, $6,961 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
+  CA `FZPkheKpzj7BLhtZnpj58skvhfEDJ7uDvekM7J4Mpump`
 - 22:37Z Chadmas (MIGRATED, $246,736 mcap, $13,546 5m vol): PASS at conviction 3, PASS: 5m spike at 8.4x pace with sellers on 134 of 200 trades, no printed higher low, and the first resistance (the $298k peak) is only 1.21x away. Blockers: "chasing spike", "flow below pace" on buy share, "no higher low", "target too close". (V1, V6)  
   CA `ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump`
 - 22:28Z ZAP (DIP, $66,731 mcap, $42,336 5m vol): PASS at conviction 3, PASS: too new, still dumping. ZAP is 30 min old, 41% off a 12-min-old peak, and down 32% on the 5m. No printed higher low, no catalyst. Blockers: "too new" and "no catalyst." (V1, V6)  
@@ -92,34 +96,30 @@ Updated 2026-12-07T22:37:41Z (paper trading, never real money)
   CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
 - 21:52Z 2027 (FINAL_STRETCH, $16,332 mcap, $12,141 5m vol): PASS at conviction 3, PASS: 22-copy "2027" vamp field, sellers 977 vs buys 459 on 5m (0.32 buy share), and a +30% 5m spike is chasing. Not a structure I'll pay for (V1, V6, V13).  
   CA `CUEMXmdmd238hEfQbJ2MYqpXzs5qQNCpHR1Lddvypump`
-- 21:42Z SHRINCS (MIGRATED, $73,609 mcap, $2,196 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
-  CA `BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T`
-- 21:42Z MIAOMIAO (MIGRATED, $151,241 mcap, $3,285 5m vol): PASS at conviction 3, PASS: 5m flow is 0.15x the hourly pace, and this isn't the vamp-field leader. Blockers: "flow below pace", "split crowd", "no higher low". (V1, V3, V6)  
-  CA `BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 9, dumped 31, flat 2, open 2 (saving losses: keep it)
-  - ran: testicle up to 1.65x  
-    CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
+- top 10 over 25%: blocked 43, ran 8, dumped 30, flat 2, open 3 (saving losses: keep it)
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- too new / sniping: blocked 35, ran 6, dumped 26, flat 0, open 3 (saving losses: keep it)
+  - ran: Terminal up to 1.79x  
+    CA `termzuk23GVuXjCwPJyATngM7GLXg2uMfw5KxM6uNiY`
+- too new / sniping: blocked 35, ran 6, dumped 27, flat 0, open 2 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- flow below pace: blocked 32, ran 8, dumped 19, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 32, ran 7, dumped 19, flat 3, open 3 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
-  - ran: LAURA up to 1.54x  
-    CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+  - ran: SCHROD up to 1.84x  
+    CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
 - near the high / chasing: blocked 31, ran 7, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
@@ -140,17 +140,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
   - ran: FAIR up to 1.65x  
     CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
-- bundles over the line: blocked 7, ran 2, dumped 3, flat 1, open 1 (mixed)
+- bundles over the line: blocked 6, ran 2, dumped 2, flat 1, open 1 (mixed)
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
-- thin 5m volume: blocked 7, ran 2, dumped 2, flat 3, open 0 (mixed)
+- thin 5m volume: blocked 6, ran 1, dumped 2, flat 3, open 0 (saving losses: keep it)
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-  - ran: LAURA up to 1.54x  
-    CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- dev share over 1%: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
+- crowd leaving / fading volume: blocked 5, ran 0, dumped 5, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-07, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% net. Every setup was negative: MIGRATED -11.9% (n=139), FINAL_STRETCH -8.1% (n=26) and DIP -1.4% (n=21). Before costs the whole sample was about flat (-0.7%), so the 9.5% round-trip cost on a $10 buy causes almost all of the loss. To break even, the simple plan needs about 42% of coins to reach 1.5x, and only 24.7% did. DIP looks closest, but two of its 21 entries are the same coin (Blip), which ran 5-6x. Without those two, DIP is about -5.8%, so no one should trust it at this sample size. The routine model made zero would-buys, so we can't say whether its picks beat the coins it passed on. The coins it saw and passed on did -7.8% (n=114), against -13.9% for coins the checklist blocked (n=72). That gap is about 1.3 standard errors, so it is weak evidence at best. It also passed on the day's best runner, Blip, at 117k and 1.2h old.
@@ -191,13 +189,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 Scan_movers doesn't show a holiday meta anymore: Chadmas is at $2 of 5m volume and Baby Grinch at $9, and the crawler's Santa Inu and Baby Grinch numbers don't match the scanner, so I'm trusting the scanner. The live themes are a year-number coin ("2027", $17.5k cap, 12.4k 5m, +776% 1h, but only 32% buys, so it's being sold into), cats that are mostly fading (MIAOMIAO still 66% buys but its 5m is about 15% of its hourly pace, SAT and XENA sliding), and generic or copy names (ALT at 56% buys, USDC2 with zero buys). The 15 movers total about $54k of 5m volume, not the $150k the crawler said: active but thin, not quiet. Setups to research, not buys: WORTH (63% buys, 6.6k 5m on a $239k cap, needs 5m back above $10k), 2027 only as a small probe if buys climb back above 50%, and AXOLOTL if its 5m clears $10k with buys holding. Holder, dev and bundle checks run on each before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- AXOLOTL: $217,092 1h vol, $77,992 mcap, +254% 1h  
-  CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
+- AMC: $504,607 1h vol, $29,243 mcap, -51% 1h  
+  CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
 - ZAP: $191,296 1h vol, $69,056 mcap, +181% 1h  
   CA `DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump`
-- STEVE: $40,473 1h vol, $2,589 mcap, -86% 1h  
-  CA `6pYPgyJ46EHjDxbnjQg2stpZDjfNnrkiTPD4PShdpump`
-- ALT: $36,788 1h vol, $1,782 mcap, -29% 1h  
-  CA `5TBMvmkTM9wFMrRiEu6f26jAaf2AZtLrGTxL9NNzpump`
-- bob: $32,700 1h vol, $14,141 mcap, -8% 1h  
-  CA `7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump`
+- LAURA: $62,591 1h vol, $1,212,542 mcap, +7% 1h  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- SNORP: $33,342 1h vol, $18,536 mcap, +885% 1h  
+  CA `FZPkheKpzj7BLhtZnpj58skvhfEDJ7uDvekM7J4Mpump`
+- 2027: $30,787 1h vol, $1,534 mcap, -94% 1h  
+  CA `CUEMXmdmd238hEfQbJ2MYqpXzs5qQNCpHR1Lddvypump`
