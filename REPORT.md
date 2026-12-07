@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T05:57:28Z (paper trading, never real money)
+Updated 2026-12-07T06:12:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 259 routine calls and 12 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3900 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 12 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 3901 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-07T05:57:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:56Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 06:11Z: 4 coins, 4 with pairs, 2 passed the market filters, 2 researched
 
 ## Coins it looked at, and why it passed
+- 06:12Z PumpFrog (MIGRATED, $1,479,017 mcap, $4,079 5m vol): PASS at conviction 3, PASS: 5m flow is $4k at 0.47x pace, the first resistance is 1.28x away, and it's a $1.48M coin with no room. Blocker: flow below pace, target too close, big cap no room. (V1, V6)  
+  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
+- 06:11Z MEME (DIP, $664,201 mcap, $7,849 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
+  CA `6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump`
+- 06:03Z TERELAC (MIGRATED, $122,099 mcap, $11,465 5m vol): PASS at conviction 2, PASS: chasing. Sitting 1.5% off a peak set minutes ago after +259% in 1h and +37% on the last 5m candle, with no narrative behind it (V1, V6).  
+  CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
 - 05:55Z Zhdun (FINAL_STRETCH, $20,956 mcap, $23,714 5m vol): PASS at conviction 3, PASS: up 123% on 5m and 969% on the hour, so the spike is the whole chart. Chasing, and the copy field is crowded (V1, V6, V13).  
   CA `DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump`
 - 05:53Z SAT (FINAL_STRETCH, $12,941 mcap, $5,056 5m vol): PASS at conviction 2, PASS: pump.fun bonding-curve copy in an 18-coin cat field, $5k 5m, peak $33.6k, no catalyst. Blocker: "too new / sniping" and "dead story". (V1, V6, V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-07T05:57:28Z (paper trading, never real money)
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 05:34Z FISHBILL (MIGRATED, $68,454 mcap, $7,960 5m vol): PASS at conviction 3, PASS: chasing spike, 2.5% off a 25-minute-old high, +51% on 5m, buys under sells. Blockers "chasing" and "chasing spike" (V1, V6).  
   CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
-- 05:30Z SCHROD (MIGRATED, $290,946 mcap, $6,097 5m vol): PASS at conviction 2, PASS: "no higher low", sellers 97% of 5m flow, and the site doesn't show this CA. Falling knife with a quantum meta that's already moved on. (V1, V3, V6)  
-  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- 05:26Z PumpFrog (MIGRATED, $1,438,218 mcap, $4,852 5m vol): PASS at conviction 2, PASS: no breakout, first resistance only 1.23x away, and the narrative isn't live. PumpFrog is one of 23 same-ticker copies. (V1, V6, V13)  
-  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
-- 05:25Z BITCOINER (DIP, $235,534 mcap, $5,667 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.52x the hour's pace, under 0.6x)  
-  CA `CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,33 +106,31 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- near the high / chasing: blocked 26, ran 6, dumped 15, flat 1, open 4 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 7, dumped 15, flat 1, open 4 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- flow below pace: blocked 21, ran 3, dumped 12, flat 2, open 4 (saving losses: keep it)
+- flow below pace: blocked 20, ran 3, dumped 11, flat 2, open 4 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- too new / sniping: blocked 21, ran 4, dumped 16, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
-- RugCheck danger: blocked 20, ran 2, dumped 18, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 1, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-  - ran: MEME up to 1.6x  
-    CA `6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump`
-- falling knife (code): blocked 16, ran 1, dumped 12, flat 2, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 1, dumped 12, flat 2, open 2 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
@@ -193,11 +191,11 @@ Meta: the bitcoin-parody cluster has the only 1h momentum with real flow, but it
 ## Moving most in its scans, last 30 min (1h volume)
 - SATINU: $1,004,730 1h vol, $468,332 mcap, +406% 1h  
   CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
+- MEME: $623,188 1h vol, $664,201 mcap, +130% 1h  
+  CA `6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump`
 - BI: $211,070 1h vol, $489,742 mcap, +5% 1h  
   CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
-- Zhdun: $103,575 1h vol, $18,781 mcap, +858% 1h  
-  CA `DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump`
-- FISHBILL: $98,064 1h vol, $62,406 mcap, +142% 1h  
-  CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
-- LAURA: $79,752 1h vol, $5,175,046 mcap, -2% 1h  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- TERELAC: $126,882 1h vol, $117,273 mcap, +245% 1h  
+  CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
+- PumpFrog: $104,397 1h vol, $1,479,017 mcap, +7% 1h  
+  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
