@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-06T23:53:25Z (paper trading, never real money)
+Updated 2026-12-07T00:08:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 12 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 4087 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 65 coins being followed, 3836 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-06T23:53:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:52Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 00:08Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:58Z SAT (MIGRATED, $92,804 mcap, $9,208 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
+  CA `6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H`
 - 23:51Z IRL (MIGRATED, $80,676 mcap, $13,176 5m vol): PASS at conviction 2, PASS: "IRL" is the leader of a 24-copy "life" field, but 5m sellers beat buyers (158 vs 165), the theme runs at 0.48x pace, and there's no printed higher low, only a bounce off a $24k low. (V1, V6, V13)  
   CA `mgR1XByapRb8ZYbru6K48EHpkhyb9qmeqtDsomnpump`
 - 23:47Z 👍 (MIGRATED, $34,022 mcap, $7,748 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
@@ -94,24 +96,22 @@ Updated 2026-12-06T23:53:25Z (paper trading, never real money)
   CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
 - 23:36Z LAURA (MIGRATED, $43,824 mcap, $4,496 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump`
-- 23:31Z GARY (DIP, $50,510 mcap, $2,160 5m vol): REJECT, Dev holds 5.5% (>1%) (V13, V17)  
-  CA `DxTdzVQuedcXZYZEDsfnaZq28xNb5oHRd8b3veyDpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 9, dumped 30, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 9, dumped 31, flat 2, open 4 (saving losses: keep it)
   - ran: Poop up to 2.07x  
     CA `9CJitU1qjFAZwgELvKWnEqv6MYvhMnvtEtbEMvDzBPKw`
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
-- RugCheck danger: blocked 25, ran 2, dumped 21, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 25, ran 2, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: NONCE up to 2.6x  
     CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- near the high / chasing: blocked 24, ran 6, dumped 16, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 7, dumped 16, flat 1, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
@@ -130,9 +130,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
-- falling knife (code): blocked 16, ran 1, dumped 11, flat 2, open 2 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 2, dumped 11, flat 2, open 1 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
+  - ran: NYSE up to 1.58x  
+    CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
 - other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
@@ -140,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
   - ran: Blip up to 1.66x  
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
-- bundles over the line: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: SQ276 up to 2.36x  
     CA `eNLBKxKicXvem5NHnXWayR7aKzY8QLdhMtDNJKzpump`
   - ran: SCUM up to 1.58x  
@@ -197,9 +199,9 @@ The movers aren't quiet. The strongest lane is quantum and bitcoin parody: WBTC 
   CA `HUWZbuhu3sa5ff8ss27k8EFxuhYTDzUvT3CSZEzxpump`
 - QAURA: $437,093 1h vol, $281,295 mcap, +259% 1h  
   CA `9UZVhssVEckj7BHx7H7AW1W3godJgW8eU3Kd4Ygnpump`
-- LAURA: $227,735 1h vol, $43,862 mcap, -71% 1h  
-  CA `3D4uB96U3ieoC6VcscDDSq1LmikkgsiRqujfNYvhpump`
 - WBTC: $217,982 1h vol, $287,327 mcap, -39% 1h  
   CA `Cu7UgYXspvL3TCmD27A6rhYttvLjHWps5h732MF1pump`
 - Singularity: $179,488 1h vol, $47,477 mcap, -42% 1h  
   CA `C3wCv3NwTTLW9czPXgQWEC8DuhYvtwfQTzduxTkppump`
+- SAT: $148,245 1h vol, $88,755 mcap, +85% 1h  
+  CA `6NbLeQbCL9Riqp82dQwCft1Ki9B92SZ1xYkFuARV3X6H`
