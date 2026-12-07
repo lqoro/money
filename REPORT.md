@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T15:48:50Z (paper trading, never real money)
+Updated 2026-12-07T16:04:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 310 routine calls and 12 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 4020 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 58 coins being followed, 4023 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-07T15:48:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:48Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 16:03Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:00Z QUANTOSHI (MIGRATED, $81,050 mcap, $5,726 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
+  CA `EQXtvzvFmdgQBwNFSzgXptwEJxLMASMd6eTxbdHbpump`
+- 15:54Z CelebrityGPT (MIGRATED, $75,561 mcap, $17,135 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 74.5% of supply (>20%) (V17)  
+  CA `BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump`
+- 15:53Z POPPY (MIGRATED, $278,703 mcap, $65,222 5m vol): PASS at conviction 4, PASS: flow below pace on a MIGRATED coin (5m at 0.85x the hourly pace) with no printed higher low. The story is real, but the money shape is only half there (V1, V6).  
+  CA `AdV7Hx6peVCheoD2Xm57kZzNNGsuERNkunGRdVCiPk2v`
+- 15:51Z doug (FINAL_STRETCH, $13,571 mcap, $3,341 5m vol): REJECT, Top 10 hold 41.3% ex-pool (>25%) (V13)  
+  CA `6BRFcHqYTH3DHdwBw826EFLdJMNH8uLcs9i8B5gopump`
+- 15:50Z LAURA (MIGRATED, $4,625,600 mcap, $5,566 5m vol): PASS at conviction 3, PASS: no printed higher low, the theme is at 0.51x pace, and the "Saylor" claim has no source. Blocker: "no higher low" (V1, V6).  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 15:46Z HERD (FINAL_STRETCH, $15,626 mcap, $6,022 5m vol): PASS at conviction 2, PASS: HERD is a callout-farm mechanic in a 10-copy "herd" field, with 5m flow under $10k and top 10 at 24.5%. Blocker: no live story. (V1, V6, V13)  
   CA `7jR4qmPb5NoC2rrPMn6yoNozw8b1K7GEznft8jANi3RR`
 - 15:39Z BCAT (MIGRATED, $218,918 mcap, $17,714 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -86,20 +96,10 @@ Updated 2026-12-07T15:48:50Z (paper trading, never real money)
   CA `6PockCsoXZWUfteUASsLkW7LpPVEPj8nXhB1B3ujpump`
 - 15:09Z CelebrityGPT (MIGRATED, $67,930 mcap, $9,078 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 68.7% of supply (>20%) (V17)  
   CA `BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump`
-- 15:05Z LAURA (MIGRATED, $4,892,675 mcap, $1,944 5m vol): REJECT, 5m volume $1,944 is dead (<$2,000) (V1)  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 14:56Z Jesus (DIP, $122,892 mcap, $5,695 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 36.7% of supply (>20%) (V17)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- 14:55Z LOU (DIP, $375,690 mcap, $16,462 5m vol): PASS at conviction 3, PASS: blocker "theme pace". No story, 0.62x theme pace, nothing printed to bottom-buy. Saw-tooth chart, not a DIP. (V1, V6, V13)  
-  CA `2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump`
-- 14:19Z LAURA (MIGRATED, $5,022,924 mcap, $2,844 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.07x the hourly average), no bottom-buy catalyst, and the project site is 0.6 days old and doesn't show this CA. Farm-shaped until proven otherwise. (V1, V6, V13)  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 14:18Z SI-01 (MIGRATED, $60,144 mcap, $12,502 5m vol): PASS at conviction 3, PASS: flow below pace (0.72x hourly), no printed higher low, theme at 0.69x across 5 copies in an 8-ticker field. Crowded joke-name copy (V1, V13).  
-  CA `Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 43, ran 10, dumped 29, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 11, dumped 29, flat 3, open 1 (saving losses: keep it)
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- RugCheck danger: blocked 18, ran 1, dumped 17, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 1, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - falling knife (code): blocked 16, ran 1, dumped 13, flat 2, open 0 (saving losses: keep it)
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
   - ran: FAIR up to 1.65x  
     CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
-- thin 5m volume: blocked 9, ran 2, dumped 2, flat 2, open 3 (mixed)
+- thin 5m volume: blocked 9, ran 2, dumped 3, flat 2, open 2 (mixed)
   - ran: DAO up to 2.76x  
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
@@ -191,13 +191,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 Animals and crypto-joke names are the meta. They're the only movers with buyers and real 5m volume: Bitcoin Cat (BCAT, $219k cap, $17.7k 5m, 89% buys, +620% in the hour), HERD and doug (pumpfun, $6k and $3.7k 5m, 61-62% buys), Xiaobai the Raccoon (thinner, 48% buys), and crypto-history jokes HASHCASH (HASH, $48k cap, $32k 5m, 64% buys) and Catoshi (CATOSHI, $19k cap but only $830 5m, fading). Celebrity and Elon names are dying on 5m: IShowSpeed at zero volume, Panora at 0% buys, Elon Quantum Coge at $97. The Trump, dinner and quantum headlines have no ticker with real flow in the movers. Setups to research, not buy yet: Poppy (CA 6SjiDj8z...TG1qu8, $48k cap, $36k 5m, 56% buys, about 12 min old) and HASH are migrated and inside the age and volume rules. BCAT has the cleanest flow but is chase territory after +620%, so only look on a pullback that holds volume. Poppy has a second CA with the same name at $4k, so confirm the right token first. HASH's crawler numbers (11% buys, $632 5m) contradict the scan's 64% and $32k, so re-check live before trusting either. Holder, dev and bundle checks run on each before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- POPPY: $917,057 1h vol, $278,703 mcap, +1020% 1h  
+  CA `AdV7Hx6peVCheoD2Xm57kZzNNGsuERNkunGRdVCiPk2v`
 - Poppy: $219,657 1h vol, $48,309 mcap, +109% 1h  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- LOU: $184,319 1h vol, $1,309 mcap, -100% 1h  
-  CA `2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump`
+- CelebrityGPT: $213,404 1h vol, $75,005 mcap, +166% 1h  
+  CA `BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump`
 - BCAT: $174,001 1h vol, $218,918 mcap, +620% 1h  
   CA `BpTDjUSXp8mhjcwbJsswF76F5iPm4aD298nYoPfhpump`
-- Xiaobai: $125,792 1h vol, $10,437 mcap, +248% 1h  
-  CA `8MX4WTcBnzRwY2Fs7exiQxbdXEyYbsn91WUmpdR6XniF`
-- HASH: $72,296 1h vol, $48,404 mcap, +92% 1h  
-  CA `6PockCsoXZWUfteUASsLkW7LpPVEPj8nXhB1B3ujpump`
+- POPPY: $138,794 1h vol, $27,377 mcap, -3% 1h  
+  CA `3bXSExbxSVfsmk1KJzZhM7zgsHxGzrS2ofumeXJUpump`
