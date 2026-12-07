@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T05:11:51Z (paper trading, never real money)
+Updated 2026-12-07T05:27:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 254 routine calls and 12 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3888 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 255 routine calls and 12 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 3889 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-07T05:11:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:11Z: 10 coins, 10 with pairs, 0 passed the market filters, 0 researched
+- 05:26Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:26Z PumpFrog (MIGRATED, $1,438,218 mcap, $4,852 5m vol): PASS at conviction 2, PASS: no breakout, first resistance only 1.23x away, and the narrative isn't live. PumpFrog is one of 23 same-ticker copies. (V1, V6, V13)  
+  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
+- 05:25Z BITCOINER (DIP, $235,534 mcap, $5,667 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.52x the hour's pace, under 0.6x)  
+  CA `CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH`
+- 05:25Z MEME (MIGRATED, $385,248 mcap, $28,437 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump`
+- 05:25Z survivor (no setup, $11,843 mcap, $32,183 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `uozPcWrmizeSxfid9MFy2c397uP7x2QzPz8p29apump`
+- 05:19Z NYSE (MIGRATED, $86,895 mcap, $2,449 5m vol): PASS at conviction 3, PASS: flow below pace, a crowded 17-copy ticker field, and no bottom-buy catalyst. Blockers: "flow below pace" and "crowded field". (V1, V6, V13)  
+  CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
 - 05:05Z BI (MIGRATED, $392,876 mcap, $16,167 5m vol): PASS at conviction 2, PASS: flow below pace (0.24x hourly), not the vamp leader (SATINU has 4x the 5m volume), and a +111% 5m spike with no higher low. Copy of a copy. (V1, V6, V13)  
   CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
 - 04:59Z SATINU (MIGRATED, $651,361 mcap, $52,755 5m vol): PASS at conviction 2, PASS: chasing spike. 5m candle up 62%, 28 same-name copies, and the site doesn't show this CA. (V1, V6, V13)  
@@ -86,44 +96,36 @@ Updated 2026-12-07T05:11:51Z (paper trading, never real money)
   CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
 - 04:40Z PumpFrog (MIGRATED, $1,263,751 mcap, $4,425 5m vol): PASS at conviction 2, PASS: flow below pace on a $1.26M MIGRATED coin with no printed higher low. Blockers: flow below pace, big cap no room, no higher low. Not a probe. (V1, V6)  
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
-- 04:39Z BITCOINER (DIP, $283,890 mcap, $6,699 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.28x the hour's pace, under 0.6x)  
-  CA `CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH`
-- 04:39Z MEME (MIGRATED, $204,419 mcap, $25,132 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump`
-- 04:34Z NYSE (MIGRATED, $57,238 mcap, $8,659 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, 80% off the high, and 17 copies of the ticker. Parody. (V1, V13)  
-  CA `FZn8YubMe7q8GKQGB4SKr4gPxYczi2v7asu4sxnWpump`
-- 04:19Z BI (MIGRATED, $262,288 mcap, $35,283 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
-- 04:07Z LAURA (MIGRATED, $5,988,813 mcap, $26,784 5m vol): PASS at conviction 3, PASS: LAURA is 7% off a $6.45M high after a +37% hour, with the first resistance 1.08x away and an unverified site. Chasing a spike at the top (V1, V6).  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 9, dumped 34, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 9, dumped 33, flat 3, open 0 (saving losses: keep it)
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- near the high / chasing: blocked 26, ran 7, dumped 16, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 7, dumped 15, flat 1, open 2 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- flow below pace: blocked 22, ran 3, dumped 13, flat 2, open 4 (saving losses: keep it)
+- flow below pace: blocked 23, ran 4, dumped 13, flat 2, open 4 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- RugCheck danger: blocked 22, ran 1, dumped 19, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 2, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- too new / sniping: blocked 21, ran 4, dumped 17, flat 0, open 0 (saving losses: keep it)
+  - ran: BI up to 1.69x  
+    CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
+- too new / sniping: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
   - ran: ELFONT up to 2.27x  
@@ -133,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 15, ran 1, dumped 11, flat 2, open 1 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- other: blocked 11, ran 4, dumped 7, flat 0, open 0 (mixed)
+- other: blocked 12, ran 4, dumped 7, flat 0, open 1 (mixed)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: XWRAPPED up to 1.8x  
@@ -193,9 +195,9 @@ The meta from scan_movers is bitcoin-parody animals, and it's the only cluster w
   CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
 - SATINU: $654,587 1h vol, $689,749 mcap, +646% 1h  
   CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
-- LAURA: $137,604 1h vol, $5,765,798 mcap, +3% 1h  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- SCHROD: $73,198 1h vol, $332,286 mcap, +5% 1h  
-  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- PAWS: $38,824 1h vol, $3,373 mcap, -44% 1h  
-  CA `C7VcXdVyyqMfXfiK6TpCkHLriKQ5jGRX2cXWCxpPpump`
+- MEME: $584,400 1h vol, $385,248 mcap, +449% 1h  
+  CA `6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump`
+- BITCOINER: $127,788 1h vol, $228,253 mcap, -22% 1h  
+  CA `CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH`
+- PumpFrog: $59,085 1h vol, $1,438,218 mcap, +17% 1h  
+  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
