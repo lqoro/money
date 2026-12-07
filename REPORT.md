@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T12:15:21Z (paper trading, never real money)
+Updated 2026-12-07T12:30:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 296 routine calls and 12 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3975 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 297 routine calls and 12 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 3979 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-07T12:15:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:14Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 12:29Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:22Z Bobo (MIGRATED, $43,536 mcap, $18,808 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
+  CA `HjdQQYaXZ55auBS7aqV7bjavV6vwkHnhx191dkC4o57Q`
+- 12:16Z PumpFrog (MIGRATED, $2,136,398 mcap, $3,670 5m vol): PASS at conviction 2, PASS. PumpFrog is 10% off its high with 5m flow at 0.79x pace, $3.7k of 5m volume, and the high only 1.11x away in a 19-copy vamp field. The site doesn't even show the CA (V3, V6, V13).  
+  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
 - 12:10Z STC (MIGRATED, $76,831 mcap, $2,835 5m vol): PASS at conviction 3, PASS: flow below pace (0.31x hourly, $2.8k 5m), no printed higher low, no catalyst on a bottom buy. Crowded 19-copy shitcoin field. (V1, V6, V13)  
   CA `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
 - 11:56Z SCHROD (MIGRATED, $817,515 mcap, $6,620 5m vol): PASS at conviction 3, PASS: chasing. SCHROD is up 80% in an hour and sits 10% off its high with no pullback to buy, 5m flow is $6.6k under the $10k floor, and the site is 12 hours old and still says "CA coming soon" (V3, V6). Blocker: "chasing" with "no higher low" and "flow below floor".  
@@ -92,27 +96,16 @@ Updated 2026-12-07T12:15:21Z (paper trading, never real money)
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
 - 11:24Z STC (MIGRATED, $70,125 mcap, $5,080 5m vol): PASS at conviction 2, PASS: flow below pace. 5m is $5.1k, 0.21x the hourly average, and 19 copies share the ticker. Not a bottom buy either. (V1, V6, V13)  
   CA `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
-- 11:10Z SCHROD (MIGRATED, $449,611 mcap, $2,239 5m vol): PASS at conviction 3, PASS: target too close (1.17x to the prior high), no printed higher low, and no story anyone is telling. A cat-qubit coin with a 10-hour-old site that doesn't show its own CA. Pass. (V1, V6)  
-  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- 10:59Z LAURA (MIGRATED, $177,033 mcap, $5,076 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
-  CA `CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 10, dumped 31, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 10, dumped 31, flat 3, open 1 (saving losses: keep it)
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- near the high / chasing: blocked 25, ran 6, dumped 16, flat 1, open 2 (saving losses: keep it)
-  - ran: PlanB up to 1.61x  
-    CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
-  - ran: EET up to 1.6x  
-    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-  - ran: wifmas up to 2.91x  
-    CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
 - too new / sniping: blocked 25, ran 5, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
@@ -120,6 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
+- near the high / chasing: blocked 24, ran 6, dumped 16, flat 1, open 1 (saving losses: keep it)
+  - ran: PlanB up to 1.61x  
+    CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
+  - ran: EET up to 1.6x  
+    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
+  - ran: wifmas up to 2.91x  
+    CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
 - flow below pace: blocked 21, ran 3, dumped 11, flat 3, open 4 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
@@ -195,11 +195,11 @@ The meta on the scan is animals and crude jokes, not the news. Smug Cat (53% buy
 ## Moving most in its scans, last 30 min (1h volume)
 - STC: $108,159 1h vol, $75,926 mcap, +1% 1h  
   CA `Ce8HnnYGfxTG4svmGjM4fEFBE3eZZvTvf71igBLtpump`
-- SCHROD: $67,778 1h vol, $817,515 mcap, +81% 1h  
-  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- GYAT: $44,992 1h vol, $32,431 mcap, +25% 1h  
-  CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
-- LAURA: $37,440 1h vol, $4,037,162 mcap, -7% 1h  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- Catcoin: $37,051 1h vol, $2,832 mcap, -29% 1h  
-  CA `5ZSJWBukM4Syfk55WXt7eSGCDp5Q1Yt1SZVF27LBpump`
+- Bobo: $93,686 1h vol, $45,620 mcap, +81% 1h  
+  CA `HjdQQYaXZ55auBS7aqV7bjavV6vwkHnhx191dkC4o57Q`
+- PumpFrog: $55,953 1h vol, $2,136,398 mcap, +7% 1h  
+  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
+- Smug: $14,519 1h vol, $26,797 mcap, -36% 1h  
+  CA `71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump`
+- Suzy: $10,552 1h vol, $458,011 mcap, -5% 1h  
+  CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
