@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T20:51:42Z (paper trading, never real money)
+Updated 2026-12-07T21:06:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 322 routine calls and 0 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 4068 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 321 routine calls and 0 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 4071 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-07T20:51:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:51Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 21:06Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:58Z Chadmas (MIGRATED, $248,220 mcap, $4,024 5m vol): PASS at conviction 4, PASS: chasing. 9.5% off a fresh $274k high on a 4.5x hourly-pace spike with no printed higher low. Holiday idea is fine, the entry isn't (V1, V6).  
+  CA `ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump`
+- 20:56Z MIAOMIAO (DIP, $86,868 mcap, $11,808 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
+  CA `BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw`
 - 20:51Z CBUCKS (DIP, $3,554,107 mcap, $2,930 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 20:50Z SAT (FINAL_STRETCH, $15,992 mcap, $6,106 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-07T20:51:42Z (paper trading, never real money)
   CA `A9uG8tXPs8waB1zX9YWf2xA1LoX3wRQSy5THvPGKpump`
 - 20:34Z LAURA (MIGRATED, $1,345,396 mcap, $4,992 5m vol): PASS at conviction 3, PASS: LAURA is 82% off its $7.4M peak, which is past the 40–70% dip band, with 5m flow at $5k and no catalyst on the radar. Blocker: dead story. (V1, V6, V13)  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 20:32Z TECH (DIP, $98,796 mcap, $4,363 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.24x the hour's pace, under 0.6x)  
-  CA `7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech`
-- 20:27Z POW (FINAL_STRETCH, $18,353 mcap, $2,611 5m vol): REJECT, Top 10 hold 30.0% ex-pool (>25%) (V13)  
-  CA `BgerVbrKMELEkMRr27tEhANoKHTkqkt6TpHkzpWepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,20 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- flow below pace: blocked 33, ran 6, dumped 17, flat 4, open 6 (saving losses: keep it)
+- flow below pace: blocked 33, ran 7, dumped 18, flat 4, open 4 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- near the high / chasing: blocked 31, ran 7, dumped 21, flat 1, open 2 (saving losses: keep it)
-  - ran: EET up to 1.6x  
-    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-  - ran: wifmas up to 2.91x  
-    CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
-  - ran: Nasdanq up to 1.71x  
-    CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
 - too new / sniping: blocked 31, ran 6, dumped 23, flat 0, open 2 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
@@ -127,12 +120,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
+- near the high / chasing: blocked 30, ran 6, dumped 22, flat 1, open 1 (saving losses: keep it)
+  - ran: EET up to 1.6x  
+    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
+  - ran: wifmas up to 2.91x  
+    CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
+  - ran: Nasdanq up to 1.71x  
+    CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
 - RugCheck danger: blocked 21, ran 1, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- falling knife (code): blocked 15, ran 1, dumped 11, flat 2, open 1 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 2, dumped 11, flat 2, open 1 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
+  - ran: MIAOMIAO up to 1.55x  
+    CA `BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw`
 - other: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
   - ran: XWRAPPED up to 1.8x  
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
@@ -145,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- bundles over the line: blocked 7, ran 2, dumped 3, flat 0, open 2 (mixed)
+- bundles over the line: blocked 7, ran 2, dumped 3, flat 1, open 1 (mixed)
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
   - ran: FISHBILL up to 3.29x  
@@ -188,16 +190,16 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: cats have the real flow. SOLCAT ($324k cap, 8k 5m, 85% buys, +252% in 1h) and Buy The Cat ($111k, 10.5k 5m, 93% buys, +283% in 1h) lead, while SIRIUS ("first bitcoin cat") is fading hard (-99%, zero 5m volume), so settle which cat is the original before anything else (V1, V3). Holiday is the second theme: SANTAHAT ($267k, 25k 5m, 58% buys, flat over 1h) is holding while RIZZMAS3 is down 57% with sellers on it, so the Christmas rotation may be late, the timing trap V5 describes. Third, tech and finance names are getting pumped: MIM (Magic Internet Money, $239k, 80k 5m, 65% buys, +860% in 1h) and QKey (maybe the quantum angle, but that's a guess from the name). Setups to research, not buys: SANTAHAT while 5m stays above $10k; MIM only on a pullback that holds 5m volume, after confirming it's the original and not a vamp of the name; Buy The Cat only on a dip that keeps buyers in, since it's 18 minutes old and already nearly 4x. The crawler's PQC, POCAT and Claus figures don't match scan_movers, so I'm ignoring them. Movers show roughly $220k of 5m flow across the list, so this isn't quiet. Holder, dev and bundle checks still run on each coin before any entry.
+Meta: holiday and cats are the two themes with real flow in scan_movers. Most movers are under 2 hours old and about $150k of 5m volume sits across the list, so this is a fast tape, not a quiet one. Holiday leads: Santa Inu (SI, $250k cap, ~60k 5m, 71% buys, +226% 1h) and Baby Grinch (BABYGRINCH, $15k cap, 33k 5m, 57% buys, +635%) carry it, while RIZZMAS3 is dead at $18 of 5m, so the Christmas rotation may be late (V5). Cats are rising at smaller caps: Sat the Cat (SAT, $15k, 6.3k 5m, 64% buys) and Schrödinger's LOLCAT (XENA, $14k, 5.9k 5m, 62% buys), but which cat is the original is unverified, and the crawler's cat names aren't in scan_movers, so I'm ignoring them. Fading: MIAOMIAO, Beep and RIZZMAS3 are down 76-88% on thin flow, and TECH is drifting. Setups to research, not buys: SI only while 5m holds above $10k with a clean holder and bundle check; WORTH ("one life, its worth an attempt," 86% buys, $123k) only if its 5m climbs back over $10k from 6.9k; and SAT or XENA as probes at most, since both are under an hour old and already up 4-8x.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SI: $388,867 1h vol, $249,980 mcap, +226% 1h  
-  CA `9BRY3Pzxcbow5WKDfBXoowV4fX1KGPxx4YD6YAB4pump`
-- MIAOMIAO: $275,580 1h vol, $8,502 mcap, -76% 1h  
-  CA `ESzEn8JHwdvj4jAhHWzS6HbfqX2ra4RZwwLwucHXpump`
+- MIAOMIAO: $734,449 1h vol, $86,868 mcap, +233% 1h  
+  CA `BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw`
+- Capi: $515,975 1h vol, $4,499 mcap, -90% 1h  
+  CA `8MLPKrzMWioowMy24b4LqUmDx1tSWiBv125fvCVMpump`
 - WORTH: $176,353 1h vol, $123,147 mcap, +11% 1h  
   CA `DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump`
-- TECH: $167,366 1h vol, $98,801 mcap, -12% 1h  
-  CA `7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech`
 - Pikku: $159,253 1h vol, $46,426 mcap, +89% 1h  
   CA `4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump`
+- MIAOMIAO: $146,828 1h vol, $3,966 mcap, -93% 1h  
+  CA `ESzEn8JHwdvj4jAhHWzS6HbfqX2ra4RZwwLwucHXpump`
