@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T17:19:40Z (paper trading, never real money)
+Updated 2026-12-07T17:34:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 12 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 4036 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 311 routine calls and 12 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 4038 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-07T17:19:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:19Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 17:33Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:32Z LAURA (MIGRATED, $1,966,092 mcap, $2,713 5m vol): PASS at conviction 3, PASS. LAURA is a dead pump, not a dip: it round-tripped from 0.0055 back to its 0.0019 base, 5m flow is 0.46x pace, and nothing is pulling the crowd back in. Blockers: "flow below pace", "bottom buy, no catalyst", "dead story". (V1, V6, V13)  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- 17:28Z SHIP (FINAL_STRETCH, $19,425 mcap, $9,256 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
+  CA `CgxhdzSNMcdCBUbRFQoEAyYQHTQPByyYugRmeQ9xpump`
+- 17:27Z GFT (MIGRATED, $33,109 mcap, $17,476 5m vol): REJECT, Top 10 hold 28.5% ex-pool (>25%) (V13)  
+  CA `5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump`
+- 17:25Z AMC (MIGRATED, $227,368 mcap, $24,661 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump`
 - 17:13Z FIONA (MIGRATED, $248,031 mcap, $2,826 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 31.2% of supply (>20%) (V17)  
   CA `B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump`
 - 17:11Z Poppy (MIGRATED, $293,585 mcap, $19,736 5m vol): PASS at conviction 3, PASS: flow at 0.41x hourly pace, no printed higher low, and the theme is at 0.33x pace across 15 copies. Blocker: "flow below pace" (V1, V6).  
@@ -88,18 +96,10 @@ Updated 2026-12-07T17:19:40Z (paper trading, never real money)
   CA `7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump`
 - 16:41Z GFT (FINAL_STRETCH, $16,089 mcap, $14,968 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
   CA `5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump`
-- 16:39Z Chadmas (MIGRATED, $257,901 mcap, $2,219 5m vol): PASS at conviction 3, PASS. Chadmas sits 6% off its high with 5m flow at $2.2k and sellers ahead 18 to 7. The only catalyst is the team's own December calendar. Blocker: chasing, no higher low, no catalyst (V1, V6, V13).  
-  CA `ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump`
-- 16:35Z LAURA (DIP, $3,937,936 mcap, $3,455 5m vol): PASS at conviction 3, PASS: LAURA is a $3.9M DIP with no printed higher low, theme volume at 0.67x pace, and a 0.7-day-old LARP site. Blocker: "no catalyst" (V1, V13).  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 16:31Z HERD (FINAL_STRETCH, $20,693 mcap, $5,500 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
-  CA `7jR4qmPb5NoC2rrPMn6yoNozw8b1K7GEznft8jANi3RR`
-- 16:25Z Poppy (MIGRATED, $205,099 mcap, $29,939 5m vol): PASS at conviction 3, PASS — 5m flow at 0.43x hourly pace, no printed higher low, theme at 0.49x across 16 coins, and top 10 hold 20.7%. Split crowd in a copy field. Blockers: "flow below pace", "no higher low", bottom-buy theme gate (V1, V3, V6).  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 10, dumped 32, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 9, dumped 32, flat 3, open 2 (saving losses: keep it)
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- flow below pace: blocked 26, ran 5, dumped 15, flat 4, open 2 (saving losses: keep it)
+- flow below pace: blocked 26, ran 5, dumped 14, flat 4, open 3 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- RugCheck danger: blocked 19, ran 1, dumped 18, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
@@ -195,11 +195,11 @@ Meta, from scan_movers: crypto-history and finance jokes are the strongest theme
 ## Moving most in its scans, last 30 min (1h volume)
 - Poppy: $581,966 1h vol, $293,585 mcap, +46% 1h  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- QAURA: $399,043 1h vol, $247,896 mcap, +220% 1h  
-  CA `E3XpoPGs9yMt54Qbjrof8h8YPpjC4RMpWR5h2bggpump`
-- INCARNA: $108,197 1h vol, $72,486 mcap, +184% 1h  
-  CA `7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump`
-- POPPY: $106,735 1h vol, $17,875 mcap, -50% 1h  
-  CA `3bXSExbxSVfsmk1KJzZhM7zgsHxGzrS2ofumeXJUpump`
-- XBT: $96,917 1h vol, $10,266 mcap, -66% 1h  
+- AMC: $397,449 1h vol, $227,368 mcap, +193% 1h  
+  CA `HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump`
+- GFT: $105,656 1h vol, $33,045 mcap, +26% 1h  
+  CA `5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump`
+- XBT: $104,479 1h vol, $4,518 mcap, -85% 1h  
   CA `DwQC3dG1fbDXq8CApDCxowbb2hVLaPn4evEWv22mbonk`
+- LAURA: $71,415 1h vol, $1,974,765 mcap, -46% 1h  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
