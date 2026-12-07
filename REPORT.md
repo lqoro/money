@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T19:51:30Z (paper trading, never real money)
+Updated 2026-12-07T20:06:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 315 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 4062 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 316 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 4064 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-07T19:51:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:51Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 20:05Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 20:06Z BTC (DIP, $159,347 mcap, $13,217 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump`
+- 20:05Z MIM (FINAL_STRETCH, $21,471 mcap, $2,797 5m vol): PASS at conviction 3, PASS — a copy of the MIM the radar already has as the leader ($239k pumpswap, $80k 5m). This one is $21k with $2.8k of 5m flow. Vamp, not the original (V1, V3). Blocker: split crowd.  
+  CA `CLvXWViW9VJyQfkm8TjRognGBFdjDK9MqFNY5jNJykAE`
+- 20:00Z WORTH (MIGRATED, $129,809 mcap, $14,227 5m vol): REJECT, Top 10 hold 30.1% ex-pool (>25%) (V13)  
+  CA `DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump`
+- 20:00Z Pikku (MIGRATED, $56,200 mcap, $25,131 5m vol): PASS at conviction 3, PASS: chasing a 1-hour-old pump 6% off its high, no printed higher low, and the story is a GitHub repo name with 26 copies. Blockers: chasing, too new, no higher low. (V1, V6, V13)  
+  CA `4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump`
+- 19:57Z MIAOMIAO (MIGRATED, $70,100 mcap, $42,800 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
+  CA `ESzEn8JHwdvj4jAhHWzS6HbfqX2ra4RZwwLwucHXpump`
 - 19:49Z LAURA (MIGRATED, $1,139,842 mcap, $2,544 5m vol): PASS at conviction 2, PASS: 85% off a $7.4M peak on $2.5k of 5m flow, a 0.9-day-old site that doesn't show this CA, and a theme running at 0.61x pace. That's a falling knife, not a bottom (V1, V6, V13).  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 19:48Z MIM (MIGRATED, $238,899 mcap, $79,853 5m vol): PASS at conviction 3, PASS: target too close. The first resistance is the $279k prior high, only 1.17x away. The coin is 47 minutes old, still bleeding off an 860% hour, and no higher low has printed (V1, V6).  
@@ -86,20 +96,10 @@ Updated 2026-12-07T19:51:30Z (paper trading, never real money)
   CA `DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump`
 - 19:43Z SOLCAT (MIGRATED, $331,775 mcap, $8,597 5m vol): PASS at conviction 3, PASS — 5.7% off a 30-minute-old peak with 5m flow at 0.24x its hourly pace and the first resistance only 1.06x away. Chasing a cat that's already out of breath (V1, V6).  
   CA `6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump`
-- 19:38Z SANTAHAT (DIP, $242,304 mcap, $19,155 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
-  CA `4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru`
-- 19:27Z BTC (MIGRATED, $111,326 mcap, $10,474 5m vol): REJECT, Top 10 hold 53.2% ex-pool (>25%) (V13)  
-  CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
-- 19:23Z CORNIQ (FINAL_STRETCH, $14,979 mcap, $7,404 5m vol): PASS at conviction 3, PASS: CORNIQ is a +30% 5m spike with $7.4k flow in a 4-copy vamp field, no catalyst, and the bottom-buy gate fails. Blocker: chasing spike / no catalyst (V1, V6, V13).  
-  CA `5zwnNZFPyVJCskVNN91qSmX56ghSbZejgUFRnpBGpump`
-- 19:19Z BTC (MIGRATED, $168,303 mcap, $14,206 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump`
-- 19:08Z MIM (FINAL_STRETCH, $14,244 mcap, $4,523 5m vol): PASS at conviction 3, PASS: split crowd. This MIM is 13 copies in a vamp field and not the leader. The pumpswap MIM at $32k has the volume ($29k 5m vs $4.5k here). Also $4.5k 5m is under the $10k bar (V1, V3, V6).  
-  CA `CLvXWViW9VJyQfkm8TjRognGBFdjDK9MqFNY5jNJykAE`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 9, dumped 33, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 9, dumped 32, flat 3, open 3 (saving losses: keep it)
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- too new / sniping: blocked 28, ran 6, dumped 21, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 6, dumped 21, flat 0, open 2 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
@@ -199,7 +199,7 @@ Meta: cats have the real flow. SOLCAT ($324k cap, 8k 5m, 85% buys, +252% in 1h) 
   CA `4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru`
 - SOLCAT: $383,350 1h vol, $324,405 mcap, +252% 1h  
   CA `6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump`
+- BTC: $247,521 1h vol, $159,347 mcap, +434% 1h  
+  CA `En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump`
 - QKey: $235,304 1h vol, $64,282 mcap, +136% 1h  
   CA `DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump`
-- TECH: $182,091 1h vol, $91,447 mcap, +3968% 1h  
-  CA `7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech`
