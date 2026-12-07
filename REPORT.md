@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T14:33:21Z (paper trading, never real money)
+Updated 2026-12-07T14:48:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 309 routine calls and 12 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 4008 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 57 coins being followed, 4011 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-07T14:33:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:32Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 14:47Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 14:19Z LAURA (MIGRATED, $5,022,924 mcap, $2,844 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.07x the hourly average), no bottom-buy catalyst, and the project site is 0.6 days old and doesn't show this CA. Farm-shaped until proven otherwise. (V1, V6, V13)  
@@ -145,12 +145,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- bundles over the line: blocked 6, ran 2, dumped 3, flat 0, open 1 (mixed)
+- dev share over 1%: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 5, ran 3, dumped 2, flat 0, open 0 (cost more winners than it saved: loosen it)
+  - ran: Jesus up to 1.58x  
+    CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
-- dev share over 1%: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-07, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% net. Every setup was negative: MIGRATED -11.9% (n=139), FINAL_STRETCH -8.1% (n=26) and DIP -1.4% (n=21). Before costs the whole sample was about flat (-0.7%), so the 9.5% round-trip cost on a $10 buy causes almost all of the loss. To break even, the simple plan needs about 42% of coins to reach 1.5x, and only 24.7% did. DIP looks closest, but two of its 21 entries are the same coin (Blip), which ran 5-6x. Without those two, DIP is about -5.8%, so no one should trust it at this sample size. The routine model made zero would-buys, so we can't say whether its picks beat the coins it passed on. The coins it saw and passed on did -7.8% (n=114), against -13.9% for coins the checklist blocked (n=72). That gap is about 1.3 standard errors, so it is weak evidence at best. It also passed on the day's best runner, Blip, at 117k and 1.2h old.
@@ -188,16 +190,16 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The meta on scan_movers isn't the news. It's fresh pump.fun joke launches. HASH (0.2h old, $17.8k cap, $19k 5m, 67% buys), bun (0.3h, $7k 5m, 60% buys), Schröders (0.0h, $18.8k 5m, 59% buys) and IGNITE carry the new volume and buyers, and they're all under an hour old and still in the 30-40k death zone (V1). Animal names are fading: GYAT is at $2.5k, -99% on the hour, $189 on 5m; Bobo has $466 on 5m, BLOB $404, PISTACYO $85 with zero buys (V1: $300-500 is dead). Older pumpswap names still move money: Forever Laura is $6.1M, 12.8h old, $95k 5m, 66% buys, while SCHROD is bleeding (-82% on the hour, $5k 5m). Jesus, STC, PAYDAY and Giotate are dead on 5m. Setups to research, not buy yet: LAURA as a V6-range migrated pullback (just past the 12h rule, so a probe at most, stop where the thesis breaks), and HASH only if 5m volume holds and buyers step back in after the +444% hour, since that's chase territory. The crawler's GYAT and Bobo figures don't match scan_movers, so I used the scan. Holder, dev and bundle checks still have to run on each coin before any entry.
+The meta is thin: the only coin with real 5-minute flow in scan_movers is SI-01 (Super intelligent Beauty, $60k cap, $11.45k 5m, 64% buys, 1.1h old), an AI/intelligence joke on pumpswap that fits the V1 and V6 migrated-coin rules. It's the one setup to research, but it's up 163% in the hour, so that's chase territory: wait for a pullback that holds volume, and run holder, dev and bundle checks before any entry. Celebrity-name launches are the second theme: IShowSpeed and Panora Nodes ran +198% and +399% in the hour but sit under $2k on 5m, which is dead under the hard line. Animal names (Bobo $169, QCAT $283 on 5m) and older joke coins (STC, PAYDAY, Jesus at 81h) are fading, and the news narratives (Trump, quantum, dinner) show no volume in the trenches at all. The crawler's numbers conflict with the scan, which I trust: HASH is 11% buys and $632 on 5m, not 67% buys and $19k, and LAURA is $2.4k on 5m, not $95k, and past the 12h age rule, so I'm dropping both as setups.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - LAURA: $470,807 1h vol, $4,987,427 mcap, +5% 1h  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- Pseudonymous: $347,214 1h vol, $271,441 mcap, +961% 1h  
-  CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
-- LOU: $229,505 1h vol, $370,754 mcap, +843% 1h  
-  CA `2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump`
 - SI-01: $203,970 1h vol, $60,144 mcap, +163% 1h  
   CA `Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump`
-- Schröders: $163,089 1h vol, $7,834 mcap, -69% 1h  
+- Schröders: $132,764 1h vol, $5,161 mcap, -84% 1h  
   CA `BxYf3ivtN4kxxQdK2rCbUqzgcucQLXQmrdNu9JaDpump`
+- IShowSpeed: $68,774 1h vol, $6,640 mcap, +187% 1h  
+  CA `5zMGAidRjvxMt4dGAcHfAq15y5cgDw4DrTrocF3CBtkM`
+- HASH: $44,532 1h vol, $4,423 mcap, +56% 1h  
+  CA `2TnnWPdJNJx5KFLvSwaYYtUpbYD3ovZVTD1ebTzJpump`
