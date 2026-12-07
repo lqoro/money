@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T07:58:28Z (paper trading, never real money)
+Updated 2026-12-07T08:13:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 12 plan-limit hits in 48h
-- Watch log: 81 coins being followed, 3922 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 276 routine calls and 12 plan-limit hits in 48h
+- Watch log: 82 coins being followed, 3924 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-07T07:58:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:57Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 08:13Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:11Z Zhdun (MIGRATED, $33,065 mcap, $3,671 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and a 19-copy vamp field with no live theme behind it. Copy coin, no entry. (V1, V3, V6)  
+  CA `DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump`
+- 08:06Z BI (MIGRATED, $33,036 mcap, $3,403 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
+- 08:01Z SATINU (MIGRATED, $467,190 mcap, $7,646 5m vol): PASS at conviction 3, PASS: bottom buy with no rising narrative, no catalyst, and 28 copies of the same name. Dog-meme dip on a fading theme (V1, V13). Blocker: "dead story".  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - 07:56Z Jesus (DIP, $117,574 mcap, $3,032 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 36.4% of supply (>20%) (V17)  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 07:55Z LAURA (MIGRATED, $4,010,588 mcap, $2,489 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, theme volume at 0.59x. Four LAURA copies and a 0.4-day-old lore site. (V1, V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-07T07:58:28Z (paper trading, never real money)
   CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
 - 07:34Z TERELAC (MIGRATED, $207,795 mcap, $23,024 5m vol): PASS at conviction 3, PASS: bottom buy with no rising narrative and no catalyst. The chart is a saw-tooth and 5m is still down 21%. Blocker: "bottom buy, no catalyst" (V1, V13).  
   CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
-- 07:34Z GOON (MIGRATED, $32,365 mcap, $35,493 5m vol): PASS at conviction 3, PASS: GOON is three minutes old, up 29% on the 5m, and its only resistance is the $38k peak 1.17x away. Too new, chasing, target too close. Watch it, don't buy it (V1, V6).  
-  CA `2ZRumwPfWVmRzow8vmbirPYgY6jT5FQtAcEJHFuQUGjd`
-- 07:30Z SAT (FINAL_STRETCH, $15,585 mcap, $3,239 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
-  CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
-- 07:25Z Zhdun (MIGRATED, $48,699 mcap, $4,636 5m vol): PASS at conviction 3, PASS — 5m flow at 0.44x pace on $4.6k, a 20-copy vamp field with two bigger same-ticker coins, and a story nobody is telling. Blocker: flow below pace. (V1, V3, V6)  
-  CA `DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
-- RugCheck danger: blocked 18, ran 1, dumped 17, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 1, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
@@ -145,12 +145,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- falling knife / no higher low: blocked 7, ran 1, dumped 3, flat 1, open 2 (saving losses: keep it)
-  - ran: BI up to 5.74x  
-    CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
-- bundles over the line: blocked 6, ran 1, dumped 3, flat 0, open 2 (saving losses: keep it)
+- bundles over the line: blocked 6, ran 2, dumped 3, flat 0, open 1 (mixed)
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
+  - ran: FISHBILL up to 3.29x  
+    CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
+- crowd leaving / fading volume: blocked 6, ran 1, dumped 4, flat 0, open 1 (saving losses: keep it)
+  - ran: P=syop up to 1.91x  
+    CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
 
 ## Daily review (2026-12-06, claude-opus-5-5)
 Nothing has a positive after-cost edge yet. Before costs the whole filtered universe roughly breaks even (about -0.9% average). The estimated 9.3% round trip on a $10 buy turns that into -10.2%. The 1.5x / -20% plan only breaks even if about 42% of coins hit 1.5x before -20%, and only FINAL_STRETCH clears that: 44.1% of 34 coins, net +1.4%. With 34 samples the 95% range on that hit rate is roughly 27–61%, and one runner (Fluffball) is counted twice. Counted once, the net is about 0%, so it is noise. The routine model gave zero would-buys in 24h. It passed on all 67 coins it researched, including Fluffball (13x) and Blep (7x), so there is nothing to compare. Its passes (-10.6%) did no better than the coins the checklist failed (-8.3%).
@@ -203,13 +205,13 @@ Setups I'd look at, none bought yet:
 Trump, quantum and dinner headlines aren't in this flow. Not building on them. Crawler numbers unverified; I used the scan numbers. Hard-line blocks apply, nothing named for a hack.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TERELAC: $171,039 1h vol, $207,795 mcap, +10% 1h  
-  CA `3VkxfUKb2nRuTfKxHxg76Cp5LxK2auQJax5pRyvPpump`
+- BI: $158,602 1h vol, $33,036 mcap, -92% 1h  
+  CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
 - FISHBILL: $147,516 1h vol, $52,065 mcap, -31% 1h  
   CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
-- PumpFrog: $62,166 1h vol, $1,469,433 mcap, +6% 1h  
-  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
+- SATINU: $108,986 1h vol, $467,190 mcap, -17% 1h  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
+- Zhdun: $67,196 1h vol, $33,065 mcap, -5% 1h  
+  CA `DHTz3uw7RjQJUmnGA822WUsxTmLJadqMLct6JTQbpump`
 - LAURA: $54,316 1h vol, $4,044,986 mcap, +3% 1h  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- MEME: $40,670 1h vol, $531,902 mcap, -9% 1h  
-  CA `6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump`
