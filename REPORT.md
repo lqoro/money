@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T21:36:56Z (paper trading, never real money)
+Updated 2026-12-07T21:52:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 322 routine calls and 0 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 4073 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 321 routine calls and 0 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 4078 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-07T21:36:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:35Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 21:51Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:42Z SHRINCS (MIGRATED, $73,609 mcap, $2,196 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
+  CA `BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T`
+- 21:42Z MIAOMIAO (MIGRATED, $151,241 mcap, $3,285 5m vol): PASS at conviction 3, PASS: 5m flow is 0.15x the hourly pace, and this isn't the vamp-field leader. Blockers: "flow below pace", "split crowd", "no higher low". (V1, V3, V6)  
+  CA `BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw`
 - 21:32Z Pikku (MIGRATED, $55,159 mcap, $7,108 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and a bottom buy on a theme at 0.58x pace. Blockers: "flow below pace" + "no higher low" + theme pace (V1, V6).  
   CA `4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump`
 - 21:31Z WORTH (MIGRATED, $249,872 mcap, $7,731 5m vol): PASS at conviction 3, PASS: WORTH is sitting on its high after a +120% bounce, with a +32% 5m candle and $7.7k of 5m flow. Chasing, no higher low (V1, V6).  
@@ -92,20 +96,23 @@ Updated 2026-12-07T21:36:56Z (paper trading, never real money)
   CA `BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw`
 - 20:51Z CBUCKS (DIP, $3,554,107 mcap, $2,930 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 20:50Z SAT (FINAL_STRETCH, $15,992 mcap, $6,106 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
-  CA `2EqB8vZ3Vwadurg7DsS2QNuW8LeJdQfXkfomsEGqdcke`
-- 20:47Z BABYGRINCH (FINAL_STRETCH, $13,939 mcap, $31,126 5m vol): PASS at conviction 4, PASS — chasing spike on a 4-minute-old pump.fun copy in a crowded field, top 10 at 19%. Let it show a higher low or fade. (V1, V6, V13)  
-  CA `BpCaU4i85mZsMZehnU7m4rTA5VyhYuZqa4tAEH3rpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 9, dumped 30, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 9, dumped 30, flat 2, open 4 (saving losses: keep it)
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
+- flow below pace: blocked 32, ran 7, dumped 18, flat 4, open 3 (saving losses: keep it)
+  - ran: JEET up to 1.68x  
+    CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
+  - ran: GNOCCHI up to 1.92x  
+    CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
+  - ran: SCHROD up to 1.84x  
+    CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
 - too new / sniping: blocked 32, ran 6, dumped 24, flat 0, open 2 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
@@ -120,21 +127,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- flow below pace: blocked 31, ran 7, dumped 17, flat 4, open 3 (saving losses: keep it)
-  - ran: JEET up to 1.68x  
-    CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
-  - ran: GNOCCHI up to 1.92x  
-    CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
-  - ran: SCHROD up to 1.84x  
-    CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- RugCheck danger: blocked 21, ran 1, dumped 20, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- falling knife (code): blocked 16, ran 2, dumped 11, flat 2, open 1 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 1, dumped 11, flat 2, open 1 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-  - ran: MIAOMIAO up to 1.55x  
-    CA `BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw`
 - other: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
   - ran: XWRAPPED up to 1.8x  
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
@@ -142,16 +140,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
   - ran: FAIR up to 1.65x  
     CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
-- thin 5m volume: blocked 8, ran 2, dumped 2, flat 3, open 1 (mixed)
-  - ran: DAO up to 2.76x  
-    CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
-  - ran: EET up to 1.6x  
-    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
 - bundles over the line: blocked 7, ran 2, dumped 3, flat 1, open 1 (mixed)
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
+- thin 5m volume: blocked 7, ran 1, dumped 2, flat 3, open 1 (saving losses: keep it)
+  - ran: EET up to 1.6x  
+    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
 - dev share over 1%: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-07, claude-opus-5-5)
@@ -193,13 +189,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 Meta: holiday and cats are the two themes with real flow in scan_movers. Most movers are under 2 hours old and about $150k of 5m volume sits across the list, so this is a fast tape, not a quiet one. Holiday leads: Santa Inu (SI, $250k cap, ~60k 5m, 71% buys, +226% 1h) and Baby Grinch (BABYGRINCH, $15k cap, 33k 5m, 57% buys, +635%) carry it, while RIZZMAS3 is dead at $18 of 5m, so the Christmas rotation may be late (V5). Cats are rising at smaller caps: Sat the Cat (SAT, $15k, 6.3k 5m, 64% buys) and Schrödinger's LOLCAT (XENA, $14k, 5.9k 5m, 62% buys), but which cat is the original is unverified, and the crawler's cat names aren't in scan_movers, so I'm ignoring them. Fading: MIAOMIAO, Beep and RIZZMAS3 are down 76-88% on thin flow, and TECH is drifting. Setups to research, not buys: SI only while 5m holds above $10k with a clean holder and bundle check; WORTH ("one life, its worth an attempt," 86% buys, $123k) only if its 5m climbs back over $10k from 6.9k; and SAT or XENA as probes at most, since both are under an hour old and already up 4-8x.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- MIAOMIAO: $259,464 1h vol, $151,241 mcap, +70% 1h  
+  CA `BofHxrcqaKXaCZKxXdA5zgreQRr1Y29ruX3tgUvZzqDw`
 - Pikku: $154,821 1h vol, $62,484 mcap, +8% 1h  
   CA `4a1LmSyc6jKDSuBscXR637LusJV8iYRY8DXKoGHopump`
 - WORTH: $87,313 1h vol, $238,637 mcap, +133% 1h  
   CA `DMFsLkG8JyefiMdFbP7DdJpMr8ez9o2G2ba8cLkLpump`
 - STEVE: $70,790 1h vol, $59,603 mcap, +144% 1h  
   CA `6pYPgyJ46EHjDxbnjQg2stpZDjfNnrkiTPD4PShdpump`
-- SHRINCS: $62,431 1h vol, $75,797 mcap, +46% 1h  
+- SHRINCS: $60,927 1h vol, $73,609 mcap, +114% 1h  
   CA `BKGYsKkJ8f3CkvYWYRaP6imVg5tM2yLZHMKcDctq6x7T`
-- bob: $60,675 1h vol, $13,239 mcap, -43% 1h  
-  CA `7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump`
