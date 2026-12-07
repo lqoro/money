@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T04:56:42Z (paper trading, never real money)
+Updated 2026-12-07T05:11:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 254 routine calls and 12 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3887 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 71 coins being followed, 3888 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-07T04:56:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:56Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 05:11Z: 10 coins, 10 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:05Z BI (MIGRATED, $392,876 mcap, $16,167 5m vol): PASS at conviction 2, PASS: flow below pace (0.24x hourly), not the vamp leader (SATINU has 4x the 5m volume), and a +111% 5m spike with no higher low. Copy of a copy. (V1, V6, V13)  
+  CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
+- 04:59Z SATINU (MIGRATED, $651,361 mcap, $52,755 5m vol): PASS at conviction 2, PASS: chasing spike. 5m candle up 62%, 28 same-name copies, and the site doesn't show this CA. (V1, V6, V13)  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - 04:53Z LAURA (MIGRATED, $5,687,549 mcap, $11,076 5m vol): PASS at conviction 3, PASS — $5.7M, 11.9% off a $6.45M high, first resistance only 1.13x away, 5m flow at 0.96x pace, no printed higher low, and a five-hour-old site riding a real person's name. Blockers: "target too close", "flow below pace", "no higher low", "big cap, no room". (V1, V6, V13)  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 04:44Z SCHROD (MIGRATED, $342,060 mcap, $4,193 5m vol): PASS at conviction 2, PASS: 5m flow at 0.69x hourly pace and $4.2k 5m volume, under the $10k bar. The site says "CA coming soon" on a 0.2-day-old domain, and the 15m chart saw-tooths with no higher low. Blockers: "flow below pace", "no higher low", "dead story". (V1, V3, V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-07T04:56:42Z (paper trading, never real money)
   CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
 - 04:07Z LAURA (MIGRATED, $5,988,813 mcap, $26,784 5m vol): PASS at conviction 3, PASS: LAURA is 7% off a $6.45M high after a +37% hour, with the first resistance 1.08x away and an unverified site. Chasing a spike at the top (V1, V6).  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 04:06Z QBTC (MIGRATED, $164,466 mcap, $2,105 5m vol): PASS at conviction 3, PASS: bottom buy on a quantum theme running at 0.61x its hourly pace, with no catalyst and $2.1k of 5m flow under the $10k bar. Blocker: "theme pace" (owner bottom-buy rule). (V1, V6)  
-  CA `6XEE4YaxNArfMdh9KMqen9UgpwuMSCydY2mB5o31pump`
-- 03:58Z SCHROD (MIGRATED, $382,271 mcap, $5,020 5m vol): PASS at conviction 2, PASS: flow below pace, 5m flow at 0.84x the hourly rate and only $5k. The quantum theme is a crude copy field that's fading, and the site doesn't show this CA. (V1, V6, V13)  
-  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- near the high / chasing: blocked 25, ran 6, dumped 16, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 7, dumped 16, flat 1, open 2 (saving losses: keep it)
   - ran: PlanB up to 1.61x  
     CA `HNYa5SD9UA38ZCDAwXSUN3xgprWcfJZ9DouVcphPpump`
   - ran: DOOMER up to 1.61x  
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- flow below pace: blocked 22, ran 3, dumped 13, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 22, ran 3, dumped 13, flat 2, open 4 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 The meta from scan_movers is bitcoin-parody animals, and it's the only cluster with real money behind it: BI (Bitcoin Inu, $264k mcap, +234% 1h, 76% buys on $38k 5m) leads, PAWS (+132% 1h, only $1.2k 5m) rides along, SAT the Cat is fading, and BITCOINER is dead (-98% 1h, zero 5m volume). The quantum-bitcoin joke is fading: QBTC holds $164k on 67% buys but only $2.1k 5m, and the crude copies B00B5 and 0xB00B5 are down 27-30% in an hour on hundreds of dollars of volume. LAURA (Forever Laura, $6M, 65% buys, $26.8k 5m, +37.5% 1h) is the one larger name with real flow, but it's a person-attention play, not part of the animal or quantum meta. Setups to research, not buy: BI only on a pullback that keeps buys above about 60% on fresh 5m volume, after checking whether it's the original or a vamp (Similar tokens); LAURA only if a dip holds its buyers. The Trump-dinner headlines aren't what these coins trade, and PumpFrog, SCHROD and CiYj aren't in this scan, so I'm treating them as not current.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MEME: $322,248 1h vol, $204,419 mcap, +191% 1h  
-  CA `6sqbUWRHPWTDcNoyd21iL3YQLUt8o2dNprhRx1Sdpump`
-- BITCOINER: $290,563 1h vol, $274,581 mcap, -49% 1h  
-  CA `CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH`
+- BI: $812,893 1h vol, $375,235 mcap, +375% 1h  
+  CA `3Bu91PMecenDDpuq53pq55bQfBBTnPk6UL4k7YAbpump`
+- SATINU: $654,587 1h vol, $689,749 mcap, +646% 1h  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - LAURA: $137,604 1h vol, $5,765,798 mcap, +3% 1h  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- PumpFrog: $113,675 1h vol, $1,271,131 mcap, -10% 1h  
-  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
 - SCHROD: $73,198 1h vol, $332,286 mcap, +5% 1h  
   CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
+- PAWS: $38,824 1h vol, $3,373 mcap, -44% 1h  
+  CA `C7VcXdVyyqMfXfiK6TpCkHLriKQ5jGRX2cXWCxpPpump`
