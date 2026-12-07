@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T16:04:03Z (paper trading, never real money)
+Updated 2026-12-07T16:19:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 310 routine calls and 12 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 4023 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 311 routine calls and 12 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 4026 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-07T16:04:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:03Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 16:18Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 16:18Z HASH (DIP, $58,136 mcap, $31,250 5m vol): PASS at conviction 2, PASS: blocker "no catalyst, theme pace 0.96x". HASH is a DIP on a joke-name theme with nothing new behind it, and the bottom-buy gate fails. Copies everywhere, no story. (V1, V6, V13)  
+  CA `6PockCsoXZWUfteUASsLkW7LpPVEPj8nXhB1B3ujpump`
+- 16:15Z FSG (MIGRATED, $36,050 mcap, $19,731 5m vol): REJECT, Top 10 hold 30.8% ex-pool (>25%) (V13)  
+  CA `GDcdtEnBEBqrMpMwpYXUtWfvEn28wCUF6BFUrrXgbonk`
+- 16:06Z INCARNA (MIGRATED, $64,183 mcap, $46,806 5m vol): PASS at conviction 2, PASS: chasing spike, no higher low, 4-minute-old coin with a 4-day-old domain selling post-quantum AI. Blockers: "chasing spike", "no higher low", "too new", "dead story". (V1, V3, V6)  
+  CA `7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump`
 - 16:00Z QUANTOSHI (MIGRATED, $81,050 mcap, $5,726 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
   CA `EQXtvzvFmdgQBwNFSzgXptwEJxLMASMd6eTxbdHbpump`
 - 15:54Z CelebrityGPT (MIGRATED, $75,561 mcap, $17,135 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 74.5% of supply (>20%) (V17)  
@@ -90,23 +96,17 @@ Updated 2026-12-07T16:04:03Z (paper trading, never real money)
   CA `7jR4qmPb5NoC2rrPMn6yoNozw8b1K7GEznft8jANi3RR`
 - 15:39Z BCAT (MIGRATED, $218,918 mcap, $17,714 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `BpTDjUSXp8mhjcwbJsswF76F5iPm4aD298nYoPfhpump`
-- 15:39Z Poppy (DIP, $48,309 mcap, $36,084 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- 15:33Z HASH (MIGRATED, $42,138 mcap, $30,165 5m vol): PASS at conviction 3, PASS: too new and still spiking. 9 minutes old, 5m volume 5x its hourly pace, no printed higher low, and 8 same-theme copies with no radar story behind them. Blocker: "too new" (V1, V6).  
-  CA `6PockCsoXZWUfteUASsLkW7LpPVEPj8nXhB1B3ujpump`
-- 15:09Z CelebrityGPT (MIGRATED, $67,930 mcap, $9,078 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 68.7% of supply (>20%) (V17)  
-  CA `BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 11, dumped 29, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 11, dumped 29, flat 3, open 2 (saving losses: keep it)
   - ran: LAURA up to 2.07x  
     CA `GD6nnJVS5Yrd5rfyFgGXVP7mXAhFNqW9DMJDHqXjETCH`
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- too new / sniping: blocked 28, ran 5, dumped 22, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 28, ran 5, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- flow below pace: blocked 23, ran 5, dumped 12, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 23, ran 5, dumped 13, flat 4, open 1 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
   - ran: FAIR up to 1.65x  
     CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
-- thin 5m volume: blocked 9, ran 2, dumped 3, flat 2, open 2 (mixed)
+- thin 5m volume: blocked 9, ran 2, dumped 4, flat 3, open 0 (saving losses: keep it)
   - ran: DAO up to 2.76x  
     CA `8Fr1o5x7VkAavesM5uFtgJL7ZJcYQajpBZgawG7jpump`
   - ran: EET up to 1.6x  
@@ -150,7 +150,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
-- dev share over 1%: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
+- crowd leaving / fading volume: blocked 6, ran 1, dumped 4, flat 0, open 1 (saving losses: keep it)
+  - ran: P=syop up to 1.91x  
+    CA `Gg3xyiEuM6HiAU94utUcVCPFowF5R4Q5fsffJMzApump`
 
 ## Daily review (2026-12-07, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% net. Every setup was negative: MIGRATED -11.9% (n=139), FINAL_STRETCH -8.1% (n=26) and DIP -1.4% (n=21). Before costs the whole sample was about flat (-0.7%), so the 9.5% round-trip cost on a $10 buy causes almost all of the loss. To break even, the simple plan needs about 42% of coins to reach 1.5x, and only 24.7% did. DIP looks closest, but two of its 21 entries are the same coin (Blip), which ran 5-6x. Without those two, DIP is about -5.8%, so no one should trust it at this sample size. The routine model made zero would-buys, so we can't say whether its picks beat the coins it passed on. The coins it saw and passed on did -7.8% (n=114), against -13.9% for coins the checklist blocked (n=72). That gap is about 1.3 standard errors, so it is weak evidence at best. It also passed on the day's best runner, Blip, at 117k and 1.2h old.
@@ -193,11 +195,11 @@ Animals and crypto-joke names are the meta. They're the only movers with buyers 
 ## Moving most in its scans, last 30 min (1h volume)
 - POPPY: $917,057 1h vol, $278,703 mcap, +1020% 1h  
   CA `AdV7Hx6peVCheoD2Xm57kZzNNGsuERNkunGRdVCiPk2v`
-- Poppy: $219,657 1h vol, $48,309 mcap, +109% 1h  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
+- HASH: $387,083 1h vol, $61,413 mcap, +144% 1h  
+  CA `6PockCsoXZWUfteUASsLkW7LpPVEPj8nXhB1B3ujpump`
+- POPPY: $220,397 1h vol, $22,812 mcap, -19% 1h  
+  CA `3bXSExbxSVfsmk1KJzZhM7zgsHxGzrS2ofumeXJUpump`
 - CelebrityGPT: $213,404 1h vol, $75,005 mcap, +166% 1h  
   CA `BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump`
-- BCAT: $174,001 1h vol, $218,918 mcap, +620% 1h  
-  CA `BpTDjUSXp8mhjcwbJsswF76F5iPm4aD298nYoPfhpump`
-- POPPY: $138,794 1h vol, $27,377 mcap, -3% 1h  
-  CA `3bXSExbxSVfsmk1KJzZhM7zgsHxGzrS2ofumeXJUpump`
+- INCARNA: $54,561 1h vol, $74,951 mcap, +193% 1h  
+  CA `7suRCkLB9X1Z6UY6EKsHp5vnobZ5zrsiUkq9xtNopump`
