@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T14:02:59Z (paper trading, never real money)
+Updated 2026-12-07T14:18:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 306 routine calls and 12 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 4003 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 308 routine calls and 12 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 4006 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-07T14:02:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:02Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 14:17Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:12Z SCHROD (MIGRATED, $235,394 mcap, $3,297 5m vol): PASS at conviction 2, PASS: SCHROD fails the age, flow, drawdown and site checks, and the story has no catalyst. Blockers: "flow below pace", "dead story". (V1, V3, V6, V13)  
+  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
+- 14:09Z LOU (MIGRATED, $370,754 mcap, $22,455 5m vol): PASS at conviction 3, PASS. Baby Lou is clean on holders and flow, but the first resistance is only 1.15x away and there's no printed higher low on a coin 21 minutes old. Blocker: "target too close" (V1, V6).  
+  CA `2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump`
+- 14:03Z Pseudonymous (MIGRATED, $193,685 mcap, $138,508 5m vol): PASS at conviction 2, PASS: within 10% of the high, up 41% on 5m at 5x pace, 11 minutes old with no higher low and no story. Blocker "chasing spike". Watch it, don't chase it. (V1, V6)  
+  CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
 - 13:58Z Smug (DIP, $46,780 mcap, $3,095 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.31x the hour's pace, under 0.6x)  
   CA `71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump`
 - 13:48Z PumpFrog (MIGRATED, $1,911,311 mcap, $5,537 5m vol): PASS at conviction 2, PASS: PumpFrog is a copy in an 18-coin vamp field, not the leader, with 5m flow under $10k and no CA on its own site. Blocker: "split crowd" (V1, V3).  
@@ -90,12 +96,6 @@ Updated 2026-12-07T14:02:59Z (paper trading, never real money)
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 13:33Z SI-01 (MIGRATED, $70,348 mcap, $9,313 5m vol): PASS at conviction 2, PASS — at the high, 0% off it, 18 minutes old, no printed higher low, and 7 same-ticker copies. Chasing a vamp field (V1, V6, V13).  
   CA `Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump`
-- 13:27Z HASH (FINAL_STRETCH, $19,158 mcap, $17,606 5m vol): PASS at conviction 3, PASS: 14-copy hash field, 5m flow at 5.5x pace on a token 15 minutes old, and no printed higher low. Wait and see. (V1, V3, V6)  
-  CA `2TnnWPdJNJx5KFLvSwaYYtUpbYD3ovZVTD1ebTzJpump`
-- 13:26Z SCHROD (MIGRATED, $191,629 mcap, $5,018 5m vol): PASS at conviction 2, PASS: 83.5% off its high with sellers leading the hour and no buzz. Falling knife, not a bottom. (V1, V6, V13)  
-  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- 13:19Z Jesus (DIP, $121,747 mcap, $3,863 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 36.4% of supply (>20%) (V17)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,31 +106,31 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
-- near the high / chasing: blocked 27, ran 5, dumped 18, flat 1, open 3 (saving losses: keep it)
-  - ran: EET up to 1.6x  
-    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-  - ran: wifmas up to 2.91x  
-    CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
-  - ran: Nasdanq up to 1.71x  
-    CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- too new / sniping: blocked 27, ran 5, dumped 21, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 6, dumped 21, flat 0, open 2 (saving losses: keep it)
   - ran: FEAR up to 1.68x  
     CA `CDVkvZLaqTjh78JWBDC8DT1uYdP7zVGFJL5sVJWQpump`
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
-- flow below pace: blocked 21, ran 5, dumped 11, flat 3, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 5, dumped 20, flat 1, open 1 (saving losses: keep it)
+  - ran: EET up to 1.6x  
+    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
+  - ran: wifmas up to 2.91x  
+    CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
+  - ran: Nasdanq up to 1.71x  
+    CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
+- flow below pace: blocked 22, ran 5, dumped 11, flat 3, open 3 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- RugCheck danger: blocked 19, ran 1, dumped 18, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 18, ran 1, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- falling knife (code): blocked 16, ran 1, dumped 12, flat 2, open 1 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 1, dumped 13, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - other: blocked 11, ran 4, dumped 7, flat 0, open 0 (mixed)
@@ -191,13 +191,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 Trencher: The meta on scan_movers isn't the news. It's fresh pump.fun joke launches. HASH (0.2h old, $17.8k cap, $19k 5m, 67% buys), bun (0.3h, $7k 5m, 60% buys), Schröders (0.0h, $18.8k 5m, 59% buys) and IGNITE carry the new volume and buyers, and they're all under an hour old and still in the 30-40k death zone (V1). Animal names are fading: GYAT is at $2.5k, -99% on the hour, $189 on 5m; Bobo has $466 on 5m, BLOB $404, PISTACYO $85 with zero buys (V1: $300-500 is dead). Older pumpswap names still move money: Forever Laura is $6.1M, 12.8h old, $95k 5m, 66% buys, while SCHROD is bleeding (-82% on the hour, $5k 5m). Jesus, STC, PAYDAY and Giotate are dead on 5m. Setups to research, not buy yet: LAURA as a V6-range migrated pullback (just past the 12h rule, so a probe at most, stop where the thesis breaks), and HASH only if 5m volume holds and buyers step back in after the +444% hour, since that's chase territory. The crawler's GYAT and Bobo figures don't match scan_movers, so I used the scan. Holder, dev and bundle checks still have to run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- LAURA: $465,858 1h vol, $6,099,352 mcap, +66% 1h  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- GYAT: $208,828 1h vol, $2,618 mcap, -99% 1h  
-  CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
+- Pseudonymous: $347,214 1h vol, $271,441 mcap, +961% 1h  
+  CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
+- LOU: $229,505 1h vol, $370,754 mcap, +843% 1h  
+  CA `2kZdCj3FNkezZEgeFDMjCqCW5u3SKTzEN9Ur6N1Hpump`
 - Smug: $121,497 1h vol, $45,732 mcap, +82% 1h  
   CA `71kobFx85UFsvyHpMBAP8zz3DCTDYZs8Sr8Fkc9Vpump`
-- PAYDAY: $81,064 1h vol, $15,206 mcap, -39% 1h  
-  CA `3JQ7Em2jd7pb4i9wB2Hdftc3B9SqMAekcqRRL5Qupump`
-- SI-01: $77,683 1h vol, $70,348 mcap, +178% 1h  
-  CA `Ehci2UaF69BVh5bbfZEbFFuZ8zRY5Qs8XFAoXKpXpump`
+- HASH: $96,079 1h vol, $7,820 mcap, +139% 1h  
+  CA `2TnnWPdJNJx5KFLvSwaYYtUpbYD3ovZVTD1ebTzJpump`
+- GYAT: $87,647 1h vol, $2,483 mcap, -99% 1h  
+  CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
