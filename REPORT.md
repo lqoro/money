@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T19:35:51Z (paper trading, never real money)
+Updated 2026-12-07T19:51:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 1 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 4058 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 315 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 4062 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-07T19:35:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:34Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 19:51Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:49Z LAURA (MIGRATED, $1,139,842 mcap, $2,544 5m vol): PASS at conviction 2, PASS: 85% off a $7.4M peak on $2.5k of 5m flow, a 0.9-day-old site that doesn't show this CA, and a theme running at 0.61x pace. That's a falling knife, not a bottom (V1, V6, V13).  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- 19:48Z MIM (MIGRATED, $238,899 mcap, $79,853 5m vol): PASS at conviction 3, PASS: target too close. The first resistance is the $279k prior high, only 1.17x away. The coin is 47 minutes old, still bleeding off an 860% hour, and no higher low has printed (V1, V6).  
+  CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
+- 19:46Z TECH (DIP, $83,127 mcap, $13,104 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
+  CA `7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech`
+- 19:45Z QKey (DIP, $64,282 mcap, $24,645 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump`
+- 19:43Z SOLCAT (MIGRATED, $331,775 mcap, $8,597 5m vol): PASS at conviction 3, PASS — 5.7% off a 30-minute-old peak with 5m flow at 0.24x its hourly pace and the first resistance only 1.06x away. Chasing a cat that's already out of breath (V1, V6).  
+  CA `6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump`
+- 19:38Z SANTAHAT (DIP, $242,304 mcap, $19,155 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
+  CA `4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru`
 - 19:27Z BTC (MIGRATED, $111,326 mcap, $10,474 5m vol): REJECT, Top 10 hold 53.2% ex-pool (>25%) (V13)  
   CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
 - 19:23Z CORNIQ (FINAL_STRETCH, $14,979 mcap, $7,404 5m vol): PASS at conviction 3, PASS: CORNIQ is a +30% 5m spike with $7.4k flow in a 4-copy vamp field, no catalyst, and the bottom-buy gate fails. Blocker: chasing spike / no catalyst (V1, V6, V13).  
@@ -84,56 +96,44 @@ Updated 2026-12-07T19:35:51Z (paper trading, never real money)
   CA `En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump`
 - 19:08Z MIM (FINAL_STRETCH, $14,244 mcap, $4,523 5m vol): PASS at conviction 3, PASS: split crowd. This MIM is 13 copies in a vamp field and not the leader. The pumpswap MIM at $32k has the volume ($29k 5m vs $4.5k here). Also $4.5k 5m is under the $10k bar (V1, V3, V6).  
   CA `CLvXWViW9VJyQfkm8TjRognGBFdjDK9MqFNY5jNJykAE`
-- 19:03Z LAURA (MIGRATED, $1,049,287 mcap, $3,040 5m vol): PASS at conviction 2, PASS: LAURA is down 86% from a $7.4M peak with 5m flow at half its hourly pace and no catalyst I can find. Blocker: flow below pace. Its own site doesn't show the CA. A bottom with no reason to bounce is a farm (V1, V6, V13).  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 19:02Z MIM (no setup, $29,359 mcap, $22,091 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
-- 19:01Z TITCOIN (FINAL_STRETCH, $22,408 mcap, $3,424 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
-  CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
-- 19:00Z QKey (no setup, $11,873 mcap, $25,343 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump`
-- 18:58Z SOLCAT (MIGRATED, $276,896 mcap, $53,594 5m vol): PASS at conviction 2, PASS: chasing. 3.4% off a peak that is 22 minutes old, after a +28% 5m candle, with no higher low printed and the website still says "CA: TBA" (V1, V6, V13).  
-  CA `6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump`
-- 18:52Z SANTAHAT (MIGRATED, $319,537 mcap, $64,119 5m vol): PASS at conviction 4, PASS. Santa Hat is a clean-holder Christmas copy with live flow, but it has no printed higher low and only 1.14x to its prior high. Blockers: "no higher low", "target too close". (V1, V6)  
-  CA `4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 9, dumped 32, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 9, dumped 33, flat 3, open 1 (saving losses: keep it)
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- near the high / chasing: blocked 29, ran 6, dumped 19, flat 1, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 29, ran 6, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
   - ran: wifmas up to 2.91x  
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- flow below pace: blocked 28, ran 6, dumped 16, flat 4, open 2 (saving losses: keep it)
+- flow below pace: blocked 29, ran 6, dumped 17, flat 4, open 2 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- too new / sniping: blocked 27, ran 5, dumped 21, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 28, ran 6, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- RugCheck danger: blocked 20, ran 1, dumped 19, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 1, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- other: blocked 13, ran 6, dumped 6, flat 0, open 1 (mixed)
+- other: blocked 11, ran 4, dumped 6, flat 0, open 1 (mixed)
   - ran: XWRAPPED up to 1.8x  
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
   - ran: Blip up to 1.66x  
@@ -190,16 +190,16 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are trading cats, and quantum is the one story the crawler and the movers agree on. PQC (Post-Quantum Cat, $300k cap, $32k 5m, 75% buys, up 286% in 1h, 12 minutes old) leads, with POCAT (Poppy Cat, $133k, $9.3k 5m, 61% buys) and SIRIUS (first bitcoin cat, $78k, $7.5k 5m, 85% buys) behind it. The crawler's AMC and SIRIUS numbers ($227k and $124k caps) don't match scan_movers, where AMC is a $1.2k coin with zero 5m volume and down 98% in 1h, so I'm using the movers data and ignoring those figures. Fresh dev and AI jokes like Claus (Claude Claus, $11k cap, $35k 5m, six minutes old) and GitShip (SHIP, $14k, $477 5m) show up too, but Claus is launch-spike new-pair territory and I'd skip it. Research only, nothing is a buy yet: PQC on a pullback that holds 5m volume, after checking which cat is the original (similar tokens), holders, dev and bundles, since it's 12 minutes old and already up 286%; POCAT on a dip that keeps 5m above $10k; SIRIUS only if its 5m climbs back over $10k. Flow is real enough that this isn't a quiet market (V1, V6, V9).
+Meta: cats have the real flow. SOLCAT ($324k cap, 8k 5m, 85% buys, +252% in 1h) and Buy The Cat ($111k, 10.5k 5m, 93% buys, +283% in 1h) lead, while SIRIUS ("first bitcoin cat") is fading hard (-99%, zero 5m volume), so settle which cat is the original before anything else (V1, V3). Holiday is the second theme: SANTAHAT ($267k, 25k 5m, 58% buys, flat over 1h) is holding while RIZZMAS3 is down 57% with sellers on it, so the Christmas rotation may be late, the timing trap V5 describes. Third, tech and finance names are getting pumped: MIM (Magic Internet Money, $239k, 80k 5m, 65% buys, +860% in 1h) and QKey (maybe the quantum angle, but that's a guess from the name). Setups to research, not buys: SANTAHAT while 5m stays above $10k; MIM only on a pullback that holds 5m volume, after confirming it's the original and not a vamp of the name; Buy The Cat only on a dip that keeps buyers in, since it's 18 minutes old and already nearly 4x. The crawler's PQC, POCAT and Claus figures don't match scan_movers, so I'm ignoring them. Movers show roughly $220k of 5m flow across the list, so this isn't quiet. Holder, dev and bundle checks still run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SIRIUS: $87,791 1h vol, $1,187 mcap, -99% 1h  
-  CA `DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump`
-- MIM: $74,778 1h vol, $13,943 mcap, +220% 1h  
-  CA `CLvXWViW9VJyQfkm8TjRognGBFdjDK9MqFNY5jNJykAE`
-- BTC: $63,340 1h vol, $111,326 mcap, +283% 1h  
-  CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
-- BTC: $55,508 1h vol, $186,082 mcap, +524% 1h  
-  CA `En2hRZC1XF8WqUZKZNkFD4beXzPDAmrvPzTKb2CTpump`
-- STARKD: $54,212 1h vol, $8,948 mcap, +427% 1h  
-  CA `b1tis8FhLM7vZinPaDLQ6rPY45PiQzrezmCXqYXpump`
+- MIM: $731,328 1h vol, $238,899 mcap, +860% 1h  
+  CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
+- SANTAHAT: $523,486 1h vol, $266,714 mcap, +2% 1h  
+  CA `4it4auVMDWy5Bf4VhvYPhfV4LERvei5sTmyeKm5fj1Ru`
+- SOLCAT: $383,350 1h vol, $324,405 mcap, +252% 1h  
+  CA `6Bz1K67hhZopPghj7oZTxMkWFR3ELzS3uouh73z6pump`
+- QKey: $235,304 1h vol, $64,282 mcap, +136% 1h  
+  CA `DMAemnMmaadTVfxMWFunLBDwCCzaeQ1FrEqiJgpJpump`
+- TECH: $182,091 1h vol, $91,447 mcap, +3968% 1h  
+  CA `7tbuLDPa5RFZcZDPRrJG3PaaDw2g5LEpiawkHhPDtech`
