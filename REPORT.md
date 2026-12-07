@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T03:25:54Z (paper trading, never real money)
+Updated 2026-12-07T03:41:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 250 routine calls and 12 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3872 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 249 routine calls and 12 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 3875 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-07T03:25:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:25Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 03:40Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 03:22Z LAURA (MIGRATED, $4,250,241 mcap, $2,209 5m vol): PASS at conviction 2, PASS. Flow is at 0.16x pace on $2.2k of 5m volume, the prior high is only 1.27x away, and it's a $4.25M coin with no room. The site is five hours old and claims AI with no code. Blockers: flow below pace, target too close, big cap no room (V1, V6).  
@@ -113,12 +113,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2xHkesAQteG9yz48SDaVAtKdFU6Bvdo9sXS3uQCbpump`
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- flow below pace: blocked 23, ran 2, dumped 13, flat 3, open 5 (saving losses: keep it)
+- flow below pace: blocked 23, ran 2, dumped 14, flat 3, open 4 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
-- RugCheck danger: blocked 23, ran 2, dumped 21, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: NONCE up to 2.6x  
     CA `3yuAVEFvdRCgJ9UrxCp4RsdgbaHqBRDvLJiDtbvipump`
   - ran: Higher up to 2.34x  
@@ -186,16 +186,16 @@ Nothing has a positive after-cost edge yet. Before costs the whole filtered univ
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: bitcoin-name parody and quantum have real buyers right now, animals are split (PumpFrog hot, the rest dying), and the Trump-dinner news is not what the trenches are trading. Bitcoin: three BITCOINER CAs carry $15-48k 5m with 63-77% buys, but BottomCoin is -99% and RUNES is at $97 5m, so the copies are splitting the same money and one is likely the original. Quantum: B00B5 ("Quantum Boobs", $43k 5m, 58% buys, 6 min old, +925% in 1h) is hot but crude and minutes old, so PASS for now; QROLL is fading at $1k 5m with 34% buys, and SCHROD has 89% buys but only $7k 5m, under my volume bar. Setups to research, not buy: PumpFrog (ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump, $46k 5m, 55% buys) and the 1.3h-old BITCOINER (CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH, $15.7k 5m, -4.6% over 1h), only after holder, bundle and Similar-tokens checks and only on a pullback that holds its buy ratio. IRL, bertcoin and MINION from the crawler summary are not in this scan data, so I'm not treating them as current and they're unverified; dead names to avoid: BottomCoin, TTP, USDC dog, SAT, Cockroach, NYSE, RUNES.
+Meta, from scan_movers rather than the headlines: animal and bitcoin-joke parody is the strongest cluster. PumpFrog ($1.46M mcap, +1621% 1h), three BITCOINER CAs and the "autistic bitcoin cat" are all on pump.fun/pumpswap. The Trump-dinner news is not what the trenches are trading. Quantum (B00B5 "Quantum Boobs", 0xB00B5, SCHROD) is the second theme, but it is crude copies splitting one joke and mostly fading: B00B5 is -72% over 1h on $1.4k 5m. Rising on buyers: SCHROD ($383k, 75% buys, +58% 1h, but only $4.3k 5m), BITCOINER CiYj ($397k, 58% buys, $13.5k 5m, +18% 1h), and LAURA ($4.25M, 69% buys, but $2.2k 5m). Fading: Cockroach, NYSE (-63% 1h, 28% buys), Minecard, Prophecy, Believe. Setups to research, not buy: CiYj clears the $10k 5m bar, so check original-vs-copy (Similar tokens), holders and bundles, and look only at a pullback that keeps its buy ratio. PumpFrog is at $8.5k 5m with only 42% buys after a 16x hour, under my volume bar and chasing; watch it, don't chase. Crawler figures disagree with the scan (PumpFrog 55% vs 42% buys; CiYj -4.6% vs +17.7% 1h), so I'm using scan_movers numbers only. Unverified: the crawler's IRL, bertcoin and MINION are not in this scan, so they are not current.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PumpFrog: $764,094 1h vol, $1,458,258 mcap, +1621% 1h  
-  CA `ATSgEAfycVBsUFTZ4ncryqnpphh6WckJnywc8fEKpump`
-- BITCOINER: $257,346 1h vol, $397,307 mcap, +18% 1h  
-  CA `CiYjMv6g6QvsAExDtdpcHPraCcZPRNu28Fad4ekEETCH`
-- BITCOINER: $255,135 1h vol, $66,165 mcap, +74% 1h  
-  CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- BITCOINER: $226,259 1h vol, $1,175 mcap, -100% 1h  
-  CA `BwimdpWYXYF94ZitFjo38PTURnDrnjoyt7HTV4rXpump`
 - LAURA: $161,300 1h vol, $4,250,241 mcap, +10% 1h  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- SCHROD: $94,808 1h vol, $383,292 mcap, +58% 1h  
+  CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
+- 0xB00B5: $70,099 1h vol, $5,630 mcap, -78% 1h  
+  CA `AZjYocLo1SC2gaAXzazLbD1KQSbch5ts6kbPxUFpump`
+- SEED: $68,399 1h vol, $1,923 mcap, -12% 1h  
+  CA `Bf1GjDfoG5yh8xXh9sAXhkk4AFJy93HwV5tCtb7Bpump`
+- X: $59,308 1h vol, $3,059 mcap, -73% 1h  
+  CA `2vWpQTsZfvDjT5k5YAEHzpNmEq3UmomGLW9FqMPxpump`
