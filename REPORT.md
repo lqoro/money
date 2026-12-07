@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-07T18:20:13Z (paper trading, never real money)
+Updated 2026-12-07T18:35:22Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 313 routine calls and 9 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 4045 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 7 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 4046 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-07T18:20:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:19Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 18:34Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:27Z VCITY (MIGRATED, $71,694 mcap, $2,994 5m vol): REJECT, Top 10 hold 36.1% ex-pool (>25%) (V13)  
+  CA `12hGLWRaBgUNCXwLH76Ky6TMieatjvLSayLduoAopump`
+- 18:27Z PQC (MIGRATED, $292,450 mcap, $29,174 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `HVbWGU6G7D7mBa8pQVT4xnkx5BgXKZ9pFvRFvrEppump`
+- 18:26Z SIRIUS (DIP, $78,476 mcap, $7,467 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme volume at 0.48x pace, and SIRIUS isn't the vamp leader (POCAT is). Holders are clean, but that doesn't make the story live. Blockers: "no catalyst" and "split crowd" (V1, V3, V6).  
+  CA `DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump`
+- 18:20Z POCAT (MIGRATED, $128,434 mcap, $9,891 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `A9EgHqc8bPivm5rzkfAvgdZBD72dKVTGEbGfdt5Hpump`
 - 18:17Z LAURA (MIGRATED, $1,583,672 mcap, $6,147 5m vol): PASS at conviction 3, PASS: Forever Laura is 78.6% off its $7.39M peak with no printed higher low, a fading theme, and 5m flow under $10k. Blockers: no higher low, bottom-buy rule. Let it bounce or die (V1, V6).  
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 18:13Z GFT (MIGRATED, $75,508 mcap, $4,683 5m vol): PASS at conviction 2, PASS: GFT flow is 0.21x its hourly pace with $4.7k on the 5m, the CA isn't on its own site, and 13 copies share the theme. Blocker: "flow below pace." (V1, V3, V6)  
@@ -88,32 +96,24 @@ Updated 2026-12-07T18:20:13Z (paper trading, never real money)
   CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
 - 17:28Z SHIP (FINAL_STRETCH, $19,425 mcap, $9,256 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
   CA `CgxhdzSNMcdCBUbRFQoEAyYQHTQPByyYugRmeQ9xpump`
-- 17:27Z GFT (MIGRATED, $33,109 mcap, $17,476 5m vol): REJECT, Top 10 hold 28.5% ex-pool (>25%) (V13)  
-  CA `5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump`
-- 17:25Z AMC (MIGRATED, $227,368 mcap, $24,661 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump`
-- 17:13Z FIONA (MIGRATED, $248,031 mcap, $2,826 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 31.2% of supply (>20%) (V17)  
-  CA `B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump`
-- 17:11Z Poppy (MIGRATED, $293,585 mcap, $19,736 5m vol): PASS at conviction 3, PASS: flow at 0.41x hourly pace, no printed higher low, and the theme is at 0.33x pace across 15 copies. Blocker: "flow below pace" (V1, V6).  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 9, dumped 32, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 9, dumped 31, flat 3, open 1 (saving losses: keep it)
   - ran: testicle up to 1.65x  
     CA `6JCkgVCFEcXPqBi8UFYfSXQT5fKdFMzSN8dSnvZhpump`
   - ran: LPQC up to 1.56x  
     CA `6UAfpWxmzmGqaFn6fswKKQtVua7PpCzZ9a9cAC8uwnKZ`
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- near the high / chasing: blocked 29, ran 6, dumped 20, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 6, dumped 19, flat 1, open 2 (saving losses: keep it)
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
   - ran: wifmas up to 2.91x  
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-- flow below pace: blocked 27, ran 6, dumped 16, flat 4, open 1 (saving losses: keep it)
+- flow below pace: blocked 28, ran 6, dumped 16, flat 4, open 2 (saving losses: keep it)
   - ran: JEET up to 1.68x  
     CA `5Kafu5gK9sBoyecm2VvYU52481LaTjeccszmMUDqpump`
   - ran: GNOCCHI up to 1.92x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- RugCheck danger: blocked 19, ran 1, dumped 18, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 1, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
@@ -193,13 +193,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 Meta right now is cat and animal memes with real 5m flow, plus fresh finance and dev jokes. The cat theme has the most serious money: AMC (A Meme Cat, $227k cap, $24.7k 5m, 79% buys, 0.2h old) and SIRIUS (first bitcoin cat, $124k cap, $10.8k 5m, 76% buys). Second is fresh finance and dev humor: GFT (Greater Fool Theory, $33k cap, $19.9k 5m, 56% buys) and SHIP (GitShip, $19k cap, $9.3k 5m, +994% in 1h, 12 minutes old, still on pump.fun). Fading: the Quantum/Laura names (QAURA down 98.5% with zero 5m volume, Forever Laura down 46% on $2.8k 5m at a $2M cap), the Justice For Poppy copies split across two CAs (about $300-500 5m each), and Nakamoto and Suzy with almost no flow. Setups to research, not buy yet: SIRIUS or AMC on a pullback that holds 5m volume, after checking which cat is the original (similar tokens), holders, dev and bundles; GFT only on a dip that holds, since it is young and already up; SHIP is chase territory. The crawler's HASHCASH, CATOSHI, HERD and Bitcoin Cat claims do not appear in scan_movers, so I'm not using them as evidence. Nothing here is a buy until the checks run.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- AMC: $592,661 1h vol, $1,193 mcap, -98% 1h  
-  CA `HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump`
+- PQC: $438,651 1h vol, $299,817 mcap, +286% 1h  
+  CA `HVbWGU6G7D7mBa8pQVT4xnkx5BgXKZ9pFvRFvrEppump`
 - GFT: $271,131 1h vol, $75,508 mcap, +394% 1h  
   CA `5wMQ1HyLnNbooA7PudCzAvv5Cv6k9GNeM2XNdbUcpump`
-- SHIP: $58,005 1h vol, $16,693 mcap, +840% 1h  
-  CA `CgxhdzSNMcdCBUbRFQoEAyYQHTQPByyYugRmeQ9xpump`
-- LAURA: $57,605 1h vol, $1,583,672 mcap, -19% 1h  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- Nakamoto: $30,736 1h vol, $3,485 mcap, -31% 1h  
-  CA `8jaq5zdFmKRWa649M3HwJpM4h1QqH4SVYZjkU63Rpump`
+- SIRIUS: $129,445 1h vol, $78,476 mcap, +92% 1h  
+  CA `DUe5PuoeWVT52r1RR57YhrtJj2m431hb9PDy3eSfpump`
+- AMC: $97,748 1h vol, $1,245 mcap, -100% 1h  
+  CA `HHu53QorzSxbzQ31rvZxh9ZhvjkoGr4UAFuYw8jXpump`
+- POCAT: $88,091 1h vol, $132,896 mcap, +354% 1h  
+  CA `A9EgHqc8bPivm5rzkfAvgdZBD72dKVTGEbGfdt5Hpump`
