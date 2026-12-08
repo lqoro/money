@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T17:19:03Z (paper trading, never real money)
+Updated 2026-12-08T17:34:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 332 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3886 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 331 routine calls and 0 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 3888 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-08T17:19:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:18Z: 9 coins, 9 with pairs, 0 passed the market filters, 0 researched
+- 17:33Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:28Z SATINU (MIGRATED, $277,911 mcap, $2,651 5m vol): PASS at conviction 2, PASS: 95% off the $5.7M peak, a 27-copy "inu" vamp field where SATINU isn't the leader, and the project's site doesn't show this CA. Blocker: "no catalyst" on a bottom buy. (V1, V3, V6)  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - 17:08Z URANUS (DIP, $197,010 mcap, $4,152 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 - 17:08Z hug (MIGRATED, $152,042 mcap, $71,079 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,8 +96,6 @@ Updated 2026-12-08T17:19:03Z (paper trading, never real money)
   CA `F1YkD4GF1vzAjKpoFKi46o8BQUU2tXqnpPJz34hfpump`
 - 16:22Z URANUS (MIGRATED, $282,853 mcap, $2,511 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- 16:11Z LC (MIGRATED, $697,223 mcap, $2,203 5m vol): REJECT, Top 10 hold 36.7% ex-pool (>25%) (V13)  
-  CA `43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
   - ran: GYAT up to 1.57x  
     CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
-- near the high / chasing: blocked 30, ran 6, dumped 24, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 29, ran 6, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: s/acc up to 1.64x  
     CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
   - ran: Cockroach up to 1.6x  
@@ -147,8 +147,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
-- thin 5m volume: blocked 7, ran 0, dumped 4, flat 3, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 6, ran 0, dumped 3, flat 3, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 4, ran 0, dumped 3, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-08, claude-opus-5-5)
 No edge after costs. Every bucket in the last 24h lost money on the simple plan: all 197 settled coins averaged -11.4% net, and each setup and stage was between -10.5% and -14.3%. Before costs the plan is about flat (roughly -2%). The real killer is the ~9.5% round trip on a $10 buy: at 1.5x / -20% you need about a 42% hit rate to break even, and the observed rate is 24%. With n=197 (one day, correlated coins) the standard error on the average is about 2 points, so "negative" is solid for the plan as a whole. Sub-buckets like DIP (n=14) tell you nothing yet. The routine model logged zero would-buys, so its picks can't be compared with anything. The 108 coins it researched and passed on did slightly worse than the 89 the checklist cut (-12.2% vs -10.5% net) and hit 2x far less often (10.2% vs 25.8%). So the funnel is removing volatility, not losers. Keep watching. Nothing here justifies turning buying back on.
@@ -189,13 +189,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 Thin, not quiet. The movers are sub-hour pump.fun and PumpSwap launches with one-word joke names, and most of the 5m flow sits in two coins. Themes in the scan: absurd joke names (hug, Womby, fork, ballhog, UNRAPE, Plexa), animal names (Sheep), and a fading Satoshi-pun group (SATOSHIT, +13% 1h, $1.4k on the 5m). Only hug ($152k cap, +159% 1h, $71k 5m, 85% buys, about 6 minutes old) and Olive ($25k 5m on a $14k cap, -43% 1h, 51% buys, volume bigger than cap, looks like churn) clear the $10k bar; the rest are under $5k on the 5m or have zero, which is dead under the hard line. Setup to research: hug as a MIGRATED probe at conviction 5, only if holder, dev and bundle checks come back clean, with the stop set at the pump base when I research it. Pass Olive. The crawler's summary (Shitcoin at $101k, ICG +322%, Womby +317%, BISONS, SPACEDOG) doesn't match the scan (Shitcoin isn't in it, ICG is -93% 1h, Womby +20%), so I'm discarding those figures. Trump is the headline story, not a trench mover. Nothing here is financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Olive: $290,490 1h vol, $14,043 mcap, -43% 1h  
+- Olive: $317,859 1h vol, $19,472 mcap, -22% 1h  
   CA `C22Vxj3MRxMMgyTddHEWcwHMybEUQHwc1sWZgBzTSSFb`
 - hug: $276,011 1h vol, $152,042 mcap, +159% 1h  
   CA `HWJFqFZoLsQgxofyJ14p97wtZ3Fz9ZuFTuVWCN6pump`
-- UNRAPE: $71,776 1h vol, $3,830 mcap, -9% 1h  
+- SHIPORDIE: $209,728 1h vol, $17,059 mcap, -31% 1h  
+  CA `Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump`
+- hug: $180,709 1h vol, $1,198 mcap, -95% 1h  
+  CA `6pP8Xv4bMDS6Zvve2xt34bnpRrQQRV9CF1hqL89qpump`
+- UNRAPE: $72,400 1h vol, $3,882 mcap, -8% 1h  
   CA `63VaDEYCnXg1C212Xc95n6Nd2xvL2QpcjUc2i2Zipump`
-- URANUS: $48,995 1h vol, $194,548 mcap, -32% 1h  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- Sheep: $36,422 1h vol, $1,870 mcap, -12% 1h  
-  CA `F1YkD4GF1vzAjKpoFKi46o8BQUU2tXqnpPJz34hfpump`
