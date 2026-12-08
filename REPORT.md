@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T17:03:54Z (paper trading, never real money)
+Updated 2026-12-08T17:19:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 332 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3883 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 42 coins being followed, 3886 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-08T17:03:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:02Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 17:18Z: 9 coins, 9 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:08Z URANUS (DIP, $197,010 mcap, $4,152 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
+  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
+- 17:08Z hug (MIGRATED, $152,042 mcap, $71,079 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `HWJFqFZoLsQgxofyJ14p97wtZ3Fz9ZuFTuVWCN6pump`
 - 16:57Z POPDOG (MIGRATED, $37,034 mcap, $2,084 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
   CA `Dx45QV8NPsHifstHErmEVuWRHJZ4nrnEEquDxaNMpump`
 - 16:45Z hug (MIGRATED, $54,841 mcap, $37,294 5m vol): PASS at conviction 3, PASS: chasing spike, 6% off the high, 15 min old, no higher low. Blocker "chasing". Good holders don't fix the entry. (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-08T17:03:54Z (paper trading, never real money)
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 - 16:11Z LC (MIGRATED, $697,223 mcap, $2,203 5m vol): REJECT, Top 10 hold 36.7% ex-pool (>25%) (V13)  
   CA `43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump`
-- 16:00Z ICG (FINAL_STRETCH, $13,489 mcap, $2,333 5m vol): REJECT, Top 10 hold 30.1% ex-pool (>25%) (V13)  
-  CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
-- 15:59Z NEURALESE (MIGRATED, $32,150 mcap, $5,624 5m vol): PASS at conviction 2, PASS. Blocker "split crowd": one of 27 same-theme copies, and the price data doesn't reconcile (peak $796M, now $32k). (V1, V3, V13)  
-  CA `BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- too new / sniping: blocked 37, ran 5, dumped 31, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- RugCheck danger: blocked 23, ran 1, dumped 21, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 24, ran 1, dumped 22, flat 1, open 0 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
 - falling knife (code): blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
@@ -144,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
   - ran: Even up to 2.06x  
     CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
-- bundles over the line: blocked 10, ran 1, dumped 7, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
 - thin 5m volume: blocked 7, ran 0, dumped 4, flat 3, open 0 (saving losses: keep it)
@@ -186,16 +186,16 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not dead, but thin. The movers are fresh pump.fun joke names, and the flow sits in one or two coins. Three themes show up: Satoshi-pun names (Shitcoin +28% 1h, SATOSHIT +2%, SATINU flat) are fading to flat; fresh absurd and animal launches (ICG +322%, Womby +317%, both under 1h old) carry $2-5k on the 5m, while BISONS and SPACEDOG are down about 98% after their first hour; Christmas names (1000XMAS -19% 1h, $48 on the 5m) are dying. Trump and space stories don't appear in the movers (URANUS is $4.8k on the 5m per the crawler), so I'm treating them as web noise, not meta. Only Shitcoin clears the $10k 5m bar, and its 5m volume is about 44% of its hourly pace ($12.5k vs about $28k per 5m), so it's fading. I trust the scan over the crawler's figures ($101k cap, +28% 1h, not $86k and +252%). Setup: Shitcoin at conviction 5, a probe only if the holder, dev and bundle checks come back clean. The stop goes where the 1h pump base breaks; I'll set the exact level when I research it. Nothing here is financial advice.
+Thin, not quiet. The movers are sub-hour pump.fun and PumpSwap launches with one-word joke names, and most of the 5m flow sits in two coins. Themes in the scan: absurd joke names (hug, Womby, fork, ballhog, UNRAPE, Plexa), animal names (Sheep), and a fading Satoshi-pun group (SATOSHIT, +13% 1h, $1.4k on the 5m). Only hug ($152k cap, +159% 1h, $71k 5m, 85% buys, about 6 minutes old) and Olive ($25k 5m on a $14k cap, -43% 1h, 51% buys, volume bigger than cap, looks like churn) clear the $10k bar; the rest are under $5k on the 5m or have zero, which is dead under the hard line. Setup to research: hug as a MIGRATED probe at conviction 5, only if holder, dev and bundle checks come back clean, with the stop set at the pump base when I research it. Pass Olive. The crawler's summary (Shitcoin at $101k, ICG +322%, Womby +317%, BISONS, SPACEDOG) doesn't match the scan (Shitcoin isn't in it, ICG is -93% 1h, Womby +20%), so I'm discarding those figures. Trump is the headline story, not a trench mover. Nothing here is financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- hug: $81,945 1h vol, $54,841 mcap, +126% 1h  
-  CA `6pP8Xv4bMDS6Zvve2xt34bnpRrQQRV9CF1hqL89qpump`
-- UNRAPE: $69,498 1h vol, $4,522 mcap, +7% 1h  
+- Olive: $290,490 1h vol, $14,043 mcap, -43% 1h  
+  CA `C22Vxj3MRxMMgyTddHEWcwHMybEUQHwc1sWZgBzTSSFb`
+- hug: $276,011 1h vol, $152,042 mcap, +159% 1h  
+  CA `HWJFqFZoLsQgxofyJ14p97wtZ3Fz9ZuFTuVWCN6pump`
+- UNRAPE: $71,776 1h vol, $3,830 mcap, -9% 1h  
   CA `63VaDEYCnXg1C212Xc95n6Nd2xvL2QpcjUc2i2Zipump`
-- NEURALESE: $48,363 1h vol, $9,359 mcap, -68% 1h  
-  CA `BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK`
-- MIAOMIAO: $45,178 1h vol, $33,552 mcap, +35% 1h  
-  CA `UH6JUkZdovsjrW5FbNZ4iHvgGT1MPhCgxtvF8SMpump`
-- ICG: $39,158 1h vol, $2,097 mcap, -92% 1h  
-  CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
+- URANUS: $48,995 1h vol, $194,548 mcap, -32% 1h  
+  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
+- Sheep: $36,422 1h vol, $1,870 mcap, -12% 1h  
+  CA `F1YkD4GF1vzAjKpoFKi46o8BQUU2tXqnpPJz34hfpump`
