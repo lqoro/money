@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T22:52:57Z (paper trading, never real money)
+Updated 2026-12-08T23:08:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 332 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3925 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 71 coins being followed, 3926 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-08T22:52:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:52Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 23:06Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 23:07Z zMEMO (FINAL_STRETCH, $16,134 mcap, $5,857 5m vol): PASS at conviction 3, PASS: zMEMO, 15-minute-old pump.fun launch, 5m flow $5.9k and already 44% off a $29k spike peak. Chasing a spike with a 0.4h-old site and no catalyst (V1, V6, V13).  
+  CA `GU5sNnTW7jdXKnX4xjHtA9FXv3e3J3JEKF9CYxdkpump`
+- 23:02Z INU (MIGRATED, $97,909 mcap, $8,962 5m vol): PASS at conviction 2, PASS: INU is a 14-copy "inu" vamp field with theme flow at 0.23x pace, no catalyst, and 5m volume under $10k. The price series also doesn't match the candles, so I'm not trusting the chart. (V1, V3, V6)  
+  CA `A6WYcrCCxb1vFxZ2SMju9YUFMcnhtkwQC8vFDYLpnL6A`
 - 22:49Z Cepsey (MIGRATED, $777,808 mcap, $26,043 5m vol): PASS at conviction 3, PASS: flow at 0.4x pace, no printed higher low, down 29% on 5m after a 14x hourly spike. Blocker: "flow below pace" (V1, V6).  
   CA `59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump`
 - 22:47Z jim (DIP, $227,752 mcap, $12,929 5m vol): REJECT, Top 10 hold 38.8% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-08T22:52:57Z (paper trading, never real money)
   CA `D7KYCJxjrWrhJwrhMsK3wdotukFjQmAi5TuYbXaPpump`
 - 22:34Z SMOOTH (MIGRATED, $346,736 mcap, $3,076 5m vol): REJECT, LP only 87% burned/locked (V2, V3, V6)  
   CA `GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS`
-- 22:30Z UEI (MIGRATED, $366,081 mcap, $7,429 5m vol): PASS at conviction 2, PASS: UEI is 2% off a spike that ran +591% in an hour, with 5m flow at 0.35x pace and no printed higher low. Chasing a vamp field (V1, V6).  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- 22:28Z Tailed (FINAL_STRETCH, $12,365 mcap, $22,852 5m vol): PASS at conviction 3, PASS — chasing spike: 5m candle +28% on 5.1x hourly pace, 7 minutes old, 16 same-ticker copies, and a 0-day-old site. Blocker "chasing spike" (V1, V6, V13).  
-  CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- flow below pace: blocked 43, ran 6, dumped 29, flat 3, open 5 (saving losses: keep it)
+- flow below pace: blocked 43, ran 6, dumped 31, flat 3, open 3 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
-- near the high / chasing: blocked 32, ran 5, dumped 26, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 5, dumped 27, flat 0, open 1 (saving losses: keep it)
   - ran: Cockroach up to 1.6x  
     CA `GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT`
   - ran: SCHROD up to 1.84x  
@@ -191,8 +191,6 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 Meta right now is fresh pump.fun/PumpSwap launches pulling big 1h volume, led by two themes: money/retirement jokes (401k "Buy and Retire", and "Universal Epic Income" (UEI), which shows up twice under two CAs, so it's a vamp risk) and meme-animal/character tickers (CapyTrade, Bitcoin Pepe). The movers over the $10k 5m gate at a real cap are ALM "Asian Lives Matter" (~$646k cap, $225k 5m, 74% buys, +604% in 1h, 0.9h old) and Cepsey (~$508k cap, $144k 5m, 59% buys, 0.2h old), and both are chase risks until they pull back and hold. Fading and not setups: BITPE (-99.6%, dead), Whole (-53%, 3% buys), SMOOTH (-62%, $584 5m), Tamtry, FUD, and jim. The crawler's figures don't match scan (401k at $126k and $16k 5m vs scan's $102k and $6.5k; SMOOTH at $582k vs $323k), so scan wins, and 401k fails the $10k 5m gate right now. Research targets: ALM and Cepsey on a pullback that holds with buyers returning, and 401k or UEI once 5m clears $10k. Trump-dinner and quantum headlines aren't showing up in these coins, so treat them as background. Holder, dev and bundle checks haven't run on any of these yet, so this is a research list, not an entry call. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ALM: $1,656,467 1h vol, $645,608 mcap, +604% 1h  
-  CA `BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump`
 - Cepsey: $785,534 1h vol, $777,808 mcap, +776% 1h  
   CA `59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump`
 - SI: $736,904 1h vol, $275,858 mcap, +364% 1h  
@@ -201,3 +199,5 @@ Meta right now is fresh pump.fun/PumpSwap launches pulling big 1h volume, led by
   CA `CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump`
 - BITCAT: $449,593 1h vol, $257,183 mcap, +211% 1h  
   CA `EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump`
+- RWA: $322,225 1h vol, $89,013 mcap, -28% 1h  
+  CA `HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump`
