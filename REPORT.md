@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T15:48:16Z (paper trading, never real money)
+Updated 2026-12-08T16:03:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 334 routine calls and 0 plan-limit hits in 48h
-- Watch log: 39 coins being followed, 3876 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 332 routine calls and 0 plan-limit hits in 48h
+- Watch log: 39 coins being followed, 3879 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-08T15:48:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:47Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 16:02Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:00Z ICG (FINAL_STRETCH, $13,489 mcap, $2,333 5m vol): REJECT, Top 10 hold 30.1% ex-pool (>25%) (V13)  
+  CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
+- 15:59Z NEURALESE (MIGRATED, $32,150 mcap, $5,624 5m vol): PASS at conviction 2, PASS. Blocker "split crowd": one of 27 same-theme copies, and the price data doesn't reconcile (peak $796M, now $32k). (V1, V3, V13)  
+  CA `BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK`
+- 15:50Z Womby (FINAL_STRETCH, $13,232 mcap, $5,291 5m vol): PASS at conviction 3, PASS. Womby is a 15-minute-old pump.fun coin at $13k with $5.3k of 5m flow, no buzz and no catalyst, and its website doesn't show this CA. Blockers: "no catalyst", "top 10 over 15%", "flow under $10k". Nothing to buy (V1, V6, V13).  
+  CA `B5QhfefDKXs4WBhT87MiyQxwDeDGJ34C6J5H5kT5pump`
 - 15:46Z Shitcoin (DIP, $108,308 mcap, $10,808 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.38x the hour's pace, under 0.6x)  
   CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
 - 15:36Z URANUS (MIGRATED, $281,955 mcap, $4,026 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
@@ -90,37 +96,31 @@ Updated 2026-12-08T15:48:16Z (paper trading, never real money)
   CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
 - 14:55Z TENDIES (MIGRATED, $145,815 mcap, $4,328 5m vol): REJECT, Top 10 hold 30.0% ex-pool (>25%) (V13)  
   CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- 14:51Z URANUS (MIGRATED, $268,221 mcap, $6,626 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- 14:40Z BISONS (MIGRATED, $71,007 mcap, $10,781 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 78.4% of supply (>20%) (V17)  
-  CA `4Gmhhs5QM4VZ1V2WrRjFJEAHiYdKDCVbn6uSoDPVpump`
-- 14:38Z SPACEDOG (MIGRATED, $57,885 mcap, $4,016 5m vol): PASS at conviction 3, PASS: SPACEDOG flow is below pace (5m $4.0k, 0.28x the hour, under the $10k bar), and it's a +151% 1h spike 6 minutes off its peak. Blockers: "flow below pace", "chasing spike". (V1, V6)  
-  CA `H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 5, dumped 39, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 5, dumped 39, flat 1, open 2 (saving losses: keep it)
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- too new / sniping: blocked 37, ran 5, dumped 32, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
-- flow below pace: blocked 35, ran 5, dumped 26, flat 3, open 1 (saving losses: keep it)
-  - ran: GNOCCHI up to 1.92x  
-    CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
+- flow below pace: blocked 34, ran 4, dumped 27, flat 3, open 0 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- near the high / chasing: blocked 31, ran 7, dumped 24, flat 0, open 0 (saving losses: keep it)
+  - ran: GYAT up to 1.57x  
+    CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
+- near the high / chasing: blocked 30, ran 7, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
   - ran: s/acc up to 1.64x  
@@ -135,17 +135,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
-- other: blocked 13, ran 6, dumped 7, flat 0, open 0 (mixed)
-  - ran: Blip up to 1.66x  
-    CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
+- other: blocked 13, ran 5, dumped 7, flat 0, open 1 (mixed)
   - ran: Bog up to 1.58x  
     CA `8fXxZWYUjGozVrfdwC1Rfk8KLhdDHi8891jA7qgppump`
   - ran: CRYPTO up to 1.64x  
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
-- bundles over the line: blocked 10, ran 1, dumped 5, flat 2, open 2 (saving losses: keep it)
+  - ran: Even up to 2.06x  
+    CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
+- bundles over the line: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
-- thin 5m volume: blocked 6, ran 0, dumped 2, flat 3, open 1 (too few played out to judge)
+- thin 5m volume: blocked 7, ran 0, dumped 2, flat 3, open 2 (too few played out to judge)
 - falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-08, claude-opus-5-5)
@@ -189,11 +189,11 @@ The meta is thin and mostly fresh joke-name pump.fun launches, not the Trump or 
 ## Moving most in its scans, last 30 min (1h volume)
 - Shitcoin: $338,920 1h vol, $101,113 mcap, +28% 1h  
   CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
-- BISONS: $163,765 1h vol, $1,339 mcap, -98% 1h  
+- BISONS: $90,478 1h vol, $1,339 mcap, -99% 1h  
   CA `4Gmhhs5QM4VZ1V2WrRjFJEAHiYdKDCVbn6uSoDPVpump`
-- SPACEDOG: $133,683 1h vol, $47,662 mcap, -8% 1h  
-  CA `H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump`
+- NEURALESE: $87,884 1h vol, $32,150 mcap, +31% 1h  
+  CA `BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK`
 - URANUS: $86,305 1h vol, $283,132 mcap, -4% 1h  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- ICG: $40,884 1h vol, $9,342 mcap, +192% 1h  
+- ICG: $57,397 1h vol, $13,489 mcap, +322% 1h  
   CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
