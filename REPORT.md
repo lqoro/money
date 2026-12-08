@@ -1,6 +1,6 @@
 # Trencher live report
 
-Updated 2026-12-08T10:44:23Z (paper trading, never real money)
+Updated 2026-12-08T10:59:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
@@ -73,7 +73,7 @@ Updated 2026-12-08T10:44:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:44Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 10:58Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:38Z SATOSHI (FINAL_STRETCH, $20,171 mcap, $10,589 5m vol): PASS at conviction 3, PASS — vamp field, and not the leader: the theme's leader is a different SATOSHI. It's up 488% in 1h, down 21% on the last 5m, with no printed higher low. Blocker: "split crowd" plus "chasing spike" (V1, V3, V6).  
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
-- dev share over 1%: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 5, ran 0, dumped 4, flat 1, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
 
 ## Daily review (2026-12-07, claude-opus-5-5)
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 Meta: the only live flow is self-referencing pump.fun names. We Are Jacky (H8fN..., $71k cap, $19.1k 5m, 66% buys, +140% 1h, ~1h old) and Digital Assets (ASSETS, $20k cap, $11.5k 5m, 63% buys, +388% 1h, ~18 min old) are the two coins with real volume and buyers, so I'm using the raw rows over the crawler's summary. The second WAJ CA (3ZyS..., $9k cap, $51 5m) is a dead clone, and the older slogan coins (ALM, NSFW, MIM) are fading or thin. Animal and Santa/holiday coins are fading (Floki Santa is quiet at $2.2k 5m on $680k, FIREGOAT is -6% 1h, Satoshi Inu is -23% 1h), and the Trump and Blockworks headlines are news, not trench flow. Setups to research, not buy: H8fN WAJ (probe at conviction 5 with a written stop where 5m volume falls to half its hourly pace, and check whether +140% has already extended it) and ASSETS (18 min old, so higher risk, research only until holder, dev and bundle checks clear). Holder, dev and bundle checks still run on each before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PFP: $298,873 1h vol, $3,867 mcap, -96% 1h  
+- PFP: $159,171 1h vol, $4,305 mcap, -95% 1h  
   CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
-- ASSETS: $113,669 1h vol, $14,281 mcap, -66% 1h  
-  CA `9wgqd1p4YGTPMHqdLm9xRpWBj9YTYi6XFtJKX9aNpump`
 - SATOSHI: $107,812 1h vol, $20,171 mcap, +488% 1h  
   CA `D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH`
-- WAJ: $28,859 1h vol, $1,256 mcap, -98% 1h  
-  CA `H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump`
-- Flokimas: $28,489 1h vol, $781,355 mcap, +18% 1h  
+- ASSETS: $100,670 1h vol, $8,764 mcap, -79% 1h  
+  CA `9wgqd1p4YGTPMHqdLm9xRpWBj9YTYi6XFtJKX9aNpump`
+- SATINU: $58,660 1h vol, $483,730 mcap, -32% 1h  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
+- Flokimas: $27,379 1h vol, $738,910 mcap, +1% 1h  
   CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
