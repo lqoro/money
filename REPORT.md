@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T15:02:48Z (paper trading, never real money)
+Updated 2026-12-08T15:18:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 336 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3870 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 338 routine calls and 0 plan-limit hits in 48h
+- Watch log: 40 coins being followed, 3872 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-08T15:02:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:02Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 15:17Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:16Z Flokimas (DIP, $459,560 mcap, $4,630 5m vol): PASS at conviction 3, PASS: no printed higher low, 5m flow $4.6k under the $10k bar, and a 16-copy Santa field with a bigger same-name token. Blocker "no higher low". (V1, V6)  
+  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
+- 15:05Z LilPump (FINAL_STRETCH, $15,628 mcap, $2,301 5m vol): REJECT, Top 10 hold 30.4% ex-pool (>25%) (V13)  
+  CA `22jW74YvF17cLm1KmAVMHsQUNXSmmq3S5ssMNnAnpump`
 - 15:01Z Shitcoin (MIGRATED, $80,844 mcap, $13,512 5m vol): PASS at conviction 3, PASS: flow at 0.44x pace, 5m down 17%, no catalyst for a bottom buy, and it's a 14-copy "shitcoin" field. Blockers: flow below pace, no catalyst, too new. (V1, V6)  
   CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
 - 14:55Z TENDIES (MIGRATED, $145,815 mcap, $4,328 5m vol): REJECT, Top 10 hold 30.0% ex-pool (>25%) (V13)  
@@ -92,20 +96,16 @@ Updated 2026-12-08T15:02:48Z (paper trading, never real money)
   CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
 - 14:15Z Shitcoin (MIGRATED, $31,377 mcap, $32,387 5m vol): PASS at conviction 3, PASS: "Shitcoin" is 12 minutes old with no printed higher low, no catalyst, and a 15-copy vamp field. Blocker: too new / no higher low. Bottom-buy rule fails. (V1, V6, V13)  
   CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
-- 14:05Z URANUS (MIGRATED, $288,865 mcap, $3,840 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- 14:00Z STARKY (FINAL_STRETCH, $16,416 mcap, $19,068 5m vol): PASS at conviction 4, PASS: chasing spike. STARKY is 10 minutes old, up 843% in 1h, with 5m volume 5.2x its hourly pace, and it's one of 7 same-name copies. Wait for the spike to retrace and a higher low to print (V1, V6, V13).  
-  CA `7jMv7t4ZP5s8af1inz4rBqWukKgKNxF4Pg73eqZbpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 6, dumped 36, flat 1, open 3 (saving losses: keep it)
-  - ran: MINT up to 1.76x  
-    CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
+- top 10 over 25%: blocked 46, ran 5, dumped 37, flat 1, open 3 (saving losses: keep it)
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
+  - ran: Washington up to 1.7x  
+    CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
 - too new / sniping: blocked 39, ran 5, dumped 33, flat 0, open 1 (saving losses: keep it)
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
 - thin 5m volume: blocked 6, ran 0, dumped 2, flat 3, open 1 (too few played out to judge)
-- dev share over 1%: blocked 5, ran 0, dumped 4, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 5, ran 0, dumped 3, flat 1, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-08, claude-opus-5-5)
 No edge after costs. Every bucket in the last 24h lost money on the simple plan: all 197 settled coins averaged -11.4% net, and each setup and stage was between -10.5% and -14.3%. Before costs the plan is about flat (roughly -2%). The real killer is the ~9.5% round trip on a $10 buy: at 1.5x / -20% you need about a 42% hit rate to break even, and the observed rate is 24%. With n=197 (one day, correlated coins) the standard error on the average is about 2 points, so "negative" is solid for the plan as a whole. Sub-buckets like DIP (n=14) tell you nothing yet. The routine model logged zero would-buys, so its picks can't be compared with anything. The 108 coins it researched and passed on did slightly worse than the 89 the checklist cut (-12.2% vs -10.5% net) and hit 2x far less often (10.2% vs 25.8%). So the funnel is removing volatility, not losers. Keep watching. Nothing here justifies turning buying back on.
@@ -184,16 +184,16 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is young and thin, but it's alive, and it isn't the Trump story. Volume is sitting on launches under an hour old. Two themes are rising across several coins. Space/planet names: Space Dog ($52k cap, $8.7k 5m, 64% buys, +110% 1h) and URANUS on Raydium ($2.9k 5m), though a second URANUS on pump.fun is dead at $134 5m with 0% buys, which looks like a vamp. Fresh pop-culture joke names: STARKY ($17k cap, $18.6k 5m, 53% buys, +888% 1h, 12 minutes old). Fading: holiday (Floki Santa -47% 1h, 22% buys), quantum (PQM -84% 1h despite 68% buys), and most animal names (Fire Goat dead, Penguin only $1k 5m). The web confirms little. The Trump, dinner and gala headlines don't show up in the trench movers, and "quantum" only matches PQM, which is fading. MonkeyPox GsLs4v appears in the crawler summary but not in scan_movers, so I can't verify its $39k 5m and won't build on it. Setups to research: SPACEDOG and STARKY, conviction about 4 each until bundle, holder and dev checks come back. STARKY's age and +888% spike are blow-off risk, so at most a probe if they're clean. Not calling it quiet, because the movers aren't quiet.
+The meta is thin and mostly fresh joke-name pump.fun launches, not the Trump or space stories. Shitcoin (1h old, $86k cap, $15k 5m, 66% buys) is the only mover clearing the $10k 5m bar, and it's fading: its 5m volume is about half its hourly pace while it's up 252% in an hour. Pop-culture and joke names (Shitcoin, Tendies, Lil Pump, Ballhog) still hold some flow, while animal and cat names are dying (Monkeypox -38% with $44 5m, catmas $258 5m). Space (URANUS on Raydium, flat at $4.8k 5m) and Trump don't show in the movers, and SPACEDOG and STARKY are web-only, so they're unverified until a scan puts them above $10k 5m. The crawler's PQM figure (-84%) also doesn't match the scan (-25%), so I trust the scan. Setup to look at: Shitcoin at conviction 5, probe-sized only if bundle, holder and dev checks come back clean, with the stop where the 1h pump base breaks. Not quiet overall, but the flow is one coin deep, so I pass on most of it.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Shitcoin: $372,610 1h vol, $85,818 mcap, +252% 1h  
   CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
-- SPACEDOG: $169,528 1h vol, $55,763 mcap, +142% 1h  
-  CA `H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump`
-- BISONS: $106,653 1h vol, $71,007 mcap, +182% 1h  
-  CA `4Gmhhs5QM4VZ1V2WrRjFJEAHiYdKDCVbn6uSoDPVpump`
-- PQM: $50,056 1h vol, $3,792 mcap, -85% 1h  
-  CA `3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c`
+- Flokimas: $51,992 1h vol, $467,170 mcap, +0% 1h  
+  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
 - URANUS: $42,930 1h vol, $268,996 mcap, -3% 1h  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
+- LONG: $39,388 1h vol, $1,810 mcap, +8% 1h  
+  CA `E15dNuyU1DyaWFXVPmv4b5rCcY15fjHamCmTzBaKLong`
+- LC: $21,063 1h vol, $641,529 mcap, +11% 1h  
+  CA `43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump`
