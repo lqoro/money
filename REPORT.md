@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T21:52:24Z (paper trading, never real money)
+Updated 2026-12-08T22:07:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 331 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3916 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 64 coins being followed, 3918 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-08T21:52:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:51Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 22:06Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:03Z Cepsey (MIGRATED, $507,989 mcap, $144,251 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
+  CA `59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump`
+- 22:02Z jim (MIGRATED, $108,190 mcap, $2,598 5m vol): REJECT, Top 10 hold 38.4% ex-pool (>25%) (V13)  
+  CA `seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn`
+- 22:00Z RWA (MIGRATED, $139,393 mcap, $33,982 5m vol): REJECT, Top 10 hold 38.5% ex-pool (>25%) (V13)  
+  CA `HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump`
+- 21:57Z Clownflare (MIGRATED, $68,465 mcap, $34,917 5m vol): PASS at conviction 3, PASS: chasing spike, 20-minute-old migration with no printed higher low, 26 copies of the ticker and zero outside buzz. Wait for the retrace. (V1, V6, V13)  
+  CA `13Tq1YfptAfkM4hT9i9Nq3e2JV9JQ6185W7DiPEHpump`
+- 21:54Z RUMORS (MIGRATED, $60,924 mcap, $73,927 5m vol): PASS at conviction 3, PASS: chasing spike, no printed higher low, 7-minute-old migration still bleeding off its bond spike. Blockers: "chasing spike" + "no higher low" + "too new". (V1, V6)  
+  CA `CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump`
+- 21:52Z SI (MIGRATED, $156,153 mcap, $56,557 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump`
 - 21:47Z URANUS (MIGRATED, $255,138 mcap, $7,089 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 - 21:39Z ALM (MIGRATED, $544,485 mcap, $146,421 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -84,22 +96,10 @@ Updated 2026-12-08T21:52:24Z (paper trading, never real money)
   CA `DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH`
 - 21:34Z PIZZA (FINAL_STRETCH, $17,872 mcap, $2,238 5m vol): PASS at conviction 2, PASS. Sixteen-copy "btc pizza" vamp field, the leader is only 0.39x its hourly pace, and the peak was $38k. Blocker: flow below pace. Blocker: theme at 0.35x pace with no catalyst. (V1, V3, V6)  
   CA `GtFrGhX8zi7Tvi6F7sSqe7r6tqZSDkfSJMjixEtnETCH`
-- 21:32Z BITPE (MIGRATED, $495,184 mcap, $81,617 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
-  CA `9GD3CxLHz9LJfAkTDKMn25GTxoCN6HoNqYcYWz7fpump`
-- 21:31Z FUD (FINAL_STRETCH, $13,899 mcap, $20,977 5m vol): PASS at conviction 2, PASS: up 630% in 5 minutes, about 2 minutes old, with no printed higher low, no X, no site, and 10 same-ticker copies. Chasing a spike in a vamp field (V1, V6, V13).  
-  CA `2RsjP3a7Y93dz1UwPVgWc7zs5tX2HEAyj32sjybppump`
-- 21:27Z SMOOTH (DIP, $614,861 mcap, $43,910 5m vol): REJECT, LP only 39% burned/locked (V2, V3, V6)  
-  CA `GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS`
-- 21:26Z 401k (MIGRATED, $126,146 mcap, $16,036 5m vol): REJECT, Top 10 hold 28.5% ex-pool (>25%) (V13)  
-  CA `4qwzX8E634aaevRUiCcsGwLZsAFVQ4Ps67nZufeepump`
-- 21:23Z callouts (FINAL_STRETCH, $20,058 mcap, $9,003 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
-  CA `4gT753WEQC76stkCTV7qND17UfbEYpM8ARyfwcwWpump`
-- 21:23Z 401K9 (MIGRATED, $57,287 mcap, $20,279 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
-  CA `4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 8, dumped 39, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 8, dumped 40, flat 0, open 4 (saving losses: keep it)
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
   - ran: SAT up to 1.53x  
@@ -113,23 +113,27 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
   - ran: GYAT up to 1.57x  
     CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
-- too new / sniping: blocked 35, ran 4, dumped 31, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 4, dumped 31, flat 0, open 1 (saving losses: keep it)
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
-- near the high / chasing: blocked 31, ran 5, dumped 25, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 5, dumped 25, flat 0, open 2 (saving losses: keep it)
   - ran: Cockroach up to 1.6x  
     CA `GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: AMC up to 1.88x  
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
-- RugCheck danger: blocked 26, ran 1, dumped 22, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 27, ran 3, dumped 22, flat 1, open 1 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
+  - ran: ALM up to 1.68x  
+    CA `BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump`
+  - ran: SI up to 2.13x  
+    CA `J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump`
 - falling knife (code): blocked 15, ran 3, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
@@ -189,13 +193,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 Meta: fresh pump.fun/PumpSwap joke launches are pulling buyers in short bursts, and the Meteora/Raydium runners do the same at bigger caps. Almost every spike is followed by a 60-95% drop within the hour. Rising: the money-joke cluster, 401k "Buy and Retire" ($126k cap, $16k 5m, 57% buys, 0.4h old) and 401K9 "Dog Invest" ($57k cap, $20k 5m, 56% buys), plus callouts ($19k cap, $8.8k 5m, 57% buys, 12 min old). Fading: Tamtry, Blame, SPURDO, Thystle, Thicken and GIFTS, all down 59-95% in the hour. The Trump dinner, quantum and Inu headlines don't show up in these coins, so I treat them as background. The crawler's SPURDO and Shitcat figures don't match scan: SPURDO is now $2.3k with 8% buys, so it's dead and not a setup, and Shitcat isn't in scan, so it's unverified. Setups to research now: 401k first (it clears the migrated screen on age, cap and 5m volume), 401K9 to check for a vamp inside the same name cluster, and callouts as watch-only until 5m volume clears $10k. SMOOTH ($582k, +911% in 1h) only on a pullback that holds, not a chase. Nothing is a buy yet; holder, dev and bundle checks run on each one first.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BITPE: $498,929 1h vol, $495,184 mcap, +497% 1h  
-  CA `9GD3CxLHz9LJfAkTDKMn25GTxoCN6HoNqYcYWz7fpump`
+- Cepsey: $517,173 1h vol, $507,989 mcap, +472% 1h  
+  CA `59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump`
 - ALM: $490,045 1h vol, $544,485 mcap, +494% 1h  
   CA `BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump`
-- Tamtry: $187,714 1h vol, $3,970 mcap, -95% 1h  
-  CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
-- INU: $127,970 1h vol, $1,188 mcap, -96% 1h  
-  CA `BKKzDNjF69Lju3jfgCmyamPXC69Pu91LEwtXNhgrpump`
-- 401k: $106,155 1h vol, $126,146 mcap, +325% 1h  
-  CA `4qwzX8E634aaevRUiCcsGwLZsAFVQ4Ps67nZufeepump`
+- SI: $272,221 1h vol, $168,773 mcap, +184% 1h  
+  CA `J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump`
+- RUMORS: $130,064 1h vol, $60,924 mcap, +121% 1h  
+  CA `CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump`
+- RWA: $121,707 1h vol, $83,848 mcap, +177% 1h  
+  CA `HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump`
