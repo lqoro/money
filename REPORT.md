@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T12:15:10Z (paper trading, never real money)
+Updated 2026-12-08T12:30:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 331 routine calls and 0 plan-limit hits in 48h
-- Watch log: 39 coins being followed, 3852 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 329 routine calls and 0 plan-limit hits in 48h
+- Watch log: 38 coins being followed, 3853 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-08T12:15:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:14Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 12:29Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 12:13Z Flokimas (MIGRATED, $935,229 mcap, $4,239 5m vol): PASS at conviction 2, PASS: chasing. 4.3% off the $977k high, 5m flow $4.2k at 0.88x pace, and the site shows no CA on a half-day-old domain. Santa meta is thin. (V1, V3, V6)  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
-- flow below pace: blocked 35, ran 5, dumped 26, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 35, ran 6, dumped 26, flat 3, open 0 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- near the high / chasing: blocked 31, ran 7, dumped 23, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 8, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
   - ran: s/acc up to 1.64x  
@@ -187,13 +187,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 Not a clean meta. The movers are thin, not dead, and they split into three groups. Animal and Satoshi-style names (yoshi, pippin, SATINU, SATOSHI) are fading, with 1h moves from -7% to -81%. Fresh joke and pop-culture names are where the volume is: Monkeypox, 6 minutes old, with $20.5k 5m and 55% buys, and SUZY "Moo Cha Siu", up 109% in 1h on $3.4k 5m. The slogan names (WAJ, ASSETS, ALM, NSFW) are mostly thin, and WAJ and ASSETS show 17% and 13% buys, not the high ratios the crawler claimed. The crawler's URANUS figures don't match its raw row (summary: $214k cap, +731% 1h, 44% buys; raw: $308k, +31% 1h, 65% buys), so both are unverified. Research only, nothing bought: Monkeypox first, since bundle and holder checks matter most at 6 minutes old, then URANUS once its numbers reconcile; SUZY only if 5m volume clears $10k. Trump and Blockworks are headlines, not a mover theme, and no Trump coin is in the movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- URANUS: $306,982 1h vol, $307,796 mcap, +31% 1h  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- yoshi: $83,696 1h vol, $4,622 mcap, -81% 1h  
-  CA `6SHxVCicE5AAoFWgEKT5xdKzZr8zBre3rPHxdeGYpump`
+- Monkeypox: $74,775 1h vol, $14,726 mcap, -41% 1h  
+  CA `CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS`
 - Flokimas: $57,172 1h vol, $935,229 mcap, +26% 1h  
   CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
-- Monkeypox: $39,376 1h vol, $26,308 mcap, +5% 1h  
-  CA `CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS`
-- pippin: $38,626 1h vol, $3,372 mcap, -87% 1h  
-  CA `5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump`
+- yoshi: $44,860 1h vol, $3,543 mcap, -84% 1h  
+  CA `6SHxVCicE5AAoFWgEKT5xdKzZr8zBre3rPHxdeGYpump`
+- PENGUIN: $38,683 1h vol, $2,140 mcap, -12% 1h  
+  CA `BxkiHyVnKMPekmrEYDEo8MEu1arMy2dHsSQKmSLJHeLi`
+- SATINU: $21,987 1h vol, $342,142 mcap, +12% 1h  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
