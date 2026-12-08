@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T12:00:02Z (paper trading, never real money)
+Updated 2026-12-08T12:15:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 329 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3847 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 331 routine calls and 0 plan-limit hits in 48h
+- Watch log: 39 coins being followed, 3852 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-08T12:00:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:59Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 12:14Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:13Z Flokimas (MIGRATED, $935,229 mcap, $4,239 5m vol): PASS at conviction 2, PASS: chasing. 4.3% off the $977k high, 5m flow $4.2k at 0.88x pace, and the site shows no CA on a half-day-old domain. Santa meta is thin. (V1, V3, V6)  
+  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
 - 11:49Z URANUS (MIGRATED, $308,841 mcap, $12,371 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 - 11:44Z SUZY (FINAL_STRETCH, $15,039 mcap, $3,191 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-08T12:00:02Z (paper trading, never real money)
   CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - 10:38Z SATOSHI (FINAL_STRETCH, $20,171 mcap, $10,589 5m vol): PASS at conviction 3, PASS — vamp field, and not the leader: the theme's leader is a different SATOSHI. It's up 488% in 1h, down 21% on the last 5m, with no printed higher low. Blocker: "split crowd" plus "chasing spike" (V1, V3, V6).  
   CA `D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH`
-- 10:28Z Oatmeal (MIGRATED, $31,232 mcap, $7,832 5m vol): REJECT, Top 10 hold 55.6% ex-pool (>25%) (V13)  
-  CA `Auo4rvQRPfjJprAsxRQb2f4vBKBMVehrey1cwMgXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
-- flow below pace: blocked 34, ran 5, dumped 26, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 35, ran 5, dumped 26, flat 3, open 1 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
@@ -184,16 +184,16 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: no clear meta yet. The trenches are mostly quiet. Only URANUS ($214k cap, $16.8k 5m, 12 min old, Raydium) clears the $10k 5m bar, and it's up 731% in 1h with only 44% of 5m buys, so it's extended and sell-leaning. The movers cluster into three themes. Animal and dog coins (SATINU, CORGI, FIREGOAT) and Santa/holiday coins (Flokimas, RUNSANTA) are fading, with Satoshi Inu at -47% 1h and Floki Santa at $1.5k 5m. Self-referential pump.fun slogan names (WAJ, PFP, ALM, NSFW, ASSETS) show high buy ratios but only $30 to $600 of 5m volume, which is thin. The crawler's WAJ H8fN and ASSETS figures ($71k cap, +388% 1h, $11.5k 5m) don't match the raw rows (3ZyS WAJ at $12.8k and $180 5m, ASSETS at $7.7k and $608 5m), and H8fN isn't in the movers at all, so I'm treating those claims as unverified. The Trump and Blockworks headlines are news, and no Trump coin is in the movers. Research only, not buys: URANUS, with a stop at -30% from entry and a pass if its 5m buy ratio stays under 50%; and WAJ (3ZyS) only if 5m volume gets above $10k with buys holding. Holder, dev and bundle checks still have to run on each before any entry (V1, V6).
+Not a clean meta. The movers are thin, not dead, and they split into three groups. Animal and Satoshi-style names (yoshi, pippin, SATINU, SATOSHI) are fading, with 1h moves from -7% to -81%. Fresh joke and pop-culture names are where the volume is: Monkeypox, 6 minutes old, with $20.5k 5m and 55% buys, and SUZY "Moo Cha Siu", up 109% in 1h on $3.4k 5m. The slogan names (WAJ, ASSETS, ALM, NSFW) are mostly thin, and WAJ and ASSETS show 17% and 13% buys, not the high ratios the crawler claimed. The crawler's URANUS figures don't match its raw row (summary: $214k cap, +731% 1h, 44% buys; raw: $308k, +31% 1h, 65% buys), so both are unverified. Research only, nothing bought: Monkeypox first, since bundle and holder checks matter most at 6 minutes old, then URANUS once its numbers reconcile; SUZY only if 5m volume clears $10k. Trump and Blockworks are headlines, not a mover theme, and no Trump coin is in the movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - URANUS: $306,982 1h vol, $307,796 mcap, +31% 1h  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- yoshi: $76,513 1h vol, $15,361 mcap, -38% 1h  
+- yoshi: $83,696 1h vol, $4,622 mcap, -81% 1h  
   CA `6SHxVCicE5AAoFWgEKT5xdKzZr8zBre3rPHxdeGYpump`
-- SATINU: $30,335 1h vol, $313,836 mcap, -20% 1h  
-  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
-- SATOSHI: $29,262 1h vol, $19,244 mcap, -33% 1h  
-  CA `D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH`
-- PENGUIN: $24,158 1h vol, $10,356 mcap, +328% 1h  
-  CA `BxkiHyVnKMPekmrEYDEo8MEu1arMy2dHsSQKmSLJHeLi`
+- Flokimas: $57,172 1h vol, $935,229 mcap, +26% 1h  
+  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
+- Monkeypox: $39,376 1h vol, $26,308 mcap, +5% 1h  
+  CA `CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS`
+- pippin: $38,626 1h vol, $3,372 mcap, -87% 1h  
+  CA `5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump`
