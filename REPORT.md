@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T05:26:47Z (paper trading, never real money)
+Updated 2026-12-08T05:41:49Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 333 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3781 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 334 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3783 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-08T05:26:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:26Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 05:40Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:36Z MEMELESS (DIP, $86,367 mcap, $2,069 5m vol): PASS at conviction 3, PASS. Copy in a 14-coin "memeless" field, not the leader, 5m flow $2k, sellers 2556 to 801 in the hour. Blocker: vamp field / not the leader. (V1, V3, V13)  
+  CA `e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump`
 - 05:17Z GRINDOOR (DIP, $458,287 mcap, $2,179 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.02x the hour's pace, under 0.6x)  
   CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
 - 05:16Z CRYPTO (no setup, $9,695 mcap, $6,162 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -94,18 +96,16 @@ Updated 2026-12-08T05:26:47Z (paper trading, never real money)
   CA `3u15dYitZ5TbsoywzzTnNbJby1abL36XDVWCCuoppump`
 - 03:54Z GRINDOOR (MIGRATED, $728,681 mcap, $337,232 5m vol): REJECT, Top 10 hold 31.6% ex-pool (>25%) (V13)  
   CA `CQn2xDp2LebjkEhfDgkhpSBXKPTeo3aeBdohQTynpump`
-- 03:52Z Thriller (MIGRATED, $36,597 mcap, $49,065 5m vol): PASS at conviction 3, PASS: chasing spike. 5m volume is 9x the hourly pace, the last 5m candle is -14%, and the coin is 13 minutes old with a vamp field of 26 copies behind it (V1, V6).  
-  CA `F5RQhiejdxpEXaoQwTVHggHdQZWFD5SZG7PwcB1Tpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 7, dumped 35, flat 2, open 0 (saving losses: keep it)
-  - ran: peat up to 1.76x  
-    CA `peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk`
+- top 10 over 25%: blocked 43, ran 6, dumped 35, flat 2, open 0 (saving losses: keep it)
   - ran: MINT up to 1.76x  
     CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
   - ran: Banana up to 2.12x  
     CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
+  - ran: .ass up to 1.73x  
+    CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
 - too new / sniping: blocked 38, ran 6, dumped 32, flat 0, open 0 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- flow below pace: blocked 37, ran 6, dumped 24, flat 4, open 3 (saving losses: keep it)
+- flow below pace: blocked 37, ran 6, dumped 25, flat 4, open 2 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
   - ran: Bog up to 1.58x  
     CA `8fXxZWYUjGozVrfdwC1Rfk8KLhdDHi8891jA7qgppump`
-- bundles over the line: blocked 7, ran 2, dumped 3, flat 1, open 1 (mixed)
+- bundles over the line: blocked 7, ran 2, dumped 3, flat 2, open 0 (mixed)
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
   - ran: FISHBILL up to 3.29x  
@@ -191,9 +191,9 @@ Meta read: thin. Two themes show up across several movers. First, absurd joke la
   CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
 - MIM: $261,197 1h vol, $163,969 mcap, +175% 1h  
   CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
-- Animates: $143,527 1h vol, $2,004 mcap, -95% 1h  
-  CA `6b6bjyRxyeMDhD4emuQ3fosDHw847gd86LpQv32Npump`
-- Shibe: $80,650 1h vol, $33,020 mcap, +33% 1h  
-  CA `9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump`
-- WIRE: $58,028 1h vol, $9,168 mcap, +65% 1h  
+- WIRE: $68,331 1h vol, $4,479 mcap, -19% 1h  
   CA `9nQu9Xsb5n6MUau2NyK9JNPmjWteKTNnarF9mEbpump`
+- bizcoin: $66,097 1h vol, $3,328 mcap, +6% 1h  
+  CA `5NDoyx4qy5dVyTXWerdc18utraVvE9HVCEMamduepump`
+- MEMELESS: $30,939 1h vol, $87,080 mcap, -15% 1h  
+  CA `e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump`
