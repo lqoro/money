@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T07:27:51Z (paper trading, never real money)
+Updated 2026-12-08T07:43:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 330 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3809 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 329 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 3811 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-08T07:27:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:27Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 07:41Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:35Z GRINDOOR (DIP, $436,467 mcap, $4,436 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
+  CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
+- 07:31Z MIM (DIP, $532,951 mcap, $4,231 5m vol): PASS at conviction 3, PASS: MIM is 57% off a $1.23M peak with no catalyst, the radar has its story fading, and it's one of four bigger same-ticker copies. A bottom buy needs a live story and a real catalyst (V1, V6, V13).  
+  CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
 - 07:27Z Flokimas (MIGRATED, $632,700 mcap, $2,783 5m vol): PASS at conviction 3, PASS: chasing, 4% off the high, and the site doesn't show this CA. A Santa remix in a 19-copy field. Blocker "chasing" (V1, V13).  
   CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
 - 06:54Z Even (no setup, $10,858 mcap, $26,352 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -92,10 +96,6 @@ Updated 2026-12-08T07:27:51Z (paper trading, never real money)
   CA `yPcCWoEKbnneXfHTJ713d3Zm2deDFCbxrBvEE2Mpump`
 - 06:13Z CALL (FINAL_STRETCH, $15,081 mcap, $8,038 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
-- 06:11Z Flokimas (MIGRATED, $563,635 mcap, $2,059 5m vol): PASS at conviction 3, PASS — no breakout, 5m flow $2k (far under $10k), price sitting on its hourly low, and the site doesn't show this CA on a 5-hour-old domain. Blocker: "no breakout" / "flow below 10k". Pass. (V1, V3, V6)  
-  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
-- 06:03Z GRINDOOR (DIP, $483,310 mcap, $2,305 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
-  CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- flow below pace: blocked 36, ran 6, dumped 26, flat 4, open 0 (saving losses: keep it)
+- flow below pace: blocked 35, ran 6, dumped 25, flat 4, open 0 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 The trenches are live but the meta is short-lived: fresh absurd-name launches are rising (Even, WAJ, ALM), while dog/Santa remixes (Floki Santa, RUNSANTARUN, Shibe, DOGUE), the person brand GRINDOOR, and launch-and-dump names (CALL -94% 1h, YELLOW -73%, MIM with 5m flow down to $2.3k) are fading. The crawler's summary doesn't match its raw rows (MIM is $518k at -6% 1h, not $801k at +1242%; YELLOW is a $7k cap; Panda is $2k; GRINDOOR is $374k at -27%), and RUNSANTARUN is in the raw movers, so I used only the raw rows, and the Trump memecoin headlines aren't showing up in the movers, so I treat them as background. Research tickets, not buys: WAJ first (pumpswap, $37k cap, $18k 5m at 59% buys, 12 min old, fits the MIGRATED screen at $30k+ and $10k+ 5m). Even (6 min old, $13k cap, all $27k of volume in the last 5 minutes) is a new pair, so I only look at it if it reaches Final Stretch-style flow, not a snipe. ALM ($15k cap, $4.8k 5m, 30 min old) is a watch with name risk. Holder, dev and bundle checks still have to run on each, and nothing here is a buy yet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CALL: $71,319 1h vol, $1,302 mcap, -95% 1h  
+- WAJ: $273,439 1h vol, $15,322 mcap, -37% 1h  
+  CA `3ZyS9E1g5hXHG6hEMV8v2gi6ScS4MW215u3w8NFnpump`
+- Even: $85,833 1h vol, $2,191 mcap, -91% 1h  
+  CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
+- MIM: $66,737 1h vol, $532,951 mcap, -4% 1h  
+  CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
+- ALM: $55,920 1h vol, $29,020 mcap, +20% 1h  
+  CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
+- CALL: $37,820 1h vol, $1,327 mcap, -96% 1h  
   CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
-- WAJ: $48,038 1h vol, $1,569 mcap, -94% 1h  
-  CA `yPcCWoEKbnneXfHTJ713d3Zm2deDFCbxrBvEE2Mpump`
-- YELLOW: $34,188 1h vol, $7,269 mcap, -68% 1h  
-  CA `ABhbPDxHJbfHi23vqD9cVUvmh3TWmsrqxc8soot6pump`
-- Flokimas: $21,146 1h vol, $632,700 mcap, +23% 1h  
-  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
-- RUNSANTA: $5,450 1h vol, $10,071 mcap, +39% 1h  
-  CA `GARL3bGjtZBKoxzEn5vL1GWoSnfmPsfMqtd943Hupump`
