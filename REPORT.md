@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T18:04:49Z (paper trading, never real money)
+Updated 2026-12-08T18:19:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 330 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3890 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 46 coins being followed, 3891 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-08T18:04:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:03Z: 10 coins, 10 with pairs, 0 passed the market filters, 0 researched
+- 18:19Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:18Z Goji (FINAL_STRETCH, $16,643 mcap, $11,149 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1`
+- 18:15Z SATINU (MIGRATED, $291,548 mcap, $2,396 5m vol): PASS at conviction 2, PASS: SATINU is a 26-copy "inu" vamp field on a 37h-old coin, 95% off its 24h peak, with flow below pace and no catalyst. Blocker: "flow below pace" plus "dead story" (V1, V6, V13).  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
+- 18:15Z ECCHI (MIGRATED, $54,123 mcap, $5,349 5m vol): PASS at conviction 2, PASS: chasing at 9.5% off a 3-minute-old pumpswap launch, 17 copies of the word, and an "AI" claim whose GitHub hasn't been pushed in about 10 years. (V1, V13)  
+  CA `DRm6AZTc1j9fH3msuD7uwP5JauH9ivvfezTf89Fy5WV4`
+- 18:06Z NOTHING (MIGRATED, $113,168 mcap, $23,918 5m vol): REJECT, Top 10 hold 31.2% ex-pool (>25%) (V13)  
+  CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
+- 18:06Z STC (MIGRATED, $205,811 mcap, $116,223 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `FD55ykjjk58Gi5i6nRP68KYUyycBeCcWTwM46y3Cpump`
 - 17:53Z URANUS (DIP, $166,854 mcap, $775 5m vol): REJECT, 5m volume $775 is dead (<$2,000) (V1)  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 - 17:44Z HOE (DIP, $80,804 mcap, $2,670 5m vol): PASS at conviction 3, PASS: HOE is a DIP with clean holders, but 5m flow is at 0.63x pace and there's no catalyst on a fading 22-copy theme. Blocker: "flow below pace" plus the bottom-buy rule. (V1, V6, V13)  
@@ -86,48 +96,38 @@ Updated 2026-12-08T18:04:49Z (paper trading, never real money)
   CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - 17:08Z URANUS (DIP, $197,010 mcap, $4,152 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- 17:08Z hug (MIGRATED, $152,042 mcap, $71,079 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `HWJFqFZoLsQgxofyJ14p97wtZ3Fz9ZuFTuVWCN6pump`
-- 16:57Z POPDOG (MIGRATED, $37,034 mcap, $2,084 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
-  CA `Dx45QV8NPsHifstHErmEVuWRHJZ4nrnEEquDxaNMpump`
-- 16:45Z hug (MIGRATED, $54,841 mcap, $37,294 5m vol): PASS at conviction 3, PASS: chasing spike, 6% off the high, 15 min old, no higher low. Blocker "chasing". Good holders don't fix the entry. (V1, V6)  
-  CA `6pP8Xv4bMDS6Zvve2xt34bnpRrQQRV9CF1hqL89qpump`
-- 16:43Z SATINU (MIGRATED, $239,291 mcap, $4,086 5m vol): PASS at conviction 2, PASS — 96% off its peak, no printed higher low, and the satoshi-pun meta is fading with no catalyst. That's a falling knife (V1, V6).  
-  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
-- 16:35Z MIAOMIAO (MIGRATED, $35,346 mcap, $29,401 5m vol): PASS at conviction 3, PASS: chasing spike. 6-minute-old migration, 5m flow at 8x pace, and not the leader of a 15-copy Miaomiao field. Blocker: chasing spike (V1, V6, V13).  
-  CA `UH6JUkZdovsjrW5FbNZ4iHvgGT1MPhCgxtvF8SMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 6, dumped 39, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 6, dumped 39, flat 2, open 3 (saving losses: keep it)
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- flow below pace: blocked 35, ran 5, dumped 27, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 35, ran 5, dumped 26, flat 3, open 1 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
   - ran: GYAT up to 1.57x  
     CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
-- too new / sniping: blocked 35, ran 4, dumped 31, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 4, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
-- near the high / chasing: blocked 30, ran 6, dumped 23, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 6, dumped 24, flat 0, open 1 (saving losses: keep it)
   - ran: s/acc up to 1.64x  
     CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
   - ran: Cockroach up to 1.6x  
     CA `GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- RugCheck danger: blocked 24, ran 1, dumped 22, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 25, ran 1, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
 - falling knife (code): blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
@@ -144,10 +144,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
   - ran: Even up to 2.06x  
     CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
-- bundles over the line: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 10, ran 1, dumped 7, flat 2, open 0 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
-- thin 5m volume: blocked 7, ran 0, dumped 3, flat 3, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 7, ran 0, dumped 4, flat 3, open 0 (saving losses: keep it)
 - falling knife / no higher low: blocked 4, ran 0, dumped 3, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-08, claude-opus-5-5)
@@ -189,13 +189,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 Thin, not quiet. The movers are sub-hour pump.fun and PumpSwap launches with one-word joke names, and most of the 5m flow sits in two coins. Themes in the scan: absurd joke names (hug, Womby, fork, ballhog, UNRAPE, Plexa), animal names (Sheep), and a fading Satoshi-pun group (SATOSHIT, +13% 1h, $1.4k on the 5m). Only hug ($152k cap, +159% 1h, $71k 5m, 85% buys, about 6 minutes old) and Olive ($25k 5m on a $14k cap, -43% 1h, 51% buys, volume bigger than cap, looks like churn) clear the $10k bar; the rest are under $5k on the 5m or have zero, which is dead under the hard line. Setup to research: hug as a MIGRATED probe at conviction 5, only if holder, dev and bundle checks come back clean, with the stop set at the pump base when I research it. Pass Olive. The crawler's summary (Shitcoin at $101k, ICG +322%, Womby +317%, BISONS, SPACEDOG) doesn't match the scan (Shitcoin isn't in it, ICG is -93% 1h, Womby +20%), so I'm discarding those figures. Trump is the headline story, not a trench mover. Nothing here is financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SHIPORDIE: $226,481 1h vol, $16,885 mcap, -32% 1h  
-  CA `Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump`
-- Olive: $199,875 1h vol, $3,666 mcap, -94% 1h  
-  CA `C22Vxj3MRxMMgyTddHEWcwHMybEUQHwc1sWZgBzTSSFb`
-- hug: $121,246 1h vol, $1,168 mcap, -99% 1h  
-  CA `HWJFqFZoLsQgxofyJ14p97wtZ3Fz9ZuFTuVWCN6pump`
-- 42069K: $101,256 1h vol, $20,595 mcap, -17% 1h  
+- STC: $327,080 1h vol, $200,622 mcap, +193% 1h  
+  CA `FD55ykjjk58Gi5i6nRP68KYUyycBeCcWTwM46y3Cpump`
+- 42069K: $111,331 1h vol, $14,888 mcap, -40% 1h  
   CA `eMEiRyWAcyoHS2B8R78ZPYTqTW5Fa5fam1oHhGnpump`
+- NOTHING: $94,055 1h vol, $108,208 mcap, +265% 1h  
+  CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
+- SHIPORDIE: $80,677 1h vol, $21,291 mcap, -26% 1h  
+  CA `Ammyox1oLHUTNHGGv9a4MW8nYYM9dKD3PBW5iEFApump`
 - URANUS: $69,479 1h vol, $148,065 mcap, -30% 1h  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
