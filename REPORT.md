@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T06:12:09Z (paper trading, never real money)
+Updated 2026-12-08T06:27:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 334 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3792 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 335 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3792 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-08T06:12:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:11Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 06:26Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:24Z WAJ (FINAL_STRETCH, $15,521 mcap, $13,881 5m vol): PASS at conviction 3, PASS: 9 minutes old, +73% on the 5m and peaked six minutes ago, one of 14 same-name copies with no X and no site. Chasing a spike in a vamp field (V1, V3, V6).  
+  CA `yPcCWoEKbnneXfHTJ713d3Zm2deDFCbxrBvEE2Mpump`
+- 06:13Z CALL (FINAL_STRETCH, $15,081 mcap, $8,038 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
 - 06:11Z Flokimas (MIGRATED, $563,635 mcap, $2,059 5m vol): PASS at conviction 3, PASS — no breakout, 5m flow $2k (far under $10k), price sitting on its hourly low, and the site doesn't show this CA on a 5-hour-old domain. Blocker: "no breakout" / "flow below 10k". Pass. (V1, V3, V6)  
   CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
 - 06:03Z GRINDOOR (DIP, $483,310 mcap, $2,305 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
@@ -92,10 +96,6 @@ Updated 2026-12-08T06:12:09Z (paper trading, never real money)
   CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
 - 05:16Z CRYPTO (no setup, $9,695 mcap, $6,162 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
-- 05:14Z MIM (MIGRATED, $163,969 mcap, $39,509 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
-- 05:03Z Shibe (MIGRATED, $33,020 mcap, $19,021 5m vol): PASS at conviction 3, PASS: copy in a 17-coin shibe field, not the leader, and 12 minutes old. Blocker "split crowd" (V1, V3).  
-  CA `9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
-- too new / sniping: blocked 40, ran 6, dumped 33, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 41, ran 6, dumped 34, flat 0, open 1 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- near the high / chasing: blocked 32, ran 7, dumped 24, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 7, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: wifmas up to 2.91x  
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
   - ran: s/acc up to 1.64x  
     CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
-- RugCheck danger: blocked 23, ran 1, dumped 21, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 24, ran 1, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - falling knife (code): blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
@@ -191,9 +191,9 @@ The meta is live, not quiet, and it's mostly fresh joke coins on pumpswap. From 
   CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
 - GRINDOOR: $96,179 1h vol, $483,310 mcap, -14% 1h  
   CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
-- bizcoin: $67,324 1h vol, $1,855 mcap, -41% 1h  
+- bizcoin: $55,903 1h vol, $1,854 mcap, -57% 1h  
   CA `5NDoyx4qy5dVyTXWerdc18utraVvE9HVCEMamduepump`
 - YELLOW: $53,350 1h vol, $41,605 mcap, +59% 1h  
   CA `ABhbPDxHJbfHi23vqD9cVUvmh3TWmsrqxc8soot6pump`
-- WIRE: $41,634 1h vol, $1,995 mcap, -92% 1h  
+- WIRE: $41,703 1h vol, $1,917 mcap, -92% 1h  
   CA `9nQu9Xsb5n6MUau2NyK9JNPmjWteKTNnarF9mEbpump`
