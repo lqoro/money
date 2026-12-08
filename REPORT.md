@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T23:23:04Z (paper trading, never real money)
+Updated 2026-12-08T23:38:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 332 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3928 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 335 routine calls and 0 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 3929 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-08T23:23:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:22Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 23:37Z: 1 coins, 1 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 23:37Z AMERICA (MIGRATED, $148,287 mcap, $56,262 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
+- 23:34Z Cepsey (MIGRATED, $775,250 mcap, $10,905 5m vol): PASS at conviction 2, PASS: Cepsey is a 16-copy vamp field with 5m flow at 0.66x pace, a jagged saw-tooth chart, and no catalyst for a bottom buy. Not a clean MIGRATED or DIP setup (V1, V13).  
+  CA `59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump`
+- 23:31Z RWA (DIP, $139,132 mcap, $6,241 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.56x the hour's pace, under 0.6x)  
+  CA `HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump`
+- 23:30Z BITCAT (MIGRATED, $331,820 mcap, $6,069 5m vol): PASS at conviction 3, PASS: BITCAT has clean holders, but 5m flow is $6k at 0.11x its hourly pace, the team's site doesn't show this CA, and the cat theme has faded to 0.07x pace. Blocker: flow below pace. (V1, V3, V6)  
+  CA `EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump`
+- 23:26Z RUMORS (MIGRATED, $303,090 mcap, $16,290 5m vol): PASS at conviction 4, PASS: flow below pace (5m at 0.25x hourly), 23-copy ticker field, no catalyst found. The coin's attention is leaving. (V1, V6, V13)  
+  CA `CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump`
 - 23:17Z UEI (MIGRATED, $769,809 mcap, $3,428 5m vol): PASS at conviction 3, PASS — chasing near the high, flow below pace, and a 23-copy ticker field with the crowd split. Blocker: "chasing" and "flow below pace". (V1, V6, V13)  
   CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
 - 23:15Z URANUS (DIP, $139,871 mcap, $2,307 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
@@ -86,27 +96,17 @@ Updated 2026-12-08T23:23:04Z (paper trading, never real money)
   CA `BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump`
 - 23:07Z zMEMO (FINAL_STRETCH, $16,134 mcap, $5,857 5m vol): PASS at conviction 3, PASS: zMEMO, 15-minute-old pump.fun launch, 5m flow $5.9k and already 44% off a $29k spike peak. Chasing a spike with a 0.4h-old site and no catalyst (V1, V6, V13).  
   CA `GU5sNnTW7jdXKnX4xjHtA9FXv3e3J3JEKF9CYxdkpump`
-- 23:02Z INU (MIGRATED, $97,909 mcap, $8,962 5m vol): PASS at conviction 2, PASS: INU is a 14-copy "inu" vamp field with theme flow at 0.23x pace, no catalyst, and 5m volume under $10k. The price series also doesn't match the candles, so I'm not trusting the chart. (V1, V3, V6)  
-  CA `A6WYcrCCxb1vFxZ2SMju9YUFMcnhtkwQC8vFDYLpnL6A`
-- 22:49Z Cepsey (MIGRATED, $777,808 mcap, $26,043 5m vol): PASS at conviction 3, PASS: flow at 0.4x pace, no printed higher low, down 29% on 5m after a 14x hourly spike. Blocker: "flow below pace" (V1, V6).  
-  CA `59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump`
-- 22:47Z jim (DIP, $227,752 mcap, $12,929 5m vol): REJECT, Top 10 hold 38.8% ex-pool (>25%) (V13)  
-  CA `seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn`
-- 22:45Z RWA (DIP, $89,013 mcap, $12,536 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
-  CA `HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump`
-- 22:44Z BITCAT (MIGRATED, $257,183 mcap, $111,235 5m vol): PASS at conviction 4, PASS: target too close. The first resistance is the $304k peak, only 1.18x from $257k, under my 1.3x floor. No printed higher low on a 13-minute-old spike. (V1, V6)  
-  CA `EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 8, dumped 39, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 8, dumped 41, flat 1, open 1 (saving losses: keep it)
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- flow below pace: blocked 43, ran 5, dumped 32, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 45, ran 5, dumped 33, flat 3, open 4 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 26, ran 1, dumped 22, flat 1, open 2 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
-- falling knife (code): blocked 18, ran 3, dumped 15, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 3, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
-- falling knife / no higher low: blocked 4, ran 0, dumped 3, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 3, ran 0, dumped 2, flat 1, open 0 (too few played out to judge)
 - thin 5m volume: blocked 3, ran 0, dumped 2, flat 1, open 0 (too few played out to judge)
 
 ## Daily review (2026-12-08, claude-opus-5-5)
@@ -186,16 +186,35 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now is fresh pump.fun/PumpSwap launches pulling big 1h volume, led by two themes: money/retirement jokes (401k "Buy and Retire", and "Universal Epic Income" (UEI), which shows up twice under two CAs, so it's a vamp risk) and meme-animal/character tickers (CapyTrade, Bitcoin Pepe). The movers over the $10k 5m gate at a real cap are ALM "Asian Lives Matter" (~$646k cap, $225k 5m, 74% buys, +604% in 1h, 0.9h old) and Cepsey (~$508k cap, $144k 5m, 59% buys, 0.2h old), and both are chase risks until they pull back and hold. Fading and not setups: BITPE (-99.6%, dead), Whole (-53%, 3% buys), SMOOTH (-62%, $584 5m), Tamtry, FUD, and jim. The crawler's figures don't match scan (401k at $126k and $16k 5m vs scan's $102k and $6.5k; SMOOTH at $582k vs $323k), so scan wins, and 401k fails the $10k 5m gate right now. Research targets: ALM and Cepsey on a pullback that holds with buyers returning, and 401k or UEI once 5m clears $10k. Trump-dinner and quantum headlines aren't showing up in these coins, so treat them as background. Holder, dev and bundle checks haven't run on any of these yet, so this is a research list, not an entry call. Not financial advice.
+Trencher meta read, from scan_movers first (crawler figures treated as secondary; scan numbers win where they conflict).
+
+META: Fresh pump.fun/PumpSwap launches (0.2 to 2h old) pulling the volume. Three themes are visible across several coins:
+1. Meme-animal and character tickers: BITCAT ("Bitcoin Cat", $332k cap, $6k 5m, 87% buys, +301% 1h), RUMORS ("Hearing Rumors", $310k cap, $18.5k 5m, 61% buys, +123% 1h), bullieve ($205k cap, $16k 5m, 62% buys, +593% 1h, 0.2h old). Rising.
+2. Money and retirement jokes: UEI "Universal Epic Income" ($770k cap, $3.4k 5m, 88% buys, +292% 1h). The crawler says it shows under two CAs, so vamp risk. Its 5m is below the $10k gate. Rising but thin right now.
+3. Bitcoin and crypto-culture jokes, mostly dying: RWA, Tailed, TWO, Clownflare, SI, and BILLY are all down 13 to 99% in 1h with small 5m. Fading.
+
+Also a small-cap, very-new cluster: zMEMO (0.2h, $16k cap, +205% 1h), ESSKETITTT (0.3h, $9.6k cap, +434% 1h, 64% buys). Both are pump.fun, very early, and too small for a setup yet.
+
+RISING AT A REAL CAP, WITH VOLUME: bullieve, BITCAT, RUMORS, ALM. Several are chase risks after big 1h pumps.
+
+Setups I'd look at now (research only; holder, dev and bundle checks not yet run on any of them):
+- bullieve and BITCAT on a pullback that holds with buyers stepping back in. Invalidation if the dip breaks prior 5m lows.
+- RUMORS if 5m volume holds above $10k through a dip.
+- ALM on a pullback that holds with buyers returning. Its scan 5m is $12k, just over the gate.
+- UEI only once 5m clears $10k and the vamp question is settled.
+
+NOT SETUPS: Clownflare, SI, BILLY, Pumpmas, TWO (all dead or fading). The Trump dinner, quantum and Blockworks headlines do not show up in these coins, so they are background only.
+
+Not financial advice. Nothing was bought.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - ALM: $797,863 1h vol, $872,756 mcap, +2% 1h  
   CA `BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump`
-- Tailed: $178,831 1h vol, $17,167 mcap, -35% 1h  
-  CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
-- Clownflare: $113,909 1h vol, $1,362 mcap, -98% 1h  
-  CA `13Tq1YfptAfkM4hT9i9Nq3e2JV9JQ6185W7DiPEHpump`
-- INU: $112,758 1h vol, $97,506 mcap, -16% 1h  
-  CA `A6WYcrCCxb1vFxZ2SMju9YUFMcnhtkwQC8vFDYLpnL6A`
-- UEI: $75,893 1h vol, $769,809 mcap, +292% 1h  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
+- RUMORS: $769,735 1h vol, $310,406 mcap, +123% 1h  
+  CA `CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump`
+- BITCAT: $692,495 1h vol, $331,820 mcap, +301% 1h  
+  CA `EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump`
+- AMERICA: $252,782 1h vol, $148,287 mcap, +148% 1h  
+  CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
+- Cepsey: $198,469 1h vol, $775,250 mcap, -22% 1h  
+  CA `59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump`
