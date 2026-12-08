@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T21:06:44Z (paper trading, never real money)
+Updated 2026-12-08T21:22:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 331 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3910 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 330 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3912 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-08T21:06:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:06Z: 13 coins, 12 with pairs, 1 passed the market filters, 1 researched
+- 21:21Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 21:06Z jim (DIP, $175,320 mcap, $3,085 5m vol): REJECT, Top 10 hold 37.5% ex-pool (>25%) (V13)  
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- flow below pace: blocked 37, ran 5, dumped 27, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 37, ran 5, dumped 28, flat 3, open 1 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
   - ran: GYAT up to 1.57x  
     CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
-- too new / sniping: blocked 35, ran 4, dumped 31, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 4, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
-- near the high / chasing: blocked 32, ran 6, dumped 24, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 6, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: s/acc up to 1.64x  
     CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
   - ran: Cockroach up to 1.6x  
@@ -189,13 +189,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 Meta read, research only. The trenches are running fresh pump.fun/PumpSwap joke names with burst volume (SPURDO, Shitcat, Goji, Tamtry), while the Inu and dog names are fading (Quantum Inu -50% 1h, Dog Invest -40%, Satoshi Inu flat on $2.3k 5m). Fresh Meteora/Raydium launches (SMOOTH, Jim Rainbow) ran to $110-120k and then dumped about 60% within the hour, so that heat is short-lived. The Trump dinner headlines are attention about TRUMP, not what is moving these coins, so I treat them as background. Setups to research now: SPURDO (under 1h old, $123k 5m on a $44k cap, 56% buys; conviction 3-4, and volume bigger than the cap is a bundle or wash flag until the holder check clears), and Shitcat ($180k cap, 60% buys, but only $3.7k 5m, so a probe at most with a -30% stop and out if 5m volume halves). Skip Snowflake, Qubix and Seekia (5m under $2k, dead by my rule) and everything down 50% or more. The crawler summary's figures (Etchy10, True Chang, SMOOTH at $967k) do not match scan_movers, so I am using only the scan numbers. Not financial advice; holder, dev and bundle checks still run per coin.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SPURDO: $246,548 1h vol, $15,295 mcap, -41% 1h  
-  CA `D5eLK5mWs6naKiuSujzeW3zQ5hHvnANhmixbYvArpump`
-- GIFTS: $139,125 1h vol, $11,487 mcap, -56% 1h  
-  CA `FB8FFXxjiuyniZxw5mzedhu3GwZJsqHM3Looy3dkpump`
-- SHITCAT: $64,545 1h vol, $90,142 mcap, -17% 1h  
-  CA `7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump`
+- Tamtry: $340,593 1h vol, $6,870 mcap, -75% 1h  
+  CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
+- SATS: $96,706 1h vol, $217,443 mcap, +36% 1h  
+  CA `DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH`
 - INU: $64,023 1h vol, $60,139 mcap, +142% 1h  
   CA `BKKzDNjF69Lju3jfgCmyamPXC69Pu91LEwtXNhgrpump`
-- URANUS: $56,620 1h vol, $233,588 mcap, +54% 1h  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
+- Blame: $61,702 1h vol, $6,438 mcap, -74% 1h  
+  CA `bLamehFr4YQzAJWDj13F8cppMtAMDT8piSJhHGvcy6W`
+- SPURDO: $57,055 1h vol, $14,461 mcap, -55% 1h  
+  CA `D5eLK5mWs6naKiuSujzeW3zQ5hHvnANhmixbYvArpump`
