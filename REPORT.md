@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T01:39:35Z (paper trading, never real money)
+Updated 2026-12-08T01:54:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 328 routine calls and 0 plan-limit hits in 48h
-- Watch log: 82 coins being followed, 3729 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 79 coins being followed, 3734 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-08T01:39:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:39Z: 7 coins, 7 with pairs, 1 passed the market filters, 1 researched
+- 01:53Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:52Z Squirrel (MIGRATED, $655,979 mcap, $30,420 5m vol): PASS at conviction 2, PASS. SpaceX Squirrel flow is at 0.46x its hourly pace, the coin is under an hour old and still bleeding off its spike, and the theme crowd is leaving. Blockers: flow below pace, too new. (V1, V6)  
+  CA `5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump`
+- 01:50Z ballhog (MIGRATED, $204,184 mcap, $177,129 5m vol): PASS at conviction 2, PASS: chasing spike, too new, no higher low. 11-minute-old pump.fun copy in a 23-coin field, +68% on 5m at 6.5x pace. Blockers: "chasing spike", "too new", "no higher low". (V1, V6)  
+  CA `3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump`
 - 01:39Z solANON (MIGRATED, $64,289 mcap, $3,510 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
   CA `4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump`
 - 01:38Z Retail (FINAL_STRETCH, $12,308 mcap, $21,479 5m vol): PASS at conviction 3, PASS — 1.6 minutes old, up 182% on the 5m at 12x the hourly pace, and one of 13 copies of the word "retail". Chasing a spike in a crowd of copies (V1, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-08T01:39:35Z (paper trading, never real money)
   CA `3322E4GsLsSy4QwY4ZRE6pZcT7vCcR4BSm4kunympump`
 - 01:06Z Squirrel (MIGRATED, $199,603 mcap, $48,972 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump`
-- 00:57Z Chadmas (MIGRATED, $251,328 mcap, $3,672 5m vol): PASS at conviction 2, PASS. Chadmas is selling into its own 5m candle, 7 buys against 159 sells, with no breakout and no printed higher low. The 8-copy ticker field is crowded too. (V1, V6, V13)  
-  CA `ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump`
-- 00:55Z ZOGE (MIGRATED, $221,757 mcap, $3,542 5m vol): REJECT, Top 10 hold 52.5% ex-pool (>25%) (V13)  
-  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,20 +106,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `termzuk23GVuXjCwPJyATngM7GLXg2uMfw5KxM6uNiY`
   - ran: peat up to 1.76x  
     CA `peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk`
-- too new / sniping: blocked 35, ran 6, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 6, dumped 29, flat 0, open 2 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- near the high / chasing: blocked 33, ran 7, dumped 25, flat 0, open 1 (saving losses: keep it)
-  - ran: EET up to 1.6x  
-    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
+- near the high / chasing: blocked 32, ran 6, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: wifmas up to 2.91x  
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
+  - ran: s/acc up to 1.64x  
+    CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
 - flow below pace: blocked 31, ran 6, dumped 21, flat 3, open 1 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
@@ -127,11 +127,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- RugCheck danger: blocked 23, ran 2, dumped 19, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 22, ran 2, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-  - ran: Squirrel up to 1.76x  
-    CA `5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump`
+  - ran: BitJesus up to 1.76x  
+    CA `CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump`
 - falling knife (code): blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
@@ -150,9 +150,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
 - falling knife / no higher low: blocked 6, ran 0, dumped 4, flat 1, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 6, ran 1, dumped 2, flat 3, open 0 (saving losses: keep it)
-  - ran: EET up to 1.6x  
-    CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
+- dev share over 1%: blocked 6, ran 0, dumped 4, flat 1, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-07, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% net. Every setup was negative: MIGRATED -11.9% (n=139), FINAL_STRETCH -8.1% (n=26) and DIP -1.4% (n=21). Before costs the whole sample was about flat (-0.7%), so the 9.5% round-trip cost on a $10 buy causes almost all of the loss. To break even, the simple plan needs about 42% of coins to reach 1.5x, and only 24.7% did. DIP looks closest, but two of its 21 entries are the same coin (Blip), which ran 5-6x. Without those two, DIP is about -5.8%, so no one should trust it at this sample size. The routine model made zero would-buys, so we can't say whether its picks beat the coins it passed on. The coins it saw and passed on did -7.8% (n=114), against -13.9% for coins the checklist blocked (n=72). That gap is about 1.3 standard errors, so it is weak evidence at best. It also passed on the day's best runner, Blip, at 117k and 1.2h old.
@@ -193,13 +191,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 Not quiet. The scan_movers list carries about $143k of 5-minute volume, led by pump.fun launches under 0.2h old. Three themes show up across several coins. Rising: (1) brand-new pump.fun launches taking real flow, GIF ($27.5k 5m, +729% 1h), DUE ($12.8k 5m, 66% buys, +858% 1h) and Solvex ($40.9k 5m, +106% 1h); (2) plain-word names, washington (two separate CAs at $7.5k and $5k 5m), PERIJOVE ($33.7k 5m, 59% buys) and ward. Fading: (3) animal, character and pepe names, SANTAPEPE -98%, BAGMAS -94%, LAURA -77%, Bullseyes -66%. The web headlines (Trump memecoin dinner, AMC, Blockworks) have no coin on this list, so I'm not chasing them. Nothing is entered yet. PERIJOVE is first to research ($94k cap, 59% buys, age 1.9h): check original status, holders and bundles, then initials at 2x and a stop at -30%. Solvex is second and too hot to size up at six minutes old, so it's a probe at most if its bundle check comes back clean. Washington is only worth a look once I know which same-name CA is the original.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Solvex: $462,744 1h vol, $9,922 mcap, -62% 1h  
+- Squirrel: $795,816 1h vol, $655,979 mcap, +1016% 1h  
+  CA `5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump`
+- Solvex: $392,997 1h vol, $6,979 mcap, -83% 1h  
   CA `3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump`
-- BitJesus: $339,291 1h vol, $267,036 mcap, +266% 1h  
-  CA `CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump`
-- DUE: $88,992 1h vol, $1,578 mcap, -93% 1h  
+- ballhog: $377,392 1h vol, $235,098 mcap, +839% 1h  
+  CA `3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump`
+- farter: $66,626 1h vol, $15,788 mcap, +693% 1h  
+  CA `3322E4GsLsSy4QwY4ZRE6pZcT7vCcR4BSm4kunympump`
+- DUE: $56,247 1h vol, $1,564 mcap, -95% 1h  
   CA `m8CsBfoHgei9aVovLMtLnmxBuNHWvN5QHgQkpEYpump`
-- XStrategy: $59,304 1h vol, $47,934 mcap, +7% 1h  
-  CA `HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump`
-- GIF: $34,076 1h vol, $2,321 mcap, -76% 1h  
-  CA `HDY4Ax49Qy6efNP6katdhVhMN3o578RGP72ju5bCpump`
