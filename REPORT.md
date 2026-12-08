@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T05:56:56Z (paper trading, never real money)
+Updated 2026-12-08T06:12:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 332 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3788 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 334 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3792 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-08T05:56:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:56Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:11Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 06:11Z Flokimas (MIGRATED, $563,635 mcap, $2,059 5m vol): PASS at conviction 3, PASS — no breakout, 5m flow $2k (far under $10k), price sitting on its hourly low, and the site doesn't show this CA on a 5-hour-old domain. Blocker: "no breakout" / "flow below 10k". Pass. (V1, V3, V6)  
+  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
+- 06:03Z GRINDOOR (DIP, $483,310 mcap, $2,305 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
+  CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
+- 06:03Z YELLOW (MIGRATED, $41,605 mcap, $53,350 5m vol): PASS at conviction 2, PASS: chasing spike on a 2-minute-old coin with no higher low and no story behind it. Farm-shaped churn. (blocker: chasing spike)  
+  CA `ABhbPDxHJbfHi23vqD9cVUvmh3TWmsrqxc8soot6pump`
+- 06:00Z MIM (MIGRATED, $723,856 mcap, $105,446 5m vol): PASS at conviction 2, PASS: too new, +1113% in 1h off a 3.3e-5 wick, no printed higher low, theme not on the radar, 11-copy vamp field with zero mentions. Wait for a base or leave it. (V1, V6)  
+  CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
 - 05:55Z Panda (MIGRATED, $31,096 mcap, $31,137 5m vol): PASS at conviction 3, PASS. Five minutes old, up 25% on the 5m, in a 17-copy Panda field with no printed higher low. Blocker: "too new" and "chasing spike" (V1, V6).  
   CA `GqKPuf2wafWL69nigjBcHJ9gvK71zLqH38dYN83ppump`
 - 05:36Z MEMELESS (DIP, $86,367 mcap, $2,069 5m vol): PASS at conviction 3, PASS. Copy in a 14-coin "memeless" field, not the leader, 5m flow $2k, sellers 2556 to 801 in the hour. Blocker: vamp field / not the leader. (V1, V3, V13)  
@@ -88,25 +96,17 @@ Updated 2026-12-08T05:56:56Z (paper trading, never real money)
   CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
 - 05:03Z Shibe (MIGRATED, $33,020 mcap, $19,021 5m vol): PASS at conviction 3, PASS: copy in a 17-coin shibe field, not the leader, and 12 minutes old. Blocker "split crowd" (V1, V3).  
   CA `9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump`
-- 04:40Z ballhog (DIP, $85,689 mcap, $2,188 5m vol): PASS at conviction 4, PASS: no catalyst, and the ballhog theme is running at 0.81x its hourly pace. Bottom buys need both. (V1, V6)  
-  CA `3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump`
-- 04:32Z GRINDOOR (MIGRATED, $790,016 mcap, $303,924 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
-- 04:30Z Animates (MIGRATED, $47,019 mcap, $62,650 5m vol): PASS at conviction 3, PASS: chasing spike, not the theme leader in a 22-copy vamp field, and 6 minutes old with no higher low. Blockers: "chasing spike" / "split crowd" / "too new". (V1, V3, V6)  
-  CA `6b6bjyRxyeMDhD4emuQ3fosDHw847gd86LpQv32Npump`
-- 04:19Z runner (FINAL_STRETCH, $17,160 mcap, $6,162 5m vol): PASS at conviction 3, PASS. Sellers are 69% of 5m flow, 5m volume is $6.2k, and it's one of 23 Christmas copies with the theme at 0.64x pace. Farm-shaped spike, not a theme. (V1, V6, V13)  
-  CA `3u15dYitZ5TbsoywzzTnNbJby1abL36XDVWCCuoppump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 43, ran 6, dumped 35, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 6, dumped 34, flat 2, open 0 (saving losses: keep it)
   - ran: MINT up to 1.76x  
     CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
   - ran: Banana up to 2.12x  
     CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
-- too new / sniping: blocked 39, ran 6, dumped 32, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 40, ran 6, dumped 33, flat 0, open 1 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
@@ -120,18 +120,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- near the high / chasing: blocked 31, ran 7, dumped 24, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 7, dumped 24, flat 0, open 1 (saving losses: keep it)
   - ran: wifmas up to 2.91x  
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
   - ran: s/acc up to 1.64x  
     CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
-- RugCheck danger: blocked 24, ran 2, dumped 21, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 1, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-  - ran: MIM up to 2.84x  
-    CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
 - falling knife (code): blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
@@ -148,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
 - dev share over 1%: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 6, ran 0, dumped 2, flat 3, open 1 (too few played out to judge)
 
 ## Daily review (2026-12-07, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% net. Every setup was negative: MIGRATED -11.9% (n=139), FINAL_STRETCH -8.1% (n=26) and DIP -1.4% (n=21). Before costs the whole sample was about flat (-0.7%), so the 9.5% round-trip cost on a $10 buy causes almost all of the loss. To break even, the simple plan needs about 42% of coins to reach 1.5x, and only 24.7% did. DIP looks closest, but two of its 21 entries are the same coin (Blip), which ran 5-6x. Without those two, DIP is about -5.8%, so no one should trust it at this sample size. The routine model made zero would-buys, so we can't say whether its picks beat the coins it passed on. The coins it saw and passed on did -7.8% (n=114), against -13.9% for coins the checklist blocked (n=72). That gap is about 1.3 standard errors, so it is weak evidence at best. It also passed on the day's best runner, Blip, at 117k and 1.2h old.
@@ -186,16 +184,16 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta read: thin. Two themes show up across several movers. First, absurd joke launches (TITS, Thriller, MEMELESS, Jerkbot, CALLPAY, MEME, TFC) that are mostly fading after 1h drops of -30% to -99%. Second, Santa and dog remixes (RUNSANTA, Floki Santa, Shibe) that still have buyers, but 5m volume is thin on RUNSANTA ($43) and Floki Santa (~$1.4k). GRINDOOR is a person-brand vamp mess: $229k 1h volume against a $1.1k cap and -99.8%, so it's a dump, not a setup. The only coin in the movers clearing the ~$10k 5m bar is Shibe ($19k 5m, 54% buys, 0.2h old, $33k cap, pumpswap), so it's the one setup to research now, and at that age and cap it's probe-or-pass at best until holder, dev and bundle checks come back clean. The crawler's summary numbers (Jerkbot $13.5k, GRINDOOR $732k) don't match its own rows, so I used the raw rows; Jerkbot at $181 5m is nowhere near the bar.
+The meta is live, not quiet, and it's mostly fresh joke coins on pumpswap. From the raw rows, four themes show up. (1) Absurd-name launches with real 5m flow, rising: MIM ($84k 5m, 60% buys, $801k cap, +1242% 1h, 0.9h old), YELLOW ($53k 5m, 50% buys, $42k cap, +59% 1h) and Panda ($31k 5m, 55% buys, $30k cap). (2) Dog and Santa remixes, fading on volume: Floki Santa ($1.3k 5m at a $593k cap) and Shibe ($88 5m, -91% 1h). (3) Person-brand GRINDOOR, $2.3k 5m at a $483k cap, -14% 1h, fading. (4) Launch-and-dump cluster (bizcoin, WIRE, CRYPTO, MEMELESS), 1h drops of -15% to -91% with 5m flow gone. The crawler's numbers for GRINDOOR and Shibe don't match its own rows, and RUNSANTA isn't in the movers at all, so I used the raw rows and can't confirm RUNSANTA. Setups to research now: MIM first (the only one with size, but it's already $800k and past the easy part of the run), then YELLOW and Panda as probe-at-best at most. YELLOW and Panda have almost all their 1h volume in the last 5 minutes and are under an hour old, so until holder, dev and bundle checks come back clean, treat that flow as bundle/PvP territory (V1, V13). Nothing here is a buy yet; these are research tickets.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Shibe: $117,555 1h vol, $3,913 mcap, -84% 1h  
-  CA `9vU7ZPhAoRoxQRhQ4bB3bHLSqVhaHczyAkwvMYaQpump`
-- bizcoin: $67,120 1h vol, $2,117 mcap, -33% 1h  
+- MIM: $885,396 1h vol, $800,793 mcap, +1242% 1h  
+  CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
+- GRINDOOR: $96,179 1h vol, $483,310 mcap, -14% 1h  
+  CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
+- bizcoin: $67,324 1h vol, $1,855 mcap, -41% 1h  
   CA `5NDoyx4qy5dVyTXWerdc18utraVvE9HVCEMamduepump`
-- Panda: $33,508 1h vol, $30,092 mcap, +21% 1h  
-  CA `GqKPuf2wafWL69nigjBcHJ9gvK71zLqH38dYN83ppump`
-- MEMELESS: $30,939 1h vol, $87,080 mcap, -15% 1h  
-  CA `e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump`
-- WIRE: $22,617 1h vol, $8,042 mcap, -66% 1h  
+- YELLOW: $53,350 1h vol, $41,605 mcap, +59% 1h  
+  CA `ABhbPDxHJbfHi23vqD9cVUvmh3TWmsrqxc8soot6pump`
+- WIRE: $41,634 1h vol, $1,995 mcap, -92% 1h  
   CA `9nQu9Xsb5n6MUau2NyK9JNPmjWteKTNnarF9mEbpump`
