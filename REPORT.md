@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T15:18:03Z (paper trading, never real money)
+Updated 2026-12-08T15:33:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 338 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3872 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 335 routine calls and 0 plan-limit hits in 48h
+- Watch log: 39 coins being followed, 3874 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-08T15:18:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:17Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 15:32Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:23Z SPACEDOG (MIGRATED, $47,662 mcap, $3,255 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 21.8% of supply (>20%) (V17)  
+  CA `H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump`
 - 15:16Z Flokimas (DIP, $459,560 mcap, $4,630 5m vol): PASS at conviction 3, PASS: no printed higher low, 5m flow $4.6k under the $10k bar, and a 16-copy Santa field with a bigger same-name token. Blocker "no higher low". (V1, V6)  
   CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
 - 15:05Z LilPump (FINAL_STRETCH, $15,628 mcap, $2,301 5m vol): REJECT, Top 10 hold 30.4% ex-pool (>25%) (V13)  
@@ -94,19 +96,17 @@ Updated 2026-12-08T15:18:03Z (paper trading, never real money)
   CA `261zaRS2v1vzSuXRHiTuo6XQrTvybQCWmfLZZmGNjxb1`
 - 14:30Z Flokimas (DIP, $472,186 mcap, $3,939 5m vol): PASS at conviction 3, PASS: holiday story is fading, the theme is at 0.82x pace, and the coin's own site says "CA coming soon." Blocker: "dead story" plus no catalyst. (V1, V3, V13)  
   CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
-- 14:15Z Shitcoin (MIGRATED, $31,377 mcap, $32,387 5m vol): PASS at conviction 3, PASS: "Shitcoin" is 12 minutes old with no printed higher low, no catalyst, and a 15-copy vamp field. Blocker: too new / no higher low. Bottom-buy rule fails. (V1, V6, V13)  
-  CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 5, dumped 37, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 5, dumped 38, flat 1, open 2 (saving losses: keep it)
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- too new / sniping: blocked 39, ran 5, dumped 33, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 6, dumped 32, flat 0, open 0 (saving losses: keep it)
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
   - ran: Bog up to 1.58x  
     CA `8fXxZWYUjGozVrfdwC1Rfk8KLhdDHi8891jA7qgppump`
-- bundles over the line: blocked 9, ran 1, dumped 4, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 10, ran 1, dumped 5, flat 2, open 2 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
 - thin 5m volume: blocked 6, ran 0, dumped 2, flat 3, open 1 (too few played out to judge)
@@ -187,13 +187,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 The meta is thin and mostly fresh joke-name pump.fun launches, not the Trump or space stories. Shitcoin (1h old, $86k cap, $15k 5m, 66% buys) is the only mover clearing the $10k 5m bar, and it's fading: its 5m volume is about half its hourly pace while it's up 252% in an hour. Pop-culture and joke names (Shitcoin, Tendies, Lil Pump, Ballhog) still hold some flow, while animal and cat names are dying (Monkeypox -38% with $44 5m, catmas $258 5m). Space (URANUS on Raydium, flat at $4.8k 5m) and Trump don't show in the movers, and SPACEDOG and STARKY are web-only, so they're unverified until a scan puts them above $10k 5m. The crawler's PQM figure (-84%) also doesn't match the scan (-25%), so I trust the scan. Setup to look at: Shitcoin at conviction 5, probe-sized only if bundle, holder and dev checks come back clean, with the stop where the 1h pump base breaks. Not quiet overall, but the flow is one coin deep, so I pass on most of it.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Shitcoin: $372,610 1h vol, $85,818 mcap, +252% 1h  
-  CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
+- BISONS: $301,335 1h vol, $1,338 mcap, -96% 1h  
+  CA `4Gmhhs5QM4VZ1V2WrRjFJEAHiYdKDCVbn6uSoDPVpump`
+- SPACEDOG: $133,683 1h vol, $47,662 mcap, -8% 1h  
+  CA `H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump`
 - Flokimas: $51,992 1h vol, $467,170 mcap, +0% 1h  
   CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
-- URANUS: $42,930 1h vol, $268,996 mcap, -3% 1h  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- LONG: $39,388 1h vol, $1,810 mcap, +8% 1h  
+- LONG: $39,495 1h vol, $1,843 mcap, +10% 1h  
   CA `E15dNuyU1DyaWFXVPmv4b5rCcY15fjHamCmTzBaKLong`
-- LC: $21,063 1h vol, $641,529 mcap, +11% 1h  
-  CA `43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump`
+- ICG: $31,294 1h vol, $10,959 mcap, +243% 1h  
+  CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
