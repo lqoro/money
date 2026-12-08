@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T00:08:29Z (paper trading, never real money)
+Updated 2026-12-08T00:23:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 328 routine calls and 0 plan-limit hits in 48h
-- Watch log: 80 coins being followed, 4100 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 77 coins being followed, 3715 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-08T00:08:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:07Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 00:23Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:11Z SANTAPEPE (MIGRATED, $266,283 mcap, $139,326 5m vol): REJECT, Top 10 hold 41.0% ex-pool (>25%) (V13)  
+  CA `ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump`
 - 23:59Z ZOGE (MIGRATED, $174,560 mcap, $2,279 5m vol): REJECT, Top 10 hold 59.5% ex-pool (>25%) (V13)  
   CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 - 23:59Z Washington (DIP, $46,101 mcap, $9,510 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.34x the hour's pace, under 0.6x)  
@@ -94,12 +96,10 @@ Updated 2026-12-08T00:08:29Z (paper trading, never real money)
   CA `H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump`
 - 23:37Z calloutcoin (FINAL_STRETCH, $16,177 mcap, $12,767 5m vol): PASS at conviction 3, PASS: chasing spike, no story, top 10 at 24%. A call-channel name that's spiking 6.5x its pace is a farm until proven otherwise. (V1, V6, V7, V13)  
   CA `DQ7PxdN6uSJqV9geRHzrBouZGG33dDQ1xca66cnGpump`
-- 23:32Z FIONA (MIGRATED, $218,820 mcap, $2,616 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 31.2% of supply (>20%) (V17)  
-  CA `B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 7, dumped 31, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 8, dumped 31, flat 1, open 2 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
   - ran: Terminal up to 1.79x  
@@ -191,11 +191,11 @@ Trencher: No single narrative is leading. The volume is in brand-new pump.fun la
 ## Moving most in its scans, last 30 min (1h volume)
 - washington: $514,056 1h vol, $48,254 mcap, -28% 1h  
   CA `H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump`
-- Washington: $496,873 1h vol, $1,141 mcap, -98% 1h  
-  CA `BXTYW9utwH773NmeVHMef1HPGJ7dK6vAeY28hxwQpump`
-- ARS: $371,025 1h vol, $1,763 mcap, -92% 1h  
+- ARS: $371,330 1h vol, $2,144 mcap, -91% 1h  
   CA `9FTZq95NkvZjGwxDPxTFJrJfCXZ2tARfpiXaLtqN481v`
 - Washington: $355,256 1h vol, $44,627 mcap, +25% 1h  
   CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- PJ.2.1: $248,364 1h vol, $100,412 mcap, +169% 1h  
-  CA `H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump`
+- SANTAPEPE: $341,246 1h vol, $267,207 mcap, +237% 1h  
+  CA `ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump`
+- Washington: $150,147 1h vol, $1,141 mcap, -99% 1h  
+  CA `BXTYW9utwH773NmeVHMef1HPGJ7dK6vAeY28hxwQpump`
