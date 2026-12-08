@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T19:20:22Z (paper trading, never real money)
+Updated 2026-12-08T19:35:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 331 routine calls and 0 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 3894 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 329 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3898 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-08T19:20:22Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:19Z: 2 coins, 1 with pairs, 1 passed the market filters, 1 researched
+- 19:34Z: 2 coins, 1 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 19:34Z jim (MIGRATED, $132,207 mcap, $37,309 5m vol): REJECT, Top 10 hold 37.4% ex-pool (>25%) (V13)  
+  CA `seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn`
 - 19:19Z SHITCAT (DIP, $96,131 mcap, $8,457 5m vol): PASS at conviction 3, PASS: SHITCAT is a bottom buy with no catalyst, its theme is running under pace, and its own site says the contract is TBA. Blocker: "theme under pace / no catalyst" (V1, V6, V13).  
   CA `7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump`
 - 19:17Z Dolly (MIGRATED, $33,724 mcap, $20,847 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
@@ -94,19 +96,17 @@ Updated 2026-12-08T19:20:22Z (paper trading, never real money)
   CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
 - 18:48Z jim (MIGRATED, $131,622 mcap, $28,089 5m vol): REJECT, Top 10 hold 36.9% ex-pool (>25%) (V13)  
   CA `seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn`
-- 18:34Z SHITCAT (DIP, $116,187 mcap, $18,619 5m vol): PASS at conviction 3, PASS — DIP with no catalyst, and the project's own site says "Contract address TBA". Bottom-buy gate blocks it (no named catalyst). (V1, V6, V13)  
-  CA `7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 7, dumped 38, flat 1, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 6, dumped 40, flat 1, open 3 (saving losses: keep it)
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- flow below pace: blocked 37, ran 4, dumped 27, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 36, ran 4, dumped 26, flat 3, open 3 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
@@ -186,16 +186,32 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are running joke-name pump.fun and PumpSwap launches, and the flow is concentrated in a handful of them. Rising: blunt joke names (STC "Shitcoin": $201k cap, $113k 5m, 75% buys, +193% 1h, 12 min old; Goji: $18k cap, $11.7k 5m, +809% 1h, parabolic) and the "Buy and…" template (NOTHING "Buy and Do Nothing": $108k cap, $20k 5m, 70% buys, +265% 1h). Justice For Poppy is a cause-tag newcomer on the bonding curve at $8.6k cap with $35k 5m, pure launch heat that I can't verify. Fading: Satoshi Inu (+9% 1h on $294k, only $2k 5m), Olive, NOX, SHIPORDIE, URANUS and Sendr are down 26-88% or have near-zero 5m flow. Setups to research, not buy: STC and NOTHING as MIGRATED probes at conviction 4-5 with stops at the pump base, Poppy only if its first-minute chart is clean, and Goji is too late for a clean entry. I ignored the crawler's hug, Womby, Plexa and Olive ($25k 5m) figures because the scan rows don't contain them and Olive shows $1.3k 5m on a $5.8k cap; the crawler's Shitcoin claim was also wrong, since STC is in the scan. Not financial advice.
+Trencher, meta read off scan_movers (age 0 min snapshot, untrusted crawler text treated as data).
+
+Themes I can see across several coins in the scan:
+1. Joke/bloated-meme pump.fun and PumpSwap names with fast volume: Goji (cap $45k, 5m vol $6k, +79% 1h, 61% buys), Shitcat (cap $96k, 5m $8.5k, +170% 1h, 88% buys), Etchy10 (cap $16.7k, 5m $38k, +212% 1h, age 6 min), True Chang (cap $16k, 5m $36k, +257% 1h, age 6 min), Dolly (cap $31k, 5m $16k, +340% 1h, 4h old).
+2. Animal/crypto-culture names with a steady bid: Quantum Inu (cap $21k, 5m $9k, 54% buys, but -16% 1h), Satoshi Inu (cap $242k, 5m only $2.4k, -14% 1h). The Inu name is fading on volume.
+3. Pure launch heat, very new: Smooth Brain Capital (Meteora, cap $967k, 5m $132k, 52% buys, +243% 1h, 0.1h old). Early, and the cap is already large for its age, so the bar for entry is higher.
+
+Fading: Ecchi (-60% 1h, 36% buys), Jeje (-19%), Mymo and Buy And Retire (-90%, zero 5m flow), BTCFUN (near-zero 5m), 2027 (145h old, $131 5m). STC "Shitcoin" is in the scan at $1.1k cap, -97% 1h, zero 5m flow, so the crawler's STC setup is dead, not live.
+
+Web context (trump memecoin dinner, gala, sell-side headlines) is attention about TRUMP, not a driver of these Solana joke launches. I'd treat it as background only.
+
+Setups I'd look at right now, research only, no buys yet:
+- Etchy10 or True Chang, the fresh pump.fun names with $36-38k 5m on a $16k cap. Conviction 4 at most. Pure launch heat with a parabolic first hour; stop at the pre-pump base, and expect the bundle check to be decisive. If the first-minute chart is a huge single candle, PASS.
+- Shitcat, 88% buys with $8.5k 5m on a $96k cap. Conviction 4-5 for a probe, stop around -30%, and out if 5m volume halves.
+- Skip Goji (late, +79% 1h, thin 5m), and skip the Inu names and the fading set.
+
+Not financial advice. Holder, dev and bundle checks still run per coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- jim: $489,384 1h vol, $147,363 mcap, +195% 1h  
+  CA `seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn`
 - SMOOTH: $396,827 1h vol, $966,916 mcap, +243% 1h  
   CA `GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS`
-- NOTHING: $208,347 1h vol, $123,184 mcap, +31% 1h  
-  CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- Goji: $144,929 1h vol, $45,220 mcap, +79% 1h  
-  CA `6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1`
 - SHITCAT: $119,616 1h vol, $96,209 mcap, +170% 1h  
   CA `7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump`
-- QI: $85,203 1h vol, $21,289 mcap, -16% 1h  
+- QI: $105,890 1h vol, $29,834 mcap, +18% 1h  
   CA `CjH7ZrLQoM7ynnXq9LwZXn5YB6QvQd6qzPUQTrsMqbit`
+- Jeje: $71,354 1h vol, $15,257 mcap, -40% 1h  
+  CA `71cqAGDx5omsqaYaXjVEpZKyN4YJ8pRYCjHRwxPjpump`
