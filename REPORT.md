@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T02:25:02Z (paper trading, never real money)
+Updated 2026-12-08T02:40:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 331 routine calls and 0 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3744 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 329 routine calls and 0 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 3749 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-08T02:25:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:23Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 02:39Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:37Z Squirrel (DIP, $288,798 mcap, $4,278 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
+  CA `5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump`
+- 02:35Z ballhog (DIP, $121,181 mcap, $12,080 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.17x the hour's pace, under 0.6x)  
+  CA `3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump`
+- 02:26Z GRINDOOR (MIGRATED, $341,415 mcap, $380,128 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
+  CA `3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump`
 - 02:18Z XStrategy (MIGRATED, $100,551 mcap, $2,742 5m vol): PASS at conviction 2, PASS — at its high (0% off peak), 5m volume $2.7k under the $10k bar, no printed higher low. Chasing a +22% candle in a crowded "strategy" field (V1, V6, V13).  
   CA `HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump`
 - 02:03Z Jerkbot (MIGRATED, $47,064 mcap, $7,724 5m vol): PASS at conviction 3, PASS — 12 copies of Jerkbot, theme flow at 0.64x pace, 5m buys 49% vs sells, no printed higher low, no catalyst. Bottom buy on a fading field. Blocker: theme flow below pace. (V1, V13)  
@@ -90,30 +96,24 @@ Updated 2026-12-08T02:25:02Z (paper trading, never real money)
   CA `4kHkXBo2fSpYFHHg8HPMvgVa6rGZfJitTNbBSBpepump`
 - 01:38Z Retail (FINAL_STRETCH, $12,308 mcap, $21,479 5m vol): PASS at conviction 3, PASS — 1.6 minutes old, up 182% on the 5m at 12x the hourly pace, and one of 13 copies of the word "retail". Chasing a spike in a crowd of copies (V1, V6).  
   CA `HESVDeyg1ef6Ne4nNMHG16yrTtLcQzwU9gxackfopump`
-- 01:25Z CALL (FINAL_STRETCH, $12,596 mcap, $29,687 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `EZZFt2qsk4UrDpgXyG7JvhcyYx7iQqd9eca7n2Nipump`
-- 01:16Z TAXLESS (MIGRATED, $33,825 mcap, $10,105 5m vol): REJECT, Top 10 hold 27.0% ex-pool (>25%) (V13)  
-  CA `2AMMu9YZX3bcjdwZwxoGTNUCZmaNv6JnBwQai8BPSTNK`
-- 01:11Z XStrategy (MIGRATED, $52,075 mcap, $10,478 5m vol): PASS at conviction 3, PASS: "chasing". X Strategy is sitting on its peak (0% off high) with no printed higher low, 0 buzz, and a 45-minute-old migration still finding a base (V1, V6).  
-  CA `HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 8, dumped 34, flat 1, open 2 (saving losses: keep it)
-  - ran: TENDIES up to 1.76x  
-    CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
+- top 10 over 25%: blocked 44, ran 7, dumped 33, flat 1, open 3 (saving losses: keep it)
   - ran: Terminal up to 1.79x  
     CA `termzuk23GVuXjCwPJyATngM7GLXg2uMfw5KxM6uNiY`
   - ran: peat up to 1.76x  
     CA `peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk`
-- too new / sniping: blocked 37, ran 6, dumped 30, flat 0, open 1 (saving losses: keep it)
+  - ran: MINT up to 1.76x  
+    CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
+- too new / sniping: blocked 34, ran 6, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- flow below pace: blocked 33, ran 6, dumped 21, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 32, ran 6, dumped 20, flat 3, open 3 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
@@ -130,9 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 21, ran 1, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- falling knife (code): blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
-  - ran: TENDIES up to 1.76x  
-    CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
+- falling knife (code): blocked 17, ran 1, dumped 12, flat 2, open 2 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
 - other: blocked 11, ran 3, dumped 8, flat 0, open 0 (saving losses: keep it)
@@ -189,13 +187,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 The meta_summary doesn't match its own scan_movers data. It cites GIF, DUE, PERIJOVE, washington, SANTAPEPE, BAGMAS and LAURA, none of which are in the list, and it gives Solvex a $40.9k 5m volume when the list shows a $5k cap, $271 of 5m volume and -95% over 1h. I'm ignoring the summary's numbers and reading the raw rows. The rows show fresh pump.fun joke launches taking the flow: BALLHOG at $230k 5m volume on a $235k cap, 0.2h old, 55% buys; SpaceX Squirrel at $30k 5m, 81% buys, +1016% in 1h; Retail at $21k 5m, age zero. Fading: the -MAS holiday remix (MOGMAS -43% 1h), callout names (Just Call -36% with zero 5m buys, CALLINU with no 5m volume), and Solvex as a bag. Nothing is entered yet. BALLHOG is the first setup to research: the volume is real, but at 0.2h old the bundle check comes first, with initials at 2x and a stop at -30%. Squirrel is a pullback watch after a +1000% run, not a chase. Retail is too new to research without sniping, and the callout and -MAS coins are PASS.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BitJesus: $533,067 1h vol, $416,632 mcap, +470% 1h  
-  CA `CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump`
-- Jerkbot: $99,062 1h vol, $43,308 mcap, +77% 1h  
-  CA `48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump`
+- ballhog: $877,201 1h vol, $116,900 mcap, +367% 1h  
+  CA `3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump`
+- GRINDOOR: $446,319 1h vol, $338,781 mcap, +272% 1h  
+  CA `3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump`
+- Squirrel: $269,243 1h vol, $288,798 mcap, -61% 1h  
+  CA `5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump`
 - Retail: $47,342 1h vol, $1,750 mcap, -60% 1h  
   CA `HESVDeyg1ef6Ne4nNMHG16yrTtLcQzwU9gxackfopump`
-- MOGMAS: $39,420 1h vol, $29,960 mcap, +22% 1h  
+- MOGMAS: $41,311 1h vol, $23,797 mcap, -3% 1h  
   CA `GG8iVd4BWvv9B4TVEaAqpiqVehVyzox7Mi7bG8aKpump`
-- Solvex: $25,219 1h vol, $3,960 mcap, -83% 1h  
-  CA `3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump`
