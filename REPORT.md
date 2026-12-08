@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T08:43:16Z (paper trading, never real money)
+Updated 2026-12-08T08:58:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 328 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3819 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 47 coins being followed, 3823 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-08T08:43:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:42Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 08:57Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:54Z Flokimas (MIGRATED, $688,697 mcap, $2,305 5m vol): PASS at conviction 3, PASS: target too close (first resistance 1.13x away at the $778k 24h high), 5m flow $2.3k under the $10k MIGRATED bar, and the site is 0.3 days old and doesn't show this CA (V3, V6).  
+  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
+- 08:50Z ALM (no setup, $12,223 mcap, $7,439 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
 - 08:40Z PFP (MIGRATED, $39,468 mcap, $69,215 5m vol): PASS at conviction 3, PASS: chasing spike. PFP is up 32.7% on the 5m at 3.9x its hourly pace, 12 minutes old, with no printed higher low and a vamp field of 22 copies. Blocker: "chasing spike" (V1, V6).  
   CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
 - 08:33Z SATINU (MIGRATED, $1,347,679 mcap, $4,571 5m vol): PASS at conviction 2, PASS — 76% off the high, flow under pace, 26 copies of the ticker and no live story. A bottom buy with no catalyst (V1, V6, V13).  
@@ -92,10 +96,6 @@ Updated 2026-12-08T08:43:16Z (paper trading, never real money)
   CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
 - 07:35Z GRINDOOR (DIP, $436,467 mcap, $4,436 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
   CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
-- 07:31Z MIM (DIP, $532,951 mcap, $4,231 5m vol): PASS at conviction 3, PASS: MIM is 57% off a $1.23M peak with no catalyst, the radar has its story fading, and it's one of four bigger same-ticker copies. A bottom buy needs a live story and a real catalyst (V1, V6, V13).  
-  CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
-- 07:27Z Flokimas (MIGRATED, $632,700 mcap, $2,783 5m vol): PASS at conviction 3, PASS: chasing, 4% off the high, and the site doesn't show this CA. A Santa remix in a 19-copy field. Blocker "chasing" (V1, V13).  
-  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
-- too new / sniping: blocked 40, ran 5, dumped 34, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 40, ran 6, dumped 34, flat 0, open 0 (saving losses: keep it)
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
@@ -135,16 +135,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 14, ran 1, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
-- other: blocked 12, ran 5, dumped 7, flat 0, open 0 (mixed)
+- other: blocked 13, ran 5, dumped 7, flat 0, open 1 (mixed)
   - ran: Blip up to 1.66x  
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
   - ran: FAIR up to 1.65x  
     CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
   - ran: Bog up to 1.58x  
     CA `8fXxZWYUjGozVrfdwC1Rfk8KLhdDHi8891jA7qgppump`
-- bundles over the line: blocked 8, ran 2, dumped 3, flat 2, open 1 (mixed)
-  - ran: SCUM up to 1.58x  
-    CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
+- bundles over the line: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
 - dev share over 1%: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
@@ -193,9 +191,9 @@ The trenches are live but thin. Most of the movers' volume came in fresh "The + 
   CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
 - SATINU: $71,871 1h vol, $1,338,249 mcap, +10% 1h  
   CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
-- ALM: $69,245 1h vol, $48,126 mcap, +95% 1h  
-  CA `C8JNkhTYQsBpfRSjsdRq6L7HKjo1CHpeFqpStz2opump`
 - GRINDOOR: $64,845 1h vol, $472,781 mcap, +25% 1h  
   CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
 - BUNKER: $61,556 1h vol, $13,265 mcap, +258% 1h  
   CA `Dxg4wTqJ1tzLHtRt2iKfHGmdVGXq2VqvuAjBuWopump`
+- FIREGOAT: $48,154 1h vol, $10,419 mcap, -57% 1h  
+  CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
