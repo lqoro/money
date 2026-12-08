@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T11:14:41Z (paper trading, never real money)
+Updated 2026-12-08T11:29:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 330 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3842 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 42 coins being followed, 3845 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-08T11:14:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:14Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 11:28Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:28Z Flokimas (MIGRATED, $773,329 mcap, $4,120 5m vol): PASS at conviction 2, PASS: target too close. The prior high is about 6% above price, so the first real target is only about 1.18x. Also a 16-copy Santa field with a bigger same-ticker token. (V1, V6)  
+  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
+- 11:15Z pippin (MIGRATED, $30,473 mcap, $5,532 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
+  CA `5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump`
 - 11:14Z yoshi (FINAL_STRETCH, $16,967 mcap, $16,223 5m vol): PASS at conviction 3, PASS: chasing spike on a 10-minute-old pump.fun copy, +354% in an hour, 5m volume 3.8x its hourly pace, no radar story behind it, top 10 at 24.3%. Blocker: "chasing spike" (V1, V6, V13).  
   CA `6SHxVCicE5AAoFWgEKT5xdKzZr8zBre3rPHxdeGYpump`
 - 11:03Z URANUS (MIGRATED, $212,324 mcap, $18,640 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 73.0% of supply (>20%) (V17)  
@@ -92,14 +96,10 @@ Updated 2026-12-08T11:14:41Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 09:52Z ASSETS (FINAL_STRETCH, $20,125 mcap, $11,499 5m vol): PASS at conviction 3, PASS. ASSETS is a copy in a 16-coin "digital assets" field, and the theme leader is a different ASSETS coin. Blocker: split crowd. (V1, V3)  
   CA `9wgqd1p4YGTPMHqdLm9xRpWBj9YTYi6XFtJKX9aNpump`
-- 09:48Z MIM (MIGRATED, $296,907 mcap, $2,642 5m vol): PASS at conviction 2, PASS: MIM is a 76% drawdown with 5m flow at 0.48x pace, $2.6k 5m volume and no printed higher low. The theme is fading and the mimsol.fun domain is 5 hours old. Blocker: "flow below pace" (V1, V6).  
-  CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
-- 09:47Z WAJ (DIP, $76,854 mcap, $19,912 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.52x the hour's pace, under 0.6x)  
-  CA `H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 7, dumped 35, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 7, dumped 36, flat 1, open 1 (saving losses: keep it)
   - ran: MINT up to 1.76x  
     CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
   - ran: Banana up to 2.12x  
@@ -120,16 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- near the high / chasing: blocked 32, ran 7, dumped 22, flat 0, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 7, dumped 23, flat 0, open 2 (saving losses: keep it)
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
   - ran: s/acc up to 1.64x  
     CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
   - ran: Cockroach up to 1.6x  
     CA `GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT`
-- RugCheck danger: blocked 24, ran 2, dumped 21, flat 1, open 0 (saving losses: keep it)
-  - ran: Higher up to 2.34x  
-    CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
+- RugCheck danger: blocked 23, ran 1, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
 - falling knife (code): blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
@@ -191,11 +189,11 @@ Meta: no clear meta yet. The trenches are mostly quiet. Only URANUS ($214k cap, 
 ## Moving most in its scans, last 30 min (1h volume)
 - URANUS: $117,472 1h vol, $213,659 mcap, +731% 1h  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
+- pippin: $104,022 1h vol, $30,473 mcap, +24% 1h  
+  CA `5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump`
+- SATOSHI: $73,315 1h vol, $12,739 mcap, -37% 1h  
+  CA `D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH`
 - SATINU: $59,146 1h vol, $355,039 mcap, -48% 1h  
   CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - yoshi: $52,175 1h vol, $17,308 mcap, +363% 1h  
   CA `6SHxVCicE5AAoFWgEKT5xdKzZr8zBre3rPHxdeGYpump`
-- Oatmeal: $37,866 1h vol, $1,576 mcap, -94% 1h  
-  CA `Auo4rvQRPfjJprAsxRQb2f4vBKBMVehrey1cwMgXpump`
-- ASSETS: $37,804 1h vol, $7,673 mcap, -57% 1h  
-  CA `9wgqd1p4YGTPMHqdLm9xRpWBj9YTYi6XFtJKX9aNpump`
