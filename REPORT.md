@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T19:35:28Z (paper trading, never real money)
+Updated 2026-12-08T19:50:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 329 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3898 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 328 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3899 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-08T19:35:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:34Z: 2 coins, 1 with pairs, 1 passed the market filters, 1 researched
+- 19:49Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:40Z SEEKIA (MIGRATED, $49,430 mcap, $4,098 5m vol): PASS at conviction 2, PASS: chasing spike, 6-minute-old pump, no printed higher low, no story behind a one-word name. Farm until proven otherwise. (V1, V6)  
+  CA `CkLDToB8so3jv51LGQTCNLV6FjxoiwvkyV8dXrKZpump`
+- 19:38Z NOTHING (MIGRATED, $148,025 mcap, $5,903 5m vol): PASS at conviction 2, PASS — flow below pace (5m at 0.72x hourly), no catalyst for a bottom buy, 24 copies of the ticker, and the site doesn't show this CA. (V1, V13)  
+  CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
 - 19:34Z jim (MIGRATED, $132,207 mcap, $37,309 5m vol): REJECT, Top 10 hold 37.4% ex-pool (>25%) (V13)  
   CA `seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn`
 - 19:19Z SHITCAT (DIP, $96,131 mcap, $8,457 5m vol): PASS at conviction 3, PASS: SHITCAT is a bottom buy with no catalyst, its theme is running under pace, and its own site says the contract is TBA. Blocker: "theme under pace / no catalyst" (V1, V6, V13).  
@@ -92,10 +96,6 @@ Updated 2026-12-08T19:35:28Z (paper trading, never real money)
   CA `6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1`
 - 19:02Z CHANG (no setup, $11,792 mcap, $34,325 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `ASZNGn3DboQNe6P7X8iFr32Ji1fAvNouoFzoTGyfpump`
-- 18:52Z NOTHING (MIGRATED, $135,344 mcap, $8,779 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and the "Buy and..." field is 25 copies with theme pace at 0.38x. Blocker: flow below pace. (V1, V6, V13)  
-  CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- 18:48Z jim (MIGRATED, $131,622 mcap, $28,089 5m vol): REJECT, Top 10 hold 36.9% ex-pool (>25%) (V13)  
-  CA `seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- flow below pace: blocked 36, ran 4, dumped 26, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 36, ran 4, dumped 27, flat 3, open 2 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
-- near the high / chasing: blocked 30, ran 6, dumped 24, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 6, dumped 23, flat 0, open 1 (saving losses: keep it)
   - ran: s/acc up to 1.64x  
     CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
   - ran: Cockroach up to 1.6x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
 - thin 5m volume: blocked 5, ran 0, dumped 3, flat 2, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 4, ran 0, dumped 3, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 3, ran 0, dumped 2, flat 1, open 0 (too few played out to judge)
 
 ## Daily review (2026-12-08, claude-opus-5-5)
 No edge after costs. Every bucket in the last 24h lost money on the simple plan: all 197 settled coins averaged -11.4% net, and each setup and stage was between -10.5% and -14.3%. Before costs the plan is about flat (roughly -2%). The real killer is the ~9.5% round trip on a $10 buy: at 1.5x / -20% you need about a 42% hit rate to break even, and the observed rate is 24%. With n=197 (one day, correlated coins) the standard error on the average is about 2 points, so "negative" is solid for the plan as a whole. Sub-buckets like DIP (n=14) tell you nothing yet. The routine model logged zero would-buys, so its picks can't be compared with anything. The 108 coins it researched and passed on did slightly worse than the 89 the checklist cut (-12.2% vs -10.5% net) and hit 2x far less often (10.2% vs 25.8%). So the funnel is removing volatility, not losers. Keep watching. Nothing here justifies turning buying back on.
@@ -207,11 +207,11 @@ Not financial advice. Holder, dev and bundle checks still run per coin before an
 ## Moving most in its scans, last 30 min (1h volume)
 - jim: $489,384 1h vol, $147,363 mcap, +195% 1h  
   CA `seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn`
-- SMOOTH: $396,827 1h vol, $966,916 mcap, +243% 1h  
-  CA `GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS`
-- SHITCAT: $119,616 1h vol, $96,209 mcap, +170% 1h  
-  CA `7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump`
-- QI: $105,890 1h vol, $29,834 mcap, +18% 1h  
+- QI: $129,573 1h vol, $15,335 mcap, -39% 1h  
   CA `CjH7ZrLQoM7ynnXq9LwZXn5YB6QvQd6qzPUQTrsMqbit`
-- Jeje: $71,354 1h vol, $15,257 mcap, -40% 1h  
-  CA `71cqAGDx5omsqaYaXjVEpZKyN4YJ8pRYCjHRwxPjpump`
+- NOTHING: $98,359 1h vol, $148,025 mcap, +47% 1h  
+  CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
+- Goji: $86,728 1h vol, $22,232 mcap, -42% 1h  
+  CA `6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1`
+- CHANG: $76,160 1h vol, $1,841 mcap, -59% 1h  
+  CA `ASZNGn3DboQNe6P7X8iFr32Ji1fAvNouoFzoTGyfpump`
