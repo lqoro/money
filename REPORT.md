@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T13:47:07Z (paper trading, never real money)
+Updated 2026-12-08T14:02:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 331 routine calls and 0 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 3861 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 333 routine calls and 0 plan-limit hits in 48h
+- Watch log: 40 coins being followed, 3861 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-08T13:47:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:46Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 14:01Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:00Z STARKY (FINAL_STRETCH, $16,416 mcap, $19,068 5m vol): PASS at conviction 4, PASS: chasing spike. STARKY is 10 minutes old, up 843% in 1h, with 5m volume 5.2x its hourly pace, and it's one of 7 same-name copies. Wait for the spike to retrace and a higher low to print (V1, V6, V13).  
+  CA `7jMv7t4ZP5s8af1inz4rBqWukKgKNxF4Pg73eqZbpump`
+- 13:51Z SPACEDOG (MIGRATED, $51,762 mcap, $8,730 5m vol): PASS at conviction 3, PASS: SPACEDOG is 6% off a $55k high after a +24% 5m candle, so it's chasing, and its dog/space theme is running at 0.1x pace with no catalyst. (V1, V6)  
+  CA `H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump`
 - 13:44Z Flokimas (DIP, $513,252 mcap, $2,792 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.48x the hour's pace, under 0.6x)  
   CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
 - 13:33Z MonkeyPox (MIGRATED, $73,349 mcap, $23,653 5m vol): PASS at conviction 3, PASS: MonkeyPox, a copy in a 17-coin "monkey" field, with a 5.35% bundle cluster and 1.19x to its only resistance. Blockers: split crowd, target too close. (V1, V3, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-08T13:47:07Z (paper trading, never real money)
   CA `GsLs4v9GQcncjjrWgfqgS7jmZUHfdpvq4MH8dNGupump`
 - 12:35Z URANUS (MIGRATED, $342,416 mcap, $10,194 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- 12:13Z Flokimas (MIGRATED, $935,229 mcap, $4,239 5m vol): PASS at conviction 2, PASS: chasing. 4.3% off the $977k high, 5m flow $4.2k at 0.88x pace, and the site shows no CA on a half-day-old domain. Santa meta is thin. (V1, V3, V6)  
-  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
-- 11:49Z URANUS (MIGRATED, $308,841 mcap, $12,371 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
-- too new / sniping: blocked 39, ran 5, dumped 34, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 40, ran 5, dumped 34, flat 0, open 1 (saving losses: keep it)
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
-- flow below pace: blocked 33, ran 5, dumped 25, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 34, ran 5, dumped 25, flat 3, open 1 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
@@ -187,13 +187,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 The meta is thin, not dead. Real money is in one fresh joke name, and most of the other movers are cooling or under the $2k 5-minute dead line. Fresh pop-culture and joke names are the only rising theme: MonkeyPox (GsLs4v...pump, 0.3h old, $60.5k cap, $39.2k 5m, 67% buys) is the only mover with serious flow, with small echoes in The Monkeypox (CXqGJx...) and catmas (GLD4EL...), which are thin. The Santa/holiday names (Floki Santa, $4k 5m, -25% 1h) are fading, and animal and Satoshi names are fading hard (yoshi -76%, pippin -83%, SATINU -5%). Trump and the news headlines are not in the movers, so I'm not building a Trump thesis on them. The only setup worth researching is MonkeyPox GsLs4v...; I'd put conviction at 4 until bundle and holder checks come back clean, so it's a PASS for now, and at most a probe if they do. Nothing else clears the volume bar.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- PQM: $331,708 1h vol, $12,191 mcap, -50% 1h  
+  CA `3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c`
 - MonkeyPox: $280,674 1h vol, $81,159 mcap, +239% 1h  
   CA `GsLs4v9GQcncjjrWgfqgS7jmZUHfdpvq4MH8dNGupump`
 - Flokimas: $69,837 1h vol, $494,432 mcap, -47% 1h  
   CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
-- URANUS: $64,766 1h vol, $302,197 mcap, +1% 1h  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- PGT: $50,211 1h vol, $4,063 mcap, +2% 1h  
+- SPACEDOG: $66,583 1h vol, $51,762 mcap, +110% 1h  
+  CA `H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump`
+- PGT: $50,669 1h vol, $4,329 mcap, +9% 1h  
   CA `9HQabLaqHLukRAWJpG7Ase4rNKQeV6CX874KGAC6Wnm1`
-- SON: $35,258 1h vol, $15,020 mcap, +406% 1h  
-  CA `H2Z1KXQMxe81JRbRb6h3L34f14JSK4AJdBJQFpnfpump`
