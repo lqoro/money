@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T14:17:20Z (paper trading, never real money)
+Updated 2026-12-08T14:32:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 334 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3863 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 333 routine calls and 0 plan-limit hits in 48h
+- Watch log: 39 coins being followed, 3865 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-08T14:17:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:16Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 14:31Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:30Z Flokimas (DIP, $472,186 mcap, $3,939 5m vol): PASS at conviction 3, PASS: holiday story is fading, the theme is at 0.82x pace, and the coin's own site says "CA coming soon." Blocker: "dead story" plus no catalyst. (V1, V3, V13)  
+  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
 - 14:15Z Shitcoin (MIGRATED, $31,377 mcap, $32,387 5m vol): PASS at conviction 3, PASS: "Shitcoin" is 12 minutes old with no printed higher low, no catalyst, and a 15-copy vamp field. Blocker: too new / no higher low. Bottom-buy rule fails. (V1, V6, V13)  
   CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
 - 14:05Z URANUS (MIGRATED, $288,865 mcap, $3,840 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
@@ -94,26 +96,24 @@ Updated 2026-12-08T14:17:20Z (paper trading, never real money)
   CA `H2Z1KXQMxe81JRbRb6h3L34f14JSK4AJdBJQFpnfpump`
 - 13:20Z URANUS (MIGRATED, $302,197 mcap, $4,875 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- 12:59Z Flokimas (MIGRATED, $676,193 mcap, $3,963 5m vol): PASS at conviction 2, PASS — flow below pace: 5m $3.9k at 0.68x the hourly pace, and the project site doesn't show this CA. Vamp field of 16. (V1, V3, V13)  
-  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 7, dumped 36, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 6, dumped 36, flat 1, open 3 (saving losses: keep it)
   - ran: MINT up to 1.76x  
     CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
-  - ran: Banana up to 2.12x  
-    CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
-- too new / sniping: blocked 40, ran 5, dumped 34, flat 0, open 1 (saving losses: keep it)
+  - ran: SAT up to 1.53x  
+    CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
+- too new / sniping: blocked 39, ran 6, dumped 33, flat 0, open 0 (saving losses: keep it)
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
-- flow below pace: blocked 34, ran 5, dumped 25, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 35, ran 5, dumped 25, flat 3, open 2 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
@@ -187,13 +187,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 The meta is young and thin, but it's alive, and it isn't the Trump story. Volume is sitting on launches under an hour old. Two themes are rising across several coins. Space/planet names: Space Dog ($52k cap, $8.7k 5m, 64% buys, +110% 1h) and URANUS on Raydium ($2.9k 5m), though a second URANUS on pump.fun is dead at $134 5m with 0% buys, which looks like a vamp. Fresh pop-culture joke names: STARKY ($17k cap, $18.6k 5m, 53% buys, +888% 1h, 12 minutes old). Fading: holiday (Floki Santa -47% 1h, 22% buys), quantum (PQM -84% 1h despite 68% buys), and most animal names (Fire Goat dead, Penguin only $1k 5m). The web confirms little. The Trump, dinner and gala headlines don't show up in the trench movers, and "quantum" only matches PQM, which is fading. MonkeyPox GsLs4v appears in the crawler summary but not in scan_movers, so I can't verify its $39k 5m and won't build on it. Setups to research: SPACEDOG and STARKY, conviction about 4 each until bundle, holder and dev checks come back. STARKY's age and +888% spike are blow-off risk, so at most a probe if they're clean. Not calling it quiet, because the movers aren't quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PQM: $348,528 1h vol, $3,848 mcap, -84% 1h  
+- PQM: $353,812 1h vol, $7,055 mcap, -71% 1h  
   CA `3h86s8kwBv4nX5DMD25kHyPHDLANfcwepLX8XpzpWw6c`
 - Shitcoin: $117,789 1h vol, $36,769 mcap, +51% 1h  
   CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
-- SON: $73,331 1h vol, $3,425 mcap, +15% 1h  
-  CA `H2Z1KXQMxe81JRbRb6h3L34f14JSK4AJdBJQFpnfpump`
-- SPACEDOG: $66,583 1h vol, $51,762 mcap, +110% 1h  
-  CA `H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump`
+- Flokimas: $57,153 1h vol, $472,186 mcap, +12% 1h  
+  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
+- MonkeyPox: $55,201 1h vol, $1,320 mcap, -98% 1h  
+  CA `GsLs4v9GQcncjjrWgfqgS7jmZUHfdpvq4MH8dNGupump`
 - PGT: $51,992 1h vol, $5,179 mcap, +30% 1h  
   CA `9HQabLaqHLukRAWJpG7Ase4rNKQeV6CX874KGAC6Wnm1`
