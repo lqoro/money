@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T16:48:47Z (paper trading, never real money)
+Updated 2026-12-08T17:03:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 334 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3882 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 332 routine calls and 0 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 3883 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-08T16:48:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:48Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 17:02Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:57Z POPDOG (MIGRATED, $37,034 mcap, $2,084 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
+  CA `Dx45QV8NPsHifstHErmEVuWRHJZ4nrnEEquDxaNMpump`
 - 16:45Z hug (MIGRATED, $54,841 mcap, $37,294 5m vol): PASS at conviction 3, PASS: chasing spike, 6% off the high, 15 min old, no higher low. Blocker "chasing". Good holders don't fix the entry. (V1, V6)  
   CA `6pP8Xv4bMDS6Zvve2xt34bnpRrQQRV9CF1hqL89qpump`
 - 16:43Z SATINU (MIGRATED, $239,291 mcap, $4,086 5m vol): PASS at conviction 2, PASS — 96% off its peak, no printed higher low, and the satoshi-pun meta is fading with no catalyst. That's a falling knife (V1, V6).  
@@ -94,19 +96,17 @@ Updated 2026-12-08T16:48:47Z (paper trading, never real money)
   CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
 - 15:59Z NEURALESE (MIGRATED, $32,150 mcap, $5,624 5m vol): PASS at conviction 2, PASS. Blocker "split crowd": one of 27 same-theme copies, and the price data doesn't reconcile (peak $796M, now $32k). (V1, V3, V13)  
   CA `BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK`
-- 15:50Z Womby (FINAL_STRETCH, $13,232 mcap, $5,291 5m vol): PASS at conviction 3, PASS. Womby is a 15-minute-old pump.fun coin at $13k with $5.3k of 5m flow, no buzz and no catalyst, and its website doesn't show this CA. Blockers: "no catalyst", "top 10 over 15%", "flow under $10k". Nothing to buy (V1, V6, V13).  
-  CA `B5QhfefDKXs4WBhT87MiyQxwDeDGJ34C6J5H5kT5pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 6, dumped 39, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 6, dumped 39, flat 2, open 2 (saving losses: keep it)
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- too new / sniping: blocked 38, ran 5, dumped 32, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 5, dumped 31, flat 0, open 1 (saving losses: keep it)
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
@@ -189,13 +189,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 Not dead, but thin. The movers are fresh pump.fun joke names, and the flow sits in one or two coins. Three themes show up: Satoshi-pun names (Shitcoin +28% 1h, SATOSHIT +2%, SATINU flat) are fading to flat; fresh absurd and animal launches (ICG +322%, Womby +317%, both under 1h old) carry $2-5k on the 5m, while BISONS and SPACEDOG are down about 98% after their first hour; Christmas names (1000XMAS -19% 1h, $48 on the 5m) are dying. Trump and space stories don't appear in the movers (URANUS is $4.8k on the 5m per the crawler), so I'm treating them as web noise, not meta. Only Shitcoin clears the $10k 5m bar, and its 5m volume is about 44% of its hourly pace ($12.5k vs about $28k per 5m), so it's fading. I trust the scan over the crawler's figures ($101k cap, +28% 1h, not $86k and +252%). Setup: Shitcoin at conviction 5, a probe only if the holder, dev and bundle checks come back clean. The stop goes where the 1h pump base breaks; I'll set the exact level when I research it. Nothing here is financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Shitcoin: $251,738 1h vol, $170,408 mcap, +36% 1h  
-  CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
 - hug: $81,945 1h vol, $54,841 mcap, +126% 1h  
   CA `6pP8Xv4bMDS6Zvve2xt34bnpRrQQRV9CF1hqL89qpump`
-- NEURALESE: $80,694 1h vol, $8,622 mcap, -77% 1h  
-  CA `BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK`
-- UNRAPE: $56,366 1h vol, $10,043 mcap, +138% 1h  
+- UNRAPE: $69,498 1h vol, $4,522 mcap, +7% 1h  
   CA `63VaDEYCnXg1C212Xc95n6Nd2xvL2QpcjUc2i2Zipump`
+- NEURALESE: $48,363 1h vol, $9,359 mcap, -68% 1h  
+  CA `BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK`
 - MIAOMIAO: $45,178 1h vol, $33,552 mcap, +35% 1h  
   CA `UH6JUkZdovsjrW5FbNZ4iHvgGT1MPhCgxtvF8SMpump`
+- ICG: $39,158 1h vol, $2,097 mcap, -92% 1h  
+  CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
