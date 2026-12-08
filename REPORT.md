@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T03:25:33Z (paper trading, never real money)
+Updated 2026-12-08T03:40:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 327 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3759 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 331 routine calls and 0 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 3761 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-08T03:25:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:24Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 03:39Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:37Z (.)(.) (MIGRATED, $31,641 mcap, $64,302 5m vol): PASS at conviction 2, PASS: too new, no printed higher low, and 8 copies of the same joke with no catalyst. Let it base. (V1, V6)  
+  CA `F3xqhquAvwf4LMgDwYGYDEGwv5fSPs8iQS5qdNGLpump`
+- 03:35Z Jerkbot (DIP, $47,355 mcap, $5,133 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
+  CA `48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump`
+- 03:34Z Jerkbot (FINAL_STRETCH, $13,492 mcap, $9,220 5m vol): PASS at conviction 3, PASS: chasing a +92% 5m spike in a 21-copy Jerkbot field with theme flow at 0.81x pace and a 22.6% top 10. Wait for the retrace and a printed higher low. (V1, V6, V13)  
+  CA `G7h8mX9JPuMzRgSVKL2wetCv7U2uoTYJVHwrjeEjSw2S`
+- 03:30Z Samantha (FINAL_STRETCH, $21,438 mcap, $29,285 5m vol): PASS at conviction 2, PASS: chasing spike. +69% on 5m, 4.9x hourly pace, 11-copy vamp field, zero buzz. Blocker: "chasing spike" (V1, V6, V13).  
+  CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
+- 03:29Z BitJesus (MIGRATED, $512,270 mcap, $3,295 5m vol): PASS at conviction 3, PASS: BitJesus is 0.9% off its high at $512k, the "chasing" zone, with 5m flow at 0.84x pace and $3.3k of 5m volume. Launched 2.5h ago into a 26-copy vamp field with no catalyst. Wait for a pullback and a printed higher low. (V1, V6)  
+  CA `CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump`
 - 03:23Z Squirrel (MIGRATED, $216,291 mcap, $3,985 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump`
 - 03:21Z ballhog (DIP, $98,552 mcap, $4,215 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
@@ -86,16 +96,6 @@ Updated 2026-12-08T03:25:33Z (paper trading, never real money)
   CA `14fyamHiTskDS7ppgaHCuTwmp1V36UcFHPUV2Evxpump`
 - 03:04Z XStrategy (MIGRATED, $102,050 mcap, $6,882 5m vol): PASS at conviction 2, PASS. Flow below pace (5m at 0.88x the hourly pace) on a MIGRATED pullback, and a bottom buy on a theme nobody is talking about. (V1, V6)  
   CA `HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump`
-- 02:50Z MEMELESS (MIGRATED, $118,502 mcap, $17,097 5m vol): REJECT, Dev holds 2.8% (>1%) (V13, V17)  
-  CA `e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump`
-- 02:49Z Jerkbot (MIGRATED, $70,085 mcap, $37,261 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 34.2% of supply (>20%) (V17)  
-  CA `48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump`
-- 02:44Z Flokimas (MIGRATED, $347,215 mcap, $8,509 5m vol): PASS at conviction 2, PASS — 2.2% off a $355k high on 0.4x hourly pace, no printed higher low, and the site doesn't show this CA. Chasing a fading spike (V1, V6, V13).  
-  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
-- 02:43Z BitJesus (MIGRATED, $410,110 mcap, $3,490 5m vol): PASS at conviction 3, PASS: flow below pace, no breakout, and the site doesn't show this CA. A 0.1-day-old domain with "CA TBA" is a bag in progress (V1, V3, V13).  
-  CA `CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump`
-- 02:37Z Squirrel (DIP, $288,798 mcap, $4,278 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
-  CA `5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,34 +106,34 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
   - ran: Banana up to 2.12x  
     CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
-- flow below pace: blocked 34, ran 7, dumped 20, flat 3, open 4 (saving losses: keep it)
+- flow below pace: blocked 35, ran 7, dumped 20, flat 3, open 5 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- too new / sniping: blocked 34, ran 6, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 6, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- near the high / chasing: blocked 30, ran 6, dumped 23, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 7, dumped 23, flat 0, open 1 (saving losses: keep it)
   - ran: wifmas up to 2.91x  
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
   - ran: s/acc up to 1.64x  
     CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
-- RugCheck danger: blocked 23, ran 1, dumped 19, flat 0, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 1, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- falling knife (code): blocked 16, ran 1, dumped 13, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 1, dumped 13, flat 2, open 1 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
-- other: blocked 11, ran 3, dumped 8, flat 0, open 0 (saving losses: keep it)
+- other: blocked 10, ran 3, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: Blip up to 1.66x  
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
   - ran: FAIR up to 1.65x  
@@ -189,11 +189,11 @@ The trenches are trading fresh pump.fun joke and animal launches under about an 
 ## Moving most in its scans, last 30 min (1h volume)
 - GRINDOOR: $671,203 1h vol, $288,931 mcap, +219% 1h  
   CA `14fyamHiTskDS7ppgaHCuTwmp1V36UcFHPUV2Evxpump`
-- GRINDOOR: $258,518 1h vol, $1,152 mcap, -100% 1h  
-  CA `3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump`
+- Jerkbot: $189,802 1h vol, $48,265 mcap, +5% 1h  
+  CA `48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump`
+- MEMELESS: $147,743 1h vol, $48,050 mcap, +77% 1h  
+  CA `e1zZUCSMtpy75Gsb7CBE3xia3xUREB1xViH4MBspump`
 - ballhog: $141,719 1h vol, $98,552 mcap, -31% 1h  
   CA `3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump`
-- XStrategy: $93,973 1h vol, $102,050 mcap, +33% 1h  
-  CA `HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump`
-- Squirrel: $78,494 1h vol, $213,093 mcap, -33% 1h  
-  CA `5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump`
+- GRINDOOR: $98,082 1h vol, $1,140 mcap, -100% 1h  
+  CA `3REmRffHjhre19PfVz5CbEjPVummTJngTQJgHFTKpump`
