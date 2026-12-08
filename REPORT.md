@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T18:50:06Z (paper trading, never real money)
+Updated 2026-12-08T19:05:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 330 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3893 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 329 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 3894 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-08T18:50:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:49Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 19:04Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:04Z Goji (MIGRATED, $43,058 mcap, $4,802 5m vol): PASS at conviction 2, PASS: flow below pace (5m $4.8k at 0.4x hourly), no printed higher low, and a bottom buy on a dead theme (0.12x). Farm-shaped pump, not a base. (V1, V6)  
+  CA `6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1`
+- 19:02Z CHANG (no setup, $11,792 mcap, $34,325 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `ASZNGn3DboQNe6P7X8iFr32Ji1fAvNouoFzoTGyfpump`
+- 18:52Z NOTHING (MIGRATED, $135,344 mcap, $8,779 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and the "Buy and..." field is 25 copies with theme pace at 0.38x. Blocker: flow below pace. (V1, V6, V13)  
+  CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
 - 18:48Z jim (MIGRATED, $131,622 mcap, $28,089 5m vol): REJECT, Top 10 hold 36.9% ex-pool (>25%) (V13)  
   CA `seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn`
 - 18:34Z SHITCAT (DIP, $116,187 mcap, $18,619 5m vol): PASS at conviction 3, PASS — DIP with no catalyst, and the project's own site says "Contract address TBA". Bottom-buy gate blocks it (no named catalyst). (V1, V6, V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-08T18:50:06Z (paper trading, never real money)
   CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - 18:15Z ECCHI (MIGRATED, $54,123 mcap, $5,349 5m vol): PASS at conviction 2, PASS: chasing at 9.5% off a 3-minute-old pumpswap launch, 17 copies of the word, and an "AI" claim whose GitHub hasn't been pushed in about 10 years. (V1, V13)  
   CA `DRm6AZTc1j9fH3msuD7uwP5JauH9ivvfezTf89Fy5WV4`
-- 18:06Z NOTHING (MIGRATED, $113,168 mcap, $23,918 5m vol): REJECT, Top 10 hold 31.2% ex-pool (>25%) (V13)  
-  CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- 18:06Z STC (MIGRATED, $205,811 mcap, $116,223 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `FD55ykjjk58Gi5i6nRP68KYUyycBeCcWTwM46y3Cpump`
-- 17:53Z URANUS (DIP, $166,854 mcap, $775 5m vol): REJECT, 5m volume $775 is dead (<$2,000) (V1)  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 7, dumped 38, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 7, dumped 38, flat 1, open 2 (saving losses: keep it)
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- flow below pace: blocked 35, ran 4, dumped 26, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 37, ran 4, dumped 27, flat 3, open 3 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
-- near the high / chasing: blocked 31, ran 6, dumped 25, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 6, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: s/acc up to 1.64x  
     CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
   - ran: Cockroach up to 1.6x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
-- other: blocked 13, ran 5, dumped 7, flat 0, open 1 (mixed)
+- other: blocked 14, ran 5, dumped 8, flat 0, open 1 (mixed)
   - ran: Bog up to 1.58x  
     CA `8fXxZWYUjGozVrfdwC1Rfk8KLhdDHi8891jA7qgppump`
   - ran: CRYPTO up to 1.64x  
@@ -189,13 +189,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 The trenches are running joke-name pump.fun and PumpSwap launches, and the flow is concentrated in a handful of them. Rising: blunt joke names (STC "Shitcoin": $201k cap, $113k 5m, 75% buys, +193% 1h, 12 min old; Goji: $18k cap, $11.7k 5m, +809% 1h, parabolic) and the "Buy and…" template (NOTHING "Buy and Do Nothing": $108k cap, $20k 5m, 70% buys, +265% 1h). Justice For Poppy is a cause-tag newcomer on the bonding curve at $8.6k cap with $35k 5m, pure launch heat that I can't verify. Fading: Satoshi Inu (+9% 1h on $294k, only $2k 5m), Olive, NOX, SHIPORDIE, URANUS and Sendr are down 26-88% or have near-zero 5m flow. Setups to research, not buy: STC and NOTHING as MIGRATED probes at conviction 4-5 with stops at the pump base, Poppy only if its first-minute chart is clean, and Goji is too late for a clean entry. I ignored the crawler's hug, Womby, Plexa and Olive ($25k 5m) figures because the scan rows don't contain them and Olive shows $1.3k 5m on a $5.8k cap; the crawler's Shitcoin claim was also wrong, since STC is in the scan. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SHITCAT: $132,259 1h vol, $122,444 mcap, +307% 1h  
-  CA `7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump`
-- HOE: $132,241 1h vol, $179,949 mcap, +97% 1h  
-  CA `EW6X7dogGbMphoWAGRBm9G6DXoAbpTaVp68MqbYipump`
+- NOTHING: $208,347 1h vol, $123,184 mcap, +31% 1h  
+  CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
+- Goji: $144,929 1h vol, $45,220 mcap, +79% 1h  
+  CA `6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1`
 - jim: $88,158 1h vol, $131,622 mcap, +164% 1h  
   CA `seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn`
-- 42069K: $81,287 1h vol, $1,754 mcap, -90% 1h  
-  CA `eMEiRyWAcyoHS2B8R78ZPYTqTW5Fa5fam1oHhGnpump`
-- SENDR: $64,461 1h vol, $1,797 mcap, -80% 1h  
-  CA `54WsjKdJkK4kw6VLf4oMuAQVvJcUAYtQLa4epDHipump`
+- STC: $75,408 1h vol, $1,140 mcap, -99% 1h  
+  CA `FD55ykjjk58Gi5i6nRP68KYUyycBeCcWTwM46y3Cpump`
+- SATINU: $62,788 1h vol, $239,036 mcap, -15% 1h  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
