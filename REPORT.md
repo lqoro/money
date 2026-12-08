@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T16:18:38Z (paper trading, never real money)
+Updated 2026-12-08T16:33:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 331 routine calls and 0 plan-limit hits in 48h
-- Watch log: 39 coins being followed, 3880 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 332 routine calls and 0 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 3881 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-08T16:18:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:17Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 16:33Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:32Z Shitcoin (MIGRATED, $170,408 mcap, $26,165 5m vol): PASS at conviction 3, PASS — target too close: the peak is only 1.19x away, and the "shitcoin" theme is fading. (V1, V6)  
+  CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
+- 16:29Z Sheep (FINAL_STRETCH, $12,631 mcap, $25,015 5m vol): PASS at conviction 2, PASS: vamp field, not the leader. SHEEP leads 27 copies, top 10 at 20.3% ex-pool, and it's a +497% spike four minutes old. Blockers: "split crowd", "chasing spike", "too new", no catalyst (V1, V3, V6, V13).  
+  CA `F1YkD4GF1vzAjKpoFKi46o8BQUU2tXqnpPJz34hfpump`
+- 16:22Z URANUS (MIGRATED, $282,853 mcap, $2,511 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
+  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 - 16:11Z LC (MIGRATED, $697,223 mcap, $2,203 5m vol): REJECT, Top 10 hold 36.7% ex-pool (>25%) (V13)  
   CA `43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump`
 - 16:00Z ICG (FINAL_STRETCH, $13,489 mcap, $2,333 5m vol): REJECT, Top 10 hold 30.1% ex-pool (>25%) (V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-08T16:18:38Z (paper trading, never real money)
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 - 15:23Z SPACEDOG (MIGRATED, $47,662 mcap, $3,255 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 21.8% of supply (>20%) (V17)  
   CA `H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump`
-- 15:16Z Flokimas (DIP, $459,560 mcap, $4,630 5m vol): PASS at conviction 3, PASS: no printed higher low, 5m flow $4.6k under the $10k bar, and a 16-copy Santa field with a bigger same-name token. Blocker "no higher low". (V1, V6)  
-  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
-- 15:05Z LilPump (FINAL_STRETCH, $15,628 mcap, $2,301 5m vol): REJECT, Top 10 hold 30.4% ex-pool (>25%) (V13)  
-  CA `22jW74YvF17cLm1KmAVMHsQUNXSmmq3S5ssMNnAnpump`
-- 15:01Z Shitcoin (MIGRATED, $80,844 mcap, $13,512 5m vol): PASS at conviction 3, PASS: flow at 0.44x pace, 5m down 17%, no catalyst for a bottom buy, and it's a 14-copy "shitcoin" field. Blockers: flow below pace, no catalyst, too new. (V1, V6)  
-  CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 5, dumped 31, flat 0, open 1 (saving losses: keep it)
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
@@ -187,13 +187,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 Not dead, but thin. The movers are fresh pump.fun joke names, and the flow sits in one or two coins. Three themes show up: Satoshi-pun names (Shitcoin +28% 1h, SATOSHIT +2%, SATINU flat) are fading to flat; fresh absurd and animal launches (ICG +322%, Womby +317%, both under 1h old) carry $2-5k on the 5m, while BISONS and SPACEDOG are down about 98% after their first hour; Christmas names (1000XMAS -19% 1h, $48 on the 5m) are dying. Trump and space stories don't appear in the movers (URANUS is $4.8k on the 5m per the crawler), so I'm treating them as web noise, not meta. Only Shitcoin clears the $10k 5m bar, and its 5m volume is about 44% of its hourly pace ($12.5k vs about $28k per 5m), so it's fading. I trust the scan over the crawler's figures ($101k cap, +28% 1h, not $86k and +252%). Setup: Shitcoin at conviction 5, a probe only if the holder, dev and bundle checks come back clean. The stop goes where the 1h pump base breaks; I'll set the exact level when I research it. Nothing here is financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SPACEDOG: $92,645 1h vol, $1,256 mcap, -98% 1h  
+- Shitcoin: $251,738 1h vol, $170,408 mcap, +36% 1h  
+  CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
+- SPACEDOG: $63,471 1h vol, $1,256 mcap, -97% 1h  
   CA `H8ZiNxjziPCfC5RQwgRuT17M2d3LsUC6ci7cSDzPpump`
-- NEURALESE: $87,884 1h vol, $32,150 mcap, +31% 1h  
-  CA `BPXBoV3Pw4RNw47LcP7FAfNymsALBcypr4wsWsbarKEK`
-- ICG: $57,397 1h vol, $13,489 mcap, +322% 1h  
-  CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
-- BISONS: $43,805 1h vol, $1,339 mcap, -98% 1h  
-  CA `4Gmhhs5QM4VZ1V2WrRjFJEAHiYdKDCVbn6uSoDPVpump`
-- TRENCHTOWN: $37,548 1h vol, $4,082 mcap, +41% 1h  
+- TRENCHTOWN: $38,613 1h vol, $6,106 mcap, +111% 1h  
   CA `4hbwTg7HfswCWV9js8P3j5RyxxuueVoVBnxniwjQpump`
+- URANUS: $38,119 1h vol, $282,853 mcap, -12% 1h  
+  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
+- Sheep: $28,118 1h vol, $14,330 mcap, +577% 1h  
+  CA `F1YkD4GF1vzAjKpoFKi46o8BQUU2tXqnpPJz34hfpump`
