@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T21:22:01Z (paper trading, never real money)
+Updated 2026-12-08T21:37:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 330 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3912 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 332 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 3913 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,47 +73,47 @@ Updated 2026-12-08T21:22:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:21Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 21:36Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:34Z PIZZA (FINAL_STRETCH, $17,872 mcap, $2,238 5m vol): PASS at conviction 2, PASS. Sixteen-copy "btc pizza" vamp field, the leader is only 0.39x its hourly pace, and the peak was $38k. Blocker: flow below pace. Blocker: theme at 0.35x pace with no catalyst. (V1, V3, V6)  
+  CA `GtFrGhX8zi7Tvi6F7sSqe7r6tqZSDkfSJMjixEtnETCH`
+- 21:32Z BITPE (MIGRATED, $495,184 mcap, $81,617 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
+  CA `9GD3CxLHz9LJfAkTDKMn25GTxoCN6HoNqYcYWz7fpump`
+- 21:31Z FUD (FINAL_STRETCH, $13,899 mcap, $20,977 5m vol): PASS at conviction 2, PASS: up 630% in 5 minutes, about 2 minutes old, with no printed higher low, no X, no site, and 10 same-ticker copies. Chasing a spike in a vamp field (V1, V6, V13).  
+  CA `2RsjP3a7Y93dz1UwPVgWc7zs5tX2HEAyj32sjybppump`
+- 21:27Z SMOOTH (DIP, $614,861 mcap, $43,910 5m vol): REJECT, LP only 39% burned/locked (V2, V3, V6)  
+  CA `GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS`
+- 21:26Z 401k (MIGRATED, $126,146 mcap, $16,036 5m vol): REJECT, Top 10 hold 28.5% ex-pool (>25%) (V13)  
+  CA `4qwzX8E634aaevRUiCcsGwLZsAFVQ4Ps67nZufeepump`
+- 21:23Z callouts (FINAL_STRETCH, $20,058 mcap, $9,003 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
+  CA `4gT753WEQC76stkCTV7qND17UfbEYpM8ARyfwcwWpump`
+- 21:23Z 401K9 (MIGRATED, $57,287 mcap, $20,279 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
+  CA `4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA`
 - 21:06Z jim (DIP, $175,320 mcap, $3,085 5m vol): REJECT, Top 10 hold 37.5% ex-pool (>25%) (V13)  
   CA `seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn`
 - 21:01Z URANUS (DIP, $231,837 mcap, $3,490 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 - 20:56Z INU (MIGRATED, $55,621 mcap, $3,906 5m vol): PASS at conviction 3, PASS: chasing a spike in a 17-copy INU vamp field, 5m flow under pace with sellers ahead, no printed higher low, no socials. (V1, V6, V13)  
   CA `BKKzDNjF69Lju3jfgCmyamPXC69Pu91LEwtXNhgrpump`
-- 20:56Z CBUCKS (DIP, $3,237,294 mcap, $12,590 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 20:51Z SHITCAT (DIP, $113,687 mcap, $3,372 5m vol): PASS at conviction 3, PASS: DIP on SHITCAT fails the bottom-buy gates. Flow is 0.64x pace (under the 0.7x DIP gate), the story has no catalyst, and the site says the CA is "TBA". Farm-shaped joke coin, not a bottom. (V1, V6, V13)  
-  CA `7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump`
-- 20:35Z Tamtry (FINAL_STRETCH, $12,629 mcap, $6,893 5m vol): PASS at conviction 3, PASS: no catalyst, no radar mention, 22 copies of "launchpad" and a saw-tooth chart. Blocker: "no catalyst" on a bottom-style buy (V1, V3, V13).  
-  CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
-- 20:30Z SATS (MIGRATED, $203,373 mcap, $7,236 5m vol): PASS at conviction 3, PASS: chasing spike. SATS is 4.4% off its high with 5m volume at 3.3x hourly pace, after +75% in 1h. The site doesn't show this CA, and 21-23 same-name copies split the crowd (V1, V6, V3, V13).  
-  CA `DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH`
-- 20:20Z jim (MIGRATED, $119,720 mcap, $3,970 5m vol): REJECT, Top 10 hold 37.4% ex-pool (>25%) (V13)  
-  CA `seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn`
-- 20:14Z URANUS (DIP, $188,462 mcap, $4,305 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- 20:11Z Goji (MIGRATED, $33,822 mcap, $3,665 5m vol): PASS at conviction 2, PASS — Goji is 22 copies of one name, 5m flow is below the theme's pace, and it just spiked 45% with no higher low under it. Blockers: "flow below pace", "chasing spike", "no higher low". (V1, V6, V13)  
-  CA `6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 7, dumped 37, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 8, dumped 36, flat 0, open 6 (saving losses: keep it)
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- flow below pace: blocked 37, ran 5, dumped 28, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 38, ran 5, dumped 28, flat 3, open 2 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
   - ran: GYAT up to 1.57x  
     CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
-- too new / sniping: blocked 34, ran 4, dumped 30, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 4, dumped 30, flat 0, open 1 (saving losses: keep it)
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
   - ran: SAT up to 1.53x  
@@ -186,16 +186,16 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta read, research only. The trenches are running fresh pump.fun/PumpSwap joke names with burst volume (SPURDO, Shitcat, Goji, Tamtry), while the Inu and dog names are fading (Quantum Inu -50% 1h, Dog Invest -40%, Satoshi Inu flat on $2.3k 5m). Fresh Meteora/Raydium launches (SMOOTH, Jim Rainbow) ran to $110-120k and then dumped about 60% within the hour, so that heat is short-lived. The Trump dinner headlines are attention about TRUMP, not what is moving these coins, so I treat them as background. Setups to research now: SPURDO (under 1h old, $123k 5m on a $44k cap, 56% buys; conviction 3-4, and volume bigger than the cap is a bundle or wash flag until the holder check clears), and Shitcat ($180k cap, 60% buys, but only $3.7k 5m, so a probe at most with a -30% stop and out if 5m volume halves). Skip Snowflake, Qubix and Seekia (5m under $2k, dead by my rule) and everything down 50% or more. The crawler summary's figures (Etchy10, True Chang, SMOOTH at $967k) do not match scan_movers, so I am using only the scan numbers. Not financial advice; holder, dev and bundle checks still run per coin.
+Meta: fresh pump.fun/PumpSwap joke launches are pulling buyers in short bursts, and the Meteora/Raydium runners do the same at bigger caps. Almost every spike is followed by a 60-95% drop within the hour. Rising: the money-joke cluster, 401k "Buy and Retire" ($126k cap, $16k 5m, 57% buys, 0.4h old) and 401K9 "Dog Invest" ($57k cap, $20k 5m, 56% buys), plus callouts ($19k cap, $8.8k 5m, 57% buys, 12 min old). Fading: Tamtry, Blame, SPURDO, Thystle, Thicken and GIFTS, all down 59-95% in the hour. The Trump dinner, quantum and Inu headlines don't show up in these coins, so I treat them as background. The crawler's SPURDO and Shitcat figures don't match scan: SPURDO is now $2.3k with 8% buys, so it's dead and not a setup, and Shitcat isn't in scan, so it's unverified. Setups to research now: 401k first (it clears the migrated screen on age, cap and 5m volume), 401K9 to check for a vamp inside the same name cluster, and callouts as watch-only until 5m volume clears $10k. SMOOTH ($582k, +911% in 1h) only on a pullback that holds, not a chase. Nothing is a buy yet; holder, dev and bundle checks run on each one first.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Tamtry: $340,593 1h vol, $6,870 mcap, -75% 1h  
+- BITPE: $498,929 1h vol, $495,184 mcap, +497% 1h  
+  CA `9GD3CxLHz9LJfAkTDKMn25GTxoCN6HoNqYcYWz7fpump`
+- Tamtry: $342,144 1h vol, $4,966 mcap, -82% 1h  
   CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
-- SATS: $96,706 1h vol, $217,443 mcap, +36% 1h  
+- 401k: $106,155 1h vol, $126,146 mcap, +325% 1h  
+  CA `4qwzX8E634aaevRUiCcsGwLZsAFVQ4Ps67nZufeepump`
+- SATS: $87,175 1h vol, $218,607 mcap, +12% 1h  
   CA `DZmXWwSuzxfCw7WFVT4V2WqUYeFogYnbnYKiru7JETCH`
-- INU: $64,023 1h vol, $60,139 mcap, +142% 1h  
-  CA `BKKzDNjF69Lju3jfgCmyamPXC69Pu91LEwtXNhgrpump`
-- Blame: $61,702 1h vol, $6,438 mcap, -74% 1h  
-  CA `bLamehFr4YQzAJWDj13F8cppMtAMDT8piSJhHGvcy6W`
-- SPURDO: $57,055 1h vol, $14,461 mcap, -55% 1h  
-  CA `D5eLK5mWs6naKiuSujzeW3zQ5hHvnANhmixbYvArpump`
+- SMOOTH: $78,388 1h vol, $582,033 mcap, +911% 1h  
+  CA `GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS`
