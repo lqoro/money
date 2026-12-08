@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T08:28:16Z (paper trading, never real money)
+Updated 2026-12-08T08:43:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 327 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3817 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 328 routine calls and 0 plan-limit hits in 48h
+- Watch log: 49 coins being followed, 3819 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-08T08:28:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:27Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 08:42Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:40Z PFP (MIGRATED, $39,468 mcap, $69,215 5m vol): PASS at conviction 3, PASS: chasing spike. PFP is up 32.7% on the 5m at 3.9x its hourly pace, 12 minutes old, with no printed higher low and a vamp field of 22 copies. Blocker: "chasing spike" (V1, V6).  
+  CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
+- 08:33Z SATINU (MIGRATED, $1,347,679 mcap, $4,571 5m vol): PASS at conviction 2, PASS — 76% off the high, flow under pace, 26 copies of the ticker and no live story. A bottom buy with no catalyst (V1, V6, V13).  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
+- 08:32Z GRINDOOR (DIP, $472,781 mcap, $4,490 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
+  CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
+- 08:29Z BUNKER (no setup, $11,301 mcap, $23,529 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `Dxg4wTqJ1tzLHtRt2iKfHGmdVGXq2VqvuAjBuWopump`
 - 08:17Z MIM (MIGRATED, $352,655 mcap, $3,220 5m vol): PASS at conviction 2, PASS: MIM is a bottom buy with no catalyst, its theme pace is 0.67x, and no higher low has printed. Blockers: "flow below pace" and "no higher low" (V1, V6).  
   CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
 - 08:15Z ALM (MIGRATED, $48,126 mcap, $14,651 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 52.0% of supply (>20%) (V17)  
@@ -88,14 +96,6 @@ Updated 2026-12-08T08:28:16Z (paper trading, never real money)
   CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
 - 07:27Z Flokimas (MIGRATED, $632,700 mcap, $2,783 5m vol): PASS at conviction 3, PASS: chasing, 4% off the high, and the site doesn't show this CA. A Santa remix in a 19-copy field. Blocker "chasing" (V1, V13).  
   CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
-- 06:54Z Even (no setup, $10,858 mcap, $26,352 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
-- 06:52Z WAJ (MIGRATED, $37,341 mcap, $17,982 5m vol): PASS at conviction 2, PASS: too new, chasing spike, no higher low. This one bled 52k to 37k in six minutes, then ran +37% on the 5m. Wait for the base (V1, V6).  
-  CA `3ZyS9E1g5hXHG6hEMV8v2gi6ScS4MW215u3w8NFnpump`
-- 06:49Z GRINDOOR (DIP, $374,093 mcap, $2,280 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
-  CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
-- 06:49Z ALM (FINAL_STRETCH, $12,341 mcap, $4,271 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
-  CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
-- too new / sniping: blocked 39, ran 5, dumped 34, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 40, ran 5, dumped 34, flat 0, open 1 (saving losses: keep it)
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
-- flow below pace: blocked 35, ran 6, dumped 25, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 34, ran 5, dumped 26, flat 3, open 0 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- near the high / chasing: blocked 33, ran 7, dumped 25, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 7, dumped 24, flat 0, open 2 (saving losses: keep it)
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
   - ran: s/acc up to 1.64x  
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 14, ran 1, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
-- other: blocked 11, ran 5, dumped 6, flat 0, open 0 (mixed)
+- other: blocked 12, ran 5, dumped 7, flat 0, open 0 (mixed)
   - ran: Blip up to 1.66x  
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
   - ran: FAIR up to 1.65x  
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 The trenches are live but thin. Most of the movers' volume came in fresh "The + creature" and absurd-slogan names that already burned through their 1h flow, and only one coin has 5-minute buyers at a real size. Rising: animal and character names. FIREGOAT ("The Fire Goat", pumpfun, $13k cap, $16k 5m at 65% buys, 6 min old, +422% 1h) is the one live coin, while TFC, ANSEM, Panda and Animates show almost no 5m flow. Fading: social-slogan names (WAJ -61% 1h, ALM -62%, Even -92%) and the Santa remix RUNSANTARUN (-9%, $663 5m), where most 1h volume is gone before the last five minutes. Trump memecoin headlines and the crawler's Floki/Shibe/DOGUE/GRINDOOR names are not in the raw movers, so I treat them as background. Research tickets, not buys: FIREGOAT, only if it holds around $10k 5m and builds a Final Stretch-style chart, since it's a 6-minute-old new pair (holder, dev and bundle checks first); WAJ (3ZyS...), where the raw row shows $28k cap and $753 5m, which fails the MIGRATED volume bar (the crawler's $18k 5m figure doesn't match, and the second WAJ CA at $1.8k is a clone); ALM is name risk at -62% and I'd pass unless its 5m flow holds above $10k.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- PFP: $221,158 1h vol, $41,981 mcap, +68% 1h  
+  CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
+- SATINU: $71,871 1h vol, $1,338,249 mcap, +10% 1h  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - ALM: $69,245 1h vol, $48,126 mcap, +95% 1h  
   CA `C8JNkhTYQsBpfRSjsdRq6L7HKjo1CHpeFqpStz2opump`
-- GRINDOOR: $61,780 1h vol, $485,071 mcap, +24% 1h  
+- GRINDOOR: $64,845 1h vol, $472,781 mcap, +25% 1h  
   CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
-- MIM: $57,176 1h vol, $358,163 mcap, -41% 1h  
-  CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
-- Even: $46,175 1h vol, $2,074 mcap, -94% 1h  
-  CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
-- ALM: $43,752 1h vol, $6,689 mcap, -82% 1h  
-  CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
+- BUNKER: $61,556 1h vol, $13,265 mcap, +258% 1h  
+  CA `Dxg4wTqJ1tzLHtRt2iKfHGmdVGXq2VqvuAjBuWopump`
