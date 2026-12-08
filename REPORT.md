@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T04:41:34Z (paper trading, never real money)
+Updated 2026-12-08T04:56:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 334 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3771 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 68 coins being followed, 3773 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-08T04:41:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:41Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 04:55Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 04:40Z ballhog (DIP, $85,689 mcap, $2,188 5m vol): PASS at conviction 4, PASS: no catalyst, and the ballhog theme is running at 0.81x its hourly pace. Bottom buys need both. (V1, V6)  
@@ -99,21 +99,21 @@ Updated 2026-12-08T04:41:34Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 6, dumped 36, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 6, dumped 35, flat 2, open 1 (saving losses: keep it)
   - ran: peat up to 1.76x  
     CA `peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk`
   - ran: MINT up to 1.76x  
     CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
   - ran: Banana up to 2.12x  
     CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
-- flow below pace: blocked 37, ran 6, dumped 24, flat 3, open 4 (saving losses: keep it)
+- flow below pace: blocked 37, ran 6, dumped 24, flat 4, open 3 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- too new / sniping: blocked 37, ran 6, dumped 30, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 6, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
 - dev share over 1%: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 0, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-07, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% net. Every setup was negative: MIGRATED -11.9% (n=139), FINAL_STRETCH -8.1% (n=26) and DIP -1.4% (n=21). Before costs the whole sample was about flat (-0.7%), so the 9.5% round-trip cost on a $10 buy causes almost all of the loss. To break even, the simple plan needs about 42% of coins to reach 1.5x, and only 24.7% did. DIP looks closest, but two of its 21 entries are the same coin (Blip), which ran 5-6x. Without those two, DIP is about -5.8%, so no one should trust it at this sample size. The routine model made zero would-buys, so we can't say whether its picks beat the coins it passed on. The coins it saw and passed on did -7.8% (n=114), against -13.9% for coins the checklist blocked (n=72). That gap is about 1.3 standard errors, so it is weak evidence at best. It also passed on the day's best runner, Blip, at 117k and 1.2h old.
@@ -187,13 +187,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 The trench meta is fresh, absurd joke launches under about 2 hours old: TITS ($40k cap, $71.5k 5m, 52% buys), Thriller "The 8 figure Jacket" ($37k, $49k 5m, 66% buys), MEMELESS ($76k, $7.7k 5m, 72% buys, -43% 1h) and Neuralink Jerkbot (pump.fun CA at $13.5k cap, $9.2k 5m, 61% buys, +498% 1h). Second is one person-brand: Cupsey's GRINDOOR at $732k cap with $329k 5m, 0.1h old, but a second GRINDOOR CA already sits at $1.2k and -99.6%, so that's a vamp mess to sort before touching anything. Holiday remixes are a single coin, Floki Santa ($516k, $2.2k 5m, 92% buys on thin volume, +59% 1h), which is a chase, not a theme. The old tail (farter, solANON, PumpMas, DREAM, XStrategy, MEME at -55%) is fading and dead, not a buy. Research order: Jerkbot's pump.fun CA first (near the $10k bar, bundle check and exit plan before anything), then Thriller and TITS only if bundles are clean, since 5m volume equal to 1h volume on a 0.1-0.2h coin looks like a bundled launch until proven otherwise; MEMELESS is probe-or-pass after its check. The crawler's meta_summary contradicts its own rows, so I used the raw rows only; Trump and gala headlines are not in the movers, so they're attention, not the meta.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GRINDOOR: $805,793 1h vol, $1,166 mcap, -99% 1h  
-  CA `CQn2xDp2LebjkEhfDgkhpSBXKPTeo3aeBdohQTynpump`
 - GRINDOOR: $460,440 1h vol, $790,016 mcap, +768% 1h  
   CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
-- (.)(.): $206,208 1h vol, $2,189 mcap, -88% 1h  
-  CA `F3xqhquAvwf4LMgDwYGYDEGwv5fSPs8iQS5qdNGLpump`
-- Thriller: $120,181 1h vol, $1,385 mcap, -94% 1h  
-  CA `F5RQhiejdxpEXaoQwTVHggHdQZWFD5SZG7PwcB1Tpump`
+- GRINDOOR: $405,696 1h vol, $1,143 mcap, -100% 1h  
+  CA `CQn2xDp2LebjkEhfDgkhpSBXKPTeo3aeBdohQTynpump`
 - Animates: $95,859 1h vol, $47,019 mcap, +95% 1h  
   CA `6b6bjyRxyeMDhD4emuQ3fosDHw847gd86LpQv32Npump`
+- Thriller: $74,154 1h vol, $1,352 mcap, -97% 1h  
+  CA `F5RQhiejdxpEXaoQwTVHggHdQZWFD5SZG7PwcB1Tpump`
+- (.)(.): $51,220 1h vol, $1,804 mcap, -93% 1h  
+  CA `3VQFfxi7oKAXS6BARhSmUDbVqZrc1eU4rb5NoKQspump`
