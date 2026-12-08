@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T19:50:37Z (paper trading, never real money)
+Updated 2026-12-08T20:05:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 328 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3899 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 329 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3901 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-08T19:50:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:49Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 20:05Z: 4 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 20:05Z SHITCAT (MIGRATED, $180,164 mcap, $3,708 5m vol): PASS at conviction 2, PASS: flow below pace, chasing a +37% 5m spike, and the team's own site says the CA is TBA. Blockers: "flow below pace", "chasing spike", "no higher low". Farm-shaped chart (V1, V6, V13).  
+  CA `7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump`
+- 19:59Z SMOOTH (MIGRATED, $111,751 mcap, $5,700 5m vol): REJECT, LP only 24% burned/locked (V2, V3, V6)  
+  CA `GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS`
+- 19:56Z SATINU (MIGRATED, $248,102 mcap, $2,314 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - 19:40Z SEEKIA (MIGRATED, $49,430 mcap, $4,098 5m vol): PASS at conviction 2, PASS: chasing spike, 6-minute-old pump, no printed higher low, no story behind a one-word name. Farm until proven otherwise. (V1, V6)  
   CA `CkLDToB8so3jv51LGQTCNLV6FjxoiwvkyV8dXrKZpump`
 - 19:38Z NOTHING (MIGRATED, $148,025 mcap, $5,903 5m vol): PASS at conviction 2, PASS — flow below pace (5m at 0.72x hourly), no catalyst for a bottom buy, 24 copies of the ticker, and the site doesn't show this CA. (V1, V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-08T19:50:37Z (paper trading, never real money)
   CA `GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS`
 - 19:10Z SATINU (MIGRATED, $242,129 mcap, $2,446 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
-- 19:06Z Etchy10 (FINAL_STRETCH, $14,608 mcap, $44,294 5m vol): PASS at conviction 3, PASS: six minutes old, up 33% on the 5m at 11x the hour's pace, and the project's site doesn't show this CA. Chasing a spike on a fresh pair (V1, V6, V13).  
-  CA `C33RYruCfn965pVkDE7BsVMvHGpsooCgobsq9hsvpump`
-- 19:04Z Goji (MIGRATED, $43,058 mcap, $4,802 5m vol): PASS at conviction 2, PASS: flow below pace (5m $4.8k at 0.4x hourly), no printed higher low, and a bottom buy on a dead theme (0.12x). Farm-shaped pump, not a base. (V1, V6)  
-  CA `6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1`
-- 19:02Z CHANG (no setup, $11,792 mcap, $34,325 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `ASZNGn3DboQNe6P7X8iFr32Ji1fAvNouoFzoTGyfpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 6, dumped 40, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 6, dumped 39, flat 1, open 3 (saving losses: keep it)
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- flow below pace: blocked 36, ran 4, dumped 27, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 37, ran 4, dumped 27, flat 3, open 3 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
-- near the high / chasing: blocked 30, ran 6, dumped 23, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 6, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: s/acc up to 1.64x  
     CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
   - ran: Cockroach up to 1.6x  
     CA `GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-- RugCheck danger: blocked 25, ran 1, dumped 22, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 26, ran 1, dumped 22, flat 1, open 2 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
 - falling knife (code): blocked 15, ran 3, dumped 12, flat 0, open 0 (saving losses: keep it)
@@ -205,13 +205,13 @@ Setups I'd look at right now, research only, no buys yet:
 Not financial advice. Holder, dev and bundle checks still run per coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- jim: $489,384 1h vol, $147,363 mcap, +195% 1h  
-  CA `seih88PkJUA1mi1KbqJpzKujmaDPsmomBDW5iqr4udn`
-- QI: $129,573 1h vol, $15,335 mcap, -39% 1h  
+- SMOOTH: $588,212 1h vol, $110,121 mcap, -61% 1h  
+  CA `GRApsJGp5GX9YNihrWLrW29QH1KLKdLd58uGqrriBAGS`
+- QI: $135,467 1h vol, $12,041 mcap, -52% 1h  
   CA `CjH7ZrLQoM7ynnXq9LwZXn5YB6QvQd6qzPUQTrsMqbit`
 - NOTHING: $98,359 1h vol, $148,025 mcap, +47% 1h  
   CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- Goji: $86,728 1h vol, $22,232 mcap, -42% 1h  
-  CA `6cqGLzj8QiuwcfL3M3mfy1dsDFHNqLNpaddYKkhT5Hn1`
-- CHANG: $76,160 1h vol, $1,841 mcap, -59% 1h  
+- SHITCAT: $81,933 1h vol, $180,164 mcap, +62% 1h  
+  CA `7e4hQSM2ceiTr12MHmPfYqU5sZpAJZ9bCkufoXzXpump`
+- CHANG: $73,435 1h vol, $1,830 mcap, -69% 1h  
   CA `ASZNGn3DboQNe6P7X8iFr32Ji1fAvNouoFzoTGyfpump`
