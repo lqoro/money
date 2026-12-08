@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T06:57:24Z (paper trading, never real money)
+Updated 2026-12-08T07:12:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 330 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3800 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 51 coins being followed, 3807 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-08T06:57:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:57Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 07:11Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:54Z Even (no setup, $10,858 mcap, $26,352 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
-- other: blocked 11, ran 4, dumped 6, flat 0, open 1 (mixed)
+- other: blocked 11, ran 5, dumped 6, flat 0, open 0 (mixed)
   - ran: Blip up to 1.66x  
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
   - ran: FAIR up to 1.65x  
@@ -186,16 +186,16 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is live, not quiet, and it's mostly fresh joke coins on pumpswap. From the raw rows, four themes show up. (1) Absurd-name launches with real 5m flow, rising: MIM ($84k 5m, 60% buys, $801k cap, +1242% 1h, 0.9h old), YELLOW ($53k 5m, 50% buys, $42k cap, +59% 1h) and Panda ($31k 5m, 55% buys, $30k cap). (2) Dog and Santa remixes, fading on volume: Floki Santa ($1.3k 5m at a $593k cap) and Shibe ($88 5m, -91% 1h). (3) Person-brand GRINDOOR, $2.3k 5m at a $483k cap, -14% 1h, fading. (4) Launch-and-dump cluster (bizcoin, WIRE, CRYPTO, MEMELESS), 1h drops of -15% to -91% with 5m flow gone. The crawler's numbers for GRINDOOR and Shibe don't match its own rows, and RUNSANTA isn't in the movers at all, so I used the raw rows and can't confirm RUNSANTA. Setups to research now: MIM first (the only one with size, but it's already $800k and past the easy part of the run), then YELLOW and Panda as probe-at-best at most. YELLOW and Panda have almost all their 1h volume in the last 5 minutes and are under an hour old, so until holder, dev and bundle checks come back clean, treat that flow as bundle/PvP territory (V1, V13). Nothing here is a buy yet; these are research tickets.
+The trenches are live but the meta is short-lived: fresh absurd-name launches are rising (Even, WAJ, ALM), while dog/Santa remixes (Floki Santa, RUNSANTARUN, Shibe, DOGUE), the person brand GRINDOOR, and launch-and-dump names (CALL -94% 1h, YELLOW -73%, MIM with 5m flow down to $2.3k) are fading. The crawler's summary doesn't match its raw rows (MIM is $518k at -6% 1h, not $801k at +1242%; YELLOW is a $7k cap; Panda is $2k; GRINDOOR is $374k at -27%), and RUNSANTARUN is in the raw movers, so I used only the raw rows, and the Trump memecoin headlines aren't showing up in the movers, so I treat them as background. Research tickets, not buys: WAJ first (pumpswap, $37k cap, $18k 5m at 59% buys, 12 min old, fits the MIGRATED screen at $30k+ and $10k+ 5m). Even (6 min old, $13k cap, all $27k of volume in the last 5 minutes) is a new pair, so I only look at it if it reaches Final Stretch-style flow, not a snipe. ALM ($15k cap, $4.8k 5m, 30 min old) is a watch with name risk. Holder, dev and bundle checks still have to run on each, and nothing here is a buy yet.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - MIM: $429,166 1h vol, $518,207 mcap, -6% 1h  
   CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
-- YELLOW: $197,672 1h vol, $7,859 mcap, -70% 1h  
-  CA `ABhbPDxHJbfHi23vqD9cVUvmh3TWmsrqxc8soot6pump`
 - WAJ: $104,323 1h vol, $37,341 mcap, +55% 1h  
   CA `3ZyS9E1g5hXHG6hEMV8v2gi6ScS4MW215u3w8NFnpump`
-- Panda: $67,270 1h vol, $2,055 mcap, -91% 1h  
-  CA `GqKPuf2wafWL69nigjBcHJ9gvK71zLqH38dYN83ppump`
-- GRINDOOR: $41,405 1h vol, $374,093 mcap, -27% 1h  
-  CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
+- YELLOW: $82,571 1h vol, $9,417 mcap, -68% 1h  
+  CA `ABhbPDxHJbfHi23vqD9cVUvmh3TWmsrqxc8soot6pump`
+- CALL: $71,302 1h vol, $1,343 mcap, -95% 1h  
+  CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
+- WAJ: $47,987 1h vol, $1,726 mcap, -93% 1h  
+  CA `yPcCWoEKbnneXfHTJ713d3Zm2deDFCbxrBvEE2Mpump`
