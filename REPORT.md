@@ -1,6 +1,6 @@
 # Trencher live report
 
-Updated 2026-12-08T13:01:55Z (paper trading, never real money)
+Updated 2026-12-08T13:16:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
@@ -73,7 +73,7 @@ Updated 2026-12-08T13:01:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:01Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 13:16Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 12:59Z Flokimas (MIGRATED, $676,193 mcap, $3,963 5m vol): PASS at conviction 2, PASS — flow below pace: 5m $3.9k at 0.68x the hourly pace, and the project site doesn't show this CA. Vamp field of 16. (V1, V3, V13)  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 23, ran 1, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
-- falling knife (code): blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
@@ -142,9 +142,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
   - ran: Bog up to 1.58x  
     CA `8fXxZWYUjGozVrfdwC1Rfk8KLhdDHi8891jA7qgppump`
-- bundles over the line: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 8, ran 2, dumped 4, flat 2, open 0 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
+  - ran: URANUS up to 1.51x  
+    CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 - dev share over 1%: blocked 5, ran 0, dumped 4, flat 1, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
 
@@ -184,16 +186,16 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not a clean meta. The movers are thin, not dead, and they split into three groups. Animal and Satoshi-style names (yoshi, pippin, SATINU, SATOSHI) are fading, with 1h moves from -7% to -81%. Fresh joke and pop-culture names are where the volume is: Monkeypox, 6 minutes old, with $20.5k 5m and 55% buys, and SUZY "Moo Cha Siu", up 109% in 1h on $3.4k 5m. The slogan names (WAJ, ASSETS, ALM, NSFW) are mostly thin, and WAJ and ASSETS show 17% and 13% buys, not the high ratios the crawler claimed. The crawler's URANUS figures don't match its raw row (summary: $214k cap, +731% 1h, 44% buys; raw: $308k, +31% 1h, 65% buys), so both are unverified. Research only, nothing bought: Monkeypox first, since bundle and holder checks matter most at 6 minutes old, then URANUS once its numbers reconcile; SUZY only if 5m volume clears $10k. Trump and Blockworks are headlines, not a mover theme, and no Trump coin is in the movers.
+The meta is thin, not dead. Real money is in one fresh joke name, and most of the other movers are cooling or under the $2k 5-minute dead line. Fresh pop-culture and joke names are the only rising theme: MonkeyPox (GsLs4v...pump, 0.3h old, $60.5k cap, $39.2k 5m, 67% buys) is the only mover with serious flow, with small echoes in The Monkeypox (CXqGJx...) and catmas (GLD4EL...), which are thin. The Santa/holiday names (Floki Santa, $4k 5m, -25% 1h) are fading, and animal and Satoshi names are fading hard (yoshi -76%, pippin -83%, SATINU -5%). Trump and the news headlines are not in the movers, so I'm not building a Trump thesis on them. The only setup worth researching is MonkeyPox GsLs4v...; I'd put conviction at 4 until bundle and holder checks come back clean, so it's a PASS for now, and at most a probe if they do. Nothing else clears the volume bar.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- URANUS: $139,499 1h vol, $310,086 mcap, +13% 1h  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 - MonkeyPox: $92,524 1h vol, $60,559 mcap, +141% 1h  
   CA `GsLs4v9GQcncjjrWgfqgS7jmZUHfdpvq4MH8dNGupump`
-- Monkeypox: $88,167 1h vol, $11,676 mcap, -45% 1h  
-  CA `CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS`
 - Flokimas: $69,951 1h vol, $676,193 mcap, -25% 1h  
   CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
-- KABANG: $28,147 1h vol, $2,559 mcap, +11% 1h  
+- Monkeypox: $50,717 1h vol, $15,447 mcap, -28% 1h  
+  CA `CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS`
+- KABANG: $28,783 1h vol, $1,782 mcap, -22% 1h  
   CA `2G5D8TEbeQt3fKhovsnB6Zip3nF5LX7GxGszrSyY8gE9`
+- CATMAS: $28,426 1h vol, $14,407 mcap, +120% 1h  
+  CA `GLD4EL1xa9aFScbAiCys2Ej2T3bJhSYANfGyDxYipump`
