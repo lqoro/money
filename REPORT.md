@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T07:58:05Z (paper trading, never real money)
+Updated 2026-12-08T08:13:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 327 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3813 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 47 coins being followed, 3815 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-08T07:58:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:57Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 08:12Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:06Z FIREGOAT (FINAL_STRETCH, $13,202 mcap, $16,389 5m vol): PASS at conviction 3, PASS: +422% in 5 minutes, six same-name copies, top 10 at 20.6%, domain 0 days old. Chasing a launch spike, not a setup (V1, V6, V13).  
+  CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
 - 07:35Z GRINDOOR (DIP, $436,467 mcap, $4,436 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
   CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
 - 07:31Z MIM (DIP, $532,951 mcap, $4,231 5m vol): PASS at conviction 3, PASS: MIM is 57% off a $1.23M peak with no catalyst, the radar has its story fading, and it's one of four bigger same-ticker copies. A bottom buy needs a live story and a real catalyst (V1, V6, V13).  
@@ -94,12 +96,10 @@ Updated 2026-12-08T07:58:05Z (paper trading, never real money)
   CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
 - 06:24Z WAJ (FINAL_STRETCH, $15,521 mcap, $13,881 5m vol): PASS at conviction 3, PASS: 9 minutes old, +73% on the 5m and peaked six minutes ago, one of 14 same-name copies with no X and no site. Chasing a spike in a vamp field (V1, V3, V6).  
   CA `yPcCWoEKbnneXfHTJ713d3Zm2deDFCbxrBvEE2Mpump`
-- 06:13Z CALL (FINAL_STRETCH, $15,081 mcap, $8,038 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 7, dumped 34, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 43, ran 7, dumped 33, flat 2, open 1 (saving losses: keep it)
   - ran: MINT up to 1.76x  
     CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
   - ran: Banana up to 2.12x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- flow below pace: blocked 35, ran 6, dumped 25, flat 4, open 0 (saving losses: keep it)
+- flow below pace: blocked 34, ran 6, dumped 25, flat 3, open 0 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- near the high / chasing: blocked 32, ran 6, dumped 25, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 6, dumped 25, flat 0, open 2 (saving losses: keep it)
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
   - ran: s/acc up to 1.64x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
-- falling knife (code): blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 1, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
 - other: blocked 11, ran 5, dumped 6, flat 0, open 0 (mixed)
@@ -186,16 +186,16 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are live but the meta is short-lived: fresh absurd-name launches are rising (Even, WAJ, ALM), while dog/Santa remixes (Floki Santa, RUNSANTARUN, Shibe, DOGUE), the person brand GRINDOOR, and launch-and-dump names (CALL -94% 1h, YELLOW -73%, MIM with 5m flow down to $2.3k) are fading. The crawler's summary doesn't match its raw rows (MIM is $518k at -6% 1h, not $801k at +1242%; YELLOW is a $7k cap; Panda is $2k; GRINDOOR is $374k at -27%), and RUNSANTARUN is in the raw movers, so I used only the raw rows, and the Trump memecoin headlines aren't showing up in the movers, so I treat them as background. Research tickets, not buys: WAJ first (pumpswap, $37k cap, $18k 5m at 59% buys, 12 min old, fits the MIGRATED screen at $30k+ and $10k+ 5m). Even (6 min old, $13k cap, all $27k of volume in the last 5 minutes) is a new pair, so I only look at it if it reaches Final Stretch-style flow, not a snipe. ALM ($15k cap, $4.8k 5m, 30 min old) is a watch with name risk. Holder, dev and bundle checks still have to run on each, and nothing here is a buy yet.
+The trenches are live but thin. Most of the movers' volume came in fresh "The + creature" and absurd-slogan names that already burned through their 1h flow, and only one coin has 5-minute buyers at a real size. Rising: animal and character names. FIREGOAT ("The Fire Goat", pumpfun, $13k cap, $16k 5m at 65% buys, 6 min old, +422% 1h) is the one live coin, while TFC, ANSEM, Panda and Animates show almost no 5m flow. Fading: social-slogan names (WAJ -61% 1h, ALM -62%, Even -92%) and the Santa remix RUNSANTARUN (-9%, $663 5m), where most 1h volume is gone before the last five minutes. Trump memecoin headlines and the crawler's Floki/Shibe/DOGUE/GRINDOOR names are not in the raw movers, so I treat them as background. Research tickets, not buys: FIREGOAT, only if it holds around $10k 5m and builds a Final Stretch-style chart, since it's a 6-minute-old new pair (holder, dev and bundle checks first); WAJ (3ZyS...), where the raw row shows $28k cap and $753 5m, which fails the MIGRATED volume bar (the crawler's $18k 5m figure doesn't match, and the second WAJ CA at $1.8k is a clone); ALM is name risk at -62% and I'd pass unless its 5m flow holds above $10k.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WAJ: $183,675 1h vol, $21,411 mcap, -3% 1h  
-  CA `3ZyS9E1g5hXHG6hEMV8v2gi6ScS4MW215u3w8NFnpump`
-- Even: $86,143 1h vol, $2,140 mcap, -92% 1h  
-  CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
-- ALM: $68,397 1h vol, $21,907 mcap, -9% 1h  
+- ALM: $74,843 1h vol, $9,096 mcap, -62% 1h  
   CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- MIM: $66,737 1h vol, $532,951 mcap, -4% 1h  
-  CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
-- GRINDOOR: $32,561 1h vol, $477,505 mcap, +25% 1h  
-  CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
+- Even: $67,104 1h vol, $2,101 mcap, -86% 1h  
+  CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
+- WAJ: $48,625 1h vol, $24,674 mcap, -21% 1h  
+  CA `3ZyS9E1g5hXHG6hEMV8v2gi6ScS4MW215u3w8NFnpump`
+- Flokimas: $25,337 1h vol, $739,674 mcap, +28% 1h  
+  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
+- FIREGOAT: $16,389 1h vol, $13,202 mcap, +422% 1h  
+  CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
