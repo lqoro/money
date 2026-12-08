@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T04:26:21Z (paper trading, never real money)
+Updated 2026-12-08T04:41:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 332 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3769 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 334 routine calls and 0 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 3771 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-08T04:26:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:26Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 04:41Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:40Z ballhog (DIP, $85,689 mcap, $2,188 5m vol): PASS at conviction 4, PASS: no catalyst, and the ballhog theme is running at 0.81x its hourly pace. Bottom buys need both. (V1, V6)  
+  CA `3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump`
+- 04:32Z GRINDOOR (MIGRATED, $790,016 mcap, $303,924 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
+- 04:30Z Animates (MIGRATED, $47,019 mcap, $62,650 5m vol): PASS at conviction 3, PASS: chasing spike, not the theme leader in a 22-copy vamp field, and 6 minutes old with no higher low. Blockers: "chasing spike" / "split crowd" / "too new". (V1, V3, V6)  
+  CA `6b6bjyRxyeMDhD4emuQ3fosDHw847gd86LpQv32Npump`
 - 04:19Z runner (FINAL_STRETCH, $17,160 mcap, $6,162 5m vol): PASS at conviction 3, PASS. Sellers are 69% of 5m flow, 5m volume is $6.2k, and it's one of 23 Christmas copies with the theme at 0.64x pace. Farm-shaped spike, not a theme. (V1, V6, V13)  
   CA `3u15dYitZ5TbsoywzzTnNbJby1abL36XDVWCCuoppump`
 - 03:54Z GRINDOOR (MIGRATED, $728,681 mcap, $337,232 5m vol): REJECT, Top 10 hold 31.6% ex-pool (>25%) (V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-08T04:26:21Z (paper trading, never real money)
   CA `F3xqhquAvwf4LMgDwYGYDEGwv5fSPs8iQS5qdNGLpump`
 - 03:35Z Jerkbot (DIP, $47,355 mcap, $5,133 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
   CA `48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump`
-- 03:34Z Jerkbot (FINAL_STRETCH, $13,492 mcap, $9,220 5m vol): PASS at conviction 3, PASS: chasing a +92% 5m spike in a 21-copy Jerkbot field with theme flow at 0.81x pace and a 22.6% top 10. Wait for the retrace and a printed higher low. (V1, V6, V13)  
-  CA `G7h8mX9JPuMzRgSVKL2wetCv7U2uoTYJVHwrjeEjSw2S`
-- 03:30Z Samantha (FINAL_STRETCH, $21,438 mcap, $29,285 5m vol): PASS at conviction 2, PASS: chasing spike. +69% on 5m, 4.9x hourly pace, 11-copy vamp field, zero buzz. Blocker: "chasing spike" (V1, V6, V13).  
-  CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
-- 03:29Z BitJesus (MIGRATED, $512,270 mcap, $3,295 5m vol): PASS at conviction 3, PASS: BitJesus is 0.9% off its high at $512k, the "chasing" zone, with 5m flow at 0.84x pace and $3.3k of 5m volume. Launched 2.5h ago into a 26-copy vamp field with no catalyst. Wait for a pullback and a printed higher low. (V1, V6)  
-  CA `CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,31 +106,31 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
   - ran: Banana up to 2.12x  
     CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
-- flow below pace: blocked 36, ran 6, dumped 23, flat 3, open 4 (saving losses: keep it)
+- flow below pace: blocked 37, ran 6, dumped 24, flat 3, open 4 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- too new / sniping: blocked 36, ran 6, dumped 30, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 6, dumped 30, flat 0, open 1 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- near the high / chasing: blocked 31, ran 7, dumped 23, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 7, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: wifmas up to 2.91x  
     CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
   - ran: s/acc up to 1.64x  
     CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
-- RugCheck danger: blocked 23, ran 1, dumped 21, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 24, ran 1, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-- falling knife (code): blocked 16, ran 1, dumped 14, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
 - other: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
@@ -187,13 +187,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 The trench meta is fresh, absurd joke launches under about 2 hours old: TITS ($40k cap, $71.5k 5m, 52% buys), Thriller "The 8 figure Jacket" ($37k, $49k 5m, 66% buys), MEMELESS ($76k, $7.7k 5m, 72% buys, -43% 1h) and Neuralink Jerkbot (pump.fun CA at $13.5k cap, $9.2k 5m, 61% buys, +498% 1h). Second is one person-brand: Cupsey's GRINDOOR at $732k cap with $329k 5m, 0.1h old, but a second GRINDOOR CA already sits at $1.2k and -99.6%, so that's a vamp mess to sort before touching anything. Holiday remixes are a single coin, Floki Santa ($516k, $2.2k 5m, 92% buys on thin volume, +59% 1h), which is a chase, not a theme. The old tail (farter, solANON, PumpMas, DREAM, XStrategy, MEME at -55%) is fading and dead, not a buy. Research order: Jerkbot's pump.fun CA first (near the $10k bar, bundle check and exit plan before anything), then Thriller and TITS only if bundles are clean, since 5m volume equal to 1h volume on a 0.1-0.2h coin looks like a bundled launch until proven otherwise; MEMELESS is probe-or-pass after its check. The crawler's meta_summary contradicts its own rows, so I used the raw rows only; Trump and gala headlines are not in the movers, so they're attention, not the meta.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- (.)(.): $234,015 1h vol, $2,333 mcap, -91% 1h  
+- GRINDOOR: $805,793 1h vol, $1,166 mcap, -99% 1h  
+  CA `CQn2xDp2LebjkEhfDgkhpSBXKPTeo3aeBdohQTynpump`
+- GRINDOOR: $460,440 1h vol, $790,016 mcap, +768% 1h  
+  CA `HebauSrhg2LqS1RGrP6mnXKDTYnUgJhJE1nUPiWQpump`
+- (.)(.): $206,208 1h vol, $2,189 mcap, -88% 1h  
   CA `F3xqhquAvwf4LMgDwYGYDEGwv5fSPs8iQS5qdNGLpump`
-- GRINDOOR: $110,765 1h vol, $1,170 mcap, -100% 1h  
-  CA `14fyamHiTskDS7ppgaHCuTwmp1V36UcFHPUV2Evxpump`
-- MEME: $92,603 1h vol, $5,706 mcap, -88% 1h  
-  CA `6qS3XajSgkdfXLebweKm6RP6KZKrjT4hFxDaDKb9pump`
-- ballhog: $57,031 1h vol, $77,934 mcap, -22% 1h  
-  CA `3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump`
-- Jerkbot: $47,061 1h vol, $1,279 mcap, -97% 1h  
-  CA `48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump`
+- Thriller: $120,181 1h vol, $1,385 mcap, -94% 1h  
+  CA `F5RQhiejdxpEXaoQwTVHggHdQZWFD5SZG7PwcB1Tpump`
+- Animates: $95,859 1h vol, $47,019 mcap, +95% 1h  
+  CA `6b6bjyRxyeMDhD4emuQ3fosDHw847gd86LpQv32Npump`
