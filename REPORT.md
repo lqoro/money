@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T09:59:02Z (paper trading, never real money)
+Updated 2026-12-08T10:14:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 327 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3837 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 43 coins being followed, 3837 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-08T09:59:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:57Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 10:14Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:04Z SATINU (MIGRATED, $676,952 mcap, $2,945 5m vol): PASS at conviction 2, PASS. Down 88% from a $5.7M peak with 5m flow at half pace, a 26-copy "inu" field, and a site that doesn't show the CA. Not a dip, it's a funeral. (V1, V6, V13)  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - 09:58Z CBUCKS (DIP, $3,545,798 mcap, $2,336 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 09:52Z ASSETS (FINAL_STRETCH, $20,125 mcap, $11,499 5m vol): PASS at conviction 3, PASS. ASSETS is a copy in a 16-coin "digital assets" field, and the theme leader is a different ASSETS coin. Blocker: split crowd. (V1, V3)  
@@ -94,8 +96,6 @@ Updated 2026-12-08T09:59:02Z (paper trading, never real money)
   CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
 - 09:01Z WAJ (MIGRATED, $46,340 mcap, $17,159 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 53.0% of supply (>20%) (V17)  
   CA `H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump`
-- 08:54Z Flokimas (MIGRATED, $688,697 mcap, $2,305 5m vol): PASS at conviction 3, PASS: target too close (first resistance 1.13x away at the $778k 24h high), 5m flow $2.3k under the $10k MIGRATED bar, and the site is 0.3 days old and doesn't show this CA (V3, V6).  
-  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
-- flow below pace: blocked 35, ran 5, dumped 25, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 34, ran 5, dumped 24, flat 3, open 2 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
-- other: blocked 14, ran 6, dumped 7, flat 0, open 1 (mixed)
+- other: blocked 14, ran 7, dumped 7, flat 0, open 0 (mixed)
   - ran: Blip up to 1.66x  
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
   - ran: FAIR up to 1.65x  
@@ -186,16 +186,16 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: slogan and self-referencing pump.fun names are the only live 5-minute flow, but the older slogan coins are bleeding. PFP ("Pump Fun Pilly", $42k cap, $77k 5m, 56% buys, 12 min old) and H8fN... WAJ ($48k cap, $16k 5m, 60% buys, 12 min old) are the two live coins. The other slogan coins are fading (ALM -95% 1h, 3ZyS WAJ -68%, NSFW -62%, MIM -70%), and the second ALM and WAJ CAs are clone noise. Animal names aren't rising on the raw rows: FIREGOAT is -54% 1h with $1k 5m, and giANT has zero 5m. The holiday theme is fading too: Flokimas ($689k, $2.3k 5m) is mature and quiet, and Hongbao has zero 5m buys. Setups to research, not buy: PFP and H8fN WAJ, each needing holder, dev and bundle checks, a written stop, and a probe-size conviction (5 or 6) until those clear. The crawler's FIREGOAT figures (+422% 1h, $16k 5m) and its 3ZyS WAJ figures ($28k cap) don't match the raw rows, so I'm using the raw rows only.
+Meta: the only live flow is self-referencing pump.fun names. We Are Jacky (H8fN..., $71k cap, $19.1k 5m, 66% buys, +140% 1h, ~1h old) and Digital Assets (ASSETS, $20k cap, $11.5k 5m, 63% buys, +388% 1h, ~18 min old) are the two coins with real volume and buyers, so I'm using the raw rows over the crawler's summary. The second WAJ CA (3ZyS..., $9k cap, $51 5m) is a dead clone, and the older slogan coins (ALM, NSFW, MIM) are fading or thin. Animal and Santa/holiday coins are fading (Floki Santa is quiet at $2.2k 5m on $680k, FIREGOAT is -6% 1h, Satoshi Inu is -23% 1h), and the Trump and Blockworks headlines are news, not trench flow. Setups to research, not buy: H8fN WAJ (probe at conviction 5 with a written stop where 5m volume falls to half its hourly pace, and check whether +140% has already extended it) and ASSETS (18 min old, so higher risk, research only until holder, dev and bundle checks clear). Holder, dev and bundle checks still run on each before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- PFP: $611,374 1h vol, $4,429 mcap, -95% 1h  
+  CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
 - WAJ: $460,867 1h vol, $70,770 mcap, +140% 1h  
   CA `H8fNnUSivKRhiji5CYzYksmKpqzg4fGQ6EvZ4faMpump`
+- SATINU: $71,166 1h vol, $685,086 mcap, -23% 1h  
+  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - ASSETS: $68,643 1h vol, $20,125 mcap, +388% 1h  
   CA `9wgqd1p4YGTPMHqdLm9xRpWBj9YTYi6XFtJKX9aNpump`
 - MIM: $66,421 1h vol, $296,907 mcap, +65% 1h  
   CA `6AJ1bDKRAabChS8UkLj2bc2zYdFVUketp6BmYJufpump`
-- NSFW: $33,626 1h vol, $12,895 mcap, -22% 1h  
-  CA `2x44qDu1NJA4C9L14e7Y6BGurUqTwy8gydafpZfQpump`
-- Flokimas: $24,870 1h vol, $679,559 mcap, -1% 1h  
-  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
