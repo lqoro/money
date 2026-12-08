@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T01:54:47Z (paper trading, never real money)
+Updated 2026-12-08T02:09:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 328 routine calls and 0 plan-limit hits in 48h
-- Watch log: 79 coins being followed, 3734 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 330 routine calls and 0 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3739 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-08T01:54:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:53Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 02:08Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:03Z Jerkbot (MIGRATED, $47,064 mcap, $7,724 5m vol): PASS at conviction 3, PASS — 12 copies of Jerkbot, theme flow at 0.64x pace, 5m buys 49% vs sells, no printed higher low, no catalyst. Bottom buy on a fading field. Blocker: theme flow below pace. (V1, V13)  
+  CA `48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump`
+- 01:57Z BitJesus (MIGRATED, $413,318 mcap, $5,604 5m vol): PASS at conviction 2, PASS: 5m flow at 0.13x its hourly pace, 25 same-name copies, and the site says "CONTRACT TBA" on a 0.1-day-old domain. Blocker: flow below pace. (V1, V3, V6)  
+  CA `CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump`
 - 01:52Z Squirrel (MIGRATED, $655,979 mcap, $30,420 5m vol): PASS at conviction 2, PASS. SpaceX Squirrel flow is at 0.46x its hourly pace, the coin is under an hour old and still bleeding off its spike, and the theme crowd is leaving. Blockers: flow below pace, too new. (V1, V6)  
   CA `5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump`
 - 01:50Z ballhog (MIGRATED, $204,184 mcap, $177,129 5m vol): PASS at conviction 2, PASS: chasing spike, too new, no higher low. 11-minute-old pump.fun copy in a 23-coin field, +68% on 5m at 6.5x pace. Blockers: "chasing spike", "too new", "no higher low". (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-08T01:54:47Z (paper trading, never real money)
   CA `HCnXrw1xFwjMiBRb29ymF7wgbt19HEwKhMHUoW2spump`
 - 01:11Z BitJesus (MIGRATED, $267,036 mcap, $114,447 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump`
-- 01:06Z farter (no setup, $11,940 mcap, $8,826 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `3322E4GsLsSy4QwY4ZRE6pZcT7vCcR4BSm4kunympump`
-- 01:06Z Squirrel (MIGRATED, $199,603 mcap, $48,972 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,32 +106,30 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `termzuk23GVuXjCwPJyATngM7GLXg2uMfw5KxM6uNiY`
   - ran: peat up to 1.76x  
     CA `peat9q23zZ5hyo9zYvHMBCARfQLUZoNAvXGC8m8feHk`
-- too new / sniping: blocked 37, ran 6, dumped 29, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 6, dumped 30, flat 0, open 1 (saving losses: keep it)
   - ran: ELFONT up to 2.27x  
     CA `GSrW8amyk3opdYM9WYSVQBiNuPK5NFV88BvqTZC8pump`
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
-- near the high / chasing: blocked 32, ran 6, dumped 25, flat 0, open 1 (saving losses: keep it)
-  - ran: wifmas up to 2.91x  
-    CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
-  - ran: Nasdanq up to 1.71x  
-    CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
-  - ran: s/acc up to 1.64x  
-    CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
-- flow below pace: blocked 31, ran 6, dumped 21, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 33, ran 6, dumped 21, flat 3, open 3 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- RugCheck danger: blocked 22, ran 2, dumped 19, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 7, dumped 25, flat 0, open 0 (saving losses: keep it)
+  - ran: wifmas up to 2.91x  
+    CA `39dvLJMVm3S1SRh1eVELiLhwCaX8FubQkc3n8vzjFi58`
+  - ran: Nasdanq up to 1.71x  
+    CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
+  - ran: s/acc up to 1.64x  
+    CA `3emTFwvSzn8EQ2SyjBUFNteSvsoSBiXXQHTrAJWwpump`
+- RugCheck danger: blocked 21, ran 1, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
-  - ran: BitJesus up to 1.76x  
-    CA `CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump`
 - falling knife (code): blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
@@ -150,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
 - falling knife / no higher low: blocked 6, ran 0, dumped 4, flat 1, open 1 (saving losses: keep it)
-- dev share over 1%: blocked 6, ran 0, dumped 4, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-07, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% net. Every setup was negative: MIGRATED -11.9% (n=139), FINAL_STRETCH -8.1% (n=26) and DIP -1.4% (n=21). Before costs the whole sample was about flat (-0.7%), so the 9.5% round-trip cost on a $10 buy causes almost all of the loss. To break even, the simple plan needs about 42% of coins to reach 1.5x, and only 24.7% did. DIP looks closest, but two of its 21 entries are the same coin (Blip), which ran 5-6x. Without those two, DIP is about -5.8%, so no one should trust it at this sample size. The routine model made zero would-buys, so we can't say whether its picks beat the coins it passed on. The coins it saw and passed on did -7.8% (n=114), against -13.9% for coins the checklist blocked (n=72). That gap is about 1.3 standard errors, so it is weak evidence at best. It also passed on the day's best runner, Blip, at 117k and 1.2h old.
@@ -188,16 +186,16 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet. The scan_movers list carries about $143k of 5-minute volume, led by pump.fun launches under 0.2h old. Three themes show up across several coins. Rising: (1) brand-new pump.fun launches taking real flow, GIF ($27.5k 5m, +729% 1h), DUE ($12.8k 5m, 66% buys, +858% 1h) and Solvex ($40.9k 5m, +106% 1h); (2) plain-word names, washington (two separate CAs at $7.5k and $5k 5m), PERIJOVE ($33.7k 5m, 59% buys) and ward. Fading: (3) animal, character and pepe names, SANTAPEPE -98%, BAGMAS -94%, LAURA -77%, Bullseyes -66%. The web headlines (Trump memecoin dinner, AMC, Blockworks) have no coin on this list, so I'm not chasing them. Nothing is entered yet. PERIJOVE is first to research ($94k cap, 59% buys, age 1.9h): check original status, holders and bundles, then initials at 2x and a stop at -30%. Solvex is second and too hot to size up at six minutes old, so it's a probe at most if its bundle check comes back clean. Washington is only worth a look once I know which same-name CA is the original.
+The meta_summary doesn't match its own scan_movers data. It cites GIF, DUE, PERIJOVE, washington, SANTAPEPE, BAGMAS and LAURA, none of which are in the list, and it gives Solvex a $40.9k 5m volume when the list shows a $5k cap, $271 of 5m volume and -95% over 1h. I'm ignoring the summary's numbers and reading the raw rows. The rows show fresh pump.fun joke launches taking the flow: BALLHOG at $230k 5m volume on a $235k cap, 0.2h old, 55% buys; SpaceX Squirrel at $30k 5m, 81% buys, +1016% in 1h; Retail at $21k 5m, age zero. Fading: the -MAS holiday remix (MOGMAS -43% 1h), callout names (Just Call -36% with zero 5m buys, CALLINU with no 5m volume), and Solvex as a bag. Nothing is entered yet. BALLHOG is the first setup to research: the volume is real, but at 0.2h old the bundle check comes first, with initials at 2x and a stop at -30%. Squirrel is a pullback watch after a +1000% run, not a chase. Retail is too new to research without sniping, and the callout and -MAS coins are PASS.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Squirrel: $795,816 1h vol, $655,979 mcap, +1016% 1h  
   CA `5LAYPNumtpYeouEPe6i5iYoCb9v3N25uwrnAGzVdpump`
-- Solvex: $392,997 1h vol, $6,979 mcap, -83% 1h  
-  CA `3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump`
+- BitJesus: $533,067 1h vol, $416,632 mcap, +470% 1h  
+  CA `CcGypbPxD7Q4iMBNjwwsNyLQoMLdZVJyy4kYDqDMpump`
 - ballhog: $377,392 1h vol, $235,098 mcap, +839% 1h  
   CA `3fWp9A3QXU5kkCSGPNazezMJ7ze99W15NKTbiST8pump`
-- farter: $66,626 1h vol, $15,788 mcap, +693% 1h  
-  CA `3322E4GsLsSy4QwY4ZRE6pZcT7vCcR4BSm4kunympump`
-- DUE: $56,247 1h vol, $1,564 mcap, -95% 1h  
-  CA `m8CsBfoHgei9aVovLMtLnmxBuNHWvN5QHgQkpEYpump`
+- Solvex: $235,231 1h vol, $5,037 mcap, -95% 1h  
+  CA `3msU6EAD8nrfLJe3SHpPFfA2TzDfDK4ECTf11keypump`
+- Jerkbot: $99,062 1h vol, $43,308 mcap, +77% 1h  
+  CA `48c1ij1ZQMYZYYza6TKLwnYrVyeab1pdwY7UG9Nupump`
