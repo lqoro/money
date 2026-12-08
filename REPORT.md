@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T00:23:35Z (paper trading, never real money)
+Updated 2026-12-08T00:38:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 328 routine calls and 0 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3715 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 327 routine calls and 0 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 3718 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-08T00:23:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:23Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 00:37Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:34Z GIF (no setup, $11,732 mcap, $24,453 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `HDY4Ax49Qy6efNP6katdhVhMN3o578RGP72ju5bCpump`
+- 00:32Z LAURA (MIGRATED, $192,461 mcap, $2,003 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- 00:32Z PJ.2.1 (MIGRATED, $94,093 mcap, $33,667 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 93.9% of supply (>20%) (V17)  
+  CA `H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump`
 - 00:11Z SANTAPEPE (MIGRATED, $266,283 mcap, $139,326 5m vol): REJECT, Top 10 hold 41.0% ex-pool (>25%) (V13)  
   CA `ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump`
 - 23:59Z ZOGE (MIGRATED, $174,560 mcap, $2,279 5m vol): REJECT, Top 10 hold 59.5% ex-pool (>25%) (V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-08T00:23:35Z (paper trading, never real money)
   CA `AecYA9wFksm1pXLiJoE8C6mHBFnBHh2CCeECZwMPpump`
 - 23:51Z AXOLOTL (DIP, $59,922 mcap, $5,306 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.53x the hour's pace, under 0.6x)  
   CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
-- 23:47Z LAURA (MIGRATED, $771,224 mcap, $8,965 5m vol): PASS at conviction 3, PASS: no printed higher low, still falling into the hourly low, and a Saylor-tagged meme with 16 same-ticker copies and no confirmed catalyst. Blocker: "no higher low" plus the bottom-buy rule. (V1, V6, V13)  
-  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
-- 23:47Z PJ.2.1 (MIGRATED, $108,092 mcap, $25,570 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 22.4% of supply (>20%) (V17)  
-  CA `H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump`
-- 23:37Z calloutcoin (FINAL_STRETCH, $16,177 mcap, $12,767 5m vol): PASS at conviction 3, PASS: chasing spike, no story, top 10 at 24%. A call-channel name that's spiking 6.5x its pace is a farm until proven otherwise. (V1, V6, V7, V13)  
-  CA `DQ7PxdN6uSJqV9geRHzrBouZGG33dDQ1xca66cnGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,20 +127,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- RugCheck danger: blocked 19, ran 1, dumped 17, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 17, flat 0, open 2 (saving losses: keep it)
   - ran: Higher up to 2.34x  
     CA `9bRLqfacyD68Ec94xxPS6cLb5AauB8cF6cMoPWoupump`
 - falling knife (code): blocked 17, ran 1, dumped 12, flat 2, open 2 (saving losses: keep it)
   - ran: TENDIES up to 1.76x  
     CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
-- other: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
+- other: blocked 11, ran 4, dumped 7, flat 0, open 0 (mixed)
   - ran: XWRAPPED up to 1.8x  
     CA `7Pyjx9uvRoHCYemF4MPhwMfxL49LUC1ZqaqYbzkDpump`
   - ran: Blip up to 1.66x  
     CA `2V1VcRwbu9qpdfApnZ8iMwX8dTjZJK8eRy55jR5Upump`
   - ran: FAIR up to 1.65x  
     CA `4zQ8pKiPiSagSEg45YSNnZYbBTnsyJu3maYA6iYfair`
-- bundles over the line: blocked 7, ran 2, dumped 3, flat 1, open 1 (mixed)
+- bundles over the line: blocked 7, ran 2, dumped 2, flat 1, open 2 (mixed)
   - ran: SCUM up to 1.58x  
     CA `F72YwaKcrHrmB8QUhqYbHS7hFHMFeHnpq1sKtmBMpump`
   - ran: FISHBILL up to 3.29x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 7, ran 1, dumped 3, flat 3, open 0 (saving losses: keep it)
   - ran: EET up to 1.6x  
     CA `7KJsCRb37c3KagUw9tvRydXcKTXKpkQvPYgZEG51pump`
-- falling knife / no higher low: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
+- crowd leaving / fading volume: blocked 5, ran 0, dumped 5, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-07, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% net. Every setup was negative: MIGRATED -11.9% (n=139), FINAL_STRETCH -8.1% (n=26) and DIP -1.4% (n=21). Before costs the whole sample was about flat (-0.7%), so the 9.5% round-trip cost on a $10 buy causes almost all of the loss. To break even, the simple plan needs about 42% of coins to reach 1.5x, and only 24.7% did. DIP looks closest, but two of its 21 entries are the same coin (Blip), which ran 5-6x. Without those two, DIP is about -5.8%, so no one should trust it at this sample size. The routine model made zero would-buys, so we can't say whether its picks beat the coins it passed on. The coins it saw and passed on did -7.8% (n=114), against -13.9% for coins the checklist blocked (n=72). That gap is about 1.3 standard errors, so it is weak evidence at best. It also passed on the day's best runner, Blip, at 117k and 1.2h old.
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 Trencher: No single narrative is leading. The volume is in brand-new pump.fun launches under about 1.5h old, split between caller/shill-culture names (calloutcoin, CALL, PAPERHAND) and currency/place names (ARS, PERIJOVE, washington). Animal and character names are fading (AXOLOTL -26% 1h, SNORP -46%), and BUDDY, QUANTANA and SOLTUM are dead on 5m at under $400 each. The movers total about $221k of 5m volume with four coins over $10k, so this is active, not quiet; the crawler's ZAP, SNORP and Chadmas figures don't match this scan, so I'm not using them. Research first: ARS, which kept $107k of 5m flow through a -28% hour at 52% buys on a $17k cap, is the setup to check for original status before anything else, with entry only if the dip holds with buys above 55%, initials at 2x and a stop at -30%. PERIJOVE (69% buys, $24k 5m, $100k cap) is second, and BAGMAS ($40k 5m after a +901% hour) is too hot to chase unless a dip holds. Holder, dev and bundle checks run on each before any entry, and calloutcoin's cabal-style name reads as farm bait until its checks come back clean.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- washington: $514,056 1h vol, $48,254 mcap, -28% 1h  
-  CA `H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump`
-- ARS: $371,330 1h vol, $2,144 mcap, -91% 1h  
+- ARS: $371,454 1h vol, $1,818 mcap, -92% 1h  
   CA `9FTZq95NkvZjGwxDPxTFJrJfCXZ2tARfpiXaLtqN481v`
-- Washington: $355,256 1h vol, $44,627 mcap, +25% 1h  
-  CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
+- PJ.2.1: $352,078 1h vol, $94,093 mcap, +41% 1h  
+  CA `H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump`
 - SANTAPEPE: $341,246 1h vol, $267,207 mcap, +237% 1h  
   CA `ES6yxEFnwSY7bB37wwdDVhFQmyJhw39FHYLSoY6ypump`
-- Washington: $150,147 1h vol, $1,141 mcap, -99% 1h  
-  CA `BXTYW9utwH773NmeVHMef1HPGJ7dK6vAeY28hxwQpump`
+- LAURA: $144,447 1h vol, $192,461 mcap, -77% 1h  
+  CA `HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump`
+- ◎_◎: $104,626 1h vol, $17,388 mcap, -22% 1h  
+  CA `47dQ6JgMYjmNzR9YL6v8jsh2FJvcca53k5mTGUEppump`

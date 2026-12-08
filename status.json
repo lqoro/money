@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T00:23:35Z",
+ "updated_at": "2026-12-08T00:38:48Z",
  "paused_new_trades": true,
  "watch_only": true,
  "brain": {
@@ -9,7 +9,7 @@
   "paused_until": 1796501723.297604,
   "usage_48h": {
    "hours": 48,
-   "brain_calls": 328,
+   "brain_calls": 327,
    "plan_limit_hits": 0,
    "candidates_skipped_no_brain": 0,
    "stop_reviews_without_brain": 0
@@ -574,7 +574,7 @@
  ],
  "learned_rules": "- **The money shape rates 8, or 9 if the radar shows the story still climbing and mcap is under ~$1M.** It looks like this: a MIGRATED coin leading on 5m volume, 25\u201345% off its local high, a printed higher low above the hourly low, 5m flow at or above the hourly pace, more buys than sells, top 10 under 15%, low RugCheck bundles. Both real winners looked like this (CATBOT 4.44x, FLOATER 2.19x, both under $1M) (V1, V6, V13). Rate it what it earns so code sizes it up (owner goal).\n- **Owner floor: 7 under ~$1M mcap.** If the hard lines pass, flow is live (5m \u2265 $10k and at or above pace), a higher low is printed and the first resistance is \u22651.5x away, rate it 7 or higher. Don't dock points for things the checklist already measured.\n- **The MIGRATED buy zone is 10\u201360% off the local high** (owner rule). Within 10% of the high is a PASS, blocker \"chasing\" (42 skips: 3 ran, 36 dumped).\n- **The shallow band (10\u201325% off the high) is a breakout trade, capped at 7.** It must be the 5m volume leader, pushing into the high right now, with flow at or above pace. Otherwise PASS, blocker \"no breakout\".\n- **A spike counts as chasing anywhere in the zone.** If the last 5m candle is up more than 25% or 5m volume is more than 3x the hourly pace, wait for a retrace and a printed higher low. Blocker \"chasing spike\" (PILLSEY).\n- **On MIGRATED, flow below pace or no printed higher low is a PASS, never a probe.** A printed higher low means three things: a bounce off the hourly low, a pullback that holds above it, and price back above that bounce's high. A buy share, a fib touch or a first green candle is not one. Blockers \"flow below pace\" / \"no higher low\" (Slingoor, ANAKIN, BLUE, SI, AAPLCAT never got past 1.01x).\n- **Buy close to the structure.** Enter only within ~12% above the printed higher low, so the thesis breaks before the hard stop. Further above it is a mid-range entry: wait for a pullback or PASS, blocker \"mid-range\". Stops fill around \u221230 to \u221238%, not \u221220%, so entry distance is the real risk control.\n- **Rate on the first resistance (prior high, POC or 0.618).** At \u22651.5x away it can rate 8\u20139. At 1.3\u20131.5x the cap is 7. Under 1.3x is a PASS, blocker \"target too close\" (PAWCAT, SWAN).\n- **Above ~$1M mcap, a probe (6) is the most you take.** Only take it if the first resistance is \u22651.5x away and a breakout with flow at or above pace is printing right now. Otherwise PASS, blocker \"big cap, no room\" (1 green in 10).\n- **A migration under 1h old that is still bleeding off its bond spike waits for a base above the hourly low.** Blocker \"too new\" (50 skips: 9 ran, 41 dumped).\n- **In a vamp field, buy only the leader by 5m volume and radar mentions.** A bundle cluster inside a big same-ticker field is a PASS, blocker \"split crowd\" (V1, V3).\n- **A DIP needs all of these:** a 40\u201370% drawdown, 5m flow at least 0.7x the hourly pace (owner gate, no \"rising\" needed), the story still on the radar, and a printed higher low with entry within ~12% of it. If all pass, size by conviction (7\u20138 when clean). A DIP whose catalyst already printed (news, rebrand) is a probe (6) at most until it reclaims its pullback high. A thin tech/LARP story is a PASS, blocker \"dead story\" (HEXN x2, SIS; DIPs 0 for 5).\n- **Hard blocks:** top 10 over 25%, dev over 1%, bundles or insiders over the line, mint or freeze authority live, LP not burned, a political figure, RugCheck danger, any hack/exploit/drain story (V6, V13, V17, owner). Name the blocker in every PASS.\n- **If RugCheck didn't load, it's a probe at most (6), not a block.** That needs the dossier's top-10 and dev numbers clean, mcap under $1M and the rest in the money shape. Say bundles are unverified.\n- **Manage the trade; stops sell with no review.** If the printed higher low breaks, sell. If it hasn't reached 1.05x by minute 10 with flow under pace, exit. If it's green before initials and 5m volume drops under half the hourly pace, sell half. At the time stop, exit; the only extension is one 15-minute window while a volume surge at or above pace is printing. Re-enter a stopped-out coin only once, and only when it reclaims its prior high with flow at or above pace (re-entries 0 for 4).\n",
  "meta": {
-  "age_minutes": 6,
+  "age_minutes": 1,
   "meta_summary": "Trencher: No single narrative is leading. The volume is in brand-new pump.fun launches under about 1.5h old, split between caller/shill-culture names (calloutcoin, CALL, PAPERHAND) and currency/place names (ARS, PERIJOVE, washington). Animal and character names are fading (AXOLOTL -26% 1h, SNORP -46%), and BUDDY, QUANTANA and SOLTUM are dead on 5m at under $400 each. The movers total about $221k of 5m volume with four coins over $10k, so this is active, not quiet; the crawler's ZAP, SNORP and Chadmas figures don't match this scan, so I'm not using them. Research first: ARS, which kept $107k of 5m flow through a -28% hour at 52% buys on a $17k cap, is the setup to check for original status before anything else, with entry only if the dip holds with buys above 55%, initials at 2x and a stop at -30%. PERIJOVE (69% buys, $24k 5m, $100k cap) is second, and BAGMAS ($40k 5m after a +901% hour) is too hot to chase unless a dip holds. Holder, dev and bundle checks run on each before any entry, and calloutcoin's cabal-style name reads as farm bait until its checks come back clean.",
   "top_narratives": [
    "trump",
@@ -599,29 +599,29 @@
    "faces"
   ],
   "trending_categories": [
-   "Data Availability",
    "Binance HODLer Airdrops",
-   "Meme",
-   "Artificial Intelligence (AI)",
+   "Data Availability",
+   "Parallelized EVM",
+   "PolitiFi",
    "Chain Abstraction",
-   "Base Native"
+   "Artificial Intelligence (AI)"
   ],
   "trending_coins": [
    "TRUMP",
-   "STRK",
-   "ALGO",
    "BTC",
-   "ETH",
-   "HYPE",
-   "PENGU",
+   "STRK",
    "ZETA",
+   "NEAR",
    "LIT",
-   "MON",
-   "SOL",
    "ICP",
-   "PEARL",
+   "ALGO",
+   "PENGU",
+   "HYPE",
+   "ETH",
+   "SOL",
    "ZEC",
-   "NEAR"
+   "QTC",
+   "MON"
   ],
   "hot_tickers": [
    {
@@ -654,40 +654,28 @@
   ],
   "scan_movers": [
    {
-    "symbol": "washington",
-    "name": "washington",
-    "ca": "H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump",
-    "dex": "pumpswap",
-    "mcap_usd": 48254,
-    "vol_5m": 6330,
-    "vol_1h": 514056,
-    "change_1h": -28.29,
-    "buy_ratio_5m": 0.56,
-    "age_hours": 1.1
-   },
-   {
     "symbol": "ARS",
     "name": "Argentina Peso",
     "ca": "9FTZq95NkvZjGwxDPxTFJrJfCXZ2tARfpiXaLtqN481v",
     "dex": "pumpswap",
-    "mcap_usd": 2144,
-    "vol_5m": 67,
-    "vol_1h": 371330,
-    "change_1h": -90.84,
-    "buy_ratio_5m": 0.29,
-    "age_hours": 0.7
+    "mcap_usd": 1818,
+    "vol_5m": 2,
+    "vol_1h": 371454,
+    "change_1h": -92.23,
+    "buy_ratio_5m": 0.0,
+    "age_hours": 0.9
    },
    {
-    "symbol": "Washington",
-    "name": "Washington",
-    "ca": "7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu",
+    "symbol": "PJ.2.1",
+    "name": "PERIJOVE",
+    "ca": "H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump",
     "dex": "pumpswap",
-    "mcap_usd": 44627,
-    "vol_5m": 12922,
-    "vol_1h": 355256,
-    "change_1h": 24.75,
-    "buy_ratio_5m": 0.6,
-    "age_hours": 1.1
+    "mcap_usd": 94093,
+    "vol_5m": 33667,
+    "vol_1h": 352078,
+    "change_1h": 40.86,
+    "buy_ratio_5m": 0.59,
+    "age_hours": 1.9
    },
    {
     "symbol": "SANTAPEPE",
@@ -702,181 +690,160 @@
     "age_hours": 0.1
    },
    {
-    "symbol": "Washington",
-    "name": "Washingtoncoin",
-    "ca": "BXTYW9utwH773NmeVHMef1HPGJ7dK6vAeY28hxwQpump",
+    "symbol": "LAURA",
+    "name": "Forever Laura",
+    "ca": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
     "dex": "pumpswap",
-    "mcap_usd": 1141,
-    "vol_5m": 0,
-    "vol_1h": 150147,
-    "change_1h": -99.46,
-    "buy_ratio_5m": null,
-    "age_hours": 1.3
+    "mcap_usd": 192461,
+    "vol_5m": 2003,
+    "vol_1h": 144447,
+    "change_1h": -77.28,
+    "buy_ratio_5m": 0.74,
+    "age_hours": 23.8
    },
    {
     "symbol": "\u25ce_\u25ce",
     "name": "Bullseyes DAO",
     "ca": "47dQ6JgMYjmNzR9YL6v8jsh2FJvcca53k5mTGUEppump",
     "dex": "pumpswap",
-    "mcap_usd": 22224,
-    "vol_5m": 2161,
-    "vol_1h": 101117,
-    "change_1h": -0.07,
-    "buy_ratio_5m": 0.49,
-    "age_hours": 0.6
+    "mcap_usd": 17388,
+    "vol_5m": 1320,
+    "vol_1h": 104626,
+    "change_1h": -21.81,
+    "buy_ratio_5m": 0.47,
+    "age_hours": 0.8
    },
    {
-    "symbol": "BAGMAS",
-    "name": "BAGMAS",
-    "ca": "AecYA9wFksm1pXLiJoE8C6mHBFnBHh2CCeECZwMPpump",
-    "dex": "pumpfun",
-    "mcap_usd": 22479,
-    "vol_5m": 40073,
-    "vol_1h": 81663,
-    "change_1h": 901,
-    "buy_ratio_5m": 0.6,
-    "age_hours": 0.2
-   },
-   {
-    "symbol": "ZAP",
-    "name": "Zap Labs",
-    "ca": "DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump",
+    "symbol": "Washington",
+    "name": "Washingtoncoin",
+    "ca": "BXTYW9utwH773NmeVHMef1HPGJ7dK6vAeY28hxwQpump",
     "dex": "pumpswap",
-    "mcap_usd": 89017,
-    "vol_5m": 14643,
-    "vol_1h": 73314,
-    "change_1h": 60.87,
-    "buy_ratio_5m": 0.59,
-    "age_hours": 2.0
+    "mcap_usd": 1201,
+    "vol_5m": 40,
+    "vol_1h": 62604,
+    "change_1h": -99.52,
+    "buy_ratio_5m": 1.0,
+    "age_hours": 1.4
    },
    {
-    "symbol": "PAPERHAND",
-    "name": "Paperhand Labs",
-    "ca": "68cjoAuqGUMC7Kx8mPX9dwLVKG3oAFHzhRKenKFqpump",
+    "symbol": "GIF",
+    "name": "Gifcoin",
+    "ca": "HDY4Ax49Qy6efNP6katdhVhMN3o578RGP72ju5bCpump",
     "dex": "pumpfun",
-    "mcap_usd": 8767,
-    "vol_5m": 1415,
-    "vol_1h": 41739,
-    "change_1h": -27.25,
-    "buy_ratio_5m": 0.64,
-    "age_hours": 1.1
+    "mcap_usd": 17896,
+    "vol_5m": 27537,
+    "vol_1h": 44622,
+    "change_1h": 729,
+    "buy_ratio_5m": 0.59,
+    "age_hours": 0.1
    },
    {
     "symbol": "DILITHIUM",
     "name": "Dilithium",
     "ca": "6J46fLvSoThyGs9msjMW1Fe4CheSi8jwSfzUcLcNpump",
     "dex": "pumpfun",
-    "mcap_usd": 2229,
-    "vol_5m": 14,
-    "vol_1h": 37532,
-    "change_1h": 10.26,
+    "mcap_usd": 2217,
+    "vol_5m": 6,
+    "vol_1h": 37544,
+    "change_1h": 9.64,
     "buy_ratio_5m": 0.0,
-    "age_hours": 0.6
-   },
-   {
-    "symbol": "calloutcoin",
-    "name": "LfgGennyMoonSenderFlywheelCabal",
-    "ca": "DQ7PxdN6uSJqV9geRHzrBouZGG33dDQ1xca66cnGpump",
-    "dex": "pumpfun",
-    "mcap_usd": 3237,
-    "vol_5m": 5,
-    "vol_1h": 34679,
-    "change_1h": -7,
-    "buy_ratio_5m": 0.0,
-    "age_hours": 0.9
+    "age_hours": 1.0
    },
    {
     "symbol": "Nika",
     "name": "The black panda",
     "ca": "FptoJXuz6whZMpWe88sjeYDHvQDVeZVe9WPbyGo2pump",
     "dex": "pumpfun",
-    "mcap_usd": 8370,
-    "vol_5m": 29415,
-    "vol_1h": 29415,
-    "change_1h": 334,
-    "buy_ratio_5m": 0.54,
-    "age_hours": 0.1
+    "mcap_usd": 3273,
+    "vol_5m": 320,
+    "vol_1h": 36975,
+    "change_1h": 69.75,
+    "buy_ratio_5m": 0.41,
+    "age_hours": 0.3
    },
    {
     "symbol": "ward",
     "name": "ward",
     "ca": "8CUD925Kw2tVM2GFffKqPkdxnWgfjBPo1mxwN8hLward",
     "dex": "pumpfun",
-    "mcap_usd": 6325,
-    "vol_5m": 5708,
-    "vol_1h": 24764,
-    "change_1h": 257,
-    "buy_ratio_5m": 0.48,
-    "age_hours": 0.3
+    "mcap_usd": 6751,
+    "vol_5m": 4441,
+    "vol_1h": 31138,
+    "change_1h": 281,
+    "buy_ratio_5m": 0.42,
+    "age_hours": 0.5
    },
    {
-    "symbol": "ZOGE",
-    "name": "ZOGE",
-    "ca": "61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4",
-    "dex": "raydium",
-    "mcap_usd": 176395,
-    "vol_5m": 2210,
-    "vol_1h": 23002,
-    "change_1h": -5.37,
-    "buy_ratio_5m": 0.38,
+    "symbol": "PAPERHAND",
+    "name": "Paperhand Labs",
+    "ca": "68cjoAuqGUMC7Kx8mPX9dwLVKG3oAFHzhRKenKFqpump",
+    "dex": "pumpfun",
+    "mcap_usd": 2696,
+    "vol_5m": 276,
+    "vol_1h": 21493,
+    "change_1h": -74.34,
+    "buy_ratio_5m": 0.25,
     "age_hours": 1.5
+   },
+   {
+    "symbol": "calloutcoin",
+    "name": "LfgGennyMoonSenderFlywheelCabal",
+    "ca": "DQ7PxdN6uSJqV9geRHzrBouZGG33dDQ1xca66cnGpump",
+    "dex": "pumpfun",
+    "mcap_usd": 3238,
+    "vol_5m": 383,
+    "vol_1h": 21117,
+    "change_1h": -55.39,
+    "buy_ratio_5m": 0.0,
+    "age_hours": 1.1
+   },
+   {
+    "symbol": "SNORP",
+    "name": "snorp",
+    "ca": "FZPkheKpzj7BLhtZnpj58skvhfEDJ7uDvekM7J4Mpump",
+    "dex": "pumpfun",
+    "mcap_usd": 6800,
+    "vol_5m": 1034,
+    "vol_1h": 16144,
+    "change_1h": -35.66,
+    "buy_ratio_5m": 0.74,
+    "age_hours": 2.2
    },
    {
     "symbol": "CALL",
     "name": "CallPad",
     "ca": "HwSzbjgPLyjRjj7WpVnGygVjGcfRYYBTHgwydbZxCALL",
     "dex": "pumpfun",
-    "mcap_usd": 6310,
-    "vol_5m": 1138,
-    "vol_1h": 22986,
-    "change_1h": 99.53,
-    "buy_ratio_5m": 0.67,
-    "age_hours": 0.8
+    "mcap_usd": 5837,
+    "vol_5m": 10,
+    "vol_1h": 12994,
+    "change_1h": -16.9,
+    "buy_ratio_5m": 0.96,
+    "age_hours": 1.1
+   },
+   {
+    "symbol": "BIM",
+    "name": "Bitcoin is Money",
+    "ca": "BiJyV3jCj4V76SYDLG19jrYa7aEm2sTGEDx1inS3NxL6",
+    "dex": "pumpfun",
+    "mcap_usd": 4635,
+    "vol_5m": 31,
+    "vol_1h": 12030,
+    "change_1h": -53.15,
+    "buy_ratio_5m": 0.4,
+    "age_hours": 2.2
    }
   ]
  },
  "goal": null,
  "last_scan": {
-  "at": 1796689383.194997,
-  "tokens": 3,
-  "pairs": 3,
+  "at": 1796690266.6859798,
+  "tokens": 2,
+  "pairs": 2,
   "passed_market_filters": 0,
   "researched": 0
  },
  "recent_looks": [
-  {
-   "ts": "2026-12-07T23:09:46Z",
-   "symbol": "washington",
-   "ca": "H5Lv5o6WQ2mb1Km2hyiBYzoRQYXFqe94e1rm4Ju9pump",
-   "setup": "MIGRATED",
-   "mcap_usd": 71273,
-   "vol_5m": 79623,
-   "outcome": "PASS",
-   "conviction": 3,
-   "reason": "PASS: chasing spike. The last 5m candle is +59% on a 25-copy \"washington\" vamp field with zero radar mentions. Wait for the retrace and a printed higher low (V1, V6)."
-  },
-  {
-   "ts": "2026-12-07T23:13:44Z",
-   "symbol": "Washington",
-   "ca": "7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu",
-   "setup": "DIP",
-   "mcap_usd": 33594,
-   "vol_5m": 30642,
-   "outcome": "REJECT",
-   "conviction": null,
-   "reason": "Top 10 hold 25.1% ex-pool (>25%) (V13)"
-  },
-  {
-   "ts": "2026-12-07T23:13:45Z",
-   "symbol": "ZAP",
-   "ca": "DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump",
-   "setup": "DIP",
-   "mcap_usd": 53298,
-   "vol_5m": 4731,
-   "outcome": "REJECT",
-   "conviction": null,
-   "reason": "Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)"
-  },
   {
    "ts": "2026-12-07T23:16:09Z",
    "symbol": "Washington",
@@ -1008,6 +975,39 @@
    "outcome": "REJECT",
    "conviction": null,
    "reason": "Top 10 hold 41.0% ex-pool (>25%) (V13)"
+  },
+  {
+   "ts": "2026-12-08T00:32:32Z",
+   "symbol": "PJ.2.1",
+   "ca": "H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump",
+   "setup": "MIGRATED",
+   "mcap_usd": 94093,
+   "vol_5m": 33667,
+   "outcome": "REJECT",
+   "conviction": null,
+   "reason": "Bundles: 10 linked wallet cluster(s) hold 93.9% of supply (>20%) (V17)"
+  },
+  {
+   "ts": "2026-12-08T00:32:33Z",
+   "symbol": "LAURA",
+   "ca": "HaPNBJRytrx27CxZAppiFPbP5JAHzSXHAXfiHKhhpump",
+   "setup": "MIGRATED",
+   "mcap_usd": 192461,
+   "vol_5m": 2003,
+   "outcome": "REJECT",
+   "conviction": null,
+   "reason": "RugCheck danger: Creator history of rugged tokens"
+  },
+  {
+   "ts": "2026-12-08T00:34:37Z",
+   "symbol": "GIF",
+   "ca": "HDY4Ax49Qy6efNP6katdhVhMN3o578RGP72ju5bCpump",
+   "setup": null,
+   "mcap_usd": 11732,
+   "vol_5m": 24453,
+   "outcome": "REJECT",
+   "conviction": null,
+   "reason": "No setup fits: not Final Stretch, not a migrated runner, not a healthy dip"
   }
  ],
  "skip_review": {
@@ -1200,11 +1200,11 @@
    ]
   },
   "RugCheck danger": {
-   "blocked": 19,
+   "blocked": 20,
    "ran": 1,
    "dumped": 17,
    "flat": 0,
-   "pending": 1,
+   "pending": 2,
    "ran_examples": [
     {
      "symbol": "Higher",
@@ -1270,9 +1270,9 @@
    ]
   },
   "other": {
-   "blocked": 10,
+   "blocked": 11,
    "ran": 4,
-   "dumped": 6,
+   "dumped": 7,
    "flat": 0,
    "pending": 0,
    "ran_examples": [
@@ -1319,9 +1319,9 @@
   "bundles over the line": {
    "blocked": 7,
    "ran": 2,
-   "dumped": 3,
+   "dumped": 2,
    "flat": 1,
-   "pending": 1,
+   "pending": 2,
    "ran_examples": [
     {
      "symbol": "SCUM",
@@ -1348,12 +1348,6 @@
      "ca": "BTujAMUzMBZuHyy2v5Jb9u9qdZWVFcPLht8dfqLupump",
      "best_x": 1.31,
      "worst_x": 0.02
-    },
-    {
-     "symbol": "PJ.2.1",
-     "ca": "H3GiNrGkdndKHBnvi25USiSTy71bCycbJG4W5UrRpump",
-     "best_x": 1.0,
-     "worst_x": 0.6
     }
    ]
   },
@@ -1392,34 +1386,6 @@
     }
    ]
   },
-  "falling knife / no higher low": {
-   "blocked": 6,
-   "ran": 0,
-   "dumped": 5,
-   "flat": 1,
-   "pending": 0,
-   "ran_examples": [],
-   "dumped_examples": [
-    {
-     "symbol": "Pinu",
-     "ca": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
-     "best_x": 1.06,
-     "worst_x": 0.8
-    },
-    {
-     "symbol": "STARMAN",
-     "ca": "CDPDcWa2WhkyEmF3VzNBTxxvRPWfS4GGyX4cU9sWm4xK",
-     "best_x": 1.0,
-     "worst_x": 0.42
-    },
-    {
-     "symbol": "marble",
-     "ca": "6CXBGPveFKZV2UZDGDHx6TfzV7xATVE6maeuRbXZpump",
-     "best_x": 1.0,
-     "worst_x": 0.12
-    }
-   ]
-  },
   "crowd leaving / fading volume": {
    "blocked": 5,
    "ran": 0,
@@ -1445,6 +1411,34 @@
      "ca": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
      "best_x": 1.06,
      "worst_x": 0.8
+    }
+   ]
+  },
+  "falling knife / no higher low": {
+   "blocked": 5,
+   "ran": 0,
+   "dumped": 4,
+   "flat": 1,
+   "pending": 0,
+   "ran_examples": [],
+   "dumped_examples": [
+    {
+     "symbol": "Pinu",
+     "ca": "GocXFZi8bRbybVKwC6AwbDJFYba5e4XrN7Yeorbupump",
+     "best_x": 1.06,
+     "worst_x": 0.8
+    },
+    {
+     "symbol": "STARMAN",
+     "ca": "CDPDcWa2WhkyEmF3VzNBTxxvRPWfS4GGyX4cU9sWm4xK",
+     "best_x": 1.0,
+     "worst_x": 0.42
+    },
+    {
+     "symbol": "marble",
+     "ca": "6CXBGPveFKZV2UZDGDHx6TfzV7xATVE6maeuRbXZpump",
+     "best_x": 1.0,
+     "worst_x": 0.12
     }
    ]
   },
@@ -1615,8 +1609,8 @@
  "watch": {
   "on": true,
   "live": 77,
-  "settled": 3715,
-  "brain_reads": 1984,
+  "settled": 3718,
+  "brain_reads": 1985,
   "would_buys": 0,
   "days": [
    "2026-11-24",
