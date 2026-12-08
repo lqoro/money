@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T11:29:42Z (paper trading, never real money)
+Updated 2026-12-08T11:44:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 330 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3845 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 329 routine calls and 0 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 3846 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-08T11:29:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:28Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 11:44Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 11:44Z SUZY (FINAL_STRETCH, $15,039 mcap, $3,191 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `4BFSd5c4Pt59Gfco7fWjHtQJge3cqTfMoC8cAx1spump`
+- 11:31Z TENDIES (MIGRATED, $194,128 mcap, $4,481 5m vol): REJECT, Top 10 hold 28.7% ex-pool (>25%) (V13)  
+  CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 - 11:28Z Flokimas (MIGRATED, $773,329 mcap, $4,120 5m vol): PASS at conviction 2, PASS: target too close. The prior high is about 6% above price, so the first real target is only about 1.18x. Also a 16-copy Santa field with a bigger same-ticker token. (V1, V6)  
   CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
 - 11:15Z pippin (MIGRATED, $30,473 mcap, $5,532 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-08T11:29:42Z (paper trading, never real money)
   CA `Auo4rvQRPfjJprAsxRQb2f4vBKBMVehrey1cwMgXpump`
 - 10:04Z SATINU (MIGRATED, $676,952 mcap, $2,945 5m vol): PASS at conviction 2, PASS. Down 88% from a $5.7M peak with 5m flow at half pace, a 26-copy "inu" field, and a site that doesn't show the CA. Not a dip, it's a funeral. (V1, V6, V13)  
   CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
-- 09:58Z CBUCKS (DIP, $3,545,798 mcap, $2,336 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 09:52Z ASSETS (FINAL_STRETCH, $20,125 mcap, $11,499 5m vol): PASS at conviction 3, PASS. ASSETS is a copy in a 16-coin "digital assets" field, and the theme leader is a different ASSETS coin. Blocker: split crowd. (V1, V3)  
-  CA `9wgqd1p4YGTPMHqdLm9xRpWBj9YTYi6XFtJKX9aNpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 7, dumped 36, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 7, dumped 36, flat 1, open 3 (saving losses: keep it)
   - ran: MINT up to 1.76x  
     CA `DYHe8XLXtdDoFHYp5zxjjqqthkN85esNettvdeSgKQhy`
   - ran: Banana up to 2.12x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
-- near the high / chasing: blocked 32, ran 7, dumped 23, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 7, dumped 23, flat 0, open 1 (saving losses: keep it)
   - ran: Nasdanq up to 1.71x  
     CA `5rThazb6kbFztehvCtaminYPoVFf6eN9sQxHnZYwpump`
   - ran: s/acc up to 1.64x  
@@ -187,13 +187,13 @@ Nothing has a positive after-cost edge. All 186 settled coins averaged -10.2% ne
 Meta: no clear meta yet. The trenches are mostly quiet. Only URANUS ($214k cap, $16.8k 5m, 12 min old, Raydium) clears the $10k 5m bar, and it's up 731% in 1h with only 44% of 5m buys, so it's extended and sell-leaning. The movers cluster into three themes. Animal and dog coins (SATINU, CORGI, FIREGOAT) and Santa/holiday coins (Flokimas, RUNSANTA) are fading, with Satoshi Inu at -47% 1h and Floki Santa at $1.5k 5m. Self-referential pump.fun slogan names (WAJ, PFP, ALM, NSFW, ASSETS) show high buy ratios but only $30 to $600 of 5m volume, which is thin. The crawler's WAJ H8fN and ASSETS figures ($71k cap, +388% 1h, $11.5k 5m) don't match the raw rows (3ZyS WAJ at $12.8k and $180 5m, ASSETS at $7.7k and $608 5m), and H8fN isn't in the movers at all, so I'm treating those claims as unverified. The Trump and Blockworks headlines are news, and no Trump coin is in the movers. Research only, not buys: URANUS, with a stop at -30% from entry and a pass if its 5m buy ratio stays under 50%; and WAJ (3ZyS) only if 5m volume gets above $10k with buys holding. Holder, dev and bundle checks still have to run on each before any entry (V1, V6).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- URANUS: $117,472 1h vol, $213,659 mcap, +731% 1h  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 - pippin: $104,022 1h vol, $30,473 mcap, +24% 1h  
   CA `5qnuj7HXauamAKQfKmNDhRz6DUMn168ixZzXDnaJpump`
-- SATOSHI: $73,315 1h vol, $12,739 mcap, -37% 1h  
+- SATOSHI: $39,005 1h vol, $15,418 mcap, -40% 1h  
   CA `D3kxMyeMyoJVKTFqbQxEXvd3ZmrLRu2XzgvGmhDCETCH`
-- SATINU: $59,146 1h vol, $355,039 mcap, -48% 1h  
-  CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
-- yoshi: $52,175 1h vol, $17,308 mcap, +363% 1h  
-  CA `6SHxVCicE5AAoFWgEKT5xdKzZr8zBre3rPHxdeGYpump`
+- Flokimas: $30,057 1h vol, $754,733 mcap, +3% 1h  
+  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
+- Oatmeal: $15,934 1h vol, $1,642 mcap, -95% 1h  
+  CA `Auo4rvQRPfjJprAsxRQb2f4vBKBMVehrey1cwMgXpump`
+- SATOSHI: $15,329 1h vol, $8,848 mcap, +11% 1h  
+  CA `E3csAu7GbRJzCpXe2SHCBxfaNvTkTJ134y7kJSxKETCH`
