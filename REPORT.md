@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T13:31:59Z (paper trading, never real money)
+Updated 2026-12-08T13:47:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 331 routine calls and 0 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 3859 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 38 coins being followed, 3861 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-08T13:31:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:31Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 13:46Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:44Z Flokimas (DIP, $513,252 mcap, $2,792 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.48x the hour's pace, under 0.6x)  
+  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
+- 13:33Z MonkeyPox (MIGRATED, $73,349 mcap, $23,653 5m vol): PASS at conviction 3, PASS: MonkeyPox, a copy in a 17-coin "monkey" field, with a 5.35% bundle cluster and 1.19x to its only resistance. Blockers: split crowd, target too close. (V1, V3, V6)  
+  CA `GsLs4v9GQcncjjrWgfqgS7jmZUHfdpvq4MH8dNGupump`
 - 13:29Z SATINU (MIGRATED, $325,590 mcap, $1,804 5m vol): REJECT, 5m volume $1,804 is dead (<$2,000) (V1)  
   CA `wjtfbqJa2fGybxjmL7gqft2fW8S7mBRnx6aXDNTpump`
 - 13:24Z SON (FINAL_STRETCH, $14,422 mcap, $31,397 5m vol): PASS at conviction 3, PASS: three minutes old, up 386% in 5m on 12x hourly pace, and the top 10 hold 23.5%. Too new and chasing a spike (V1, V6, V13).  
@@ -92,10 +96,6 @@ Updated 2026-12-08T13:31:59Z (paper trading, never real money)
   CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
 - 11:49Z URANUS (MIGRATED, $308,841 mcap, $12,371 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- 11:44Z SUZY (FINAL_STRETCH, $15,039 mcap, $3,191 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `4BFSd5c4Pt59Gfco7fWjHtQJge3cqTfMoC8cAx1spump`
-- 11:31Z TENDIES (MIGRATED, $194,128 mcap, $4,481 5m vol): REJECT, Top 10 hold 28.7% ex-pool (>25%) (V13)  
-  CA `7xJyitSgMkx9uM9Wxsc5bukhXaeRah7W4LwkL3nWkbH5`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7Feem5zEhWhPeW1eTYZBVe8fJmVUqkM9j4pvQUURRDS6`
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
-- too new / sniping: blocked 40, ran 5, dumped 34, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 39, ran 5, dumped 34, flat 0, open 0 (saving losses: keep it)
   - ran: Optus up to 2.02x  
     CA `EW732qDnfToXmndZAjKSWKbF9XFoYHjPtvv5oahxpump`
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
-- flow below pace: blocked 34, ran 5, dumped 25, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 33, ran 5, dumped 25, flat 3, open 0 (saving losses: keep it)
   - ran: GNOCCHI up to 1.92x  
     CA `7yvWTmLJjV7UXqaAK3csGYVAwNJj3LrZBU86Qk1Wpump`
   - ran: SCHROD up to 1.84x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 23, ran 1, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
-- falling knife (code): blocked 15, ran 2, dumped 13, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 2, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
@@ -187,13 +187,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 The meta is thin, not dead. Real money is in one fresh joke name, and most of the other movers are cooling or under the $2k 5-minute dead line. Fresh pop-culture and joke names are the only rising theme: MonkeyPox (GsLs4v...pump, 0.3h old, $60.5k cap, $39.2k 5m, 67% buys) is the only mover with serious flow, with small echoes in The Monkeypox (CXqGJx...) and catmas (GLD4EL...), which are thin. The Santa/holiday names (Floki Santa, $4k 5m, -25% 1h) are fading, and animal and Satoshi names are fading hard (yoshi -76%, pippin -83%, SATINU -5%). Trump and the news headlines are not in the movers, so I'm not building a Trump thesis on them. The only setup worth researching is MonkeyPox GsLs4v...; I'd put conviction at 4 until bundle and holder checks come back clean, so it's a PASS for now, and at most a probe if they do. Nothing else clears the volume bar.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- MonkeyPox: $280,674 1h vol, $81,159 mcap, +239% 1h  
+  CA `GsLs4v9GQcncjjrWgfqgS7jmZUHfdpvq4MH8dNGupump`
+- Flokimas: $69,837 1h vol, $494,432 mcap, -47% 1h  
+  CA `8euSAnEHb8TGUR2KiXN8jvSmKQJAMqqnJFs2TLPGpump`
 - URANUS: $64,766 1h vol, $302,197 mcap, +1% 1h  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
+- PGT: $50,211 1h vol, $4,063 mcap, +2% 1h  
+  CA `9HQabLaqHLukRAWJpG7Ase4rNKQeV6CX874KGAC6Wnm1`
 - SON: $35,258 1h vol, $15,020 mcap, +406% 1h  
   CA `H2Z1KXQMxe81JRbRb6h3L34f14JSK4AJdBJQFpnfpump`
-- Monkeypox: $33,309 1h vol, $13,963 mcap, -16% 1h  
-  CA `CXqGJxPA4ZRQbpq8d3muE4y2tXfXp17Y6FRCykr68PCS`
-- PGT: $31,227 1h vol, $6,826 mcap, +72% 1h  
-  CA `9HQabLaqHLukRAWJpG7Ase4rNKQeV6CX874KGAC6Wnm1`
-- KABANG: $28,783 1h vol, $1,782 mcap, -22% 1h  
-  CA `2G5D8TEbeQt3fKhovsnB6Zip3nF5LX7GxGszrSyY8gE9`
