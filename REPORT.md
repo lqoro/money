@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-08T23:53:10Z (paper trading, never real money)
+Updated 2026-12-09T00:08:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 332 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3931 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 333 routine calls and 0 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3646 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-08T23:53:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:52Z: 9 coins, 9 with pairs, 0 passed the market filters, 0 researched
+- 00:07Z: 14 coins, 14 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:01Z UEI (MIGRATED, $715,473 mcap, $4,298 5m vol): PASS at conviction 3, PASS — UEI is 5m-thin ($4.3k, under the $10k gate) and running at 0.69x its hourly pace, with a 23-copy ticker field. It's a shallow-band breakout with no flow. (V1, V6, V13)  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
+- 23:57Z bullieve (DIP, $86,462 mcap, $11,257 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.51x the hour's pace, under 0.6x)  
+  CA `v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump`
+- 23:54Z FomoPay (no setup, $11,992 mcap, $3,714 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump`
 - 23:48Z INU (MIGRATED, $60,133 mcap, $4,715 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
   CA `A6WYcrCCxb1vFxZ2SMju9YUFMcnhtkwQC8vFDYLpnL6A`
 - 23:37Z AMERICA (MIGRATED, $148,287 mcap, $56,262 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -90,23 +96,17 @@ Updated 2026-12-08T23:53:10Z (paper trading, never real money)
   CA `CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump`
 - 23:17Z UEI (MIGRATED, $769,809 mcap, $3,428 5m vol): PASS at conviction 3, PASS — chasing near the high, flow below pace, and a 23-copy ticker field with the crowd split. Blocker: "chasing" and "flow below pace". (V1, V6, V13)  
   CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- 23:15Z URANUS (DIP, $139,871 mcap, $2,307 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- 23:11Z bullieve (MIGRATED, $204,950 mcap, $15,932 5m vol): REJECT, Top 10 hold 52.9% ex-pool (>25%) (V13)  
-  CA `v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump`
-- 23:10Z ALM (MIGRATED, $880,508 mcap, $13,127 5m vol): REJECT, LP only 25% burned/locked (V2, V3, V6)  
-  CA `BqAxNGA9h6Aib8ByZTg4tre3v98iH3vijMceF568pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 8, dumped 39, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 8, dumped 39, flat 1, open 1 (saving losses: keep it)
   - ran: .ass up to 1.73x  
     CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- flow below pace: blocked 44, ran 5, dumped 33, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 44, ran 5, dumped 35, flat 3, open 1 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
@@ -132,14 +132,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
-- falling knife (code): blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 4, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
-- other: blocked 15, ran 6, dumped 9, flat 0, open 0 (mixed)
+- other: blocked 16, ran 6, dumped 9, flat 0, open 1 (mixed)
   - ran: Bog up to 1.58x  
     CA `8fXxZWYUjGozVrfdwC1Rfk8KLhdDHi8891jA7qgppump`
   - ran: CRYPTO up to 1.64x  
@@ -210,13 +210,13 @@ NOT SETUPS: Clownflare, SI, BILLY, Pumpmas, TWO (all dead or fading). The Trump 
 Not financial advice. Nothing was bought.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- RUMORS: $769,735 1h vol, $310,406 mcap, +123% 1h  
-  CA `CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump`
-- BITCAT: $692,495 1h vol, $331,820 mcap, +301% 1h  
-  CA `EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump`
-- AMERICA: $252,782 1h vol, $148,287 mcap, +148% 1h  
-  CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
-- Cepsey: $198,469 1h vol, $775,250 mcap, -22% 1h  
-  CA `59ZDQGCSnABkmSHx5WZNQ2hR1NfK5q8nFYxxMwgcpump`
-- RWA: $134,327 1h vol, $139,132 mcap, -13% 1h  
-  CA `HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump`
+- bullieve: $262,863 1h vol, $89,785 mcap, +204% 1h  
+  CA `v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump`
+- INU: $98,095 1h vol, $60,133 mcap, -56% 1h  
+  CA `A6WYcrCCxb1vFxZ2SMju9YUFMcnhtkwQC8vFDYLpnL6A`
+- UEI: $73,477 1h vol, $711,886 mcap, -1% 1h  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
+- ESSKETITTT: $62,854 1h vol, $2,674 mcap, +49% 1h  
+  CA `ArhqeTyMZxUw5PRbLj88ZHLZgCtdRaMscNABRWY1pump`
+- SI: $43,327 1h vol, $1,615 mcap, -98% 1h  
+  CA `J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump`
