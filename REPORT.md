@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T00:53:50Z (paper trading, never real money)
+Updated 2026-12-09T01:08:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 332 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3654 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 330 routine calls and 0 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 3657 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T00:53:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:52Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 01:08Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:04Z WCAT (FINAL_STRETCH, $20,498 mcap, $21,097 5m vol): REJECT, Top 10 hold 28.3% ex-pool (>25%) (V13)  
+  CA `D7QVV6hX38Jje1GPXoJoivDBtXEPwmiSdHhYeCK5pump`
+- 01:01Z BITCAT (MIGRATED, $295,178 mcap, $2,625 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.59x hourly, $2.6k on 5m), and the theme is fading. Twenty-three copies of one ticker, the leader is down 16.5% in an hour, and the site is a 0.3-day-old domain that doesn't show this CA. A bottom buy with no catalyst is a dead bag. (V1, V6, V13)  
+  CA `EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump`
 - 00:51Z RUMORS (MIGRATED, $69,523 mcap, $9,579 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.8% of supply (>20%) (V17)  
   CA `3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump`
 - 00:47Z UEI (MIGRATED, $813,441 mcap, $5,054 5m vol): PASS at conviction 3, PASS: 9.9% off the high is inside the chase line, 5m flow is at 0.85x pace, and UEI is one of 22 copies with no catalyst. Blocker: chasing. (V1, V6, V13)  
@@ -92,21 +96,17 @@ Updated 2026-12-09T00:53:50Z (paper trading, never real money)
   CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
 - 00:15Z BITCAT (MIGRATED, $315,604 mcap, $4,285 5m vol): PASS at conviction 3, PASS: flow below pace. BITCAT is 5m volume at 0.67x its hourly pace, and the 20-copy field and 7-hour-old website are against it. Shallow band, no breakout. (V1, V3, V6)  
   CA `EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump`
-- 00:01Z UEI (MIGRATED, $715,473 mcap, $4,298 5m vol): PASS at conviction 3, PASS — UEI is 5m-thin ($4.3k, under the $10k gate) and running at 0.69x its hourly pace, with a 23-copy ticker field. It's a shallow-band breakout with no flow. (V1, V6, V13)  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- 23:57Z bullieve (DIP, $86,462 mcap, $11,257 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.51x the hour's pace, under 0.6x)  
-  CA `v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 7, dumped 38, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 7, dumped 38, flat 0, open 3 (saving losses: keep it)
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
-- flow below pace: blocked 45, ran 5, dumped 35, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 45, ran 5, dumped 34, flat 3, open 3 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
@@ -120,18 +120,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
-- near the high / chasing: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: Cockroach up to 1.6x  
     CA `GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT`
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: AMC up to 1.88x  
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
-- RugCheck danger: blocked 26, ran 2, dumped 21, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 26, ran 3, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
+  - ran: AMEP up to 2.2x  
+    CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
 - falling knife (code): blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
@@ -146,9 +148,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
   - ran: Even up to 2.06x  
     CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
-- bundles over the line: blocked 11, ran 1, dumped 6, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 2, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
+  - ran: RUMORS up to 1.63x  
+    CA `3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump`
 - falling knife / no higher low: blocked 3, ran 0, dumped 2, flat 1, open 0 (too few played out to judge)
 - vamp / copycat: blocked 3, ran 0, dumped 3, flat 0, open 0 (saving losses: keep it)
 
@@ -191,13 +195,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 META: Fresh pump.fun/PumpSwap launches under about 2 hours old are carrying the volume, and scan numbers win over the crawler (its BITCAT +301%, RUMORS and UEI figures don't match scan, and bullieve, ALM and zMEMO aren't in scan_movers). Three themes repeat across several coins: gag humor (ButtInu, $274k cap, $146k 5m, 73% buys, +300% 1h; Cloudfart, $35k cap, $40k 5m but only 52% buys), party/American politics (AMEP "The American Party", $155k cap, $42k 5m, 81% buys, +160% 1h), and small-cap celebrity/AI names (PumpGPT, $8.7k cap, $23.7k 5m, 60% buys; Mads, $11.7k cap, $2k 5m). Rising: the gag and party tickers. Fading: BITCAT (-9% 1h, $4.3k 5m on a $316k cap) and the dead copies (AMERICA at -99%, CALLS, ZAZU, ESSKETITTT, a $2.5k Fartcoin copy, TRADEX), which are vamp noise, not setups. Setups I'd look at, research only, nothing bought, holder/dev/bundle checks not yet run: ButtInu and AMEP on a pullback that holds with buyers stepping back in, invalidation under the prior 5m low; both are under 0.3h old and chase risks after big 1h pumps, so probe size at most. PumpGPT only if 5m volume holds above $10k through a dip. AMEP is a political-sounding name, so confirm no politician posted its CA before anything else. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- AMEP: $286,148 1h vol, $154,841 mcap, +160% 1h  
-  CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
-- ButtInu: $271,777 1h vol, $273,728 mcap, +300% 1h  
-  CA `Ht4pgij1phv6uzNPTCdvncd7DC9oZQhmBLgPS7Lpump`
+- Cloudfart: $347,918 1h vol, $14,583 mcap, -41% 1h  
+  CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
 - bullieve: $127,454 1h vol, $298,801 mcap, +119% 1h  
   CA `v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump`
 - RUMORS: $114,867 1h vol, $80,038 mcap, +220% 1h  
   CA `3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump`
-- AMERICA: $85,439 1h vol, $1,157 mcap, -99% 1h  
-  CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
+- UEI: $70,601 1h vol, $813,441 mcap, +10% 1h  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
+- BITCAT: $53,204 1h vol, $295,178 mcap, -16% 1h  
+  CA `EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump`
