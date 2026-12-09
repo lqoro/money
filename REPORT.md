@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T09:28:11Z (paper trading, never real money)
+Updated 2026-12-09T09:43:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 290 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3757 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 289 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3760 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-09T09:28:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:27Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 09:42Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:40Z LILBOO (MIGRATED, $326,969 mcap, $3,026 5m vol): PASS at conviction 3, PASS: LIL BOO has no printed higher low, 5m buys are 7 vs 16 sells, and it's a bottom buy with no catalyst. Wait. (V1, V6)  
+  CA `yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump`
+- 09:37Z FOLD (MIGRATED, $374,482 mcap, $2,734 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
+- 09:32Z WINTER (FINAL_STRETCH, $15,727 mcap, $35,821 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
+  CA `BXYhLw466Ugpcm1348spAWYevZ6GtnisBZwTQd5Mpump`
 - 09:18Z ForeFork (DIP, $164,190 mcap, $18,995 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
 - 09:16Z LDR (MIGRATED, $116,727 mcap, $2,648 5m vol): PASS at conviction 3, PASS. Flow below pace, sellers winning, no printed higher low. Thin tech story, 22-copy ticker field. (V1, V6, V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-09T09:28:11Z (paper trading, never real money)
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 - 08:51Z FOLD (MIGRATED, $331,789 mcap, $23,624 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
   CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
-- 08:50Z W&K (MIGRATED, $54,517 mcap, $2,639 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
-  CA `2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump`
-- 08:33Z ForeFork (DIP, $158,086 mcap, $16,263 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
-- 08:30Z LDR (MIGRATED, $94,543 mcap, $2,798 5m vol): PASS at conviction 2, PASS: LDR's 5m flow is at 0.51x its hourly pace, sellers outnumber buyers 45 to 32, and there is no printed higher low, just a saw-tooth spike off a $22 to $100 run. 23 same-ticker copies. (V1, V6, V13)  
-  CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 44, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 44, flat 2, open 2 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 45, ran 5, dumped 36, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 45, ran 7, dumped 36, flat 2, open 0 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: GYAT up to 1.57x  
@@ -147,8 +147,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: ALM up to 1.62x  
     CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
 - bundles over the line: blocked 11, ran 0, dumped 8, flat 2, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 4, ran 0, dumped 2, flat 1, open 1 (too few played out to judge)
-- falling knife / no higher low: blocked 3, ran 0, dumped 2, flat 1, open 0 (too few played out to judge)
+- falling knife / no higher low: blocked 4, ran 0, dumped 2, flat 1, open 1 (too few played out to judge)
+- thin 5m volume: blocked 4, ran 1, dumped 2, flat 1, open 0 (saving losses: keep it)
+  - ran: UEI up to 1.5x  
+    CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
 
 ## Daily review (2026-12-08, claude-opus-5-5)
 No edge after costs. Every bucket in the last 24h lost money on the simple plan: all 197 settled coins averaged -11.4% net, and each setup and stage was between -10.5% and -14.3%. Before costs the plan is about flat (roughly -2%). The real killer is the ~9.5% round trip on a $10 buy: at 1.5x / -20% you need about a 42% hit rate to break even, and the observed rate is 24%. With n=197 (one day, correlated coins) the standard error on the average is about 2 points, so "negative" is solid for the plan as a whole. Sub-buckets like DIP (n=14) tell you nothing yet. The routine model logged zero would-buys, so its picks can't be compared with anything. The 108 coins it researched and passed on did slightly worse than the 89 the checklist cut (-12.2% vs -10.5% net) and hit 2x far less often (10.2% vs 25.8%). So the funnel is removing volatility, not losers. Keep watching. Nothing here justifies turning buying back on.
@@ -193,9 +195,9 @@ Meta right now is split. Fresh glyph and parody pump.fun launches (der, ₿, ®�
   CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
 - GIF: $68,995 1h vol, $5,996 mcap, +235% 1h  
   CA `DUkAmKmDX9gcZgBma73gDNg4uQhccUg7rznMzNScpump`
-- UEI: $67,219 1h vol, $998,057 mcap, +11% 1h  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
 - LDR: $60,341 1h vol, $116,727 mcap, +70% 1h  
   CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- APE: $22,148 1h vol, $13,183 mcap, +195% 1h  
-  CA `HJiP9BKJzZEeseqv8ZqaapeA7cCikK2nfKB5J7Bkpump`
+- W&K: $51,072 1h vol, $15,389 mcap, -74% 1h  
+  CA `2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump`
+- FOLD: $40,683 1h vol, $374,482 mcap, +22% 1h  
+  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
