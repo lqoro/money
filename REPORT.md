@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T02:55:08Z (paper trading, never real money)
+Updated 2026-12-09T03:10:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 326 routine calls and 0 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3674 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 323 routine calls and 0 plan-limit hits in 48h
+- Watch log: 78 coins being followed, 3678 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-09T02:55:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:54Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 03:10Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:08Z RUMORS (MIGRATED, $71,522 mcap, $16,061 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump`
+- 03:04Z UEI (MIGRATED, $679,187 mcap, $4,248 5m vol): PASS at conviction 3, PASS: flow at 0.82x its hourly pace, 5m volume $4.2k under the $10k bar, and a 25% pullback that isn't pushing the high. Crowded 23-copy ticker field. (V1, V6, V13)  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
+- 03:02Z FOLD (MIGRATED, $302,847 mcap, $6,462 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
+  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
+- 03:01Z URANUS (DIP, $173,411 mcap, $3,868 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
+  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
+- 02:59Z Instagram  (FINAL_STRETCH, $14,681 mcap, $7,046 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `GGthdYYcoxFpTcuDMAj2txqK9LuEVU56cT3vUpj6pump`
 - 02:51Z CLAVICULAR (MIGRATED, $109,647 mcap, $141,896 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `AynzTiFZFAwszWMmrmoBj6SSRw9U3eaQ15hq8cbWpump`
 - 02:50Z AMEP (MIGRATED, $967,363 mcap, $5,420 5m vol): PASS at conviction 2, PASS — 5m flow at 0.74x pace and $5.4k 5m volume under the $10k bar, and the prior high is only 1.12x away. Crowded 24-copy field on a 0.78x theme. Not a breakout, not a probe. (V1, V6, V13)  
@@ -86,33 +96,23 @@ Updated 2026-12-09T02:55:08Z (paper trading, never real money)
   CA `57EggHuYv8YLAmsvJCQXefCUk2KJnMJAAnzRQwefyMYK`
 - 02:42Z Whopper (DIP, $46,323 mcap, $7,377 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
   CA `GnBDsNRJVHUmNP5A7HJqyFLy3pHs9X4QLYyyDmu3pump`
-- 02:23Z RUMORS (DIP, $155,183 mcap, $24,980 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 98.6% of supply (>20%) (V17)  
-  CA `3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump`
-- 02:18Z UEI (MIGRATED, $707,774 mcap, $5,679 5m vol): PASS at conviction 3, PASS: 23 coins share the "epic income" name, the theme is trading at 0.62x its hourly pace, and price sits 19% above the printed higher low. That's a copycat field with no story left. (V1, V3, V13)  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- 02:16Z GLITCH (FINAL_STRETCH, $14,309 mcap, $10,674 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
-  CA `FfUwB9z2kvEWfLXf4bpJYR1WnePuin2Mh8mgi4YVCALL`
-- 02:05Z AMEP (MIGRATED, $737,275 mcap, $5,098 5m vol): PASS at conviction 3, PASS — 5m flow at 0.21x hourly pace, no printed higher low after a 77% candle collapse, and the theme is at 0.21x pace so the bottom-buy gate fails. Name is political and 24 copies share the ticker. (V1, V6, V13)  
-  CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
-- 02:01Z logoff (FINAL_STRETCH, $13,256 mcap, $7,038 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
-  CA `3YSqdWnoLpTs1Sgc51AE1jQheCtgCXN8ikArzVvypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 7, dumped 40, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 7, dumped 40, flat 1, open 2 (saving losses: keep it)
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
-- flow below pace: blocked 46, ran 5, dumped 34, flat 3, open 4 (saving losses: keep it)
+- flow below pace: blocked 45, ran 4, dumped 35, flat 3, open 3 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-  - ran: BITCOINER up to 2.31x  
-    CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
   - ran: GYAT up to 1.57x  
     CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
+  - ran: BTC up to 3.82x  
+    CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
 - too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: AMC up to 1.88x  
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
-- RugCheck danger: blocked 26, ran 2, dumped 21, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 27, ran 2, dumped 21, flat 1, open 3 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -191,13 +191,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 Meta: the only real flow is fresh pump.fun/PumpSwap launches under about 2 hours old with buyer-heavy tape, and four coins carry it: RUMORS ($155k cap, $25k 5m, 62% buys, 1.9h, +35% 1h), GLITCH ($14k cap, $10.7k 5m, 63% buys, 0.3h, +251% 1h), GITCHECKR ($11k cap, $3.1k 5m, 71% buys, a dev-tool name that needs a LARP check), and GIRO (Meteora, $22.6k cap, $959 5m, too thin to trust). Plain-word and news-style names (RUMORS, glitch) are rising, and UEI ($708k cap, $5.7k 5m, 84% buys, 4.4h) shows real-economy names still getting bids. Fading: the mascot and bitcoin copies (MAXI and WCAT at zero 5m, LASER EYES at 20% buys) and old coins on stale volume (2027, URANUS, LC SHIB). The Trump-dinner headlines are not showing up in the movers, so I'm not calling that a meta. Setups to research, nothing bought: RUMORS only on a pullback that holds with buyers back in, invalidation under the prior 5m low, probe size at most; GLITCH only if 5m stays above $10k through its first dip, since it's about 20 minutes old. The crawler's AMEP and Whopper figures don't match scan_movers (WCAT shows a $3.5k cap and zero 5m), so I'm not trading off them until they're re-scanned. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- RUMORS: $369,830 1h vol, $71,522 mcap, -59% 1h  
+  CA `3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump`
 - Whopper: $269,008 1h vol, $51,215 mcap, +100% 1h  
   CA `GnBDsNRJVHUmNP5A7HJqyFLy3pHs9X4QLYyyDmu3pump`
 - CLAVICULAR: $147,862 1h vol, $109,647 mcap, +106% 1h  
   CA `AynzTiFZFAwszWMmrmoBj6SSRw9U3eaQ15hq8cbWpump`
 - AMEP: $87,770 1h vol, $967,363 mcap, +21% 1h  
   CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
-- logoff: $75,509 1h vol, $5,237 mcap, +84% 1h  
-  CA `3YSqdWnoLpTs1Sgc51AE1jQheCtgCXN8ikArzVvypump`
 - GIRO: $64,008 1h vol, $32,005 mcap, +966% 1h  
   CA `57EggHuYv8YLAmsvJCQXefCUk2KJnMJAAnzRQwefyMYK`
