@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T04:25:56Z (paper trading, never real money)
+Updated 2026-12-09T04:41:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 316 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3697 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 315 routine calls and 0 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 3702 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-09T04:25:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:25Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 04:40Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:35Z FOLD (MIGRATED, $318,031 mcap, $4,198 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
+  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
+- 04:34Z UEI (MIGRATED, $634,405 mcap, $4,098 5m vol): PASS at conviction 2, PASS: no printed higher low, flow under pace, no catalyst on a 30%-off bottom buy. Blocker: "no higher low" (V1, V6).  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
+- 04:29Z FARTMAS (FINAL_STRETCH, $14,287 mcap, $10,146 5m vol): PASS at conviction 3, PASS: sellers are 2.7x buyers on 5m, 1h is +757% off a copy theme with 9 tickers and no catalyst. Chasing a spike, not a setup. (V1, V6, V13)  
+  CA `91vyP3wZUNDpkPisyQCGmtN7AgFnR2wDySNF6e8ypump`
 - 04:20Z DUGE (DIP, $355,982 mcap, $11,453 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
   CA `4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump`
 - 04:11Z Godgwawa (FINAL_STRETCH, $19,431 mcap, $3,021 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
@@ -90,16 +96,10 @@ Updated 2026-12-09T04:25:56Z (paper trading, never real money)
   CA `4tfqjNo8R2g9iVzfKh7VMtV1mTgWv9sZLhCZpdBufioy`
 - 03:38Z Keyhole (FINAL_STRETCH, $18,021 mcap, $3,067 5m vol): PASS at conviction 3, PASS — Keyhole is a 2-day-old-domain messaging LARP whose own site shows a different CA, with $3k 5m flow and no story outside its own ticker. Blocker: "LARP / vamp site, flow under $10k, no narrative" (V1, V3, V6).  
   CA `key5rcWR8NWJW54WF3jAcHiHzmFDKzpSepMk2VWkaPQ`
-- 03:34Z DUGE (MIGRATED, $471,842 mcap, $242,247 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
-  CA `4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump`
-- 03:28Z GITCHECKR (FINAL_STRETCH, $12,749 mcap, $3,719 5m vol): PASS at conviction 2, PASS: a two-hour-old tool site, GitHub-checker name, no repo, $3.7k on the 5m and a saw-tooth chart. Farm until proven otherwise (V1, V3, V13).  
-  CA `FzSxyXnvYBSNTeAwM4AXAH7Co49HhwZy9kzXFKcxpump`
-- 03:25Z Godgwawa (FINAL_STRETCH, $17,153 mcap, $14,613 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
-  CA `6qEFtveAQsKjNfZ315j62zPDaFGANGDZvM96AXbepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 41, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 7, dumped 42, flat 1, open 2 (saving losses: keep it)
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
   - ran: MIM up to 1.78x  
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
-- near the high / chasing: blocked 30, ran 4, dumped 26, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 4, dumped 26, flat 0, open 1 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: AMC up to 1.88x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
-- falling knife (code): blocked 17, ran 3, dumped 14, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
@@ -149,7 +149,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 12, ran 1, dumped 7, flat 2, open 2 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
-- falling knife / no higher low: blocked 3, ran 0, dumped 2, flat 1, open 0 (too few played out to judge)
+- falling knife / no higher low: blocked 4, ran 0, dumped 2, flat 1, open 1 (too few played out to judge)
 - thin 5m volume: blocked 3, ran 0, dumped 2, flat 1, open 0 (too few played out to judge)
 
 ## Daily review (2026-12-08, claude-opus-5-5)
@@ -193,11 +193,11 @@ Meta right now is fresh pump.fun/PumpSwap launches under about 2 hours old with 
 ## Moving most in its scans, last 30 min (1h volume)
 - DUGE: $730,076 1h vol, $355,982 mcap, +307% 1h  
   CA `4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump`
-- topblast: $74,233 1h vol, $1,855 mcap, -93% 1h  
-  CA `5Eq2pwUew2GkxNUtkMESoTK4J4ztgkm8NunVSbSBpump`
-- Billy: $72,936 1h vol, $7,337 mcap, -70% 1h  
+- Billy: $73,726 1h vol, $6,643 mcap, -73% 1h  
   CA `6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump`
-- Solmas: $66,499 1h vol, $1,895 mcap, -24% 1h  
+- Solmas: $66,551 1h vol, $1,965 mcap, -21% 1h  
   CA `6iBHpKXtZu5aGXbtVrYd6KW2CGaLzSVzi389TBJNpump`
 - Godgwawa: $59,485 1h vol, $19,346 mcap, +234% 1h  
   CA `6qEFtveAQsKjNfZ315j62zPDaFGANGDZvM96AXbepump`
+- UEI: $57,724 1h vol, $636,247 mcap, -4% 1h  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
