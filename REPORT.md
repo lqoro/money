@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T19:49:17Z (paper trading, never real money)
+Updated 2026-12-09T20:04:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3839 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 53 coins being followed, 3843 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-09T19:49:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:48Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 20:04Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:54Z ZAP (MIGRATED, $93,692 mcap, $2,286 5m vol): PASS at conviction 3, PASS — no printed higher low: price (9.38e-5) is already under the last hour's low (9.49e-5), with 5m flow at $2.3k and no story to buy. Blockers: "no higher low", "no catalyst" (V1, V6).  
+  CA `DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump`
+- 19:54Z gwekko (MIGRATED, $36,334 mcap, $5,834 5m vol): PASS at conviction 3, PASS: gwekko is a DIP with no live flow and no story. 5m volume is $5.8k at 0.31x its hourly pace, the theme is at 0.06x across 21 copies, and nothing names a catalyst. Blocker: "flow below pace" plus "no catalyst". (V1, V6, V13)  
+  CA `3iU78xV1MeqD8XYLfPxjMBeVRaJz4ybYC9LMWZtWSdNC`
+- 19:52Z AU79 (MIGRATED, $3,547,234 mcap, $4,305 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
+  CA `5nvDXtrA7TYtPawX6dtqMhjHUE13GSZ7ttnRiGcFpump`
 - 19:44Z PERRY (no setup, $12,106 mcap, $4,827 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `AYXk9DpAPPS1auGsiD2ZMtjRJSzzvVw8KpqVjdUxpump`
 - 19:41Z smol (MIGRATED, $91,806 mcap, $16,181 5m vol): PASS at conviction 3, PASS — smol is 22 minutes old, still bleeding off a bond spike, with no printed higher low and no catalyst for a bottom buy. Too new (V1, V6).  
@@ -90,12 +96,6 @@ Updated 2026-12-09T19:49:17Z (paper trading, never real money)
   CA `EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM`
 - 19:25Z Mittens (MIGRATED, $38,249 mcap, $9,834 5m vol): PASS at conviction 3, PASS — 5m flow at 0.7x pace ($9.8k, under the $10k bar), a 19-copy same-ticker field with the theme at 0.32x pace, and top 10 at 23.8%. Blocker: "flow below pace" + "split crowd". (V1, V3, V6)  
   CA `Ee7bXdJtTHtbHGQbQePLGcLKyiF5dVkr3Go62Ptxpump`
-- 19:22Z Buttcoin (MIGRATED, $5,033,845 mcap, $3,308 5m vol): PASS at conviction 2, PASS: near the high, under $10k 5m, above $1M with no room to the first resistance. Buttcoin is the leader of a crowded ticker, and the flow isn't there. (V1, V6)  
-  CA `Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump`
-- 19:10Z LIANG (MIGRATED, $125,233 mcap, $3,658 5m vol): PASS at conviction 2, PASS: 77% off its 24h high, no rising story, and a memorial coin in a 17-copy field is exit liquidity. Blocker: "bottom buy, no catalyst" (V1, V6, V13).  
-  CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
-- 19:07Z gwekko (MIGRATED, $30,291 mcap, $6,468 5m vol): PASS at conviction 2, PASS: not the leader of its own gwekko field (GWEKKO is bigger), about one minute old, no printed higher low, zero buzz. Vamp bait. (V1, V3)  
-  CA `3iU78xV1MeqD8XYLfPxjMBeVRaJz4ybYC9LMWZtWSdNC`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 38, ran 5, dumped 31, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 37, ran 5, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: BTC up to 3.82x  
     CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
-- too new / sniping: blocked 37, ran 6, dumped 29, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 5, dumped 29, flat 0, open 1 (saving losses: keep it)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
@@ -149,7 +149,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
 - bundles over the line: blocked 11, ran 0, dumped 10, flat 1, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 4, ran 0, dumped 1, flat 2, open 1 (too few played out to judge)
+- falling knife / no higher low: blocked 5, ran 0, dumped 1, flat 2, open 2 (too few played out to judge)
 - thin 5m volume: blocked 4, ran 0, dumped 2, flat 0, open 2 (too few played out to judge)
 
 ## Daily review (2026-12-09, claude-opus-5-5)
@@ -191,13 +191,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Not quiet. The live movers are fresh pumpswap and pump.fun launches under about 1.5h old, and the money is in shock-name pumps and character-name pumps, not the Trump gala headlines. Two themes are rising: shock/social names, led by SAH ($153k cap, $73k 5m, 65% buys), and character names, led by TYRION ($61k cap, $18.7k 5m, 61% buys), with a second TYRION ticker at $29k that looks like a copy (vamp risk, unverified). Animal joke coins are fading: SadCat, BUFDOG, BISCUITS and DOG are all at about $1k cap or $0 5m volume, down about 98%, so the crawler's claim that SadCat and BUFDOG meet the MIGRATED bar is wrong and I'm ignoring it. UPDUCK has buyers (85%) but only $6.3k 5m, so it fails the $10k bar; BOB is churn and 401K conflicts between crawler and scan, so it's unverified and not a setup. Setups to research now, probe-sized at conviction 5-6 until holder, dev and bundle checks clear: SAH and TYRION ($61k). Exit if 5m buys fall under 50% or 5m volume drops below half its hourly pace, and the stop sits where the thesis breaks.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TYRION: $168,235 1h vol, $1,282 mcap, -98% 1h  
-  CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
-- Mittens: $168,158 1h vol, $38,249 mcap, +47% 1h  
-  CA `Ee7bXdJtTHtbHGQbQePLGcLKyiF5dVkr3Go62Ptxpump`
+- gwekko: $227,935 1h vol, $31,079 mcap, -7% 1h  
+  CA `3iU78xV1MeqD8XYLfPxjMBeVRaJz4ybYC9LMWZtWSdNC`
+- TWO: $210,705 1h vol, $700,780 mcap, +4% 1h  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 - smol: $118,146 1h vol, $91,806 mcap, +200% 1h  
   CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
-- UPDUCK: $98,883 1h vol, $135,171 mcap, +212% 1h  
-  CA `G9W5MTP2Lp6brzyV1QNP9qiY59SCJ78KpFc3dxoBpump`
-- 401K: $56,854 1h vol, $2,520 mcap, -91% 1h  
+- TYRION: $115,076 1h vol, $1,286 mcap, -98% 1h  
+  CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
+- 401K: $28,564 1h vol, $2,459 mcap, -91% 1h  
   CA `3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump`
