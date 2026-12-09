@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T05:11:18Z (paper trading, never real money)
+Updated 2026-12-09T05:26:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 313 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3709 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 312 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3713 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-09T05:11:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:10Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 05:25Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:19Z UEI (MIGRATED, $641,480 mcap, $3,849 5m vol): PASS at conviction 3, PASS. Bottom buy on a crowded ticker with no story, theme at 0.56x pace, website down. Blocker: "no catalyst / theme pace". (V1, V13)  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
 - 04:48Z Retail (MIGRATED, $126,988 mcap, $31,737 5m vol): PASS at conviction 3, PASS: "target too close" and "split crowd". Retail is a copy in a 24-coin vamp field, and the first resistance is only 1.17x away. (V1, V3, V6)  
   CA `28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump`
 - 04:35Z FOLD (MIGRATED, $318,031 mcap, $4,198 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-09T05:11:18Z (paper trading, never real money)
   CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
 - 03:49Z UEI (MIGRATED, $674,911 mcap, $3,745 5m vol): PASS at conviction 3, PASS: flow below pace (0.74x hourly), no breakout, and a 23-copy ticker field. Passing (V1, V6, V13).  
   CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- 03:47Z LASER (MIGRATED, $44,780 mcap, $2,448 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 57.6% of supply (>20%) (V17)  
-  CA `4tfqjNo8R2g9iVzfKh7VMtV1mTgWv9sZLhCZpdBufioy`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
-- flow below pace: blocked 44, ran 5, dumped 36, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 43, ran 5, dumped 35, flat 2, open 1 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: GYAT up to 1.57x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
-- RugCheck danger: blocked 27, ran 2, dumped 23, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 27, ran 2, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -139,18 +139,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
-- other: blocked 15, ran 7, dumped 8, flat 0, open 0 (mixed)
+- other: blocked 14, ran 7, dumped 7, flat 0, open 0 (mixed)
   - ran: Bog up to 1.58x  
     CA `8fXxZWYUjGozVrfdwC1Rfk8KLhdDHi8891jA7qgppump`
   - ran: CRYPTO up to 1.64x  
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
   - ran: Even up to 2.06x  
     CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
-- bundles over the line: blocked 12, ran 1, dumped 7, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 12, ran 1, dumped 7, flat 3, open 1 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
 - falling knife / no higher low: blocked 4, ran 0, dumped 2, flat 1, open 1 (too few played out to judge)
-- vamp / copycat: blocked 4, ran 0, dumped 3, flat 0, open 1 (saving losses: keep it)
+- vamp / copycat: blocked 4, ran 1, dumped 3, flat 0, open 0 (saving losses: keep it)
+  - ran: Retail up to 1.99x  
+    CA `28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump`
 
 ## Daily review (2026-12-08, claude-opus-5-5)
 No edge after costs. Every bucket in the last 24h lost money on the simple plan: all 197 settled coins averaged -11.4% net, and each setup and stage was between -10.5% and -14.3%. Before costs the plan is about flat (roughly -2%). The real killer is the ~9.5% round trip on a $10 buy: at 1.5x / -20% you need about a 42% hit rate to break even, and the observed rate is 24%. With n=197 (one day, correlated coins) the standard error on the average is about 2 points, so "negative" is solid for the plan as a whole. Sub-buckets like DIP (n=14) tell you nothing yet. The routine model logged zero would-buys, so its picks can't be compared with anything. The 108 coins it researched and passed on did slightly worse than the 89 the checklist cut (-12.2% vs -10.5% net) and hit 2x far less often (10.2% vs 25.8%). So the funnel is removing volatility, not losers. Keep watching. Nothing here justifies turning buying back on.
@@ -191,13 +193,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 Trencher: The movers are fresh pump.fun launches under about 2 hours old, with plain-word or dog-style names and buy-leaning tape. Rising: DUGE (dog name, $356k cap, $11.5k 5m, 82% buys, +307% 1h), Godgwawa ($2.8k 5m, 67% buys, +234% 1h), Retail ($22.8k 5m on an $11.6k cap, 53% buys, 0.1h old) and CIG (+142% 1h, 61% buys). Holiday names are split: Solmas is dead ($11 5m, 33% buys), and FARTMAS spiked +726% on 25% buys, which is distribution, so I'm not touching it. Fading: Billy (-73% 1h), BUCK (zero 5m volume), Olive, and the older UBF and FOLD on thin 5m. Setups to research, nothing bought: DUGE only on a pullback that keeps 5m volume above $10k, invalidation under its pre-dip low; Godgwawa only on a hold above its prior 5m low with buyers back, probe size; Retail is too fresh to size up, research only. Keyhole and GLITCH figures from the crawler don't match scan_movers, so I used scan numbers only. Holder, dev and bundle checks run on each name at research time, and the market isn't quiet, so this is not a pass. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Retail: $337,240 1h vol, $119,157 mcap, +396% 1h  
-  CA `28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump`
-- DUGE: $192,737 1h vol, $1,230 mcap, -100% 1h  
+- DUGE: $139,751 1h vol, $1,392 mcap, -100% 1h  
   CA `4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump`
-- Children: $69,427 1h vol, $2,081 mcap, -17% 1h  
+- Children: $69,607 1h vol, $1,876 mcap, -25% 1h  
   CA `4Bs2m7TZkCymT3MUhCSSouZP3tY6o64fDMWD4Ch5pump`
-- UBF: $43,755 1h vol, $425,529,491 mcap, +4% 1h  
-  CA `GqnGXHfVyQWvCSEmqzAEMyHe8XdPmYJzNMxCYcqFpump`
-- Retail: $43,454 1h vol, $3,376 mcap, -29% 1h  
+- UEI: $55,749 1h vol, $624,154 mcap, -7% 1h  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
+- Retail: $43,602 1h vol, $3,094 mcap, -35% 1h  
   CA `DTSQa6yCZFUjnngpzx2Y7w7123MbL9F3AkwPBYMMpump`
+- UBF: $41,621 1h vol, $428,589,370 mcap, +3% 1h  
+  CA `GqnGXHfVyQWvCSEmqzAEMyHe8XdPmYJzNMxCYcqFpump`
