@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T20:56:08Z (paper trading, never real money)
+Updated 2026-12-09T21:11:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3851 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 0 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 3854 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-09T20:56:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:53Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 21:10Z: 30 coins, 30 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 20:51Z EXPERIMENT (no setup, $25,277 mcap, $30,527 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
   - ran: FIREGOAT up to 1.6x  
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
-- RugCheck danger: blocked 23, ran 3, dumped 18, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 22, ran 3, dumped 17, flat 2, open 0 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -191,13 +191,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Not quiet, but it's narrow. Only about three movers have real 5m volume and buyers, and most of the rest are under 1.5h old, down 90%+, with zero 5m volume. Theme one is fresh short-name pump.fun/pumpswap launches with buyers: smol ($92k cap, $16.2k 5m, 88% buys, 0.4h old) and gwekko ($31k cap, $7.9k 5m, 56% buys). Theme two is person/character names, led by PERRY ($13k cap, $8k 5m, 60% buys, +644% 1h), while the dead-name cluster (401K, both TYRION tickers, SAH, MADDENGIFS) is fading. The crawler's SAH ($153k) and TYRION ($61k) figures don't match the scan, so I'm ignoring them until a fresh scan confirms, and the Trump headlines don't show up in any mover. Setups to research, probe-sized at conviction 5: smol first (5m volume clears the $10k bar) and PERRY second (volume is just under $10k, so it has to hold). Holder, dev and bundle checks run on each before any buy; stop at about -30%, out if 5m buys fall under 50% or 5m volume drops below half its hourly pace.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- DeTards: $63,714 1h vol, $5,563 mcap, +213% 1h  
+  CA `Ztpw29P9fS8GdyVK6bcTk5hHaJBVctRyxp6Tm7cpump`
 - EXPERIMENT: $59,227 1h vol, $19,556 mcap, +244% 1h  
   CA `JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump`
-- DeTards: $56,775 1h vol, $9,570 mcap, +438% 1h  
-  CA `Ztpw29P9fS8GdyVK6bcTk5hHaJBVctRyxp6Tm7cpump`
-- TSE: $52,035 1h vol, $1,845 mcap, +6% 1h  
+- NT: $58,907 1h vol, $25,392 mcap, +1201% 1h  
+  CA `7Lw8b3r8vVGEQ1gVaVeJi7zWaDEqqk8h7WKUPrvzpump`
+- TSE: $52,068 1h vol, $1,813 mcap, +4% 1h  
   CA `2NR1QyU8QBuW6C8cdady7MZEiNkwDRh28A2nsCHFpump`
 - Stimmy: $45,645 1h vol, $25,294 mcap, +721% 1h  
   CA `HABZEAtTZ9txGyweL8Gd3gN6FNUAoNQd7SBdGUNLpump`
-- Stimmy: $44,895 1h vol, $1,807 mcap, -10% 1h  
-  CA `FjuAfwptre7T5YMuzz7SvjFcTTJQhhxtH1ChqUaEpump`
