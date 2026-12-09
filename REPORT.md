@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T03:10:19Z (paper trading, never real money)
+Updated 2026-12-09T03:25:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 323 routine calls and 0 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 3678 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 320 routine calls and 0 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3680 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-09T03:10:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:10Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 03:24Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 03:08Z RUMORS (MIGRATED, $71,522 mcap, $16,061 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
   - ran: MIM up to 1.78x  
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
-- near the high / chasing: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
-  - ran: Cockroach up to 1.6x  
-    CA `GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT`
+- near the high / chasing: blocked 30, ran 4, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: AMC up to 1.88x  
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
-- RugCheck danger: blocked 27, ran 2, dumped 21, flat 1, open 3 (saving losses: keep it)
+  - ran: Samantha up to 1.56x  
+    CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
+- RugCheck danger: blocked 27, ran 2, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
   - ran: Even up to 2.06x  
     CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
-- bundles over the line: blocked 11, ran 1, dumped 6, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
 - falling knife / no higher low: blocked 3, ran 0, dumped 2, flat 1, open 0 (too few played out to judge)
@@ -193,11 +193,11 @@ Meta: the only real flow is fresh pump.fun/PumpSwap launches under about 2 hours
 ## Moving most in its scans, last 30 min (1h volume)
 - RUMORS: $369,830 1h vol, $71,522 mcap, -59% 1h  
   CA `3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump`
-- Whopper: $269,008 1h vol, $51,215 mcap, +100% 1h  
-  CA `GnBDsNRJVHUmNP5A7HJqyFLy3pHs9X4QLYyyDmu3pump`
-- CLAVICULAR: $147,862 1h vol, $109,647 mcap, +106% 1h  
-  CA `AynzTiFZFAwszWMmrmoBj6SSRw9U3eaQ15hq8cbWpump`
-- AMEP: $87,770 1h vol, $967,363 mcap, +21% 1h  
-  CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
-- GIRO: $64,008 1h vol, $32,005 mcap, +966% 1h  
-  CA `57EggHuYv8YLAmsvJCQXefCUk2KJnMJAAnzRQwefyMYK`
+- UEI: $62,735 1h vol, $681,829 mcap, +20% 1h  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
+- GLITCH: $52,120 1h vol, $11,923 mcap, -55% 1h  
+  CA `FfUwB9z2kvEWfLXf4bpJYR1WnePuin2Mh8mgi4YVCALL`
+- TAIL: $33,889 1h vol, $3,064 mcap, -42% 1h  
+  CA `C1PShMY2yRkG99qbzerKnUnSDz9GQuKyH7kS5tkYpump`
+- Instagram : $32,671 1h vol, $14,681 mcap, +632% 1h  
+  CA `GGthdYYcoxFpTcuDMAj2txqK9LuEVU56cT3vUpj6pump`
