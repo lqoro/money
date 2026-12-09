@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T10:28:50Z (paper trading, never real money)
+Updated 2026-12-09T10:43:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 288 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3766 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 287 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3769 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-09T10:28:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:27Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 10:43Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:39Z UEI (MIGRATED, $921,094 mcap, $4,181 5m vol): PASS at conviction 4, PASS: flow below pace (0.84x hourly) on a 21% pullback with no printed higher low above the bounce, and no buzz behind a 20-copy ticker field. Website is down. (V1, V6)  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
 - 10:17Z JOSE (MIGRATED, $41,247 mcap, $26,139 5m vol): PASS at conviction 3, PASS — chasing spike: 5m up 31% with no printed higher low, 17 minutes old, 23 same-name copies and no story I can find. Blocker: "chasing spike" (V1, V6).  
   CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
 - 10:04Z ForeFork (DIP, $113,007 mcap, $6,488 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
@@ -94,12 +96,10 @@ Updated 2026-12-09T10:28:50Z (paper trading, never real money)
   CA `BXYhLw466Ugpcm1348spAWYevZ6GtnisBZwTQd5Mpump`
 - 09:18Z ForeFork (DIP, $164,190 mcap, $18,995 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
-- 09:16Z LDR (MIGRATED, $116,727 mcap, $2,648 5m vol): PASS at conviction 3, PASS. Flow below pace, sellers winning, no printed higher low. Thin tech story, 22-copy ticker field. (V1, V6, V13)  
-  CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 44, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 6, dumped 43, flat 2, open 1 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
@@ -191,13 +191,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 The tape has two themes. First, fresh pump.fun joke launches (WINTER, GifPump, The Nietzschean Ape, Qwap) print bursty volume with 57-68% buys, but most fade fast: vaporwave and Retail are dead at $88 and $250 of 5m volume. Second, older $150k-$400k coins are bleeding on 5m: LILBOO shows 30% buys in the raw scan (the web summary's 77% is wrong, so I'm using the raw number), The Fold is at 18% buys, and Wikie & Keijo is down 64-74% on the hour. ForeFork is the only coin with sustained flow: $173k cap, $21.8k 5m volume, 77% buys, and only -7.8% on the hour. I'd research it as a hold-or-dip setup, not a deep dip buy, with invalidation if 5m buys drop under half or 5m volume halves. WINTER ($15.7k cap, $35.8k 5m, 61% buys, six minutes old) is the only pre-bond candidate, a FINAL_STRETCH probe at best, and only if it survives the pre-bond dump. The Trump dinner and cat-category headlines don't show up in this tape, so I'm not trading them. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ForeFork: $159,854 1h vol, $117,535 mcap, -26% 1h  
-  CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
-- WINTER: $89,102 1h vol, $7,360 mcap, +262% 1h  
-  CA `BXYhLw466Ugpcm1348spAWYevZ6GtnisBZwTQd5Mpump`
-- LDR: $84,506 1h vol, $178,105 mcap, +67% 1h  
-  CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
 - JOSE: $69,439 1h vol, $47,479 mcap, +60% 1h  
   CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
-- W&K: $35,689 1h vol, $12,721 mcap, -78% 1h  
-  CA `2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump`
+- UEI: $60,270 1h vol, $933,143 mcap, -15% 1h  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
+- WINTER: $42,156 1h vol, $4,665 mcap, -75% 1h  
+  CA `BXYhLw466Ugpcm1348spAWYevZ6GtnisBZwTQd5Mpump`
+- W&K: $25,790 1h vol, $3,515 mcap, -80% 1h  
+  CA `DyiNyKdkaNR5zzC6bXXX9sSep2RUpn3cuCojCPJJYGtX`
+- QWAP: $20,292 1h vol, $7,359 mcap, +126% 1h  
+  CA `83c758jDPzpYezxaBUZ52QFHkpTpNDvFnEXQF1sWpump`
