@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T06:26:48Z (paper trading, never real money)
+Updated 2026-12-09T06:41:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 302 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3724 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 298 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3727 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-09T06:26:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:25Z: 2 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 06:41Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:25Z BURN (FINAL_STRETCH, $17,357 mcap, $5,326 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 44, ran 5, dumped 35, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 43, ran 5, dumped 35, flat 2, open 1 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: GYAT up to 1.57x  
     CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
   - ran: BTC up to 3.82x  
     CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
-- too new / sniping: blocked 34, ran 4, dumped 30, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 4, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
   - ran: MIM up to 1.78x  
@@ -195,11 +195,11 @@ The tape is a fresh-launch meta: pump.fun coins under about 2 hours old with pla
 ## Moving most in its scans, last 30 min (1h volume)
 - Retail: $408,768 1h vol, $30,430 mcap, -86% 1h  
   CA `28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump`
-- Cupsey: $347,127 1h vol, $1,194 mcap, -98% 1h  
-  CA `5uPwD3JCtc3VjTji6iN5HW6EwnMkgiqzjqzYL9CEpump`
-- max: $126,640 1h vol, $3,081 mcap, -88% 1h  
-  CA `cpRAGK3YJTbjn9sKUupRSjkkhgceZnqvCbsacZqpump`
 - ForeFork: $67,122 1h vol, $127,128 mcap, +412% 1h  
   CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
-- UEI: $62,535 1h vol, $822,037 mcap, +32% 1h  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
+- MarioButt: $58,570 1h vol, $1,958 mcap, -14% 1h  
+  CA `8Tyexb1SDt2VRbPS5MgG1NB3s9DCdbJQHJtV8SANSfaJ`
+- DUMBMONEY: $57,973 1h vol, $2,259 mcap, -15% 1h  
+  CA `4DdyDnKPbbPj4ycDU7Lera2yKQJQG2yR5xn43Wfmpump`
+- max: $47,587 1h vol, $3,120 mcap, -88% 1h  
+  CA `cpRAGK3YJTbjn9sKUupRSjkkhgceZnqvCbsacZqpump`
