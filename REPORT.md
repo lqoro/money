@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T04:10:55Z (paper trading, never real money)
+Updated 2026-12-09T04:25:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 316 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3694 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 69 coins being followed, 3697 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T04:10:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:10Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 04:25Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:20Z DUGE (DIP, $355,982 mcap, $11,453 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
+  CA `4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump`
+- 04:11Z Godgwawa (FINAL_STRETCH, $19,431 mcap, $3,021 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
+  CA `6qEFtveAQsKjNfZ315j62zPDaFGANGDZvM96AXbepump`
 - 03:54Z 2027 (MIGRATED, $133,941 mcap, $2,320 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1`
 - 03:49Z FOLD (MIGRATED, $327,101 mcap, $3,346 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-09T04:10:55Z (paper trading, never real money)
   CA `FzSxyXnvYBSNTeAwM4AXAH7Co49HhwZy9kzXFKcxpump`
 - 03:25Z Godgwawa (FINAL_STRETCH, $17,153 mcap, $14,613 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
   CA `6qEFtveAQsKjNfZ315j62zPDaFGANGDZvM96AXbepump`
-- 03:08Z RUMORS (MIGRATED, $71,522 mcap, $16,061 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump`
-- 03:04Z UEI (MIGRATED, $679,187 mcap, $4,248 5m vol): PASS at conviction 3, PASS: flow at 0.82x its hourly pace, 5m volume $4.2k under the $10k bar, and a 25% pullback that isn't pushing the high. Crowded 23-copy ticker field. (V1, V6, V13)  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
-- flow below pace: blocked 44, ran 5, dumped 35, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 44, ran 5, dumped 36, flat 2, open 1 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: GYAT up to 1.57x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
-- falling knife (code): blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 3, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
@@ -191,13 +191,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 Meta right now is fresh pump.fun/PumpSwap launches under about 2 hours old with plain-word or joke names and buyer-leaning tape: Godgwawa ($14.6k 5m, 61% buys, +293% 1h), Keyhole ($3.2k 5m, 57% buys, +945% 1h), topblast ($16.3k 5m, 52% buys, 0h old), and GITCHECKR (dev-tool name, $3.7k 5m, 58% buys, 2.2h, needs a LARP check). The biggest tape in the set is DUGE (DugeCoin, dog-style name, $172k 5m on a $472k cap, 55% buys, 0.1h old), which is a second theme worth watching but is too new to trust until holders are checked. Fading: food and bitcoin-eye copies (Whopper -45% 1h, LASER EYES at 33% buys), GLITCH (-54% 1h, only $639 5m in scan_movers), older coins on thin 5m (SHIPORDIE, Mio at $327 5m), and Clavicular ($80 5m after -98% in an hour). Setups to research, nothing bought: Godgwawa only on a pullback that holds with buyers back in, invalidation under its prior 5m low, probe size; DUGE only on a pullback that keeps 5m volume above $10k; Keyhole is a chase at +945%, so skip unless it dips and holds. The crawler's GLITCH and WCAT figures don't match scan_movers, so I'm using scan_movers numbers only. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- topblast: $74,213 1h vol, $1,901 mcap, -92% 1h  
+- DUGE: $730,076 1h vol, $355,982 mcap, +307% 1h  
+  CA `4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump`
+- topblast: $74,233 1h vol, $1,855 mcap, -93% 1h  
   CA `5Eq2pwUew2GkxNUtkMESoTK4J4ztgkm8NunVSbSBpump`
-- Solmas: $65,555 1h vol, $4,123 mcap, +65% 1h  
-  CA `6iBHpKXtZu5aGXbtVrYd6KW2CGaLzSVzi389TBJNpump`
-- UEI: $60,690 1h vol, $674,911 mcap, -6% 1h  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- Billy: $56,904 1h vol, $7,742 mcap, -68% 1h  
+- Billy: $72,936 1h vol, $7,337 mcap, -70% 1h  
   CA `6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump`
-- CIG: $49,062 1h vol, $8,768 mcap, +368% 1h  
-  CA `cigv5HziFca8QrifrdNbd4E2PagonaXHoaoDTkWAKWc`
+- Solmas: $66,499 1h vol, $1,895 mcap, -24% 1h  
+  CA `6iBHpKXtZu5aGXbtVrYd6KW2CGaLzSVzi389TBJNpump`
+- Godgwawa: $59,485 1h vol, $19,346 mcap, +234% 1h  
+  CA `6qEFtveAQsKjNfZ315j62zPDaFGANGDZvM96AXbepump`
