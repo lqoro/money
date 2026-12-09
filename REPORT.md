@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T16:47:41Z (paper trading, never real money)
+Updated 2026-12-09T17:02:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3817 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3820 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T16:47:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:46Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 17:02Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:00Z Patchup (MIGRATED, $62,214 mcap, $33,713 5m vol): PASS at conviction 2, PASS: chasing. Patchup is 5.6% off a 14-minute-old high after a +41% five-minute candle, at 5.4x its hourly pace, and it's one of 25 copies in a vamp field. (V1, V6)  
+  CA `2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump`
+- 16:50Z Buttcoin (MIGRATED, $5,319,198 mcap, $14,415 5m vol): PASS at conviction 2, PASS: 1.8% off the $5.42M high with 230 sells to 13 buys on the 5m. That's a dump in progress, not a dip, and the high is 1.02x away (V1, V6).  
+  CA `Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump`
 - 16:44Z LC (MIGRATED, $1,147,781 mcap, $2,043 5m vol): REJECT, Top 10 hold 36.9% ex-pool (>25%) (V13)  
   CA `43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump`
 - 16:34Z LIANG (MIGRATED, $133,348 mcap, $1,733 5m vol): REJECT, 5m volume $1,733 is dead (<$2,000) (V1)  
@@ -92,10 +96,6 @@ Updated 2026-12-09T16:47:41Z (paper trading, never real money)
   CA `6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK`
 - 15:41Z chomik (MIGRATED, $220,715 mcap, $4,677 5m vol): PASS at conviction 3, PASS: chomik is 22% off its $282k high, 5m is down 3.8% with buys at 54%, and the radar calls the story fading. Blocker "no breakout" plus the bottom-buy rule. (V1, V6)  
   CA `EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM`
-- 15:31Z Suzy (DIP, $158,016 mcap, $3,992 5m vol): PASS at conviction 4, PASS — DIP with no catalyst. Baby-hippo story is a month old and the Suzy name is a 21-copy field. Blocker: "dead story" (V1, V6).  
-  CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
-- 15:31Z Cupsey (MIGRATED, $172,025 mcap, $71,991 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 40, ran 4, dumped 35, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 39, ran 4, dumped 34, flat 1, open 0 (saving losses: keep it)
   - ran: BTC up to 3.82x  
     CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
   - ran: NOTHING up to 1.6x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
-- near the high / chasing: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 5, dumped 27, flat 0, open 1 (saving losses: keep it)
   - ran: AMC up to 1.88x  
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
   - ran: FIREGOAT up to 1.6x  
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
-- RugCheck danger: blocked 29, ran 3, dumped 24, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 28, ran 3, dumped 23, flat 2, open 0 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
-- other: blocked 15, ran 7, dumped 8, flat 0, open 0 (mixed)
+- other: blocked 15, ran 7, dumped 7, flat 0, open 1 (mixed)
   - ran: CRYPTO up to 1.64x  
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
   - ran: Even up to 2.06x  
@@ -188,16 +188,16 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet. The movers are fresh pump.fun and PumpSwap launches (under 2h old, most with 55-85% buys) riding joke and animal names. The cat sub-theme (Quantum Cat, Post Quantum Cat) is fading as its volume dies, and the older holdovers (chomik, LC, Clownflare) are fading too. The crawler's $57.9k figure for "one" conflicts with the raw scan ($1.3k cap, zero 5m volume, -98% in 1h), so I'm trusting the scan and dropping it. Setups to research, not buys: Gemini Minis (~$17k cap, $10.1k 5m, 64% buys) is the only coin near the FINAL_STRETCH bar, with invalidation at 5m buys under 50% or 5m volume halving; Cupsey ($172k cap, $72k 5m, 83% buys) clears the MIGRATED bar but is +175% in an hour, so it's only interesting on a pullback that holds buys. Kleithron (KLTH, $14k cap, $18.7k 5m) is too early to call, so watch it. Holder, dev and bundle checks still run on each before any size.
+Not quiet: the movers are almost all pump.fun and PumpSwap launches under 2h old, riding joke and animal names (Bitcoin Dog, the Jeju dolphin, Post Quantum Cat) and shock-name pumps. The predator-named pair (Top Pedo, Top Groomer) has volume, but I'm passing on it regardless of numbers: the name is a reputational and rug magnet, not a meme worth holding. Rising: pure joke and animal pump.fun launches (401K, dolkangi) at 54-62% buys and +130% over the hour, but their volume is spiky, and dolkangi's $1.3k 5m is dead. Fading: the cat sub-theme (PQC at 0% buys, -79%), the Trump-adjacent "Orange Man" (-38%, $1.5k 5m) as the Trump gala news cools, and the older holdovers. The crawler's numbers conflict with the raw scan: Gemini Minis is 33% buys and $985 5m in the scan, not 64% and $10.1k, and Kleithron is $247 5m, not $18.7k, so I trust the scan. That means Minis fails the FINAL_STRETCH bar, and Cupsey isn't in the scan at all, so it's unverified. The one setup to research is 401K (pump.fun, $9.6k cap, $26.9k 5m, 54% buys), with invalidation at 5m buys under 50% or 5m volume under half its current pace. Holder, dev and bundle checks still run before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - TopP: $371,518 1h vol, $36,793 mcap, +44% 1h  
   CA `6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK`
-- TopG: $152,815 1h vol, $7,634 mcap, -75% 1h  
+- Patchup: $75,228 1h vol, $62,214 mcap, +141% 1h  
+  CA `2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump`
+- TopG: $57,287 1h vol, $5,523 mcap, -64% 1h  
   CA `41i4VAi7yGKSsX7vt3hTHtVDLgzAF1vgS46RoEBrJXmM`
 - LIANG: $47,228 1h vol, $134,438 mcap, -30% 1h  
   CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
-- KLTH: $33,466 1h vol, $3,738 mcap, -30% 1h  
-  CA `3xZSxnNt5Dmw4aRtV7VNgxWoyDnnfmgukMMMKehapump`
-- chomik: $30,448 1h vol, $172,639 mcap, -34% 1h  
-  CA `EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM`
+- 401K: $36,131 1h vol, $9,562 mcap, +136% 1h  
+  CA `7YzSaFViC3rUsYvpNwn3jAk2cgMYnpoLVU1u6qo8pump`
