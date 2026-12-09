@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T11:14:07Z (paper trading, never real money)
+Updated 2026-12-09T11:29:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3770 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 3771 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-09T11:14:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:13Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 11:28Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 11:03Z JOSE (MIGRATED, $93,024 mcap, $8,945 5m vol): PASS at conviction 3, PASS — 9% off the high right after a +30% five-minute candle, 5m flow at half pace, and 18 copies of the same meme. Chasing in a crowd that's splitting. (MIGRATED rules, V1, V6)  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
-- too new / sniping: blocked 33, ran 4, dumped 28, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 4, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
   - ran: MIM up to 1.78x  
@@ -193,11 +193,11 @@ Meta: the tape is fresh pump.fun animal and joke launches plus old coins going d
 ## Moving most in its scans, last 30 min (1h volume)
 - JOSE: $216,218 1h vol, $94,539 mcap, +475% 1h  
   CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
-- ForeFork: $103,871 1h vol, $117,378 mcap, -9% 1h  
-  CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
-- LDR: $87,008 1h vol, $240,054 mcap, +56% 1h  
-  CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- Ping: $54,090 1h vol, $4,046 mcap, +66% 1h  
+- Ping: $55,183 1h vol, $2,554 mcap, +5% 1h  
   CA `BeFh3eFuBZDLy3CWfHSQV4hCngqUuzMWYtg91eHbpump`
-- Balognese: $29,417 1h vol, $17,972 mcap, +835% 1h  
-  CA `BZmegZf4jmhx2YM3epmUagbAe8mFwrvKAjBQnjq8yhKx`
+- BUDDY: $15,041 1h vol, $10,073 mcap, +465% 1h  
+  CA `k1u9673fBAApT846fwXgy83ZzQfDV8iv8SJNws9pump`
+- FOLD: $13,123 1h vol, $386,203 mcap, +14% 1h  
+  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
+- chomik: $12,219 1h vol, $123,026 mcap, +43% 1h  
+  CA `EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM`
