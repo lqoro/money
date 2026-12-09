@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T07:57:25Z (paper trading, never real money)
+Updated 2026-12-09T08:12:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 294 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3740 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 292 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3743 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-09T07:57:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:56Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 08:12Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:05Z W&K (MIGRATED, $33,740 mcap, $3,649 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
+  CA `2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump`
 - 07:55Z URANUS (DIP, $128,611 mcap, $2,118 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 - 07:47Z ForeFork (MIGRATED, $291,955 mcap, $23,176 5m vol): PASS at conviction 2, PASS: ForeFork is 1.28x from its prior high ($373k), which is inside the too-close band. The site is 0.1 days old and the story is a prediction-market LARP with no GitHub. (V1, V6, V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-09T07:57:25Z (paper trading, never real money)
   CA `2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump`
 - 07:10Z URANUS (DIP, $153,001 mcap, $4,938 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- 07:04Z FOLD (MIGRATED, $339,660 mcap, $4,273 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
-  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 43, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 43, flat 2, open 2 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
@@ -127,12 +127,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
-- RugCheck danger: blocked 30, ran 2, dumped 26, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 29, ran 2, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
-- falling knife (code): blocked 17, ran 3, dumped 13, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 3, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
@@ -189,13 +189,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 The tape is fresh pump.fun launches, and the theme getting the most volume and buyers is parody and glyph tickers. Clownflare (a Cloudflare parody, $58k cap, $19k 5m, 60% buys, +108% 1h) leads on hourly volume, and "der" (a glyph name, $31k cap, $110k 5m, 57% buys, six minutes old) is a launch spike, not a trend yet. WILDVOX and LDR show the same buy-heavy pattern on smaller caps (61% and 66% buys). Fading: W&K's +444% hour has only 32% buys, so sellers are running it, and RegScript, Piket, Cult of Crypto and BURN are down 60–97% on the hour. The Trump dinner headlines describe falling demand, which matches the lack of Trump-named coins on the tape, so I'm not building a setup on that story. Nothing clears both recon bars ($70k cap and $10k 5m), so it's a PASS for now; Clownflare is the one to research. Its invalidation is 5m buys falling below half or 5m volume dropping to half its hourly pace. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Clownflare: $430,987 1h vol, $58,347 mcap, +108% 1h  
-  CA `4GaEuJzeQLk9QMeXLq1VqxmmoYinGeE4XvCufq7vpump`
 - ForeFork: $257,587 1h vol, $291,955 mcap, +69% 1h  
   CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
+- ₿: $126,588 1h vol, $23,234 mcap, -7% 1h  
+  CA `5i9hbVLKKVqrebxMTzHVrYEQDZ9MAj5xZrCuN8PQpump`
 - der: $113,901 1h vol, $30,749 mcap, +16% 1h  
   CA `SH5PRNv1NctVQKnYN29jryi9XXALur4G5eouqC5pump`
-- ®️: $98,164 1h vol, $14,011 mcap, -65% 1h  
+- W&K: $84,380 1h vol, $33,631 mcap, +26% 1h  
+  CA `2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump`
+- ®️: $51,429 1h vol, $12,542 mcap, -31% 1h  
   CA `6qj45vucSazLTwRcKT5H6XmHQHxdVQ7gJmNakUSsh39m`
-- UEI: $55,946 1h vol, $750,701 mcap, -5% 1h  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
