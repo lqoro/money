@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T22:42:19Z (paper trading, never real money)
+Updated 2026-12-09T22:57:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 265 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3865 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3867 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-09T22:42:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:42Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 22:56Z: 22 coins, 21 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:50Z Charlie (FINAL_STRETCH, $16,316 mcap, $4,869 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
+  CA `8mtLu7waiNqnA2pqxu72KehbJWnmDAZSAhfjpwuTpump`
+- 22:49Z SPATE (FINAL_STRETCH, $15,312 mcap, $3,321 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
+  CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
+- 22:49Z HOLD (DIP, $457,989 mcap, $5,294 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.05x the hour's pace, under 0.6x)  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 22:35Z CBUCKS (DIP, $2,993,588 mcap, $3,107 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 22:35Z CAT (FINAL_STRETCH, $14,275 mcap, $6,214 5m vol): PASS at conviction 2, PASS: chasing spike, CA on the project site doesn't match, and 5m flow is under $10k. Farm-shaped until the contract matches. (V1, V3, V13)  
@@ -90,58 +96,52 @@ Updated 2026-12-09T22:42:19Z (paper trading, never real money)
   CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
 - 22:25Z ELONMOTES (FINAL_STRETCH, $22,499 mcap, $18,264 5m vol): PASS at conviction 3, PASS — ELONMOTES: an Elon-name copy with zero mentions and no story, top 10 at 24.95% right under the line, 8 minutes old and pre-bond. Blocker: "dead story" (V1, V6, V13).  
   CA `7LbYA1KmuXYU93PHLVk9GzEwwmqsoE2S5ts3Y7x5pump`
-- 22:21Z EXPERIMENT (DIP, $43,119 mcap, $2,332 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.12x the hour's pace, under 0.6x)  
-  CA `JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump`
-- 22:18Z QNTS (MIGRATED, $358,531 mcap, $2,027 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
-  CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- 22:18Z REVBTC (MIGRATED, $898,501 mcap, $16,457 5m vol): PASS at conviction 2, PASS: flow below pace (0.85x), 21 same-ticker copies, and the site doesn't show this CA. Farm-shaped after a +90% hour (V3, V6, V13).  
-  CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 6, dumped 40, flat 1, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 8, dumped 40, flat 2, open 3 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 38, ran 4, dumped 30, flat 0, open 4 (saving losses: keep it)
+- flow below pace: blocked 38, ran 6, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 33, ran 6, dumped 26, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 7, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 31, ran 5, dumped 24, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
   - ran: FIREGOAT up to 1.6x  
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- RugCheck danger: blocked 25, ran 3, dumped 18, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 25, ran 4, dumped 18, flat 2, open 1 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- other: blocked 17, ran 7, dumped 8, flat 0, open 2 (mixed)
+- other: blocked 17, ran 7, dumped 8, flat 2, open 0 (mixed)
   - ran: CRYPTO up to 1.64x  
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
   - ran: Even up to 2.06x  
     CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
   - ran: ALM up to 1.62x  
     CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
-- falling knife (code): blocked 15, ran 3, dumped 11, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 11, flat 0, open 2 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
@@ -152,7 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 6, ran 1, dumped 2, flat 1, open 2 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- thin 5m volume: blocked 5, ran 1, dumped 2, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 5, ran 1, dumped 2, flat 2, open 0 (saving losses: keep it)
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
 
@@ -195,13 +195,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Meta is narrow, not quiet: real 5m flow sits on a few fresh pump.fun launches rather than one theme. The movers show a fresh AI-pun name (CLAWDE: $404k cap, $123k 5m, 81% buys, about 12 minutes old), a duplicate-name pair (HOLD Act, two CAs, $305k to $363k 5m, 58-60% buys, about 6 minutes old), and one person/KOL name that has held (Cupsey: $719k cap, $46k 5m, 69% buys, 1.4h old). Holiday names like Elf on the shelf have no buyers, so the December holiday meta isn't running yet. Fading or dead by the 5m rule: Jensen Huang, Elf, Buttcoin, Tabbycats, NT, and ATOMS as listed ($185 5m, 12% buys). The scan summary's EXPERIMENT and ATOMS figures and several other names don't appear in the scan data, so I'm ignoring them until a fresh scan confirms; the Trump-dinner headlines aren't in the movers either, so I'm not trading that story. Setups to research: CLAWDE first, probe at conviction 5 only if holders and bundles come back clean; HOLD Act only as the original of the two same-name CAs, since six-minute-old coins at $500k+ look farm-shaped until bundles clear (V1, V13). Stop at -30% on each, out if 5m buys drop under 50% or 5m volume falls below half its hourly pace.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- HOLD: $693,314 1h vol, $1,465 mcap, -98% 1h  
-  CA `BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump`
+- HOLD: $1,214,511 1h vol, $462,145 mcap, +387% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - CLAWDE: $667,674 1h vol, $486,510 mcap, +469% 1h  
   CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- QNTS: $455,519 1h vol, $358,531 mcap, -81% 1h  
-  CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
 - Cupsey: $319,202 1h vol, $1,220,272 mcap, +210% 1h  
   CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- REVBTC: $243,375 1h vol, $948,802 mcap, +139% 1h  
-  CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
+- NRLS: $121,318 1h vol, $16,172 mcap, -37% 1h  
+  CA `aQfFnsFT9f2JmjbeKVbmz2vkEAhaHtctm4TJRAMpump`
+- FOMOBALL: $97,311 1h vol, $1,958 mcap, -92% 1h  
+  CA `3vWZ2svaaH1DhUKvPG4kbUy3b5SVF8VUEZVgKSgQpump`
