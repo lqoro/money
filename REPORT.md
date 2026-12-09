@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T23:12:32Z (paper trading, never real money)
+Updated 2026-12-09T23:27:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3868 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3868 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T23:12:32Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:12Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 23:27Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:23Z $1 (MIGRATED, $54,953 mcap, $24,523 5m vol): PASS at conviction 3, PASS: "$1 and a dream" is 9.6% off a 22-minute-old peak with no printed higher low, and it's a copy in a 24-coin "dream" field. Blocker: chasing (V1, V6).  
+  CA `8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump`
+- 23:19Z CAT (DIP, $97,171 mcap, $34,004 5m vol): PASS at conviction 2, PASS: CAT is a bottom bounce with no catalyst, inside a 13-copy "contract address" vamp field, and its 15m candles saw-tooth off a 2.1e-5 low. Blocker: no catalyst, dead story. (V3, V6, V13)  
+  CA `9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat`
 - 23:05Z onboard (FINAL_STRETCH, $14,959 mcap, $25,210 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
   CA `onboqtUB19az3ofmXMoxf6vbAdjCoDZbYrcKhvWYYUP`
 - 22:58Z QWALLET (DIP, $41,998 mcap, $2,281 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
@@ -92,14 +96,10 @@ Updated 2026-12-09T23:12:32Z (paper trading, never real money)
   CA `3MK7nzZds1jH8c8PFbLr1HunZxfwtd36VGGiEBVfpump`
 - 22:33Z CAT (MIGRATED, $32,277 mcap, $26,943 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat`
-- 22:29Z STRKFUN (FINAL_STRETCH, $17,097 mcap, $5,524 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
-  CA `5NF6JqdDFrPmVCS7zSFKhex4zjJ8oaprW6GDKXVxCC6e`
-- 22:28Z Cupsey (MIGRATED, $1,278,555 mcap, $60,415 5m vol): PASS at conviction 3, PASS: chasing a +39% 5m spike at 9% off a $1.41M high, above $1M with no room to the prior high. Blocker: chasing spike. (V1, V6)  
-  CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 8, dumped 41, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 42, flat 2, open 2 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
@@ -113,21 +113,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 33, ran 7, dumped 26, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 7, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 5, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
   - ran: FIREGOAT up to 1.6x  
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- RugCheck danger: blocked 25, ran 4, dumped 18, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 25, ran 4, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
   - ran: ALM up to 1.62x  
     CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
-- falling knife (code): blocked 16, ran 3, dumped 11, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
@@ -149,12 +149,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
 - bundles over the line: blocked 11, ran 0, dumped 10, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 6, ran 1, dumped 2, flat 2, open 1 (saving losses: keep it)
+  - ran: smol up to 1.59x  
+    CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
 - falling knife / no higher low: blocked 6, ran 1, dumped 2, flat 1, open 2 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- thin 5m volume: blocked 5, ran 1, dumped 2, flat 2, open 0 (saving losses: keep it)
-  - ran: smol up to 1.59x  
-    CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
 
 ## Daily review (2026-12-09, claude-opus-5-5)
 No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple plan, every setup and every stage is negative, and even before the 9.2% average round-trip cost the gross result is about -2.8%. DIP looks least bad (n=17, -4.2% net, about +4.3% gross), but 17 coins from a single day can't be told apart from zero or from the other setups. The negative overall number is fairly firm. The differences between subgroups are noise. The routine model made zero would-buys, so there's nothing to compare its buys against. The 84 coins it turned down averaged -15.0%, so turning them down was right, but it never showed it can pick a winner.
@@ -192,16 +192,16 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta is narrow, not quiet: real 5m flow sits on a few fresh pump.fun launches rather than one theme. The movers show a fresh AI-pun name (CLAWDE: $404k cap, $123k 5m, 81% buys, about 12 minutes old), a duplicate-name pair (HOLD Act, two CAs, $305k to $363k 5m, 58-60% buys, about 6 minutes old), and one person/KOL name that has held (Cupsey: $719k cap, $46k 5m, 69% buys, 1.4h old). Holiday names like Elf on the shelf have no buyers, so the December holiday meta isn't running yet. Fading or dead by the 5m rule: Jensen Huang, Elf, Buttcoin, Tabbycats, NT, and ATOMS as listed ($185 5m, 12% buys). The scan summary's EXPERIMENT and ATOMS figures and several other names don't appear in the scan data, so I'm ignoring them until a fresh scan confirms; the Trump-dinner headlines aren't in the movers either, so I'm not trading that story. Setups to research: CLAWDE first, probe at conviction 5 only if holders and bundles come back clean; HOLD Act only as the original of the two same-name CAs, since six-minute-old coins at $500k+ look farm-shaped until bundles clear (V1, V13). Stop at -30% on each, out if 5m buys drop under 50% or 5m volume falls below half its hourly pace.
+Thin, not quiet. Real 5m flow sits on a few fresh pump.fun names, and only onboard clears the $10k 5m bar ($27.8k, 59% buys, $16k cap, about 6 minutes old). Two themes repeat: fresh pump.fun meme launches with big 1h spikes but fading 5m flow (onboard +425%, Progeny +390%, Spate +600%, Dollar +207%), and AI/tech-style names (Neuralese twice, Altcoin, Progeny Protocol, QWallet) that are down 70-90% on the hour, except Progeny and QWallet. Joke names are dead (ELONMOTES at 9% buys, GEAR AND GAMBLING at 30%), and no holiday or Trump-dinner coins appear in the movers. Research, not buy: onboard is the only coin with the volume, but it is a new pair, so expect a PASS under the new-pair rule unless it holds. HOLD Act ($462k, migrated) has $5.5k 5m after $1.2M in 1h, so it fails the $10k bar for now. The crawler's CLAWDE, Cupsey, Jensen Huang and Elf figures and its two-CA HOLD claim are not in scan_movers, so I'm ignoring them until a fresh scan confirms.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- HOLD: $1,214,511 1h vol, $462,145 mcap, +387% 1h  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- MAXX: $185,035 1h vol, $6,694 mcap, -75% 1h  
-  CA `8e8DXn3NVWjgRsZwASp6u46ANii6BVuRLNUggvugpump`
-- NRLS: $152,387 1h vol, $5,362 mcap, -79% 1h  
+- CAT: $515,116 1h vol, $102,836 mcap, +294% 1h  
+  CA `9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat`
+- NRLS: $154,467 1h vol, $2,499 mcap, -90% 1h  
   CA `aQfFnsFT9f2JmjbeKVbmz2vkEAhaHtctm4TJRAMpump`
-- ALT: $78,217 1h vol, $4,633 mcap, -86% 1h  
+- $1: $98,104 1h vol, $54,953 mcap, +112% 1h  
+  CA `8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump`
+- ALT: $79,865 1h vol, $5,708 mcap, -83% 1h  
   CA `EM5Pi7ihdeEScmgHsASVDQCpMnHiooo3TmvF6g7Lpump`
-- ELONMOTES: $62,971 1h vol, $4,342 mcap, -90% 1h  
+- ELONMOTES: $63,010 1h vol, $4,325 mcap, -90% 1h  
   CA `7LbYA1KmuXYU93PHLVk9GzEwwmqsoE2S5ts3Y7x5pump`
