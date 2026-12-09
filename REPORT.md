@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T21:11:20Z (paper trading, never real money)
+Updated 2026-12-09T21:26:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3854 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 42 coins being followed, 3855 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-09T21:11:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:10Z: 30 coins, 30 with pairs, 0 passed the market filters, 0 researched
+- 21:25Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 20:51Z EXPERIMENT (no setup, $25,277 mcap, $30,527 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 35, ran 4, dumped 29, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 35, ran 4, dumped 30, flat 1, open 0 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 33, ran 5, dumped 27, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 5, dumped 26, flat 0, open 1 (saving losses: keep it)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- other: blocked 18, ran 7, dumped 7, flat 0, open 4 (mixed)
+- other: blocked 18, ran 8, dumped 7, flat 0, open 3 (cost more winners than it saved: loosen it)
   - ran: CRYPTO up to 1.64x  
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
   - ran: Even up to 2.06x  
@@ -188,16 +188,16 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but it's narrow. Only about three movers have real 5m volume and buyers, and most of the rest are under 1.5h old, down 90%+, with zero 5m volume. Theme one is fresh short-name pump.fun/pumpswap launches with buyers: smol ($92k cap, $16.2k 5m, 88% buys, 0.4h old) and gwekko ($31k cap, $7.9k 5m, 56% buys). Theme two is person/character names, led by PERRY ($13k cap, $8k 5m, 60% buys, +644% 1h), while the dead-name cluster (401K, both TYRION tickers, SAH, MADDENGIFS) is fading. The crawler's SAH ($153k) and TYRION ($61k) figures don't match the scan, so I'm ignoring them until a fresh scan confirms, and the Trump headlines don't show up in any mover. Setups to research, probe-sized at conviction 5: smol first (5m volume clears the $10k bar) and PERRY second (volume is just under $10k, so it has to hold). Holder, dev and bundle checks run on each before any buy; stop at about -30%, out if 5m buys fall under 50% or 5m volume drops below half its hourly pace.
+Narrow, not quiet. Only two of the fifteen movers have real 5m flow with buyers: EXPERIMENT ($19.6k cap, $59k 5m, 61% buys, about six minutes old) and ATOMS ($29k cap, $20.6k 5m, 63% buys, 3.4h old). Both are short, plain-word pump.fun names, the one theme I can see across them, and it's the only thing rising in this scan. The rest are fading or dead by the 5m rule: PERRY's scan row shows $23 of 5m volume and 25% buys (the crawler's $8k and 60% don't match), SCOPE and DeTards are under $2k 5m, and Stimmy, TSE, NT, Aliens, QNTS and Cupsey show zero. The crawler's smol, gwekko, SAH and TYRION figures are not in this scan, so they don't count until a fresh scan shows them, and no mover carries the Trump dinner or gala headlines, so I'm not trading that story. Setups to research: ATOMS first, probe at conviction 5, since most of its hour's volume landed in the last 5 minutes with buyers leading (V1); EXPERIMENT as research only, because $59k of 5m volume on a $19.6k cap is about three times its market cap and smells like a farm until holders and bundles say otherwise (V13). Holder, dev and bundle checks still have to run on both. Stop at -30% on each, out if 5m buys fall under 50% or 5m volume drops below half its hourly pace.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DeTards: $63,714 1h vol, $5,563 mcap, +213% 1h  
-  CA `Ztpw29P9fS8GdyVK6bcTk5hHaJBVctRyxp6Tm7cpump`
-- EXPERIMENT: $59,227 1h vol, $19,556 mcap, +244% 1h  
-  CA `JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump`
-- NT: $58,907 1h vol, $25,392 mcap, +1201% 1h  
-  CA `7Lw8b3r8vVGEQ1gVaVeJi7zWaDEqqk8h7WKUPrvzpump`
-- TSE: $52,068 1h vol, $1,813 mcap, +4% 1h  
-  CA `2NR1QyU8QBuW6C8cdady7MZEiNkwDRh28A2nsCHFpump`
-- Stimmy: $45,645 1h vol, $25,294 mcap, +721% 1h  
+- REVBTC: $478,170 1h vol, $365,556 mcap, +334% 1h  
+  CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
+- Cupsey: $331,137 1h vol, $355,626 mcap, +492% 1h  
+  CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
+- Stimmy: $137,009 1h vol, $5,371 mcap, -78% 1h  
   CA `HABZEAtTZ9txGyweL8Gd3gN6FNUAoNQd7SBdGUNLpump`
+- TWO: $88,534 1h vol, $755,192 mcap, +21% 1h  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+- DeTards: $61,126 1h vol, $5,717 mcap, -65% 1h  
+  CA `Ztpw29P9fS8GdyVK6bcTk5hHaJBVctRyxp6Tm7cpump`
