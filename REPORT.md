@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T23:27:34Z (paper trading, never real money)
+Updated 2026-12-09T23:42:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3868 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 3870 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-09T23:27:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:27Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 23:41Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:34Z DEKO (MIGRATED, $32,416 mcap, $25,914 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
+  CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
 - 23:23Z $1 (MIGRATED, $54,953 mcap, $24,523 5m vol): PASS at conviction 3, PASS: "$1 and a dream" is 9.6% off a 22-minute-old peak with no printed higher low, and it's a copy in a 24-coin "dream" field. Blocker: chasing (V1, V6).  
   CA `8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump`
 - 23:19Z CAT (DIP, $97,171 mcap, $34,004 5m vol): PASS at conviction 2, PASS: CAT is a bottom bounce with no catalyst, inside a 13-copy "contract address" vamp field, and its 15m candles saw-tooth off a 2.1e-5 low. Blocker: no catalyst, dead story. (V3, V6, V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-09T23:27:34Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 22:35Z CAT (FINAL_STRETCH, $14,275 mcap, $6,214 5m vol): PASS at conviction 2, PASS: chasing spike, CA on the project site doesn't match, and 5m flow is under $10k. Farm-shaped until the contract matches. (V1, V3, V13)  
   CA `3MK7nzZds1jH8c8PFbLr1HunZxfwtd36VGGiEBVfpump`
-- 22:33Z CAT (MIGRATED, $32,277 mcap, $26,943 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 42, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 7, dumped 42, flat 2, open 3 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 31, ran 5, dumped 24, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 5, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
   - ran: FIREGOAT up to 1.6x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
-- bundles over the line: blocked 11, ran 0, dumped 10, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 10, ran 0, dumped 10, flat 0, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 6, ran 1, dumped 2, flat 2, open 1 (saving losses: keep it)
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
@@ -197,11 +197,11 @@ Thin, not quiet. Real 5m flow sits on a few fresh pump.fun names, and only onboa
 ## Moving most in its scans, last 30 min (1h volume)
 - CAT: $515,116 1h vol, $102,836 mcap, +294% 1h  
   CA `9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat`
-- NRLS: $154,467 1h vol, $2,499 mcap, -90% 1h  
+- NRLS: $155,422 1h vol, $2,483 mcap, -90% 1h  
   CA `aQfFnsFT9f2JmjbeKVbmz2vkEAhaHtctm4TJRAMpump`
 - $1: $98,104 1h vol, $54,953 mcap, +112% 1h  
   CA `8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump`
-- ALT: $79,865 1h vol, $5,708 mcap, -83% 1h  
+- ALT: $80,459 1h vol, $3,912 mcap, -88% 1h  
   CA `EM5Pi7ihdeEScmgHsASVDQCpMnHiooo3TmvF6g7Lpump`
-- ELONMOTES: $63,010 1h vol, $4,325 mcap, -90% 1h  
-  CA `7LbYA1KmuXYU93PHLVk9GzEwwmqsoE2S5ts3Y7x5pump`
+- RHOSIE: $48,763 1h vol, $4,614 mcap, +11% 1h  
+  CA `33YsYFNRwGXtwtpatLQNEtiqPWTLLfWbDMjFc4sG4egX`
