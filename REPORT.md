@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T16:02:19Z (paper trading, never real money)
+Updated 2026-12-09T16:17:24Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 279 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3814 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 278 routine calls and 0 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 3816 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-09T16:02:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:01Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 16:16Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 15:54Z Minis (FINAL_STRETCH, $17,052 mcap, $10,149 5m vol): PASS at conviction 3, PASS: chasing spike, 5m candle +67% at 3.8x hourly pace, with a 22-copy vamp field splitting the crowd. Chart is saw-tooth. (V1, V6, V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-09T16:02:19Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 44, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 6, dumped 43, flat 2, open 1 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
-- too new / sniping: blocked 35, ran 5, dumped 29, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 6, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: MIM up to 1.78x  
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
   - ran: Tailed up to 2.82x  
@@ -191,13 +191,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Not quiet. The movers are fresh pump.fun and PumpSwap launches (under 2h old, most with 55-85% buys) riding joke and animal names. The cat sub-theme (Quantum Cat, Post Quantum Cat) is fading as its volume dies, and the older holdovers (chomik, LC, Clownflare) are fading too. The crawler's $57.9k figure for "one" conflicts with the raw scan ($1.3k cap, zero 5m volume, -98% in 1h), so I'm trusting the scan and dropping it. Setups to research, not buys: Gemini Minis (~$17k cap, $10.1k 5m, 64% buys) is the only coin near the FINAL_STRETCH bar, with invalidation at 5m buys under 50% or 5m volume halving; Cupsey ($172k cap, $72k 5m, 83% buys) clears the MIGRATED bar but is +175% in an hour, so it's only interesting on a pullback that holds buys. Kleithron (KLTH, $14k cap, $18.7k 5m) is too early to call, so watch it. Holder, dev and bundle checks still run on each before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Cupsey: $295,093 1h vol, $1,175 mcap, -99% 1h  
+  CA `8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump`
+- TopG: $147,215 1h vol, $16,648 mcap, -37% 1h  
+  CA `41i4VAi7yGKSsX7vt3hTHtVDLgzAF1vgS46RoEBrJXmM`
 - TopP: $130,852 1h vol, $42,973 mcap, +68% 1h  
   CA `6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK`
-- 401P: $90,168 1h vol, $1,916 mcap, +5% 1h  
-  CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
-- Union: $68,979 1h vol, $12,248 mcap, +55% 1h  
+- Union: $53,525 1h vol, $11,809 mcap, -49% 1h  
   CA `BHxRieQC68b8WxAWLuXRhieDhpq184cBx9U4xKmFpump`
-- profit: $40,713 1h vol, $21,246 mcap, +446% 1h  
-  CA `CSFHKpDLBoubTknH3WbyiJ4wHRNhUWfHRi8R6f9HBWU8`
-- QC: $34,426 1h vol, $6,829 mcap, -73% 1h  
-  CA `CTQmH75Psw4yxiow43x4MJzTaj4xGJ5trk5N37Nr4Emn`
+- LIANG: $45,368 1h vol, $150,701 mcap, -30% 1h  
+  CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
