@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T08:57:55Z (paper trading, never real money)
+Updated 2026-12-09T09:13:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 292 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3751 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 291 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3756 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T08:57:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:57Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 09:12Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:08Z UEI (MIGRATED, $1,003,133 mcap, $4,506 5m vol): PASS at conviction 3, PASS: UEI is 7% off its high, with 5m flow below pace and $4.5k on the 5m. Blocker: chasing, flow below pace. (V1, V6)  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
+- 08:59Z APE (no setup, $11,531 mcap, $18,350 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `HJiP9BKJzZEeseqv8ZqaapeA7cCikK2nfKB5J7Bkpump`
 - 08:53Z vaporwave (FINAL_STRETCH, $18,841 mcap, $3,530 5m vol): PASS at conviction 3, PASS — chasing spike: +61% on the 5m, 3.6% off a 3h peak, on a saw-tooth chart with top 10 at 24% and a 0.3-day-old site. Blocker: chasing spike (V1, V6, V13).  
   CA `6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE`
 - 08:51Z URANUS (DIP, $194,058 mcap, $4,131 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
@@ -92,14 +96,10 @@ Updated 2026-12-09T08:57:55Z (paper trading, never real money)
   CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
 - 08:15Z dogtwt  (FINAL_STRETCH, $16,628 mcap, $2,573 5m vol): REJECT, Top 10 hold 29.7% ex-pool (>25%) (V13)  
   CA `6X9xUnoEvMrSPGhCXdrQC52WkBmg5QK9bQ1cx5PApump`
-- 08:05Z W&K (MIGRATED, $33,740 mcap, $3,649 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
-  CA `2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump`
-- 07:55Z URANUS (DIP, $128,611 mcap, $2,118 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 43, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 43, flat 3, open 1 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
-- too new / sniping: blocked 34, ran 4, dumped 30, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 4, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
   - ran: MIM up to 1.78x  
@@ -139,7 +139,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
-- other: blocked 13, ran 6, dumped 7, flat 0, open 0 (mixed)
+- other: blocked 14, ran 6, dumped 8, flat 0, open 0 (mixed)
   - ran: CRYPTO up to 1.64x  
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
   - ran: Even up to 2.06x  
@@ -189,13 +189,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 Meta right now is split. Fresh glyph and parody pump.fun launches (der, ₿, ®️, Clownflare, pigonterminal) printed volume with zero 5m buys and are down 95-98% on the hour, so that's fading, not a theme to chase. The live money is in older, buyer-heavy coins: UEI (10.5h, $849k cap, 82% buys), LILBOO (20h, $457k, 77%) and URANUS (22h, $182k, 78%, +78% 1h), rising on real buyers but with 5m volume of only $1.4-4.4k, under the $10k bar. Cat names are the web-confirmed Cat-Themed category but aren't clearly running yet (limecat is dead, Wizard Cat is 349h old at 85% buys). The setup to research is ForeFork: $158k cap, $12k 5m volume, 84% buys while down only 36% on the hour, a DIP entry only if buyers hold; invalidation is 5m buys dropping under half or 5m volume halving. The summary's numbers conflict with scan_movers (Clownflare shows $1.4k cap and -98%, der is about 1h old, not 6 min), so I'm using the raw scan and dropping the Clownflare call; the Trump-dinner headlines are demand-down news and not part of this tape. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ForeFork: $201,863 1h vol, $158,086 mcap, -36% 1h  
-  CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
-- terminal: $137,832 1h vol, $1,280 mcap, -95% 1h  
+- terminal: $137,837 1h vol, $1,269 mcap, -95% 1h  
   CA `6dJxCtHbx4DTugdypTBuQL6V4PH4empDy1gjUqkxpump`
-- LDR: $66,403 1h vol, $94,543 mcap, +100% 1h  
-  CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+- UEI: $67,219 1h vol, $998,057 mcap, +11% 1h  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
 - W&K: $63,412 1h vol, $55,967 mcap, +30% 1h  
   CA `2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump`
-- Clownflare: $51,679 1h vol, $1,327 mcap, -98% 1h  
-  CA `4GaEuJzeQLk9QMeXLq1VqxmmoYinGeE4XvCufq7vpump`
+- URANUS: $48,108 1h vol, $194,058 mcap, +36% 1h  
+  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
+- GIF: $42,013 1h vol, $12,065 mcap, +575% 1h  
+  CA `DUkAmKmDX9gcZgBma73gDNg4uQhccUg7rznMzNScpump`
