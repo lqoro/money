@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T19:34:16Z (paper trading, never real money)
+Updated 2026-12-09T19:49:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 275 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3839 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3839 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T19:34:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:33Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 19:48Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:44Z PERRY (no setup, $12,106 mcap, $4,827 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `AYXk9DpAPPS1auGsiD2ZMtjRJSzzvVw8KpqVjdUxpump`
+- 19:41Z smol (MIGRATED, $91,806 mcap, $16,181 5m vol): PASS at conviction 3, PASS — smol is 22 minutes old, still bleeding off a bond spike, with no printed higher low and no catalyst for a bottom buy. Too new (V1, V6).  
+  CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
 - 19:34Z Aliens (FINAL_STRETCH, $20,525 mcap, $2,419 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `28eFjDeKaojH6WiZTqXEP2egbJhduLEjHtR5uRq4pump`
 - 19:33Z cashcow (FINAL_STRETCH, $13,661 mcap, $14,566 5m vol): PASS at conviction 2, PASS: cashcow is a 2-minute-old spike in a 16-copy name field with zero radar mentions. Chasing, too new, no story. (V1, V6)  
@@ -92,34 +96,30 @@ Updated 2026-12-09T19:34:16Z (paper trading, never real money)
   CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
 - 19:07Z gwekko (MIGRATED, $30,291 mcap, $6,468 5m vol): PASS at conviction 2, PASS: not the leader of its own gwekko field (GWEKKO is bigger), about one minute old, no printed higher low, zero buzz. Vamp bait. (V1, V3)  
   CA `3iU78xV1MeqD8XYLfPxjMBeVRaJz4ybYC9LMWZtWSdNC`
-- 19:00Z TYRION (MIGRATED, $61,585 mcap, $18,039 5m vol): PASS at conviction 3, PASS: mid-range entry, first resistance only 1.17x away, and a 22-copy vamp field with a 5.3% bundle. Blockers: "mid-range", "target too close", "split crowd" (V1, V3, V6).  
-  CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
-- 18:55Z MADDENGIFS (MIGRATED, $49,058 mcap, $2,191 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
-  CA `7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 43, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 6, dumped 43, flat 1, open 2 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 38, ran 5, dumped 30, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 38, ran 5, dumped 31, flat 1, open 1 (saving losses: keep it)
   - ran: BTC up to 3.82x  
     CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
-- too new / sniping: blocked 37, ran 7, dumped 29, flat 0, open 1 (saving losses: keep it)
-  - ran: MIM up to 1.78x  
-    CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
+- too new / sniping: blocked 37, ran 6, dumped 29, flat 0, open 2 (saving losses: keep it)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
+  - ran: Engrave up to 1.81x  
+    CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
 - near the high / chasing: blocked 32, ran 5, dumped 26, flat 0, open 1 (saving losses: keep it)
   - ran: AMC up to 1.88x  
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
@@ -127,21 +127,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
   - ran: FIREGOAT up to 1.6x  
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
-- RugCheck danger: blocked 26, ran 3, dumped 21, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 25, ran 3, dumped 20, flat 2, open 0 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- other: blocked 16, ran 7, dumped 7, flat 0, open 2 (mixed)
+- other: blocked 17, ran 7, dumped 7, flat 0, open 3 (mixed)
   - ran: CRYPTO up to 1.64x  
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
   - ran: Even up to 2.06x  
     CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
   - ran: ALM up to 1.62x  
     CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
-- falling knife (code): blocked 15, ran 3, dumped 12, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
@@ -191,13 +191,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Not quiet. The live movers are fresh pumpswap and pump.fun launches under about 1.5h old, and the money is in shock-name pumps and character-name pumps, not the Trump gala headlines. Two themes are rising: shock/social names, led by SAH ($153k cap, $73k 5m, 65% buys), and character names, led by TYRION ($61k cap, $18.7k 5m, 61% buys), with a second TYRION ticker at $29k that looks like a copy (vamp risk, unverified). Animal joke coins are fading: SadCat, BUFDOG, BISCUITS and DOG are all at about $1k cap or $0 5m volume, down about 98%, so the crawler's claim that SadCat and BUFDOG meet the MIGRATED bar is wrong and I'm ignoring it. UPDUCK has buyers (85%) but only $6.3k 5m, so it fails the $10k bar; BOB is churn and 401K conflicts between crawler and scan, so it's unverified and not a setup. Setups to research now, probe-sized at conviction 5-6 until holder, dev and bundle checks clear: SAH and TYRION ($61k). Exit if 5m buys fall under 50% or 5m volume drops below half its hourly pace, and the stop sits where the thesis breaks.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SAH: $236,240 1h vol, $1,324 mcap, -99% 1h  
-  CA `4Sbf8k333496oVVrL152txSpkbFbmCBkz93N8SJSpump`
+- TYRION: $168,235 1h vol, $1,282 mcap, -98% 1h  
+  CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
 - Mittens: $168,158 1h vol, $38,249 mcap, +47% 1h  
   CA `Ee7bXdJtTHtbHGQbQePLGcLKyiF5dVkr3Go62Ptxpump`
+- smol: $118,146 1h vol, $91,806 mcap, +200% 1h  
+  CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
 - UPDUCK: $98,883 1h vol, $135,171 mcap, +212% 1h  
   CA `G9W5MTP2Lp6brzyV1QNP9qiY59SCJ78KpFc3dxoBpump`
-- 401K: $56,845 1h vol, $2,537 mcap, -91% 1h  
+- 401K: $56,854 1h vol, $2,520 mcap, -91% 1h  
   CA `3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump`
-- KOTAKO: $46,131 1h vol, $23,019 mcap, -10% 1h  
-  CA `82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump`
