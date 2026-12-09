@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T09:13:10Z (paper trading, never real money)
+Updated 2026-12-09T09:28:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 291 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3756 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 290 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3757 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T09:13:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:12Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 09:27Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:18Z ForeFork (DIP, $164,190 mcap, $18,995 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
+- 09:16Z LDR (MIGRATED, $116,727 mcap, $2,648 5m vol): PASS at conviction 3, PASS. Flow below pace, sellers winning, no printed higher low. Thin tech story, 22-copy ticker field. (V1, V6, V13)  
+  CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
 - 09:08Z UEI (MIGRATED, $1,003,133 mcap, $4,506 5m vol): PASS at conviction 3, PASS: UEI is 7% off its high, with 5m flow below pace and $4.5k on the 5m. Blocker: chasing, flow below pace. (V1, V6)  
   CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
 - 08:59Z APE (no setup, $11,531 mcap, $18,350 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -92,28 +96,24 @@ Updated 2026-12-09T09:13:10Z (paper trading, never real money)
   CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
 - 08:30Z LDR (MIGRATED, $94,543 mcap, $2,798 5m vol): PASS at conviction 2, PASS: LDR's 5m flow is at 0.51x its hourly pace, sellers outnumber buyers 45 to 32, and there is no printed higher low, just a saw-tooth spike off a $22 to $100 run. 23 same-ticker copies. (V1, V6, V13)  
   CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- 08:22Z UEI (MIGRATED, $849,198 mcap, $4,424 5m vol): PASS at conviction 3, PASS: 5m flow is $4.4k at 0.86x the hourly pace, under the $10k bar, and it's one of 22 copies with no story on the radar. Blocker: "flow below pace" (V1, V6).  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- 08:15Z dogtwt  (FINAL_STRETCH, $16,628 mcap, $2,573 5m vol): REJECT, Top 10 hold 29.7% ex-pool (>25%) (V13)  
-  CA `6X9xUnoEvMrSPGhCXdrQC52WkBmg5QK9bQ1cx5PApump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 43, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 44, flat 3, open 0 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 45, ran 6, dumped 36, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 45, ran 5, dumped 36, flat 2, open 2 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: GYAT up to 1.57x  
     CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
   - ran: BTC up to 3.82x  
     CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
-- near the high / chasing: blocked 34, ran 5, dumped 28, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 4, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: AMC up to 1.88x  
@@ -127,12 +127,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
-- RugCheck danger: blocked 29, ran 2, dumped 24, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 29, ran 2, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
-- falling knife (code): blocked 17, ran 3, dumped 14, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
@@ -189,13 +189,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 Meta right now is split. Fresh glyph and parody pump.fun launches (der, ₿, ®️, Clownflare, pigonterminal) printed volume with zero 5m buys and are down 95-98% on the hour, so that's fading, not a theme to chase. The live money is in older, buyer-heavy coins: UEI (10.5h, $849k cap, 82% buys), LILBOO (20h, $457k, 77%) and URANUS (22h, $182k, 78%, +78% 1h), rising on real buyers but with 5m volume of only $1.4-4.4k, under the $10k bar. Cat names are the web-confirmed Cat-Themed category but aren't clearly running yet (limecat is dead, Wizard Cat is 349h old at 85% buys). The setup to research is ForeFork: $158k cap, $12k 5m volume, 84% buys while down only 36% on the hour, a DIP entry only if buyers hold; invalidation is 5m buys dropping under half or 5m volume halving. The summary's numbers conflict with scan_movers (Clownflare shows $1.4k cap and -98%, der is about 1h old, not 6 min), so I'm using the raw scan and dropping the Clownflare call; the Trump-dinner headlines are demand-down news and not part of this tape. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- terminal: $137,837 1h vol, $1,269 mcap, -95% 1h  
-  CA `6dJxCtHbx4DTugdypTBuQL6V4PH4empDy1gjUqkxpump`
+- ForeFork: $170,155 1h vol, $173,460 mcap, -8% 1h  
+  CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
+- GIF: $68,995 1h vol, $5,996 mcap, +235% 1h  
+  CA `DUkAmKmDX9gcZgBma73gDNg4uQhccUg7rznMzNScpump`
 - UEI: $67,219 1h vol, $998,057 mcap, +11% 1h  
   CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- W&K: $63,412 1h vol, $55,967 mcap, +30% 1h  
-  CA `2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump`
-- URANUS: $48,108 1h vol, $194,058 mcap, +36% 1h  
-  CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
-- GIF: $42,013 1h vol, $12,065 mcap, +575% 1h  
-  CA `DUkAmKmDX9gcZgBma73gDNg4uQhccUg7rznMzNScpump`
+- LDR: $60,341 1h vol, $116,727 mcap, +70% 1h  
+  CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+- APE: $22,148 1h vol, $13,183 mcap, +195% 1h  
+  CA `HJiP9BKJzZEeseqv8ZqaapeA7cCikK2nfKB5J7Bkpump`
