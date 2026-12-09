@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T04:56:14Z (paper trading, never real money)
+Updated 2026-12-09T05:11:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 315 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3707 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 313 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3709 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-09T04:56:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:55Z: 10 coins, 10 with pairs, 0 passed the market filters, 0 researched
+- 05:10Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 04:48Z Retail (MIGRATED, $126,988 mcap, $31,737 5m vol): PASS at conviction 3, PASS: "target too close" and "split crowd". Retail is a copy in a 24-coin vamp field, and the first resistance is only 1.17x away. (V1, V3, V6)  
@@ -193,11 +193,11 @@ Trencher: The movers are fresh pump.fun launches under about 2 hours old, with p
 ## Moving most in its scans, last 30 min (1h volume)
 - Retail: $337,240 1h vol, $119,157 mcap, +396% 1h  
   CA `28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump`
-- Billy: $74,767 1h vol, $6,179 mcap, -75% 1h  
-  CA `6PLsoJdVh7cBhaEPdebB2cHeU8zsXqtdtZ7fydkSpump`
-- Children: $61,889 1h vol, $8,912 mcap, +255% 1h  
+- DUGE: $192,737 1h vol, $1,230 mcap, -100% 1h  
+  CA `4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump`
+- Children: $69,427 1h vol, $2,081 mcap, -17% 1h  
   CA `4Bs2m7TZkCymT3MUhCSSouZP3tY6o64fDMWD4Ch5pump`
-- UEI: $57,724 1h vol, $636,247 mcap, -4% 1h  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- Solmas: $48,983 1h vol, $1,945 mcap, -80% 1h  
-  CA `6iBHpKXtZu5aGXbtVrYd6KW2CGaLzSVzi389TBJNpump`
+- UBF: $43,755 1h vol, $425,529,491 mcap, +4% 1h  
+  CA `GqnGXHfVyQWvCSEmqzAEMyHe8XdPmYJzNMxCYcqFpump`
+- Retail: $43,454 1h vol, $3,376 mcap, -29% 1h  
+  CA `DTSQa6yCZFUjnngpzx2Y7w7123MbL9F3AkwPBYMMpump`
