@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T10:13:37Z (paper trading, never real money)
+Updated 2026-12-09T10:28:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 288 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3765 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 50 coins being followed, 3766 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-09T10:13:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:13Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 10:27Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:17Z JOSE (MIGRATED, $41,247 mcap, $26,139 5m vol): PASS at conviction 3, PASS — chasing spike: 5m up 31% with no printed higher low, 17 minutes old, 23 same-name copies and no story I can find. Blocker: "chasing spike" (V1, V6).  
+  CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
 - 10:04Z ForeFork (DIP, $113,007 mcap, $6,488 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
   CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
 - 10:02Z LDR (MIGRATED, $169,810 mcap, $5,629 5m vol): PASS at conviction 3, PASS: flow below pace (0.8x hourly, 43% buys) in the shallow band with no breakout. Also a crowded ticker, 22 copies. (V1, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-09T10:13:37Z (paper trading, never real money)
   CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
 - 09:16Z LDR (MIGRATED, $116,727 mcap, $2,648 5m vol): PASS at conviction 3, PASS. Flow below pace, sellers winning, no printed higher low. Thin tech story, 22-copy ticker field. (V1, V6, V13)  
   CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- 09:08Z UEI (MIGRATED, $1,003,133 mcap, $4,506 5m vol): PASS at conviction 3, PASS: UEI is 7% off its high, with 5m flow below pace and $4.5k on the 5m. Blocker: chasing, flow below pace. (V1, V6)  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,6 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
   - ran: BTC up to 3.82x  
     CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
+- too new / sniping: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
+  - ran: Pseudonymous up to 1.73x  
+    CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
+  - ran: MIM up to 1.78x  
+    CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
+  - ran: Tailed up to 2.82x  
+    CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
 - near the high / chasing: blocked 33, ran 4, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
@@ -120,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
-- too new / sniping: blocked 33, ran 4, dumped 29, flat 0, open 0 (saving losses: keep it)
-  - ran: Pseudonymous up to 1.73x  
-    CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
-  - ran: MIM up to 1.78x  
-    CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
-  - ran: Tailed up to 2.82x  
-    CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
 - RugCheck danger: blocked 28, ran 2, dumped 24, flat 2, open 0 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
   - ran: ALM up to 1.62x  
     CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
-- bundles over the line: blocked 11, ran 0, dumped 8, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
 - falling knife / no higher low: blocked 4, ran 0, dumped 2, flat 1, open 1 (too few played out to judge)
 - crowd leaving / fading volume: blocked 3, ran 1, dumped 2, flat 0, open 0 (saving losses: keep it)
   - ran: Shitcoin up to 1.55x  
@@ -193,11 +193,11 @@ The tape has two themes. First, fresh pump.fun joke launches (WINTER, GifPump, T
 ## Moving most in its scans, last 30 min (1h volume)
 - ForeFork: $159,854 1h vol, $117,535 mcap, -26% 1h  
   CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
+- WINTER: $89,102 1h vol, $7,360 mcap, +262% 1h  
+  CA `BXYhLw466Ugpcm1348spAWYevZ6GtnisBZwTQd5Mpump`
 - LDR: $84,506 1h vol, $178,105 mcap, +67% 1h  
   CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- UEI: $65,292 1h vol, $1,040,577 mcap, -3% 1h  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- W&K: $39,137 1h vol, $14,209 mcap, -76% 1h  
+- JOSE: $69,439 1h vol, $47,479 mcap, +60% 1h  
+  CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
+- W&K: $35,689 1h vol, $12,721 mcap, -78% 1h  
   CA `2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump`
-- APE: $33,902 1h vol, $4,467 mcap, +14% 1h  
-  CA `HJiP9BKJzZEeseqv8ZqaapeA7cCikK2nfKB5J7Bkpump`
