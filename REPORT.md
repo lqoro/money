@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T00:08:16Z (paper trading, never real money)
+Updated 2026-12-09T00:23:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 333 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3646 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 75 coins being followed, 3649 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T00:08:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:07Z: 14 coins, 14 with pairs, 0 passed the market filters, 0 researched
+- 00:22Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:18Z Cloudfart (MIGRATED, $33,231 mcap, $35,851 5m vol): PASS at conviction 2, PASS. Cloudfart is 5 minutes old, up 130% on its last 5m candle, and one of 23 copies of the same name. Blocker: "chasing spike" (V1, V6, V3).  
+  CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
+- 00:15Z BITCAT (MIGRATED, $315,604 mcap, $4,285 5m vol): PASS at conviction 3, PASS: flow below pace. BITCAT is 5m volume at 0.67x its hourly pace, and the 20-copy field and 7-hour-old website are against it. Shallow band, no breakout. (V1, V3, V6)  
+  CA `EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump`
 - 00:01Z UEI (MIGRATED, $715,473 mcap, $4,298 5m vol): PASS at conviction 3, PASS — UEI is 5m-thin ($4.3k, under the $10k gate) and running at 0.69x its hourly pace, with a 23-copy ticker field. It's a shallow-band breakout with no flow. (V1, V6, V13)  
   CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
 - 23:57Z bullieve (DIP, $86,462 mcap, $11,257 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.51x the hour's pace, under 0.6x)  
@@ -92,28 +96,24 @@ Updated 2026-12-09T00:08:16Z (paper trading, never real money)
   CA `HgvzPNvSUq6QPdSxcjavAwi6CHGVdH8kANqZtbWZpump`
 - 23:30Z BITCAT (MIGRATED, $331,820 mcap, $6,069 5m vol): PASS at conviction 3, PASS: BITCAT has clean holders, but 5m flow is $6k at 0.11x its hourly pace, the team's site doesn't show this CA, and the cat theme has faded to 0.07x pace. Blocker: flow below pace. (V1, V3, V6)  
   CA `EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump`
-- 23:26Z RUMORS (MIGRATED, $303,090 mcap, $16,290 5m vol): PASS at conviction 4, PASS: flow below pace (5m at 0.25x hourly), 23-copy ticker field, no catalyst found. The coin's attention is leaving. (V1, V6, V13)  
-  CA `CV8u678L71xAv21rGRjnaxvXkHsXvsb99w8z1NCNpump`
-- 23:17Z UEI (MIGRATED, $769,809 mcap, $3,428 5m vol): PASS at conviction 3, PASS — chasing near the high, flow below pace, and a 23-copy ticker field with the crowd split. Blocker: "chasing" and "flow below pace". (V1, V6, V13)  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 8, dumped 39, flat 1, open 1 (saving losses: keep it)
-  - ran: .ass up to 1.73x  
-    CA `F9ZDgrLkYuFPbb4XEj87VrtjdwZf5WNpNH3NG2zVpump`
+- top 10 over 25%: blocked 48, ran 7, dumped 39, flat 1, open 1 (saving losses: keep it)
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-- flow below pace: blocked 44, ran 5, dumped 35, flat 3, open 1 (saving losses: keep it)
+  - ran: ZOGE up to 1.67x  
+    CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
+- flow below pace: blocked 44, ran 5, dumped 34, flat 3, open 2 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: BITCOINER up to 2.31x  
     CA `CKwQRjstPx26hpUQ4smZHAPziNTemFERyMq5qiwhpump`
   - ran: GYAT up to 1.57x  
     CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
-- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 5, dumped 31, flat 0, open 1 (saving losses: keep it)
   - ran: B00B5 up to 2.5x  
     CA `H9WstqV6xgafTAy3sESr5xTMbmpTd6zXJon8fYztpump`
   - ran: SAT up to 1.53x  
@@ -139,7 +139,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
-- other: blocked 16, ran 6, dumped 9, flat 0, open 1 (mixed)
+- other: blocked 16, ran 7, dumped 9, flat 0, open 0 (mixed)
   - ran: Bog up to 1.58x  
     CA `8fXxZWYUjGozVrfdwC1Rfk8KLhdDHi8891jA7qgppump`
   - ran: CRYPTO up to 1.64x  
@@ -210,13 +210,13 @@ NOT SETUPS: Clownflare, SI, BILLY, Pumpmas, TWO (all dead or fading). The Trump 
 Not financial advice. Nothing was bought.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- AMERICA: $440,247 1h vol, $1,157 mcap, -98% 1h  
+  CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
 - bullieve: $262,863 1h vol, $89,785 mcap, +204% 1h  
   CA `v6VrXG7w7ANDYfEBtQ2Y8Yegbmss4WCStGDinQepump`
-- INU: $98,095 1h vol, $60,133 mcap, -56% 1h  
-  CA `A6WYcrCCxb1vFxZ2SMju9YUFMcnhtkwQC8vFDYLpnL6A`
+- BITCAT: $77,046 1h vol, $315,604 mcap, -9% 1h  
+  CA `EiM3h4mnZR9xuWysArnUSJoR577gWNxDfY2QLFTYpump`
 - UEI: $73,477 1h vol, $711,886 mcap, -1% 1h  
   CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- ESSKETITTT: $62,854 1h vol, $2,674 mcap, +49% 1h  
+- ESSKETITTT: $62,980 1h vol, $2,387 mcap, +33% 1h  
   CA `ArhqeTyMZxUw5PRbLj88ZHLZgCtdRaMscNABRWY1pump`
-- SI: $43,327 1h vol, $1,615 mcap, -98% 1h  
-  CA `J1CZoX5MAuyhrakEvXjKwRspV4yQNFW2BfTCXn3jpump`
