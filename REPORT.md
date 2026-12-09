@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T05:56:35Z (paper trading, never real money)
+Updated 2026-12-09T06:11:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 306 routine calls and 0 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 3720 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 305 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3722 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T05:56:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:55Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 06:11Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:05Z UEI (MIGRATED, $822,037 mcap, $4,589 5m vol): PASS at conviction 3, PASS: 9.6% off the high, 5m flow at 0.88x pace on $4.6k, and the first resistance is only 1.1x away. Chasing a 22-copy ticker. (V1, V6)  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
+- 05:57Z vaporwave (FINAL_STRETCH, $13,129 mcap, $22,295 5m vol): REJECT, Dev holds 3.7% (>1%) (V13, V17)  
+  CA `6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE`
 - 05:34Z Retail (MIGRATED, $222,556 mcap, $22,062 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.46x hourly), too new and still bleeding off its bond spike, 18-copy 'retail' field with a bigger same-ticker token. Pass. (V1, V6)  
   CA `28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump`
 - 05:33Z Cupsey (MIGRATED, $187,559 mcap, $98,034 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,10 +96,6 @@ Updated 2026-12-09T05:56:35Z (paper trading, never real money)
   CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
 - 04:34Z UEI (MIGRATED, $634,405 mcap, $4,098 5m vol): PASS at conviction 2, PASS: no printed higher low, flow under pace, no catalyst on a 30%-off bottom buy. Blocker: "no higher low" (V1, V6).  
   CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- 04:29Z FARTMAS (FINAL_STRETCH, $14,287 mcap, $10,146 5m vol): PASS at conviction 3, PASS: sellers are 2.7x buyers on 5m, 1h is +757% off a copy theme with 9 tickers and no catalyst. Chasing a spike, not a setup. (V1, V6, V13)  
-  CA `91vyP3wZUNDpkPisyQCGmtN7AgFnR2wDySNF6e8ypump`
-- 04:20Z DUGE (DIP, $355,982 mcap, $11,453 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
-  CA `4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -191,13 +191,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 The tape is a fresh-launch meta: pump.fun coins under about 2 hours old with plain, joke or character names and buy-leaning flow, led by Cupsey (98k 5m, 70% buys, ~$188k cap, 6 min old), Retail (23k 5m, 54% buys, ~$217k cap, 1.1h old) and Sendor (8.9k 5m, 59% buys, +329% 1h, ~$7k cap). A second, thinner theme is quantum, carried by quantumaxinu ("max", ~$32k cap, 30k 5m, 51% buys), which the crawler's quantum and cryptography narratives support. Dog, cat and holiday names are fading in scan_movers (DUGE at 0 5m volume and -99% 1h, Wizard Cat at 209 5m, FARTMAS at 0% buys and -89%), so I'm discarding the crawler's contrary DUGE, Retail and FARTMAS figures, which don't match scan, and the Trump dinner headlines aren't showing up as any Trump-named coin in the tape. Setups to research, nothing bought: Cupsey and Retail are the only movers that clear the $70k cap and $10k 5m recon filters, so run holder, dev and bundle checks on both and look for a first pullback that holds 5m volume above $10k with buyers back, invalidation under that pullback's low, rather than chasing a six-minute-old launch; Max only if its buy ratio climbs past 60%, and Sendor only once its 5m volume clears $10k. The market is not quiet, so this is a research list, not a pass. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Retail: $581,962 1h vol, $216,670 mcap, +94% 1h  
-  CA `28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump`
-- Cupsey: $295,563 1h vol, $187,559 mcap, +189% 1h  
-  CA `5uPwD3JCtc3VjTji6iN5HW6EwnMkgiqzjqzYL9CEpump`
-- UBF: $40,576 1h vol, $431,778,443 mcap, +2% 1h  
+- UEI: $62,535 1h vol, $822,037 mcap, +32% 1h  
+  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
+- DUMBMONEY: $54,472 1h vol, $3,986 mcap, +50% 1h  
+  CA `4DdyDnKPbbPj4ycDU7Lera2yKQJQG2yR5xn43Wfmpump`
+- UBF: $41,364 1h vol, $436,390,419 mcap, +3% 1h  
   CA `GqnGXHfVyQWvCSEmqzAEMyHe8XdPmYJzNMxCYcqFpump`
-- max: $29,756 1h vol, $32,506 mcap, +30% 1h  
-  CA `cpRAGK3YJTbjn9sKUupRSjkkhgceZnqvCbsacZqpump`
-- DUGE: $29,059 1h vol, $1,376 mcap, -99% 1h  
-  CA `4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump`
+- Insider: $27,539 1h vol, $7,271 mcap, +227% 1h  
+  CA `CSjN863GMwZjnSos4U9Jp87HUDx15codxFak6zgWpump`
+- SENDOR: $25,684 1h vol, $1,735 mcap, +4% 1h  
+  CA `GsBRuefuafhyvNG4QMyxUPH1fH2JJdJCLHJuLqV9pump`
