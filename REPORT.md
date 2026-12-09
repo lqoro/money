@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T14:15:42Z (paper trading, never real money)
+Updated 2026-12-09T14:30:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 275 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3797 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
+- Watch log: 49 coins being followed, 3799 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T14:15:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:14Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 14:29Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:24Z one (MIGRATED, $61,406 mcap, $33,118 5m vol): PASS at conviction 2, PASS: "chasing" and "too new." 17-minute-old migration, 7.5% off its own high, 3.45x hourly pace on 5m, up 137% in the hour, and 15 same-ticker copies with a bigger leader. Nothing printed structure yet (V1, V3, V6).  
+  CA `5ivuqAJZhFHY6piorKajsVtXePZhCRyRB6msRRo4pump`
+- 14:19Z LIANG (MIGRATED, $208,543 mcap, $1,785 5m vol): REJECT, 5m volume $1,785 is dead (<$2,000) (V1)  
+  CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
 - 14:11Z QC (FINAL_STRETCH, $17,116 mcap, $7,311 5m vol): PASS at conviction 3, PASS: chasing spike, split crowd, bundle cluster 5.3%, no verified CA on project X. A 23-copy cat field after an 8x hour, not a pullback (V1, V3, V6, V13).  
   CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
 - 14:08Z one (FINAL_STRETCH, $16,654 mcap, $56,018 5m vol): PASS at conviction 2, PASS: five-minute-old pump.fun copy with a 607% spike, no socials, and no story behind "one unite the trenches." Blocker "chasing spike" plus "too new." (V1, V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-09T14:15:42Z (paper trading, never real money)
   CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
 - 13:32Z UPDOG (DIP, $53,549 mcap, $22,898 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 30.4% of supply (>20%) (V17)  
   CA `7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump`
-- 13:19Z JOSE (DIP, $91,054 mcap, $2,232 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
-  CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
-- 13:19Z dog (FINAL_STRETCH, $16,991 mcap, $24,741 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `9LNvYtVDauQyy9sCkWRHc51FJ7FVp4kHt7wCiQbVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,6 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
+- too new / sniping: blocked 32, ran 5, dumped 26, flat 0, open 1 (saving losses: keep it)
+  - ran: MIM up to 1.78x  
+    CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
+  - ran: Tailed up to 2.82x  
+    CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
+  - ran: Cloudfart up to 1.81x  
+    CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
 - near the high / chasing: blocked 31, ran 6, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: AMC up to 1.88x  
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
@@ -120,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
   - ran: FIREGOAT up to 1.6x  
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
-- too new / sniping: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
-  - ran: MIM up to 1.78x  
-    CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
-  - ran: Tailed up to 2.82x  
-    CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
-  - ran: Cloudfart up to 1.81x  
-    CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
 - RugCheck danger: blocked 30, ran 3, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
@@ -152,9 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 5, ran 1, dumped 2, flat 1, open 1 (saving losses: keep it)
   - ran: chomik up to 1.52x  
     CA `EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM`
-- vamp / copycat: blocked 3, ran 1, dumped 2, flat 0, open 0 (saving losses: keep it)
-  - ran: LDR up to 1.51x  
-    CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+- thin 5m volume: blocked 3, ran 0, dumped 2, flat 0, open 1 (too few played out to judge)
 
 ## Daily review (2026-12-09, claude-opus-5-5)
 No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple plan, every setup and every stage is negative, and even before the 9.2% average round-trip cost the gross result is about -2.8%. DIP looks least bad (n=17, -4.2% net, about +4.3% gross), but 17 coins from a single day can't be told apart from zero or from the other setups. The negative overall number is fairly firm. The differences between subgroups are noise. The routine model made zero would-buys, so there's nothing to compare its buys against. The 84 coins it turned down averaged -15.0%, so turning them down was right, but it never showed it can pick a winner.
@@ -195,11 +193,11 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Not quiet, but narrow. The live meta is dog and animal joke names on pump.fun: UPDOG, Karabaş "The Loyal Dog", BUDDY "Bitcoin Dog", and Quantum Cat (QC) as the cat version, with fresh launches printing 5-minute bursts at 55–67% buys. A second theme is brand-new pump.fun launches whose 5m volume is several times their market cap (Engrave: $14k cap, $16.7k 5m; Karabaş: $5.7k cap, $36.8k 5m), which usually means bots or wash, so that's a farm check, not a buy. UPDOG is the only mover that clears the MIGRATED bar ($53.5k cap, $22.9k 5m, 67% buys, 1.7h old), but it's down 34% over the hour, so it's a research setup only: invalidate if 5m buys drop under 50% or 5m volume halves, and nothing is entered until holder, dev and bundle checks run. The older $150k–$345k coins (LIANG, chomik, FOLD, LILBOO) are down to hundreds of dollars of 5m volume and are fading, so I'm passing on them. The web's Pumpball, ForeFork and JOSE aren't in the raw scan, so I'm not counting them, and the Trump-dinner headlines touch none of these movers. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Pumpball: $208,658 1h vol, $66,667 mcap, -46% 1h  
-  CA `BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy`
-- dog: $71,555 1h vol, $4,106 mcap, +96% 1h  
-  CA `9LNvYtVDauQyy9sCkWRHc51FJ7FVp4kHt7wCiQbVpump`
-- Karabaş: $60,467 1h vol, $3,065 mcap, +22% 1h  
+- one: $115,937 1h vol, $57,938 mcap, +124% 1h  
+  CA `5ivuqAJZhFHY6piorKajsVtXePZhCRyRB6msRRo4pump`
+- UPDOG: $83,752 1h vol, $1,487 mcap, -98% 1h  
+  CA `7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump`
+- Karabaş: $60,664 1h vol, $2,731 mcap, +9% 1h  
   CA `6u9uR1S267GmDehzdBqvtwv773JBbg88XbrBah95pump`
 - QC: $59,013 1h vol, $18,475 mcap, +599% 1h  
   CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
