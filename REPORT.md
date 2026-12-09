@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T05:41:28Z (paper trading, never real money)
+Updated 2026-12-09T05:56:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 309 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3718 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 306 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3720 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-09T05:41:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:40Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 05:55Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 05:34Z Retail (MIGRATED, $222,556 mcap, $22,062 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.46x hourly), too new and still bleeding off its bond spike, 18-copy 'retail' field with a bigger same-ticker token. Pass. (V1, V6)  
@@ -99,13 +99,13 @@ Updated 2026-12-09T05:41:28Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 43, flat 1, open 2 (saving losses: keep it)
-  - ran: SAT up to 1.53x  
-    CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
+- top 10 over 25%: blocked 52, ran 6, dumped 43, flat 1, open 2 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
+  - ran: ALM up to 2.22x  
+    CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
 - flow below pace: blocked 43, ran 5, dumped 35, flat 2, open 1 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
@@ -113,13 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
   - ran: BTC up to 3.82x  
     CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
-- too new / sniping: blocked 37, ran 5, dumped 31, flat 0, open 1 (saving losses: keep it)
-  - ran: SAT up to 1.53x  
-    CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
+- too new / sniping: blocked 36, ran 4, dumped 32, flat 0, open 0 (saving losses: keep it)
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
   - ran: MIM up to 1.78x  
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
+  - ran: Tailed up to 2.82x  
+    CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
 - near the high / chasing: blocked 31, ran 4, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
-- RugCheck danger: blocked 28, ran 2, dumped 23, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 28, ran 2, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -188,16 +188,16 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The movers are fresh pump.fun launches under about 2 hours old, with plain-word or dog-style names and buy-leaning tape. Rising: DUGE (dog name, $356k cap, $11.5k 5m, 82% buys, +307% 1h), Godgwawa ($2.8k 5m, 67% buys, +234% 1h), Retail ($22.8k 5m on an $11.6k cap, 53% buys, 0.1h old) and CIG (+142% 1h, 61% buys). Holiday names are split: Solmas is dead ($11 5m, 33% buys), and FARTMAS spiked +726% on 25% buys, which is distribution, so I'm not touching it. Fading: Billy (-73% 1h), BUCK (zero 5m volume), Olive, and the older UBF and FOLD on thin 5m. Setups to research, nothing bought: DUGE only on a pullback that keeps 5m volume above $10k, invalidation under its pre-dip low; Godgwawa only on a hold above its prior 5m low with buyers back, probe size; Retail is too fresh to size up, research only. Keyhole and GLITCH figures from the crawler don't match scan_movers, so I used scan numbers only. Holder, dev and bundle checks run on each name at research time, and the market isn't quiet, so this is not a pass. Not financial advice.
+The tape is a fresh-launch meta: pump.fun coins under about 2 hours old with plain, joke or character names and buy-leaning flow, led by Cupsey (98k 5m, 70% buys, ~$188k cap, 6 min old), Retail (23k 5m, 54% buys, ~$217k cap, 1.1h old) and Sendor (8.9k 5m, 59% buys, +329% 1h, ~$7k cap). A second, thinner theme is quantum, carried by quantumaxinu ("max", ~$32k cap, 30k 5m, 51% buys), which the crawler's quantum and cryptography narratives support. Dog, cat and holiday names are fading in scan_movers (DUGE at 0 5m volume and -99% 1h, Wizard Cat at 209 5m, FARTMAS at 0% buys and -89%), so I'm discarding the crawler's contrary DUGE, Retail and FARTMAS figures, which don't match scan, and the Trump dinner headlines aren't showing up as any Trump-named coin in the tape. Setups to research, nothing bought: Cupsey and Retail are the only movers that clear the $70k cap and $10k 5m recon filters, so run holder, dev and bundle checks on both and look for a first pullback that holds 5m volume above $10k with buyers back, invalidation under that pullback's low, rather than chasing a six-minute-old launch; Max only if its buy ratio climbs past 60%, and Sendor only once its 5m volume clears $10k. The market is not quiet, so this is a research list, not a pass. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Retail: $581,962 1h vol, $216,670 mcap, +94% 1h  
   CA `28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump`
 - Cupsey: $295,563 1h vol, $187,559 mcap, +189% 1h  
   CA `5uPwD3JCtc3VjTji6iN5HW6EwnMkgiqzjqzYL9CEpump`
-- Children: $63,234 1h vol, $1,828 mcap, -65% 1h  
-  CA `4Bs2m7TZkCymT3MUhCSSouZP3tY6o64fDMWD4Ch5pump`
-- DUGE: $62,187 1h vol, $1,417 mcap, -99% 1h  
+- UBF: $40,576 1h vol, $431,778,443 mcap, +2% 1h  
+  CA `GqnGXHfVyQWvCSEmqzAEMyHe8XdPmYJzNMxCYcqFpump`
+- max: $29,756 1h vol, $32,506 mcap, +30% 1h  
+  CA `cpRAGK3YJTbjn9sKUupRSjkkhgceZnqvCbsacZqpump`
+- DUGE: $29,059 1h vol, $1,376 mcap, -99% 1h  
   CA `4a3ATFefzZpgs7kJDrGZVqqF9NnytyNoWwx9WvBfpump`
-- UEI: $55,749 1h vol, $624,154 mcap, -7% 1h  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
