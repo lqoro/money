@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T19:04:10Z (paper trading, never real money)
+Updated 2026-12-09T19:19:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3833 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
+- Watch log: 49 coins being followed, 3836 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T19:04:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:03Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 19:18Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:10Z LIANG (MIGRATED, $125,233 mcap, $3,658 5m vol): PASS at conviction 2, PASS: 77% off its 24h high, no rising story, and a memorial coin in a 17-copy field is exit liquidity. Blocker: "bottom buy, no catalyst" (V1, V6, V13).  
+  CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+- 19:07Z gwekko (MIGRATED, $30,291 mcap, $6,468 5m vol): PASS at conviction 2, PASS: not the leader of its own gwekko field (GWEKKO is bigger), about one minute old, no printed higher low, zero buzz. Vamp bait. (V1, V3)  
+  CA `3iU78xV1MeqD8XYLfPxjMBeVRaJz4ybYC9LMWZtWSdNC`
 - 19:00Z TYRION (MIGRATED, $61,585 mcap, $18,039 5m vol): PASS at conviction 3, PASS: mid-range entry, first resistance only 1.17x away, and a 22-copy vamp field with a 5.3% bundle. Blockers: "mid-range", "target too close", "split crowd" (V1, V3, V6).  
   CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
 - 18:55Z MADDENGIFS (MIGRATED, $49,058 mcap, $2,191 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-09T19:04:10Z (paper trading, never real money)
   CA `82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump`
 - 18:14Z TYRION (MIGRATED, $45,325 mcap, $4,849 5m vol): PASS at conviction 2, PASS: this TYRION is a copy in a 25-coin vamp field, not the leader, with flow at 0.86x pace and sellers ahead (165 buys, 188 sells on 5m). Blockers: split crowd, flow below pace, no breakout. (V1, V3, V6)  
   CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
-- 17:58Z BISCUITS (MIGRATED, $132,219 mcap, $13,999 5m vol): REJECT, Top 10 hold 35.0% ex-pool (>25%) (V13)  
-  CA `F83Yitcx3MpLPgYrLUnGnRcBmiEYeGz2QRUqAmbVpump`
-- 17:56Z QEYS (FINAL_STRETCH, $13,894 mcap, $19,933 5m vol): PASS at conviction 2, PASS: QEYS is 7 minutes old, its own website shows a different contract address, and the "post-quantum wallet" pitch runs on a 3.6-day-old domain. Blocker: too new / vamp risk. (V1, V3, V7)  
-  CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 37, ran 4, dumped 30, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 37, ran 5, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: BTC up to 3.82x  
     CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
-- too new / sniping: blocked 35, ran 6, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 6, dumped 29, flat 0, open 1 (saving losses: keep it)
   - ran: MIM up to 1.78x  
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
-- near the high / chasing: blocked 33, ran 5, dumped 27, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: AMC up to 1.88x  
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
   - ran: Samantha up to 1.56x  
@@ -150,9 +150,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
 - bundles over the line: blocked 11, ran 0, dumped 10, flat 1, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 4, ran 0, dumped 2, flat 0, open 2 (too few played out to judge)
-- vamp / copycat: blocked 4, ran 1, dumped 2, flat 0, open 1 (saving losses: keep it)
+- vamp / copycat: blocked 4, ran 2, dumped 2, flat 0, open 0 (mixed)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+  - ran: TYRION up to 1.51x  
+    CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
 
 ## Daily review (2026-12-09, claude-opus-5-5)
 No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple plan, every setup and every stage is negative, and even before the 9.2% average round-trip cost the gross result is about -2.8%. DIP looks least bad (n=17, -4.2% net, about +4.3% gross), but 17 coins from a single day can't be told apart from zero or from the other setups. The negative overall number is fairly firm. The differences between subgroups are noise. The routine model made zero would-buys, so there's nothing to compare its buys against. The 84 coins it turned down averaged -15.0%, so turning them down was right, but it never showed it can pick a winner.
@@ -193,13 +195,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Not quiet. The live movers are fresh pumpswap and pump.fun launches under about 1.5h old, and the money is in shock-name pumps and character-name pumps, not the Trump gala headlines. Two themes are rising: shock/social names, led by SAH ($153k cap, $73k 5m, 65% buys), and character names, led by TYRION ($61k cap, $18.7k 5m, 61% buys), with a second TYRION ticker at $29k that looks like a copy (vamp risk, unverified). Animal joke coins are fading: SadCat, BUFDOG, BISCUITS and DOG are all at about $1k cap or $0 5m volume, down about 98%, so the crawler's claim that SadCat and BUFDOG meet the MIGRATED bar is wrong and I'm ignoring it. UPDUCK has buyers (85%) but only $6.3k 5m, so it fails the $10k bar; BOB is churn and 401K conflicts between crawler and scan, so it's unverified and not a setup. Setups to research now, probe-sized at conviction 5-6 until holder, dev and bundle checks clear: SAH and TYRION ($61k). Exit if 5m buys fall under 50% or 5m volume drops below half its hourly pace, and the stop sits where the thesis breaks.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SAH: $427,459 1h vol, $153,164 mcap, +498% 1h  
-  CA `4Sbf8k333496oVVrL152txSpkbFbmCBkz93N8SJSpump`
 - TYRION: $199,077 1h vol, $61,057 mcap, +137% 1h  
   CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
-- UPDUCK: $183,469 1h vol, $132,867 mcap, +333% 1h  
-  CA `G9W5MTP2Lp6brzyV1QNP9qiY59SCJ78KpFc3dxoBpump`
-- TYRION: $82,278 1h vol, $29,205 mcap, +18% 1h  
-  CA `7Yhdv1qDDbS7q6p6MVLsTzohugnAAGnKU4LXugHApump`
-- SadCat: $72,844 1h vol, $1,214 mcap, -98% 1h  
-  CA `BYo2Dv8aiXg4fJdp81XjRNPRVZh1ubzn4GnnUNmQpump`
+- Mittens: $117,280 1h vol, $22,515 mcap, -14% 1h  
+  CA `Ee7bXdJtTHtbHGQbQePLGcLKyiF5dVkr3Go62Ptxpump`
+- KOTAKO: $89,812 1h vol, $16,809 mcap, -3% 1h  
+  CA `82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump`
+- 0101: $62,733 1h vol, $18,145 mcap, -29% 1h  
+  CA `5e7hA6uwV3uA7rhukaEF6shYXQy1ctHJLvzrZ5Yso1o1`
+- 401K: $50,441 1h vol, $21,156 mcap, +801% 1h  
+  CA `3RrcX12JZ7Mk9qu1rsP3HC7PcY1fQkcP7A4m64v8pump`
