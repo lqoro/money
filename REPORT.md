@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T17:33:01Z (paper trading, never real money)
+Updated 2026-12-09T17:48:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3821 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 3824 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-09T17:33:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:32Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 17:47Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:33Z BUFDOG (MIGRATED, $161,508 mcap, $15,091 5m vol): REJECT, Top 10 hold 43.6% ex-pool (>25%) (V13)  
+  CA `8VYWv4je4PqcQuCWaTJFL5G7E8FsuMCBXNn3Cnnopump`
 - 17:28Z MADDENGIFS (FINAL_STRETCH, $19,953 mcap, $2,261 5m vol): REJECT, Top 10 hold 29.5% ex-pool (>25%) (V13)  
   CA `7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS`
 - 17:00Z Patchup (MIGRATED, $62,214 mcap, $33,713 5m vol): PASS at conviction 2, PASS: chasing. Patchup is 5.6% off a 14-minute-old high after a +41% five-minute candle, at 5.4x its hourly pace, and it's one of 25 copies in a vamp field. (V1, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-09T17:33:01Z (paper trading, never real money)
   CA `CSFHKpDLBoubTknH3WbyiJ4wHRNhUWfHRi8R6f9HBWU8`
 - 15:49Z KLTH (FINAL_STRETCH, $13,635 mcap, $18,977 5m vol): PASS at conviction 2, PASS: five minutes old, up 634% on the 5m, and the only tech story is a 2.4-day-old post-quantum site with no code. Blockers: chasing spike, target too close, thin LARP story. (V1, V3, V6)  
   CA `3xZSxnNt5Dmw4aRtV7VNgxWoyDnnfmgukMMMKehapump`
-- 15:48Z TopP (MIGRATED, $42,973 mcap, $29,124 5m vol): PASS at conviction 3, PASS: too new, no printed higher low, no catalyst, and the name is "Top Pedo." Not a bottom buy I'll take. (V1, V6, V13)  
-  CA `6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 6, dumped 41, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 6, dumped 41, flat 1, open 4 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
@@ -191,13 +191,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Not quiet: the movers are almost all pump.fun and PumpSwap launches under 2h old, riding joke and animal names (Bitcoin Dog, the Jeju dolphin, Post Quantum Cat) and shock-name pumps. The predator-named pair (Top Pedo, Top Groomer) has volume, but I'm passing on it regardless of numbers: the name is a reputational and rug magnet, not a meme worth holding. Rising: pure joke and animal pump.fun launches (401K, dolkangi) at 54-62% buys and +130% over the hour, but their volume is spiky, and dolkangi's $1.3k 5m is dead. Fading: the cat sub-theme (PQC at 0% buys, -79%), the Trump-adjacent "Orange Man" (-38%, $1.5k 5m) as the Trump gala news cools, and the older holdovers. The crawler's numbers conflict with the raw scan: Gemini Minis is 33% buys and $985 5m in the scan, not 64% and $10.1k, and Kleithron is $247 5m, not $18.7k, so I trust the scan. That means Minis fails the FINAL_STRETCH bar, and Cupsey isn't in the scan at all, so it's unverified. The one setup to research is 401K (pump.fun, $9.6k cap, $26.9k 5m, 54% buys), with invalidation at 5m buys under 50% or 5m volume under half its current pace. Holder, dev and bundle checks still run before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DOG: $73,240 1h vol, $3,535 mcap, +50% 1h  
+- Patchup: $191,694 1h vol, $1,307 mcap, -95% 1h  
+  CA `2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump`
+- DOG: $73,571 1h vol, $2,786 mcap, +18% 1h  
   CA `3xUG9ZzvYLeE9QAxs7tvmEnyCKG8CFh2fQNEuFgEpump`
-- TopP: $67,592 1h vol, $12,557 mcap, -74% 1h  
+- BUFDOG: $66,820 1h vol, $178,898 mcap, +490% 1h  
+  CA `8VYWv4je4PqcQuCWaTJFL5G7E8FsuMCBXNn3Cnnopump`
+- KOTAKO: $57,928 1h vol, $16,445 mcap, -41% 1h  
+  CA `82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump`
+- TopP: $50,796 1h vol, $13,894 mcap, -74% 1h  
   CA `6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK`
-- 401K: $44,971 1h vol, $3,343 mcap, -88% 1h  
-  CA `7YzSaFViC3rUsYvpNwn3jAk2cgMYnpoLVU1u6qo8pump`
-- TopG: $26,137 1h vol, $5,791 mcap, -54% 1h  
-  CA `41i4VAi7yGKSsX7vt3hTHtVDLgzAF1vgS46RoEBrJXmM`
-- LIANG: $22,330 1h vol, $147,864 mcap, +2% 1h  
-  CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
