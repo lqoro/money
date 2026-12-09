@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T11:44:19Z (paper trading, never real money)
+Updated 2026-12-09T11:59:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3775 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 49 coins being followed, 3776 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-09T11:44:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:43Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 11:58Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:48Z JOSE (MIGRATED, $155,130 mcap, $21,144 5m vol): PASS at conviction 3, PASS: chasing spike (5m +28.8%), first resistance only 1.19x away, entry ~43% above the printed higher low. Joke pump in a 14-copy field. (V1, V6)  
+  CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
 - 11:36Z ForeFork (DIP, $150,364 mcap, $7,479 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
 - 11:35Z FOLD (MIGRATED, $365,706 mcap, $2,981 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-09T11:44:19Z (paper trading, never real money)
   CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
 - 10:17Z JOSE (MIGRATED, $41,247 mcap, $26,139 5m vol): PASS at conviction 3, PASS — chasing spike: 5m up 31% with no printed higher low, 17 minutes old, 23 same-name copies and no story I can find. Blocker: "chasing spike" (V1, V6).  
   CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
-- 10:04Z ForeFork (DIP, $113,007 mcap, $6,488 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
-  CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
   - ran: BTC up to 3.82x  
     CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
-- near the high / chasing: blocked 34, ran 4, dumped 28, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 34, ran 5, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: AMC up to 1.88x  
@@ -188,16 +188,16 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the tape is fresh pump.fun animal and joke launches plus old coins going dead, not the Trump dinner or cat headlines. Ping ($6.9k cap, $16k 5m, 61% buys, 0.2h old) and BUDDY (Bitcoin Dog, $9.8k cap, +451% on the hour) lead the burst, while WINTER ($869 5m, 42% buys, -75% hour), QWAP and APE show the fade side (V1, V6). The older $150k-$350k coins (LILBOO, The Fold, Cartoon Money) are down to $5-$120 of 5m volume, so attention has left them (V1). Wikie & Keijo shows up twice under one name with different CAs, which is a vamp pattern (V1, V13). Setups: LDR (Lean Directory, pumpswap, $240k cap, 5h old, $14.8k 5m, 58% buys, +56% on the hour) is the only mid-cap with real flow, so research it as a MIGRATED candidate and invalidate if 5m buys drop under 50% or 5m volume halves. Ping is the 5m leader but it is a sub-hour pump.fun new pair, so research only, no snipe. The web summary's numbers don't match the raw scan (LILBOO is 67% buys, WINTER is $4.7k not $15.7k, ForeFork isn't in the scan), so I'm trusting the raw data. Research only, not financial advice.
+The meta is thin and fragmented, not quiet. The freshest pump.fun animal and joke launches (BUDDY, catmas, chomik, Ping, QWAP, WINTER) are getting the early attention, but most sit under $10k cap with 5m volume in the tens of dollars, so the burst is fading fast (V1). The second theme is mid-cap pumpswap coins with real buyers: ForeFork ($119k cap, 69% buys, $9.5k 5m, 6h old) and LDR ($189k cap, 52% buys, $5.6k 5m) look more organic than the newborns but LDR is still under the $10k volume bar (V1, V6). The older $150k-$360k names (FOLD, LILBOO, Cartoon Money) have lost attention. The web summary's numbers don't match the raw scan (Ping and BUDDY are dead in the raw data, not the leaders it claims), so I'm trusting the raw data and treating the Trump dinner headlines as unconnected to anything in this scan. Setups to research now, not buy: ForeFork as a MIGRATED-style candidate, invalidated if 5m buys drop under 50% or 5m volume halves; JOSE only as a chase check, since +115% on the hour with flat 49% buys looks like a pump that may be done (V1). Holder, dev and bundle checks are unverified until each coin is researched, so no setup is ready to enter. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- JOSE: $211,035 1h vol, $155,130 mcap, +115% 1h  
+  CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
 - LDR: $114,320 1h vol, $188,555 mcap, -7% 1h  
   CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
 - ForeFork: $98,448 1h vol, $119,062 mcap, +24% 1h  
   CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
-- Balognese: $38,996 1h vol, $4,414 mcap, -82% 1h  
+- Balognese: $39,795 1h vol, $4,242 mcap, -83% 1h  
   CA `BZmegZf4jmhx2YM3epmUagbAe8mFwrvKAjBQnjq8yhKx`
-- Ping: $36,701 1h vol, $2,735 mcap, -71% 1h  
-  CA `BeFh3eFuBZDLy3CWfHSQV4hCngqUuzMWYtg91eHbpump`
-- chomik: $16,421 1h vol, $119,923 mcap, +24% 1h  
+- chomik: $18,071 1h vol, $143,017 mcap, +36% 1h  
   CA `EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM`
