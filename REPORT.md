@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T08:27:41Z (paper trading, never real money)
+Updated 2026-12-09T08:42:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 293 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3746 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 291 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3746 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T08:27:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:26Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 08:42Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:33Z ForeFork (DIP, $158,086 mcap, $16,263 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
+- 08:30Z LDR (MIGRATED, $94,543 mcap, $2,798 5m vol): PASS at conviction 2, PASS: LDR's 5m flow is at 0.51x its hourly pace, sellers outnumber buyers 45 to 32, and there is no printed higher low, just a saw-tooth spike off a $22 to $100 run. 23 same-ticker copies. (V1, V6, V13)  
+  CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
 - 08:22Z UEI (MIGRATED, $849,198 mcap, $4,424 5m vol): PASS at conviction 3, PASS: 5m flow is $4.4k at 0.86x the hourly pace, under the $10k bar, and it's one of 22 copies with no story on the radar. Blocker: "flow below pace" (V1, V6).  
   CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
 - 08:15Z dogtwt  (FINAL_STRETCH, $16,628 mcap, $2,573 5m vol): REJECT, Top 10 hold 29.7% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-09T08:27:41Z (paper trading, never real money)
   CA `SH5PRNv1NctVQKnYN29jryi9XXALur4G5eouqC5pump`
 - 07:40Z Clownflare (DIP, $75,533 mcap, $16,714 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
   CA `4GaEuJzeQLk9QMeXLq1VqxmmoYinGeE4XvCufq7vpump`
-- 07:36Z UEI (MIGRATED, $747,275 mcap, $4,321 5m vol): PASS at conviction 4, PASS: shallow band with no breakout, and the first resistance is only 1.09-1.22x away. Clean holders, but a thin story in a 22-copy ticker field (V1, V13).  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- 07:20Z ₿ (MIGRATED, $30,498 mcap, $10,547 5m vol): PASS at conviction 3, PASS: ₿ is 21 minutes old, 36% off a $47.7k peak, with no printed higher low and no story behind a bitcoin glyph. Blockers: "too new", "no higher low", "no narrative" (V1, V6).  
-  CA `5i9hbVLKKVqrebxMTzHVrYEQDZ9MAj5xZrCuN8PQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 45, ran 5, dumped 37, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 46, ran 6, dumped 37, flat 2, open 1 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: GYAT up to 1.57x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
-- near the high / chasing: blocked 33, ran 4, dumped 28, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: AMC up to 1.88x  
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
-- RugCheck danger: blocked 29, ran 2, dumped 25, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 29, ran 2, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -191,13 +191,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 The tape is fresh pump.fun launches, and the theme getting the most volume and buyers is parody and glyph tickers. Clownflare (a Cloudflare parody, $58k cap, $19k 5m, 60% buys, +108% 1h) leads on hourly volume, and "der" (a glyph name, $31k cap, $110k 5m, 57% buys, six minutes old) is a launch spike, not a trend yet. WILDVOX and LDR show the same buy-heavy pattern on smaller caps (61% and 66% buys). Fading: W&K's +444% hour has only 32% buys, so sellers are running it, and RegScript, Piket, Cult of Crypto and BURN are down 60–97% on the hour. The Trump dinner headlines describe falling demand, which matches the lack of Trump-named coins on the tape, so I'm not building a setup on that story. Nothing clears both recon bars ($70k cap and $10k 5m), so it's a PASS for now; Clownflare is the one to research. Its invalidation is 5m buys falling below half or 5m volume dropping to half its hourly pace. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Clownflare: $264,045 1h vol, $1,370 mcap, -99% 1h  
+- der: $270,160 1h vol, $1,559 mcap, -96% 1h  
+  CA `SH5PRNv1NctVQKnYN29jryi9XXALur4G5eouqC5pump`
+- ForeFork: $201,863 1h vol, $158,086 mcap, -36% 1h  
+  CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
+- Clownflare: $160,276 1h vol, $1,363 mcap, -98% 1h  
   CA `4GaEuJzeQLk9QMeXLq1VqxmmoYinGeE4XvCufq7vpump`
-- W&K: $84,380 1h vol, $33,631 mcap, +26% 1h  
-  CA `2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump`
-- UEI: $61,852 1h vol, $849,198 mcap, +11% 1h  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- ₿: $50,973 1h vol, $13,317 mcap, -42% 1h  
-  CA `5i9hbVLKKVqrebxMTzHVrYEQDZ9MAj5xZrCuN8PQpump`
-- ®️: $34,926 1h vol, $10,782 mcap, -51% 1h  
-  CA `6qj45vucSazLTwRcKT5H6XmHQHxdVQ7gJmNakUSsh39m`
+- terminal: $137,807 1h vol, $1,312 mcap, -95% 1h  
+  CA `6dJxCtHbx4DTugdypTBuQL6V4PH4empDy1gjUqkxpump`
+- LDR: $66,403 1h vol, $94,543 mcap, +100% 1h  
+  CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
