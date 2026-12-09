@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T11:59:25Z (paper trading, never real money)
+Updated 2026-12-09T12:14:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3776 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 49 coins being followed, 3777 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-09T11:59:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:58Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 12:13Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:01Z UPDOG (MIGRATED, $44,024 mcap, $39,322 5m vol): PASS at conviction 2, PASS: chasing spike, 2.6% off a 12-minute-old high after a +29% 5m candle at 8.4x hourly pace. Blockers: chasing spike, too new, no higher low (V1, V6).  
+  CA `7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump`
 - 11:48Z JOSE (MIGRATED, $155,130 mcap, $21,144 5m vol): PASS at conviction 3, PASS: chasing spike (5m +28.8%), first resistance only 1.19x away, entry ~43% above the printed higher low. Joke pump in a 14-copy field. (V1, V6)  
   CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
 - 11:36Z ForeFork (DIP, $150,364 mcap, $7,479 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,8 +96,6 @@ Updated 2026-12-09T11:59:25Z (paper trading, never real money)
   CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
 - 10:39Z UEI (MIGRATED, $921,094 mcap, $4,181 5m vol): PASS at conviction 4, PASS: flow below pace (0.84x hourly) on a 21% pullback with no printed higher low above the bounce, and no buzz behind a 20-copy ticker field. Website is down. (V1, V6)  
   CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- 10:17Z JOSE (MIGRATED, $41,247 mcap, $26,139 5m vol): PASS at conviction 3, PASS — chasing spike: 5m up 31% with no printed higher low, 17 minutes old, 23 same-name copies and no story I can find. Blocker: "chasing spike" (V1, V6).  
-  CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,19 +120,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
-- too new / sniping: blocked 33, ran 4, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 4, dumped 29, flat 0, open 1 (saving losses: keep it)
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
   - ran: MIM up to 1.78x  
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
-- RugCheck danger: blocked 30, ran 2, dumped 24, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 30, ran 2, dumped 25, flat 2, open 1 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
-- falling knife (code): blocked 17, ran 3, dumped 13, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 3, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
@@ -193,11 +193,11 @@ The meta is thin and fragmented, not quiet. The freshest pump.fun animal and jok
 ## Moving most in its scans, last 30 min (1h volume)
 - JOSE: $211,035 1h vol, $155,130 mcap, +115% 1h  
   CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
-- LDR: $114,320 1h vol, $188,555 mcap, -7% 1h  
-  CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- ForeFork: $98,448 1h vol, $119,062 mcap, +24% 1h  
-  CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
-- Balognese: $39,795 1h vol, $4,242 mcap, -83% 1h  
+- UPDOG: $56,453 1h vol, $44,024 mcap, +76% 1h  
+  CA `7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump`
+- Balognese: $21,630 1h vol, $3,615 mcap, -57% 1h  
   CA `BZmegZf4jmhx2YM3epmUagbAe8mFwrvKAjBQnjq8yhKx`
-- chomik: $18,071 1h vol, $143,017 mcap, +36% 1h  
+- chomik: $12,242 1h vol, $157,900 mcap, -1% 1h  
   CA `EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM`
+- LILBOO: $4,462 1h vol, $313,378 mcap, -5% 1h  
+  CA `yvFuZg14s8RND9rKXjfvhfSkHNd9fSfqZsTewXYpump`
