@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T22:57:31Z (paper trading, never real money)
+Updated 2026-12-09T23:12:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3867 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3868 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T22:57:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:56Z: 22 coins, 21 with pairs, 0 passed the market filters, 0 researched
+- 23:12Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:05Z onboard (FINAL_STRETCH, $14,959 mcap, $25,210 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
+  CA `onboqtUB19az3ofmXMoxf6vbAdjCoDZbYrcKhvWYYUP`
+- 22:58Z QWALLET (DIP, $41,998 mcap, $2,281 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
+  CA `QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW`
 - 22:50Z Charlie (FINAL_STRETCH, $16,316 mcap, $4,869 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
   CA `8mtLu7waiNqnA2pqxu72KehbJWnmDAZSAhfjpwuTpump`
 - 22:49Z SPATE (FINAL_STRETCH, $15,312 mcap, $3,321 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-09T22:57:31Z (paper trading, never real money)
   CA `5NF6JqdDFrPmVCS7zSFKhex4zjJ8oaprW6GDKXVxCC6e`
 - 22:28Z Cupsey (MIGRATED, $1,278,555 mcap, $60,415 5m vol): PASS at conviction 3, PASS: chasing a +39% 5m spike at 9% off a $1.41M high, above $1M with no room to the prior high. Blocker: chasing spike. (V1, V6)  
   CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- 22:28Z CLAWDE (MIGRATED, $487,362 mcap, $51,869 5m vol): PASS at conviction 3, PASS: CLAWDE is 15% off its high with 5m flow at 0.92x pace and no printed higher low. It's a shallow-band coin with no breakout, and the CA isn't on its own site (V1, V6, V13).  
-  CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- 22:25Z ELONMOTES (FINAL_STRETCH, $22,499 mcap, $18,264 5m vol): PASS at conviction 3, PASS — ELONMOTES: an Elon-name copy with zero mentions and no story, top 10 at 24.95% right under the line, 8 minutes old and pre-bond. Blocker: "dead story" (V1, V6, V13).  
-  CA `7LbYA1KmuXYU93PHLVk9GzEwwmqsoE2S5ts3Y7x5pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 8, dumped 40, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 8, dumped 41, flat 2, open 3 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
@@ -197,11 +197,11 @@ Meta is narrow, not quiet: real 5m flow sits on a few fresh pump.fun launches ra
 ## Moving most in its scans, last 30 min (1h volume)
 - HOLD: $1,214,511 1h vol, $462,145 mcap, +387% 1h  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- CLAWDE: $667,674 1h vol, $486,510 mcap, +469% 1h  
-  CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- Cupsey: $319,202 1h vol, $1,220,272 mcap, +210% 1h  
-  CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- NRLS: $121,318 1h vol, $16,172 mcap, -37% 1h  
+- MAXX: $185,035 1h vol, $6,694 mcap, -75% 1h  
+  CA `8e8DXn3NVWjgRsZwASp6u46ANii6BVuRLNUggvugpump`
+- NRLS: $152,387 1h vol, $5,362 mcap, -79% 1h  
   CA `aQfFnsFT9f2JmjbeKVbmz2vkEAhaHtctm4TJRAMpump`
-- FOMOBALL: $97,311 1h vol, $1,958 mcap, -92% 1h  
-  CA `3vWZ2svaaH1DhUKvPG4kbUy3b5SVF8VUEZVgKSgQpump`
+- ALT: $78,217 1h vol, $4,633 mcap, -86% 1h  
+  CA `EM5Pi7ihdeEScmgHsASVDQCpMnHiooo3TmvF6g7Lpump`
+- ELONMOTES: $62,971 1h vol, $4,342 mcap, -90% 1h  
+  CA `7LbYA1KmuXYU93PHLVk9GzEwwmqsoE2S5ts3Y7x5pump`
