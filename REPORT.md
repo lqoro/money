@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T16:32:37Z (paper trading, never real money)
+Updated 2026-12-09T16:47:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 275 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3816 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
+- Watch log: 49 coins being followed, 3817 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-09T16:32:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:31Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 16:46Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:44Z LC (MIGRATED, $1,147,781 mcap, $2,043 5m vol): REJECT, Top 10 hold 36.9% ex-pool (>25%) (V13)  
+  CA `43YakhC3TcSuTgSXnxFgw8uKL8VkuLuFa4M6Bninpump`
+- 16:34Z LIANG (MIGRATED, $133,348 mcap, $1,733 5m vol): REJECT, 5m volume $1,733 is dead (<$2,000) (V1)  
+  CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+- 16:34Z TopP (DIP, $33,914 mcap, $11,614 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.38x the hour's pace, under 0.6x)  
+  CA `6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK`
 - 15:54Z Minis (FINAL_STRETCH, $17,052 mcap, $10,149 5m vol): PASS at conviction 3, PASS: chasing spike, 5m candle +67% at 3.8x hourly pace, with a 22-copy vamp field splitting the crowd. Chart is saw-tooth. (V1, V6, V13)  
   CA `5mvpZppYWMANHc36hfsR14WcE4vkj35VWwy6uJ6spump`
 - 15:49Z profit (FINAL_STRETCH, $20,096 mcap, $12,632 5m vol): REJECT, Top 10 hold 30.6% ex-pool (>25%) (V13)  
@@ -90,16 +96,10 @@ Updated 2026-12-09T16:32:37Z (paper trading, never real money)
   CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
 - 15:31Z Cupsey (MIGRATED, $172,025 mcap, $71,991 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump`
-- 15:27Z LIANG (MIGRATED, $197,141 mcap, $3,041 5m vol): PASS at conviction 2, PASS: 76% off a $833k peak is outside the 40-70% dip band, 5m flow is $3k under the $10k bar, and it's one of 17 "Justice for" copies with no catalyst. Charity-wrapper coin, not a trade (V1, V3, V6, V13).  
-  CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
-- 15:13Z Union (FINAL_STRETCH, $17,814 mcap, $26,335 5m vol): REJECT, Top 10 hold 28.7% ex-pool (>25%) (V13)  
-  CA `BHxRieQC68b8WxAWLuXRhieDhpq184cBx9U4xKmFpump`
-- 15:02Z 401P (no setup, $9,840 mcap, $25,736 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 6, dumped 42, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 6, dumped 42, flat 1, open 2 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
-- too new / sniping: blocked 35, ran 6, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: MIM up to 1.78x  
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
   - ran: Tailed up to 2.82x  
@@ -134,23 +134,23 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- other: blocked 16, ran 7, dumped 9, flat 0, open 0 (mixed)
-  - ran: CRYPTO up to 1.64x  
-    CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
-  - ran: Even up to 2.06x  
-    CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
-  - ran: ALM up to 1.62x  
-    CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
-- falling knife (code): blocked 15, ran 3, dumped 12, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
+- other: blocked 15, ran 7, dumped 8, flat 0, open 0 (mixed)
+  - ran: CRYPTO up to 1.64x  
+    CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
+  - ran: Even up to 2.06x  
+    CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
+  - ran: ALM up to 1.62x  
+    CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
 - bundles over the line: blocked 10, ran 0, dumped 9, flat 1, open 0 (saving losses: keep it)
 - falling knife / no higher low: blocked 4, ran 0, dumped 2, flat 2, open 0 (too few played out to judge)
-- thin 5m volume: blocked 4, ran 0, dumped 3, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 4, ran 0, dumped 2, flat 0, open 2 (too few played out to judge)
 
 ## Daily review (2026-12-09, claude-opus-5-5)
 No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple plan, every setup and every stage is negative, and even before the 9.2% average round-trip cost the gross result is about -2.8%. DIP looks least bad (n=17, -4.2% net, about +4.3% gross), but 17 coins from a single day can't be told apart from zero or from the other setups. The negative overall number is fairly firm. The differences between subgroups are noise. The routine model made zero would-buys, so there's nothing to compare its buys against. The 84 coins it turned down averaged -15.0%, so turning them down was right, but it never showed it can pick a winner.
@@ -191,13 +191,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Not quiet. The movers are fresh pump.fun and PumpSwap launches (under 2h old, most with 55-85% buys) riding joke and animal names. The cat sub-theme (Quantum Cat, Post Quantum Cat) is fading as its volume dies, and the older holdovers (chomik, LC, Clownflare) are fading too. The crawler's $57.9k figure for "one" conflicts with the raw scan ($1.3k cap, zero 5m volume, -98% in 1h), so I'm trusting the scan and dropping it. Setups to research, not buys: Gemini Minis (~$17k cap, $10.1k 5m, 64% buys) is the only coin near the FINAL_STRETCH bar, with invalidation at 5m buys under 50% or 5m volume halving; Cupsey ($172k cap, $72k 5m, 83% buys) clears the MIGRATED bar but is +175% in an hour, so it's only interesting on a pullback that holds buys. Kleithron (KLTH, $14k cap, $18.7k 5m) is too early to call, so watch it. Holder, dev and bundle checks still run on each before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TopG: $157,480 1h vol, $18,609 mcap, -30% 1h  
+- TopP: $371,518 1h vol, $36,793 mcap, +44% 1h  
+  CA `6kMqYEJd6wHjFer63KU27eEHpcZFbBYFrYAnmHCzNUXK`
+- TopG: $152,815 1h vol, $7,634 mcap, -75% 1h  
   CA `41i4VAi7yGKSsX7vt3hTHtVDLgzAF1vgS46RoEBrJXmM`
-- Cupsey: $75,229 1h vol, $1,175 mcap, -99% 1h  
-  CA `8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump`
-- LIANG: $47,959 1h vol, $147,366 mcap, -30% 1h  
+- LIANG: $47,228 1h vol, $134,438 mcap, -30% 1h  
   CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
-- chomik: $31,216 1h vol, $173,067 mcap, -25% 1h  
+- KLTH: $33,466 1h vol, $3,738 mcap, -30% 1h  
+  CA `3xZSxnNt5Dmw4aRtV7VNgxWoyDnnfmgukMMMKehapump`
+- chomik: $30,448 1h vol, $172,639 mcap, -34% 1h  
   CA `EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM`
-- ORANGE: $28,655 1h vol, $63,190 mcap, +29% 1h  
-  CA `EhdUhWkzipLGxoKChwyWhDpPUvqAqfMoN7R7UinViYfK`
