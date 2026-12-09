@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T21:41:46Z (paper trading, never real money)
+Updated 2026-12-09T21:56:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3858 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 46 coins being followed, 3863 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-09T21:41:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:41Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 21:56Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:46Z HOLD (MIGRATED, $581,321 mcap, $311,283 5m vol): REJECT, LP only 60% burned/locked (V2, V3, V6)  
+  CA `BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump`
+- 21:43Z Buttcoin (MIGRATED, $5,750,381 mcap, $3,281 5m vol): PASS at conviction 2, PASS: at the high, flow below pace, sellers in control. Blockers: chasing, flow below pace, vamp field. (V1, V6)  
+  CA `Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump`
+- 21:43Z Cupsey (MIGRATED, $719,164 mcap, $46,272 5m vol): PASS at conviction 3, PASS: Cupsey is the leader of a 21-copy "cupsey files" field, but it already ran 5x in an hour. Its first resistance is 1.14x away, and the entry is 88% above the printed higher low. The site doesn't show this CA. Blockers: target too close, mid-range, no breakout, vamp field. (V1, V3, V6)  
+  CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
+- 21:42Z CLAWDE (MIGRATED, $383,908 mcap, $183,048 5m vol): PASS at conviction 3, PASS: chasing. Up 76% in 5m, 4.6x hourly pace, 14 minutes old and no printed higher low. The hourly low is $0.000085 and the price is at $0.000385. Wait for the spike to retrace (V1, V6).  
+  CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
 - 21:39Z PATRON (FINAL_STRETCH, $13,888 mcap, $4,818 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
   CA `8QGHNJjtaSEuuZnpbAdTwU1aFV9CjfJDESTu18LFpump`
 - 21:38Z smol (MIGRATED, $129,965 mcap, $1,935 5m vol): REJECT, 5m volume $1,935 is dead (<$2,000) (V1)  
@@ -88,18 +96,10 @@ Updated 2026-12-09T21:41:46Z (paper trading, never real money)
   CA `JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump`
 - 21:31Z REVBTC (MIGRATED, $707,480 mcap, $5,603 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
   CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
-- 21:31Z QNTS (MIGRATED, $570,166 mcap, $17,695 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
-  CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- 21:30Z QWALLET (FINAL_STRETCH, $15,541 mcap, $4,453 5m vol): REJECT, Dev holds 1.7% (>1%) (V13, V17)  
-  CA `QWUTMPUxNaxs9Cq4Ut6YCTXjdbwEsVVz6wuFVqR19QW`
-- 20:51Z EXPERIMENT (no setup, $25,277 mcap, $30,527 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump`
-- 19:54Z ZAP (MIGRATED, $93,692 mcap, $2,286 5m vol): PASS at conviction 3, PASS — no printed higher low: price (9.38e-5) is already under the last hour's low (9.49e-5), with 5m flow at $2.3k and no story to buy. Blockers: "no higher low", "no catalyst" (V1, V6).  
-  CA `DL5ArTF4A4oMgXS2H5BQn8PBJGvUGeVy3gCjxKz5pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 6, dumped 41, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 6, dumped 41, flat 2, open 2 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
@@ -113,21 +113,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 32, ran 5, dumped 26, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 6, dumped 26, flat 0, open 1 (saving losses: keep it)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 30, ran 5, dumped 24, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 29, ran 5, dumped 23, flat 0, open 1 (saving losses: keep it)
   - ran: AMC up to 1.88x  
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
   - ran: FIREGOAT up to 1.6x  
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
-- RugCheck danger: blocked 23, ran 3, dumped 17, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 24, ran 3, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -149,8 +149,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
 - bundles over the line: blocked 11, ran 0, dumped 10, flat 1, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 6, ran 0, dumped 1, flat 2, open 3 (too few played out to judge)
-- thin 5m volume: blocked 5, ran 0, dumped 2, flat 1, open 2 (too few played out to judge)
+- falling knife / no higher low: blocked 7, ran 0, dumped 2, flat 2, open 3 (too few played out to judge)
+- thin 5m volume: blocked 5, ran 1, dumped 2, flat 1, open 1 (saving losses: keep it)
+  - ran: smol up to 1.59x  
+    CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
 
 ## Daily review (2026-12-09, claude-opus-5-5)
 No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple plan, every setup and every stage is negative, and even before the 9.2% average round-trip cost the gross result is about -2.8%. DIP looks least bad (n=17, -4.2% net, about +4.3% gross), but 17 coins from a single day can't be told apart from zero or from the other setups. The negative overall number is fairly firm. The differences between subgroups are noise. The routine model made zero would-buys, so there's nothing to compare its buys against. The 84 coins it turned down averaged -15.0%, so turning them down was right, but it never showed it can pick a winner.
@@ -195,9 +197,9 @@ Narrow, not quiet. Only two of the fifteen movers have real 5m flow with buyers:
   CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
 - EXPERIMENT: $992,587 1h vol, $132,049 mcap, +467% 1h  
   CA `JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump`
+- HOLD: $536,523 1h vol, $591,671 mcap, +522% 1h  
+  CA `BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump`
+- CLAWDE: $479,025 1h vol, $404,380 mcap, +373% 1h  
+  CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
 - REVBTC: $417,255 1h vol, $651,621 mcap, +166% 1h  
   CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
-- TOGI: $359,327 1h vol, $41,289 mcap, +65% 1h  
-  CA `6kj2UaVjmyKAiGMg8wjHTMxrweMhz3GfAqTUmANgpump`
-- TWO: $136,840 1h vol, $542,886 mcap, -28% 1h  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
