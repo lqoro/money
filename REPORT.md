@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T15:32:05Z (paper trading, never real money)
+Updated 2026-12-09T15:47:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 279 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3809 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 277 routine calls and 0 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 3812 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-09T15:32:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:31Z: 6 coins, 5 with pairs, 2 passed the market filters, 2 researched
+- 15:46Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:41Z chomik (MIGRATED, $220,715 mcap, $4,677 5m vol): PASS at conviction 3, PASS: chomik is 22% off its $282k high, 5m is down 3.8% with buys at 54%, and the radar calls the story fading. Blocker "no breakout" plus the bottom-buy rule. (V1, V6)  
+  CA `EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM`
 - 15:31Z Suzy (DIP, $158,016 mcap, $3,992 5m vol): PASS at conviction 4, PASS — DIP with no catalyst. Baby-hippo story is a month old and the Suzy name is a 21-copy field. Blocker: "dead story" (V1, V6).  
   CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
 - 15:31Z Cupsey (MIGRATED, $172,025 mcap, $71,991 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,8 +96,6 @@ Updated 2026-12-09T15:32:05Z (paper trading, never real money)
   CA `5mvpZppYWMANHc36hfsR14WcE4vkj35VWwy6uJ6spump`
 - 14:44Z FOLD (MIGRATED, $276,750 mcap, $4,938 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
   CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
-- 14:42Z Pumpball (MIGRATED, $44,327 mcap, $3,322 5m vol): PASS at conviction 3, PASS: 5m flow at 0.52x pace, 73% off a $166k peak, theme pace 0.09x and no catalyst. Blocker: "flow below pace" plus the bottom-buy owner gate. Same-ticker vamp field. (V1, V3, V6)  
-  CA `BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,13 +120,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
-- RugCheck danger: blocked 31, ran 3, dumped 25, flat 2, open 1 (saving losses: keep it)
-  - ran: CALL up to 2.74x  
-    CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
-  - ran: AMERICA up to 1.51x  
-    CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
-  - ran: LDR up to 1.51x  
-    CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
 - near the high / chasing: blocked 31, ran 5, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: AMC up to 1.88x  
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
@@ -134,6 +127,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
   - ran: FIREGOAT up to 1.6x  
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
+- RugCheck danger: blocked 30, ran 3, dumped 25, flat 2, open 0 (saving losses: keep it)
+  - ran: CALL up to 2.74x  
+    CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
+  - ran: AMERICA up to 1.51x  
+    CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
+  - ran: LDR up to 1.51x  
+    CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
 - other: blocked 17, ran 7, dumped 9, flat 0, open 1 (mixed)
   - ran: CRYPTO up to 1.64x  
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
@@ -193,11 +193,11 @@ Not quiet. The movers are fresh pump.fun and pumpswap launches (0.2 to 1.7h old)
 ## Moving most in its scans, last 30 min (1h volume)
 - Cupsey: $282,533 1h vol, $172,025 mcap, +175% 1h  
   CA `8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump`
-- one: $135,995 1h vol, $1,269 mcap, -98% 1h  
+- one: $88,557 1h vol, $1,269 mcap, -98% 1h  
   CA `5ivuqAJZhFHY6piorKajsVtXePZhCRyRB6msRRo4pump`
-- QC: $132,070 1h vol, $12,621 mcap, -51% 1h  
+- QC: $59,794 1h vol, $6,349 mcap, -85% 1h  
   CA `CTQmH75Psw4yxiow43x4MJzTaj4xGJ5trk5N37Nr4Emn`
-- QC: $121,953 1h vol, $2,974 mcap, -96% 1h  
-  CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
-- Union: $57,583 1h vol, $17,814 mcap, +895% 1h  
-  CA `BHxRieQC68b8WxAWLuXRhieDhpq184cBx9U4xKmFpump`
+- Pumpball: $48,745 1h vol, $20,592 mcap, -66% 1h  
+  CA `BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy`
+- Minis: $35,785 1h vol, $10,122 mcap, -29% 1h  
+  CA `5mvpZppYWMANHc36hfsR14WcE4vkj35VWwy6uJ6spump`
