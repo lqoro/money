@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T02:24:50Z (paper trading, never real money)
+Updated 2026-12-09T02:39:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 329 routine calls and 0 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 3671 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 325 routine calls and 0 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 3673 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-09T02:24:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:24Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 02:38Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 02:23Z RUMORS (DIP, $155,183 mcap, $24,980 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 98.6% of supply (>20%) (V17)  
@@ -99,7 +99,7 @@ Updated 2026-12-09T02:24:50Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 8, dumped 37, flat 0, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 8, dumped 39, flat 0, open 2 (saving losses: keep it)
   - ran: SAT up to 1.53x  
     CA `8nxmvwSQgw9v3j3XCsdQHhBw8uL1QBy3msjy5FdEpump`
   - ran: Washington up to 1.7x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
   - ran: MIM up to 1.78x  
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
-- near the high / chasing: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: Cockroach up to 1.6x  
     CA `GypF641gjmrUcpq7yUscUpqNQa1UVP6fJ8aYAttQiGmT`
   - ran: SCHROD up to 1.84x  
@@ -132,13 +132,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
-- other: blocked 16, ran 7, dumped 9, flat 0, open 0 (mixed)
-  - ran: Bog up to 1.58x  
-    CA `8fXxZWYUjGozVrfdwC1Rfk8KLhdDHi8891jA7qgppump`
-  - ran: CRYPTO up to 1.64x  
-    CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
-  - ran: Even up to 2.06x  
-    CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
 - falling knife (code): blocked 15, ran 3, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
@@ -146,6 +139,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
+- other: blocked 15, ran 7, dumped 8, flat 0, open 0 (mixed)
+  - ran: Bog up to 1.58x  
+    CA `8fXxZWYUjGozVrfdwC1Rfk8KLhdDHi8891jA7qgppump`
+  - ran: CRYPTO up to 1.64x  
+    CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
+  - ran: Even up to 2.06x  
+    CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
 - bundles over the line: blocked 11, ran 1, dumped 6, flat 2, open 2 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
@@ -188,16 +188,16 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is thin. Fresh pump.fun/PumpSwap launches under about 1 hour old are where the volume is, but only one coin carries real flow. AMEP ("The American Party", $1.02M cap, $62k 5m, 74% buys, +1616% 1h, 0.9h old) is the only mover with serious 5m volume. It's a political-sounding name, so the first check is whether any politician posted its CA. It is already up about 17x in an hour, so chasing it is exit-liquidity risk. The next tier is Whopper ($12.9k cap, $9.8k 5m, 60% buys, 0.3h old) and GITCHECKR ($8.7k cap, $7.7k 5m, 58% buys, +412% 1h, dev-tool name that needs a GitHub/LARP check); both sit near the $10k 5m bar. Fading or dead: ButtInu (scan shows $1.1k cap, zero 5m volume, -99.65% 1h, so the crawler's $274k figure is wrong and it's not a setup), Cloudfart (21% buys), Mads (20% buys), FomoPay (-94%), and the mascot/cat copies (MOG and qCATS at zero 5m). Research only, nothing bought, holder/dev/bundle checks not yet run: AMEP only on a pullback that holds with buyers back in, invalidation under the prior 5m low, probe size at most; Whopper only if 5m holds above $10k through a dip, probe size at most. Not financial advice.
+Meta: the only real flow is fresh pump.fun/PumpSwap launches under about 2 hours old with buyer-heavy tape, and four coins carry it: RUMORS ($155k cap, $25k 5m, 62% buys, 1.9h, +35% 1h), GLITCH ($14k cap, $10.7k 5m, 63% buys, 0.3h, +251% 1h), GITCHECKR ($11k cap, $3.1k 5m, 71% buys, a dev-tool name that needs a LARP check), and GIRO (Meteora, $22.6k cap, $959 5m, too thin to trust). Plain-word and news-style names (RUMORS, glitch) are rising, and UEI ($708k cap, $5.7k 5m, 84% buys, 4.4h) shows real-economy names still getting bids. Fading: the mascot and bitcoin copies (MAXI and WCAT at zero 5m, LASER EYES at 20% buys) and old coins on stale volume (2027, URANUS, LC SHIB). The Trump-dinner headlines are not showing up in the movers, so I'm not calling that a meta. Setups to research, nothing bought: RUMORS only on a pullback that holds with buyers back in, invalidation under the prior 5m low, probe size at most; GLITCH only if 5m stays above $10k through its first dip, since it's about 20 minutes old. The crawler's AMEP and Whopper figures don't match scan_movers (WCAT shows a $3.5k cap and zero 5m), so I'm not trading off them until they're re-scanned. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - RUMORS: $394,947 1h vol, $155,183 mcap, +35% 1h  
   CA `3UwrENcuTMYZfD7z4XGYkD9VKBG5m2Qs355TfbNrpump`
-- AMEP: $298,026 1h vol, $744,279 mcap, +44% 1h  
-  CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
-- Whopper: $113,925 1h vol, $20,319 mcap, +97% 1h  
-  CA `GnBDsNRJVHUmNP5A7HJqyFLy3pHs9X4QLYyyDmu3pump`
 - UEI: $58,038 1h vol, $707,774 mcap, +17% 1h  
   CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- logoff: $54,597 1h vol, $13,256 mcap, +367% 1h  
-  CA `3YSqdWnoLpTs1Sgc51AE1jQheCtgCXN8ikArzVvypump`
+- GIRO: $56,784 1h vol, $22,597 mcap, +652% 1h  
+  CA `57EggHuYv8YLAmsvJCQXefCUk2KJnMJAAnzRQwefyMYK`
+- GITCHECKR: $40,561 1h vol, $11,051 mcap, +10% 1h  
+  CA `FzSxyXnvYBSNTeAwM4AXAH7Co49HhwZy9kzXFKcxpump`
+- MAXI: $39,813 1h vol, $3,612 mcap, -34% 1h  
+  CA `7mpx3SGhvj3SpJzjM7dE3TkY6YT9JRzYYhC5L4THpump`
