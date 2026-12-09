@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T21:56:52Z (paper trading, never real money)
+Updated 2026-12-09T22:12:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3863 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3863 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T21:56:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:56Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 22:11Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:03Z HOLD (MIGRATED, $533,448 mcap, $362,771 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+- 21:58Z CloutFlare (FINAL_STRETCH, $12,889 mcap, $3,391 5m vol): PASS at conviction 2, PASS: sellers lead the 5m (buy share 0.47, 55 buys vs 61 sells), no story anywhere, and the "AI" tech claim sits on a GitHub that hasn't pushed in 53 days. Blocker: flow below pace on the buy side, no narrative. (V1, V6)  
+  CA `3Trt4RXgMsEgYUApfXBnTAcuGfcScAWcBkhXHYoipump`
 - 21:46Z HOLD (MIGRATED, $581,321 mcap, $311,283 5m vol): REJECT, LP only 60% burned/locked (V2, V3, V6)  
   CA `BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump`
 - 21:43Z Buttcoin (MIGRATED, $5,750,381 mcap, $3,281 5m vol): PASS at conviction 2, PASS: at the high, flow below pace, sellers in control. Blockers: chasing, flow below pace, vamp field. (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-09T21:56:52Z (paper trading, never real money)
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 - 21:37Z TOGI (DIP, $41,289 mcap, $34,711 5m vol): PASS at conviction 3, PASS — DIP with no catalyst, no printed higher low, and a 26-copy TOGI vamp field the radar doesn't carry. Blocker: "dead story". (V1, V6, V13)  
   CA `6kj2UaVjmyKAiGMg8wjHTMxrweMhz3GfAqTUmANgpump`
-- 21:36Z EXPERIMENT (MIGRATED, $132,049 mcap, $28,215 5m vol): PASS at conviction 2, PASS: chasing a spike, flow below pace, 18-copy field with a farm-shaped volume. Blocker: "chasing" + "flow below pace" + "split crowd". (V1, V6, V13)  
-  CA `JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump`
-- 21:31Z REVBTC (MIGRATED, $707,480 mcap, $5,603 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
-  CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,28 +106,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 37, ran 4, dumped 30, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 38, ran 4, dumped 31, flat 1, open 2 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 33, ran 6, dumped 26, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 6, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 29, ran 5, dumped 23, flat 0, open 1 (saving losses: keep it)
-  - ran: AMC up to 1.88x  
-    CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
+- near the high / chasing: blocked 28, ran 4, dumped 23, flat 0, open 1 (saving losses: keep it)
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
   - ran: FIREGOAT up to 1.6x  
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
-- RugCheck danger: blocked 24, ran 3, dumped 19, flat 2, open 0 (saving losses: keep it)
+  - ran: LDR up to 1.51x  
+    CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+- RugCheck danger: blocked 25, ran 3, dumped 19, flat 2, open 1 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -193,13 +193,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Narrow, not quiet. Only two of the fifteen movers have real 5m flow with buyers: EXPERIMENT ($19.6k cap, $59k 5m, 61% buys, about six minutes old) and ATOMS ($29k cap, $20.6k 5m, 63% buys, 3.4h old). Both are short, plain-word pump.fun names, the one theme I can see across them, and it's the only thing rising in this scan. The rest are fading or dead by the 5m rule: PERRY's scan row shows $23 of 5m volume and 25% buys (the crawler's $8k and 60% don't match), SCOPE and DeTards are under $2k 5m, and Stimmy, TSE, NT, Aliens, QNTS and Cupsey show zero. The crawler's smol, gwekko, SAH and TYRION figures are not in this scan, so they don't count until a fresh scan shows them, and no mover carries the Trump dinner or gala headlines, so I'm not trading that story. Setups to research: ATOMS first, probe at conviction 5, since most of its hour's volume landed in the last 5 minutes with buyers leading (V1); EXPERIMENT as research only, because $59k of 5m volume on a $19.6k cap is about three times its market cap and smells like a farm until holders and bundles say otherwise (V13). Holder, dev and bundle checks still have to run on both. Stop at -30% on each, out if 5m buys fall under 50% or 5m volume drops below half its hourly pace.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QNTS: $1,199,084 1h vol, $570,166 mcap, +1666% 1h  
-  CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- EXPERIMENT: $992,587 1h vol, $132,049 mcap, +467% 1h  
-  CA `JAEhmT9LMvLLj8yVB9aLDrKraz4ksUPb6wxqPmhupump`
+- HOLD: $544,173 1h vol, $533,448 mcap, +462% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - HOLD: $536,523 1h vol, $591,671 mcap, +522% 1h  
   CA `BZN1Kf7Gp6R979zFb3SEqoVqEVxAjLy56DC3UTSHpump`
 - CLAWDE: $479,025 1h vol, $404,380 mcap, +373% 1h  
   CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- REVBTC: $417,255 1h vol, $651,621 mcap, +166% 1h  
-  CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
+- Cupsey: $199,679 1h vol, $719,164 mcap, +89% 1h  
+  CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
+- FOMOBALL: $97,025 1h vol, $2,110 mcap, -92% 1h  
+  CA `3vWZ2svaaH1DhUKvPG4kbUy3b5SVF8VUEZVgKSgQpump`
