@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T14:46:03Z (paper trading, never real money)
+Updated 2026-12-09T15:01:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3801 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 277 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3805 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-09T14:46:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:45Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 15:00Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:58Z wSOL (FINAL_STRETCH, $13,891 mcap, $28,834 5m vol): PASS at conviction 2, PASS: chasing spike. wSOL is a copy of the real Solana Wrapped name, +98% in 5m at 9.3x hourly pace, six minutes old, no story behind it (V1, V3, V6).  
+  CA `83qYC3HkzCBFRcL7JJvTLo8iyjCQKLYjCN8HW2KYiPCa`
+- 14:56Z chomik (MIGRATED, $254,259 mcap, $7,618 5m vol): PASS at conviction 2, PASS: chasing. chomik is 8% off a $276k high after +65% in an hour, with 5m flow at 4.6x pace and 10 copies sharing the ticker. Wait for a retrace and a printed higher low (V1, V6, V13).  
+  CA `EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM`
+- 14:47Z Minis (FINAL_STRETCH, $14,249 mcap, $7,625 5m vol): PASS at conviction 3, PASS — 10-copy "gemini minis" field, a 289% hour with a 27.5% pullback, no catalyst found, and top 10 at 22.4%. Blocker: "no catalyst / narrative not rising" on a bottom buy. (V1, V13)  
+  CA `5mvpZppYWMANHc36hfsR14WcE4vkj35VWwy6uJ6spump`
 - 14:44Z FOLD (MIGRATED, $276,750 mcap, $4,938 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
   CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
 - 14:42Z Pumpball (MIGRATED, $44,327 mcap, $3,322 5m vol): PASS at conviction 3, PASS: 5m flow at 0.52x pace, 73% off a $166k peak, theme pace 0.09x and no catalyst. Blocker: "flow below pace" plus the bottom-buy owner gate. Same-ticker vamp field. (V1, V3, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-09T14:46:03Z (paper trading, never real money)
   CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
 - 14:05Z JOSE (DIP, $88,187 mcap, $2,376 5m vol): PASS at conviction 3, PASS — DIP on a father-meme with no radar mention, theme flow at 0.94x pace, and no printed higher low. Dead story, not a dip (V1, V6, V13).  
   CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
-- 14:01Z chomik (MIGRATED, $174,279 mcap, $2,367 5m vol): PASS at conviction 3, PASS: chomik is 5% off a $184k peak after a +1520% day, with 65 buys to 4 sells on the 5m. Chasing, and the first resistance is only about 1.05x away. (V1, V6)  
-  CA `EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM`
-- 13:58Z FOLD (MIGRATED, $289,239 mcap, $3,309 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
-  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
-- 13:56Z Pumpball (DIP, $66,667 mcap, $7,359 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.42x the hour's pace, under 0.6x)  
-  CA `BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
-- too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 5, dumped 27, flat 0, open 1 (saving losses: keep it)
   - ran: MIM up to 1.78x  
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
-- near the high / chasing: blocked 31, ran 6, dumped 25, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 5, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: AMC up to 1.88x  
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
   - ran: Samantha up to 1.56x  
@@ -134,6 +134,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+- other: blocked 15, ran 6, dumped 9, flat 0, open 0 (mixed)
+  - ran: CRYPTO up to 1.64x  
+    CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
+  - ran: Even up to 2.06x  
+    CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
+  - ran: ALM up to 1.62x  
+    CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
 - falling knife (code): blocked 15, ran 3, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
@@ -141,17 +148,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
-- other: blocked 14, ran 6, dumped 8, flat 0, open 0 (mixed)
-  - ran: CRYPTO up to 1.64x  
-    CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
-  - ran: Even up to 2.06x  
-    CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
-  - ran: ALM up to 1.62x  
-    CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
-- bundles over the line: blocked 12, ran 0, dumped 10, flat 2, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 5, ran 1, dumped 2, flat 1, open 1 (saving losses: keep it)
-  - ran: chomik up to 1.52x  
-    CA `EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM`
+- bundles over the line: blocked 11, ran 0, dumped 10, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 4, ran 0, dumped 2, flat 1, open 1 (too few played out to judge)
 - thin 5m volume: blocked 3, ran 0, dumped 2, flat 0, open 1 (too few played out to judge)
 
 ## Daily review (2026-12-09, claude-opus-5-5)
@@ -190,16 +188,16 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but narrow. The live meta is dog and animal joke names on pump.fun: UPDOG, Karabaş "The Loyal Dog", BUDDY "Bitcoin Dog", and Quantum Cat (QC) as the cat version, with fresh launches printing 5-minute bursts at 55–67% buys. A second theme is brand-new pump.fun launches whose 5m volume is several times their market cap (Engrave: $14k cap, $16.7k 5m; Karabaş: $5.7k cap, $36.8k 5m), which usually means bots or wash, so that's a farm check, not a buy. UPDOG is the only mover that clears the MIGRATED bar ($53.5k cap, $22.9k 5m, 67% buys, 1.7h old), but it's down 34% over the hour, so it's a research setup only: invalidate if 5m buys drop under 50% or 5m volume halves, and nothing is entered until holder, dev and bundle checks run. The older $150k–$345k coins (LIANG, chomik, FOLD, LILBOO) are down to hundreds of dollars of 5m volume and are fading, so I'm passing on them. The web's Pumpball, ForeFork and JOSE aren't in the raw scan, so I'm not counting them, and the Trump-dinner headlines touch none of these movers. Research only, not financial advice.
+Not quiet. The movers are fresh pump.fun and pumpswap launches (0.2 to 1.7h old) with 5m volume at 25-50% of market cap and 57-65% buys. Rising themes: animal and joke tickers (dog, Gemini Minis, Yuzucoin, Engrave), a post-quantum cat sub-theme (PQC), and a self-referential "one coin to unite the trenches" name that appears twice, so right-token checks come first (V3). Fading: the older $150k-$280k holdovers (FOLD, chomik, LC) are down to hundreds to a few thousand in 5m, Clownflare has 20% buys, and TOPBLAST has zero 5m volume. Research setups, not entries: (1) "one" at $57.9k, 0.3h old, $25.7k 5m, 65% buys (CA 5ivuqAJZhFHY6piorKajsVtXePZhCRyRB6msRRo4pump), is the only mover clearing the MIGRATED volume bar. Invalidate if 5m buys drop under 50% or 5m volume halves; it is +124% in an hour, so chase risk is real. (2) Gemini Minis ($16.4k cap, $8.4k 5m, 61% buys, CA 5mvpZppYWMANHc36hfsR14WcE4vkj35VWwy6uJ6spump) is the closest FINAL_STRETCH candidate but needs about $10k 5m to qualify. The crawler's UPDOG, BUDDY, Karabas and QC are not in the raw scan, and its Engrave "$16.7k 5m" conflicts with the scan's $1.7k, so I'm not counting them. The Trump-dinner headlines touch none of these movers. Holder, dev and bundle checks still run on each before any size. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- one: $115,937 1h vol, $57,938 mcap, +124% 1h  
-  CA `5ivuqAJZhFHY6piorKajsVtXePZhCRyRB6msRRo4pump`
-- Engrave: $91,734 1h vol, $10,768 mcap, +233% 1h  
-  CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
+- QC: $295,799 1h vol, $6,683 mcap, -73% 1h  
+  CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
+- one: $125,577 1h vol, $5,430 mcap, -79% 1h  
+  CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
 - Pumpball: $75,120 1h vol, $42,672 mcap, -28% 1h  
   CA `BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy`
-- Karabaş: $61,026 1h vol, $2,770 mcap, +11% 1h  
-  CA `6u9uR1S267GmDehzdBqvtwv773JBbg88XbrBah95pump`
-- PQC: $53,250 1h vol, $7,436 mcap, -71% 1h  
+- PQC: $61,771 1h vol, $4,102 mcap, -84% 1h  
   CA `Do9a3cTwTgUXEGmGeAQyWANeM5FkiNwabMf6xb3mYmef`
+- Engrave: $48,083 1h vol, $9,559 mcap, -61% 1h  
+  CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
