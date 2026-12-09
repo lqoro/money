@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T15:16:38Z (paper trading, never real money)
+Updated 2026-12-09T15:32:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 277 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3808 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 279 routine calls and 0 plan-limit hits in 48h
+- Watch log: 49 coins being followed, 3809 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-09T15:16:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:15Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:31Z: 6 coins, 5 with pairs, 2 passed the market filters, 2 researched
 
 ## Coins it looked at, and why it passed
+- 15:31Z Suzy (DIP, $158,016 mcap, $3,992 5m vol): PASS at conviction 4, PASS — DIP with no catalyst. Baby-hippo story is a month old and the Suzy name is a 21-copy field. Blocker: "dead story" (V1, V6).  
+  CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
+- 15:31Z Cupsey (MIGRATED, $172,025 mcap, $71,991 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump`
+- 15:27Z LIANG (MIGRATED, $197,141 mcap, $3,041 5m vol): PASS at conviction 2, PASS: 76% off a $833k peak is outside the 40-70% dip band, 5m flow is $3k under the $10k bar, and it's one of 17 "Justice for" copies with no catalyst. Charity-wrapper coin, not a trade (V1, V3, V6, V13).  
+  CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
 - 15:13Z Union (FINAL_STRETCH, $17,814 mcap, $26,335 5m vol): REJECT, Top 10 hold 28.7% ex-pool (>25%) (V13)  
   CA `BHxRieQC68b8WxAWLuXRhieDhpq184cBx9U4xKmFpump`
 - 15:02Z 401P (no setup, $9,840 mcap, $25,736 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -90,12 +96,6 @@ Updated 2026-12-09T15:16:38Z (paper trading, never real money)
   CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
 - 14:42Z Pumpball (MIGRATED, $44,327 mcap, $3,322 5m vol): PASS at conviction 3, PASS: 5m flow at 0.52x pace, 73% off a $166k peak, theme pace 0.09x and no catalyst. Blocker: "flow below pace" plus the bottom-buy owner gate. Same-ticker vamp field. (V1, V3, V6)  
   CA `BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy`
-- 14:24Z one (MIGRATED, $61,406 mcap, $33,118 5m vol): PASS at conviction 2, PASS: "chasing" and "too new." 17-minute-old migration, 7.5% off its own high, 3.45x hourly pace on 5m, up 137% in the hour, and 15 same-ticker copies with a bigger leader. Nothing printed structure yet (V1, V3, V6).  
-  CA `5ivuqAJZhFHY6piorKajsVtXePZhCRyRB6msRRo4pump`
-- 14:19Z LIANG (MIGRATED, $208,543 mcap, $1,785 5m vol): REJECT, 5m volume $1,785 is dead (<$2,000) (V1)  
-  CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
-- 14:11Z QC (FINAL_STRETCH, $17,116 mcap, $7,311 5m vol): PASS at conviction 3, PASS: chasing spike, split crowd, bundle cluster 5.3%, no verified CA on project X. A 23-copy cat field after an 8x hour, not a pullback (V1, V3, V6, V13).  
-  CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,6 +120,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
+- RugCheck danger: blocked 31, ran 3, dumped 25, flat 2, open 1 (saving losses: keep it)
+  - ran: CALL up to 2.74x  
+    CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
+  - ran: AMERICA up to 1.51x  
+    CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
+  - ran: LDR up to 1.51x  
+    CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
 - near the high / chasing: blocked 31, ran 5, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: AMC up to 1.88x  
     CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
@@ -127,14 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
   - ran: FIREGOAT up to 1.6x  
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
-- RugCheck danger: blocked 30, ran 3, dumped 25, flat 2, open 0 (saving losses: keep it)
-  - ran: CALL up to 2.74x  
-    CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
-  - ran: AMERICA up to 1.51x  
-    CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
-  - ran: LDR up to 1.51x  
-    CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- other: blocked 16, ran 7, dumped 9, flat 0, open 0 (mixed)
+- other: blocked 17, ran 7, dumped 9, flat 0, open 1 (mixed)
   - ran: CRYPTO up to 1.64x  
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
   - ran: Even up to 2.06x  
@@ -150,7 +150,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
 - bundles over the line: blocked 10, ran 0, dumped 9, flat 1, open 0 (saving losses: keep it)
 - falling knife / no higher low: blocked 4, ran 0, dumped 2, flat 1, open 1 (too few played out to judge)
-- thin 5m volume: blocked 3, ran 0, dumped 2, flat 0, open 1 (too few played out to judge)
+- thin 5m volume: blocked 4, ran 0, dumped 2, flat 0, open 2 (too few played out to judge)
 
 ## Daily review (2026-12-09, claude-opus-5-5)
 No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple plan, every setup and every stage is negative, and even before the 9.2% average round-trip cost the gross result is about -2.8%. DIP looks least bad (n=17, -4.2% net, about +4.3% gross), but 17 coins from a single day can't be told apart from zero or from the other setups. The negative overall number is fairly firm. The differences between subgroups are noise. The routine model made zero would-buys, so there's nothing to compare its buys against. The 84 coins it turned down averaged -15.0%, so turning them down was right, but it never showed it can pick a winner.
@@ -191,13 +191,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Not quiet. The movers are fresh pump.fun and pumpswap launches (0.2 to 1.7h old) with 5m volume at 25-50% of market cap and 57-65% buys. Rising themes: animal and joke tickers (dog, Gemini Minis, Yuzucoin, Engrave), a post-quantum cat sub-theme (PQC), and a self-referential "one coin to unite the trenches" name that appears twice, so right-token checks come first (V3). Fading: the older $150k-$280k holdovers (FOLD, chomik, LC) are down to hundreds to a few thousand in 5m, Clownflare has 20% buys, and TOPBLAST has zero 5m volume. Research setups, not entries: (1) "one" at $57.9k, 0.3h old, $25.7k 5m, 65% buys (CA 5ivuqAJZhFHY6piorKajsVtXePZhCRyRB6msRRo4pump), is the only mover clearing the MIGRATED volume bar. Invalidate if 5m buys drop under 50% or 5m volume halves; it is +124% in an hour, so chase risk is real. (2) Gemini Minis ($16.4k cap, $8.4k 5m, 61% buys, CA 5mvpZppYWMANHc36hfsR14WcE4vkj35VWwy6uJ6spump) is the closest FINAL_STRETCH candidate but needs about $10k 5m to qualify. The crawler's UPDOG, BUDDY, Karabas and QC are not in the raw scan, and its Engrave "$16.7k 5m" conflicts with the scan's $1.7k, so I'm not counting them. The Trump-dinner headlines touch none of these movers. Holder, dev and bundle checks still run on each before any size. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QC: $297,790 1h vol, $4,818 mcap, -80% 1h  
-  CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
-- one: $271,530 1h vol, $1,296 mcap, -96% 1h  
+- Cupsey: $282,533 1h vol, $172,025 mcap, +175% 1h  
+  CA `8vc6b1HKKgTfZCwbStfnCruDiiG4U6HZTUB8b3Rhpump`
+- one: $135,995 1h vol, $1,269 mcap, -98% 1h  
   CA `5ivuqAJZhFHY6piorKajsVtXePZhCRyRB6msRRo4pump`
-- QC: $124,081 1h vol, $19,897 mcap, -23% 1h  
+- QC: $132,070 1h vol, $12,621 mcap, -51% 1h  
   CA `CTQmH75Psw4yxiow43x4MJzTaj4xGJ5trk5N37Nr4Emn`
-- PQC: $67,560 1h vol, $6,784 mcap, -74% 1h  
-  CA `Do9a3cTwTgUXEGmGeAQyWANeM5FkiNwabMf6xb3mYmef`
+- QC: $121,953 1h vol, $2,974 mcap, -96% 1h  
+  CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
 - Union: $57,583 1h vol, $17,814 mcap, +895% 1h  
   CA `BHxRieQC68b8WxAWLuXRhieDhpq184cBx9U4xKmFpump`
