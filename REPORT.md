@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T18:18:31Z (paper trading, never real money)
+Updated 2026-12-09T18:33:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3826 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 48 coins being followed, 3830 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T18:18:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:17Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 18:32Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:19Z SHED (FINAL_STRETCH, $13,843 mcap, $12,262 5m vol): REJECT, Top 10 hold 34.8% ex-pool (>25%) (V13)  
+  CA `GXFwx6cv6hyLabR4RxY5QdW5VK8NbGMQRdznYthVpump`
+- 18:19Z KOTAKO (MIGRATED, $35,316 mcap, $14,142 5m vol): PASS at conviction 3, PASS: fails three of my rules at once. It's a 51-minute-old migration that just spiked +70% on 5m, sits 31% off a $51k peak with no printed higher low above the hourly low, and has no catalyst for a bottom buy. Blockers: chasing spike, too new, no catalyst. (V1, V6, V13)  
+  CA `82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump`
 - 18:14Z TYRION (MIGRATED, $45,325 mcap, $4,849 5m vol): PASS at conviction 2, PASS: this TYRION is a copy in a 25-coin vamp field, not the leader, with flow at 0.86x pace and sellers ahead (165 buys, 188 sells on 5m). Blockers: split crowd, flow below pace, no breakout. (V1, V3, V6)  
   CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
 - 17:58Z BISCUITS (MIGRATED, $132,219 mcap, $13,999 5m vol): REJECT, Top 10 hold 35.0% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-09T18:18:31Z (paper trading, never real money)
   CA `8VYWv4je4PqcQuCWaTJFL5G7E8FsuMCBXNn3Cnnopump`
 - 17:28Z MADDENGIFS (FINAL_STRETCH, $19,953 mcap, $2,261 5m vol): REJECT, Top 10 hold 29.5% ex-pool (>25%) (V13)  
   CA `7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS`
-- 17:00Z Patchup (MIGRATED, $62,214 mcap, $33,713 5m vol): PASS at conviction 2, PASS: chasing. Patchup is 5.6% off a 14-minute-old high after a +41% five-minute candle, at 5.4x its hourly pace, and it's one of 25 copies in a vamp field. (V1, V6)  
-  CA `2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump`
-- 16:50Z Buttcoin (MIGRATED, $5,319,198 mcap, $14,415 5m vol): PASS at conviction 2, PASS: 1.8% off the $5.42M high with 230 sells to 13 buys on the 5m. That's a dump in progress, not a dip, and the high is 1.02x away (V1, V6).  
-  CA `Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 38, ran 4, dumped 32, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 37, ran 4, dumped 31, flat 1, open 1 (saving losses: keep it)
   - ran: BTC up to 3.82x  
     CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
-- too new / sniping: blocked 35, ran 6, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 6, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: MIM up to 1.78x  
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
   - ran: Tailed up to 2.82x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
   - ran: FIREGOAT up to 1.6x  
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
-- RugCheck danger: blocked 28, ran 3, dumped 23, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 26, ran 3, dumped 21, flat 2, open 0 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -193,13 +193,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Not quiet. The movers are mostly pumpswap and pump.fun launches under about 1h old. The meta is joke animal coins (BUFDOG, SadCat) plus shock-name pumps (SAH, STOP ASIAN HATE), with $60k-$180k caps and 68-80% buys on the names that have real 5m volume. Fading or dead: DOG ($0 5m, 0% buys), Dr. Patchup (-97%, no 5m volume), 401K ($4 5m, 17% buys, -92% 1h) and Buttcoin ($530 5m on a $5M cap). The crawler's 401K numbers ($26.9k 5m, 54% buys) don't match the scan, so 401K is not a setup and I'm trusting the scan. BOB ($69k 5m on a $12.6k cap) looks like churn, so pass. Setups to research now, all meeting the MIGRATED bar (pumpswap, 5m volume at least $10k, cap at least $30k): SadCat, SAH and BUFDOG. Each is probe-sized at most until holder, dev and bundle checks clear, with exit if 5m buys drop under 50% or 5m volume falls below half its hourly pace. The Trump gala headlines aren't what the trenches are trading, so I'm not anchoring on them. Top Pedo is passed regardless of numbers, and Cupsey stays unverified because it isn't in the scan.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BOB: $173,171 1h vol, $1,524 mcap, -94% 1h  
+- BOB: $173,194 1h vol, $1,479 mcap, -94% 1h  
   CA `YPHVSWZGnXHSKEe2StszBbM9MV6nyVZWhmrDsZdrZ5e`
-- SadCat: $161,439 1h vol, $96,639 mcap, +108% 1h  
-  CA `BYo2Dv8aiXg4fJdp81XjRNPRVZh1ubzn4GnnUNmQpump`
-- BISCUITS: $123,270 1h vol, $132,219 mcap, +333% 1h  
-  CA `F83Yitcx3MpLPgYrLUnGnRcBmiEYeGz2QRUqAmbVpump`
-- SAH: $98,471 1h vol, $64,092 mcap, +150% 1h  
-  CA `4Sbf8k333496oVVrL152txSpkbFbmCBkz93N8SJSpump`
-- Patchup: $78,632 1h vol, $1,258 mcap, -98% 1h  
+- BUFDOG: $143,323 1h vol, $1,184 mcap, -99% 1h  
+  CA `8VYWv4je4PqcQuCWaTJFL5G7E8FsuMCBXNn3Cnnopump`
+- KOTAKO: $104,780 1h vol, $47,181 mcap, +70% 1h  
+  CA `82sxdXNCc8dN7xeUNLxbbeNMnAg2NRi57oVxPEjspump`
+- TYRION: $68,269 1h vol, $45,690 mcap, +77% 1h  
+  CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
+- Patchup: $54,973 1h vol, $1,258 mcap, -97% 1h  
   CA `2KTGBFTJaKYmVNdD69B9atpXHrEGPtwmpU7Lf9appump`
