@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T07:12:10Z (paper trading, never real money)
+Updated 2026-12-09T07:27:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 297 routine calls and 0 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 3733 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 295 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3734 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T07:12:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:11Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 07:26Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:20Z ₿ (MIGRATED, $30,498 mcap, $10,547 5m vol): PASS at conviction 3, PASS: ₿ is 21 minutes old, 36% off a $47.7k peak, with no printed higher low and no story behind a bitcoin glyph. Blockers: "too new", "no higher low", "no narrative" (V1, V6).  
+  CA `5i9hbVLKKVqrebxMTzHVrYEQDZ9MAj5xZrCuN8PQpump`
+- 07:19Z W&K (FINAL_STRETCH, $15,096 mcap, $13,191 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
+  CA `2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump`
 - 07:10Z URANUS (DIP, $153,001 mcap, $4,938 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 82.4% of supply (>20%) (V17)  
   CA `H23JNBNuqta89icum8DBu7m6LYwMj6xqosEQqywhjxQF`
 - 07:04Z FOLD (MIGRATED, $339,660 mcap, $4,273 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
@@ -92,41 +96,37 @@ Updated 2026-12-09T07:12:10Z (paper trading, never real money)
   CA `9tHvaQ2kE384RmjVZ2GUEHntv4NKp2bZKY6WLykqpump`
 - 06:46Z ®️ (MIGRATED, $37,624 mcap, $20,538 5m vol): PASS at conviction 3, PASS: no printed higher low on a 0.4h-old migration with 5m flow at 0.95x pace and no story behind it. A 20-copy "regscript" field with bundles at 9.4% and top 10 at 24.7%. (V1, V3, V6, V13)  
   CA `6qj45vucSazLTwRcKT5H6XmHQHxdVQ7gJmNakUSsh39m`
-- 06:25Z BURN (FINAL_STRETCH, $17,357 mcap, $5,326 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `C8gsSYo7toXcNhxUPeM4hVTyWmnsBmAzBtdFMYe5pump`
-- 06:19Z Retail (MIGRATED, $30,430 mcap, $15,363 5m vol): PASS at conviction 2, PASS: Retail is down 89% from a $284k peak, now $30k and under the $70k floor, with 5m flow at 0.45x its hourly pace. It's a falling knife with a generic name (V1, V6).  
-  CA `28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 6, dumped 43, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 43, flat 2, open 1 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 45, ran 5, dumped 36, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 45, ran 5, dumped 37, flat 2, open 1 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: GYAT up to 1.57x  
     CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
   - ran: BTC up to 3.82x  
     CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
-- near the high / chasing: blocked 33, ran 4, dumped 27, flat 0, open 2 (saving losses: keep it)
-  - ran: SCHROD up to 1.84x  
-    CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-  - ran: AMC up to 1.88x  
-    CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
-  - ran: Samantha up to 1.56x  
-    CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
-- too new / sniping: blocked 33, ran 4, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 4, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
   - ran: MIM up to 1.78x  
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
+- near the high / chasing: blocked 33, ran 4, dumped 28, flat 0, open 1 (saving losses: keep it)
+  - ran: SCHROD up to 1.84x  
+    CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
+  - ran: AMC up to 1.88x  
+    CA `3DuN1KoUwu3tq2YEax5ohh41aPZtXpeczT4V3HQtpump`
+  - ran: Samantha up to 1.56x  
+    CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
 - RugCheck danger: blocked 30, ran 2, dumped 25, flat 1, open 2 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
@@ -139,9 +139,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
-- bundles over the line: blocked 13, ran 1, dumped 7, flat 2, open 3 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 2, dumped 7, flat 2, open 2 (saving losses: keep it)
   - ran: FISHBILL up to 3.29x  
     CA `9e3mYNHGRyAkY32n5zN4DEHGHnKMGeRnYWkodo9opump`
+  - ran: Clownflare up to 1.85x  
+    CA `4GaEuJzeQLk9QMeXLq1VqxmmoYinGeE4XvCufq7vpump`
 - other: blocked 13, ran 6, dumped 7, flat 0, open 0 (mixed)
   - ran: CRYPTO up to 1.64x  
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
@@ -191,13 +193,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 Trencher: The tape is mostly fresh pump.fun launches with joke or meta names (Dumb Money, Insider, calling bottom, Mario Butt, BURN, ForeFork), most under an hour old. Their one-hour pops (+344% to +785%) sit on 5-minute volume too thin to trust. Quantum is fading (quantumaxinu -88% 1h, $26 5m volume, 36% buys), and the holiday name RUNSANTA is dead ($4 5m after 27 hours). Scan_movers shows no dog, cat or Trump-named coin, so the crawler's Cupsey, Retail-at-$217k, Sendor-at-$7k, Wizard Cat, DUGE and FARTMAS figures don't match the tape and I'm not using them. Nothing clears both recon bars ($70k cap and $10k 5m). ForeFork is nearest at $127k cap, $9.3k 5m, 75% buys, 0.6h old: research item, not a buy, invalidation under its first pullback low if 5m holds above $10k. BURN ($17.8k cap, $5.1k 5m, 65% buys) and Retail ($30k cap, $6.4k 5m, -86% 1h, fading) are watch-only. This is a research list, not a pass, and not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ®️: $260,641 1h vol, $37,624 mcap, +50% 1h  
-  CA `6qj45vucSazLTwRcKT5H6XmHQHxdVQ7gJmNakUSsh39m`
 - ForeFork: $187,456 1h vol, $266,639 mcap, +199% 1h  
   CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
-- Retail: $136,884 1h vol, $22,047 mcap, -82% 1h  
-  CA `28zAkNxA9LSK5Jxi4zrNs4QDNoFb5RvrNQEeB7Ujpump`
-- vaporwave: $80,032 1h vol, $13,470 mcap, +209% 1h  
-  CA `6E3JFy7g8QSw6qSnUXMPX6WQj2EGKaM9zYNETiuWWAVE`
-- ₿: $71,791 1h vol, $13,131 mcap, -72% 1h  
+- ₿: $113,298 1h vol, $31,233 mcap, -34% 1h  
   CA `5i9hbVLKKVqrebxMTzHVrYEQDZ9MAj5xZrCuN8PQpump`
+- W&K: $71,508 1h vol, $20,164 mcap, +444% 1h  
+  CA `2pu6cxsbryrQtYZ2wJAm5hitNe5yhCJ8aQyU5H3wpump`
+- UBF: $40,890 1h vol, $456,194,573 mcap, +3% 1h  
+  CA `GqnGXHfVyQWvCSEmqzAEMyHe8XdPmYJzNMxCYcqFpump`
+- $: $33,459 1h vol, $2,448 mcap, -44% 1h  
+  CA `5zXwNXWQY8YU5wJjx5EBinjTzosB1d5xy7zfq34bpump`
