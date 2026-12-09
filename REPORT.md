@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T12:29:50Z (paper trading, never real money)
+Updated 2026-12-09T12:44:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3780 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3780 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T12:29:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:29Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 12:44Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:34Z JOSE (MIGRATED, $114,548 mcap, $4,168 5m vol): PASS at conviction 3, PASS: flow below pace (0.42x hourly, $4.2k on 5m), no printed higher low, and no live catalyst. Wait for the pace to return. (V1, V6)  
+  CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
+- 12:31Z FOLD (MIGRATED, $361,982 mcap, $4,298 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
+  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
 - 12:25Z Pumpball (DIP, $49,292 mcap, $19,267 5m vol): PASS at conviction 3, PASS: too new, a vamp-field follower, and a callout gimmick with no catalyst. Blocker "too new" (0.47h old, still bleeding off a 98k spike). (V1, V6, V13)  
   CA `BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy`
 - 12:21Z ForeFork (MIGRATED, $81,301 mcap, $5,709 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,10 +96,6 @@ Updated 2026-12-09T12:29:50Z (paper trading, never real money)
   CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
 - 11:33Z LDR (MIGRATED, $188,555 mcap, $5,593 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
   CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- 11:03Z JOSE (MIGRATED, $93,024 mcap, $8,945 5m vol): PASS at conviction 3, PASS — 9% off the high right after a +30% five-minute candle, 5m flow at half pace, and 18 copies of the same meme. Chasing in a crowd that's splitting. (MIGRATED rules, V1, V6)  
-  CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
-- 10:57Z Balognese (FINAL_STRETCH, $17,290 mcap, $22,755 5m vol): PASS at conviction 2, PASS: chasing spike, 10 minutes old, no higher low. It's a pump, not a setup (V1, V6).  
-  CA `BZmegZf4jmhx2YM3epmUagbAe8mFwrvKAjBQnjq8yhKx`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 44, ran 5, dumped 36, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 44, ran 4, dumped 36, flat 1, open 3 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
-  - ran: GYAT up to 1.57x  
-    CA `91Nq6nJzGHPBoTxP4XxwxXmo3z8WnUrkdjr8XXN3pump`
   - ran: BTC up to 3.82x  
     CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
+  - ran: NOTHING up to 1.6x  
+    CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
 - too new / sniping: blocked 35, ran 5, dumped 29, flat 0, open 1 (saving losses: keep it)
   - ran: Pseudonymous up to 1.73x  
     CA `9nxuKW9f5Sy1n2vbBcT7qjXGoYiuSZnpBsD9o3pEpump`
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
-- near the high / chasing: blocked 34, ran 5, dumped 28, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 4, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: SCHROD up to 1.84x  
     CA `467MibxQuzAGcHPCyCrisDMkgq457Do2fR42E12qpump`
   - ran: AMC up to 1.88x  
@@ -193,11 +193,11 @@ The meta is thin and fragmented, not quiet. The freshest pump.fun animal and jok
 ## Moving most in its scans, last 30 min (1h volume)
 - Pumpball: $236,437 1h vol, $49,292 mcap, +102% 1h  
   CA `BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy`
+- JOSE: $118,583 1h vol, $114,548 mcap, +11% 1h  
+  CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
 - ForeFork: $94,474 1h vol, $81,301 mcap, -43% 1h  
   CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
-- UPDOG: $56,453 1h vol, $44,024 mcap, +76% 1h  
-  CA `7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump`
 - LDR: $47,578 1h vol, $178,710 mcap, -9% 1h  
   CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- FOLD: $14,104 1h vol, $362,920 mcap, -12% 1h  
-  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
+- ratoshi: $18,946 1h vol, $4,774 mcap, +119% 1h  
+  CA `4jARxQ5J3TmKmmyAePqdBndFDZzfhE15KKoRWDD4pump`
