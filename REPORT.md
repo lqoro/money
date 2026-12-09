@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T20:22:21Z (paper trading, never real money)
+Updated 2026-12-09T20:40:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3847 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3848 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-09T20:22:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:19Z: 19 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 20:38Z: 47 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 19:54Z ZAP (MIGRATED, $93,692 mcap, $2,286 5m vol): PASS at conviction 3, PASS — no printed higher low: price (9.38e-5) is already under the last hour's low (9.49e-5), with 5m flow at $2.3k and no story to buy. Blockers: "no higher low", "no catalyst" (V1, V6).  
@@ -99,21 +99,21 @@ Updated 2026-12-09T20:22:21Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 6, dumped 43, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 6, dumped 42, flat 1, open 2 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 36, ran 4, dumped 30, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 35, ran 4, dumped 29, flat 1, open 1 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 34, ran 5, dumped 28, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 5, dumped 27, flat 0, open 1 (saving losses: keep it)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
   - ran: FIREGOAT up to 1.6x  
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
-- RugCheck danger: blocked 24, ran 3, dumped 19, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 3, dumped 18, flat 2, open 0 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -191,13 +191,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Not quiet, but it's narrow. Only about three movers have real 5m volume and buyers, and most of the rest are under 1.5h old, down 90%+, with zero 5m volume. Theme one is fresh short-name pump.fun/pumpswap launches with buyers: smol ($92k cap, $16.2k 5m, 88% buys, 0.4h old) and gwekko ($31k cap, $7.9k 5m, 56% buys). Theme two is person/character names, led by PERRY ($13k cap, $8k 5m, 60% buys, +644% 1h), while the dead-name cluster (401K, both TYRION tickers, SAH, MADDENGIFS) is fading. The crawler's SAH ($153k) and TYRION ($61k) figures don't match the scan, so I'm ignoring them until a fresh scan confirms, and the Trump headlines don't show up in any mover. Setups to research, probe-sized at conviction 5: smol first (5m volume clears the $10k bar) and PERRY second (volume is just under $10k, so it has to hold). Holder, dev and bundle checks run on each before any buy; stop at about -30%, out if 5m buys fall under 50% or 5m volume drops below half its hourly pace.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- gwekko: $227,935 1h vol, $31,079 mcap, -7% 1h  
-  CA `3iU78xV1MeqD8XYLfPxjMBeVRaJz4ybYC9LMWZtWSdNC`
 - TWO: $163,532 1h vol, $700,780 mcap, +7% 1h  
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 - Mittens: $92,957 1h vol, $31,735 mcap, +11% 1h  
   CA `Ee7bXdJtTHtbHGQbQePLGcLKyiF5dVkr3Go62Ptxpump`
-- TYRION: $73,157 1h vol, $1,285 mcap, -98% 1h  
-  CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
-- AU79: $26,517 1h vol, $3,534,694 mcap, -11% 1h  
-  CA `5nvDXtrA7TYtPawX6dtqMhjHUE13GSZ7ttnRiGcFpump`
+- FOREGONE: $20,633 1h vol, $24,946 mcap, +1357% 1h  
+  CA `H9MdqwsM732QEpXuCR9mWMVR3NgXLcPUVms6vxtLfore`
+- LIANG: $15,419 1h vol, $153,345 mcap, +19% 1h  
+  CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+- MADDENGIFS: $13,340 1h vol, $29,489 mcap, -30% 1h  
+  CA `7W1deGGVW6H6sPYXdCDwUYHsFs5c1qnLMs49Z1B3kEbS`
