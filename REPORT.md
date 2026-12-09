@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T14:30:55Z (paper trading, never real money)
+Updated 2026-12-09T14:46:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3799 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 49 coins being followed, 3801 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-09T14:30:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:29Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 14:45Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:44Z FOLD (MIGRATED, $276,750 mcap, $4,938 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
+  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
+- 14:42Z Pumpball (MIGRATED, $44,327 mcap, $3,322 5m vol): PASS at conviction 3, PASS: 5m flow at 0.52x pace, 73% off a $166k peak, theme pace 0.09x and no catalyst. Blocker: "flow below pace" plus the bottom-buy owner gate. Same-ticker vamp field. (V1, V3, V6)  
+  CA `BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy`
 - 14:24Z one (MIGRATED, $61,406 mcap, $33,118 5m vol): PASS at conviction 2, PASS: "chasing" and "too new." 17-minute-old migration, 7.5% off its own high, 3.45x hourly pace on 5m, up 137% in the hour, and 15 same-ticker copies with a bigger leader. Nothing printed structure yet (V1, V3, V6).  
   CA `5ivuqAJZhFHY6piorKajsVtXePZhCRyRB6msRRo4pump`
 - 14:19Z LIANG (MIGRATED, $208,543 mcap, $1,785 5m vol): REJECT, 5m volume $1,785 is dead (<$2,000) (V1)  
@@ -92,28 +96,24 @@ Updated 2026-12-09T14:30:55Z (paper trading, never real money)
   CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
 - 13:56Z Pumpball (DIP, $66,667 mcap, $7,359 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.42x the hour's pace, under 0.6x)  
   CA `BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy`
-- 13:50Z Engrave (FINAL_STRETCH, $14,007 mcap, $16,672 5m vol): PASS at conviction 3, PASS: three minutes old, +333% on the 5m, no X, no site, no story, top 10 at 21%. A launch spike with nothing under it. (V1, V6, V13)  
-  CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- 13:32Z UPDOG (DIP, $53,549 mcap, $22,898 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 30.4% of supply (>20%) (V17)  
-  CA `7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 6, dumped 44, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 6, dumped 43, flat 2, open 1 (saving losses: keep it)
   - ran: Washington up to 1.7x  
     CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
   - ran: ZOGE up to 1.67x  
     CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 41, ran 4, dumped 35, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 42, ran 4, dumped 36, flat 1, open 1 (saving losses: keep it)
   - ran: BTC up to 3.82x  
     CA `3Ct2shiQ5qBrvN2ufhzCdbaKDtA8Yo6Q9DkghUj8pump`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
-- too new / sniping: blocked 32, ran 5, dumped 26, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: MIM up to 1.78x  
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
   - ran: Tailed up to 2.82x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- falling knife (code): blocked 16, ran 3, dumped 12, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 3, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: AXOLOTL up to 1.74x  
     CA `BftctwdVFddZUKLVxbdmnBf8S7v4ctMToLzSYZNHpump`
   - ran: PFP up to 1.58x  
@@ -195,11 +195,11 @@ Not quiet, but narrow. The live meta is dog and animal joke names on pump.fun: U
 ## Moving most in its scans, last 30 min (1h volume)
 - one: $115,937 1h vol, $57,938 mcap, +124% 1h  
   CA `5ivuqAJZhFHY6piorKajsVtXePZhCRyRB6msRRo4pump`
-- UPDOG: $83,752 1h vol, $1,487 mcap, -98% 1h  
-  CA `7fprwPYb86s2yPhoEwkY6dPmV5NnycdrxFpKKZ8Rpump`
-- Karabaş: $60,664 1h vol, $2,731 mcap, +9% 1h  
+- Engrave: $91,734 1h vol, $10,768 mcap, +233% 1h  
+  CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
+- Pumpball: $75,120 1h vol, $42,672 mcap, -28% 1h  
+  CA `BPoGkRkffMWioG33h74XxZ4e1gU5CQkoCVadNDotEBjy`
+- Karabaş: $61,026 1h vol, $2,770 mcap, +11% 1h  
   CA `6u9uR1S267GmDehzdBqvtwv773JBbg88XbrBah95pump`
-- QC: $59,013 1h vol, $18,475 mcap, +599% 1h  
-  CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
-- one: $56,018 1h vol, $16,654 mcap, +607% 1h  
-  CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
+- PQC: $53,250 1h vol, $7,436 mcap, -71% 1h  
+  CA `Do9a3cTwTgUXEGmGeAQyWANeM5FkiNwabMf6xb3mYmef`
