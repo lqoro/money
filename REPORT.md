@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-09T11:29:07Z (paper trading, never real money)
+Updated 2026-12-09T11:44:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3771 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
+- Watch log: 49 coins being followed, 3775 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-09T11:29:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:28Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 11:43Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:36Z ForeFork (DIP, $150,364 mcap, $7,479 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
+- 11:35Z FOLD (MIGRATED, $365,706 mcap, $2,981 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
+  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
+- 11:33Z LDR (MIGRATED, $188,555 mcap, $5,593 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
+  CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
 - 11:03Z JOSE (MIGRATED, $93,024 mcap, $8,945 5m vol): PASS at conviction 3, PASS — 9% off the high right after a +30% five-minute candle, 5m flow at half pace, and 18 copies of the same meme. Chasing in a crowd that's splitting. (MIGRATED rules, V1, V6)  
   CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
 - 10:57Z Balognese (FINAL_STRETCH, $17,290 mcap, $22,755 5m vol): PASS at conviction 2, PASS: chasing spike, 10 minutes old, no higher low. It's a pump, not a setup (V1, V6).  
@@ -90,12 +96,6 @@ Updated 2026-12-09T11:29:07Z (paper trading, never real money)
   CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
 - 10:04Z ForeFork (DIP, $113,007 mcap, $6,488 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
   CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
-- 10:02Z LDR (MIGRATED, $169,810 mcap, $5,629 5m vol): PASS at conviction 3, PASS: flow below pace (0.8x hourly, 43% buys) in the shallow band with no breakout. Also a crowded ticker, 22 copies. (V1, V6)  
-  CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- 09:53Z UEI (MIGRATED, $1,040,577 mcap, $3,168 5m vol): PASS at conviction 2, PASS: flow below pace. UEI is the leader of a 21-copy field, but its 5m is $3.2k at 0.58x its hourly pace, and it is only 11% off a 24-minute-old peak with no confirmed higher low. Blocker: "flow below pace" (V1, V6).  
-  CA `9djms1XRzFfGYBbZAnBKHtFHemJtmat9DDq2N4rZpump`
-- 09:51Z JOSE (FINAL_STRETCH, $15,153 mcap, $34,270 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGj1ZZa3Psavj5GiuLzbutZb38ExT2kvXwEYucAxpump`
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
-- RugCheck danger: blocked 29, ran 2, dumped 24, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 30, ran 2, dumped 24, flat 2, open 2 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -191,13 +191,13 @@ No edge after costs. Every bucket in the last 24h lost money on the simple plan:
 Meta: the tape is fresh pump.fun animal and joke launches plus old coins going dead, not the Trump dinner or cat headlines. Ping ($6.9k cap, $16k 5m, 61% buys, 0.2h old) and BUDDY (Bitcoin Dog, $9.8k cap, +451% on the hour) lead the burst, while WINTER ($869 5m, 42% buys, -75% hour), QWAP and APE show the fade side (V1, V6). The older $150k-$350k coins (LILBOO, The Fold, Cartoon Money) are down to $5-$120 of 5m volume, so attention has left them (V1). Wikie & Keijo shows up twice under one name with different CAs, which is a vamp pattern (V1, V13). Setups: LDR (Lean Directory, pumpswap, $240k cap, 5h old, $14.8k 5m, 58% buys, +56% on the hour) is the only mid-cap with real flow, so research it as a MIGRATED candidate and invalidate if 5m buys drop under 50% or 5m volume halves. Ping is the 5m leader but it is a sub-hour pump.fun new pair, so research only, no snipe. The web summary's numbers don't match the raw scan (LILBOO is 67% buys, WINTER is $4.7k not $15.7k, ForeFork isn't in the scan), so I'm trusting the raw data. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- JOSE: $216,218 1h vol, $94,539 mcap, +475% 1h  
-  CA `nHNRQxyPyqb5DJrKgV9e3rkgqUgZ2wW1iqm3tkMaFDJ`
-- Ping: $55,183 1h vol, $2,554 mcap, +5% 1h  
+- LDR: $114,320 1h vol, $188,555 mcap, -7% 1h  
+  CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+- ForeFork: $98,448 1h vol, $119,062 mcap, +24% 1h  
+  CA `9FqpY62e1HqSqDvXXnx4DhTqErS27ngrvXsJVzhtpump`
+- Balognese: $38,996 1h vol, $4,414 mcap, -82% 1h  
+  CA `BZmegZf4jmhx2YM3epmUagbAe8mFwrvKAjBQnjq8yhKx`
+- Ping: $36,701 1h vol, $2,735 mcap, -71% 1h  
   CA `BeFh3eFuBZDLy3CWfHSQV4hCngqUuzMWYtg91eHbpump`
-- BUDDY: $15,041 1h vol, $10,073 mcap, +465% 1h  
-  CA `k1u9673fBAApT846fwXgy83ZzQfDV8iv8SJNws9pump`
-- FOLD: $13,123 1h vol, $386,203 mcap, +14% 1h  
-  CA `E25hS13Q4vNntgEpP8wDdZqBLPU6HbueqMnSTjbepump`
-- chomik: $12,219 1h vol, $123,026 mcap, +43% 1h  
+- chomik: $16,421 1h vol, $119,923 mcap, +24% 1h  
   CA `EngayhhahJGPZ4mqbnDQtVRnhjjf1uoEmbpevBVFJdLM`
