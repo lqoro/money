@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T16:21:45Z (paper trading, never real money)
+Updated 2026-12-10T16:36:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3762 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 50 coins being followed, 3765 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-10T16:21:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:21Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 16:36Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:26Z TWO (MIGRATED, $1,862,438 mcap, $5,872 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, largest bundle cluster 5.7% (V1, V3, V6). Blocker: "flow below pace".  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+- 16:26Z ZINU (DIP, $34,874 mcap, $16,828 5m vol): PASS at conviction 2, PASS. ZINU is a 15-minute-old, 14-copy inu/private vamp field, down 26% on the 5m with no printed higher low and no catalyst. Blockers: too new, no higher low (V1, V6, V3).  
+  CA `465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz`
 - 16:21Z BABYBTC (MIGRATED, $33,009 mcap, $6,562 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH`
 - 16:04Z durio  (DIP, $41,680 mcap, $29,153 5m vol): PASS at conviction 3, PASS: blocker "too new" plus "no higher low". Down 67% from a $128k spike, still falling -49% on the 5m, with a 1h-old migration and no catalyst. Let it print a base. (V1, V6)  
@@ -92,14 +96,10 @@ Updated 2026-12-10T16:21:45Z (paper trading, never real money)
   CA `6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump`
 - 15:17Z HOLD (DIP, $1,003,046 mcap, $4,415 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- 15:08Z QGUY (FINAL_STRETCH, $17,620 mcap, $3,503 5m vol): PASS at conviction 2, PASS: QGUY, the 'quantum guy' leader of a 5-copy ticker field, is 0.6x theme pace on $3.5k 5m with a sawtooth chart and a 23.6% top-10. Blocker: flow below pace, no catalyst (V1, V3, V6, V13).  
-  CA `59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump`
-- 15:07Z Netunyehu (MIGRATED, $57,607 mcap, $20,884 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 78.1% of supply (>20%) (V17)  
-  CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 9, dumped 42, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 10, dumped 42, flat 3, open 0 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: NOTHING up to 1.6x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 32, ran 11, dumped 21, flat 0, open 0 (mixed)
+- too new / sniping: blocked 32, ran 11, dumped 20, flat 0, open 1 (mixed)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 30, ran 4, dumped 25, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 29, ran 4, dumped 24, flat 1, open 0 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
@@ -192,16 +192,16 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, read from scan_movers: the only coins pulling real 5-minute volume and buyers are fresh name-driven launches. durio amudei (0.2h old, $31k cap, $12.5k 5m, 60% buys) and Netunyehu (0.3h, $58k cap, $20.9k 5m, 65% buys, reads as a parody of a sitting politician's name). The older meme-character and animal coins are fading: THREE is at $60 on 5m with 25% buys, CONFESS is down 62% in an hour on $708 5m, BUDDY is at $114 5m, and HYPNOTOAD is bouncing +125% on only $2.6k 5m. Two lanes are dead: exchange-name clones (NASDAQ and NASDANQ, zero 5m volume) and Calypso (down 99% in an hour at a $1.3k cap), with PUMPMAS (Christmas-named, down 26%, $1k 5m) also fading. QGUY (+850% 1h on $3.5k 5m) is a quantum play below the volume bar, and HOLD (policy-named, $1.0M cap, $4.3k 5m) needs a political-ties check before anything. The crawler's Calypso figures ($58k, +133%) and several meta_summary numbers do not match scan_movers, so I'm not using them as data. Research-only setups: durio amudei as a high-risk probe pending holder, dev and bundle checks, and Netunyehu only with conviction capped hard for political-name risk. Paper only, not financial advice.
+Meta: Bitcoin and quantum riffs plus one inu name are the only lanes with live buyers, and nearly everything is thin. Only ZINU (Private Inu, 0.3h old, $39k cap, $15.1k 5m, 54% buys, +60% 1h) clears the $10k 5-minute bar, but it is far too new to touch under our no-new-pairs rule, so it goes on the research list for holder, dev, bundle and LP-burn checks once it ages past 12h. BABYBTC, BTC, QBTC and QGUY still show some 5m buying but are down 27–45% in the hour on $1–7k volume, so they're fading, and BBB (political name, -58% on $630) and RICH (-89%) are dead. The crawler's durio amudei, Netunyehu and QGUY +850% figures don't match scan_movers (durio shows $29 5m, Netunyehu isn't in the feed, QGUY is -45% 1h), so I'm not using them; no setup passes the volume bar right now, so PASS for this scan. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- durio : $325,923 1h vol, $41,680 mcap, +73% 1h  
-  CA `6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump`
-- Netunyehu: $165,401 1h vol, $56,427 mcap, +130% 1h  
-  CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
-- HOLD: $121,981 1h vol, $101,222 mcap, -90% 1h  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- 1: $92,442 1h vol, $74,076 mcap, +207% 1h  
-  CA `DMNPewWx2g1gpe1xQfEq6R4W9QKfFDqSRxRxDPQXpump`
-- RICH: $92,026 1h vol, $2,978 mcap, -88% 1h  
+- ZINU: $116,021 1h vol, $39,069 mcap, +60% 1h  
+  CA `465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz`
+- TWO: $109,208 1h vol, $1,894,565 mcap, -2% 1h  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+- RICH: $93,248 1h vol, $2,626 mcap, -89% 1h  
   CA `3K57zh6X11YQXQq6UcyQsaUAdEjtN9FgfpEq7xp1pump`
+- BABYBTC: $66,559 1h vol, $31,852 mcap, -27% 1h  
+  CA `92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH`
+- QBTC: $31,719 1h vol, $38,971 mcap, -29% 1h  
+  CA `GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH`
