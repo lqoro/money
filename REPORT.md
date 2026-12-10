@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T20:10:10Z (paper trading, never real money)
+Updated 2026-12-10T20:25:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3798 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 69 coins being followed, 3800 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-10T20:10:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:09Z: 7 coins, 7 with pairs, 1 passed the market filters, 1 researched
+- 20:24Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:22Z TAILWATCH (FINAL_STRETCH, $14,761 mcap, $3,579 5m vol): REJECT, Top 10 hold 30.5% ex-pool (>25%) (V13)  
+  CA `ARZdpHLPF1c2EWHTqLPu33bXRazdcQ1JNBGVew4hpump`
+- 20:11Z ABTC (MIGRATED, $106,852 mcap, $7,047 5m vol): PASS at conviction 3, PASS: ABTC flow is at 0.6x its hourly pace and 5m volume is $7k, under the $10k bar, on a MIGRATED coin. Blocker: "flow below pace". (V1, V6)  
+  CA `Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH`
 - 20:09Z NOVA (MIGRATED, $37,568 mcap, $27,581 5m vol): PASS at conviction 2, PASS — up 55% on the 5m, 6.7% off a 0.2h-old high, no printed higher low, and the first resistance is only 1.07x away. Chasing a spike with no story behind it. (V1, V6)  
   CA `CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump`
 - 20:08Z QuantOS (FINAL_STRETCH, $14,841 mcap, $3,337 5m vol): REJECT, Top 10 hold 34.2% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-10T20:10:10Z (paper trading, never real money)
   CA `DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump`
 - 19:49Z PQC (MIGRATED, $681,231 mcap, $33,596 5m vol): PASS at conviction 3, PASS: target too close. The prior high is 1.13x away, the top 10 hold 19.6%, and 26 copies share the theme. Farm risk until the chart settles (V6, V13).  
   CA `ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump`
-- 19:39Z trust (MIGRATED, $89,280 mcap, $5,059 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
-  CA `o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump`
-- 19:30Z qrBTC (MIGRATED, $382,117 mcap, $4,140 5m vol): REJECT, LP only 66% burned/locked (V2, V3, V6)  
-  CA `8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 60, ran 11, dumped 44, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 60, ran 10, dumped 44, flat 3, open 3 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: 401K9 up to 2.15x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
-- near the high / chasing: blocked 28, ran 4, dumped 21, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 5, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- other: blocked 14, ran 4, dumped 7, flat 1, open 2 (mixed)
+- other: blocked 14, ran 4, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: Tamtry up to 2.26x  
     CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
   - ran: FomoPay up to 2.02x  
@@ -199,13 +199,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Meta right now is "quantum" names riding a Bitcoin-joke crowd. QLAUDIA ($684k cap, $10.9k 5m, 66% buys, +107% 1h), qrBTC ($364k cap, 69% buys but only $4.3k 5m) and QuantOS ($12.6k cap, 0.5h old, +530% 1h, $1.7k 5m) share the quantum name, and BITPE and ABTC carry the Bitcoin riffs. Rising: quantum names and Bitcoin riffs, though ABTC is flat at 50% buys. Fading: Trump-named coins (2026 Semiquincentennial Trump Dollar has zero 5m volume after +555% 1h) and one-hour spikes with no follow-through (Edge -69%, ARCHIVE -94%, ALPHABET -43%). Setups to research, not buy: QLAUDIA only on a pullback that holds with its 5m staying above $10k; ABTC only if 5m clears $10k with buyers holding above 50%; BASKO is a pass for now (41% buys into a +179% hour, 0.1h old, selling into it). Holder, dev and bundle checks are still pending on all of them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- trust: $283,403 1h vol, $89,280 mcap, +264% 1h  
-  CA `o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump`
-- PQC: $249,942 1h vol, $611,692 mcap, +110% 1h  
-  CA `ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump`
-- FREEMAP: $221,442 1h vol, $34,263 mcap, +34% 1h  
-  CA `HV26ekt6XSrRbz7D1uExmNV21qhCRRRbN8JJ6SkPpump`
-- Caesar: $210,173 1h vol, $91,706 mcap, +270% 1h  
-  CA `DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump`
+- ABTC: $141,693 1h vol, $113,269 mcap, +374% 1h  
+  CA `Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH`
 - QLAUDIA: $122,665 1h vol, $594,762 mcap, +23% 1h  
   CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
+- BASKO: $120,988 1h vol, $33,691 mcap, +35% 1h  
+  CA `61iCwJVMrPcQHQvvRV1vsmnZ4YaqoyTxgsxcJFmPpump`
+- NOVA: $60,519 1h vol, $38,277 mcap, +60% 1h  
+  CA `CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump`
+- Artifact: $58,675 1h vol, $5,406 mcap, +20% 1h  
+  CA `m1M4E94Jdg4bEGh5K2rwX72LdWvweLLFyC5QpXDpump`
