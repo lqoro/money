@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T22:42:02Z (paper trading, never real money)
+Updated 2026-12-10T22:57:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 3816 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 77 coins being followed, 3817 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-10T22:42:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:41Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 22:56Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:55Z VOICES (FINAL_STRETCH, $20,044 mcap, $37,211 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices`
+- 22:47Z Callouts (MIGRATED, $71,900 mcap, $74,738 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `5TPuT3xiNZmZ34ig4Z6nLmG5je3Dx3JTb2jTsz5opump`
+- 22:46Z QLAUDIA (MIGRATED, $627,684 mcap, $3,570 5m vol): PASS at conviction 2, PASS: no live flow, sellers in control, and the quantum theme is fading. Blocker: flow below pace / no higher low. Vamp field of 16. (V1, V6, V13)  
+  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
 - 22:38Z ROCK (FINAL_STRETCH, $14,114 mcap, $35,086 5m vol): PASS at conviction 3, PASS. ROCK is 3 minutes old, up 158% on 5m at 12x its hourly pace, with no printed higher low and a 10-copy "rock" vamp field. Blocker: "chasing spike" plus "too new" (V1, V6, V13).  
   CA `DXeh8LErKg2WtetfbdwBHvX8PP76gZLZyQJghuY1pump`
 - 22:31Z PIXIE (MIGRATED, $30,085 mcap, $3,224 5m vol): PASS at conviction 2, PASS: flow below pace, no story, and a bottom buy with no catalyst. Nothing here. (V1, V6)  
@@ -90,44 +96,38 @@ Updated 2026-12-10T22:42:02Z (paper trading, never real money)
   CA `4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump`
 - 22:01Z QLAUDIA (MIGRATED, $569,292 mcap, $2,929 5m vol): PASS at conviction 2, PASS: split crowd. QWOJAK leads the quantum field with $32.7k 5m against QLAUDIA's $2.9k, and 14 to 18 copies share the theme. Fallen 35% from a pump spike with no printed higher low, sellers at 36% on 5m, and the narrative is fading, not rising (V1, V6, V13).  
   CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
-- 22:01Z NOVA (MIGRATED, $34,421 mcap, $5,520 5m vol): PASS at conviction 3, PASS — vamp field, not the leader. CDkC carries $51k on the 5m and this one has $5.5k. Flow is 0.86x pace and the last 5m is down 30% with no confirmed higher low. Blockers: "not leader", "flow below pace", "no catalyst". (V1, V3)  
-  CA `AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump`
-- 21:52Z QWOJAK (MIGRATED, $183,451 mcap, $32,739 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `yQu9tKYHQqeKAXiyvJARzvpbmcZdUHq9KPB3mHGpump`
-- 21:51Z NYX (FINAL_STRETCH, $12,631 mcap, $4,028 5m vol): PASS at conviction 2, PASS. Blocker: chasing spike. NYX is up 105% in 5m and 482% in 1h, 25 minutes old, with a website 2 hours old and no GitHub. That's a launch bleeding off its spike, not a Final Stretch setup (V1, V6).  
-  CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 10, dumped 44, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 10, dumped 45, flat 2, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 36, ran 7, dumped 25, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 36, ran 7, dumped 26, flat 1, open 2 (saving losses: keep it)
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
-- too new / sniping: blocked 30, ran 12, dumped 17, flat 0, open 1 (mixed)
+- too new / sniping: blocked 30, ran 12, dumped 18, flat 0, open 0 (mixed)
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
   - ran: one up to 2.58x  
     CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
-- near the high / chasing: blocked 25, ran 4, dumped 18, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 4, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 21, ran 3, dumped 15, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 3, dumped 16, flat 2, open 2 (saving losses: keep it)
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
@@ -196,16 +196,16 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher on the scan_movers read (paper only, not financial advice). The meta is sub-2-hour pump.fun and Meteora launches with caps of $7k to $145k that spiked 200 to 950% in the last hour (NACRE, THOU, NYX, Owed, Hashd). Two smaller clusters ride the dog/fart jokes (Caesar, fartball) and one Bitcoin riff (ABTC), and both are fading or thin on 5m volume. Quantum OS (-77% 1h, $147 5m), Caesar (-63%), SHT and TAILWATCH are dead or fading. Trump, quantum and fed names from the web do not appear in the movers, so I am not treating them as confirmed. The web summary disagrees with the scan on ABTC (5m $52.8k vs $2.9k in the scan) and fartball (cap $13k vs $19k, 1h +599% vs +3%), so I trust the scan numbers. Setups to research, not buy: NOVA "nova popstar" CDkC (about $140k cap, $51k 5m, 55% buys) has the cleanest 5m flow, but a second NOVA at $25k means vamp check first. Hashd (7.4k cap, $33.6k 5m, 53% buys) is only worth a look if its bundle and holder checks come back clean given the extreme turnover. ABTC 4KGC only on a pullback that gets 5m back above $10k with buyers above 50%. Owed's 38% buy ratio says sellers are in control, so it is a pass for now.
+The meta is fresh pump.fun and Meteora launches, under 2 hours old with caps of about $2k to $31k, and that is where the volume is. The biggest movers are launch pumps: Recession Inu (+491% 1h, $9.7k 5m, 62% buys, $13.9k cap) and ROCKs (+148% 1h, $36.7k 5m, 66% buys, $13.6k cap, about 6 minutes old). Dog and animal character coins (Recession Inu, Pixie Club at $31k cap and $4k 5m, billy at $30.9k cap and $14.2k 5m) still get buyers, while the quantum and fart jokes are fading: Quantum Wojak is -98%, fartball -67%. Trump, Fed and dinner names from the web do not appear in these movers, and the web summary's NOVA, NACRE and THOU are not in this scan, so I am treating those as unconfirmed. Setups to research, not buy yet: billy (brand new, $14.2k 5m, 54% buys) and ROCKs (66% buys, but almost all its volume is in the last 5 minutes, so bundle and holder checks come first). Recession Inu only if 5m holds above $10k with buyers above 55%. Pass on Owed (0% buys on 5m, -90%) and the "." coin (-89%, $1 5m). Holder, dev and bundle checks still have to run on each coin, so this is not a quiet market. (Paper only, not financial advice.)
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QWOJAK: $308,571 1h vol, $1,106 mcap, -98% 1h  
-  CA `yQu9tKYHQqeKAXiyvJARzvpbmcZdUHq9KPB3mHGpump`
-- GIVE: $107,566 1h vol, $14,180 mcap, -52% 1h  
+- Callouts: $177,386 1h vol, $69,101 mcap, +172% 1h  
+  CA `5TPuT3xiNZmZ34ig4Z6nLmG5je3Dx3JTb2jTsz5opump`
+- GIVE: $116,595 1h vol, $16,782 mcap, -43% 1h  
   CA `EK5V53zfai2FY6Y9n2hUQzEFKHHBPzUnxTCgHoovBAGS`
-- .: $96,694 1h vol, $1,889 mcap, -16% 1h  
-  CA `AyZdsP5cb5NvJm6pAJw5Ca3ZUSiEDC1tmNf6pVzYpump`
 - PIXIE: $92,208 1h vol, $30,868 mcap, +27% 1h  
   CA `GW7rmNW8sKYTAcdDGLjKKo3g5dx94VZCLmcK9wfQ3pix`
-- RI: $63,749 1h vol, $13,906 mcap, +491% 1h  
-  CA `BMDLWFshKuNVvb4wXehg8fmtZfJNxQt7ERQerMCKP2i3`
+- QWOJAK: $71,325 1h vol, $1,093 mcap, -99% 1h  
+  CA `yQu9tKYHQqeKAXiyvJARzvpbmcZdUHq9KPB3mHGpump`
+- QLAUDIA: $42,123 1h vol, $627,684 mcap, +14% 1h  
+  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
