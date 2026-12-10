@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T18:22:52Z (paper trading, never real money)
+Updated 2026-12-10T18:38:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3785 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3787 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-10T18:22:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:22Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 18:38Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:35Z Mittens (MIGRATED, $176,078 mcap, $6,710 5m vol): PASS at conviction 2, PASS: flow below pace (5m $6.7k at 0.28x its hour, theme at 0.29x), no printed higher low, and a site launched 2 hours ago with the CA still "TBA". Meme is a TikTok chess joke, not a story. (V1, V6, V13)  
+  CA `2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump`
+- 18:31Z QLAUDIA (MIGRATED, $337,743 mcap, $9,385 5m vol): PASS at conviction 3, PASS: flow below pace, and it is not the leader of its own quantum vamp field (PQC has 7x its 5m volume). Blocker: flow below pace (V1, V6, V13).  
+  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
+- 18:30Z ABTC (MIGRATED, $53,711 mcap, $18,831 5m vol): PASS at conviction 3, PASS: chasing spike, too new, and the prior high is only 1.26x away. Blockers: "chasing spike", "no higher low", "target too close". (V1, V6)  
+  CA `Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH`
+- 18:28Z FOMOCAT (MIGRATED, $351,154 mcap, $6,757 5m vol): REJECT, Top 10 hold 28.3% ex-pool (>25%) (V13)  
+  CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
+- 18:24Z QOGE (MIGRATED, $200,674 mcap, $6,160 5m vol): PASS at conviction 2, PASS: flow below pace (0.51x), not the vamp leader, first resistance 1.2x away, CA not on the site. Copy of qrBTC. (V1, V3, V13)  
+  CA `3YNDYpysnYbp3CshKGqTiajs9NkZzb8wvkr9JiHXpump`
 - 18:17Z PQC (MIGRATED, $155,876 mcap, $63,470 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
   CA `ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump`
 - 18:10Z bob (DIP, $199,810 mcap, $23,845 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
@@ -86,34 +96,24 @@ Updated 2026-12-10T18:22:52Z (paper trading, never real money)
   CA `8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump`
 - 17:57Z TWO (DIP, $1,576,334 mcap, $4,018 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.53x the hour's pace, under 0.6x)  
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- 17:57Z PUMPCHAN (MIGRATED, $56,914 mcap, $32,102 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 71.2% of supply (>20%) (V17)  
-  CA `4HZjHFqfPzPTLFUasJ231gZCyYy5cwrR3RMcmuUFpump`
-- 17:52Z BABYBTC (DIP, $35,989 mcap, $4,625 5m vol): PASS at conviction 3, PASS: no catalyst, theme pace 0.97x, and no printed higher low. The bottom-buy gate blocks it. A same-ticker field of 10 with a 24% top 10 is a crowd, not a thesis. (V1, V6, V13)  
-  CA `92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH`
-- 17:49Z Mittens (MIGRATED, $108,477 mcap, $22,031 5m vol): REJECT, Top 10 hold 44.8% ex-pool (>25%) (V13)  
-  CA `2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump`
-- 17:45Z QLAUDIA (MIGRATED, $277,160 mcap, $39,213 5m vol): PASS at conviction 3, PASS: chasing a parabolic spike, 8% off a $302k high with no higher low, and the first resistance is only 1.09x away. Blocker "chasing" (V1, V6).  
-  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
-- 17:43Z FOMOCAT (MIGRATED, $155,498 mcap, $10,903 5m vol): REJECT, Top 10 hold 51.7% ex-pool (>25%) (V13)  
-  CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 10, dumped 44, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 9, dumped 44, flat 3, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: 401K9 up to 2.15x  
     CA `4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
-- flow below pace: blocked 34, ran 7, dumped 24, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 35, ran 6, dumped 23, flat 1, open 5 (saving losses: keep it)
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
-- too new / sniping: blocked 30, ran 11, dumped 19, flat 0, open 0 (mixed)
+- too new / sniping: blocked 31, ran 11, dumped 19, flat 0, open 1 (mixed)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
@@ -139,7 +139,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
-- other: blocked 12, ran 4, dumped 7, flat 1, open 0 (mixed)
+- other: blocked 11, ran 4, dumped 6, flat 1, open 0 (mixed)
   - ran: Tamtry up to 2.26x  
     CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
   - ran: FomoPay up to 2.02x  
@@ -192,16 +192,16 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the trenches are trading a few jokes and Bitcoin riffs, not the Trump/Fed headlines, and the crawler's narrative list doesn't match what has volume. Rising: bob (pumpswap, $249k cap, $54k 5m, 53% buys, +889% 1h, 0.9h old) and apeandcall "call" (pumpswap, $47k cap, $60.7k 5m, 68% buys, 0.2h old), both clearing the $10k bar; both are migrated and under 12h, so the MIGRATED lens applies, but they're parabolic and very young. Live but under the bar: BABYBTC (Bitcoin riff, +79% 1h on $3.9k 5m, 61% buys) and McAfee (dead-celebrity name, +379% 1h on $5.5k 5m). Fading or dead: HOLD (-98%), STAKE (0 buys), durio, and quantum fwog (26% buys); BBB is named after a politician, so I'd stay away regardless. Setups to research now: bob and apeandcall, only for a pullback where buyers defend the level, after holder, dev, bundle and LP-burn checks; no chasing the spike. ZINU is $4.7k 5m in scan_movers, not the crawler's $15.1k, so it fails the bar. Paper only, not financial advice.
+Meta: quantum-named cats and Bitcoin riffs are where the buyers are. The quantum cluster is PQC (Post-Quantum Cat, $156k cap, $63k 5m, 88% buys), QOGE (Quantum Doge, $209k, 88% buys) and QLAUDIA (Quantum Claudia, $342k, 84% buys), with cats FOMOCAT and Mittens alongside, though FOMOCAT's 39% buys says it's being sold into. The Bitcoin riffs are ABTC (Anime Bitcoin, $52k cap, $14.5k 5m, 62% buys, +12% 1h) and BC (still on the pump.fun curve at $9.9k, too new to touch); the crawler's narrative list ("quantum") agrees with the trench volume. Fading: bob (-38% 1h, $24k 5m, 53% buys), QBTC, Satoimo, ALPHABET and OBSIDIAN (zero 5m). Setups to research, not buy: ABTC on a pullback that holds; PQC only on a deep pullback that reclaims, since it is 0.2h old and +165%; QLAUDIA only once its 5m clears the $10k bar (it's $9.6k now). The crawler's bob and apeandcall figures don't match scan_movers, so I used scan_movers. Holder, dev and bundle checks are still pending on every coin. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - bob: $585,858 1h vol, $207,693 mcap, -38% 1h  
   CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
-- qrBTC: $473,000 1h vol, $421,190 mcap, +365% 1h  
-  CA `8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump`
-- BITPE: $401,946 1h vol, $539,436 mcap, +558% 1h  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
+- Mittens: $285,567 1h vol, $176,078 mcap, +43% 1h  
+  CA `2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump`
 - PQC: $273,693 1h vol, $155,876 mcap, +165% 1h  
   CA `ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump`
-- TWO: $91,567 1h vol, $1,541,702 mcap, -4% 1h  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+- QLAUDIA: $267,706 1h vol, $341,802 mcap, +79% 1h  
+  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
+- FOMOCAT: $170,171 1h vol, $351,154 mcap, +377% 1h  
+  CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
