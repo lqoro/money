@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T14:50:48Z (paper trading, never real money)
+Updated 2026-12-10T15:05:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3748 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 51 coins being followed, 3752 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-10T14:50:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:49Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 15:05Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:54Z TWO (MIGRATED, $2,103,183 mcap, $7,179 5m vol): PASS at conviction 3, PASS: flow below pace (0.61x), buyers under half the 5m flow, no printed higher low, and a bottom buy on a theme running at 0.54x its hourly pace. Blocker: "flow below pace" (V1, V6).  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 - 14:32Z HOLD (DIP, $969,353 mcap, $3,167 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 14:29Z Calypso (DIP, $58,373 mcap, $47,328 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -94,12 +96,10 @@ Updated 2026-12-10T14:50:48Z (paper trading, never real money)
   CA `6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ`
 - 13:27Z QEPE (DIP, $644,070 mcap, $14,426 5m vol): PASS at conviction 2, PASS: no printed higher low, no catalyst for a bottom buy, and top 10 at 16.9% is over the 15% warning. Crowded 5-copy field. Blocker: no higher low / no catalyst (V1, V6, V13).  
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- 13:23Z TWO (DIP, $1,666,179 mcap, $10,354 5m vol): PASS at conviction 3, PASS: TWO is a DIP with 5m flow at 0.6x its hourly pace (the DIP gate is 0.7x), the Strangers theme is fading with no catalyst, and the 5% bundle sits above the 3-4% line. Blockers: flow below pace, dead story, bottom-buy gate (V1, V6, V3).  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 10, dumped 43, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 10, dumped 42, flat 3, open 0 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: ICG up to 1.94x  
@@ -193,13 +193,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Trencher: The trenches are trading copies and recycled characters more than news. The "Two" family is the clearest theme: the original TWO ($2.1M, 26h, $8.2k 5m, 58% buys) is still alive while its copy TWODRAWERS is down 76% on the hour, which fits the vamp-drains-the-original pattern (V1). Meme-character tokens (HYPNOTOAD, meep, Snowball) are fading, each down 56-91% on the hour with 5m volume under $600 or near zero. The one rising flow is fresh, name-driven launches: Calypso ($58k cap, 1h old, $47k 5m, 63% buys, +133% 1h) and ASAMI (30h, $4k 5m, 52% buys), and I can't read a theme behind them yet. Quantum is mixed: QEPE ($642k, 15h, $13.6k 5m) has real volume but 47% buys and is slipping, and HOLD (policy-named, $969k, $3.2k 5m) is under the 5m bar and needs a political-ties check before anything. Research-only setups: TWO on a hold of its ~$8k 5m with buyers staying in, QEPE on a dip only if buys come back, and Calypso as a high-risk probe pending holder, dev and bundle checks. I'm ignoring the crawler's THREE/FOUR, meep +396% and Quantum figures because scan_movers doesn't show them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Calypso: $407,108 1h vol, $58,373 mcap, +133% 1h  
-  CA `6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump`
-- NASDANQ: $59,027 1h vol, $2,220 mcap, +9% 1h  
+- TWO: $140,538 1h vol, $2,103,183 mcap, +8% 1h  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+- NASDANQ: $59,464 1h vol, $1,863 mcap, -8% 1h  
   CA `BUCaX9KgNfj3YJCMKARBpLjQyhWjUMWxhoBAUSVnpump`
-- HOLD: $40,707 1h vol, $969,353 mcap, +1% 1h  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- QIM: $36,650 1h vol, $3,655 mcap, -3% 1h  
+- ASAMI: $17,543 1h vol, $36,817 mcap, -0% 1h  
+  CA `F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump`
+- QIM: $17,141 1h vol, $3,637 mcap, -70% 1h  
   CA `5i5N2NxaftXsiarw9shVMMooMzSh9bhEjv7mazQHpump`
-- SWARMZ: $28,622 1h vol, $23,769 mcap, +145% 1h  
-  CA `3ZX5SFJ3z8T9AQNjk2wVdtGqg5E43rkKvw55qGr1rUyf`
+- 2027: $10,686 1h vol, $208,717 mcap, -5% 1h  
+  CA `E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1`
