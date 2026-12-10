@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T01:13:17Z (paper trading, never real money)
+Updated 2026-12-10T01:28:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3610 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3612 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-10T01:13:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:12Z: 19 coins, 19 with pairs, 0 passed the market filters, 0 researched
+- 01:27Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:15Z QEPE (DIP, $261,198 mcap, $98,572 5m vol): PASS at conviction 3, PASS. Blocker: no higher low. QEPE spiked +179% in the hour, peaked 30 minutes ago at $483k, and is still falling at -17% on 5m. The last printed low is $9.4e-5, about 2.8x under current price. The first resistance is 1.18x away. A 15-copy pepe pun is a crowd, not a base. (V1, V6)  
+  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
 - 01:11Z earth (MIGRATED, $37,755 mcap, $17,804 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
   CA `BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3`
 - 01:05Z DEKO (DIP, $87,534 mcap, $10,801 5m vol): REJECT, Top 10 hold 29.6% ex-pool (>25%) (V13)  
@@ -94,19 +96,17 @@ Updated 2026-12-10T01:13:17Z (paper trading, never real money)
   CA `Ri2UgW7RHtqx1UAuUU6CujUvto2b5KuJwFg4dhbpump`
 - 00:21Z SpiderMan (MIGRATED, $32,301 mcap, $5,057 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
   CA `BVqJRt9JZXrg7UDCfL9vJxygipNrPijoC8bpd5Mn9KQV`
-- 00:19Z DEKO (MIGRATED, $104,864 mcap, $8,690 5m vol): REJECT, Top 10 hold 28.5% ex-pool (>25%) (V13)  
-  CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 41, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 6, dumped 40, flat 2, open 4 (saving losses: keep it)
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
   - ran: ICG up to 1.94x  
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- flow below pace: blocked 40, ran 8, dumped 29, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 39, ran 7, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- RugCheck danger: blocked 25, ran 4, dumped 18, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 24, ran 4, dumped 17, flat 2, open 1 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
 - bundles over the line: blocked 10, ran 0, dumped 10, flat 0, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 8, ran 1, dumped 3, flat 1, open 3 (saving losses: keep it)
+- falling knife / no higher low: blocked 9, ran 1, dumped 3, flat 1, open 4 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
 - thin 5m volume: blocked 5, ran 1, dumped 3, flat 1, open 0 (saving losses: keep it)
@@ -190,16 +190,16 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but thin. Only four movers clear the $10k 5m bar, and most of the 1h spikes (+290% to +670%) are sub-hour pump.fun launches whose volume sits in the last few minutes. Rising: fresh animal and dog meme launches (DOG +614%, bun +672% with $11.2k 5m, YUZU +583% with $27.9k 5m, KIMERA +640% with $14.3k 5m). Fading: cat names (CAT -84%, BTC "Buy The Cat" at 0% buys). Pop-culture names hold but sit under the bar (SpiderMan "Beyond The Spider-Verse", $7.7k 5m, +288%). Word-play and joke names have dead flow (moin 12% buys, XWAP and RHOSIE 0%). Trump and dinner coins are absent from the movers, and the headlines say the Trump memecoin is at record lows, so that story is fading, not the meta. Setups to look at: "$1 and a dream" (pumpswap, $79.8k cap, $10.9k 5m, 55% buys, 1.1h old) is the only mover in the MIGRATED lane, but it is +106% on the hour, so I want a pullback with buyers stepping back in, not a chase. YUZU and bun are new pairs and watch-only until their 5m holds $10k through the next scan. The crawler's HOLD figures ($5.5k 5m, $1.2M 1h) don't match scan_movers ($995 5m, $19.9k 1h), so I'm using the scan numbers and HOLD fails the bar either way.
+Trencher: Not quiet. Two themes carry real 5m money: quantum (QEPE "Quantum Pepe", $105.8k 5m, 59% buys, $286k cap, 1.9h old, +205% on the hour) and fresh pump.fun launches with sub-hour 1h spikes and volume packed into the last few minutes (RUNES +758% on $25.8k 5m at 0.4h, primes $15.9k 5m at 0.1h, SHRINCS $51k 5m at 0.1h). Rising: those two. Fading: cat and word-play joke names (CAT -83%, KIMERA and BABYDOGE under $100 5m, bun $91 5m, $1 and a dream dead). The crawler's dog and animal "rising" claim is not in scan_movers (DOG and YUZU don't appear there), so I'm discarding those numbers. Trump and dinner coins are absent from the movers, so that story is not the trench meta. Setups: QEPE only on a pullback of roughly 40-50% off the high with 5m buyers stepping back in and volume holding above $10k, not a chase at +205%. primes and SHRINCS are new pump.fun pairs, watch-only, and become FINAL_STRETCH candidates only if 5m holds $10k while they climb toward the ~$34k bond (V1). RUNES at +758% in 0.4h is a fade-or-pullback watch, not an entry. Holder, dev and bundle checks still have to run on each before any buy.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- RUNES: $698,511 1h vol, $392,434 mcap, +758% 1h  
-  CA `7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH`
+- QEPE: $745,353 1h vol, $285,861 mcap, +205% 1h  
+  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
 - DEKO: $187,470 1h vol, $87,534 mcap, +1% 1h  
   CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
-- SPRTN: $141,470 1h vol, $236,016 mcap, +744% 1h  
-  CA `3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump`
 - earth: $75,364 1h vol, $37,755 mcap, +49% 1h  
   CA `BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3`
-- $1: $70,287 1h vol, $1,344 mcap, -98% 1h  
-  CA `8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump`
+- FARTMAS: $46,642 1h vol, $1,955 mcap, -59% 1h  
+  CA `BZzLAV53U4mrhjuLoNB31TpvwhAYQ1GQXoi9Arkqpump`
+- SHRINCS: $34,832 1h vol, $1,829 mcap, -0% 1h  
+  CA `Ri2UgW7RHtqx1UAuUU6CujUvto2b5KuJwFg4dhbpump`
