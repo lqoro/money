@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T00:42:58Z (paper trading, never real money)
+Updated 2026-12-10T00:58:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3604 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3607 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-10T00:42:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:42Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 00:57Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 00:57Z SPRTN (MIGRATED, $236,016 mcap, $3,630 5m vol): PASS at conviction 3, PASS: 5m flow is $3.6k at 0.31x the hourly pace, under the $10k bar, and the coin is 9% off a +744% hour spike with no printed higher low. Blocker: "flow below pace" (V1, V6).  
+  CA `3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump`
+- 00:53Z RUNES (DIP, $388,877 mcap, $34,411 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
+  CA `7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH`
+- 00:51Z SHRINCS (FINAL_STRETCH, $14,934 mcap, $51,376 5m vol): PASS at conviction 3, PASS: 3-minute-old pump.fun coin off a spike, no printed higher low, a 0-day-old site that doesn't show this CA, and a tech story with no GitHub. The 25 copies and 12x pace are a crowd, not a thesis. (V1, V3, V6, V13)  
+  CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
 - 00:41Z Suzy (DIP, $154,803 mcap, $3,536 5m vol): PASS at conviction 3, PASS — no printed higher low, and the bottom-buy catalyst is a month old (the Nov 4 birth). Suzy is a 21-copy vamp field with a 5.5x flow spike. Not a buy. (V1, V6)  
   CA `HLXa8TgMpY2Q3FCHDRHuYteAgF12H2aeSeweSr72pump`
 - 00:29Z QEPE (MIGRATED, $127,102 mcap, $17,882 5m vol): PASS at conviction 4, PASS: QEPE flow is at 0.52x its hourly pace, and there's no printed higher low or catalyst for a bottom buy. It's a 21-copy quantum vamp field, and top 10 is 21.7%. Wait. (V1, V3, V6)  
@@ -90,23 +96,17 @@ Updated 2026-12-10T00:42:58Z (paper trading, never real money)
   CA `3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump`
 - 00:09Z KIMERA (FINAL_STRETCH, $13,120 mcap, $14,326 5m vol): PASS at conviction 2, PASS: 2-minute-old pump.fun pair with no X, no site, no socials and no story. Nothing to trade. Too new, no narrative (V1, V5, V13).  
   CA `ozaqrPhFxstdCscpb8aVdb3jiFQ1i3PzunY8Zjvpump`
-- 00:07Z $1 (MIGRATED, $69,336 mcap, $9,516 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 34.9% of supply (>20%) (V17)  
-  CA `8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump`
-- 23:55Z DOG (FINAL_STRETCH, $16,820 mcap, $5,524 5m vol): PASS at conviction 3, PASS: theme flow at 0.67x pace, 5m volume $5.5k under the $10k bar, and an 11-copy same-ticker vamp field after a +609% hour. Blocker: "flow below pace" (V1, V3, V6).  
-  CA `Dogo3G6ekTSUVPv9Hqg9cqyz7HrBqNz9Enrm1LUDyGSG`
-- 23:50Z bun (FINAL_STRETCH, $13,434 mcap, $10,648 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `HkLmW2gMNcdRXTJUraMveE6JN7HepnsyAbMfJcz3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 8, dumped 43, flat 2, open 2 (saving losses: keep it)
-  - ran: Washington up to 1.7x  
-    CA `7tAKytCP2uCy4JunrEnkjET1freXopABM7fk3Dgjz3Eu`
-  - ran: ZOGE up to 1.67x  
-    CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
+- top 10 over 25%: blocked 52, ran 6, dumped 42, flat 2, open 2 (saving losses: keep it)
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
-- flow below pace: blocked 39, ran 8, dumped 29, flat 1, open 1 (saving losses: keep it)
+  - ran: ICG up to 1.94x  
+    CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
+  - ran: NOTHING up to 1.6x  
+    CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
+- flow below pace: blocked 40, ran 8, dumped 29, flat 1, open 2 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
@@ -141,13 +141,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
   - ran: ALM up to 1.62x  
     CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
-- falling knife (code): blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: PFP up to 1.58x  
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
 - bundles over the line: blocked 10, ran 0, dumped 10, flat 0, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 7, ran 1, dumped 2, flat 1, open 3 (saving losses: keep it)
+- falling knife / no higher low: blocked 8, ran 1, dumped 3, flat 1, open 3 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
 - thin 5m volume: blocked 5, ran 1, dumped 3, flat 1, open 0 (saving losses: keep it)
@@ -193,13 +193,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Not quiet, but thin. Only four movers clear the $10k 5m bar, and most of the 1h spikes (+290% to +670%) are sub-hour pump.fun launches whose volume sits in the last few minutes. Rising: fresh animal and dog meme launches (DOG +614%, bun +672% with $11.2k 5m, YUZU +583% with $27.9k 5m, KIMERA +640% with $14.3k 5m). Fading: cat names (CAT -84%, BTC "Buy The Cat" at 0% buys). Pop-culture names hold but sit under the bar (SpiderMan "Beyond The Spider-Verse", $7.7k 5m, +288%). Word-play and joke names have dead flow (moin 12% buys, XWAP and RHOSIE 0%). Trump and dinner coins are absent from the movers, and the headlines say the Trump memecoin is at record lows, so that story is fading, not the meta. Setups to look at: "$1 and a dream" (pumpswap, $79.8k cap, $10.9k 5m, 55% buys, 1.1h old) is the only mover in the MIGRATED lane, but it is +106% on the hour, so I want a pullback with buyers stepping back in, not a chase. YUZU and bun are new pairs and watch-only until their 5m holds $10k through the next scan. The crawler's HOLD figures ($5.5k 5m, $1.2M 1h) don't match scan_movers ($995 5m, $19.9k 1h), so I'm using the scan numbers and HOLD fails the bar either way.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- RUNES: $698,511 1h vol, $392,434 mcap, +758% 1h  
+  CA `7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH`
 - QEPE: $407,105 1h vol, $134,826 mcap, +90% 1h  
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- DEKO: $326,422 1h vol, $93,786 mcap, +181% 1h  
-  CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
-- CAT: $137,878 1h vol, $7,982 mcap, -94% 1h  
-  CA `9NAv8tZNvRPaPCREh6ajAoXEMK9cXrgjFkVob82hZcat`
-- BABYDOGE: $70,752 1h vol, $3,151 mcap, -89% 1h  
+- SPRTN: $141,470 1h vol, $236,016 mcap, +744% 1h  
+  CA `3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump`
+- $1: $119,120 1h vol, $1,344 mcap, -98% 1h  
+  CA `8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump`
+- BABYDOGE: $71,221 1h vol, $2,343 mcap, -91% 1h  
   CA `a3rbeeDf11oByTeVKdstaPgE3YCP9Df7FwZAQNdpump`
-- moin: $48,144 1h vol, $1,736 mcap, -18% 1h  
-  CA `28f5iZ2saL6HhREWdDfBGe3VvLWH4GuAiXE9Z6pipump`
