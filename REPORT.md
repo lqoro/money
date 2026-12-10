@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T17:37:30Z (paper trading, never real money)
+Updated 2026-12-10T17:52:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3777 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3778 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-10T17:37:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:36Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 17:51Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 17:52Z BABYBTC (DIP, $35,989 mcap, $4,625 5m vol): PASS at conviction 3, PASS: no catalyst, theme pace 0.97x, and no printed higher low. The bottom-buy gate blocks it. A same-ticker field of 10 with a 24% top 10 is a crowd, not a thesis. (V1, V6, V13)  
+  CA `92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH`
+- 17:49Z Mittens (MIGRATED, $108,477 mcap, $22,031 5m vol): REJECT, Top 10 hold 44.8% ex-pool (>25%) (V13)  
+  CA `2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump`
+- 17:45Z QLAUDIA (MIGRATED, $277,160 mcap, $39,213 5m vol): PASS at conviction 3, PASS: chasing a parabolic spike, 8% off a $302k high with no higher low, and the first resistance is only 1.09x away. Blocker "chasing" (V1, V6).  
+  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
+- 17:43Z FOMOCAT (MIGRATED, $155,498 mcap, $10,903 5m vol): REJECT, Top 10 hold 51.7% ex-pool (>25%) (V13)  
+  CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
+- 17:39Z QOGE (MIGRATED, $122,115 mcap, $9,176 5m vol): PASS at conviction 3, PASS. Flow at 0.61x its hourly pace, $9.2k on the 5m, and the project site says "CA: TBA" on a domain that is 0.1 days old. Blocker: "flow below pace". (V1, V3, V13)  
+  CA `3YNDYpysnYbp3CshKGqTiajs9NkZzb8wvkr9JiHXpump`
 - 17:25Z bob (MIGRATED, $260,056 mcap, $53,114 5m vol): PASS at conviction 3, PASS: bob is 33% off a $389k peak, but it's a 10x spike bleeding out with no printed higher low, 5m flow at 0.75x pace, 9+ same-name copies and no catalyst. Blocker: "no higher low" (V1, V6).  
   CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
 - 17:21Z ZINU (MIGRATED, $47,186 mcap, $4,753 5m vol): REJECT, Top 10 hold 27.0% ex-pool (>25%) (V13)  
@@ -86,20 +96,10 @@ Updated 2026-12-10T17:37:30Z (paper trading, never real money)
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 - 17:06Z BABYBTC (MIGRATED, $56,574 mcap, $3,820 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and the Bitcoin-riff lane is too crowded and too thin to bottom-buy. Waiting. (V1, V6, V13)  
   CA `92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH`
-- 17:06Z MCAFEE (FINAL_STRETCH, $22,028 mcap, $6,102 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `7o2dbjQKkvo67Wpi3BRjrQgsMryd7vRH9UVHLWsJETCH`
-- 17:06Z call (MIGRATED, $47,151 mcap, $60,727 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 80.5% of supply (>20%) (V17)  
-  CA `E7ZbbQbAsa1PxNuyjxRfj7phkCVmbP5KLYL2hkL4pump`
-- 16:56Z QBTC (DIP, $64,112 mcap, $2,730 5m vol): REJECT, Top 10 hold 35.5% ex-pool (>25%) (V13)  
-  CA `GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH`
-- 16:48Z HOLD (MIGRATED, $84,273 mcap, $3,159 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- 16:39Z bob (MIGRATED, $77,554 mcap, $47,258 5m vol): PASS at conviction 2, PASS: 11-minute-old migrated copy, 4% off its high, 5m flow at 3.8x pace with no printed higher low. Blockers: chasing, chasing spike, too new, split crowd. (V1, V6, V13)  
-  CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 9, dumped 44, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 9, dumped 44, flat 3, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: NOTHING up to 1.6x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 29, ran 4, dumped 24, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 29, ran 4, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
@@ -149,12 +149,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
+- falling knife / no higher low: blocked 8, ran 1, dumped 2, flat 3, open 2 (saving losses: keep it)
+  - ran: Cupsey up to 1.76x  
+    CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
 - thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
-- falling knife / no higher low: blocked 7, ran 1, dumped 2, flat 3, open 1 (saving losses: keep it)
-  - ran: Cupsey up to 1.76x  
-    CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
 
 ## Daily review (2026-12-10, claude-opus-5-5)
 No edge after costs yet. All 172 settled coins average -5.8% net on the simple plan (1.5x take-profit / -20% stop) against a 9.5% average round-trip cost. No setup or stage comes out positive. Before costs, the coins that passed the checklist (+6.3%), FINAL_STRETCH (+6.3%) and MIGRATED (+4.9%) are slightly positive, so cost is what's killing these trades, not entries. That is the same story as the 22 real trades, where $18.83 of the $25.79 loss was fees and slippage. The routine model made zero would-buys out of 86 reviews, so there is nothing to compare against the coins it passed on. The real comparison is checklist-pass (-3.2%) vs checklist-fail (-8.5%). With n=86 per arm and outcomes spread across roughly -30% to +40%, that 5pp gap is about one standard error, which is noise. DIP is the only result that looks real, and it says don't trade DIP.
@@ -197,11 +197,11 @@ Meta: the trenches are trading a few jokes and Bitcoin riffs, not the Trump/Fed 
 ## Moving most in its scans, last 30 min (1h volume)
 - bob: $854,200 1h vol, $249,377 mcap, +889% 1h  
   CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
-- ZINU: $114,411 1h vol, $47,186 mcap, +8% 1h  
-  CA `465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz`
-- TWO: $82,431 1h vol, $1,536,026 mcap, -20% 1h  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- HOLD: $79,640 1h vol, $1,520 mcap, -98% 1h  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- qwog: $56,777 1h vol, $2,102 mcap, +5% 1h  
-  CA `28g5Rt8hSHMspmwSMVgQSw7GcBwRSuQTiAuZKyenpump`
+- QLAUDIA: $211,050 1h vol, $277,160 mcap, +831% 1h  
+  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
+- QOGE: $180,600 1h vol, $132,226 mcap, +350% 1h  
+  CA `3YNDYpysnYbp3CshKGqTiajs9NkZzb8wvkr9JiHXpump`
+- call: $166,610 1h vol, $1,476 mcap, -94% 1h  
+  CA `E7ZbbQbAsa1PxNuyjxRfj7phkCVmbP5KLYL2hkL4pump`
+- Mittens: $82,070 1h vol, $104,286 mcap, +249% 1h  
+  CA `2TcJspWadRgsTnMjsRar13Z8bkYbCBv4f5dcmT1tpump`
