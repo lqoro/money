@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T23:12:17Z (paper trading, never real money)
+Updated 2026-12-10T23:27:22Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
-- Watch log: 79 coins being followed, 3821 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 3825 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-10T23:12:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:11Z: 11 coins, 11 with pairs, 2 passed the market filters, 2 researched
+- 23:26Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 23:11Z NEMO  (FINAL_STRETCH, $21,848 mcap, $2,968 5m vol): REJECT, Top 10 hold 32.7% ex-pool (>25%) (V13)  
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 36, ran 8, dumped 26, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 35, ran 8, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
-- too new / sniping: blocked 31, ran 11, dumped 18, flat 0, open 2 (mixed)
+- too new / sniping: blocked 31, ran 11, dumped 19, flat 0, open 1 (mixed)
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 23, ran 3, dumped 17, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 3, dumped 18, flat 1, open 1 (saving losses: keep it)
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
@@ -201,11 +201,11 @@ The meta is fresh pump.fun and Meteora launches, under 2 hours old with caps of 
 ## Moving most in its scans, last 30 min (1h volume)
 - QWOJAK: $271,248 1h vol, $173,254 mcap, +199% 1h  
   CA `5ToDf2Wq8fRSSgb7DDyVAzaZhouhzAGJN25yUP67pump`
-- Callouts: $177,386 1h vol, $69,101 mcap, +172% 1h  
-  CA `5TPuT3xiNZmZ34ig4Z6nLmG5je3Dx3JTb2jTsz5opump`
+- PIXIE: $92,213 1h vol, $29,812 mcap, +27% 1h  
+  CA `GW7rmNW8sKYTAcdDGLjKKo3g5dx94VZCLmcK9wfQ3pix`
+- ROCK: $85,757 1h vol, $4,904 mcap, -10% 1h  
+  CA `DXeh8LErKg2WtetfbdwBHvX8PP76gZLZyQJghuY1pump`
 - RTM: $68,092 1h vol, $99,025 mcap, +306% 1h  
   CA `2bXX7QQeKv4SeRF21MMvoD7AvJW2yjtTcRxjcSrvpump`
-- GIVE: $60,177 1h vol, $18,363 mcap, -59% 1h  
-  CA `EK5V53zfai2FY6Y9n2hUQzEFKHHBPzUnxTCgHoovBAGS`
-- CALL: $43,797 1h vol, $16,035 mcap, +717% 1h  
-  CA `5MkK55ikUF9TLhUYKmzrJVdZWxQwsE1kUhxNuDgGpump`
+- billy: $51,734 1h vol, $17,530 mcap, -28% 1h  
+  CA `GFpXf5zsmttPZMZV7rAwdGSFZy8RaJ8C5qSaVcipump`
