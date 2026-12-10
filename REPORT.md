@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T12:19:24Z (paper trading, never real money)
+Updated 2026-12-10T12:34:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3724 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3725 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-10T12:19:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:19Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 12:33Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:30Z RUNEBELL (MIGRATED, $40,623 mcap, $2,153 5m vol): REJECT, Top 10 hold 32.6% ex-pool (>25%) (V13)  
+  CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
 - 12:16Z HOLD (DIP, $1,132,044 mcap, $2,376 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.46x the hour's pace, under 0.6x)  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 12:16Z HYPNOTOAD (MIGRATED, $58,689 mcap, $4,538 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-10T12:19:24Z (paper trading, never real money)
   CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
 - 11:30Z HYPNOTOAD (FINAL_STRETCH, $15,517 mcap, $7,365 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
   CA `4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH`
-- 11:21Z INGOT (FINAL_STRETCH, $21,001 mcap, $7,432 5m vol): PASS at conviction 2, PASS: INGOT is a bonding-curve coin up 501% in an hour off a $3e-6 low, six copies of the same ticker, no story on the radar, and a website that is 5 hours old. Chasing spike and dead story (V1, V6, V13).  
-  CA `2C39M7P2pmEFCRzhQ3uYUmJnXhyDT5t6mtk3KgM4ADKc`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 32, ran 5, dumped 25, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
@@ -192,16 +192,16 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, as the trenches are trading it right now: young pump.fun concept coins popping hard on 1h, mostly under an hour old, with a quantum split and a thin cat and brain tail. The loudest moves are INGOT (+501% 1h, 64% buys, $21k cap) and Crypto Confession (+157% 1h, 69% buys, 12 min old), with Tappr (+236% 1h, 57% buys, 54 min old) behind them. Only Quantum Pepe ($665k, $20k 5m, 48% buys) and TwoStrangers ($2.1M, $15.9k 5m, 58% buys) clear the $10k 5m bar, and Confession's $12.7k of 5m volume on a $9.6k cap looks like a farm until proven otherwise (V13). Quantum is split: Quantum Pepe is holding while Quantum Coin is down 81% on 9% buys, so the name alone is not the meta. Cats (only Super Cat, $156k, flat on $2.9k 5m) and brain names (Neurabrain at $959 5m) are fading or too thin to matter, and the Trump and Fed headlines are not showing up in these movers. Setups to research, not buy: Quantum Pepe (holding volume; holder, dev and bundle checks first), TwoStrangers (migrated lane, low conviction, wait for a pullback after +16%), and Tappr only if its 5m flow comes back. The crawler's Tappr, SoulDesk and Arc Labs figures don't match the scanner, so I'm using scanner numbers; holder, dev and bundle checks still run on every name before any size. Not financial advice; paper only.
+Trencher: The trenches are trading fresh pump.fun dog and animal concepts under about 3 hours old, plus a thin wave of names about the trenches themselves, while most older movers are bleeding. Dog/animal is the one rising theme: The First Crypto Dog (BUDDY, 0.2h old, +178% 1h, $14.8k cap, 69% buys, $4.0k 5m) leads. HypnoToad shows the vamp pattern: the pumpswap original (4EGL..., +20% 1h, 53% buys, $5.1k 5m) is holding, and the pumpfun copy (87Aw...) is down 82%. The trench-name theme is small: TRENCHES (+17% 1h, 70% buys, $10k cap, $2.2k 5m) is the only one of these holding, while CONFESS fell from $79k of 1h volume to $1.5k of 5m volume and is down 22%, so it is fading. Older names are fading or dead: INGOT (-72% 1h, $10 of 5m volume), SoulDesk, 2027, Asami, Justice for Pablo, and HOLD Act (14h old, $1.1M cap, -25% 1h, 98% buys on only $2.4k 5m, a policy-named coin that needs a political-ties check). The crawler's Trump, Fed and Quantum headlines don't show up in these movers, and its Quantum Pepe, TwoStrangers and Tappr figures don't match scan_movers, so I'm not using them. Nothing here clears the $10k 5m bar, so these are research only, not buys: BUDDY first, then HYPNOTOAD (4EGL...), then TRENCHES, each with holder, dev and bundle checks before any size. Not financial advice; paper only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TWO: $215,533 1h vol, $2,140,037 mcap, -8% 1h  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- QEPE: $124,428 1h vol, $697,706 mcap, +27% 1h  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- TAPPR: $74,207 1h vol, $50,663 mcap, -25% 1h  
-  CA `B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump`
-- CONFESS: $71,593 1h vol, $27,306 mcap, +5% 1h  
+- TWODRAWERS: $83,899 1h vol, $10,224 mcap, +212% 1h  
+  CA `EsqvBDeWoxgajm8JEhqDu3FceutYoiYuSzVRLsQ7pump`
+- CONFESS: $79,068 1h vol, $20,194 mcap, -22% 1h  
   CA `8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump`
-- SC: $66,458 1h vol, $252,006 mcap, +73% 1h  
-  CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
+- HOLD: $62,148 1h vol, $1,132,044 mcap, -25% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+- HYPNOTOAD: $43,088 1h vol, $54,354 mcap, +20% 1h  
+  CA `4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH`
+- TAILME: $31,495 1h vol, $1,862 mcap, -2% 1h  
+  CA `TAiV6JyZEFmeb3BNRjaApULtCKWDH8XiW8py3GwjN8Z`
