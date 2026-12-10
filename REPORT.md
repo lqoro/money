@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T11:18:50Z (paper trading, never real money)
+Updated 2026-12-10T11:33:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3712 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 269 routine calls and 0 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 3715 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-10T11:18:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:18Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 11:33Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:30Z HYPNOTOAD (FINAL_STRETCH, $15,517 mcap, $7,365 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
+  CA `4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH`
+- 11:21Z INGOT (FINAL_STRETCH, $21,001 mcap, $7,432 5m vol): PASS at conviction 2, PASS: INGOT is a bonding-curve coin up 501% in an hour off a $3e-6 low, six copies of the same ticker, no story on the radar, and a website that is 5 hours old. Chasing spike and dead story (V1, V6, V13).  
+  CA `2C39M7P2pmEFCRzhQ3uYUmJnXhyDT5t6mtk3KgM4ADKc`
+- 11:20Z HOLD (DIP, $1,384,522 mcap, $10,556 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 11:14Z SC (MIGRATED, $164,908 mcap, $2,654 5m vol): PASS at conviction 3, PASS: flow below pace (0.73x hourly, $2.6k on 5m), target too close (prior high is 1.14x away), and it's one of 7 cat copies. Farm-adjacent noise, not a setup. (V1, V6)  
   CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
 - 11:10Z QEPE (DIP, $635,471 mcap, $18,880 5m vol): PASS at conviction 3, PASS: mid-range chase. It's up 21% on the 5m with sellers at 56%, 43% above its last printed higher low, and the website it links is a Bitcoin explorer for another brand (blocker: mid-range). (V1, V6, V13)  
@@ -90,16 +96,10 @@ Updated 2026-12-10T11:18:50Z (paper trading, never real money)
   CA `87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump`
 - 10:53Z NEBULA (FINAL_STRETCH, $16,288 mcap, $1,888 5m vol): REJECT, 5m volume $1,888 is dead (<$2,000) (V1)  
   CA `DUhGRu19Jji92esQPUrzemviXXcDEXmB7Z5VbTZFpump`
-- 10:52Z LAMPORT (MIGRATED, $34,453 mcap, $2,336 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
-  CA `CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza`
-- 10:50Z RUNEBELL (MIGRATED, $35,077 mcap, $3,944 5m vol): REJECT, Top 10 hold 32.4% ex-pool (>25%) (V13)  
-  CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
-- 10:34Z HOLD (MIGRATED, $1,775,990 mcap, $20,877 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 9, dumped 42, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 9, dumped 41, flat 2, open 4 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: ICG up to 1.94x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 30, ran 4, dumped 24, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 4, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
@@ -190,16 +190,16 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The tape is animal and cat jokes plus quantum and neuro-brain names, not the Trump, dinner or Fed news. Cats: catwifhat (WIF, $9.9k cap, $8.2k 5m, 57% buys, 12 min old) and Super Cat ($142k cap, $9.1k 5m, 66% buys). The WIF name borrows a famous ticker, so check for a vamp. Quantum is split: Quantum Pepe ($490k, 53% buys) is holding while Quantum Coin is down 32% in the hour. Neura-brain is mixed: NEURABRAIN is up 332% in the hour on 47% buys, while NEURABOOK is down 97% with zero 5m volume. Research, not buy: Tappr ($40k cap, $29.6k 5m, 55% buys, 6 min old) has the strongest fresh flow, and TwoStrangers ($2.2M, $54k 5m, 22h old) fits the migrated lane, but it's up 102% in an hour, so wait for a pullback. Fading: Israeli Civil War, NEURABOOK, Wisdom, satoshipad. The crawler's Pablo, SoulDesk and Arc Labs figures don't match the scanner (SoulDesk is $8.9k cap and $848 5m here), so I'm using scanner data. Holder, dev and bundle checks still have to run on every name before any size.
+Meta, as the trenches are trading it right now: young pump.fun concept coins popping hard on 1h, mostly under an hour old, with a quantum split and a thin cat and brain tail. The loudest moves are INGOT (+501% 1h, 64% buys, $21k cap) and Crypto Confession (+157% 1h, 69% buys, 12 min old), with Tappr (+236% 1h, 57% buys, 54 min old) behind them. Only Quantum Pepe ($665k, $20k 5m, 48% buys) and TwoStrangers ($2.1M, $15.9k 5m, 58% buys) clear the $10k 5m bar, and Confession's $12.7k of 5m volume on a $9.6k cap looks like a farm until proven otherwise (V13). Quantum is split: Quantum Pepe is holding while Quantum Coin is down 81% on 9% buys, so the name alone is not the meta. Cats (only Super Cat, $156k, flat on $2.9k 5m) and brain names (Neurabrain at $959 5m) are fading or too thin to matter, and the Trump and Fed headlines are not showing up in these movers. Setups to research, not buy: Quantum Pepe (holding volume; holder, dev and bundle checks first), TwoStrangers (migrated lane, low conviction, wait for a pullback after +16%), and Tappr only if its 5m flow comes back. The crawler's Tappr, SoulDesk and Arc Labs figures don't match the scanner, so I'm using scanner numbers; holder, dev and bundle checks still run on every name before any size. Not financial advice; paper only.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - TWO: $462,545 1h vol, $2,119,907 mcap, +17% 1h  
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 - TAPPR: $222,555 1h vol, $84,421 mcap, +236% 1h  
   CA `B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump`
+- HOLD: $109,183 1h vol, $1,398,914 mcap, -17% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - QEPE: $81,149 1h vol, $664,603 mcap, +38% 1h  
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- WIF: $54,455 1h vol, $13,189 mcap, +452% 1h  
-  CA `HSwBnbLRMeyxfYGwjwLegCYViHGjSDzkt3oZ4MhYpump`
-- SC: $43,944 1h vol, $156,056 mcap, -1% 1h  
-  CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
+- HYPNOTOAD: $46,657 1h vol, $14,100 mcap, +216% 1h  
+  CA `4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH`
