@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T09:32:57Z (paper trading, never real money)
+Updated 2026-12-10T09:48:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3696 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3700 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-10T09:32:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:32Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 09:47Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:39Z מלחמה (MIGRATED, $119,796 mcap, $29,802 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 39.2% of supply (>20%) (V17)  
+  CA `Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump`
+- 09:38Z QEPE (DIP, $443,146 mcap, $8,307 5m vol): PASS at conviction 2, PASS: QEPE is a DIP with no printed higher low, no named catalyst, and its linked website is a Bitcoin explorer on a 1-day-old domain that doesn't show this CA. Blocker: "no higher low" (V1, V6, V13).  
+  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
+- 09:36Z TWO (MIGRATED, $1,180,095 mcap, $5,235 5m vol): PASS at conviction 2, PASS: TWO is 9% off its $1.3M high, sell-heavy on 5m (36% buys), and a $1.18M cap with one bundle at 4.5%. Blocker "chasing" plus "big cap, no room" (V1, V6, V13).  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+- 09:35Z NEURABOOK (MIGRATED, $65,410 mcap, $23,502 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 76.3% of supply (>20%) (V17)  
+  CA `8CrqeCfFX2iomf7Z2whyDkcZZAzNzteuuGfUWXyfpump`
 - 09:22Z satoshipad (MIGRATED, $40,717 mcap, $2,690 5m vol): PASS at conviction 2, PASS — 74% off its $155k high, past the 70% DIP ceiling, with a 0.52x theme pace, no catalyst, and it isn't the leader of a 20-copy satoshipad field. (V1, V3, V6)  
   CA `3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump`
 - 09:22Z SC (MIGRATED, $105,904 mcap, $5,834 5m vol): PASS at conviction 3, PASS: 5m flow at 0.69x pace on $5.8k, a six-copy "cat super" field, and the theme at 0.67x. Blocker: flow below pace (V1, V6).  
@@ -88,14 +96,6 @@ Updated 2026-12-10T09:32:57Z (paper trading, never real money)
   CA `Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump`
 - 08:53Z QEPE (DIP, $533,761 mcap, $2,377 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.30x the hour's pace, under 0.6x)  
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- 08:51Z TWO (MIGRATED, $1,044,832 mcap, $2,602 5m vol): PASS at conviction 2, PASS: TWO is at 0.73x its hourly pace on 5m, with no printed higher low and a 4.4% bundle cluster. Flow below pace (V1, V6).  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- 08:47Z DEBTDOG (MIGRATED, $38,922 mcap, $18,926 5m vol): PASS at conviction 3, PASS: chasing spike. DEBTDOG is 3 minutes old, up 52% on its last 5m candle at 12x hourly pace, with no printed higher low and a 7% bundle cluster in a 20-copy same-name field (V1, V3, V6).  
-  CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
-- 08:36Z satoshipad (MIGRATED, $31,557 mcap, $2,742 5m vol): PASS at conviction 2, PASS: flow at 0.15x its hourly pace, down 80% from a $155k peak, and not the leader of its own 20-copy field. Flow below pace (V1, V6, V3).  
-  CA `3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump`
-- 08:36Z SC (MIGRATED, $84,561 mcap, $6,233 5m vol): PASS at conviction 3, PASS: flow at 0.29x hourly pace, 5m up 45% on a spike, and a jagged 15m tape on a cat-vamp field. Blocker: flow below pace. (V1, V3, V6)  
-  CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,27 +106,27 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- flow below pace: blocked 36, ran 6, dumped 25, flat 1, open 4 (saving losses: keep it)
+- flow below pace: blocked 35, ran 6, dumped 26, flat 1, open 2 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 33, ran 12, dumped 21, flat 0, open 0 (mixed)
-  - ran: Tailed up to 2.82x  
-    CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
-  - ran: Cloudfart up to 1.81x  
-    CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
-  - ran: Engrave up to 1.81x  
-    CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 31, ran 4, dumped 26, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 4, dumped 26, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
+- too new / sniping: blocked 32, ran 11, dumped 21, flat 0, open 0 (mixed)
+  - ran: Tailed up to 2.82x  
+    CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
+  - ran: Cloudfart up to 1.81x  
+    CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
+  - ran: Engrave up to 1.81x  
+    CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
 - RugCheck danger: blocked 23, ran 3, dumped 16, flat 3, open 1 (saving losses: keep it)
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
@@ -134,20 +134,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- other: blocked 13, ran 4, dumped 6, flat 1, open 2 (mixed)
+- other: blocked 13, ran 5, dumped 6, flat 1, open 1 (mixed)
   - ran: ASSETS up to 2.21x  
     CA `9wgqd1p4YGTPMHqdLm9xRpWBj9YTYi6XFtJKX9aNpump`
   - ran: Tamtry up to 2.26x  
     CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
   - ran: FomoPay up to 2.02x  
     CA `Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump`
-- falling knife (code): blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 12, ran 0, dumped 10, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
-- bundles over the line: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
-- falling knife / no higher low: blocked 7, ran 1, dumped 3, flat 3, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 8, ran 1, dumped 3, flat 3, open 1 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
 - thin 5m volume: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
@@ -193,13 +193,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Trencher: The live tape is name and joke launches, not the Trump, quantum or date-coin stories in the news. Two themes run across several coins: person-name tokens (Justice for Pablo in three CAs, 2030 Satoshi, Benjamin Downyahu, So Did Jesus, Arc Labs) and animal-joke tokens (chihuahua on crutches, Super Cat, wifmas). Most caps sit between about $3.5k and $40k and most are under 2h old. Rising: the freshest pump.fun launches with real volume, SoulDesk ($12.4k cap, $15.5k 5m, 63% buys, about 6 min old) and Arc Labs ($6.7k cap, $6k 5m, 60% buys, about 6 min old). Fading: the original Pablo (-54% 1h), its copy CA (-86% 1h), wifmas (-79% 1h, no 5m volume), chihuahua on crutches (42% buys) and Lamport (-45% 1h). Setups to research, not buy: SoulDesk and Arc Labs on their volume, the original Pablo CA only if its 5m holds above $10k, and Super Cat ($107k cap, $5k 5m, 62% buys) if its 5m clears $10k. HOLD Act is a policy-named $1.4M coin, not a meme lane, so I pass. The crawler's figures for Pablo (+569% 1h) and HOLD (-20% 1h) don't match the scanner, so I'm using scanner data. Holder, dev and bundle checks are still to run on every name before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DEBTDOG: $139,992 1h vol, $13,840 mcap, -46% 1h  
+- מלחמה: $425,945 1h vol, $123,333 mcap, +396% 1h  
+  CA `Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump`
+- DEBTDOG: $145,031 1h vol, $12,314 mcap, -52% 1h  
   CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
-- HOLD: $118,727 1h vol, $1,382,703 mcap, +5% 1h  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+- NEURABOOK: $106,543 1h vol, $62,906 mcap, +154% 1h  
+  CA `8CrqeCfFX2iomf7Z2whyDkcZZAzNzteuuGfUWXyfpump`
 - SC: $100,092 1h vol, $107,123 mcap, +25% 1h  
   CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
-- Pablo : $73,597 1h vol, $14,312 mcap, -47% 1h  
-  CA `8BFk6EUKqHwiJHeRt1HnddfhRpzW4QT9JaAFyEiPpump`
-- satoshipad: $27,280 1h vol, $41,252 mcap, -21% 1h  
-  CA `3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump`
+- QEPE: $80,440 1h vol, $447,869 mcap, -14% 1h  
+  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
