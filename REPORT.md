@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T10:18:29Z (paper trading, never real money)
+Updated 2026-12-10T10:33:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 265 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3703 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3706 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-10T10:18:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:17Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 10:32Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:24Z QEPE (DIP, $487,648 mcap, $5,282 5m vol): PASS at conviction 3, PASS. Quantum Pepe is a dip on a theme with 0.54x pace and no catalyst, and its "website" is a Bitcoin explorer that doesn't show this CA. Blocker: theme flow below pace. (V1, V6, V13)  
+  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
+- 10:22Z TWO (MIGRATED, $2,167,688 mcap, $50,573 5m vol): PASS at conviction 3, PASS: TwoStrangers is $2.17M and 22% off its $2.77M high, but the first resistance is only 1.28x away and nothing is breaking out. Target too close, no catalyst, no printed higher low. Wait. (V1, V6)  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+- 10:21Z TAPPR (MIGRATED, $66,998 mcap, $38,657 5m vol): REJECT, Dev holds 5.1% (>1%) (V13, V17)  
+  CA `B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump`
 - 10:07Z SC (MIGRATED, $153,766 mcap, $8,464 5m vol): PASS at conviction 4, PASS: target too close and no breakout. The first resistance is the $175k high, only 1.14x away, and the coin is 12% off it with 5m flow down 4%. 5m volume is $8.5k, under the $10k bar (V1, V6).  
   CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
 - 09:48Z HOLD (MIGRATED, $1,508,869 mcap, $2,592 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
@@ -90,36 +96,23 @@ Updated 2026-12-10T10:18:29Z (paper trading, never real money)
   CA `8CrqeCfFX2iomf7Z2whyDkcZZAzNzteuuGfUWXyfpump`
 - 09:22Z satoshipad (MIGRATED, $40,717 mcap, $2,690 5m vol): PASS at conviction 2, PASS — 74% off its $155k high, past the 70% DIP ceiling, with a 0.52x theme pace, no catalyst, and it isn't the leader of a 20-copy satoshipad field. (V1, V3, V6)  
   CA `3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump`
-- 09:22Z SC (MIGRATED, $105,904 mcap, $5,834 5m vol): PASS at conviction 3, PASS: 5m flow at 0.69x pace on $5.8k, a six-copy "cat super" field, and the theme at 0.67x. Blocker: flow below pace (V1, V6).  
-  CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
-- 09:18Z Soul (no setup, $10,503 mcap, $14,559 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
-- 09:03Z HOLD (DIP, $1,385,501 mcap, $15,562 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 9, dumped 44, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 9, dumped 43, flat 2, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: ICG up to 1.94x  
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- flow below pace: blocked 34, ran 7, dumped 25, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 34, ran 6, dumped 25, flat 1, open 2 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- near the high / chasing: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
-  - ran: LDR up to 1.51x  
-    CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-  - ran: QC up to 1.98x  
-    CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
-  - ran: TWO up to 1.66x  
-    CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 - too new / sniping: blocked 32, ran 11, dumped 21, flat 0, open 0 (mixed)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
@@ -127,6 +120,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
+- near the high / chasing: blocked 31, ran 4, dumped 26, flat 1, open 0 (saving losses: keep it)
+  - ran: LDR up to 1.51x  
+    CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+  - ran: QC up to 1.98x  
+    CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
+  - ran: Cupsey up to 1.76x  
+    CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
 - RugCheck danger: blocked 23, ran 3, dumped 16, flat 3, open 1 (saving losses: keep it)
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
@@ -134,20 +134,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- other: blocked 12, ran 5, dumped 6, flat 1, open 0 (mixed)
+- bundles over the line: blocked 12, ran 0, dumped 11, flat 0, open 1 (saving losses: keep it)
+- other: blocked 11, ran 4, dumped 6, flat 1, open 0 (mixed)
   - ran: Tamtry up to 2.26x  
     CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
   - ran: FomoPay up to 2.02x  
     CA `Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump`
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
-- bundles over the line: blocked 12, ran 0, dumped 11, flat 0, open 1 (saving losses: keep it)
 - falling knife (code): blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
-- falling knife / no higher low: blocked 8, ran 1, dumped 3, flat 3, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 9, ran 1, dumped 3, flat 3, open 2 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
 - thin 5m volume: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
@@ -190,16 +190,16 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The live tape is name and joke launches, not the Trump, quantum or date-coin stories in the news. Two themes run across several coins: person-name tokens (Justice for Pablo in three CAs, 2030 Satoshi, Benjamin Downyahu, So Did Jesus, Arc Labs) and animal-joke tokens (chihuahua on crutches, Super Cat, wifmas). Most caps sit between about $3.5k and $40k and most are under 2h old. Rising: the freshest pump.fun launches with real volume, SoulDesk ($12.4k cap, $15.5k 5m, 63% buys, about 6 min old) and Arc Labs ($6.7k cap, $6k 5m, 60% buys, about 6 min old). Fading: the original Pablo (-54% 1h), its copy CA (-86% 1h), wifmas (-79% 1h, no 5m volume), chihuahua on crutches (42% buys) and Lamport (-45% 1h). Setups to research, not buy: SoulDesk and Arc Labs on their volume, the original Pablo CA only if its 5m holds above $10k, and Super Cat ($107k cap, $5k 5m, 62% buys) if its 5m clears $10k. HOLD Act is a policy-named $1.4M coin, not a meme lane, so I pass. The crawler's figures for Pablo (+569% 1h) and HOLD (-20% 1h) don't match the scanner, so I'm using scanner data. Holder, dev and bundle checks are still to run on every name before any size.
+Trencher: The tape is animal and cat jokes plus quantum and neuro-brain names, not the Trump, dinner or Fed news. Cats: catwifhat (WIF, $9.9k cap, $8.2k 5m, 57% buys, 12 min old) and Super Cat ($142k cap, $9.1k 5m, 66% buys). The WIF name borrows a famous ticker, so check for a vamp. Quantum is split: Quantum Pepe ($490k, 53% buys) is holding while Quantum Coin is down 32% in the hour. Neura-brain is mixed: NEURABRAIN is up 332% in the hour on 47% buys, while NEURABOOK is down 97% with zero 5m volume. Research, not buy: Tappr ($40k cap, $29.6k 5m, 55% buys, 6 min old) has the strongest fresh flow, and TwoStrangers ($2.2M, $54k 5m, 22h old) fits the migrated lane, but it's up 102% in an hour, so wait for a pullback. Fading: Israeli Civil War, NEURABOOK, Wisdom, satoshipad. The crawler's Pablo, SoulDesk and Arc Labs figures don't match the scanner (SoulDesk is $8.9k cap and $848 5m here), so I'm using scanner data. Holder, dev and bundle checks still have to run on every name before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QTC: $100,804 1h vol, $10,979 mcap, -58% 1h  
+- מלחמה: $389,832 1h vol, $1,295 mcap, -99% 1h  
+  CA `Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump`
+- TWO: $365,334 1h vol, $2,177,096 mcap, +102% 1h  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+- QTC: $105,871 1h vol, $17,744 mcap, -32% 1h  
   CA `9oD34J1ALLaxpYLAiEBhmDzsPbj7PPiFyD16RcMCpump`
 - SC: $87,080 1h vol, $142,129 mcap, +38% 1h  
   CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
-- HOLD: $82,216 1h vol, $1,508,950 mcap, +25% 1h  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- NEURABRAIN: $79,653 1h vol, $8,791 mcap, +394% 1h  
-  CA `HLEQkixsmEZYSWs7yGTfKtuJVqyd6wbZdWS4rFURpump`
-- NUPU: $41,393 1h vol, $24,476 mcap, +821% 1h  
-  CA `ALcRNeHJn7mavuBNozTDCVjYQFoKK3otHZobrDDopump`
+- TAPPR: $84,327 1h vol, $40,094 mcap, +60% 1h  
+  CA `B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump`
