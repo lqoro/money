@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T15:21:08Z (paper trading, never real money)
+Updated 2026-12-10T15:36:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3753 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3755 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-10T15:21:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:20Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 15:35Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 15:19Z durio  (MIGRATED, $30,951 mcap, $12,467 5m vol): PASS at conviction 2, PASS: chasing spike on a 14-minute-old migration. Up 37% on the last 5m candle, no printed higher low, nothing behind it but a name. Blockers: chasing spike, too new, no higher low. (V1, V6)  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 23, ran 3, dumped 16, flat 3, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 3, dumped 17, flat 3, open 0 (saving losses: keep it)
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
@@ -144,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
-- falling knife (code): blocked 11, ran 2, dumped 8, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
   - ran: SHRINCS up to 2.31x  
@@ -192,16 +192,16 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The trenches are trading copies and recycled characters more than news. The "Two" family is the clearest theme: the original TWO ($2.1M, 26h, $8.2k 5m, 58% buys) is still alive while its copy TWODRAWERS is down 76% on the hour, which fits the vamp-drains-the-original pattern (V1). Meme-character tokens (HYPNOTOAD, meep, Snowball) are fading, each down 56-91% on the hour with 5m volume under $600 or near zero. The one rising flow is fresh, name-driven launches: Calypso ($58k cap, 1h old, $47k 5m, 63% buys, +133% 1h) and ASAMI (30h, $4k 5m, 52% buys), and I can't read a theme behind them yet. Quantum is mixed: QEPE ($642k, 15h, $13.6k 5m) has real volume but 47% buys and is slipping, and HOLD (policy-named, $969k, $3.2k 5m) is under the 5m bar and needs a political-ties check before anything. Research-only setups: TWO on a hold of its ~$8k 5m with buyers staying in, QEPE on a dip only if buys come back, and Calypso as a high-risk probe pending holder, dev and bundle checks. I'm ignoring the crawler's THREE/FOUR, meep +396% and Quantum figures because scan_movers doesn't show them. Paper only, not financial advice.
+Meta, read from scan_movers: the only coins pulling real 5-minute volume and buyers are fresh name-driven launches. durio amudei (0.2h old, $31k cap, $12.5k 5m, 60% buys) and Netunyehu (0.3h, $58k cap, $20.9k 5m, 65% buys, reads as a parody of a sitting politician's name). The older meme-character and animal coins are fading: THREE is at $60 on 5m with 25% buys, CONFESS is down 62% in an hour on $708 5m, BUDDY is at $114 5m, and HYPNOTOAD is bouncing +125% on only $2.6k 5m. Two lanes are dead: exchange-name clones (NASDAQ and NASDANQ, zero 5m volume) and Calypso (down 99% in an hour at a $1.3k cap), with PUMPMAS (Christmas-named, down 26%, $1k 5m) also fading. QGUY (+850% 1h on $3.5k 5m) is a quantum play below the volume bar, and HOLD (policy-named, $1.0M cap, $4.3k 5m) needs a political-ties check before anything. The crawler's Calypso figures ($58k, +133%) and several meta_summary numbers do not match scan_movers, so I'm not using them as data. Research-only setups: durio amudei as a high-risk probe pending holder, dev and bundle checks, and Netunyehu only with conviction capped hard for political-name risk. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TWO: $140,538 1h vol, $2,103,183 mcap, +8% 1h  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- Calypso: $123,898 1h vol, $1,285 mcap, -98% 1h  
-  CA `6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump`
 - durio : $84,118 1h vol, $30,951 mcap, +28% 1h  
   CA `6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump`
 - Netunyehu: $63,611 1h vol, $57,607 mcap, +130% 1h  
   CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
 - NASDANQ: $59,502 1h vol, $1,789 mcap, -12% 1h  
   CA `BUCaX9KgNfj3YJCMKARBpLjQyhWjUMWxhoBAUSVnpump`
+- QGUY: $53,128 1h vol, $17,620 mcap, +850% 1h  
+  CA `59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump`
+- HOLD: $42,842 1h vol, $1,001,077 mcap, +9% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
