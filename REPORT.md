@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T02:59:29Z (paper trading, never real money)
+Updated 2026-12-10T03:14:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3622 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 3622 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-10T02:59:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:59Z: 18 coins, 18 with pairs, 1 passed the market filters, 1 researched
+- 03:13Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:06Z SHRINCS (DIP, $78,422 mcap, $2,703 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.28x the hour's pace, under 0.6x)  
+  CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
+- 03:00Z TITCOIN (DIP, $45,937 mcap, $4,250 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
+  CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
 - 02:59Z HOLD (MIGRATED, $604,941 mcap, $3,542 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 02:47Z QEPE (MIGRATED, $405,623 mcap, $14,626 5m vol): PASS at conviction 3, PASS — chasing spike: 5m up 27% into a 16%-off-high bounce, flow at 0.86x pace, and the project site doesn't show this CA on a 1-day-old domain. Blocker "chasing spike" (V1, V3, V6).  
@@ -92,21 +96,17 @@ Updated 2026-12-10T02:59:29Z (paper trading, never real money)
   CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
 - 02:14Z TITCOIN (DIP, $58,571 mcap, $4,192 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.58x the hour's pace, under 0.6x)  
   CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
-- 02:13Z HOLD (MIGRATED, $687,425 mcap, $21,145 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- 02:03Z lil (FINAL_STRETCH, $13,187 mcap, $16,945 5m vol): PASS at conviction 2, PASS: chasing spike. lil is up 244% in 5m at 12x its hourly pace, four minutes old, with no story behind it. The radar calls word-play names fading. Farm-shaped until proven otherwise (V1, V6).  
-  CA `AqwpLaAAxyXoGWBNDB82EnjHTwURRqSWNhhV2fCApump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 8, dumped 42, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 8, dumped 42, flat 2, open 2 (saving losses: keep it)
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
   - ran: ICG up to 1.94x  
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- flow below pace: blocked 37, ran 8, dumped 28, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 36, ran 8, dumped 27, flat 0, open 1 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
   - ran: ALM up to 1.62x  
     CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
-- falling knife (code): blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 2, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: PFP up to 1.58x  
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
@@ -197,11 +197,11 @@ Not quiet. Three live themes show up in scan_movers. The loudest is fresh pump.f
 ## Moving most in its scans, last 30 min (1h volume)
 - QEPE: $203,773 1h vol, $405,623 mcap, +9% 1h  
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- Quanticular: $129,176 1h vol, $7,636 mcap, +151% 1h  
+- ANI: $152,777 1h vol, $26,218 mcap, +3% 1h  
+  CA `B3idFtHbJDtMmLkF129LuCobWES8z7BtukJRityApump`
+- Quanticular: $132,742 1h vol, $6,381 mcap, +110% 1h  
   CA `CQcWzKp3HtE8tQPxrTvhP3E1CNukRFw9JLsBaYEwpump`
+- SHRINCS: $115,918 1h vol, $78,422 mcap, -9% 1h  
+  CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
 - HOLD: $106,234 1h vol, $604,941 mcap, +30% 1h  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- lil: $81,012 1h vol, $5,031 mcap, -12% 1h  
-  CA `AqwpLaAAxyXoGWBNDB82EnjHTwURRqSWNhhV2fCApump`
-- kim: $56,224 1h vol, $17,117 mcap, +760% 1h  
-  CA `BTdQVNpUyuD87N5n83PZLXsNYf1HMrhNVV5jACJnpump`
