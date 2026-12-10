@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T10:48:35Z (paper trading, never real money)
+Updated 2026-12-10T11:03:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3707 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 266 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3707 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-10T10:48:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:48Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 11:02Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:57Z WIF (FINAL_STRETCH, $13,158 mcap, $2,540 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
+  CA `HSwBnbLRMeyxfYGwjwLegCYViHGjSDzkt3oZ4MhYpump`
+- 10:57Z HypnoToad (no setup, $24,105 mcap, $13,665 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump`
+- 10:53Z NEBULA (FINAL_STRETCH, $16,288 mcap, $1,888 5m vol): REJECT, 5m volume $1,888 is dead (<$2,000) (V1)  
+  CA `DUhGRu19Jji92esQPUrzemviXXcDEXmB7Z5VbTZFpump`
+- 10:52Z LAMPORT (MIGRATED, $34,453 mcap, $2,336 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
+  CA `CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza`
+- 10:50Z RUNEBELL (MIGRATED, $35,077 mcap, $3,944 5m vol): REJECT, Top 10 hold 32.4% ex-pool (>25%) (V13)  
+  CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
 - 10:34Z HOLD (MIGRATED, $1,775,990 mcap, $20,877 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 10:24Z QEPE (DIP, $487,648 mcap, $5,282 5m vol): PASS at conviction 3, PASS. Quantum Pepe is a dip on a theme with 0.54x pace and no catalyst, and its "website" is a Bitcoin explorer that doesn't show this CA. Blocker: theme flow below pace. (V1, V6, V13)  
@@ -86,20 +96,10 @@ Updated 2026-12-10T10:48:35Z (paper trading, never real money)
   CA `B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump`
 - 10:07Z SC (MIGRATED, $153,766 mcap, $8,464 5m vol): PASS at conviction 4, PASS: target too close and no breakout. The first resistance is the $175k high, only 1.14x away, and the coin is 12% off it with 5m flow down 4%. 5m volume is $8.5k, under the $10k bar (V1, V6).  
   CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
-- 09:48Z HOLD (MIGRATED, $1,508,869 mcap, $2,592 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- 09:39Z מלחמה (MIGRATED, $119,796 mcap, $29,802 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 39.2% of supply (>20%) (V17)  
-  CA `Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump`
-- 09:38Z QEPE (DIP, $443,146 mcap, $8,307 5m vol): PASS at conviction 2, PASS: QEPE is a DIP with no printed higher low, no named catalyst, and its linked website is a Bitcoin explorer on a 1-day-old domain that doesn't show this CA. Blocker: "no higher low" (V1, V6, V13).  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- 09:36Z TWO (MIGRATED, $1,180,095 mcap, $5,235 5m vol): PASS at conviction 2, PASS: TWO is 9% off its $1.3M high, sell-heavy on 5m (36% buys), and a $1.18M cap with one bundle at 4.5%. Blocker "chasing" plus "big cap, no room" (V1, V6, V13).  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- 09:35Z NEURABOOK (MIGRATED, $65,410 mcap, $23,502 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 76.3% of supply (>20%) (V17)  
-  CA `8CrqeCfFX2iomf7Z2whyDkcZZAzNzteuuGfUWXyfpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 9, dumped 43, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 9, dumped 42, flat 2, open 4 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: ICG up to 1.94x  
@@ -134,14 +134,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- bundles over the line: blocked 12, ran 0, dumped 11, flat 0, open 1 (saving losses: keep it)
-- other: blocked 11, ran 4, dumped 6, flat 1, open 0 (mixed)
+- other: blocked 12, ran 4, dumped 7, flat 1, open 0 (mixed)
   - ran: Tamtry up to 2.26x  
     CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
   - ran: FomoPay up to 2.02x  
     CA `Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump`
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
+- bundles over the line: blocked 12, ran 0, dumped 11, flat 0, open 1 (saving losses: keep it)
 - falling knife (code): blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
@@ -150,7 +150,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 9, ran 1, dumped 3, flat 3, open 2 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- thin 5m volume: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 4, flat 1, open 2 (saving losses: keep it)
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
 
@@ -193,13 +193,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Trencher: The tape is animal and cat jokes plus quantum and neuro-brain names, not the Trump, dinner or Fed news. Cats: catwifhat (WIF, $9.9k cap, $8.2k 5m, 57% buys, 12 min old) and Super Cat ($142k cap, $9.1k 5m, 66% buys). The WIF name borrows a famous ticker, so check for a vamp. Quantum is split: Quantum Pepe ($490k, 53% buys) is holding while Quantum Coin is down 32% in the hour. Neura-brain is mixed: NEURABRAIN is up 332% in the hour on 47% buys, while NEURABOOK is down 97% with zero 5m volume. Research, not buy: Tappr ($40k cap, $29.6k 5m, 55% buys, 6 min old) has the strongest fresh flow, and TwoStrangers ($2.2M, $54k 5m, 22h old) fits the migrated lane, but it's up 102% in an hour, so wait for a pullback. Fading: Israeli Civil War, NEURABOOK, Wisdom, satoshipad. The crawler's Pablo, SoulDesk and Arc Labs figures don't match the scanner (SoulDesk is $8.9k cap and $848 5m here), so I'm using scanner data. Holder, dev and bundle checks still have to run on every name before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TWO: $365,334 1h vol, $2,177,096 mcap, +102% 1h  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- מלחמה: $244,042 1h vol, $1,305 mcap, -99% 1h  
+- מלחמה: $164,965 1h vol, $1,305 mcap, -99% 1h  
   CA `Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump`
 - HOLD: $103,151 1h vol, $1,801,205 mcap, +16% 1h  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- TAPPR: $84,327 1h vol, $40,094 mcap, +60% 1h  
-  CA `B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump`
-- QEPE: $58,061 1h vol, $490,185 mcap, +7% 1h  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
+- SC: $64,642 1h vol, $135,819 mcap, +18% 1h  
+  CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
+- WIF: $54,455 1h vol, $13,189 mcap, +452% 1h  
+  CA `HSwBnbLRMeyxfYGwjwLegCYViHGjSDzkt3oZ4MhYpump`
+- HypnoToad: $41,763 1h vol, $23,137 mcap, +624% 1h  
+  CA `87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump`
