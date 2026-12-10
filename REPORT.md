@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T12:34:28Z (paper trading, never real money)
+Updated 2026-12-10T12:49:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3725 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 275 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3728 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-10T12:34:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:33Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 12:48Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:46Z TWODRAWERS (MIGRATED, $34,096 mcap, $8,314 5m vol): PASS at conviction 2, PASS: twodrawers is 26 minutes old, flow is below pace, and it's a vamp field where it isn't the leader. Blockers: "too new", "flow below pace", "split crowd". Wait. (V1, V3, V6)  
+  CA `6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ`
+- 12:41Z QEPE (DIP, $800,955 mcap, $14,750 5m vol): PASS at conviction 3, PASS: mid-range DIP, no printed higher low within 12%, and the site is a 1.5-day-old explorer lookalike that doesn't show this CA. Blocker "mid-range" (V1, V3, V6).  
+  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
+- 12:38Z TWO (MIGRATED, $2,158,770 mcap, $5,991 5m vol): PASS at conviction 3, PASS: TWO trades at 0.45x its hourly pace with sellers two to one, and no live story behind it. Blockers: flow below pace, bottom-buy theme gate. (V1, V6)  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 - 12:30Z RUNEBELL (MIGRATED, $40,623 mcap, $2,153 5m vol): REJECT, Top 10 hold 32.6% ex-pool (>25%) (V13)  
   CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
 - 12:16Z HOLD (DIP, $1,132,044 mcap, $2,376 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.46x the hour's pace, under 0.6x)  
@@ -90,12 +96,6 @@ Updated 2026-12-10T12:34:28Z (paper trading, never real money)
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
 - 11:53Z TWO (MIGRATED, $2,151,481 mcap, $15,458 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and $2.15M with the first resistance only ~1.1x away. Four same-ticker copies, no catalyst. Let it go. (V1, V6)  
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- 11:52Z TAPPR (DIP, $50,219 mcap, $4,053 5m vol): PASS at conviction 2, PASS: bottom buy on a dead theme. Theme pace is 0.01x, no catalyst, flow is 0.66x hourly pace, and the site is a 3-day-old Hyperliquid front-end that doesn't show this CA. Blocker: "dead story". (DIP, V1, V6, V13)  
-  CA `B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump`
-- 11:45Z RUNEBELL (MIGRATED, $41,731 mcap, $3,769 5m vol): REJECT, Top 10 hold 31.5% ex-pool (>25%) (V13)  
-  CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
-- 11:30Z HYPNOTOAD (FINAL_STRETCH, $15,517 mcap, $7,365 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
-  CA `4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- flow below pace: blocked 36, ran 7, dumped 25, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 35, ran 6, dumped 25, flat 1, open 3 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 32, ran 11, dumped 21, flat 0, open 0 (mixed)
+- too new / sniping: blocked 33, ran 11, dumped 21, flat 0, open 1 (mixed)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 4, dumped 26, flat 1, open 0 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
@@ -147,11 +147,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
-- falling knife / no higher low: blocked 9, ran 2, dumped 3, flat 3, open 1 (mixed)
+- falling knife / no higher low: blocked 9, ran 1, dumped 3, flat 3, open 2 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-  - ran: QEPE up to 1.54x  
-    CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
 - thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
@@ -195,13 +193,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Trencher: The trenches are trading fresh pump.fun dog and animal concepts under about 3 hours old, plus a thin wave of names about the trenches themselves, while most older movers are bleeding. Dog/animal is the one rising theme: The First Crypto Dog (BUDDY, 0.2h old, +178% 1h, $14.8k cap, 69% buys, $4.0k 5m) leads. HypnoToad shows the vamp pattern: the pumpswap original (4EGL..., +20% 1h, 53% buys, $5.1k 5m) is holding, and the pumpfun copy (87Aw...) is down 82%. The trench-name theme is small: TRENCHES (+17% 1h, 70% buys, $10k cap, $2.2k 5m) is the only one of these holding, while CONFESS fell from $79k of 1h volume to $1.5k of 5m volume and is down 22%, so it is fading. Older names are fading or dead: INGOT (-72% 1h, $10 of 5m volume), SoulDesk, 2027, Asami, Justice for Pablo, and HOLD Act (14h old, $1.1M cap, -25% 1h, 98% buys on only $2.4k 5m, a policy-named coin that needs a political-ties check). The crawler's Trump, Fed and Quantum headlines don't show up in these movers, and its Quantum Pepe, TwoStrangers and Tappr figures don't match scan_movers, so I'm not using them. Nothing here clears the $10k 5m bar, so these are research only, not buys: BUDDY first, then HYPNOTOAD (4EGL...), then TRENCHES, each with holder, dev and bundle checks before any size. Not financial advice; paper only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TWODRAWERS: $83,899 1h vol, $10,224 mcap, +212% 1h  
+- TWO: $158,736 1h vol, $2,180,089 mcap, -8% 1h  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+- QEPE: $148,334 1h vol, $783,756 mcap, +33% 1h  
+  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
+- TWODRAWERS: $133,281 1h vol, $35,346 mcap, +46% 1h  
+  CA `6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ`
+- Snowball: $111,222 1h vol, $18,766 mcap, -25% 1h  
+  CA `EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump`
+- TWODRAWERS: $106,164 1h vol, $3,619 mcap, +10% 1h  
   CA `EsqvBDeWoxgajm8JEhqDu3FceutYoiYuSzVRLsQ7pump`
-- CONFESS: $79,068 1h vol, $20,194 mcap, -22% 1h  
-  CA `8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump`
-- HOLD: $62,148 1h vol, $1,132,044 mcap, -25% 1h  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- HYPNOTOAD: $43,088 1h vol, $54,354 mcap, +20% 1h  
-  CA `4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH`
-- TAILME: $31,495 1h vol, $1,862 mcap, -2% 1h  
-  CA `TAiV6JyZEFmeb3BNRjaApULtCKWDH8XiW8py3GwjN8Z`
