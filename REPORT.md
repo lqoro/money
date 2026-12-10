@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T02:13:53Z (paper trading, never real money)
+Updated 2026-12-10T02:29:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3621 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 0 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 3621 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-10T02:13:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:13Z: 1 coins, 1 with pairs, 1 passed the market filters, 1 researched
+- 02:28Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 02:28Z ANI (MIGRATED, $33,278 mcap, $26,715 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
+  CA `B3idFtHbJDtMmLkF129LuCobWES8z7BtukJRityApump`
+- 02:21Z SHRINCS (MIGRATED, $104,958 mcap, $26,475 5m vol): PASS at conviction 2, PASS: the SHRINCS theme is at 0.38x pace with no catalyst, the site says "CA soon" on a 2-hour-old domain, and it is one of 27 same-theme copies with a 7.5% bundle cluster. Blockers: theme pace, no catalyst, spike chase, vamp-field split crowd, unshown CA (V1, V3, V13, V17).  
+  CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
+- 02:14Z TITCOIN (DIP, $58,571 mcap, $4,192 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.58x the hour's pace, under 0.6x)  
+  CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
 - 02:13Z HOLD (MIGRATED, $687,425 mcap, $21,145 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 02:03Z lil (FINAL_STRETCH, $13,187 mcap, $16,945 5m vol): PASS at conviction 2, PASS: chasing spike. lil is up 244% in 5m at 12x its hourly pace, four minutes old, with no story behind it. The radar calls word-play names fading. Farm-shaped until proven otherwise (V1, V6).  
@@ -90,23 +96,17 @@ Updated 2026-12-10T02:13:53Z (paper trading, never real money)
   CA `BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3`
 - 01:50Z SCAT (FINAL_STRETCH, $16,321 mcap, $57,078 5m vol): PASS at conviction 2, PASS: chasing spike, cat theme fading, 22-copy vamp field. Blocker "chasing spike" (V1, V6).  
   CA `52RQPFW2PeSibPAqEogXx55sDXbyyPMZG8pRAjwFdCAa`
-- 01:44Z 401K (FINAL_STRETCH, $13,103 mcap, $9,362 5m vol): PASS at conviction 3, PASS: chasing spike, 5m flow at 3.45x hourly pace after +639% in 1h, and it's one of 14 same-name copies with no radar mention. Farm-shaped until proven otherwise (V1, V6, V13).  
-  CA `6B7QsVr6wCd1WxkwknFxoZAymgA9WaRcscew1Wcnpump`
-- 01:39Z RUNES (DIP, $312,764 mcap, $3,800 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.16x the hour's pace, under 0.6x)  
-  CA `7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH`
-- 01:36Z SHRINCS (DIP, $36,938 mcap, $15,425 5m vol): PASS at conviction 3, PASS: a copy in a 27-coin SHRINCS field, and not the leader by 5m volume. Flow is at 0.68x pace, the theme is at 0.98x, and the site doesn't show this CA. Blockers: "split crowd", "flow below pace", "no catalyst". (V1, V3, V13)  
-  CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 6, dumped 40, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 6, dumped 39, flat 2, open 5 (saving losses: keep it)
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
   - ran: ICG up to 1.94x  
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- flow below pace: blocked 39, ran 8, dumped 28, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 38, ran 7, dumped 28, flat 1, open 2 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 31, ran 6, dumped 24, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 6, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: Samantha up to 1.56x  
     CA `BPyV4gH7Pc8jPDKxe7aszWxcJ2Krg1C3Wp531eA1pump`
   - ran: FIREGOAT up to 1.6x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
   - ran: ALM up to 1.62x  
     CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
-- falling knife (code): blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 2, dumped 10, flat 0, open 2 (saving losses: keep it)
   - ran: PFP up to 1.58x  
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
@@ -190,16 +190,16 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: Not quiet. Two themes carry real 5m money: quantum (QEPE "Quantum Pepe", $105.8k 5m, 59% buys, $286k cap, 1.9h old, +205% on the hour) and fresh pump.fun launches with sub-hour 1h spikes and volume packed into the last few minutes (RUNES +758% on $25.8k 5m at 0.4h, primes $15.9k 5m at 0.1h, SHRINCS $51k 5m at 0.1h). Rising: those two. Fading: cat and word-play joke names (CAT -83%, KIMERA and BABYDOGE under $100 5m, bun $91 5m, $1 and a dream dead). The crawler's dog and animal "rising" claim is not in scan_movers (DOG and YUZU don't appear there), so I'm discarding those numbers. Trump and dinner coins are absent from the movers, so that story is not the trench meta. Setups: QEPE only on a pullback of roughly 40-50% off the high with 5m buyers stepping back in and volume holding above $10k, not a chase at +205%. primes and SHRINCS are new pump.fun pairs, watch-only, and become FINAL_STRETCH candidates only if 5m holds $10k while they climb toward the ~$34k bond (V1). RUNES at +758% in 0.4h is a fade-or-pullback watch, not an entry. Holder, dev and bundle checks still have to run on each before any buy.
+Not quiet. Three live themes show up in scan_movers. The loudest is fresh pump.fun launches with volume bursts: SCAT (Solana Cat, 6 min old, $59k 5m on a $20k cap, 61% buys) and lil ($16.9k 5m on a $13k cap). They're rising, but that's the highest-risk lane, and I won't snipe a pair that's minutes old. The second is pepe/quantum: QEPE (Quantum Pepe, 2.7h old, $296k cap, $32.6k 5m, $628k 1h, 57% buys, -15% on the hour) is the only mature coin with real hourly volume, so it's a pullback watch, not a chase. HOLD Act ($687k cap, $21k 5m, +77% 1h) is the one migrated coin clearing the 5m bar; check its name for political ties. Fading: one-word and joke names with near-zero 5m (primes, DOG, bun, ETHCHY, north, ZOGE, SPRTN), plus earth and TITCOIN under the ~$10k 5m bar. The crawler's QEPE figures ($105.8k 5m, +205% on the hour) and its dog/animal "rising" claim don't match scan_movers, so I'm using scan_movers. Holder, dev and bundle checks still have to run on SCAT, lil, QEPE and HOLD Act before any buy.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - QEPE: $628,213 1h vol, $296,436 mcap, -15% 1h  
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- earth: $149,391 1h vol, $73,440 mcap, +155% 1h  
-  CA `BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3`
+- SHRINCS: $156,936 1h vol, $108,742 mcap, +35% 1h  
+  CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
+- TITCOIN: $87,773 1h vol, $65,819 mcap, +54% 1h  
+  CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
 - DEKO: $61,617 1h vol, $100,341 mcap, -5% 1h  
   CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
-- SCAT: $60,837 1h vol, $19,964 mcap, +647% 1h  
-  CA `52RQPFW2PeSibPAqEogXx55sDXbyyPMZG8pRAjwFdCAa`
 - HOLD: $48,303 1h vol, $687,425 mcap, +77% 1h  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
