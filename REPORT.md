@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T16:52:06Z (paper trading, never real money)
+Updated 2026-12-10T17:07:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3766 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3770 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-10T16:52:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:51Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 17:06Z: 9 coins, 9 with pairs, 3 passed the market filters, 3 researched
 
 ## Coins it looked at, and why it passed
+- 17:06Z BABYBTC (MIGRATED, $56,574 mcap, $3,820 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and the Bitcoin-riff lane is too crowded and too thin to bottom-buy. Waiting. (V1, V6, V13)  
+  CA `92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH`
+- 17:06Z MCAFEE (FINAL_STRETCH, $22,028 mcap, $6,102 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `7o2dbjQKkvo67Wpi3BRjrQgsMryd7vRH9UVHLWsJETCH`
+- 17:06Z call (MIGRATED, $47,151 mcap, $60,727 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 80.5% of supply (>20%) (V17)  
+  CA `E7ZbbQbAsa1PxNuyjxRfj7phkCVmbP5KLYL2hkL4pump`
+- 16:56Z QBTC (DIP, $64,112 mcap, $2,730 5m vol): REJECT, Top 10 hold 35.5% ex-pool (>25%) (V13)  
+  CA `GuLhPtVevAzZqAMAGGU8JpeeykNBFBnGc1Cd4ejaETCH`
 - 16:48Z HOLD (MIGRATED, $84,273 mcap, $3,159 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 16:39Z bob (MIGRATED, $77,554 mcap, $47,258 5m vol): PASS at conviction 2, PASS: 11-minute-old migrated copy, 4% off its high, 5m flow at 3.8x pace with no printed higher low. Blockers: chasing, chasing spike, too new, split crowd. (V1, V6, V13)  
@@ -88,32 +96,24 @@ Updated 2026-12-10T16:52:06Z (paper trading, never real money)
   CA `92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH`
 - 16:04Z durio  (DIP, $41,680 mcap, $29,153 5m vol): PASS at conviction 3, PASS: blocker "too new" plus "no higher low". Down 67% from a $128k spike, still falling -49% on the 5m, with a 1h-old migration and no catalyst. Let it print a base. (V1, V6)  
   CA `6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump`
-- 16:03Z HOLD (MIGRATED, $100,758 mcap, $1,938 5m vol): REJECT, 5m volume $1,938 is dead (<$2,000) (V1)  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- 15:55Z 1 (MIGRATED, $74,076 mcap, $21,445 5m vol): PASS at conviction 3, PASS. Chasing a spike, 16 minutes old and 7% off a peak that printed minutes ago. No printed higher low. Blocker: chasing spike (V1, V6).  
-  CA `DMNPewWx2g1gpe1xQfEq6R4W9QKfFDqSRxRxDPQXpump`
-- 15:53Z Netunyehu (MIGRATED, $57,828 mcap, $4,638 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 95.7% of supply (>20%) (V17)  
-  CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
-- 15:40Z TWO (MIGRATED, $1,820,863 mcap, $16,084 5m vol): PASS at conviction 2, PASS: no printed higher low, flow under pace, and a 7-copy same-ticker field with a 5.7% bundle cluster. The first target is only 1.3x away and the coin is over $1M. Skip. (V1, V6, V13)  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 10, dumped 42, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 9, dumped 41, flat 3, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: 401K9 up to 2.15x  
     CA `4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA`
-- flow below pace: blocked 34, ran 7, dumped 25, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 35, ran 7, dumped 25, flat 1, open 2 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 32, ran 11, dumped 19, flat 0, open 2 (mixed)
+- too new / sniping: blocked 32, ran 12, dumped 20, flat 0, open 0 (mixed)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- bundles over the line: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
@@ -195,13 +195,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Meta: Bitcoin and quantum riffs plus one inu name are the only lanes with live buyers, and nearly everything is thin. Only ZINU (Private Inu, 0.3h old, $39k cap, $15.1k 5m, 54% buys, +60% 1h) clears the $10k 5-minute bar, but it is far too new to touch under our no-new-pairs rule, so it goes on the research list for holder, dev, bundle and LP-burn checks once it ages past 12h. BABYBTC, BTC, QBTC and QGUY still show some 5m buying but are down 27–45% in the hour on $1–7k volume, so they're fading, and BBB (political name, -58% on $630) and RICH (-89%) are dead. The crawler's durio amudei, Netunyehu and QGUY +850% figures don't match scan_movers (durio shows $29 5m, Netunyehu isn't in the feed, QGUY is -45% 1h), so I'm not using them; no setup passes the volume bar right now, so PASS for this scan. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Netunyehu: $230,378 1h vol, $1,259 mcap, -98% 1h  
+- Netunyehu: $206,653 1h vol, $1,259 mcap, -99% 1h  
   CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
-- 1: $151,877 1h vol, $18,551 mcap, -66% 1h  
-  CA `DMNPewWx2g1gpe1xQfEq6R4W9QKfFDqSRxRxDPQXpump`
 - bob: $148,508 1h vol, $77,554 mcap, +208% 1h  
   CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
-- ZINU: $116,021 1h vol, $39,069 mcap, +60% 1h  
-  CA `465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz`
-- TWO: $109,208 1h vol, $1,894,565 mcap, -2% 1h  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+- BABYBTC: $104,571 1h vol, $57,208 mcap, +79% 1h  
+  CA `92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH`
+- 1: $101,447 1h vol, $13,275 mcap, -82% 1h  
+  CA `DMNPewWx2g1gpe1xQfEq6R4W9QKfFDqSRxRxDPQXpump`
+- durio : $84,172 1h vol, $16,243 mcap, -80% 1h  
+  CA `6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump`
