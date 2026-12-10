@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T15:51:20Z (paper trading, never real money)
+Updated 2026-12-10T16:06:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3760 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3760 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-10T15:51:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:50Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 16:05Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:04Z durio  (DIP, $41,680 mcap, $29,153 5m vol): PASS at conviction 3, PASS: blocker "too new" plus "no higher low". Down 67% from a $128k spike, still falling -49% on the 5m, with a 1h-old migration and no catalyst. Let it print a base. (V1, V6)  
+  CA `6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump`
+- 16:03Z HOLD (MIGRATED, $100,758 mcap, $1,938 5m vol): REJECT, 5m volume $1,938 is dead (<$2,000) (V1)  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+- 15:55Z 1 (MIGRATED, $74,076 mcap, $21,445 5m vol): PASS at conviction 3, PASS. Chasing a spike, 16 minutes old and 7% off a peak that printed minutes ago. No printed higher low. Blocker: chasing spike (V1, V6).  
+  CA `DMNPewWx2g1gpe1xQfEq6R4W9QKfFDqSRxRxDPQXpump`
+- 15:53Z Netunyehu (MIGRATED, $57,828 mcap, $4,638 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 95.7% of supply (>20%) (V17)  
+  CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
 - 15:40Z TWO (MIGRATED, $1,820,863 mcap, $16,084 5m vol): PASS at conviction 2, PASS: no printed higher low, flow under pace, and a 7-copy same-ticker field with a 5.7% bundle cluster. The first target is only 1.3x away and the coin is over $1M. Skip. (V1, V6, V13)  
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 - 15:19Z durio  (MIGRATED, $30,951 mcap, $12,467 5m vol): PASS at conviction 2, PASS: chasing spike on a 14-minute-old migration. Up 37% on the last 5m candle, no printed higher low, nothing behind it but a name. Blockers: chasing spike, too new, no higher low. (V1, V6)  
@@ -88,24 +96,16 @@ Updated 2026-12-10T15:51:20Z (paper trading, never real money)
   CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
 - 14:54Z TWO (MIGRATED, $2,103,183 mcap, $7,179 5m vol): PASS at conviction 3, PASS: flow below pace (0.61x), buyers under half the 5m flow, no printed higher low, and a bottom buy on a theme running at 0.54x its hourly pace. Blocker: "flow below pace" (V1, V6).  
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- 14:32Z HOLD (DIP, $969,353 mcap, $3,167 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- 14:29Z Calypso (DIP, $58,373 mcap, $47,328 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump`
-- 14:12Z QEPE (DIP, $660,992 mcap, $12,125 5m vol): PASS at conviction 4, PASS: DIP with no catalyst, the site it links doesn't show this CA, and 5m sells beat buys. Blocker: "no catalyst" on a bottom buy (owner rule). (V1, V6, V13)  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- 14:08Z TWO (MIGRATED, $2,102,840 mcap, $8,158 5m vol): PASS at conviction 2, PASS — TWO is flow below pace (5m $8.2k at 0.56x hourly), no printed higher low, and it's a $2.1M coin with the first resistance only 1.39x away. Four blockers, any one is enough (V1, V6).  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 10, dumped 42, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 9, dumped 42, flat 3, open 0 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
-  - ran: ICG up to 1.94x  
-    CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
+  - ran: 401K9 up to 2.15x  
+    CA `4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA`
 - flow below pace: blocked 34, ran 7, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 31, ran 12, dumped 19, flat 0, open 0 (mixed)
+- too new / sniping: blocked 32, ran 11, dumped 20, flat 0, open 1 (mixed)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
@@ -127,32 +127,34 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 23, ran 3, dumped 17, flat 3, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 22, ran 3, dumped 16, flat 3, open 0 (saving losses: keep it)
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- other: blocked 13, ran 4, dumped 8, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
+  - ran: TOEVID19 up to 1.7x  
+    CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
+  - ran: Netunyehu up to 1.65x  
+    CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
+- other: blocked 12, ran 4, dumped 7, flat 1, open 0 (mixed)
   - ran: Tamtry up to 2.26x  
     CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
   - ran: FomoPay up to 2.02x  
     CA `Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump`
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
-- bundles over the line: blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
-  - ran: TOEVID19 up to 1.7x  
-    CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
-- falling knife (code): blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
+- thin 5m volume: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
+  - ran: smol up to 1.59x  
+    CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
 - falling knife / no higher low: blocked 7, ran 1, dumped 2, flat 3, open 1 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- thin 5m volume: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
-  - ran: smol up to 1.59x  
-    CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
 
 ## Daily review (2026-12-10, claude-opus-5-5)
 No edge after costs yet. All 172 settled coins average -5.8% net on the simple plan (1.5x take-profit / -20% stop) against a 9.5% average round-trip cost. No setup or stage comes out positive. Before costs, the coins that passed the checklist (+6.3%), FINAL_STRETCH (+6.3%) and MIGRATED (+4.9%) are slightly positive, so cost is what's killing these trades, not entries. That is the same story as the 22 real trades, where $18.83 of the $25.79 loss was fees and slippage. The routine model made zero would-buys out of 86 reviews, so there is nothing to compare against the coins it passed on. The real comparison is checklist-pass (-3.2%) vs checklist-fail (-8.5%). With n=86 per arm and outcomes spread across roughly -30% to +40%, that 5pp gap is about one standard error, which is noise. DIP is the only result that looks real, and it says don't trade DIP.
@@ -193,13 +195,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Meta, read from scan_movers: the only coins pulling real 5-minute volume and buyers are fresh name-driven launches. durio amudei (0.2h old, $31k cap, $12.5k 5m, 60% buys) and Netunyehu (0.3h, $58k cap, $20.9k 5m, 65% buys, reads as a parody of a sitting politician's name). The older meme-character and animal coins are fading: THREE is at $60 on 5m with 25% buys, CONFESS is down 62% in an hour on $708 5m, BUDDY is at $114 5m, and HYPNOTOAD is bouncing +125% on only $2.6k 5m. Two lanes are dead: exchange-name clones (NASDAQ and NASDANQ, zero 5m volume) and Calypso (down 99% in an hour at a $1.3k cap), with PUMPMAS (Christmas-named, down 26%, $1k 5m) also fading. QGUY (+850% 1h on $3.5k 5m) is a quantum play below the volume bar, and HOLD (policy-named, $1.0M cap, $4.3k 5m) needs a political-ties check before anything. The crawler's Calypso figures ($58k, +133%) and several meta_summary numbers do not match scan_movers, so I'm not using them as data. Research-only setups: durio amudei as a high-risk probe pending holder, dev and bundle checks, and Netunyehu only with conviction capped hard for political-name risk. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- durio : $325,923 1h vol, $41,680 mcap, +73% 1h  
+  CA `6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump`
 - TWO: $235,436 1h vol, $1,793,022 mcap, -8% 1h  
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- TOEVID19: $26,982 1h vol, $20,454 mcap, -17% 1h  
-  CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
-- RICH: $17,672 1h vol, $21,026 mcap, -13% 1h  
-  CA `3K57zh6X11YQXQq6UcyQsaUAdEjtN9FgfpEq7xp1pump`
-- ASAMI: $9,013 1h vol, $35,609 mcap, -15% 1h  
-  CA `F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump`
-- NASDAQ: $8,820 1h vol, $1,672 mcap, -3% 1h  
-  CA `HWbHckYb85629TnMAXnsU1qu6bQyvNfbytZqDwhVpump`
+- Netunyehu: $165,401 1h vol, $56,427 mcap, +130% 1h  
+  CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
+- HOLD: $121,981 1h vol, $101,222 mcap, -90% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+- 1: $92,442 1h vol, $74,076 mcap, +207% 1h  
+  CA `DMNPewWx2g1gpe1xQfEq6R4W9QKfFDqSRxRxDPQXpump`
