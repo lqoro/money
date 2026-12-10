@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T14:35:37Z (paper trading, never real money)
+Updated 2026-12-10T14:50:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3745 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3748 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-10T14:35:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:35Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 14:49Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 14:32Z HOLD (DIP, $969,353 mcap, $3,167 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump`
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
-- bundles over the line: blocked 13, ran 0, dumped 11, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 12, ran 0, dumped 10, flat 1, open 1 (saving losses: keep it)
 - falling knife (code): blocked 11, ran 2, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
@@ -195,11 +195,11 @@ Trencher: The trenches are trading copies and recycled characters more than news
 ## Moving most in its scans, last 30 min (1h volume)
 - Calypso: $407,108 1h vol, $58,373 mcap, +133% 1h  
   CA `6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump`
-- TWO: $173,365 1h vol, $2,102,840 mcap, +6% 1h  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- QEPE: $126,905 1h vol, $642,247 mcap, -7% 1h  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- TWODRAWERS: $48,343 1h vol, $9,340 mcap, -76% 1h  
-  CA `6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ`
+- NASDANQ: $59,027 1h vol, $2,220 mcap, +9% 1h  
+  CA `BUCaX9KgNfj3YJCMKARBpLjQyhWjUMWxhoBAUSVnpump`
 - HOLD: $40,707 1h vol, $969,353 mcap, +1% 1h  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+- QIM: $36,650 1h vol, $3,655 mcap, -3% 1h  
+  CA `5i5N2NxaftXsiarw9shVMMooMzSh9bhEjv7mazQHpump`
+- SWARMZ: $28,622 1h vol, $23,769 mcap, +145% 1h  
+  CA `3ZX5SFJ3z8T9AQNjk2wVdtGqg5E43rkKvw55qGr1rUyf`
