@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T04:45:25Z (paper trading, never real money)
+Updated 2026-12-10T05:00:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 259 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3647 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 56 coins being followed, 3651 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-10T04:45:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:44Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 05:00Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 04:32Z QOGE (MIGRATED, $122,882 mcap, $52,442 5m vol): PASS at conviction 3, PASS: spike chase, 9-minute-old copy in a two-QOGE field, no printed higher low, no X. Blockers: chasing spike, too new, split crowd. (V1, V6)  
@@ -195,13 +195,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Meta is quantum, with dog coins as the wrapper. QEPE (Quantum Pepe, $942k cap, $37.7k 5m, 61% buys, 5h old) is the largest mover and the likeliest original to research. QOGE (Quantum Doge, +362% 1h, $52.9k 5m, 62% buys, about 36 min old) and QDOGE (Qauntum Doge, $170k cap, +289% 1h, $5.6k 5m) are the copies riding it. The crawler's $15k cap for QOGE doesn't match scan_movers' $207k, so I'm using the scan number and will check it on the chart. Quanticular (-96% 1h) and qFART (-57%) show the quantum name fading when it has no volume, and crude joke names and dog spikes are dying (pet -79%, POPDOG -60%, TITCOIN -22%). Holiday is early: Clavmas (+991% 1h, $18.7k cap) has only 25% buys on its 5m, so sellers own it. Setups to research, not buy: QEPE as the original candidate and QOGE as the highest-risk lane. Bibi NEETanyahu is a political-figure name, so I'd clear that before any look. Holder, dev and bundle checks are not run on any of these yet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QEPE: $807,663 1h vol, $942,462 mcap, -9% 1h  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- QUANTICULAR: $89,129 1h vol, $1,355 mcap, -98% 1h  
-  CA `6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump`
+- QOGE: $358,205 1h vol, $27,624 mcap, -88% 1h  
+  CA `4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump`
 - QOGE: $88,090 1h vol, $130,945 mcap, +185% 1h  
   CA `D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump`
+- QATE: $71,153 1h vol, $7,078 mcap, +76% 1h  
+  CA `CP1nCCSvB6yxq51D8DVbAsoL51QGQAjBzQLzynswModh`
 - HOLD: $70,986 1h vol, $913,264 mcap, -15% 1h  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- QATE: $65,552 1h vol, $11,723 mcap, +191% 1h  
-  CA `CP1nCCSvB6yxq51D8DVbAsoL51QGQAjBzQLzynswModh`
+- QDOGE: $51,832 1h vol, $45,224 mcap, -4% 1h  
+  CA `9z1qe6JnhwYQfu9qhAkGsZghKrpdiAdKH3NpErazpump`
