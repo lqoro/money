@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T21:56:25Z (paper trading, never real money)
+Updated 2026-12-10T22:11:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3810 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 3812 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-10T21:56:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:55Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 22:10Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:09Z ABTC (MIGRATED, $136,364 mcap, $2,577 5m vol): PASS at conviction 3, PASS: flow below pace (0.76x hourly), the site doesn't show this CA, and ABTC is not the leader of a 15-copy vamp field. Farm-shaped. (V1, V3, V13)  
+  CA `4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump`
+- 22:01Z QLAUDIA (MIGRATED, $569,292 mcap, $2,929 5m vol): PASS at conviction 2, PASS: split crowd. QWOJAK leads the quantum field with $32.7k 5m against QLAUDIA's $2.9k, and 14 to 18 copies share the theme. Fallen 35% from a pump spike with no printed higher low, sellers at 36% on 5m, and the narrative is fading, not rising (V1, V6, V13).  
+  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
+- 22:01Z NOVA (MIGRATED, $34,421 mcap, $5,520 5m vol): PASS at conviction 3, PASS — vamp field, not the leader. CDkC carries $51k on the 5m and this one has $5.5k. Flow is 0.86x pace and the last 5m is down 30% with no confirmed higher low. Blockers: "not leader", "flow below pace", "no catalyst". (V1, V3)  
+  CA `AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump`
 - 21:52Z QWOJAK (MIGRATED, $183,451 mcap, $32,739 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `yQu9tKYHQqeKAXiyvJARzvpbmcZdUHq9KPB3mHGpump`
 - 21:51Z NYX (FINAL_STRETCH, $12,631 mcap, $4,028 5m vol): PASS at conviction 2, PASS. Blocker: chasing spike. NYX is up 105% in 5m and 482% in 1h, 25 minutes old, with a website 2 hours old and no GitHub. That's a launch bleeding off its spike, not a Final Stretch setup (V1, V6).  
@@ -90,12 +96,6 @@ Updated 2026-12-10T21:56:25Z (paper trading, never real money)
   CA `DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump`
 - 20:59Z FUNNY (MIGRATED, $580,525 mcap, $2,104 5m vol): REJECT, Top 10 hold 31.1% ex-pool (>25%) (V13)  
   CA `GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump`
-- 20:54Z NOVA (MIGRATED, $80,595 mcap, $10,246 5m vol): PASS at conviction 2, PASS: NOVA is the copy, not the leader. The other NOVA CA has 3x its 5m flow. Flow is 0.42x pace and the coin is 0.9h old. (V1, V6)  
-  CA `CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump`
-- 20:49Z CBUCKS (DIP, $2,458,874 mcap, $3,115 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 20:44Z NOVA (MIGRATED, $46,905 mcap, $30,097 5m vol): PASS at conviction 2, PASS: NOVA is up 115% in 5m and sits 9% off a 12-minute-old high, with buyers at 42% in a 14-copy vamp field. Chasing spike, too new (V1, V6).  
-  CA `AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,28 +106,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 35, ran 7, dumped 25, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 36, ran 7, dumped 25, flat 1, open 3 (saving losses: keep it)
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
-- too new / sniping: blocked 30, ran 11, dumped 18, flat 0, open 1 (mixed)
+- too new / sniping: blocked 29, ran 11, dumped 17, flat 0, open 1 (mixed)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 25, ran 4, dumped 19, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 4, dumped 18, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 22, ran 3, dumped 15, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 22, ran 3, dumped 16, flat 2, open 1 (saving losses: keep it)
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
@@ -153,7 +153,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
   - ran: Soul up to 1.57x  
     CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
-- falling knife / no higher low: blocked 9, ran 1, dumped 5, flat 3, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 1, dumped 5, flat 3, open 1 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
 - thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
@@ -199,13 +199,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Trencher on the scan_movers read (paper only, not financial advice). The meta is sub-2-hour pump.fun and Meteora launches with caps of $7k to $145k that spiked 200 to 950% in the last hour (NACRE, THOU, NYX, Owed, Hashd). Two smaller clusters ride the dog/fart jokes (Caesar, fartball) and one Bitcoin riff (ABTC), and both are fading or thin on 5m volume. Quantum OS (-77% 1h, $147 5m), Caesar (-63%), SHT and TAILWATCH are dead or fading. Trump, quantum and fed names from the web do not appear in the movers, so I am not treating them as confirmed. The web summary disagrees with the scan on ABTC (5m $52.8k vs $2.9k in the scan) and fartball (cap $13k vs $19k, 1h +599% vs +3%), so I trust the scan numbers. Setups to research, not buy: NOVA "nova popstar" CDkC (about $140k cap, $51k 5m, 55% buys) has the cleanest 5m flow, but a second NOVA at $25k means vamp check first. Hashd (7.4k cap, $33.6k 5m, 53% buys) is only worth a look if its bundle and holder checks come back clean given the extreme turnover. ABTC 4KGC only on a pullback that gets 5m back above $10k with buyers above 50%. Owed's 38% buy ratio says sellers are in control, so it is a pass for now.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- NOVA: $462,565 1h vol, $140,388 mcap, +39% 1h  
-  CA `CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump`
 - QWOJAK: $263,541 1h vol, $183,451 mcap, +213% 1h  
   CA `yQu9tKYHQqeKAXiyvJARzvpbmcZdUHq9KPB3mHGpump`
 - .: $84,976 1h vol, $13,114 mcap, +485% 1h  
   CA `AyZdsP5cb5NvJm6pAJw5Ca3ZUSiEDC1tmNf6pVzYpump`
-- NOVA: $75,210 1h vol, $25,515 mcap, -11% 1h  
+- NOVA: $77,159 1h vol, $34,121 mcap, +77% 1h  
   CA `AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump`
-- HASHD: $58,841 1h vol, $1,751 mcap, -21% 1h  
+- HASHD: $58,846 1h vol, $1,749 mcap, -21% 1h  
   CA `7wm1QLeBW9x3KLDneCMuSc8fQMhXoQ9cPZ6eVTiepump`
+- NACRE: $42,238 1h vol, $2,255 mcap, +34% 1h  
+  CA `nacrer4Y4TmMnaQAywGxgd7XxFT1j2sJVHfnUamCmJV`
