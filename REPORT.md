@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T09:48:07Z (paper trading, never real money)
+Updated 2026-12-10T10:03:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3700 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 266 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3701 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-10T09:48:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:47Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 10:02Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:48Z HOLD (MIGRATED, $1,508,869 mcap, $2,592 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 09:39Z מלחמה (MIGRATED, $119,796 mcap, $29,802 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 39.2% of supply (>20%) (V17)  
   CA `Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump`
 - 09:38Z QEPE (DIP, $443,146 mcap, $8,307 5m vol): PASS at conviction 2, PASS: QEPE is a DIP with no printed higher low, no named catalyst, and its linked website is a Bitcoin explorer on a 1-day-old domain that doesn't show this CA. Blocker: "no higher low" (V1, V6, V13).  
@@ -94,8 +96,6 @@ Updated 2026-12-10T09:48:07Z (paper trading, never real money)
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 08:54Z מלחמה (MIGRATED, $50,689 mcap, $21,150 5m vol): PASS at conviction 3, PASS: too new, target too close, and it's a split crowd. 11 minutes old, prior high only 1.12x away, 7 same-ticker copies with a 9.6% bundle cluster. (V1, V3, V6)  
   CA `Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump`
-- 08:53Z QEPE (DIP, $533,761 mcap, $2,377 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.30x the hour's pace, under 0.6x)  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,20 +106,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- flow below pace: blocked 35, ran 6, dumped 26, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 34, ran 7, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- near the high / chasing: blocked 32, ran 4, dumped 26, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
-  - ran: Cupsey up to 1.76x  
-    CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
+  - ran: TWO up to 1.66x  
+    CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 - too new / sniping: blocked 32, ran 11, dumped 21, flat 0, open 0 (mixed)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
@@ -134,13 +134,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- other: blocked 13, ran 5, dumped 6, flat 1, open 1 (mixed)
-  - ran: ASSETS up to 2.21x  
-    CA `9wgqd1p4YGTPMHqdLm9xRpWBj9YTYi6XFtJKX9aNpump`
+- other: blocked 12, ran 5, dumped 6, flat 1, open 0 (mixed)
   - ran: Tamtry up to 2.26x  
     CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
   - ran: FomoPay up to 2.02x  
     CA `Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump`
+  - ran: 401P up to 1.55x  
+    CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
 - bundles over the line: blocked 12, ran 0, dumped 10, flat 0, open 2 (saving losses: keep it)
 - falling knife (code): blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: Shitcoin up to 1.55x  
@@ -195,11 +195,11 @@ Trencher: The live tape is name and joke launches, not the Trump, quantum or dat
 ## Moving most in its scans, last 30 min (1h volume)
 - מלחמה: $425,945 1h vol, $123,333 mcap, +396% 1h  
   CA `Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump`
-- DEBTDOG: $145,031 1h vol, $12,314 mcap, -52% 1h  
-  CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
 - NEURABOOK: $106,543 1h vol, $62,906 mcap, +154% 1h  
   CA `8CrqeCfFX2iomf7Z2whyDkcZZAzNzteuuGfUWXyfpump`
-- SC: $100,092 1h vol, $107,123 mcap, +25% 1h  
-  CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
-- QEPE: $80,440 1h vol, $447,869 mcap, -14% 1h  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
+- DEBTDOG: $98,867 1h vol, $7,331 mcap, -89% 1h  
+  CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
+- QTC: $95,763 1h vol, $12,673 mcap, -51% 1h  
+  CA `9oD34J1ALLaxpYLAiEBhmDzsPbj7PPiFyD16RcMCpump`
+- HOLD: $82,216 1h vol, $1,508,950 mcap, +25% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
