@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T15:05:54Z (paper trading, never real money)
+Updated 2026-12-10T15:21:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3752 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 54 coins being followed, 3753 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-10T15:05:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:05Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 15:20Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:19Z durio  (MIGRATED, $30,951 mcap, $12,467 5m vol): PASS at conviction 2, PASS: chasing spike on a 14-minute-old migration. Up 37% on the last 5m candle, no printed higher low, nothing behind it but a name. Blockers: chasing spike, too new, no higher low. (V1, V6)  
+  CA `6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump`
+- 15:17Z HOLD (DIP, $1,003,046 mcap, $4,415 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+- 15:08Z QGUY (FINAL_STRETCH, $17,620 mcap, $3,503 5m vol): PASS at conviction 2, PASS: QGUY, the 'quantum guy' leader of a 5-copy ticker field, is 0.6x theme pace on $3.5k 5m with a sawtooth chart and a 23.6% top-10. Blocker: flow below pace, no catalyst (V1, V3, V6, V13).  
+  CA `59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump`
+- 15:07Z Netunyehu (MIGRATED, $57,607 mcap, $20,884 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 78.1% of supply (>20%) (V17)  
+  CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
 - 14:54Z TWO (MIGRATED, $2,103,183 mcap, $7,179 5m vol): PASS at conviction 3, PASS: flow below pace (0.61x), buyers under half the 5m flow, no printed higher low, and a bottom buy on a theme running at 0.54x its hourly pace. Blocker: "flow below pace" (V1, V6).  
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 - 14:32Z HOLD (DIP, $969,353 mcap, $3,167 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
@@ -88,14 +96,6 @@ Updated 2026-12-10T15:05:54Z (paper trading, never real money)
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 - 13:46Z HOLD (DIP, $927,397 mcap, $3,586 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- 13:44Z TOEVID19 (FINAL_STRETCH, $13,040 mcap, $2,041 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 41.8% of supply (>20%) (V17)  
-  CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
-- 13:43Z Calypso (MIGRATED, $66,233 mcap, $56,781 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 79.1% of supply (>20%) (V17)  
-  CA `6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump`
-- 13:31Z TWODRAWERS (no setup, $28,700 mcap, $4,120 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ`
-- 13:27Z QEPE (DIP, $644,070 mcap, $14,426 5m vol): PASS at conviction 2, PASS: no printed higher low, no catalyst for a bottom buy, and top 10 at 16.9% is over the 15% warning. Crowded 5-copy field. Blocker: no higher low / no catalyst (V1, V6, V13).  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- flow below pace: blocked 33, ran 7, dumped 24, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 34, ran 7, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 30, ran 11, dumped 19, flat 0, open 0 (mixed)
+- too new / sniping: blocked 31, ran 11, dumped 19, flat 0, open 1 (mixed)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
@@ -141,7 +141,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump`
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
-- bundles over the line: blocked 12, ran 0, dumped 10, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
+  - ran: TOEVID19 up to 1.7x  
+    CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
 - falling knife (code): blocked 11, ran 2, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
@@ -195,11 +197,11 @@ Trencher: The trenches are trading copies and recycled characters more than news
 ## Moving most in its scans, last 30 min (1h volume)
 - TWO: $140,538 1h vol, $2,103,183 mcap, +8% 1h  
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- NASDANQ: $59,464 1h vol, $1,863 mcap, -8% 1h  
+- Calypso: $123,898 1h vol, $1,285 mcap, -98% 1h  
+  CA `6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump`
+- durio : $84,118 1h vol, $30,951 mcap, +28% 1h  
+  CA `6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump`
+- Netunyehu: $63,611 1h vol, $57,607 mcap, +130% 1h  
+  CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
+- NASDANQ: $59,502 1h vol, $1,789 mcap, -12% 1h  
   CA `BUCaX9KgNfj3YJCMKARBpLjQyhWjUMWxhoBAUSVnpump`
-- ASAMI: $17,543 1h vol, $36,817 mcap, -0% 1h  
-  CA `F8qwE875ehxvxbRfD4CqDeaEd7iMcgnne3BgzqgEpump`
-- QIM: $17,141 1h vol, $3,637 mcap, -70% 1h  
-  CA `5i5N2NxaftXsiarw9shVMMooMzSh9bhEjv7mazQHpump`
-- 2027: $10,686 1h vol, $208,717 mcap, -5% 1h  
-  CA `E34jN7HCA9HMxicogDF2pp46TxKJHRZqPDtZYJfyuzV1`
