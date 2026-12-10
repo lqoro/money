@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T22:26:48Z (paper trading, never real money)
+Updated 2026-12-10T22:42:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3813 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 3816 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-10T22:26:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:26Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 22:41Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:38Z ROCK (FINAL_STRETCH, $14,114 mcap, $35,086 5m vol): PASS at conviction 3, PASS. ROCK is 3 minutes old, up 158% on 5m at 12x its hourly pace, with no printed higher low and a 10-copy "rock" vamp field. Blocker: "chasing spike" plus "too new" (V1, V6, V13).  
+  CA `DXeh8LErKg2WtetfbdwBHvX8PP76gZLZyQJghuY1pump`
+- 22:31Z PIXIE (MIGRATED, $30,085 mcap, $3,224 5m vol): PASS at conviction 2, PASS: flow below pace, no story, and a bottom buy with no catalyst. Nothing here. (V1, V6)  
+  CA `GW7rmNW8sKYTAcdDGLjKKo3g5dx94VZCLmcK9wfQ3pix`
 - 22:26Z billy (MIGRATED, $30,870 mcap, $14,248 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
   CA `GFpXf5zsmttPZMZV7rAwdGSFZy8RaJ8C5qSaVcipump`
 - 22:15Z RI (FINAL_STRETCH, $14,490 mcap, $11,766 5m vol): PASS at conviction 3, PASS — chasing spike on a 16-minute-old copy in a 17-coin field with no story behind it. Blocker: "chasing spike." (V1, V6, V13)  
@@ -92,21 +96,17 @@ Updated 2026-12-10T22:26:48Z (paper trading, never real money)
   CA `yQu9tKYHQqeKAXiyvJARzvpbmcZdUHq9KPB3mHGpump`
 - 21:51Z NYX (FINAL_STRETCH, $12,631 mcap, $4,028 5m vol): PASS at conviction 2, PASS. Blocker: chasing spike. NYX is up 105% in 5m and 482% in 1h, 25 minutes old, with a website 2 hours old and no GitHub. That's a launch bleeding off its spike, not a Final Stretch setup (V1, V6).  
   CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
-- 21:46Z . (FINAL_STRETCH, $13,114 mcap, $41,253 5m vol): PASS at conviction 2, PASS: a coin named "." with no story, about 9 minutes old, that spiked +485% in an hour and dropped 32% in the last 5 minutes. No printed higher low, and nothing on the radar explains it (V1, V6, V13).  
-  CA `AyZdsP5cb5NvJm6pAJw5Ca3ZUSiEDC1tmNf6pVzYpump`
-- 21:39Z NOVA (DIP, $138,531 mcap, $55,854 5m vol): PASS at conviction 2, PASS. Falling knife in a 12-copy "nova popstar" vamp field, no printed higher low, no catalyst, and the project's own site doesn't show this CA. Blocker: "no catalyst / dead story" (owner bottom-buy rule, V1, V3, V13).  
-  CA `CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 60, ran 10, dumped 44, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 10, dumped 44, flat 2, open 3 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 35, ran 7, dumped 25, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 36, ran 7, dumped 25, flat 1, open 3 (saving losses: keep it)
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
@@ -114,12 +114,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
 - too new / sniping: blocked 30, ran 12, dumped 17, flat 0, open 1 (mixed)
-  - ran: Tailed up to 2.82x  
-    CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
+  - ran: one up to 2.58x  
+    CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
 - near the high / chasing: blocked 25, ran 4, dumped 18, flat 1, open 2 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 22, ran 3, dumped 16, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 3, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
@@ -139,13 +139,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
-- falling knife (code): blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
-  - ran: SHRINCS up to 2.31x  
-    CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
-  - ran: bob up to 1.59x  
-    CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
-  - ran: BITPE up to 1.72x  
-    CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - other: blocked 13, ran 3, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: FomoPay up to 2.02x  
     CA `Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump`
@@ -153,6 +146,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
   - ran: Soul up to 1.57x  
     CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
+- falling knife (code): blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
+  - ran: SHRINCS up to 2.31x  
+    CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
+  - ran: bob up to 1.59x  
+    CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
+  - ran: BITPE up to 1.72x  
+    CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - falling knife / no higher low: blocked 10, ran 1, dumped 5, flat 3, open 1 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
@@ -199,13 +199,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Trencher on the scan_movers read (paper only, not financial advice). The meta is sub-2-hour pump.fun and Meteora launches with caps of $7k to $145k that spiked 200 to 950% in the last hour (NACRE, THOU, NYX, Owed, Hashd). Two smaller clusters ride the dog/fart jokes (Caesar, fartball) and one Bitcoin riff (ABTC), and both are fading or thin on 5m volume. Quantum OS (-77% 1h, $147 5m), Caesar (-63%), SHT and TAILWATCH are dead or fading. Trump, quantum and fed names from the web do not appear in the movers, so I am not treating them as confirmed. The web summary disagrees with the scan on ABTC (5m $52.8k vs $2.9k in the scan) and fartball (cap $13k vs $19k, 1h +599% vs +3%), so I trust the scan numbers. Setups to research, not buy: NOVA "nova popstar" CDkC (about $140k cap, $51k 5m, 55% buys) has the cleanest 5m flow, but a second NOVA at $25k means vamp check first. Hashd (7.4k cap, $33.6k 5m, 53% buys) is only worth a look if its bundle and holder checks come back clean given the extreme turnover. ABTC 4KGC only on a pullback that gets 5m back above $10k with buyers above 50%. Owed's 38% buy ratio says sellers are in control, so it is a pass for now.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GIVE: $98,248 1h vol, $21,775 mcap, -26% 1h  
+- QWOJAK: $308,571 1h vol, $1,106 mcap, -98% 1h  
+  CA `yQu9tKYHQqeKAXiyvJARzvpbmcZdUHq9KPB3mHGpump`
+- GIVE: $107,566 1h vol, $14,180 mcap, -52% 1h  
   CA `EK5V53zfai2FY6Y9n2hUQzEFKHHBPzUnxTCgHoovBAGS`
-- NOVA: $77,159 1h vol, $34,121 mcap, +77% 1h  
-  CA `AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump`
+- .: $96,694 1h vol, $1,889 mcap, -16% 1h  
+  CA `AyZdsP5cb5NvJm6pAJw5Ca3ZUSiEDC1tmNf6pVzYpump`
+- PIXIE: $92,208 1h vol, $30,868 mcap, +27% 1h  
+  CA `GW7rmNW8sKYTAcdDGLjKKo3g5dx94VZCLmcK9wfQ3pix`
 - RI: $63,749 1h vol, $13,906 mcap, +491% 1h  
   CA `BMDLWFshKuNVvb4wXehg8fmtZfJNxQt7ERQerMCKP2i3`
-- HASHD: $58,852 1h vol, $1,748 mcap, -21% 1h  
-  CA `7wm1QLeBW9x3KLDneCMuSc8fQMhXoQ9cPZ6eVTiepump`
-- ABTC: $39,975 1h vol, $130,535 mcap, -11% 1h  
-  CA `4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump`
