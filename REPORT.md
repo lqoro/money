@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T19:39:30Z (paper trading, never real money)
+Updated 2026-12-10T19:54:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3795 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3798 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-10T19:39:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:38Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 19:54Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 19:54Z FREEMAP (MIGRATED, $34,263 mcap, $3,832 5m vol): PASS at conviction 2, PASS. FREEMAP is a 47% dip with 0.21x hourly flow, no printed higher low, and no story behind the ticker. Blockers: "flow below pace", "no higher low", "dead story". (V1, V3, V6)  
+  CA `HV26ekt6XSrRbz7D1uExmNV21qhCRRRbN8JJ6SkPpump`
+- 19:50Z Caesar (MIGRATED, $99,315 mcap, $7,583 5m vol): REJECT, Top 10 hold 48.1% ex-pool (>25%) (V13)  
+  CA `DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump`
+- 19:49Z PQC (MIGRATED, $681,231 mcap, $33,596 5m vol): PASS at conviction 3, PASS: target too close. The prior high is 1.13x away, the top 10 hold 19.6%, and 26 copies share the theme. Farm risk until the chart settles (V6, V13).  
+  CA `ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump`
+- 19:39Z trust (MIGRATED, $89,280 mcap, $5,059 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
+  CA `o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump`
 - 19:30Z qrBTC (MIGRATED, $382,117 mcap, $4,140 5m vol): REJECT, LP only 66% burned/locked (V2, V3, V6)  
   CA `8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump`
 - 19:30Z BITPE (DIP, $626,822 mcap, $15,308 5m vol): PASS at conviction 3, PASS: BITPE is a 5m-flow-below-pace MIGRATED mid-range entry on a 9-copy bitcoin/pepe field with a site that doesn't show the CA. Blocker: "flow below pace". (V1, V6)  
@@ -88,14 +96,6 @@ Updated 2026-12-10T19:39:30Z (paper trading, never real money)
   CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
 - 19:11Z BASKO (MIGRATED, $69,859 mcap, $48,784 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
   CA `61iCwJVMrPcQHQvvRV1vsmnZ4YaqoyTxgsxcJFmPpump`
-- 19:08Z FREEMAP (MIGRATED, $46,728 mcap, $74,619 5m vol): PASS at conviction 2, PASS: too new, chasing a +83% 5m spike, no printed higher low. The "Open Free Map" name is a 4-minute-old copy riding a real project it doesn't link to. (V1, V6, V13)  
-  CA `HV26ekt6XSrRbz7D1uExmNV21qhCRRRbN8JJ6SkPpump`
-- 19:07Z SHT (MIGRATED, $47,503 mcap, $3,569 5m vol): REJECT, Dev holds 4.7% (>1%) (V13, V17)  
-  CA `FRayQEhFzJJTtZ4KCC4XcG18nBAPiAdA1fy55tfqpump`
-- 19:05Z call (no setup, $27,594 mcap, $6,893 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `8H6ab2dcyzsVskP3LK6q5eQrX9q7N2eVW2bvivxapump`
-- 19:04Z Caesar (FINAL_STRETCH, $17,464 mcap, $3,724 5m vol): REJECT, Top 10 hold 30.2% ex-pool (>25%) (V13)  
-  CA `DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
-- flow below pace: blocked 35, ran 6, dumped 26, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 36, ran 7, dumped 27, flat 1, open 1 (saving losses: keep it)
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
-- too new / sniping: blocked 31, ran 11, dumped 20, flat 0, open 0 (mixed)
+- too new / sniping: blocked 29, ran 11, dumped 18, flat 0, open 0 (mixed)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 28, ran 4, dumped 22, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 4, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
@@ -139,18 +139,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
-- falling knife (code): blocked 13, ran 2, dumped 9, flat 0, open 2 (saving losses: keep it)
-  - ran: SHRINCS up to 2.31x  
-    CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
-  - ran: bob up to 1.59x  
-    CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
-- other: blocked 12, ran 4, dumped 6, flat 1, open 1 (mixed)
+- other: blocked 13, ran 4, dumped 7, flat 1, open 1 (mixed)
   - ran: Tamtry up to 2.26x  
     CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
   - ran: FomoPay up to 2.02x  
     CA `Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump`
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
+- falling knife (code): blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
+  - ran: SHRINCS up to 2.31x  
+    CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
+  - ran: bob up to 1.59x  
+    CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
+  - ran: BITPE up to 1.72x  
+    CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - falling knife / no higher low: blocked 8, ran 1, dumped 4, flat 3, open 0 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
@@ -197,13 +199,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Meta right now is "quantum" names riding a Bitcoin-joke crowd. QLAUDIA ($684k cap, $10.9k 5m, 66% buys, +107% 1h), qrBTC ($364k cap, 69% buys but only $4.3k 5m) and QuantOS ($12.6k cap, 0.5h old, +530% 1h, $1.7k 5m) share the quantum name, and BITPE and ABTC carry the Bitcoin riffs. Rising: quantum names and Bitcoin riffs, though ABTC is flat at 50% buys. Fading: Trump-named coins (2026 Semiquincentennial Trump Dollar has zero 5m volume after +555% 1h) and one-hour spikes with no follow-through (Edge -69%, ARCHIVE -94%, ALPHABET -43%). Setups to research, not buy: QLAUDIA only on a pullback that holds with its 5m staying above $10k; ABTC only if 5m clears $10k with buyers holding above 50%; BASKO is a pass for now (41% buys into a +179% hour, 0.1h old, selling into it). Holder, dev and bundle checks are still pending on all of them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- trust: $283,403 1h vol, $89,280 mcap, +264% 1h  
+  CA `o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump`
 - BITPE: $277,107 1h vol, $547,987 mcap, -7% 1h  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- PUMPCHAN: $195,367 1h vol, $57,948 mcap, +0% 1h  
-  CA `4HZjHFqfPzPTLFUasJ231gZCyYy5cwrR3RMcmuUFpump`
-- QLAUDIA: $129,790 1h vol, $683,805 mcap, +107% 1h  
-  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
-- qrBTC: $103,443 1h vol, $363,665 mcap, +9% 1h  
-  CA `8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump`
-- ABTC: $93,255 1h vol, $45,685 mcap, -1% 1h  
-  CA `Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH`
+- PQC: $249,942 1h vol, $611,692 mcap, +110% 1h  
+  CA `ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump`
+- FREEMAP: $221,442 1h vol, $34,263 mcap, +34% 1h  
+  CA `HV26ekt6XSrRbz7D1uExmNV21qhCRRRbN8JJ6SkPpump`
+- Caesar: $210,173 1h vol, $91,706 mcap, +270% 1h  
+  CA `DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump`
