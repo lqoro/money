@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T10:33:32Z (paper trading, never real money)
+Updated 2026-12-10T10:48:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3706 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3707 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-10T10:33:32Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:32Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 10:48Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:34Z HOLD (MIGRATED, $1,775,990 mcap, $20,877 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 10:24Z QEPE (DIP, $487,648 mcap, $5,282 5m vol): PASS at conviction 3, PASS. Quantum Pepe is a dip on a theme with 0.54x pace and no catalyst, and its "website" is a Bitcoin explorer that doesn't show this CA. Blocker: theme flow below pace. (V1, V6, V13)  
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
 - 10:22Z TWO (MIGRATED, $2,167,688 mcap, $50,573 5m vol): PASS at conviction 3, PASS: TwoStrangers is $2.17M and 22% off its $2.77M high, but the first resistance is only 1.28x away and nothing is breaking out. Target too close, no catalyst, no printed higher low. Wait. (V1, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-10T10:33:32Z (paper trading, never real money)
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 - 09:35Z NEURABOOK (MIGRATED, $65,410 mcap, $23,502 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 76.3% of supply (>20%) (V17)  
   CA `8CrqeCfFX2iomf7Z2whyDkcZZAzNzteuuGfUWXyfpump`
-- 09:22Z satoshipad (MIGRATED, $40,717 mcap, $2,690 5m vol): PASS at conviction 2, PASS — 74% off its $155k high, past the 70% DIP ceiling, with a 0.52x theme pace, no catalyst, and it isn't the leader of a 20-copy satoshipad field. (V1, V3, V6)  
-  CA `3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 31, ran 4, dumped 26, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 4, dumped 25, flat 1, open 0 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
@@ -193,13 +193,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Trencher: The tape is animal and cat jokes plus quantum and neuro-brain names, not the Trump, dinner or Fed news. Cats: catwifhat (WIF, $9.9k cap, $8.2k 5m, 57% buys, 12 min old) and Super Cat ($142k cap, $9.1k 5m, 66% buys). The WIF name borrows a famous ticker, so check for a vamp. Quantum is split: Quantum Pepe ($490k, 53% buys) is holding while Quantum Coin is down 32% in the hour. Neura-brain is mixed: NEURABRAIN is up 332% in the hour on 47% buys, while NEURABOOK is down 97% with zero 5m volume. Research, not buy: Tappr ($40k cap, $29.6k 5m, 55% buys, 6 min old) has the strongest fresh flow, and TwoStrangers ($2.2M, $54k 5m, 22h old) fits the migrated lane, but it's up 102% in an hour, so wait for a pullback. Fading: Israeli Civil War, NEURABOOK, Wisdom, satoshipad. The crawler's Pablo, SoulDesk and Arc Labs figures don't match the scanner (SoulDesk is $8.9k cap and $848 5m here), so I'm using scanner data. Holder, dev and bundle checks still have to run on every name before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- מלחמה: $389,832 1h vol, $1,295 mcap, -99% 1h  
-  CA `Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump`
 - TWO: $365,334 1h vol, $2,177,096 mcap, +102% 1h  
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- QTC: $105,871 1h vol, $17,744 mcap, -32% 1h  
-  CA `9oD34J1ALLaxpYLAiEBhmDzsPbj7PPiFyD16RcMCpump`
-- SC: $87,080 1h vol, $142,129 mcap, +38% 1h  
-  CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
+- מלחמה: $244,042 1h vol, $1,305 mcap, -99% 1h  
+  CA `Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump`
+- HOLD: $103,151 1h vol, $1,801,205 mcap, +16% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - TAPPR: $84,327 1h vol, $40,094 mcap, +60% 1h  
   CA `B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump`
+- QEPE: $58,061 1h vol, $490,185 mcap, +7% 1h  
+  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
