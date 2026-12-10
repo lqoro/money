@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T18:07:37Z (paper trading, never real money)
+Updated 2026-12-10T18:22:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3783 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3785 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-10T18:07:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:06Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 18:22Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:17Z PQC (MIGRATED, $155,876 mcap, $63,470 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
+  CA `ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump`
+- 18:10Z bob (DIP, $199,810 mcap, $23,845 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
+  CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
 - 17:58Z BITPE (MIGRATED, $539,436 mcap, $71,311 5m vol): REJECT, Top 10 hold 30.4% ex-pool (>25%) (V13)  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - 17:58Z qrBTC (MIGRATED, $418,580 mcap, $455,290 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,21 +96,17 @@ Updated 2026-12-10T18:07:37Z (paper trading, never real money)
   CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
 - 17:43Z FOMOCAT (MIGRATED, $155,498 mcap, $10,903 5m vol): REJECT, Top 10 hold 51.7% ex-pool (>25%) (V13)  
   CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
-- 17:39Z QOGE (MIGRATED, $122,115 mcap, $9,176 5m vol): PASS at conviction 3, PASS. Flow at 0.61x its hourly pace, $9.2k on the 5m, and the project site says "CA: TBA" on a domain that is 0.1 days old. Blocker: "flow below pace". (V1, V3, V13)  
-  CA `3YNDYpysnYbp3CshKGqTiajs9NkZzb8wvkr9JiHXpump`
-- 17:25Z bob (MIGRATED, $260,056 mcap, $53,114 5m vol): PASS at conviction 3, PASS: bob is 33% off a $389k peak, but it's a 10x spike bleeding out with no printed higher low, 5m flow at 0.75x pace, 9+ same-name copies and no catalyst. Blocker: "no higher low" (V1, V6).  
-  CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 8, dumped 44, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 10, dumped 44, flat 3, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: 401K9 up to 2.15x  
     CA `4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
-- flow below pace: blocked 35, ran 6, dumped 24, flat 1, open 4 (saving losses: keep it)
+- flow below pace: blocked 34, ran 7, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 29, ran 4, dumped 23, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 4, dumped 22, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump`
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
-- falling knife (code): blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 11, ran 1, dumped 8, flat 0, open 2 (saving losses: keep it)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
 - falling knife / no higher low: blocked 8, ran 1, dumped 3, flat 3, open 1 (saving losses: keep it)
@@ -195,13 +195,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Meta: the trenches are trading a few jokes and Bitcoin riffs, not the Trump/Fed headlines, and the crawler's narrative list doesn't match what has volume. Rising: bob (pumpswap, $249k cap, $54k 5m, 53% buys, +889% 1h, 0.9h old) and apeandcall "call" (pumpswap, $47k cap, $60.7k 5m, 68% buys, 0.2h old), both clearing the $10k bar; both are migrated and under 12h, so the MIGRATED lens applies, but they're parabolic and very young. Live but under the bar: BABYBTC (Bitcoin riff, +79% 1h on $3.9k 5m, 61% buys) and McAfee (dead-celebrity name, +379% 1h on $5.5k 5m). Fading or dead: HOLD (-98%), STAKE (0 buys), durio, and quantum fwog (26% buys); BBB is named after a politician, so I'd stay away regardless. Setups to research now: bob and apeandcall, only for a pullback where buyers defend the level, after holder, dev, bundle and LP-burn checks; no chasing the spike. ZINU is $4.7k 5m in scan_movers, not the crawler's $15.1k, so it fails the bar. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- bob: $585,858 1h vol, $207,693 mcap, -38% 1h  
+  CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
 - qrBTC: $473,000 1h vol, $421,190 mcap, +365% 1h  
   CA `8Pxu2hGvvpfrDkCMYor4Psa2iWzQJMLvH3TGXQbupump`
 - BITPE: $401,946 1h vol, $539,436 mcap, +558% 1h  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- QLAUDIA: $211,050 1h vol, $277,160 mcap, +831% 1h  
-  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
-- QOGE: $180,600 1h vol, $132,226 mcap, +350% 1h  
-  CA `3YNDYpysnYbp3CshKGqTiajs9NkZzb8wvkr9JiHXpump`
-- call: $132,869 1h vol, $1,481 mcap, -96% 1h  
-  CA `E7ZbbQbAsa1PxNuyjxRfj7phkCVmbP5KLYL2hkL4pump`
+- PQC: $273,693 1h vol, $155,876 mcap, +165% 1h  
+  CA `ERwKjzpVXddxt5bt24Pd8VSCFqZpEEQZGxbuSZuzpump`
+- TWO: $91,567 1h vol, $1,541,702 mcap, -4% 1h  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
