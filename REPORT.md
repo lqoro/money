@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T09:02:40Z (paper trading, never real money)
+Updated 2026-12-10T09:17:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 266 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3692 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 265 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3693 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-10T09:02:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:02Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 09:17Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:03Z HOLD (DIP, $1,385,501 mcap, $15,562 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 08:54Z מלחמה (MIGRATED, $50,689 mcap, $21,150 5m vol): PASS at conviction 3, PASS: too new, target too close, and it's a split crowd. 11 minutes old, prior high only 1.12x away, 7 same-ticker copies with a 9.6% bundle cluster. (V1, V3, V6)  
   CA `Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump`
 - 08:53Z QEPE (DIP, $533,761 mcap, $2,377 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.30x the hour's pace, under 0.6x)  
@@ -94,8 +96,6 @@ Updated 2026-12-10T09:02:40Z (paper trading, never real money)
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 08:13Z Satoshi (FINAL_STRETCH, $12,729 mcap, $3,663 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
   CA `GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump`
-- 08:12Z Jesus (DIP, $119,127 mcap, $5,223 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 38.0% of supply (>20%) (V17)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- flow below pace: blocked 36, ran 6, dumped 25, flat 1, open 4 (saving losses: keep it)
+- flow below pace: blocked 36, ran 7, dumped 25, flat 1, open 3 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 33, ran 11, dumped 21, flat 0, open 1 (mixed)
+- too new / sniping: blocked 33, ran 12, dumped 21, flat 0, open 0 (mixed)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 23, ran 3, dumped 17, flat 3, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 3, dumped 16, flat 3, open 1 (saving losses: keep it)
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
@@ -195,13 +195,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 The meta is split, and the scanner tape disagrees with the crawler's lead story: the live movers are fresh pump.fun name-and-joke launches, not the quantum or date-coin wave. Rising: person and meme-name launches under a day old, led by Justice For Pablo ($14.5k cap, $29k 5m, 50% buys, +569% 1h), then 2030 Satoshi ($12.8k cap, $3.3k 5m) and dewayne the cock johnson ($5.4k cap, $4.1k 5m, 57% buys); the animal-joke lane (dcock, coc) is the same crowd but coc's 5m is only $259 at $22k cap, so it's fading. Quantum is fading except QEPE ($588k cap, $9k 5m, 55% buys, 8.8h old), the only one near the $10k bar; QINU is -47% 1h on $285 5m. wifmas (+445% 1h) has 17% buys, so sellers control it, and 2027 is dead on $1 5m and -86% 1h, which contradicts the crawler's $12.6k figure; the crawler's coc and satoshipad figures don't match the scanner either, so I'm using scanner data. Setups to research, not buy: Pablo first, the only fresh name with real volume, but +569% in an hour means bundle, dev and original checks before any size; QEPE as the quantum original if its 5m clears $10k. HOLD Act is a policy-named coin at $1.3M and -20% 1h, not a meme lane, so I'm passing on it. Holder, dev and bundle checks are still to run on each name.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SC: $261,565 1h vol, $82,705 mcap, +241% 1h  
-  CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
-- satoshipad: $224,470 1h vol, $31,557 mcap, -69% 1h  
-  CA `3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump`
-- Pablo : $99,120 1h vol, $25,812 mcap, +3% 1h  
+- HOLD: $118,727 1h vol, $1,382,703 mcap, +5% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+- Pablo : $104,625 1h vol, $25,953 mcap, +3% 1h  
   CA `8BFk6EUKqHwiJHeRt1HnddfhRpzW4QT9JaAFyEiPpump`
 - מלחמה: $95,775 1h vol, $55,698 mcap, +124% 1h  
   CA `Fdhc8y6D7azLfXBNB6pcvfjfnjcWSqPzU56Dn5J7pump`
 - QEPE: $95,300 1h vol, $533,761 mcap, -0% 1h  
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
+- Pablo: $43,316 1h vol, $2,794 mcap, -89% 1h  
+  CA `8sDk2ub3RptuQvbX9emxPv78fsnSSFiSnS3vetYkpump`
