@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T08:32:20Z (paper trading, never real money)
+Updated 2026-12-10T08:47:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 264 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3687 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 265 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3689 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-10T08:32:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:32Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 08:46Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 08:47Z DEBTDOG (MIGRATED, $38,922 mcap, $18,926 5m vol): PASS at conviction 3, PASS: chasing spike. DEBTDOG is 3 minutes old, up 52% on its last 5m candle at 12x hourly pace, with no printed higher low and a 7% bundle cluster in a 20-copy same-name field (V1, V3, V6).  
+  CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
+- 08:36Z satoshipad (MIGRATED, $31,557 mcap, $2,742 5m vol): PASS at conviction 2, PASS: flow at 0.15x its hourly pace, down 80% from a $155k peak, and not the leader of its own 20-copy field. Flow below pace (V1, V6, V3).  
+  CA `3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump`
+- 08:36Z SC (MIGRATED, $84,561 mcap, $6,233 5m vol): PASS at conviction 3, PASS: flow at 0.29x hourly pace, 5m up 45% on a spike, and a jagged 15m tape on a cat-vamp field. Blocker: flow below pace. (V1, V3, V6)  
+  CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
 - 08:25Z Pablo (FINAL_STRETCH, $16,076 mcap, $29,949 5m vol): PASS at conviction 2, PASS — split crowd: 14 "justice/pablo" copies and this isn't the leader. It's also already up 57% on the 5m after a 35% drop from a peak 12 minutes old. Blockers: "split crowd", "chasing spike" (V1, V6).  
   CA `8sDk2ub3RptuQvbX9emxPv78fsnSSFiSnS3vetYkpump`
 - 08:17Z HOLD (DIP, $1,320,428 mcap, $7,282 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-10T08:32:20Z (paper trading, never real money)
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
 - 07:51Z QUANTUMGUY (FINAL_STRETCH, $18,101 mcap, $7,150 5m vol): PASS at conviction 2, PASS. Sellers are dumping a 10x hour into a 5m spike, and the quantum lane's leader isn't this coin. Blocker: "chasing spike" (V1, V6).  
   CA `97PYYWZuPMFEiX98jjPvjZigaRvz5mouBkWQpp4zpump`
-- 07:50Z satoshipad (DIP, $68,971 mcap, $43,616 5m vol): PASS at conviction 2, PASS: too new and still bleeding off its spike, in a 19-copy vamp field, with a 5.1% bundle cluster and 1h volume at 2.8x its own mcap. Farm until proven otherwise (V1, V3, V13).  
-  CA `3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump`
-- 07:45Z TWO (MIGRATED, $1,114,578 mcap, $4,057 5m vol): PASS at conviction 3, PASS: flow below pace. TWO is 14% off a $1.3M peak with $4k of 5m volume at 0.32x the hourly pace and no story behind it (V1, V6).  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- 07:41Z INCS (FINAL_STRETCH, $16,335 mcap, $5,899 5m vol): PASS at conviction 3, PASS — chasing spike (+27% in 5m, 9% off a 12-minute-old peak) on a launchpad whose "quantum-signed" tech claim has no GitHub and a 2-hour-old domain. Copy 1 of 19 in a crowded field. (V1, V3, V6, V13)  
-  CA `CmTSegKDyRiEUWiyX9Qpm1zaSEJuXaK5yQufBVzvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- flow below pace: blocked 34, ran 6, dumped 25, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 36, ran 6, dumped 25, flat 1, open 4 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 31, ran 4, dumped 26, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 4, dumped 26, flat 1, open 0 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 23, ran 3, dumped 16, flat 3, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 3, dumped 17, flat 3, open 0 (saving losses: keep it)
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
@@ -195,13 +195,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 The meta is split, and the scanner tape disagrees with the crawler's lead story: the live movers are fresh pump.fun name-and-joke launches, not the quantum or date-coin wave. Rising: person and meme-name launches under a day old, led by Justice For Pablo ($14.5k cap, $29k 5m, 50% buys, +569% 1h), then 2030 Satoshi ($12.8k cap, $3.3k 5m) and dewayne the cock johnson ($5.4k cap, $4.1k 5m, 57% buys); the animal-joke lane (dcock, coc) is the same crowd but coc's 5m is only $259 at $22k cap, so it's fading. Quantum is fading except QEPE ($588k cap, $9k 5m, 55% buys, 8.8h old), the only one near the $10k bar; QINU is -47% 1h on $285 5m. wifmas (+445% 1h) has 17% buys, so sellers control it, and 2027 is dead on $1 5m and -86% 1h, which contradicts the crawler's $12.6k figure; the crawler's coc and satoshipad figures don't match the scanner either, so I'm using scanner data. Setups to research, not buy: Pablo first, the only fresh name with real volume, but +569% in an hour means bundle, dev and original checks before any size; QEPE as the quantum original if its 5m clears $10k. HOLD Act is a policy-named coin at $1.3M and -20% 1h, not a meme lane, so I'm passing on it. Holder, dev and bundle checks are still to run on each name.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SC: $261,565 1h vol, $82,705 mcap, +241% 1h  
+  CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
+- satoshipad: $224,470 1h vol, $31,557 mcap, -69% 1h  
+  CA `3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump`
 - HOLD: $132,913 1h vol, $1,307,445 mcap, -20% 1h  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- QEPE: $103,128 1h vol, $588,333 mcap, +15% 1h  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- INCS: $69,099 1h vol, $7,940 mcap, +161% 1h  
-  CA `CmTSegKDyRiEUWiyX9Qpm1zaSEJuXaK5yQufBVzvpump`
+- Pablo : $92,311 1h vol, $27,140 mcap, +8% 1h  
+  CA `8BFk6EUKqHwiJHeRt1HnddfhRpzW4QT9JaAFyEiPpump`
 - Pablo: $64,618 1h vol, $14,513 mcap, +569% 1h  
   CA `8sDk2ub3RptuQvbX9emxPv78fsnSSFiSnS3vetYkpump`
-- LAMPORT: $64,093 1h vol, $57,138 mcap, +129% 1h  
-  CA `CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza`
