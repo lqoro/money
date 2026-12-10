@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T00:58:13Z (paper trading, never real money)
+Updated 2026-12-10T01:13:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3607 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 0 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 3610 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-10T00:58:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:57Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 01:12Z: 19 coins, 19 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:11Z earth (MIGRATED, $37,755 mcap, $17,804 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
+  CA `BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3`
+- 01:05Z DEKO (DIP, $87,534 mcap, $10,801 5m vol): REJECT, Top 10 hold 29.6% ex-pool (>25%) (V13)  
+  CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
 - 00:57Z SPRTN (MIGRATED, $236,016 mcap, $3,630 5m vol): PASS at conviction 3, PASS: 5m flow is $3.6k at 0.31x the hourly pace, under the $10k bar, and the coin is 9% off a +744% hour spike with no printed higher low. Blocker: "flow below pace" (V1, V6).  
   CA `3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump`
 - 00:53Z RUNES (DIP, $388,877 mcap, $34,411 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
@@ -92,14 +96,10 @@ Updated 2026-12-10T00:58:13Z (paper trading, never real money)
   CA `BVqJRt9JZXrg7UDCfL9vJxygipNrPijoC8bpd5Mn9KQV`
 - 00:19Z DEKO (MIGRATED, $104,864 mcap, $8,690 5m vol): REJECT, Top 10 hold 28.5% ex-pool (>25%) (V13)  
   CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
-- 00:12Z SPRTN (MIGRATED, $183,165 mcap, $4,902 5m vol): REJECT, RugCheck danger: Single holder ownership 40.56%  
-  CA `3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump`
-- 00:09Z KIMERA (FINAL_STRETCH, $13,120 mcap, $14,326 5m vol): PASS at conviction 2, PASS: 2-minute-old pump.fun pair with no X, no site, no socials and no story. Nothing to trade. Too new, no narrative (V1, V5, V13).  
-  CA `ozaqrPhFxstdCscpb8aVdb3jiFQ1i3PzunY8Zjvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 6, dumped 42, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 41, flat 2, open 4 (saving losses: keep it)
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
   - ran: ICG up to 1.94x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- other: blocked 17, ran 7, dumped 8, flat 2, open 0 (mixed)
+- other: blocked 16, ran 7, dumped 7, flat 2, open 0 (mixed)
   - ran: CRYPTO up to 1.64x  
     CA `ESNaFc88jcTwq2S9UKcn3XkmpY3jP21fytUYGfvBGZX5`
   - ran: Even up to 2.06x  
@@ -195,11 +195,11 @@ Not quiet, but thin. Only four movers clear the $10k 5m bar, and most of the 1h 
 ## Moving most in its scans, last 30 min (1h volume)
 - RUNES: $698,511 1h vol, $392,434 mcap, +758% 1h  
   CA `7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH`
-- QEPE: $407,105 1h vol, $134,826 mcap, +90% 1h  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
+- DEKO: $187,470 1h vol, $87,534 mcap, +1% 1h  
+  CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
 - SPRTN: $141,470 1h vol, $236,016 mcap, +744% 1h  
   CA `3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump`
-- $1: $119,120 1h vol, $1,344 mcap, -98% 1h  
+- earth: $75,364 1h vol, $37,755 mcap, +49% 1h  
+  CA `BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3`
+- $1: $70,287 1h vol, $1,344 mcap, -98% 1h  
   CA `8jgShVRG8WSmBnUgS3pfeTsxYNQFYeghcPsbowukpump`
-- BABYDOGE: $71,221 1h vol, $2,343 mcap, -91% 1h  
-  CA `a3rbeeDf11oByTeVKdstaPgE3YCP9Df7FwZAQNdpump`
