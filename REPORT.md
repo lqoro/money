@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T01:58:43Z (paper trading, never real money)
+Updated 2026-12-10T02:13:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3621 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 0 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 3621 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-10T01:58:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:57Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 02:13Z: 1 coins, 1 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 02:13Z HOLD (MIGRATED, $687,425 mcap, $21,145 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+- 02:03Z lil (FINAL_STRETCH, $13,187 mcap, $16,945 5m vol): PASS at conviction 2, PASS: chasing spike. lil is up 244% in 5m at 12x its hourly pace, four minutes old, with no story behind it. The radar calls word-play names fading. Farm-shaped until proven otherwise (V1, V6).  
+  CA `AqwpLaAAxyXoGWBNDB82EnjHTwURRqSWNhhV2fCApump`
+- 02:02Z DEKO (MIGRATED, $100,341 mcap, $3,694 5m vol): REJECT, Top 10 hold 30.2% ex-pool (>25%) (V13)  
+  CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
+- 02:01Z LHASO (FINAL_STRETCH, $18,260 mcap, $5,082 5m vol): PASS at conviction 3, PASS: no live story behind a 6-copy "bitcoin dog" field, top 10 at 24.6% and a 5.5% bundle cluster, and the 1h spike is still unwinding. Name the blocker: "split crowd" (V1, V3, V13).  
+  CA `39D8G39XkosSkQuAADHC4m9EF9AmVkryvYMZvEpCETCH`
+- 02:01Z QEPE (MIGRATED, $297,298 mcap, $32,390 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and the site points to a different project's explorer. Quantum is a crowd of nine with no catalyst. (V1, V6, V13)  
+  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
 - 01:57Z earth (MIGRATED, $73,440 mcap, $2,133 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
   CA `BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3`
 - 01:50Z SCAT (FINAL_STRETCH, $16,321 mcap, $57,078 5m vol): PASS at conviction 2, PASS: chasing spike, cat theme fading, 22-copy vamp field. Blocker "chasing spike" (V1, V6).  
@@ -86,16 +96,6 @@ Updated 2026-12-10T01:58:43Z (paper trading, never real money)
   CA `7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH`
 - 01:36Z SHRINCS (DIP, $36,938 mcap, $15,425 5m vol): PASS at conviction 3, PASS: a copy in a 27-coin SHRINCS field, and not the leader by 5m volume. Flow is at 0.68x pace, the theme is at 0.98x, and the site doesn't show this CA. Blockers: "split crowd", "flow below pace", "no catalyst". (V1, V3, V13)  
   CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
-- 01:15Z QEPE (DIP, $261,198 mcap, $98,572 5m vol): PASS at conviction 3, PASS. Blocker: no higher low. QEPE spiked +179% in the hour, peaked 30 minutes ago at $483k, and is still falling at -17% on 5m. The last printed low is $9.4e-5, about 2.8x under current price. The first resistance is 1.18x away. A 15-copy pepe pun is a crowd, not a base. (V1, V6)  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- 01:11Z earth (MIGRATED, $37,755 mcap, $17,804 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
-  CA `BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3`
-- 01:05Z DEKO (DIP, $87,534 mcap, $10,801 5m vol): REJECT, Top 10 hold 29.6% ex-pool (>25%) (V13)  
-  CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
-- 00:57Z SPRTN (MIGRATED, $236,016 mcap, $3,630 5m vol): PASS at conviction 3, PASS: 5m flow is $3.6k at 0.31x the hourly pace, under the $10k bar, and the coin is 9% off a +744% hour spike with no printed higher low. Blocker: "flow below pace" (V1, V6).  
-  CA `3imyW46ZTYeCzYgppZFuA3yErDtc49h3sGriWbhkpump`
-- 00:53Z RUNES (DIP, $388,877 mcap, $34,411 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
-  CA `7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- flow below pace: blocked 39, ran 8, dumped 29, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 39, ran 8, dumped 28, flat 1, open 2 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 32, ran 8, dumped 24, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 9, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- RugCheck danger: blocked 24, ran 4, dumped 17, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 24, ran 4, dumped 16, flat 2, open 2 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -141,12 +141,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
   - ran: ALM up to 1.62x  
     CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
-- falling knife (code): blocked 15, ran 2, dumped 12, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: PFP up to 1.58x  
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
-- bundles over the line: blocked 10, ran 0, dumped 10, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
 - falling knife / no higher low: blocked 8, ran 1, dumped 2, flat 3, open 2 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
@@ -193,13 +193,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Trencher: Not quiet. Two themes carry real 5m money: quantum (QEPE "Quantum Pepe", $105.8k 5m, 59% buys, $286k cap, 1.9h old, +205% on the hour) and fresh pump.fun launches with sub-hour 1h spikes and volume packed into the last few minutes (RUNES +758% on $25.8k 5m at 0.4h, primes $15.9k 5m at 0.1h, SHRINCS $51k 5m at 0.1h). Rising: those two. Fading: cat and word-play joke names (CAT -83%, KIMERA and BABYDOGE under $100 5m, bun $91 5m, $1 and a dream dead). The crawler's dog and animal "rising" claim is not in scan_movers (DOG and YUZU don't appear there), so I'm discarding those numbers. Trump and dinner coins are absent from the movers, so that story is not the trench meta. Setups: QEPE only on a pullback of roughly 40-50% off the high with 5m buyers stepping back in and volume holding above $10k, not a chase at +205%. primes and SHRINCS are new pump.fun pairs, watch-only, and become FINAL_STRETCH candidates only if 5m holds $10k while they climb toward the ~$34k bond (V1). RUNES at +758% in 0.4h is a fade-or-pullback watch, not an entry. Holder, dev and bundle checks still have to run on each before any buy.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- RUNES: $280,331 1h vol, $312,501 mcap, -52% 1h  
-  CA `7MBPgGTfE5nMY5fEujQaoCqyVeRSNCnE3Co6Et71ETCH`
-- SHRINCS: $271,041 1h vol, $41,365 mcap, -7% 1h  
-  CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
+- QEPE: $628,213 1h vol, $296,436 mcap, -15% 1h  
+  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
 - earth: $149,391 1h vol, $73,440 mcap, +155% 1h  
   CA `BqZdzpWsvwh8DExu1f8T3vKqayKJisnjy63pYRQdvBj3`
-- DEKO: $62,453 1h vol, $100,249 mcap, +3% 1h  
+- DEKO: $61,617 1h vol, $100,341 mcap, -5% 1h  
   CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
 - SCAT: $60,837 1h vol, $19,964 mcap, +647% 1h  
   CA `52RQPFW2PeSibPAqEogXx55sDXbyyPMZG8pRAjwFdCAa`
+- HOLD: $48,303 1h vol, $687,425 mcap, +77% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
