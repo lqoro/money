@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T13:50:08Z (paper trading, never real money)
+Updated 2026-12-10T14:05:22Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3737 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3739 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-10T13:50:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:49Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 14:04Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 13:46Z HOLD (DIP, $927,397 mcap, $3,586 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
@@ -106,20 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- flow below pace: blocked 34, ran 7, dumped 24, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 33, ran 7, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 31, ran 11, dumped 20, flat 0, open 0 (mixed)
-  - ran: Tailed up to 2.82x  
-    CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
-  - ran: Cloudfart up to 1.81x  
-    CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
-  - ran: Engrave up to 1.81x  
-    CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
 - near the high / chasing: blocked 31, ran 4, dumped 26, flat 1, open 0 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
@@ -127,6 +120,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
+- too new / sniping: blocked 30, ran 11, dumped 19, flat 0, open 0 (mixed)
+  - ran: Tailed up to 2.82x  
+    CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
+  - ran: Cloudfart up to 1.81x  
+    CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
+  - ran: Engrave up to 1.81x  
+    CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
 - RugCheck danger: blocked 23, ran 3, dumped 16, flat 3, open 1 (saving losses: keep it)
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
@@ -134,14 +134,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- bundles over the line: blocked 14, ran 0, dumped 11, flat 0, open 3 (saving losses: keep it)
-- other: blocked 13, ran 4, dumped 7, flat 1, open 1 (mixed)
+- other: blocked 13, ran 4, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: Tamtry up to 2.26x  
     CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
   - ran: FomoPay up to 2.02x  
     CA `Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump`
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
+- bundles over the line: blocked 13, ran 0, dumped 10, flat 0, open 3 (saving losses: keep it)
 - falling knife (code): blocked 11, ran 2, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
@@ -193,13 +193,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Trencher: The live meta is copies of one idea. The "Strangers" family (TWO, TWODRAWERS, THREE, FOUR) is the clearest: the original TWO ($1.67M, 25h old, $10.4k 5m, 59% buys) is holding while the copies split, with TWODRAWERS up 83% on $4.8k 5m and THREE and FOUR under $400 on 5m. The second theme is classic meme characters, HYPNOTOAD (+89% 1h, 63% buys, $66k cap) and meep (0.1h old, +396%, $17.7k 5m); meep is a brand-new pair, so it's a snipe-only setup I won't touch. Quantum Pepe (QEPE, $644k, 14h old, $14.4k 5m, 64% buys, flat 1h) is the only mid-cap with organic-looking flow, so it's my first research pick, and TWO is the dip candidate if its 5m volume holds near $10k while buyers stay in. Fading: TRENCHES (-51%, 11% buys), Snowball, Neurabrain, Walking and FOUR. HOLD Act ($1.28M, 15h, policy-named) needs a political-ties check before anything. The crawler's BUDDY, TRENCHES +17% and Quantum-figure claims don't match scan_movers, so I'm ignoring them. Only TWO, QEPE and meep clear the 5m bar, so this is research only, with holder, dev and bundle checks before any size. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TWO: $206,412 1h vol, $1,666,179 mcap, -21% 1h  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- TWODRAWERS: $146,245 1h vol, $30,406 mcap, +83% 1h  
-  CA `6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ`
-- QEPE: $141,547 1h vol, $644,070 mcap, -2% 1h  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
 - Calypso: $94,046 1h vol, $67,536 mcap, +170% 1h  
   CA `6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump`
 - HOLD: $55,835 1h vol, $912,737 mcap, -26% 1h  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+- HYPNOTOAD: $40,535 1h vol, $14,314 mcap, -74% 1h  
+  CA `4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH`
+- TOEVID19: $32,251 1h vol, $13,267 mcap, +394% 1h  
+  CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
+- TwoTrenchers: $27,943 1h vol, $1,806 mcap, -11% 1h  
+  CA `ACdR2bAkeeYBdtd9vRKMfYca8TDAcc5jrbwLG978pump`
