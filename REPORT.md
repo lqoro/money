@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T16:06:31Z (paper trading, never real money)
+Updated 2026-12-10T16:21:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3760 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3762 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-10T16:06:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:05Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 16:21Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 16:21Z BABYBTC (MIGRATED, $33,009 mcap, $6,562 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH`
 - 16:04Z durio  (DIP, $41,680 mcap, $29,153 5m vol): PASS at conviction 3, PASS: blocker "too new" plus "no higher low". Down 67% from a $128k spike, still falling -49% on the 5m, with a 1h-old migration and no catalyst. Let it print a base. (V1, V6)  
   CA `6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump`
 - 16:03Z HOLD (MIGRATED, $100,758 mcap, $1,938 5m vol): REJECT, 5m volume $1,938 is dead (<$2,000) (V1)  
@@ -94,26 +96,24 @@ Updated 2026-12-10T16:06:31Z (paper trading, never real money)
   CA `59TtnkSEBXWMLZkMdMnPt45qwyhxescXAm19xSkNpump`
 - 15:07Z Netunyehu (MIGRATED, $57,607 mcap, $20,884 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 78.1% of supply (>20%) (V17)  
   CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
-- 14:54Z TWO (MIGRATED, $2,103,183 mcap, $7,179 5m vol): PASS at conviction 3, PASS: flow below pace (0.61x), buyers under half the 5m flow, no printed higher low, and a bottom buy on a theme running at 0.54x its hourly pace. Blocker: "flow below pace" (V1, V6).  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 9, dumped 42, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 9, dumped 42, flat 3, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: 401K9 up to 2.15x  
     CA `4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA`
-- flow below pace: blocked 34, ran 7, dumped 24, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 34, ran 7, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 32, ran 11, dumped 20, flat 0, open 1 (mixed)
+- too new / sniping: blocked 32, ran 11, dumped 21, flat 0, open 0 (mixed)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
@@ -197,11 +197,11 @@ Meta, read from scan_movers: the only coins pulling real 5-minute volume and buy
 ## Moving most in its scans, last 30 min (1h volume)
 - durio : $325,923 1h vol, $41,680 mcap, +73% 1h  
   CA `6tobGTv2DcKMiFULs5snCKJiZ59qpHwMKum4a27ppump`
-- TWO: $235,436 1h vol, $1,793,022 mcap, -8% 1h  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 - Netunyehu: $165,401 1h vol, $56,427 mcap, +130% 1h  
   CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
 - HOLD: $121,981 1h vol, $101,222 mcap, -90% 1h  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 1: $92,442 1h vol, $74,076 mcap, +207% 1h  
   CA `DMNPewWx2g1gpe1xQfEq6R4W9QKfFDqSRxRxDPQXpump`
+- RICH: $92,026 1h vol, $2,978 mcap, -88% 1h  
+  CA `3K57zh6X11YQXQq6UcyQsaUAdEjtN9FgfpEq7xp1pump`
