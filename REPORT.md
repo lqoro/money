@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T13:35:04Z (paper trading, never real money)
+Updated 2026-12-10T13:50:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3735 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 61 coins being followed, 3737 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-10T13:35:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:34Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 13:49Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:46Z HOLD (DIP, $927,397 mcap, $3,586 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+- 13:44Z TOEVID19 (FINAL_STRETCH, $13,040 mcap, $2,041 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 41.8% of supply (>20%) (V17)  
+  CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
+- 13:43Z Calypso (MIGRATED, $66,233 mcap, $56,781 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 79.1% of supply (>20%) (V17)  
+  CA `6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump`
 - 13:31Z TWODRAWERS (no setup, $28,700 mcap, $4,120 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ`
 - 13:27Z QEPE (DIP, $644,070 mcap, $14,426 5m vol): PASS at conviction 2, PASS: no printed higher low, no catalyst for a bottom buy, and top 10 at 16.9% is over the 15% warning. Crowded 5-copy field. Blocker: no higher low / no catalyst (V1, V6, V13).  
@@ -90,12 +96,6 @@ Updated 2026-12-10T13:35:04Z (paper trading, never real money)
   CA `4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH`
 - 12:46Z TWODRAWERS (MIGRATED, $34,096 mcap, $8,314 5m vol): PASS at conviction 2, PASS: twodrawers is 26 minutes old, flow is below pace, and it's a vamp field where it isn't the leader. Blockers: "too new", "flow below pace", "split crowd". Wait. (V1, V3, V6)  
   CA `6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ`
-- 12:41Z QEPE (DIP, $800,955 mcap, $14,750 5m vol): PASS at conviction 3, PASS: mid-range DIP, no printed higher low within 12%, and the site is a 1.5-day-old explorer lookalike that doesn't show this CA. Blocker "mid-range" (V1, V3, V6).  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- 12:38Z TWO (MIGRATED, $2,158,770 mcap, $5,991 5m vol): PASS at conviction 3, PASS: TWO trades at 0.45x its hourly pace with sellers two to one, and no live story behind it. Blockers: flow below pace, bottom-buy theme gate. (V1, V6)  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- 12:30Z RUNEBELL (MIGRATED, $40,623 mcap, $2,153 5m vol): REJECT, Top 10 hold 32.6% ex-pool (>25%) (V13)  
-  CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
-- flow below pace: blocked 35, ran 7, dumped 25, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 34, ran 7, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
@@ -134,6 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
+- bundles over the line: blocked 14, ran 0, dumped 11, flat 0, open 3 (saving losses: keep it)
 - other: blocked 13, ran 4, dumped 7, flat 1, open 1 (mixed)
   - ran: Tamtry up to 2.26x  
     CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
@@ -141,18 +142,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump`
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
-- bundles over the line: blocked 12, ran 0, dumped 11, flat 0, open 1 (saving losses: keep it)
-- falling knife (code): blocked 12, ran 2, dumped 9, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 11, ran 2, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: Shitcoin up to 1.55x  
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
-- falling knife / no higher low: blocked 8, ran 1, dumped 4, flat 3, open 0 (saving losses: keep it)
-  - ran: Cupsey up to 1.76x  
-    CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
 - thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
+- falling knife / no higher low: blocked 7, ran 1, dumped 3, flat 3, open 0 (saving losses: keep it)
+  - ran: Cupsey up to 1.76x  
+    CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
 
 ## Daily review (2026-12-10, claude-opus-5-5)
 No edge after costs yet. All 172 settled coins average -5.8% net on the simple plan (1.5x take-profit / -20% stop) against a 9.5% average round-trip cost. No setup or stage comes out positive. Before costs, the coins that passed the checklist (+6.3%), FINAL_STRETCH (+6.3%) and MIGRATED (+4.9%) are slightly positive, so cost is what's killing these trades, not entries. That is the same story as the 22 real trades, where $18.83 of the $25.79 loss was fees and slippage. The routine model made zero would-buys out of 86 reviews, so there is nothing to compare against the coins it passed on. The real comparison is checklist-pass (-3.2%) vs checklist-fail (-8.5%). With n=86 per arm and outcomes spread across roughly -30% to +40%, that 5pp gap is about one standard error, which is noise. DIP is the only result that looks real, and it says don't trade DIP.
@@ -199,7 +199,7 @@ Trencher: The live meta is copies of one idea. The "Strangers" family (TWO, TWOD
   CA `6wXyBKNPNCEFygKEFkL1yS726s8DaGTipfHmXG85m1BJ`
 - QEPE: $141,547 1h vol, $644,070 mcap, -2% 1h  
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- meep: $35,302 1h vol, $13,207 mcap, +396% 1h  
-  CA `ABaShp54AVdijgRvQ9FVMQxFaSpg2N2y8DzaLxX6pump`
-- Snowball: $31,345 1h vol, $15,160 mcap, -19% 1h  
-  CA `EEs92bG1KTFK3qTzWSd436MrBonJqbRs4wsnqMUepump`
+- Calypso: $94,046 1h vol, $67,536 mcap, +170% 1h  
+  CA `6t8yowkmbrj2PhUqX43bCreFBfc5wXCxegoLKHXFpump`
+- HOLD: $55,835 1h vol, $912,737 mcap, -26% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
