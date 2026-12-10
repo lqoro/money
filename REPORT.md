@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T21:11:05Z (paper trading, never real money)
+Updated 2026-12-10T21:26:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3805 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 3807 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-10T21:11:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:09Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 21:25Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:23Z ABTC (MIGRATED, $141,106 mcap, $2,690 5m vol): PASS at conviction 3, PASS: ABTC flow is at 0.1x its hourly pace, and the site doesn't show this CA. Blocker: flow below pace. (V1, V6)  
+  CA `4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump`
+- 21:21Z Caesar (MIGRATED, $40,094 mcap, $3,813 5m vol): REJECT, Top 10 hold 47.6% ex-pool (>25%) (V13)  
+  CA `DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump`
 - 20:59Z FUNNY (MIGRATED, $580,525 mcap, $2,104 5m vol): REJECT, Top 10 hold 31.1% ex-pool (>25%) (V13)  
   CA `GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump`
 - 20:54Z NOVA (MIGRATED, $80,595 mcap, $10,246 5m vol): PASS at conviction 2, PASS: NOVA is the copy, not the leader. The other NOVA CA has 3x its 5m flow. Flow is 0.42x pace and the coin is 0.9h old. (V1, V6)  
@@ -92,21 +96,17 @@ Updated 2026-12-10T21:11:05Z (paper trading, never real money)
   CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
 - 20:25Z trust (DIP, $66,015 mcap, $3,946 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
   CA `o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump`
-- 20:22Z TAILWATCH (FINAL_STRETCH, $14,761 mcap, $3,579 5m vol): REJECT, Top 10 hold 30.5% ex-pool (>25%) (V13)  
-  CA `ARZdpHLPF1c2EWHTqLPu33bXRazdcQ1JNBGVew4hpump`
-- 20:11Z ABTC (MIGRATED, $106,852 mcap, $7,047 5m vol): PASS at conviction 3, PASS: ABTC flow is at 0.6x its hourly pace and 5m volume is $7k, under the $10k bar, on a MIGRATED coin. Blocker: "flow below pace". (V1, V6)  
-  CA `Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 62, ran 11, dumped 44, flat 2, open 5 (saving losses: keep it)
+- top 10 over 25%: blocked 60, ran 10, dumped 43, flat 2, open 5 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
-  - ran: 401K9 up to 2.15x  
-    CA `4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
-- flow below pace: blocked 36, ran 8, dumped 26, flat 1, open 1 (saving losses: keep it)
+  - ran: SPATE up to 1.61x  
+    CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
+- flow below pace: blocked 37, ran 8, dumped 26, flat 1, open 2 (saving losses: keep it)
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
@@ -134,18 +134,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- falling knife (code): blocked 15, ran 3, dumped 12, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
+  - ran: TOEVID19 up to 1.7x  
+    CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
+  - ran: Netunyehu up to 1.65x  
+    CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
+- falling knife (code): blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: BITPE up to 1.72x  
     CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- bundles over the line: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
-  - ran: TOEVID19 up to 1.7x  
-    CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
-  - ran: Netunyehu up to 1.65x  
-    CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
 - other: blocked 13, ran 3, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: FomoPay up to 2.02x  
     CA `Agp5NRZeR3HVKq2zTfd2HWwMR7H8tJRwk4zet2Jmpump`
@@ -199,13 +199,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 The trenches are trading fresh pump.fun and PumpSwap launches, nearly all under two hours old with caps from about $4k to $140k. Volume is concentrated in two themes: Bitcoin riffs and dog/fart joke names. ABTC (Anime Bitcoin, CA 4KGCCawp…pump, $140k cap, $52.8k 5m, 74% buys, +392% 1h) has the cleanest flow in the set and anchors the Bitcoin theme. The second ABTC CA (Bizn…, $113k, $5.9k 5m, 53% buys) is a duplicate ticker and vamp risk, so only the 4KGC address counts. Caesar (Doge2, $95k cap, $2k 5m) and fartball (Acvo…pump, $13k cap, $17.2k 5m, 56% buys, +599% 1h) carry the dog and fart jokes, but fartball's turnover is extreme and needs the bundle check before anything else. Fading: one-hour spikes with dead 5m volume (MEMEDAQ $9 5m and 0% buys, Artifact $281 and 0% buys, ROBOT $36 on a $348k Raydium pool), and the web's Trump and quantum names do not appear in the movers, so I am not treating them as confirmed. Setups to research, not buy: ABTC 4KGC only on a pullback that holds with 5m above $10k and buyers above 50%, and fartball only if its 5m stays above $10k and holder, dev and bundle checks come back clean. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- NOVA: $291,019 1h vol, $75,913 mcap, +217% 1h  
-  CA `CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump`
-- Artifact: $59,737 1h vol, $3,564 mcap, -21% 1h  
-  CA `m1M4E94Jdg4bEGh5K2rwX72LdWvweLLFyC5QpXDpump`
-- NOVA: $53,707 1h vol, $47,460 mcap, +92% 1h  
-  CA `AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump`
+- ABTC: $308,151 1h vol, $144,992 mcap, +411% 1h  
+  CA `4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump`
+- fartball: $117,668 1h vol, $28,743 mcap, +4% 1h  
+  CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
+- Caesar: $71,026 1h vol, $40,989 mcap, -63% 1h  
+  CA `DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump`
 - MDAQ: $32,561 1h vol, $1,664 mcap, -17% 1h  
   CA `GAjsyekYVjqxoShZqn7DL2XrXhZP2uLH3au3Geufpump`
-- FREEMAP: $27,552 1h vol, $9,683 mcap, -71% 1h  
-  CA `HV26ekt6XSrRbz7D1uExmNV21qhCRRRbN8JJ6SkPpump`
+- QLAUDIA: $16,769 1h vol, $570,088 mcap, -2% 1h  
+  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
