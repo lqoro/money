@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T06:46:22Z (paper trading, never real money)
+Updated 2026-12-10T07:01:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3667 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 60 coins being followed, 3670 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-10T06:46:22Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:45Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 07:00Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:00Z TWO (MIGRATED, $1,018,734 mcap, $5,160 5m vol): PASS at conviction 4, PASS — target too close: the $1.17M prior high is only 1.15x from $1.02M, and 5m flow is 43 buys vs 61 sells. No story behind it. (V1, V6)  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+- 06:57Z 2027 (FINAL_STRETCH, $17,165 mcap, $12,508 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `CPnYPg85uM9J6VuVAdTS6HNXnSReRNYE7LJvzLCYpump`
+- 06:47Z HOLD (MIGRATED, $1,760,911 mcap, $5,356 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 06:38Z QINU (MIGRATED, $56,643 mcap, $3,949 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
   CA `xG664DgUrE1HKHmVD8pzaxZnfoWzDKsw98CMnw7pump`
 - 06:36Z QEPE (DIP, $561,526 mcap, $14,228 5m vol): PASS at conviction 2, PASS: DIP with no printed higher low, the quantum theme at 0.62x pace and fading, and the project's "website" is an unrelated Bitcoin explorer on a 1-day-old domain. Dead story (V1, V6, V13).  
@@ -90,36 +96,23 @@ Updated 2026-12-10T06:46:22Z (paper trading, never real money)
   CA `CgZmqDZoSpj6ArT4nqihrYRXbAADCac8rAobsJmdpump`
 - 05:52Z QINU (MIGRATED, $59,431 mcap, $5,632 5m vol): PASS at conviction 2, PASS: chasing spike. Last 5m candle +29% and flow at 0.6x pace in a 35-copy quantum field, and the project site is an unrelated block explorer on a 1-day-old domain (V1, V3, V6).  
   CA `xG664DgUrE1HKHmVD8pzaxZnfoWzDKsw98CMnw7pump`
-- 05:50Z CBUCKS (DIP, $3,017,284 mcap, $2,032 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 05:50Z QEPE (DIP, $691,403 mcap, $14,901 5m vol): PASS at conviction 3, PASS: QEPE is not the quantum field's leader, and 5m flow is 0.62x pace on a migrated coin. Blockers: flow below pace, not the leader, and a 1.2-day-old website that doesn't show this CA (V1, V3, V6).  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- 05:48Z PumpScribe (FINAL_STRETCH, $13,019 mcap, $9,227 5m vol): PASS at conviction 2, PASS: PumpScribe is a 5-minute-old coin up 258% on 5m with no story behind it. Blockers: chasing spike, flow under the $10k bar, no catalyst. (V1, V6, V13)  
-  CA `5CBZxgwGcQ1NcFrK5oStzdzTG3YLqrjdGP4mjZs2pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 9, dumped 42, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 8, dumped 43, flat 2, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
-  - ran: ALM up to 2.22x  
-    CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
   - ran: ICG up to 1.94x  
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
-- flow below pace: blocked 34, ran 7, dumped 25, flat 1, open 1 (saving losses: keep it)
+  - ran: NOTHING up to 1.6x  
+    CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
+- flow below pace: blocked 33, ran 6, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 31, ran 10, dumped 21, flat 0, open 0 (saving losses: keep it)
-  - ran: Tailed up to 2.82x  
-    CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
-  - ran: Cloudfart up to 1.81x  
-    CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
-  - ran: Engrave up to 1.81x  
-    CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
 - near the high / chasing: blocked 30, ran 5, dumped 24, flat 0, open 1 (saving losses: keep it)
   - ran: FIREGOAT up to 1.6x  
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
@@ -127,20 +120,27 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
-- RugCheck danger: blocked 22, ran 3, dumped 15, flat 3, open 1 (saving losses: keep it)
+- too new / sniping: blocked 30, ran 10, dumped 20, flat 0, open 0 (saving losses: keep it)
+  - ran: Tailed up to 2.82x  
+    CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
+  - ran: Cloudfart up to 1.81x  
+    CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
+  - ran: Engrave up to 1.81x  
+    CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
+- RugCheck danger: blocked 23, ran 3, dumped 15, flat 3, open 2 (saving losses: keep it)
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- other: blocked 14, ran 6, dumped 7, flat 1, open 0 (mixed)
-  - ran: Even up to 2.06x  
-    CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
+- other: blocked 14, ran 5, dumped 7, flat 1, open 1 (mixed)
   - ran: ALM up to 1.62x  
     CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
   - ran: ASSETS up to 2.21x  
     CA `9wgqd1p4YGTPMHqdLm9xRpWBj9YTYi6XFtJKX9aNpump`
+  - ran: Tamtry up to 2.26x  
+    CA `jEmmHvxtPyp8RxSxuXKenZH5dGqFVB3piotA84ipump`
 - falling knife (code): blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: PFP up to 1.58x  
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
@@ -195,13 +195,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 The live meta is quantum-name wrappers on doge, inu and pepe, and as a family it is fading. The copies (QOGE CAs two and three, QDOGE, PEQE, Vaults) show almost no 5m volume and are down 24 to 99% on the hour. Only QOGE's first CA ($31k cap, $20k 5m, 57% buys) and QINU ($53k cap, 60% buys) still trade. A second lane is policy-named news coins: HOLD Act is the only real-size spike ($2.0M cap, +99% 1h, $83k 5m, 54% buys, 8h old), and the old tickers (Jesus, ZOGE) are dead. The crawler's PEQE and btcfarm figures don't match the scanner (PEQE shows $1.25k cap and zero 5m here; btcfarm is down 60%), so I'm trusting the scanner and not the crawler's numbers. Setups to research, not buy: HOLD Act first (confirm no politician posted the CA and map the bundles, since +99% in an hour is where bundles hide), QINU against QOGE's first CA to find the original, and coc (chihuahua on crutches, 0.1h old, $14.5k 5m) only if it holds volume past its first hour. The movers are live, so this is not a quiet tape.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QOGE: $331,430 1h vol, $31,080 mcap, -35% 1h  
-  CA `2E1PumS7vzHQdNANnxjryXXFkWp13QUmWo9nfvropump`
+- HOLD: $260,680 1h vol, $1,765,726 mcap, +14% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - QEPE: $176,876 1h vol, $574,507 mcap, -32% 1h  
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- Qubit: $124,229 1h vol, $1,220 mcap, -98% 1h  
-  CA `5rV9rWUtMXjufNkvtLj7zQiYuvU3MnJsf6pAykR8pump`
-- coc: $79,603 1h vol, $28,390 mcap, +3% 1h  
-  CA `CgZmqDZoSpj6ArT4nqihrYRXbAADCac8rAobsJmdpump`
+- NEBULA: $76,220 1h vol, $12,378 mcap, -87% 1h  
+  CA `66fD7QVhogvZ9ikbXUCkTTAvwAjqC8tffCijuc2Apump`
 - QINU: $63,087 1h vol, $56,387 mcap, +9% 1h  
   CA `xG664DgUrE1HKHmVD8pzaxZnfoWzDKsw98CMnw7pump`
+- QALL: $52,371 1h vol, $4,754 mcap, +131% 1h  
+  CA `4CaJXJBSdswGbLtYYn9rvbAVJnPGRqTh7c4BpyYUpump`
