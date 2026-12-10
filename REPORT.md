@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T05:30:58Z (paper trading, never real money)
+Updated 2026-12-10T05:45:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3654 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3656 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-10T05:30:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:30Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 05:45Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:40Z Qubit (MIGRATED, $53,822 mcap, $12,299 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 82.0% of supply (>20%) (V17)  
+  CA `5rV9rWUtMXjufNkvtLj7zQiYuvU3MnJsf6pAykR8pump`
+- 05:35Z QOGE (MIGRATED, $68,511 mcap, $60,703 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `2E1PumS7vzHQdNANnxjryXXFkWp13QUmWo9nfvropump`
 - 05:28Z NEBULA (MIGRATED, $66,879 mcap, $8,127 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
   CA `66fD7QVhogvZ9ikbXUCkTTAvwAjqC8tffCijuc2Apump`
 - 05:18Z BALLHOG (FINAL_STRETCH, $13,971 mcap, $1,917 5m vol): REJECT, 5m volume $1,917 is dead (<$2,000) (V1)  
@@ -92,10 +96,6 @@ Updated 2026-12-10T05:30:58Z (paper trading, never real money)
   CA `3DRuzsdCWmmPrUKdKXMc9ar1qAqdBbkodVYhHt8Xpump`
 - 05:04Z QEPE (DIP, $660,940 mcap, $27,426 5m vol): PASS at conviction 3, PASS. QEPE is the volume leader of an 8-coin quantum field, but it is still making lower highs (-52% off the $1.38M peak, -17% on the 5m) and the project site is an unrelated Bitcoin explorer on a 1-day-old domain. Blocker: no higher low, flow below pace. (V1, V6, V13)  
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- 04:32Z QOGE (MIGRATED, $122,882 mcap, $52,442 5m vol): PASS at conviction 3, PASS: spike chase, 9-minute-old copy in a two-QOGE field, no printed higher low, no X. Blockers: chasing spike, too new, split crowd. (V1, V6)  
-  CA `D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump`
-- 04:30Z HOLD (DIP, $896,864 mcap, $2,968 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 33, ran 10, dumped 22, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 10, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
-- bundles over the line: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 0, dumped 9, flat 0, open 2 (saving losses: keep it)
 - thin 5m volume: blocked 7, ran 1, dumped 3, flat 1, open 2 (saving losses: keep it)
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
@@ -197,11 +197,11 @@ Meta is the quantum name family on dog and pepe wrappers. The rising part is fre
 ## Moving most in its scans, last 30 min (1h volume)
 - QOGE: $563,305 1h vol, $198,458 mcap, +332% 1h  
   CA `D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump`
-- QEPE: $514,166 1h vol, $628,530 mcap, -44% 1h  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- PEQE: $154,392 1h vol, $268,802 mcap, +828% 1h  
-  CA `3dvqCcwrP2FLrbHFBpvArf57GAbrChXBTzCXeo82pump`
 - NEBULA: $111,843 1h vol, $62,788 mcap, +265% 1h  
   CA `66fD7QVhogvZ9ikbXUCkTTAvwAjqC8tffCijuc2Apump`
-- QOGE: $72,226 1h vol, $17,218 mcap, -66% 1h  
-  CA `4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump`
+- Qubit: $100,200 1h vol, $57,855 mcap, +129% 1h  
+  CA `5rV9rWUtMXjufNkvtLj7zQiYuvU3MnJsf6pAykR8pump`
+- QOGE: $90,519 1h vol, $70,706 mcap, +47% 1h  
+  CA `2E1PumS7vzHQdNANnxjryXXFkWp13QUmWo9nfvropump`
+- HOLD: $47,293 1h vol, $974,016 mcap, +11% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
