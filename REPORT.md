@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T17:22:20Z (paper trading, never real money)
+Updated 2026-12-10T17:37:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3776 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3777 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-10T17:22:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:22Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 17:36Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:25Z bob (MIGRATED, $260,056 mcap, $53,114 5m vol): PASS at conviction 3, PASS: bob is 33% off a $389k peak, but it's a 10x spike bleeding out with no printed higher low, 5m flow at 0.75x pace, 9+ same-name copies and no catalyst. Blocker: "no higher low" (V1, V6).  
+  CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
 - 17:21Z ZINU (MIGRATED, $47,186 mcap, $4,753 5m vol): REJECT, Top 10 hold 27.0% ex-pool (>25%) (V13)  
   CA `465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz`
 - 17:17Z NEURABOOK (MIGRATED, $48,040 mcap, $2,099 5m vol): PASS at conviction 3, PASS: NEURABOOK is 82% off its $274k high, a 0.7-day-old "AI agents talk in neuralese" site with no GitHub, and the theme is at 0.77x pace. Blocker: dead story, and the bottom-buy rule fails. (V1, V6, V13)  
@@ -94,26 +96,24 @@ Updated 2026-12-10T17:22:20Z (paper trading, never real money)
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 16:39Z bob (MIGRATED, $77,554 mcap, $47,258 5m vol): PASS at conviction 2, PASS: 11-minute-old migrated copy, 4% off its high, 5m flow at 3.8x pace with no printed higher low. Blockers: chasing, chasing spike, too new, split crowd. (V1, V6, V13)  
   CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
-- 16:26Z TWO (MIGRATED, $1,862,438 mcap, $5,872 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, largest bundle cluster 5.7% (V1, V3, V6). Blocker: "flow below pace".  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 9, dumped 43, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 9, dumped 44, flat 3, open 0 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: 401K9 up to 2.15x  
     CA `4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA`
-- flow below pace: blocked 36, ran 7, dumped 25, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 36, ran 7, dumped 24, flat 1, open 4 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 31, ran 12, dumped 19, flat 0, open 0 (mixed)
+- too new / sniping: blocked 30, ran 11, dumped 19, flat 0, open 0 (mixed)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
@@ -127,14 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 22, ran 3, dumped 16, flat 3, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 3, dumped 15, flat 3, open 0 (saving losses: keep it)
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- bundles over the line: blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
@@ -192,16 +192,16 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: Bitcoin and quantum riffs plus one inu name are the only lanes with live buyers, and nearly everything is thin. Only ZINU (Private Inu, 0.3h old, $39k cap, $15.1k 5m, 54% buys, +60% 1h) clears the $10k 5-minute bar, but it is far too new to touch under our no-new-pairs rule, so it goes on the research list for holder, dev, bundle and LP-burn checks once it ages past 12h. BABYBTC, BTC, QBTC and QGUY still show some 5m buying but are down 27–45% in the hour on $1–7k volume, so they're fading, and BBB (political name, -58% on $630) and RICH (-89%) are dead. The crawler's durio amudei, Netunyehu and QGUY +850% figures don't match scan_movers (durio shows $29 5m, Netunyehu isn't in the feed, QGUY is -45% 1h), so I'm not using them; no setup passes the volume bar right now, so PASS for this scan. Paper only, not financial advice.
+Meta: the trenches are trading a few jokes and Bitcoin riffs, not the Trump/Fed headlines, and the crawler's narrative list doesn't match what has volume. Rising: bob (pumpswap, $249k cap, $54k 5m, 53% buys, +889% 1h, 0.9h old) and apeandcall "call" (pumpswap, $47k cap, $60.7k 5m, 68% buys, 0.2h old), both clearing the $10k bar; both are migrated and under 12h, so the MIGRATED lens applies, but they're parabolic and very young. Live but under the bar: BABYBTC (Bitcoin riff, +79% 1h on $3.9k 5m, 61% buys) and McAfee (dead-celebrity name, +379% 1h on $5.5k 5m). Fading or dead: HOLD (-98%), STAKE (0 buys), durio, and quantum fwog (26% buys); BBB is named after a politician, so I'd stay away regardless. Setups to research now: bob and apeandcall, only for a pullback where buyers defend the level, after holder, dev, bundle and LP-burn checks; no chasing the spike. ZINU is $4.7k 5m in scan_movers, not the crawler's $15.1k, so it fails the bar. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- bob: $854,200 1h vol, $249,377 mcap, +889% 1h  
+  CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
 - ZINU: $114,411 1h vol, $47,186 mcap, +8% 1h  
   CA `465fcbi49sJT7m6WRXaTz6vq9Z2vUqsQA6z5DzDjANFz`
-- BABYBTC: $104,571 1h vol, $57,208 mcap, +79% 1h  
-  CA `92FCE3X8egZtan6DaFRQGmwfMPC6tasg6CbBuMEuETCH`
 - TWO: $82,431 1h vol, $1,536,026 mcap, -20% 1h  
   CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- call: $76,320 1h vol, $47,151 mcap, +92% 1h  
-  CA `E7ZbbQbAsa1PxNuyjxRfj7phkCVmbP5KLYL2hkL4pump`
-- qwog: $52,226 1h vol, $7,433 mcap, +270% 1h  
+- HOLD: $79,640 1h vol, $1,520 mcap, -98% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+- qwog: $56,777 1h vol, $2,102 mcap, +5% 1h  
   CA `28g5Rt8hSHMspmwSMVgQSw7GcBwRSuQTiAuZKyenpump`
