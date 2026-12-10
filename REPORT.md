@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T20:55:53Z (paper trading, never real money)
+Updated 2026-12-10T21:11:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3803 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 3805 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-10T20:55:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:55Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 21:09Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:59Z FUNNY (MIGRATED, $580,525 mcap, $2,104 5m vol): REJECT, Top 10 hold 31.1% ex-pool (>25%) (V13)  
+  CA `GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump`
 - 20:54Z NOVA (MIGRATED, $80,595 mcap, $10,246 5m vol): PASS at conviction 2, PASS: NOVA is the copy, not the leader. The other NOVA CA has 3x its 5m flow. Flow is 0.42x pace and the coin is 0.9h old. (V1, V6)  
   CA `CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump`
 - 20:49Z CBUCKS (DIP, $2,458,874 mcap, $3,115 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
@@ -94,19 +96,17 @@ Updated 2026-12-10T20:55:53Z (paper trading, never real money)
   CA `ARZdpHLPF1c2EWHTqLPu33bXRazdcQ1JNBGVew4hpump`
 - 20:11Z ABTC (MIGRATED, $106,852 mcap, $7,047 5m vol): PASS at conviction 3, PASS: ABTC flow is at 0.6x its hourly pace and 5m volume is $7k, under the $10k bar, on a MIGRATED coin. Blocker: "flow below pace". (V1, V6)  
   CA `Bizn7DieoRMU4theXEwPGH3zo7ziBXNVAs8VN26nETCH`
-- 20:09Z NOVA (MIGRATED, $37,568 mcap, $27,581 5m vol): PASS at conviction 2, PASS — up 55% on the 5m, 6.7% off a 0.2h-old high, no printed higher low, and the first resistance is only 1.07x away. Chasing a spike with no story behind it. (V1, V6)  
-  CA `CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 10, dumped 44, flat 2, open 5 (saving losses: keep it)
+- top 10 over 25%: blocked 62, ran 11, dumped 44, flat 2, open 5 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: 401K9 up to 2.15x  
     CA `4yEyTEr63Xmfgpe6NergWTZvXyzxLhDmKHwukheewxKA`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
-- flow below pace: blocked 36, ran 7, dumped 26, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 36, ran 8, dumped 26, flat 1, open 1 (saving losses: keep it)
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 26, ran 4, dumped 20, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 4, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
@@ -201,11 +201,11 @@ The trenches are trading fresh pump.fun and PumpSwap launches, nearly all under 
 ## Moving most in its scans, last 30 min (1h volume)
 - NOVA: $291,019 1h vol, $75,913 mcap, +217% 1h  
   CA `CDkCZXKBotDXhUPZT6U9q47m25rzTEkbAESpyZxipump`
-- ABTC: $143,271 1h vol, $139,643 mcap, +392% 1h  
-  CA `4KGCCawpRfFJVPDZMw2EDFL1dHxAvsqysPeTXiVxpump`
-- Caesar: $109,813 1h vol, $94,713 mcap, +81% 1h  
-  CA `DUZ1mbz7Z3bofEjmwkjAvj7prEsDwmZTcLzFabq2pump`
-- trust: $108,345 1h vol, $62,233 mcap, -27% 1h  
-  CA `o18PKj9nHH5i4t7i1g8XasvrmDJfjmLUMXdrAvWpump`
-- Artifact: $59,727 1h vol, $3,598 mcap, -20% 1h  
+- Artifact: $59,737 1h vol, $3,564 mcap, -21% 1h  
   CA `m1M4E94Jdg4bEGh5K2rwX72LdWvweLLFyC5QpXDpump`
+- NOVA: $53,707 1h vol, $47,460 mcap, +92% 1h  
+  CA `AnAL9QQBFE3QiAnVDUXFUSutaNXei4msP6sV1npQpump`
+- MDAQ: $32,561 1h vol, $1,664 mcap, -17% 1h  
+  CA `GAjsyekYVjqxoShZqn7DL2XrXhZP2uLH3au3Geufpump`
+- FREEMAP: $27,552 1h vol, $9,683 mcap, -71% 1h  
+  CA `HV26ekt6XSrRbz7D1uExmNV21qhCRRRbN8JJ6SkPpump`
