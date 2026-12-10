@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T03:59:58Z (paper trading, never real money)
+Updated 2026-12-10T04:15:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 259 routine calls and 0 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 3635 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 67 coins being followed, 3636 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-10T03:59:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:59Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 04:14Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:12Z QDOGE (MIGRATED, $170,072 mcap, $5,641 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `9z1qe6JnhwYQfu9qhAkGsZghKrpdiAdKH3NpErazpump`
+- 04:04Z QOGE (MIGRATED, $207,402 mcap, $52,946 5m vol): PASS at conviction 3, PASS: too new and off its spike. 36 min old, +362% in the hour, still bleeding off a 271k peak, no printed higher low, and not pushing into the high. Blocker "too new". (V1, V6)  
+  CA `4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump`
 - 03:56Z Clavmas (FINAL_STRETCH, $18,659 mcap, $6,679 5m vol): PASS at conviction 2, PASS: Clavmas is up 991% in an hour, sellers are 3x buyers on the 5m, and it's 0.2% off a fresh peak. That's chasing a spike into a dump (V1, V6, V13).  
   CA `E21TdmMEcoo2Vwsu5UhDFgr9LXJMAVxPFhuFuCwTpump`
 - 03:45Z HOLD (MIGRATED, $1,160,686 mcap, $6,684 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-10T03:59:58Z (paper trading, never real money)
   CA `6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump`
 - 03:18Z QOGE (FINAL_STRETCH, $13,405 mcap, $33,218 5m vol): PASS at conviction 3, PASS: 2-minute-old pump.fun copy in a 26-coin "quantum" vamp field, and its website is a day-old page for a different project that doesn't show this CA. Blocker: "too new" plus unverified project identity (V3, V6, V13).  
   CA `4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump`
-- 03:06Z SHRINCS (DIP, $78,422 mcap, $2,703 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.28x the hour's pace, under 0.6x)  
-  CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
-- 03:00Z TITCOIN (DIP, $45,937 mcap, $4,250 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
-  CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 33, ran 11, dumped 22, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 10, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
-- RugCheck danger: blocked 22, ran 4, dumped 14, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 4, dumped 14, flat 2, open 3 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -197,11 +197,11 @@ The trenches aren't quiet, but the movers are young and mostly bleeding. Quantum
 ## Moving most in its scans, last 30 min (1h volume)
 - HOLD: $918,017 1h vol, $1,144,776 mcap, +87% 1h  
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- QEPE: $727,790 1h vol, $1,003,006 mcap, +204% 1h  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- pet: $92,258 1h vol, $1,797 mcap, -93% 1h  
+- QOGE: $412,895 1h vol, $207,402 mcap, +362% 1h  
+  CA `4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump`
+- QUANTICULAR: $243,194 1h vol, $1,358 mcap, -95% 1h  
+  CA `6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump`
+- pet: $92,356 1h vol, $1,517 mcap, -94% 1h  
   CA `VZZ4BZq7WLTAQE3tx9XykcPzY1QyHVEWyY2tZ5Rpump`
-- BALLHOG: $35,529 1h vol, $22,613 mcap, +631% 1h  
-  CA `BVmAvYWLc13cP8z1phjCQ2D3BX4LrpQZqu2JPGvh1Qn9`
-- CRN: $34,200 1h vol, $4,031 mcap, -84% 1h  
-  CA `4QTD49geg3djrJCtPkCmF8RwSw4i1NkFCXwTzo41pump`
+- Clavmas: $29,766 1h vol, $18,659 mcap, +991% 1h  
+  CA `E21TdmMEcoo2Vwsu5UhDFgr9LXJMAVxPFhuFuCwTpump`
