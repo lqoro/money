@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T08:02:04Z (paper trading, never real money)
+Updated 2026-12-10T08:17:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 264 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3678 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3684 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-10T08:02:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:01Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 08:16Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:13Z Satoshi (FINAL_STRETCH, $12,729 mcap, $3,663 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
+  CA `GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump`
+- 08:12Z Jesus (DIP, $119,127 mcap, $5,223 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 38.0% of supply (>20%) (V17)  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 08:11Z LAMPORT (MIGRATED, $49,669 mcap, $7,598 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
+  CA `CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza`
+- 08:07Z QEPE (DIP, $588,333 mcap, $8,965 5m vol): PASS at conviction 3, PASS. Quantum lane is fading, no catalyst, and the project website doesn't show this CA. Blocker: no catalyst on a bottom buy. (V1, V6, V13)  
+  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
 - 07:51Z QUANTUMGUY (FINAL_STRETCH, $18,101 mcap, $7,150 5m vol): PASS at conviction 2, PASS. Sellers are dumping a 10x hour into a 5m spike, and the quantum lane's leader isn't this coin. Blocker: "chasing spike" (V1, V6).  
   CA `97PYYWZuPMFEiX98jjPvjZigaRvz5mouBkWQpp4zpump`
 - 07:50Z satoshipad (DIP, $68,971 mcap, $43,616 5m vol): PASS at conviction 2, PASS: too new and still bleeding off its spike, in a 19-copy vamp field, with a 5.1% bundle cluster and 1h volume at 2.8x its own mcap. Farm until proven otherwise (V1, V3, V13).  
@@ -88,18 +96,10 @@ Updated 2026-12-10T08:02:04Z (paper trading, never real money)
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 07:22Z QEPE (DIP, $566,425 mcap, $7,347 5m vol): PASS at conviction 2, PASS: bottom buy on a fading quantum theme with no catalyst, and the project's site doesn't show this CA. Blocker: "dead story" plus "flow below pace". (V1, V6, V13)  
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- 07:07Z CBUCKS (DIP, $2,811,303 mcap, $3,489 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 07:05Z satoshipad (FINAL_STRETCH, $17,643 mcap, $33,730 5m vol): PASS at conviction 2, PASS: satoshipad is 3 minutes old, up 93% in 5m with no X, no site and four same-name copies. Blockers: chasing spike, split crowd, no catalyst (V1, V6, V13).  
-  CA `3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump`
-- 07:02Z coc (MIGRATED, $40,288 mcap, $2,072 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
-  CA `CgZmqDZoSpj6ArT4nqihrYRXbAADCac8rAobsJmdpump`
-- 07:00Z TWO (MIGRATED, $1,018,734 mcap, $5,160 5m vol): PASS at conviction 4, PASS — target too close: the $1.17M prior high is only 1.15x from $1.02M, and 5m flow is 43 buys vs 61 sells. No story behind it. (V1, V6)  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 8, dumped 43, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 8, dumped 44, flat 2, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: ICG up to 1.94x  
@@ -113,13 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- near the high / chasing: blocked 32, ran 5, dumped 24, flat 0, open 3 (saving losses: keep it)
-  - ran: FIREGOAT up to 1.6x  
-    CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
+- near the high / chasing: blocked 31, ran 4, dumped 26, flat 0, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
+  - ran: Cupsey up to 1.76x  
+    CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
 - too new / sniping: blocked 31, ran 10, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
@@ -148,13 +148,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `26fF1MMy3w1m2VniEcGDX1W9a2bUG412LsSWgERQpump`
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
-- bundles over the line: blocked 11, ran 0, dumped 11, flat 0, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
-  - ran: smol up to 1.59x  
-    CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
+- bundles over the line: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
 - falling knife / no higher low: blocked 7, ran 1, dumped 3, flat 3, open 0 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
+- thin 5m volume: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
+  - ran: smol up to 1.59x  
+    CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
 
 ## Daily review (2026-12-09, claude-opus-5-5)
 No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple plan, every setup and every stage is negative, and even before the 9.2% average round-trip cost the gross result is about -2.8%. DIP looks least bad (n=17, -4.2% net, about +4.3% gross), but 17 coins from a single day can't be told apart from zero or from the other setups. The negative overall number is fairly firm. The differences between subgroups are noise. The routine model made zero would-buys, so there's nothing to compare its buys against. The 84 coins it turned down averaged -15.0%, so turning them down was right, but it never showed it can pick a winner.
@@ -197,11 +197,11 @@ Meta is split, not one story. Quantum-name wrappers (QEPE, QALL, QOGE, Vaults) a
 ## Moving most in its scans, last 30 min (1h volume)
 - satoshipad: $196,568 1h vol, $65,889 mcap, +45% 1h  
   CA `3VsZXp18rvAABqcgzeY6R3YQEoHKg62obMMVXT9bpump`
-- TWO: $154,345 1h vol, $1,113,458 mcap, +28% 1h  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- HOLD: $83,018 1h vol, $1,614,605 mcap, -17% 1h  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- 2027: $74,352 1h vol, $1,935 mcap, -93% 1h  
-  CA `CPnYPg85uM9J6VuVAdTS6HNXnSReRNYE7LJvzLCYpump`
-- Downyahu: $55,579 1h vol, $15,017 mcap, -53% 1h  
-  CA `x7X6VfZGrxUZ3D2AKbjuAoRDHL7595jF1baFZ5Dpump`
+- QEPE: $103,128 1h vol, $588,333 mcap, +15% 1h  
+  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
+- LAMPORT: $64,093 1h vol, $57,138 mcap, +129% 1h  
+  CA `CnBFHjoQuR538WVz5eeHg9iKCnuSzWcnYwVm2zhvyFza`
+- QUANTUMGUY: $48,963 1h vol, $17,772 mcap, +944% 1h  
+  CA `97PYYWZuPMFEiX98jjPvjZigaRvz5mouBkWQpp4zpump`
+- Satoshi: $31,507 1h vol, $12,795 mcap, +179% 1h  
+  CA `GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump`
