@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T04:30:21Z (paper trading, never real money)
+Updated 2026-12-10T04:45:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3641 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 259 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 3647 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-10T04:30:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:29Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 04:44Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:32Z QOGE (MIGRATED, $122,882 mcap, $52,442 5m vol): PASS at conviction 3, PASS: spike chase, 9-minute-old copy in a two-QOGE field, no printed higher low, no X. Blockers: chasing spike, too new, split crowd. (V1, V6)  
+  CA `D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump`
+- 04:30Z HOLD (DIP, $896,864 mcap, $2,968 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 04:19Z Jesus (DIP, $134,394 mcap, $2,849 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 37.8% of supply (>20%) (V17)  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 04:18Z QEPE (MIGRATED, $942,462 mcap, $37,739 5m vol): PASS at conviction 2, PASS: flow below pace (0.56x), no printed higher low, and QEPE is a copy in a 7-coin field led by QOGE. Its site shows another project's explorer, not this CA (V1, V3, V13).  
@@ -92,42 +96,38 @@ Updated 2026-12-10T04:30:21Z (paper trading, never real money)
   CA `BVmAvYWLc13cP8z1phjCQ2D3BX4LrpQZqu2JPGvh1Qn9`
 - 03:32Z Jesus (MIGRATED, $160,546 mcap, $419 5m vol): REJECT, 5m volume $419 is dead (<$2,000) (V1)  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- 03:32Z QEPE (MIGRATED, $1,063,511 mcap, $72,595 5m vol): PASS at conviction 3, PASS — 5.8% off the $1.13M high is chasing, and the project's site is a one-day-old Bitcoin explorer that doesn't show this CA. Blocker: "chasing". (V1, V3, V13)  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- 03:29Z HODL (FINAL_STRETCH, $14,493 mcap, $10,022 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
-  CA `AbxW5SjtdPzyzSVFPzJfSCjYXhRxZ7msZiCThLRbcBTC`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 9, dumped 41, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 9, dumped 41, flat 3, open 0 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: ALM up to 2.22x  
     CA `D6nuBKTdLxYcYtm5eoQsyGjWyzXh6GgtbAUS11xifMPJ`
   - ran: ICG up to 1.94x  
     CA `Cov9gqJS1HZijHTSoDFtpQZ2FMocBmAuC8xVFq3gMiCG`
-- flow below pace: blocked 34, ran 7, dumped 25, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 33, ran 7, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: NOTHING up to 1.6x  
     CA `DBeuipgi8twJCRBKysC5fFDdtJWw6bN9FDZr8g7Ypump`
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
-- too new / sniping: blocked 33, ran 10, dumped 23, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 10, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: Tailed up to 2.82x  
     CA `EqYLjp6VnVh1iMe6kiauLtQxRK112irzeuJdfMTApump`
   - ran: Cloudfart up to 1.81x  
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 31, ran 5, dumped 24, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 5, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: FIREGOAT up to 1.6x  
     CA `9HRKEJjAwP7eUepmzo9zkQFDGY58EPYWjviEZyGcGoaT`
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
-- RugCheck danger: blocked 23, ran 4, dumped 16, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 22, ran 4, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: CALL up to 2.74x  
     CA `Co4btUArXeb9EMYtVkjBisW7ct6n4P44SdKPMjjCpump`
   - ran: AMERICA up to 1.51x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5WmWUoRaA8VLgwpv4rjnbFEnchtbW6nnuXqYxKuYpump`
   - ran: ALM up to 1.62x  
     CA `GMHYncUTvea3m4ENGpFpRt3dgxn8QXaSkHdQDydEpump`
-- falling knife (code): blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 3, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: PFP up to 1.58x  
     CA `HCXaBi8H7JT7BTVvLjKMZkugV9fC9w4BHyUAbpxipump`
   - ran: Shitcoin up to 1.55x  
@@ -149,7 +149,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
 - bundles over the line: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 7, ran 1, dumped 3, flat 1, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
 - falling knife / no higher low: blocked 7, ran 1, dumped 2, flat 3, open 1 (saving losses: keep it)
@@ -197,11 +197,11 @@ Meta is quantum, with dog coins as the wrapper. QEPE (Quantum Pepe, $942k cap, $
 ## Moving most in its scans, last 30 min (1h volume)
 - QEPE: $807,663 1h vol, $942,462 mcap, -9% 1h  
   CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- QOGE: $412,895 1h vol, $207,402 mcap, +362% 1h  
-  CA `4PxWnEtHfBQMpgT69feDEyXurfTmXR9ueXxGAkbgpump`
-- QUANTICULAR: $127,717 1h vol, $1,355 mcap, -98% 1h  
+- QUANTICULAR: $89,129 1h vol, $1,355 mcap, -98% 1h  
   CA `6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump`
-- BALLHOG: $55,916 1h vol, $17,252 mcap, +10% 1h  
-  CA `BVmAvYWLc13cP8z1phjCQ2D3BX4LrpQZqu2JPGvh1Qn9`
-- QOGE: $45,480 1h vol, $32,952 mcap, +808% 1h  
+- QOGE: $88,090 1h vol, $130,945 mcap, +185% 1h  
   CA `D51jtmhhjvk9e3Jh7uWVT6UsE1KJidC51jPRqSq4pump`
+- HOLD: $70,986 1h vol, $913,264 mcap, -15% 1h  
+  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
+- QATE: $65,552 1h vol, $11,723 mcap, +191% 1h  
+  CA `CP1nCCSvB6yxq51D8DVbAsoL51QGQAjBzQLzynswModh`
