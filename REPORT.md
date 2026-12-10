@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T11:49:06Z (paper trading, never real money)
+Updated 2026-12-10T12:04:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 269 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3717 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 3723 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-10T11:49:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:48Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 12:03Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:02Z BUDDY (FINAL_STRETCH, $13,462 mcap, $4,522 5m vol): PASS at conviction 3, PASS: BUDDY is a +71% 5m spike in a 16-copy dog field, with $4.5k 5m flow and a website that points at a BTC transaction. Chasing, and the story isn't on the radar.  
+  CA `5Y7PUzZbSQbzgDjtPh69wTGZERd5EX5oMmvECU5METCH`
+- 11:59Z SC (MIGRATED, $252,280 mcap, $4,030 5m vol): PASS at conviction 2, PASS — 5m flow is $4.0k at 0.73x the hourly pace (under the $10k bar), no breakout printing, cat theme fading. Farm until proven otherwise. (V1, V6, V13)  
+  CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
+- 11:56Z QEPE (DIP, $694,935 mcap, $10,746 5m vol): PASS at conviction 4, PASS: mid-range entry. Price sits about 29% above the printed higher low at ~$0.00053, sellers are 65% of 5m trades, and nothing qualifies as a bottom-buy catalyst. (V1, V6)  
+  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
+- 11:53Z TWO (MIGRATED, $2,151,481 mcap, $15,458 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and $2.15M with the first resistance only ~1.1x away. Four same-ticker copies, no catalyst. Let it go. (V1, V6)  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+- 11:52Z TAPPR (DIP, $50,219 mcap, $4,053 5m vol): PASS at conviction 2, PASS: bottom buy on a dead theme. Theme pace is 0.01x, no catalyst, flow is 0.66x hourly pace, and the site is a 3-day-old Hyperliquid front-end that doesn't show this CA. Blocker: "dead story". (DIP, V1, V6, V13)  
+  CA `B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump`
 - 11:45Z RUNEBELL (MIGRATED, $41,731 mcap, $3,769 5m vol): REJECT, Top 10 hold 31.5% ex-pool (>25%) (V13)  
   CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
 - 11:30Z HYPNOTOAD (FINAL_STRETCH, $15,517 mcap, $7,365 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
@@ -86,20 +96,10 @@ Updated 2026-12-10T11:49:06Z (paper trading, never real money)
   CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
 - 11:14Z SC (MIGRATED, $164,908 mcap, $2,654 5m vol): PASS at conviction 3, PASS: flow below pace (0.73x hourly, $2.6k on 5m), target too close (prior high is 1.14x away), and it's one of 7 cat copies. Farm-adjacent noise, not a setup. (V1, V6)  
   CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
-- 11:10Z QEPE (DIP, $635,471 mcap, $18,880 5m vol): PASS at conviction 3, PASS: mid-range chase. It's up 21% on the 5m with sellers at 56%, 43% above its last printed higher low, and the website it links is a Bitcoin explorer for another brand (blocker: mid-range). (V1, V6, V13)  
-  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
-- 11:08Z TWO (MIGRATED, $2,143,064 mcap, $27,888 5m vol): PASS at conviction 3, PASS: flow at 0.72x pace and no printed higher low on a $2.1M migrated coin. Blockers: "flow below pace", "no higher low", "big cap, no room". (V1, V6)  
-  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
-- 11:07Z TAPPR (MIGRATED, $84,421 mcap, $3,762 5m vol): PASS at conviction 2, PASS: Tappr is a 17-copy vamp field, 5m flow is 0.2x its hourly pace, and the site is a Hyperliquid perps front-end that doesn't show this CA. Farm bait. (V1, V3, V13)  
-  CA `B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump`
-- 10:57Z WIF (FINAL_STRETCH, $13,158 mcap, $2,540 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
-  CA `HSwBnbLRMeyxfYGwjwLegCYViHGjSDzkt3oZ4MhYpump`
-- 10:57Z HypnoToad (no setup, $24,105 mcap, $13,665 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 9, dumped 41, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 10, dumped 41, flat 3, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: ICG up to 1.94x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
-- near the high / chasing: blocked 31, ran 4, dumped 25, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 4, dumped 25, flat 1, open 2 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 23, ran 3, dumped 16, flat 3, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 3, dumped 17, flat 3, open 0 (saving losses: keep it)
   - ran: AMERICA up to 1.51x  
     CA `7EK4WVCMmr5pRhfCSnDb7uXzseFKL8Yf48grRvCupump`
   - ran: LDR up to 1.51x  
@@ -193,13 +193,13 @@ No edge after costs yet. All 179 settled coins averaged -12.0% net on the simple
 Meta, as the trenches are trading it right now: young pump.fun concept coins popping hard on 1h, mostly under an hour old, with a quantum split and a thin cat and brain tail. The loudest moves are INGOT (+501% 1h, 64% buys, $21k cap) and Crypto Confession (+157% 1h, 69% buys, 12 min old), with Tappr (+236% 1h, 57% buys, 54 min old) behind them. Only Quantum Pepe ($665k, $20k 5m, 48% buys) and TwoStrangers ($2.1M, $15.9k 5m, 58% buys) clear the $10k 5m bar, and Confession's $12.7k of 5m volume on a $9.6k cap looks like a farm until proven otherwise (V13). Quantum is split: Quantum Pepe is holding while Quantum Coin is down 81% on 9% buys, so the name alone is not the meta. Cats (only Super Cat, $156k, flat on $2.9k 5m) and brain names (Neurabrain at $959 5m) are fading or too thin to matter, and the Trump and Fed headlines are not showing up in these movers. Setups to research, not buy: Quantum Pepe (holding volume; holder, dev and bundle checks first), TwoStrangers (migrated lane, low conviction, wait for a pullback after +16%), and Tappr only if its 5m flow comes back. The crawler's Tappr, SoulDesk and Arc Labs figures don't match the scanner, so I'm using scanner numbers; holder, dev and bundle checks still run on every name before any size. Not financial advice; paper only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- HOLD: $109,183 1h vol, $1,398,914 mcap, -17% 1h  
-  CA `qrzxt6CX2C9HNefCEhjTotiHa7FyEFy5Ji7DMKRpump`
-- HypnoToad: $105,978 1h vol, $10,807 mcap, +238% 1h  
-  CA `87AwaoLcBphK7DgUo93K27vUK3xFRCvwardL4MW6pump`
-- CONFESS: $55,515 1h vol, $10,962 mcap, -58% 1h  
+- TWO: $215,533 1h vol, $2,140,037 mcap, -8% 1h  
+  CA `7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump`
+- QEPE: $124,428 1h vol, $697,706 mcap, +27% 1h  
+  CA `A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL`
+- TAPPR: $74,207 1h vol, $50,663 mcap, -25% 1h  
+  CA `B63RwPxiBGWGoV4EoaTKjb3XDemysiD4Pv4HvL1ypump`
+- SC: $66,458 1h vol, $252,006 mcap, +73% 1h  
+  CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
+- CONFESS: $60,304 1h vol, $13,303 mcap, -49% 1h  
   CA `8mZuvnPRQ2P3A47tDwXT2hyR9YrmW9YK52noyMnmpump`
-- HYPNOTOAD: $46,657 1h vol, $14,100 mcap, +216% 1h  
-  CA `4EGLtq4btMyUajdAsbgNLVUzvspCQkTogTfo7zPcETCH`
-- TRENCHES: $38,830 1h vol, $5,505 mcap, -77% 1h  
-  CA `8X9bUKsFtjCa229w18p3x6cgZ1tebJkeKbUiZcjRpump`
