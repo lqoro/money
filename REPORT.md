@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T19:25:37Z (paper trading, never real money)
+Updated 2026-12-11T19:40:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 287 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3684 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 3689 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-11T19:25:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:24Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 19:40Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:39Z CBUCKS (DIP, $2,429,843 mcap, $3,806 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 19:36Z ENSHRINC (FINAL_STRETCH, $14,216 mcap, $3,053 5m vol): PASS at conviction 2, PASS: the project's website shows a different contract address, 5m volume is $3k at 0.69x pace, and the coin has zero buzz. Blocker: "flow below pace" plus a vamp-shaped site (V1, V3, V13).  
+  CA `8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump`
 - 19:18Z https (MIGRATED, $173,554 mcap, $43,088 5m vol): REJECT, Top 10 hold 53.4% ex-pool (>25%) (V13)  
   CA `9ZE8uWVPFPgSeVurGsp9HYUyQxBZn6FQc7Y3iXtNpump`
 - 19:09Z hacked (MIGRATED, $73,888 mcap, $0 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -92,28 +96,24 @@ Updated 2026-12-11T19:25:37Z (paper trading, never real money)
   CA `6mWFYDJdbhuspkYuZFar1drnJTWUwfrewZaMFmhspump`
 - 18:56Z BF (no setup, $11,530 mcap, $2,294 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
-- 18:55Z FOOL (MIGRATED, $34,980 mcap, $3,487 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `G4UACkXKz47Czs2NF9yBL72a5KUo8XSd1bjDDi6mETCH`
-- 18:53Z FOOLCOIN (DIP, $65,730 mcap, $11,787 5m vol): PASS at conviction 2, PASS: theme pace 0.58x, no catalyst, vamp field of 15, website doesn't show this CA. Blocker: theme volume below pace. (V1, V6, V13)  
-  CA `C1HUv14xJRzUzwZvQmMPE1dpjpkN8911xwzW5PobnSGm`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 62, ran 11, dumped 49, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 11, dumped 49, flat 0, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 36, ran 8, dumped 24, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 36, ran 8, dumped 23, flat 3, open 2 (saving losses: keep it)
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
-- too new / sniping: blocked 26, ran 8, dumped 18, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 8, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
   - ran: CLAWDE up to 1.58x  
@@ -151,14 +151,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-- falling knife / no higher low: blocked 11, ran 4, dumped 5, flat 2, open 0 (mixed)
+- falling knife / no higher low: blocked 10, ran 4, dumped 5, flat 1, open 0 (mixed)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
   - ran: BITPE up to 1.55x  
     CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
-- thin 5m volume: blocked 10, ran 2, dumped 7, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
   - ran: SKETCHY up to 1.77x  
@@ -200,16 +200,16 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher read: the meta is fresh pumpswap launches under about 2 hours old, pulling real money on joke and bagholder themes. FOOL ("greater-fool asset", pumpswap, $150k cap, $30k 5m, 64% buys, +72% 1h), BAGWORKER ($45k cap, $10.8k 5m, 59% buys, +98% 1h) and NOTHING ("Buy and Do Nothing", $92k cap, $4.5k 5m, 71% buys, -23% 1h) carry the theme, and the newest launches are pulling the most fresh money: BELIEVE ($119k cap, $55k 5m, 75% buys, +285% 1h, 0.2h old) and RENT ($15.6k cap, $8.9k 5m, +581% 1h). Fading: the Punch cluster (Remember Punch on Raydium, -61% 1h, $4.5k 5m; Nietzschean Punch at $1.3k with zero 5m volume and -98.5% 1h, so the crawler's $150k figure for it is wrong), Mog (-76% 1h, $296 5m) and Baby Quantum Cat ($131k cap on $151 of 5m volume, so the quantum headlines aren't showing up in the flow). Same-ticker copies (FOOL on three CAs, PUNCH on three) are a vamp pattern, so the original has to be found first (V1, V6). Setups to research, not buy: the pumpswap FOOL CA (BVV11...pump) is the only FOOL with real flow and fits the MIGRATED screen (under 12h, over $30k cap, over $10k 5m); BELIEVE and BAGWORKER also fit that screen, but BELIEVE's +285% hour is a chase risk. Any name that passes the mint/freeze, LP, dev, holder and bundle checks gets a probe at conviction 5 at most, initials at 2x, stop at -30%, and out if 5m volume drops under $10k. Crawler-only names (Hedgemas, Justice for Punch) are not in scan_movers, so I'm not sizing anything off them. This is paper only and not financial advice.
+Meta, from scan_movers (the crawler write-up disagrees with the scan on several names, so I'm using the scan): live flow is fresh pumpswap launches under 2 hours old, pulling money on self-aware trench jokes and animal mascots. Rising: "had to take profit sir" ($155k cap, $29.8k 5m, 80% buys, +374% 1h), TENSO ($37k cap, $35k 5m, 56% buys, 6 min old) and Goatcoin (pump.fun, $18k cap, $10.5k 5m, +557% 1h) carry the joke and animal themes. Jokes with buyers but thinning 5m flow: "Buy and Do Nothing" ($99k cap, $5.5k 5m, 71% buys) and Bagworker ($54k, $2.9k 5m); RentCoin ($32k cap, $8k 5m, 66% buys) sits just under the $10k bar. Fading: the Punch cluster (Remember Punch at 10 hours old with $89 5m, Justice for Punch -99%), the Pill and TwoPills pump.fun launches with almost no 5m flow, Pumpy the Rhino at zero 5m, and hako at -86%. Setups to research, not buy: TENSO fits the MIGRATED screen (under 12h, over $30k cap, over $10k 5m); "had to take profit sir" fits it too but +374% in an hour is a chase; Goatcoin is the FINAL_STRETCH-style candidate, still below bond. Any name must pass the mint/freeze, LP, dev, holder and bundle checks before a probe at conviction 5 at most, initials at 2x, stop at -30%, out if 5m volume drops under $10k. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BELIEVE: $125,001 1h vol, $1,114 mcap, -99% 1h  
-  CA `6jHK9vduJLZbmCA1SdgNHx3kggsQ1kV6RoF3n6xdpump`
-- Rent: $116,076 1h vol, $31,798 mcap, +35% 1h  
-  CA `6vod8N7zFykjRmtX1SCGnaDoavXRnTdNjQ9HG8v5pump`
 - https: $108,864 1h vol, $154,945 mcap, +374% 1h  
   CA `9ZE8uWVPFPgSeVurGsp9HYUyQxBZn6FQc7Y3iXtNpump`
-- BAGWORKER: $78,088 1h vol, $54,497 mcap, -21% 1h  
-  CA `J82agapD9Wk6LTX4U9S38WkAHK1D1hjgDN49i8dNpump`
-- NOTHING: $65,223 1h vol, $98,772 mcap, -4% 1h  
-  CA `6mWFYDJdbhuspkYuZFar1drnJTWUwfrewZaMFmhspump`
+- ENSHRINC: $53,046 1h vol, $14,274 mcap, +731% 1h  
+  CA `8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump`
+- PUMPY: $52,766 1h vol, $1,722 mcap, -25% 1h  
+  CA `2EUTWoPgA3DSso2BT3D67yjSmprPoXTc8JNiuAp3pump`
+- TWOPILLS: $46,700 1h vol, $1,613 mcap, -39% 1h  
+  CA `F733DQhjzBkAygjJiAisVXvKa3uRjBxUTNzit2fTpiLL`
+- PILLED: $43,634 1h vol, $2,281 mcap, -19% 1h  
+  CA `6dTKDFsgGjXqq4BHRaAs4CTpUk4yhDhNY6nQXBE9pump`
