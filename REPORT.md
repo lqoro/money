@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T00:58:17Z (paper trading, never real money)
+Updated 2026-12-11T01:13:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 269 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3490 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3496 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-11T00:58:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:57Z: 10 coins, 10 with pairs, 0 passed the market filters, 0 researched
+- 01:13Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 01:13Z Poppy (DIP, $370,516 mcap, $6,450 5m vol): PASS at conviction 2, PASS: no printed higher low after a one-candle pump, the story isn't on the radar, and theme flow is 0.77x pace. Bleed, not a dip (V1, V6).  
+  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
+- 01:03Z BITBUX (DIP, $61,842 mcap, $2,357 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
+  CA `GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH`
 - 00:56Z TESLA (MIGRATED, $58,360 mcap, $9,001 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 76.1% of supply (>20%) (V17)  
   CA `AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump`
 - 00:47Z CLAVTOSHI (DIP, $288,419 mcap, $3,117 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
@@ -92,21 +96,17 @@ Updated 2026-12-11T00:58:17Z (paper trading, never real money)
   CA `GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH`
 - 00:09Z bitchat (DIP, $60,620 mcap, $306,787 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump`
-- 00:02Z CLAVTOSHI (MIGRATED, $530,811 mcap, $16,231 5m vol): REJECT, LP only 80% burned/locked (V2, V3, V6)  
-  CA `KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump`
-- 23:55Z GIF (FINAL_STRETCH, $17,292 mcap, $24,639 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
-  CA `6QAL3o6n7eK29bvnT1dvsh8sow7ChiukNz66VhBMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 63, ran 10, dumped 49, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 62, ran 10, dumped 48, flat 2, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 32, ran 7, dumped 23, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 32, ran 7, dumped 22, flat 1, open 2 (saving losses: keep it)
   - ran: AMEP up to 1.55x  
     CA `GEYjEhRHQcvxU1qPoa4TvpE1NACGhQ5oBK4TfMUcpump`
   - ran: LDR up to 1.51x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
-- near the high / chasing: blocked 26, ran 4, dumped 18, flat 1, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 4, dumped 19, flat 1, open 2 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- bundles over the line: blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
@@ -195,13 +195,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Not a quiet tape. The movers are mostly fresh launches, and the hot ones are minutes old with real 5-minute flow. Three themes are visible in scan_movers. (1) Quantum jokes: QWOJAK at $131k with $194k 5m, 85% buys, +127% 1h, is the strongest live flow, but a second QWOJAK at $1.2k is down 99%, so this is a copy-name fight and the original must be confirmed first (V1, V3). (2) Call-culture launches: CALLBALL appears twice (+663% at $12.4k, +230% at $5.4k, 62-64% buys) and LFG ($20.8k, 61% buys, $15.9k 5m) is pulling fresh momentum; same-name twins mean vamp risk (V1). (3) Crypto self-reference and mascot names are fading: RTM -87%, VOICES -47%, GIF -92%, bitchat -93%, PIXIE -88% with zero buys on 5m; billy is +74% but only $344 on 5m. Setups to research, not buy yet: the original QWOJAK, the original CALLBALL, and LFG, each with holder, dev and bundle checks and a written exit before any entry. The web's POC, BLOCX, BITBUX and ROCK figures don't match scan_movers, so I'm ignoring them, and the Trump/Fed/dinner headlines are not in any mover, so there is no political meta here (V13). Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- bitchat: $402,735 1h vol, $3,004 mcap, -93% 1h  
-  CA `FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump`
 - CLAVTOSHI: $258,696 1h vol, $254,116 mcap, -38% 1h  
   CA `KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump`
-- QWOJAK: $245,379 1h vol, $130,859 mcap, +127% 1h  
-  CA `6xHmLC1E6H4q6Zn39L1RNUxGp9K6rVYh4bf43zbRpump`
-- QWOJAK: $146,332 1h vol, $1,147 mcap, -99% 1h  
-  CA `Dc3b6qr7aPM5Uqj3mYd8FdNh2u4RQfjJMGhRuZMepump`
 - TESLA: $82,916 1h vol, $55,135 mcap, +125% 1h  
   CA `AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump`
+- Poppy: $77,685 1h vol, $371,772 mcap, -17% 1h  
+  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
+- BITBUX: $64,286 1h vol, $59,986 mcap, -18% 1h  
+  CA `GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH`
+- LFG: $37,230 1h vol, $14,155 mcap, -40% 1h  
+  CA `2DahZEnN1aDUNV5rTF9KD5Cuw2BYz1tMU4zqrXfNpump`
