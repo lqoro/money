@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-10T23:57:42Z (paper trading, never real money)
+Updated 2026-12-11T00:12:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3830 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 73 coins being followed, 3478 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-10T23:57:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:56Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 00:12Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:09Z bitchat (DIP, $60,620 mcap, $306,787 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump`
+- 00:02Z CLAVTOSHI (MIGRATED, $530,811 mcap, $16,231 5m vol): REJECT, LP only 80% burned/locked (V2, V3, V6)  
+  CA `KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump`
 - 23:55Z GIF (FINAL_STRETCH, $17,292 mcap, $24,639 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
   CA `6QAL3o6n7eK29bvnT1dvsh8sow7ChiukNz66VhBMpump`
 - 23:51Z VOICES (FINAL_STRETCH, $13,105 mcap, $2,129 5m vol): REJECT, Top 10 hold 31.3% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-10T23:57:42Z (paper trading, never real money)
   CA `FUWA4W5jqJgmyUjr2BaxWDu1pD4zkj7HXSDo5zTqpump`
 - 23:11Z CALL (FINAL_STRETCH, $16,035 mcap, $16,867 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `5MkK55ikUF9TLhUYKmzrJVdZWxQwsE1kUhxNuDgGpump`
-- 23:10Z QWOJAK (MIGRATED, $172,447 mcap, $42,907 5m vol): PASS at conviction 2, PASS: chasing spike, 8 minutes old, no higher low, and the project's site says CA TBA. Copy in a 16-coin field. (V1, V6, V13)  
-  CA `5ToDf2Wq8fRSSgb7DDyVAzaZhouhzAGJN25yUP67pump`
-- 23:00Z FUNNY (MIGRATED, $605,009 mcap, $3,131 5m vol): REJECT, Top 10 hold 29.5% ex-pool (>25%) (V13)  
-  CA `GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 63, ran 10, dumped 46, flat 2, open 5 (saving losses: keep it)
+- top 10 over 25%: blocked 63, ran 10, dumped 48, flat 2, open 3 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 21, ran 2, dumped 17, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 22, ran 2, dumped 18, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
@@ -195,13 +195,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 The trenches are fresh launches. Most movers are under 2 hours old with caps of $2k to $37k, and the 5-minute volume sits on the newest few, so this is not a quiet market. Four themes show up across several coins. (1) Crypto-culture self-reference names (Callouts, Coinfessions, Return To Memes, Proof Of Concept, TwoVoices) are mixed, and most are down 70-88% in the hour. (2) Animal and mascot names (PIXIE, GWOAT, billy, ROCK) split: PIXIE is holding, GWOAT and ROCK dumped. (3) The quantum-joke cluster (QLAUDIA at $566k) has stalled flat. (4) Trump, Fed and dinner headlines do not appear in any mover, so no political meta is moving here. Rising now: POC (0.1h old, $27k cap, $6.2k 5m, 59% buys) and BLOCX (+223% 1h, $2.8k 5m, 54% buys), both very early and both under the $10k 5m bar, so research only. PIXIE ($36.6k cap, 67% buys, -11% 1h, $4k 5m) and BITBUX ($72.8k cap, $9k 5m, 54% buys, +51% 1h) are the cleaner-looking names. Setups to research, not buy yet: POC, PIXIE and BITBUX, with holder, dev and bundle checks run on each first. The web summary's ROCKs (+148%, $36.7k 5m) and Recession Inu do not match scan_movers (ROCK is -73% with $63 on 5m), so I am ignoring those figures. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QWOJAK: $344,566 1h vol, $1,094 mcap, -98% 1h  
-  CA `5ToDf2Wq8fRSSgb7DDyVAzaZhouhzAGJN25yUP67pump`
-- BITBUX: $297,725 1h vol, $72,830 mcap, +51% 1h  
-  CA `GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH`
+- CLAVTOSHI: $631,573 1h vol, $530,811 mcap, +498% 1h  
+  CA `KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump`
+- bitchat: $330,466 1h vol, $51,884 mcap, +14% 1h  
+  CA `FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump`
 - QWOJAK: $260,087 1h vol, $149,887 mcap, +159% 1h  
   CA `Dc3b6qr7aPM5Uqj3mYd8FdNh2u4RQfjJMGhRuZMepump`
-- Callouts: $162,442 1h vol, $5,971 mcap, -86% 1h  
+- Callouts: $100,141 1h vol, $5,732 mcap, -90% 1h  
   CA `5TPuT3xiNZmZ34ig4Z6nLmG5je3Dx3JTb2jTsz5opump`
 - VOICES: $80,128 1h vol, $12,280 mcap, +5% 1h  
   CA `5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices`

@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-10T23:57:42Z",
+ "updated_at": "2026-12-11T00:12:52Z",
  "paused_new_trades": true,
  "watch_only": true,
  "brain": {
@@ -582,52 +582,48 @@
    "dinner",
    "fee",
    "fed",
-   "hosts",
    "prediction",
-   "trump hosts",
+   "hosts",
    "tokenized",
+   "trump hosts",
    "intel",
    "blockworks",
    "blockworks intel",
    "block0",
-   "gala",
    "built",
-   "stock",
    "wallet",
+   "gala",
    "ethereum",
    "coinbase",
+   "ansem",
    "jumps"
   ],
   "trending_categories": [
+   "Yield Farming",
    "Launchpad",
    "Binance Alpha Spotlight",
    "Automated Market Maker (AMM)",
    "Governance",
-   "Solana Meme",
-   "Decentralized Exchange (DEX)"
+   "Solana Meme"
   ],
   "trending_coins": [
    "BTC",
    "PENGU",
    "MON",
-   "LINK",
    "ALGO",
    "XRP",
    "PONS",
    "STRK",
+   "LINK",
+   "STRN",
    "PUMP",
    "TAO",
+   "XTEN",
+   "ZEC",
    "XMR",
-   "STRN",
-   "SUI",
-   "QTC",
-   "CC"
+   "UNI"
   ],
   "hot_tickers": [
-   {
-    "ticker": "$TRUMP",
-    "mentions": 2
-   },
    {
     "ticker": "$RUMORS",
     "mentions": 2
@@ -642,6 +638,10 @@
    },
    {
     "ticker": "$QBTC",
+    "mentions": 1
+   },
+   {
+    "ticker": "$AMC",
     "mentions": 1
    },
    {
@@ -666,36 +666,36 @@
    }
   ],
   "headlines": [
-   "Is Trump Dumping His Own Memecoin?",
-   "Dogecoin, Shiba Inu, Pepe or TRUMP: Which Meme Coin Has the Most Upside Going Into 2027?",
-   "Trump\u2019s Meme Coin, Which Lost Traders Billions, Brought \u2018More Fear and Distrust\u2019 into Crypto",
-   "Trump\u2019s Memecoin Gala Returns With Demand Down and Scrutiny Up",
-   "A Meme Coin price today, MEME to USD live price, marketcap and chart"
+   "Solana Meme Coin Creator Made $2 Million. Buyers Paid the Price",
+   "The Full Landscape of Solana's Trading Ecosystem: From Meme Coins to Tokenized Stocks, What Projects and Opportunities\u2026",
+   "Meme Coin News: Memes Defy SOL Slide as Pump.fun and Base App Double Down on Trading",
+   "Top Solana Meme Coins in 2026: BONK, WIF & More",
+   "ANSEM Climbs 19,878% After The Black Bull Ansem Announces Creator Fee Airdrops"
   ],
   "scan_movers": [
    {
-    "symbol": "QWOJAK",
-    "name": "Quantum Wojak",
-    "ca": "5ToDf2Wq8fRSSgb7DDyVAzaZhouhzAGJN25yUP67pump",
+    "symbol": "CLAVTOSHI",
+    "name": "Clavtoshi",
+    "ca": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump",
     "dex": "pumpswap",
-    "mcap_usd": 1094,
-    "vol_5m": 0,
-    "vol_1h": 344566,
-    "change_1h": -98.11,
-    "buy_ratio_5m": null,
-    "age_hours": 0.9
+    "mcap_usd": 530811,
+    "vol_5m": 16231,
+    "vol_1h": 631573,
+    "change_1h": 498,
+    "buy_ratio_5m": 0.71,
+    "age_hours": 0.4
    },
    {
-    "symbol": "BITBUX",
-    "name": "BITBUX",
-    "ca": "GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH",
+    "symbol": "bitchat",
+    "name": "bitchat",
+    "ca": "FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump",
     "dex": "pumpswap",
-    "mcap_usd": 72830,
-    "vol_5m": 8962,
-    "vol_1h": 297725,
-    "change_1h": 51.4,
-    "buy_ratio_5m": 0.54,
-    "age_hours": 1.2
+    "mcap_usd": 51884,
+    "vol_5m": 320255,
+    "vol_1h": 330466,
+    "change_1h": 14.38,
+    "buy_ratio_5m": 0.58,
+    "age_hours": 0.1
    },
    {
     "symbol": "QWOJAK",
@@ -714,12 +714,12 @@
     "name": "Callouts",
     "ca": "5TPuT3xiNZmZ34ig4Z6nLmG5je3Dx3JTb2jTsz5opump",
     "dex": "pumpswap",
-    "mcap_usd": 5971,
-    "vol_5m": 1139,
-    "vol_1h": 162442,
-    "change_1h": -85.63,
-    "buy_ratio_5m": 0.46,
-    "age_hours": 1.3
+    "mcap_usd": 5732,
+    "vol_5m": 448,
+    "vol_1h": 100141,
+    "change_1h": -90.46,
+    "buy_ratio_5m": 0.54,
+    "age_hours": 1.5
    },
    {
     "symbol": "VOICES",
@@ -734,76 +734,52 @@
     "age_hours": 1.0
    },
    {
-    "symbol": "PIXIE",
-    "name": "Pixie Club",
-    "ca": "GW7rmNW8sKYTAcdDGLjKKo3g5dx94VZCLmcK9wfQ3pix",
+    "symbol": "QWOJAK",
+    "name": "Quantum Wojak",
+    "ca": "5ToDf2Wq8fRSSgb7DDyVAzaZhouhzAGJN25yUP67pump",
     "dex": "pumpswap",
-    "mcap_usd": 36630,
-    "vol_5m": 4028,
-    "vol_1h": 71721,
-    "change_1h": -11.21,
-    "buy_ratio_5m": 0.67,
-    "age_hours": 1.5
-   },
-   {
-    "symbol": "CALL",
-    "name": "CallCoin",
-    "ca": "5MkK55ikUF9TLhUYKmzrJVdZWxQwsE1kUhxNuDgGpump",
-    "dex": "pumpfun",
-    "mcap_usd": 1683,
-    "vol_5m": 4,
-    "vol_1h": 65076,
-    "change_1h": -14.27,
+    "mcap_usd": 1093,
+    "vol_5m": 0,
+    "vol_1h": 62679,
+    "change_1h": -99.36,
     "buy_ratio_5m": 0.0,
-    "age_hours": 0.9
+    "age_hours": 1.2
    },
    {
     "symbol": "GWOAT",
     "name": "GWOAT",
     "ca": "28gkjF6xyfKcfuxQVGuSvAM2zpuGvnYn4zPu84VHpump",
     "dex": "pumpswap",
-    "mcap_usd": 5768,
-    "vol_5m": 1036,
-    "vol_1h": 53566,
-    "change_1h": -75.55,
-    "buy_ratio_5m": 0.59,
-    "age_hours": 0.4
-   },
-   {
-    "symbol": "RTM",
-    "name": "Return To Memes",
-    "ca": "2bXX7QQeKv4SeRF21MMvoD7AvJW2yjtTcRxjcSrvpump",
-    "dex": "pumpswap",
-    "mcap_usd": 1881,
-    "vol_5m": 2731,
-    "vol_1h": 50565,
-    "change_1h": -98.4,
-    "buy_ratio_5m": 0.06,
-    "age_hours": 1.7
+    "mcap_usd": 2026,
+    "vol_5m": 353,
+    "vol_1h": 59344,
+    "change_1h": -91.41,
+    "buy_ratio_5m": 0.3,
+    "age_hours": 0.8
    },
    {
     "symbol": "it",
     "name": "it",
     "ca": "7c9ecCzx2cxi7uMDVtSnywEy4EeRArz6FLKzyr8dpump",
     "dex": "pumpfun",
-    "mcap_usd": 1977,
-    "vol_5m": 58,
-    "vol_1h": 49067,
-    "change_1h": -36.48,
+    "mcap_usd": 1772,
+    "vol_5m": 100,
+    "vol_1h": 49170,
+    "change_1h": -43.08,
     "buy_ratio_5m": 0.0,
-    "age_hours": 0.6
+    "age_hours": 0.8
    },
    {
-    "symbol": "QLAUDIA",
-    "name": "Quantum Claudia",
-    "ca": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump",
+    "symbol": "RTM",
+    "name": "Return To Memes",
+    "ca": "2bXX7QQeKv4SeRF21MMvoD7AvJW2yjtTcRxjcSrvpump",
     "dex": "pumpswap",
-    "mcap_usd": 566009,
-    "vol_5m": 3434,
-    "vol_1h": 42710,
-    "change_1h": -8.38,
-    "buy_ratio_5m": 0.49,
-    "age_hours": 6.4
+    "mcap_usd": 8026,
+    "vol_5m": 3308,
+    "vol_1h": 41717,
+    "change_1h": -91.85,
+    "buy_ratio_5m": 0.56,
+    "age_hours": 2.0
    },
    {
     "symbol": "GIF",
@@ -822,24 +798,36 @@
     "name": "Proof Of Concept",
     "ca": "2bVmDbnL7j4dSb8zZsT3aHn8i8TbkNYXteB3GUHbpump",
     "dex": "pumpswap",
-    "mcap_usd": 11403,
-    "vol_5m": 3240,
-    "vol_1h": 25907,
-    "change_1h": -50.93,
-    "buy_ratio_5m": 0.57,
-    "age_hours": 0.3
+    "mcap_usd": 13035,
+    "vol_5m": 647,
+    "vol_1h": 29262,
+    "change_1h": -43.91,
+    "buy_ratio_5m": 0.62,
+    "age_hours": 0.7
    },
    {
     "symbol": "TUNES",
     "name": "SOLTunes",
     "ca": "7W7rFX1u2wJwtHEcTwciuC69fnu5dZFPNSCfUjWCtune",
     "dex": "pumpfun",
-    "mcap_usd": 4899,
-    "vol_5m": 5029,
-    "vol_1h": 22017,
-    "change_1h": 69.91,
-    "buy_ratio_5m": 0.47,
-    "age_hours": 0.2
+    "mcap_usd": 5701,
+    "vol_5m": 2321,
+    "vol_1h": 29114,
+    "change_1h": 97.73,
+    "buy_ratio_5m": 0.63,
+    "age_hours": 0.5
+   },
+   {
+    "symbol": "CALL",
+    "name": "CallCoin",
+    "ca": "5MkK55ikUF9TLhUYKmzrJVdZWxQwsE1kUhxNuDgGpump",
+    "dex": "pumpfun",
+    "mcap_usd": 1682,
+    "vol_5m": 0,
+    "vol_1h": 21630,
+    "change_1h": -89.35,
+    "buy_ratio_5m": null,
+    "age_hours": 1.1
    },
    {
     "symbol": "GIVE",
@@ -852,40 +840,30 @@
     "change_1h": 9.73,
     "buy_ratio_5m": 0.6,
     "age_hours": 1.9
+   },
+   {
+    "symbol": "BLOCX",
+    "name": "Blocx",
+    "ca": "2QJ1MjuwFUFWeyfwbrKJ6bBBBs9eb84GCaPU1NASpump",
+    "dex": "pumpfun",
+    "mcap_usd": 2437,
+    "vol_5m": 3080,
+    "vol_1h": 15330,
+    "change_1h": 13.48,
+    "buy_ratio_5m": 0.23,
+    "age_hours": 0.3
    }
   ]
  },
  "goal": null,
  "last_scan": {
-  "at": 1796947012.355426,
-  "tokens": 3,
-  "pairs": 3,
+  "at": 1796947938.689746,
+  "tokens": 0,
+  "pairs": 0,
   "passed_market_filters": 0,
   "researched": 0
  },
  "recent_looks": [
-  {
-   "ts": "2026-12-10T22:46:58Z",
-   "symbol": "QLAUDIA",
-   "ca": "5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump",
-   "setup": "MIGRATED",
-   "mcap_usd": 627684,
-   "vol_5m": 3570,
-   "outcome": "PASS",
-   "conviction": 2,
-   "reason": "PASS: no live flow, sellers in control, and the quantum theme is fading. Blocker: flow below pace / no higher low. Vamp field of 16. (V1, V6, V13)"
-  },
-  {
-   "ts": "2026-12-10T22:47:46Z",
-   "symbol": "Callouts",
-   "ca": "5TPuT3xiNZmZ34ig4Z6nLmG5je3Dx3JTb2jTsz5opump",
-   "setup": "MIGRATED",
-   "mcap_usd": 71900,
-   "vol_5m": 74738,
-   "outcome": "REJECT",
-   "conviction": null,
-   "reason": "RugCheck danger: Creator history of rugged tokens"
-  },
   {
    "ts": "2026-12-10T22:55:10Z",
    "symbol": "VOICES",
@@ -1028,15 +1006,37 @@
    "outcome": "REJECT",
    "conviction": null,
    "reason": "Top 10 hold 29.9% ex-pool (>25%) (V13)"
+  },
+  {
+   "ts": "2026-12-11T00:02:37Z",
+   "symbol": "CLAVTOSHI",
+   "ca": "KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump",
+   "setup": "MIGRATED",
+   "mcap_usd": 530811,
+   "vol_5m": 16231,
+   "outcome": "REJECT",
+   "conviction": null,
+   "reason": "LP only 80% burned/locked (V2, V3, V6)"
+  },
+  {
+   "ts": "2026-12-11T00:09:28Z",
+   "symbol": "bitchat",
+   "ca": "FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump",
+   "setup": "DIP",
+   "mcap_usd": 60620,
+   "vol_5m": 306787,
+   "outcome": "PASS",
+   "conviction": 0,
+   "reason": "PASS \u2014 brain unavailable, not trading blind."
   }
  ],
  "skip_review": {
   "top 10 over 25%": {
    "blocked": 63,
    "ran": 10,
-   "dumped": 46,
+   "dumped": 48,
    "flat": 2,
-   "pending": 5,
+   "pending": 3,
    "ran_examples": [
     {
      "symbol": "TITCOIN",
@@ -1220,9 +1220,9 @@
    ]
   },
   "RugCheck danger": {
-   "blocked": 21,
+   "blocked": 22,
    "ran": 2,
-   "dumped": 17,
+   "dumped": 18,
    "flat": 1,
    "pending": 1,
    "ran_examples": [
@@ -1585,6 +1585,22 @@
      "worst_x": 0.78
     }
    ]
+  },
+  "brain paced": {
+   "blocked": 1,
+   "ran": 0,
+   "dumped": 1,
+   "flat": 0,
+   "pending": 0,
+   "ran_examples": [],
+   "dumped_examples": [
+    {
+     "symbol": "bitchat",
+     "ca": "FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump",
+     "best_x": 1.0,
+     "worst_x": 0.08
+    }
+   ]
   }
  },
  "rule_changes": [
@@ -1639,12 +1655,11 @@
  ],
  "watch": {
   "on": true,
-  "live": 76,
-  "settled": 3830,
-  "brain_reads": 2030,
+  "live": 73,
+  "settled": 3478,
+  "brain_reads": 1845,
   "would_buys": 0,
   "days": [
-   "2026-11-26",
    "2026-11-27",
    "2026-11-28",
    "2026-11-29",
