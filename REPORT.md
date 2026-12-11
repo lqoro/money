@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T05:01:14Z (paper trading, never real money)
+Updated 2026-12-11T05:16:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3540 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 3543 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-11T05:01:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:00Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 05:15Z: 9 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:09Z MOONCAT (MIGRATED, $33,874 mcap, $8,844 5m vol): REJECT, Top 10 hold 29.5% ex-pool (>25%) (V13)  
+  CA `4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a`
+- 05:05Z memecoins (FINAL_STRETCH, $18,658 mcap, $31,234 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `BvTp29eLk6MM3WqfdVfdtD1uoknkNM2joRfMPwUopump`
+- 05:04Z CBUCKS (DIP, $2,582,044 mcap, $4,957 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 04:57Z BITPE (MIGRATED, $1,971,938 mcap, $5,273 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.34x hourly, 32% buys) on a $1.97M migrated copy with no printed higher low. Blocker: "flow below pace". (V1, V6)  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - 04:54Z Minechy (DIP, $168,672 mcap, $34,318 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme pace 0.49x, top 10 at 17%, and a saw-tooth chart. Blockers: "no catalyst" and "dead story" (V1, V6, V13).  
@@ -90,16 +96,10 @@ Updated 2026-12-11T05:01:14Z (paper trading, never real money)
   CA `4hn249bQbXJvARWeraX2AtWYzeJES4zS3pk3HmghxP7a`
 - 04:32Z STATUS (FINAL_STRETCH, $14,373 mcap, $6,520 5m vol): REJECT, Dev holds 1.9% (>1%) (V13, V17)  
   CA `6tr2BwVadYLMJNFhQhcjGrbRqL7BkPxoUqCsgRFppump`
-- 04:31Z MM (FINAL_STRETCH, $15,248 mcap, $6,356 5m vol): PASS at conviction 2, PASS. MM is 20 minutes old on the pump.fun curve, up 53% on the 5m and 824% on the hour, with no printed higher low. That's a spike chase with $6.4k of 5m flow, under the $10k bar. Blockers: "chasing spike" and "too new" (V1, V6).  
-  CA `4S6EM9GHUAxa2ZVkdaAHa9cu6xrvWdwADzjjwFyRpump`
-- 04:21Z MOONCAT (DIP, $86,389 mcap, $13,747 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.43x the hour's pace, under 0.6x)  
-  CA `FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump`
-- 04:16Z QWOJAK (MIGRATED, $444,324 mcap, $4,387 5m vol): PASS at conviction 3, PASS: 5m flow is 0.58x the hourly pace, the price is 19% off its high with no printed higher low, and QLAUDIA leads the 19-copy quantum field. Blocker: flow below pace (V1, V6).  
-  CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 9, dumped 46, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 60, ran 9, dumped 47, flat 2, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
@@ -196,16 +196,16 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but the crawler summary doesn't match the scan. MOONDOG, BITPE, QWOJAK, Doggo, BARKO and BABYPEPE aren't in scan_movers, shrine is a $3k coin with zero 5m buys (not $75k), and Clavtoshi is up 5% over 1h (not down 99%), so I'm going by the scan alone and ignoring the rest. Four themes show up in the scan: fresh launches under 3h with burst flow (OPENFACE +127% 1h, HOOKED, SKETCHY, JokeBear), animal mascots (MOONCAT at 65% buys, JokeBear, FAKEBEAR), justice/memorial names (Poppy and Liang, 3 to 8 days old, thin 5m now), and Satoshi/Bitcoin puns (Clavtoshi, ABTC, thin 5m). Rising are fresh launches and animals; fading are the memorial and Bitcoin names and the zero-5m coins (DOGEMAS, PEPECASH, BEENZ). No Trump-named coin is in the movers, so the headlines aren't driving this tape. Setups to research, not buy: OPENFACE ($122k cap, $62k 5m, 54% buys, migrated, the only real volume with depth; its 5m is half its cap, so check for a burst farm and whether it's the original) and MOONCAT ($98k cap, $22k 5m, 65% buys, cleanest buy pressure in the mascot theme; check for a vamp of the original). HOOKED, SKETCHY and JokeBear are under the $10k 5m bar, so pass for now. Paper only, not financial advice.
+Not quiet. The movers are carrying real flow, led by Minechy ($165k cap, $35k 5m, 63% buys, +118% 1h) and a fresh-launch burst under 3h that includes "I hope memecoins come back" ($15.6k cap, $32k 5m, 60% buys). Animal mascots are rising: two MOONCAT contracts, with the younger pump.fun one at 73% buys, plus keith capuchin at 56%. Bitcoin/Satoshi puns are mixed: only Clavtoshi still has buyers (64%, $5.7k 5m), while BITPE is at 31% buys. The justice/memorial names (Poppy, LIANG) are fading on under $1k 5m, and zero-volume launches like PRORATA have no flow. No Trump-named coin is in the movers, so the headlines aren't what's moving money, and I ignored the crawler's summary because it names coins that aren't in the scan. Setups to research, not buy: Minechy, where I need to check whether $397k of 1h volume on a $165k cap is organic or a burst farm; and MOONCAT, where I need to find which contract is the original, since the older pumpswap one is down 69% in 1h and the younger one may be a vamp. Clavtoshi ($5.7k 5m) and the memecoins coin (a $15.6k cap with $32k of 5m volume, likely a farm) fail the bar, so they're watch-only. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Minechy: $397,250 1h vol, $164,858 mcap, +118% 1h  
   CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- MOONCAT: $221,075 1h vol, $47,730 mcap, -69% 1h  
-  CA `4hn249bQbXJvARWeraX2AtWYzeJES4zS3pk3HmghxP7a`
+- MOONCAT: $193,500 1h vol, $1,291 mcap, -99% 1h  
+  CA `FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump`
 - BITPE: $185,406 1h vol, $1,952,510 mcap, +2% 1h  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- SKETCHY: $80,252 1h vol, $16,306 mcap, +67% 1h  
-  CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
-- MOONCAT: $78,498 1h vol, $38,398 mcap, +199% 1h  
-  CA `4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a`
+- QLAUDIA: $55,253 1h vol, $986,964 mcap, +40% 1h  
+  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
+- memecoins: $50,502 1h vol, $15,581 mcap, +828% 1h  
+  CA `BvTp29eLk6MM3WqfdVfdtD1uoknkNM2joRfMPwUopump`
