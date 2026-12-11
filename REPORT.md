@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T15:08:02Z (paper trading, never real money)
+Updated 2026-12-11T15:23:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3648 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 53 coins being followed, 3649 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-11T15:08:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:07Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 15:22Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 15:01Z MAVUNO (MIGRATED, $46,027 mcap, $3,859 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 77.5% of supply (>20%) (V17)  
@@ -99,7 +99,7 @@ Updated 2026-12-11T15:08:02Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 11, dumped 45, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 11, dumped 45, flat 1, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- near the high / chasing: blocked 24, ran 3, dumped 18, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 3, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
   - ran: 401K up to 1.9x  
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 The meta is coming from the trenches' own flow, not Trump or the headlines. Three things stack real volume: pumpswap animal/pepe coins (Pnut at $70k with $26k on 5m, 58% buys, +197% in 1h; Bitcoin Pepe at $1.4M with 65% buys but only $3.3k on 5m), fresh pump.fun launches with live flow (OTChy, about 12 minutes old, $22.7k cap, $14.4k on 5m, 54% buys, +596% in 1h), and joke and animal tickers whose flow is already dead (HEART -97% on $20 of 5m volume, pain -95% on zero 5m, SATGLYPH -66%, PETA -48%). The Punch cluster is fading on scan_movers itself: Remember Punch is -28% in 1h on $626 of 5m volume and Rip Punch has 0% buys, and the crawler's Punch figures don't match the scan, so I'm treating them as unverified. Setups to research now: Pnut first, since it is graduated and clears the $10k 5m bar, but at +197% I'd wait for a pullback that holds volume, with initials at 2x and a stop at -30% from entry. OTChy is new-pair risk (V1), so it's a probe at most and only after holder, dev and bundle checks. BITPE waits until its 5m clears $10k. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Pnut: $127,222 1h vol, $15,436 mcap, -78% 1h  
-  CA `8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump`
 - PO: $117,211 1h vol, $47,658 mcap, +12% 1h  
   CA `CsM7CnSdYpwxZd3AZgd4jz9kUjTtiG7WBfh86s42pump`
-- Punch: $63,195 1h vol, $155,642 mcap, -8% 1h  
-  CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
-- BITPE: $62,733 1h vol, $1,358,849 mcap, -7% 1h  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
+- puchi: $104,495 1h vol, $3,167 mcap, +63% 1h  
+  CA `28hPdY4xH8b5Uefr8Dvf9XTnLZEyb6giTH9QD9sTpump`
+- Pnut: $99,886 1h vol, $13,404 mcap, -84% 1h  
+  CA `8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump`
 - MAVUNO: $60,346 1h vol, $46,022 mcap, +96% 1h  
   CA `6sNQYZ5uRC6kf6vBwgH5aUadHL6NA4PYRNe46ftcpump`
+- Koji: $35,041 1h vol, $56,642 mcap, -32% 1h  
+  CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
