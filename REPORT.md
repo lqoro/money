@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T05:46:25Z (paper trading, never real money)
+Updated 2026-12-11T06:01:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 287 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3546 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 288 routine calls and 0 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 3549 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-11T05:46:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:45Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 06:01Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:54Z HighDad (FINAL_STRETCH, $17,905 mcap, $8,477 5m vol): PASS at conviction 2, PASS: blocker "chasing spike". HighDad is up 103% on the 5m, sitting 6.6% under a 15-minute-old peak, and it isn't the leader of a 9-copy "dad/high" field. Clean bundles don't fix the entry. (V1, V6, V13)  
+  CA `3HP2zCkAmqNNYAcs37fA8iM4aWWrrjDaibeytGcwpump`
 - 05:43Z BITPE (MIGRATED, $1,864,761 mcap, $14,566 5m vol): PASS at conviction 3, PASS — first resistance is 1.28x away at a $1.86M cap, sellers own 63% of the hour, and the team's own site still says CA "TBA" on a 2-day-old domain. Passing. (V1, V6, V13)  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - 05:40Z Minechy (MIGRATED, $240,230 mcap, $4,103 5m vol): PASS at conviction 1, PASS. Minechy is 2.4h old with 5m flow at 0.22x its hourly pace, no printed higher low, and a website registered about 5 hours ago. Blockers: flow below pace, no higher low, bottom-buy rule (theme at 0.79x pace, no catalyst). (V1, V3, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-11T05:46:25Z (paper trading, never real money)
   CA `BvTp29eLk6MM3WqfdVfdtD1uoknkNM2joRfMPwUopump`
 - 05:04Z CBUCKS (DIP, $2,582,044 mcap, $4,957 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 04:57Z BITPE (MIGRATED, $1,971,938 mcap, $5,273 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.34x hourly, 32% buys) on a $1.97M migrated copy with no printed higher low. Blocker: "flow below pace". (V1, V6)  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 39, ran 7, dumped 25, flat 1, open 6 (saving losses: keep it)
+- flow below pace: blocked 39, ran 7, dumped 26, flat 1, open 5 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
-- near the high / chasing: blocked 26, ran 5, dumped 19, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 5, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 21, ran 3, dumped 14, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 4, dumped 14, flat 2, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
@@ -203,11 +203,11 @@ Not quiet. The movers are carrying real flow, led by Minechy ($165k cap, $35k 5m
 ## Moving most in its scans, last 30 min (1h volume)
 - Minechy: $223,005 1h vol, $210,766 mcap, -21% 1h  
   CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- Bubblana: $179,484 1h vol, $111,141 mcap, +361% 1h  
-  CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
-- memecoins: $121,574 1h vol, $78,122 mcap, +221% 1h  
-  CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
 - BITPE: $85,453 1h vol, $1,864,253 mcap, -4% 1h  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- keith: $84,253 1h vol, $19,772 mcap, -27% 1h  
-  CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
+- memecoins: $76,594 1h vol, $6,153 mcap, +266% 1h  
+  CA `BvTp29eLk6MM3WqfdVfdtD1uoknkNM2joRfMPwUopump`
+- CI: $53,309 1h vol, $17,748 mcap, +994% 1h  
+  CA `3dfWJaTptqHYhr6m5iK5n96XhkNd8hHvdzgx7WgJpump`
+- QLAUDIA: $46,825 1h vol, $1,138,015 mcap, +4% 1h  
+  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
