@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T12:35:41Z (paper trading, never real money)
+Updated 2026-12-11T12:50:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 287 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3628 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 50 coins being followed, 3629 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-11T12:35:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:35Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 12:49Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:48Z HIGHER (no setup, $29,856 mcap, $25,492 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `Hp4sbpG5pA7imBupexb31PgkdyfgQqkaTzFmQafUpump`
+- 12:45Z パンチ (DIP, $125,783 mcap, $2,546 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.27x the hour's pace, under 0.6x)  
+  CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
+- 12:39Z Koji (MIGRATED, $132,468 mcap, $10,400 5m vol): PASS at conviction 3, PASS: chasing spike, target too close, no catalyst. Koji is 9% off a $145k high after a +27% 5m candle at 2.4x pace, and the first resistance is 1.1x away. It's 1 of 26 same-ticker copies with no story behind it. (V1, V6, V13)  
+  CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
 - 12:35Z BITPE (DIP, $1,226,366 mcap, $6,883 5m vol): PASS at conviction 2, PASS: no printed higher low, no catalyst, and the CA isn't on its own site. Blocker "no higher low" (plus bottom-buy gate). Farm risk until the CA shows. (V1, V3, V6)  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - 12:30Z PETA (MIGRATED, $44,217 mcap, $12,569 5m vol): PASS at conviction 3, PASS: PETA is a 24-copy animal/protest vamp field and not its leader, 32 minutes old, with no printed higher low. Blocker "split crowd" plus "too new". (V1, V3)  
@@ -90,12 +96,6 @@ Updated 2026-12-11T12:35:41Z (paper trading, never real money)
   CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
 - 11:49Z BITPE (MIGRATED, $1,604,190 mcap, $4,192 5m vol): PASS at conviction 2, PASS: 5m flow at 0.69x hourly pace, no printed higher low, and the bottom-buy rule fails (theme at 0.59x pace, no catalyst, narrative not on the radar). Vamp field of 29 copies. (V1, V6, V13)  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- 11:43Z PETA (FINAL_STRETCH, $16,224 mcap, $4,450 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
-  CA `KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump`
-- 11:43Z Koji (MIGRATED, $49,059 mcap, $2,175 5m vol): PASS at conviction 3, PASS: Koji flow is at 0.52x its hourly pace, it's a 25-copy "koji" vamp field, and no higher low has printed. Watch-only until it clears $10k 5m (V1, V6).  
-  CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
-- 11:35Z feels (no setup, $8,653 mcap, $1,982 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `AofQGPTyPPFgSsb4AqUVbhP74zWBEhpAAnvvgtdgpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 37, ran 8, dumped 24, flat 2, open 3 (saving losses: keep it)
+- flow below pace: blocked 36, ran 7, dumped 24, flat 2, open 3 (saving losses: keep it)
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- too new / sniping: blocked 30, ran 11, dumped 18, flat 0, open 1 (mixed)
+- too new / sniping: blocked 30, ran 11, dumped 19, flat 0, open 0 (mixed)
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
   - ran: one up to 2.58x  
     CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
-- near the high / chasing: blocked 24, ran 4, dumped 18, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 4, dumped 18, flat 1, open 2 (saving losses: keep it)
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
@@ -139,12 +139,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- other: blocked 14, ran 2, dumped 10, flat 0, open 2 (saving losses: keep it)
+- other: blocked 15, ran 2, dumped 10, flat 0, open 3 (saving losses: keep it)
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
   - ran: Soul up to 1.57x  
     CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
-- falling knife (code): blocked 14, ran 4, dumped 10, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 4, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
@@ -201,13 +201,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Meta: the only theme with real volume is the "punch" name cluster, and it's concentrated in one coin. Justice for punch ($100k cap, $14.3k 5m, 63% buys, -60% 1h) is the setup to research: a dip that still holds 5m volume. It's a candidate only if it keeps above $10k 5m on the pullback and passes holder, dev and bundle checks. Remember Punch (Raydium, $140k cap, $4.9k 5m, 73% buys, +194% 1h) goes on watch because it's under the volume bar. Fading: the "Justice for" protest names (Poppy at $2k 5m, Liang at $3.4k 5m with 18% buys) and the Little Jack and AICOIN duplicates, which are near-dead with $11 to $17 of 5m volume. The crawler's Little Jack figures ($162k cap, +579% 1h) don't match scan_movers (-99% 1h, $1.8k cap), and its punch cap ($290k) doesn't match $100k, so I'm using scan numbers and treating the crawler's as unverified. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Jack: $611,186 1h vol, $1,741 mcap, -99% 1h  
-  CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
 - Punch: $319,696 1h vol, $393,837 mcap, +660% 1h  
   CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
+- パンチ: $114,331 1h vol, $120,616 mcap, -26% 1h  
+  CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
 - PETA: $92,075 1h vol, $44,217 mcap, +86% 1h  
   CA `KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump`
+- Jack: $87,225 1h vol, $1,680 mcap, -100% 1h  
+  CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
 - BITPE: $68,360 1h vol, $1,245,057 mcap, -34% 1h  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- AICOIN: $58,913 1h vol, $1,915 mcap, -92% 1h  
-  CA `257qxKG2zw5tViRoR8WuitcBbeK8uw2p4Z2cR83mpump`
