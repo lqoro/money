@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T07:47:35Z (paper trading, never real money)
+Updated 2026-12-11T08:02:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3568 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 3570 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-11T07:47:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:46Z: 9 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 08:02Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:00Z BITPE (DIP, $1,433,480 mcap, $3,487 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - 07:41Z DOTSPAD (FINAL_STRETCH, $17,199 mcap, $9,494 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
   CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
 - 07:41Z GOAT (MIGRATED, $48,469 mcap, $45,906 5m vol): PASS at conviction 3, PASS: GOAT is 7 minutes old, up 26% on 5m with 7x hourly volume, and sellers outnumber buyers 1272 to 958. Chasing spike, too new, no higher low (V1, V6).  
@@ -94,19 +96,17 @@ Updated 2026-12-11T07:47:35Z (paper trading, never real money)
   CA `5cwXu7uGFv84Up9cF1XRQtK5GfAYdkisPakp2vZYpump`
 - 06:53Z Bubblana (DIP, $121,330 mcap, $11,411 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
-- 06:40Z MERKLE (MIGRATED, $37,699 mcap, $4,539 5m vol): REJECT, Top 10 hold 32.3% ex-pool (>25%) (V13)  
-  CA `HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 62, ran 9, dumped 48, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 62, ran 10, dumped 48, flat 2, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 37, ran 8, dumped 26, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 36, ran 8, dumped 25, flat 1, open 2 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
-- near the high / chasing: blocked 26, ran 5, dumped 20, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 5, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 21, ran 3, dumped 14, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 3, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- other: blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
+- other: blocked 12, ran 2, dumped 9, flat 0, open 1 (saving losses: keep it)
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
   - ran: Soul up to 1.57x  
@@ -205,9 +205,9 @@ Thin tape, not a clear meta. Only two of the 15 movers clear the $10k 5m bar: Bu
   CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
 - GOAT: $80,509 1h vol, $56,581 mcap, +137% 1h  
   CA `ARWxzNmNJ7JWFDbaCYE1sGqRyM9dvpb5WLC9Htu8pump`
-- MERKLE: $58,056 1h vol, $70,111 mcap, +120% 1h  
-  CA `HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB`
-- WCR: $56,666 1h vol, $1,683 mcap, -14% 1h  
-  CA `5cwXu7uGFv84Up9cF1XRQtK5GfAYdkisPakp2vZYpump`
+- BITPE: $61,919 1h vol, $1,433,480 mcap, -24% 1h  
+  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - DOTSPAD: $50,510 1h vol, $14,071 mcap, +135% 1h  
   CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
+- Solvicular: $43,923 1h vol, $2,163 mcap, -83% 1h  
+  CA `HDnUzzTRDT335h9XjzLDR5QtvHGycDE5xEuHMCyHpump`
