@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T20:12:26Z (paper trading, never real money)
+Updated 2026-12-11T20:27:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 287 routine calls and 0 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3693 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 289 routine calls and 0 plan-limit hits in 48h
+- Watch log: 79 coins being followed, 3694 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-11T20:12:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:10Z: 7 coins, 7 with pairs, 2 passed the market filters, 2 researched
+- 20:27Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:26Z TRUMP (MIGRATED, $136,200 mcap, $153,701 5m vol): PASS at conviction 2, PASS. Wrong token: this is a 6-minute-old copycat with the TRUMP ticker, not the official mint (6p6x…). Vamp field, 16 same-ticker coins. (V1, V3, V13)  
+  CA `3CvrWupdTaTezCMDT9KnoMx2dXHzC7QMEDs89CtNpump`
+- 20:23Z QSATOSHI (MIGRATED, $290,720 mcap, $48,603 5m vol): REJECT, Top 10 hold 37.2% ex-pool (>25%) (V13)  
+  CA `WMezW2ZwRvSj3n4oeNyRLWN6yuAEJrYs2bc14edpump`
+- 20:17Z Pepe (MIGRATED, $37,567 mcap, $2,568 5m vol): PASS at conviction 3, PASS: flow at 0.37x pace on a 28-minute-old pump.fun migration, 16% off its high with no printed higher low, and 18 "pepe" copies splitting the crowd. Blocker: flow below pace. Let it bleed out. (V1, V6)  
+  CA `7Er1ixGLadDqxENnVLPQjmS53SDH17GBuQnLUY3kpump`
 - 20:12Z KEYSTONE (MIGRATED, $39,068 mcap, $13,840 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `9pk8nz8SWVvDW6tPz4dDTW7pQrZ7oYY6TWA8fmURqBTC`
 - 20:11Z STRANGERS (FINAL_STRETCH, $11,623 mcap, $21,292 5m vol): PASS at conviction 2, PASS: 5 minutes old, up 600% on the candle at 12x its hourly pace, the seventh copy of the ticker, and the site's domain is 0 days old and doesn't show this CA. That's a chase on a farm-shaped chart (V1, V6, V13).  
@@ -90,30 +96,24 @@ Updated 2026-12-11T20:12:26Z (paper trading, never real money)
   CA `J82agapD9Wk6LTX4U9S38WkAHK1D1hjgDN49i8dNpump`
 - 19:49Z Up (MIGRATED, $48,831 mcap, $4,608 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 78.1% of supply (>20%) (V17)  
   CA `EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump`
-- 19:44Z wwwbtc (FINAL_STRETCH, $13,707 mcap, $47,307 5m vol): PASS at conviction 2, PASS: wwwbtc is the vamp, not the leader. Three minutes old, down 43% from a $24k peak, no X, no site, no catalyst. Blocker: split crowd (V1, V3).  
-  CA `98KEXmWRHM1YDN8jT2ojz57ecuZqbiXPZ1L3cEdCpump`
-- 19:41Z PUNCH (MIGRATED, $73,237 mcap, $3,334 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 68.5% of supply (>20%) (V17)  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- 19:39Z CBUCKS (DIP, $2,429,843 mcap, $3,806 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 60, ran 11, dumped 47, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 11, dumped 47, flat 0, open 3 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 36, ran 8, dumped 24, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 37, ran 9, dumped 24, flat 3, open 1 (saving losses: keep it)
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
-- too new / sniping: blocked 26, ran 7, dumped 17, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 26, ran 7, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
   - ran: KIMERA up to 2.73x  
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Meta, from scan_movers (the crawler write-up disagrees with the scan on several names, so I'm using the scan): live flow is fresh pumpswap launches under 2 hours old, pulling money on self-aware trench jokes and animal mascots. Rising: "had to take profit sir" ($155k cap, $29.8k 5m, 80% buys, +374% 1h), TENSO ($37k cap, $35k 5m, 56% buys, 6 min old) and Goatcoin (pump.fun, $18k cap, $10.5k 5m, +557% 1h) carry the joke and animal themes. Jokes with buyers but thinning 5m flow: "Buy and Do Nothing" ($99k cap, $5.5k 5m, 71% buys) and Bagworker ($54k, $2.9k 5m); RentCoin ($32k cap, $8k 5m, 66% buys) sits just under the $10k bar. Fading: the Punch cluster (Remember Punch at 10 hours old with $89 5m, Justice for Punch -99%), the Pill and TwoPills pump.fun launches with almost no 5m flow, Pumpy the Rhino at zero 5m, and hako at -86%. Setups to research, not buy: TENSO fits the MIGRATED screen (under 12h, over $30k cap, over $10k 5m); "had to take profit sir" fits it too but +374% in an hour is a chase; Goatcoin is the FINAL_STRETCH-style candidate, still below bond. Any name must pass the mint/freeze, LP, dev, holder and bundle checks before a probe at conviction 5 at most, initials at 2x, stop at -30%, out if 5m volume drops under $10k. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- https: $377,291 1h vol, $1,069 mcap, -97% 1h  
+- QSATOSHI: $371,367 1h vol, $288,613 mcap, +316% 1h  
+  CA `WMezW2ZwRvSj3n4oeNyRLWN6yuAEJrYs2bc14edpump`
+- TRUMP: $252,617 1h vol, $136,825 mcap, +145% 1h  
+  CA `3CvrWupdTaTezCMDT9KnoMx2dXHzC7QMEDs89CtNpump`
+- https: $199,028 1h vol, $1,063 mcap, -99% 1h  
   CA `9ZE8uWVPFPgSeVurGsp9HYUyQxBZn6FQc7Y3iXtNpump`
+- Pepe: $83,392 1h vol, $37,567 mcap, +59% 1h  
+  CA `7Er1ixGLadDqxENnVLPQjmS53SDH17GBuQnLUY3kpump`
 - Rent: $79,990 1h vol, $34,117 mcap, -12% 1h  
   CA `6vod8N7zFykjRmtX1SCGnaDoavXRnTdNjQ9HG8v5pump`
-- Pepe: $76,288 1h vol, $37,135 mcap, +57% 1h  
-  CA `7Er1ixGLadDqxENnVLPQjmS53SDH17GBuQnLUY3kpump`
-- TENSO: $71,944 1h vol, $1,562 mcap, -94% 1h  
-  CA `5Rw3ebAxLmaCYDV7uk9gARrTGEkJrk2W74NnC48ipump`
-- N878UP: $71,940 1h vol, $3,234 mcap, -86% 1h  
-  CA `GmaoG7kfzQiq9XJFiqwuKGvsbKQrkNTbCm2xVdBpump`
