@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T22:43:50Z (paper trading, never real money)
+Updated 2026-12-11T22:59:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3718 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 287 routine calls and 0 plan-limit hits in 48h
+- Watch log: 82 coins being followed, 3719 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,47 +73,47 @@ Updated 2026-12-11T22:43:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:43Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 22:58Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:57Z Poppy (MIGRATED, $232,117 mcap, $6,973 5m vol): PASS at conviction 4, PASS. Dip is 70.3% off its high, just past the 70% cap, with no printed higher low and sell-heavy 5m flow. Blocker: "no higher low." The story is real, but its news has already printed (V1, V6).  
+  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
+- 22:54Z PUNCH (MIGRATED, $94,701 mcap, $2,385 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 68.5% of supply (>20%) (V17)  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
+- 22:53Z Ape (DIP, $56,550 mcap, $9,723 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
+  CA `5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump`
+- 22:46Z CALYPSO (MIGRATED, $478,274 mcap, $9,145 5m vol): REJECT, LP only 74% burned/locked (V2, V3, V6)  
+  CA `FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump`
+- 22:46Z TRUMP (MIGRATED, $235,756 mcap, $9,235 5m vol): PASS at conviction 3, PASS — flow at 0.64x hourly pace, and it's a bottom buy on a fading Trump theme with 14 same-ticker copies and a site registered 2 hours ago. (V1, V3, V6)  
+  CA `5p5FkzzevwFzWP4DojxtnK9VAXBsiyASWh2XUF3dpump`
+- 22:45Z Tuktak (MIGRATED, $31,117 mcap, $2,585 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
+  CA `Ht92ZKUwVC63js2R9FDgiu7TDBuUDrercaoTpkJ7pump`
+- 22:45Z Glyph (FINAL_STRETCH, $14,670 mcap, $20,648 5m vol): PASS at conviction 3, PASS: Glyph is up 98% on the 5m at 9.9x its hourly pace, eight minutes old, with a 0-day-old site that doesn't show this CA. Chasing a launch spike, no story behind it (V1, V3, V6).  
+  CA `3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD`
 - 22:35Z Chadmas (MIGRATED, $408,664 mcap, $2,897 5m vol): PASS at conviction 3, PASS: chasing. Chadmas sits 7% off its $440k peak, which is inside the 10% no-buy band. Also no printed higher low, and the theme is too thin to bottom-buy. (V1, V6)  
   CA `ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump`
 - 22:33Z ASI (MIGRATED, $72,464 mcap, $5,476 5m vol): PASS at conviction 2, PASS: this is the second-pool copy of the ASI leader, not the leader. Flow is at 0.73x pace, 5m is $5.5k, and no higher low has printed. Blocker: "split crowd" (V1, V3).  
   CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
 - 22:29Z DACALY (MIGRATED, $101,884 mcap, $3,725 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `8fDNLYtb2M6Fewnwr5bV23xsTHUh21Q2sTas5FtKpump`
-- 22:14Z METH (MIGRATED, $53,084 mcap, $6,379 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
-  CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
-- 22:14Z ASI (DIP, $42,946 mcap, $13,288 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `CtAhCi6TL3XtcSEScSatEnsphjz85jLRM8QinzDspump`
-- 22:11Z hacked (MIGRATED, $78,276 mcap, $29 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 22:08Z Ape (FINAL_STRETCH, $12,751 mcap, $21,629 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump`
-- 22:01Z CALYPSO (MIGRATED, $624,011 mcap, $14,102 5m vol): PASS at conviction 2, PASS — flow at 0.33x its hourly pace, 7.6% off the high with a +94% hour, and it's not the field leader (DACALY is). Blocker: chasing, flow below pace, split crowd (V1, V3, V6).  
-  CA `FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump`
-- 22:00Z TRUMP (DIP, $168,192 mcap, $6,942 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.18x the hour's pace, under 0.6x)  
-  CA `5p5FkzzevwFzWP4DojxtnK9VAXBsiyASWh2XUF3dpump`
-- 21:55Z CASHPAD (FINAL_STRETCH, $11,897 mcap, $16,813 5m vol): PASS at conviction 2, PASS — CASHPAD is up 69% in 5 minutes at 10x its hourly pace, sitting in a 7-copy cashpad field with zero radar buzz. Chasing a spike with no catalyst (V1, V6).  
-  CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 62, ran 11, dumped 48, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 60, ran 10, dumped 47, flat 0, open 3 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
-  - ran: SPATE up to 1.61x  
-    CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
   - ran: DEKO up to 1.63x  
     CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
-- flow below pace: blocked 36, ran 7, dumped 23, flat 3, open 3 (saving losses: keep it)
+  - ran: ANI up to 2.67x  
+    CA `B3idFtHbJDtMmLkF129LuCobWES8z7BtukJRityApump`
+- flow below pace: blocked 36, ran 7, dumped 24, flat 2, open 3 (saving losses: keep it)
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 24, ran 6, dumped 18, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 6, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: KIMERA up to 2.73x  
     CA `ozaqrPhFxstdCscpb8aVdb3jiFQ1i3PzunY8Zjvpump`
   - ran: lil up to 1.97x  
@@ -127,32 +127,32 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- near the high / chasing: blocked 21, ran 3, dumped 14, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 3, dumped 14, flat 1, open 3 (saving losses: keep it)
   - ran: 401K up to 1.9x  
     CA `6B7QsVr6wCd1WxkwknFxoZAymgA9WaRcscew1Wcnpump`
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
-- RugCheck danger: blocked 18, ran 1, dumped 14, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 1, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- other: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
-  - ran: Soul up to 1.57x  
-    CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
-  - ran: BF up to 1.91x  
-    CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
-- falling knife (code): blocked 15, ran 6, dumped 9, flat 0, open 0 (mixed)
+- falling knife (code): blocked 15, ran 5, dumped 9, flat 0, open 1 (mixed)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
+- other: blocked 15, ran 2, dumped 13, flat 0, open 0 (saving losses: keep it)
+  - ran: Soul up to 1.57x  
+    CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
+  - ran: BF up to 1.91x  
+    CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
-- dev share over 1%: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: PEQE up to 1.53x  
     CA `3dvqCcwrP2FLrbHFBpvArf57GAbrChXBTzCXeo82pump`
 
@@ -197,11 +197,11 @@ Meta right now is Pump.fun animal and mascot names with real buyers: ASI (pumpsw
 ## Moving most in its scans, last 30 min (1h volume)
 - DACALY: $505,517 1h vol, $104,712 mcap, +43% 1h  
   CA `8fDNLYtb2M6Fewnwr5bV23xsTHUh21Q2sTas5FtKpump`
-- ASI: $242,368 1h vol, $43,370 mcap, +86% 1h  
-  CA `CtAhCi6TL3XtcSEScSatEnsphjz85jLRM8QinzDspump`
-- BABYTRUMP: $189,476 1h vol, $4,491 mcap, -88% 1h  
-  CA `Du9XqPEsreX3qRWZf7qrNDaHKZD4wGx5SHXEFQebpump`
+- Ape: $250,102 1h vol, $57,457 mcap, +151% 1h  
+  CA `5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump`
+- TRUMP: $172,667 1h vol, $235,756 mcap, +13% 1h  
+  CA `5p5FkzzevwFzWP4DojxtnK9VAXBsiyASWh2XUF3dpump`
+- CALYPSO: $139,765 1h vol, $478,397 mcap, -2% 1h  
+  CA `FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump`
 - ASI: $73,188 1h vol, $73,688 mcap, -15% 1h  
   CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
-- Gates: $56,463 1h vol, $1,583 mcap, -93% 1h  
-  CA `DyMPJwQFiodCU841VmEeYN4Xj8hznfEXy6adCj15pump`
