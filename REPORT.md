@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T07:17:09Z (paper trading, never real money)
+Updated 2026-12-11T07:32:22Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3560 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 72 coins being followed, 3563 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-11T07:17:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:16Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 07:32Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:26Z MERKLE (MIGRATED, $66,975 mcap, $2,347 5m vol): REJECT, Top 10 hold 30.3% ex-pool (>25%) (V13)  
+  CA `HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB`
+- 07:26Z Poppy (DIP, $411,691 mcap, $6,705 5m vol): PASS at conviction 4, PASS: bottom buy with no rising narrative. The story is real but holding, not climbing, and the hour is sell-heavy. Blocker "no qualifying bottom-buy catalyst". (V1, V6, V13)  
+  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 - 07:15Z Solvicular (FINAL_STRETCH, $17,979 mcap, $8,701 5m vol): PASS at conviction 3, PASS: sellers are 83% of 5m flow (1,220 sells vs 252 buys), 5m volume is $8.7k, and the only story is its own ticker, copied four times. Blocker: "flow below pace" plus "no narrative." (V1, V6, V13)  
   CA `HDnUzzTRDT335h9XjzLDR5QtvHGycDE5xEuHMCyHpump`
 - 07:14Z BITPE (MIGRATED, $1,795,260 mcap, $4,508 5m vol): PASS at conviction 2, PASS — 5m flow at 0.46x pace, no printed higher low, and a 27-copy vamp field with a 2.4-day-old site that doesn't show its CA. Falling knife, not a pullback (V1, V6, V13).  
@@ -92,35 +96,31 @@ Updated 2026-12-11T07:17:09Z (paper trading, never real money)
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - 06:24Z 401JK (FINAL_STRETCH, $17,989 mcap, $3,054 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
   CA `B9KAjAU4F2q7EmFDL8wnDqF2JS2nopAjAXeZzoSppump`
-- 06:08Z memecoins (MIGRATED, $52,852 mcap, $6,402 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 98.5% of supply (>20%) (V17)  
-  CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- 06:07Z Bubblana (MIGRATED, $171,310 mcap, $4,097 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 10, dumped 48, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 9, dumped 48, flat 2, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 38, ran 8, dumped 24, flat 2, open 4 (saving losses: keep it)
+- flow below pace: blocked 37, ran 8, dumped 26, flat 1, open 2 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
-- too new / sniping: blocked 31, ran 10, dumped 21, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 30, ran 10, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
   - ran: one up to 2.58x  
     CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
-- near the high / chasing: blocked 26, ran 5, dumped 19, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 5, dumped 20, flat 1, open 0 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
@@ -141,19 +141,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- falling knife (code): blocked 14, ran 3, dumped 10, flat 1, open 0 (saving losses: keep it)
+- other: blocked 14, ran 2, dumped 11, flat 0, open 1 (saving losses: keep it)
+  - ran: 401P up to 1.55x  
+    CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
+  - ran: Soul up to 1.57x  
+    CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
+- falling knife (code): blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-- other: blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
-  - ran: 401P up to 1.55x  
-    CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
-  - ran: Soul up to 1.57x  
-    CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
-- falling knife / no higher low: blocked 11, ran 2, dumped 5, flat 4, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 2, dumped 5, flat 3, open 0 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
   - ran: QWOJAK up to 1.62x  
@@ -201,13 +201,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Thin tape, not a clear meta. Only two of the 15 movers clear the $10k 5m bar: Bubblana (pumpswap, $121k cap, $13k 5m, 61% buys, -37% in 1h) and WCR "World Callout Record" (pump.fun, $12.7k cap, 12 min old, $10.4k 5m, 58% buys, +551% in 1h). The animal and self-referential "memecoins" jokes are fading: both MOONCAT pools, keith capuchin and both "memecoins" tokens are down or dead on volume, and the crawler's $51.5k "memecoins" coin is not in the movers, so I'm ignoring it. Justice-for names (Poppy, LIANG) and quantum names (QROK, QGUY) are in the movers but under $2k 5m, so they're noise, and the only talk/callout thread with real flow is WCR (Hearing Rumors is dumping at 12% buys). Setups to research: Bubblana as a migrated flow play, and WCR as a fresh pump.fun runner; neither is a buy off this scan (WCR has already run 6x in an hour, Bubblana has no theme behind it yet), and holder, dev and bundle checks still have to run on both. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Bubblana: $178,280 1h vol, $121,435 mcap, -37% 1h  
-  CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
 - BITPE: $117,113 1h vol, $1,791,229 mcap, +8% 1h  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- memecoins: $104,940 1h vol, $1,296 mcap, -98% 1h  
-  CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
+- DOTSPAD: $84,288 1h vol, $9,933 mcap, +478% 1h  
+  CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
 - Solvicular: $62,166 1h vol, $17,979 mcap, +1018% 1h  
   CA `HDnUzzTRDT335h9XjzLDR5QtvHGycDE5xEuHMCyHpump`
-- WCR: $44,689 1h vol, $12,678 mcap, +551% 1h  
-  CA `5cwXu7uGFv84Up9cF1XRQtK5GfAYdkisPakp2vZYpump`
+- MERKLE: $58,056 1h vol, $70,111 mcap, +120% 1h  
+  CA `HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB`
+- memecoins: $48,819 1h vol, $1,296 mcap, -98% 1h  
+  CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
