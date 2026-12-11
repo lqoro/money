@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T04:46:04Z (paper trading, never real money)
+Updated 2026-12-11T05:01:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3534 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 3540 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-11T04:46:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:45Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 05:00Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:57Z BITPE (MIGRATED, $1,971,938 mcap, $5,273 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.34x hourly, 32% buys) on a $1.97M migrated copy with no printed higher low. Blocker: "flow below pace". (V1, V6)  
+  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
+- 04:54Z Minechy (DIP, $168,672 mcap, $34,318 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme pace 0.49x, top 10 at 17%, and a saw-tooth chart. Blockers: "no catalyst" and "dead story" (V1, V6, V13).  
+  CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
+- 04:52Z QLAUDIA (MIGRATED, $986,964 mcap, $3,730 5m vol): PASS at conviction 2, PASS: flow below pace (0.81x hourly, $3.7k on 5m), and the only prior high is 1.18x away. Vamp-field noise on top. (V1, V6)  
+  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
 - 04:44Z CLAVTOSHI (DIP, $294,588 mcap, $6,803 5m vol): REJECT, LP only 58% burned/locked (V2, V3, V6)  
   CA `DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump`
 - 04:42Z keith (FINAL_STRETCH, $13,823 mcap, $2,524 5m vol): PASS at conviction 3, PASS: flow below pace (0.82x hourly, theme 0.1x), no story on the radar, 8-copy capuchin field, top 10 at 23.6%. Nothing here is alive enough to ride (V1, V6, V13).  
@@ -90,12 +96,6 @@ Updated 2026-12-11T04:46:04Z (paper trading, never real money)
   CA `FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump`
 - 04:16Z QWOJAK (MIGRATED, $444,324 mcap, $4,387 5m vol): PASS at conviction 3, PASS: 5m flow is 0.58x the hourly pace, the price is 19% off its high with no printed higher low, and QLAUDIA leads the 19-copy quantum field. Blocker: flow below pace (V1, V6).  
   CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
-- 04:13Z Poppy (DIP, $344,030 mcap, $4,181 5m vol): PASS at conviction 3, PASS — no printed higher low: price is sitting on the hour's low ($0.000344 vs $0.000343), and the memorial theme is fading. Pass (V1, V6).  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- 04:12Z BITPE (MIGRATED, $2,181,408 mcap, $12,393 5m vol): PASS at conviction 3, PASS — flow at 0.66x pace, 9% off a 2-hour-old peak on a $2.2M cap, first resistance only 1.10x away, and the site doesn't show this CA. Blockers: flow below pace, chasing, target too close, big cap no room. (V1, V6, V13)  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- 04:09Z Minechy (MIGRATED, $97,848 mcap, $12,445 5m vol): PASS at conviction 3, PASS — 5m flow at 0.35x the hour's pace, no printed higher low, and it's one of 16 copies of a rune-mining template. Blocker: "flow below pace." (V1, V6)  
-  CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 38, ran 8, dumped 25, flat 1, open 4 (saving losses: keep it)
+- flow below pace: blocked 37, ran 7, dumped 25, flat 1, open 4 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
-- near the high / chasing: blocked 27, ran 6, dumped 19, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 5, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
@@ -156,13 +156,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
   - ran: Soul up to 1.57x  
     CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
-- thin 5m volume: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
-  - ran: smol up to 1.59x  
-    CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
-  - ran: QLAUDIA up to 1.88x  
-    CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
-  - ran: SKETCHY up to 1.77x  
-    CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
+- dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
+  - ran: PEQE up to 1.53x  
+    CA `3dvqCcwrP2FLrbHFBpvArf57GAbrChXBTzCXeo82pump`
 
 ## Daily review (2026-12-10, claude-opus-5-5)
 No edge after costs yet. All 172 settled coins average -5.8% net on the simple plan (1.5x take-profit / -20% stop) against a 9.5% average round-trip cost. No setup or stage comes out positive. Before costs, the coins that passed the checklist (+6.3%), FINAL_STRETCH (+6.3%) and MIGRATED (+4.9%) are slightly positive, so cost is what's killing these trades, not entries. That is the same story as the 22 real trades, where $18.83 of the $25.79 loss was fees and slippage. The routine model made zero would-buys out of 86 reviews, so there is nothing to compare against the coins it passed on. The real comparison is checklist-pass (-3.2%) vs checklist-fail (-8.5%). With n=86 per arm and outcomes spread across roughly -30% to +40%, that 5pp gap is about one standard error, which is noise. DIP is the only result that looks real, and it says don't trade DIP.
@@ -203,13 +199,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Not quiet, but the crawler summary doesn't match the scan. MOONDOG, BITPE, QWOJAK, Doggo, BARKO and BABYPEPE aren't in scan_movers, shrine is a $3k coin with zero 5m buys (not $75k), and Clavtoshi is up 5% over 1h (not down 99%), so I'm going by the scan alone and ignoring the rest. Four themes show up in the scan: fresh launches under 3h with burst flow (OPENFACE +127% 1h, HOOKED, SKETCHY, JokeBear), animal mascots (MOONCAT at 65% buys, JokeBear, FAKEBEAR), justice/memorial names (Poppy and Liang, 3 to 8 days old, thin 5m now), and Satoshi/Bitcoin puns (Clavtoshi, ABTC, thin 5m). Rising are fresh launches and animals; fading are the memorial and Bitcoin names and the zero-5m coins (DOGEMAS, PEPECASH, BEENZ). No Trump-named coin is in the movers, so the headlines aren't driving this tape. Setups to research, not buy: OPENFACE ($122k cap, $62k 5m, 54% buys, migrated, the only real volume with depth; its 5m is half its cap, so check for a burst farm and whether it's the original) and MOONCAT ($98k cap, $22k 5m, 65% buys, cleanest buy pressure in the mascot theme; check for a vamp of the original). HOOKED, SKETCHY and JokeBear are under the $10k 5m bar, so pass for now. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MOONCAT: $384,595 1h vol, $93,908 mcap, -2% 1h  
-  CA `FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump`
+- Minechy: $397,250 1h vol, $164,858 mcap, +118% 1h  
+  CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
 - MOONCAT: $221,075 1h vol, $47,730 mcap, -69% 1h  
   CA `4hn249bQbXJvARWeraX2AtWYzeJES4zS3pk3HmghxP7a`
-- QWOJAK: $90,643 1h vol, $422,422 mcap, +27% 1h  
-  CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
-- SKETCHY: $80,302 1h vol, $20,902 mcap, +164% 1h  
+- BITPE: $185,406 1h vol, $1,952,510 mcap, +2% 1h  
+  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
+- SKETCHY: $80,252 1h vol, $16,306 mcap, +67% 1h  
   CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
-- CLAVTOSHI: $74,126 1h vol, $314,927 mcap, +2% 1h  
-  CA `DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump`
+- MOONCAT: $78,498 1h vol, $38,398 mcap, +199% 1h  
+  CA `4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a`
