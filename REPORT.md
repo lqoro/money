@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T16:23:54Z (paper trading, never real money)
+Updated 2026-12-11T16:39:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3655 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3657 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-11T16:23:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:23Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 16:38Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:33Z PUNCH (MIGRATED, $308,567 mcap, $3,401 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 60.4% of supply (>20%) (V17)  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
+- 16:29Z FOOL (DIP, $54,860 mcap, $78,807 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
+  CA `G4UACkXKz47Czs2NF9yBL72a5KUo8XSd1bjDDi6mETCH`
+- 16:24Z BULLISH (MIGRATED, $165,136 mcap, $2,623 5m vol): PASS at conviction 2, PASS: flow is at 0.07x its hourly pace, sellers lead 49 to 27, and there is no printed higher low. Clean holders don't fix dead flow (V1, V6).  
+  CA `Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump`
 - 16:23Z BITPE (DIP, $1,407,880 mcap, $4,491 5m vol): PASS at conviction 3, PASS: bottom buy with a dead theme (0.11x pace, no catalyst), 5m flow $4.5k under the $10k bar, and the site has no CA and a 2.8-day domain. Blocker: "dead story". (V1, V3, V6)  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - 16:22Z FOOL (MIGRATED, $66,833 mcap, $74,709 5m vol): PASS at conviction 2, PASS: chasing spike. FOOL is up 35% in 5m at 4.1x its hourly pace, 25% off a 9-minute-old peak, with no printed higher low. It's one of 27 copies with no outside story. Wait for the retrace (V1, V6).  
@@ -90,37 +96,31 @@ Updated 2026-12-11T16:23:54Z (paper trading, never real money)
   CA `DTwVAQoZ8yL6andTE3MZDzdro6q6YFijDYf4FXSEpump`
 - 15:38Z Pnut (MIGRATED, $30,153 mcap, $2,418 5m vol): REJECT, Dev holds 4.0% (>1%) (V13, V17)  
   CA `8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump`
-- 15:38Z BULLISH (MIGRATED, $142,958 mcap, $233,274 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
-  CA `Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump`
-- 15:37Z BITPE (DIP, $1,292,912 mcap, $6,029 5m vol): PASS at conviction 2, PASS: BITPE is not the leader of a 28-copy pepe field, its site doesn't show the CA, and the theme is at 0.89x pace. Blocker: split crowd. (V1, V3)  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- 15:36Z PUNCH (MIGRATED, $236,251 mcap, $2,497 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 60.4% of supply (>20%) (V17)  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 11, dumped 45, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 12, dumped 45, flat 1, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 35, ran 8, dumped 22, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 36, ran 8, dumped 24, flat 3, open 1 (saving losses: keep it)
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- too new / sniping: blocked 28, ran 10, dumped 17, flat 0, open 1 (mixed)
+- too new / sniping: blocked 28, ran 10, dumped 18, flat 0, open 0 (mixed)
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- near the high / chasing: blocked 24, ran 3, dumped 18, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 4, dumped 18, flat 2, open 0 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
   - ran: 401K up to 1.9x  
@@ -142,14 +142,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - other: blocked 15, ran 1, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: Soul up to 1.57x  
     CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
-- falling knife (code): blocked 15, ran 5, dumped 10, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 5, dumped 9, flat 0, open 0 (mixed)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-- falling knife / no higher low: blocked 11, ran 3, dumped 5, flat 2, open 1 (mixed)
+- falling knife / no higher low: blocked 11, ran 3, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
   - ran: QWOJAK up to 1.62x  
@@ -196,16 +196,22 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta on scan_movers is small animal and joke tickers, with volume going to fresh launches. Rising: Mavuno the Rhino (+96% 1h, $46k cap, $3.9k 5m, 50% buys) and puchi (+63% 1h, $3.2k cap, 52% buys). PerpUp (+50% 1h, $108k cap, $16.3k 5m, 57% buys, Raydium, 0.8h old) is the only mover clearing the $10k 5m bar. Fading: Pnut (-84% 1h, $1.7k 5m), Koji (-32%) and PETA (-13%), while the old LIANG and ASAMI have near-zero 5m flow. The Punch cluster is a thin bounce (Rip Punch +49% on $747 of 5m), not a meta. The crawler's Pnut, OTChy, BITPE and Punch figures don't match scan_movers, so I'm treating them as unverified and not trading on them; the Trump, Pepe and dinner headlines don't show up in the movers. Setups: PerpUp as a probe at most (conviction 5) after holder, dev and bundle checks, with initials at 2x, a stop at -30%, and an exit if 5m volume drops under $10k. Mavuno and puchi go on watch until their 5m clears $10k. Paper only, not financial advice.
+Trencher meta read, 2026-12-11, from scan_movers (the crawler's own figures don't match it, so I'm ignoring its rising claims).
+
+The tape is fresh-launch joke tickers on pumpswap: animals and cats (Bitcoin Cat, Baby Quantum Cat, Mavuno the Rhino), meme-reaction names (Hedgemas "This is fine", FOOL "greater-fool asset"), and Bitcoin puns. Only three coins have real 5m flow, and all are under an hour old, so this is a launch frenzy more than a settled narrative. Rising: FOOL ($85k cap, $71.7k 5m, 53% buys), Hedgemas ($52k cap, $41k 5m, 65% buys), and Bitcoin Cat ($38k cap, $18k 5m, 56% buys, -18% 1h, so its volume is all from the last five minutes). Fading: PerpUp (-39% 1h, $6k 5m, under the $10k bar), BULLISH (+455% 1h but $2.7k 5m with 36% buys), and Baby Quantum Cat ($54 of 5m volume, 1% buys).
+
+Setups to research, not buy yet: Hedgemas and FOOL fit the MIGRATED screen (age under 12h, cap over $30k, 5m over $10k). Probe at conviction 5 at most, only after mint/freeze, LP, dev, holder and bundle checks pass. Initials at 2x, stop at -30%, exit if 5m volume drops under $10k. Bitcoin Cat is a dip watch only if 5m volume holds; confirm the CA, since two tokens share the BCAT ticker.
+
+Mavuno (a $1.1k cap, down 98% 1h) and Pnut don't match the crawler's figures, and the Trump dinner and Pepe headlines aren't in the movers, so they are not the meta. Not financial advice; paper only.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- BULLISH: $466,964 1h vol, $160,835 mcap, +455% 1h  
+  CA `Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump`
+- FOOL: $293,506 1h vol, $66,737 mcap, +53% 1h  
+  CA `G4UACkXKz47Czs2NF9yBL72a5KUo8XSd1bjDDi6mETCH`
 - FOOL: $232,355 1h vol, $85,111 mcap, +84% 1h  
   CA `FeRhe6ffcjGpdPTrXbG1v7aumPnFbHMx4GzWhbEVETCH`
 - Hedgemas: $78,243 1h vol, $52,185 mcap, +122% 1h  
   CA `12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump`
 - PERPUP: $71,458 1h vol, $91,969 mcap, -39% 1h  
   CA `q3ZhjidUVi9eDkqEfBSuk1c3atNJvmov6G89rperpup`
-- PUNCH: $60,934 1h vol, $269,439 mcap, +45% 1h  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- BITPE: $52,534 1h vol, $1,424,068 mcap, +11% 1h  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
