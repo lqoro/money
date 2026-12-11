@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T05:16:19Z (paper trading, never real money)
+Updated 2026-12-11T05:31:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3543 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 3543 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-11T05:16:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:15Z: 9 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 05:30Z: 11 coins, 10 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:23Z memecoins (MIGRATED, $80,827 mcap, $26,533 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 78.4% of supply (>20%) (V17)  
+  CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
+- 05:21Z Bubblana (MIGRATED, $114,232 mcap, $13,651 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
 - 05:09Z MOONCAT (MIGRATED, $33,874 mcap, $8,844 5m vol): REJECT, Top 10 hold 29.5% ex-pool (>25%) (V13)  
   CA `4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a`
 - 05:05Z memecoins (FINAL_STRETCH, $18,658 mcap, $31,234 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-11T05:16:19Z (paper trading, never real money)
   CA `DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump`
 - 04:42Z keith (FINAL_STRETCH, $13,823 mcap, $2,524 5m vol): PASS at conviction 3, PASS: flow below pace (0.82x hourly, theme 0.1x), no story on the radar, 8-copy capuchin field, top 10 at 23.6%. Nothing here is alive enough to ride (V1, V6, V13).  
   CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
-- 04:42Z MOONCAT (MIGRATED, $44,728 mcap, $7,105 5m vol): PASS at conviction 2, PASS: MOONCAT is a -86% dump in a vamp field, not the leader. The other MOONCAT has the volume. (V1, V3, V6)  
-  CA `4hn249bQbXJvARWeraX2AtWYzeJES4zS3pk3HmghxP7a`
-- 04:32Z STATUS (FINAL_STRETCH, $14,373 mcap, $6,520 5m vol): REJECT, Dev holds 1.9% (>1%) (V13, V17)  
-  CA `6tr2BwVadYLMJNFhQhcjGrbRqL7BkPxoUqCsgRFppump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 60, ran 9, dumped 47, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 9, dumped 47, flat 2, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
@@ -127,13 +127,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 21, ran 3, dumped 15, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 22, ran 3, dumped 15, flat 2, open 2 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
+- bundles over the line: blocked 14, ran 3, dumped 10, flat 1, open 0 (saving losses: keep it)
+  - ran: TOEVID19 up to 1.7x  
+    CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
+  - ran: Netunyehu up to 1.65x  
+    CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
+  - ran: memecoins up to 2.47x  
+    CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
 - falling knife (code): blocked 14, ran 3, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
@@ -141,11 +148,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-- bundles over the line: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
-  - ran: TOEVID19 up to 1.7x  
-    CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
-  - ran: Netunyehu up to 1.65x  
-    CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
 - falling knife / no higher low: blocked 11, ran 2, dumped 5, flat 3, open 1 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
@@ -199,13 +201,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Not quiet. The movers are carrying real flow, led by Minechy ($165k cap, $35k 5m, 63% buys, +118% 1h) and a fresh-launch burst under 3h that includes "I hope memecoins come back" ($15.6k cap, $32k 5m, 60% buys). Animal mascots are rising: two MOONCAT contracts, with the younger pump.fun one at 73% buys, plus keith capuchin at 56%. Bitcoin/Satoshi puns are mixed: only Clavtoshi still has buyers (64%, $5.7k 5m), while BITPE is at 31% buys. The justice/memorial names (Poppy, LIANG) are fading on under $1k 5m, and zero-volume launches like PRORATA have no flow. No Trump-named coin is in the movers, so the headlines aren't what's moving money, and I ignored the crawler's summary because it names coins that aren't in the scan. Setups to research, not buy: Minechy, where I need to check whether $397k of 1h volume on a $165k cap is organic or a burst farm; and MOONCAT, where I need to find which contract is the original, since the older pumpswap one is down 69% in 1h and the younger one may be a vamp. Clavtoshi ($5.7k 5m) and the memecoins coin (a $15.6k cap with $32k of 5m volume, likely a farm) fail the bar, so they're watch-only. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Minechy: $397,250 1h vol, $164,858 mcap, +118% 1h  
-  CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- MOONCAT: $193,500 1h vol, $1,291 mcap, -99% 1h  
-  CA `FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump`
-- BITPE: $185,406 1h vol, $1,952,510 mcap, +2% 1h  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- QLAUDIA: $55,253 1h vol, $986,964 mcap, +40% 1h  
-  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
+- Bubblana: $179,484 1h vol, $111,141 mcap, +361% 1h  
+  CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
+- memecoins: $121,574 1h vol, $78,122 mcap, +221% 1h  
+  CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
+- MOONCAT: $88,923 1h vol, $13,791 mcap, -85% 1h  
+  CA `4hn249bQbXJvARWeraX2AtWYzeJES4zS3pk3HmghxP7a`
+- keith: $79,697 1h vol, $25,681 mcap, -5% 1h  
+  CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
 - memecoins: $50,502 1h vol, $15,581 mcap, +828% 1h  
   CA `BvTp29eLk6MM3WqfdVfdtD1uoknkNM2joRfMPwUopump`
