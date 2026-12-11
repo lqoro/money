@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T09:48:48Z (paper trading, never real money)
+Updated 2026-12-11T10:03:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3594 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3598 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-11T09:48:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:48Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 10:03Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:58Z PUNCH (MIGRATED, $212,185 mcap, $12,094 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 53.2% of supply (>20%) (V17)  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
+- 09:50Z パンチ (DIP, $31,514 mcap, $5,230 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.18x the hour's pace, under 0.6x)  
+  CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
 - 09:43Z パンチ (DIP, $116,537 mcap, $17,604 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.27x the hour's pace, under 0.6x)  
   CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
 - 09:35Z LIANG (MIGRATED, $158,955 mcap, $5,525 5m vol): PASS at conviction 3, PASS — no printed higher low, first resistance only 1.29x away, and the memorial meta is fading. Blocker: "no higher low" (V1, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-11T09:48:48Z (paper trading, never real money)
   CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
 - 08:49Z LIANG (MIGRATED, $204,806 mcap, $2,064 5m vol): PASS at conviction 2, PASS: LIANG is not the leader of its 12-copy vamp field, sellers hit 39 to 7 on 5m, and it sits 9% off its high. Blocker "chasing" plus "vamp split crowd" (V1, V3).  
   CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
-- 08:47Z GOAT (DIP, $35,980 mcap, $2,802 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
-  CA `ARWxzNmNJ7JWFDbaCYE1sGqRyM9dvpb5WLC9Htu8pump`
-- 08:46Z BITPE (MIGRATED, $1,538,839 mcap, $2,192 5m vol): PASS at conviction 3, PASS: flow below pace. BITPE 5m is $2.2k at 0.44x its hourly pace, the theme is at 0.64x, and it isn't the leader of a 28-copy field. The 15m chart prints a higher low, but flow doesn't back it. (V1, V6)  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 38, ran 8, dumped 25, flat 1, open 4 (saving losses: keep it)
-  - ran: LDR up to 1.51x  
-    CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+- flow below pace: blocked 36, ran 7, dumped 24, flat 1, open 4 (saving losses: keep it)
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
+  - ran: CLAWDE up to 1.58x  
+    CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
 - too new / sniping: blocked 29, ran 10, dumped 19, flat 0, open 0 (mixed)
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
@@ -120,28 +120,26 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
-- near the high / chasing: blocked 27, ran 5, dumped 19, flat 1, open 2 (saving losses: keep it)
-  - ran: LDR up to 1.51x  
-    CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+- near the high / chasing: blocked 25, ran 4, dumped 18, flat 1, open 2 (saving losses: keep it)
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 21, ran 3, dumped 16, flat 2, open 0 (saving losses: keep it)
-  - ran: LDR up to 1.51x  
-    CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
+  - ran: 401K up to 1.9x  
+    CA `6B7QsVr6wCd1WxkwknFxoZAymgA9WaRcscew1Wcnpump`
+- RugCheck danger: blocked 20, ran 2, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- bundles over the line: blocked 15, ran 4, dumped 10, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 15, ran 3, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- falling knife (code): blocked 14, ran 3, dumped 9, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 4, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
@@ -203,11 +201,11 @@ The tape is not quiet. Two coins clear the $10k 5m bar, and both are the same id
 ## Moving most in its scans, last 30 min (1h volume)
 - パンチ: $772,554 1h vol, $125,861 mcap, +148% 1h  
   CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
-- BITPE: $62,689 1h vol, $1,618,620 mcap, +20% 1h  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- GOAT: $27,347 1h vol, $39,001 mcap, +35% 1h  
-  CA `ARWxzNmNJ7JWFDbaCYE1sGqRyM9dvpb5WLC9Htu8pump`
+- パンチ: $351,831 1h vol, $31,945 mcap, +37% 1h  
+  CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
+- PUNCH: $133,107 1h vol, $216,347 mcap, +560% 1h  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 - SPRINKLES: $26,823 1h vol, $3,481 mcap, -16% 1h  
   CA `7U8uD2R7ttyiPHaFhHNQK3jfMCmRvA95Graegmjapump`
-- Poppy: $25,274 1h vol, $424,166 mcap, -12% 1h  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
+- GOAT: $24,902 1h vol, $27,368 mcap, -14% 1h  
+  CA `ARWxzNmNJ7JWFDbaCYE1sGqRyM9dvpb5WLC9Htu8pump`
