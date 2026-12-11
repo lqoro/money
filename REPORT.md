@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T15:53:14Z (paper trading, never real money)
+Updated 2026-12-11T16:08:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 280 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3653 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 278 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3654 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-11T15:53:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:52Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 16:07Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:56Z Patrick (MIGRATED, $44,293 mcap, $23,372 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
+  CA `DTwVAQoZ8yL6andTE3MZDzdro6q6YFijDYf4FXSEpump`
 - 15:38Z Pnut (MIGRATED, $30,153 mcap, $2,418 5m vol): REJECT, Dev holds 4.0% (>1%) (V13, V17)  
   CA `8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump`
 - 15:38Z BULLISH (MIGRATED, $142,958 mcap, $233,274 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
@@ -94,12 +96,10 @@ Updated 2026-12-11T15:53:14Z (paper trading, never real money)
   CA `CsM7CnSdYpwxZd3AZgd4jz9kUjTtiG7WBfh86s42pump`
 - 14:52Z BITPE (DIP, $1,371,527 mcap, $3,954 5m vol): PASS at conviction 3, PASS. Bottom-buy gate has no catalyst, the project site doesn't show this CA, and the domain is 2.7 days old. Blocker: no catalyst (V3, V13).  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- 14:51Z PUNCH (MIGRATED, $182,173 mcap, $8,164 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 60.3% of supply (>20%) (V17)  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 11, dumped 44, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 11, dumped 45, flat 1, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- near the high / chasing: blocked 24, ran 3, dumped 19, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 3, dumped 18, flat 2, open 0 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
   - ran: 401K up to 1.9x  
@@ -201,11 +201,11 @@ The meta on scan_movers is small animal and joke tickers, with volume going to f
 ## Moving most in its scans, last 30 min (1h volume)
 - BULLISH: $239,244 1h vol, $155,856 mcap, +438% 1h  
   CA `Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump`
-- PERPUP: $198,448 1h vol, $108,018 mcap, +50% 1h  
-  CA `q3ZhjidUVi9eDkqEfBSuk1c3atNJvmov6G89rperpup`
-- PO: $134,367 1h vol, $24,581 mcap, -37% 1h  
+- PO: $74,468 1h vol, $19,284 mcap, -60% 1h  
   CA `CsM7CnSdYpwxZd3AZgd4jz9kUjTtiG7WBfh86s42pump`
-- MAVUNO: $118,385 1h vol, $1,156 mcap, -96% 1h  
+- Pnut: $56,935 1h vol, $30,081 mcap, -52% 1h  
+  CA `8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump`
+- MAVUNO: $50,434 1h vol, $1,132 mcap, -98% 1h  
   CA `6sNQYZ5uRC6kf6vBwgH5aUadHL6NA4PYRNe46ftcpump`
-- PUNCH: $75,602 1h vol, $247,668 mcap, +123% 1h  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
+- Patrick: $45,636 1h vol, $51,076 mcap, +115% 1h  
+  CA `DTwVAQoZ8yL6andTE3MZDzdro6q6YFijDYf4FXSEpump`
