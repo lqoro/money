@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T07:01:57Z (paper trading, never real money)
+Updated 2026-12-11T07:17:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3558 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 3560 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-11T07:01:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:01Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 07:16Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:15Z Solvicular (FINAL_STRETCH, $17,979 mcap, $8,701 5m vol): PASS at conviction 3, PASS: sellers are 83% of 5m flow (1,220 sells vs 252 buys), 5m volume is $8.7k, and the only story is its own ticker, copied four times. Blocker: "flow below pace" plus "no narrative." (V1, V6, V13)  
+  CA `HDnUzzTRDT335h9XjzLDR5QtvHGycDE5xEuHMCyHpump`
+- 07:14Z BITPE (MIGRATED, $1,795,260 mcap, $4,508 5m vol): PASS at conviction 2, PASS — 5m flow at 0.46x pace, no printed higher low, and a 27-copy vamp field with a 2.4-day-old site that doesn't show its CA. Falling knife, not a pullback (V1, V6, V13).  
+  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - 06:55Z WCR (FINAL_STRETCH, $13,107 mcap, $10,368 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `5cwXu7uGFv84Up9cF1XRQtK5GfAYdkisPakp2vZYpump`
 - 06:53Z Bubblana (DIP, $121,330 mcap, $11,411 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,10 +96,6 @@ Updated 2026-12-11T07:01:57Z (paper trading, never real money)
   CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
 - 06:07Z Bubblana (MIGRATED, $171,310 mcap, $4,097 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
-- 05:54Z HighDad (FINAL_STRETCH, $17,905 mcap, $8,477 5m vol): PASS at conviction 2, PASS: blocker "chasing spike". HighDad is up 103% on the 5m, sitting 6.6% under a 15-minute-old peak, and it isn't the leader of a 9-copy "dad/high" field. Clean bundles don't fix the entry. (V1, V6, V13)  
-  CA `3HP2zCkAmqNNYAcs37fA8iM4aWWrrjDaibeytGcwpump`
-- 05:43Z BITPE (MIGRATED, $1,864,761 mcap, $14,566 5m vol): PASS at conviction 3, PASS — first resistance is 1.28x away at a $1.86M cap, sellers own 63% of the hour, and the team's own site still says CA "TBA" on a 2-day-old domain. Passing. (V1, V6, V13)  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 37, ran 8, dumped 24, flat 2, open 3 (saving losses: keep it)
+- flow below pace: blocked 38, ran 8, dumped 24, flat 2, open 4 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 21, ran 3, dumped 14, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 4, dumped 14, flat 2, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
@@ -198,16 +198,16 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the trenches are running self-referential memecoin jokes and animal mascots, with the strongest real flow in "i hope memecoins come back" (pumpswap, $51.5k cap, $6.4k 5m, 63% buys, $310k 1h, +19% 1h). Animals are split: the younger MOONCAT pumpswap ($10k cap) has 64% buys but is down 79% in 1h, so vamp-or-original is the open question, and keith capuchin is down 43% on 42% buys. Christmas is spiking and dumping (Christmas Inu +994% 1h on 8% buys), while High Dad is the freshest name (0.2h old, 62% buys, $8.7k 5m). Justice-for-X names (Poppy, LIANG) and zero-volume launches are fading, Bitcoin puns are mixed (BITPE 41% buys on $1.86M), and Trump is in the headlines but not in the movers. The crawler summary cites coins that are not in scan_movers (Clavtoshi, a $15.6k "memecoins"), so I used the scan numbers. Setups to research, not buy: the pumpswap "memecoins" coin and the younger MOONCAT, with High Dad only if 5m volume clears $10k with buyers holding; nothing clears the bar yet, so PASS for now. Paper only, not financial advice.
+Thin tape, not a clear meta. Only two of the 15 movers clear the $10k 5m bar: Bubblana (pumpswap, $121k cap, $13k 5m, 61% buys, -37% in 1h) and WCR "World Callout Record" (pump.fun, $12.7k cap, 12 min old, $10.4k 5m, 58% buys, +551% in 1h). The animal and self-referential "memecoins" jokes are fading: both MOONCAT pools, keith capuchin and both "memecoins" tokens are down or dead on volume, and the crawler's $51.5k "memecoins" coin is not in the movers, so I'm ignoring it. Justice-for names (Poppy, LIANG) and quantum names (QROK, QGUY) are in the movers but under $2k 5m, so they're noise, and the only talk/callout thread with real flow is WCR (Hearing Rumors is dumping at 12% buys). Setups to research: Bubblana as a migrated flow play, and WCR as a fresh pump.fun runner; neither is a buy off this scan (WCR has already run 6x in an hour, Bubblana has no theme behind it yet), and holder, dev and bundle checks still have to run on both. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Bubblana: $178,280 1h vol, $121,435 mcap, -37% 1h  
   CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
-- memecoins: $140,385 1h vol, $1,273 mcap, -97% 1h  
+- BITPE: $117,113 1h vol, $1,791,229 mcap, +8% 1h  
+  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
+- memecoins: $104,940 1h vol, $1,296 mcap, -98% 1h  
   CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
+- Solvicular: $62,166 1h vol, $17,979 mcap, +1018% 1h  
+  CA `HDnUzzTRDT335h9XjzLDR5QtvHGycDE5xEuHMCyHpump`
 - WCR: $44,689 1h vol, $12,678 mcap, +551% 1h  
   CA `5cwXu7uGFv84Up9cF1XRQtK5GfAYdkisPakp2vZYpump`
-- QROK: $31,638 1h vol, $8,406 mcap, +93% 1h  
-  CA `D1RUWwoMBvZow7cyJ7yBTMv2fe4qC3LCfMY5vxfYpump`
-- MERKLE: $26,541 1h vol, $37,857 mcap, +60% 1h  
-  CA `HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB`
