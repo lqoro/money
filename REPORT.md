@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T00:12:52Z (paper trading, never real money)
+Updated 2026-12-11T00:28:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3478 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 3480 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-11T00:12:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:12Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 00:27Z: 1 coins, 1 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 00:27Z Poppy (DIP, $414,895 mcap, $4,343 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.26x the hour's pace, under 0.6x)  
+  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
+- 00:18Z QLAUDIA (MIGRATED, $600,292 mcap, $2,503 5m vol): PASS at conviction 3, PASS: QLAUDIA is a sell-heavy bottom bounce on a stalled quantum meme, copy 1 of 18 with QWOJAK already leading the field. Blocker: flow below pace, no higher low. (V1, V6, V13)  
+  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
+- 00:17Z BITBUX (DIP, $72,418 mcap, $3,296 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.30x the hour's pace, under 0.6x)  
+  CA `GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH`
 - 00:09Z bitchat (DIP, $60,620 mcap, $306,787 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump`
 - 00:02Z CLAVTOSHI (MIGRATED, $530,811 mcap, $16,231 5m vol): REJECT, LP only 80% burned/locked (V2, V3, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-11T00:12:52Z (paper trading, never real money)
   CA `GW7rmNW8sKYTAcdDGLjKKo3g5dx94VZCLmcK9wfQ3pix`
 - 23:32Z QLAUDIA (MIGRATED, $572,182 mcap, $3,416 5m vol): PASS at conviction 3, PASS: copycat of a 17-coin quantum field, 5m flow $3.4k with buys at 49%, no printed higher low, and no catalyst for a bottom buy. Blockers: "flow below pace" and "no higher low". (V1, V6, V13)  
   CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
-- 23:31Z BITBUX (DIP, $70,465 mcap, $8,848 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
-  CA `GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH`
-- 23:11Z NEMO  (FINAL_STRETCH, $21,848 mcap, $2,968 5m vol): REJECT, Top 10 hold 32.7% ex-pool (>25%) (V13)  
-  CA `FUWA4W5jqJgmyUjr2BaxWDu1pD4zkj7HXSDo5zTqpump`
-- 23:11Z CALL (FINAL_STRETCH, $16,035 mcap, $16,867 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `5MkK55ikUF9TLhUYKmzrJVdZWxQwsE1kUhxNuDgGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,13 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
-- too new / sniping: blocked 31, ran 11, dumped 20, flat 0, open 0 (mixed)
-  - ran: Cloudfart up to 1.81x  
-    CA `FcE74BhsrixNsSBszAbsDJoogSgmBxf3zYR8ctSJpump`
+- too new / sniping: blocked 30, ran 10, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
   - ran: one up to 2.58x  
     CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
+  - ran: QEYS up to 1.59x  
+    CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
 - near the high / chasing: blocked 25, ran 4, dumped 18, flat 1, open 2 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
-- falling knife (code): blocked 13, ran 3, dumped 9, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 3, dumped 9, flat 0, open 2 (saving losses: keep it)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
@@ -199,9 +199,9 @@ The trenches are fresh launches. Most movers are under 2 hours old with caps of 
   CA `KWkHVHPNP26i3MDQS1sKDLU1Eef21ZimbcBfBTqpump`
 - bitchat: $330,466 1h vol, $51,884 mcap, +14% 1h  
   CA `FEBabj7VQXakaL6S8nkuqWTVgUvUd47zCrr2eBkupump`
-- QWOJAK: $260,087 1h vol, $149,887 mcap, +159% 1h  
-  CA `Dc3b6qr7aPM5Uqj3mYd8FdNh2u4RQfjJMGhRuZMepump`
-- Callouts: $100,141 1h vol, $5,732 mcap, -90% 1h  
+- Poppy: $202,689 1h vol, $414,895 mcap, -32% 1h  
+  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
+- BITBUX: $132,223 1h vol, $72,418 mcap, -42% 1h  
+  CA `GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH`
+- Callouts: $73,332 1h vol, $6,196 mcap, -73% 1h  
   CA `5TPuT3xiNZmZ34ig4Z6nLmG5je3Dx3JTb2jTsz5opump`
-- VOICES: $80,128 1h vol, $12,280 mcap, +5% 1h  
-  CA `5FCUrqQYEz6N2MYZVjMUFvCdXi772ZoCHnbrb4voices`
