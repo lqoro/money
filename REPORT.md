@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T06:46:50Z (paper trading, never real money)
+Updated 2026-12-11T07:01:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3556 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 3558 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-11T06:46:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:46Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 07:01Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:55Z WCR (FINAL_STRETCH, $13,107 mcap, $10,368 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `5cwXu7uGFv84Up9cF1XRQtK5GfAYdkisPakp2vZYpump`
+- 06:53Z Bubblana (DIP, $121,330 mcap, $11,411 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
 - 06:40Z MERKLE (MIGRATED, $37,699 mcap, $4,539 5m vol): REJECT, Top 10 hold 32.3% ex-pool (>25%) (V13)  
   CA `HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB`
 - 06:34Z DOTSPAD (no setup, $11,417 mcap, $22,415 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -92,21 +96,17 @@ Updated 2026-12-11T06:46:50Z (paper trading, never real money)
   CA `3HP2zCkAmqNNYAcs37fA8iM4aWWrrjDaibeytGcwpump`
 - 05:43Z BITPE (MIGRATED, $1,864,761 mcap, $14,566 5m vol): PASS at conviction 3, PASS — first resistance is 1.28x away at a $1.86M cap, sellers own 63% of the hour, and the team's own site still says CA "TBA" on a 2-day-old domain. Passing. (V1, V6, V13)  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- 05:40Z Minechy (MIGRATED, $240,230 mcap, $4,103 5m vol): PASS at conviction 1, PASS. Minechy is 2.4h old with 5m flow at 0.22x its hourly pace, no printed higher low, and a website registered about 5 hours ago. Blockers: flow below pace, no higher low, bottom-buy rule (theme at 0.79x pace, no catalyst). (V1, V3, V6)  
-  CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- 05:39Z CI (FINAL_STRETCH, $17,748 mcap, $3,990 5m vol): PASS at conviction 2, PASS: 5m flow is 8% buys (191 vs 2,076 sells) on a coin that just ran +994% in an hour. Blockers: sellers dominating, $3,990 5m volume, theme at 0.59x pace, no catalyst. (V1, V6, V13)  
-  CA `3dfWJaTptqHYhr6m5iK5n96XhkNd8hHvdzgx7WgJpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 9, dumped 47, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 10, dumped 48, flat 2, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 38, ran 8, dumped 25, flat 2, open 3 (saving losses: keep it)
+- flow below pace: blocked 37, ran 8, dumped 24, flat 2, open 3 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
-- near the high / chasing: blocked 27, ran 5, dumped 20, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 5, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 20, ran 3, dumped 14, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 3, dumped 14, flat 2, open 2 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
@@ -201,13 +201,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Meta: the trenches are running self-referential memecoin jokes and animal mascots, with the strongest real flow in "i hope memecoins come back" (pumpswap, $51.5k cap, $6.4k 5m, 63% buys, $310k 1h, +19% 1h). Animals are split: the younger MOONCAT pumpswap ($10k cap) has 64% buys but is down 79% in 1h, so vamp-or-original is the open question, and keith capuchin is down 43% on 42% buys. Christmas is spiking and dumping (Christmas Inu +994% 1h on 8% buys), while High Dad is the freshest name (0.2h old, 62% buys, $8.7k 5m). Justice-for-X names (Poppy, LIANG) and zero-volume launches are fading, Bitcoin puns are mixed (BITPE 41% buys on $1.86M), and Trump is in the headlines but not in the movers. The crawler summary cites coins that are not in scan_movers (Clavtoshi, a $15.6k "memecoins"), so I used the scan numbers. Setups to research, not buy: the pumpswap "memecoins" coin and the younger MOONCAT, with High Dad only if 5m volume clears $10k with buyers holding; nothing clears the bar yet, so PASS for now. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BITPE: $99,132 1h vol, $1,846,611 mcap, +9% 1h  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- HighDad: $60,843 1h vol, $5,706 mcap, +77% 1h  
-  CA `3HP2zCkAmqNNYAcs37fA8iM4aWWrrjDaibeytGcwpump`
-- 401JK: $36,382 1h vol, $17,989 mcap, +570% 1h  
-  CA `B9KAjAU4F2q7EmFDL8wnDqF2JS2nopAjAXeZzoSppump`
-- QROK: $29,208 1h vol, $6,252 mcap, +43% 1h  
+- Bubblana: $178,280 1h vol, $121,435 mcap, -37% 1h  
+  CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
+- memecoins: $140,385 1h vol, $1,273 mcap, -97% 1h  
+  CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
+- WCR: $44,689 1h vol, $12,678 mcap, +551% 1h  
+  CA `5cwXu7uGFv84Up9cF1XRQtK5GfAYdkisPakp2vZYpump`
+- QROK: $31,638 1h vol, $8,406 mcap, +93% 1h  
   CA `D1RUWwoMBvZow7cyJ7yBTMv2fe4qC3LCfMY5vxfYpump`
 - MERKLE: $26,541 1h vol, $37,857 mcap, +60% 1h  
   CA `HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB`
