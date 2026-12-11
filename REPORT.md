@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T20:42:49Z (paper trading, never real money)
+Updated 2026-12-11T20:58:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 290 routine calls and 0 plan-limit hits in 48h
-- Watch log: 79 coins being followed, 3697 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 291 routine calls and 0 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3701 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-11T20:42:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:41Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 20:57Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:57Z METH (MIGRATED, $40,098 mcap, $6,501 5m vol): PASS at conviction 3, PASS — bottom buy with no rising story, no catalyst, a 2-hour-old site, and the first target only 1.27x away. Blockers: "no catalyst", "too new", "target too close". (V1, V6, V13)  
+  CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
 - 20:40Z CALYPSO (MIGRATED, $55,133 mcap, $51,084 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 83.9% of supply (>20%) (V17)  
   CA `8R8YDsuNAR3Ra5MaGKgkyd4bhapuy1ztehLrqpVJpump`
 - 20:34Z Up (MIGRATED, $74,687 mcap, $39,985 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -94,12 +96,10 @@ Updated 2026-12-11T20:42:49Z (paper trading, never real money)
   CA `5yRwXk8mTnPS6GxbFxafmBBgD7EtUaLsA8ZRnRN4pump`
 - 20:10Z hacked (no setup, $66,690 mcap, $3 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 20:04Z Rent (MIGRATED, $32,803 mcap, $5,301 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
-  CA `6vod8N7zFykjRmtX1SCGnaDoavXRnTdNjQ9HG8v5pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 11, dumped 48, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 11, dumped 49, flat 0, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
-- too new / sniping: blocked 26, ran 7, dumped 19, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 7, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
   - ran: KIMERA up to 2.73x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- RugCheck danger: blocked 19, ran 2, dumped 14, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 2, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
   - ran: JIZZMAS2 up to 1.83x  
@@ -199,11 +199,11 @@ Meta right now is fresh pumpswap and pump.fun launches under 2h old, riding four
 ## Moving most in its scans, last 30 min (1h volume)
 - BITPENGU: $373,989 1h vol, $299,217 mcap, +286% 1h  
   CA `DzwmSF4KrbPD22VFRFMpaqRMk4H3yBraN5AQMnaupump`
-- QSATOSHI: $371,367 1h vol, $288,613 mcap, +316% 1h  
-  CA `WMezW2ZwRvSj3n4oeNyRLWN6yuAEJrYs2bc14edpump`
 - Up: $259,951 1h vol, $69,028 mcap, +209% 1h  
   CA `EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump`
-- TRUMP: $252,617 1h vol, $136,825 mcap, +145% 1h  
-  CA `3CvrWupdTaTezCMDT9KnoMx2dXHzC7QMEDs89CtNpump`
-- https: $107,682 1h vol, $1,063 mcap, -99% 1h  
-  CA `9ZE8uWVPFPgSeVurGsp9HYUyQxBZn6FQc7Y3iXtNpump`
+- パンチ: $78,318 1h vol, $4,077 mcap, +41% 1h  
+  CA `7PxZNS5USPWgx9Q5wET8REwyH1GqYUyJkddXFvnkpump`
+- CALYPSO: $75,080 1h vol, $52,398 mcap, +125% 1h  
+  CA `8R8YDsuNAR3Ra5MaGKgkyd4bhapuy1ztehLrqpVJpump`
+- KEYSTONE: $65,641 1h vol, $6,823 mcap, -70% 1h  
+  CA `9pk8nz8SWVvDW6tPz4dDTW7pQrZ7oYY6TWA8fmURqBTC`
