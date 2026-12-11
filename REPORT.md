@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T06:16:31Z (paper trading, never real money)
+Updated 2026-12-11T06:31:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 288 routine calls and 0 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 3551 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 73 coins being followed, 3554 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-11T06:16:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:15Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 06:31Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:28Z BITPE (MIGRATED, $1,831,456 mcap, $11,755 5m vol): PASS at conviction 3, PASS: big cap, no room. First resistance is only 1.31x away and the 5m isn't breaking out. Bitcoin Pepe is one of 25 copies. (blocker: "target too close" + "no breakout") (V1, V6)  
+  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
+- 06:24Z 401JK (FINAL_STRETCH, $17,989 mcap, $3,054 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
+  CA `B9KAjAU4F2q7EmFDL8wnDqF2JS2nopAjAXeZzoSppump`
 - 06:08Z memecoins (MIGRATED, $52,852 mcap, $6,402 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 98.5% of supply (>20%) (V17)  
   CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
 - 06:07Z Bubblana (MIGRATED, $171,310 mcap, $4,097 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,21 +96,17 @@ Updated 2026-12-11T06:16:31Z (paper trading, never real money)
   CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
 - 05:23Z memecoins (MIGRATED, $80,827 mcap, $26,533 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 78.4% of supply (>20%) (V17)  
   CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- 05:21Z Bubblana (MIGRATED, $114,232 mcap, $13,651 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
-- 05:09Z MOONCAT (MIGRATED, $33,874 mcap, $8,844 5m vol): REJECT, Top 10 hold 29.5% ex-pool (>25%) (V13)  
-  CA `4Hn2FsdkAMwek1uBzYFm4iS3pNAgCL6ftwh8rMP5xP7a`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 9, dumped 47, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 60, ran 9, dumped 47, flat 2, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 39, ran 7, dumped 26, flat 1, open 5 (saving losses: keep it)
+- flow below pace: blocked 38, ran 8, dumped 25, flat 2, open 3 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
@@ -127,35 +127,37 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 21, ran 3, dumped 14, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 3, dumped 13, flat 2, open 2 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- bundles over the line: blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 3, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
-- falling knife (code): blocked 14, ran 3, dumped 10, flat 0, open 1 (saving losses: keep it)
+  - ran: memecoins up to 1.6x  
+    CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
+- falling knife (code): blocked 14, ran 3, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-- falling knife / no higher low: blocked 11, ran 2, dumped 5, flat 3, open 1 (saving losses: keep it)
-  - ran: Cupsey up to 1.76x  
-    CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-  - ran: QWOJAK up to 1.62x  
-    CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
-- other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
+- other: blocked 12, ran 2, dumped 9, flat 0, open 1 (saving losses: keep it)
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
   - ran: Soul up to 1.57x  
     CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
+- falling knife / no higher low: blocked 11, ran 2, dumped 5, flat 4, open 0 (saving losses: keep it)
+  - ran: Cupsey up to 1.76x  
+    CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
+  - ran: QWOJAK up to 1.62x  
+    CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
 - dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: PEQE up to 1.53x  
     CA `3dvqCcwrP2FLrbHFBpvArf57GAbrChXBTzCXeo82pump`
@@ -203,9 +205,9 @@ Meta: the trenches are running self-referential memecoin jokes and animal mascot
   CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
 - Bubblana: $206,749 1h vol, $167,625 mcap, +51% 1h  
   CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
-- HighDad: $39,516 1h vol, $17,090 mcap, +445% 1h  
-  CA `3HP2zCkAmqNNYAcs37fA8iM4aWWrrjDaibeytGcwpump`
-- keith: $25,793 1h vol, $13,995 mcap, -26% 1h  
-  CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
-- NEMESIIS: $21,195 1h vol, $1,782 mcap, -38% 1h  
-  CA `FttvNqCck64FqspvZX3zJvwqvkf2qFrPHiovYdeppump`
+- BITPE: $99,132 1h vol, $1,846,611 mcap, +9% 1h  
+  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
+- 401JK: $36,382 1h vol, $17,989 mcap, +570% 1h  
+  CA `B9KAjAU4F2q7EmFDL8wnDqF2JS2nopAjAXeZzoSppump`
+- MERKLE: $20,506 1h vol, $26,690 mcap, +13% 1h  
+  CA `HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB`
