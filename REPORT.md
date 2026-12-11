@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T12:05:14Z (paper trading, never real money)
+Updated 2026-12-11T12:20:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3623 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 48 coins being followed, 3625 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-11T12:05:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:04Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 12:19Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:18Z LIANG (MIGRATED, $163,772 mcap, $3,417 5m vol): PASS at conviction 3, PASS. LIANG is a copy in a 12-coin "Justice for" vamp field, not the leader, selling 51 to 11 in the last 5m, on a theme the radar calls fading. Blocker: split crowd. (V1, V3)  
+  CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
+- 12:15Z PUNCH (DIP, $137,053 mcap, $4,780 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 59.3% of supply (>20%) (V17)  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 - 12:00Z パンチ (MIGRATED, $98,022 mcap, $16,729 5m vol): PASS at conviction 3, PASS — "flow below pace" and "no higher low." Justice for punch is a bottom buy with no catalyst, and the protest-name coins are fading. (V1, V6)  
   CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
 - 11:49Z BITPE (MIGRATED, $1,604,190 mcap, $4,192 5m vol): PASS at conviction 2, PASS: 5m flow at 0.69x hourly pace, no printed higher low, and the bottom-buy rule fails (theme at 0.59x pace, no catalyst, narrative not on the radar). Vamp field of 29 copies. (V1, V6, V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-11T12:05:14Z (paper trading, never real money)
   CA `h649hRTwuLGWh68BzEq8EZqburVdLoiX8ckRcV3pump`
 - 11:29Z PUNCH (MIGRATED, $64,011 mcap, $6,216 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 55.3% of supply (>20%) (V17)  
   CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- 11:15Z パンチ (MIGRATED, $279,023 mcap, $17,433 5m vol): PASS at conviction 4, PASS: target too close. The prior high is 1.22x away, under the 1.3x floor, and the punch theme is trading below its hourly pace (V1, V6).  
-  CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
-- 11:03Z BITPE (MIGRATED, $1,673,408 mcap, $5,064 5m vol): PASS at conviction 3, PASS: flow below pace, bottom-buy gate failed, and it's one of 29 copies. Clean holders don't fix that. (V1, V6)  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 10, dumped 46, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 12, dumped 46, flat 3, open 0 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- bundles over the line: blocked 15, ran 4, dumped 10, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 15, ran 3, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
@@ -201,13 +201,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 The tape is active at the top and dead underneath. Only Little Jack (two live copies), Justice for punch, Koji and Bitcoin Pepe are doing real 5m volume, while about half the list sits under $1k on 5m. The rising theme is duplicate-name launches: two "Little Jack" tokens trade at once, a PumpSwap one at $162k cap with $53k 5m and a fresh pump.fun copy at $11.7k. The older, bigger one is the likely original (confirm with Similar Tokens), and the newer copy is the vamp to avoid. The punch names are mixed: "Justice for punch" ($290k cap, $17.7k 5m, 51% buys) clears the volume bar, while Rip Punch ($39.6k cap, $1.7k 5m) does not. Fading: the "Justice For" protest-name coins (Poppy 92h old at $140 5m, Liang 202h at $26 5m), QGUY at $170 5m, and GOAT at -29% 1h. Trump headlines are negative (record lows, weak gala demand) and no Trump coin appears in the movers, so I'm not building a Trump setup. Crawler-only names (Remember Punch, Macaque, Wilbur) aren't in scan_movers, so I'm not counting them. Setups to research, not buys, no conviction yet: the older Little Jack on PumpSwap, only on a pullback that holds 5m volume and buy ratio after a +579% 1h run (late-chase risk, so no chase); Justice for punch, only if it holds $10k 5m on a dip; Koji is watch-only until it clears $10k 5m. Holder, dev and bundle checks still have to run on each. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Jack: $1,370,063 1h vol, $1,931 mcap, -99% 1h  
+- Jack: $1,015,491 1h vol, $1,818 mcap, -99% 1h  
   CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
 - パンチ: $236,925 1h vol, $100,047 mcap, -60% 1h  
   CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
-- BITPE: $72,895 1h vol, $1,623,477 mcap, -7% 1h  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- Punch: $67,930 1h vol, $125,348 mcap, +275% 1h  
-  CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
-- PETA: $67,867 1h vol, $16,224 mcap, +764% 1h  
-  CA `KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump`
+- AICOIN: $58,797 1h vol, $1,996 mcap, -92% 1h  
+  CA `257qxKG2zw5tViRoR8WuitcBbeK8uw2p4Z2cR83mpump`
+- PUNCH: $55,228 1h vol, $140,436 mcap, +194% 1h  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
+- パンチ: $19,635 1h vol, $38,061 mcap, -20% 1h  
+  CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
