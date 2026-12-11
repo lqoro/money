@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T08:17:54Z (paper trading, never real money)
+Updated 2026-12-11T08:33:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3571 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3577 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-11T08:17:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:16Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 08:32Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:25Z Bubblana (MIGRATED, $98,410 mcap, $12,383 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
 - 08:12Z Poppy (DIP, $460,074 mcap, $14,634 5m vol): PASS at conviction 3, PASS: chasing spike, mid-range. 5m volume is 4.8x the hourly pace and the entry is about 23% above the printed higher low at $0.000374. Wait for the retrace (V1, V6).  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 - 08:00Z BITPE (DIP, $1,433,480 mcap, $3,487 5m vol): PASS, PASS — brain unavailable, not trading blind.  
@@ -94,12 +96,10 @@ Updated 2026-12-11T08:17:54Z (paper trading, never real money)
   CA `HDnUzzTRDT335h9XjzLDR5QtvHGycDE5xEuHMCyHpump`
 - 07:14Z BITPE (MIGRATED, $1,795,260 mcap, $4,508 5m vol): PASS at conviction 2, PASS — 5m flow at 0.46x pace, no printed higher low, and a 27-copy vamp field with a 2.4-day-old site that doesn't show its CA. Falling knife, not a pullback (V1, V6, V13).  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- 06:55Z WCR (FINAL_STRETCH, $13,107 mcap, $10,368 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `5cwXu7uGFv84Up9cF1XRQtK5GfAYdkisPakp2vZYpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 10, dumped 47, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 10, dumped 48, flat 2, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
@@ -201,13 +201,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Not quiet, but thin. Only two of the 15 scan_movers clear the $10k 5m bar: maggie ($30.3k 5m, $20k cap, 0.2h old, 63% buys, pumpswap) and Poppy ($14.7k 5m, $459k cap, but 38% buys, so sellers are leading). The crawler's write-up says Poppy is under $2k 5m and names WCR and Bubblana as setups, but neither WCR nor Bubblana is in scan_movers, and Poppy's volume contradicts the write-up, so I can't verify those claims and won't use them. The themes in the tape: justice-for names (Poppy holding, LIANG dead at $54 5m) are fading. Quantum names are a small early cluster (QROK 91% buys on $1k 5m, QGUY down 58%, QLAWDE dead on Raydium), not a meta yet. Animal jokes (both MOONCAT pools, BITPE) are fading, and the Trump dinner headlines are not showing up in the tape at all. Setup to research: maggie, a fresh pumpswap coin with real 5m flow. A $20k cap trading $30k in 5 minutes can also be bundled or wash, so holder, dev and bundle checks come first and no conviction is assigned yet. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- maggie: $110,676 1h vol, $20,143 mcap, -15% 1h  
+- GOAT: $345,453 1h vol, $25,150 mcap, +6% 1h  
+  CA `ARWxzNmNJ7JWFDbaCYE1sGqRyM9dvpb5WLC9Htu8pump`
+- maggie: $145,053 1h vol, $11,316 mcap, -53% 1h  
   CA `23dvPwEZaGZbRgehheAJu2PzM4hk5FFEvAuyBpL1pump`
-- BITPE: $61,919 1h vol, $1,433,480 mcap, -24% 1h  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
+- Bubblana: $144,403 1h vol, $114,722 mcap, -56% 1h  
+  CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
+- DOTSPAD: $79,375 1h vol, $7,561 mcap, -68% 1h  
+  CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
 - Poppy: $36,700 1h vol, $459,145 mcap, +2% 1h  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- PUMPBEANS: $35,069 1h vol, $3,824 mcap, +13% 1h  
-  CA `3XfGBwzVR1oWwEGyusRN2ft7xF9QT7cPZPR8p2A7pump`
-- Solvicular: $34,403 1h vol, $2,151 mcap, -86% 1h  
-  CA `HDnUzzTRDT335h9XjzLDR5QtvHGycDE5xEuHMCyHpump`
