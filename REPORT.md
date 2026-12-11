@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T14:22:17Z (paper trading, never real money)
+Updated 2026-12-11T14:37:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3640 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3642 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-11T14:22:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:21Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 14:37Z: 7 coins, 7 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 14:37Z puchi (FINAL_STRETCH, $14,309 mcap, $13,221 5m vol): PASS at conviction 3, PASS: puchi is 14 minutes old, up 7x in an hour, with no story on the radar and no printed higher low. It's a copy in a 6-coin vamp field. Blocker: "too new" plus "no radar story" (V1, V6).  
+  CA `28hPdY4xH8b5Uefr8Dvf9XTnLZEyb6giTH9QD9sTpump`
 - 14:19Z OTChy (no setup, $24,227 mcap, $13,129 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `B6j2FDRDMqmFmV5Vpcmv2rm3buT5MUDnvSrHWfqSpump`
 - 14:10Z Koji (DIP, $76,674 mcap, $2,555 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.58x the hour's pace, under 0.6x)  
@@ -94,8 +96,6 @@ Updated 2026-12-11T14:22:17Z (paper trading, never real money)
   CA `5KBh7kVDU66fTRBbhCWBb1fVuTqRa3X7Qqstv8xypump`
 - 13:25Z Koji (DIP, $80,526 mcap, $4,991 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.58x the hour's pace, under 0.6x)  
   CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
-- 13:22Z HEART (MIGRATED, $47,407 mcap, $28,489 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 89.7% of supply (>20%) (V17)  
-  CA `48NuPJy2MfsU2DTzmQThE7QjcTkAizY37bhwGtVXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- too new / sniping: blocked 28, ran 9, dumped 19, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 28, ran 9, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
   - ran: smol up to 1.59x  
@@ -196,16 +196,16 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher, scan_movers read: the Punch name cluster is the only theme stacking real volume. Punch (pumpswap, $209k cap, $396k 1h, 52% buys on 5m, -22% 1h) and Remember Punch (Raydium, $170k cap, +43% 1h) carry it, and Rip Punch ($24k) is a same-name clone at 51% buys. Legacy pepe and animal coins are the second group: Bitcoin Pepe (BITPE, $1.24M cap, 67% buys, $6k 5m) and Cartoon Money (CBUCKS, 86% buys, $2.3k 5m) show buyers still arriving, while PETA is fading (-78% 1h). Fresh pump.fun launches under an hour old (SATGLYPH, $21k cap, $8.8k 5m, 57% buys) are rising, but that is new-pair risk. Fading: the "Justice for" protest names (LIANG at $135k with only $993 on 5m) and joke tickers with dead flow (CALLOUTS, 0% buys, $4 on 5m). Trump and news headlines are not showing up as movers, so I am not treating them as the meta. Setups to research: Punch, only if 5m volume gets back above $10k (it is at $8.3k) and holder, dev and bundle checks pass; Remember Punch as the Raydium follow-on; BITPE if its 5m clears $10k. The crawler's Punch and Little Jack figures don't match scan_movers, so I'm treating them as unverified. Paper only, not financial advice.
+The meta is coming from the trenches' own flow, not Trump or the headlines. Three things stack real volume: pumpswap animal/pepe coins (Pnut at $70k with $26k on 5m, 58% buys, +197% in 1h; Bitcoin Pepe at $1.4M with 65% buys but only $3.3k on 5m), fresh pump.fun launches with live flow (OTChy, about 12 minutes old, $22.7k cap, $14.4k on 5m, 54% buys, +596% in 1h), and joke and animal tickers whose flow is already dead (HEART -97% on $20 of 5m volume, pain -95% on zero 5m, SATGLYPH -66%, PETA -48%). The Punch cluster is fading on scan_movers itself: Remember Punch is -28% in 1h on $626 of 5m volume and Rip Punch has 0% buys, and the crawler's Punch figures don't match the scan, so I'm treating them as unverified. Setups to research now: Pnut first, since it is graduated and clears the $10k 5m bar, but at +197% I'd wait for a pullback that holds volume, with initials at 2x and a stop at -30% from entry. OTChy is new-pair risk (V1), so it's a probe at most and only after holder, dev and bundle checks. BITPE waits until its 5m clears $10k. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Pnut: $284,701 1h vol, $70,582 mcap, +197% 1h  
   CA `8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump`
-- pain: $241,596 1h vol, $1,180 mcap, -95% 1h  
+- pain: $194,013 1h vol, $1,171 mcap, -97% 1h  
   CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
-- Punch: $124,732 1h vol, $176,160 mcap, -7% 1h  
-  CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
 - OTChy: $69,459 1h vol, $22,705 mcap, +596% 1h  
   CA `B6j2FDRDMqmFmV5Vpcmv2rm3buT5MUDnvSrHWfqSpump`
-- BITPE: $54,349 1h vol, $1,412,980 mcap, +13% 1h  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
+- puchi: $68,457 1h vol, $14,309 mcap, +636% 1h  
+  CA `28hPdY4xH8b5Uefr8Dvf9XTnLZEyb6giTH9QD9sTpump`
+- Koji: $53,040 1h vol, $81,542 mcap, -6% 1h  
+  CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
