@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T21:13:05Z (paper trading, never real money)
+Updated 2026-12-11T21:28:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 290 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3702 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 291 routine calls and 0 plan-limit hits in 48h
+- Watch log: 78 coins being followed, 3703 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-11T21:13:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:12Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 21:27Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:23Z Pepe (MIGRATED, $39,963 mcap, $5,313 5m vol): PASS at conviction 4, PASS — target too close: first resistance (prior high $44.7k) is only 1.12x away, under the 1.3x minimum. Also a 16-copy Pepe field and a site that's 0.1 days old. (V1, V6)  
+  CA `7Er1ixGLadDqxENnVLPQjmS53SDH17GBuQnLUY3kpump`
+- 21:15Z CALYPSO (MIGRATED, $499,219 mcap, $40,931 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
+  CA `FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump`
+- 21:14Z TRUMP (MIGRATED, $124,895 mcap, $158,961 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `5p5FkzzevwFzWP4DojxtnK9VAXBsiyASWh2XUF3dpump`
 - 21:11Z hacked (MIGRATED, $86,834 mcap, $269 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 21:07Z CBUCKS (MIGRATED, $2,237,723 mcap, $6,321 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
@@ -90,16 +96,10 @@ Updated 2026-12-11T21:13:05Z (paper trading, never real money)
   CA `DzwmSF4KrbPD22VFRFMpaqRMk4H3yBraN5AQMnaupump`
 - 20:26Z TRUMP (MIGRATED, $136,200 mcap, $153,701 5m vol): PASS at conviction 2, PASS. Wrong token: this is a 6-minute-old copycat with the TRUMP ticker, not the official mint (6p6x…). Vamp field, 16 same-ticker coins. (V1, V3, V13)  
   CA `3CvrWupdTaTezCMDT9KnoMx2dXHzC7QMEDs89CtNpump`
-- 20:23Z QSATOSHI (MIGRATED, $290,720 mcap, $48,603 5m vol): REJECT, Top 10 hold 37.2% ex-pool (>25%) (V13)  
-  CA `WMezW2ZwRvSj3n4oeNyRLWN6yuAEJrYs2bc14edpump`
-- 20:17Z Pepe (MIGRATED, $37,567 mcap, $2,568 5m vol): PASS at conviction 3, PASS: flow at 0.37x pace on a 28-minute-old pump.fun migration, 16% off its high with no printed higher low, and 18 "pepe" copies splitting the crowd. Blocker: flow below pace. Let it bleed out. (V1, V6)  
-  CA `7Er1ixGLadDqxENnVLPQjmS53SDH17GBuQnLUY3kpump`
-- 20:12Z KEYSTONE (MIGRATED, $39,068 mcap, $13,840 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `9pk8nz8SWVvDW6tPz4dDTW7pQrZ7oYY6TWA8fmURqBTC`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 11, dumped 49, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 62, ran 11, dumped 49, flat 0, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
-- too new / sniping: blocked 27, ran 7, dumped 19, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 7, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
   - ran: KIMERA up to 2.73x  
@@ -127,6 +127,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6B7QsVr6wCd1WxkwknFxoZAymgA9WaRcscew1Wcnpump`
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
+- RugCheck danger: blocked 20, ran 3, dumped 15, flat 2, open 0 (saving losses: keep it)
+  - ran: QNTS up to 1.73x  
+    CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
+  - ran: JIZZMAS2 up to 1.83x  
+    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
+  - ran: TRUMP up to 1.63x  
+    CA `5p5FkzzevwFzWP4DojxtnK9VAXBsiyASWh2XUF3dpump`
 - bundles over the line: blocked 20, ran 4, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
@@ -134,11 +141,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- RugCheck danger: blocked 19, ran 2, dumped 15, flat 2, open 0 (saving losses: keep it)
-  - ran: QNTS up to 1.73x  
-    CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-  - ran: JIZZMAS2 up to 1.83x  
-    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - other: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: Soul up to 1.57x  
     CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
@@ -197,13 +199,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Meta right now is fresh pumpswap and pump.fun launches under 2h old, riding four themes: Bitcoin/quantum mashups (BITPENGU $299k with 94% buys, QSATOSHI $289k with $51k 5m), Trump (TRUMP $137k on $156k 5m with 85% buys, but only 0.1h old, so treat it as a copy until the CA proves otherwise, while the news flow is negative), animal mascots (Pepe, RentCoin), and a fading trench-joke/Punch cluster (Justice for Punch, Remember Punch, and "had to take profit sir", now $1k with zero 5m). Rising with real flow and passing the cap and 5m gates are STRANGERS ($12k cap, $21.8k 5m, 58% buys, pump.fun bonding curve, 6 min old) and KEYSTONE ($34k Raydium, $13k 5m, 59% buys, 6 min old), both research-only for now; BITPENGU and QSATOSHI pass too but are up about 290-320% in an hour, so they're chase risk and only worth a look if a pullback holds volume. The crawler's TENSO, Goatcoin, Buy and Do Nothing and Bagworker are not in the scan, so I won't name them as setups from this data. This is not quiet; every name still needs mint/freeze, LP, dev, holder and bundle checks before any probe, capped at conviction 5, initials at 2x, stop at -30%, and out if 5m volume drops under $10k. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QSATOSHI: $493,472 1h vol, $1,087 mcap, -98% 1h  
-  CA `WMezW2ZwRvSj3n4oeNyRLWN6yuAEJrYs2bc14edpump`
-- TRUMP: $322,800 1h vol, $1,061 mcap, -98% 1h  
-  CA `3CvrWupdTaTezCMDT9KnoMx2dXHzC7QMEDs89CtNpump`
-- honse: $49,160 1h vol, $3,637 mcap, -84% 1h  
-  CA `A15ZDwjtuDStV3xE6mQ1DysLzXXe4AkCqTmbiU5dpump`
-- KEYSTONE: $44,589 1h vol, $3,468 mcap, -85% 1h  
-  CA `9pk8nz8SWVvDW6tPz4dDTW7pQrZ7oYY6TWA8fmURqBTC`
-- パンチ: $39,322 1h vol, $4,668 mcap, -82% 1h  
-  CA `7PxZNS5USPWgx9Q5wET8REwyH1GqYUyJkddXFvnkpump`
+- CALYPSO: $609,722 1h vol, $496,017 mcap, +443% 1h  
+  CA `FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump`
+- BITPENGU: $237,596 1h vol, $1,117 mcap, -100% 1h  
+  CA `DzwmSF4KrbPD22VFRFMpaqRMk4H3yBraN5AQMnaupump`
+- CALYPSO: $223,163 1h vol, $1,164 mcap, -95% 1h  
+  CA `8R8YDsuNAR3Ra5MaGKgkyd4bhapuy1ztehLrqpVJpump`
+- TRUMP: $221,555 1h vol, $138,768 mcap, +148% 1h  
+  CA `5p5FkzzevwFzWP4DojxtnK9VAXBsiyASWh2XUF3dpump`
+- Up: $196,991 1h vol, $1,355 mcap, -98% 1h  
+  CA `EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump`
