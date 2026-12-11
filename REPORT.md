@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T03:45:44Z (paper trading, never real money)
+Updated 2026-12-11T04:00:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 275 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3523 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 71 coins being followed, 3526 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-11T03:45:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:45Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 04:00Z: 15 coins, 15 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:58Z CLAVTOSHI (DIP, $305,832 mcap, $4,373 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
+  CA `DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump`
+- 03:56Z OPENFACE (DIP, $122,258 mcap, $61,631 5m vol): REJECT, Top 10 hold 34.1% ex-pool (>25%) (V13)  
+  CA `6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump`
+- 03:55Z SKETCHY (FINAL_STRETCH, $15,378 mcap, $5,409 5m vol): PASS at conviction 4, PASS: thin story, crowded ticker, no X community, top 10 at 22%. Blocker: no narrative (V1, V6, V13).  
+  CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
 - 03:36Z MOONCAT (DIP, $100,797 mcap, $22,072 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump`
 - 03:31Z QWOJAK (MIGRATED, $258,616 mcap, $6,881 5m vol): PASS at conviction 3, PASS. QWOJAK is breaking its hourly low with no printed higher low, and top 10 hold 22%. Falling knife in a 17-copy field (V1, V6, V13).  
@@ -90,16 +96,10 @@ Updated 2026-12-11T03:45:44Z (paper trading, never real money)
   CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
 - 03:21Z Sasha (MIGRATED, $35,490 mcap, $6,979 5m vol): PASS at conviction 2, PASS: too new, split crowd, flow under $10k. 28 copies of the same name, no narrative behind it. Wait. (V1, V3, V13)  
   CA `7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh`
-- 03:17Z Poppy (DIP, $430,570 mcap, $3,304 5m vol): PASS at conviction 4, PASS: bottom-buy rule blocks it. Theme volume is 0.88x its hourly pace, not the 1x it needs, and sellers hold 61% of the 5m. A 45% dip on a 14-copy ticker with a 0.4-day-old site is a bag waiting to happen (V1, V13).  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- 03:12Z CLAVTOSHI (DIP, $364,510 mcap, $12,314 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.16x the hour's pace, under 0.6x)  
-  CA `DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump`
-- 03:10Z OPENFACE (MIGRATED, $64,718 mcap, $3,603 5m vol): REJECT, Top 10 hold 35.6% ex-pool (>25%) (V13)  
-  CA `6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 10, dumped 45, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 9, dumped 46, flat 3, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
-- too new / sniping: blocked 32, ran 11, dumped 20, flat 0, open 1 (mixed)
+- too new / sniping: blocked 32, ran 11, dumped 21, flat 0, open 0 (mixed)
   - ran: Engrave up to 1.81x  
     CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
   - ran: one up to 2.58x  
@@ -134,16 +134,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- bundles over the line: blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
-- falling knife (code): blocked 14, ran 2, dumped 9, flat 0, open 3 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 3, dumped 9, flat 0, open 2 (saving losses: keep it)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
+  - ran: MOONCAT up to 1.64x  
+    CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
 - other: blocked 12, ran 2, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
@@ -152,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 10, ran 1, dumped 5, flat 3, open 1 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- thin 5m volume: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 4, flat 1, open 2 (saving losses: keep it)
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
 
@@ -195,13 +197,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Not quiet. scan_movers has real money in it: MOONDOG $89k 5m at 94% buys, shrine $75k 5m, BITPE $64k 5m at 66% buys. Two themes are rising: dog and animal mascots (MOONDOG) and very fresh launches with burst flow (MOONDOG at 0.2h old, shrine at 0.1h old and +484% 1h). Bitcoin and quantum puns (BITPE at $1.9M cap, QWOJAK at 79% buys) have buyers but thin 5m volume, and the dead ones are fading: Doggo -95% with zero 5m buys, Clavtoshi -99% with zero 5m buys, BARKO and BABYPEPE near zero 5m. Trump headlines dominate the news, but no Trump-named coin is in the movers, so the news isn't driving this tape, and the crawler's summary names coins (MOONCAT, OPENFACE, Asteroid, FATCAT, QLAUDIA, TESLA) that aren't in the scan data, so I can't verify them and won't use them. Setups to research, not buy: MOONDOG (strongest buy pressure, but a 0.2h-old coin needs the bundle and holder checks before anything else), shrine (5m volume roughly 4x its cap, which reads as a launch burst or farm until the holders say otherwise), and BITPE (the most mature real volume at 8.9h old, a DIP candidate only if it pulls back and buyers step back in). QWOJAK's $3k 5m is under the $10k preferred bar, so it's a pass for now. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BITPE: $229,615 1h vol, $1,581,685 mcap, +4% 1h  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
+- OPENFACE: $330,308 1h vol, $122,258 mcap, +127% 1h  
+  CA `6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump`
 - MOONCAT: $226,056 1h vol, $98,176 mcap, +14% 1h  
   CA `FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump`
-- MOONDOG: $158,255 1h vol, $1,168 mcap, -99% 1h  
-  CA `GgWz1TRAESF3XuEAHmmvpVJV95Uiorwzmp73JZoepump`
-- shrine: $124,217 1h vol, $3,135 mcap, -5% 1h  
-  CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
-- Minechy: $78,531 1h vol, $84,772 mcap, +95% 1h  
-  CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
+- CLAVTOSHI: $99,049 1h vol, $304,135 mcap, +5% 1h  
+  CA `DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump`
+- QWOJAK: $56,729 1h vol, $265,050 mcap, -10% 1h  
+  CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
+- JokeBear: $51,313 1h vol, $10,297 mcap, +122% 1h  
+  CA `93ST8mtD16FhyurhPtDcw7gzQBxC4cxLukde5U4Qpump`
