@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T10:34:06Z (paper trading, never real money)
+Updated 2026-12-11T10:49:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3606 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3610 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-11T10:34:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:33Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 10:48Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:44Z PUNCH (MIGRATED, $61,646 mcap, $7,768 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 55.3% of supply (>20%) (V17)  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 - 10:29Z パンチ (MIGRATED, $223,954 mcap, $16,036 5m vol): PASS at conviction 3, PASS: MIGRATED flow is at 0.45x its hourly pace, the punch theme is at 0.58x, and the chart is saw-tooth with no printed higher low. Blocker: "flow below pace". (V1, V6)  
   CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
 - 10:27Z Shillers (no setup, $9,488 mcap, $3,615 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -94,8 +96,6 @@ Updated 2026-12-11T10:34:06Z (paper trading, never real money)
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - 09:12Z PUNCH (MIGRATED, $123,054 mcap, $8,782 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 51.0% of supply (>20%) (V17)  
   CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- 09:04Z パンチ (MIGRATED, $74,761 mcap, $64,900 5m vol): PASS at conviction 2, PASS: chasing a +107% 5m spike 3.7% off the high, and it's the copy, not the leader (パンチ is). Blockers: "chasing", "chasing spike", "split crowd" (V1, V3, V6).  
-  CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- bundles over the line: blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 15, ran 3, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-- other: blocked 12, ran 2, dumped 8, flat 0, open 2 (saving losses: keep it)
+- other: blocked 12, ran 2, dumped 9, flat 0, open 1 (saving losses: keep it)
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
   - ran: Soul up to 1.57x  
@@ -201,11 +201,11 @@ The tape is active, not quiet. The movers show a fresh "punch" cluster (Rip Punc
 ## Moving most in its scans, last 30 min (1h volume)
 - パンチ: $427,575 1h vol, $224,500 mcap, +72% 1h  
   CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
-- BITPE: $68,263 1h vol, $1,753,496 mcap, +12% 1h  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- MACAQUE: $55,807 1h vol, $2,657 mcap, -7% 1h  
+- Koji: $119,720 1h vol, $27,179 mcap, +15% 1h  
+  CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
+- PUNCH: $99,124 1h vol, $61,814 mcap, -65% 1h  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
+- MACAQUE: $56,227 1h vol, $2,213 mcap, -22% 1h  
   CA `GQHWDomYL8JUbnFJSg49KemTGF8PAiWQWU4ME9Rypump`
-- Shillers: $24,032 1h vol, $12,476 mcap, +473% 1h  
-  CA `5mMDh5ukgj1WSsoTaVdmaZar5E4PagFovbqS76qcpump`
-- CALLOUTS: $17,056 1h vol, $5,600 mcap, +113% 1h  
-  CA `CE3RaPRqBnJN2D1ft3Hgqbvc2WsfpTPMfxvwJbr1CALL`
+- パンチ: $51,375 1h vol, $34,466 mcap, -5% 1h  
+  CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
