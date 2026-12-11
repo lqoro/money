@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T17:54:47Z (paper trading, never real money)
+Updated 2026-12-11T18:10:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 292 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3670 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 291 routine calls and 0 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 3671 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-11T17:54:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:54Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 18:08Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:08Z hacked (MIGRATED, $82,052 mcap, $231 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
+- 18:07Z FOOLCOIN (MIGRATED, $36,533 mcap, $2,290 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
+  CA `C1HUv14xJRzUzwZvQmMPE1dpjpkN8911xwzW5PobnSGm`
+- 18:03Z PUNCH (DIP, $143,723 mcap, $4,541 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
+- 17:59Z FOOL (MIGRATED, $39,904 mcap, $8,153 5m vol): PASS at conviction 3, PASS: flow below pace, and this is a copy, not the FOOL leader. 87% off the peak with no printed higher low. Blocker: "flow below pace" (V1, V6, V13).  
+  CA `G4UACkXKz47Czs2NF9yBL72a5KUo8XSd1bjDDi6mETCH`
+- 17:58Z PUNCH (MIGRATED, $577,870 mcap, $6,583 5m vol): REJECT, LP only 52% burned/locked (V2, V3, V6)  
+  CA `F2W7NDb6xRnPf1iyvRosmp3V5kfqnKM3aKJGkiP8pump`
+- 17:57Z hako (FINAL_STRETCH, $12,164 mcap, $17,626 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
+  CA `WKiHxdYB39fD2aMqdjCAZ9baytoPF2BLiErBXZ3pump`
 - 17:54Z BITPE (MIGRATED, $363,799 mcap, $6,662 5m vol): PASS at conviction 2, PASS: BITPE is 85% off its $2.39M peak, sellers lead 5m flow (0.42 buy share), and there's no catalyst or CA on its own site. Bottom buy with no story. Blocker: "no catalyst" / bottom-buy rule (V1, V13).  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - 17:53Z FOOL (DIP, $59,476 mcap, $16,055 5m vol): PASS at conviction 3, PASS. Copy of the FOOL vamp field, not the leader, with a bundle cluster and a jagged chart. Blocker: split crowd (V1, V3).  
@@ -84,67 +96,53 @@ Updated 2026-12-11T17:54:47Z (paper trading, never real money)
   CA `Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump`
 - 17:52Z BCAT (MIGRATED, $75,176 mcap, $5,858 5m vol): PASS at conviction 4, PASS: target too close. The prior high is only 1.18x away and the top 10 hold 21.4%. This is a vamp field with a sawtooth chart. (V1, V6, V13)  
   CA `BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH`
-- 17:51Z Hedgemas (MIGRATED, $48,907 mcap, $8,116 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump`
-- 17:36Z BAGWORKER (MIGRATED, $74,505 mcap, $108,803 5m vol): PASS at conviction 3, PASS: chasing spike, 7 minutes old, no higher low, no story on the radar. Farm-shaped pitch (V1, V7, V13).  
-  CA `J82agapD9Wk6LTX4U9S38WkAHK1D1hjgDN49i8dNpump`
-- 17:34Z Mog (MIGRATED, $56,378 mcap, $35,038 5m vol): REJECT, Top 10 hold 35.4% ex-pool (>25%) (V13)  
-  CA `7Tfr8yt5i8FhqfSSzdrQx1edjZSWiU5atyVavaUCpump`
-- 17:33Z NOTHING (MIGRATED, $147,588 mcap, $7,732 5m vol): REJECT, Top 10 hold 30.4% ex-pool (>25%) (V13)  
-  CA `6mWFYDJdbhuspkYuZFar1drnJTWUwfrewZaMFmhspump`
-- 17:33Z RABBI (FINAL_STRETCH, $12,750 mcap, $16,120 5m vol): PASS at conviction 3, PASS: no story, no radar mention, and eight "rabbi" copies splitting the crowd. Top 10 at 21.6% is over the 15% warning. Blocker: "no narrative". (V1, V6, V13)  
-  CA `A7TLSMwxBJSr958FCZnUnZPBgGDcCTf8YBSbAQYvBCqE`
-- 17:26Z FOOL (MIGRATED, $133,227 mcap, $33,439 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `BVV11QtdnKktVaznTovMWcxUygr4xPSVXJyaSCmtpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 11, dumped 46, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 11, dumped 46, flat 0, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 36, ran 8, dumped 24, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 36, ran 9, dumped 23, flat 3, open 1 (saving losses: keep it)
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- too new / sniping: blocked 29, ran 9, dumped 19, flat 0, open 1 (saving losses: keep it)
-  - ran: QEYS up to 1.59x  
-    CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
+- too new / sniping: blocked 28, ran 8, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- near the high / chasing: blocked 23, ran 4, dumped 17, flat 2, open 0 (saving losses: keep it)
+  - ran: KIMERA up to 2.73x  
+    CA `ozaqrPhFxstdCscpb8aVdb3jiFQ1i3PzunY8Zjvpump`
+- near the high / chasing: blocked 22, ran 3, dumped 17, flat 2, open 0 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
   - ran: 401K up to 1.9x  
     CA `6B7QsVr6wCd1WxkwknFxoZAymgA9WaRcscew1Wcnpump`
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
-- bundles over the line: blocked 19, ran 4, dumped 13, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 18, ran 2, dumped 13, flat 2, open 1 (saving losses: keep it)
+  - ran: QNTS up to 1.73x  
+    CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
+  - ran: JIZZMAS2 up to 1.83x  
+    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
+- bundles over the line: blocked 18, ran 4, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- RugCheck danger: blocked 18, ran 3, dumped 13, flat 2, open 0 (saving losses: keep it)
-  - ran: QNTS up to 1.73x  
-    CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-  - ran: JIZZMAS2 up to 1.83x  
-    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-  - ran: PUNCH up to 1.56x  
-    CA `F2W7NDb6xRnPf1iyvRosmp3V5kfqnKM3aKJGkiP8pump`
 - other: blocked 16, ran 1, dumped 14, flat 1, open 0 (saving losses: keep it)
   - ran: Soul up to 1.57x  
     CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
-- falling knife (code): blocked 14, ran 5, dumped 9, flat 0, open 0 (mixed)
+- falling knife (code): blocked 15, ran 5, dumped 9, flat 0, open 1 (mixed)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
@@ -158,7 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Koji up to 1.51x  
     CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
-- thin 5m volume: blocked 9, ran 2, dumped 5, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
   - ran: SKETCHY up to 1.77x  
@@ -203,13 +201,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Meta: joke and internet-reaction characters launching on pumpswap, all under about a day old, with real 5m flow on several of them. Three themes repeat across coins: reaction and joke names (Hedgemas "This is fine", FOOL "greater-fool asset"), a Punch cluster (Justice for Punch, Nietzschean Punch, Remember Punch), and same-ticker copies (FOOL on three CAs, PUNCH on three), which is a vamp pattern, so the original has to be found first (V1). Rising: Nietzschean Punch ($150k cap, $61k 5m, 85% buys), Justice for Punch ($460k cap, $72k 5m), FOOL at $167k ($39k 5m, 64% buys) and Hedgemas ($95k cap, $17k 5m, 62% buys). Fading: Mog (-54% 1h, $4k 5m), Bitcoin Pepe (-66% 1h, $4k 5m on a 23h-old coin), PerpUp (17% buys, $855 5m), Bullish and Plushie, and PO, where 5m volume is near zero. Setups to research, not buy: Nietzschean Punch and Hedgemas fit the MIGRATED screen (under 12h, cap over $30k, 5m over $10k), so identify the original in each cluster, then run mint/freeze, LP, dev, holder and bundle checks; if they pass, a probe at conviction 5 at most, initials at 2x, stop at -30%, out if 5m volume drops under $10k. I ignored the crawler's own figures (Bitcoin Cat, Mavuno, Pnut) because they don't match scan_movers, and the Trump dinner and Pepe headlines aren't showing up in the flow. This is not financial advice; paper only.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- PUNCH: $998,180 1h vol, $578,716 mcap, +565% 1h  
+  CA `F2W7NDb6xRnPf1iyvRosmp3V5kfqnKM3aKJGkiP8pump`
 - Hedgemas: $519,250 1h vol, $49,236 mcap, -60% 1h  
   CA `12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump`
-- FOOL: $354,862 1h vol, $166,957 mcap, +494% 1h  
-  CA `BVV11QtdnKktVaznTovMWcxUygr4xPSVXJyaSCmtpump`
-- Mog: $205,783 1h vol, $52,804 mcap, +66% 1h  
-  CA `7Tfr8yt5i8FhqfSSzdrQx1edjZSWiU5atyVavaUCpump`
-- BAGWORKER: $195,183 1h vol, $78,524 mcap, +246% 1h  
-  CA `J82agapD9Wk6LTX4U9S38WkAHK1D1hjgDN49i8dNpump`
+- FOOL: $233,894 1h vol, $41,363 mcap, -80% 1h  
+  CA `G4UACkXKz47Czs2NF9yBL72a5KUo8XSd1bjDDi6mETCH`
+- PUNCH: $186,447 1h vol, $1,115 mcap, -99% 1h  
+  CA `8X5Ts6M7KeMqm8eEMcXKEJabyQ4583xpYqiMuNxapump`
 - FOOL: $180,735 1h vol, $57,844 mcap, +25% 1h  
   CA `FeRhe6ffcjGpdPTrXbG1v7aumPnFbHMx4GzWhbEVETCH`
