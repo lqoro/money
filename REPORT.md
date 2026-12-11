@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T16:54:11Z (paper trading, never real money)
+Updated 2026-12-11T17:09:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3658 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3662 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-11T16:54:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:53Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 17:08Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 17:09Z BITPE (MIGRATED, $457,986 mcap, $3,900 5m vol): PASS at conviction 2, PASS: BITPE is 81% off its 24h peak, flow is under pace, and there's no printed higher low. It's a falling knife in a copy field, not a bottom (V1, V6, V13).  
+  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
+- 17:08Z hacked (no setup, $60,410 mcap, $37 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
+- 17:07Z FOOL (DIP, $68,046 mcap, $35,893 5m vol): PASS at conviction 3, PASS — DIP with no live flow: 5m at 0.63x hourly pace, theme at 0.89x, no printed higher low, and FOOL is not the leader of a 24-copy field. Blocker: "flow below pace" (V1, V6, V13).  
+  CA `FeRhe6ffcjGpdPTrXbG1v7aumPnFbHMx4GzWhbEVETCH`
+- 17:05Z Hedgemas (MIGRATED, $95,932 mcap, $16,784 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump`
+- 17:04Z BCAT (MIGRATED, $123,528 mcap, $9,178 5m vol): REJECT, Dev holds 9.9% (>1%) (V13, V17)  
+  CA `5GLYwGL8XCirQ2Bqj3D4X5ahj73sfjdb58AEDuELpump`
+- 16:56Z BCAT (MIGRATED, $59,711 mcap, $3,054 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.3x the hourly average, $3k vs the $10k bar), and no breakout or printed higher low. Not a probe. (V1, V6)  
+  CA `BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH`
 - 16:41Z FOOL (MIGRATED, $46,629 mcap, $11,329 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 84.1% of supply (>20%) (V17)  
   CA `BVV11QtdnKktVaznTovMWcxUygr4xPSVXJyaSCmtpump`
 - 16:40Z FOOLCOIN (FINAL_STRETCH, $14,944 mcap, $15,953 5m vol): PASS at conviction 2, PASS: FOOLCOIN is a knockoff that just dumped 36% in 5m after a 9x spike, with no higher low and no catalyst. Blockers: no higher low, chasing spike, knockoff of FOOL, bottom-buy rule (V1, V6, V13).  
@@ -84,18 +96,6 @@ Updated 2026-12-11T16:54:11Z (paper trading, never real money)
   CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 - 16:29Z FOOL (DIP, $54,860 mcap, $78,807 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
   CA `G4UACkXKz47Czs2NF9yBL72a5KUo8XSd1bjDDi6mETCH`
-- 16:24Z BULLISH (MIGRATED, $165,136 mcap, $2,623 5m vol): PASS at conviction 2, PASS: flow is at 0.07x its hourly pace, sellers lead 49 to 27, and there is no printed higher low. Clean holders don't fix dead flow (V1, V6).  
-  CA `Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump`
-- 16:23Z BITPE (DIP, $1,407,880 mcap, $4,491 5m vol): PASS at conviction 3, PASS: bottom buy with a dead theme (0.11x pace, no catalyst), 5m flow $4.5k under the $10k bar, and the site has no CA and a 2.8-day domain. Blocker: "dead story". (V1, V3, V6)  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- 16:22Z FOOL (MIGRATED, $66,833 mcap, $74,709 5m vol): PASS at conviction 2, PASS: chasing spike. FOOL is up 35% in 5m at 4.1x its hourly pace, 25% off a 9-minute-old peak, with no printed higher low. It's one of 27 copies with no outside story. Wait for the retrace (V1, V6).  
-  CA `FeRhe6ffcjGpdPTrXbG1v7aumPnFbHMx4GzWhbEVETCH`
-- 16:21Z PERPUP (DIP, $101,670 mcap, $4,340 5m vol): PASS at conviction 3, PASS: PERPUP is not the leader of a 14-copy "perpup" field. It has the split crowd, a 5m of $4.3k with sellers ahead, and no catalyst. Blocker: "split crowd" (V1, V3).  
-  CA `q3ZhjidUVi9eDkqEfBSuk1c3atNJvmov6G89rperpup`
-- 16:20Z Hedgemas (MIGRATED, $52,102 mcap, $40,732 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 82.1% of supply (>20%) (V17)  
-  CA `12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump`
-- 16:11Z BCAT (MIGRATED, $31,911 mcap, $14,044 5m vol): PASS at conviction 3, PASS: bottom buy with the cat theme fading at 0.22x its hourly pace, a coin two minutes old with no printed higher low, and no catalyst. Blocker "too new" plus "bottom buy, theme not alive" (V1, V6).  
-  CA `BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,28 +106,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 36, ran 8, dumped 24, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 37, ran 8, dumped 24, flat 3, open 2 (saving losses: keep it)
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- too new / sniping: blocked 28, ran 10, dumped 18, flat 0, open 0 (mixed)
+- too new / sniping: blocked 27, ran 9, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- near the high / chasing: blocked 25, ran 4, dumped 18, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 4, dumped 17, flat 2, open 0 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
   - ran: 401K up to 1.9x  
     CA `6B7QsVr6wCd1WxkwknFxoZAymgA9WaRcscew1Wcnpump`
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
-- bundles over the line: blocked 19, ran 5, dumped 11, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 19, ran 4, dumped 11, flat 1, open 3 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
@@ -149,14 +149,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-- falling knife / no higher low: blocked 11, ran 3, dumped 6, flat 2, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 11, ran 3, dumped 5, flat 2, open 1 (mixed)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Koji up to 1.51x  
     CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
-- dev share over 1%: blocked 9, ran 1, dumped 6, flat 0, open 2 (saving losses: keep it)
+- dev share over 1%: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: PEQE up to 1.53x  
     CA `3dvqCcwrP2FLrbHFBpvArf57GAbrChXBTzCXeo82pump`
 
@@ -205,13 +205,13 @@ Setups to research, not buy yet: Hedgemas and FOOL fit the MIGRATED screen (age 
 Mavuno (a $1.1k cap, down 98% 1h) and Pnut don't match the crawler's figures, and the Trump dinner and Pepe headlines aren't in the movers, so they are not the meta. Not financial advice; paper only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BULLISH: $466,964 1h vol, $160,835 mcap, +455% 1h  
-  CA `Grk3myBeZNbTu62mTZPCZqo2XLc6cf9WPkDL3Xg5pump`
-- FOOL: $293,506 1h vol, $66,737 mcap, +53% 1h  
-  CA `G4UACkXKz47Czs2NF9yBL72a5KUo8XSd1bjDDi6mETCH`
+- FOOL: $686,031 1h vol, $64,093 mcap, +39% 1h  
+  CA `FeRhe6ffcjGpdPTrXbG1v7aumPnFbHMx4GzWhbEVETCH`
+- Hedgemas: $432,133 1h vol, $95,061 mcap, +305% 1h  
+  CA `12FM9aH8sXatqgj91fZBteUn6JgR1DLNh83ePBX4pump`
+- BCAT: $121,646 1h vol, $59,711 mcap, +29% 1h  
+  CA `BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH`
 - FOOLCOIN: $104,850 1h vol, $14,944 mcap, +397% 1h  
   CA `C1HUv14xJRzUzwZvQmMPE1dpjpkN8911xwzW5PobnSGm`
-- Patrick: $73,374 1h vol, $1,854 mcap, -95% 1h  
-  CA `DTwVAQoZ8yL6andTE3MZDzdro6q6YFijDYf4FXSEpump`
-- FOOL: $70,698 1h vol, $46,531 mcap, +96% 1h  
-  CA `BVV11QtdnKktVaznTovMWcxUygr4xPSVXJyaSCmtpump`
+- BITPE: $79,228 1h vol, $444,111 mcap, -66% 1h  
+  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
