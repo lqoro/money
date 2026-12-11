@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T23:29:15Z (paper trading, never real money)
+Updated 2026-12-11T23:44:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 3728 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 75 coins being followed, 3732 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-11T23:29:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:28Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 23:44Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:39Z Ape (DIP, $71,398 mcap, $2,392 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
+  CA `5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump`
 - 23:20Z niggly (FINAL_STRETCH, $11,781 mcap, $2,778 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump`
 - 23:12Z hacked (MIGRATED, $84,395 mcap, $40 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -94,8 +96,6 @@ Updated 2026-12-11T23:29:15Z (paper trading, never real money)
   CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 - 22:53Z Ape (DIP, $56,550 mcap, $9,723 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
   CA `5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump`
-- 22:46Z CALYPSO (MIGRATED, $478,274 mcap, $9,145 5m vol): REJECT, LP only 74% burned/locked (V2, V3, V6)  
-  CA `FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 26, ran 6, dumped 19, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 26, ran 7, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: KIMERA up to 2.73x  
     CA `ozaqrPhFxstdCscpb8aVdb3jiFQ1i3PzunY8Zjvpump`
   - ran: lil up to 1.97x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 20, ran 1, dumped 15, flat 2, open 2 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- falling knife (code): blocked 15, ran 6, dumped 9, flat 0, open 0 (mixed)
+- falling knife (code): blocked 15, ran 5, dumped 9, flat 0, open 1 (mixed)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
@@ -192,16 +192,16 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now is Pump.fun animal and mascot names with real buyers: ASI (pumpswap, $43k cap, $13.8k 5m, 72% buys, +86% 1h) and Dario Calypso (DACALY, $105k cap, $3.9k 5m, 50% buys, +43% 1h on $505k of 1h volume, so the flow is fading). Trump-family copies are fading: BABYTRUMP and DREAM have 5m volume near zero, sellers dominate, and they're down 85-88% in 1h, which matches the negative dinner and record-low headlines. The spike-then-collapse launches (TA, Gates, TKNS, down 72-93% with no real 5m flow) are the trap (V1, V6). Research-only today: ASI pumpswap CA CtAh...pump first, since it's the only name clearing $10k 5m with a 72% buy ratio, and check the second ASI Raydium pool (BZQN...) as a possible vamp; Ape (23k 5m, 62% buys, about 12 minutes old, generic name) is a copycat-risk look only. DACALY goes on watch until 5m volume clears $10k. The crawler's TRUMP 5p5F, FecKHJ CALYPSO, BITPENGU and QSATOSHI aren't in scan_movers and its cap figures don't match (DREAM is $2.7k here, not $27k), so I'm ignoring them until verified. No entry yet: mint/freeze, LP, dev, holder and bundle checks are still pending; any probe would be conviction 5, initials at 2x, stop -30%, out if 5m drops under $10k. Paper only, not financial advice.
+Meta, from scan_movers: cute animal and mascot pump.fun launches are the only theme with fresh buyers. nigglykitty (+555% 1h, 70% buys) and Glyph (+379% 1h, 67% buys) are both under an hour old. Bitcoin riffs and celebrity-dog jokes are fading: MOOOO Bitcoin Cow (-92%), Bitcoin Pepe (-89%) and Elon First Dog (zero 5m volume) are dead flow, and the Christmas launch PRSNT has zero 5m buys. It's quiet by the guide's bar: no mover clears $2.5k on 5m, so none meets the $10k threshold (V1, V6) and there is no entry. Research-only: nigglykitty and Glyph go on watch until 5m volume clears $10k with buyers holding; ai18z (92% buys, Meteora DBC, $12.5k cap, $671 5m) is the next look, and cncbunni (85% buys, 55h old) is only a flow check. The crawler's ASI $43k and DACALY $105k figures don't match scan_movers (ASI here is the BZQN Raydium pool at $59k with $645 5m; DACALY is $1.1k with $11 5m), so I'm treating those as unverified and not trading them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TA: $517,809 1h vol, $456,833 mcap, +37% 1h  
-  CA `Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU`
-- CALYPSO: $84,991 1h vol, $73,833 mcap, +198% 1h  
-  CA `6t5ExFsPVW4DLQH6QfZaTeJLAc4ey3LQgSgF1o4Qaq8b`
-- METH: $72,326 1h vol, $85,296 mcap, +210% 1h  
-  CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
-- CHEEKZ: $44,633 1h vol, $17,688 mcap, +768% 1h  
-  CA `ErZmw5fEyv4aP2ML84snTX8Xz7ibXCTGiutNeNKcpump`
-- ASI: $37,881 1h vol, $59,324 mcap, -34% 1h  
+- Ape: $149,164 1h vol, $67,317 mcap, +1% 1h  
+  CA `5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump`
+- Glyph: $61,125 1h vol, $22,283 mcap, +83% 1h  
+  CA `3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD`
+- niggly: $35,516 1h vol, $14,164 mcap, +555% 1h  
+  CA `2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump`
+- MOOOO: $30,222 1h vol, $1,692 mcap, -93% 1h  
+  CA `13Vjnz7ift8fk6RF3RUbV8auAYQFaaegaKXmkpc85gb6`
+- ASI: $29,907 1h vol, $71,035 mcap, +2% 1h  
   CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
