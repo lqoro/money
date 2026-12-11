@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T14:07:10Z (paper trading, never real money)
+Updated 2026-12-11T14:22:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3639 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3640 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-11T14:07:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:06Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 14:21Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:19Z OTChy (no setup, $24,227 mcap, $13,129 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `B6j2FDRDMqmFmV5Vpcmv2rm3buT5MUDnvSrHWfqSpump`
+- 14:10Z Koji (DIP, $76,674 mcap, $2,555 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.58x the hour's pace, under 0.6x)  
+  CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
+- 14:10Z Pnut (MIGRATED, $68,623 mcap, $25,893 5m vol): REJECT, Dev holds 4.8% (>1%) (V13, V17)  
+  CA `8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump`
 - 14:06Z BITPE (DIP, $1,411,800 mcap, $3,319 5m vol): PASS at conviction 3, PASS: no catalyst, 5m flow $3.3k under the $10k the radar set as its own condition, and entry is 18% above the higher low. Parody pepe coin whose own site doesn't show this CA (V1, V3, V6).  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - 13:52Z Punch (DIP, $187,102 mcap, $5,194 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
@@ -90,12 +96,6 @@ Updated 2026-12-11T14:07:10Z (paper trading, never real money)
   CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
 - 13:22Z HEART (MIGRATED, $47,407 mcap, $28,489 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 89.7% of supply (>20%) (V17)  
   CA `48NuPJy2MfsU2DTzmQThE7QjcTkAizY37bhwGtVXpump`
-- 13:21Z BITPE (DIP, $1,243,928 mcap, $5,802 5m vol): PASS at conviction 3, PASS: no printed higher low, 5m flow at $5.8k under the $10k bar, and a 28-copy Bitcoin Pepe field on a 24h +1,417% spike that's now bleeding. Blocker: "no higher low". (V1, V6)  
-  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- 13:12Z PUNCH (MIGRATED, $170,741 mcap, $5,470 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 59.3% of supply (>20%) (V17)  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- 13:07Z Punch (DIP, $208,567 mcap, $8,326 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.25x the hour's pace, under 0.6x)  
-  CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,26 +113,26 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- too new / sniping: blocked 29, ran 10, dumped 19, flat 0, open 0 (mixed)
-  - ran: one up to 2.58x  
-    CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
+- too new / sniping: blocked 28, ran 9, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
-- near the high / chasing: blocked 24, ran 4, dumped 18, flat 2, open 0 (saving losses: keep it)
-  - ran: QC up to 1.98x  
-    CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
+  - ran: CLAWDE up to 1.58x  
+    CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
+- near the high / chasing: blocked 23, ran 3, dumped 18, flat 2, open 0 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
   - ran: 401K up to 1.9x  
     CA `6B7QsVr6wCd1WxkwknFxoZAymgA9WaRcscew1Wcnpump`
+  - ran: shrine up to 1.57x  
+    CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
 - RugCheck danger: blocked 19, ran 2, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- falling knife (code): blocked 17, ran 5, dumped 10, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 5, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- other: blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
+- other: blocked 16, ran 2, dumped 11, flat 1, open 2 (saving losses: keep it)
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
   - ran: Soul up to 1.57x  
@@ -156,11 +156,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
-- thin 5m volume: blocked 7, ran 2, dumped 4, flat 0, open 1 (saving losses: keep it)
-  - ran: smol up to 1.59x  
-    CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
-  - ran: SKETCHY up to 1.77x  
-    CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
+- dev share over 1%: blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
+  - ran: PEQE up to 1.53x  
+    CA `3dvqCcwrP2FLrbHFBpvArf57GAbrChXBTzCXeo82pump`
 
 ## Daily review (2026-12-11, claude-opus-5-5)
 Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9% net against a 9.4% average round-trip cost, so before costs they barely broke even (about +0.5%). Coins that passed the checklist and were turned down by the brain did best: about +4.7% before costs, but -4.6% after. With a spread of about 30 points per trade, the error margin is about 2 points on 199 coins and about 3 points on 94. These rows all come from one day, some coins appear more than once, and the coins are not independent, so confidence is low. Fees eat the edge. Real fills were about $0.86 a trade ($18.83 over 22 trades), the same as this 9.4% model at $10. The question "did would-buys beat passes" can't be answered: the routine model made 0 would-buys out of 94 coins it reviewed. Its passes did beat the checklist failures (-4.6% vs -12.8% net, a gap of only about 1.9 standard errors), but that credits the checklist, not the brain. The brain also passed on 3 of the day's top 5 runners: NOVA at 7.2x, another NOVA at 5.4x and bob at 4.7x. That is hindsight, but it shows it never chose to buy.
@@ -201,13 +199,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Trencher, scan_movers read: the Punch name cluster is the only theme stacking real volume. Punch (pumpswap, $209k cap, $396k 1h, 52% buys on 5m, -22% 1h) and Remember Punch (Raydium, $170k cap, +43% 1h) carry it, and Rip Punch ($24k) is a same-name clone at 51% buys. Legacy pepe and animal coins are the second group: Bitcoin Pepe (BITPE, $1.24M cap, 67% buys, $6k 5m) and Cartoon Money (CBUCKS, 86% buys, $2.3k 5m) show buyers still arriving, while PETA is fading (-78% 1h). Fresh pump.fun launches under an hour old (SATGLYPH, $21k cap, $8.8k 5m, 57% buys) are rising, but that is new-pair risk. Fading: the "Justice for" protest names (LIANG at $135k with only $993 on 5m) and joke tickers with dead flow (CALLOUTS, 0% buys, $4 on 5m). Trump and news headlines are not showing up as movers, so I am not treating them as the meta. Setups to research: Punch, only if 5m volume gets back above $10k (it is at $8.3k) and holder, dev and bundle checks pass; Remember Punch as the Raydium follow-on; BITPE if its 5m clears $10k. The crawler's Punch and Little Jack figures don't match scan_movers, so I'm treating them as unverified. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Pnut: $284,701 1h vol, $70,582 mcap, +197% 1h  
+  CA `8tR4eGDXJP84bTuJsdmoSg96Fj22kXE7gY5KbHDHpump`
+- pain: $241,596 1h vol, $1,180 mcap, -95% 1h  
+  CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
 - Punch: $124,732 1h vol, $176,160 mcap, -7% 1h  
   CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
+- OTChy: $69,459 1h vol, $22,705 mcap, +596% 1h  
+  CA `B6j2FDRDMqmFmV5Vpcmv2rm3buT5MUDnvSrHWfqSpump`
 - BITPE: $54,349 1h vol, $1,412,980 mcap, +13% 1h  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- SATGLYPH: $51,906 1h vol, $9,211 mcap, -39% 1h  
-  CA `5v2w3UFaLtbGqo2okcRUMwU3pUp82EeTQ32L45NBpump`
-- PUNCH: $43,619 1h vol, $129,902 mcap, -3% 1h  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- PETA: $18,837 1h vol, $5,731 mcap, -65% 1h  
-  CA `KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump`
