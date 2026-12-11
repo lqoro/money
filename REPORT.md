@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T11:50:02Z (paper trading, never real money)
+Updated 2026-12-11T12:05:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3622 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 48 coins being followed, 3623 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-11T11:50:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:49Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 12:04Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:00Z パンチ (MIGRATED, $98,022 mcap, $16,729 5m vol): PASS at conviction 3, PASS — "flow below pace" and "no higher low." Justice for punch is a bottom buy with no catalyst, and the protest-name coins are fading. (V1, V6)  
+  CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
 - 11:49Z BITPE (MIGRATED, $1,604,190 mcap, $4,192 5m vol): PASS at conviction 2, PASS: 5m flow at 0.69x hourly pace, no printed higher low, and the bottom-buy rule fails (theme at 0.59x pace, no catalyst, narrative not on the radar). Vamp field of 29 copies. (V1, V6, V13)  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - 11:43Z PETA (FINAL_STRETCH, $16,224 mcap, $4,450 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-11T11:50:02Z (paper trading, never real money)
   CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
 - 11:03Z BITPE (MIGRATED, $1,673,408 mcap, $5,064 5m vol): PASS at conviction 3, PASS: flow below pace, bottom-buy gate failed, and it's one of 29 copies. Clean holders don't fix that. (V1, V6)  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
-- 11:02Z Jack (MIGRATED, $160,756 mcap, $49,095 5m vol): PASS at conviction 3, PASS — too new, no printed higher low, and a copy in a 17-coin field that isn't the leader. Blocker: "too new" plus "split crowd" (V1, V3).  
-  CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 37, ran 7, dumped 25, flat 2, open 3 (saving losses: keep it)
+- flow below pace: blocked 37, ran 8, dumped 24, flat 2, open 3 (saving losses: keep it)
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
   - ran: REVBTC up to 1.68x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- bundles over the line: blocked 15, ran 3, dumped 10, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 15, ran 4, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
@@ -144,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
   - ran: Soul up to 1.57x  
     CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
-- falling knife (code): blocked 14, ran 3, dumped 10, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 4, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
@@ -201,13 +201,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 The tape is active at the top and dead underneath. Only Little Jack (two live copies), Justice for punch, Koji and Bitcoin Pepe are doing real 5m volume, while about half the list sits under $1k on 5m. The rising theme is duplicate-name launches: two "Little Jack" tokens trade at once, a PumpSwap one at $162k cap with $53k 5m and a fresh pump.fun copy at $11.7k. The older, bigger one is the likely original (confirm with Similar Tokens), and the newer copy is the vamp to avoid. The punch names are mixed: "Justice for punch" ($290k cap, $17.7k 5m, 51% buys) clears the volume bar, while Rip Punch ($39.6k cap, $1.7k 5m) does not. Fading: the "Justice For" protest-name coins (Poppy 92h old at $140 5m, Liang 202h at $26 5m), QGUY at $170 5m, and GOAT at -29% 1h. Trump headlines are negative (record lows, weak gala demand) and no Trump coin appears in the movers, so I'm not building a Trump setup. Crawler-only names (Remember Punch, Macaque, Wilbur) aren't in scan_movers, so I'm not counting them. Setups to research, not buys, no conviction yet: the older Little Jack on PumpSwap, only on a pullback that holds 5m volume and buy ratio after a +579% 1h run (late-chase risk, so no chase); Justice for punch, only if it holds $10k 5m on a dip; Koji is watch-only until it clears $10k 5m. Holder, dev and bundle checks still have to run on each. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Jack: $1,730,551 1h vol, $2,336 mcap, -97% 1h  
+- Jack: $1,370,063 1h vol, $1,931 mcap, -99% 1h  
   CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
+- パンチ: $236,925 1h vol, $100,047 mcap, -60% 1h  
+  CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
 - BITPE: $72,895 1h vol, $1,623,477 mcap, -7% 1h  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - Punch: $67,930 1h vol, $125,348 mcap, +275% 1h  
   CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
 - PETA: $67,867 1h vol, $16,224 mcap, +764% 1h  
   CA `KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump`
-- Koji: $50,945 1h vol, $54,547 mcap, +82% 1h  
-  CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
