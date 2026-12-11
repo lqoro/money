@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T01:44:39Z (paper trading, never real money)
+Updated 2026-12-11T01:59:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 266 routine calls and 0 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 3502 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3506 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-11T01:44:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:43Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 01:58Z: 1 coins, 1 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 01:59Z Poppy (DIP, $352,372 mcap, $3,407 5m vol): PASS at conviction 3, PASS: Poppy is a DIP on a crowded, fading story, and the owner's bottom-buy gate fails on theme pace (0.8x, needs 1x), no rising narrative and no named catalyst. Farm-adjacent ticker field. (V1, V13)  
+  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 - 01:39Z OPENFACE (MIGRATED, $47,664 mcap, $24,640 5m vol): REJECT, Top 10 hold 33.3% ex-pool (>25%) (V13)  
   CA `6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump`
 - 01:38Z MOONCAT (MIGRATED, $681,321 mcap, $114,400 5m vol): PASS at conviction 3, PASS: flow below pace (0.84x) and chasing a +45% 5m spike six minutes off the peak, with 17 same-ticker copies in the field (V1, V6, V13).  
@@ -94,12 +96,10 @@ Updated 2026-12-11T01:44:39Z (paper trading, never real money)
   CA `2uin5vkWvGf8zMqrFRmFkPjKfMphLKjJDiw1KDTWpump`
 - 01:13Z Poppy (DIP, $370,516 mcap, $6,450 5m vol): PASS at conviction 2, PASS: no printed higher low after a one-candle pump, the story isn't on the radar, and theme flow is 0.77x pace. Bleed, not a dip (V1, V6).  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- 01:03Z BITBUX (DIP, $61,842 mcap, $2,357 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
-  CA `GBToirHgDHpZGa7fhKCvdbWqojAE8YTDjcTH9srEETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 64, ran 10, dumped 49, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 64, ran 10, dumped 51, flat 2, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 22, ran 2, dumped 17, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 22, ran 2, dumped 18, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
@@ -192,16 +192,16 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not a quiet tape. The movers are mostly fresh launches, and the hot ones are minutes old with real 5-minute flow. Three themes are visible in scan_movers. (1) Quantum jokes: QWOJAK at $131k with $194k 5m, 85% buys, +127% 1h, is the strongest live flow, but a second QWOJAK at $1.2k is down 99%, so this is a copy-name fight and the original must be confirmed first (V1, V3). (2) Call-culture launches: CALLBALL appears twice (+663% at $12.4k, +230% at $5.4k, 62-64% buys) and LFG ($20.8k, 61% buys, $15.9k 5m) is pulling fresh momentum; same-name twins mean vamp risk (V1). (3) Crypto self-reference and mascot names are fading: RTM -87%, VOICES -47%, GIF -92%, bitchat -93%, PIXIE -88% with zero buys on 5m; billy is +74% but only $344 on 5m. Setups to research, not buy yet: the original QWOJAK, the original CALLBALL, and LFG, each with holder, dev and bundle checks and a written exit before any entry. The web's POC, BLOCX, BITBUX and ROCK figures don't match scan_movers, so I'm ignoring them, and the Trump/Fed/dinner headlines are not in any mover, so there is no political meta here (V13). Paper only, not financial advice.
+Not a quiet tape. Three themes are showing up in scan_movers: cat and dog mascots with real buy pressure (MOONCAT $117k 5m at 55% buys and +1546% 1h, FATCAT +329% 1h at 64% buys, OPENFACE $25k 5m), very fresh launches with burst flow (Asteroid at 0.1h old with $213k 5m, OPENFACE at 0.2h), and Bitcoin/quantum puns that have buyers but thin volume (QLAUDIA $606k cap at 68% buys, QBTC 83% buys on only $270 5m, below our $2k floor). Fading: TESLA (-98% 1h, zero 5m buys), VOICES (-76%, zero buys), FAKEBEAR and FUNNY (a few hundred dollars of 5m on $0.5M caps), and LFG (-48%, $148 5m). The dossier's QWOJAK and CALLBALL momentum does not appear in scan_movers, so I'm not using it; the web's political headlines aren't in any mover, so there is no political meta here (V13). Setups to research, not buy: MOONCAT, Asteroid and OPENFACE. Each needs the original-token check (V1, V3), holder, dev and bundle checks, and a written exit before any conviction, and MOONCAT's 1546% run means its exit plan matters most. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - MOONCAT: $1,637,880 1h vol, $735,783 mcap, +1546% 1h  
   CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-- QWOJAK: $481,317 1h vol, $82,012 mcap, +42% 1h  
-  CA `6xHmLC1E6H4q6Zn39L1RNUxGp9K6rVYh4bf43zbRpump`
-- TESLA: $254,049 1h vol, $1,219 mcap, -97% 1h  
-  CA `AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump`
 - Asteroid: $213,022 1h vol, $41,109 mcap, +76% 1h  
   CA `J44KjF1xApBk9E2uQkR8xv3kPnuCjLjMRGWmv1RFpump`
+- TESLA: $183,429 1h vol, $1,197 mcap, -98% 1h  
+  CA `AQiTiTtpnkYwnnJWuGakQWCcLgicEYhhBjd9HBKhpump`
 - OPENFACE: $122,280 1h vol, $45,170 mcap, +92% 1h  
   CA `6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump`
+- Poppy: $54,974 1h vol, $352,372 mcap, -8% 1h  
+  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
