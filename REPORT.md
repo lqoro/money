@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T22:28:43Z (paper trading, never real money)
+Updated 2026-12-11T22:43:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3714 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3718 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-11T22:28:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:27Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 22:43Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:35Z Chadmas (MIGRATED, $408,664 mcap, $2,897 5m vol): PASS at conviction 3, PASS: chasing. Chadmas sits 7% off its $440k peak, which is inside the 10% no-buy band. Also no printed higher low, and the theme is too thin to bottom-buy. (V1, V6)  
+  CA `ACb7gZZvc73phDQfaLxUffHcdBymyiJsGCqioFQrpump`
+- 22:33Z ASI (MIGRATED, $72,464 mcap, $5,476 5m vol): PASS at conviction 2, PASS: this is the second-pool copy of the ASI leader, not the leader. Flow is at 0.73x pace, 5m is $5.5k, and no higher low has printed. Blocker: "split crowd" (V1, V3).  
+  CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
+- 22:29Z DACALY (MIGRATED, $101,884 mcap, $3,725 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `8fDNLYtb2M6Fewnwr5bV23xsTHUh21Q2sTas5FtKpump`
 - 22:14Z METH (MIGRATED, $53,084 mcap, $6,379 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
   CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
 - 22:14Z ASI (DIP, $42,946 mcap, $13,288 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -90,12 +96,6 @@ Updated 2026-12-11T22:28:43Z (paper trading, never real money)
   CA `5p5FkzzevwFzWP4DojxtnK9VAXBsiyASWh2XUF3dpump`
 - 21:55Z CASHPAD (FINAL_STRETCH, $11,897 mcap, $16,813 5m vol): PASS at conviction 2, PASS — CASHPAD is up 69% in 5 minutes at 10x its hourly pace, sitting in a 7-copy cashpad field with zero radar buzz. Chasing a spike with no catalyst (V1, V6).  
   CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
-- 21:47Z ASI (MIGRATED, $74,360 mcap, $3,894 5m vol): PASS at conviction 2, PASS: this ASI is a copy in a 15-coin vamp field, not the leader, with $3.9k of 5m flow at 0.16x pace on a coin that is 100% off its $843M peak. Nothing to buy. (V1, V3, V6)  
-  CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
-- 21:44Z DACALY (MIGRATED, $298,892 mcap, $45,834 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `8fDNLYtb2M6Fewnwr5bV23xsTHUh21Q2sTas5FtKpump`
-- 21:38Z BABYTRUMP (MIGRATED, $57,280 mcap, $63,049 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 28.5% of supply (>20%) (V17)  
-  CA `Du9XqPEsreX3qRWZf7qrNDaHKZD4wGx5SHXEFQebpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,21 +120,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AqwpLaAAxyXoGWBNDB82EnjHTwURRqSWNhhV2fCApump`
   - ran: QUANTICULAR up to 1.87x  
     CA `6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump`
-- bundles over the line: blocked 22, ran 4, dumped 15, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 22, ran 4, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- near the high / chasing: blocked 21, ran 3, dumped 15, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 3, dumped 14, flat 2, open 2 (saving losses: keep it)
   - ran: 401K up to 1.9x  
     CA `6B7QsVr6wCd1WxkwknFxoZAymgA9WaRcscew1Wcnpump`
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
-- RugCheck danger: blocked 18, ran 1, dumped 15, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 18, ran 1, dumped 14, flat 2, open 1 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - other: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
@@ -149,12 +149,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-- dev share over 1%: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
-  - ran: PEQE up to 1.53x  
-    CA `3dvqCcwrP2FLrbHFBpvArf57GAbrChXBTzCXeo82pump`
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
+- dev share over 1%: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
+  - ran: PEQE up to 1.53x  
+    CA `3dvqCcwrP2FLrbHFBpvArf57GAbrChXBTzCXeo82pump`
 
 ## Daily review (2026-12-11, claude-opus-5-5)
 Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9% net against a 9.4% average round-trip cost, so before costs they barely broke even (about +0.5%). Coins that passed the checklist and were turned down by the brain did best: about +4.7% before costs, but -4.6% after. With a spread of about 30 points per trade, the error margin is about 2 points on 199 coins and about 3 points on 94. These rows all come from one day, some coins appear more than once, and the coins are not independent, so confidence is low. Fees eat the edge. Real fills were about $0.86 a trade ($18.83 over 22 trades), the same as this 9.4% model at $10. The question "did would-buys beat passes" can't be answered: the routine model made 0 would-buys out of 94 coins it reviewed. Its passes did beat the checklist failures (-4.6% vs -12.8% net, a gap of only about 1.9 standard errors), but that credits the checklist, not the brain. The brain also passed on 3 of the day's top 5 runners: NOVA at 7.2x, another NOVA at 5.4x and bob at 4.7x. That is hindsight, but it shows it never chose to buy.
@@ -192,16 +192,16 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but the flow is concentrated in a few fresh names and most of the list is already dead. Four themes from scan_movers: (1) Trump-named copies, TRUMP 5p5F ($139k cap, $163k 5m, 82% buys, 0.1h old) and DREAM ($27k cap, $100k 5m, 54% buys), where 5m volume is several times the cap, which looks like a farm or wash until proven otherwise, and the Trump news is negative; (2) animal mascots, CALYPSO "Horse of Dario" ($496k cap, $43k 5m, 70% buys, +443% 1h) and ASI ($42k cap, $30k 5m, 70% buys), rising with real buyers; (3) Bitcoin/quantum mashups (BITPENGU, QSATOSHI) and copies of honse, Up and a second CALYPSO, all at roughly $1-2k cap with zero 5m volume and -91% to -99% in 1h, so the spike-then-collapse pattern is the trap (V1 vamps, V6 triple bounce). Research-only candidates right now: CALYPSO (FecKHJ...) as the horse with volume, ASI as the animal name with the cleanest buy ratio, and TRUMP 5p5F only as a chase-risk look; PASS on DREAM until its volume is explained. The crawler's STRANGERS, KEYSTONE, TENSO and similar names are not in the scan, so I am not treating them as setups. No entry qualifies yet: every name still needs mint/freeze, LP, dev, holder and bundle checks. Any probe is capped at conviction 5, initials at 2x, stop at -30%, out if 5m volume drops under $10k. Paper only, not financial advice.
+Meta right now is Pump.fun animal and mascot names with real buyers: ASI (pumpswap, $43k cap, $13.8k 5m, 72% buys, +86% 1h) and Dario Calypso (DACALY, $105k cap, $3.9k 5m, 50% buys, +43% 1h on $505k of 1h volume, so the flow is fading). Trump-family copies are fading: BABYTRUMP and DREAM have 5m volume near zero, sellers dominate, and they're down 85-88% in 1h, which matches the negative dinner and record-low headlines. The spike-then-collapse launches (TA, Gates, TKNS, down 72-93% with no real 5m flow) are the trap (V1, V6). Research-only today: ASI pumpswap CA CtAh...pump first, since it's the only name clearing $10k 5m with a 72% buy ratio, and check the second ASI Raydium pool (BZQN...) as a possible vamp; Ape (23k 5m, 62% buys, about 12 minutes old, generic name) is a copycat-risk look only. DACALY goes on watch until 5m volume clears $10k. The crawler's TRUMP 5p5F, FecKHJ CALYPSO, BITPENGU and QSATOSHI aren't in scan_movers and its cap figures don't match (DREAM is $2.7k here, not $27k), so I'm ignoring them until verified. No entry yet: mint/freeze, LP, dev, holder and bundle checks are still pending; any probe would be conviction 5, initials at 2x, stop -30%, out if 5m drops under $10k. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CALYPSO: $507,795 1h vol, $605,518 mcap, +89% 1h  
-  CA `FecKHJGmYN5MsvmSxoue8ri4VeJWMCfyiz8jrtgSpump`
-- TRUMP: $451,192 1h vol, $168,503 mcap, +201% 1h  
-  CA `5p5FkzzevwFzWP4DojxtnK9VAXBsiyASWh2XUF3dpump`
-- BABYTRUMP: $243,684 1h vol, $4,144 mcap, -83% 1h  
-  CA `Du9XqPEsreX3qRWZf7qrNDaHKZD4wGx5SHXEFQebpump`
+- DACALY: $505,517 1h vol, $104,712 mcap, +43% 1h  
+  CA `8fDNLYtb2M6Fewnwr5bV23xsTHUh21Q2sTas5FtKpump`
 - ASI: $242,368 1h vol, $43,370 mcap, +86% 1h  
   CA `CtAhCi6TL3XtcSEScSatEnsphjz85jLRM8QinzDspump`
-- DREAM: $212,244 1h vol, $2,442 mcap, -90% 1h  
-  CA `CY7VJjBJQSbzq3e447KAngL6tY3YGHZ8igtx4ardpump`
+- BABYTRUMP: $189,476 1h vol, $4,491 mcap, -88% 1h  
+  CA `Du9XqPEsreX3qRWZf7qrNDaHKZD4wGx5SHXEFQebpump`
+- ASI: $73,188 1h vol, $73,688 mcap, -15% 1h  
+  CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
+- Gates: $56,463 1h vol, $1,583 mcap, -93% 1h  
+  CA `DyMPJwQFiodCU841VmEeYN4Xj8hznfEXy6adCj15pump`
