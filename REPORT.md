@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T02:29:49Z (paper trading, never real money)
+Updated 2026-12-11T02:44:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3513 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3517 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-11T02:29:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:29Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 02:44Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:43Z JIZZMAS2 (FINAL_STRETCH, $16,685 mcap, $2,619 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
+- 02:41Z BITPE (MIGRATED, $1,945,058 mcap, $63,734 5m vol): PASS at conviction 2, PASS: chasing spike. Up 35% on the last 5m, 4.7x hourly pace, 11% off a $2.2M high, $1.9M cap over the probe ceiling. (V1, V6)  
+  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
+- 02:36Z QLAUDIA (MIGRATED, $557,523 mcap, $2,781 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, narrative not rising, first resistance only 1.16x away. Quantum puns are thin. (V1, V6, V13)  
+  CA `5EvEufqrXMHktjVvsZEG1RJPq13tTJvrxvCqRATgpump`
+- 02:32Z MOONDOG (DIP, $113,412 mcap, $88,257 5m vol): PASS at conviction 4, PASS — chasing spike: 5m up 31% on 3.7x hourly pace, no printed higher low, no named catalyst. Clean holders and the volume leader of 24 copies, so it goes on the watchlist, not the bag. (V1, V6)  
+  CA `GgWz1TRAESF3XuEAHmmvpVJV95Uiorwzmp73JZoepump`
+- 02:30Z ABTC (DIP, $33,600 mcap, $2,205 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
+  CA `Ej4nWVYrnvS2VmA4Phb4RUsFqUzFJEqwp8rgFh63pump`
+- 02:30Z BEENZ (FINAL_STRETCH, $16,866 mcap, $3,622 5m vol): PASS at conviction 2, PASS — 5m flow is 30% buys at $3.6k, down 54% off a $37k peak, with a dead story and seven same-name copies. Blocker: flow below pace / no catalyst. (V1, V6, V13)  
+  CA `Fa4HoyvwMUoXo2FFDC7SrsAZDuEEiDvv1vpBygkrcmBw`
 - 02:26Z CLAVTOSHI (MIGRATED, $507,107 mcap, $201,597 5m vol): REJECT, LP only 70% burned/locked (V2, V3, V6)  
   CA `DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump`
 - 02:25Z OPENFACE (MIGRATED, $59,663 mcap, $6,690 5m vol): REJECT, Top 10 hold 35.6% ex-pool (>25%) (V13)  
@@ -84,29 +96,17 @@ Updated 2026-12-11T02:29:49Z (paper trading, never real money)
   CA `DPmTgcDLsiyLVWmEFe4A3gZALuX9nNAQc7HnK5m9pump`
 - 02:23Z MOONCAT (DIP, $446,666 mcap, $25,978 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.31x the hour's pace, under 0.6x)  
   CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-- 02:02Z PUMPCHAN (MIGRATED, $148,991 mcap, $7,552 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
-  CA `2uin5vkWvGf8zMqrFRmFkPjKfMphLKjJDiw1KDTWpump`
-- 02:00Z QWOJAK (MIGRATED, $138,344 mcap, $173,785 5m vol): PASS at conviction 2, PASS — chasing spike, 3.8% off a 5-minute-old high with no printed higher low. Right name, wrong moment. (V1, V6)  
-  CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
-- 01:59Z Poppy (DIP, $352,372 mcap, $3,407 5m vol): PASS at conviction 3, PASS: Poppy is a DIP on a crowded, fading story, and the owner's bottom-buy gate fails on theme pace (0.8x, needs 1x), no rising narrative and no named catalyst. Farm-adjacent ticker field. (V1, V13)  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- 01:39Z OPENFACE (MIGRATED, $47,664 mcap, $24,640 5m vol): REJECT, Top 10 hold 33.3% ex-pool (>25%) (V13)  
-  CA `6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump`
-- 01:38Z MOONCAT (MIGRATED, $681,321 mcap, $114,400 5m vol): PASS at conviction 3, PASS: flow below pace (0.84x) and chasing a +45% 5m spike six minutes off the peak, with 17 same-ticker copies in the field (V1, V6, V13).  
-  CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-- 01:34Z Asteroid (DIP, $43,990 mcap, $211,768 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
-  CA `J44KjF1xApBk9E2uQkR8xv3kPnuCjLjMRGWmv1RFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 62, ran 10, dumped 47, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 60, ran 9, dumped 46, flat 2, open 3 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 32, ran 6, dumped 23, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 23, flat 1, open 3 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
@@ -120,30 +120,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
-- near the high / chasing: blocked 25, ran 5, dumped 19, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 5, dumped 19, flat 1, open 2 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- RugCheck danger: blocked 23, ran 2, dumped 18, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 2, dumped 17, flat 2, open 2 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QNTS up to 1.73x  
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
-- falling knife (code): blocked 15, ran 3, dumped 10, flat 0, open 2 (saving losses: keep it)
-  - ran: SHRINCS up to 2.31x  
-    CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
-  - ran: bob up to 1.59x  
-    CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
-  - ran: BITPE up to 1.72x  
-    CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - bundles over the line: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
+- falling knife (code): blocked 14, ran 2, dumped 10, flat 0, open 2 (saving losses: keep it)
+  - ran: SHRINCS up to 2.31x  
+    CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
+  - ran: bob up to 1.59x  
+    CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
 - other: blocked 12, ran 2, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
@@ -152,7 +150,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 9, ran 1, dumped 5, flat 3, open 0 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
-- thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: smol up to 1.59x  
     CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
 
@@ -199,9 +197,9 @@ Not a quiet tape. Three themes are showing up in scan_movers: cat and dog mascot
   CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
 - CLAVTOSHI: $491,827 1h vol, $507,107 mcap, +469% 1h  
   CA `DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump`
-- Asteroid: $254,919 1h vol, $1,361 mcap, -94% 1h  
-  CA `J44KjF1xApBk9E2uQkR8xv3kPnuCjLjMRGWmv1RFpump`
-- QWOJAK: $245,102 1h vol, $142,792 mcap, +146% 1h  
-  CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
+- MOONDOG: $286,833 1h vol, $119,744 mcap, +49% 1h  
+  CA `GgWz1TRAESF3XuEAHmmvpVJV95Uiorwzmp73JZoepump`
 - OPENFACE: $226,142 1h vol, $58,802 mcap, +150% 1h  
   CA `6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump`
+- BITPE: $161,822 1h vol, $1,945,058 mcap, +88% 1h  
+  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
