@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T12:50:42Z (paper trading, never real money)
+Updated 2026-12-11T13:05:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 287 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3629 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3631 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-11T12:50:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:49Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 13:04Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 12:48Z HIGHER (no setup, $29,856 mcap, $25,492 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 36, ran 7, dumped 24, flat 2, open 3 (saving losses: keep it)
+- flow below pace: blocked 36, ran 7, dumped 25, flat 2, open 2 (saving losses: keep it)
   - ran: TYRION up to 1.51x  
     CA `3spcDfg8zPgWVaZRMdqdzkkvgUsMgpVktFA1vz6Xpump`
   - ran: REVBTC up to 1.68x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
-- near the high / chasing: blocked 25, ran 4, dumped 18, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 4, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
   - ran: Cupsey up to 1.76x  
@@ -139,7 +139,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- other: blocked 15, ran 2, dumped 10, flat 0, open 3 (saving losses: keep it)
+- other: blocked 15, ran 2, dumped 11, flat 0, open 2 (saving losses: keep it)
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
   - ran: Soul up to 1.57x  
@@ -151,7 +151,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-- falling knife / no higher low: blocked 10, ran 2, dumped 5, flat 2, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 2, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
   - ran: QWOJAK up to 1.62x  
@@ -162,18 +162,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
 
-## Daily review (2026-12-10, claude-opus-5-5)
-No edge after costs yet. All 172 settled coins average -5.8% net on the simple plan (1.5x take-profit / -20% stop) against a 9.5% average round-trip cost. No setup or stage comes out positive. Before costs, the coins that passed the checklist (+6.3%), FINAL_STRETCH (+6.3%) and MIGRATED (+4.9%) are slightly positive, so cost is what's killing these trades, not entries. That is the same story as the 22 real trades, where $18.83 of the $25.79 loss was fees and slippage. The routine model made zero would-buys out of 86 reviews, so there is nothing to compare against the coins it passed on. The real comparison is checklist-pass (-3.2%) vs checklist-fail (-8.5%). With n=86 per arm and outcomes spread across roughly -30% to +40%, that 5pp gap is about one standard error, which is noise. DIP is the only result that looks real, and it says don't trade DIP.
-- finding: Costs are bigger than any signal. Average round-trip cost is about 9.5% on every setup (9.5-9.7%). Before costs: all +3.7%, MIGRATED +4.9%, FINAL_STRETCH +6.3%, checklist-pass +6.3%, checklist-fail +1.0%, DIP -10.7%. After costs, every bucket is negative.
-- finding: DIP is bad: n=17, 5.9% ran (1 coin), 70.6% dumped, 0% hit 2x, median peak 1.21x, net -20.2%. It is the worst bucket by far, and 0/17 hitting 2x is hard to blame on noise. It matches the earlier note that dips with fading volume are falling knives.
-- finding: MIGRATED: n=107, 31.8% ran, 57.0% dumped, 24.3% hit 2x, median peak 1.36x, net -4.6%. It's the biggest bucket and closest to break-even after FINAL_STRETCH.
-- finding: FINAL_STRETCH: n=48, 37.5% ran, 62.5% dumped, 27.1% hit 2x, median peak 1.30x, net -3.4%. Highest run rate and highest dump rate together, so the outcomes are all-or-nothing.
-- finding: The checklist helps a little and the sample can't confirm it. Pass: n=86, 34.9% ran, net -3.2%. Fail: n=86, 26.7% ran, net -8.5%. The 5.3pp gap is within about 1 standard error at this n.
-- idea to test: Drop DIP: setup == DIP -> skip. Check it holds on the full week (need n >= 50 DIP to call it closed). If it gets kept in any form, test only drawdown 40-55% with 5m volume >= 1h pace and buy ratio >= 0.55, and expect it to fail.
-- idea to test: Cost gate: skip when estimated round-trip cost for the planned size > 5%. Equivalently, require liquidity above whatever level gives <= 5% cost. Break even before costs is about +5-6%, so this decides whether anything can work. Report net by cost bucket (<5%, 5-10%, >10%).
-- idea to test: Size test: recompute net_pct at $25 and $50 buy sizes. If cost is mostly a fixed per-trade fee, larger size lowers cost %. If it is pool slippage, it won't. Every "is there an edge" answer depends on which one it is.
-- idea to test: Two exit plans side by side on the same price paths: (a) current 1.5x / -20%; (b) sell half at 2x, stop -30%, rest on a trailing 35% from peak, with time stop at 6h. 22.7% hit 2x and the tail reaches 10-24x, so a 1.5x cap may be giving away the only edge. Count the loss when both levels are crossed between samples, as now.
-- idea to test: MIGRATED by mcap band: setup == MIGRATED AND checklist == pass. Compare mcap 30-70k vs 70k-11M (V6 floor). Also compare age_hours <= 2 vs 2-12. Require 5m volume >= $10k in both.
+## Daily review (2026-12-11, claude-opus-5-5)
+Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9% net against a 9.4% average round-trip cost, so before costs they barely broke even (about +0.5%). Coins that passed the checklist and were turned down by the brain did best: about +4.7% before costs, but -4.6% after. With a spread of about 30 points per trade, the error margin is about 2 points on 199 coins and about 3 points on 94. These rows all come from one day, some coins appear more than once, and the coins are not independent, so confidence is low. Fees eat the edge. Real fills were about $0.86 a trade ($18.83 over 22 trades), the same as this 9.4% model at $10. The question "did would-buys beat passes" can't be answered: the routine model made 0 would-buys out of 94 coins it reviewed. Its passes did beat the checklist failures (-4.6% vs -12.8% net, a gap of only about 1.9 standard errors), but that credits the checklist, not the brain. The brain also passed on 3 of the day's top 5 runners: NOVA at 7.2x, another NOVA at 5.4x and bob at 4.7x. That is hindsight, but it shows it never chose to buy.
+- finding: Overall (n=199, 24h): 27.1% hit +50% before -20%, 65.8% hit the stop first, median peak 1.26x, net -8.9%, cost 9.4%. The 9.4% cost is the whole problem; before costs the plan is about flat.
+- finding: DIP is the worst setup: n=19, 5.3% ran (1 coin), 78.9% dumped, median peak 1.06x, net -21.9% (about -12.6% before costs). 1 of 19 still has a wide 95% range (about 0–26%), but it is well below MIGRATED's 29.7%. 'Attention still there' isn't showing up in these entries.
+- finding: MIGRATED: n=145, 29.7% ran, net -7.1%. FINAL_STRETCH: n=35, 28.6% ran, 17.1% hit 2x, net -9.4%. The two are statistically the same, and both lose after costs.
+- finding: By stage: the brain reviewed and passed on n=94 (31.9% ran, 57.4% dumped, net -4.6%). Checklist failures n=105 (22.9% ran, 73.3% dumped, net -12.8%). The checklist is filtering in the right direction. Would-buys: n=0.
+- finding: Across all coins, 25.1% hit 2x at some point, against 27.1% that hit +50% before -20%. So most coins that reached +50% went on to 2x, and some may have hit 2x only after first crossing -20%. A 1.5x target with a -20% stop may sell too early and stop out too early, but this could be order or definition noise (see data_issues).
+- idea to test: Turn off DIP by default. Test only: setup==DIP AND drawdown between 40% and 60% AND flow_ratio(5m vs 1h pace) >= 1.0 AND buy_ratio >= 0.55. If the full week shows under 15% ran, retire the setup.
+- idea to test: Cost gate: est_round_trip_cost_pct <= 5 (or the pool liquidity that implies it). Split brain_passed rows into cost thirds and check whether the ~+4.7% before-cost edge survives in the cheapest third.
+- idea to test: Young migrated window: setup==MIGRATED AND age_hours <= 1 AND 30k <= mcap <= 150k AND checklist passed AND vol_5m >= 10k. Compare with MIGRATED age > 1h. It came out of the top-5 anecdote, so it needs a full week to prove itself.
+- idea to test: Exit grid on the same rows: 1.5x/-20 vs 2x/-20 vs 2x/-30 vs initials at 2x plus a trailing stop. Fill stops at the first sampled price below the stop, not at exactly -20. Accept a variant only if it wins in at least 5 of 7 days, not just on the weekly total.
+- idea to test: Brain conviction gate: log conviction 1–10 even in watch-only and treat conviction >= 5 as would_buy. Compare net for conviction >= 5 vs conviction <= 4 among brain-reviewed coins.
 
 ## Rules it changed from results and skips
 - 11-02 23:38Z tightened: DIP gate: flow at least 0.7x the hourly pace plus a printed higher low (DIPs 0 for 5 (-$6.70), every one bought before the higher low held (HEXN x2, SIS, Something, Leverhedge). The code line is now aligned to the owner's 0.7x.)
@@ -201,13 +201,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 Meta: the only theme with real volume is the "punch" name cluster, and it's concentrated in one coin. Justice for punch ($100k cap, $14.3k 5m, 63% buys, -60% 1h) is the setup to research: a dip that still holds 5m volume. It's a candidate only if it keeps above $10k 5m on the pullback and passes holder, dev and bundle checks. Remember Punch (Raydium, $140k cap, $4.9k 5m, 73% buys, +194% 1h) goes on watch because it's under the volume bar. Fading: the "Justice for" protest names (Poppy at $2k 5m, Liang at $3.4k 5m with 18% buys) and the Little Jack and AICOIN duplicates, which are near-dead with $11 to $17 of 5m volume. The crawler's Little Jack figures ($162k cap, +579% 1h) don't match scan_movers (-99% 1h, $1.8k cap), and its punch cap ($290k) doesn't match $100k, so I'm using scan numbers and treating the crawler's as unverified. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Punch: $319,696 1h vol, $393,837 mcap, +660% 1h  
-  CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
 - パンチ: $114,331 1h vol, $120,616 mcap, -26% 1h  
   CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
-- PETA: $92,075 1h vol, $44,217 mcap, +86% 1h  
-  CA `KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump`
-- Jack: $87,225 1h vol, $1,680 mcap, -100% 1h  
-  CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
 - BITPE: $68,360 1h vol, $1,245,057 mcap, -34% 1h  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
+- Koji: $52,816 1h vol, $132,468 mcap, +188% 1h  
+  CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
+- HIGHER: $43,816 1h vol, $30,165 mcap, +31% 1h  
+  CA `Hp4sbpG5pA7imBupexb31PgkdyfgQqkaTzFmQafUpump`
+- PUNCH: $40,984 1h vol, $122,019 mcap, +11% 1h  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
