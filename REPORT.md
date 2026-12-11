@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T20:58:03Z (paper trading, never real money)
+Updated 2026-12-11T21:13:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 291 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3701 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 290 routine calls and 0 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3702 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-11T20:58:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:57Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 21:12Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:11Z hacked (MIGRATED, $86,834 mcap, $269 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
+- 21:07Z CBUCKS (MIGRATED, $2,237,723 mcap, $6,321 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 20:57Z METH (MIGRATED, $40,098 mcap, $6,501 5m vol): PASS at conviction 3, PASS — bottom buy with no rising story, no catalyst, a 2-hour-old site, and the first target only 1.27x away. Blockers: "no catalyst", "too new", "target too close". (V1, V6, V13)  
   CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
 - 20:40Z CALYPSO (MIGRATED, $55,133 mcap, $51,084 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 83.9% of supply (>20%) (V17)  
@@ -92,10 +96,6 @@ Updated 2026-12-11T20:58:03Z (paper trading, never real money)
   CA `7Er1ixGLadDqxENnVLPQjmS53SDH17GBuQnLUY3kpump`
 - 20:12Z KEYSTONE (MIGRATED, $39,068 mcap, $13,840 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `9pk8nz8SWVvDW6tPz4dDTW7pQrZ7oYY6TWA8fmURqBTC`
-- 20:11Z STRANGERS (FINAL_STRETCH, $11,623 mcap, $21,292 5m vol): PASS at conviction 2, PASS: 5 minutes old, up 600% on the candle at 12x its hourly pace, the seventh copy of the ticker, and the site's domain is 0 days old and doesn't show this CA. That's a chase on a farm-shaped chart (V1, V6, V13).  
-  CA `5yRwXk8mTnPS6GxbFxafmBBgD7EtUaLsA8ZRnRN4pump`
-- 20:10Z hacked (no setup, $66,690 mcap, $3 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6B7QsVr6wCd1WxkwknFxoZAymgA9WaRcscew1Wcnpump`
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
-- bundles over the line: blocked 20, ran 4, dumped 12, flat 1, open 3 (saving losses: keep it)
+- bundles over the line: blocked 20, ran 4, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Meta right now is fresh pumpswap and pump.fun launches under 2h old, riding four themes: Bitcoin/quantum mashups (BITPENGU $299k with 94% buys, QSATOSHI $289k with $51k 5m), Trump (TRUMP $137k on $156k 5m with 85% buys, but only 0.1h old, so treat it as a copy until the CA proves otherwise, while the news flow is negative), animal mascots (Pepe, RentCoin), and a fading trench-joke/Punch cluster (Justice for Punch, Remember Punch, and "had to take profit sir", now $1k with zero 5m). Rising with real flow and passing the cap and 5m gates are STRANGERS ($12k cap, $21.8k 5m, 58% buys, pump.fun bonding curve, 6 min old) and KEYSTONE ($34k Raydium, $13k 5m, 59% buys, 6 min old), both research-only for now; BITPENGU and QSATOSHI pass too but are up about 290-320% in an hour, so they're chase risk and only worth a look if a pullback holds volume. The crawler's TENSO, Goatcoin, Buy and Do Nothing and Bagworker are not in the scan, so I won't name them as setups from this data. This is not quiet; every name still needs mint/freeze, LP, dev, holder and bundle checks before any probe, capped at conviction 5, initials at 2x, stop at -30%, and out if 5m volume drops under $10k. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BITPENGU: $373,989 1h vol, $299,217 mcap, +286% 1h  
-  CA `DzwmSF4KrbPD22VFRFMpaqRMk4H3yBraN5AQMnaupump`
-- Up: $259,951 1h vol, $69,028 mcap, +209% 1h  
-  CA `EzNy6heqTvQbs4P9LghKwSv8bx9hoREG5e7z2dexpump`
-- パンチ: $78,318 1h vol, $4,077 mcap, +41% 1h  
-  CA `7PxZNS5USPWgx9Q5wET8REwyH1GqYUyJkddXFvnkpump`
-- CALYPSO: $75,080 1h vol, $52,398 mcap, +125% 1h  
-  CA `8R8YDsuNAR3Ra5MaGKgkyd4bhapuy1ztehLrqpVJpump`
-- KEYSTONE: $65,641 1h vol, $6,823 mcap, -70% 1h  
+- QSATOSHI: $493,472 1h vol, $1,087 mcap, -98% 1h  
+  CA `WMezW2ZwRvSj3n4oeNyRLWN6yuAEJrYs2bc14edpump`
+- TRUMP: $322,800 1h vol, $1,061 mcap, -98% 1h  
+  CA `3CvrWupdTaTezCMDT9KnoMx2dXHzC7QMEDs89CtNpump`
+- honse: $49,160 1h vol, $3,637 mcap, -84% 1h  
+  CA `A15ZDwjtuDStV3xE6mQ1DysLzXXe4AkCqTmbiU5dpump`
+- KEYSTONE: $44,589 1h vol, $3,468 mcap, -85% 1h  
   CA `9pk8nz8SWVvDW6tPz4dDTW7pQrZ7oYY6TWA8fmURqBTC`
+- パンチ: $39,322 1h vol, $4,668 mcap, -82% 1h  
+  CA `7PxZNS5USPWgx9Q5wET8REwyH1GqYUyJkddXFvnkpump`
