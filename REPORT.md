@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T09:18:23Z (paper trading, never real money)
+Updated 2026-12-11T09:33:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3587 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 3593 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-11T09:18:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:18Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 09:32Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:31Z BITPE (MIGRATED, $1,620,910 mcap, $3,322 5m vol): PASS at conviction 2, PASS. BITPE is a $1.6M parody with 5m flow at 0.64x its hourly pace, inside a 28-copy field running at 0.23x. Blocker: "flow below pace" (V1, V6).  
+  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - 09:12Z PUNCH (MIGRATED, $123,054 mcap, $8,782 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 51.0% of supply (>20%) (V17)  
   CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 - 09:04Z パンチ (MIGRATED, $74,761 mcap, $64,900 5m vol): PASS at conviction 2, PASS: chasing a +107% 5m spike 3.7% off the high, and it's the copy, not the leader (パンチ is). Blockers: "chasing", "chasing spike", "split crowd" (V1, V3, V6).  
@@ -94,12 +96,10 @@ Updated 2026-12-11T09:18:23Z (paper trading, never real money)
   CA `EpZY9EGqnjenvTGy2b93jr9QbyohRZ2RssxDU3z1pump`
 - 08:25Z Bubblana (MIGRATED, $98,410 mcap, $12,383 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3mMr65oMH7rX3JC5igKtbfEcsV3W4J86ejB9FStLpump`
-- 08:12Z Poppy (DIP, $460,074 mcap, $14,634 5m vol): PASS at conviction 3, PASS: chasing spike, mid-range. 5m volume is 4.8x the hourly pace and the entry is about 23% above the printed higher low at $0.000374. Wait for the retrace (V1, V6).  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 60, ran 10, dumped 47, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 10, dumped 46, flat 2, open 1 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: REVBTC up to 1.68x  
@@ -201,13 +201,13 @@ No edge after costs yet. All 172 settled coins average -5.8% net on the simple p
 The tape is not quiet. Two coins clear the $10k 5m bar, and both are the same idea: Justice for punch ($88.8k 5m, 58% buys, $127k cap, 0.4h old) and Rip Punch ($73.2k 5m, 54% buys, $65k cap, 0.2h old), with a third punch name, Remember Punch ($8.6k 5m on Raydium), just under the bar. The rising theme is the fresh "punch" cluster. The "justice for" names are fading (Poppy is 89h old with $3.4k 5m, LIANG is at 17% buys), and the Bitcoin/mining names (BITPE, BMC, HASHEL) and animal jokes (GOAT down 47% in 1h) are dead or fading. Quantum is a small cluster (QGUY at $177 5m) and the Trump dinner headlines don't show up in the tape, so neither is a meta yet. The crawler's summary doesn't match scan_movers: maggie is a $7.7k cap with $227 5m, not $30k/$20k, and Poppy is $3.4k 5m, not $14.7k, so I'm ignoring those claims and maggie is not a setup. Setups to research: Justice for punch and Rip Punch, both up 177% to 434% in 1h, so this is late-chase risk. Holder, dev and bundle checks come first, the exit plan comes before any entry, and no conviction is assigned until they clear. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- パンチ: $570,455 1h vol, $126,842 mcap, +434% 1h  
-  CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
 - パンチ: $178,234 1h vol, $64,651 mcap, +177% 1h  
   CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
-- Poppy: $66,509 1h vol, $442,285 mcap, +17% 1h  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
+- BITPE: $62,689 1h vol, $1,618,620 mcap, +20% 1h  
+  CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
+- パンチ: $51,857 1h vol, $1,105 mcap, -96% 1h  
+  CA `EpZY9EGqnjenvTGy2b93jr9QbyohRZ2RssxDU3z1pump`
 - PUNCH: $38,062 1h vol, $126,657 mcap, +287% 1h  
   CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- maggie: $28,546 1h vol, $7,652 mcap, -57% 1h  
-  CA `23dvPwEZaGZbRgehheAJu2PzM4hk5FFEvAuyBpL1pump`
+- SPRINKLES: $32,318 1h vol, $2,239 mcap, -21% 1h  
+  CA `7U8uD2R7ttyiPHaFhHNQK3jfMCmRvA95Graegmjapump`
