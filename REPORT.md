@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T13:36:45Z (paper trading, never real money)
+Updated 2026-12-11T13:51:49Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 287 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3635 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3638 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-11T13:36:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:35Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 13:51Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 13:35Z pain (MIGRATED, $37,163 mcap, $25,676 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.7% of supply (>20%) (V17)  
@@ -113,13 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: CLAWDE up to 1.58x  
     CA `HScgBMFKFLQnN3LkU4mBmDTfrSiwzRzGT3ZM5a3apump`
-- too new / sniping: blocked 30, ran 11, dumped 19, flat 0, open 0 (mixed)
-  - ran: Engrave up to 1.81x  
-    CA `5Xj6mbahDa2cBVs37GZ1EchDfSqALBwcTdXDW8vSpump`
+- too new / sniping: blocked 29, ran 10, dumped 19, flat 0, open 0 (mixed)
   - ran: one up to 2.58x  
     CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
+  - ran: smol up to 1.59x  
+    CA `DjX2YyVube5P5mRWj6pn22AHMxV3KExyJGGA9fgWpump`
 - near the high / chasing: blocked 24, ran 4, dumped 18, flat 2, open 0 (saving losses: keep it)
   - ran: QC up to 1.98x  
     CA `9bjzgPbgjgmKV7XAf3vaYwwvGDPFPbbR48avTi8Z2bTh`
@@ -201,13 +201,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Trencher, scan_movers read: the Punch name cluster is the only theme stacking real volume. Punch (pumpswap, $209k cap, $396k 1h, 52% buys on 5m, -22% 1h) and Remember Punch (Raydium, $170k cap, +43% 1h) carry it, and Rip Punch ($24k) is a same-name clone at 51% buys. Legacy pepe and animal coins are the second group: Bitcoin Pepe (BITPE, $1.24M cap, 67% buys, $6k 5m) and Cartoon Money (CBUCKS, 86% buys, $2.3k 5m) show buyers still arriving, while PETA is fading (-78% 1h). Fresh pump.fun launches under an hour old (SATGLYPH, $21k cap, $8.8k 5m, 57% buys) are rising, but that is new-pair risk. Fading: the "Justice for" protest names (LIANG at $135k with only $993 on 5m) and joke tickers with dead flow (CALLOUTS, 0% buys, $4 on 5m). Trump and news headlines are not showing up as movers, so I am not treating them as the meta. Setups to research: Punch, only if 5m volume gets back above $10k (it is at $8.3k) and holder, dev and bundle checks pass; Remember Punch as the Raydium follow-on; BITPE if its 5m clears $10k. The crawler's Punch and Little Jack figures don't match scan_movers, so I'm treating them as unverified. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Punch: $395,927 1h vol, $208,567 mcap, -22% 1h  
-  CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
-- HIGHER: $102,669 1h vol, $2,179 mcap, -91% 1h  
-  CA `Hp4sbpG5pA7imBupexb31PgkdyfgQqkaTzFmQafUpump`
 - Koji: $102,524 1h vol, $80,577 mcap, -6% 1h  
   CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
 - HEART: $92,115 1h vol, $49,708 mcap, +109% 1h  
   CA `48NuPJy2MfsU2DTzmQThE7QjcTkAizY37bhwGtVXpump`
-- PETA: $74,306 1h vol, $9,839 mcap, -82% 1h  
-  CA `KksaDsKTHhyAGErLWRUehWKyNjYPha2ayB4myVgpump`
+- パンチ: $70,452 1h vol, $116,416 mcap, -14% 1h  
+  CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
+- HIGHER: $70,186 1h vol, $2,198 mcap, -92% 1h  
+  CA `Hp4sbpG5pA7imBupexb31PgkdyfgQqkaTzFmQafUpump`
+- pain: $65,240 1h vol, $32,337 mcap, +35% 1h  
+  CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
