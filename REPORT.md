@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T04:15:50Z (paper trading, never real money)
+Updated 2026-12-11T04:31:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3530 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 73 coins being followed, 3532 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-11T04:15:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:15Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 04:30Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:21Z MOONCAT (DIP, $86,389 mcap, $13,747 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.43x the hour's pace, under 0.6x)  
+  CA `FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump`
+- 04:16Z QWOJAK (MIGRATED, $444,324 mcap, $4,387 5m vol): PASS at conviction 3, PASS: 5m flow is 0.58x the hourly pace, the price is 19% off its high with no printed higher low, and QLAUDIA leads the 19-copy quantum field. Blocker: flow below pace (V1, V6).  
+  CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
 - 04:13Z Poppy (DIP, $344,030 mcap, $4,181 5m vol): PASS at conviction 3, PASS — no printed higher low: price is sitting on the hour's low ($0.000344 vs $0.000343), and the memorial theme is fading. Pass (V1, V6).  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 - 04:12Z BITPE (MIGRATED, $2,181,408 mcap, $12,393 5m vol): PASS at conviction 3, PASS — flow at 0.66x pace, 9% off a 2-hour-old peak on a $2.2M cap, first resistance only 1.10x away, and the site doesn't show this CA. Blockers: flow below pace, chasing, target too close, big cap no room. (V1, V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-11T04:15:50Z (paper trading, never real money)
   CA `DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump`
 - 03:56Z OPENFACE (DIP, $122,258 mcap, $61,631 5m vol): REJECT, Top 10 hold 34.1% ex-pool (>25%) (V13)  
   CA `6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump`
-- 03:55Z SKETCHY (FINAL_STRETCH, $15,378 mcap, $5,409 5m vol): PASS at conviction 4, PASS: thin story, crowded ticker, no X community, top 10 at 22%. Blocker: no narrative (V1, V6, V13).  
-  CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
-- 03:36Z MOONCAT (DIP, $100,797 mcap, $22,072 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F46b9KbV7XJLYgcPkxXbcrYVVqgm8J9cgUqF9Mbppump`
   - ran: SPATE up to 1.61x  
     CA `MoHJTmimimWxwHWiPBK7NP4KZ9iqJS3kQMUaWbapump`
-- flow below pace: blocked 37, ran 6, dumped 24, flat 1, open 6 (saving losses: keep it)
+- flow below pace: blocked 37, ran 8, dumped 24, flat 1, open 4 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: TYRION up to 1.51x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8YuNnBJytPnkiVZuY68dcFiHudmaSQa7hZKtoTYAH71a`
   - ran: QEYS up to 1.59x  
     CA `4Yx6u4U3xGjpJ9sWya1rZDRDenQr3XhVG42etNfmpump`
-- near the high / chasing: blocked 28, ran 6, dumped 20, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 6, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: LDR up to 1.51x  
     CA `63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump`
   - ran: QC up to 1.98x  
@@ -134,21 +134,23 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BBMpZ9mse6hiG2SyWVBSgZFwNqRQSoZ8PaarMzvZpump`
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- bundles over the line: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
-  - ran: TOEVID19 up to 1.7x  
-    CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
-  - ran: Netunyehu up to 1.65x  
-    CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
-- falling knife (code): blocked 14, ran 3, dumped 10, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 3, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-- falling knife / no higher low: blocked 11, ran 1, dumped 5, flat 3, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
+  - ran: TOEVID19 up to 1.7x  
+    CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
+  - ran: Netunyehu up to 1.65x  
+    CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
+- falling knife / no higher low: blocked 11, ran 2, dumped 5, flat 3, open 1 (saving losses: keep it)
   - ran: Cupsey up to 1.76x  
     CA `8nLYWB1q3aAHuMJznxQJpGgazyWo6uxEKxQchmuypump`
+  - ran: QWOJAK up to 1.62x  
+    CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
 - other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: 401P up to 1.55x  
     CA `4qVQGS7ebgknk1KuJi7RW9Fdtm1UKVUv54a63Uyvpump`
@@ -203,11 +205,11 @@ Not quiet, but the crawler summary doesn't match the scan. MOONDOG, BITPE, QWOJA
 ## Moving most in its scans, last 30 min (1h volume)
 - Minechy: $422,646 1h vol, $96,707 mcap, +123% 1h  
   CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- OPENFACE: $330,308 1h vol, $122,258 mcap, +127% 1h  
-  CA `6LCcrc9yR5K8oY9bquQTYo29SzJNt1XwLpJ2RzGtpump`
+- MOONCAT: $384,595 1h vol, $93,908 mcap, -2% 1h  
+  CA `FS5Uhkqrx2sTpn5fAhsuZcZAqYv1PMFBYkLW1eEdpump`
 - BITPE: $225,922 1h vol, $2,222,613 mcap, +33% 1h  
   CA `4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump`
 - Sasha: $107,067 1h vol, $63,319 mcap, +27% 1h  
   CA `7BFVuprDa5To3WBivJK9QuCHTwpoBHt7rZzCgbbdhigh`
-- CLAVTOSHI: $99,049 1h vol, $304,135 mcap, +5% 1h  
-  CA `DRaaXQnaphZQxbJZH5uQ5bv38MXk7eZh8e8LfFBnpump`
+- QWOJAK: $90,643 1h vol, $422,422 mcap, +27% 1h  
+  CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
