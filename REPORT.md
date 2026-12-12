@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T03:01:19Z (paper trading, never real money)
+Updated 2026-12-12T03:16:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3511 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 60 coins being followed, 3512 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T03:01:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:00Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 03:16Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:15Z hacked (MIGRATED, $170,192 mcap, $602 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 02:54Z ELON (MIGRATED, $64,278 mcap, $15,637 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.8% of supply (>20%) (V17)  
   CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
 - 02:35Z Calypsius (DIP, $216,457 mcap, $3,906 5m vol): PASS at conviction 2, PASS — DIP blocked on theme pace (0.7x, needs 1x) and no catalyst. Site is 2 hours old and doesn't show this CA. Flow is $3.9k, under the $10k bar. (V1, V6, V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-12T03:01:19Z (paper trading, never real money)
   CA `3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump`
 - 02:05Z CLAVICULAR (MIGRATED, $213,373 mcap, $24,713 5m vol): PASS at conviction 2, PASS — flow below pace (5m at 0.79x the hourly average) on a 17-minute-old migration still bleeding off its bond spike, and the site shows "CA TBA". Blocker: "flow below pace" and "too new". (V1, V6)  
   CA `B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump`
-- 02:02Z METH (MIGRATED, $157,629 mcap, $4,331 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
-  CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -135,18 +135,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- falling knife (code): blocked 14, ran 5, dumped 9, flat 0, open 0 (mixed)
-  - ran: SHRINCS up to 2.31x  
-    CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
-  - ran: bob up to 1.59x  
-    CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
-  - ran: MOONCAT up to 1.64x  
-    CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
 - other: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: Soul up to 1.57x  
     CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
+- falling knife (code): blocked 13, ran 4, dumped 9, flat 0, open 0 (saving losses: keep it)
+  - ran: bob up to 1.59x  
+    CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
+  - ran: MOONCAT up to 1.64x  
+    CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
+  - ran: パンチ up to 1.51x  
+    CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
@@ -193,13 +193,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Meta: the trenches are chasing fresh sub-hour coins with joke names, and three themes show up across the scan movers. Trump-named launches (TRUMPMAS: +156% 1h, $72k 5m, 85% buys, 0.2h old), a Bitcoin-rescue joke (CLAVICULAR, "the savior of bitcoin": $54k cap, $17k 5m, 60% buys) and a kitchen-sink joke name (the "bnbxrp...stablecoins" coin: $80k cap, $22k 5m, 64% buys) are rising. Fading: Calypsius (-38% 1h), gat, CRYPTO, Aura, FOOL and mayaworld, all under $10k 5m. BI shows 0 5m volume in the scan, so I'm ignoring the crawler's $31k figure. Setups to research: CLAVICULAR and the kitchen-sink coin under MIGRATED rules (cap over $30k, 5m over $10k, age under 12h), initials at 2x and a stop near -30%. TRUMPMAS fits the numbers, but a political figure's name is a V13 risk until I verify nobody political pushed the CA, so it's research-only. The crawler's Inu/cat cluster (TINU, niggly) isn't in the scan, so it isn't a theme yet. Holder, dev and bundle checks run per coin at research time.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CLAVICULAR: $219,486 1h vol, $1,107 mcap, -99% 1h  
-  CA `B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump`
-- bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins: $146,694 1h vol, $80,183 mcap, +264% 1h  
-  CA `9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V`
-- CLAVICULAR: $134,758 1h vol, $1,137 mcap, -97% 1h  
-  CA `DQWFWnxeQnUh4vMnyTcQR7E1xgr8xPiHToqwPQnnpump`
-- TRUMP: $124,143 1h vol, $10,315 mcap, -57% 1h  
+- TRUMPMAS: $411,433 1h vol, $1,381 mcap, -98% 1h  
+  CA `Bj2eMQrPiW4BDgmYtmppFfuJbrXYMJGVSCup8G7dpump`
+- TRUMP: $135,858 1h vol, $1,546 mcap, -94% 1h  
   CA `X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump`
-- EMZMEQ: $105,083 1h vol, $6,078 mcap, -85% 1h  
-  CA `62xuMzLPm7nrvQ8QKecYYuuv3VwLGVzFjkWjNgdGpump`
+- ELON: $91,164 1h vol, $64,163 mcap, +158% 1h  
+  CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
+- CLAVICULAR: $60,975 1h vol, $1,137 mcap, -97% 1h  
+  CA `DQWFWnxeQnUh4vMnyTcQR7E1xgr8xPiHToqwPQnnpump`
+- CLAVICULAR: $51,899 1h vol, $1,107 mcap, -99% 1h  
+  CA `B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump`
