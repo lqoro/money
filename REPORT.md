@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T05:47:08Z (paper trading, never real money)
+Updated 2026-12-12T06:02:22Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 287 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3542 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3544 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-12T05:47:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:46Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 06:01Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 05:41Z Pablo (FINAL_STRETCH, $18,486 mcap, $13,973 5m vol): PASS at conviction 4, PASS — up 492% in 1h, 12 minutes old, 17 copies in the 'pablo' field and top 10 at 20.7%. Nothing printed yet to buy against. Blocker: chasing spike, no higher low, target too close. (V1, V6, V13)  
@@ -127,14 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- near the high / chasing: blocked 19, ran 2, dumped 13, flat 3, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
+  - ran: JIZZMAS2 up to 1.83x  
+    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
+- near the high / chasing: blocked 18, ran 2, dumped 12, flat 3, open 1 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
-- RugCheck danger: blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
-  - ran: JIZZMAS2 up to 1.83x  
-    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - falling knife (code): blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Meta in the trenches right now is fresh pump.fun launches under about 1 hour old with 60%+ buy ratios, not the news narratives (Trump dinner, quantum, ZK never show up in the scan). Winners are young and small: Pablo ($18k cap, $14k 5m, 64% buys, +492% 1h), Pumpbeans ($8k, $8.8k 5m, 69% buys) and BEAT/Heartbeat ($49k, $70k 5m, 61% buys, pumpswap, age 0h). Fading are the holiday and Trump names (TRUMPMAS -98%) and the animal/doge jokes (HORSE -99.7%, Pump Cat -51%, doge64 -33% 1h), so the name style alone is not a signal, and ASTRA and ELON are dead in the scan (about $1k cap, zero 5m), which contradicts the crawler's ASTRA figures, so I'm discarding that setup. Setups I'd research now: BEAT under MIGRATED rules (age, cap and 5m volume pass on paper, initials at 2x, stop around -30%), and Pablo as a FINAL_STRETCH probe only if its 5m volume holds above $10k on the way to the ~$34k bond. Holder, dev and bundle checks run on each before any entry, and MoonPepe ($582k, $4k 5m) is a chase, not a setup.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TRUMPMAS: $72,143 1h vol, $1,145 mcap, -99% 1h  
-  CA `Fcf4vhsQqrQYkh3s9G2nDU1xjcj41B8uQWRcWh7dpump`
-- BEAT: $70,331 1h vol, $49,463 mcap, +96% 1h  
-  CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
-- ASTRA: $69,146 1h vol, $1,261 mcap, -98% 1h  
-  CA `2WHtcNTBskhj3WRwcHdMiGD3jw4vnGoKDcqhrz61pump`
-- HORSE: $60,504 1h vol, $1,111 mcap, -100% 1h  
-  CA `7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump`
+- WIN: $99,922 1h vol, $5,279 mcap, -11% 1h  
+  CA `CAGWr7LFunFrwi2Xvdzp1p93u6PirxVTP69g55eWpump`
+- MoonPepe: $61,633 1h vol, $1,177 mcap, -100% 1h  
+  CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
 - Pablo: $56,636 1h vol, $18,486 mcap, +492% 1h  
   CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
+- HORSE: $51,597 1h vol, $1,109 mcap, -100% 1h  
+  CA `7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump`
+- ELON: $26,433 1h vol, $1,356 mcap, -97% 1h  
+  CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
