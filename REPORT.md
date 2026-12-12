@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T11:04:59Z (paper trading, never real money)
+Updated 2026-12-12T11:20:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3593 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 0 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 3597 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T11:04:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:04Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 11:19Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:18Z hacked (MIGRATED, $356,735 mcap, $6,366 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 10:34Z POINTLESS (MIGRATED, $72,439 mcap, $26,140 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
   CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 - 10:17Z hacked (MIGRATED, $363,603 mcap, $6,005 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -94,8 +96,6 @@ Updated 2026-12-12T11:04:59Z (paper trading, never real money)
   CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
 - 09:19Z COT (FINAL_STRETCH, $12,717 mcap, $8,392 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
   CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
-- 09:17Z HOU (FINAL_STRETCH, $13,241 mcap, $2,528 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
-  CA `FVuNqGm8f7xh21h7FKKeS2R6BqYLHiSmL5oAq7G6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Not quiet, but the flow is concentrated and most of the hourly pumps are fading. The animal and talking-character names are dumping (SIPHON -83% 1h, WDOG -19%, HOU -31%, Talking Ezra -12%), and the AI-branded names went worse (The AI Pizza -87%, Chain Of Thought -81%), so treat those as dump-and-fade. The finance and nothing-jokes are the ones holding: POINTLESS is +48% 1h with 60% buys on $28k 5m, and Market Maker is +26% on thin 5m volume. Setup to research, not buy yet: POINTLESS is the only mover clearing the $10k 5m bar on the scan, and it fits the MIGRATED rules (pumpswap, under 12h, $64k cap), so run the full checklist and size at most a probe at 5-6 conviction with a stop near -30%. Passing on SCORCH (scan shows $38 5m, the crawler's $12.3k doesn't match) and HOU (5m $1k, under the bar). The Trump/gala story (TRUMPMAS) isn't in the scan data, so I'm not trading it from the news; the crawler's numbers conflict with the scan, so the scan wins. Old revivals like BRUCE (0% buys on 5m) and Poppy are dead flow.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- POINTLESS: $76,295 1h vol, $63,827 mcap, +48% 1h  
-  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
-- COT: $40,064 1h vol, $4,212 mcap, -82% 1h  
-  CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
-- CLAVICULAR: $27,430 1h vol, $106,910 mcap, +7% 1h  
-  CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
-- SIPHON: $24,244 1h vol, $1,859 mcap, -92% 1h  
+- Imani: $19,989 1h vol, $1,951 mcap, -1% 1h  
+  CA `28jR6yJiWtDfXLEqnqygznCCyHroUCacVqxaT5ghpump`
+- SIPHON: $15,164 1h vol, $1,990 mcap, -86% 1h  
   CA `HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN`
-- Pizza: $21,789 1h vol, $3,364 mcap, -91% 1h  
+- COT: $14,264 1h vol, $5,316 mcap, -40% 1h  
+  CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
+- MM: $12,692 1h vol, $18,536 mcap, +24% 1h  
+  CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
+- Pizza: $10,348 1h vol, $2,694 mcap, -86% 1h  
   CA `GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa`
