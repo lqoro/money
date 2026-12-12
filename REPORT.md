@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T02:00:37Z (paper trading, never real money)
+Updated 2026-12-12T02:15:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3501 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 64 coins being followed, 3504 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,33 +73,33 @@ Updated 2026-12-12T02:00:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:00Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 02:14Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 02:14Z CLAVICULAR (MIGRATED, $50,992 mcap, $15,715 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 87.6% of supply (>20%) (V17)  
+  CA `DQWFWnxeQnUh4vMnyTcQR7E1xgr8xPiHToqwPQnnpump`
+- 02:14Z hacked (MIGRATED, $147,756 mcap, $449 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
+- 02:08Z RIPP (FINAL_STRETCH, $16,715 mcap, $7,000 5m vol): PASS at conviction 2, PASS: chasing spike, sellers dominate. RIPP is up 935% in an hour, 5m is +35% with 244 buys against 779 sells. Blocker: "chasing spike". (V1, V6)  
+  CA `HKchiStsfVq2nGRt2LLe7rknigjrUkZoanGmrweWpump`
+- 02:05Z TINU (DIP, $175,517 mcap, $10,880 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
+  CA `3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump`
+- 02:05Z CLAVICULAR (MIGRATED, $213,373 mcap, $24,713 5m vol): PASS at conviction 2, PASS — flow below pace (5m at 0.79x the hourly average) on a 17-minute-old migration still bleeding off its bond spike, and the site shows "CA TBA". Blocker: "flow below pace" and "too new". (V1, V6)  
+  CA `B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump`
+- 02:02Z METH (MIGRATED, $157,629 mcap, $4,331 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
+  CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
+- 02:01Z FRIENDS (FINAL_STRETCH, $11,837 mcap, $5,164 5m vol): PASS at conviction 3, PASS: one bundle cluster holds 13.1% and the coin is up 558% in an hour with a saw-tooth chart. Chasing a spike with six copies of its name (V13, V3).  
+  CA `2b95VpWdCN7QsR6LfjEJB7TBQ3wWvvTCAwypEsqHpump`
 - 01:45Z EMZMEQ (MIGRATED, $35,106 mcap, $11,151 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
   CA `62xuMzLPm7nrvQ8QKecYYuuv3VwLGVzFjkWjNgdGpump`
 - 01:44Z niggly (MIGRATED, $33,405 mcap, $5,226 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump`
 - 01:39Z Calypsius (MIGRATED, $339,363 mcap, $6,347 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.36x the hourly average, $6.3k under the $10k bar), and no printed higher low after a vertical run from $50 to $386k in under an hour. Ride is over for now. (V1, V6)  
   CA `GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump`
-- 01:30Z mayaworld (FINAL_STRETCH, $18,949 mcap, $5,556 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
-  CA `8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump`
-- 01:23Z Aura (FINAL_STRETCH, $17,459 mcap, $2,653 5m vol): PASS at conviction 2, PASS: 14-copy "aura" vamp field with theme flow at 0.53x pace and this coin's 5m at 0.56x pace. Blocker "flow below pace," with a 949% 1h spike on top. Fresh pump.fun copy, no story. (V1, V3, V6)  
-  CA `8c4TSMwkhxyGtoFH1J1eiAvFfoEa1Y6iPCbit3NGpump`
-- 01:21Z TA (MIGRATED, $510,973 mcap, $7,313 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 30.5% of supply (>20%) (V17)  
-  CA `Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU`
-- 01:20Z TINU (MIGRATED, $302,710 mcap, $39,790 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump`
-- 01:19Z Glyph (MIGRATED, $64,031 mcap, $13,711 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
-  CA `3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD`
-- 01:17Z METH (DIP, $101,385 mcap, $3,075 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
-  CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
-- 01:13Z hacked (MIGRATED, $124,225 mcap, $415 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 10, dumped 46, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 9, dumped 46, flat 1, open 3 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: ANI up to 2.67x  
@@ -113,40 +113,40 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 25, ran 5, dumped 20, flat 0, open 0 (saving losses: keep it)
-  - ran: lil up to 1.97x  
-    CA `AqwpLaAAxyXoGWBNDB82EnjHTwURRqSWNhhV2fCApump`
+- too new / sniping: blocked 25, ran 4, dumped 20, flat 0, open 1 (saving losses: keep it)
   - ran: QUANTICULAR up to 1.87x  
     CA `6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump`
   - ran: DEBTDOG up to 1.87x  
     CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
-- bundles over the line: blocked 22, ran 4, dumped 15, flat 2, open 1 (saving losses: keep it)
+  - ran: NYX up to 1.63x  
+    CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
+- bundles over the line: blocked 23, ran 4, dumped 15, flat 2, open 2 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- RugCheck danger: blocked 20, ran 1, dumped 18, flat 1, open 0 (saving losses: keep it)
-  - ran: JIZZMAS2 up to 1.83x  
-    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- near the high / chasing: blocked 18, ran 2, dumped 12, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 2, dumped 12, flat 2, open 4 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
-- other: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
-  - ran: Soul up to 1.57x  
-    CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
-  - ran: BF up to 1.91x  
-    CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
-- falling knife (code): blocked 13, ran 5, dumped 8, flat 0, open 0 (mixed)
+- RugCheck danger: blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
+  - ran: JIZZMAS2 up to 1.83x  
+    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
+- falling knife (code): blocked 14, ran 5, dumped 8, flat 0, open 1 (mixed)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
+- other: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
+  - ran: Soul up to 1.57x  
+    CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
+  - ran: BF up to 1.91x  
+    CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
@@ -193,13 +193,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Meta: sub-hour animal and dog launches are the only theme pulling broad buyers right now. The Inu dog cluster is TINU (Two Inu, 0.2h old, $294k cap, $32k 5m, 68% buys) and BI (Blockchain Inu, $5k cap, $31k 5m). niggly (nigglykitty, $28k cap, $8.6k 5m, 54% buys) is the cat. mayaworld, Aura and Glyph are sub-hour name launches with 1h moves of +992%, +949% and +38%. Fading: gat, Snowball, got and CRYPTO are down 88-95% in an hour on under $400 of 5m volume, and CALYPSO is sliding. Setups to research now: TINU and Glyph under the MIGRATED rules (age under 12h, cap over $30k, 5m over $10k), with initials at 2x and a stop around -30%. niggly, mayaworld and Aura go on watch until 5m volume clears $10k with buyers holding. BI's 5m volume is six times its cap, which looks like a farm until proven otherwise. TA (Trump Accounts) is $519k cap, $6.2k 5m, -1.7% 1h; the crawler's $454k and $17.7k figures don't match the scan, so I'm using the scan numbers. TA is research-only until the launcher is verified and the political-figure rule (V13) is cleared. Holder, dev and bundle checks run per coin at research time.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Calypsius: $214,390 1h vol, $350,420 mcap, +589% 1h  
-  CA `GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump`
-- FOOL: $101,428 1h vol, $33,756 mcap, +142% 1h  
-  CA `3LwNAHJQXqYxQFxk7Vpb45yUMDvBBDu5oZEZz15f6Jhu`
-- CRYPTO: $69,038 1h vol, $4,261 mcap, -94% 1h  
-  CA `CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS`
-- mayaworld: $69,000 1h vol, $18,949 mcap, +992% 1h  
-  CA `8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump`
-- BI: $61,538 1h vol, $2,900 mcap, +50% 1h  
+- TINU: $607,415 1h vol, $173,813 mcap, +143% 1h  
+  CA `3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump`
+- CLAVICULAR: $380,188 1h vol, $221,735 mcap, +237% 1h  
+  CA `B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump`
+- CLAVICULAR: $98,803 1h vol, $53,712 mcap, +122% 1h  
+  CA `DQWFWnxeQnUh4vMnyTcQR7E1xgr8xPiHToqwPQnnpump`
+- BI: $61,980 1h vol, $2,050 mcap, +6% 1h  
   CA `B3rUkxcA9ex3TTUuYE6GuxjedW7CdqxA3KyYABazM5EA`
+- METH: $35,676 1h vol, $157,629 mcap, +152% 1h  
+  CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
