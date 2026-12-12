@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T18:40:05Z (paper trading, never real money)
+Updated 2026-12-12T18:56:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 247 routine calls and 0 plan-limit hits in 48h
-- Watch log: 30 coins being followed, 3637 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 248 routine calls and 0 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 3638 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-12T18:40:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:39Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 18:54Z: 5 coins, 4 with pairs, 2 passed the market filters, 2 researched
 
 ## Coins it looked at, and why it passed
+- 18:55Z CBUCKS (DIP, $2,354,910 mcap, $209 5m vol): REJECT, 5m volume $209 is dead (<$2,000) (V1)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 18:55Z MOUTH  (FINAL_STRETCH, $11,916 mcap, $32,182 5m vol): PASS at conviction 3, PASS: MOUTH is a 4-minute-old pump.fun curve coin whose whole hour of volume landed in the last 5 minutes (12x pace, +616%). That's a spike, not a pullback, with no printed higher low, no catalyst and a 1.9-day-old site (blocker: "chasing spike"). (V1, V6)  
+  CA `DjgKHv532umm8jqEHSDqPyPiTzs4UrbmoufJrC6gpump`
+- 18:47Z GULP (MIGRATED, $83,061 mcap, $34,261 5m vol): PASS at conviction 2, PASS — GULP is a 0.4-hour-old pump.fun clone that just spiked +336% on 5m with 3.4x its hourly pace and sellers ahead of buyers (49% buys). Chasing spike, flow below theme pace, and the project site is a "demo · simulated market" on a day-old domain. That's a farm until proven otherwise (V1, V6, V13  
+  CA `6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP`
+- 18:44Z BINARY (FINAL_STRETCH, $18,391 mcap, $13,260 5m vol): PASS at conviction 2, PASS: BINARY is up 747% in an hour and 31% in the last 5 minutes, 24 minutes old, on the bonding curve. That's a spike, not a pullback. Chasing spike, no higher low, no catalyst (V1, V6).  
+  CA `HCp42vKqxUMfjFvvRmLF56bYs1mBcTGBeS3ZdtCpump`
 - 18:27Z hacked (MIGRATED, $357,253 mcap, $1,264 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 18:11Z CRAP (FINAL_STRETCH, $15,303 mcap, $34,284 5m vol): PASS at conviction 2, PASS: six minutes old, up 761% in an hour, 5m volume 6.8x its hourly pace, and no printed higher low. Blockers "too new" and "chasing spike". Let it base first (V1, V6).  
@@ -88,18 +96,10 @@ Updated 2026-12-12T18:40:05Z (paper trading, never real money)
   CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 - 17:31Z HALF (FINAL_STRETCH, $17,288 mcap, $7,594 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
   CA `BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ`
-- 17:28Z HERTZLINE (FINAL_STRETCH, $19,799 mcap, $14,732 5m vol): REJECT, Top 10 hold 28.9% ex-pool (>25%) (V13)  
-  CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
-- 17:15Z Godball (FINAL_STRETCH, $19,012 mcap, $22,635 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
-  CA `AYwCeNrdoauFq3Y9hAfiLhKaEqq6G8Zu8MdTKC8Bpump`
-- 17:14Z モエ (DIP, $60,930 mcap, $8,055 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
-  CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
-- 16:43Z WIKIPAD (FINAL_STRETCH, $13,830 mcap, $12,723 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `wikiwzPhBpDAyWWCufyEYFu1Ua13ZeaVk12LtPYELCB`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 7, dumped 52, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 60, ran 7, dumped 52, flat 0, open 1 (saving losses: keep it)
   - ran: fartball up to 2.03x  
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
   - ran: DOTSPAD up to 1.78x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
   - ran: keith up to 1.79x  
     CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
-- too new / sniping: blocked 29, ran 7, dumped 22, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 30, ran 7, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: NYX up to 1.63x  
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
   - ran: Jack up to 1.59x  
@@ -123,18 +123,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 19, ran 1, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- bundles over the line: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
-  - ran: memecoins up to 1.6x  
-    CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-  - ran: pain up to 1.82x  
-    CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
-- near the high / chasing: blocked 16, ran 3, dumped 9, flat 3, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 18, ran 3, dumped 9, flat 3, open 3 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
+- bundles over the line: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
+  - ran: memecoins up to 1.6x  
+    CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
+  - ran: pain up to 1.82x  
+    CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
 - falling knife (code): blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
@@ -142,13 +142,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: パンチ up to 1.72x  
     CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
-- other: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
+- other: blocked 12, ran 2, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
 - dev share over 1%: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 5, ran 1, dumped 3, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 6, ran 1, dumped 3, flat 1, open 1 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
 
@@ -191,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 The trenches are awake but thin: flow is concentrated in a few coins, so this is not quiet. Two themes are rising: animal mascots, led by Snowball the Squirrel ($32.5k on 5m, 56% buys, but about six minutes old with its whole hour of volume inside those five minutes), and fresh pump.fun launches with cheeky names (HERTZLINE at $14.7k on 5m with 57% buys, HALF at $8.2k), both under 20 minutes old on the bonding curve near $20k and up roughly 800-1,000% in an hour. Tech/network names (QSD, ENQR, BLOX, WIKIPAD) and the joke/news names (POINTLESS, INFERNO, Poppy) are fading, with 5m flow between $36 and $2.2k. Setups: Snowball is the one to research now under the MIGRATED rules (age under 12h, mcap over $30k, 5m over $10k), a probe at most if holder and bundle checks come back clean; HERTZLINE is a WATCH, not an entry, because it's a brand-new curve coin far below bond that already ran about 10x in an hour; HALF fails the $10k 5m bar. Pass WLFI (a name copy of a politically linked real project, down 85% in an hour), and note the crawler summary is wrong on the array: WIKIPAD shows $36 on 5m and -93% in 1h, not +75% on $11.9k, and PUMPMAS, CBUCKS, XARA and the others aren't in the array at all.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Snowball: $230,940 1h vol, $13,553 mcap, -44% 1h  
+- Snowball: $243,707 1h vol, $23,887 mcap, -1% 1h  
   CA `8MdBoZgUjXdTE7icww6m4CiP9UBsEgExHmZyDY3Bpump`
-- HERTZLINE: $132,896 1h vol, $20,040 mcap, -29% 1h  
+- GULP: $123,475 1h vol, $84,543 mcap, +257% 1h  
+  CA `6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP`
+- HERTZLINE: $77,914 1h vol, $21,528 mcap, -52% 1h  
   CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
-- CRAP: $61,754 1h vol, $14,719 mcap, +728% 1h  
-  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
-- WLFI: $38,544 1h vol, $2,472 mcap, -89% 1h  
-  CA `FU433KZBPdoXEw9HeL3SKDR4ePPrm1h9Wfyxfz3Spump`
-- BINARY: $23,827 1h vol, $8,635 mcap, +298% 1h  
+- BINARY: $39,741 1h vol, $18,391 mcap, +747% 1h  
   CA `HCp42vKqxUMfjFvvRmLF56bYs1mBcTGBeS3ZdtCpump`
+- MOUTH : $33,595 1h vol, $14,978 mcap, +800% 1h  
+  CA `DjgKHv532umm8jqEHSDqPyPiTzs4UrbmoufJrC6gpump`
