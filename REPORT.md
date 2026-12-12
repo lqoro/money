@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T16:38:42Z (paper trading, never real money)
+Updated 2026-12-12T16:54:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 257 routine calls and 0 plan-limit hits in 48h
-- Watch log: 27 coins being followed, 3630 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 29 coins being followed, 3630 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-12T16:38:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:38Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 16:53Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:43Z WIKIPAD (FINAL_STRETCH, $13,830 mcap, $12,723 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `wikiwzPhBpDAyWWCufyEYFu1Ua13ZeaVk12LtPYELCB`
+- 16:40Z Poppy (MIGRATED, $175,346 mcap, $3,796 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
+  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 - 16:23Z QSD (MIGRATED, $76,130 mcap, $2,493 5m vol): REJECT, Dev holds 20.0% (>1%) (V13, V17)  
   CA `C2725ZXzr2E1iTSfjJtaT1k7jiMai1NC6wnK2aukfray`
 - 16:17Z ADAM (MIGRATED, $306,646 mcap, $4,347 5m vol): PASS at conviction 3, PASS: flow at 0.64x pace, no printed higher low, and it's one of 22 ADAM copies with no news behind it. (V1, V6)  
@@ -92,14 +96,10 @@ Updated 2026-12-12T16:38:42Z (paper trading, never real money)
   CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 - 15:03Z Poppy (MIGRATED, $148,915 mcap, $4,512 5m vol): PASS at conviction 4, PASS: Poppy is 63% off its high with no printed higher low, a 17-ticker field, and a bottom-buy story that isn't rising on my radar. Wait for a base. (V1, V6, V13)  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- 14:46Z ADAM (MIGRATED, $309,094 mcap, $2,833 5m vol): PASS at conviction 2, PASS: flow at 0.46x pace, $2.8k on the 5m, a bounce with no printed higher low, and a fading bitcoin-bull theme with a bigger same-ticker coin. Blocker: "flow below pace" and "no breakout". Not a probe. (V1, V6)  
-  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
-- 14:45Z BSP (MIGRATED, $41,766 mcap, $16,871 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
-  CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 60, ran 7, dumped 51, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 7, dumped 51, flat 1, open 2 (saving losses: keep it)
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
   - ran: fartball up to 2.03x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
-- RugCheck danger: blocked 19, ran 1, dumped 16, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 16, flat 2, open 1 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - bundles over the line: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
@@ -188,16 +188,16 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet: the movers are doing real volume, but the meta is young and mostly sub-hour pump.fun launches with 60%+ buys. Where the crawler and the scan array disagree, I'm going by the array. Two themes repeat: (1) joke and face launches like IVY ($11.4k 5m on a $9.3k cap, +443% in 1h, 61% buys), with :D, PVE and LP already fading (PVE -85%, zero 5m buys); and (2) pop-culture and cartoon names: BSP (Bart Simpson Pattern), CBUCKS (Cartoon Money, $2.1M cap, flat) and Poppy (Justice For Poppy, 5 days old, -16%, 33% buys), with BLOX (-59%) fading. Trump and dinner headlines don't show up in the movers, so the news isn't the trench meta right now. Setups: nothing passes. IVY has the only real 5m flow under $10k, but it's under an hour old and up 443%, so it's too young and too hot; PASS under the new-pair rules. BSP doesn't fit MIGRATED either: the array shows an $18k cap and $612 of 5m volume, not the crawler's $42k and $17k, so it fails the $30k cap and $10k volume bars.
+Trencher: The trenches are not quiet, but flow is thin and rotating. Four themes show up in scan_movers. Pop-culture and cartoon names are rising or holding: WIKIPAD is up 75% in 18 minutes on $11.9k 5m with 59% buys, Poppy (five days old) still shows $3.8k 5m, and CBUCKS is flat with $35 5m. Tech and network names are mixed: QSD is up 126% on $2.9k 5m, while METH and HASHCASH have almost no 5m flow. Joke, holiday and face launches are fading fast: PUMPMAS is down 88% (the holiday meta is already past), BLOX is down 84%, and IVY's array figures show $509 5m and -3%, not the crawler's $11.4k and +443%. Dead 5m flow shows up in XARA, PumpFree, ENQR and RAIDB. I'm using the array numbers over the crawler's, and I'm ignoring BSP, which isn't in the array at all. Setup: WIKIPAD is the only one to research, and it's a WATCH, not an entry: it's 18 minutes old on the pump.fun curve, far below bond, and too hot to chase under the new-pair rules (V1). QSD fails the $10k 5m bar and the rest have no flow. Verdict: PASS on everything right now.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ADAM: $81,733 1h vol, $315,141 mcap, +27% 1h  
-  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
-- WIKIPAD: $51,213 1h vol, $9,330 mcap, +19% 1h  
+- PUMPMAS: $202,042 1h vol, $3,122 mcap, -88% 1h  
+  CA `DzvRonwvCw2pEQwhYPWsDX43ck2adHqZDhNQdiE8FXL4`
+- BLOX: $117,481 1h vol, $8,640 mcap, -84% 1h  
+  CA `BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox`
+- WIKIPAD: $71,682 1h vol, $13,711 mcap, +75% 1h  
   CA `wikiwzPhBpDAyWWCufyEYFu1Ua13ZeaVk12LtPYELCB`
-- IVY: $46,553 1h vol, $7,924 mcap, -18% 1h  
+- モエ: $51,341 1h vol, $65,727 mcap, -3% 1h  
+  CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
+- IVY: $28,870 1h vol, $8,415 mcap, -3% 1h  
   CA `4a6KBcAjVJL1FCVNL9pJtDJbVrqjAfajTnbmXpwtpump`
-- POINTLESS: $21,725 1h vol, $41,408 mcap, -18% 1h  
-  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
-- QSD: $15,584 1h vol, $66,354 mcap, +126% 1h  
-  CA `C2725ZXzr2E1iTSfjJtaT1k7jiMai1NC6wnK2aukfray`
