@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T10:49:47Z (paper trading, never real money)
+Updated 2026-12-12T11:04:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
-- Watch log: 41 coins being followed, 3589 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 37 coins being followed, 3593 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-12T10:49:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:49Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 11:04Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:34Z POINTLESS (MIGRATED, $72,439 mcap, $26,140 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
@@ -99,13 +99,13 @@ Updated 2026-12-12T10:49:47Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 8, dumped 52, flat 1, open 0 (saving losses: keep it)
-  - ran: RUNEBELL up to 1.54x  
-    CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
+- top 10 over 25%: blocked 58, ran 7, dumped 50, flat 1, open 0 (saving losses: keep it)
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
   - ran: fartball up to 2.03x  
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
+  - ran: DOTSPAD up to 1.78x  
+    CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
 - flow below pace: blocked 37, ran 7, dumped 28, flat 1, open 1 (saving losses: keep it)
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
@@ -144,12 +144,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
-- other: blocked 15, ran 2, dumped 13, flat 0, open 0 (saving losses: keep it)
+- other: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
-- thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
 - falling knife / no higher low: blocked 5, ran 2, dumped 3, flat 0, open 0 (mixed)
@@ -199,11 +199,11 @@ Not quiet, but the flow is concentrated and most of the hourly pumps are fading.
 ## Moving most in its scans, last 30 min (1h volume)
 - POINTLESS: $76,295 1h vol, $63,827 mcap, +48% 1h  
   CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
-- Pizza: $72,685 1h vol, $3,183 mcap, -87% 1h  
-  CA `GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa`
-- COT: $39,269 1h vol, $4,464 mcap, -81% 1h  
+- COT: $40,064 1h vol, $4,212 mcap, -82% 1h  
   CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
 - CLAVICULAR: $27,430 1h vol, $106,910 mcap, +7% 1h  
   CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
-- SIPHON: $23,412 1h vol, $3,919 mcap, -83% 1h  
+- SIPHON: $24,244 1h vol, $1,859 mcap, -92% 1h  
   CA `HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN`
+- Pizza: $21,789 1h vol, $3,364 mcap, -91% 1h  
+  CA `GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa`
