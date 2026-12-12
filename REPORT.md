@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T03:31:34Z (paper trading, never real money)
+Updated 2026-12-12T03:46:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3516 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 62 coins being followed, 3518 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-12T03:31:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:30Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 03:46Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:42Z MoonPepe (MIGRATED, $638,622 mcap, $56,195 5m vol): REJECT, Top 10 hold 30.4% ex-pool (>25%) (V13)  
+  CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
+- 03:41Z Gomer (FINAL_STRETCH, $16,947 mcap, $6,284 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `VmLWTrsGcBbecfkGwp37i8spRWNpnSEui8GPcJypump`
+- 03:40Z ELON (DIP, $81,706 mcap, $29,140 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 98.8% of supply (>20%) (V17)  
+  CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
+- 03:38Z CBUCKS (MIGRATED, $2,253,863 mcap, $2,536 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 03:28Z Hamunigiri (MIGRATED, $31,741 mcap, $6,984 5m vol): PASS at conviction 3, PASS — 4.3x hourly pace on 5m after a fresh spike, 17 minutes old, no printed higher low. Blocker: chasing spike (V1, V6).  
   CA `8QopQTKF7BQtWDofFKPk9VFy5XKPz4zFu6DRoBaWuoxS`
 - 03:21Z Calypsius (MIGRATED, $475,544 mcap, $6,192 5m vol): PASS at conviction 3, PASS: mid-range, target too close, and no catalyst. One coin's lore, a site with no CA, and a domain 2.4 hours old. Farm-shaped until proven otherwise (V1, V3, V13).  
@@ -88,18 +96,10 @@ Updated 2026-12-12T03:31:34Z (paper trading, never real money)
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 02:54Z ELON (MIGRATED, $64,278 mcap, $15,637 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.8% of supply (>20%) (V17)  
   CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
-- 02:35Z Calypsius (DIP, $216,457 mcap, $3,906 5m vol): PASS at conviction 2, PASS — DIP blocked on theme pace (0.7x, needs 1x) and no catalyst. Site is 2 hours old and doesn't show this CA. Flow is $3.9k, under the $10k bar. (V1, V6, V13)  
-  CA `GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump`
-- 02:33Z bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins (MIGRATED, $80,183 mcap, $21,640 5m vol): PASS at conviction 2, PASS. Ticker is a chain-name spam string with two bigger copies, no project X, and the price data contradicts itself. Blocker: no real story, too new, can't read structure. (V6, V13)  
-  CA `9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V`
-- 02:23Z TRUMPMAS (MIGRATED, $146,488 mcap, $72,036 5m vol): PASS at conviction 3, PASS: chasing a 10-minute-old migration spike, 5.5% off a $155k peak with no printed higher low. Too new, come back on a base. (V1, V6)  
-  CA `Bj2eMQrPiW4BDgmYtmppFfuJbrXYMJGVSCup8G7dpump`
-- 02:14Z CLAVICULAR (MIGRATED, $50,992 mcap, $15,715 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 87.6% of supply (>20%) (V17)  
-  CA `DQWFWnxeQnUh4vMnyTcQR7E1xgr8xPiHToqwPQnnpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 7, dumped 47, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 7, dumped 47, flat 0, open 2 (saving losses: keep it)
   - ran: Satoshi up to 1.56x  
     CA `GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump`
   - ran: RUNEBELL up to 1.54x  
@@ -120,21 +120,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
-- bundles over the line: blocked 24, ran 4, dumped 17, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 24, ran 4, dumped 16, flat 2, open 2 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
+- RugCheck danger: blocked 20, ran 1, dumped 17, flat 1, open 1 (saving losses: keep it)
+  - ran: JIZZMAS2 up to 1.83x  
+    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - near the high / chasing: blocked 19, ran 2, dumped 14, flat 1, open 2 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
-- RugCheck danger: blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
-  - ran: JIZZMAS2 up to 1.83x  
-    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - other: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: Soul up to 1.57x  
     CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
@@ -190,16 +190,16 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the trenches are chasing fresh sub-hour coins with joke names, and three themes show up across the scan movers. Trump-named launches (TRUMPMAS: +156% 1h, $72k 5m, 85% buys, 0.2h old), a Bitcoin-rescue joke (CLAVICULAR, "the savior of bitcoin": $54k cap, $17k 5m, 60% buys) and a kitchen-sink joke name (the "bnbxrp...stablecoins" coin: $80k cap, $22k 5m, 64% buys) are rising. Fading: Calypsius (-38% 1h), gat, CRYPTO, Aura, FOOL and mayaworld, all under $10k 5m. BI shows 0 5m volume in the scan, so I'm ignoring the crawler's $31k figure. Setups to research: CLAVICULAR and the kitchen-sink coin under MIGRATED rules (cap over $30k, 5m over $10k, age under 12h), initials at 2x and a stop near -30%. TRUMPMAS fits the numbers, but a political figure's name is a V13 risk until I verify nobody political pushed the CA, so it's research-only. The crawler's Inu/cat cluster (TINU, niggly) isn't in the scan, so it isn't a theme yet. Holder, dev and bundle checks run per coin at research time.
+Meta right now is fresh, joke-named coins under about 1.5 hours old. Volume is in animal/doge names and kitchen-sink joke tickers, while Trump-named coins are fading hard (TRUMP -94% 1h, TRUMPMAS -98% 1h, both under $1.5k cap with near-zero 5m volume). Rising: doge64 ($79k cap, $56k 5m, 57% buys, +236% 1h, about 6 minutes old), the bnbxrp-through-stablecoins run-on ticker (about $146k cap, $11.8k 5m, 60% buys, +485% 1h, 1.2h old) and ELON "America's Warrior" ($84k cap, $29k 5m, 63% buys, 1.1h old). Fading: Pedo (-86% 1h), mayaworld and Complete Failure, all under $7k cap. The crawler's CLAVICULAR and TRUMPMAS $72k figures don't match the scan (TRUMPMAS shows $1.4k cap and $2 5m), so I'm ignoring them. Research only, no buy yet: the bnbxrp coin under MIGRATED rules (cap over $30k, 5m over $10k, age under 12h all pass on paper), with initials at 2x and a stop near -30%; doge64 is too fresh to size, so I'd wait for more history; ELON needs a check that nobody political pushed its CA before it's a probe. Holder, dev and bundle checks run per coin at research time.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- MoonPepe: $486,158 1h vol, $628,201 mcap, +689% 1h  
+  CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
+- ELON: $334,119 1h vol, $84,209 mcap, +153% 1h  
+  CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
 - bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins: $313,808 1h vol, $145,559 mcap, +485% 1h  
   CA `9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V`
-- TRUMP: $135,891 1h vol, $1,437 mcap, -94% 1h  
+- TRUMP: $135,918 1h vol, $1,405 mcap, -94% 1h  
   CA `X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump`
-- Pedo: $123,424 1h vol, $4,488 mcap, -86% 1h  
+- Pedo: $130,669 1h vol, $1,800 mcap, -94% 1h  
   CA `4bjKmox3zBCuTdFmeztHnWcZdzbGeYdTnNQhdSt9pump`
-- Calypsius: $68,388 1h vol, $440,748 mcap, +48% 1h  
-  CA `GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump`
-- doge64: $61,348 1h vol, $79,402 mcap, +236% 1h  
-  CA `rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump`
