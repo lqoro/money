@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T16:23:28Z (paper trading, never real money)
+Updated 2026-12-12T16:38:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 0 plan-limit hits in 48h
-- Watch log: 27 coins being followed, 3629 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 257 routine calls and 0 plan-limit hits in 48h
+- Watch log: 27 coins being followed, 3630 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T16:23:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:22Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 16:38Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:23Z QSD (MIGRATED, $76,130 mcap, $2,493 5m vol): REJECT, Dev holds 20.0% (>1%) (V13, V17)  
+  CA `C2725ZXzr2E1iTSfjJtaT1k7jiMai1NC6wnK2aukfray`
 - 16:17Z ADAM (MIGRATED, $306,646 mcap, $4,347 5m vol): PASS at conviction 3, PASS: flow at 0.64x pace, no printed higher low, and it's one of 22 ADAM copies with no news behind it. (V1, V6)  
   CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
 - 16:04Z PUMPMAS (MIGRATED, $63,198 mcap, $79,378 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
@@ -94,8 +96,6 @@ Updated 2026-12-12T16:23:28Z (paper trading, never real money)
   CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
 - 14:45Z BSP (MIGRATED, $41,766 mcap, $16,871 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
   CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
-- 14:34Z PVE (FINAL_STRETCH, $13,275 mcap, $7,559 5m vol): PASS at conviction 2, PASS: chasing spike. PVE is up 49% on 5m and 363% on 1h, sitting at its peak with $7.6k of 5m volume and no story behind it. (blocker: chasing spike; flow below $10k)  
-  CA `6khNd7fQKyYB1mzPzjdVYCrhATzPBhERqdpiAsKEpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -147,10 +147,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
-- thin 5m volume: blocked 6, ran 1, dumped 3, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
-- dev share over 1%: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-12, claude-opus-5-5)
 Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% net, and every setup and every stage is negative. Even before costs the simple plan loses about 2.3%, because only 23.4% of coins reach 1.5x before -20%. With a 9.2% round trip the plan needs about 42% of coins to hit 1.5x first just to break even. With n=192 the 95% band on the overall net is roughly ±4 points, so "it loses" is about as solid as this data gets. Every sub-bucket under ~30 coins (DIP at -7.9%, for example) can't be told apart from noise. Nobody can say whether the routine model's would-buys beat its passes: it made zero would-buys in 24h (would_buy n=0). The 83 coins it passed on did exactly as badly as the 108 checklist failures (-11.8% net each). The passed coins also ran less (hit 2x 15.7% vs 25.0%), so the brain is filtering out volatility in both directions, not finding winners.
@@ -191,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Not quiet: the movers are doing real volume, but the meta is young and mostly sub-hour pump.fun launches with 60%+ buys. Where the crawler and the scan array disagree, I'm going by the array. Two themes repeat: (1) joke and face launches like IVY ($11.4k 5m on a $9.3k cap, +443% in 1h, 61% buys), with :D, PVE and LP already fading (PVE -85%, zero 5m buys); and (2) pop-culture and cartoon names: BSP (Bart Simpson Pattern), CBUCKS (Cartoon Money, $2.1M cap, flat) and Poppy (Justice For Poppy, 5 days old, -16%, 33% buys), with BLOX (-59%) fading. Trump and dinner headlines don't show up in the movers, so the news isn't the trench meta right now. Setups: nothing passes. IVY has the only real 5m flow under $10k, but it's under an hour old and up 443%, so it's too young and too hot; PASS under the new-pair rules. BSP doesn't fit MIGRATED either: the array shows an $18k cap and $612 of 5m volume, not the crawler's $42k and $17k, so it fails the $30k cap and $10k volume bars.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- モエ: $130,220 1h vol, $68,090 mcap, -48% 1h  
-  CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
-- PUMPMAS: $93,890 1h vol, $64,997 mcap, +157% 1h  
-  CA `DzvRonwvCw2pEQwhYPWsDX43ck2adHqZDhNQdiE8FXL4`
 - ADAM: $81,733 1h vol, $315,141 mcap, +27% 1h  
   CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
-- BLOX: $71,314 1h vol, $32,245 mcap, -38% 1h  
-  CA `BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox`
-- IVY: $64,072 1h vol, $8,006 mcap, +55% 1h  
+- WIKIPAD: $51,213 1h vol, $9,330 mcap, +19% 1h  
+  CA `wikiwzPhBpDAyWWCufyEYFu1Ua13ZeaVk12LtPYELCB`
+- IVY: $46,553 1h vol, $7,924 mcap, -18% 1h  
   CA `4a6KBcAjVJL1FCVNL9pJtDJbVrqjAfajTnbmXpwtpump`
+- POINTLESS: $21,725 1h vol, $41,408 mcap, -18% 1h  
+  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
+- QSD: $15,584 1h vol, $66,354 mcap, +126% 1h  
+  CA `C2725ZXzr2E1iTSfjJtaT1k7jiMai1NC6wnK2aukfray`
