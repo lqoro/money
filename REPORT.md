@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T03:46:35Z (paper trading, never real money)
+Updated 2026-12-12T04:01:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3518 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 60 coins being followed, 3521 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T03:46:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:46Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 04:00Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:50Z TRUMPMAS (MIGRATED, $209,639 mcap, $56,813 5m vol): PASS at conviction 3, PASS: target too close. The prior high is only 1.13x away, and the coin is 11 minutes old with no printed higher low. Farm-adjacent meta (V1, V6).  
+  CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
 - 03:42Z MoonPepe (MIGRATED, $638,622 mcap, $56,195 5m vol): REJECT, Top 10 hold 30.4% ex-pool (>25%) (V13)  
   CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
 - 03:41Z Gomer (FINAL_STRETCH, $16,947 mcap, $6,284 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,8 +96,6 @@ Updated 2026-12-12T03:46:35Z (paper trading, never real money)
   CA `rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump`
 - 03:15Z hacked (MIGRATED, $170,192 mcap, $602 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 02:54Z ELON (MIGRATED, $64,278 mcap, $15,637 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.8% of supply (>20%) (V17)  
-  CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,31 +106,31 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
-- flow below pace: blocked 37, ran 7, dumped 28, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 37, ran 7, dumped 29, flat 1, open 0 (saving losses: keep it)
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 26, ran 3, dumped 22, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 4, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: DEBTDOG up to 1.87x  
     CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
   - ran: NYX up to 1.63x  
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
-- bundles over the line: blocked 24, ran 4, dumped 16, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 24, ran 4, dumped 17, flat 2, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- RugCheck danger: blocked 20, ran 1, dumped 17, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- near the high / chasing: blocked 19, ran 2, dumped 14, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 18, ran 2, dumped 13, flat 1, open 2 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -150,7 +150,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
-- dev share over 1%: blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: PEQE up to 1.53x  
     CA `3dvqCcwrP2FLrbHFBpvArf57GAbrChXBTzCXeo82pump`
 
@@ -195,11 +195,11 @@ Meta right now is fresh, joke-named coins under about 1.5 hours old. Volume is i
 ## Moving most in its scans, last 30 min (1h volume)
 - MoonPepe: $486,158 1h vol, $628,201 mcap, +689% 1h  
   CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
+- TRUMPMAS: $377,358 1h vol, $218,731 mcap, +232% 1h  
+  CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
 - ELON: $334,119 1h vol, $84,209 mcap, +153% 1h  
   CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
-- bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins: $313,808 1h vol, $145,559 mcap, +485% 1h  
-  CA `9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V`
-- TRUMP: $135,918 1h vol, $1,405 mcap, -94% 1h  
-  CA `X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump`
-- Pedo: $130,669 1h vol, $1,800 mcap, -94% 1h  
+- Pedo: $130,789 1h vol, $1,470 mcap, -95% 1h  
   CA `4bjKmox3zBCuTdFmeztHnWcZdzbGeYdTnNQhdSt9pump`
+- LIFT: $46,981 1h vol, $13,643 mcap, -42% 1h  
+  CA `5f9neKhKNwJ6Nm7gPiyMRD3tM49aT6xRHSzMavqQAPAz`
