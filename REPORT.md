@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T08:33:29Z (paper trading, never real money)
+Updated 2026-12-12T08:48:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 278 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3569 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 276 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3571 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-12T08:33:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:32Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 08:48Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:38Z WDOG (MIGRATED, $34,365 mcap, $9,129 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
+  CA `2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ`
+- 08:36Z MOMMALIEN (MIGRATED, $49,979 mcap, $20,008 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump`
 - 08:30Z ezra (no setup, $11,781 mcap, $22,349 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
 - 08:24Z DUBS (DIP, $850,184 mcap, $66,175 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
@@ -92,34 +96,30 @@ Updated 2026-12-12T08:33:29Z (paper trading, never real money)
   CA `AUY2ErFbmapMzZX7YRn51iGCENzvZmmpd6aYCgUpump`
 - 07:51Z MOMMALIEN (MIGRATED, $123,976 mcap, $15,046 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump`
-- 07:38Z DUBS (MIGRATED, $1,019,152 mcap, $179,135 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
-  CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
-- 07:34Z BEAT (MIGRATED, $677,256 mcap, $67,728 5m vol): PASS at conviction 3, PASS: 18-copy Heartbeat field, a 7.5% bundle cluster on the leader, 5m flow at 0.9x pace and no catalyst. Split crowd (V1, V3).  
-  CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 6, dumped 47, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 48, flat 0, open 2 (saving losses: keep it)
   - ran: RUNEBELL up to 1.54x  
     CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
   - ran: fartball up to 2.03x  
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
-- flow below pace: blocked 39, ran 7, dumped 30, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 38, ran 7, dumped 29, flat 1, open 1 (saving losses: keep it)
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 26, ran 6, dumped 20, flat 0, open 0 (saving losses: keep it)
-  - ran: DEBTDOG up to 1.87x  
-    CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
+- too new / sniping: blocked 25, ran 5, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: NYX up to 1.63x  
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
+  - ran: TRUMPMAS up to 2.19x  
+    CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
 - bundles over the line: blocked 22, ran 4, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
@@ -137,18 +137,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
-- falling knife (code): blocked 17, ran 4, dumped 11, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 4, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
-- other: blocked 16, ran 2, dumped 13, flat 0, open 1 (saving losses: keep it)
+- other: blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Soul up to 1.57x  
     CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
+  - ran: ezra up to 1.85x  
+    CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
 - thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
@@ -190,16 +192,16 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet: four movers carry real flow (DUBS $177k 5m, BEAT $75k, MM on pump.fun $32k, CLAVICULAR $20.5k), so the "quiet" read doesn't hold, though 7 of 15 movers sit under $1k 5m. The rising theme is fresh, buy-heavy launches (56-64% buys, under 2h old) with big 1h pumps: CLAVICULAR "The Savior of Bitcoin" (+474% 1h, $107k cap, pumpswap) and DUBS (+538% 1h, $1.03M cap, Raydium), while BEAT "Heartbeat" is already cooling (-15% 1h). A second cluster is two "Market Maker" (MM) tokens at once, a finance-joke name that invites vamps; the pump.fun one is a 0h-old new pair, so it's not ours. Fading: slogan and old names (Poppy at $404 5m after 112h, "Born To Win" at $918 5m), plus SHLONG (-94%) and GRAVITY (-84%, zero 5m volume); animal and doge names don't appear in these movers, so the crawler's fade claims are unconfirmed here. Setups to research, not buy yet: CLAVICULAR under MIGRATED rules (passes age, cap and 5m volume on paper), only on a pullback with initials at 2x, stop around -30%, after holder, dev and bundle checks. DUBS is in the MIGRATED range but +538% in an hour is chase territory; wait for a dip with buyers stepping back in. The crawler's GRAVITY and CLAVICULAR figures don't match scan_movers, so I'm using the scan numbers, and I'm not treating GRAVITY as a FINAL_STRETCH setup since its volume is gone.
+Not quiet: the scan has real flow. DUBS ($69.5k 5m), BEAT ($28k), MOMMALIEN ($22.7k) and the two Talking Ezra tokens ($20.7k and $8.5k 5m) carry it, with buy ratios of 57-70% on the live names. Two themes are rising: fresh talking-character and animal tokens (Talking Ezra, MOMMALIEN, WDOG, SIPHON) pumping hard while under 2h old, and finance-joke names (Market Maker, Clout, Dubs), where the Market Maker pair is split, one down -74% in an hour and a dead copy. Fading: Snowball (-89%), NFEED and Chadmas (near-zero 5m volume), and Punch and Drumroll (almost no volume). Setups to research, not buy yet: the Talking Ezra CA with the bigger 5m volume (right-token check first, it's about 12 minutes old, pre-bond dump risk); DUBS under the MIGRATED rules (passes age, cap and 5m volume on paper), only on a pullback with initials at 2x and a stop near -30%; and MOMMALIEN under the Dex-tab rules, same treatment. The crawler's CLAVICULAR, GRAVITY and +538% DUBS figures don't appear in the scan, so I'm ignoring them until verified.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - DUBS: $1,584,193 1h vol, $857,025 mcap, +22% 1h  
   CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
 - BEAT: $607,582 1h vol, $612,651 mcap, -22% 1h  
   CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
-- MM: $137,229 1h vol, $13,146 mcap, -83% 1h  
+- MOMMALIEN: $297,931 1h vol, $50,276 mcap, +27% 1h  
+  CA `ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump`
+- MM: $91,112 1h vol, $15,818 mcap, -74% 1h  
   CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- MM: $126,102 1h vol, $2,430 mcap, -90% 1h  
-  CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
-- CLAVICULAR: $88,556 1h vol, $109,290 mcap, +11% 1h  
-  CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
+- WDOG: $83,537 1h vol, $34,365 mcap, +26% 1h  
+  CA `2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ`
