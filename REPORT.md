@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T17:54:46Z (paper trading, never real money)
+Updated 2026-12-12T18:09:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 251 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3632 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 33 coins being followed, 3633 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T17:54:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:53Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 18:09Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:59Z モエ (MIGRATED, $39,742 mcap, $2,309 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
+  CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
 - 17:53Z Snowball (MIGRATED, $32,576 mcap, $29,912 5m vol): PASS at conviction 2, PASS: chasing spike, too new, no higher low, crowded 22-copy squirrel field with no catalyst. Pop-up flow, no structure. (V1, V6, V13)  
   CA `8MdBoZgUjXdTE7icww6m4CiP9UBsEgExHmZyDY3Bpump`
 - 17:43Z POINTLESS (DIP, $40,904 mcap, $2,197 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-12T17:54:46Z (paper trading, never real money)
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 - 16:23Z QSD (MIGRATED, $76,130 mcap, $2,493 5m vol): REJECT, Dev holds 20.0% (>1%) (V13, V17)  
   CA `C2725ZXzr2E1iTSfjJtaT1k7jiMai1NC6wnK2aukfray`
-- 16:17Z ADAM (MIGRATED, $306,646 mcap, $4,347 5m vol): PASS at conviction 3, PASS: flow at 0.64x pace, no printed higher low, and it's one of 22 ADAM copies with no news behind it. (V1, V6)  
-  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 62, ran 8, dumped 50, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 62, ran 8, dumped 52, flat 1, open 1 (saving losses: keep it)
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
   - ran: fartball up to 2.03x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
-- RugCheck danger: blocked 20, ran 1, dumped 17, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 1, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - bundles over the line: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
@@ -191,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 The trenches are awake but thin: flow is concentrated in a few coins, so this is not quiet. Two themes are rising: animal mascots, led by Snowball the Squirrel ($32.5k on 5m, 56% buys, but about six minutes old with its whole hour of volume inside those five minutes), and fresh pump.fun launches with cheeky names (HERTZLINE at $14.7k on 5m with 57% buys, HALF at $8.2k), both under 20 minutes old on the bonding curve near $20k and up roughly 800-1,000% in an hour. Tech/network names (QSD, ENQR, BLOX, WIKIPAD) and the joke/news names (POINTLESS, INFERNO, Poppy) are fading, with 5m flow between $36 and $2.2k. Setups: Snowball is the one to research now under the MIGRATED rules (age under 12h, mcap over $30k, 5m over $10k), a probe at most if holder and bundle checks come back clean; HERTZLINE is a WATCH, not an entry, because it's a brand-new curve coin far below bond that already ran about 10x in an hour; HALF fails the $10k 5m bar. Pass WLFI (a name copy of a politically linked real project, down 85% in an hour), and note the crawler summary is wrong on the array: WIKIPAD shows $36 on 5m and -93% in 1h, not +75% on $11.9k, and PUMPMAS, CBUCKS, XARA and the others aren't in the array at all.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- HERTZLINE: $74,486 1h vol, $19,799 mcap, +1048% 1h  
-  CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
-- HALF: $40,211 1h vol, $20,912 mcap, +799% 1h  
-  CA `BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ`
-- WLFI: $36,997 1h vol, $3,480 mcap, -85% 1h  
+- WLFI: $37,840 1h vol, $2,873 mcap, -87% 1h  
   CA `FU433KZBPdoXEw9HeL3SKDR4ePPrm1h9Wfyxfz3Spump`
 - Snowball: $32,512 1h vol, $39,635 mcap, +64% 1h  
   CA `8MdBoZgUjXdTE7icww6m4CiP9UBsEgExHmZyDY3Bpump`
-- WIKIPAD: $18,873 1h vol, $1,676 mcap, -93% 1h  
-  CA `wikiwzPhBpDAyWWCufyEYFu1Ua13ZeaVk12LtPYELCB`
+- Godball: $30,229 1h vol, $1,452 mcap, -94% 1h  
+  CA `AYwCeNrdoauFq3Y9hAfiLhKaEqq6G8Zu8MdTKC8Bpump`
+- モエ: $27,510 1h vol, $39,785 mcap, -34% 1h  
+  CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
+- INFERNO: $21,905 1h vol, $10,535 mcap, +489% 1h  
+  CA `GcHckBFZXjVERECXMpjShdMniL2cCLXhKpDgx1y31B4x`
