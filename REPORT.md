@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T07:48:13Z (paper trading, never real money)
+Updated 2026-12-12T08:03:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3562 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3563 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T07:48:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:47Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 08:02Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:51Z MOMMALIEN (MIGRATED, $123,976 mcap, $15,046 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump`
 - 07:38Z DUBS (MIGRATED, $1,019,152 mcap, $179,135 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
   CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
 - 07:34Z BEAT (MIGRATED, $677,256 mcap, $67,728 5m vol): PASS at conviction 3, PASS: 18-copy Heartbeat field, a 7.5% bundle cluster on the leader, 5m flow at 0.9x pace and no catalyst. Split crowd (V1, V3).  
@@ -94,8 +96,6 @@ Updated 2026-12-12T07:48:13Z (paper trading, never real money)
   CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
 - 06:41Z CLAVICULAR (MIGRATED, $84,966 mcap, $10,724 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
-- 06:30Z GRAVITY (FINAL_STRETCH, $16,490 mcap, $32,177 5m vol): PASS at conviction 3, PASS, chasing spike. Three minutes old, up 252% in 5m, 12x hourly pace, and three bigger tokens share the ticker. This is a launch spike, not a setup (V1, V6).  
-  CA `4hyEfsqysJ6G4HzKdpu47fKfvjeptDohyMvoAL1aGRAV`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,10 +127,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- RugCheck danger: blocked 19, ran 1, dumped 16, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 16, flat 1, open 2 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- near the high / chasing: blocked 18, ran 3, dumped 11, flat 3, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 17, ran 3, dumped 10, flat 3, open 1 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -197,9 +197,9 @@ Not quiet: four movers carry real flow (DUBS $177k 5m, BEAT $75k, MM on pump.fun
   CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
 - BEAT: $904,921 1h vol, $725,085 mcap, -15% 1h  
   CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
-- CLAVICULAR: $288,789 1h vol, $107,064 mcap, +474% 1h  
-  CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
-- MM: $142,640 1h vol, $35,878 mcap, +56% 1h  
-  CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- SHLONG: $118,051 1h vol, $1,480 mcap, -94% 1h  
+- MOMMALIEN: $233,538 1h vol, $125,399 mcap, +460% 1h  
+  CA `ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump`
+- SNOWBALL: $83,027 1h vol, $10,579 mcap, -67% 1h  
+  CA `5HnWfbLFUoNcY7SZsWyrqTMRgZf9ATNUP1GyonuZpump`
+- SHLONG: $69,554 1h vol, $1,487 mcap, -95% 1h  
   CA `9rxxMKAjfwXG4KZc793Vb4yHEbvSUqtTn7i4HH3bHUGE`
