@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T06:17:37Z (paper trading, never real money)
+Updated 2026-12-12T06:32:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 3546 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3548 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T06:17:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:17Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:31Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:30Z GRAVITY (FINAL_STRETCH, $16,490 mcap, $32,177 5m vol): PASS at conviction 3, PASS, chasing spike. Three minutes old, up 252% in 5m, 12x hourly pace, and three bigger tokens share the ticker. This is a launch spike, not a setup (V1, V6).  
+  CA `4hyEfsqysJ6G4HzKdpu47fKfvjeptDohyMvoAL1aGRAV`
 - 06:16Z hacked (MIGRATED, $162,810 mcap, $21 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 06:06Z DUBS (MIGRATED, $31,001 mcap, $21,848 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
@@ -94,8 +96,6 @@ Updated 2026-12-12T06:17:37Z (paper trading, never real money)
   CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
 - 05:05Z Punchmas (FINAL_STRETCH, $16,693 mcap, $7,221 5m vol): PASS at conviction 2, PASS. Sellers are 79% of 5m trades, 5m flow is under pace and under $10k, and it's a 20-copy holiday-style field in a meta that's dying. Blocker: flow below pace. (V1, V6)  
   CA `29H68taDXtHqgm8o4wM72EfVFDtMrydroUKBaAVSpump`
-- 05:05Z WIN (no setup, $11,069 mcap, $24,549 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `CAGWr7LFunFrwi2Xvdzp1p93u6PirxVTP69g55eWpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 25, ran 5, dumped 20, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 26, ran 5, dumped 20, flat 0, open 1 (saving losses: keep it)
   - ran: DEBTDOG up to 1.87x  
     CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
   - ran: NYX up to 1.63x  
@@ -197,9 +197,9 @@ Meta in the trenches right now is fresh pump.fun launches under about 1 hour old
   CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
 - DUBS: $99,943 1h vol, $31,001 mcap, +5224% 1h  
   CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
-- WIN: $62,235 1h vol, $5,482 mcap, -21% 1h  
+- WIN: $51,212 1h vol, $7,643 mcap, -41% 1h  
   CA `CAGWr7LFunFrwi2Xvdzp1p93u6PirxVTP69g55eWpump`
-- MoonPepe: $49,164 1h vol, $1,155 mcap, -100% 1h  
-  CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
-- HORSE: $29,919 1h vol, $1,106 mcap, -100% 1h  
-  CA `7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump`
+- Pablo: $49,240 1h vol, $22,298 mcap, -7% 1h  
+  CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
+- GRAVITY: $36,136 1h vol, $14,226 mcap, +204% 1h  
+  CA `4hyEfsqysJ6G4HzKdpu47fKfvjeptDohyMvoAL1aGRAV`
