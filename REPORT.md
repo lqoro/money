@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T04:46:57Z (paper trading, never real money)
+Updated 2026-12-12T05:02:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3530 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 287 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 3536 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-12T04:46:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:46Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 05:01Z: 3 coins, 2 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 05:01Z bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins (MIGRATED, $98,498 mcap, $3,252 5m vol): PASS at conviction 2, PASS. Kitchen-sink ticker with 7 copies, $3.3k 5m volume (under the $10k bar), a single bundle cluster at 8.4%, and dossier price and peak numbers that don't reconcile. Farm-shaped data (V1, V3, V6, V13).  
+  CA `9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V`
+- 04:54Z PUNCH (DIP, $131,910 mcap, $2,493 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 68.5% of supply (>20%) (V17)  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
+- 04:49Z HORSE (MIGRATED, $403,139 mcap, $4,719 5m vol): PASS at conviction 2, PASS: flow below pace, chasing the high, no higher low, and 16 copies splitting the crowd. Horse is a meme with no catalyst (V1, V6, V13).  
+  CA `7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump`
+- 04:48Z TRUMPMAS (MIGRATED, $204,923 mcap, $91,913 5m vol): PASS at conviction 2, PASS — chasing. 3% off a $212k high, up 18% on 5m at 3.4x hourly pace, seven minutes old, in a holiday meta the radar calls done. That's a spike top, not a pullback (V1, V6).  
+  CA `Fcf4vhsQqrQYkh3s9G2nDU1xjcj41B8uQWRcWh7dpump`
 - 04:33Z Tutu (FINAL_STRETCH, $18,382 mcap, $11,951 5m vol): PASS at conviction 4, PASS: chasing spike. 5m is up 73% at 4x the hourly pace, and Tutu is one of 17 copies with zero radar buzz. Wait for a retrace and a printed higher low (V1, V6).  
   CA `4i1UvS5FC1Nbmc9J4EFiz7gcKK33DdVGas1U8se9pump`
 - 04:33Z ASTRA (MIGRATED, $51,391 mcap, $38,736 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 90.4% of supply (>20%) (V17)  
@@ -88,14 +96,6 @@ Updated 2026-12-12T04:46:57Z (paper trading, never real money)
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 04:14Z Hamunigiri (MIGRATED, $35,609 mcap, $2,137 5m vol): PASS at conviction 3, PASS: flow below pace. 5m volume is 0.71x the hourly pace, 1h is +85% on a spike, and it's one of 9 copies. Blocker: "flow below pace" (V1, V6).  
   CA `8QopQTKF7BQtWDofFKPk9VFy5XKPz4zFu6DRoBaWuoxS`
-- 04:07Z Calypsius (DIP, $351,201 mcap, $4,773 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump`
-- 04:05Z bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins (MIGRATED, $102,318 mcap, $3,141 5m vol): PASS at conviction 2, PASS: flow below pace, a bottom buy with no live narrative behind it, and a joke ticker that's already dumping 52% in the hour. Blocker: "flow below pace" (V1, V6).  
-  CA `9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V`
-- 04:03Z HORSE (MIGRATED, $256,519 mcap, $146,684 5m vol): PASS at conviction 3, PASS: chasing spike. 5m flow is 4.05x the hourly pace right after a +25% candle, and the first resistance ($321k peak) is only 1.25x away. Blockers: "chasing spike", "target too close", "no higher low". Horse-meme copy field, fresh domain. (V1, V6, V13)  
-  CA `7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump`
-- 03:50Z TRUMPMAS (MIGRATED, $209,639 mcap, $56,813 5m vol): PASS at conviction 3, PASS: target too close. The prior high is only 1.13x away, and the coin is 11 minutes old with no printed higher low. Farm-adjacent meta (V1, V6).  
-  CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,38 +106,36 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
-- flow below pace: blocked 38, ran 7, dumped 30, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 38, ran 7, dumped 29, flat 1, open 1 (saving losses: keep it)
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 25, ran 4, dumped 21, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 26, ran 4, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: DEBTDOG up to 1.87x  
     CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
   - ran: NYX up to 1.63x  
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
-- bundles over the line: blocked 24, ran 4, dumped 17, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 24, ran 4, dumped 17, flat 1, open 2 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- near the high / chasing: blocked 20, ran 3, dumped 13, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 19, ran 2, dumped 13, flat 2, open 2 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
-  - ran: HORSE up to 1.56x  
-    CA `7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump`
 - RugCheck danger: blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- falling knife (code): blocked 15, ran 4, dumped 10, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
@@ -195,13 +193,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Meta is fresh joke and animal tickers under about 2 hours old, with the Trump and holiday names dying: TRUMPMAS is -98% 1h with zero 5m buys, and Chadmas (286h old, $390k cap, $219 5m) is dead, so the holiday meta looks done. Among the joke-animal coins, ASTRA ($51k cap, $38.7k 5m, 65% buys, 0.3h old, pumpswap) and Tutu ($19k cap, $12k 5m, 65% buys, +1055% 1h, still on pumpfun) are rising, while doge64 (-89% 1h) and Gomer (-95%) have already round-tripped, so the name style alone is not a signal. Setups to research now: ASTRA under MIGRATED rules (cap, 5m volume and age pass on paper; initials at 2x, stop near -30%), and Tutu as a FINAL_STRETCH probe only if its 5m volume holds above $10k on the way to the ~$34k bond. MoonPepe ($621k cap, +680% 1h) is a chase, not a setup. The crawler's bnbxrp, ELON and doge64 figures don't match the scan, so I'm treating them as unverified; ELON is fading in the scan (-39% 1h) and needs a political-CA check before anything. Holder, dev and bundle checks run per coin at research time.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MoonPepe: $739,371 1h vol, $621,423 mcap, +680% 1h  
-  CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
-- TRUMPMAS: $355,957 1h vol, $1,178 mcap, -99% 1h  
+- HORSE: $538,863 1h vol, $404,711 mcap, +407% 1h  
+  CA `7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump`
+- TRUMPMAS: $331,393 1h vol, $206,796 mcap, +213% 1h  
+  CA `Fcf4vhsQqrQYkh3s9G2nDU1xjcj41B8uQWRcWh7dpump`
+- TRUMPMAS: $223,569 1h vol, $1,178 mcap, -99% 1h  
   CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
-- ELON: $278,582 1h vol, $48,547 mcap, -39% 1h  
-  CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
 - ASTRA: $97,383 1h vol, $51,391 mcap, +116% 1h  
   CA `2WHtcNTBskhj3WRwcHdMiGD3jw4vnGoKDcqhrz61pump`
-- doge64: $78,479 1h vol, $10,796 mcap, -88% 1h  
-  CA `rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump`
+- bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins: $56,687 1h vol, $98,504 mcap, -12% 1h  
+  CA `9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V`
