@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T00:45:02Z (paper trading, never real money)
+Updated 2026-12-12T01:00:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3483 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 3488 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-12T00:45:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:44Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 00:59Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 00:44Z CRYPTO (MIGRATED, $87,371 mcap, $13,603 5m vol): PASS at conviction 2, PASS — the dossier shows a $914M peak collapsing to $87k in about an hour, 5m flow at 0.28x pace, and 11 bigger same-ticker coins. That's a corpse with a chart, not a dip (V1, V6, V13).  
@@ -99,21 +99,21 @@ Updated 2026-12-12T00:45:02Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 10, dumped 45, flat 0, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 11, dumped 46, flat 0, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: DEKO up to 1.63x  
     CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
   - ran: ANI up to 2.67x  
     CA `B3idFtHbJDtMmLkF129LuCobWES8z7BtukJRityApump`
-- flow below pace: blocked 35, ran 7, dumped 24, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 35, ran 7, dumped 26, flat 1, open 1 (saving losses: keep it)
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 25, ran 5, dumped 19, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 5, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: lil up to 1.97x  
     CA `AqwpLaAAxyXoGWBNDB82EnjHTwURRqSWNhhV2fCApump`
   - ran: QUANTICULAR up to 1.87x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
-- RugCheck danger: blocked 19, ran 1, dumped 15, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 1, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - falling knife (code): blocked 14, ran 5, dumped 9, flat 0, open 0 (mixed)
@@ -197,11 +197,11 @@ Meta: fresh pump.fun joke and mascot launches under 2h old are the only theme wi
 ## Moving most in its scans, last 30 min (1h volume)
 - CRYPTO: $588,975 1h vol, $93,036 mcap, +299% 1h  
   CA `CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS`
+- SATCAT: $547,931 1h vol, $1,391 mcap, -98% 1h  
+  CA `7FzXRRdUYL4d7KyZT5b5kMo5cHZBr6FQuYWWnbLPpump`
 - TA: $407,816 1h vol, $453,890 mcap, -15% 1h  
   CA `Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU`
 - Ape: $61,082 1h vol, $36,658 mcap, -43% 1h  
   CA `5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump`
-- Qsafe: $50,833 1h vol, $1,529 mcap, -94% 1h  
+- Qsafe: $50,867 1h vol, $1,443 mcap, -94% 1h  
   CA `BXHSeHFLuquhS6ZQcdLHJmZwrG5F7EyGy12UhREXpump`
-- Crypto: $39,740 1h vol, $3,224 mcap, +27% 1h  
-  CA `C93gFjfebtG6RxSkMDcQo9pwnG6qHF4RfEt5axGEpump`
