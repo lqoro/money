@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-11T23:59:32Z (paper trading, never real money)
+Updated 2026-12-12T00:14:39Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3738 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 68 coins being followed, 3478 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-11T23:59:32Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:58Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 00:14Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:13Z hacked (MIGRATED, $90,717 mcap, $5 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
+- 00:10Z ASI (MIGRATED, $40,740 mcap, $3,996 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
+  CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
+- 00:05Z SATCAT (MIGRATED, $372,942 mcap, $80,551 5m vol): PASS at conviction 3, PASS. SATCAT is 11 minutes old, up 371% in an hour, with no printed higher low and no contract address on its own site. Blocker: "too new". (V1, V6)  
+  CA `7FzXRRdUYL4d7KyZT5b5kMo5cHZBr6FQuYWWnbLPpump`
 - 23:58Z CRYPTO (MIGRATED, $75,842 mcap, $69,155 5m vol): PASS at conviction 2, PASS: 9-minute-old copy in a 17-coin "crypto/currency" field, no printed higher low, down 24% on 5m after a 226% hour, no story behind it. Blocker: "too new", "no higher low", "split crowd" (V1, V3, V6).  
   CA `CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS`
 - 23:50Z TA (MIGRATED, $706,900 mcap, $60,423 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 29.1% of supply (>20%) (V17)  
@@ -90,36 +96,30 @@ Updated 2026-12-11T23:59:32Z (paper trading, never real money)
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 23:06Z CALYPSO (MIGRATED, $73,833 mcap, $41,358 5m vol): PASS at conviction 3, PASS — chasing spike. Up 90% on the 5m, 21% off a peak that's six minutes old, and no printed higher low. Wait for the retrace (V1, V6).  
   CA `6t5ExFsPVW4DLQH6QfZaTeJLAc4ey3LQgSgF1o4Qaq8b`
-- 23:05Z CHEEKZ (FINAL_STRETCH, $16,053 mcap, $1,938 5m vol): REJECT, 5m volume $1,938 is dead (<$2,000) (V1)  
-  CA `ErZmw5fEyv4aP2ML84snTX8Xz7ibXCTGiutNeNKcpump`
-- 23:04Z TA (MIGRATED, $473,554 mcap, $89,569 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 27.0% of supply (>20%) (V17)  
-  CA `Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU`
-- 22:59Z METH (MIGRATED, $99,828 mcap, $3,741 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
-  CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 9, dumped 47, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 9, dumped 47, flat 0, open 3 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: DEKO up to 1.63x  
     CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
   - ran: ANI up to 2.67x  
     CA `B3idFtHbJDtMmLkF129LuCobWES8z7BtukJRityApump`
-- flow below pace: blocked 35, ran 7, dumped 25, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 33, ran 7, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 26, ran 7, dumped 18, flat 0, open 1 (saving losses: keep it)
-  - ran: KIMERA up to 2.73x  
-    CA `ozaqrPhFxstdCscpb8aVdb3jiFQ1i3PzunY8Zjvpump`
+- too new / sniping: blocked 26, ran 6, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: lil up to 1.97x  
     CA `AqwpLaAAxyXoGWBNDB82EnjHTwURRqSWNhhV2fCApump`
   - ran: QUANTICULAR up to 1.87x  
     CA `6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump`
+  - ran: DEBTDOG up to 1.87x  
+    CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
 - bundles over the line: blocked 22, ran 4, dumped 15, flat 1, open 2 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
-- RugCheck danger: blocked 20, ran 1, dumped 15, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 1, dumped 15, flat 1, open 2 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - falling knife (code): blocked 15, ran 5, dumped 10, flat 0, open 0 (saving losses: keep it)
@@ -197,11 +197,11 @@ Meta, from scan_movers: cute animal and mascot pump.fun launches are the only th
 ## Moving most in its scans, last 30 min (1h volume)
 - TA: $660,048 1h vol, $688,607 mcap, +180% 1h  
   CA `Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU`
+- SATCAT: $473,212 1h vol, $381,048 mcap, +382% 1h  
+  CA `7FzXRRdUYL4d7KyZT5b5kMo5cHZBr6FQuYWWnbLPpump`
 - CRYPTO: $291,731 1h vol, $74,652 mcap, +220% 1h  
   CA `CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS`
-- CALYPSO: $197,973 1h vol, $21,672 mcap, -12% 1h  
+- CALYPSO: $58,524 1h vol, $9,170 mcap, -41% 1h  
   CA `6t5ExFsPVW4DLQH6QfZaTeJLAc4ey3LQgSgF1o4Qaq8b`
-- Ape: $149,164 1h vol, $67,317 mcap, +1% 1h  
-  CA `5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump`
 - METH: $45,046 1h vol, $128,336 mcap, -5% 1h  
   CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
