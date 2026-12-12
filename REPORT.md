@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T17:09:15Z (paper trading, never real money)
+Updated 2026-12-12T17:24:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 256 routine calls and 0 plan-limit hits in 48h
-- Watch log: 29 coins being followed, 3630 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 254 routine calls and 0 plan-limit hits in 48h
+- Watch log: 31 coins being followed, 3630 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-12T17:09:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:08Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 17:23Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:15Z Godball (FINAL_STRETCH, $19,012 mcap, $22,635 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
+  CA `AYwCeNrdoauFq3Y9hAfiLhKaEqq6G8Zu8MdTKC8Bpump`
+- 17:14Z モエ (DIP, $60,930 mcap, $8,055 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
+  CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
 - 16:43Z WIKIPAD (FINAL_STRETCH, $13,830 mcap, $12,723 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `wikiwzPhBpDAyWWCufyEYFu1Ua13ZeaVk12LtPYELCB`
 - 16:40Z Poppy (MIGRATED, $175,346 mcap, $3,796 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
@@ -92,21 +96,17 @@ Updated 2026-12-12T17:09:15Z (paper trading, never real money)
   CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
 - 15:32Z ADAM (DIP, $242,791 mcap, $2,046 5m vol): PASS at conviction 3, PASS: ADAM is a 51% dip in a 22-copy "Bitcoin Bull" name field with $2k of 5m flow, no catalyst, and the theme running at 0.91x pace. Blocker: "dead story" (V1, V6, V13).  
   CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
-- 15:24Z POINTLESS (DIP, $49,564 mcap, $2,002 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
-- 15:03Z Poppy (MIGRATED, $148,915 mcap, $4,512 5m vol): PASS at conviction 4, PASS: Poppy is 63% off its high with no printed higher low, a 17-ticker field, and a bottom-buy story that isn't rising on my radar. Wait for a base. (V1, V6, V13)  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 7, dumped 49, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 60, ran 7, dumped 48, flat 1, open 4 (saving losses: keep it)
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
   - ran: fartball up to 2.03x  
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
-- flow below pace: blocked 37, ran 6, dumped 28, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 36, ran 6, dumped 27, flat 2, open 1 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
-- RugCheck danger: blocked 20, ran 1, dumped 16, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 17, flat 2, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - bundles over the line: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
 - dev share over 1%: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 5, ran 1, dumped 3, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
 
@@ -191,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Trencher: The trenches are not quiet, but flow is thin and rotating. Four themes show up in scan_movers. Pop-culture and cartoon names are rising or holding: WIKIPAD is up 75% in 18 minutes on $11.9k 5m with 59% buys, Poppy (five days old) still shows $3.8k 5m, and CBUCKS is flat with $35 5m. Tech and network names are mixed: QSD is up 126% on $2.9k 5m, while METH and HASHCASH have almost no 5m flow. Joke, holiday and face launches are fading fast: PUMPMAS is down 88% (the holiday meta is already past), BLOX is down 84%, and IVY's array figures show $509 5m and -3%, not the crawler's $11.4k and +443%. Dead 5m flow shows up in XARA, PumpFree, ENQR and RAIDB. I'm using the array numbers over the crawler's, and I'm ignoring BSP, which isn't in the array at all. Setup: WIKIPAD is the only one to research, and it's a WATCH, not an entry: it's 18 minutes old on the pump.fun curve, far below bond, and too hot to chase under the new-pair rules (V1). QSD fails the $10k 5m bar and the rest have no flow. Verdict: PASS on everything right now.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PUMPMAS: $179,213 1h vol, $2,834 mcap, -92% 1h  
-  CA `DzvRonwvCw2pEQwhYPWsDX43ck2adHqZDhNQdiE8FXL4`
-- WIKIPAD: $71,682 1h vol, $13,711 mcap, +75% 1h  
-  CA `wikiwzPhBpDAyWWCufyEYFu1Ua13ZeaVk12LtPYELCB`
-- BLOX: $63,522 1h vol, $8,322 mcap, -67% 1h  
-  CA `BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox`
-- モエ: $27,961 1h vol, $66,353 mcap, -17% 1h  
+- Godball: $35,654 1h vol, $16,414 mcap, +813% 1h  
+  CA `AYwCeNrdoauFq3Y9hAfiLhKaEqq6G8Zu8MdTKC8Bpump`
+- モエ: $28,685 1h vol, $60,930 mcap, -0% 1h  
   CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
-- IVY: $24,015 1h vol, $3,716 mcap, -60% 1h  
+- BLOX: $22,214 1h vol, $13,001 mcap, -27% 1h  
+  CA `BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox`
+- ENQR: $18,962 1h vol, $6,650 mcap, -63% 1h  
+  CA `A4piRJPvJQk4A5AXRtjQkyoHmbxGdvb9u9oFofj2ENQR`
+- IVY: $14,195 1h vol, $3,925 mcap, -54% 1h  
   CA `4a6KBcAjVJL1FCVNL9pJtDJbVrqjAfajTnbmXpwtpump`
