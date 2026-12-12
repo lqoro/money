@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T15:37:44Z (paper trading, never real money)
+Updated 2026-12-12T15:53:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
-- Watch log: 28 coins being followed, 3624 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 25 coins being followed, 3627 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-12T15:37:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:36Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 15:52Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 15:32Z ADAM (DIP, $242,791 mcap, $2,046 5m vol): PASS at conviction 3, PASS: ADAM is a 51% dip in a 22-copy "Bitcoin Bull" name field with $2k of 5m flow, no catalyst, and the theme running at 0.91x pace. Blocker: "dead story" (V1, V6, V13).  
@@ -188,16 +188,16 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet. The movers have real flow, but the meta is young and mostly about fresh pump.fun launches. Two themes repeat: launches under an hour old with 58-77% buys (LP, PVE, peguen, :D, RAIDB), and joke, face and character names (:D, wizardcat, peguen, Bart Simpson Pattern, InuPnutDeng). Rising or holding: LP ($29.8k 5m on an $8.3k cap at 0h, too young to touch) and PVE ($7.6k 5m, 64% buys, watch for $10k). Fading: BROK (-98% 1h, zero 5m), MANK (-90%, 11% buys), HASHCASH (-73%, 29% buys) and wizardcat (427h old, 40% buys). The only setup that fits the MIGRATED rules is BSP: $42k cap, 2.1h old, $17k 5m, 56% buys. Research its holders, bundles and original before anything, and cap it at a conviction-5 probe. The crawler's news, TWIN and BROK-at-$34.6k claims don't match the scan array, so I'm ignoring them, and the Trump news isn't showing up in the movers.
+Not quiet: the movers are doing real volume, but the meta is young and mostly sub-hour pump.fun launches with 60%+ buys. Where the crawler and the scan array disagree, I'm going by the array. Two themes repeat: (1) joke and face launches like IVY ($11.4k 5m on a $9.3k cap, +443% in 1h, 61% buys), with :D, PVE and LP already fading (PVE -85%, zero 5m buys); and (2) pop-culture and cartoon names: BSP (Bart Simpson Pattern), CBUCKS (Cartoon Money, $2.1M cap, flat) and Poppy (Justice For Poppy, 5 days old, -16%, 33% buys), with BLOX (-59%) fading. Trump and dinner headlines don't show up in the movers, so the news isn't the trench meta right now. Setups: nothing passes. IVY has the only real 5m flow under $10k, but it's under an hour old and up 443%, so it's too young and too hot; PASS under the new-pair rules. BSP doesn't fit MIGRATED either: the array shows an $18k cap and $612 of 5m volume, not the crawler's $42k and $17k, so it fails the $30k cap and $10k volume bars.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- pump64: $62,782 1h vol, $6,032 mcap, +248% 1h  
+- pump64: $66,939 1h vol, $2,960 mcap, +71% 1h  
   CA `GmbHdQKmVMwV39CUsPQ8QCPs2eCXyokwABgMrxeepump`
-- BSP: $56,710 1h vol, $22,435 mcap, +10% 1h  
-  CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
-- LP: $51,468 1h vol, $1,697 mcap, +4% 1h  
-  CA `FEEAbot25ksvqJZcT2UWaRYKDmAUzLPT7G4ocj8sbmLP`
-- IVY: $37,184 1h vol, $6,145 mcap, +258% 1h  
+- IVY: $58,816 1h vol, $9,315 mcap, +443% 1h  
   CA `4a6KBcAjVJL1FCVNL9pJtDJbVrqjAfajTnbmXpwtpump`
 - ADAM: $34,117 1h vol, $248,852 mcap, -17% 1h  
   CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
+- Poppy: $27,070 1h vol, $152,261 mcap, -16% 1h  
+  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
+- POINTLESS: $26,712 1h vol, $49,564 mcap, -40% 1h  
+  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
