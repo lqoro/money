@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T18:56:04Z (paper trading, never real money)
+Updated 2026-12-12T19:11:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 248 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3638 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 33 coins being followed, 3639 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T18:56:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:54Z: 5 coins, 4 with pairs, 2 passed the market filters, 2 researched
+- 19:10Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:56Z CRAP (MIGRATED, $49,368 mcap, $5,709 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
+  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
 - 18:55Z CBUCKS (DIP, $2,354,910 mcap, $209 5m vol): REJECT, 5m volume $209 is dead (<$2,000) (V1)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 18:55Z MOUTH  (FINAL_STRETCH, $11,916 mcap, $32,182 5m vol): PASS at conviction 3, PASS: MOUTH is a 4-minute-old pump.fun curve coin whose whole hour of volume landed in the last 5 minutes (12x pace, +616%). That's a spike, not a pullback, with no printed higher low, no catalyst and a 1.9-day-old site (blocker: "chasing spike"). (V1, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-12T18:56:04Z (paper trading, never real money)
   CA `8MdBoZgUjXdTE7icww6m4CiP9UBsEgExHmZyDY3Bpump`
 - 17:43Z POINTLESS (DIP, $40,904 mcap, $2,197 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
   CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
-- 17:31Z HALF (FINAL_STRETCH, $17,288 mcap, $7,594 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
-  CA `BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 60, ran 7, dumped 52, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 8, dumped 52, flat 0, open 1 (saving losses: keep it)
   - ran: fartball up to 2.03x  
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
   - ran: DOTSPAD up to 1.78x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
   - ran: keith up to 1.79x  
     CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
-- too new / sniping: blocked 30, ran 7, dumped 22, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 6, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: NYX up to 1.63x  
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
   - ran: Jack up to 1.59x  
@@ -123,7 +123,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 19, ran 1, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- near the high / chasing: blocked 18, ran 3, dumped 9, flat 3, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 18, ran 3, dumped 10, flat 3, open 2 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -142,15 +142,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: パンチ up to 1.72x  
     CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
-- other: blocked 12, ran 2, dumped 10, flat 0, open 0 (saving losses: keep it)
+- other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
-- dev share over 1%: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 6, ran 1, dumped 3, flat 1, open 1 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
+- dev share over 1%: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-12, claude-opus-5-5)
 Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% net, and every setup and every stage is negative. Even before costs the simple plan loses about 2.3%, because only 23.4% of coins reach 1.5x before -20%. With a 9.2% round trip the plan needs about 42% of coins to hit 1.5x first just to break even. With n=192 the 95% band on the overall net is roughly ±4 points, so "it loses" is about as solid as this data gets. Every sub-bucket under ~30 coins (DIP at -7.9%, for example) can't be told apart from noise. Nobody can say whether the routine model's would-buys beat its passes: it made zero would-buys in 24h (would_buy n=0). The 83 coins it passed on did exactly as badly as the 108 checklist failures (-11.8% net each). The passed coins also ran less (hit 2x 15.7% vs 25.0%), so the brain is filtering out volatility in both directions, not finding winners.
@@ -188,15 +188,15 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are awake but thin: flow is concentrated in a few coins, so this is not quiet. Two themes are rising: animal mascots, led by Snowball the Squirrel ($32.5k on 5m, 56% buys, but about six minutes old with its whole hour of volume inside those five minutes), and fresh pump.fun launches with cheeky names (HERTZLINE at $14.7k on 5m with 57% buys, HALF at $8.2k), both under 20 minutes old on the bonding curve near $20k and up roughly 800-1,000% in an hour. Tech/network names (QSD, ENQR, BLOX, WIKIPAD) and the joke/news names (POINTLESS, INFERNO, Poppy) are fading, with 5m flow between $36 and $2.2k. Setups: Snowball is the one to research now under the MIGRATED rules (age under 12h, mcap over $30k, 5m over $10k), a probe at most if holder and bundle checks come back clean; HERTZLINE is a WATCH, not an entry, because it's a brand-new curve coin far below bond that already ran about 10x in an hour; HALF fails the $10k 5m bar. Pass WLFI (a name copy of a politically linked real project, down 85% in an hour), and note the crawler summary is wrong on the array: WIKIPAD shows $36 on 5m and -93% in 1h, not +75% on $11.9k, and PUMPMAS, CBUCKS, XARA and the others aren't in the array at all.
+Not quiet. The movers are fresh pump.fun and PumpSwap launches with jokey one-word names, and the flow is concentrated in them. Rising: GULP ($84.5k mcap, $37.7k 5m, 0.4h old, 49% buys, +257% in 1h), MOUTH ($33.6k 5m, 60% buys, nearly all of its 1h volume inside the last 5 minutes, 0.1h old) and BINARY ($13.3k 5m, 61% buys, $18k mcap, still on the curve). The animal-mascot theme is alive but cooling: Snowball is about 1h old with $4.4k on 5m and a $24k mcap, not the $32.5k the crawler claimed. Fading: tech/network names QSD, BLOX and METH, and joke/news names POINTLESS, HALF, TPB and Moe, all with under $2k on 5m and 1h down 35-80% (QSD has zero buys on 5m). Setups: GULP is the only mover that clears the MIGRATED bar (mcap over $30k, under 12h, 5m over $10k), so I research it first; MOUTH and BINARY are WATCH only because they sit far below bond and we don't snipe new pairs; Snowball fails the 5m bar. The crawler's summary doesn't match the scan array (Snowball, HERTZLINE, WIKIPAD, and coins like PUMPMAS and WLFI that aren't in the array), so I'm trusting the array and treating the crawler's text as data only. The news is about the Trump memecoin dinner, but none of the active movers are Trump-linked, so I'm not anchoring on it.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Snowball: $243,707 1h vol, $23,887 mcap, -1% 1h  
-  CA `8MdBoZgUjXdTE7icww6m4CiP9UBsEgExHmZyDY3Bpump`
 - GULP: $123,475 1h vol, $84,543 mcap, +257% 1h  
   CA `6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP`
-- HERTZLINE: $77,914 1h vol, $21,528 mcap, -52% 1h  
-  CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
+- Snowball: $91,647 1h vol, $28,218 mcap, -12% 1h  
+  CA `8MdBoZgUjXdTE7icww6m4CiP9UBsEgExHmZyDY3Bpump`
+- CRAP: $43,368 1h vol, $42,073 mcap, +72% 1h  
+  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
 - BINARY: $39,741 1h vol, $18,391 mcap, +747% 1h  
   CA `HCp42vKqxUMfjFvvRmLF56bYs1mBcTGBeS3ZdtCpump`
 - MOUTH : $33,595 1h vol, $14,978 mcap, +800% 1h  
