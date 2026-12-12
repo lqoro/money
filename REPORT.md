@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T05:02:03Z (paper trading, never real money)
+Updated 2026-12-12T05:17:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 287 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3536 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 3539 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-12T05:02:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:01Z: 3 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 05:16Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:15Z hacked (MIGRATED, $169,714 mcap, $330 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
+- 05:13Z MoonPepe (DIP, $586,470 mcap, $3,541 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
+  CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
+- 05:05Z Punchmas (FINAL_STRETCH, $16,693 mcap, $7,221 5m vol): PASS at conviction 2, PASS. Sellers are 79% of 5m trades, 5m flow is under pace and under $10k, and it's a 20-copy holiday-style field in a meta that's dying. Blocker: flow below pace. (V1, V6)  
+  CA `29H68taDXtHqgm8o4wM72EfVFDtMrydroUKBaAVSpump`
+- 05:05Z WIN (no setup, $11,069 mcap, $24,549 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `CAGWr7LFunFrwi2Xvdzp1p93u6PirxVTP69g55eWpump`
 - 05:01Z bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins (MIGRATED, $98,498 mcap, $3,252 5m vol): PASS at conviction 2, PASS. Kitchen-sink ticker with 7 copies, $3.3k 5m volume (under the $10k bar), a single bundle cluster at 8.4%, and dossier price and peak numbers that don't reconcile. Farm-shaped data (V1, V3, V6, V13).  
   CA `9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V`
 - 04:54Z PUNCH (DIP, $131,910 mcap, $2,493 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 68.5% of supply (>20%) (V17)  
@@ -88,46 +96,38 @@ Updated 2026-12-12T05:02:03Z (paper trading, never real money)
   CA `4i1UvS5FC1Nbmc9J4EFiz7gcKK33DdVGas1U8se9pump`
 - 04:33Z ASTRA (MIGRATED, $51,391 mcap, $38,736 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 90.4% of supply (>20%) (V17)  
   CA `2WHtcNTBskhj3WRwcHdMiGD3jw4vnGoKDcqhrz61pump`
-- 04:27Z MoonPepe (DIP, $644,452 mcap, $16,579 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.27x the hour's pace, under 0.6x)  
-  CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
-- 04:25Z ELON (DIP, $48,313 mcap, $12,997 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.56x the hour's pace, under 0.6x)  
-  CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
-- 04:15Z hacked (MIGRATED, $191,187 mcap, $491 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 04:14Z Hamunigiri (MIGRATED, $35,609 mcap, $2,137 5m vol): PASS at conviction 3, PASS: flow below pace. 5m volume is 0.71x the hourly pace, 1h is +85% on a spike, and it's one of 9 copies. Blocker: "flow below pace" (V1, V6).  
-  CA `8QopQTKF7BQtWDofFKPk9VFy5XKPz4zFu6DRoBaWuoxS`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 7, dumped 48, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 7, dumped 47, flat 0, open 1 (saving losses: keep it)
   - ran: Satoshi up to 1.56x  
     CA `GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump`
   - ran: RUNEBELL up to 1.54x  
     CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
-- flow below pace: blocked 38, ran 7, dumped 29, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 39, ran 7, dumped 29, flat 1, open 2 (saving losses: keep it)
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 26, ran 4, dumped 22, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 4, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: DEBTDOG up to 1.87x  
     CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
   - ran: NYX up to 1.63x  
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
-- bundles over the line: blocked 24, ran 4, dumped 17, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 24, ran 4, dumped 18, flat 1, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- near the high / chasing: blocked 19, ran 2, dumped 13, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 19, ran 2, dumped 13, flat 3, open 1 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -135,14 +135,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- falling knife (code): blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 4, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
-- other: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
+- other: blocked 15, ran 2, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Soul up to 1.57x  
     CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
   - ran: BF up to 1.91x  
@@ -150,9 +150,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
-- dev share over 1%: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
-  - ran: PEQE up to 1.53x  
-    CA `3dvqCcwrP2FLrbHFBpvArf57GAbrChXBTzCXeo82pump`
+- dev share over 1%: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-11, claude-opus-5-5)
 Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9% net against a 9.4% average round-trip cost, so before costs they barely broke even (about +0.5%). Coins that passed the checklist and were turned down by the brain did best: about +4.7% before costs, but -4.6% after. With a spread of about 30 points per trade, the error margin is about 2 points on 199 coins and about 3 points on 94. These rows all come from one day, some coins appear more than once, and the coins are not independent, so confidence is low. Fees eat the edge. Real fills were about $0.86 a trade ($18.83 over 22 trades), the same as this 9.4% model at $10. The question "did would-buys beat passes" can't be answered: the routine model made 0 would-buys out of 94 coins it reviewed. Its passes did beat the checklist failures (-4.6% vs -12.8% net, a gap of only about 1.9 standard errors), but that credits the checklist, not the brain. The brain also passed on 3 of the day's top 5 runners: NOVA at 7.2x, another NOVA at 5.4x and bob at 4.7x. That is hindsight, but it shows it never chose to buy.
@@ -197,9 +195,9 @@ Meta is fresh joke and animal tickers under about 2 hours old, with the Trump an
   CA `7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump`
 - TRUMPMAS: $331,393 1h vol, $206,796 mcap, +213% 1h  
   CA `Fcf4vhsQqrQYkh3s9G2nDU1xjcj41B8uQWRcWh7dpump`
-- TRUMPMAS: $223,569 1h vol, $1,178 mcap, -99% 1h  
+- MoonPepe: $118,492 1h vol, $582,249 mcap, -4% 1h  
+  CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
+- ELON: $107,494 1h vol, $1,356 mcap, -98% 1h  
+  CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
+- TRUMPMAS: $91,819 1h vol, $1,178 mcap, -100% 1h  
   CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
-- ASTRA: $97,383 1h vol, $51,391 mcap, +116% 1h  
-  CA `2WHtcNTBskhj3WRwcHdMiGD3jw4vnGoKDcqhrz61pump`
-- bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins: $56,687 1h vol, $98,504 mcap, -12% 1h  
-  CA `9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V`
