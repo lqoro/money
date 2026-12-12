@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T07:17:49Z (paper trading, never real money)
+Updated 2026-12-12T07:33:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3553 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 49 coins being followed, 3559 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-12T07:17:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:17Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 07:32Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:29Z MM (FINAL_STRETCH, $13,816 mcap, $30,388 5m vol): PASS at conviction 2, PASS: spike entry on a 2-minute-old copy in a 12-coin MM field, with a +753% five-minute candle and top 10 at 20%. Chasing, not a setup (V1, V6, V13).  
+  CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
+- 07:26Z CLAVICULAR (MIGRATED, $107,064 mcap, $20,534 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
+- 07:25Z MM (MIGRATED, $34,452 mcap, $15,942 5m vol): PASS at conviction 4, PASS: too new, no higher low, and no story behind it. The ticker is just "maker/market" with 15 same-name copies. Watch it, don't buy it. (V1, V6, V13)  
+  CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
 - 07:16Z hacked (MIGRATED, $177,442 mcap, $1,243 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 06:52Z DUBS (MIGRATED, $153,360 mcap, $62,943 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
@@ -90,16 +96,10 @@ Updated 2026-12-12T07:17:49Z (paper trading, never real money)
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 06:06Z DUBS (MIGRATED, $31,001 mcap, $21,848 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
   CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
-- 06:03Z BEAT (MIGRATED, $393,293 mcap, $117,281 5m vol): PASS at conviction 3, PASS — 5m flow at 0.83x hourly pace, a 7.4% bundle cluster inside a 13-copy vamp field, no printed higher low. Blockers: flow below pace, split crowd. Not a probe. (V1, V3, V6)  
-  CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
-- 05:41Z Pablo (FINAL_STRETCH, $18,486 mcap, $13,973 5m vol): PASS at conviction 4, PASS — up 492% in 1h, 12 minutes old, 17 copies in the 'pablo' field and top 10 at 20.7%. Nothing printed yet to buy against. Blocker: chasing spike, no higher low, target too close. (V1, V6, V13)  
-  CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
-- 05:26Z ignite (FINAL_STRETCH, $18,696 mcap, $3,625 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
-  CA `FiRev3PGspbbTnSXbcZx2bkuYcQkVUoW7LTbTiWbwPL7`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 7, dumped 45, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 8, dumped 45, flat 0, open 1 (saving losses: keep it)
   - ran: Satoshi up to 1.56x  
     CA `GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump`
   - ran: RUNEBELL up to 1.54x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 26, ran 5, dumped 21, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 5, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: DEBTDOG up to 1.87x  
     CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
   - ran: NYX up to 1.63x  
@@ -127,14 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- RugCheck danger: blocked 19, ran 1, dumped 16, flat 1, open 1 (saving losses: keep it)
-  - ran: JIZZMAS2 up to 1.83x  
-    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- near the high / chasing: blocked 18, ran 2, dumped 12, flat 3, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 19, ran 2, dumped 12, flat 3, open 2 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
+- RugCheck danger: blocked 19, ran 1, dumped 16, flat 1, open 1 (saving losses: keep it)
+  - ran: JIZZMAS2 up to 1.83x  
+    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - falling knife (code): blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
@@ -191,13 +191,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Trencher: The scan is mostly quiet. Ten of fifteen movers do under $1k on 5-minute volume, so real flow sits in two or three coins. Two themes show up across several coins. First, fresh pump.fun launches under a few hours old with buy-heavy flow: GRAVITY (61% buys, $36k 5m, $14k cap, +204% 1h) and CLAVICULAR (66% buys, $12.6k 5m, $84k cap, +248% 1h). Second, movie-quote and slogan names (BRUCE "Yippee Ki-Yay", "Born To Win", "Justice For Poppy") that have lost most of their volume. Animal and doge jokes are fading hard (PUMPCAT -80% 1h, PUMPBEANS -69%, doge64 -54%), and the Claude-named pair is dead on volume, with CALYPSO at 93% buys but only $546 on 5m. Setups to research, not buy yet: CLAVICULAR under MIGRATED rules (age, cap and 5m volume pass on paper; initials at 2x, stop around -30%, and only on a pullback since it's already up 248%), and GRAVITY as a FINAL_STRETCH probe only if its 5m volume holds above $10k on the way to bond, since it's about 6 minutes old and pre-bond. The crawler's meta_summary doesn't match scan_movers (its Pablo, Pumpbeans and BEAT figures differ from the scan data), so I'm ignoring its numbers. Holder, dev and bundle checks still run on each before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BEAT: $2,425,296 1h vol, $704,550 mcap, +109% 1h  
-  CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
-- DUBS: $759,012 1h vol, $148,837 mcap, +695% 1h  
-  CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
-- SHLONG: $117,656 1h vol, $2,074 mcap, -91% 1h  
+- CLAVICULAR: $288,789 1h vol, $107,064 mcap, +474% 1h  
+  CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
+- MM: $142,640 1h vol, $35,878 mcap, +56% 1h  
+  CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
+- SHLONG: $117,980 1h vol, $1,634 mcap, -93% 1h  
   CA `9rxxMKAjfwXG4KZc793Vb4yHEbvSUqtTn7i4HH3bHUGE`
-- GRAVITY: $42,228 1h vol, $1,449 mcap, -94% 1h  
+- GRAVITY: $42,264 1h vol, $1,401 mcap, -94% 1h  
   CA `4hyEfsqysJ6G4HzKdpu47fKfvjeptDohyMvoAL1aGRAV`
-- Pablo: $19,587 1h vol, $21,567 mcap, -18% 1h  
-  CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
+- MM: $32,004 1h vol, $13,010 mcap, +703% 1h  
+  CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
