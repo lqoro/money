@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T17:24:18Z (paper trading, never real money)
+Updated 2026-12-12T17:39:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 254 routine calls and 0 plan-limit hits in 48h
-- Watch log: 31 coins being followed, 3630 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 252 routine calls and 0 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 3630 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-12T17:24:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:23Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 17:38Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:31Z HALF (FINAL_STRETCH, $17,288 mcap, $7,594 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
+  CA `BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ`
+- 17:28Z HERTZLINE (FINAL_STRETCH, $19,799 mcap, $14,732 5m vol): REJECT, Top 10 hold 28.9% ex-pool (>25%) (V13)  
+  CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
 - 17:15Z Godball (FINAL_STRETCH, $19,012 mcap, $22,635 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
   CA `AYwCeNrdoauFq3Y9hAfiLhKaEqq6G8Zu8MdTKC8Bpump`
 - 17:14Z モエ (DIP, $60,930 mcap, $8,055 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-12T17:24:18Z (paper trading, never real money)
   CA `DzvRonwvCw2pEQwhYPWsDX43ck2adHqZDhNQdiE8FXL4`
 - 16:02Z BLOX (MIGRATED, $36,907 mcap, $17,339 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox`
-- 15:57Z モエ (DIP, $69,523 mcap, $1,973 5m vol): REJECT, 5m volume $1,973 is dead (<$2,000) (V1)  
-  CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
-- 15:32Z ADAM (DIP, $242,791 mcap, $2,046 5m vol): PASS at conviction 3, PASS: ADAM is a 51% dip in a 22-copy "Bitcoin Bull" name field with $2k of 5m flow, no catalyst, and the theme running at 0.91x pace. Blocker: "dead story" (V1, V6, V13).  
-  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 60, ran 7, dumped 48, flat 1, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 62, ran 7, dumped 49, flat 1, open 5 (saving losses: keep it)
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
   - ran: fartball up to 2.03x  
@@ -191,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Trencher: The trenches are not quiet, but flow is thin and rotating. Four themes show up in scan_movers. Pop-culture and cartoon names are rising or holding: WIKIPAD is up 75% in 18 minutes on $11.9k 5m with 59% buys, Poppy (five days old) still shows $3.8k 5m, and CBUCKS is flat with $35 5m. Tech and network names are mixed: QSD is up 126% on $2.9k 5m, while METH and HASHCASH have almost no 5m flow. Joke, holiday and face launches are fading fast: PUMPMAS is down 88% (the holiday meta is already past), BLOX is down 84%, and IVY's array figures show $509 5m and -3%, not the crawler's $11.4k and +443%. Dead 5m flow shows up in XARA, PumpFree, ENQR and RAIDB. I'm using the array numbers over the crawler's, and I'm ignoring BSP, which isn't in the array at all. Setup: WIKIPAD is the only one to research, and it's a WATCH, not an entry: it's 18 minutes old on the pump.fun curve, far below bond, and too hot to chase under the new-pair rules (V1). QSD fails the $10k 5m bar and the rest have no flow. Verdict: PASS on everything right now.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- HERTZLINE: $74,486 1h vol, $19,799 mcap, +1048% 1h  
+  CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
+- HALF: $40,211 1h vol, $20,912 mcap, +799% 1h  
+  CA `BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ`
 - Godball: $35,654 1h vol, $16,414 mcap, +813% 1h  
   CA `AYwCeNrdoauFq3Y9hAfiLhKaEqq6G8Zu8MdTKC8Bpump`
 - モエ: $28,685 1h vol, $60,930 mcap, -0% 1h  
   CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
-- BLOX: $22,214 1h vol, $13,001 mcap, -27% 1h  
-  CA `BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox`
-- ENQR: $18,962 1h vol, $6,650 mcap, -63% 1h  
-  CA `A4piRJPvJQk4A5AXRtjQkyoHmbxGdvb9u9oFofj2ENQR`
-- IVY: $14,195 1h vol, $3,925 mcap, -54% 1h  
-  CA `4a6KBcAjVJL1FCVNL9pJtDJbVrqjAfajTnbmXpwtpump`
+- WIKIPAD: $18,212 1h vol, $3,267 mcap, -87% 1h  
+  CA `wikiwzPhBpDAyWWCufyEYFu1Ua13ZeaVk12LtPYELCB`
