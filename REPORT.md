@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T22:12:36Z (paper trading, never real money)
+Updated 2026-12-12T22:27:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3655 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 0 plan-limit hits in 48h
+- Watch log: 35 coins being followed, 3657 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-12T22:12:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:11Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 22:27Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 22:05Z DOGEMINER (FINAL_STRETCH, $17,098 mcap, $9,653 5m vol): PASS at conviction 2, PASS: no story, no socials, top 10 at 20%, 5m flow under $10k, and it's 10 minutes old. A doge-named clone riding a 358% hour. Farm until shown otherwise (V1, V6, V13).  
@@ -99,7 +99,7 @@ Updated 2026-12-12T22:12:36Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 6, dumped 48, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 6, dumped 47, flat 0, open 2 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
@@ -113,17 +113,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
   - ran: keith up to 1.79x  
     CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
-- too new / sniping: blocked 29, ran 5, dumped 22, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 5, dumped 23, flat 0, open 1 (saving losses: keep it)
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
-- RugCheck danger: blocked 20, ran 1, dumped 17, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 2, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- near the high / chasing: blocked 18, ran 3, dumped 12, flat 3, open 0 (saving losses: keep it)
+  - ran: SMH up to 1.91x  
+    CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
+- near the high / chasing: blocked 17, ran 3, dumped 11, flat 3, open 0 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -197,9 +199,9 @@ Thin trench, not dead. 12 of 15 movers are under $2k of 5-minute volume. The mai
   CA `6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump`
 - strata: $89,414 1h vol, $17,116 mcap, +929% 1h  
   CA `tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump`
-- TIDE: $69,496 1h vol, $1,744 mcap, -93% 1h  
-  CA `44UJSKZMPFE221ejFb5CDP8CW8hjLPzHyB4PpwKQpump`
 - CRAP: $67,836 1h vol, $86,998 mcap, +47% 1h  
   CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
+- Bottled: $47,465 1h vol, $6,678 mcap, +224% 1h  
+  CA `5swEmq89p65FCWoma59GCzuUpvQJWa6jDn8ap6y2pump`
 - DOGEMINER: $32,642 1h vol, $17,402 mcap, +366% 1h  
   CA `HS5WgQDDHZvBTpcH9JyEs1zX7z7dewcvYASYonyFpump`
