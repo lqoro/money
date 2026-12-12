@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T20:26:33Z (paper trading, never real money)
+Updated 2026-12-12T20:41:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 244 routine calls and 0 plan-limit hits in 48h
-- Watch log: 34 coins being followed, 3645 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 243 routine calls and 0 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 3647 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-12T20:26:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:26Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 20:40Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:29Z hacked (MIGRATED, $362,570 mcap, $454 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
+- 20:28Z CRAP (MIGRATED, $89,234 mcap, $7,882 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
+  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
 - 20:19Z BEATCAT (MIGRATED, $426,341 mcap, $441,811 5m vol): REJECT, LP only 81% burned/locked (V2, V3, V6)  
   CA `59hBFjgsvnSsQ1yNnmuXv3nQnUXaG3ewKWEgdTKCpump`
 - 20:15Z BINARY (DIP, $56,549 mcap, $3,096 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
@@ -92,21 +96,17 @@ Updated 2026-12-12T20:26:33Z (paper trading, never real money)
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 19:14Z MOONCAT (FINAL_STRETCH, $18,531 mcap, $44,850 5m vol): PASS at conviction 3, PASS: MOONCAT is a 3-minute-old pump.fun curve coin up 663% in an hour, with 5m flow 12x its hourly pace. That's a spike with no higher low, inside an 18-copy cat field. Chasing spike, too new (V1, V6).  
   CA `8uwyUYwfVNvUXka5HkHnyW4Ms4biisdocqLerKt13JYp`
-- 18:56Z CRAP (MIGRATED, $49,368 mcap, $5,709 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
-  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
-- 18:55Z CBUCKS (DIP, $2,354,910 mcap, $209 5m vol): REJECT, 5m volume $209 is dead (<$2,000) (V1)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 7, dumped 50, flat 0, open 2 (saving losses: keep it)
-  - ran: fartball up to 2.03x  
-    CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
+- top 10 over 25%: blocked 57, ran 6, dumped 49, flat 0, open 2 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
-- flow below pace: blocked 32, ran 6, dumped 23, flat 2, open 1 (saving losses: keep it)
+  - ran: ASI up to 1.86x  
+    CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
+- flow below pace: blocked 31, ran 6, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
-- RugCheck danger: blocked 19, ran 1, dumped 16, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - bundles over the line: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
@@ -147,7 +147,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
-- dev share over 1%: blocked 7, ran 0, dumped 6, flat 0, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
+  - ran: DOUBLE up to 1.67x  
+    CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
 - thin 5m volume: blocked 6, ran 1, dumped 3, flat 1, open 1 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
@@ -193,11 +195,11 @@ Not quiet, but it's a fast, thin trench. Almost every mover is under 2h old on P
 ## Moving most in its scans, last 30 min (1h volume)
 - BEATCAT: $442,844 1h vol, $445,140 mcap, +406% 1h  
   CA `59hBFjgsvnSsQ1yNnmuXv3nQnUXaG3ewKWEgdTKCpump`
-- PJN-1: $185,402 1h vol, $5,198 mcap, -82% 1h  
+- PJN-1: $187,305 1h vol, $4,423 mcap, -84% 1h  
   CA `CQuuNehwuxkH2cwoeB4eMWJTD1MGnTHwy2ebZK6PwaLn`
 - BINARY: $175,692 1h vol, $58,208 mcap, +3% 1h  
   CA `HCp42vKqxUMfjFvvRmLF56bYs1mBcTGBeS3ZdtCpump`
-- APCY: $115,902 1h vol, $4,632 mcap, -80% 1h  
-  CA `8wUpXbthW6siLYFGSf9kcARMP2HokNJJepZb3tK5pump`
-- BLOXPAY: $109,233 1h vol, $1,734 mcap, -89% 1h  
-  CA `45ZXhrCTkt9GZUVoUeanZy5gaRsTNDuViGZgJxQ4pump`
+- Reservoir: $107,408 1h vol, $2,504 mcap, -90% 1h  
+  CA `HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump`
+- CRAP: $87,858 1h vol, $90,576 mcap, +8% 1h  
+  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
