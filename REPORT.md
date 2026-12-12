@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T22:27:51Z (paper trading, never real money)
+Updated 2026-12-12T22:43:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3657 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 0 plan-limit hits in 48h
+- Watch log: 37 coins being followed, 3658 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-12T22:27:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:27Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 22:42Z: 2 coins, 2 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 22:42Z RIFT (FINAL_STRETCH, $19,780 mcap, $19,888 5m vol): PASS at conviction 2, PASS: up 808% in 5m on a 4-minute-old pump.fun coin with a 20% top-10 and a website that's 5 hours old. Chasing a spike with no story behind it. Blocker: chasing spike. (V1, V6, V13)  
+  CA `DJ2ZDywEwjxC6TjzpCtjpNnpd11Hq4MkkvHy4dUjpump`
+- 22:32Z TITHES (FINAL_STRETCH, $16,198 mcap, $6,913 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
+  CA `4QDpc627Fuc6VkhQQEcNyt1HePysfT4uWvk3BXtithES`
+- 22:31Z PUMPBEAT (MIGRATED, $250,356 mcap, $45,931 5m vol): REJECT, Top 10 hold 37.6% ex-pool (>25%) (V13)  
+  CA `FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump`
+- 22:30Z hacked (MIGRATED, $396,991 mcap, $805 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 22:05Z DOGEMINER (FINAL_STRETCH, $17,098 mcap, $9,653 5m vol): PASS at conviction 2, PASS: no story, no socials, top 10 at 20%, 5m flow under $10k, and it's 10 minutes old. A doge-named clone riding a 358% hour. Farm until shown otherwise (V1, V6, V13).  
   CA `HS5WgQDDHZvBTpcH9JyEs1zX7z7dewcvYASYonyFpump`
 - 22:00Z GAS (DIP, $115,989 mcap, $38,573 5m vol): PASS at conviction 3, PASS: too new, no higher low, 5m flow below pace, and the team's own page describes a built-in dip-buying engine. Blocker: "too new" plus "no higher low" (V1, V6, V13).  
@@ -88,18 +96,10 @@ Updated 2026-12-12T22:27:51Z (paper trading, never real money)
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 21:24Z SUPER (FINAL_STRETCH, $14,821 mcap, $9,704 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
   CA `8HeifLPTACYzC1CRLsQxJnN3jmhf9P3yqC8Gf3AMpump`
-- 21:16Z HIGHER (FINAL_STRETCH, $12,750 mcap, $12,701 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `9C7ab3Tfhzt9FeGDW7baEvAhsoBb416ABf7koDA1pump`
-- 21:14Z GAS (FINAL_STRETCH, $18,258 mcap, $51,436 5m vol): PASS at conviction 2, PASS — 5-minute-old pump.fun coin up 1014% with 12x hourly pace is a spike, not a pullback. Its site is a "market maker engine" that buys dips and sells rips, the domain is 2 hours old, and the CA isn't on the site. Chasing spike (V1, V6, V13).  
-  CA `6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump`
-- 21:13Z CRAP (DIP, $50,148 mcap, $3,329 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
-  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
-- 21:05Z Poppy (DIP, $269,737 mcap, $11,217 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 6, dumped 47, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 6, dumped 48, flat 0, open 3 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
   - ran: keith up to 1.79x  
     CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
-- too new / sniping: blocked 29, ran 5, dumped 23, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 28, ran 5, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
-- near the high / chasing: blocked 17, ran 3, dumped 11, flat 3, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 18, ran 3, dumped 11, flat 3, open 1 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -195,13 +195,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Thin trench, not dead. 12 of 15 movers are under $2k of 5-minute volume. The main theme is one-word joke names (CRAP, GULP, MORPH, HALF, MAKERS, TOKEN), with persona names (Poppy, Ultimate) and cats/dogs (Wizard Cat, Licking Dog) riding along. Only CRAP ($87k mcap, $5.5k 5m, 54% buys, +47% 1h, 3.6h old) combines a joke name with real volume and buyers; GULP shows 97% buys on only $1k of 5m volume, which is thin conviction. Fading: TIDE, MAKERS, Ultimate, LDOG and HALF, down 25-93% in the hour or dead on 5m. SMH (Meteora, 12 minutes old, $13.9k 5m) has the only real volume but only 45% buys, so it's a watch, not a setup. Research now: CRAP, only if 5m volume holds above $10k with buys above 50%, and Poppy ($274k mcap, 126h old), only if 5m volume returns to $10k. The crawler's GULP, CRAP and MAKERS figures don't match the scan array, so I used the array and flagged the gap. Nothing is a buy yet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GAS: $737,454 1h vol, $117,413 mcap, +263% 1h  
-  CA `6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump`
-- strata: $89,414 1h vol, $17,116 mcap, +929% 1h  
-  CA `tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump`
-- CRAP: $67,836 1h vol, $86,998 mcap, +47% 1h  
-  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
-- Bottled: $47,465 1h vol, $6,678 mcap, +224% 1h  
+- PUMPBEAT: $306,974 1h vol, $285,416 mcap, +334% 1h  
+  CA `FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump`
+- Bottled: $52,531 1h vol, $4,151 mcap, +101% 1h  
   CA `5swEmq89p65FCWoma59GCzuUpvQJWa6jDn8ap6y2pump`
-- DOGEMINER: $32,642 1h vol, $17,402 mcap, +366% 1h  
-  CA `HS5WgQDDHZvBTpcH9JyEs1zX7z7dewcvYASYonyFpump`
+- TITHES: $40,161 1h vol, $19,059 mcap, +1031% 1h  
+  CA `4QDpc627Fuc6VkhQQEcNyt1HePysfT4uWvk3BXtithES`
+- TOPBLAST: $29,295 1h vol, $1,625 mcap, -16% 1h  
+  CA `YafWhjzR5mFLr4A26Dr26uCfFm7MRWXncfLSKTjpump`
+- RIFT: $19,888 1h vol, $19,780 mcap, +808% 1h  
+  CA `DJ2ZDywEwjxC6TjzpCtjpNnpd11Hq4MkkvHy4dUjpump`
