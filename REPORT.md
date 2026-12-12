@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T13:51:39Z (paper trading, never real money)
+Updated 2026-12-12T14:06:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
-- Watch log: 32 coins being followed, 3611 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 0 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 3612 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-12T13:51:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:51Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 14:05Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:00Z ADAM (MIGRATED, $305,667 mcap, $5,135 5m vol): PASS at conviction 3, PASS — 5m flow at 0.45x hourly pace, not the vamp leader, no printed higher low, and a 39% dip on a theme running 0.09x. Let it go. (V1, V6)  
+  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
+- 13:56Z HASHCASH (FINAL_STRETCH, $14,153 mcap, $3,611 5m vol): PASS at conviction 3, PASS: the 5m flow is $3.6k, the coin is -19% on the 5m, the hashcash theme is at 0.11x pace, and the site doesn't show this CA. A falling knife in an 11-copy field, under an hour old (V1, V3, V6).  
+  CA `GKBD8NT7Qf1poz5Q358DCFrMr3UBv4vE2gKfPFWKETCH`
 - 13:39Z BROK (MIGRATED, $60,881 mcap, $33,771 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 88.9% of supply (>20%) (V17)  
   CA `CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump`
 - 13:33Z TWIN (FINAL_STRETCH, $15,426 mcap, $11,018 5m vol): PASS at conviction 3, PASS: brand-new pump.fun launch with no story, a launchpad site that is 0.1 days old, and a team that says its own market maker buys inside the launch. Blocker: "no catalyst". (V1, V5, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-12T13:51:39Z (paper trading, never real money)
   CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
 - 12:26Z POINTLESS (DIP, $48,097 mcap, $5,046 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
   CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
-- 12:26Z BSP (FINAL_STRETCH, $14,252 mcap, $10,925 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
-  CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
-- 12:20Z DOOMSDAY (FINAL_STRETCH, $12,695 mcap, $31,960 5m vol): PASS at conviction 3, PASS: five minutes old, up 476% in 5m, and one of 24 "doomsday" copies. Chasing a spike in a vamp field (V1, V3, V6).  
-  CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
-- flow below pace: blocked 37, ran 6, dumped 28, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 38, ran 6, dumped 28, flat 2, open 2 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
@@ -193,13 +193,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Not quiet: the scan array has two coins clearing $10k 5m (BROK $34.6k, TWIN $11k). The crawler's ADAM, DOOMSDAY and WIPEOUT aren't in that array, and BSP shows $1.4k 5m, not $10.9k, so I'm using the array numbers only. The meta is fresh pump.fun and pumpswap launches under an hour old at $15-64k caps, up +164-651% on 1h with 60-67% buys (BROK, TWIN, HASHCASH, with HASHCASH riding the Proof-of-Work name). Animal and character coins are fading (JACK, HOU, PUNCH all 0% buys on 5m, down 37-44% on 1h). POINTLESS, the one joke coin at $64k and 3.3h old, is stalling on $3k 5m, and the news (Trump gala, fees, referral) isn't showing up in these movers. Setups: BROK fits MIGRATED mechanics but is +164% on a 12-minute-old coin, so I'd only consider a dip that holds volume once its original is identified. TWIN is a probe candidate at $11k 5m, capped at conviction 5 until holders and bundles check out (V1, V6). HASHCASH and POINTLESS are watch until 5m volume reaches $10k, and no snipes on anything under an hour old (V1, V5).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BSP: $113,756 1h vol, $22,066 mcap, -38% 1h  
-  CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
+- ADAM: $129,290 1h vol, $305,667 mcap, -25% 1h  
+  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
 - BROK: $97,348 1h vol, $64,006 mcap, +164% 1h  
   CA `CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump`
-- HASHCASH: $27,790 1h vol, $16,359 mcap, +413% 1h  
-  CA `GKBD8NT7Qf1poz5Q358DCFrMr3UBv4vE2gKfPFWKETCH`
-- MANK: $23,852 1h vol, $21,767 mcap, -19% 1h  
+- MANK: $62,449 1h vol, $9,781 mcap, -64% 1h  
   CA `BHtYpNyw6Awa6nUwtRNwmurcHxPMCdCUc7nVLvQwpump`
-- FLOCK: $21,043 1h vol, $2,464 mcap, +18% 1h  
-  CA `DsNsUmEgpzhiEVJWeVYVF4gLP7UFTH2dYcLs8NVKpump`
+- BSP: $38,111 1h vol, $21,819 mcap, -40% 1h  
+  CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
+- HASHCASH: $32,952 1h vol, $14,852 mcap, +366% 1h  
+  CA `GKBD8NT7Qf1poz5Q358DCFrMr3UBv4vE2gKfPFWKETCH`
