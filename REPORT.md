@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T08:03:27Z (paper trading, never real money)
+Updated 2026-12-12T08:18:29Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3563 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 280 routine calls and 0 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 3568 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-12T08:03:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:02Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 08:17Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:16Z EZRA (FINAL_STRETCH, $12,704 mcap, $9,053 5m vol): REJECT, Top 10 hold 28.3% ex-pool (>25%) (V13)  
+  CA `Fg6UzMhC9FQkPZijnBScDHLQMNgM4vPoDJkvpem32SNa`
+- 08:16Z hacked (MIGRATED, $301,223 mcap, $10,099 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
+- 08:12Z CLAVICULAR (MIGRATED, $109,271 mcap, $3,391 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
+- 08:04Z GAS (FINAL_STRETCH, $14,617 mcap, $7,920 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
+  CA `AUY2ErFbmapMzZX7YRn51iGCENzvZmmpd6aYCgUpump`
 - 07:51Z MOMMALIEN (MIGRATED, $123,976 mcap, $15,046 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump`
 - 07:38Z DUBS (MIGRATED, $1,019,152 mcap, $179,135 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
@@ -88,24 +96,16 @@ Updated 2026-12-12T08:03:27Z (paper trading, never real money)
   CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
 - 07:25Z MM (MIGRATED, $34,452 mcap, $15,942 5m vol): PASS at conviction 4, PASS: too new, no higher low, and no story behind it. The ticker is just "maker/market" with 15 same-name copies. Watch it, don't buy it. (V1, V6, V13)  
   CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- 07:16Z hacked (MIGRATED, $177,442 mcap, $1,243 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 06:52Z DUBS (MIGRATED, $153,360 mcap, $62,943 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
-  CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
-- 06:48Z BEAT (MIGRATED, $696,144 mcap, $129,424 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and a bottom-buy with no live story. Heartbeat is a 16-copy beat field with a bounce, not a base. (V1, V6)  
-  CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
-- 06:41Z CLAVICULAR (MIGRATED, $84,966 mcap, $10,724 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 7, dumped 45, flat 0, open 2 (saving losses: keep it)
-  - ran: Satoshi up to 1.56x  
-    CA `GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump`
+- top 10 over 25%: blocked 55, ran 6, dumped 45, flat 0, open 4 (saving losses: keep it)
   - ran: RUNEBELL up to 1.54x  
     CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
+  - ran: fartball up to 2.03x  
+    CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
 - flow below pace: blocked 39, ran 7, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
-- bundles over the line: blocked 23, ran 4, dumped 18, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 22, ran 4, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- RugCheck danger: blocked 20, ran 1, dumped 16, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - near the high / chasing: blocked 17, ran 3, dumped 10, flat 3, open 1 (saving losses: keep it)
@@ -193,13 +193,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Not quiet: four movers carry real flow (DUBS $177k 5m, BEAT $75k, MM on pump.fun $32k, CLAVICULAR $20.5k), so the "quiet" read doesn't hold, though 7 of 15 movers sit under $1k 5m. The rising theme is fresh, buy-heavy launches (56-64% buys, under 2h old) with big 1h pumps: CLAVICULAR "The Savior of Bitcoin" (+474% 1h, $107k cap, pumpswap) and DUBS (+538% 1h, $1.03M cap, Raydium), while BEAT "Heartbeat" is already cooling (-15% 1h). A second cluster is two "Market Maker" (MM) tokens at once, a finance-joke name that invites vamps; the pump.fun one is a 0h-old new pair, so it's not ours. Fading: slogan and old names (Poppy at $404 5m after 112h, "Born To Win" at $918 5m), plus SHLONG (-94%) and GRAVITY (-84%, zero 5m volume); animal and doge names don't appear in these movers, so the crawler's fade claims are unconfirmed here. Setups to research, not buy yet: CLAVICULAR under MIGRATED rules (passes age, cap and 5m volume on paper), only on a pullback with initials at 2x, stop around -30%, after holder, dev and bundle checks. DUBS is in the MIGRATED range but +538% in an hour is chase territory; wait for a dip with buyers stepping back in. The crawler's GRAVITY and CLAVICULAR figures don't match scan_movers, so I'm using the scan numbers, and I'm not treating GRAVITY as a FINAL_STRETCH setup since its volume is gone.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DUBS: $1,110,412 1h vol, $1,033,257 mcap, +538% 1h  
-  CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
-- BEAT: $904,921 1h vol, $725,085 mcap, -15% 1h  
-  CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
+- MM: $330,151 1h vol, $15,195 mcap, -56% 1h  
+  CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
 - MOMMALIEN: $233,538 1h vol, $125,399 mcap, +460% 1h  
   CA `ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump`
-- SNOWBALL: $83,027 1h vol, $10,579 mcap, -67% 1h  
+- MM: $124,921 1h vol, $3,523 mcap, -85% 1h  
+  CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
+- CLAVICULAR: $88,556 1h vol, $109,290 mcap, +11% 1h  
+  CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
+- SNOWBALL: $87,723 1h vol, $1,801 mcap, -94% 1h  
   CA `5HnWfbLFUoNcY7SZsWyrqTMRgZf9ATNUP1GyonuZpump`
-- SHLONG: $69,554 1h vol, $1,487 mcap, -95% 1h  
-  CA `9rxxMKAjfwXG4KZc793Vb4yHEbvSUqtTn7i4HH3bHUGE`
