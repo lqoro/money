@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T10:19:35Z (paper trading, never real money)
+Updated 2026-12-12T10:34:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3585 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
+- Watch log: 40 coins being followed, 3589 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-12T10:19:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:19Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 10:33Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:17Z hacked (MIGRATED, $363,603 mcap, $6,005 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
   - ran: fartball up to 2.03x  
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
-- flow below pace: blocked 38, ran 7, dumped 29, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 37, ran 7, dumped 28, flat 1, open 1 (saving losses: keep it)
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
   - ran: QWOJAK up to 1.62x  
@@ -152,7 +152,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
-- dev share over 1%: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 5, ran 2, dumped 3, flat 0, open 0 (mixed)
+  - ran: QWOJAK up to 1.62x  
+    CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
+  - ran: Koji up to 1.51x  
+    CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
 
 ## Daily review (2026-12-11, claude-opus-5-5)
 Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9% net against a 9.4% average round-trip cost, so before costs they barely broke even (about +0.5%). Coins that passed the checklist and were turned down by the brain did best: about +4.7% before costs, but -4.6% after. With a spread of about 30 points per trade, the error margin is about 2 points on 199 coins and about 3 points on 94. These rows all come from one day, some coins appear more than once, and the coins are not independent, so confidence is low. Fees eat the edge. Real fills were about $0.86 a trade ($18.83 over 22 trades), the same as this 9.4% model at $10. The question "did would-buys beat passes" can't be answered: the routine model made 0 would-buys out of 94 coins it reviewed. Its passes did beat the checklist failures (-4.6% vs -12.8% net, a gap of only about 1.9 standard errors), but that credits the checklist, not the brain. The brain also passed on 3 of the day's top 5 runners: NOVA at 7.2x, another NOVA at 5.4x and bob at 4.7x. That is hindsight, but it shows it never chose to buy.
@@ -193,13 +197,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Not quiet, but the flow is concentrated and most of the one-hour pumps are fading. Rising: the Trump/holiday news theme. TRUMPMAS ($152k cap, $171k 5m, 85% buys, about 12 minutes old) carries most of the volume, but the Trump gala story is souring (dinner seats collapsed, token at record lows), so this can die as fast as it started. Animal and talking-character names are split: HOU (hedgehog, 70% buys) and SIPHON still have some flow, while WDOG, MOMMALIEN and Talking Ezra are down 79-93% in an hour, so treat them as dump-and-fade. Finance jokes (Clout, Market Maker, Dubs) are fading. The crawler's DUBS and Talking Ezra 5m numbers don't match the scan, so I'm using the scan figures. Setups to research, not buy yet: TRUMPMAS only on a pullback, after a right-token and vamp check, with initials at 2x and a stop near -30%; it is Trump-themed, not posted by a politician, but that is unverified. SCORCH ($18k cap, $12.3k 5m, 60% buys, pump.fun) under the FINAL_STRETCH rules, with pre-bond dump risk. PASS on COT and HOU for now, since their 5m volume is under the $10k bar.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DUBS: $337,862 1h vol, $977 mcap, -100% 1h  
-  CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
-- SCORCH: $74,626 1h vol, $2,892 mcap, -88% 1h  
+- TRUMPMAS: $117,256 1h vol, $1,252 mcap, -99% 1h  
+  CA `CYgJFNfUoxqF32Jz5xXoHVTgi3y5KQzBz9J7fmuUpump`
+- SCORCH: $75,092 1h vol, $2,267 mcap, -90% 1h  
   CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
-- POINTLESS: $62,069 1h vol, $17,601 mcap, +291% 1h  
-  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
-- Pizza: $42,644 1h vol, $41,820 mcap, +74% 1h  
-  CA `GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa`
 - SOL: $37,130 1h vol, $1,712 mcap, +2% 1h  
   CA `2evTFEdWMAAGRRJH8W2UJT2pt9hitcA1hkU6VDvSpump`
+- COT: $31,232 1h vol, $5,591 mcap, -77% 1h  
+  CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
+- CLAVICULAR: $26,822 1h vol, $112,448 mcap, +12% 1h  
+  CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
