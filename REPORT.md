@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T18:09:59Z (paper trading, never real money)
+Updated 2026-12-12T18:25:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 251 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3633 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 33 coins being followed, 3634 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T18:09:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:09Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 18:24Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:11Z CRAP (FINAL_STRETCH, $15,303 mcap, $34,284 5m vol): PASS at conviction 2, PASS: six minutes old, up 761% in an hour, 5m volume 6.8x its hourly pace, and no printed higher low. Blockers "too new" and "chasing spike". Let it base first (V1, V6).  
+  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
 - 17:59Z モエ (MIGRATED, $39,742 mcap, $2,309 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
   CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
 - 17:53Z Snowball (MIGRATED, $32,576 mcap, $29,912 5m vol): PASS at conviction 2, PASS: chasing spike, too new, no higher low, crowded 22-copy squirrel field with no catalyst. Pop-up flow, no structure. (V1, V6, V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-12T18:09:59Z (paper trading, never real money)
   CA `wikiwzPhBpDAyWWCufyEYFu1Ua13ZeaVk12LtPYELCB`
 - 16:40Z Poppy (MIGRATED, $175,346 mcap, $3,796 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- 16:23Z QSD (MIGRATED, $76,130 mcap, $2,493 5m vol): REJECT, Dev holds 20.0% (>1%) (V13, V17)  
-  CA `C2725ZXzr2E1iTSfjJtaT1k7jiMai1NC6wnK2aukfray`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
-- flow below pace: blocked 36, ran 6, dumped 27, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 35, ran 6, dumped 26, flat 2, open 1 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
   - ran: keith up to 1.79x  
     CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
-- too new / sniping: blocked 28, ran 6, dumped 21, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 6, dumped 21, flat 0, open 2 (saving losses: keep it)
   - ran: NYX up to 1.63x  
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
   - ran: Jack up to 1.59x  
@@ -135,13 +135,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
-- falling knife (code): blocked 16, ran 4, dumped 11, flat 1, open 0 (saving losses: keep it)
-  - ran: bob up to 1.59x  
-    CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
+- falling knife (code): blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
+  - ran: パンチ up to 1.72x  
+    CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
 - other: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
@@ -191,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 The trenches are awake but thin: flow is concentrated in a few coins, so this is not quiet. Two themes are rising: animal mascots, led by Snowball the Squirrel ($32.5k on 5m, 56% buys, but about six minutes old with its whole hour of volume inside those five minutes), and fresh pump.fun launches with cheeky names (HERTZLINE at $14.7k on 5m with 57% buys, HALF at $8.2k), both under 20 minutes old on the bonding curve near $20k and up roughly 800-1,000% in an hour. Tech/network names (QSD, ENQR, BLOX, WIKIPAD) and the joke/news names (POINTLESS, INFERNO, Poppy) are fading, with 5m flow between $36 and $2.2k. Setups: Snowball is the one to research now under the MIGRATED rules (age under 12h, mcap over $30k, 5m over $10k), a probe at most if holder and bundle checks come back clean; HERTZLINE is a WATCH, not an entry, because it's a brand-new curve coin far below bond that already ran about 10x in an hour; HALF fails the $10k 5m bar. Pass WLFI (a name copy of a politically linked real project, down 85% in an hour), and note the crawler summary is wrong on the array: WIKIPAD shows $36 on 5m and -93% in 1h, not +75% on $11.9k, and PUMPMAS, CBUCKS, XARA and the others aren't in the array at all.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WLFI: $37,840 1h vol, $2,873 mcap, -87% 1h  
+- HERTZLINE: $127,190 1h vol, $18,424 mcap, -24% 1h  
+  CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
+- CRAP: $61,754 1h vol, $14,719 mcap, +728% 1h  
+  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
+- WLFI: $38,185 1h vol, $2,079 mcap, -91% 1h  
   CA `FU433KZBPdoXEw9HeL3SKDR4ePPrm1h9Wfyxfz3Spump`
-- Snowball: $32,512 1h vol, $39,635 mcap, +64% 1h  
-  CA `8MdBoZgUjXdTE7icww6m4CiP9UBsEgExHmZyDY3Bpump`
-- Godball: $30,229 1h vol, $1,452 mcap, -94% 1h  
-  CA `AYwCeNrdoauFq3Y9hAfiLhKaEqq6G8Zu8MdTKC8Bpump`
 - モエ: $27,510 1h vol, $39,785 mcap, -34% 1h  
   CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
-- INFERNO: $21,905 1h vol, $10,535 mcap, +489% 1h  
-  CA `GcHckBFZXjVERECXMpjShdMniL2cCLXhKpDgx1y31B4x`
+- HALF: $23,972 1h vol, $7,443 mcap, -69% 1h  
+  CA `BaDfMgWThWTJuyoFpU1niznfpJutpESNrSUgJCVh3WMQ`
