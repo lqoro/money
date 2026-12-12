@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T11:20:14Z (paper trading, never real money)
+Updated 2026-12-12T11:35:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3597 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 265 routine calls and 0 plan-limit hits in 48h
+- Watch log: 32 coins being followed, 3598 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-12T11:20:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:19Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 11:34Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 11:18Z hacked (MIGRATED, $356,735 mcap, $6,366 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -130,13 +130,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- near the high / chasing: blocked 17, ran 3, dumped 10, flat 4, open 0 (saving losses: keep it)
-  - ran: shrine up to 1.57x  
-    CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
-  - ran: CASHPAD up to 1.62x  
-    CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
-  - ran: MM up to 1.59x  
-    CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
 - falling knife (code): blocked 17, ran 4, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
@@ -144,6 +137,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
+- near the high / chasing: blocked 16, ran 3, dumped 9, flat 4, open 0 (saving losses: keep it)
+  - ran: shrine up to 1.57x  
+    CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
+  - ran: CASHPAD up to 1.62x  
+    CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
+  - ran: MM up to 1.59x  
+    CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
 - other: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Not quiet, but the flow is concentrated and most of the hourly pumps are fading. The animal and talking-character names are dumping (SIPHON -83% 1h, WDOG -19%, HOU -31%, Talking Ezra -12%), and the AI-branded names went worse (The AI Pizza -87%, Chain Of Thought -81%), so treat those as dump-and-fade. The finance and nothing-jokes are the ones holding: POINTLESS is +48% 1h with 60% buys on $28k 5m, and Market Maker is +26% on thin 5m volume. Setup to research, not buy yet: POINTLESS is the only mover clearing the $10k 5m bar on the scan, and it fits the MIGRATED rules (pumpswap, under 12h, $64k cap), so run the full checklist and size at most a probe at 5-6 conviction with a stop near -30%. Passing on SCORCH (scan shows $38 5m, the crawler's $12.3k doesn't match) and HOU (5m $1k, under the bar). The Trump/gala story (TRUMPMAS) isn't in the scan data, so I'm not trading it from the news; the crawler's numbers conflict with the scan, so the scan wins. Old revivals like BRUCE (0% buys on 5m) and Poppy are dead flow.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Imani: $19,989 1h vol, $1,951 mcap, -1% 1h  
+- POINTLESS: $86,605 1h vol, $62,622 mcap, -9% 1h  
+  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
+- Imani: $20,742 1h vol, $1,692 mcap, -14% 1h  
   CA `28jR6yJiWtDfXLEqnqygznCCyHroUCacVqxaT5ghpump`
-- SIPHON: $15,164 1h vol, $1,990 mcap, -86% 1h  
-  CA `HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN`
-- COT: $14,264 1h vol, $5,316 mcap, -40% 1h  
-  CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
 - MM: $12,692 1h vol, $18,536 mcap, +24% 1h  
   CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- Pizza: $10,348 1h vol, $2,694 mcap, -86% 1h  
-  CA `GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa`
+- COT: $9,960 1h vol, $5,466 mcap, -1% 1h  
+  CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
+- Papita: $9,551 1h vol, $16,010 mcap, +38% 1h  
+  CA `AoZZe2cvzwGwaJ4Vz2tRDJRiszUDTM1mVfh4eSXrpump`
