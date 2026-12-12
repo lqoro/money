@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T02:15:46Z (paper trading, never real money)
+Updated 2026-12-12T02:31:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3504 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 3507 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T02:15:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:14Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 02:30Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:23Z TRUMPMAS (MIGRATED, $146,488 mcap, $72,036 5m vol): PASS at conviction 3, PASS: chasing a 10-minute-old migration spike, 5.5% off a $155k peak with no printed higher low. Too new, come back on a base. (V1, V6)  
+  CA `Bj2eMQrPiW4BDgmYtmppFfuJbrXYMJGVSCup8G7dpump`
 - 02:14Z CLAVICULAR (MIGRATED, $50,992 mcap, $15,715 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 87.6% of supply (>20%) (V17)  
   CA `DQWFWnxeQnUh4vMnyTcQR7E1xgr8xPiHToqwPQnnpump`
 - 02:14Z hacked (MIGRATED, $147,756 mcap, $449 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -94,40 +96,38 @@ Updated 2026-12-12T02:15:46Z (paper trading, never real money)
   CA `62xuMzLPm7nrvQ8QKecYYuuv3VwLGVzFjkWjNgdGpump`
 - 01:44Z niggly (MIGRATED, $33,405 mcap, $5,226 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump`
-- 01:39Z Calypsius (MIGRATED, $339,363 mcap, $6,347 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.36x the hourly average, $6.3k under the $10k bar), and no printed higher low after a vertical run from $50 to $386k in under an hour. Ride is over for now. (V1, V6)  
-  CA `GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 9, dumped 46, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 8, dumped 46, flat 1, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
-  - ran: ANI up to 2.67x  
-    CA `B3idFtHbJDtMmLkF129LuCobWES8z7BtukJRityApump`
   - ran: Satoshi up to 1.56x  
     CA `GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump`
-- flow below pace: blocked 37, ran 7, dumped 28, flat 1, open 1 (saving losses: keep it)
+  - ran: RUNEBELL up to 1.54x  
+    CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
+- flow below pace: blocked 37, ran 7, dumped 29, flat 1, open 0 (saving losses: keep it)
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 25, ran 4, dumped 20, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 26, ran 4, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: QUANTICULAR up to 1.87x  
     CA `6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump`
   - ran: DEBTDOG up to 1.87x  
     CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
   - ran: NYX up to 1.63x  
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
-- bundles over the line: blocked 23, ran 4, dumped 15, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 23, ran 4, dumped 16, flat 2, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- near the high / chasing: blocked 20, ran 2, dumped 12, flat 2, open 4 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 2, dumped 14, flat 2, open 2 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- falling knife (code): blocked 14, ran 5, dumped 8, flat 0, open 1 (mixed)
+- falling knife (code): blocked 14, ran 5, dumped 9, flat 0, open 0 (mixed)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
@@ -197,9 +197,9 @@ Meta: sub-hour animal and dog launches are the only theme pulling broad buyers r
   CA `3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump`
 - CLAVICULAR: $380,188 1h vol, $221,735 mcap, +237% 1h  
   CA `B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump`
+- TRUMPMAS: $303,533 1h vol, $146,488 mcap, +156% 1h  
+  CA `Bj2eMQrPiW4BDgmYtmppFfuJbrXYMJGVSCup8G7dpump`
 - CLAVICULAR: $98,803 1h vol, $53,712 mcap, +122% 1h  
   CA `DQWFWnxeQnUh4vMnyTcQR7E1xgr8xPiHToqwPQnnpump`
-- BI: $61,980 1h vol, $2,050 mcap, +6% 1h  
-  CA `B3rUkxcA9ex3TTUuYE6GuxjedW7CdqxA3KyYABazM5EA`
-- METH: $35,676 1h vol, $157,629 mcap, +152% 1h  
-  CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
+- Calypsius: $69,295 1h vol, $301,392 mcap, -19% 1h  
+  CA `GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump`
