@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T15:22:41Z (paper trading, never real money)
+Updated 2026-12-12T15:37:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
-- Watch log: 27 coins being followed, 3623 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 28 coins being followed, 3624 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-12T15:22:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:22Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 15:36Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:32Z ADAM (DIP, $242,791 mcap, $2,046 5m vol): PASS at conviction 3, PASS: ADAM is a 51% dip in a 22-copy "Bitcoin Bull" name field with $2k of 5m flow, no catalyst, and the theme running at 0.91x pace. Blocker: "dead story" (V1, V6, V13).  
+  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
+- 15:24Z POINTLESS (DIP, $49,564 mcap, $2,002 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 - 15:03Z Poppy (MIGRATED, $148,915 mcap, $4,512 5m vol): PASS at conviction 4, PASS: Poppy is 63% off its high with no printed higher low, a 17-ticker field, and a bottom-buy story that isn't rising on my radar. Wait for a base. (V1, V6, V13)  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 - 14:46Z ADAM (MIGRATED, $309,094 mcap, $2,833 5m vol): PASS at conviction 2, PASS: flow at 0.46x pace, $2.8k on the 5m, a bounce with no printed higher low, and a fading bitcoin-bull theme with a bigger same-ticker coin. Blocker: "flow below pace" and "no breakout". Not a probe. (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-12T15:22:41Z (paper trading, never real money)
   CA `GKBD8NT7Qf1poz5Q358DCFrMr3UBv4vE2gKfPFWKETCH`
 - 13:39Z BROK (MIGRATED, $60,881 mcap, $33,771 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 88.9% of supply (>20%) (V17)  
   CA `CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump`
-- 13:33Z TWIN (FINAL_STRETCH, $15,426 mcap, $11,018 5m vol): PASS at conviction 3, PASS: brand-new pump.fun launch with no story, a launchpad site that is 0.1 days old, and a team that says its own market maker buys inside the launch. Blocker: "no catalyst". (V1, V5, V13)  
-  CA `365J8N3c3KqdyzbGrr3VnarXSYAoT6dJN8HpbWuxpump`
-- 13:32Z POINTLESS (MIGRATED, $62,315 mcap, $2,776 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
-- flow below pace: blocked 37, ran 6, dumped 29, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 37, ran 6, dumped 28, flat 2, open 1 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
@@ -128,7 +128,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
   - ran: pain up to 1.82x  
     CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
-- near the high / chasing: blocked 17, ran 3, dumped 10, flat 3, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 16, ran 3, dumped 9, flat 3, open 1 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -191,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Not quiet. The movers have real flow, but the meta is young and mostly about fresh pump.fun launches. Two themes repeat: launches under an hour old with 58-77% buys (LP, PVE, peguen, :D, RAIDB), and joke, face and character names (:D, wizardcat, peguen, Bart Simpson Pattern, InuPnutDeng). Rising or holding: LP ($29.8k 5m on an $8.3k cap at 0h, too young to touch) and PVE ($7.6k 5m, 64% buys, watch for $10k). Fading: BROK (-98% 1h, zero 5m), MANK (-90%, 11% buys), HASHCASH (-73%, 29% buys) and wizardcat (427h old, 40% buys). The only setup that fits the MIGRATED rules is BSP: $42k cap, 2.1h old, $17k 5m, 56% buys. Research its holders, bundles and original before anything, and cap it at a conviction-5 probe. The crawler's news, TWIN and BROK-at-$34.6k claims don't match the scan array, so I'm ignoring them, and the Trump news isn't showing up in the movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- LP: $51,452 1h vol, $1,729 mcap, +6% 1h  
-  CA `FEEAbot25ksvqJZcT2UWaRYKDmAUzLPT7G4ocj8sbmLP`
-- pump64: $38,957 1h vol, $8,007 mcap, +363% 1h  
+- pump64: $62,782 1h vol, $6,032 mcap, +248% 1h  
   CA `GmbHdQKmVMwV39CUsPQ8QCPs2eCXyokwABgMrxeepump`
-- POINTLESS: $26,469 1h vol, $51,286 mcap, -29% 1h  
-  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
-- PVE: $22,028 1h vol, $2,157 mcap, -91% 1h  
-  CA `6khNd7fQKyYB1mzPzjdVYCrhATzPBhERqdpiAsKEpump`
-- Poppy: $17,876 1h vol, $137,766 mcap, -31% 1h  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
+- BSP: $56,710 1h vol, $22,435 mcap, +10% 1h  
+  CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
+- LP: $51,468 1h vol, $1,697 mcap, +4% 1h  
+  CA `FEEAbot25ksvqJZcT2UWaRYKDmAUzLPT7G4ocj8sbmLP`
+- IVY: $37,184 1h vol, $6,145 mcap, +258% 1h  
+  CA `4a6KBcAjVJL1FCVNL9pJtDJbVrqjAfajTnbmXpwtpump`
+- ADAM: $34,117 1h vol, $248,852 mcap, -17% 1h  
+  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
