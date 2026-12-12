@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T09:49:04Z (paper trading, never real money)
+Updated 2026-12-12T10:04:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3580 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3581 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-12T09:49:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:48Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 10:03Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:58Z Pizza (MIGRATED, $44,545 mcap, $9,762 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
+  CA `GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa`
+- 09:55Z SIPHON (FINAL_STRETCH, $12,908 mcap, $3,540 5m vol): PASS at conviction 3, PASS: blocker "dead story". One-coin "agent" LARP with a 2-hour-old domain, no GitHub, zero mentions, a 9.3% bundle cluster and $3.5k of 5m flow. The site's fee numbers are self-reported. (V1, V3, V6, V13)  
+  CA `HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN`
+- 09:49Z POINTLESS (FINAL_STRETCH, $17,601 mcap, $4,192 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
+  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 - 09:40Z CLAVICULAR (MIGRATED, $103,750 mcap, $2,238 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
 - 09:38Z TRUMPMAS (MIGRATED, $152,625 mcap, $169,598 5m vol): PASS at conviction 3, PASS: chasing the spike. Trumpmas is 3.6% off a 12-minute-old peak, up 533% in an hour, with no printed higher low. Blocker "chasing", with "too new" behind it (V1, V6).  
@@ -90,16 +96,10 @@ Updated 2026-12-12T09:49:04Z (paper trading, never real money)
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 09:09Z BTK (FINAL_STRETCH, $22,937 mcap, $19,453 5m vol): PASS at conviction 2, PASS: two minutes old, 96.7% to bond, no story on the radar, and the project site doesn't show this CA. Too new, no narrative (V1, V6, V13).  
   CA `E4eJWTYE3Mthp2zNJfCB9QrCtzBTnwW7uYsbprzsETCH`
-- 09:06Z BEAT (MIGRATED, $741,327 mcap, $15,265 5m vol): PASS at conviction 3, PASS. Flow below pace, no printed higher low, and a 7.5% bundle cluster in a 13-copy field. Pass (V1, V6, V3).  
-  CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
-- 08:38Z WDOG (MIGRATED, $34,365 mcap, $9,129 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
-  CA `2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ`
-- 08:36Z MOMMALIEN (MIGRATED, $49,979 mcap, $20,008 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 8, dumped 50, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 8, dumped 50, flat 1, open 2 (saving losses: keep it)
   - ran: RUNEBELL up to 1.54x  
     CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
   - ran: FOMOCAT up to 1.51x  
@@ -193,13 +193,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Not quiet, but the flow is concentrated and most of the one-hour pumps are fading. Rising: the Trump/holiday news theme. TRUMPMAS ($152k cap, $171k 5m, 85% buys, about 12 minutes old) carries most of the volume, but the Trump gala story is souring (dinner seats collapsed, token at record lows), so this can die as fast as it started. Animal and talking-character names are split: HOU (hedgehog, 70% buys) and SIPHON still have some flow, while WDOG, MOMMALIEN and Talking Ezra are down 79-93% in an hour, so treat them as dump-and-fade. Finance jokes (Clout, Market Maker, Dubs) are fading. The crawler's DUBS and Talking Ezra 5m numbers don't match the scan, so I'm using the scan figures. Setups to research, not buy yet: TRUMPMAS only on a pullback, after a right-token and vamp check, with initials at 2x and a stop near -30%; it is Trump-themed, not posted by a politician, but that is unverified. SCORCH ($18k cap, $12.3k 5m, 60% buys, pump.fun) under the FINAL_STRETCH rules, with pre-bond dump risk. PASS on COT and HOU for now, since their 5m volume is under the $10k bar.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DUBS: $625,509 1h vol, $952 mcap, -100% 1h  
+- DUBS: $337,862 1h vol, $977 mcap, -100% 1h  
   CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
 - TRUMPMAS: $234,754 1h vol, $152,474 mcap, +533% 1h  
   CA `CYgJFNfUoxqF32Jz5xXoHVTgi3y5KQzBz9J7fmuUpump`
-- COT: $61,328 1h vol, $13,345 mcap, +368% 1h  
-  CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
-- PULSE: $39,304 1h vol, $1,546 mcap, -94% 1h  
-  CA `4vKgS6jQyaQuFnLUgGpsf8Nq1uW1beEda15D4Nqcpump`
-- SCORCH: $35,319 1h vol, $18,051 mcap, +960% 1h  
-  CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
+- POINTLESS: $62,069 1h vol, $17,601 mcap, +291% 1h  
+  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
+- BTK: $55,959 1h vol, $4,269 mcap, -19% 1h  
+  CA `E4eJWTYE3Mthp2zNJfCB9QrCtzBTnwW7uYsbprzsETCH`
+- Pizza: $42,644 1h vol, $41,820 mcap, +74% 1h  
+  CA `GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa`
