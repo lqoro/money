@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T13:21:26Z (paper trading, never real money)
+Updated 2026-12-12T13:36:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3605 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 0 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 3609 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-12T13:21:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:21Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 13:35Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:33Z TWIN (FINAL_STRETCH, $15,426 mcap, $11,018 5m vol): PASS at conviction 3, PASS: brand-new pump.fun launch with no story, a launchpad site that is 0.1 days old, and a team that says its own market maker buys inside the launch. Blocker: "no catalyst". (V1, V5, V13)  
+  CA `365J8N3c3KqdyzbGrr3VnarXSYAoT6dJN8HpbWuxpump`
+- 13:32Z POINTLESS (MIGRATED, $62,315 mcap, $2,776 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 - 13:15Z ADAM (MIGRATED, $407,546 mcap, $11,736 5m vol): PASS at conviction 3, PASS: 5m flow at 0.46x pace, no breakout under way, and it's one of 25 "Bitcoin" copies with an 8-cluster bundle inside the field. Blockers: "flow below pace", "no breakout", "split crowd" (V1, V3, V6).  
   CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
 - 12:56Z WIPEOUT (FINAL_STRETCH, $14,145 mcap, $5,442 5m vol): PASS at conviction 3, PASS — WIPEOUT is a 24-minute-old pump.fun copy in a 14-token wipeout field, with 5m flow at 0.51x the theme's pace, zero buzz, no socials and no catalyst. Blockers: no catalyst, flow below pace, split crowd (V1, V3, V6).  
@@ -92,28 +96,24 @@ Updated 2026-12-12T13:21:26Z (paper trading, never real money)
   CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
 - 12:19Z hacked (MIGRATED, $417,156 mcap, $566 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 11:53Z Papita (FINAL_STRETCH, $14,171 mcap, $2,039 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
-  CA `AoZZe2cvzwGwaJ4Vz2tRDJRiszUDTM1mVfh4eSXrpump`
-- 11:48Z JACK (FINAL_STRETCH, $12,608 mcap, $2,137 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
-  CA `8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 8, dumped 50, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 8, dumped 49, flat 1, open 1 (saving losses: keep it)
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
   - ran: fartball up to 2.03x  
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
-- flow below pace: blocked 38, ran 6, dumped 29, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 37, ran 6, dumped 28, flat 2, open 1 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
   - ran: keith up to 1.79x  
     CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
-- too new / sniping: blocked 28, ran 6, dumped 22, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 6, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: NYX up to 1.63x  
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
   - ran: Jack up to 1.59x  
@@ -130,13 +130,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- falling knife (code): blocked 18, ran 4, dumped 13, flat 1, open 0 (saving losses: keep it)
-  - ran: bob up to 1.59x  
-    CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
-  - ran: MOONCAT up to 1.64x  
-    CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-  - ran: パンチ up to 1.51x  
-    CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
 - near the high / chasing: blocked 16, ran 3, dumped 8, flat 4, open 1 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
@@ -144,7 +137,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
-- other: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 4, dumped 11, flat 1, open 0 (saving losses: keep it)
+  - ran: bob up to 1.59x  
+    CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
+  - ran: MOONCAT up to 1.64x  
+    CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
+  - ran: パンチ up to 1.51x  
+    CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
+- other: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
@@ -152,11 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
-- falling knife / no higher low: blocked 5, ran 2, dumped 3, flat 0, open 0 (mixed)
-  - ran: QWOJAK up to 1.62x  
-    CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
-  - ran: Koji up to 1.51x  
-    CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
+- dev share over 1%: blocked 5, ran 0, dumped 5, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-12, claude-opus-5-5)
 Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% net, and every setup and every stage is negative. Even before costs the simple plan loses about 2.3%, because only 23.4% of coins reach 1.5x before -20%. With a 9.2% round trip the plan needs about 42% of coins to hit 1.5x first just to break even. With n=192 the 95% band on the overall net is roughly ±4 points, so "it loses" is about as solid as this data gets. Every sub-bucket under ~30 coins (DIP at -7.9%, for example) can't be told apart from noise. Nobody can say whether the routine model's would-buys beat its passes: it made zero would-buys in 24h (would_buy n=0). The 83 coins it passed on did exactly as badly as the 108 checklist failures (-11.8% net each). The passed coins also ran less (hit 2x 15.7% vs 25.0%), so the brain is filtering out volatility in both directions, not finding winners.
@@ -199,11 +195,11 @@ Not quiet. Four movers clear the $10k 5m bar on the scan (ADAM $32k, DOOMSDAY $3
 ## Moving most in its scans, last 30 min (1h volume)
 - ADAM: $310,205 1h vol, $403,557 mcap, +287% 1h  
   CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
-- BSP: $118,094 1h vol, $20,394 mcap, -19% 1h  
+- BSP: $133,098 1h vol, $17,288 mcap, -31% 1h  
   CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
-- DOOMSDAY: $55,221 1h vol, $2,699 mcap, -89% 1h  
+- DOOMSDAY: $40,653 1h vol, $2,538 mcap, -90% 1h  
   CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
-- WIPEOUT: $43,962 1h vol, $14,145 mcap, +290% 1h  
-  CA `EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump`
-- POINTLESS: $28,297 1h vol, $44,501 mcap, -31% 1h  
+- FLOCK: $20,855 1h vol, $2,369 mcap, +13% 1h  
+  CA `DsNsUmEgpzhiEVJWeVYVF4gLP7UFTH2dYcLs8NVKpump`
+- POINTLESS: $20,784 1h vol, $63,689 mcap, +40% 1h  
   CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
