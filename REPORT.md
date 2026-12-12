@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T15:07:24Z (paper trading, never real money)
+Updated 2026-12-12T15:22:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 0 plan-limit hits in 48h
-- Watch log: 30 coins being followed, 3620 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
+- Watch log: 27 coins being followed, 3623 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-12T15:07:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:06Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:22Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 15:03Z Poppy (MIGRATED, $148,915 mcap, $4,512 5m vol): PASS at conviction 4, PASS: Poppy is 63% off its high with no printed higher low, a 17-ticker field, and a bottom-buy story that isn't rising on my radar. Wait for a base. (V1, V6, V13)  
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
-- flow below pace: blocked 38, ran 6, dumped 30, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 37, ran 6, dumped 29, flat 2, open 0 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
@@ -123,9 +123,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 20, ran 1, dumped 17, flat 2, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- bundles over the line: blocked 19, ran 3, dumped 16, flat 0, open 0 (saving losses: keep it)
-  - ran: Netunyehu up to 1.65x  
-    CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
+- bundles over the line: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
   - ran: pain up to 1.82x  
@@ -193,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Not quiet. The movers have real flow, but the meta is young and mostly about fresh pump.fun launches. Two themes repeat: launches under an hour old with 58-77% buys (LP, PVE, peguen, :D, RAIDB), and joke, face and character names (:D, wizardcat, peguen, Bart Simpson Pattern, InuPnutDeng). Rising or holding: LP ($29.8k 5m on an $8.3k cap at 0h, too young to touch) and PVE ($7.6k 5m, 64% buys, watch for $10k). Fading: BROK (-98% 1h, zero 5m), MANK (-90%, 11% buys), HASHCASH (-73%, 29% buys) and wizardcat (427h old, 40% buys). The only setup that fits the MIGRATED rules is BSP: $42k cap, 2.1h old, $17k 5m, 56% buys. Research its holders, bundles and original before anything, and cap it at a conviction-5 probe. The crawler's news, TWIN and BROK-at-$34.6k claims don't match the scan array, so I'm ignoring them, and the Trump news isn't showing up in the movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BROK: $118,516 1h vol, $1,212 mcap, -99% 1h  
-  CA `CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump`
-- ADAM: $73,659 1h vol, $309,094 mcap, -3% 1h  
-  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
-- LP: $49,984 1h vol, $2,935 mcap, +80% 1h  
+- LP: $51,452 1h vol, $1,729 mcap, +6% 1h  
   CA `FEEAbot25ksvqJZcT2UWaRYKDmAUzLPT7G4ocj8sbmLP`
-- BSP: $45,682 1h vol, $42,077 mcap, +76% 1h  
-  CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
-- RAIDB: $22,124 1h vol, $111,487 mcap, +1% 1h  
-  CA `2w8mnmUwWDXgzrEXKeFxaKroCZQgT1JZF6hSibEXpump`
+- pump64: $38,957 1h vol, $8,007 mcap, +363% 1h  
+  CA `GmbHdQKmVMwV39CUsPQ8QCPs2eCXyokwABgMrxeepump`
+- POINTLESS: $26,469 1h vol, $51,286 mcap, -29% 1h  
+  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
+- PVE: $22,028 1h vol, $2,157 mcap, -91% 1h  
+  CA `6khNd7fQKyYB1mzPzjdVYCrhATzPBhERqdpiAsKEpump`
+- Poppy: $17,876 1h vol, $137,766 mcap, -31% 1h  
+  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
