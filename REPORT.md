@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T13:06:17Z (paper trading, never real money)
+Updated 2026-12-12T13:21:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
-- Watch log: 34 coins being followed, 3605 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 0 plan-limit hits in 48h
+- Watch log: 35 coins being followed, 3605 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T13:06:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:05Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 13:21Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:15Z ADAM (MIGRATED, $407,546 mcap, $11,736 5m vol): PASS at conviction 3, PASS: 5m flow at 0.46x pace, no breakout under way, and it's one of 25 "Bitcoin" copies with an 8-cluster bundle inside the field. Blockers: "flow below pace", "no breakout", "split crowd" (V1, V3, V6).  
+  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
 - 12:56Z WIPEOUT (FINAL_STRETCH, $14,145 mcap, $5,442 5m vol): PASS at conviction 3, PASS — WIPEOUT is a 24-minute-old pump.fun copy in a 14-token wipeout field, with 5m flow at 0.51x the theme's pace, zero buzz, no socials and no catalyst. Blockers: no catalyst, flow below pace, split crowd (V1, V3, V6).  
   CA `EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump`
 - 12:49Z Papita (FINAL_STRETCH, $22,216 mcap, $4,698 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
@@ -94,19 +96,17 @@ Updated 2026-12-12T13:06:17Z (paper trading, never real money)
   CA `AoZZe2cvzwGwaJ4Vz2tRDJRiszUDTM1mVfh4eSXrpump`
 - 11:48Z JACK (FINAL_STRETCH, $12,608 mcap, $2,137 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
   CA `8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack`
-- 11:40Z POINTLESS (DIP, $47,991 mcap, $2,402 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
-  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 60, ran 8, dumped 51, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 8, dumped 50, flat 1, open 0 (saving losses: keep it)
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
   - ran: fartball up to 2.03x  
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
-- flow below pace: blocked 37, ran 6, dumped 29, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 38, ran 6, dumped 29, flat 2, open 1 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
@@ -197,13 +197,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Not quiet. Four movers clear the $10k 5m bar on the scan (ADAM $32k, DOOMSDAY $32k, BSP $10.9k, WIPEOUT $10.5k), so the crawler's "no mover clears $10k" is wrong and I'm using the scan. The main theme is fresh pump.fun launches, 12 minutes to 15 hours old, at $9-14k caps with +160-670% 1h and 58-63% buys, on thin depth, plus a Bitcoin-name run in ADAM. Animal and character names are mixed: JACK (Odyssean Kangaroo) is -65% 1h on $1.3k 5m after its spike, while PUNCH (17% buys) and HOU are fading, and POINTLESS ($49k cap, 62% buys, $3.4k 5m, flat 1h) is the lone "nothing" joke, stalling. Setups: ADAM is the only mover that fits MIGRATED (6.6h, $329k cap, $32k 5m), but it's +461% extended on 50% buys, so I'd only look at a dip to fib 0.618 with volume holding, and I'd check the Bitcoin-name vamp set first (V1, V6). DOOMSDAY, BSP and WIPEOUT are New Pairs: watch only, no snipes (V1, V5). JACK and POINTLESS go on watch until 5m volume reaches $10k and the family's original is identified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DOOMSDAY: $55,041 1h vol, $2,333 mcap, -90% 1h  
+- ADAM: $310,205 1h vol, $403,557 mcap, +287% 1h  
+  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
+- BSP: $118,094 1h vol, $20,394 mcap, -19% 1h  
+  CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
+- DOOMSDAY: $55,221 1h vol, $2,699 mcap, -89% 1h  
   CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
 - WIPEOUT: $43,962 1h vol, $14,145 mcap, +290% 1h  
   CA `EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump`
-- toshi: $28,121 1h vol, $1,927 mcap, -2% 1h  
-  CA `28jV4nT4EcoXZe7Q2bM7eUuW7g6xBpACoRAiqwWepump`
-- JACK: $16,429 1h vol, $1,322 mcap, -95% 1h  
-  CA `8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack`
-- WDOG: $12,641 1h vol, $10,881 mcap, +57% 1h  
-  CA `2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ`
+- POINTLESS: $28,297 1h vol, $44,501 mcap, -31% 1h  
+  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
