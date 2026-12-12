@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T11:50:30Z (paper trading, never real money)
+Updated 2026-12-12T12:05:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 266 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3599 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 3600 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T11:50:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:50Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 12:04Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:53Z Papita (FINAL_STRETCH, $14,171 mcap, $2,039 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
+  CA `AoZZe2cvzwGwaJ4Vz2tRDJRiszUDTM1mVfh4eSXrpump`
 - 11:48Z JACK (FINAL_STRETCH, $12,608 mcap, $2,137 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
   CA `8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack`
 - 11:40Z POINTLESS (DIP, $47,991 mcap, $2,402 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
@@ -94,25 +96,23 @@ Updated 2026-12-12T11:50:30Z (paper trading, never real money)
   CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 - 09:40Z CLAVICULAR (MIGRATED, $103,750 mcap, $2,238 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
-- 09:38Z TRUMPMAS (MIGRATED, $152,625 mcap, $169,598 5m vol): PASS at conviction 3, PASS: chasing the spike. Trumpmas is 3.6% off a 12-minute-old peak, up 533% in an hour, with no printed higher low. Blocker "chasing", with "too new" behind it (V1, V6).  
-  CA `CYgJFNfUoxqF32Jz5xXoHVTgi3y5KQzBz9J7fmuUpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 7, dumped 49, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 7, dumped 49, flat 1, open 2 (saving losses: keep it)
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
   - ran: fartball up to 2.03x  
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
-- flow below pace: blocked 37, ran 7, dumped 28, flat 1, open 1 (saving losses: keep it)
-  - ran: SC up to 1.5x  
-    CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
+- flow below pace: blocked 36, ran 6, dumped 28, flat 1, open 1 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
+  - ran: keith up to 1.79x  
+    CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
 - too new / sniping: blocked 27, ran 5, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: NYX up to 1.63x  
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
-- near the high / chasing: blocked 16, ran 3, dumped 9, flat 4, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 15, ran 3, dumped 8, flat 4, open 0 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -201,9 +201,9 @@ The tape is thin. No mover clears the $10k 5-minute bar, and the best is POINTLE
   CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 - JACK: $30,526 1h vol, $13,468 mcap, +199% 1h  
   CA `8gduBsUApCwnjAdN8mLULb4o6qjdPT6BrRSieYYRjack`
-- Imani: $20,742 1h vol, $1,692 mcap, -14% 1h  
-  CA `28jR6yJiWtDfXLEqnqygznCCyHroUCacVqxaT5ghpump`
-- Papita: $9,295 1h vol, $12,132 mcap, +11% 1h  
+- POLAR: $15,229 1h vol, $9,078 mcap, +417% 1h  
+  CA `CHPwegdaXmUrVkDCJayqHkShwjmUAd7WhdFdzw1fWw4Q`
+- Papita: $10,174 1h vol, $14,171 mcap, -7% 1h  
   CA `AoZZe2cvzwGwaJ4Vz2tRDJRiszUDTM1mVfh4eSXrpump`
-- Kumar: $5,863 1h vol, $38,525 mcap, +31% 1h  
+- Kumar: $6,133 1h vol, $37,016 mcap, +30% 1h  
   CA `13hVZ5g2fT47f83e8xo5VYqcvBbGd1m75scSfCBwQUi`
