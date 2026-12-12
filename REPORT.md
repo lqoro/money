@@ -1,12 +1,12 @@
 # Trencher live report
 
-Updated 2026-12-12T16:54:02Z (paper trading, never real money)
+Updated 2026-12-12T17:09:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 257 routine calls and 0 plan-limit hits in 48h
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 256 routine calls and 0 plan-limit hits in 48h
 - Watch log: 29 coins being followed, 3630 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
@@ -73,7 +73,7 @@ Updated 2026-12-12T16:54:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:53Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 17:08Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 16:43Z WIKIPAD (FINAL_STRETCH, $13,830 mcap, $12,723 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -99,7 +99,7 @@ Updated 2026-12-12T16:54:02Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 7, dumped 51, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 7, dumped 49, flat 1, open 2 (saving losses: keep it)
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
   - ran: fartball up to 2.03x  
@@ -123,7 +123,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 20, ran 1, dumped 16, flat 2, open 1 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- bundles over the line: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
   - ran: pain up to 1.82x  
@@ -191,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Trencher: The trenches are not quiet, but flow is thin and rotating. Four themes show up in scan_movers. Pop-culture and cartoon names are rising or holding: WIKIPAD is up 75% in 18 minutes on $11.9k 5m with 59% buys, Poppy (five days old) still shows $3.8k 5m, and CBUCKS is flat with $35 5m. Tech and network names are mixed: QSD is up 126% on $2.9k 5m, while METH and HASHCASH have almost no 5m flow. Joke, holiday and face launches are fading fast: PUMPMAS is down 88% (the holiday meta is already past), BLOX is down 84%, and IVY's array figures show $509 5m and -3%, not the crawler's $11.4k and +443%. Dead 5m flow shows up in XARA, PumpFree, ENQR and RAIDB. I'm using the array numbers over the crawler's, and I'm ignoring BSP, which isn't in the array at all. Setup: WIKIPAD is the only one to research, and it's a WATCH, not an entry: it's 18 minutes old on the pump.fun curve, far below bond, and too hot to chase under the new-pair rules (V1). QSD fails the $10k 5m bar and the rest have no flow. Verdict: PASS on everything right now.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PUMPMAS: $202,042 1h vol, $3,122 mcap, -88% 1h  
+- PUMPMAS: $179,213 1h vol, $2,834 mcap, -92% 1h  
   CA `DzvRonwvCw2pEQwhYPWsDX43ck2adHqZDhNQdiE8FXL4`
-- BLOX: $117,481 1h vol, $8,640 mcap, -84% 1h  
-  CA `BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox`
 - WIKIPAD: $71,682 1h vol, $13,711 mcap, +75% 1h  
   CA `wikiwzPhBpDAyWWCufyEYFu1Ua13ZeaVk12LtPYELCB`
-- モエ: $51,341 1h vol, $65,727 mcap, -3% 1h  
+- BLOX: $63,522 1h vol, $8,322 mcap, -67% 1h  
+  CA `BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox`
+- モエ: $27,961 1h vol, $66,353 mcap, -17% 1h  
   CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
-- IVY: $28,870 1h vol, $8,415 mcap, -3% 1h  
+- IVY: $24,015 1h vol, $3,716 mcap, -60% 1h  
   CA `4a6KBcAjVJL1FCVNL9pJtDJbVrqjAfajTnbmXpwtpump`
