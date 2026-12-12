@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T04:16:49Z (paper trading, never real money)
+Updated 2026-12-12T04:31:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3525 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 3525 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-12T04:16:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:16Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 04:31Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:27Z MoonPepe (DIP, $644,452 mcap, $16,579 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.27x the hour's pace, under 0.6x)  
+  CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
+- 04:25Z ELON (DIP, $48,313 mcap, $12,997 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.56x the hour's pace, under 0.6x)  
+  CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
 - 04:15Z hacked (MIGRATED, $191,187 mcap, $491 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 04:14Z Hamunigiri (MIGRATED, $35,609 mcap, $2,137 5m vol): PASS at conviction 3, PASS: flow below pace. 5m volume is 0.71x the hourly pace, 1h is +85% on a spike, and it's one of 9 copies. Blocker: "flow below pace" (V1, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-12T04:16:49Z (paper trading, never real money)
   CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
 - 03:41Z Gomer (FINAL_STRETCH, $16,947 mcap, $6,284 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `VmLWTrsGcBbecfkGwp37i8spRWNpnSEui8GPcJypump`
-- 03:40Z ELON (DIP, $81,706 mcap, $29,140 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 98.8% of supply (>20%) (V17)  
-  CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
-- 03:38Z CBUCKS (MIGRATED, $2,253,863 mcap, $2,536 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,33 +120,35 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
-- bundles over the line: blocked 24, ran 4, dumped 18, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 23, ran 4, dumped 17, flat 2, open 0 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- near the high / chasing: blocked 19, ran 2, dumped 13, flat 1, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 19, ran 3, dumped 13, flat 1, open 2 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
+  - ran: HORSE up to 1.56x  
+    CA `7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump`
 - RugCheck danger: blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- other: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
-  - ran: Soul up to 1.57x  
-    CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
-  - ran: BF up to 1.91x  
-    CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
-- falling knife (code): blocked 13, ran 4, dumped 9, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 4, dumped 9, flat 0, open 2 (saving losses: keep it)
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
+- other: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
+  - ran: Soul up to 1.57x  
+    CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
+  - ran: BF up to 1.91x  
+    CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
@@ -193,13 +195,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Meta right now is fresh, joke-named coins under about 1.5 hours old. Volume is in animal/doge names and kitchen-sink joke tickers, while Trump-named coins are fading hard (TRUMP -94% 1h, TRUMPMAS -98% 1h, both under $1.5k cap with near-zero 5m volume). Rising: doge64 ($79k cap, $56k 5m, 57% buys, +236% 1h, about 6 minutes old), the bnbxrp-through-stablecoins run-on ticker (about $146k cap, $11.8k 5m, 60% buys, +485% 1h, 1.2h old) and ELON "America's Warrior" ($84k cap, $29k 5m, 63% buys, 1.1h old). Fading: Pedo (-86% 1h), mayaworld and Complete Failure, all under $7k cap. The crawler's CLAVICULAR and TRUMPMAS $72k figures don't match the scan (TRUMPMAS shows $1.4k cap and $2 5m), so I'm ignoring them. Research only, no buy yet: the bnbxrp coin under MIGRATED rules (cap over $30k, 5m over $10k, age under 12h all pass on paper), with initials at 2x and a stop near -30%; doge64 is too fresh to size, so I'd wait for more history; ELON needs a check that nobody political pushed its CA before it's a probe. Holder, dev and bundle checks run per coin at research time.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- MoonPepe: $739,371 1h vol, $621,423 mcap, +680% 1h  
+  CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
 - HORSE: $441,622 1h vol, $261,977 mcap, +228% 1h  
   CA `7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump`
-- TRUMPMAS: $377,358 1h vol, $218,731 mcap, +232% 1h  
-  CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
-- doge64: $302,979 1h vol, $13,056 mcap, -54% 1h  
+- ELON: $278,582 1h vol, $48,547 mcap, -39% 1h  
+  CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
+- doge64: $159,679 1h vol, $16,955 mcap, -75% 1h  
   CA `rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump`
-- Pedo: $131,850 1h vol, $1,499 mcap, -95% 1h  
+- Pedo: $131,860 1h vol, $1,475 mcap, -95% 1h  
   CA `4bjKmox3zBCuTdFmeztHnWcZdzbGeYdTnNQhdSt9pump`
-- bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins: $127,899 1h vol, $100,769 mcap, -53% 1h  
-  CA `9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V`
