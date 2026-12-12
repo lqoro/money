@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T03:16:19Z (paper trading, never real money)
+Updated 2026-12-12T03:31:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3512 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 60 coins being followed, 3516 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-12T03:16:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:16Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 03:30Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:28Z Hamunigiri (MIGRATED, $31,741 mcap, $6,984 5m vol): PASS at conviction 3, PASS — 4.3x hourly pace on 5m after a fresh spike, 17 minutes old, no printed higher low. Blocker: chasing spike (V1, V6).  
+  CA `8QopQTKF7BQtWDofFKPk9VFy5XKPz4zFu6DRoBaWuoxS`
+- 03:21Z Calypsius (MIGRATED, $475,544 mcap, $6,192 5m vol): PASS at conviction 3, PASS: mid-range, target too close, and no catalyst. One coin's lore, a site with no CA, and a domain 2.4 hours old. Farm-shaped until proven otherwise (V1, V3, V13).  
+  CA `GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump`
+- 03:19Z bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins (MIGRATED, $164,082 mcap, $9,743 5m vol): PASS at conviction 2, PASS: 5m flow at 0.38x its hourly pace, no printed higher low, and one of 25 copies of a kitchen-sink joke ticker. The "peak" in the data is a $39B print that can't be real. Not a buy (V1, V6).  
+  CA `9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V`
+- 03:18Z doge64 (MIGRATED, $92,212 mcap, $48,745 5m vol): REJECT, Dev holds 1.8% (>1%) (V13, V17)  
+  CA `rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump`
 - 03:15Z hacked (MIGRATED, $170,192 mcap, $602 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 02:54Z ELON (MIGRATED, $64,278 mcap, $15,637 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.8% of supply (>20%) (V17)  
@@ -88,38 +96,30 @@ Updated 2026-12-12T03:16:19Z (paper trading, never real money)
   CA `Bj2eMQrPiW4BDgmYtmppFfuJbrXYMJGVSCup8G7dpump`
 - 02:14Z CLAVICULAR (MIGRATED, $50,992 mcap, $15,715 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 87.6% of supply (>20%) (V17)  
   CA `DQWFWnxeQnUh4vMnyTcQR7E1xgr8xPiHToqwPQnnpump`
-- 02:14Z hacked (MIGRATED, $147,756 mcap, $449 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 02:08Z RIPP (FINAL_STRETCH, $16,715 mcap, $7,000 5m vol): PASS at conviction 2, PASS: chasing spike, sellers dominate. RIPP is up 935% in an hour, 5m is +35% with 244 buys against 779 sells. Blocker: "chasing spike". (V1, V6)  
-  CA `HKchiStsfVq2nGRt2LLe7rknigjrUkZoanGmrweWpump`
-- 02:05Z TINU (DIP, $175,517 mcap, $10,880 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
-  CA `3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump`
-- 02:05Z CLAVICULAR (MIGRATED, $213,373 mcap, $24,713 5m vol): PASS at conviction 2, PASS — flow below pace (5m at 0.79x the hourly average) on a 17-minute-old migration still bleeding off its bond spike, and the site shows "CA TBA". Blocker: "flow below pace" and "too new". (V1, V6)  
-  CA `B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 7, dumped 47, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 7, dumped 47, flat 1, open 0 (saving losses: keep it)
   - ran: Satoshi up to 1.56x  
     CA `GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump`
   - ran: RUNEBELL up to 1.54x  
     CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
-- flow below pace: blocked 36, ran 7, dumped 28, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 37, ran 7, dumped 28, flat 1, open 1 (saving losses: keep it)
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 27, ran 5, dumped 22, flat 0, open 0 (saving losses: keep it)
-  - ran: QUANTICULAR up to 1.87x  
-    CA `6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump`
+- too new / sniping: blocked 26, ran 3, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: DEBTDOG up to 1.87x  
     CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
   - ran: NYX up to 1.63x  
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
+  - ran: Jack up to 1.59x  
+    CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
 - bundles over the line: blocked 24, ran 4, dumped 17, flat 2, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
@@ -150,7 +150,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
-- dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
   - ran: PEQE up to 1.53x  
     CA `3dvqCcwrP2FLrbHFBpvArf57GAbrChXBTzCXeo82pump`
 
@@ -193,13 +193,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Meta: the trenches are chasing fresh sub-hour coins with joke names, and three themes show up across the scan movers. Trump-named launches (TRUMPMAS: +156% 1h, $72k 5m, 85% buys, 0.2h old), a Bitcoin-rescue joke (CLAVICULAR, "the savior of bitcoin": $54k cap, $17k 5m, 60% buys) and a kitchen-sink joke name (the "bnbxrp...stablecoins" coin: $80k cap, $22k 5m, 64% buys) are rising. Fading: Calypsius (-38% 1h), gat, CRYPTO, Aura, FOOL and mayaworld, all under $10k 5m. BI shows 0 5m volume in the scan, so I'm ignoring the crawler's $31k figure. Setups to research: CLAVICULAR and the kitchen-sink coin under MIGRATED rules (cap over $30k, 5m over $10k, age under 12h), initials at 2x and a stop near -30%. TRUMPMAS fits the numbers, but a political figure's name is a V13 risk until I verify nobody political pushed the CA, so it's research-only. The crawler's Inu/cat cluster (TINU, niggly) isn't in the scan, so it isn't a theme yet. Holder, dev and bundle checks run per coin at research time.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TRUMPMAS: $411,433 1h vol, $1,381 mcap, -98% 1h  
-  CA `Bj2eMQrPiW4BDgmYtmppFfuJbrXYMJGVSCup8G7dpump`
-- TRUMP: $135,858 1h vol, $1,546 mcap, -94% 1h  
+- bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins: $313,808 1h vol, $145,559 mcap, +485% 1h  
+  CA `9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V`
+- TRUMP: $135,891 1h vol, $1,437 mcap, -94% 1h  
   CA `X1NnK66PTUf62k9Yuc9m751MyLzSKKCXDusgTm5pump`
-- ELON: $91,164 1h vol, $64,163 mcap, +158% 1h  
-  CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
-- CLAVICULAR: $60,975 1h vol, $1,137 mcap, -97% 1h  
-  CA `DQWFWnxeQnUh4vMnyTcQR7E1xgr8xPiHToqwPQnnpump`
-- CLAVICULAR: $51,899 1h vol, $1,107 mcap, -99% 1h  
-  CA `B54xJyZqbWKUaBiAF4JJpdNRVujZoiHrnyHUaZxYpump`
+- Pedo: $123,424 1h vol, $4,488 mcap, -86% 1h  
+  CA `4bjKmox3zBCuTdFmeztHnWcZdzbGeYdTnNQhdSt9pump`
+- Calypsius: $68,388 1h vol, $440,748 mcap, +48% 1h  
+  CA `GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump`
+- doge64: $61,348 1h vol, $79,402 mcap, +236% 1h  
+  CA `rk7F8kcTm8A1fMjvRJkCfCoxrk9WCgBYsEfYuuGpump`
