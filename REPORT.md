@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T10:04:19Z (paper trading, never real money)
+Updated 2026-12-12T10:19:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3581 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3585 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T10:04:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:03Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 10:19Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:17Z hacked (MIGRATED, $363,603 mcap, $6,005 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 09:58Z Pizza (MIGRATED, $44,545 mcap, $9,762 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
   CA `GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa`
 - 09:55Z SIPHON (FINAL_STRETCH, $12,908 mcap, $3,540 5m vol): PASS at conviction 3, PASS: blocker "dead story". One-coin "agent" LARP with a 2-hour-old domain, no GitHub, zero mentions, a 9.3% bundle cluster and $3.5k of 5m flow. The site's fee numbers are self-reported. (V1, V3, V6, V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-12T10:04:19Z (paper trading, never real money)
   CA `FVuNqGm8f7xh21h7FKKeS2R6BqYLHiSmL5oAq7G6pump`
 - 09:17Z hacked (MIGRATED, $447,663 mcap, $2,359 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 09:09Z BTK (FINAL_STRETCH, $22,937 mcap, $19,453 5m vol): PASS at conviction 2, PASS: two minutes old, 96.7% to bond, no story on the radar, and the project site doesn't show this CA. Too new, no narrative (V1, V6, V13).  
-  CA `E4eJWTYE3Mthp2zNJfCB9QrCtzBTnwW7uYsbprzsETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 8, dumped 50, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 9, dumped 51, flat 1, open 0 (saving losses: keep it)
   - ran: RUNEBELL up to 1.54x  
     CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
   - ran: FOMOCAT up to 1.51x  
@@ -195,11 +195,11 @@ Not quiet, but the flow is concentrated and most of the one-hour pumps are fadin
 ## Moving most in its scans, last 30 min (1h volume)
 - DUBS: $337,862 1h vol, $977 mcap, -100% 1h  
   CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
-- TRUMPMAS: $234,754 1h vol, $152,474 mcap, +533% 1h  
-  CA `CYgJFNfUoxqF32Jz5xXoHVTgi3y5KQzBz9J7fmuUpump`
+- SCORCH: $74,626 1h vol, $2,892 mcap, -88% 1h  
+  CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
 - POINTLESS: $62,069 1h vol, $17,601 mcap, +291% 1h  
   CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
-- BTK: $55,959 1h vol, $4,269 mcap, -19% 1h  
-  CA `E4eJWTYE3Mthp2zNJfCB9QrCtzBTnwW7uYsbprzsETCH`
 - Pizza: $42,644 1h vol, $41,820 mcap, +74% 1h  
   CA `GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa`
+- SOL: $37,130 1h vol, $1,712 mcap, +2% 1h  
+  CA `2evTFEdWMAAGRRJH8W2UJT2pt9hitcA1hkU6VDvSpump`
