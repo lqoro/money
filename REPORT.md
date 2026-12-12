@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T06:02:22Z (paper trading, never real money)
+Updated 2026-12-12T06:17:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 3544 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3546 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-12T06:02:22Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:01Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:17Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:16Z hacked (MIGRATED, $162,810 mcap, $21 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
+- 06:06Z DUBS (MIGRATED, $31,001 mcap, $21,848 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
+  CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
+- 06:03Z BEAT (MIGRATED, $393,293 mcap, $117,281 5m vol): PASS at conviction 3, PASS — 5m flow at 0.83x hourly pace, a 7.4% bundle cluster inside a 13-copy vamp field, no printed higher low. Blockers: flow below pace, split crowd. Not a probe. (V1, V3, V6)  
+  CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
 - 05:41Z Pablo (FINAL_STRETCH, $18,486 mcap, $13,973 5m vol): PASS at conviction 4, PASS — up 492% in 1h, 12 minutes old, 17 copies in the 'pablo' field and top 10 at 20.7%. Nothing printed yet to buy against. Blocker: chasing spike, no higher low, target too close. (V1, V6, V13)  
   CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
 - 05:26Z ignite (FINAL_STRETCH, $18,696 mcap, $3,625 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-12T06:02:22Z (paper trading, never real money)
   CA `29H68taDXtHqgm8o4wM72EfVFDtMrydroUKBaAVSpump`
 - 05:05Z WIN (no setup, $11,069 mcap, $24,549 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `CAGWr7LFunFrwi2Xvdzp1p93u6PirxVTP69g55eWpump`
-- 05:01Z bnbxrpsolanatronhyperliquidzcashbchchainlinkcardanostellarnearandallstablecoins (MIGRATED, $98,498 mcap, $3,252 5m vol): PASS at conviction 2, PASS. Kitchen-sink ticker with 7 copies, $3.3k 5m volume (under the $10k bar), a single bundle cluster at 8.4%, and dossier price and peak numbers that don't reconcile. Farm-shaped data (V1, V3, V6, V13).  
-  CA `9CGcXbNM1sLHxbZSbNHaDL58MafBrYBySbTCmWWHMi7V`
-- 04:54Z PUNCH (DIP, $131,910 mcap, $2,493 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 68.5% of supply (>20%) (V17)  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- 04:49Z HORSE (MIGRATED, $403,139 mcap, $4,719 5m vol): PASS at conviction 2, PASS: flow below pace, chasing the high, no higher low, and 16 copies splitting the crowd. Horse is a meme with no catalyst (V1, V6, V13).  
-  CA `7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
-- flow below pace: blocked 38, ran 7, dumped 30, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 39, ran 8, dumped 30, flat 1, open 0 (saving losses: keep it)
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 25, ran 4, dumped 20, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 5, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: DEBTDOG up to 1.87x  
     CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
   - ran: NYX up to 1.63x  
@@ -127,9 +127,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- RugCheck danger: blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 2, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
+  - ran: DUBS up to 2.47x  
+    CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
 - near the high / chasing: blocked 18, ran 2, dumped 12, flat 3, open 1 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
@@ -150,13 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
-- falling knife / no higher low: blocked 6, ran 3, dumped 3, flat 0, open 0 (mixed)
-  - ran: QWOJAK up to 1.62x  
-    CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
-  - ran: Koji up to 1.51x  
-    CA `24DAbYi94FaFHLHk4JQpD6oGpTRh1Gs6X3WBuRWQpump`
-  - ran: BEAT up to 2.37x  
-    CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
+- dev share over 1%: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-11, claude-opus-5-5)
 Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9% net against a 9.4% average round-trip cost, so before costs they barely broke even (about +0.5%). Coins that passed the checklist and were turned down by the brain did best: about +4.7% before costs, but -4.6% after. With a spread of about 30 points per trade, the error margin is about 2 points on 199 coins and about 3 points on 94. These rows all come from one day, some coins appear more than once, and the coins are not independent, so confidence is low. Fees eat the edge. Real fills were about $0.86 a trade ($18.83 over 22 trades), the same as this 9.4% model at $10. The question "did would-buys beat passes" can't be answered: the routine model made 0 would-buys out of 94 coins it reviewed. Its passes did beat the checklist failures (-4.6% vs -12.8% net, a gap of only about 1.9 standard errors), but that credits the checklist, not the brain. The brain also passed on 3 of the day's top 5 runners: NOVA at 7.2x, another NOVA at 5.4x and bob at 4.7x. That is hindsight, but it shows it never chose to buy.
@@ -197,13 +193,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Meta in the trenches right now is fresh pump.fun launches under about 1 hour old with 60%+ buy ratios, not the news narratives (Trump dinner, quantum, ZK never show up in the scan). Winners are young and small: Pablo ($18k cap, $14k 5m, 64% buys, +492% 1h), Pumpbeans ($8k, $8.8k 5m, 69% buys) and BEAT/Heartbeat ($49k, $70k 5m, 61% buys, pumpswap, age 0h). Fading are the holiday and Trump names (TRUMPMAS -98%) and the animal/doge jokes (HORSE -99.7%, Pump Cat -51%, doge64 -33% 1h), so the name style alone is not a signal, and ASTRA and ELON are dead in the scan (about $1k cap, zero 5m), which contradicts the crawler's ASTRA figures, so I'm discarding that setup. Setups I'd research now: BEAT under MIGRATED rules (age, cap and 5m volume pass on paper, initials at 2x, stop around -30%), and Pablo as a FINAL_STRETCH probe only if its 5m volume holds above $10k on the way to the ~$34k bond. Holder, dev and bundle checks run on each before any entry, and MoonPepe ($582k, $4k 5m) is a chase, not a setup.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WIN: $99,922 1h vol, $5,279 mcap, -11% 1h  
+- BEAT: $1,711,504 1h vol, $394,643 mcap, +1460% 1h  
+  CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
+- DUBS: $99,943 1h vol, $31,001 mcap, +5224% 1h  
+  CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
+- WIN: $62,235 1h vol, $5,482 mcap, -21% 1h  
   CA `CAGWr7LFunFrwi2Xvdzp1p93u6PirxVTP69g55eWpump`
-- MoonPepe: $61,633 1h vol, $1,177 mcap, -100% 1h  
+- MoonPepe: $49,164 1h vol, $1,155 mcap, -100% 1h  
   CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
-- Pablo: $56,636 1h vol, $18,486 mcap, +492% 1h  
-  CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
-- HORSE: $51,597 1h vol, $1,109 mcap, -100% 1h  
+- HORSE: $29,919 1h vol, $1,106 mcap, -100% 1h  
   CA `7r8BHAyyAdvkYEsa2M72EW86Ni9NQFv9SbopNrVWpump`
-- ELON: $26,433 1h vol, $1,356 mcap, -97% 1h  
-  CA `7NrH2PhV7ynAFeVLWseRNkfdGqguXthi7bhK7fippump`
