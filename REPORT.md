@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T00:29:47Z (paper trading, never real money)
+Updated 2026-12-12T00:45:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 3482 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 3483 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-12T00:29:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:29Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 00:44Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:44Z CRYPTO (MIGRATED, $87,371 mcap, $13,603 5m vol): PASS at conviction 2, PASS — the dossier shows a $914M peak collapsing to $87k in about an hour, 5m flow at 0.28x pace, and 11 bigger same-ticker coins. That's a corpse with a chart, not a dip (V1, V6, V13).  
+  CA `CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS`
+- 00:43Z gat (MIGRATED, $31,721 mcap, $22,762 5m vol): PASS at conviction 3, PASS: gat is about one minute old, up 27% on a 12x hourly-pace volume spike, with no printed higher low and no meta behind it. Blockers: "too new", "chasing spike", "no higher low". Wait and watch (V1, V6).  
+  CA `AGrVSbU45oWjW88F4qKPzdwr7tvsDsNAiJZkH8Pb84RC`
+- 00:36Z Ape (MIGRATED, $37,501 mcap, $3,116 5m vol): PASS at conviction 2, PASS — flow below pace (0.6x the hourly), no catalyst, 71% off the high with no printed higher low. A generic "ape" name in a 6-copy field with nothing behind it. Farm-shaped dip, not a buy (V1, V6).  
+  CA `5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump`
+- 00:36Z TA (DIP, $458,289 mcap, $20,612 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 29.9% of supply (>20%) (V17)  
+  CA `Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU`
+- 00:33Z Glyph (FINAL_STRETCH, $19,048 mcap, $2,860 5m vol): PASS at conviction 2, PASS — Glyph is a 2-hour-old coin named after a launcher app, with $2.9k 5m volume, 51% buys and top 10 at 24.96%, one decimal from the hard line. No story anyone is telling. Blocker: no narrative, weak flow. (V1, V6, V13)  
+  CA `3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD`
+- 00:31Z METH (DIP, $59,510 mcap, $2,600 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
+  CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
 - 00:16Z niggly (FINAL_STRETCH, $16,256 mcap, $3,450 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump`
 - 00:13Z hacked (MIGRATED, $90,717 mcap, $5 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -84,50 +96,38 @@ Updated 2026-12-12T00:29:47Z (paper trading, never real money)
   CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
 - 00:05Z SATCAT (MIGRATED, $372,942 mcap, $80,551 5m vol): PASS at conviction 3, PASS. SATCAT is 11 minutes old, up 371% in an hour, with no printed higher low and no contract address on its own site. Blocker: "too new". (V1, V6)  
   CA `7FzXRRdUYL4d7KyZT5b5kMo5cHZBr6FQuYWWnbLPpump`
-- 23:58Z CRYPTO (MIGRATED, $75,842 mcap, $69,155 5m vol): PASS at conviction 2, PASS: 9-minute-old copy in a 17-coin "crypto/currency" field, no printed higher low, down 24% on 5m after a 226% hour, no story behind it. Blocker: "too new", "no higher low", "split crowd" (V1, V3, V6).  
-  CA `CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS`
-- 23:50Z TA (MIGRATED, $706,900 mcap, $60,423 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 29.1% of supply (>20%) (V17)  
-  CA `Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU`
-- 23:45Z METH (MIGRATED, $128,336 mcap, $2,071 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
-  CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
-- 23:39Z Ape (DIP, $71,398 mcap, $2,392 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
-  CA `5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump`
-- 23:20Z niggly (FINAL_STRETCH, $11,781 mcap, $2,778 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump`
-- 23:12Z hacked (MIGRATED, $84,395 mcap, $40 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 9, dumped 46, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 10, dumped 45, flat 0, open 4 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: DEKO up to 1.63x  
     CA `7mqBGJqLjyBCfkFdkrnRYm3pN3d9aDN7Zu5DBLTS1EiP`
   - ran: ANI up to 2.67x  
     CA `B3idFtHbJDtMmLkF129LuCobWES8z7BtukJRityApump`
-- flow below pace: blocked 33, ran 7, dumped 24, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 35, ran 7, dumped 24, flat 1, open 3 (saving losses: keep it)
   - ran: SC up to 1.5x  
     CA `J8xJDFv4WL4JaFqWqiEwmE5NY44mYcCH7ZxjxmeJJXbU`
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 26, ran 7, dumped 19, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 5, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: lil up to 1.97x  
     CA `AqwpLaAAxyXoGWBNDB82EnjHTwURRqSWNhhV2fCApump`
   - ran: QUANTICULAR up to 1.87x  
     CA `6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump`
   - ran: DEBTDOG up to 1.87x  
     CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
-- bundles over the line: blocked 22, ran 4, dumped 16, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 22, ran 4, dumped 15, flat 1, open 2 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- near the high / chasing: blocked 20, ran 3, dumped 13, flat 1, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 3, dumped 13, flat 2, open 2 (saving losses: keep it)
   - ran: 401K up to 1.9x  
     CA `6B7QsVr6wCd1WxkwknFxoZAymgA9WaRcscew1Wcnpump`
   - ran: shrine up to 1.57x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 19, ran 1, dumped 15, flat 1, open 2 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- falling knife (code): blocked 15, ran 5, dumped 10, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 5, dumped 9, flat 0, open 0 (mixed)
   - ran: SHRINCS up to 2.31x  
     CA `4r4ohWwRwi4hnb69BbKuE3yH7P63RtVCywA6CrARpump`
   - ran: bob up to 1.59x  
@@ -192,16 +192,16 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, from scan_movers: cute animal and mascot pump.fun launches are the only theme with fresh buyers. nigglykitty (+555% 1h, 70% buys) and Glyph (+379% 1h, 67% buys) are both under an hour old. Bitcoin riffs and celebrity-dog jokes are fading: MOOOO Bitcoin Cow (-92%), Bitcoin Pepe (-89%) and Elon First Dog (zero 5m volume) are dead flow, and the Christmas launch PRSNT has zero 5m buys. It's quiet by the guide's bar: no mover clears $2.5k on 5m, so none meets the $10k threshold (V1, V6) and there is no entry. Research-only: nigglykitty and Glyph go on watch until 5m volume clears $10k with buyers holding; ai18z (92% buys, Meteora DBC, $12.5k cap, $671 5m) is the next look, and cncbunni (85% buys, 55h old) is only a flow check. The crawler's ASI $43k and DACALY $105k figures don't match scan_movers (ASI here is the BZQN Raydium pool at $59k with $645 5m; DACALY is $1.1k with $11 5m), so I'm treating those as unverified and not trading them.
+Meta: fresh pump.fun joke and mascot launches under 2h old are the only theme with new buyers. niggly is rising (+56% 1h, 71% buys, $3.5k 5m, $16k cap) and Glyph is holding (52% buys, $2.8k 5m, $19k cap), while Ape and CALYPSO are down about 45% in an hour, so it's rising in one coin and fading in two. The biggest real volume is Trump-branded: Trump Accounts (TA) is $454k with $17.7k 5m and 65% buys, but it's -15% 1h, the web's gala coverage says demand is down, and I can't verify who launched it, so the political-figure rule (V13) makes it a pass unless that checks out. Quantum (Qsafe, $1.4k cap, -94% 1h, 34% buys) and old coins (CBUCKS at 1590h, Poppy at 105h, cncbunni at $22 5m) are fading or dead flow. No entry now: niggly and Glyph go on watch until 5m volume clears $10k with buyers holding (V1, V6), and TA is research-only pending a launcher check. Correction to the crawler summary: four movers clear $2.5k on 5m, so this isn't quiet; PRSNT, MOOOO, Bitcoin Pepe, Elon First Dog, ai18z are not in scan_movers, and cncbunni is 50% buys, not 85%, so I'm not using those figures.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SATCAT: $473,212 1h vol, $381,048 mcap, +382% 1h  
-  CA `7FzXRRdUYL4d7KyZT5b5kMo5cHZBr6FQuYWWnbLPpump`
-- Ape: $67,642 1h vol, $42,064 mcap, -51% 1h  
+- CRYPTO: $588,975 1h vol, $93,036 mcap, +299% 1h  
+  CA `CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS`
+- TA: $407,816 1h vol, $453,890 mcap, -15% 1h  
+  CA `Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU`
+- Ape: $61,082 1h vol, $36,658 mcap, -43% 1h  
   CA `5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump`
-- CALYPSO: $39,675 1h vol, $8,509 mcap, -75% 1h  
-  CA `6t5ExFsPVW4DLQH6QfZaTeJLAc4ey3LQgSgF1o4Qaq8b`
-- Crypto: $39,403 1h vol, $3,987 mcap, +57% 1h  
+- Qsafe: $50,833 1h vol, $1,529 mcap, -94% 1h  
+  CA `BXHSeHFLuquhS6ZQcdLHJmZwrG5F7EyGy12UhREXpump`
+- Crypto: $39,740 1h vol, $3,224 mcap, +27% 1h  
   CA `C93gFjfebtG6RxSkMDcQo9pwnG6qHF4RfEt5axGEpump`
-- Glyph: $30,849 1h vol, $30,849 mcap, +38% 1h  
-  CA `3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD`
