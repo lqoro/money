@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T09:33:59Z (paper trading, never real money)
+Updated 2026-12-12T09:49:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3576 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 46 coins being followed, 3580 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-12T09:33:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:33Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 09:48Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:40Z CLAVICULAR (MIGRATED, $103,750 mcap, $2,238 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
+- 09:38Z TRUMPMAS (MIGRATED, $152,625 mcap, $169,598 5m vol): PASS at conviction 3, PASS: chasing the spike. Trumpmas is 3.6% off a 12-minute-old peak, up 533% in an hour, with no printed higher low. Blocker "chasing", with "too new" behind it (V1, V6).  
+  CA `CYgJFNfUoxqF32Jz5xXoHVTgi3y5KQzBz9J7fmuUpump`
 - 09:28Z SCORCH (FINAL_STRETCH, $17,759 mcap, $11,497 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
   CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
 - 09:19Z COT (FINAL_STRETCH, $12,717 mcap, $8,392 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-12T09:33:59Z (paper trading, never real money)
   CA `2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ`
 - 08:36Z MOMMALIEN (MIGRATED, $49,979 mcap, $20,008 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump`
-- 08:30Z ezra (no setup, $11,781 mcap, $22,349 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
-- 08:24Z DUBS (DIP, $850,184 mcap, $66,175 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
-  CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 7, dumped 49, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 8, dumped 50, flat 1, open 0 (saving losses: keep it)
   - ran: RUNEBELL up to 1.54x  
     CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
   - ran: FOMOCAT up to 1.51x  
@@ -113,23 +113,23 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 26, ran 5, dumped 21, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 5, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: NYX up to 1.63x  
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
-- bundles over the line: blocked 22, ran 4, dumped 18, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 17, flat 1, open 1 (saving losses: keep it)
+  - ran: JIZZMAS2 up to 1.83x  
+    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
+- bundles over the line: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- RugCheck danger: blocked 20, ran 1, dumped 17, flat 1, open 1 (saving losses: keep it)
-  - ran: JIZZMAS2 up to 1.83x  
-    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - near the high / chasing: blocked 17, ran 3, dumped 10, flat 3, open 1 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
@@ -190,16 +190,16 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet: the scan has real flow. DUBS ($69.5k 5m), BEAT ($28k), MOMMALIEN ($22.7k) and the two Talking Ezra tokens ($20.7k and $8.5k 5m) carry it, with buy ratios of 57-70% on the live names. Two themes are rising: fresh talking-character and animal tokens (Talking Ezra, MOMMALIEN, WDOG, SIPHON) pumping hard while under 2h old, and finance-joke names (Market Maker, Clout, Dubs), where the Market Maker pair is split, one down -74% in an hour and a dead copy. Fading: Snowball (-89%), NFEED and Chadmas (near-zero 5m volume), and Punch and Drumroll (almost no volume). Setups to research, not buy yet: the Talking Ezra CA with the bigger 5m volume (right-token check first, it's about 12 minutes old, pre-bond dump risk); DUBS under the MIGRATED rules (passes age, cap and 5m volume on paper), only on a pullback with initials at 2x and a stop near -30%; and MOMMALIEN under the Dex-tab rules, same treatment. The crawler's CLAVICULAR, GRAVITY and +538% DUBS figures don't appear in the scan, so I'm ignoring them until verified.
+Not quiet, but the flow is concentrated and most of the one-hour pumps are fading. Rising: the Trump/holiday news theme. TRUMPMAS ($152k cap, $171k 5m, 85% buys, about 12 minutes old) carries most of the volume, but the Trump gala story is souring (dinner seats collapsed, token at record lows), so this can die as fast as it started. Animal and talking-character names are split: HOU (hedgehog, 70% buys) and SIPHON still have some flow, while WDOG, MOMMALIEN and Talking Ezra are down 79-93% in an hour, so treat them as dump-and-fade. Finance jokes (Clout, Market Maker, Dubs) are fading. The crawler's DUBS and Talking Ezra 5m numbers don't match the scan, so I'm using the scan figures. Setups to research, not buy yet: TRUMPMAS only on a pullback, after a right-token and vamp check, with initials at 2x and a stop near -30%; it is Trump-themed, not posted by a politician, but that is unverified. SCORCH ($18k cap, $12.3k 5m, 60% buys, pump.fun) under the FINAL_STRETCH rules, with pre-bond dump risk. PASS on COT and HOU for now, since their 5m volume is under the $10k bar.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DUBS: $954,100 1h vol, $980 mcap, -100% 1h  
+- DUBS: $625,509 1h vol, $952 mcap, -100% 1h  
   CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
-- BEAT: $383,659 1h vol, $725,818 mcap, +19% 1h  
-  CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
+- TRUMPMAS: $234,754 1h vol, $152,474 mcap, +533% 1h  
+  CA `CYgJFNfUoxqF32Jz5xXoHVTgi3y5KQzBz9J7fmuUpump`
 - COT: $61,328 1h vol, $13,345 mcap, +368% 1h  
   CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
-- WDOG: $56,850 1h vol, $13,793 mcap, -31% 1h  
-  CA `2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ`
-- HOU: $46,862 1h vol, $13,352 mcap, +583% 1h  
-  CA `FVuNqGm8f7xh21h7FKKeS2R6BqYLHiSmL5oAq7G6pump`
+- PULSE: $39,304 1h vol, $1,546 mcap, -94% 1h  
+  CA `4vKgS6jQyaQuFnLUgGpsf8Nq1uW1beEda15D4Nqcpump`
+- SCORCH: $35,319 1h vol, $18,051 mcap, +960% 1h  
+  CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
