@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T22:58:23Z (paper trading, never real money)
+Updated 2026-12-12T23:13:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3659 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 43 coins being followed, 3659 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-12T22:58:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:57Z: 9 coins, 9 with pairs, 0 passed the market filters, 0 researched
+- 23:13Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:06Z OBBY (FINAL_STRETCH, $12,270 mcap, $10,099 5m vol): PASS at conviction 3, PASS: chasing spike. OBBY is up 87% in 5 minutes, 10 minutes old, no X, no site, and one of 8 copies of the same ticker. Blocker: "chasing spike" (V1, V6).  
+  CA `5FbxPPXoXHuqtP99LjzHY8aioVBbxdggyzda5Z1Tobby`
+- 23:02Z PUMPMAS (MIGRATED, $110,805 mcap, $38,041 5m vol): REJECT, Top 10 hold 42.3% ex-pool (>25%) (V13)  
+  CA `Hqz32dU5sz671gQgFJYsBBXVVhnxL4KxpNLTa77Vpump`
+- 23:02Z CONCENTRIC (MIGRATED, $165,263 mcap, $23,478 5m vol): PASS at conviction 3, PASS: chasing. It sits 8.6% off a $181k peak, one hour after a 10x spike off the low, with no printed higher low, and it's not the leader of a 19-copy vamp field (V1, V3, V6, V13).  
+  CA `AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump`
 - 22:51Z throwing (FINAL_STRETCH, $12,393 mcap, $36,048 5m vol): PASS at conviction 4, PASS: chasing spike, 5m candle up 230% off a 5-minute-old peak, no printed higher low. Blocker "chasing spike" (plus "split crowd" in a 16-copy cat field). Wait and see. (V1, V6)  
   CA `FXc6AYdyTTWEGFUSvuKwNXRRUqWqJ1maoSeAQCdVpump`
 - 22:48Z BOOM (MIGRATED, $170,453 mcap, $78,926 5m vol): PASS, PASS — brain unavailable, not trading blind.  
@@ -90,16 +96,10 @@ Updated 2026-12-12T22:58:23Z (paper trading, never real money)
   CA `4QDpc627Fuc6VkhQQEcNyt1HePysfT4uWvk3BXtithES`
 - 22:31Z PUMPBEAT (MIGRATED, $250,356 mcap, $45,931 5m vol): REJECT, Top 10 hold 37.6% ex-pool (>25%) (V13)  
   CA `FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump`
-- 22:30Z hacked (MIGRATED, $396,991 mcap, $805 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 22:05Z DOGEMINER (FINAL_STRETCH, $17,098 mcap, $9,653 5m vol): PASS at conviction 2, PASS: no story, no socials, top 10 at 20%, 5m flow under $10k, and it's 10 minutes old. A doge-named clone riding a 358% hour. Farm until shown otherwise (V1, V6, V13).  
-  CA `HS5WgQDDHZvBTpcH9JyEs1zX7z7dewcvYASYonyFpump`
-- 22:00Z GAS (DIP, $115,989 mcap, $38,573 5m vol): PASS at conviction 3, PASS: too new, no higher low, 5m flow below pace, and the team's own page describes a built-in dip-buying engine. Blocker: "too new" plus "no higher low" (V1, V6, V13).  
-  CA `6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 6, dumped 48, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 6, dumped 47, flat 0, open 4 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
   - ran: keith up to 1.79x  
     CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
-- too new / sniping: blocked 28, ran 5, dumped 22, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 5, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
-- RugCheck danger: blocked 19, ran 2, dumped 16, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 18, ran 2, dumped 15, flat 1, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
   - ran: SMH up to 1.91x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
   - ran: pain up to 1.82x  
     CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
-- falling knife (code): blocked 15, ran 3, dumped 10, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
   - ran: パンチ up to 1.51x  
@@ -192,16 +192,16 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Thin trench, not dead. 12 of 15 movers are under $2k of 5-minute volume. The main theme is one-word joke names (CRAP, GULP, MORPH, HALF, MAKERS, TOKEN), with persona names (Poppy, Ultimate) and cats/dogs (Wizard Cat, Licking Dog) riding along. Only CRAP ($87k mcap, $5.5k 5m, 54% buys, +47% 1h, 3.6h old) combines a joke name with real volume and buyers; GULP shows 97% buys on only $1k of 5m volume, which is thin conviction. Fading: TIDE, MAKERS, Ultimate, LDOG and HALF, down 25-93% in the hour or dead on 5m. SMH (Meteora, 12 minutes old, $13.9k 5m) has the only real volume but only 45% buys, so it's a watch, not a setup. Research now: CRAP, only if 5m volume holds above $10k with buys above 50%, and Poppy ($274k mcap, 126h old), only if 5m volume returns to $10k. The crawler's GULP, CRAP and MAKERS figures don't match the scan array, so I used the array and flagged the gap. Nothing is a buy yet.
+Meta: the trenches are trading fresh pump.fun and PumpSwap launches, and the coins with real buyers are under 30 minutes old. BOOM ($169k mcap, $80k 5m, 87% buys, +194% 1h) and PUMPBEAT ($285k, $42.7k 5m, 66% buys, +334% 1h) lead, with throwing cat ($12k, $37k 5m, 58% buys) and RIFT ($20k, $20k 5m, 63% buys) right behind. Older joke coins are fading: CRAP ($4.7k 5m, 47% buys, -31% 1h), GAS ($6.9k 5m), strata (-85%), Topblast and DOGEMINER (no 5m volume), and David (-53%, $123 5m). Research, not buys: BOOM and PUMPBEAT pass the MIGRATED screen (mcap at least $30k, 5m at least $10k, age under 12h), but at about six minutes old and up 200-300% in an hour they're a chase, so I want a first dip that holds with buys above 50% before any look. Throwing cat and RIFT still sit on the curve at $12-20k, well below the ~34k bond, so they're early new pairs I don't snipe; research only. CRAP needs 5m volume back above $10k with buys above 50%, and SMH ($1.5k 5m, Meteora) is a watch. The crawler's CRAP, GULP, MAKERS and SMH figures don't match the scan array, so I used the array; Poppy isn't in the array and can't be verified, so it isn't a setup. The news (Trump dinner, memecoin lows) isn't what's trading here, and no Trump coin appears among the movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PUMPBEAT: $306,974 1h vol, $285,416 mcap, +334% 1h  
-  CA `FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump`
+- CONCENTRIC: $296,997 1h vol, $152,356 mcap, +237% 1h  
+  CA `AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump`
 - GAS: $259,791 1h vol, $114,685 mcap, -16% 1h  
   CA `6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump`
 - BOOM: $252,743 1h vol, $168,838 mcap, +194% 1h  
   CA `5VdMXWpqSb8LmvNYBPP8NgvpNhw5MvJiMu9WX77Mpump`
-- SMH: $59,630 1h vol, $45,790 mcap, +58% 1h  
-  CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
-- Bottled: $54,906 1h vol, $4,771 mcap, +131% 1h  
-  CA `5swEmq89p65FCWoma59GCzuUpvQJWa6jDn8ap6y2pump`
+- PUMPMAS: $85,499 1h vol, $109,579 mcap, +276% 1h  
+  CA `Hqz32dU5sz671gQgFJYsBBXVVhnxL4KxpNLTa77Vpump`
+- CRAP: $53,811 1h vol, $66,281 mcap, -31% 1h  
+  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
