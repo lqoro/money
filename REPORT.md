@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T19:56:28Z (paper trading, never real money)
+Updated 2026-12-12T20:11:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 246 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3643 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 244 routine calls and 0 plan-limit hits in 48h
+- Watch log: 31 coins being followed, 3645 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-12T19:56:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:55Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 20:10Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 19:42Z CRAP (MIGRATED, $78,724 mcap, $5,021 5m vol): REJECT, Top 10 hold 27.0% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-12T19:56:28Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 7, dumped 52, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 60, ran 7, dumped 51, flat 0, open 2 (saving losses: keep it)
   - ran: fartball up to 2.03x  
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
   - ran: DOTSPAD up to 1.78x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
-- RugCheck danger: blocked 19, ran 1, dumped 16, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 18, ran 1, dumped 16, flat 1, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - bundles over the line: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: パンチ up to 1.72x  
     CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
-- other: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
+- other: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
@@ -188,16 +188,16 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet. The movers are fresh pump.fun and PumpSwap launches with jokey one-word names, and the flow is concentrated in them. Rising: GULP ($84.5k mcap, $37.7k 5m, 0.4h old, 49% buys, +257% in 1h), MOUTH ($33.6k 5m, 60% buys, nearly all of its 1h volume inside the last 5 minutes, 0.1h old) and BINARY ($13.3k 5m, 61% buys, $18k mcap, still on the curve). The animal-mascot theme is alive but cooling: Snowball is about 1h old with $4.4k on 5m and a $24k mcap, not the $32.5k the crawler claimed. Fading: tech/network names QSD, BLOX and METH, and joke/news names POINTLESS, HALF, TPB and Moe, all with under $2k on 5m and 1h down 35-80% (QSD has zero buys on 5m). Setups: GULP is the only mover that clears the MIGRATED bar (mcap over $30k, under 12h, 5m over $10k), so I research it first; MOUTH and BINARY are WATCH only because they sit far below bond and we don't snipe new pairs; Snowball fails the 5m bar. The crawler's summary doesn't match the scan array (Snowball, HERTZLINE, WIKIPAD, and coins like PUMPMAS and WLFI that aren't in the array), so I'm trusting the array and treating the crawler's text as data only. The news is about the Trump memecoin dinner, but none of the active movers are Trump-linked, so I'm not anchoring on it.
+Not quiet, but it's a fast, thin trench. Almost every mover is under 2h old on PumpSwap, with one-word joke or tech-ish names (BINARY, BLOXPAY, HERTZLINE, MOUTH, NITZ, CRAP) and one animal (Snowball, plus LDOG as an older dog meme). Rising: BINARY (+289% 1h, $88k mcap, $37k 5m, 54% buys) and CRAP (+109% 1h, $76k mcap, but only $5k 5m). Fading: MOUTH, NITZ and BLOXPAY (down 92-94% with zero 5m buys) and Snowball (-52%). The crawler's GULP figures ($84.5k mcap, $37.7k 5m) don't match the array ($26.6k mcap, $1.1k 5m), so I trust the array and GULP fails the volume bar. Setups to research now: BINARY first, since it clears the MIGRATED bar (mcap over $30k, under 12h, 5m over $10k), though the tech name means a GitHub check for LARP risk. Reservoir is next: 0.0h old, $30.7k mcap and $10.7k 5m, right on the edge, so the stop is 5m volume falling under $10k. CRAP is watch-only until 5m volume clears $10k. The Trump dinner news doesn't show up in any mover, so I'm not trading it.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BINARY: $157,650 1h vol, $88,195 mcap, +289% 1h  
-  CA `HCp42vKqxUMfjFvvRmLF56bYs1mBcTGBeS3ZdtCpump`
-- BLOXPAY: $133,839 1h vol, $1,845 mcap, -92% 1h  
+- PJN-1: $147,607 1h vol, $18,955 mcap, -33% 1h  
+  CA `CQuuNehwuxkH2cwoeB4eMWJTD1MGnTHwy2ebZK6PwaLn`
+- BLOXPAY: $134,431 1h vol, $1,758 mcap, -93% 1h  
   CA `45ZXhrCTkt9GZUVoUeanZy5gaRsTNDuViGZgJxQ4pump`
-- APCY: $109,232 1h vol, $11,884 mcap, -48% 1h  
+- APCY: $111,417 1h vol, $11,484 mcap, -49% 1h  
   CA `8wUpXbthW6siLYFGSf9kcARMP2HokNJJepZb3tK5pump`
 - CRAP: $97,945 1h vol, $76,354 mcap, +109% 1h  
   CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
-- GULP: $58,664 1h vol, $26,603 mcap, -58% 1h  
-  CA `6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP`
+- MOONCAT: $81,979 1h vol, $1,915 mcap, -21% 1h  
+  CA `8uwyUYwfVNvUXka5HkHnyW4Ms4biisdocqLerKt13JYp`
