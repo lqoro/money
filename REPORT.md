@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T20:41:38Z (paper trading, never real money)
+Updated 2026-12-12T20:56:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 243 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3647 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 242 routine calls and 0 plan-limit hits in 48h
+- Watch log: 32 coins being followed, 3649 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T20:41:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:40Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 20:56Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:55Z GULP (MIGRATED, $79,350 mcap, $8,295 5m vol): PASS at conviction 2, PASS — chasing spike at 5x pace, a saw-tooth 15m chart, and the site says the team's own "jar" buys and sells the coin every second. That's a farm (V3, V13).  
+  CA `6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP`
 - 20:29Z hacked (MIGRATED, $362,570 mcap, $454 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 20:28Z CRAP (MIGRATED, $89,234 mcap, $7,882 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-12T20:41:38Z (paper trading, never real money)
   CA `HCp42vKqxUMfjFvvRmLF56bYs1mBcTGBeS3ZdtCpump`
 - 19:28Z hacked (MIGRATED, $420,366 mcap, $567 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 19:14Z MOONCAT (FINAL_STRETCH, $18,531 mcap, $44,850 5m vol): PASS at conviction 3, PASS: MOONCAT is a 3-minute-old pump.fun curve coin up 663% in an hour, with 5m flow 12x its hourly pace. That's a spike with no higher low, inside an 18-copy cat field. Chasing spike, too new (V1, V6).  
-  CA `8uwyUYwfVNvUXka5HkHnyW4Ms4biisdocqLerKt13JYp`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
-- near the high / chasing: blocked 19, ran 3, dumped 12, flat 3, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 19, ran 3, dumped 11, flat 3, open 2 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -193,13 +193,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Not quiet, but it's a fast, thin trench. Almost every mover is under 2h old on PumpSwap, with one-word joke or tech-ish names (BINARY, BLOXPAY, HERTZLINE, MOUTH, NITZ, CRAP) and one animal (Snowball, plus LDOG as an older dog meme). Rising: BINARY (+289% 1h, $88k mcap, $37k 5m, 54% buys) and CRAP (+109% 1h, $76k mcap, but only $5k 5m). Fading: MOUTH, NITZ and BLOXPAY (down 92-94% with zero 5m buys) and Snowball (-52%). The crawler's GULP figures ($84.5k mcap, $37.7k 5m) don't match the array ($26.6k mcap, $1.1k 5m), so I trust the array and GULP fails the volume bar. Setups to research now: BINARY first, since it clears the MIGRATED bar (mcap over $30k, under 12h, 5m over $10k), though the tech name means a GitHub check for LARP risk. Reservoir is next: 0.0h old, $30.7k mcap and $10.7k 5m, right on the edge, so the stop is 5m volume falling under $10k. CRAP is watch-only until 5m volume clears $10k. The Trump dinner news doesn't show up in any mover, so I'm not trading it.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BEATCAT: $442,844 1h vol, $445,140 mcap, +406% 1h  
-  CA `59hBFjgsvnSsQ1yNnmuXv3nQnUXaG3ewKWEgdTKCpump`
-- PJN-1: $187,305 1h vol, $4,423 mcap, -84% 1h  
+- PJN-1: $96,486 1h vol, $4,898 mcap, -87% 1h  
   CA `CQuuNehwuxkH2cwoeB4eMWJTD1MGnTHwy2ebZK6PwaLn`
-- BINARY: $175,692 1h vol, $58,208 mcap, +3% 1h  
-  CA `HCp42vKqxUMfjFvvRmLF56bYs1mBcTGBeS3ZdtCpump`
-- Reservoir: $107,408 1h vol, $2,504 mcap, -90% 1h  
-  CA `HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump`
 - CRAP: $87,858 1h vol, $90,576 mcap, +8% 1h  
   CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
+- MONTY: $83,707 1h vol, $8,722 mcap, -63% 1h  
+  CA `CgeHM42orNYyaURNWQK7XNBFgyyEpCKFJBWkUPsuBMcG`
+- Token: $55,208 1h vol, $3,703 mcap, +44% 1h  
+  CA `BKvTbsi5UaqDKVHgzgZVecZTDiRTYQHv6Bzzis8hpump`
+- BAGS: $38,512 1h vol, $1,542 mcap, -93% 1h  
+  CA `ETD9HGuTdSa8i8Su4XXpTcyxbxrH7RkcfDqXqEqtpump`
