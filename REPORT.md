@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T15:53:16Z (paper trading, never real money)
+Updated 2026-12-12T16:08:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
-- Watch log: 25 coins being followed, 3627 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 259 routine calls and 0 plan-limit hits in 48h
+- Watch log: 26 coins being followed, 3629 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-12T15:53:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:52Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 16:08Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:04Z PUMPMAS (MIGRATED, $63,198 mcap, $79,378 5m vol): REJECT, Dev holds 3.5% (>1%) (V13, V17)  
+  CA `DzvRonwvCw2pEQwhYPWsDX43ck2adHqZDhNQdiE8FXL4`
+- 16:02Z BLOX (MIGRATED, $36,907 mcap, $17,339 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox`
+- 15:57Z モエ (DIP, $69,523 mcap, $1,973 5m vol): REJECT, 5m volume $1,973 is dead (<$2,000) (V1)  
+  CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
 - 15:32Z ADAM (DIP, $242,791 mcap, $2,046 5m vol): PASS at conviction 3, PASS: ADAM is a 51% dip in a 22-copy "Bitcoin Bull" name field with $2k of 5m flow, no catalyst, and the theme running at 0.91x pace. Blocker: "dead story" (V1, V6, V13).  
   CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
 - 15:24Z POINTLESS (DIP, $49,564 mcap, $2,002 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
@@ -90,16 +96,10 @@ Updated 2026-12-12T15:53:16Z (paper trading, never real money)
   CA `6khNd7fQKyYB1mzPzjdVYCrhATzPBhERqdpiAsKEpump`
 - 14:28Z POINTLESS (MIGRATED, $89,812 mcap, $2,743 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
   CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
-- 14:00Z ADAM (MIGRATED, $305,667 mcap, $5,135 5m vol): PASS at conviction 3, PASS — 5m flow at 0.45x hourly pace, not the vamp leader, no printed higher low, and a 39% dip on a theme running 0.09x. Let it go. (V1, V6)  
-  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
-- 13:56Z HASHCASH (FINAL_STRETCH, $14,153 mcap, $3,611 5m vol): PASS at conviction 3, PASS: the 5m flow is $3.6k, the coin is -19% on the 5m, the hashcash theme is at 0.11x pace, and the site doesn't show this CA. A falling knife in an 11-copy field, under an hour old (V1, V3, V6).  
-  CA `GKBD8NT7Qf1poz5Q358DCFrMr3UBv4vE2gKfPFWKETCH`
-- 13:39Z BROK (MIGRATED, $60,881 mcap, $33,771 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 88.9% of supply (>20%) (V17)  
-  CA `CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 7, dumped 50, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 60, ran 7, dumped 51, flat 1, open 1 (saving losses: keep it)
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
   - ran: fartball up to 2.03x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
   - ran: keith up to 1.79x  
     CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
-- too new / sniping: blocked 29, ran 6, dumped 23, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 6, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: NYX up to 1.63x  
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
-- RugCheck danger: blocked 20, ran 1, dumped 17, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 1, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - bundles over the line: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
@@ -147,10 +147,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
-- thin 5m volume: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 6, ran 1, dumped 3, flat 1, open 1 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
-- dev share over 1%: blocked 5, ran 0, dumped 5, flat 0, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 6, ran 0, dumped 5, flat 0, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-12, claude-opus-5-5)
 Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% net, and every setup and every stage is negative. Even before costs the simple plan loses about 2.3%, because only 23.4% of coins reach 1.5x before -20%. With a 9.2% round trip the plan needs about 42% of coins to hit 1.5x first just to break even. With n=192 the 95% band on the overall net is roughly ±4 points, so "it loses" is about as solid as this data gets. Every sub-bucket under ~30 coins (DIP at -7.9%, for example) can't be told apart from noise. Nobody can say whether the routine model's would-buys beat its passes: it made zero would-buys in 24h (would_buy n=0). The 83 coins it passed on did exactly as badly as the 108 checklist failures (-11.8% net each). The passed coins also ran less (hit 2x 15.7% vs 25.0%), so the brain is filtering out volatility in both directions, not finding winners.
@@ -191,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Not quiet: the movers are doing real volume, but the meta is young and mostly sub-hour pump.fun launches with 60%+ buys. Where the crawler and the scan array disagree, I'm going by the array. Two themes repeat: (1) joke and face launches like IVY ($11.4k 5m on a $9.3k cap, +443% in 1h, 61% buys), with :D, PVE and LP already fading (PVE -85%, zero 5m buys); and (2) pop-culture and cartoon names: BSP (Bart Simpson Pattern), CBUCKS (Cartoon Money, $2.1M cap, flat) and Poppy (Justice For Poppy, 5 days old, -16%, 33% buys), with BLOX (-59%) fading. Trump and dinner headlines don't show up in the movers, so the news isn't the trench meta right now. Setups: nothing passes. IVY has the only real 5m flow under $10k, but it's under an hour old and up 443%, so it's too young and too hot; PASS under the new-pair rules. BSP doesn't fit MIGRATED either: the array shows an $18k cap and $612 of 5m volume, not the crawler's $42k and $17k, so it fails the $30k cap and $10k volume bars.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- pump64: $66,939 1h vol, $2,960 mcap, +71% 1h  
-  CA `GmbHdQKmVMwV39CUsPQ8QCPs2eCXyokwABgMrxeepump`
-- IVY: $58,816 1h vol, $9,315 mcap, +443% 1h  
+- モエ: $130,220 1h vol, $68,090 mcap, -48% 1h  
+  CA `7cPg9yKqdpVQ2dNrcGDivuofcbu9iN8UXGHfvcpzwYqk`
+- PUMPMAS: $93,890 1h vol, $64,997 mcap, +157% 1h  
+  CA `DzvRonwvCw2pEQwhYPWsDX43ck2adHqZDhNQdiE8FXL4`
+- IVY: $79,379 1h vol, $9,976 mcap, +482% 1h  
   CA `4a6KBcAjVJL1FCVNL9pJtDJbVrqjAfajTnbmXpwtpump`
-- ADAM: $34,117 1h vol, $248,852 mcap, -17% 1h  
-  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
-- Poppy: $27,070 1h vol, $152,261 mcap, -16% 1h  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- POINTLESS: $26,712 1h vol, $49,564 mcap, -40% 1h  
-  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
+- BLOX: $71,314 1h vol, $32,245 mcap, -38% 1h  
+  CA `BxiampLkJ2k4VBbe87obyUzNDy3EPk357bNHuoktb1ox`
+- pump64: $67,612 1h vol, $3,821 mcap, +121% 1h  
+  CA `GmbHdQKmVMwV39CUsPQ8QCPs2eCXyokwABgMrxeepump`
