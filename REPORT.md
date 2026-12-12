@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T21:57:25Z (paper trading, never real money)
+Updated 2026-12-12T22:12:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3652 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 37 coins being followed, 3655 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-12T21:57:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:56Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 22:11Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:05Z DOGEMINER (FINAL_STRETCH, $17,098 mcap, $9,653 5m vol): PASS at conviction 2, PASS: no story, no socials, top 10 at 20%, 5m flow under $10k, and it's 10 minutes old. A doge-named clone riding a 358% hour. Farm until shown otherwise (V1, V6, V13).  
+  CA `HS5WgQDDHZvBTpcH9JyEs1zX7z7dewcvYASYonyFpump`
+- 22:00Z GAS (DIP, $115,989 mcap, $38,573 5m vol): PASS at conviction 3, PASS: too new, no higher low, 5m flow below pace, and the team's own page describes a built-in dip-buying engine. Blocker: "too new" plus "no higher low" (V1, V6, V13).  
+  CA `6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump`
+- 21:59Z CRAP (MIGRATED, $85,273 mcap, $5,316 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
+  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
+- 21:58Z SMH (MIGRATED, $39,850 mcap, $13,897 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 84.95%  
+  CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
 - 21:30Z hacked (MIGRATED, $419,991 mcap, $126 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 21:24Z SUPER (FINAL_STRETCH, $14,821 mcap, $9,704 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
@@ -88,54 +96,46 @@ Updated 2026-12-12T21:57:25Z (paper trading, never real money)
   CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
 - 21:05Z Poppy (DIP, $269,737 mcap, $11,217 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- 21:00Z BINARY (DIP, $63,656 mcap, $3,216 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
-  CA `HCp42vKqxUMfjFvvRmLF56bYs1mBcTGBeS3ZdtCpump`
-- 20:55Z GULP (MIGRATED, $79,350 mcap, $8,295 5m vol): PASS at conviction 2, PASS — chasing spike at 5x pace, a saw-tooth 15m chart, and the site says the team's own "jar" buys and sells the coin every second. That's a farm (V3, V13).  
-  CA `6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP`
-- 20:29Z hacked (MIGRATED, $362,570 mcap, $454 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 20:28Z CRAP (MIGRATED, $89,234 mcap, $7,882 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
-  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 6, dumped 48, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 48, flat 0, open 2 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
-- flow below pace: blocked 31, ran 6, dumped 23, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 30, ran 6, dumped 22, flat 2, open 0 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
   - ran: keith up to 1.79x  
     CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
-- too new / sniping: blocked 27, ran 5, dumped 22, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 5, dumped 22, flat 0, open 2 (saving losses: keep it)
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
-- near the high / chasing: blocked 19, ran 4, dumped 12, flat 3, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 17, flat 1, open 1 (saving losses: keep it)
+  - ran: JIZZMAS2 up to 1.83x  
+    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
+- near the high / chasing: blocked 18, ran 3, dumped 12, flat 3, open 0 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
-- RugCheck danger: blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
-  - ran: JIZZMAS2 up to 1.83x  
-    CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - bundles over the line: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
   - ran: pain up to 1.82x  
     CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
-- falling knife (code): blocked 15, ran 4, dumped 10, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 3, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
   - ran: パンチ up to 1.51x  
@@ -190,16 +190,16 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but it's a fast, thin trench. Almost everything is under 3h old on PumpSwap, with one-word joke names (CRAP, GULP, HALF, MAKERS, TOKEN, BAGS, MORPH), persona or outrage names (PJN-1, Ultimate, Doctor Doom, Justice For Poppy), and one squirrel (Snowball) that is too thin to call a theme. Most of it is fading: 11 of 15 movers have under $2k of 5-minute volume, and PJN-1, BAGS, MORPH, Snowball and APCY are down 57-93% in the hour, so the 1h volume is stale. Rising or holding are GULP (+179% 1h, $78.9k mcap, $9.0k 5m, 58% buys), CRAP ($90.6k mcap, $8.6k 5m, 55% buys, flat 1h) and MAKERS ($18.2k mcap, $17.1k 5m, 50% buys, 0h old). Only MAKERS clears the 5m bar, but it's under the $30k migrated floor and too new for us to snipe, so these are research-only: GULP and CRAP if 5m volume clears $10k with buys holding above 50%, and MAKERS only if it grows past $30k without dumping. The crawler summary cites BINARY, Reservoir and a +109% CRAP that aren't in the scan array (the array shows +8% for CRAP), so I ignored those figures. The Trump dinner news doesn't show up in any mover, so I'm not trading it. Nothing here is a buy yet.
+Thin trench, not dead. 12 of 15 movers are under $2k of 5-minute volume. The main theme is one-word joke names (CRAP, GULP, MORPH, HALF, MAKERS, TOKEN), with persona names (Poppy, Ultimate) and cats/dogs (Wizard Cat, Licking Dog) riding along. Only CRAP ($87k mcap, $5.5k 5m, 54% buys, +47% 1h, 3.6h old) combines a joke name with real volume and buyers; GULP shows 97% buys on only $1k of 5m volume, which is thin conviction. Fading: TIDE, MAKERS, Ultimate, LDOG and HALF, down 25-93% in the hour or dead on 5m. SMH (Meteora, 12 minutes old, $13.9k 5m) has the only real volume but only 45% buys, so it's a watch, not a setup. Research now: CRAP, only if 5m volume holds above $10k with buys above 50%, and Poppy ($274k mcap, 126h old), only if 5m volume returns to $10k. The crawler's GULP, CRAP and MAKERS figures don't match the scan array, so I used the array and flagged the gap. Nothing is a buy yet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Poppy: $86,076 1h vol, $273,807 mcap, +43% 1h  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- TIDE: $69,481 1h vol, $1,768 mcap, -93% 1h  
+- GAS: $737,454 1h vol, $117,413 mcap, +263% 1h  
+  CA `6WbVkm2pWN8AtMikthuRaY3APf6Rin8N5am6jX8pump`
+- strata: $89,414 1h vol, $17,116 mcap, +929% 1h  
+  CA `tJdk7nSHY6rhZ6c8RoT6vtc3ckSWfitzabTBkqupump`
+- TIDE: $69,496 1h vol, $1,744 mcap, -93% 1h  
   CA `44UJSKZMPFE221ejFb5CDP8CW8hjLPzHyB4PpwKQpump`
-- GULP: $35,316 1h vol, $39,262 mcap, -15% 1h  
-  CA `6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP`
-- wizardcat: $34,305 1h vol, $66,427 mcap, +54% 1h  
-  CA `6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump`
-- MAKERS: $18,592 1h vol, $1,452 mcap, -91% 1h  
-  CA `5kiFMBzDU7rcP1hQmgFTyLNCa6YHTnTCSrqhjuKvpump`
+- CRAP: $67,836 1h vol, $86,998 mcap, +47% 1h  
+  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
+- DOGEMINER: $32,642 1h vol, $17,402 mcap, +366% 1h  
+  CA `HS5WgQDDHZvBTpcH9JyEs1zX7z7dewcvYASYonyFpump`
