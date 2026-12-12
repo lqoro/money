@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T19:41:24Z (paper trading, never real money)
+Updated 2026-12-12T19:56:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 248 routine calls and 0 plan-limit hits in 48h
-- Watch log: 32 coins being followed, 3643 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 246 routine calls and 0 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 3643 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T19:41:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:40Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 19:55Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:42Z CRAP (MIGRATED, $78,724 mcap, $5,021 5m vol): REJECT, Top 10 hold 27.0% ex-pool (>25%) (V13)  
+  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
 - 19:35Z Reservoir (MIGRATED, $32,488 mcap, $9,138 5m vol): PASS at conviction 2, PASS: chasing a 1-minute-old spike, 2.6% off its high, 5m flow under $10k and no higher low printed. Blocker "chasing spike". (V1, V6)  
   CA `HexQqfeNGvLX4KmUmHY7u5RarzBvkPWxBqKj8ZAPpump`
 - 19:30Z BINARY (MIGRATED, $78,540 mcap, $32,877 5m vol): PASS at conviction 3, PASS: BINARY is 0.4h old, up 247% in an hour and 27% off its own 108k spike. No catalyst, and a 12-copy binary field. Blocker: "too new" (V1, V6).  
@@ -94,19 +96,17 @@ Updated 2026-12-12T19:41:24Z (paper trading, never real money)
   CA `6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP`
 - 18:44Z BINARY (FINAL_STRETCH, $18,391 mcap, $13,260 5m vol): PASS at conviction 2, PASS: BINARY is up 747% in an hour and 31% in the last 5 minutes, 24 minutes old, on the bonding curve. That's a spike, not a pullback. Chasing spike, no higher low, no catalyst (V1, V6).  
   CA `HCp42vKqxUMfjFvvRmLF56bYs1mBcTGBeS3ZdtCpump`
-- 18:27Z hacked (MIGRATED, $357,253 mcap, $1,264 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 8, dumped 52, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 7, dumped 52, flat 0, open 2 (saving losses: keep it)
   - ran: fartball up to 2.03x  
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
-- flow below pace: blocked 34, ran 6, dumped 25, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 33, ran 6, dumped 24, flat 2, open 1 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
-- near the high / chasing: blocked 19, ran 3, dumped 11, flat 3, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 19, ran 3, dumped 12, flat 3, open 1 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: パンチ up to 1.72x  
     CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
-- other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
+- other: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
@@ -193,11 +193,11 @@ Not quiet. The movers are fresh pump.fun and PumpSwap launches with jokey one-wo
 ## Moving most in its scans, last 30 min (1h volume)
 - BINARY: $157,650 1h vol, $88,195 mcap, +289% 1h  
   CA `HCp42vKqxUMfjFvvRmLF56bYs1mBcTGBeS3ZdtCpump`
-- BLOXPAY: $133,628 1h vol, $2,475 mcap, -90% 1h  
+- BLOXPAY: $133,839 1h vol, $1,845 mcap, -92% 1h  
   CA `45ZXhrCTkt9GZUVoUeanZy5gaRsTNDuViGZgJxQ4pump`
-- GULP: $132,096 1h vol, $32,086 mcap, +124% 1h  
-  CA `6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP`
-- APCY: $64,671 1h vol, $21,736 mcap, -4% 1h  
+- APCY: $109,232 1h vol, $11,884 mcap, -48% 1h  
   CA `8wUpXbthW6siLYFGSf9kcARMP2HokNJJepZb3tK5pump`
-- Snowball: $49,600 1h vol, $22,579 mcap, -38% 1h  
-  CA `8MdBoZgUjXdTE7icww6m4CiP9UBsEgExHmZyDY3Bpump`
+- CRAP: $97,945 1h vol, $76,354 mcap, +109% 1h  
+  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
+- GULP: $58,664 1h vol, $26,603 mcap, -58% 1h  
+  CA `6nqv6ZFBPFUSt3k4iEkPvfXpJsBmA1pSaVm55fLGULP`
