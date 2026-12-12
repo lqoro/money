@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T10:34:46Z (paper trading, never real money)
+Updated 2026-12-12T10:49:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3589 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 3589 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T10:34:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:33Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 10:49Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:34Z POINTLESS (MIGRATED, $72,439 mcap, $26,140 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 - 10:17Z hacked (MIGRATED, $363,603 mcap, $6,005 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 09:58Z Pizza (MIGRATED, $44,545 mcap, $9,762 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-12T10:34:46Z (paper trading, never real money)
   CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
 - 09:17Z HOU (FINAL_STRETCH, $13,241 mcap, $2,528 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
   CA `FVuNqGm8f7xh21h7FKKeS2R6BqYLHiSmL5oAq7G6pump`
-- 09:17Z hacked (MIGRATED, $447,663 mcap, $2,359 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 61, ran 9, dumped 51, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 61, ran 8, dumped 52, flat 1, open 0 (saving losses: keep it)
   - ran: RUNEBELL up to 1.54x  
     CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
   - ran: FOMOCAT up to 1.51x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- near the high / chasing: blocked 17, ran 3, dumped 10, flat 3, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 17, ran 3, dumped 10, flat 4, open 0 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -194,16 +194,16 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but the flow is concentrated and most of the one-hour pumps are fading. Rising: the Trump/holiday news theme. TRUMPMAS ($152k cap, $171k 5m, 85% buys, about 12 minutes old) carries most of the volume, but the Trump gala story is souring (dinner seats collapsed, token at record lows), so this can die as fast as it started. Animal and talking-character names are split: HOU (hedgehog, 70% buys) and SIPHON still have some flow, while WDOG, MOMMALIEN and Talking Ezra are down 79-93% in an hour, so treat them as dump-and-fade. Finance jokes (Clout, Market Maker, Dubs) are fading. The crawler's DUBS and Talking Ezra 5m numbers don't match the scan, so I'm using the scan figures. Setups to research, not buy yet: TRUMPMAS only on a pullback, after a right-token and vamp check, with initials at 2x and a stop near -30%; it is Trump-themed, not posted by a politician, but that is unverified. SCORCH ($18k cap, $12.3k 5m, 60% buys, pump.fun) under the FINAL_STRETCH rules, with pre-bond dump risk. PASS on COT and HOU for now, since their 5m volume is under the $10k bar.
+Not quiet, but the flow is concentrated and most of the hourly pumps are fading. The animal and talking-character names are dumping (SIPHON -83% 1h, WDOG -19%, HOU -31%, Talking Ezra -12%), and the AI-branded names went worse (The AI Pizza -87%, Chain Of Thought -81%), so treat those as dump-and-fade. The finance and nothing-jokes are the ones holding: POINTLESS is +48% 1h with 60% buys on $28k 5m, and Market Maker is +26% on thin 5m volume. Setup to research, not buy yet: POINTLESS is the only mover clearing the $10k 5m bar on the scan, and it fits the MIGRATED rules (pumpswap, under 12h, $64k cap), so run the full checklist and size at most a probe at 5-6 conviction with a stop near -30%. Passing on SCORCH (scan shows $38 5m, the crawler's $12.3k doesn't match) and HOU (5m $1k, under the bar). The Trump/gala story (TRUMPMAS) isn't in the scan data, so I'm not trading it from the news; the crawler's numbers conflict with the scan, so the scan wins. Old revivals like BRUCE (0% buys on 5m) and Poppy are dead flow.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TRUMPMAS: $117,256 1h vol, $1,252 mcap, -99% 1h  
-  CA `CYgJFNfUoxqF32Jz5xXoHVTgi3y5KQzBz9J7fmuUpump`
-- SCORCH: $75,092 1h vol, $2,267 mcap, -90% 1h  
-  CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
-- SOL: $37,130 1h vol, $1,712 mcap, +2% 1h  
-  CA `2evTFEdWMAAGRRJH8W2UJT2pt9hitcA1hkU6VDvSpump`
-- COT: $31,232 1h vol, $5,591 mcap, -77% 1h  
+- POINTLESS: $76,295 1h vol, $63,827 mcap, +48% 1h  
+  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
+- Pizza: $72,685 1h vol, $3,183 mcap, -87% 1h  
+  CA `GRGiP1j93EPLsNbhZjogp9Dyqbd95VxSW31YjmssmTLa`
+- COT: $39,269 1h vol, $4,464 mcap, -81% 1h  
   CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
-- CLAVICULAR: $26,822 1h vol, $112,448 mcap, +12% 1h  
+- CLAVICULAR: $27,430 1h vol, $106,910 mcap, +7% 1h  
   CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
+- SIPHON: $23,412 1h vol, $3,919 mcap, -83% 1h  
+  CA `HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN`
