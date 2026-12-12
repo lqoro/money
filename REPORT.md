@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T06:32:41Z (paper trading, never real money)
+Updated 2026-12-12T06:47:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3548 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 50 coins being followed, 3553 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T06:32:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:31Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 06:47Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:41Z CLAVICULAR (MIGRATED, $84,966 mcap, $10,724 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
 - 06:30Z GRAVITY (FINAL_STRETCH, $16,490 mcap, $32,177 5m vol): PASS at conviction 3, PASS, chasing spike. Three minutes old, up 252% in 5m, 12x hourly pace, and three bigger tokens share the ticker. This is a launch spike, not a setup (V1, V6).  
   CA `4hyEfsqysJ6G4HzKdpu47fKfvjeptDohyMvoAL1aGRAV`
 - 06:16Z hacked (MIGRATED, $162,810 mcap, $21 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -94,12 +96,10 @@ Updated 2026-12-12T06:32:41Z (paper trading, never real money)
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 05:13Z MoonPepe (DIP, $586,470 mcap, $3,541 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
   CA `5ei1tnPGwsY7K52BVaeDNoQb9aMHc8LuHHZAQDhspump`
-- 05:05Z Punchmas (FINAL_STRETCH, $16,693 mcap, $7,221 5m vol): PASS at conviction 2, PASS. Sellers are 79% of 5m trades, 5m flow is under pace and under $10k, and it's a 20-copy holiday-style field in a meta that's dying. Blocker: flow below pace. (V1, V6)  
-  CA `29H68taDXtHqgm8o4wM72EfVFDtMrydroUKBaAVSpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 7, dumped 46, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 7, dumped 45, flat 0, open 2 (saving losses: keep it)
   - ran: Satoshi up to 1.56x  
     CA `GwfN3UKvxGE6iBYrqaZP3JtyyjzSFMWMenzSPsgzpump`
   - ran: RUNEBELL up to 1.54x  
@@ -113,21 +113,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 26, ran 5, dumped 20, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 26, ran 5, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: DEBTDOG up to 1.87x  
     CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
   - ran: NYX up to 1.63x  
     CA `B6GkH2zLDyFiJRDkQZaYoaR6ZKzYbxrVa9CMKmHrpump`
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
-- bundles over the line: blocked 23, ran 4, dumped 17, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 23, ran 4, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- RugCheck danger: blocked 20, ran 2, dumped 17, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 2, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
   - ran: DUBS up to 2.47x  
@@ -190,16 +190,16 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta in the trenches right now is fresh pump.fun launches under about 1 hour old with 60%+ buy ratios, not the news narratives (Trump dinner, quantum, ZK never show up in the scan). Winners are young and small: Pablo ($18k cap, $14k 5m, 64% buys, +492% 1h), Pumpbeans ($8k, $8.8k 5m, 69% buys) and BEAT/Heartbeat ($49k, $70k 5m, 61% buys, pumpswap, age 0h). Fading are the holiday and Trump names (TRUMPMAS -98%) and the animal/doge jokes (HORSE -99.7%, Pump Cat -51%, doge64 -33% 1h), so the name style alone is not a signal, and ASTRA and ELON are dead in the scan (about $1k cap, zero 5m), which contradicts the crawler's ASTRA figures, so I'm discarding that setup. Setups I'd research now: BEAT under MIGRATED rules (age, cap and 5m volume pass on paper, initials at 2x, stop around -30%), and Pablo as a FINAL_STRETCH probe only if its 5m volume holds above $10k on the way to the ~$34k bond. Holder, dev and bundle checks run on each before any entry, and MoonPepe ($582k, $4k 5m) is a chase, not a setup.
+Trencher: The scan is mostly quiet. Ten of fifteen movers do under $1k on 5-minute volume, so real flow sits in two or three coins. Two themes show up across several coins. First, fresh pump.fun launches under a few hours old with buy-heavy flow: GRAVITY (61% buys, $36k 5m, $14k cap, +204% 1h) and CLAVICULAR (66% buys, $12.6k 5m, $84k cap, +248% 1h). Second, movie-quote and slogan names (BRUCE "Yippee Ki-Yay", "Born To Win", "Justice For Poppy") that have lost most of their volume. Animal and doge jokes are fading hard (PUMPCAT -80% 1h, PUMPBEANS -69%, doge64 -54%), and the Claude-named pair is dead on volume, with CALYPSO at 93% buys but only $546 on 5m. Setups to research, not buy yet: CLAVICULAR under MIGRATED rules (age, cap and 5m volume pass on paper; initials at 2x, stop around -30%, and only on a pullback since it's already up 248%), and GRAVITY as a FINAL_STRETCH probe only if its 5m volume holds above $10k on the way to bond, since it's about 6 minutes old and pre-bond. The crawler's meta_summary doesn't match scan_movers (its Pablo, Pumpbeans and BEAT figures differ from the scan data), so I'm ignoring its numbers. Holder, dev and bundle checks still run on each before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BEAT: $1,711,504 1h vol, $394,643 mcap, +1460% 1h  
-  CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
-- DUBS: $99,943 1h vol, $31,001 mcap, +5224% 1h  
-  CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
-- WIN: $51,212 1h vol, $7,643 mcap, -41% 1h  
-  CA `CAGWr7LFunFrwi2Xvdzp1p93u6PirxVTP69g55eWpump`
-- Pablo: $49,240 1h vol, $22,298 mcap, -7% 1h  
+- Pablo: $36,528 1h vol, $24,143 mcap, +52% 1h  
   CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
 - GRAVITY: $36,136 1h vol, $14,226 mcap, +204% 1h  
   CA `4hyEfsqysJ6G4HzKdpu47fKfvjeptDohyMvoAL1aGRAV`
+- CLAVICULAR: $27,310 1h vol, $84,527 mcap, +248% 1h  
+  CA `9PxF6VF37Pz4zmmQTsDTxxGbyjDN8WacqSieCTftpump`
+- WIN: $18,071 1h vol, $5,304 mcap, -65% 1h  
+  CA `CAGWr7LFunFrwi2Xvdzp1p93u6PirxVTP69g55eWpump`
+- ignite: $13,204 1h vol, $18,366 mcap, -5% 1h  
+  CA `FiRev3PGspbbTnSXbcZx2bkuYcQkVUoW7LTbTiWbwPL7`
