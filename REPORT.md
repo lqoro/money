@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T01:45:31Z (paper trading, never real money)
+Updated 2026-12-12T02:00:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3497 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3501 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T01:45:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:44Z: 2 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 02:00Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:45Z EMZMEQ (MIGRATED, $35,106 mcap, $11,151 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `62xuMzLPm7nrvQ8QKecYYuuv3VwLGVzFjkWjNgdGpump`
 - 01:44Z niggly (MIGRATED, $33,405 mcap, $5,226 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump`
 - 01:39Z Calypsius (MIGRATED, $339,363 mcap, $6,347 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.36x the hourly average, $6.3k under the $10k bar), and no printed higher low after a vertical run from $50 to $386k in under an hour. Ride is over for now. (V1, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-12T01:45:31Z (paper trading, never real money)
   CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
 - 01:13Z hacked (MIGRATED, $124,225 mcap, $415 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 00:44Z CRYPTO (MIGRATED, $87,371 mcap, $13,603 5m vol): PASS at conviction 2, PASS — the dossier shows a $914M peak collapsing to $87k in about an hour, 5m flow at 0.28x pace, and 11 bigger same-ticker coins. That's a corpse with a chart, not a dip (V1, V6, V13).  
-  CA `CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 10, dumped 46, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 10, dumped 46, flat 1, open 2 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: ANI up to 2.67x  
@@ -120,17 +120,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump`
   - ran: DEBTDOG up to 1.87x  
     CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
-- bundles over the line: blocked 22, ran 4, dumped 15, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 22, ran 4, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- RugCheck danger: blocked 20, ran 1, dumped 16, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- near the high / chasing: blocked 19, ran 2, dumped 13, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 18, ran 2, dumped 12, flat 2, open 2 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -193,13 +193,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Meta: sub-hour animal and dog launches are the only theme pulling broad buyers right now. The Inu dog cluster is TINU (Two Inu, 0.2h old, $294k cap, $32k 5m, 68% buys) and BI (Blockchain Inu, $5k cap, $31k 5m). niggly (nigglykitty, $28k cap, $8.6k 5m, 54% buys) is the cat. mayaworld, Aura and Glyph are sub-hour name launches with 1h moves of +992%, +949% and +38%. Fading: gat, Snowball, got and CRYPTO are down 88-95% in an hour on under $400 of 5m volume, and CALYPSO is sliding. Setups to research now: TINU and Glyph under the MIGRATED rules (age under 12h, cap over $30k, 5m over $10k), with initials at 2x and a stop around -30%. niggly, mayaworld and Aura go on watch until 5m volume clears $10k with buyers holding. BI's 5m volume is six times its cap, which looks like a farm until proven otherwise. TA (Trump Accounts) is $519k cap, $6.2k 5m, -1.7% 1h; the crawler's $454k and $17.7k figures don't match the scan, so I'm using the scan numbers. TA is research-only until the launcher is verified and the political-figure rule (V13) is cleared. Holder, dev and bundle checks run per coin at research time.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TINU: $365,782 1h vol, $294,389 mcap, +312% 1h  
-  CA `3mUSzyfUwjobvMgB87MhGfcrSbM6pimbRtpFG2Ezpump`
-- TA: $221,995 1h vol, $519,229 mcap, -2% 1h  
-  CA `Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU`
 - Calypsius: $214,390 1h vol, $350,420 mcap, +589% 1h  
   CA `GnMvvqet8JCJKfdx9TqFkCd6HEyAmVBUqcsYsFvgpump`
-- Glyph: $141,035 1h vol, $63,132 mcap, +38% 1h  
-  CA `3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD`
-- FOOL: $108,490 1h vol, $44,762 mcap, +641% 1h  
+- FOOL: $101,428 1h vol, $33,756 mcap, +142% 1h  
   CA `3LwNAHJQXqYxQFxk7Vpb45yUMDvBBDu5oZEZz15f6Jhu`
+- CRYPTO: $69,038 1h vol, $4,261 mcap, -94% 1h  
+  CA `CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS`
+- mayaworld: $69,000 1h vol, $18,949 mcap, +992% 1h  
+  CA `8bhYJBhqYjZnSLApc5ApkQAZq8S3gxzCA9hQc3qVpump`
+- BI: $61,538 1h vol, $2,900 mcap, +50% 1h  
+  CA `B3rUkxcA9ex3TTUuYE6GuxjedW7CdqxA3KyYABazM5EA`
