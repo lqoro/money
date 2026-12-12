@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T14:06:41Z (paper trading, never real money)
+Updated 2026-12-12T14:21:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3612 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
+- Watch log: 30 coins being followed, 3615 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-12T14:06:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:05Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 14:21Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 14:00Z ADAM (MIGRATED, $305,667 mcap, $5,135 5m vol): PASS at conviction 3, PASS — 5m flow at 0.45x hourly pace, not the vamp leader, no printed higher low, and a 39% dip on a theme running 0.09x. Let it go. (V1, V6)  
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
-- flow below pace: blocked 38, ran 6, dumped 28, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 38, ran 6, dumped 29, flat 2, open 1 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
@@ -195,11 +195,11 @@ Not quiet: the scan array has two coins clearing $10k 5m (BROK $34.6k, TWIN $11k
 ## Moving most in its scans, last 30 min (1h volume)
 - ADAM: $129,290 1h vol, $305,667 mcap, -25% 1h  
   CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
-- BROK: $97,348 1h vol, $64,006 mcap, +164% 1h  
-  CA `CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump`
-- MANK: $62,449 1h vol, $9,781 mcap, -64% 1h  
+- MANK: $68,657 1h vol, $4,746 mcap, -82% 1h  
   CA `BHtYpNyw6Awa6nUwtRNwmurcHxPMCdCUc7nVLvQwpump`
-- BSP: $38,111 1h vol, $21,819 mcap, -40% 1h  
-  CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
+- TWIN: $44,862 1h vol, $1,793 mcap, -93% 1h  
+  CA `365J8N3c3KqdyzbGrr3VnarXSYAoT6dJN8HpbWuxpump`
 - HASHCASH: $32,952 1h vol, $14,852 mcap, +366% 1h  
   CA `GKBD8NT7Qf1poz5Q358DCFrMr3UBv4vE2gKfPFWKETCH`
+- BSP: $25,127 1h vol, $16,968 mcap, -27% 1h  
+  CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
