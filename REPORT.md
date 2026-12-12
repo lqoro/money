@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T08:48:34Z (paper trading, never real money)
+Updated 2026-12-12T09:03:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 276 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3571 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 3572 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-12T08:48:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:48Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 09:03Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 08:38Z WDOG (MIGRATED, $34,365 mcap, $9,129 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-12T08:48:34Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 6, dumped 48, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 49, flat 0, open 1 (saving losses: keep it)
   - ran: RUNEBELL up to 1.54x  
     CA `HyqD2h4a4tKgLnMeQEtDtf8CRkYpzjk7wetoVcAhpump`
   - ran: FOMOCAT up to 1.51x  
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Not quiet: the scan has real flow. DUBS ($69.5k 5m), BEAT ($28k), MOMMALIEN ($22.7k) and the two Talking Ezra tokens ($20.7k and $8.5k 5m) carry it, with buy ratios of 57-70% on the live names. Two themes are rising: fresh talking-character and animal tokens (Talking Ezra, MOMMALIEN, WDOG, SIPHON) pumping hard while under 2h old, and finance-joke names (Market Maker, Clout, Dubs), where the Market Maker pair is split, one down -74% in an hour and a dead copy. Fading: Snowball (-89%), NFEED and Chadmas (near-zero 5m volume), and Punch and Drumroll (almost no volume). Setups to research, not buy yet: the Talking Ezra CA with the bigger 5m volume (right-token check first, it's about 12 minutes old, pre-bond dump risk); DUBS under the MIGRATED rules (passes age, cap and 5m volume on paper), only on a pullback with initials at 2x and a stop near -30%; and MOMMALIEN under the Dex-tab rules, same treatment. The crawler's CLAVICULAR, GRAVITY and +538% DUBS figures don't appear in the scan, so I'm ignoring them until verified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DUBS: $1,584,193 1h vol, $857,025 mcap, +22% 1h  
-  CA `DMtUDp8f1PJXyjRuvt9Ax3DpuCB19WtfBJ9Wyj1yNnq7`
-- BEAT: $607,582 1h vol, $612,651 mcap, -22% 1h  
-  CA `3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump`
 - MOMMALIEN: $297,931 1h vol, $50,276 mcap, +27% 1h  
   CA `ndswhT1w6XSvMKJaynNSwnVjqWjvwdzTjjrDBs5pump`
-- MM: $91,112 1h vol, $15,818 mcap, -74% 1h  
-  CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
 - WDOG: $83,537 1h vol, $34,365 mcap, +26% 1h  
   CA `2j4aTp4AkEFGmPcAHyyRnJuMnzpZyV3kdUFnfrP2r2nQ`
+- SIPHON: $45,355 1h vol, $8,180 mcap, +82% 1h  
+  CA `HsWTmWr3PQ9Jvtgd7f4d3f9ikbwYe91BoPR9Ynw4SPHN`
+- GAS: $41,034 1h vol, $2,195 mcap, -75% 1h  
+  CA `AUY2ErFbmapMzZX7YRn51iGCENzvZmmpd6aYCgUpump`
+- MM: $36,307 1h vol, $18,502 mcap, +22% 1h  
+  CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
