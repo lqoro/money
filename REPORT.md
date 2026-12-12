@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T14:36:57Z (paper trading, never real money)
+Updated 2026-12-12T14:52:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
-- Watch log: 30 coins being followed, 3617 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 263 routine calls and 0 plan-limit hits in 48h
+- Watch log: 30 coins being followed, 3619 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-12T14:36:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:36Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 14:51Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:46Z ADAM (MIGRATED, $309,094 mcap, $2,833 5m vol): PASS at conviction 2, PASS: flow at 0.46x pace, $2.8k on the 5m, a bounce with no printed higher low, and a fading bitcoin-bull theme with a bigger same-ticker coin. Blocker: "flow below pace" and "no breakout". Not a probe. (V1, V6)  
+  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
+- 14:45Z BSP (MIGRATED, $41,766 mcap, $16,871 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
+  CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
 - 14:34Z PVE (FINAL_STRETCH, $13,275 mcap, $7,559 5m vol): PASS at conviction 2, PASS: chasing spike. PVE is up 49% on 5m and 363% on 1h, sitting at its peak with $7.6k of 5m volume and no story behind it. (blocker: chasing spike; flow below $10k)  
   CA `6khNd7fQKyYB1mzPzjdVYCrhATzPBhERqdpiAsKEpump`
 - 14:28Z POINTLESS (MIGRATED, $89,812 mcap, $2,743 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-12T14:36:57Z (paper trading, never real money)
   CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 - 13:15Z ADAM (MIGRATED, $407,546 mcap, $11,736 5m vol): PASS at conviction 3, PASS: 5m flow at 0.46x pace, no breakout under way, and it's one of 25 "Bitcoin" copies with an 8-cluster bundle inside the field. Blockers: "flow below pace", "no breakout", "split crowd" (V1, V3, V6).  
   CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
-- 12:56Z WIPEOUT (FINAL_STRETCH, $14,145 mcap, $5,442 5m vol): PASS at conviction 3, PASS — WIPEOUT is a 24-minute-old pump.fun copy in a 14-token wipeout field, with 5m flow at 0.51x the theme's pace, zero buzz, no socials and no catalyst. Blockers: no catalyst, flow below pace, split crowd (V1, V3, V6).  
-  CA `EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump`
-- 12:49Z Papita (FINAL_STRETCH, $22,216 mcap, $4,698 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
-  CA `AoZZe2cvzwGwaJ4Vz2tRDJRiszUDTM1mVfh4eSXrpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 8, dumped 49, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 7, dumped 49, flat 1, open 2 (saving losses: keep it)
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
   - ran: fartball up to 2.03x  
@@ -190,16 +190,16 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet: the scan array has two coins clearing $10k 5m (BROK $34.6k, TWIN $11k). The crawler's ADAM, DOOMSDAY and WIPEOUT aren't in that array, and BSP shows $1.4k 5m, not $10.9k, so I'm using the array numbers only. The meta is fresh pump.fun and pumpswap launches under an hour old at $15-64k caps, up +164-651% on 1h with 60-67% buys (BROK, TWIN, HASHCASH, with HASHCASH riding the Proof-of-Work name). Animal and character coins are fading (JACK, HOU, PUNCH all 0% buys on 5m, down 37-44% on 1h). POINTLESS, the one joke coin at $64k and 3.3h old, is stalling on $3k 5m, and the news (Trump gala, fees, referral) isn't showing up in these movers. Setups: BROK fits MIGRATED mechanics but is +164% on a 12-minute-old coin, so I'd only consider a dip that holds volume once its original is identified. TWIN is a probe candidate at $11k 5m, capped at conviction 5 until holders and bundles check out (V1, V6). HASHCASH and POINTLESS are watch until 5m volume reaches $10k, and no snipes on anything under an hour old (V1, V5).
+Not quiet. The movers have real flow, but the meta is young and mostly about fresh pump.fun launches. Two themes repeat: launches under an hour old with 58-77% buys (LP, PVE, peguen, :D, RAIDB), and joke, face and character names (:D, wizardcat, peguen, Bart Simpson Pattern, InuPnutDeng). Rising or holding: LP ($29.8k 5m on an $8.3k cap at 0h, too young to touch) and PVE ($7.6k 5m, 64% buys, watch for $10k). Fading: BROK (-98% 1h, zero 5m), MANK (-90%, 11% buys), HASHCASH (-73%, 29% buys) and wizardcat (427h old, 40% buys). The only setup that fits the MIGRATED rules is BSP: $42k cap, 2.1h old, $17k 5m, 56% buys. Research its holders, bundles and original before anything, and cap it at a conviction-5 probe. The crawler's news, TWIN and BROK-at-$34.6k claims don't match the scan array, so I'm ignoring them, and the Trump news isn't showing up in the movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BROK: $308,992 1h vol, $1,214 mcap, -98% 1h  
+- BROK: $254,121 1h vol, $1,212 mcap, -98% 1h  
   CA `CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump`
-- MANK: $70,910 1h vol, $2,641 mcap, -90% 1h  
+- ADAM: $73,659 1h vol, $309,094 mcap, -3% 1h  
+  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
+- MANK: $71,125 1h vol, $2,604 mcap, -90% 1h  
   CA `BHtYpNyw6Awa6nUwtRNwmurcHxPMCdCUc7nVLvQwpump`
-- TWIN: $44,902 1h vol, $1,868 mcap, -92% 1h  
-  CA `365J8N3c3KqdyzbGrr3VnarXSYAoT6dJN8HpbWuxpump`
+- BSP: $45,682 1h vol, $42,077 mcap, +76% 1h  
+  CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
 - PVE: $37,289 1h vol, $13,275 mcap, +363% 1h  
   CA `6khNd7fQKyYB1mzPzjdVYCrhATzPBhERqdpiAsKEpump`
-- RAIDB: $27,003 1h vol, $89,112 mcap, +263% 1h  
-  CA `2w8mnmUwWDXgzrEXKeFxaKroCZQgT1JZF6hSibEXpump`
