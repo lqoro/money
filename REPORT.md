@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T00:14:39Z (paper trading, never real money)
+Updated 2026-12-12T00:29:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3478 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 3482 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T00:14:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:14Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 00:29Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:16Z niggly (FINAL_STRETCH, $16,256 mcap, $3,450 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump`
 - 00:13Z hacked (MIGRATED, $90,717 mcap, $5 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 00:10Z ASI (MIGRATED, $40,740 mcap, $3,996 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-12T00:14:39Z (paper trading, never real money)
   CA `2terCBHMzv4E3bcCaBFHYFmJCEb4Ls2V9sPpYtfupump`
 - 23:12Z hacked (MIGRATED, $84,395 mcap, $40 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 23:06Z CALYPSO (MIGRATED, $73,833 mcap, $41,358 5m vol): PASS at conviction 3, PASS — chasing spike. Up 90% on the 5m, 21% off a peak that's six minutes old, and no printed higher low. Wait for the retrace (V1, V6).  
-  CA `6t5ExFsPVW4DLQH6QfZaTeJLAc4ey3LQgSgF1o4Qaq8b`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 9, dumped 47, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 9, dumped 46, flat 0, open 3 (saving losses: keep it)
   - ran: TITCOIN up to 1.6x  
     CA `DrwU1kpogCaEXETzfJUSuqCdBYNqCaJPnUyD6DoCRvZG`
   - ran: DEKO up to 1.63x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
-- too new / sniping: blocked 26, ran 6, dumped 19, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 26, ran 7, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: lil up to 1.97x  
     CA `AqwpLaAAxyXoGWBNDB82EnjHTwURRqSWNhhV2fCApump`
   - ran: QUANTICULAR up to 1.87x  
     CA `6U6f784EeXXEcJaGGpcNTinnKrZ6QPKUibFcZ6qnpump`
   - ran: DEBTDOG up to 1.87x  
     CA `Cqzc2CfXu1poaRDsboa73MGfnj15FQFS8qTJm2mPpump`
-- bundles over the line: blocked 22, ran 4, dumped 15, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 22, ran 4, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: TOEVID19 up to 1.7x  
     CA `DJV8XfdDBUBtJbLL4ihkEg3aWgzFqB9ienufYbYpqmSC`
   - ran: Netunyehu up to 1.65x  
@@ -144,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
-- other: blocked 15, ran 2, dumped 13, flat 0, open 0 (saving losses: keep it)
+- other: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: Soul up to 1.57x  
     CA `ADEapem5SXduKzGhzYYfh89fXwGFC8Tk27tUTihLpump`
   - ran: BF up to 1.91x  
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 Meta, from scan_movers: cute animal and mascot pump.fun launches are the only theme with fresh buyers. nigglykitty (+555% 1h, 70% buys) and Glyph (+379% 1h, 67% buys) are both under an hour old. Bitcoin riffs and celebrity-dog jokes are fading: MOOOO Bitcoin Cow (-92%), Bitcoin Pepe (-89%) and Elon First Dog (zero 5m volume) are dead flow, and the Christmas launch PRSNT has zero 5m buys. It's quiet by the guide's bar: no mover clears $2.5k on 5m, so none meets the $10k threshold (V1, V6) and there is no entry. Research-only: nigglykitty and Glyph go on watch until 5m volume clears $10k with buyers holding; ai18z (92% buys, Meteora DBC, $12.5k cap, $671 5m) is the next look, and cncbunni (85% buys, 55h old) is only a flow check. The crawler's ASI $43k and DACALY $105k figures don't match scan_movers (ASI here is the BZQN Raydium pool at $59k with $645 5m; DACALY is $1.1k with $11 5m), so I'm treating those as unverified and not trading them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TA: $660,048 1h vol, $688,607 mcap, +180% 1h  
-  CA `Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU`
 - SATCAT: $473,212 1h vol, $381,048 mcap, +382% 1h  
   CA `7FzXRRdUYL4d7KyZT5b5kMo5cHZBr6FQuYWWnbLPpump`
-- CRYPTO: $291,731 1h vol, $74,652 mcap, +220% 1h  
-  CA `CuCQoyKWEBoLbRjMZeVzs5kfp3MB4uwVmfpU3gcEE7AS`
-- CALYPSO: $58,524 1h vol, $9,170 mcap, -41% 1h  
+- Ape: $67,642 1h vol, $42,064 mcap, -51% 1h  
+  CA `5mhfRUWhB3q2WVkjjRNqt2GjW2ehfjEQhG1gkfoApump`
+- CALYPSO: $39,675 1h vol, $8,509 mcap, -75% 1h  
   CA `6t5ExFsPVW4DLQH6QfZaTeJLAc4ey3LQgSgF1o4Qaq8b`
-- METH: $45,046 1h vol, $128,336 mcap, -5% 1h  
-  CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
+- Crypto: $39,403 1h vol, $3,987 mcap, +57% 1h  
+  CA `C93gFjfebtG6RxSkMDcQo9pwnG6qHF4RfEt5axGEpump`
+- Glyph: $30,849 1h vol, $30,849 mcap, +38% 1h  
+  CA `3mrGGkRPdxSJ8Vtut7mXknQLq4gFSEr2KffaL196sdSD`
