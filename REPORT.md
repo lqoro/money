@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T14:21:42Z (paper trading, never real money)
+Updated 2026-12-12T14:36:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
-- Watch log: 30 coins being followed, 3615 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 30 coins being followed, 3617 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-12T14:21:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:21Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 14:36Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:34Z PVE (FINAL_STRETCH, $13,275 mcap, $7,559 5m vol): PASS at conviction 2, PASS: chasing spike. PVE is up 49% on 5m and 363% on 1h, sitting at its peak with $7.6k of 5m volume and no story behind it. (blocker: chasing spike; flow below $10k)  
+  CA `6khNd7fQKyYB1mzPzjdVYCrhATzPBhERqdpiAsKEpump`
+- 14:28Z POINTLESS (MIGRATED, $89,812 mcap, $2,743 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
+  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 - 14:00Z ADAM (MIGRATED, $305,667 mcap, $5,135 5m vol): PASS at conviction 3, PASS — 5m flow at 0.45x hourly pace, not the vamp leader, no printed higher low, and a 39% dip on a theme running 0.09x. Let it go. (V1, V6)  
   CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
 - 13:56Z HASHCASH (FINAL_STRETCH, $14,153 mcap, $3,611 5m vol): PASS at conviction 3, PASS: the 5m flow is $3.6k, the coin is -19% on the 5m, the hashcash theme is at 0.11x pace, and the site doesn't show this CA. A falling knife in an 11-copy field, under an hour old (V1, V3, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-12T14:21:42Z (paper trading, never real money)
   CA `EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump`
 - 12:49Z Papita (FINAL_STRETCH, $22,216 mcap, $4,698 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
   CA `AoZZe2cvzwGwaJ4Vz2tRDJRiszUDTM1mVfh4eSXrpump`
-- 12:29Z ADAM (MIGRATED, $329,793 mcap, $31,652 5m vol): PASS at conviction 2, PASS: chasing a spike inside 4% of the high, in a 22-copy vamp field. Blocker "chasing spike" (V1, V6).  
-  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
-- 12:26Z POINTLESS (DIP, $48,097 mcap, $5,046 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
-  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -123,14 +123,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - RugCheck danger: blocked 20, ran 1, dumped 17, flat 2, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
-- bundles over the line: blocked 19, ran 3, dumped 15, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 19, ran 3, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: Netunyehu up to 1.65x  
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
   - ran: pain up to 1.82x  
     CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
-- near the high / chasing: blocked 16, ran 3, dumped 8, flat 4, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 17, ran 3, dumped 8, flat 4, open 2 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -193,13 +193,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Not quiet: the scan array has two coins clearing $10k 5m (BROK $34.6k, TWIN $11k). The crawler's ADAM, DOOMSDAY and WIPEOUT aren't in that array, and BSP shows $1.4k 5m, not $10.9k, so I'm using the array numbers only. The meta is fresh pump.fun and pumpswap launches under an hour old at $15-64k caps, up +164-651% on 1h with 60-67% buys (BROK, TWIN, HASHCASH, with HASHCASH riding the Proof-of-Work name). Animal and character coins are fading (JACK, HOU, PUNCH all 0% buys on 5m, down 37-44% on 1h). POINTLESS, the one joke coin at $64k and 3.3h old, is stalling on $3k 5m, and the news (Trump gala, fees, referral) isn't showing up in these movers. Setups: BROK fits MIGRATED mechanics but is +164% on a 12-minute-old coin, so I'd only consider a dip that holds volume once its original is identified. TWIN is a probe candidate at $11k 5m, capped at conviction 5 until holders and bundles check out (V1, V6). HASHCASH and POINTLESS are watch until 5m volume reaches $10k, and no snipes on anything under an hour old (V1, V5).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ADAM: $129,290 1h vol, $305,667 mcap, -25% 1h  
-  CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
-- MANK: $68,657 1h vol, $4,746 mcap, -82% 1h  
+- BROK: $308,992 1h vol, $1,214 mcap, -98% 1h  
+  CA `CeYLj8DBYMK29ipGWufQU4JVbrLFioaxqh6zLNvtpump`
+- MANK: $70,910 1h vol, $2,641 mcap, -90% 1h  
   CA `BHtYpNyw6Awa6nUwtRNwmurcHxPMCdCUc7nVLvQwpump`
-- TWIN: $44,862 1h vol, $1,793 mcap, -93% 1h  
+- TWIN: $44,902 1h vol, $1,868 mcap, -92% 1h  
   CA `365J8N3c3KqdyzbGrr3VnarXSYAoT6dJN8HpbWuxpump`
-- HASHCASH: $32,952 1h vol, $14,852 mcap, +366% 1h  
-  CA `GKBD8NT7Qf1poz5Q358DCFrMr3UBv4vE2gKfPFWKETCH`
-- BSP: $25,127 1h vol, $16,968 mcap, -27% 1h  
-  CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
+- PVE: $37,289 1h vol, $13,275 mcap, +363% 1h  
+  CA `6khNd7fQKyYB1mzPzjdVYCrhATzPBhERqdpiAsKEpump`
+- RAIDB: $27,003 1h vol, $89,112 mcap, +263% 1h  
+  CA `2w8mnmUwWDXgzrEXKeFxaKroCZQgT1JZF6hSibEXpump`
