@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-12T12:35:58Z (paper trading, never real money)
+Updated 2026-12-12T12:51:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3602 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 0 plan-limit hits in 48h
+- Watch log: 34 coins being followed, 3604 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-12T12:35:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:35Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 12:50Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:49Z Papita (FINAL_STRETCH, $22,216 mcap, $4,698 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
+  CA `AoZZe2cvzwGwaJ4Vz2tRDJRiszUDTM1mVfh4eSXrpump`
 - 12:29Z ADAM (MIGRATED, $329,793 mcap, $31,652 5m vol): PASS at conviction 2, PASS: chasing a spike inside 4% of the high, in a 22-copy vamp field. Blocker "chasing spike" (V1, V6).  
   CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
 - 12:26Z POINTLESS (DIP, $48,097 mcap, $5,046 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
@@ -94,19 +96,17 @@ Updated 2026-12-12T12:35:58Z (paper trading, never real money)
   CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 - 11:18Z hacked (MIGRATED, $356,735 mcap, $6,366 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 10:34Z POINTLESS (MIGRATED, $72,439 mcap, $26,140 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 60, ran 7, dumped 49, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 60, ran 8, dumped 49, flat 1, open 2 (saving losses: keep it)
   - ran: FOMOCAT up to 1.51x  
     CA `HbmFLqgZyX3Lh5Ycd7dSw19nVhEn1fjn21p1i463pump`
   - ran: fartball up to 2.03x  
     CA `Acvo6Qkx22kAn6eCMkADoeodkgq4hKyTUvpxJibfpump`
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
-- flow below pace: blocked 36, ran 6, dumped 28, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 36, ran 6, dumped 28, flat 2, open 0 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
-- RugCheck danger: blocked 20, ran 1, dumped 17, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 17, flat 2, open 0 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
 - bundles over the line: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6nrFaPDmeEaBkckP7kN1eERvJJJJM6cFnaUHgsrZpump`
   - ran: memecoins up to 1.6x  
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-- falling knife (code): blocked 18, ran 4, dumped 12, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 4, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: bob up to 1.59x  
     CA `A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD`
   - ran: MOONCAT up to 1.64x  
@@ -194,16 +194,16 @@ Nothing has a positive edge after costs yet. All 199 settled coins averaged -8.9
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The tape is thin. No mover clears the $10k 5-minute bar, and the best is POINTLESS at $2.5k, so this is a market of 1h spikes with little depth. Two themes repeat across several coins: an "Odyssean" animal series (JACK +199% 1h at 66% buys on a $13k cap, while Imani shows $20k of 1h volume but zero 5m volume, so the family is rising and cooling at once) and finance/"nothing" jokes (POINTLESS, 57% buys on PumpSwap at a $48k cap). Talking-character and animal-name coins are fading (SIPHON -52%, HOU -22%, PUNCH -65%, The AI Pizza -31%), and AI-branded Chain Of Thought is up 67% on 68% buys but only $341 of 5m volume. Research only, no probe yet: JACK (check whether the Odyssean set is a vamp family and which one is the original) and POINTLESS (a watch until 5m volume reaches $10k, since at $2.5k it fails the MIGRATED bar). The crawler's POINTLESS figures (+48%, $28k 5m) and its SCORCH and Market Maker numbers don't match the scan, so I'm using the scan.
+Not quiet. Four movers clear the $10k 5m bar on the scan (ADAM $32k, DOOMSDAY $32k, BSP $10.9k, WIPEOUT $10.5k), so the crawler's "no mover clears $10k" is wrong and I'm using the scan. The main theme is fresh pump.fun launches, 12 minutes to 15 hours old, at $9-14k caps with +160-670% 1h and 58-63% buys, on thin depth, plus a Bitcoin-name run in ADAM. Animal and character names are mixed: JACK (Odyssean Kangaroo) is -65% 1h on $1.3k 5m after its spike, while PUNCH (17% buys) and HOU are fading, and POINTLESS ($49k cap, 62% buys, $3.4k 5m, flat 1h) is the lone "nothing" joke, stalling. Setups: ADAM is the only mover that fits MIGRATED (6.6h, $329k cap, $32k 5m), but it's +461% extended on 50% buys, so I'd only look at a dip to fib 0.618 with volume holding, and I'd check the Bitcoin-name vamp set first (V1, V6). DOOMSDAY, BSP and WIPEOUT are New Pairs: watch only, no snipes (V1, V5). JACK and POINTLESS go on watch until 5m volume reaches $10k and the family's original is identified.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - ADAM: $83,853 1h vol, $328,793 mcap, +461% 1h  
   CA `97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH`
 - BSP: $39,294 1h vol, $14,252 mcap, +674% 1h  
   CA `DtJumTYXnViQPvvTm9BUB1mcCkNLxgtqquLMCLiypump`
-- DOOMSDAY: $31,960 1h vol, $12,695 mcap, +476% 1h  
-  CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
+- WIPEOUT: $31,954 1h vol, $9,380 mcap, +159% 1h  
+  CA `EC8RVYdSpHhcg9znGEK3mjaUhutTiEbXA2LucyKhpump`
 - POINTLESS: $31,049 1h vol, $49,082 mcap, -4% 1h  
   CA `9dUhbG4z7kiui1FHNyjtAFerPe2X9UFEb9gKFvUZpump`
-- toshi: $27,848 1h vol, $1,966 mcap, -0% 1h  
+- toshi: $27,996 1h vol, $1,914 mcap, -3% 1h  
   CA `28jV4nT4EcoXZe7Q2bM7eUuW7g6xBpACoRAiqwWepump`
