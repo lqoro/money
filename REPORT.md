@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T17:52:06Z (paper trading, never real money)
+Updated 2026-12-13T18:07:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 216 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3549 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
+- Watch log: 37 coins being followed, 3550 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-13T17:52:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:51Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 18:06Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:04Z uTHIN (FINAL_STRETCH, $16,537 mcap, $4,096 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
+  CA `7MFoHgMMGUTZib5D91WNGMWYuehthGhiDUpvzNZGpump`
+- 17:57Z WOMAN (MIGRATED, $59,186 mcap, $18,128 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
+  CA `67f88ZPKkuKxbHU5JUPKiGJdGkPGwwWQT47MC6GRHV5Y`
 - 17:42Z hacked (MIGRATED, $147,765 mcap, $687 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 17:38Z MiaoMiao (MIGRATED, $57,638 mcap, $2,460 5m vol): PASS at conviction 3, PASS — 5m flow at 0.46x hourly pace, no printed higher low, and a 15-copy miaomiao field at 0.48x theme pace. Blocker: flow below pace. (V1, V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-13T17:52:06Z (paper trading, never real money)
   CA `6dULNa8LGuqRSbK4A3Vjn97ei47hTrM67nKb5UrMhkHS`
 - 17:08Z juan (FINAL_STRETCH, $18,289 mcap, $17,701 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `6HaMimoCPDwZgpd3uq9jiwP5BzfTBPD8oM8hh1Kzpump`
-- 16:42Z MiaoMiao (MIGRATED, $32,816 mcap, $2,861 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump`
-- 16:41Z hacked (MIGRATED, $157,259 mcap, $322 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
-- flow below pace: blocked 34, ran 3, dumped 30, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 33, ran 3, dumped 29, flat 1, open 0 (saving losses: keep it)
   - ran: ENSHRINC up to 1.53x  
     CA `8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump`
   - ran: BOOM up to 1.7x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- RugCheck danger: blocked 17, ran 2, dumped 13, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -136,8 +136,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 - bundles over the line: blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 5, ran 0, dumped 3, flat 0, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 5, ran 0, dumped 5, flat 0, open 0 (saving losses: keep it)
 - dev share over 1%: blocked 5, ran 1, dumped 4, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
@@ -181,13 +181,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 Meta, from scan_movers: fresh pump.fun joke names are where the volume is, but they're spiking and fading fast. juan (0.3h old, $18k mcap, $17.7k 5m, 63% buys, +750% in the hour) is the only coin with real new money, while NoV and Taotao already dumped 70%+ off their spikes, so this is a spike-and-fade cycle. The animal and philosopher coins (BIRD, DAEMON, PUMEGLE, MAGNUS, wizardcat) and the Christmas name AMC are fading with under $250 of 5m volume each, so the cat and bird theme is thin, not a meta. The Trump dinner and gala news has no mover in this list, so it isn't what the trenches are trading right now. Setups to research, not buy: juan only on a retest where 5m volume holds above $10k with buys above 60% (no chasing a +750% candle, V1, V5), and EPEP (Raydium, $108k mcap, $8k 5m, 50% buys) as a watch for buyers stepping in. Holder, dev and bundle checks are pending on both, and MiaoMiao from the crawler isn't in scan_movers, so I can't verify it.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SATCAT: $178,037 1h vol, $1,198 mcap, -95% 1h  
+  CA `7T9p9VZ6N7rnTNekjRL8s1PGypcc5okuQMEo7PT6pump`
+- WOMAN: $124,047 1h vol, $54,945 mcap, +122% 1h  
+  CA `67f88ZPKkuKxbHU5JUPKiGJdGkPGwwWQT47MC6GRHV5Y`
 - MiaoMiao: $64,128 1h vol, $57,503 mcap, +104% 1h  
   CA `6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump`
-- MAGNUS: $45,847 1h vol, $2,248 mcap, -3% 1h  
-  CA `A5aX9DqN6pyZ48FTcZdQvXRLez3A1CcbAiFpAsQPETgE`
-- BRUME: $33,515 1h vol, $76,491 mcap, -15% 1h  
-  CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
-- BEATCAT: $20,505 1h vol, $73,731 mcap, +192% 1h  
-  CA `6GDZDod7AwA1usZNLYcFqfXRjX4k6Uc1SdKLEGYFpump`
-- uma: $19,478 1h vol, $2,142 mcap, -91% 1h  
-  CA `28nmdUS2PxJc9EETycPTxLw8MJ2ZTLSx543kdmo5pump`
+- Cloppy: $58,103 1h vol, $2,420 mcap, +17% 1h  
+  CA `HVFuuUUHENjRffurqJbyXYZckc9CLmxM7D37kLQ2FGi6`
+- EPEP: $55,669 1h vol, $86,662 mcap, -3% 1h  
+  CA `6dULNa8LGuqRSbK4A3Vjn97ei47hTrM67nKb5UrMhkHS`
