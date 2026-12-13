@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T10:18:49Z (paper trading, never real money)
+Updated 2026-12-13T10:33:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3495 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 0 plan-limit hits in 48h
+- Watch log: 45 coins being followed, 3500 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-13T10:18:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:18Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 10:33Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:19Z CRAP (DIP, $73,904 mcap, $2,511 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
+  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
 - 10:09Z zk256 (DIP, $111,527 mcap, $11,706 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.52x the hour's pace, under 0.6x)  
   CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
 - 10:05Z PULSE (MIGRATED, $220,034 mcap, $3,768 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-13T10:18:49Z (paper trading, never real money)
   CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
 - 09:12Z Uni (MIGRATED, $35,517 mcap, $43,389 5m vol): PASS at conviction 2, PASS: chasing spike and too new. 5m is +34% at 9.2x the hourly pace, the coin is about 6 minutes old, and no higher low has printed. Wait for the base (V1, V6).  
   CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
-- 08:39Z Tuzki (MIGRATED, $41,960 mcap, $24,720 5m vol): PASS at conviction 3, PASS, chasing spike. Tuzki is up 51% in 5 minutes on 7x its hourly pace, 4% off a 7-minute-old high, with no printed higher low. Blockers: "chasing spike", "too new", "no higher low", "split crowd". (V1, V6)  
-  CA `seGFgVbBErLR8Cz9AQ4J9EuFJ8ZsVsGQTb8HGVypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 6, dumped 47, flat 0, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 5, dumped 47, flat 0, open 5 (saving losses: keep it)
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- other: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
+- other: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
@@ -189,13 +189,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Not quiet. Two coins clear the $10k 5-minute bar in the raw rows, Kinako ($12.0k 5m, 58% buys, 10k mcap, 0.3h old) and zk256 ($11.7k 5m, 65% buys, 112k mcap, 1.7h old), though both are down 58% and 22% over 1h. The crawler summary is wrong on several points: AppInu is -60% over 1h with $126 5m (not +394% with $3.7k), and the top 5m volume is Kinako, not AppInu. Themes: (1) fresh Japanese and character-name pumpswaps with buy pressure are rising but thin (WAHA +830% 1h on $2.6k 5m, Kinako, DAEBONGI); (2) the ZK/AI copy cluster is fading, with ZKOIN and ZKCOIN near zero volume and zk256 the only one holding; (3) joke and legacy tickers (VOLUMIZER, PUMPFLIX, GOATFACE, a 2-year-old token) are dead or flat. Setup to research: zk256 under the MIGRATED rules (age under 12h, mcap over $30k, 5m over $10k); the thesis breaks if it turns out to be a vamp of an older original or if the 5m volume halves. Kinako and Heart Pulse (225k mcap, 87% buys, but only $4k 5m) are watchlist only. No trades placed.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Uni: $304,307 1h vol, $1,590 mcap, -97% 1h  
-  CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
 - zk256: $271,197 1h vol, $112,032 mcap, -22% 1h  
   CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
-- きなこ: $122,717 1h vol, $3,064 mcap, -87% 1h  
+- Uni: $221,846 1h vol, $1,585 mcap, -98% 1h  
+  CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
+- きなこ: $123,011 1h vol, $2,329 mcap, -90% 1h  
   CA `A9a1VrFTCKHeU2savexH1ywHaS4NSTtGbZ5PMNkCpump`
-- QCAT: $78,093 1h vol, $21,732 mcap, +162% 1h  
-  CA `Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump`
 - PULSE: $65,764 1h vol, $225,381 mcap, -5% 1h  
   CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
+- DAEBONGI: $11,290 1h vol, $10,331 mcap, +67% 1h  
+  CA `EN8PQm2kG2js3hRtd15ogUhzNNwFsMm4bUevqFxJpump`
