@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T04:46:25Z (paper trading, never real money)
+Updated 2026-12-13T05:01:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 241 routine calls and 0 plan-limit hits in 48h
-- Watch log: 95 coins being followed, 3410 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
+- Watch log: 94 coins being followed, 3413 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-13T04:46:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:45Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 05:01Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:50Z GIFT (FINAL_STRETCH, $12,771 mcap, $2,289 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
+  CA `7qQRYFn6xmfiSSVLkxUEtmcrBjoeYVTd7g9TLAC5pump`
+- 04:47Z FAUCAT (DIP, $101,052 mcap, $5,025 5m vol): PASS at conviction 2, PASS: flow below pace (0.7x), 18-copy vamp field, and the Heartbeat site doesn't show this CA. Farm until proven otherwise (V1, V3, V13).  
+  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
 - 04:45Z BTC (MIGRATED, $288,499 mcap, $4,830 5m vol): PASS at conviction 3, PASS: no breakout. Beatcoin is one of 20 "BTC" copies, it isn't the 5m leader ($4.8k vs $24k+ on CHEWNALD and $35k on BITPENGU), and it has printed no higher low. (shallow band, V1, V6)  
   CA `647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump`
 - 04:44Z MMM (FINAL_STRETCH, $15,671 mcap, $44,758 5m vol): PASS at conviction 2, PASS — four minutes old, no story, and the site is a market-maker bot product that says its engine is offline. The volume could be the bots themselves. Blocker: "too new / sniping." (V1, V3, V13)  
@@ -92,28 +96,24 @@ Updated 2026-12-13T04:46:25Z (paper trading, never real money)
   CA `Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump`
 - 04:23Z Fatcoin (MIGRATED, $83,134 mcap, $4,217 5m vol): PASS at conviction 3, PASS: flow at 0.34x pace on a $4.2k 5m, the theme at 0.13x, and the biggest bundle at 5% over the line. Fatcoin's name is shared by 22 tokens and its 848M peak doesn't fit an 83k coin. Let it go (V1, V6, V13).  
   CA `593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK`
-- 04:19Z CRAP (DIP, $51,036 mcap, $2,172 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
-  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
-- 04:19Z runner (FINAL_STRETCH, $12,029 mcap, $4,003 5m vol): PASS at conviction 4, PASS — runners.bid ($runner) is one of 18 copies of the "runner" word, its 5m flow is $4k (under the $10k bar), top 10 hold 24% ex-pool, the site is 0.8 days old and doesn't show this CA, and there's no catalyst. Blocker: thin flow in a copy field with no story (V1, V3, V6, V13).  
-  CA `Fq75xU9oxK83w5u1S6XGMgS2yPbsHZcYvHGSj5efpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 7, dumped 44, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 8, dumped 44, flat 1, open 2 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
-- flow below pace: blocked 37, ran 5, dumped 26, flat 2, open 4 (saving losses: keep it)
-  - ran: Minechy up to 1.92x  
-    CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
+- flow below pace: blocked 36, ran 5, dumped 26, flat 1, open 4 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: BCAT up to 1.57x  
     CA `BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH`
-- too new / sniping: blocked 31, ran 5, dumped 25, flat 0, open 1 (saving losses: keep it)
+  - ran: ENSHRINC up to 1.53x  
+    CA `8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump`
+- too new / sniping: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
@@ -149,10 +149,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
-- dev share over 1%: blocked 9, ran 1, dumped 6, flat 0, open 2 (saving losses: keep it)
+- dev share over 1%: blocked 9, ran 2, dumped 6, flat 0, open 1 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
-- thin 5m volume: blocked 8, ran 0, dumped 4, flat 2, open 2 (saving losses: keep it)
+  - ran: BITPENGU up to 1.53x  
+    CA `F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump`
+- thin 5m volume: blocked 8, ran 0, dumped 5, flat 2, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-12, claude-opus-5-5)
 Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% net, and every setup and every stage is negative. Even before costs the simple plan loses about 2.3%, because only 23.4% of coins reach 1.5x before -20%. With a 9.2% round trip the plan needs about 42% of coins to hit 1.5x first just to break even. With n=192 the 95% band on the overall net is roughly ±4 points, so "it loses" is about as solid as this data gets. Every sub-bucket under ~30 coins (DIP at -7.9%, for example) can't be told apart from noise. Nobody can say whether the routine model's would-buys beat its passes: it made zero would-buys in 24h (would_buy n=0). The 83 coins it passed on did exactly as badly as the 108 checklist failures (-11.8% net each). The passed coins also ran less (hit 2x 15.7% vs 25.0%), so the brain is filtering out volatility in both directions, not finding winners.
@@ -193,13 +195,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Not quiet: five coins clear the $10k 5m bar (CHEWNALD $20.4k, BLOX $18.9k, WCR $15.4k, UP $14.2k, Fatcoin $13.4k). The crawler's summary is off here: it says four, and its BITPENGU figures ($52k 5m, 0.2h old) don't match the array ($418k mcap, $9.3k 5m, 1.0h old), and BEPE, Floor and Cryptillion aren't in the array, so I'm not using them. The live meta is cat and animal puns (BITPENGU 95% buys, CTO 75%, Faucat 64%, Fatcoin 66%) plus Trump-name derivatives (CHEWNALD +727% in an hour, TRUMPMAS 81% buys but only $5.3k 5m), while the parent $TRUMP story is fading on dinner and record-low headlines, so the Trump-name trade only lives if its own volume does. Brand-new pump.fun and Meteora launches (WCR, BLOX, UP, all under an hour old, UP +9,702% in an hour) are attention churn with no narrative yet, and the death and junk names are dead (AMM -77%, Anticipate -88%, RAGEPROMPT -97% on $7 of 5m volume, entropy 0% buys). Setups to research, no entry: Fatcoin (the only migrated coin with $10k+ 5m and a cat-pun name; check it isn't a vamp of the original), CHEWNALD (the biggest real volume above $30k mcap; check original vs vamp), and BITPENGU only if it clears $10k 5m and reclaims a pullback that holds; CTO stays on watch until its 5m volume passes $10k. Holder, dev and bundle checks still run on each before any buy.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- João: $417,905 1h vol, $100,825 mcap, +175% 1h  
-  CA `DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump`
 - CHEWNALD: $398,042 1h vol, $860,479 mcap, +148% 1h  
   CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
 - BITPENGU: $310,590 1h vol, $654,685 mcap, +52% 1h  
   CA `F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump`
-- Fatcoin: $149,931 1h vol, $79,702 mcap, -34% 1h  
-  CA `593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK`
-- Floor: $69,562 1h vol, $82,282 mcap, +43% 1h  
-  CA `8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM`
+- FAUCAT: $87,066 1h vol, $98,816 mcap, +37% 1h  
+  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
+- BTC: $58,417 1h vol, $294,209 mcap, -5% 1h  
+  CA `647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump`
+- SACK: $52,800 1h vol, $2,197 mcap, +34% 1h  
+  CA `ExFCewAeTp6VFAiH1cY2MLw5jaCBW2h3K77zdsSLpump`
