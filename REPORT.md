@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T14:35:28Z (paper trading, never real money)
+Updated 2026-12-13T14:50:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 34 coins being followed, 3533 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 3536 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-13T14:35:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:34Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 14:49Z: 9 coins, 9 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:46Z FUCKOFF (DIP, $36,901 mcap, $6,294 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
+  CA `6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo`
+- 14:46Z BRUME (MIGRATED, $118,167 mcap, $4,922 5m vol): PASS at conviction 2, PASS: 5m flow at 0.57x its hourly pace, no printed higher low, 71% down with no catalyst, and RugCheck didn't load. Pass. (V1, V6, V13)  
+  CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
+- 14:40Z hacked (MIGRATED, $143,955 mcap, $642 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 14:20Z zk256 (MIGRATED, $136,604 mcap, $2,038 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
 - 14:08Z BIRD (FINAL_STRETCH, $13,531 mcap, $14,581 5m vol): PASS at conviction 3, PASS: not the leader of a 16-copy "Nietzschean Bird" field, zero outside buzz, 16 minutes old after a +485% hour. Split crowd (V1, V3).  
@@ -90,30 +96,24 @@ Updated 2026-12-13T14:35:28Z (paper trading, never real money)
   CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
 - 13:40Z hacked (MIGRATED, $151,257 mcap, $528 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 13:29Z VAGUEPOST (FINAL_STRETCH, $12,741 mcap, $2,812 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
-  CA `6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump`
-- 13:14Z FUCKOFF (MIGRATED, $35,471 mcap, $36,517 5m vol): PASS at conviction 3, PASS: blocker "no catalyst". 14-minute-old copy in a 9-coin "fuckoff" field, no X buzz, no printed higher low, and it fails the bottom-buy owner rule. (V1, V6, V13)  
-  CA `6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo`
-- 13:09Z JEWDOLPH (MIGRATED, $129,655 mcap, $5,472 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
-  CA `Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 5, dumped 48, flat 2, open 0 (saving losses: keep it)
-  - ran: Punch up to 2.48x  
-    CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
+- top 10 over 25%: blocked 54, ran 4, dumped 48, flat 2, open 0 (saving losses: keep it)
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
-- flow below pace: blocked 36, ran 4, dumped 31, flat 1, open 0 (saving losses: keep it)
+  - ran: SCORCH up to 2.06x  
+    CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
+- flow below pace: blocked 34, ran 4, dumped 29, flat 1, open 0 (saving losses: keep it)
   - ran: BCAT up to 1.57x  
     CA `BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH`
   - ran: ENSHRINC up to 1.53x  
     CA `8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump`
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
-- too new / sniping: blocked 34, ran 6, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 6, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
@@ -127,21 +127,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- bundles over the line: blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
-  - ran: BRUME up to 1.58x  
-    CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
 - RugCheck danger: blocked 16, ran 2, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- falling knife (code): blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 1, dumped 10, flat 1, open 2 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 - dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
-- thin 5m volume: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
 - vamp / copycat: blocked 5, ran 1, dumped 4, flat 0, open 0 (saving losses: keep it)
   - ran: BCAT up to 1.57x  
     CA `BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH`
@@ -185,13 +183,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 Meta: the only cluster with real volume and buy pressure is fresh pump.fun absurdist memes under about an hour old: FUCKOFF ($74.5k mcap, $24.8k 5m, 54% buys, +263% 1h), BIRD (Nietzschean Bird, 18 min old, $13.5k mcap, $14.6k 5m, 55% buys) and BURN ($5.4k mcap, $8k 5m, 65% buys, which is churn to check, not proof). Fading: the animal and holiday names (JEWDOLPH, CAMEL), the Satoshi/daemon philosophy coin DAEMON ($705 5m), the AI/ZK names (zk256 at $112k with $1.6k 5m, Morph at 17% buys), and VAGUEPOST, which the crawler called rising but scan_movers shows at $8 of 5m volume and 17% buys. Setups to research, not buy yet: FUCKOFF only as a hold-and-reclaim after the +263% hour, since it meets the MIGRATED rule ($30k+ mcap, under 12h, $10k+ 5m) and V6 says don't chase; BIRD only if its 5m holds above $10k as it climbs, because $13.5k is still early and most die in the 30-40k zone (V1); PULSE (92% buys, $136k) is watch-only because its 5m is $4k. The crawler's figures for FUCKOFF, DAEMON and VAGUEPOST don't match scan_movers, so I used scan_movers. No Trump-named coin is in the movers, so I'm not trading the gala news.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BURN: $76,313 1h vol, $2,012 mcap, +4% 1h  
-  CA `ynkwQ7b22c2rghgx4ew85ob3TCtrJGLdTWxzbVnpump`
-- BIRD: $53,483 1h vol, $13,531 mcap, +485% 1h  
-  CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
-- Mymo: $31,881 1h vol, $8,648 mcap, +203% 1h  
+- FUCKOFF: $176,220 1h vol, $35,004 mcap, -64% 1h  
+  CA `6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo`
+- BRUME: $104,077 1h vol, $118,167 mcap, +187% 1h  
+  CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
+- Mymo: $43,711 1h vol, $2,518 mcap, -12% 1h  
   CA `H9ZHT79mQW4kj6hqGYZe1QJ63zUDAuJ6tA326xxnpump`
-- Sylvain: $25,885 1h vol, $2,404 mcap, -90% 1h  
+- BURN: $42,893 1h vol, $1,975 mcap, -86% 1h  
+  CA `ynkwQ7b22c2rghgx4ew85ob3TCtrJGLdTWxzbVnpump`
+- Sylvain: $26,275 1h vol, $2,318 mcap, -90% 1h  
   CA `3nTy3NxPKwsup6jL86sUdSXfxUYBt9ji7vbUS4fupump`
-- JEWDOLPH: $23,696 1h vol, $89,586 mcap, -24% 1h  
-  CA `Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump`
