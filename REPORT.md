@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T10:33:56Z (paper trading, never real money)
+Updated 2026-12-13T10:49:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3500 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 39 coins being followed, 3506 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-13T10:33:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:33Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 10:48Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:39Z hacked (MIGRATED, $163,889 mcap, $508 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 10:19Z CRAP (DIP, $73,904 mcap, $2,511 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
   CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
 - 10:09Z zk256 (DIP, $111,527 mcap, $11,706 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.52x the hour's pace, under 0.6x)  
@@ -94,8 +96,6 @@ Updated 2026-12-13T10:33:56Z (paper trading, never real money)
   CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
 - 09:19Z PULSE (MIGRATED, $274,535 mcap, $4,652 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
   CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
-- 09:12Z Uni (MIGRATED, $35,517 mcap, $43,389 5m vol): PASS at conviction 2, PASS: chasing spike and too new. 5m is +34% at 9.2x the hourly pace, the coin is about 6 minutes old, and no higher low has printed. Wait for the base (V1, V6).  
-  CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -189,13 +189,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Not quiet. Two coins clear the $10k 5-minute bar in the raw rows, Kinako ($12.0k 5m, 58% buys, 10k mcap, 0.3h old) and zk256 ($11.7k 5m, 65% buys, 112k mcap, 1.7h old), though both are down 58% and 22% over 1h. The crawler summary is wrong on several points: AppInu is -60% over 1h with $126 5m (not +394% with $3.7k), and the top 5m volume is Kinako, not AppInu. Themes: (1) fresh Japanese and character-name pumpswaps with buy pressure are rising but thin (WAHA +830% 1h on $2.6k 5m, Kinako, DAEBONGI); (2) the ZK/AI copy cluster is fading, with ZKOIN and ZKCOIN near zero volume and zk256 the only one holding; (3) joke and legacy tickers (VOLUMIZER, PUMPFLIX, GOATFACE, a 2-year-old token) are dead or flat. Setup to research: zk256 under the MIGRATED rules (age under 12h, mcap over $30k, 5m over $10k); the thesis breaks if it turns out to be a vamp of an older original or if the 5m volume halves. Kinako and Heart Pulse (225k mcap, 87% buys, but only $4k 5m) are watchlist only. No trades placed.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- zk256: $271,197 1h vol, $112,032 mcap, -22% 1h  
-  CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
-- Uni: $221,846 1h vol, $1,585 mcap, -98% 1h  
+- Uni: $141,920 1h vol, $1,568 mcap, -97% 1h  
   CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
-- きなこ: $123,011 1h vol, $2,329 mcap, -90% 1h  
+- きなこ: $123,772 1h vol, $2,558 mcap, -89% 1h  
   CA `A9a1VrFTCKHeU2savexH1ywHaS4NSTtGbZ5PMNkCpump`
-- PULSE: $65,764 1h vol, $225,381 mcap, -5% 1h  
-  CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
-- DAEBONGI: $11,290 1h vol, $10,331 mcap, +67% 1h  
-  CA `EN8PQm2kG2js3hRtd15ogUhzNNwFsMm4bUevqFxJpump`
+- QCAT: $35,928 1h vol, $23,253 mcap, -1% 1h  
+  CA `Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump`
+- WAHA: $28,017 1h vol, $14,570 mcap, +44% 1h  
+  CA `7upa3ZgctPL7QNaXfaZ3F73JJjekbHQo9xnSarPopump`
+- DAEMON: $10,762 1h vol, $7,741 mcap, +38% 1h  
+  CA `7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH`
