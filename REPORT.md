@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T20:08:20Z (paper trading, never real money)
+Updated 2026-12-13T20:23:29Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3565 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
+- Watch log: 34 coins being followed, 3567 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-13T20:08:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:08Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 20:22Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:20Z AUGHHH (MIGRATED, $30,234 mcap, $13,507 5m vol): PASS at conviction 3, PASS — AUGHHH is 11 minutes old, still bleeding off its $43k bond spike with no printed higher low, and it's one of 25 copies of the same ticker with a 4.8% bundle cluster. Blocker: "too new" + "no catalyst" (V1, V6, V13).  
+  CA `BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump`
+- 20:16Z QI (MIGRATED, $248,872 mcap, $7,636 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
+  CA `8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ`
+- 20:15Z DERP (MIGRATED, $123,469 mcap, $33,812 5m vol): REJECT, Top 10 hold 31.6% ex-pool (>25%) (V13)  
+  CA `Dtf1Lub7L6Y9nxTESnWqQqb7pE3mY2f16PyND4Utpump`
 - 19:58Z AMPHI (FINAL_STRETCH, $15,506 mcap, $27,197 5m vol): PASS at conviction 2, PASS: chasing spike, 842% on the 5m and 12x hourly pace, two minutes old, site doesn't show this CA. Blocker "chasing spike". (V1, V6)  
   CA `3zJs19PZR2PcFttiENZdvvv6ky4QMj6Y8FnjG182pump`
 - 19:56Z Charizard (MIGRATED, $41,292 mcap, $11,935 5m vol): REJECT, Top 10 hold 28.3% ex-pool (>25%) (V13)  
@@ -90,30 +96,24 @@ Updated 2026-12-13T20:08:20Z (paper trading, never real money)
   CA `BHwq2uNc8TyqY63MExsEgtQaM592NhGknJD5W1rpump`
 - 18:46Z SPX6900 (MIGRATED, $88,707 mcap, $38,516 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `F7geQG3AfT181HTRHSeL8AWckwdGMwv7Hh4unhe4pump`
-- 18:42Z WOMAN (MIGRATED, $57,264 mcap, $3,248 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
-  CA `67f88ZPKkuKxbHU5JUPKiGJdGkPGwwWQT47MC6GRHV5Y`
-- 18:41Z EPEP (MIGRATED, $105,351 mcap, $2,517 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
-  CA `6dULNa8LGuqRSbK4A3Vjn97ei47hTrM67nKb5UrMhkHS`
-- 18:25Z HODLFI (MIGRATED, $34,658 mcap, $19,475 5m vol): PASS at conviction 2, PASS: chasing a +44% 5m spike at 12x hourly pace, 8.8% off a $38k peak with no higher low, and the first resistance is only 1.1x away. Too new, LARP-ish, six copies. (V1, V6, V13)  
-  CA `3boZ6pc23JPiVTSyJVMd8zxfiB1xmfCcNDCfWHB9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 4, dumped 42, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 4, dumped 43, flat 2, open 1 (saving losses: keep it)
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
-- too new / sniping: blocked 35, ran 7, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 7, dumped 27, flat 0, open 1 (saving losses: keep it)
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- flow below pace: blocked 29, ran 2, dumped 26, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 28, ran 2, dumped 25, flat 1, open 0 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -178,16 +178,16 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are trading small pump.fun launches that are minutes old, not one story: EVERLAST ($18k mcap, $22.7k 5m volume, 63% buys, +968% in the hour), FOREVER Runner ($5.6k mcap, $12k 5m, 59% buys) and FUCK ($5.8k, $5k 5m, 51% buys) are the only raw movers with real 5m volume and buyers leaning in, and all three are under 30 minutes old. The cat names are fading (FOMOCAT is 26h old with $340 5m volume) and so are the Christmas names (XMASINU and Punchmas both under $600 5m with sell-leaning flow), while BASKET, Banter, MiaoMiao, CRAP and HODLFI are down 90%+ in the hour with almost no 5m volume. The web summary's WOMAN, Vibed and uTHIN figures don't match the raw rows: WOMAN and Vibed aren't in scan_movers at all, and uTHIN is $18.9k with $247 5m volume, not $4k, so I'm not using them. Setups to research, not buy: EVERLAST and FOREVER only on a retest that holds 5m volume above $10k with buys above 55%, since they're six minutes old and I won't chase a 968% candle; holder, dev and bundle checks still have to come back clean before any size. The movers are active, so this isn't quiet, but the activity is fresh launches, the highest-risk slice of the board.
+Meta right now is fresh pump.fun launches with creature, character and reaction-joke names, not the web's Trump, quantum or fees stories. Three themes show up across several scan_movers coins: animal mascots (DERP Cat at $123k mcap, $33.8k 5m, 82% buys; SNORP at $9k mcap, $9.5k 5m, 65% buys), pop-culture character nostalgia (Charizard Incident at $38.6k mcap, $12.7k 5m, 57% buys), and a sound/reaction joke (AUGHHH at $30k mcap, $13.5k 5m, 56% buys). Rising are those coins plus AMPHI ($13k mcap, $31.9k 5m, 68% buys, but +693% in an hour and minutes old). Fading are Network (-46% in the hour, 46% buys) and STARKY (cooling, -9%), and the web summary's EVERLAST and FOREVER figures are stale: the raw rows show them at $1-2k mcap with almost no 5m volume, so I'm ignoring those numbers. Setups to research, not buy: AUGHHH and Charizard Incident first, since they have real volume without a parabolic candle; DERP only on a retest that holds $10k+ 5m volume with buys above 55%; AMPHI and SNORP are too young to judge. Holder, dev and bundle checks run on each coin before any size (V1, V6, V13). This isn't quiet, because the movers are active, but it is fresh-launch flow, the highest-risk slice of the board.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Network: $49,000 1h vol, $8,586 mcap, +60% 1h  
-  CA `HoqsFQjyr3S4rJtpFWrt6SDTz269g67q6kKXji55pump`
-- WOMAN: $41,610 1h vol, $11,986 mcap, -74% 1h  
-  CA `67f88ZPKkuKxbHU5JUPKiGJdGkPGwwWQT47MC6GRHV5Y`
-- xQc: $41,099 1h vol, $91,922 mcap, +280% 1h  
-  CA `2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump`
-- Charizard: $36,550 1h vol, $38,611 mcap, +57% 1h  
-  CA `EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump`
-- AMPHI: $31,863 1h vol, $13,050 mcap, +693% 1h  
-  CA `3zJs19PZR2PcFttiENZdvvv6ky4QMj6Y8FnjG182pump`
+- Topblast: $137,026 1h vol, $1,354 mcap, -95% 1h  
+  CA `gGrZwYqS6imQmKc6ecEz7KdpqLB5Eb6YX1NApD5pump`
+- UGR: $92,828 1h vol, $899,390,870 mcap, +23% 1h  
+  CA `abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump`
+- DERP: $63,046 1h vol, $123,469 mcap, +362% 1h  
+  CA `Dtf1Lub7L6Y9nxTESnWqQqb7pE3mY2f16PyND4Utpump`
+- AUGHHH: $55,888 1h vol, $30,234 mcap, +29% 1h  
+  CA `BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump`
+- PUNCH: $41,680 1h vol, $151,662 mcap, -11% 1h  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
