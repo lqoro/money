@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T00:43:50Z (paper trading, never real money)
+Updated 2026-12-13T00:58:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 242 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3381 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 243 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3386 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-13T00:43:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:43Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 00:57Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:54Z BEATMAS (DIP, $86,952 mcap, $6,276 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.27x the hour's pace, under 0.6x)  
+  CA `8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump`
+- 00:51Z BURNT (FINAL_STRETCH, $15,329 mcap, $26,631 5m vol): PASS at conviction 2, PASS: chasing spike. BURNT is about 2 minutes old on the pump.fun curve, up 821% on 5m at 12x its hourly pace, with no catalyst and a thin fee-burn story. Blocker: "chasing spike" (V1, V6).  
+  CA `9Yhb7KbLmQhwK7Z9K11DUtqWiLu49uo888zhCTr2pump`
+- 00:51Z CTO (MIGRATED, $36,961 mcap, $5,072 5m vol): PASS at conviction 2, PASS: bottom buy with the theme at 0.19x pace, 5m flow at 0.24x hourly, and no X, site or GitHub to check. Blocker: "flow below pace" + "bottom buy, theme dead". Farm-shaped crowd. (V1, V6, V13)  
+  CA `Gr28gxj3ZJwRQ5j2LofVJumkuiU6gmo1q9xzsgCEWN5d`
 - 00:35Z RETURN (MIGRATED, $81,192 mcap, $12,943 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
   CA `DdLy7GmyFbRoXNt5YCCGe6VF5hTs7gTmLp6PdnQQnMs9`
 - 00:34Z BEPE (MIGRATED, $510,156 mcap, $67,764 5m vol): PASS at conviction 3, PASS. Target too close: the prior high is 1.14x away, no printed higher low, 22 minutes old, and six tickers share the name. (V1, V6, V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-13T00:43:50Z (paper trading, never real money)
   CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
 - 00:20Z DECINTERN (MIGRATED, $134,195 mcap, $7,070 5m vol): PASS at conviction 3, PASS. Chasing a +31% five-minute spike on a $7k 5m, with no printed higher low and a CA the project's own site says is TBA. (V1, V3, V13)  
   CA `GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump`
-- 00:14Z METH (MIGRATED, $147,065 mcap, $3,199 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
-  CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
-- 00:13Z QTN (FINAL_STRETCH, $15,340 mcap, $4,482 5m vol): REJECT, Dev holds 8.2% (>1%) (V13, V17)  
-  CA `F4Qagev31EhPa3oGwYQnBgnZM69z3XQtL5smoWDMpump`
-- 00:13Z BEATCAT (MIGRATED, $729,066 mcap, $10,290 5m vol): REJECT, LP only 81% burned/locked (V2, V3, V6)  
-  CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 6, dumped 47, flat 0, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 7, dumped 47, flat 0, open 3 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
-- flow below pace: blocked 34, ran 7, dumped 24, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 35, ran 7, dumped 25, flat 2, open 1 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
@@ -132,18 +132,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
-- bundles over the line: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
-  - ran: memecoins up to 1.6x  
-    CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-  - ran: pain up to 1.82x  
-    CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
-- falling knife (code): blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: パンチ up to 1.72x  
     CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
+- bundles over the line: blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
+  - ran: memecoins up to 1.6x  
+    CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
+  - ran: pain up to 1.82x  
+    CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
 - other: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
@@ -195,13 +195,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Meta is fresh pump.fun launches with hearts and balls: BOOM (85% buys, $131k 5m, +145% 1h), HEARTBALL (+659% 1h, 58% buys) and BURNBALL (+725% 1h, 63% buys) lead, with GROW and BLASTER showing the same minutes-old launches taking volume (V1, V5). The holiday theme is split: DECINTERN (December Intern, 73% buys, +225%) is alive, while Santa and PUMPMAS are dead at zero 5m volume, so the Christmas names are fading. Old joke and animal coins are fading too: GAS -57%, AMM -93%, throwing cat -16% on about $1k 5m. Research now, not buys: BOOM, DECINTERN and CONCENTRIC ($243k, +154%, 2.1h) pass the MIGRATED screen, so each needs a first dip that holds with buys above 50% before any look; HEARTBALL and BURNBALL are still on the curve at $14-16k, well below bond, so they're early and not snipes. The second BOOM CA (5VdM...) is dead at -99% and is a vamp, so confirm DXU4... is the right token before anything (V1, V3). Numbers are from the scan array; the crawler's figures and Poppy weren't used.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BEATCAT: $961,847 1h vol, $738,615 mcap, +127% 1h  
-  CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- BOOM: $622,944 1h vol, $86,387 mcap, +52% 1h  
-  CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
 - BEPE: $601,516 1h vol, $529,287 mcap, +570% 1h  
   CA `DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump`
+- BEATMAS: $276,686 1h vol, $85,953 mcap, +195% 1h  
+  CA `8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump`
+- CTO: $258,206 1h vol, $40,071 mcap, +74% 1h  
+  CA `Gr28gxj3ZJwRQ5j2LofVJumkuiU6gmo1q9xzsgCEWN5d`
 - CONCENTRIC: $246,936 1h vol, $302,218 mcap, -13% 1h  
   CA `AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump`
-- DECINTERN: $139,935 1h vol, $134,195 mcap, +20% 1h  
-  CA `GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump`
+- RETURN: $137,559 1h vol, $82,795 mcap, +235% 1h  
+  CA `DdLy7GmyFbRoXNt5YCCGe6VF5hTs7gTmLp6PdnQQnMs9`
