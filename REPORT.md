@@ -1,12 +1,12 @@
 # Trencher live report
 
-Updated 2026-12-13T12:34:46Z (paper trading, never real money)
+Updated 2026-12-13T12:50:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
 - Watch log: 33 coins being followed, 3521 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
@@ -73,9 +73,11 @@ Updated 2026-12-13T12:34:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:34Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 12:48Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:39Z hacked (MIGRATED, $166,137 mcap, $169 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 12:22Z PULSE (DIP, $189,133 mcap, $2,902 5m vol): PASS at conviction 3, PASS: a DIP with no live story behind it. The heart/pulse theme runs at 0.66x its hourly pace, RugCheck is dark, and the site is five hours old and still says "pre-launch". Blocker: "no narrative" (V1, V6, V13).  
   CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
 - 12:18Z CRAP (DIP, $47,082 mcap, $1,184 5m vol): REJECT, 5m volume $1,184 is dead (<$2,000) (V1)  
@@ -94,8 +96,6 @@ Updated 2026-12-13T12:34:46Z (paper trading, never real money)
   CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
 - 11:09Z PRINTER (MIGRATED, $127,376 mcap, $35,645 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst on a copy theme fading at 0.69x pace, and no printed higher low after a +366% hour. A fresh pump in an 18-coin copy field, not a dip (V1, V6).  
   CA `5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump`
-- 10:50Z PULSE (DIP, $199,741 mcap, $1,992 5m vol): REJECT, 5m volume $1,992 is dead (<$2,000) (V1)  
-  CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -138,15 +138,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- other: blocked 7, ran 2, dumped 5, flat 0, open 0 (saving losses: keep it)
-  - ran: BF up to 1.91x  
-    CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
-  - ran: ezra up to 1.85x  
-    CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
 - dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
 - thin 5m volume: blocked 7, ran 0, dumped 6, flat 0, open 1 (saving losses: keep it)
+- other: blocked 6, ran 2, dumped 4, flat 0, open 0 (saving losses: keep it)
+  - ran: BF up to 1.91x  
+    CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
+  - ran: ezra up to 1.85x  
+    CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
 
 ## Daily review (2026-12-12, claude-opus-5-5)
 Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% net, and every setup and every stage is negative. Even before costs the simple plan loses about 2.3%, because only 23.4% of coins reach 1.5x before -20%. With a 9.2% round trip the plan needs about 42% of coins to hit 1.5x first just to break even. With n=192 the 95% band on the overall net is roughly ±4 points, so "it loses" is about as solid as this data gets. Every sub-bucket under ~30 coins (DIP at -7.9%, for example) can't be told apart from noise. Nobody can say whether the routine model's would-buys beat its passes: it made zero would-buys in 24h (would_buy n=0). The 83 coins it passed on did exactly as badly as the 108 checklist failures (-11.8% net each). The passed coins also ran less (hit 2x 15.7% vs 25.0%), so the brain is filtering out volatility in both directions, not finding winners.
@@ -187,13 +187,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Trencher read: not quiet at the top, thin below. The volume is in the freshest pump.fun launches: BTW (Buttway, about 6 minutes old, $11.7k mcap, $17.5k on the 5m, 63% buys) and Brain ($10k mcap, $15.2k on the 5m, 58% buys), both up 400-500% over 1h, almost all of it in the last five minutes. That is chase territory, and I don't snipe new pairs, so they go on watch for a later Final Stretch look with holder, bundle and trades-panel checks. The fading clusters are the Satoshi/Bitcoin-pun names (Catoshi at $5 on the 5m, Satoshi's Daemon at $73) and the ZK/AI copies (ZKOIN $441, ZKCOIN $29), and older joke coins past 12h (WHAT THE CRAP, MORPH, WAHA) are all under $1k on the 5m. PRINTER is not the setup the crawler described: scan_movers has it at $85k, $6.8k on the 5m (under my $10k line) and down 50% over 1h, so it's a reclaim watch only, and I'm ignoring the crawler's $128k, $34k 5m and +369% figures because they don't match. The Trump gala headlines have no Trump-named coin in the movers, so I'm not trading the news, and no trade was placed.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Brain: $62,165 1h vol, $13,155 mcap, +692% 1h  
-  CA `7nAVQ2a4WHecKbqhzytLkkVoxbcxrwhi9JzjL9sipump`
+- PRINTER: $114,668 1h vol, $54,988 mcap, -53% 1h  
+  CA `5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump`
 - PULSE: $52,349 1h vol, $180,361 mcap, -13% 1h  
   CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
-- zk256: $47,171 1h vol, $136,424 mcap, +11% 1h  
+- zk256: $43,026 1h vol, $137,376 mcap, +10% 1h  
   CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
-- BTW: $31,851 1h vol, $2,857 mcap, -91% 1h  
+- BTW: $32,894 1h vol, $1,974 mcap, -94% 1h  
   CA `HLha3CCCsWvaz5EetNjP4k7NCcNcEVNEw8WnAhTz5Etz`
-- gambling: $29,397 1h vol, $1,790 mcap, +7% 1h  
-  CA `2Ms9R1ZxWT7TgmfMxG91qaRHGxDwzCagABojZ2FqbUoK`
+- VAGUEPOST: $26,265 1h vol, $6,147 mcap, +38% 1h  
+  CA `6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump`
