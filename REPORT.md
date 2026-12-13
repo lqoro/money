@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T19:23:09Z (paper trading, never real money)
+Updated 2026-12-13T19:38:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3560 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 34 coins being followed, 3561 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-13T19:23:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:22Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 19:37Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:33Z Topblast (MIGRATED, $31,357 mcap, $15,659 5m vol): PASS at conviction 2, PASS: chasing a spike a minute after launch. 6% off its own peak, up 27% in 5m, sellers leading, 18 same-name copies, and the site says the engine is offline. Blockers: chasing, chasing spike, too new, no higher low (V1, V6, V13).  
+  CA `gGrZwYqS6imQmKc6ecEz7KdpqLB5Eb6YX1NApD5pump`
+- 19:26Z UGR (MIGRATED, $834,871,556 mcap, $59,662 5m vol): PASS at conviction 2, PASS: UGR is at its high, $835M mcap, and its 5m flow is an 11.8x spike with no catalyst on the radar. Blocker "chasing spike" plus "big cap, no room" (V1, V6).  
+  CA `abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump`
 - 19:16Z EVERLAST (FINAL_STRETCH, $18,274 mcap, $22,724 5m vol): PASS at conviction 2, PASS: 5-minute-old pump.fun coin, 974% in 5m, the site's "reserve a token, we buy it for you" model and a 0.9-day-old domain that doesn't show this CA. Blocker: bottom buy with no catalyst. (V1, V6, V7, V13)  
   CA `BHwq2uNc8TyqY63MExsEgtQaM592NhGknJD5W1rpump`
 - 18:46Z SPX6900 (MIGRATED, $88,707 mcap, $38,516 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,10 +96,6 @@ Updated 2026-12-13T19:23:09Z (paper trading, never real money)
   CA `7MFoHgMMGUTZib5D91WNGMWYuehthGhiDUpvzNZGpump`
 - 17:57Z WOMAN (MIGRATED, $59,186 mcap, $18,128 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
   CA `67f88ZPKkuKxbHU5JUPKiGJdGkPGwwWQT47MC6GRHV5Y`
-- 17:42Z hacked (MIGRATED, $147,765 mcap, $687 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 17:38Z MiaoMiao (MIGRATED, $57,638 mcap, $2,460 5m vol): PASS at conviction 3, PASS — 5m flow at 0.46x hourly pace, no printed higher low, and a 15-copy miaomiao field at 0.48x theme pace. Blocker: flow below pace. (V1, V6, V13)  
-  CA `6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
-- too new / sniping: blocked 34, ran 7, dumped 27, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 7, dumped 27, flat 0, open 1 (saving losses: keep it)
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- flow below pace: blocked 31, ran 3, dumped 27, flat 1, open 0 (saving losses: keep it)
-  - ran: ENSHRINC up to 1.53x  
-    CA `8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump`
+- flow below pace: blocked 30, ran 2, dumped 27, flat 1, open 0 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
-- near the high / chasing: blocked 20, ran 3, dumped 15, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 3, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
@@ -181,13 +179,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 The trenches are trading small pump.fun launches that are minutes old, not one story: EVERLAST ($18k mcap, $22.7k 5m volume, 63% buys, +968% in the hour), FOREVER Runner ($5.6k mcap, $12k 5m, 59% buys) and FUCK ($5.8k, $5k 5m, 51% buys) are the only raw movers with real 5m volume and buyers leaning in, and all three are under 30 minutes old. The cat names are fading (FOMOCAT is 26h old with $340 5m volume) and so are the Christmas names (XMASINU and Punchmas both under $600 5m with sell-leaning flow), while BASKET, Banter, MiaoMiao, CRAP and HODLFI are down 90%+ in the hour with almost no 5m volume. The web summary's WOMAN, Vibed and uTHIN figures don't match the raw rows: WOMAN and Vibed aren't in scan_movers at all, and uTHIN is $18.9k with $247 5m volume, not $4k, so I'm not using them. Setups to research, not buy: EVERLAST and FOREVER only on a retest that holds 5m volume above $10k with buys above 55%, since they're six minutes old and I won't chase a 968% candle; holder, dev and bundle checks still have to come back clean before any size. The movers are active, so this isn't quiet, but the activity is fresh launches, the highest-risk slice of the board.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- HODLFI: $203,228 1h vol, $1,459 mcap, -94% 1h  
+- HODLFI: $107,453 1h vol, $1,427 mcap, -96% 1h  
   CA `3boZ6pc23JPiVTSyJVMd8zxfiB1xmfCcNDCfWHB9pump`
-- BASKET: $56,809 1h vol, $1,777 mcap, -92% 1h  
+- SPX6900: $77,596 1h vol, $1,177 mcap, -95% 1h  
+  CA `F7geQG3AfT181HTRHSeL8AWckwdGMwv7Hh4unhe4pump`
+- UGR: $60,897 1h vol, $834,802,330 mcap, +15% 1h  
+  CA `abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump`
+- BASKET: $56,901 1h vol, $1,844 mcap, -92% 1h  
   CA `645w4DQbAAnzvk3ZPFdd2uBbzn6DJLfo8wQumC5Bpump`
-- FUCK: $35,845 1h vol, $5,159 mcap, +203% 1h  
-  CA `7TYtaeYpvT81EjY39oKUZCcfZXUt9Ts5TYEWC4ShdWXU`
-- EVERLAST: $22,745 1h vol, $18,177 mcap, +968% 1h  
-  CA `BHwq2uNc8TyqY63MExsEgtQaM592NhGknJD5W1rpump`
-- Banter: $22,218 1h vol, $1,592 mcap, -93% 1h  
-  CA `H4hubrqmra8DsHGRgmeZsMbWQqkkAdc55T43FLLzZsv9`
+- WOMAN: $55,480 1h vol, $17,916 mcap, -51% 1h  
+  CA `67f88ZPKkuKxbHU5JUPKiGJdGkPGwwWQT47MC6GRHV5Y`
