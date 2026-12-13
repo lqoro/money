@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T08:32:58Z (paper trading, never real money)
+Updated 2026-12-13T08:47:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3464 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 3467 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-13T08:32:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:31Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 08:47Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:39Z Tuzki (MIGRATED, $41,960 mcap, $24,720 5m vol): PASS at conviction 3, PASS, chasing spike. Tuzki is up 51% in 5 minutes on 7x its hourly pace, 4% off a 7-minute-old high, with no printed higher low. Blockers: "chasing spike", "too new", "no higher low", "split crowd". (V1, V6)  
+  CA `seGFgVbBErLR8Cz9AQ4J9EuFJ8ZsVsGQTb8HGVypump`
+- 08:38Z zk256 (MIGRATED, $93,212 mcap, $26,245 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
+- 08:38Z hacked (MIGRATED, $215,563 mcap, $1,076 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
+- 08:38Z FAUCAT (DIP, $104,176 mcap, $3,500 5m vol): PASS at conviction 3, PASS: bottom buy on a fading cat theme with no catalyst. 18 copies, bundles at 18.8% with a 5.2% cluster, and the site doesn't show this CA. (V1, V3, V13)  
+  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
+- 08:34Z PULSE (MIGRATED, $101,951 mcap, $26,920 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
 - 08:10Z VOID (FINAL_STRETCH, $19,865 mcap, $10,890 5m vol): PASS at conviction 3, PASS. Pump.fun copy in a 7-coin "void" field, the leader isn't this one, and it's already up 1055% in an hour (V6, V13).  
   CA `8TAGeQW3uBewNS6KiNSJc8wzLTgjya8JbkbsER1cpump`
 - 08:08Z Poppy (DIP, $232,982 mcap, $2,971 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
@@ -86,16 +96,6 @@ Updated 2026-12-13T08:32:58Z (paper trading, never real money)
   CA `J4pFK315GUb1CDGGwYV3mLTsE3W7UnvsL5jCfr54pump`
 - 07:53Z zk256 (DIP, $95,935 mcap, $18,652 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
   CA `Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump`
-- 07:50Z FAUCAT (DIP, $93,935 mcap, $3,784 5m vol): PASS at conviction 2, PASS. Copy of a cat-meta with 18 same-theme coins, the website is a different project's page, and the theme has no catalyst and no pace (V1, V3, V13).  
-  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
-- 07:50Z PULSE (MIGRATED, $107,089 mcap, $61,446 5m vol): PASS at conviction 3, PASS: 16 minutes old, up 341% in an hour, with no printed higher low and a first resistance only 1.12x away. Blocker: no higher low (V1, V6).  
-  CA `BNnXYUYBaJjmnYeBWKHVpdso6dXNKKhoT4C1rLmmpump`
-- 07:42Z ZKOIN (MIGRATED, $62,533 mcap, $21,253 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump`
-- 07:36Z hacked (MIGRATED, $203,914 mcap, $2,318 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 07:14Z ZKCOIN (MIGRATED, $30,597 mcap, $19,828 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
-  CA `B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH`
   - ran: ENSHRINC up to 1.53x  
     CA `8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump`
-- too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
@@ -127,19 +127,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- bundles over the line: blocked 18, ran 1, dumped 17, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: pain up to 1.82x  
     CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
+- RugCheck danger: blocked 17, ran 2, dumped 12, flat 1, open 2 (saving losses: keep it)
+  - ran: SMH up to 1.91x  
+    CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
+  - ran: BEATCAT up to 1.66x  
+    CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 - falling knife (code): blocked 16, ran 3, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: パンチ up to 1.72x  
     CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
-  - ran: BEATCAT up to 1.66x  
-    CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- RugCheck danger: blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
-  - ran: SMH up to 1.91x  
-    CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 - other: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
@@ -191,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Meta from scan_movers: the real volume is in fresh, zk/AI-named pumpswap launches and in very young symbol-style spikes. zk256 AI Agent ($96k mcap, $18.8k 5m, 69% buys, +294% 1h) and ZKOIN ($62k mcap, $22.9k 5m, 52% buys) are the tech-named plays with real money behind them, while the pumpfun ZKCOIN and ZK256 copies at $317-$441 5m are vamps already dying. Heart Pulse ($116k mcap, $65k 5m, 86% buys, +377% 1h, about 18 minutes old) and Calypsius Maximus ($121k mcap, $5.2k 5m, 60% buys) show the spike-with-buyers pattern with no story or dip history yet, which is where the exit-liquidity risk sits. Fading: the cat, pun and holiday coins and the Trump lane (CHEWNALD at $0 5m volume and -54% 1h, CRAP at $115 5m, MORPH and Fatcoin with no momentum). Setups to research now: zk256 AI Agent as a probe-level candidate only (LARP check on the tech, holders, dev, bundles; stop just under its recent low), and Heart Pulse as watch-only until a dip shows buyers coming back. Correction: the crawler's Smiley, Wizard Cat, CTO, MEAT and JEWDOLPH are not in the scan, and CHEWNALD's numbers were wrong, so I am ignoring those claims. No trades placed.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZKOIN: $140,567 1h vol, $18,841 mcap, -79% 1h  
+- zk256: $152,385 1h vol, $1,195 mcap, -99% 1h  
+  CA `Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump`
+- ZKOIN: $90,819 1h vol, $15,067 mcap, -71% 1h  
   CA `6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump`
-- VOID: $50,488 1h vol, $20,174 mcap, +1073% 1h  
-  CA `8TAGeQW3uBewNS6KiNSJc8wzLTgjya8JbkbsER1cpump`
-- Tuzki: $34,379 1h vol, $11,785 mcap, +613% 1h  
+- PULSE: $68,958 1h vol, $1,342 mcap, -99% 1h  
+  CA `BNnXYUYBaJjmnYeBWKHVpdso6dXNKKhoT4C1rLmmpump`
+- Tuzki: $44,461 1h vol, $38,767 mcap, +64% 1h  
   CA `seGFgVbBErLR8Cz9AQ4J9EuFJ8ZsVsGQTb8HGVypump`
-- GMBL: $17,066 1h vol, $20,204 mcap, -14% 1h  
-  CA `63SgonPnRpqkuQntcKkXP4qFTMvQ2tBLNp9C8gRsDgkL`
-- ZK256: $16,089 1h vol, $5,526 mcap, +4% 1h  
-  CA `VkM4LJYT4eb27ZsmSX6BVMcucuYFfKoGeybKHQQpump`
+- FAUCAT: $39,180 1h vol, $106,397 mcap, +26% 1h  
+  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
