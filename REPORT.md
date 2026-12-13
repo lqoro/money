@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T23:25:04Z (paper trading, never real money)
+Updated 2026-12-13T23:40:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3582 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 3585 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-13T23:25:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:24Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 23:39Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:36Z BUDDY (FINAL_STRETCH, $12,481 mcap, $7,347 5m vol): PASS at conviction 2, PASS: bottom-buy gate fails. Theme pace 0.63x, no radar mention, no catalyst, and the bounce off the hourly low isn't a printed higher low. Copy in a 15-coin dog field (V1, V3).  
+  CA `bgF8pYuwNV6GK1mhWdTD2uwk5swzMDmtNHUkgZYDnYr`
+- 23:36Z BTCRAFT (FINAL_STRETCH, $15,562 mcap, $8,502 5m vol): PASS at conviction 3, PASS: a Bitcoin-mining game with a 3-day-old site that doesn't show this CA, a ticker shared with a bigger token, top 10 at 17.8%, and it's already up 616% in an hour. Blocker: "no clean setup" (V1, V3, V6).  
+  CA `2unv5wccKWyLRE37ty6WAit62SeJRszqFa68i4GLpump`
+- 23:26Z PUNCH (MIGRATED, $268,905 mcap, $4,209 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.8% of supply (>20%) (V17)  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 - 23:23Z Vibed (MIGRATED, $124,935 mcap, $2,605 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
   CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
 - 23:18Z BROK (MIGRATED, $342,196 mcap, $23,666 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 31.0% of supply (>20%) (V17)  
@@ -90,12 +96,6 @@ Updated 2026-12-13T23:25:04Z (paper trading, never real money)
   CA `QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump`
 - 22:55Z MARKET (MIGRATED, $55,274 mcap, $28,645 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
   CA `7ZyYXGe5UNdzbGoTb6w1o4YDwYeQEEq7fgswpqG9Rc39`
-- 22:49Z PUNCH (MIGRATED, $227,550 mcap, $2,193 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- 22:33Z BROK (DIP, $392,640 mcap, $13,086 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.42x the hour's pace, under 0.6x)  
-  CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- 22:32Z Susanito (FINAL_STRETCH, $12,055 mcap, $6,375 5m vol): PASS at conviction 4, PASS: 16-minute-old pump.fun joke, 5m flow $6.4k under the $10k bar, four bigger same-ticker coins, no printed structure. Clean holders don't make it a trade (V1, V6, V13).  
-  CA `F8bshvkJ9zxEFwAUBPcW3NUp4zqC7XcQvtcCsB49pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- RugCheck danger: blocked 16, ran 2, dumped 11, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -133,14 +133,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- bundles over the line: blocked 9, ran 0, dumped 7, flat 0, open 2 (saving losses: keep it)
+- bundles over the line: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+  - ran: BROK up to 2.03x  
+    CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+- falling knife / no higher low: blocked 6, ran 0, dumped 4, flat 1, open 1 (saving losses: keep it)
 - dev share over 1%: blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
-- falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 1, open 0 (saving losses: keep it)
-- other: blocked 5, ran 1, dumped 3, flat 0, open 1 (saving losses: keep it)
+- other: blocked 5, ran 2, dumped 3, flat 0, open 0 (mixed)
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
+  - ran: GIN up to 1.85x  
+    CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
 
 ## Daily review (2026-12-13, claude-opus-5-5)
 No part of the data shows a profit after costs. All 168 settled coins averaged -7.2% net. Each setup and each stage was negative, from -4.8% to -10.0%. Before costs the simple plan made only about +2.2% (31% hit 1.5x first × +50%, minus 66.7% stopped × -20%). The estimated 9.4% round-trip cost on a $10 buy takes all of that and more. To break even at that cost, about 42% of coins would need to hit 1.5x before -20%. We saw 31%, with a 95% range of roughly 24–38%, so not breaking even is a fairly safe conclusion even at this sample size. I can't compare the routine model's would-buys with its passes, because it made zero would-buys in 24h. The 72 coins it reviewed and passed did worse than the 95 that failed the checklist (27.8% vs 33.7% ran; -10.0% vs -4.8% net). That 6-point gap is less than one standard error, so it's noise, not proof that either filter is wrong.
@@ -178,16 +182,16 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are trading fresh pump.fun one-liner jokes and slang, not the web's Trump-dinner story. The risers are wuf (+603%, 66% buys, $12.4k 5m), Susanito (+406%, 62% buys, $17.8k 5m) and NOCAP (+213%, 60% buys, $8.4k 5m), all under 12 minutes old, with CALLDROP (a calls-tool name, $71k mcap, $53k 5m, 52% buys) carrying the biggest 5m flow on the board. Fading or dead: Discipline (-90%, 14% buys), SOLCHY (0% buys), testicle (12% buys), and the old Raydium names ZOGE ($1.3M mcap, $620 5m) and PUNCH ($184k, $211 5m). Snowloop and MAKER are down about 63% in the hour on still-large 5m volume with buys stuck near 50%, which means sellers are matching buyers. The AI-persona cluster is PROMPTER ($11.7k, $519 5m, 65% buys) and Vibed ($122k, $7.9k 5m, 73% buys, 7 hours old); the web's PROMPTER figures ($4.2k 5m) don't match the raw row, so I'm using the row. Research now, not buy yet: CALLDROP and Vibed (Vibed is just under the $10k 5m bar), each gated on holder, dev and bundle checks (V1, V6, V13). The fresh jokes are lottery tickets; check them, and don't size one unless the checks come back clean.
+The volume is on two themes: quantum/finance-speak and Christmas. QSATOSHI (271k mcap, 60k 5m, 68% buys, +266% 1h) and ASSet (88k, 46k 5m, 77% buys, +213% 1h) carry the biggest flow, with MARKET (53k, 29k 5m, 57% buys) riding the stock-market-as-memecoin story, and that theme is rising. Christmas is split: Santa Inu (48k, 8.8k 5m, 97% buys) has the cleanest buy pressure, while Snowloop (-66% 1h, 25% buys) and XMAS INU (146 5m) show it fading, and the one-liner jokes (NOCAP, son, CUM, Gincoin) are mostly zero-volume or sell-heavy. Research now, no size: QSATOSHI and ASSet first (fast, strong flow, but 12-minute-old coins where you may be buying the first run's top, so write initials and a stop before entry; V1, V6, V13), and Santa Inu only if its 5m volume clears $10k. The crawler's NOCAP, Susanito and PROMPTER numbers don't match the raw rows, so I'm using the rows; CALLDROP and wuf aren't in this scan, and the Trump-dinner headlines aren't moving anything here.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - SI: $464,620 1h vol, $48,410 mcap, -15% 1h  
   CA `CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump`
-- QSATOSHI: $345,402 1h vol, $270,961 mcap, +266% 1h  
-  CA `QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump`
 - BROK: $288,460 1h vol, $353,016 mcap, -24% 1h  
   CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- BITCAT: $93,664 1h vol, $35,050 mcap, +26% 1h  
+- BUDDY: $112,307 1h vol, $14,079 mcap, +272% 1h  
+  CA `bgF8pYuwNV6GK1mhWdTD2uwk5swzMDmtNHUkgZYDnYr`
+- BITCAT: $96,199 1h vol, $29,555 mcap, +5% 1h  
   CA `8WCp1tuMZDSywUNraVEi3E1RgFGKfQQPiuhQqccjETCH`
 - ASSet: $93,114 1h vol, $88,019 mcap, +213% 1h  
   CA `318ceNhpGnZfjLMu1GvhmL1SjTYdLGHQvBj6jRMppump`
