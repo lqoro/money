@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T18:37:38Z (paper trading, never real money)
+Updated 2026-12-13T18:52:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3554 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
+- Watch log: 36 coins being followed, 3556 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-13T18:37:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:36Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 18:52Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:46Z SPX6900 (MIGRATED, $88,707 mcap, $38,516 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `F7geQG3AfT181HTRHSeL8AWckwdGMwv7Hh4unhe4pump`
+- 18:42Z WOMAN (MIGRATED, $57,264 mcap, $3,248 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
+  CA `67f88ZPKkuKxbHU5JUPKiGJdGkPGwwWQT47MC6GRHV5Y`
+- 18:41Z EPEP (MIGRATED, $105,351 mcap, $2,517 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
+  CA `6dULNa8LGuqRSbK4A3Vjn97ei47hTrM67nKb5UrMhkHS`
 - 18:25Z HODLFI (MIGRATED, $34,658 mcap, $19,475 5m vol): PASS at conviction 2, PASS: chasing a +44% 5m spike at 12x hourly pace, 8.8% off a $38k peak with no higher low, and the first resistance is only 1.1x away. Too new, LARP-ish, six copies. (V1, V6, V13)  
   CA `3boZ6pc23JPiVTSyJVMd8zxfiB1xmfCcNDCfWHB9pump`
 - 18:12Z Vibed (MIGRATED, $80,435 mcap, $18,466 5m vol): PASS at conviction 3, PASS: chasing a +36% five-minute spike at 6.6x pace, no printed higher low, holders unverified, no catalyst for a bottom buy, and the CA isn't on the site. Ten copies of "vibed" (V1, V3, V6, V13).  
@@ -90,23 +96,17 @@ Updated 2026-12-13T18:37:38Z (paper trading, never real money)
   CA `6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump`
 - 17:30Z BEATCAT (MIGRATED, $72,727 mcap, $3,761 5m vol): REJECT, Top 10 hold 64.6% ex-pool (>25%) (V13)  
   CA `6GDZDod7AwA1usZNLYcFqfXRjX4k6Uc1SdKLEGYFpump`
-- 17:25Z Vibed (MIGRATED, $77,018 mcap, $3,366 5m vol): REJECT, Top 10 hold 28.5% ex-pool (>25%) (V13)  
-  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-- 17:24Z BRUME (MIGRATED, $76,076 mcap, $3,867 5m vol): PASS at conviction 2, PASS: BRUME is 81% off its $408k high, which is past the 70% dip line. Sell-heavy flow (44% buys), no printed higher low, and no story on the radar to catch. Blocker: "no catalyst / dead story" (V1, V6, V13).  
-  CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
-- 17:21Z SATCAT (MIGRATED, $98,302 mcap, $12,135 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `7T9p9VZ6N7rnTNekjRL8s1PGypcc5okuQMEo7PT6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 4, dumped 48, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 4, dumped 45, flat 2, open 2 (saving losses: keep it)
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
-- too new / sniping: blocked 34, ran 7, dumped 26, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 7, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- RugCheck danger: blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 17, ran 2, dumped 13, flat 2, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -181,13 +181,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 The meta is small pump.fun people-and-vibe plays, not one story. WOMAN ("have you seen this woman?", $55k mcap, $19k 5m volume, 61% buys), Vibed ($87k, $19.5k 5m, 74% buys) and uTHIN ("Unthin App", $16.5k, $4k 5m, 57% buys, riding the crawler's "app" narrative) are the only movers with real 5m volume and buyers leaning in, while the cat cluster (SATCAT and BEATCAT down about 97% to about $1k with zero 5m volume) and the Christmas names (AMC, XMASINU, under $500 5m) are fading. Trump is not in the movers at all, so the dinner and gala news isn't what the trenches are trading right now. Setups to research, not buy: WOMAN and Vibed only on a retest that holds 5m volume above about $10k with buys above 60%, since both ran 100%+ in the last hour and I won't chase, and uTHIN as a small probe if its holder, dev and bundle checks come back clean. EPEP ($68.9k mcap, $855 5m volume) is under the $2k dead line, so it's a pass for now. Warning: the meta_summary's juan, NoV and EPEP figures don't match the raw scan_movers rows (juan is $1.5k mcap and dead, not $18k and +750%), so I used only the raw rows.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Cloppy: $58,642 1h vol, $2,488 mcap, +20% 1h  
+- WOMAN: $177,966 1h vol, $56,231 mcap, +240% 1h  
+  CA `67f88ZPKkuKxbHU5JUPKiGJdGkPGwwWQT47MC6GRHV5Y`
+- BASKET: $55,930 1h vol, $3,155 mcap, -87% 1h  
+  CA `645w4DQbAAnzvk3ZPFdd2uBbzn6DJLfo8wQumC5Bpump`
+- SPX6900: $45,621 1h vol, $84,109 mcap, +253% 1h  
+  CA `F7geQG3AfT181HTRHSeL8AWckwdGMwv7Hh4unhe4pump`
+- Cloppy: $44,565 1h vol, $2,483 mcap, -55% 1h  
   CA `HVFuuUUHENjRffurqJbyXYZckc9CLmxM7D37kLQ2FGi6`
-- SATCAT: $56,856 1h vol, $1,214 mcap, -99% 1h  
-  CA `7T9p9VZ6N7rnTNekjRL8s1PGypcc5okuQMEo7PT6pump`
-- BEATCAT: $51,860 1h vol, $1,148 mcap, -98% 1h  
-  CA `6GDZDod7AwA1usZNLYcFqfXRjX4k6Uc1SdKLEGYFpump`
-- MiaoMiao: $37,805 1h vol, $5,560 mcap, -91% 1h  
-  CA `6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump`
-- Vibed: $34,352 1h vol, $87,316 mcap, +106% 1h  
-  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
+- Punchmas: $39,447 1h vol, $10,287 mcap, +424% 1h  
+  CA `yL6HC4TyWWsx7SMSATJY4qSLuQyDoZEfMxFqHGQpump`
