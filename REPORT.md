@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T15:05:44Z (paper trading, never real money)
+Updated 2026-12-13T15:20:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 34 coins being followed, 3536 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 3538 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-13T15:05:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:05Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 15:19Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:15Z Vibed (MIGRATED, $51,355 mcap, $3,095 5m vol): REJECT, Top 10 hold 30.1% ex-pool (>25%) (V13)  
+  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
 - 15:04Z MM (FINAL_STRETCH, $14,329 mcap, $16,802 5m vol): PASS at conviction 2, PASS. The coin's own website says its maker wallet trades the chart for the dev, so the 5m flow is manufactured. Too new, chasing a +636% spike, and 16 same-ticker copies. Blockers: farm by design, too new, chasing spike (V13, V6, V1).  
   CA `DiMah4i8u7EiYJXYLDiVrqtCTrTK2UDgCRsK1JMxpump`
 - 14:46Z FUCKOFF (DIP, $36,901 mcap, $6,294 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
@@ -94,12 +96,10 @@ Updated 2026-12-13T15:05:44Z (paper trading, never real money)
   CA `6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo`
 - 13:59Z DAEMON (FINAL_STRETCH, $18,692 mcap, $3,454 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
   CA `7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH`
-- 13:53Z PULSE (DIP, $132,821 mcap, $3,835 5m vol): PASS at conviction 4, PASS: a DIP with no printed higher low, no rising narrative and no catalyst. The site still reads "pre-launch" on a domain about 5 hours old. Watch only. (V1, V6, V13)  
-  CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 4, dumped 48, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 4, dumped 48, flat 2, open 1 (saving losses: keep it)
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump`
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
-- too new / sniping: blocked 33, ran 6, dumped 26, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 6, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
@@ -133,7 +133,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 - bundles over the line: blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
-- falling knife (code): blocked 14, ran 1, dumped 10, flat 1, open 2 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 1, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 - dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
@@ -180,16 +180,16 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the only cluster with real volume and buy pressure is fresh pump.fun absurdist memes under about an hour old: FUCKOFF ($74.5k mcap, $24.8k 5m, 54% buys, +263% 1h), BIRD (Nietzschean Bird, 18 min old, $13.5k mcap, $14.6k 5m, 55% buys) and BURN ($5.4k mcap, $8k 5m, 65% buys, which is churn to check, not proof). Fading: the animal and holiday names (JEWDOLPH, CAMEL), the Satoshi/daemon philosophy coin DAEMON ($705 5m), the AI/ZK names (zk256 at $112k with $1.6k 5m, Morph at 17% buys), and VAGUEPOST, which the crawler called rising but scan_movers shows at $8 of 5m volume and 17% buys. Setups to research, not buy yet: FUCKOFF only as a hold-and-reclaim after the +263% hour, since it meets the MIGRATED rule ($30k+ mcap, under 12h, $10k+ 5m) and V6 says don't chase; BIRD only if its 5m holds above $10k as it climbs, because $13.5k is still early and most die in the 30-40k zone (V1); PULSE (92% buys, $136k) is watch-only because its 5m is $4k. The crawler's figures for FUCKOFF, DAEMON and VAGUEPOST don't match scan_movers, so I used scan_movers. No Trump-named coin is in the movers, so I'm not trading the gala news.
+Meta is thin: only two fresh pump.fun coins are trading real 5-minute volume. The crawler's numbers don't match scan_movers (BIRD shows $1.5k 5m, not $14.6k; BURN shows $7 with 0% buys, not $8k with 65%; FUCKOFF isn't in the movers at all), so I'm using scan_movers and treating FUCKOFF as unverified. The one theme with real buyers is fresh absurdist pump.fun memes under an hour old: Memecoin Maker (MM, 0h old, $14.3k mcap, $16.8k 5m, 69% buys, +636% in the hour, all of it from the last five minutes) and Vibed (0.4h, $51k mcap, 59% buys, but only $3.1k 5m). Philosophy, cat and animal names (DAEMON, Pumegle, Mymo) and the 11-to-20-hour-old coins (MORPH, CRAP, WISP) are fading, with 5m volume under $1k. The Trump dinner and gala news has no coin in the movers, so it isn't the trade. Setups to research: MM, only if the launch spike holds above $10k 5m and doesn't stall in the 30-40k zone, with holder, dev and bundle checks still pending before any entry. Vibed fails the $10k 5m bar until volume returns, and BIRD fails it at $1.5k. Not quiet overall, but narrow: two coins carry the volume.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BIRD: $231,637 1h vol, $18,552 mcap, -27% 1h  
+- BIRD: $212,283 1h vol, $13,342 mcap, -47% 1h  
   CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
-- FUCKOFF: $176,220 1h vol, $35,004 mcap, -64% 1h  
-  CA `6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo`
-- BRUME: $104,077 1h vol, $118,167 mcap, +187% 1h  
-  CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
-- Mymo: $43,849 1h vol, $2,112 mcap, -26% 1h  
-  CA `H9ZHT79mQW4kj6hqGYZe1QJ63zUDAuJ6tA326xxnpump`
-- Envision: $29,914 1h vol, $8,759 mcap, +435% 1h  
+- Vibed: $39,526 1h vol, $51,211 mcap, +14% 1h  
+  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
+- Envision: $32,541 1h vol, $1,781 mcap, +9% 1h  
   CA `op91nQPjuRtXB8V8npaNJnc1iG7fwTqc3WcTQ4Npump`
+- Mymo: $26,728 1h vol, $1,912 mcap, -66% 1h  
+  CA `H9ZHT79mQW4kj6hqGYZe1QJ63zUDAuJ6tA326xxnpump`
+- PRINTER: $19,304 1h vol, $12,192 mcap, -60% 1h  
+  CA `5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump`
