@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T18:52:41Z (paper trading, never real money)
+Updated 2026-12-13T19:07:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3556 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
+- Watch log: 35 coins being followed, 3557 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-13T18:52:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:52Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 19:07Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 18:46Z SPX6900 (MIGRATED, $88,707 mcap, $38,516 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -99,7 +99,7 @@ Updated 2026-12-13T18:52:41Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 4, dumped 45, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 4, dumped 44, flat 2, open 1 (saving losses: keep it)
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- flow below pace: blocked 32, ran 3, dumped 28, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 31, ran 3, dumped 27, flat 1, open 0 (saving losses: keep it)
   - ran: ENSHRINC up to 1.53x  
     CA `8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump`
   - ran: BOOM up to 1.7x  
@@ -183,11 +183,11 @@ The meta is small pump.fun people-and-vibe plays, not one story. WOMAN ("have yo
 ## Moving most in its scans, last 30 min (1h volume)
 - WOMAN: $177,966 1h vol, $56,231 mcap, +240% 1h  
   CA `67f88ZPKkuKxbHU5JUPKiGJdGkPGwwWQT47MC6GRHV5Y`
-- BASKET: $55,930 1h vol, $3,155 mcap, -87% 1h  
+- BASKET: $56,709 1h vol, $1,975 mcap, -92% 1h  
   CA `645w4DQbAAnzvk3ZPFdd2uBbzn6DJLfo8wQumC5Bpump`
 - SPX6900: $45,621 1h vol, $84,109 mcap, +253% 1h  
   CA `F7geQG3AfT181HTRHSeL8AWckwdGMwv7Hh4unhe4pump`
-- Cloppy: $44,565 1h vol, $2,483 mcap, -55% 1h  
-  CA `HVFuuUUHENjRffurqJbyXYZckc9CLmxM7D37kLQ2FGi6`
-- Punchmas: $39,447 1h vol, $10,287 mcap, +424% 1h  
+- Punchmas: $39,496 1h vol, $10,092 mcap, +414% 1h  
   CA `yL6HC4TyWWsx7SMSATJY4qSLuQyDoZEfMxFqHGQpump`
+- Banter: $22,134 1h vol, $1,768 mcap, -92% 1h  
+  CA `H4hubrqmra8DsHGRgmeZsMbWQqkkAdc55T43FLLzZsv9`
