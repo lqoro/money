@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T11:04:12Z (paper trading, never real money)
+Updated 2026-12-13T11:19:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 39 coins being followed, 3507 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 36 coins being followed, 3511 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-13T11:04:12Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:03Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 11:18Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:09Z PRINTER (MIGRATED, $127,376 mcap, $35,645 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst on a copy theme fading at 0.69x pace, and no printed higher low after a +366% hour. A fresh pump in an 18-coin copy field, not a dip (V1, V6).  
+  CA `5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump`
 - 10:50Z PULSE (DIP, $199,741 mcap, $1,992 5m vol): REJECT, 5m volume $1,992 is dead (<$2,000) (V1)  
   CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
 - 10:39Z hacked (MIGRATED, $163,889 mcap, $508 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -94,8 +96,6 @@ Updated 2026-12-13T11:04:12Z (paper trading, never real money)
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 09:34Z Crocothy (FINAL_STRETCH, $13,338 mcap, $29,659 5m vol): PASS at conviction 3, PASS — chasing spike: +544% in 5m at 12x the hourly pace, in a 7-copy same-ticker field with no radar mention and no catalyst. Wait for a retrace and a printed higher low, or pass. (V1, V6, V13)  
   CA `29D5jpQgwhyDKj8FtABjj56b96P5rAtQ8f4J6pxBpump`
-- 09:23Z zk256 (MIGRATED, $144,046 mcap, $51,587 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
-  CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
-- flow below pace: blocked 35, ran 5, dumped 29, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 36, ran 5, dumped 29, flat 1, open 1 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: BCAT up to 1.57x  
@@ -186,16 +186,16 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet. Two coins clear the $10k 5-minute bar in the raw rows, Kinako ($12.0k 5m, 58% buys, 10k mcap, 0.3h old) and zk256 ($11.7k 5m, 65% buys, 112k mcap, 1.7h old), though both are down 58% and 22% over 1h. The crawler summary is wrong on several points: AppInu is -60% over 1h with $126 5m (not +394% with $3.7k), and the top 5m volume is Kinako, not AppInu. Themes: (1) fresh Japanese and character-name pumpswaps with buy pressure are rising but thin (WAHA +830% 1h on $2.6k 5m, Kinako, DAEBONGI); (2) the ZK/AI copy cluster is fading, with ZKOIN and ZKCOIN near zero volume and zk256 the only one holding; (3) joke and legacy tickers (VOLUMIZER, PUMPFLIX, GOATFACE, a 2-year-old token) are dead or flat. Setup to research: zk256 under the MIGRATED rules (age under 12h, mcap over $30k, 5m over $10k); the thesis breaks if it turns out to be a vamp of an older original or if the 5m volume halves. Kinako and Heart Pulse (225k mcap, 87% buys, but only $4k 5m) are watchlist only. No trades placed.
+Not quiet at the top, thin below. Only PRINTER (Stranger Printer, pumpswap, $128k mcap, 0.7h old) has real flow: $34k on the 5m, 52% buys, +369% over 1h. Themes from scan_movers: (1) absurd joke and face names (PRINTER, -‿-, WHAT THE CRAP, Satoshi's Daemon), mostly pumpswap or pumpfun and under 3h old. Only PRINTER has volume; the rest sit at $0 to $1k on the 5m. (2) Japanese and Korean character names (Kinako, DAEBONGI) look active on paper but are dying on volume, with Kinako at $0 on the 5m. (3) The ZK/AI copy cluster is fading: zk256 is down to $1.6k on the 5m and ZKOIN to $92, so zk256 is under the $2k dead line. The Trump gala headlines are loud, but no Trump-named coin is in the movers, so I'm not trading the news. Setup to research: PRINTER under the MIGRATED rules (age under 12h, mcap over $30k, 5m over $10k). It's up 369%, so no chase; wait for a dip that holds above $10k on the 5m, then run holder, bundle and vamp checks before any entry. Heart Pulse is 89% buys at $200k but only $2.1k on the 5m, so it stays on watch until volume comes back. The crawler summary had wrong numbers (zk256 $11.7k, Kinako $12k, AppInu direction), so I used scan_movers. No trades placed.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- zk256: $44,769 1h vol, $102,792 mcap, -7% 1h  
-  CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
+- PRINTER: $353,246 1h vol, $128,239 mcap, +369% 1h  
+  CA `5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump`
 - PULSE: $40,847 1h vol, $200,462 mcap, -4% 1h  
   CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
-- きなこ: $30,200 1h vol, $2,418 mcap, -87% 1h  
-  CA `A9a1VrFTCKHeU2savexH1ywHaS4NSTtGbZ5PMNkCpump`
-- QCAT: $26,783 1h vol, $19,698 mcap, -8% 1h  
-  CA `Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump`
-- WAHA: $24,545 1h vol, $13,742 mcap, +22% 1h  
+- zk256: $38,309 1h vol, $121,711 mcap, +3% 1h  
+  CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
+- WAHA: $22,372 1h vol, $12,665 mcap, +1% 1h  
   CA `7upa3ZgctPL7QNaXfaZ3F73JJjekbHQo9xnSarPopump`
+- QCAT: $21,765 1h vol, $21,088 mcap, +46% 1h  
+  CA `Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump`
