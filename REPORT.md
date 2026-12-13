@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T22:24:45Z (paper trading, never real money)
+Updated 2026-12-13T22:39:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3575 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3577 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-13T22:24:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:24Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 22:39Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:33Z BROK (DIP, $392,640 mcap, $13,086 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.42x the hour's pace, under 0.6x)  
+  CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+- 22:32Z Susanito (FINAL_STRETCH, $12,055 mcap, $6,375 5m vol): PASS at conviction 4, PASS: 16-minute-old pump.fun joke, 5m flow $6.4k under the $10k bar, four bigger same-ticker coins, no printed structure. Clean holders don't make it a trade (V1, V6, V13).  
+  CA `F8bshvkJ9zxEFwAUBPcW3NUp4zqC7XcQvtcCsB49pump`
+- 22:27Z SI (MIGRATED, $140,538 mcap, $242,508 5m vol): PASS at conviction 3, PASS: SI is 6 minutes old, 5% off a $148k peak, with 5m flow at 11.7x its hourly pace after a +146% hour. That's a spike with no printed higher low, and it's chasing. (V1, V6)  
+  CA `CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump`
 - 22:17Z wuf (FINAL_STRETCH, $12,160 mcap, $12,378 5m vol): PASS at conviction 2, PASS: a 4-minute-old pump.fun launch at 12x its hourly pace, no story behind it, and top 10 at 24%. Chasing a launch candle (V1, V6).  
   CA `EFMCQGuT7uMLVjwDwUkUbeL7rTLZCLYmhk1UtjTUpump`
 - 22:12Z CUM (FINAL_STRETCH, $14,495 mcap, $3,132 5m vol): PASS at conviction 2, PASS — CUM has $3.1k of 5m volume (under the $10k bar), no rising narrative and no catalyst, so the bottom-buy rule blocks it. Blocker: "flow below bar / no catalyst." (V1, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-13T22:24:45Z (paper trading, never real money)
   CA `4gwZpCh8bdUvE4uAqXcuTGEYkgcX4BEiNsuW6qsspump`
 - 21:39Z TOKEN (DIP, $38,359 mcap, $2,087 5m vol): PASS at conviction 2, PASS — generic-word ticker ("TOKEN") in a 16-copy field with no story, 5m flow at $2.1k and sellers on top. Blocker: "dead story" plus "no catalyst" on a bottom buy. (DIP rule, V1, V13)  
   CA `AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump`
-- 21:37Z Discipline (FINAL_STRETCH, $20,015 mcap, $28,745 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
-  CA `yPKdGNBD41vWouG1Dp6cMF1oLtAc9eN4TeUEmz3pump`
-- 21:21Z xQc (DIP, $99,146 mcap, $6,795 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.24x the hour's pace, under 0.6x)  
-  CA `2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump`
-- 21:11Z Vibed (MIGRATED, $102,987 mcap, $2,711 5m vol): PASS at conviction 3, PASS — 7% off the high, 5m flow $2.7k under the $10k bar, 13-copy vamp field, no printed higher low. Chasing a thin bounce with holders unverified (V1, V6, V13).  
-  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
-- too new / sniping: blocked 36, ran 7, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 7, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
@@ -118,19 +118,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
-- near the high / chasing: blocked 22, ran 3, dumped 16, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 3, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: Vibed up to 1.51x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-- RugCheck danger: blocked 17, ran 2, dumped 13, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 15, ran 2, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 1, dumped 11, flat 2, open 1 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 - bundles over the line: blocked 8, ran 0, dumped 7, flat 0, open 1 (saving losses: keep it)
@@ -179,13 +179,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 The trenches are trading fresh pump.fun one-liner jokes and slang, not the web's Trump-dinner story. The risers are wuf (+603%, 66% buys, $12.4k 5m), Susanito (+406%, 62% buys, $17.8k 5m) and NOCAP (+213%, 60% buys, $8.4k 5m), all under 12 minutes old, with CALLDROP (a calls-tool name, $71k mcap, $53k 5m, 52% buys) carrying the biggest 5m flow on the board. Fading or dead: Discipline (-90%, 14% buys), SOLCHY (0% buys), testicle (12% buys), and the old Raydium names ZOGE ($1.3M mcap, $620 5m) and PUNCH ($184k, $211 5m). Snowloop and MAKER are down about 63% in the hour on still-large 5m volume with buys stuck near 50%, which means sellers are matching buyers. The AI-persona cluster is PROMPTER ($11.7k, $519 5m, 65% buys) and Vibed ($122k, $7.9k 5m, 73% buys, 7 hours old); the web's PROMPTER figures ($4.2k 5m) don't match the raw row, so I'm using the row. Research now, not buy yet: CALLDROP and Vibed (Vibed is just under the $10k 5m bar), each gated on holder, dev and bundle checks (V1, V6, V13). The fresh jokes are lottery tickets; check them, and don't size one unless the checks come back clean.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MAKER: $52,349 1h vol, $9,037 mcap, -63% 1h  
+- BROK: $377,725 1h vol, $380,384 mcap, -57% 1h  
+  CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+- SI: $256,236 1h vol, $135,990 mcap, +138% 1h  
+  CA `CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump`
+- CALLDROP: $149,095 1h vol, $1,863 mcap, -92% 1h  
+  CA `2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump`
+- MAKER: $59,938 1h vol, $2,166 mcap, -91% 1h  
   CA `B4hwAYBxe2ADVCC3oijEWvQuTGKm5suzoJBTh8NMpump`
-- Snowloop: $46,697 1h vol, $8,348 mcap, -64% 1h  
+- Snowloop: $59,296 1h vol, $10,420 mcap, -55% 1h  
   CA `5X5UVN3jnwmvKYV5vUYqSbKp7R3rn6uQrj7znMBapump`
-- Discipline: $32,034 1h vol, $2,392 mcap, -90% 1h  
-  CA `yPKdGNBD41vWouG1Dp6cMF1oLtAc9eN4TeUEmz3pump`
-- Vibed: $26,679 1h vol, $122,020 mcap, +27% 1h  
-  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-- NOCAP: $22,600 1h vol, $5,163 mcap, +213% 1h  
-  CA `4fEaX3jEVbkAhKeFGcQsdqazgm69jcoT7gNJ8Yatpump`
