@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T21:08:51Z (paper trading, never real money)
+Updated 2026-12-13T21:23:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 3570 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
+- Watch log: 39 coins being followed, 3571 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-13T21:08:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:08Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 21:23Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:21Z xQc (DIP, $99,146 mcap, $6,795 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.24x the hour's pace, under 0.6x)  
+  CA `2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump`
+- 21:11Z Vibed (MIGRATED, $102,987 mcap, $2,711 5m vol): PASS at conviction 3, PASS — 7% off the high, 5m flow $2.7k under the $10k bar, 13-copy vamp field, no printed higher low. Chasing a thin bounce with holders unverified (V1, V6, V13).  
+  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
 - 21:06Z PROMPTER (FINAL_STRETCH, $14,418 mcap, $4,134 5m vol): REJECT, Dev holds 3.0% (>1%) (V13, V17)  
   CA `DXA1nJYYEgwD3DuHPuNsPtPx2kTZprEPQB25263Uig3U`
 - 21:00Z PUNCH (DIP, $188,815 mcap, $3,633 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.8% of supply (>20%) (V17)  
@@ -92,14 +96,10 @@ Updated 2026-12-13T21:08:51Z (paper trading, never real money)
   CA `41z8N6SSs7wXmkg8MxDF84C588UcJdZKeLYFtCDcpump`
 - 20:20Z AUGHHH (MIGRATED, $30,234 mcap, $13,507 5m vol): PASS at conviction 3, PASS — AUGHHH is 11 minutes old, still bleeding off its $43k bond spike with no printed higher low, and it's one of 25 copies of the same ticker with a 4.8% bundle cluster. Blocker: "too new" + "no catalyst" (V1, V6, V13).  
   CA `BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump`
-- 20:16Z QI (MIGRATED, $248,872 mcap, $7,636 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ`
-- 20:15Z DERP (MIGRATED, $123,469 mcap, $33,812 5m vol): REJECT, Top 10 hold 31.6% ex-pool (>25%) (V13)  
-  CA `Dtf1Lub7L6Y9nxTESnWqQqb7pE3mY2f16PyND4Utpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 4, dumped 44, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 4, dumped 45, flat 2, open 0 (saving losses: keep it)
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
@@ -113,24 +113,24 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- flow below pace: blocked 28, ran 2, dumped 25, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 27, ran 2, dumped 24, flat 1, open 0 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
-- near the high / chasing: blocked 22, ran 3, dumped 16, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 3, dumped 15, flat 2, open 2 (saving losses: keep it)
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- RugCheck danger: blocked 17, ran 2, dumped 12, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- falling knife (code): blocked 13, ran 1, dumped 10, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 - bundles over the line: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
@@ -176,16 +176,16 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now is fresh pump.fun launches with creature, character and reaction-joke names, not the web's Trump, quantum or fees stories. Three themes show up across several scan_movers coins: animal mascots (DERP Cat at $123k mcap, $33.8k 5m, 82% buys; SNORP at $9k mcap, $9.5k 5m, 65% buys), pop-culture character nostalgia (Charizard Incident at $38.6k mcap, $12.7k 5m, 57% buys), and a sound/reaction joke (AUGHHH at $30k mcap, $13.5k 5m, 56% buys). Rising are those coins plus AMPHI ($13k mcap, $31.9k 5m, 68% buys, but +693% in an hour and minutes old). Fading are Network (-46% in the hour, 46% buys) and STARKY (cooling, -9%), and the web summary's EVERLAST and FOREVER figures are stale: the raw rows show them at $1-2k mcap with almost no 5m volume, so I'm ignoring those numbers. Setups to research, not buy: AUGHHH and Charizard Incident first, since they have real volume without a parabolic candle; DERP only on a retest that holds $10k+ 5m volume with buys above 55%; AMPHI and SNORP are too young to judge. Holder, dev and bundle checks run on each coin before any size (V1, V6, V13). This isn't quiet, because the movers are active, but it is fresh-launch flow, the highest-risk slice of the board.
+The meta is a thin AI-persona cluster plus one-joke pump.fun launches, and most of it is fading on 5-minute volume. The only clear riser is the Prompter family: PROMPTER ($14.5k mcap, 18 min old, +745% in an hour, $4.2k 5m, 58% buys) is pumping, xQc the Prompter ($94.6k, $7k 5m, 69% buys) is holding but down 18% in the hour, and Promptoor is dead (-96%, 0% buys). Fading are Charizard Incident (character nostalgia, -90% in the hour, $546 5m), AUGHHH (reaction joke, -77%, $1.3k 5m) and Network (-91%, 27% buys), with SNORP (creature mascot) at $0 5m now. The web's Trump, dinner and fees headlines are not showing up in the flow, and the summary's AUGHHH, Charizard, DERP and SNORP figures don't match the raw rows (AUGHHH is $5.2k mcap, not $30k; DERP and AMPHI aren't in scan_movers at all), so I'm ignoring those numbers. Research only, no buys yet: PROMPTER only on a pullback that holds above $2k 5m with buys above 55%, and xQc only after checking whether the named streamer is tied to the CA, because a real person's name on a coin is a creator-impersonation risk (V3, V13). Holder, dev and bundle checks run on every coin before any size, and the board is active on the hour but thin on 5 minutes, so most of it fails the $10k bar (V1, V6).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- AUGHHH: $112,475 1h vol, $7,604 mcap, -68% 1h  
+- xQc: $334,795 1h vol, $94,601 mcap, -18% 1h  
+  CA `2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump`
+- AUGHHH: $69,683 1h vol, $5,243 mcap, -77% 1h  
   CA `BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump`
-- DERP: $81,512 1h vol, $1,059 mcap, -96% 1h  
-  CA `Dtf1Lub7L6Y9nxTESnWqQqb7pE3mY2f16PyND4Utpump`
-- tokens: $50,869 1h vol, $14,835 mcap, +573% 1h  
-  CA `FxZNcLJfs8Phs5zGegbTdomHpSm4shP6jsfKHixZpump`
-- Charizard: $39,911 1h vol, $8,702 mcap, -76% 1h  
-  CA `EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump`
-- Network: $37,290 1h vol, $8,001 mcap, -68% 1h  
+- STARKY: $54,875 1h vol, $4,812 mcap, -73% 1h  
+  CA `BiqKFx4AKjqoY6oQjLKb6HeCpphiv8LSwNfmTACVu9sj`
+- Network: $39,216 1h vol, $2,344 mcap, -91% 1h  
   CA `HoqsFQjyr3S4rJtpFWrt6SDTz269g67q6kKXji55pump`
+- SNORP: $31,213 1h vol, $1,930 mcap, +5% 1h  
+  CA `EziYmsayCywiQVts4NHXPwWwxdvQgqKhrCYuBpVapump`
