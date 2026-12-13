@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T09:18:13Z (paper trading, never real money)
+Updated 2026-12-13T09:33:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3477 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 3479 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-13T09:18:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:17Z: 9 coins, 9 with pairs, 0 passed the market filters, 0 researched
+- 09:32Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:23Z zk256 (MIGRATED, $144,046 mcap, $51,587 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
+  CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
+- 09:19Z PULSE (MIGRATED, $274,535 mcap, $4,652 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
+  CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
 - 09:12Z Uni (MIGRATED, $35,517 mcap, $43,389 5m vol): PASS at conviction 2, PASS: chasing spike and too new. 5m is +34% at 9.2x the hourly pace, the coin is about 6 minutes old, and no higher low has printed. Wait for the base (V1, V6).  
   CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
 - 08:39Z Tuzki (MIGRATED, $41,960 mcap, $24,720 5m vol): PASS at conviction 3, PASS, chasing spike. Tuzki is up 51% in 5 minutes on 7x its hourly pace, 4% off a 7-minute-old high, with no printed higher low. Blockers: "chasing spike", "too new", "no higher low", "split crowd". (V1, V6)  
@@ -92,14 +96,10 @@ Updated 2026-12-13T09:18:13Z (paper trading, never real money)
   CA `8TAGeQW3uBewNS6KiNSJc8wzLTgjya8JbkbsER1cpump`
 - 08:08Z Poppy (DIP, $232,982 mcap, $2,971 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- 08:02Z MORPH (MIGRATED, $48,563 mcap, $4,753 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
-  CA `797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe`
-- 07:58Z Calypsius (MIGRATED, $122,309 mcap, $5,955 5m vol): PASS at conviction 3, PASS — 6% off a $130k peak, 5m flow under pace, no higher low, six copies of the ticker and no socials. Chasing a spike that already printed (V1, V6).  
-  CA `J4pFK315GUb1CDGGwYV3mLTsE3W7UnvsL5jCfr54pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 6, dumped 46, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 46, flat 0, open 4 (saving losses: keep it)
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH`
   - ran: ENSHRINC up to 1.53x  
     CA `8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump`
-- too new / sniping: blocked 34, ran 5, dumped 28, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 6, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
@@ -130,13 +130,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: pain up to 1.82x  
     CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
-- RugCheck danger: blocked 17, ran 4, dumped 12, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-  - ran: PULSE up to 2.59x  
-    CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
 - falling knife (code): blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
@@ -193,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Trencher, 2026-12-13. The movers are quiet. The top 5-minute volume in scan_movers is AppInu at $3.7k, and nothing clears the $10k bar (V1, V6). Four themes show up. (1) Animal and character names on fresh launches are the only ones with real buy pressure: AppInu (+394% 1h, 61% buys, $23.7k mcap) and GOATFACE (+113% 1h, 70% buys, $1.8k 5m, an old token revived). Rising, but still thin. (2) ZK/AI-named copies (ZKOIN, ZKCOIN, ZK256, zk256 AI Agent) have $0 to $504 5m volume and are down 11% to 75% over 1h. That is a fading vamp cluster. (3) Trump and holiday jokes are fading: CHEWNALD has $0 5m volume and is down 44% over 1h. (4) Joke tickers (CRAP, VOLUMIZER) sit near $1k 5m volume and are flat to down. Most of the scan is pumpswap, 1 to 15 hours old, $1k to $60k mcap. The crawler's Heart Pulse, Calypsius and $96k zk256 figures aren't in this scan and conflict with it, so I'm ignoring them. Setups: AppInu is research-only. $3.7k 5m is under the bar and the coin is already up 394%, so I'd pass unless 5m volume gets past $10k with clean holders, bundles and dev at 0% (V13). GOATFACE goes on the watchlist for the same reason. No trades placed; this is research, not a buy.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- zk256: $473,683 1h vol, $141,553 mcap, +485% 1h  
+  CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
+- PULSE: $374,869 1h vol, $281,421 mcap, +1061% 1h  
+  CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
+- Tuzki: $93,348 1h vol, $2,373 mcap, -90% 1h  
+  CA `seGFgVbBErLR8Cz9AQ4J9EuFJ8ZsVsGQTb8HGVypump`
 - Uni: $57,175 1h vol, $38,224 mcap, +53% 1h  
   CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
-- AppInu: $50,724 1h vol, $8,293 mcap, +72% 1h  
+- AppInu: $52,363 1h vol, $7,779 mcap, +43% 1h  
   CA `A9oxnk6o5bErSLpZWXKAjnvPuGhoAVT2eGnxjrZ7gamf`
-- ZKOIN: $22,477 1h vol, $14,438 mcap, +17% 1h  
-  CA `6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump`
-- VOID: $13,446 1h vol, $6,946 mcap, -54% 1h  
-  CA `8TAGeQW3uBewNS6KiNSJc8wzLTgjya8JbkbsER1cpump`
-- GOATFACE: $12,346 1h vol, $16,048 mcap, +113% 1h  
-  CA `6kyCj4XaAP9wdPuhUips9nE45Zr4nH9Zii4Guj2Gpump`
