@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T16:51:34Z (paper trading, never real money)
+Updated 2026-12-13T17:06:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 221 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3545 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 220 routine calls and 0 plan-limit hits in 48h
+- Watch log: 32 coins being followed, 3546 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-13T16:51:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:50Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 17:06Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 16:42Z MiaoMiao (MIGRATED, $32,816 mcap, $2,861 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
@@ -106,13 +106,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
-- flow below pace: blocked 34, ran 4, dumped 29, flat 1, open 0 (saving losses: keep it)
-  - ran: BCAT up to 1.57x  
-    CA `BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH`
-  - ran: ENSHRINC up to 1.53x  
-    CA `8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump`
-  - ran: BOOM up to 1.7x  
-    CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
 - too new / sniping: blocked 34, ran 7, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
@@ -120,6 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
+- flow below pace: blocked 33, ran 3, dumped 29, flat 1, open 0 (saving losses: keep it)
+  - ran: ENSHRINC up to 1.53x  
+    CA `8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump`
+  - ran: BOOM up to 1.7x  
+    CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
+  - ran: CTO up to 1.58x  
+    CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
 - near the high / chasing: blocked 20, ran 3, dumped 14, flat 3, open 0 (saving losses: keep it)
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
@@ -137,12 +137,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 - thin 5m volume: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
-- dev share over 1%: blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
+- other: blocked 5, ran 2, dumped 3, flat 0, open 0 (mixed)
+  - ran: BF up to 1.91x  
+    CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
+  - ran: ezra up to 1.85x  
+    CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
+- dev share over 1%: blocked 5, ran 1, dumped 4, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
-- vamp / copycat: blocked 5, ran 1, dumped 4, flat 0, open 0 (saving losses: keep it)
-  - ran: BCAT up to 1.57x  
-    CA `BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH`
 
 ## Daily review (2026-12-13, claude-opus-5-5)
 No part of the data shows a profit after costs. All 168 settled coins averaged -7.2% net. Each setup and each stage was negative, from -4.8% to -10.0%. Before costs the simple plan made only about +2.2% (31% hit 1.5x first × +50%, minus 66.7% stopped × -20%). The estimated 9.4% round-trip cost on a $10 buy takes all of that and more. To break even at that cost, about 42% of coins would need to hit 1.5x before -20%. We saw 31%, with a 95% range of roughly 24–38%, so not breaking even is a fairly safe conclusion even at this sample size. I can't compare the routine model's would-buys with its passes, because it made zero would-buys in 24h. The 72 coins it reviewed and passed did worse than the 95 that failed the checklist (27.8% vs 33.7% ran; -10.0% vs -4.8% net). That 6-point gap is less than one standard error, so it's noise, not proof that either filter is wrong.
@@ -185,11 +187,11 @@ Meta: fresh absurdist pump.fun jokes under an hour old are the only group pullin
 ## Moving most in its scans, last 30 min (1h volume)
 - MiaoMiao: $143,556 1h vol, $32,636 mcap, +30% 1h  
   CA `6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump`
-- NoV: $60,128 1h vol, $3,033 mcap, -87% 1h  
-  CA `6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt`
 - BRUME: $48,780 1h vol, $87,704 mcap, -34% 1h  
   CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
-- NoV: $32,810 1h vol, $1,976 mcap, -92% 1h  
-  CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- EPEP: $29,493 1h vol, $47,977 mcap, +106% 1h  
-  CA `6dULNa8LGuqRSbK4A3Vjn97ei47hTrM67nKb5UrMhkHS`
+- NoV: $25,302 1h vol, $2,359 mcap, -80% 1h  
+  CA `6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt`
+- uma: $19,088 1h vol, $2,048 mcap, -91% 1h  
+  CA `28nmdUS2PxJc9EETycPTxLw8MJ2ZTLSx543kdmo5pump`
+- uTHIN: $17,317 1h vol, $7,795 mcap, +336% 1h  
+  CA `7MFoHgMMGUTZib5D91WNGMWYuehthGhiDUpvzNZGpump`
