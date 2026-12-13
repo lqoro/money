@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T09:33:19Z (paper trading, never real money)
+Updated 2026-12-13T09:48:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3479 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 57 coins being followed, 3483 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-13T09:33:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:32Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 09:47Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:39Z hacked (MIGRATED, $195,200 mcap, $709 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
+- 09:34Z Crocothy (FINAL_STRETCH, $13,338 mcap, $29,659 5m vol): PASS at conviction 3, PASS — chasing spike: +544% in 5m at 12x the hourly pace, in a 7-copy same-ticker field with no radar mention and no catalyst. Wait for a retrace and a printed higher low, or pass. (V1, V6, V13)  
+  CA `29D5jpQgwhyDKj8FtABjj56b96P5rAtQ8f4J6pxBpump`
 - 09:23Z zk256 (MIGRATED, $144,046 mcap, $51,587 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
   CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
 - 09:19Z PULSE (MIGRATED, $274,535 mcap, $4,652 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-13T09:33:19Z (paper trading, never real money)
   CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
 - 08:34Z PULSE (MIGRATED, $101,951 mcap, $26,920 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
-- 08:10Z VOID (FINAL_STRETCH, $19,865 mcap, $10,890 5m vol): PASS at conviction 3, PASS. Pump.fun copy in a 7-coin "void" field, the leader isn't this one, and it's already up 1055% in an hour (V6, V13).  
-  CA `8TAGeQW3uBewNS6KiNSJc8wzLTgjya8JbkbsER1cpump`
-- 08:08Z Poppy (DIP, $232,982 mcap, $2,971 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
-- near the high / chasing: blocked 19, ran 3, dumped 13, flat 3, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 3, dumped 14, flat 3, open 0 (saving losses: keep it)
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
@@ -195,9 +195,9 @@ Trencher, 2026-12-13. The movers are quiet. The top 5-minute volume in scan_move
   CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
 - PULSE: $374,869 1h vol, $281,421 mcap, +1061% 1h  
   CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
-- Tuzki: $93,348 1h vol, $2,373 mcap, -90% 1h  
-  CA `seGFgVbBErLR8Cz9AQ4J9EuFJ8ZsVsGQTb8HGVypump`
-- Uni: $57,175 1h vol, $38,224 mcap, +53% 1h  
-  CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
-- AppInu: $52,363 1h vol, $7,779 mcap, +43% 1h  
+- AppInu: $52,075 1h vol, $5,104 mcap, -26% 1h  
   CA `A9oxnk6o5bErSLpZWXKAjnvPuGhoAVT2eGnxjrZ7gamf`
+- WAHA: $35,419 1h vol, $3,773 mcap, +129% 1h  
+  CA `7upa3ZgctPL7QNaXfaZ3F73JJjekbHQo9xnSarPopump`
+- Crocothy: $29,659 1h vol, $13,338 mcap, +544% 1h  
+  CA `29D5jpQgwhyDKj8FtABjj56b96P5rAtQ8f4J6pxBpump`
