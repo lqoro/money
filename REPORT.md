@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T15:51:18Z (paper trading, never real money)
+Updated 2026-12-13T16:06:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3540 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
+- Watch log: 32 coins being followed, 3543 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-13T15:51:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:50Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 16:06Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:03Z wizardcat (DIP, $50,171 mcap, $3,473 5m vol): PASS at conviction 2, PASS: Wizard Cat is a 19-day-old cat coin with a dead-story meta, $3.5k 5m volume and no printed higher low. Blocker "dead story" (V1, V6).  
+  CA `6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump`
+- 15:56Z MiaoMiao (FINAL_STRETCH, $15,723 mcap, $5,298 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
+  CA `6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump`
 - 15:46Z NoV (FINAL_STRETCH, $13,685 mcap, $17,807 5m vol): PASS at conviction 2, PASS: split crowd. 25 NoV copies share the ticker, a 4-network bundle cluster holds 9.8%, and the coin is 13 min old and 35% off a spike with no printed higher low. Farm-shaped (V1, V3, V6, V13).  
   CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
 - 15:40Z hacked (MIGRATED, $163,224 mcap, $430 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -92,14 +96,10 @@ Updated 2026-12-13T15:51:18Z (paper trading, never real money)
   CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
 - 14:40Z hacked (MIGRATED, $143,955 mcap, $642 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 14:20Z zk256 (MIGRATED, $136,604 mcap, $2,038 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
-- 14:08Z BIRD (FINAL_STRETCH, $13,531 mcap, $14,581 5m vol): PASS at conviction 3, PASS: not the leader of a 16-copy "Nietzschean Bird" field, zero outside buzz, 16 minutes old after a +485% hour. Split crowd (V1, V3).  
-  CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 4, dumped 49, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 4, dumped 48, flat 2, open 1 (saving losses: keep it)
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
@@ -183,13 +183,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 Meta is thin: only two fresh pump.fun coins are trading real 5-minute volume. The crawler's numbers don't match scan_movers (BIRD shows $1.5k 5m, not $14.6k; BURN shows $7 with 0% buys, not $8k with 65%; FUCKOFF isn't in the movers at all), so I'm using scan_movers and treating FUCKOFF as unverified. The one theme with real buyers is fresh absurdist pump.fun memes under an hour old: Memecoin Maker (MM, 0h old, $14.3k mcap, $16.8k 5m, 69% buys, +636% in the hour, all of it from the last five minutes) and Vibed (0.4h, $51k mcap, 59% buys, but only $3.1k 5m). Philosophy, cat and animal names (DAEMON, Pumegle, Mymo) and the 11-to-20-hour-old coins (MORPH, CRAP, WISP) are fading, with 5m volume under $1k. The Trump dinner and gala news has no coin in the movers, so it isn't the trade. Setups to research: MM, only if the launch spike holds above $10k 5m and doesn't stall in the 30-40k zone, with holder, dev and bundle checks still pending before any entry. Vibed fails the $10k 5m bar until volume returns, and BIRD fails it at $1.5k. Not quiet overall, but narrow: two coins carry the volume.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BRUME: $80,599 1h vol, $141,211 mcap, +42% 1h  
-  CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
 - NoV: $55,293 1h vol, $13,685 mcap, +699% 1h  
   CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
+- Vibed: $44,342 1h vol, $45,479 mcap, +7% 1h  
+  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
 - MM: $42,416 1h vol, $1,908 mcap, -2% 1h  
   CA `DiMah4i8u7EiYJXYLDiVrqtCTrTK2UDgCRsK1JMxpump`
-- BIRD: $41,957 1h vol, $20,325 mcap, -8% 1h  
-  CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
-- FUCKOFF: $36,465 1h vol, $13,972 mcap, -51% 1h  
-  CA `6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo`
+- TAOTAO: $33,092 1h vol, $7,124 mcap, +149% 1h  
+  CA `EwSDgNvnUBvneAwfNNM2d1WxNaP8WEuATwVEVe7Upump`
+- penisguy: $31,807 1h vol, $2,824 mcap, +50% 1h  
+  CA `28ngVnoVG4ss7TivaYENFw8t2nXRYA23bB82jv4Apump`
