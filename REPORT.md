@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T06:01:45Z (paper trading, never real money)
+Updated 2026-12-13T06:16:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
-- Watch log: 89 coins being followed, 3427 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 86 coins being followed, 3432 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-13T06:01:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:00Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 06:16Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:13Z CHEWNALD (DIP, $644,537 mcap, $19,440 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.53x the hour's pace, under 0.6x)  
+  CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
+- 06:09Z CBUCKS (DIP, $2,379,374 mcap, $2,056 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 05:45Z -‿- (FINAL_STRETCH, $12,707 mcap, $12,543 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `2GGinycBPP13ABMyeXY7BFxZYyc5Y27mLnjhUFzepump`
 - 05:34Z hacked (DIP, $171,880 mcap, $449 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -92,14 +96,10 @@ Updated 2026-12-13T06:01:45Z (paper trading, never real money)
   CA `8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM`
 - 05:09Z Fatcoin (MIGRATED, $86,098 mcap, $3,162 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and the ticker is a 22-copy field with a dead theme. Blocker: "flow below pace" (V1, V6).  
   CA `593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK`
-- 05:08Z Scroll (FINAL_STRETCH, $12,946 mcap, $26,357 5m vol): PASS at conviction 2, PASS: a copy in a vamp field, not the leader. SCROLL leads the "scroll/trench" theme on 5m volume. This one printed +373% in about 3 minutes with no socials, no site and nothing on the radar (V1, V6, V13).  
-  CA `tHW91YNCNGsvLVoZe1PEuEfgUEV2yDPKczMQsTmpump`
-- 05:05Z João (MIGRATED, $60,391 mcap, $8,610 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 7, dumped 44, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 7, dumped 44, flat 1, open 3 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
@@ -120,11 +120,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
-- bundles over the line: blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
-  - ran: memecoins up to 1.6x  
-    CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-  - ran: pain up to 1.82x  
-    CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
 - near the high / chasing: blocked 18, ran 3, dumped 12, flat 3, open 0 (saving losses: keep it)
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
@@ -132,29 +127,30 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
+- bundles over the line: blocked 18, ran 1, dumped 17, flat 0, open 0 (saving losses: keep it)
+  - ran: pain up to 1.82x  
+    CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
 - RugCheck danger: blocked 17, ran 2, dumped 14, flat 1, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- falling knife (code): blocked 15, ran 3, dumped 9, flat 1, open 2 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 9, flat 1, open 3 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: パンチ up to 1.72x  
     CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- thin 5m volume: blocked 9, ran 0, dumped 7, flat 2, open 0 (saving losses: keep it)
 - other: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
-- dev share over 1%: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 0, dumped 7, flat 1, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
-  - ran: CHEWNALD up to 1.72x  
-    CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
 
 ## Daily review (2026-12-12, claude-opus-5-5)
 Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% net, and every setup and every stage is negative. Even before costs the simple plan loses about 2.3%, because only 23.4% of coins reach 1.5x before -20%. With a 9.2% round trip the plan needs about 42% of coins to hit 1.5x first just to break even. With n=192 the 95% band on the overall net is roughly ±4 points, so "it loses" is about as solid as this data gets. Every sub-bucket under ~30 coins (DIP at -7.9%, for example) can't be told apart from noise. Nobody can say whether the routine model's would-buys beat its passes: it made zero would-buys in 24h (would_buy n=0). The 83 coins it passed on did exactly as badly as the 108 checklist failures (-11.8% net each). The passed coins also ran less (hit 2x 15.7% vs 25.0%), so the brain is filtering out volatility in both directions, not finding winners.
@@ -192,16 +188,16 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but the meta is thin and mostly puns on bigger names. CHEWNALD (Trump-name derivative, $24.7k 5m, 66% buys, $860k mcap) and Beatcoin (BTC pun, 93% buys, $5.2k 5m) are the puns drawing buyers, with cat puns (CTO 80% buys, Faucat 59%) behind them but under $10k 5m. The Trump-name lane has the only real money, and the parent $TRUMP story is fading on record-low headlines, so CHEWNALD lives only while its own volume holds. Santa is fading (Gooning Santa -50% in an hour on $7k 5m, Santa's Sack dead at $16), and MMM is a six-minute-old launch with $45k of 5m volume and no narrative yet, so that's churn, not meta. Setups to research, no entry: CHEWNALD (check original vs vamp), and Beatcoin or Faucat only if they clear $10k 5m. Crawler errors I'm not using: it says five coins clear $10k 5m (the array has two, CHEWNALD and MMM), Fatcoin at $13.4k (array: $9 5m, dead), and CHEWNALD +727% (array: +148%). Holder, dev and bundle checks run on each before any buy.
+Meta: the trenches are churning, not running one story. Holiday puns (Gooning Santa, JEWDOLPH) are fading, with Gooning Santa down 98% in an hour and no 5m volume. Big-name puns (BITPENGU, Beatcoin, Cat Take Over) are dead or dying, with 5m volume near zero and 1h moves of -92% to -100%. Face and emoticon tickers (Pumpfun Smiley, $12.9k mcap, $7.9k 5m, +253% in 1h) are rising but still under the $10k 5m bar. BeatMeat (MEAT, six minutes old, $21.6k 5m, 59% buys, +376% in 1h) is the only mover clearing $10k 5m, so it's a research candidate only: check original vs vamp of Beatcoin, then holders, dev and bundles before any entry. CHEWNALD is not in the mover array, so I can't research it from this data, and the Trump-name lane looks like it's fading on record-low headlines. JEWDOLPH's name is hate-coded, so it's a pass regardless of its numbers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- João: $97,111 1h vol, $1,452 mcap, -99% 1h  
-  CA `DrrM7nxWwiGL7TSL3nUJbT9JGde6WQRVsXzZchxepump`
-- FAUCAT: $84,860 1h vol, $105,850 mcap, -18% 1h  
-  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
-- Scroll: $73,347 1h vol, $2,765 mcap, +1% 1h  
-  CA `tHW91YNCNGsvLVoZe1PEuEfgUEV2yDPKczMQsTmpump`
-- PULSE: $52,559 1h vol, $12,282 mcap, +90% 1h  
-  CA `CMnDwBKAVC6i96jGDqF8QCVdynNqvy3qVtwpf3jypLse`
+- CHEWNALD: $431,787 1h vol, $674,451 mcap, -25% 1h  
+  CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
+- ZKCOIN: $240,150 1h vol, $26,855 mcap, +14% 1h  
+  CA `B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd`
 - Floor: $45,694 1h vol, $89,195 mcap, +4% 1h  
   CA `8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM`
+- MEAT: $30,977 1h vol, $5,477 mcap, +222% 1h  
+  CA `G8vKacSXtBGFbp9wrgKoZt5fprjBZF1W1i92ve2gpump`
+- Scroll: $22,194 1h vol, $2,837 mcap, -59% 1h  
+  CA `tHW91YNCNGsvLVoZe1PEuEfgUEV2yDPKczMQsTmpump`
