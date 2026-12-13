@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T22:39:57Z (paper trading, never real money)
+Updated 2026-12-13T22:55:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3577 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3578 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-13T22:39:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:39Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 22:54Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:49Z PUNCH (MIGRATED, $227,550 mcap, $2,193 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 - 22:33Z BROK (DIP, $392,640 mcap, $13,086 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.42x the hour's pace, under 0.6x)  
   CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
 - 22:32Z Susanito (FINAL_STRETCH, $12,055 mcap, $6,375 5m vol): PASS at conviction 4, PASS: 16-minute-old pump.fun joke, 5m flow $6.4k under the $10k bar, four bigger same-ticker coins, no printed structure. Clean holders don't make it a trade (V1, V6, V13).  
@@ -94,12 +96,10 @@ Updated 2026-12-13T22:39:57Z (paper trading, never real money)
   CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
 - 21:39Z Susanito (FINAL_STRETCH, $18,289 mcap, $4,889 5m vol): PASS at conviction 2, PASS: the susanito theme is running at 0.08x its hourly pace, 5m flow is $4.9k under the $10k bar, and it's one of five same-ticker coins. Nothing here to ride (V1, V6, V13).  
   CA `4gwZpCh8bdUvE4uAqXcuTGEYkgcX4BEiNsuW6qsspump`
-- 21:39Z TOKEN (DIP, $38,359 mcap, $2,087 5m vol): PASS at conviction 2, PASS — generic-word ticker ("TOKEN") in a 16-copy field with no story, 5m flow at $2.1k and sellers on top. Blocker: "dead story" plus "no catalyst" on a bottom buy. (DIP rule, V1, V13)  
-  CA `AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 5, dumped 46, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 5, dumped 45, flat 2, open 0 (saving losses: keep it)
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- flow below pace: blocked 28, ran 2, dumped 25, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 27, ran 2, dumped 24, flat 1, open 0 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -183,9 +183,9 @@ The trenches are trading fresh pump.fun one-liner jokes and slang, not the web's
   CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
 - SI: $256,236 1h vol, $135,990 mcap, +138% 1h  
   CA `CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump`
-- CALLDROP: $149,095 1h vol, $1,863 mcap, -92% 1h  
+- CALLDROP: $107,797 1h vol, $1,838 mcap, -93% 1h  
   CA `2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump`
-- MAKER: $59,938 1h vol, $2,166 mcap, -91% 1h  
-  CA `B4hwAYBxe2ADVCC3oijEWvQuTGKm5suzoJBTh8NMpump`
-- Snowloop: $59,296 1h vol, $10,420 mcap, -55% 1h  
+- BITCAT: $79,362 1h vol, $47,351 mcap, +51% 1h  
+  CA `8WCp1tuMZDSywUNraVEi3E1RgFGKfQQPiuhQqccjETCH`
+- Snowloop: $62,209 1h vol, $10,161 mcap, -56% 1h  
   CA `5X5UVN3jnwmvKYV5vUYqSbKp7R3rn6uQrj7znMBapump`
