@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T01:13:57Z (paper trading, never real money)
+Updated 2026-12-13T01:29:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 245 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3386 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 244 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3387 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-13T01:13:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:13Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 01:28Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:22Z Anticipate (FINAL_STRETCH, $16,143 mcap, $24,300 5m vol): REJECT, Dev holds 1.3% (>1%) (V13, V17)  
+  CA `H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump`
+- 01:20Z RETURN (DIP, $73,441 mcap, $8,771 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.45x the hour's pace, under 0.6x)  
+  CA `DdLy7GmyFbRoXNt5YCCGe6VF5hTs7gTmLp6PdnQQnMs9`
+- 01:20Z BEPE (MIGRATED, $667,959 mcap, $11,590 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.36x the hourly average), and the project site says "CA TBA" instead of showing this contract. Crowded beat-family meta. (V1, V3, V13)  
+  CA `DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump`
 - 01:11Z Catemas (FINAL_STRETCH, $13,977 mcap, $13,357 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `BbDpeco82944tEwZ613dcr43LCKMSEDvnN8A91Yrpump`
 - 01:05Z DECINTERN (MIGRATED, $101,943 mcap, $2,843 5m vol): PASS at conviction 3, PASS: flow at 0.47x hourly pace, no printed higher low, and the bottom-buy gate fails on narrative and theme volume. Pass, not probe. (V1, V6, V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-13T01:13:57Z (paper trading, never real money)
   CA `9Yhb7KbLmQhwK7Z9K11DUtqWiLu49uo888zhCTr2pump`
 - 00:51Z CTO (MIGRATED, $36,961 mcap, $5,072 5m vol): PASS at conviction 2, PASS: bottom buy with the theme at 0.19x pace, 5m flow at 0.24x hourly, and no X, site or GitHub to check. Blocker: "flow below pace" + "bottom buy, theme dead". Farm-shaped crowd. (V1, V6, V13)  
   CA `Gr28gxj3ZJwRQ5j2LofVJumkuiU6gmo1q9xzsgCEWN5d`
-- 00:35Z RETURN (MIGRATED, $81,192 mcap, $12,943 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
-  CA `DdLy7GmyFbRoXNt5YCCGe6VF5hTs7gTmLp6PdnQQnMs9`
-- 00:34Z BEPE (MIGRATED, $510,156 mcap, $67,764 5m vol): PASS at conviction 3, PASS. Target too close: the prior high is 1.14x away, no printed higher low, 22 minutes old, and six tickers share the name. (V1, V6, V13)  
-  CA `DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump`
-- 00:33Z CONCENTRIC (MIGRATED, $314,210 mcap, $8,906 5m vol): PASS at conviction 2, PASS — 5m flow is 0.43x its hourly pace and it's one of 22 copies splitting the crowd. No catalyst, and the chart is sawtooth. (V1, V3, V13)  
-  CA `AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 7, dumped 48, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 48, flat 0, open 2 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
-- flow below pace: blocked 37, ran 7, dumped 26, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 37, ran 7, dumped 25, flat 2, open 3 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
-- falling knife (code): blocked 16, ran 3, dumped 11, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 3, dumped 11, flat 1, open 2 (saving losses: keep it)
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
   - ran: パンチ up to 1.51x  
@@ -144,14 +144,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
   - ran: pain up to 1.82x  
     CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
+- dev share over 1%: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+  - ran: DOUBLE up to 1.67x  
+    CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
 - other: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
-- dev share over 1%: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
-  - ran: DOUBLE up to 1.67x  
-    CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
 - thin 5m volume: blocked 6, ran 1, dumped 3, flat 2, open 0 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
@@ -195,13 +195,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 The meta on scan_movers is the beat/heartbeat wordplay family: BEPE ($529k mcap, +570% 1h, $73k 5m, 62% buys), Beatcoin/BTC ($230k, 69% buys), HeartBeat Christmas/BEATMAS ($86k, 65% buys) and Heartbeat Cat/BEATCAT ($568k, 72% buys, but -23% 1h). That is the only theme with real hourly volume across four coins, and it's rising, though BEATCAT is starting to fade. Cat is mixed: CTO (Cat Takeover, $40k, +74% 1h, 70% buys) has buyers but only $4.4k on the 5-minute, under the $10k we want. The death and joke names are fading: TERRA, AVALANCHE (-93%), GROW (zero buys in 5m) and SOVRA (-82%) are dead, and the Trump dinner headlines aren't showing up in the movers at all. Setups to research, not buy: BEPE and RETURN ($83k, $16k 5m, 61% buys, +235%) pass the migrated screen, so each needs a first dip that holds with buys above 50% plus holder, dev and bundle checks before any entry; BTC needs a right-token check because its ticker collides with Bitcoin; BURNT ($16k mcap, $29k 5m, +882%, minutes old on pump.fun) is a curve-stage watch, not a snipe. The crawler's BOOM, HEARTBALL and DECINTERN names are not in the scan array, so I'm treating them as unverified and not using them.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- BEPE: $388,335 1h vol, $681,967 mcap, +68% 1h  
+  CA `DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump`
 - BTC: $287,378 1h vol, $230,199 mcap, +355% 1h  
   CA `647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump`
-- BEATMAS: $276,686 1h vol, $85,953 mcap, +195% 1h  
-  CA `8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump`
-- CTO: $258,206 1h vol, $40,071 mcap, +74% 1h  
-  CA `Gr28gxj3ZJwRQ5j2LofVJumkuiU6gmo1q9xzsgCEWN5d`
-- BOOM: $172,268 1h vol, $1,250 mcap, -100% 1h  
-  CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
+- RETURN: $234,111 1h vol, $71,921 mcap, +284% 1h  
+  CA `DdLy7GmyFbRoXNt5YCCGe6VF5hTs7gTmLp6PdnQQnMs9`
 - BEATCAT: $79,728 1h vol, $568,325 mcap, -23% 1h  
   CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
+- DECINTERN: $70,319 1h vol, $101,533 mcap, +9% 1h  
+  CA `GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump`
