@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T03:15:21Z (paper trading, never real money)
+Updated 2026-12-13T03:30:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 244 routine calls and 0 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 3397 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 242 routine calls and 0 plan-limit hits in 48h
+- Watch log: 78 coins being followed, 3401 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-13T03:15:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:14Z: 4 coins, 4 with pairs, 2 passed the market filters, 2 researched
+- 03:30Z: 5 coins, 5 with pairs, 2 passed the market filters, 2 researched
 
 ## Coins it looked at, and why it passed
+- 03:30Z Floor (DIP, $69,327 mcap, $3,590 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
+  CA `8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM`
+- 03:30Z TB (FINAL_STRETCH, $17,934 mcap, $41,354 5m vol): PASS at conviction 3, PASS: 2 minutes old, up 235% on 5m, and the project's site doesn't show this CA. That's a launch pump, not a thesis (V1, V13).  
+  CA `7EP9isysHWtVJBAE1yN8kWwekXdk3qcnSyh9o7Vmpump`
+- 03:18Z AMM (MIGRATED, $37,475 mcap, $22,562 5m vol): PASS at conviction 2, PASS: AMM is a 2-minute-old pump.fun copy in an 18-coin vamp field, up 50% in 5m with sells outnumbering buys, and its site doesn't show this CA. Blockers: "too new", "chasing spike", "no higher low", "split crowd". (V1, V3, V6)  
+  CA `7GyNaTLGakFdo9nPyFwSqsr371AsYZkNZQNYjSPwpump`
+- 03:15Z BTC (MIGRATED, $282,429 mcap, $4,309 5m vol): PASS at conviction 2, PASS: Beatcoin is a 21-copy vamp field at 5m flow below pace, 5m volume under $10k, and the site is 5 hours old without the CA. Blockers: flow below pace, no breakout, thin 5m volume, bottom buy with no catalyst.  
+  CA `647AbjEoCWNpC7cQemhfAFC2hUaXcZBZ9WX61WSJpump`
 - 03:14Z xQc (MIGRATED, $317,573 mcap, $1,570 5m vol): REJECT, 5m volume $1,570 is dead (<$2,000) (V1)  
   CA `7rrUHfQ2ZfDpHom65wDecGn2FZGUsZ4EZRPt5Jynpump`
 - 03:14Z RAGEPROMPT (DIP, $62,333 mcap, $22,489 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -88,18 +96,10 @@ Updated 2026-12-13T03:15:21Z (paper trading, never real money)
   CA `F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump`
 - 03:02Z TRUMPMAS (DIP, $276,031 mcap, $2,827 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.20x the hour's pace, under 0.6x)  
   CA `C2muMLpuXAP7tTsuXnUypG41bPHvrNrmZDKFn79Xpump`
-- 02:52Z Anticipate (DIP, $54,090 mcap, $7,499 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.30x the hour's pace, under 0.6x)  
-  CA `H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump`
-- 02:50Z BEPE (DIP, $534,323 mcap, $50,173 5m vol): PASS at conviction 3, PASS — bottom buy with no catalyst, the project site shows "CA TBA", and 3.9x hourly volume is a spike, not a pullback. Blockers: "no catalyst", "no higher low", "chasing spike" (V1, V6, V13).  
-  CA `DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump`
-- 02:45Z Floor (MIGRATED, $93,929 mcap, $30,238 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM`
-- 02:41Z MORPH (MIGRATED, $47,726 mcap, $1,840 5m vol): REJECT, 5m volume $1,840 is dead (<$2,000) (V1)  
-  CA `797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 6, dumped 46, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 45, flat 1, open 1 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
-- too new / sniping: blocked 28, ran 5, dumped 23, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 30, ran 5, dumped 23, flat 0, open 2 (saving losses: keep it)
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
-- RugCheck danger: blocked 21, ran 1, dumped 14, flat 1, open 5 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 1, dumped 14, flat 1, open 4 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
 - near the high / chasing: blocked 18, ran 3, dumped 12, flat 3, open 0 (saving losses: keep it)
@@ -130,16 +130,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- bundles over the line: blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
-  - ran: memecoins up to 1.6x  
-    CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
-  - ran: pain up to 1.82x  
-    CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
-- falling knife (code): blocked 16, ran 2, dumped 10, flat 1, open 3 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 2, dumped 10, flat 1, open 4 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: パンチ up to 1.72x  
     CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
+- bundles over the line: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
+  - ran: memecoins up to 1.6x  
+    CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
+  - ran: pain up to 1.82x  
+    CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
 - thin 5m volume: blocked 9, ran 1, dumped 4, flat 2, open 2 (saving losses: keep it)
   - ran: SKETCHY up to 1.77x  
     CA `GPR5AEz8mY3zbB5qfx5mNWGGG78oBWB5o5tddAVYgrxV`
@@ -191,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 The meta on scan_movers is animal and wordplay memes riding Penguin and Pepe-style jokes, with holiday puns as a weaker second cluster. Bitcoin Penguin (BITPENGU, $52k 5m, 91% buys, 0.2h old) and Beat Pepe (BEPE, $50k 5m, 63% buys, 2.6h old) are the only big, established-looking movers with real buyers, and Floor and entropy ($33k 5m each) are too new to trust yet. Holiday puns are split: Trumpmas has 87% buys but only $2.9k 5m, and Trump-name attention is fading after the dinner headlines. The death and crap jokes (CRAP, crackcoin, GIFT, Cryptillion, BEATMAS) are under $1k 5m and fading. Setups to research, no entry yet: BITPENGU only on a pullback that holds and reclaims, since it's up 355% in an hour, and BEPE once I confirm it's the original and not a vamp. I'm ignoring the crawler's xQc, RAGEPROMPT, Beatcoin and Cat coins because they aren't in the scan array, and I'm passing on Jewdolph because its name is a slur-adjacent pun. Not quiet: four coins clear the $10k 5m bar.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Anticipate: $296,484 1h vol, $38,229 mcap, -35% 1h  
-  CA `H4Sewz1gkyFZPMVgfsq7k7akpSExNjwYBUbAvwPHpump`
+- Floor: $288,873 1h vol, $68,633 mcap, +194% 1h  
+  CA `8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM`
 - RAGEPROMPT: $250,235 1h vol, $64,477 mcap, +6% 1h  
   CA `3WXvpADDW4fP15mdZHiviPYUDD8iMZmB8i7ims7ypump`
 - BITPENGU: $248,014 1h vol, $363,248 mcap, +355% 1h  
   CA `F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump`
 - TRUMPMAS: $171,400 1h vol, $277,605 mcap, -26% 1h  
   CA `C2muMLpuXAP7tTsuXnUypG41bPHvrNrmZDKFn79Xpump`
-- BEPE: $155,993 1h vol, $534,193 mcap, +29% 1h  
-  CA `DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump`
+- CHEWNALD: $97,359 1h vol, $124,096 mcap, +418% 1h  
+  CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
