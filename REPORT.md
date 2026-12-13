@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T21:23:55Z (paper trading, never real money)
+Updated 2026-12-13T21:39:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 39 coins being followed, 3571 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 40 coins being followed, 3572 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-13T21:23:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:23Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 21:38Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 21:39Z TOKEN (DIP, $38,359 mcap, $2,087 5m vol): PASS at conviction 2, PASS — generic-word ticker ("TOKEN") in a 16-copy field with no story, 5m flow at $2.1k and sellers on top. Blocker: "dead story" plus "no catalyst" on a bottom buy. (DIP rule, V1, V13)  
+  CA `AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump`
+- 21:37Z Discipline (FINAL_STRETCH, $20,015 mcap, $28,745 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
+  CA `yPKdGNBD41vWouG1Dp6cMF1oLtAc9eN4TeUEmz3pump`
 - 21:21Z xQc (DIP, $99,146 mcap, $6,795 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.24x the hour's pace, under 0.6x)  
   CA `2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump`
 - 21:11Z Vibed (MIGRATED, $102,987 mcap, $2,711 5m vol): PASS at conviction 3, PASS — 7% off the high, 5m flow $2.7k under the $10k bar, 13-copy vamp field, no printed higher low. Chasing a thin bounce with holders unverified (V1, V6, V13).  
@@ -92,14 +96,10 @@ Updated 2026-12-13T21:23:55Z (paper trading, never real money)
   CA `2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump`
 - 20:31Z STARKY (MIGRATED, $32,910 mcap, $7,148 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
   CA `BiqKFx4AKjqoY6oQjLKb6HeCpphiv8LSwNfmTACVu9sj`
-- 20:30Z Promptoor (FINAL_STRETCH, $18,870 mcap, $5,835 5m vol): PASS at conviction 3, PASS: chasing a spike. Last 5m candle +29%, price 12x off the hour low, 11 same-name copies, top 10 at 24.2%, 5m flow $5.8k under the $10k bar (V1, V6, V13).  
-  CA `41z8N6SSs7wXmkg8MxDF84C588UcJdZKeLYFtCDcpump`
-- 20:20Z AUGHHH (MIGRATED, $30,234 mcap, $13,507 5m vol): PASS at conviction 3, PASS — AUGHHH is 11 minutes old, still bleeding off its $43k bond spike with no printed higher low, and it's one of 25 copies of the same ticker with a 4.8% bundle cluster. Blocker: "too new" + "no catalyst" (V1, V6, V13).  
-  CA `BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 4, dumped 45, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 4, dumped 45, flat 2, open 1 (saving losses: keep it)
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
@@ -133,12 +133,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- bundles over the line: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
-- dev share over 1%: blocked 6, ran 1, dumped 4, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 9, ran 0, dumped 8, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 6, ran 0, dumped 5, flat 0, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
 - falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 0, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 5, ran 0, dumped 5, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-13, claude-opus-5-5)
 No part of the data shows a profit after costs. All 168 settled coins averaged -7.2% net. Each setup and each stage was negative, from -4.8% to -10.0%. Before costs the simple plan made only about +2.2% (31% hit 1.5x first × +50%, minus 66.7% stopped × -20%). The estimated 9.4% round-trip cost on a $10 buy takes all of that and more. To break even at that cost, about 42% of coins would need to hit 1.5x before -20%. We saw 31%, with a 95% range of roughly 24–38%, so not breaking even is a fairly safe conclusion even at this sample size. I can't compare the routine model's would-buys with its passes, because it made zero would-buys in 24h. The 72 coins it reviewed and passed did worse than the 95 that failed the checklist (27.8% vs 33.7% ran; -10.0% vs -4.8% net). That 6-point gap is less than one standard error, so it's noise, not proof that either filter is wrong.
@@ -181,11 +181,11 @@ The meta is a thin AI-persona cluster plus one-joke pump.fun launches, and most 
 ## Moving most in its scans, last 30 min (1h volume)
 - xQc: $334,795 1h vol, $94,601 mcap, -18% 1h  
   CA `2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump`
-- AUGHHH: $69,683 1h vol, $5,243 mcap, -77% 1h  
-  CA `BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump`
-- STARKY: $54,875 1h vol, $4,812 mcap, -73% 1h  
+- SOLCHY: $52,181 1h vol, $2,400 mcap, -90% 1h  
+  CA `GnvDE6CTwuKV16uasRTbkXGtCEoMavj4NgmvVnhapump`
+- Discipline: $28,745 1h vol, $20,015 mcap, +813% 1h  
+  CA `yPKdGNBD41vWouG1Dp6cMF1oLtAc9eN4TeUEmz3pump`
+- UGR: $27,824 1h vol, $959,781,360 mcap, +6% 1h  
+  CA `abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump`
+- STARKY: $23,923 1h vol, $4,349 mcap, -79% 1h  
   CA `BiqKFx4AKjqoY6oQjLKb6HeCpphiv8LSwNfmTACVu9sj`
-- Network: $39,216 1h vol, $2,344 mcap, -91% 1h  
-  CA `HoqsFQjyr3S4rJtpFWrt6SDTz269g67q6kKXji55pump`
-- SNORP: $31,213 1h vol, $1,930 mcap, +5% 1h  
-  CA `EziYmsayCywiQVts4NHXPwWwxdvQgqKhrCYuBpVapump`
