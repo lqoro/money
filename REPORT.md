@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T20:38:39Z (paper trading, never real money)
+Updated 2026-12-13T20:53:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3567 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
+- Watch log: 37 coins being followed, 3569 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-13T20:38:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:38Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 20:52Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:49Z SOLCHY (FINAL_STRETCH, $15,766 mcap, $14,125 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
+  CA `GnvDE6CTwuKV16uasRTbkXGtCEoMavj4NgmvVnhapump`
+- 20:42Z tokens (FINAL_STRETCH, $13,477 mcap, $15,335 5m vol): PASS at conviction 2, PASS: "tokens" is not the leader of its 6-copy field, has no X, no site and no buzz, and top 10 sit at 24%. Split crowd (V1, V3, V13).  
+  CA `FxZNcLJfs8Phs5zGegbTdomHpSm4shP6jsfKHixZpump`
 - 20:36Z xQc (MIGRATED, $124,267 mcap, $20,903 5m vol): REJECT, LP only 72% burned/locked (V2, V3, V6)  
   CA `2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump`
 - 20:31Z STARKY (MIGRATED, $32,910 mcap, $7,148 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-13T20:38:39Z (paper trading, never real money)
   CA `3zJs19PZR2PcFttiENZdvvv6ky4QMj6Y8FnjG182pump`
 - 19:56Z Charizard (MIGRATED, $41,292 mcap, $11,935 5m vol): REJECT, Top 10 hold 28.3% ex-pool (>25%) (V13)  
   CA `EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump`
-- 19:50Z xQc (MIGRATED, $91,571 mcap, $28,720 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump`
-- 19:33Z Topblast (MIGRATED, $31,357 mcap, $15,659 5m vol): PASS at conviction 2, PASS: chasing a spike a minute after launch. 6% off its own peak, up 27% in 5m, sellers leading, 18 same-name copies, and the site says the engine is offline. Blockers: chasing, chasing spike, too new, no higher low (V1, V6, V13).  
-  CA `gGrZwYqS6imQmKc6ecEz7KdpqLB5Eb6YX1NApD5pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 4, dumped 44, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 4, dumped 44, flat 2, open 2 (saving losses: keep it)
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
-- near the high / chasing: blocked 22, ran 3, dumped 15, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 3, dumped 16, flat 2, open 1 (saving losses: keep it)
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
@@ -133,7 +133,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 13, ran 1, dumped 10, flat 2, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- bundles over the line: blocked 11, ran 0, dumped 11, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 10, ran 0, dumped 10, flat 0, open 0 (saving losses: keep it)
 - falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 0, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 5, ran 0, dumped 5, flat 0, open 0 (saving losses: keep it)
 - dev share over 1%: blocked 5, ran 1, dumped 4, flat 0, open 0 (saving losses: keep it)
@@ -181,11 +181,11 @@ Meta right now is fresh pump.fun launches with creature, character and reaction-
 ## Moving most in its scans, last 30 min (1h volume)
 - xQc: $499,883 1h vol, $124,267 mcap, +413% 1h  
   CA `2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump`
-- Topblast: $137,797 1h vol, $1,452 mcap, -94% 1h  
-  CA `gGrZwYqS6imQmKc6ecEz7KdpqLB5Eb6YX1NApD5pump`
-- DERP: $63,046 1h vol, $123,469 mcap, +362% 1h  
-  CA `Dtf1Lub7L6Y9nxTESnWqQqb7pE3mY2f16PyND4Utpump`
-- AUGHHH: $55,888 1h vol, $30,234 mcap, +29% 1h  
-  CA `BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump`
+- AMPHI: $67,881 1h vol, $1,922 mcap, +17% 1h  
+  CA `3zJs19PZR2PcFttiENZdvvv6ky4QMj6Y8FnjG182pump`
+- Charizard: $65,235 1h vol, $8,412 mcap, -70% 1h  
+  CA `EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump`
+- tokens: $50,869 1h vol, $14,835 mcap, +573% 1h  
+  CA `FxZNcLJfs8Phs5zGegbTdomHpSm4shP6jsfKHixZpump`
 - STARKY: $45,377 1h vol, $32,910 mcap, +43% 1h  
   CA `BiqKFx4AKjqoY6oQjLKb6HeCpphiv8LSwNfmTACVu9sj`
