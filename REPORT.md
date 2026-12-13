@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T07:17:19Z (paper trading, never real money)
+Updated 2026-12-13T07:32:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
-- Watch log: 79 coins being followed, 3445 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 0 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3448 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-13T07:17:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:16Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 07:32Z: 11 coins, 10 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 07:14Z ZKCOIN (MIGRATED, $30,597 mcap, $19,828 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
@@ -99,14 +99,14 @@ Updated 2026-12-13T07:17:19Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 7, dumped 45, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 7, dumped 45, flat 1, open 1 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
-- flow below pace: blocked 36, ran 5, dumped 29, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 36, ran 5, dumped 30, flat 1, open 0 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: BCAT up to 1.57x  
@@ -130,12 +130,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 18, ran 1, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: pain up to 1.82x  
     CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
-- RugCheck danger: blocked 17, ran 2, dumped 13, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 17, ran 3, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- falling knife (code): blocked 16, ran 3, dumped 11, flat 1, open 1 (saving losses: keep it)
+  - ran: zk256 up to 2.06x  
+    CA `Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump`
+- falling knife (code): blocked 16, ran 3, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: パンチ up to 1.72x  
@@ -201,11 +203,11 @@ This is a read, not a buy. No trades placed.
 ## Moving most in its scans, last 30 min (1h volume)
 - ZKCOIN: $123,599 1h vol, $30,597 mcap, -16% 1h  
   CA `B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd`
-- CHEWNALD: $52,468 1h vol, $12,558 mcap, -98% 1h  
-  CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
 - FAUCAT: $41,601 1h vol, $102,741 mcap, -4% 1h  
   CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
 - zk256: $40,383 1h vol, $86,018 mcap, +255% 1h  
   CA `Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump`
-- Fatcoin: $24,644 1h vol, $29,668 mcap, -60% 1h  
+- ZKCOIN: $21,321 1h vol, $1,763 mcap, -39% 1h  
+  CA `Ai9BSvdMFLC3zyezeoGFiNWYBXYCKTYonx3KX9x2pump`
+- Fatcoin: $16,623 1h vol, $33,003 mcap, +0% 1h  
   CA `593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK`
