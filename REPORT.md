@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T22:09:38Z (paper trading, never real money)
+Updated 2026-12-13T22:24:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 41 coins being followed, 3575 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 3575 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-13T22:09:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:08Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 22:24Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:17Z wuf (FINAL_STRETCH, $12,160 mcap, $12,378 5m vol): PASS at conviction 2, PASS: a 4-minute-old pump.fun launch at 12x its hourly pace, no story behind it, and top 10 at 24%. Chasing a launch candle (V1, V6).  
+  CA `EFMCQGuT7uMLVjwDwUkUbeL7rTLZCLYmhk1UtjTUpump`
+- 22:12Z CUM (FINAL_STRETCH, $14,495 mcap, $3,132 5m vol): PASS at conviction 2, PASS — CUM has $3.1k of 5m volume (under the $10k bar), no rising narrative and no catalyst, so the bottom-buy rule blocks it. Blocker: "flow below bar / no catalyst." (V1, V6)  
+  CA `CLTsQzJp5aQhhUcYF84jc6H9vixojmXa9UBnFtaRpump`
 - 22:07Z Vibed (MIGRATED, $125,582 mcap, $7,822 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
   CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
 - 21:54Z CALLDROP (MIGRATED, $70,056 mcap, $52,447 5m vol): PASS at conviction 3, PASS: chasing spike, too new, no higher low. 5m up 72% on 7x hourly pace, 12 min old, 8.6% off its 77k peak. The site doesn't show this CA and the pitch is a callout farm (V1, V3, V7).  
@@ -92,14 +96,10 @@ Updated 2026-12-13T22:09:38Z (paper trading, never real money)
   CA `2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump`
 - 21:11Z Vibed (MIGRATED, $102,987 mcap, $2,711 5m vol): PASS at conviction 3, PASS — 7% off the high, 5m flow $2.7k under the $10k bar, 13-copy vamp field, no printed higher low. Chasing a thin bounce with holders unverified (V1, V6, V13).  
   CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-- 21:06Z PROMPTER (FINAL_STRETCH, $14,418 mcap, $4,134 5m vol): REJECT, Dev holds 3.0% (>1%) (V13, V17)  
-  CA `DXA1nJYYEgwD3DuHPuNsPtPx2kTZprEPQB25263Uig3U`
-- 21:00Z PUNCH (DIP, $188,815 mcap, $3,633 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.8% of supply (>20%) (V17)  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 4, dumped 46, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 5, dumped 46, flat 2, open 0 (saving losses: keep it)
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
@@ -118,12 +118,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
-- near the high / chasing: blocked 21, ran 2, dumped 15, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 3, dumped 16, flat 2, open 1 (saving losses: keep it)
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- RugCheck danger: blocked 17, ran 2, dumped 12, flat 2, open 1 (saving losses: keep it)
+  - ran: Vibed up to 1.51x  
+    CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
+- RugCheck danger: blocked 17, ran 2, dumped 13, flat 2, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -131,7 +133,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- bundles over the line: blocked 9, ran 0, dumped 8, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 8, ran 0, dumped 7, flat 0, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 6, ran 0, dumped 5, flat 0, open 1 (saving losses: keep it)
 - dev share over 1%: blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
@@ -174,16 +176,16 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is a thin AI-persona cluster plus one-joke pump.fun launches, and most of it is fading on 5-minute volume. The only clear riser is the Prompter family: PROMPTER ($14.5k mcap, 18 min old, +745% in an hour, $4.2k 5m, 58% buys) is pumping, xQc the Prompter ($94.6k, $7k 5m, 69% buys) is holding but down 18% in the hour, and Promptoor is dead (-96%, 0% buys). Fading are Charizard Incident (character nostalgia, -90% in the hour, $546 5m), AUGHHH (reaction joke, -77%, $1.3k 5m) and Network (-91%, 27% buys), with SNORP (creature mascot) at $0 5m now. The web's Trump, dinner and fees headlines are not showing up in the flow, and the summary's AUGHHH, Charizard, DERP and SNORP figures don't match the raw rows (AUGHHH is $5.2k mcap, not $30k; DERP and AMPHI aren't in scan_movers at all), so I'm ignoring those numbers. Research only, no buys yet: PROMPTER only on a pullback that holds above $2k 5m with buys above 55%, and xQc only after checking whether the named streamer is tied to the CA, because a real person's name on a coin is a creator-impersonation risk (V3, V13). Holder, dev and bundle checks run on every coin before any size, and the board is active on the hour but thin on 5 minutes, so most of it fails the $10k bar (V1, V6).
+The trenches are trading fresh pump.fun one-liner jokes and slang, not the web's Trump-dinner story. The risers are wuf (+603%, 66% buys, $12.4k 5m), Susanito (+406%, 62% buys, $17.8k 5m) and NOCAP (+213%, 60% buys, $8.4k 5m), all under 12 minutes old, with CALLDROP (a calls-tool name, $71k mcap, $53k 5m, 52% buys) carrying the biggest 5m flow on the board. Fading or dead: Discipline (-90%, 14% buys), SOLCHY (0% buys), testicle (12% buys), and the old Raydium names ZOGE ($1.3M mcap, $620 5m) and PUNCH ($184k, $211 5m). Snowloop and MAKER are down about 63% in the hour on still-large 5m volume with buys stuck near 50%, which means sellers are matching buyers. The AI-persona cluster is PROMPTER ($11.7k, $519 5m, 65% buys) and Vibed ($122k, $7.9k 5m, 73% buys, 7 hours old); the web's PROMPTER figures ($4.2k 5m) don't match the raw row, so I'm using the row. Research now, not buy yet: CALLDROP and Vibed (Vibed is just under the $10k 5m bar), each gated on holder, dev and bundle checks (V1, V6, V13). The fresh jokes are lottery tickets; check them, and don't size one unless the checks come back clean.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BROK: $739,614 1h vol, $599,630 mcap, +23% 1h  
-  CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- CALLDROP: $89,035 1h vol, $71,041 mcap, +200% 1h  
-  CA `2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump`
-- Susanito: $55,271 1h vol, $18,289 mcap, +967% 1h  
-  CA `4gwZpCh8bdUvE4uAqXcuTGEYkgcX4BEiNsuW6qsspump`
-- Snowloop: $47,631 1h vol, $9,094 mcap, +316% 1h  
+- MAKER: $52,349 1h vol, $9,037 mcap, -63% 1h  
+  CA `B4hwAYBxe2ADVCC3oijEWvQuTGKm5suzoJBTh8NMpump`
+- Snowloop: $46,697 1h vol, $8,348 mcap, -64% 1h  
   CA `5X5UVN3jnwmvKYV5vUYqSbKp7R3rn6uQrj7znMBapump`
-- testicle: $33,399 1h vol, $2,278 mcap, -1% 1h  
-  CA `GL5L72AC5QSEaw8rKcpM9ki5gVksMrta7GrugX17pump`
+- Discipline: $32,034 1h vol, $2,392 mcap, -90% 1h  
+  CA `yPKdGNBD41vWouG1Dp6cMF1oLtAc9eN4TeUEmz3pump`
+- Vibed: $26,679 1h vol, $122,020 mcap, +27% 1h  
+  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
+- NOCAP: $22,600 1h vol, $5,163 mcap, +213% 1h  
+  CA `4fEaX3jEVbkAhKeFGcQsdqazgm69jcoT7gNJ8Yatpump`
