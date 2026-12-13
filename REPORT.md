@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T07:47:26Z (paper trading, never real money)
+Updated 2026-12-13T08:02:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3456 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 3457 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-13T07:47:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:46Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 08:01Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:58Z Calypsius (MIGRATED, $122,309 mcap, $5,955 5m vol): PASS at conviction 3, PASS — 6% off a $130k peak, 5m flow under pace, no higher low, six copies of the ticker and no socials. Chasing a spike that already printed (V1, V6).  
+  CA `J4pFK315GUb1CDGGwYV3mLTsE3W7UnvsL5jCfr54pump`
+- 07:53Z zk256 (DIP, $95,935 mcap, $18,652 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
+  CA `Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump`
+- 07:50Z FAUCAT (DIP, $93,935 mcap, $3,784 5m vol): PASS at conviction 2, PASS. Copy of a cat-meta with 18 same-theme coins, the website is a different project's page, and the theme has no catalyst and no pace (V1, V3, V13).  
+  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
+- 07:50Z PULSE (MIGRATED, $107,089 mcap, $61,446 5m vol): PASS at conviction 3, PASS: 16 minutes old, up 341% in an hour, with no printed higher low and a first resistance only 1.12x away. Blocker: no higher low (V1, V6).  
+  CA `BNnXYUYBaJjmnYeBWKHVpdso6dXNKKhoT4C1rLmmpump`
 - 07:42Z ZKOIN (MIGRATED, $62,533 mcap, $21,253 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
   CA `6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump`
 - 07:36Z hacked (MIGRATED, $203,914 mcap, $2,318 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -88,39 +96,31 @@ Updated 2026-12-13T07:47:26Z (paper trading, never real money)
   CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
 - 06:35Z hacked (MIGRATED, $1,007,202 mcap, $815 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 06:27Z Fatcoin (MIGRATED, $45,179 mcap, $6,418 5m vol): PASS at conviction 2, PASS — down 100% from an $848M peak to $45k, outside the 10–60% buy zone. Dead story, vamp field, no higher low. Blocker: "dead story". (V1, V6, V13)  
-  CA `593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK`
-- 06:18Z FAUCAT (DIP, $98,647 mcap, $2,272 5m vol): PASS at conviction 2, PASS — DIP with no catalyst, theme pace 0.82x, and the project site is a different token's page (Heartbeat, $BEAT, 15-day domain). One of 18 copies, not a live story. (V1, V3, V13)  
-  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
-- 06:18Z ZKCOIN (MIGRATED, $50,967 mcap, $10,300 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
-  CA `B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd`
-- 06:13Z CHEWNALD (DIP, $644,537 mcap, $19,440 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.53x the hour's pace, under 0.6x)  
-  CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 6, dumped 45, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 46, flat 1, open 1 (saving losses: keep it)
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
-- flow below pace: blocked 36, ran 5, dumped 30, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 35, ran 5, dumped 29, flat 1, open 0 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: BCAT up to 1.57x  
     CA `BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH`
   - ran: ENSHRINC up to 1.53x  
     CA `8YBqYKgm5juQ3evXWsHzdr99tfGPzm6g6r3TLMaTpump`
-- too new / sniping: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
-- near the high / chasing: blocked 18, ran 3, dumped 12, flat 3, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 19, ran 3, dumped 12, flat 3, open 1 (saving losses: keep it)
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
@@ -130,14 +130,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 18, ran 1, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: pain up to 1.82x  
     CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
-- RugCheck danger: blocked 17, ran 3, dumped 13, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-  - ran: zk256 up to 2.06x  
-    CA `Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump`
-- falling knife (code): blocked 16, ran 3, dumped 12, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: パンチ up to 1.72x  
@@ -203,11 +201,11 @@ This is a read, not a buy. No trades placed.
 ## Moving most in its scans, last 30 min (1h volume)
 - ZKOIN: $636,332 1h vol, $61,932 mcap, +68% 1h  
   CA `6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump`
-- ZKCOIN: $21,330 1h vol, $1,750 mcap, -39% 1h  
-  CA `Ai9BSvdMFLC3zyezeoGFiNWYBXYCKTYonx3KX9x2pump`
-- CRAP: $12,622 1h vol, $67,953 mcap, +9% 1h  
-  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
-- Fatcoin: $11,492 1h vol, $35,591 mcap, +29% 1h  
-  CA `593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK`
-- CHEWNALD: $7,929 1h vol, $1,724 mcap, -35% 1h  
-  CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
+- zk256: $447,370 1h vol, $95,664 mcap, +294% 1h  
+  CA `Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump`
+- PULSE: $249,039 1h vol, $115,784 mcap, +377% 1h  
+  CA `BNnXYUYBaJjmnYeBWKHVpdso6dXNKKhoT4C1rLmmpump`
+- Calypsius: $94,892 1h vol, $121,141 mcap, +272% 1h  
+  CA `J4pFK315GUb1CDGGwYV3mLTsE3W7UnvsL5jCfr54pump`
+- ZKCOIN: $58,018 1h vol, $11,863 mcap, -37% 1h  
+  CA `B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd`
