@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T06:16:56Z (paper trading, never real money)
+Updated 2026-12-13T06:32:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
-- Watch log: 86 coins being followed, 3432 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
+- Watch log: 86 coins being followed, 3435 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-13T06:16:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:16Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:31Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:27Z Fatcoin (MIGRATED, $45,179 mcap, $6,418 5m vol): PASS at conviction 2, PASS — down 100% from an $848M peak to $45k, outside the 10–60% buy zone. Dead story, vamp field, no higher low. Blocker: "dead story". (V1, V6, V13)  
+  CA `593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK`
+- 06:18Z FAUCAT (DIP, $98,647 mcap, $2,272 5m vol): PASS at conviction 2, PASS — DIP with no catalyst, theme pace 0.82x, and the project site is a different token's page (Heartbeat, $BEAT, 15-day domain). One of 18 copies, not a live story. (V1, V3, V13)  
+  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
+- 06:18Z ZKCOIN (MIGRATED, $50,967 mcap, $10,300 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
+  CA `B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd`
 - 06:13Z CHEWNALD (DIP, $644,537 mcap, $19,440 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.53x the hour's pace, under 0.6x)  
   CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
 - 06:09Z CBUCKS (DIP, $2,379,374 mcap, $2,056 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-13T06:16:56Z (paper trading, never real money)
   CA `CMnDwBKAVC6i96jGDqF8QCVdynNqvy3qVtwpf3jypLse`
 - 05:27Z CHEWNALD (DIP, $745,946 mcap, $28,855 5m vol): REJECT, Dev holds 2.4% (>1%) (V13, V17)  
   CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
-- 05:19Z BITPENGU (MIGRATED, $103,011 mcap, $4,832 5m vol): PASS at conviction 1, PASS: BITPENGU is 90% off its $1.05M high, 5m flow is 0.3x pace, and the penguin theme runs at 0.21x pace with no catalyst. A crashed copy in a 9-coin field. (V1, V6, V13)  
-  CA `F2h2yaWQzb9eFP4RAzrDmsQVNL9eDSLgfDSiLfuupump`
-- 05:12Z Floor (MIGRATED, $117,630 mcap, $7,024 5m vol): REJECT, Top 10 hold 33.8% ex-pool (>25%) (V13)  
-  CA `8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM`
-- 05:09Z Fatcoin (MIGRATED, $86,098 mcap, $3,162 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and the ticker is a 22-copy field with a dead theme. Blocker: "flow below pace" (V1, V6).  
-  CA `593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
-- flow below pace: blocked 37, ran 5, dumped 29, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 37, ran 5, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: BCAT up to 1.57x  
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- falling knife (code): blocked 16, ran 3, dumped 9, flat 1, open 3 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 10, flat 1, open 2 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: パンチ up to 1.72x  
@@ -193,11 +193,11 @@ Meta: the trenches are churning, not running one story. Holiday puns (Gooning Sa
 ## Moving most in its scans, last 30 min (1h volume)
 - CHEWNALD: $431,787 1h vol, $674,451 mcap, -25% 1h  
   CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
-- ZKCOIN: $240,150 1h vol, $26,855 mcap, +14% 1h  
+- ZKCOIN: $264,449 1h vol, $48,648 mcap, +107% 1h  
   CA `B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd`
-- Floor: $45,694 1h vol, $89,195 mcap, +4% 1h  
-  CA `8DTHTeyLoJ9Q6k41toibuj9VR1taYgy1rHKs6M6H28tM`
-- MEAT: $30,977 1h vol, $5,477 mcap, +222% 1h  
+- -‿-: $57,242 1h vol, $17,202 mcap, +99% 1h  
+  CA `2GGinycBPP13ABMyeXY7BFxZYyc5Y27mLnjhUFzepump`
+- MEAT: $35,002 1h vol, $1,957 mcap, +15% 1h  
   CA `G8vKacSXtBGFbp9wrgKoZt5fprjBZF1W1i92ve2gpump`
-- Scroll: $22,194 1h vol, $2,837 mcap, -59% 1h  
-  CA `tHW91YNCNGsvLVoZe1PEuEfgUEV2yDPKczMQsTmpump`
+- FAUCAT: $34,412 1h vol, $100,967 mcap, -3% 1h  
+  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
