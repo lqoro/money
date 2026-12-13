@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T21:54:34Z (paper trading, never real money)
+Updated 2026-12-13T22:09:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3573 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 3575 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-13T21:54:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:54Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 22:08Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:07Z Vibed (MIGRATED, $125,582 mcap, $7,822 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
+  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
 - 21:54Z CALLDROP (MIGRATED, $70,056 mcap, $52,447 5m vol): PASS at conviction 3, PASS: chasing spike, too new, no higher low. 5m up 72% on 7x hourly pace, 12 min old, 8.6% off its 77k peak. The site doesn't show this CA and the pitch is a callout farm (V1, V3, V7).  
   CA `2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump`
 - 21:47Z BROK (DIP, $601,345 mcap, $44,109 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
@@ -94,19 +96,17 @@ Updated 2026-12-13T21:54:34Z (paper trading, never real money)
   CA `DXA1nJYYEgwD3DuHPuNsPtPx2kTZprEPQB25263Uig3U`
 - 21:00Z PUNCH (DIP, $188,815 mcap, $3,633 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.8% of supply (>20%) (V17)  
   CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- 20:49Z SOLCHY (FINAL_STRETCH, $15,766 mcap, $14,125 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
-  CA `GnvDE6CTwuKV16uasRTbkXGtCEoMavj4NgmvVnhapump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 4, dumped 46, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 4, dumped 46, flat 2, open 1 (saving losses: keep it)
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
-- too new / sniping: blocked 36, ran 7, dumped 28, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 7, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
@@ -118,9 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
-- near the high / chasing: blocked 22, ran 3, dumped 15, flat 2, open 2 (saving losses: keep it)
-  - ran: CASHPAD up to 1.62x  
-    CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
+- near the high / chasing: blocked 21, ran 2, dumped 15, flat 2, open 2 (saving losses: keep it)
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
@@ -138,7 +136,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
-- falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 0, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-13, claude-opus-5-5)
 No part of the data shows a profit after costs. All 168 settled coins averaged -7.2% net. Each setup and each stage was negative, from -4.8% to -10.0%. Before costs the simple plan made only about +2.2% (31% hit 1.5x first × +50%, minus 66.7% stopped × -20%). The estimated 9.4% round-trip cost on a $10 buy takes all of that and more. To break even at that cost, about 42% of coins would need to hit 1.5x before -20%. We saw 31%, with a 95% range of roughly 24–38%, so not breaking even is a fairly safe conclusion even at this sample size. I can't compare the routine model's would-buys with its passes, because it made zero would-buys in 24h. The 72 coins it reviewed and passed did worse than the 95 that failed the checklist (27.8% vs 33.7% ran; -10.0% vs -4.8% net). That 6-point gap is less than one standard error, so it's noise, not proof that either filter is wrong.
@@ -185,7 +183,7 @@ The meta is a thin AI-persona cluster plus one-joke pump.fun launches, and most 
   CA `2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump`
 - Susanito: $55,271 1h vol, $18,289 mcap, +967% 1h  
   CA `4gwZpCh8bdUvE4uAqXcuTGEYkgcX4BEiNsuW6qsspump`
-- SOLCHY: $52,887 1h vol, $1,832 mcap, -92% 1h  
-  CA `GnvDE6CTwuKV16uasRTbkXGtCEoMavj4NgmvVnhapump`
+- Snowloop: $47,631 1h vol, $9,094 mcap, +316% 1h  
+  CA `5X5UVN3jnwmvKYV5vUYqSbKp7R3rn6uQrj7znMBapump`
 - testicle: $33,399 1h vol, $2,278 mcap, -1% 1h  
   CA `GL5L72AC5QSEaw8rKcpM9ki5gVksMrta7GrugX17pump`
