@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T21:39:16Z (paper trading, never real money)
+Updated 2026-12-13T21:54:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3572 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
+- Watch log: 42 coins being followed, 3573 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-13T21:39:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:38Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 21:54Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 21:54Z CALLDROP (MIGRATED, $70,056 mcap, $52,447 5m vol): PASS at conviction 3, PASS: chasing spike, too new, no higher low. 5m up 72% on 7x hourly pace, 12 min old, 8.6% off its 77k peak. The site doesn't show this CA and the pitch is a callout farm (V1, V3, V7).  
+  CA `2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump`
+- 21:47Z BROK (DIP, $601,345 mcap, $44,109 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
+  CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+- 21:39Z Susanito (FINAL_STRETCH, $18,289 mcap, $4,889 5m vol): PASS at conviction 2, PASS: the susanito theme is running at 0.08x its hourly pace, 5m flow is $4.9k under the $10k bar, and it's one of five same-ticker coins. Nothing here to ride (V1, V6, V13).  
+  CA `4gwZpCh8bdUvE4uAqXcuTGEYkgcX4BEiNsuW6qsspump`
 - 21:39Z TOKEN (DIP, $38,359 mcap, $2,087 5m vol): PASS at conviction 2, PASS — generic-word ticker ("TOKEN") in a 16-copy field with no story, 5m flow at $2.1k and sellers on top. Blocker: "dead story" plus "no catalyst" on a bottom buy. (DIP rule, V1, V13)  
   CA `AyUXzWBfebwSSdu4jw5ENQwhPC5qHu7cRARenL4bpump`
 - 21:37Z Discipline (FINAL_STRETCH, $20,015 mcap, $28,745 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
@@ -90,30 +96,24 @@ Updated 2026-12-13T21:39:16Z (paper trading, never real money)
   CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 - 20:49Z SOLCHY (FINAL_STRETCH, $15,766 mcap, $14,125 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
   CA `GnvDE6CTwuKV16uasRTbkXGtCEoMavj4NgmvVnhapump`
-- 20:42Z tokens (FINAL_STRETCH, $13,477 mcap, $15,335 5m vol): PASS at conviction 2, PASS: "tokens" is not the leader of its 6-copy field, has no X, no site and no buzz, and top 10 sit at 24%. Split crowd (V1, V3, V13).  
-  CA `FxZNcLJfs8Phs5zGegbTdomHpSm4shP6jsfKHixZpump`
-- 20:36Z xQc (MIGRATED, $124,267 mcap, $20,903 5m vol): REJECT, LP only 72% burned/locked (V2, V3, V6)  
-  CA `2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump`
-- 20:31Z STARKY (MIGRATED, $32,910 mcap, $7,148 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
-  CA `BiqKFx4AKjqoY6oQjLKb6HeCpphiv8LSwNfmTACVu9sj`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 4, dumped 45, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 4, dumped 46, flat 2, open 0 (saving losses: keep it)
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
-- too new / sniping: blocked 35, ran 7, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 7, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- flow below pace: blocked 27, ran 2, dumped 24, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 28, ran 2, dumped 25, flat 1, open 0 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- RugCheck danger: blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 17, ran 2, dumped 12, flat 2, open 1 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -179,13 +179,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 The meta is a thin AI-persona cluster plus one-joke pump.fun launches, and most of it is fading on 5-minute volume. The only clear riser is the Prompter family: PROMPTER ($14.5k mcap, 18 min old, +745% in an hour, $4.2k 5m, 58% buys) is pumping, xQc the Prompter ($94.6k, $7k 5m, 69% buys) is holding but down 18% in the hour, and Promptoor is dead (-96%, 0% buys). Fading are Charizard Incident (character nostalgia, -90% in the hour, $546 5m), AUGHHH (reaction joke, -77%, $1.3k 5m) and Network (-91%, 27% buys), with SNORP (creature mascot) at $0 5m now. The web's Trump, dinner and fees headlines are not showing up in the flow, and the summary's AUGHHH, Charizard, DERP and SNORP figures don't match the raw rows (AUGHHH is $5.2k mcap, not $30k; DERP and AMPHI aren't in scan_movers at all), so I'm ignoring those numbers. Research only, no buys yet: PROMPTER only on a pullback that holds above $2k 5m with buys above 55%, and xQc only after checking whether the named streamer is tied to the CA, because a real person's name on a coin is a creator-impersonation risk (V3, V13). Holder, dev and bundle checks run on every coin before any size, and the board is active on the hour but thin on 5 minutes, so most of it fails the $10k bar (V1, V6).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- xQc: $334,795 1h vol, $94,601 mcap, -18% 1h  
-  CA `2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump`
-- SOLCHY: $52,181 1h vol, $2,400 mcap, -90% 1h  
+- BROK: $739,614 1h vol, $599,630 mcap, +23% 1h  
+  CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+- CALLDROP: $89,035 1h vol, $71,041 mcap, +200% 1h  
+  CA `2e1Rmgnx5u6xAzQMUQxdXP6ce2KLB4PRmzd4dWUgpump`
+- Susanito: $55,271 1h vol, $18,289 mcap, +967% 1h  
+  CA `4gwZpCh8bdUvE4uAqXcuTGEYkgcX4BEiNsuW6qsspump`
+- SOLCHY: $52,887 1h vol, $1,832 mcap, -92% 1h  
   CA `GnvDE6CTwuKV16uasRTbkXGtCEoMavj4NgmvVnhapump`
-- Discipline: $28,745 1h vol, $20,015 mcap, +813% 1h  
-  CA `yPKdGNBD41vWouG1Dp6cMF1oLtAc9eN4TeUEmz3pump`
-- UGR: $27,824 1h vol, $959,781,360 mcap, +6% 1h  
-  CA `abUVDNZVBCT14wkz9ZBUhAMQCPPiFr98KyTUGzbpump`
-- STARKY: $23,923 1h vol, $4,349 mcap, -79% 1h  
-  CA `BiqKFx4AKjqoY6oQjLKb6HeCpphiv8LSwNfmTACVu9sj`
+- testicle: $33,399 1h vol, $2,278 mcap, -1% 1h  
+  CA `GL5L72AC5QSEaw8rKcpM9ki5gVksMrta7GrugX17pump`
