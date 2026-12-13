@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T11:19:17Z (paper trading, never real money)
+Updated 2026-12-13T11:34:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3511 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 32 coins being followed, 3515 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-13T11:19:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:18Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 11:33Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 11:09Z PRINTER (MIGRATED, $127,376 mcap, $35,645 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst on a copy theme fading at 0.69x pace, and no printed higher low after a +366% hour. A fresh pump in an 18-coin copy field, not a dip (V1, V6).  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- near the high / chasing: blocked 21, ran 3, dumped 14, flat 3, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 3, dumped 15, flat 3, open 0 (saving losses: keep it)
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
@@ -140,7 +140,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- thin 5m volume: blocked 8, ran 0, dumped 7, flat 1, open 0 (saving losses: keep it)
 - other: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
@@ -149,6 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
+- thin 5m volume: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-12, claude-opus-5-5)
 Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% net, and every setup and every stage is negative. Even before costs the simple plan loses about 2.3%, because only 23.4% of coins reach 1.5x before -20%. With a 9.2% round trip the plan needs about 42% of coins to hit 1.5x first just to break even. With n=192 the 95% band on the overall net is roughly ±4 points, so "it loses" is about as solid as this data gets. Every sub-bucket under ~30 coins (DIP at -7.9%, for example) can't be told apart from noise. Nobody can say whether the routine model's would-buys beat its passes: it made zero would-buys in 24h (would_buy n=0). The 83 coins it passed on did exactly as badly as the 108 checklist failures (-11.8% net each). The passed coins also ran less (hit 2x 15.7% vs 25.0%), so the brain is filtering out volatility in both directions, not finding winners.
@@ -191,11 +191,11 @@ Not quiet at the top, thin below. Only PRINTER (Stranger Printer, pumpswap, $128
 ## Moving most in its scans, last 30 min (1h volume)
 - PRINTER: $353,246 1h vol, $128,239 mcap, +369% 1h  
   CA `5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump`
-- PULSE: $40,847 1h vol, $200,462 mcap, -4% 1h  
-  CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
-- zk256: $38,309 1h vol, $121,711 mcap, +3% 1h  
+- zk256: $37,849 1h vol, $117,517 mcap, +12% 1h  
   CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
-- WAHA: $22,372 1h vol, $12,665 mcap, +1% 1h  
-  CA `7upa3ZgctPL7QNaXfaZ3F73JJjekbHQo9xnSarPopump`
-- QCAT: $21,765 1h vol, $21,088 mcap, +46% 1h  
+- DAEMON: $15,947 1h vol, $3,049 mcap, -46% 1h  
+  CA `7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH`
+- QCAT: $14,472 1h vol, $17,525 mcap, -20% 1h  
   CA `Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump`
+- WAHA: $11,380 1h vol, $12,118 mcap, -4% 1h  
+  CA `7upa3ZgctPL7QNaXfaZ3F73JJjekbHQo9xnSarPopump`
