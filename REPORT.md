@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T06:32:06Z (paper trading, never real money)
+Updated 2026-12-13T06:47:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
-- Watch log: 86 coins being followed, 3435 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 83 coins being followed, 3438 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-13T06:32:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:31Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 06:46Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:35Z hacked (MIGRATED, $1,007,202 mcap, $815 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 06:27Z Fatcoin (MIGRATED, $45,179 mcap, $6,418 5m vol): PASS at conviction 2, PASS — down 100% from an $848M peak to $45k, outside the 10–60% buy zone. Dead story, vamp field, no higher low. Blocker: "dead story". (V1, V6, V13)  
   CA `593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK`
 - 06:18Z FAUCAT (DIP, $98,647 mcap, $2,272 5m vol): PASS at conviction 2, PASS — DIP with no catalyst, theme pace 0.82x, and the project site is a different token's page (Heartbeat, $BEAT, 15-day domain). One of 18 copies, not a live story. (V1, V3, V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-13T06:32:06Z (paper trading, never real money)
   CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
 - 05:32Z PULSE (FINAL_STRETCH, $12,282 mcap, $2,890 5m vol): PASS at conviction 2, PASS: 5m flow is $2.9k at 0.66x its hourly pace, top 10 hold 21.7%, and PULSE is one of 19 "pulse" copies with no story behind it. Churn. (V1, V6, V13)  
   CA `CMnDwBKAVC6i96jGDqF8QCVdynNqvy3qVtwpf3jypLse`
-- 05:27Z CHEWNALD (DIP, $745,946 mcap, $28,855 5m vol): REJECT, Dev holds 2.4% (>1%) (V13, V17)  
-  CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -191,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Meta: the trenches are churning, not running one story. Holiday puns (Gooning Santa, JEWDOLPH) are fading, with Gooning Santa down 98% in an hour and no 5m volume. Big-name puns (BITPENGU, Beatcoin, Cat Take Over) are dead or dying, with 5m volume near zero and 1h moves of -92% to -100%. Face and emoticon tickers (Pumpfun Smiley, $12.9k mcap, $7.9k 5m, +253% in 1h) are rising but still under the $10k 5m bar. BeatMeat (MEAT, six minutes old, $21.6k 5m, 59% buys, +376% in 1h) is the only mover clearing $10k 5m, so it's a research candidate only: check original vs vamp of Beatcoin, then holders, dev and bundles before any entry. CHEWNALD is not in the mover array, so I can't research it from this data, and the Trump-name lane looks like it's fading on record-low headlines. JEWDOLPH's name is hate-coded, so it's a pass regardless of its numbers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CHEWNALD: $431,787 1h vol, $674,451 mcap, -25% 1h  
-  CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
 - ZKCOIN: $264,449 1h vol, $48,648 mcap, +107% 1h  
   CA `B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd`
-- -‿-: $57,242 1h vol, $17,202 mcap, +99% 1h  
+- -‿-: $41,858 1h vol, $13,038 mcap, -9% 1h  
   CA `2GGinycBPP13ABMyeXY7BFxZYyc5Y27mLnjhUFzepump`
-- MEAT: $35,002 1h vol, $1,957 mcap, +15% 1h  
+- MEAT: $35,002 1h vol, $1,956 mcap, +15% 1h  
   CA `G8vKacSXtBGFbp9wrgKoZt5fprjBZF1W1i92ve2gpump`
 - FAUCAT: $34,412 1h vol, $100,967 mcap, -3% 1h  
   CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
+- Fatcoin: $27,658 1h vol, $45,179 mcap, -46% 1h  
+  CA `593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK`
