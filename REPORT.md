@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T15:20:56Z (paper trading, never real money)
+Updated 2026-12-13T15:36:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3538 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
+- Watch log: 32 coins being followed, 3540 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-13T15:20:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:19Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 15:35Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:31Z BRUME (DIP, $141,211 mcap, $2,958 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
+  CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
 - 15:15Z Vibed (MIGRATED, $51,355 mcap, $3,095 5m vol): REJECT, Top 10 hold 30.1% ex-pool (>25%) (V13)  
   CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
 - 15:04Z MM (FINAL_STRETCH, $14,329 mcap, $16,802 5m vol): PASS at conviction 2, PASS. The coin's own website says its maker wallet trades the chart for the dev, so the 5m flow is manufactured. Too new, chasing a +636% spike, and 16 same-ticker copies. Blockers: farm by design, too new, chasing spike (V13, V6, V1).  
@@ -94,8 +96,6 @@ Updated 2026-12-13T15:20:56Z (paper trading, never real money)
   CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
 - 14:00Z FUCKOFF (MIGRATED, $75,000 mcap, $24,449 5m vol): PASS at conviction 3, PASS — 5m flow at 0.81x hourly pace, a one-hour-old migration still 33% off its spike, and 11 same-name copies splitting the crowd. Blocker: flow below pace. (V1, V6, V13)  
   CA `6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo`
-- 13:59Z DAEMON (FINAL_STRETCH, $18,692 mcap, $3,454 5m vol): REJECT, RugCheck report unavailable: can't verify mint/freeze/holders, skip  
-  CA `7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -132,10 +132,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- bundles over the line: blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
-- falling knife (code): blocked 14, ran 1, dumped 11, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 1, dumped 11, flat 1, open 2 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
+- bundles over the line: blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
 - dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
@@ -183,13 +183,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 Meta is thin: only two fresh pump.fun coins are trading real 5-minute volume. The crawler's numbers don't match scan_movers (BIRD shows $1.5k 5m, not $14.6k; BURN shows $7 with 0% buys, not $8k with 65%; FUCKOFF isn't in the movers at all), so I'm using scan_movers and treating FUCKOFF as unverified. The one theme with real buyers is fresh absurdist pump.fun memes under an hour old: Memecoin Maker (MM, 0h old, $14.3k mcap, $16.8k 5m, 69% buys, +636% in the hour, all of it from the last five minutes) and Vibed (0.4h, $51k mcap, 59% buys, but only $3.1k 5m). Philosophy, cat and animal names (DAEMON, Pumegle, Mymo) and the 11-to-20-hour-old coins (MORPH, CRAP, WISP) are fading, with 5m volume under $1k. The Trump dinner and gala news has no coin in the movers, so it isn't the trade. Setups to research: MM, only if the launch spike holds above $10k 5m and doesn't stall in the 30-40k zone, with holder, dev and bundle checks still pending before any entry. Vibed fails the $10k 5m bar until volume returns, and BIRD fails it at $1.5k. Not quiet overall, but narrow: two coins carry the volume.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BIRD: $212,283 1h vol, $13,342 mcap, -47% 1h  
+- BIRD: $93,752 1h vol, $23,996 mcap, -58% 1h  
   CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
+- BRUME: $80,599 1h vol, $141,211 mcap, +42% 1h  
+  CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
+- FUCKOFF: $40,160 1h vol, $18,189 mcap, -45% 1h  
+  CA `6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo`
 - Vibed: $39,526 1h vol, $51,211 mcap, +14% 1h  
   CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-- Envision: $32,541 1h vol, $1,781 mcap, +9% 1h  
+- Envision: $32,574 1h vol, $1,715 mcap, +5% 1h  
   CA `op91nQPjuRtXB8V8npaNJnc1iG7fwTqc3WcTQ4Npump`
-- Mymo: $26,728 1h vol, $1,912 mcap, -66% 1h  
-  CA `H9ZHT79mQW4kj6hqGYZe1QJ63zUDAuJ6tA326xxnpump`
-- PRINTER: $19,304 1h vol, $12,192 mcap, -60% 1h  
-  CA `5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump`
