@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T13:20:12Z (paper trading, never real money)
+Updated 2026-12-13T13:35:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 231 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3524 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
+- Watch log: 37 coins being followed, 3524 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-13T13:20:12Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:19Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 13:34Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:29Z VAGUEPOST (FINAL_STRETCH, $12,741 mcap, $2,812 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
+  CA `6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump`
 - 13:14Z FUCKOFF (MIGRATED, $35,471 mcap, $36,517 5m vol): PASS at conviction 3, PASS: blocker "no catalyst". 14-minute-old copy in a 9-coin "fuckoff" field, no X buzz, no printed higher low, and it fails the bottom-buy owner rule. (V1, V6, V13)  
   CA `6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo`
 - 13:09Z JEWDOLPH (MIGRATED, $129,655 mcap, $5,472 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-13T13:20:12Z (paper trading, never real money)
   CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
 - 12:18Z CRAP (DIP, $47,082 mcap, $1,184 5m vol): REJECT, 5m volume $1,184 is dead (<$2,000) (V1)  
   CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
-- 12:15Z Brain (FINAL_STRETCH, $12,133 mcap, $20,190 5m vol): PASS at conviction 2, PASS: Brain ($BRAIN). Blockers: no printed higher low on a 5m spike at 3.9x pace, and no catalyst or rising story for a bottom buy. Crowded 7-copy field, brand-new domain. (V1, V6, V13)  
-  CA `7nAVQ2a4WHecKbqhzytLkkVoxbcxrwhi9JzjL9sipump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 6, dumped 47, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 46, flat 1, open 3 (saving losses: keep it)
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- bundles over the line: blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: pain up to 1.82x  
     CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
 - RugCheck danger: blocked 16, ran 2, dumped 12, flat 1, open 1 (saving losses: keep it)
@@ -191,9 +191,9 @@ Meta: not quiet at the top, and the volume is in pump.fun-age memes under about 
   CA `Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump`
 - FUCKOFF: $99,065 1h vol, $40,403 mcap, +74% 1h  
   CA `6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo`
-- PRINTER: $95,036 1h vol, $40,204 mcap, -52% 1h  
-  CA `5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump`
-- VAGUEPOST: $52,491 1h vol, $9,083 mcap, +104% 1h  
+- VAGUEPOST: $59,137 1h vol, $13,914 mcap, +213% 1h  
   CA `6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump`
-- Brain: $45,849 1h vol, $1,768 mcap, -94% 1h  
-  CA `7nAVQ2a4WHecKbqhzytLkkVoxbcxrwhi9JzjL9sipump`
+- PULSE: $41,406 1h vol, $170,579 mcap, +4% 1h  
+  CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
+- CAMEL: $31,666 1h vol, $10,105 mcap, +291% 1h  
+  CA `ABnJFrTLbSPfxwAwFQD7fM39FnYZLpwzyZvQE4MxV9Xp`
