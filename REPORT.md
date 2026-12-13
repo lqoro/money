@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T20:53:42Z (paper trading, never real money)
+Updated 2026-12-13T21:08:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3569 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
+- Watch log: 38 coins being followed, 3570 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-13T20:53:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:52Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 21:08Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:06Z PROMPTER (FINAL_STRETCH, $14,418 mcap, $4,134 5m vol): REJECT, Dev holds 3.0% (>1%) (V13, V17)  
+  CA `DXA1nJYYEgwD3DuHPuNsPtPx2kTZprEPQB25263Uig3U`
+- 21:00Z PUNCH (DIP, $188,815 mcap, $3,633 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.8% of supply (>20%) (V17)  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 - 20:49Z SOLCHY (FINAL_STRETCH, $15,766 mcap, $14,125 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
   CA `GnvDE6CTwuKV16uasRTbkXGtCEoMavj4NgmvVnhapump`
 - 20:42Z tokens (FINAL_STRETCH, $13,477 mcap, $15,335 5m vol): PASS at conviction 2, PASS: "tokens" is not the leader of its 6-copy field, has no X, no site and no buzz, and top 10 sit at 24%. Split crowd (V1, V3, V13).  
@@ -92,10 +96,6 @@ Updated 2026-12-13T20:53:42Z (paper trading, never real money)
   CA `8TiMkgvsrat9tM2esko8zVTt99LZLpefUM4SnZaziXaQ`
 - 20:15Z DERP (MIGRATED, $123,469 mcap, $33,812 5m vol): REJECT, Top 10 hold 31.6% ex-pool (>25%) (V13)  
   CA `Dtf1Lub7L6Y9nxTESnWqQqb7pE3mY2f16PyND4Utpump`
-- 19:58Z AMPHI (FINAL_STRETCH, $15,506 mcap, $27,197 5m vol): PASS at conviction 2, PASS: chasing spike, 842% on the 5m and 12x hourly pace, two minutes old, site doesn't show this CA. Blocker "chasing spike". (V1, V6)  
-  CA `3zJs19PZR2PcFttiENZdvvv6ky4QMj6Y8FnjG182pump`
-- 19:56Z Charizard (MIGRATED, $41,292 mcap, $11,935 5m vol): REJECT, Top 10 hold 28.3% ex-pool (>25%) (V13)  
-  CA `EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -133,12 +133,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 13, ran 1, dumped 10, flat 2, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- bundles over the line: blocked 10, ran 0, dumped 10, flat 0, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 0, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 5, ran 0, dumped 5, flat 0, open 0 (saving losses: keep it)
-- dev share over 1%: blocked 5, ran 1, dumped 4, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 6, ran 1, dumped 4, flat 0, open 1 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
+- falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 5, ran 0, dumped 5, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-13, claude-opus-5-5)
 No part of the data shows a profit after costs. All 168 settled coins averaged -7.2% net. Each setup and each stage was negative, from -4.8% to -10.0%. Before costs the simple plan made only about +2.2% (31% hit 1.5x first × +50%, minus 66.7% stopped × -20%). The estimated 9.4% round-trip cost on a $10 buy takes all of that and more. To break even at that cost, about 42% of coins would need to hit 1.5x before -20%. We saw 31%, with a 95% range of roughly 24–38%, so not breaking even is a fairly safe conclusion even at this sample size. I can't compare the routine model's would-buys with its passes, because it made zero would-buys in 24h. The 72 coins it reviewed and passed did worse than the 95 that failed the checklist (27.8% vs 33.7% ran; -10.0% vs -4.8% net). That 6-point gap is less than one standard error, so it's noise, not proof that either filter is wrong.
@@ -179,13 +179,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 Meta right now is fresh pump.fun launches with creature, character and reaction-joke names, not the web's Trump, quantum or fees stories. Three themes show up across several scan_movers coins: animal mascots (DERP Cat at $123k mcap, $33.8k 5m, 82% buys; SNORP at $9k mcap, $9.5k 5m, 65% buys), pop-culture character nostalgia (Charizard Incident at $38.6k mcap, $12.7k 5m, 57% buys), and a sound/reaction joke (AUGHHH at $30k mcap, $13.5k 5m, 56% buys). Rising are those coins plus AMPHI ($13k mcap, $31.9k 5m, 68% buys, but +693% in an hour and minutes old). Fading are Network (-46% in the hour, 46% buys) and STARKY (cooling, -9%), and the web summary's EVERLAST and FOREVER figures are stale: the raw rows show them at $1-2k mcap with almost no 5m volume, so I'm ignoring those numbers. Setups to research, not buy: AUGHHH and Charizard Incident first, since they have real volume without a parabolic candle; DERP only on a retest that holds $10k+ 5m volume with buys above 55%; AMPHI and SNORP are too young to judge. Holder, dev and bundle checks run on each coin before any size (V1, V6, V13). This isn't quiet, because the movers are active, but it is fresh-launch flow, the highest-risk slice of the board.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- xQc: $499,883 1h vol, $124,267 mcap, +413% 1h  
-  CA `2jNvcPWx4FqG7eFWoCCzEKfUqgSaym94KQ3CopoQpump`
-- AMPHI: $67,881 1h vol, $1,922 mcap, +17% 1h  
-  CA `3zJs19PZR2PcFttiENZdvvv6ky4QMj6Y8FnjG182pump`
-- Charizard: $65,235 1h vol, $8,412 mcap, -70% 1h  
-  CA `EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump`
+- AUGHHH: $112,475 1h vol, $7,604 mcap, -68% 1h  
+  CA `BvP3pSw2qoVw3gCss3zUUsccxUV46n8zMmNDNpgppump`
+- DERP: $81,512 1h vol, $1,059 mcap, -96% 1h  
+  CA `Dtf1Lub7L6Y9nxTESnWqQqb7pE3mY2f16PyND4Utpump`
 - tokens: $50,869 1h vol, $14,835 mcap, +573% 1h  
   CA `FxZNcLJfs8Phs5zGegbTdomHpSm4shP6jsfKHixZpump`
-- STARKY: $45,377 1h vol, $32,910 mcap, +43% 1h  
-  CA `BiqKFx4AKjqoY6oQjLKb6HeCpphiv8LSwNfmTACVu9sj`
+- Charizard: $39,911 1h vol, $8,702 mcap, -76% 1h  
+  CA `EeQ4wJEXooXp9tjU9vifMEQkmnkjTeUmSN321M7cpump`
+- Network: $37,290 1h vol, $8,001 mcap, -68% 1h  
+  CA `HoqsFQjyr3S4rJtpFWrt6SDTz269g67q6kKXji55pump`
