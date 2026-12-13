@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T09:48:21Z (paper trading, never real money)
+Updated 2026-12-13T10:03:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3483 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 0 plan-limit hits in 48h
+- Watch log: 49 coins being followed, 3493 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-13T09:48:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:47Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 10:02Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 10:03Z WAHA (FINAL_STRETCH, $13,683 mcap, $2,232 5m vol): PASS at conviction 2, PASS: copy of a bigger WAHA field, not the leader. Chasing a +46% 5m candle on $2.2k flow with no catalyst (V6, V1, V13).  
+  CA `7upa3ZgctPL7QNaXfaZ3F73JJjekbHQo9xnSarPopump`
+- 09:54Z QCAT (FINAL_STRETCH, $21,732 mcap, $4,941 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
+  CA `Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump`
 - 09:39Z hacked (MIGRATED, $195,200 mcap, $709 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 09:34Z Crocothy (FINAL_STRETCH, $13,338 mcap, $29,659 5m vol): PASS at conviction 3, PASS — chasing spike: +544% in 5m at 12x the hourly pace, in a 7-copy same-ticker field with no radar mention and no catalyst. Wait for a retrace and a printed higher low, or pass. (V1, V6, V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-13T09:48:21Z (paper trading, never real money)
   CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
 - 08:38Z hacked (MIGRATED, $215,563 mcap, $1,076 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 08:38Z FAUCAT (DIP, $104,176 mcap, $3,500 5m vol): PASS at conviction 3, PASS: bottom buy on a fading cat theme with no catalyst. 18 copies, bundles at 18.8% with a 5.2% cluster, and the site doesn't show this CA. (V1, V3, V13)  
-  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
-- 08:34Z PULSE (MIGRATED, $101,951 mcap, $26,920 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 6, dumped 46, flat 0, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 6, dumped 47, flat 0, open 4 (saving losses: keep it)
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
-- near the high / chasing: blocked 20, ran 3, dumped 14, flat 3, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 3, dumped 14, flat 3, open 1 (saving losses: keep it)
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
@@ -135,11 +135,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- falling knife (code): blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
-  - ran: パンチ up to 1.72x  
-    CA `23xY8hk7K7CY8fkXqdYrebGLPYbauDJ2YcmpTF6kpump`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 - other: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
@@ -191,13 +189,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Trencher, 2026-12-13. The movers are quiet. The top 5-minute volume in scan_movers is AppInu at $3.7k, and nothing clears the $10k bar (V1, V6). Four themes show up. (1) Animal and character names on fresh launches are the only ones with real buy pressure: AppInu (+394% 1h, 61% buys, $23.7k mcap) and GOATFACE (+113% 1h, 70% buys, $1.8k 5m, an old token revived). Rising, but still thin. (2) ZK/AI-named copies (ZKOIN, ZKCOIN, ZK256, zk256 AI Agent) have $0 to $504 5m volume and are down 11% to 75% over 1h. That is a fading vamp cluster. (3) Trump and holiday jokes are fading: CHEWNALD has $0 5m volume and is down 44% over 1h. (4) Joke tickers (CRAP, VOLUMIZER) sit near $1k 5m volume and are flat to down. Most of the scan is pumpswap, 1 to 15 hours old, $1k to $60k mcap. The crawler's Heart Pulse, Calypsius and $96k zk256 figures aren't in this scan and conflict with it, so I'm ignoring them. Setups: AppInu is research-only. $3.7k 5m is under the bar and the coin is already up 394%, so I'd pass unless 5m volume gets past $10k with clean holders, bundles and dev at 0% (V13). GOATFACE goes on the watchlist for the same reason. No trades placed; this is research, not a buy.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- zk256: $473,683 1h vol, $141,553 mcap, +485% 1h  
-  CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
-- PULSE: $374,869 1h vol, $281,421 mcap, +1061% 1h  
-  CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
-- AppInu: $52,075 1h vol, $5,104 mcap, -26% 1h  
-  CA `A9oxnk6o5bErSLpZWXKAjnvPuGhoAVT2eGnxjrZ7gamf`
-- WAHA: $35,419 1h vol, $3,773 mcap, +129% 1h  
+- Uni: $414,994 1h vol, $1,600 mcap, -94% 1h  
+  CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
+- きなこ: $84,489 1h vol, $21,259 mcap, -11% 1h  
+  CA `A9a1VrFTCKHeU2savexH1ywHaS4NSTtGbZ5PMNkCpump`
+- QCAT: $78,093 1h vol, $21,732 mcap, +162% 1h  
+  CA `Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump`
+- WAHA: $47,113 1h vol, $15,338 mcap, +830% 1h  
   CA `7upa3ZgctPL7QNaXfaZ3F73JJjekbHQo9xnSarPopump`
 - Crocothy: $29,659 1h vol, $13,338 mcap, +544% 1h  
   CA `29D5jpQgwhyDKj8FtABjj56b96P5rAtQ8f4J6pxBpump`
