@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T06:47:15Z (paper trading, never real money)
+Updated 2026-12-13T07:02:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
-- Watch log: 83 coins being followed, 3438 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 78 coins being followed, 3443 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-13T06:47:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:46Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 07:01Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:35Z hacked (MIGRATED, $1,007,202 mcap, $815 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
@@ -99,7 +99,7 @@ Updated 2026-12-13T06:47:15Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 7, dumped 44, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 7, dumped 46, flat 1, open 1 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
@@ -130,12 +130,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 18, ran 1, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: pain up to 1.82x  
     CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
-- RugCheck danger: blocked 17, ran 2, dumped 14, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- falling knife (code): blocked 16, ran 3, dumped 10, flat 1, open 2 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: パンチ up to 1.72x  
@@ -191,13 +191,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Meta: the trenches are churning, not running one story. Holiday puns (Gooning Santa, JEWDOLPH) are fading, with Gooning Santa down 98% in an hour and no 5m volume. Big-name puns (BITPENGU, Beatcoin, Cat Take Over) are dead or dying, with 5m volume near zero and 1h moves of -92% to -100%. Face and emoticon tickers (Pumpfun Smiley, $12.9k mcap, $7.9k 5m, +253% in 1h) are rising but still under the $10k 5m bar. BeatMeat (MEAT, six minutes old, $21.6k 5m, 59% buys, +376% in 1h) is the only mover clearing $10k 5m, so it's a research candidate only: check original vs vamp of Beatcoin, then holders, dev and bundles before any entry. CHEWNALD is not in the mover array, so I can't research it from this data, and the Trump-name lane looks like it's fading on record-low headlines. JEWDOLPH's name is hate-coded, so it's a pass regardless of its numbers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZKCOIN: $264,449 1h vol, $48,648 mcap, +107% 1h  
-  CA `B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd`
-- -‿-: $41,858 1h vol, $13,038 mcap, -9% 1h  
-  CA `2GGinycBPP13ABMyeXY7BFxZYyc5Y27mLnjhUFzepump`
-- MEAT: $35,002 1h vol, $1,956 mcap, +15% 1h  
+- CHEWNALD: $160,051 1h vol, $1,601 mcap, -100% 1h  
+  CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
+- MEAT: $35,003 1h vol, $1,952 mcap, +15% 1h  
   CA `G8vKacSXtBGFbp9wrgKoZt5fprjBZF1W1i92ve2gpump`
-- FAUCAT: $34,412 1h vol, $100,967 mcap, -3% 1h  
-  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
-- Fatcoin: $27,658 1h vol, $45,179 mcap, -46% 1h  
-  CA `593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK`
+- -‿-: $14,775 1h vol, $7,849 mcap, -41% 1h  
+  CA `2GGinycBPP13ABMyeXY7BFxZYyc5Y27mLnjhUFzepump`
+- MORPH: $9,385 1h vol, $48,551 mcap, +24% 1h  
+  CA `797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe`
+- JEWDOLPH: $9,199 1h vol, $42,797 mcap, -14% 1h  
+  CA `Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump`
