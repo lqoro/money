@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T00:28:49Z (paper trading, never real money)
+Updated 2026-12-13T00:43:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 241 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3381 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 242 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 3381 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-13T00:28:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:28Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 00:43Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:35Z RETURN (MIGRATED, $81,192 mcap, $12,943 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
+  CA `DdLy7GmyFbRoXNt5YCCGe6VF5hTs7gTmLp6PdnQQnMs9`
+- 00:34Z BEPE (MIGRATED, $510,156 mcap, $67,764 5m vol): PASS at conviction 3, PASS. Target too close: the prior high is 1.14x away, no printed higher low, 22 minutes old, and six tickers share the name. (V1, V6, V13)  
+  CA `DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump`
+- 00:33Z CONCENTRIC (MIGRATED, $314,210 mcap, $8,906 5m vol): PASS at conviction 2, PASS — 5m flow is 0.43x its hourly pace and it's one of 22 copies splitting the crowd. No catalyst, and the chart is sawtooth. (V1, V3, V13)  
+  CA `AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump`
+- 00:31Z hacked (MIGRATED, $432,165 mcap, $311 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 00:26Z BOOM (MIGRATED, $83,547 mcap, $6,229 5m vol): PASS at conviction 2, PASS: BOOM is down 85.6% from a $579k peak with 5m flow at 0.12x its hourly pace and no printed higher low. It's a dead bounce on a fading heart/boom theme, not a dip. Blocker: "too deep, flow below pace". (V1, V6, V13)  
   CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
 - 00:22Z CRAP (DIP, $68,184 mcap, $2,519 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
@@ -88,46 +96,38 @@ Updated 2026-12-13T00:28:49Z (paper trading, never real money)
   CA `F4Qagev31EhPa3oGwYQnBgnZM69z3XQtL5smoWDMpump`
 - 00:13Z BEATCAT (MIGRATED, $729,066 mcap, $10,290 5m vol): REJECT, LP only 81% burned/locked (V2, V3, V6)  
   CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- 00:09Z BEATMAS (MIGRATED, $115,700 mcap, $43,536 5m vol): REJECT, Top 10 hold 32.6% ex-pool (>25%) (V13)  
-  CA `8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump`
-- 00:07Z SOVRA (FINAL_STRETCH, $14,265 mcap, $15,944 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
-  CA `4tALW2CiZQ8TbgSfc7ZcfbyHsyMXgimpGvXXwwEcpump`
-- 23:53Z GROW (FINAL_STRETCH, $16,929 mcap, $49,320 5m vol): PASS at conviction 3, PASS — blocker "chasing spike". Five minutes old, up 220% in 5m, and the site is two hours old with a "rain" gimmick. Wait for a retrace and a printed higher low. (V1, V6)  
-  CA `9gpUapKiRq6XLC1mU8MBXH2BDy5Vg2nFaX4N9aHDpump`
-- 23:47Z CONCENTRIC (DIP, $237,818 mcap, $32,308 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
-  CA `AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 6, dumped 47, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 6, dumped 47, flat 0, open 4 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
-- flow below pace: blocked 33, ran 6, dumped 24, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 34, ran 7, dumped 24, flat 2, open 1 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
   - ran: keith up to 1.79x  
     CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
-- too new / sniping: blocked 29, ran 5, dumped 23, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 30, ran 5, dumped 24, flat 0, open 1 (saving losses: keep it)
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
-- near the high / chasing: blocked 20, ran 3, dumped 13, flat 3, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 3, dumped 14, flat 3, open 0 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
     CA `A8SDL81gN17xM3gGJRBW8mUcBGvWTR7skANRLh1hkRim`
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
-- RugCheck danger: blocked 19, ran 2, dumped 15, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 18, ran 2, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: JIZZMAS2 up to 1.83x  
     CA `6yfv6ZqxzgjjXMjhp16broTfoKy8qczxZcj7vCaxpump`
   - ran: SMH up to 1.91x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Ais1D9iQ4EQ16pZYTdKVqX41bTNwhSw9dRT59CTJpump`
   - ran: pain up to 1.82x  
     CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
-- falling knife (code): blocked 16, ran 4, dumped 11, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: MOONCAT up to 1.64x  
     CA `HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH`
   - ran: パンチ up to 1.51x  
@@ -149,7 +149,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
-- dev share over 1%: blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
 - thin 5m volume: blocked 6, ran 1, dumped 3, flat 1, open 1 (saving losses: keep it)
@@ -199,9 +199,9 @@ Meta is fresh pump.fun launches with hearts and balls: BOOM (85% buys, $131k 5m,
   CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 - BOOM: $622,944 1h vol, $86,387 mcap, +52% 1h  
   CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
+- BEPE: $601,516 1h vol, $529,287 mcap, +570% 1h  
+  CA `DWURJP5ATLFRGumefBCBiGDEvMQuzU6xEdaESnqopump`
+- CONCENTRIC: $246,936 1h vol, $302,218 mcap, -13% 1h  
+  CA `AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump`
 - DECINTERN: $139,935 1h vol, $134,195 mcap, +20% 1h  
   CA `GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump`
-- BEATMAS: $120,479 1h vol, $112,168 mcap, +285% 1h  
-  CA `8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump`
-- AMM: $118,933 1h vol, $1,415 mcap, -94% 1h  
-  CA `w7ejvKjW4opcsq8uEfZ7PS6coijUNuYPVFVuCSWpump`
