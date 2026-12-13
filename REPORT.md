@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T16:36:31Z (paper trading, never real money)
+Updated 2026-12-13T16:51:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 222 routine calls and 0 plan-limit hits in 48h
-- Watch log: 31 coins being followed, 3545 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 221 routine calls and 0 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 3545 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-13T16:36:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:36Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 16:50Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:42Z MiaoMiao (MIGRATED, $32,816 mcap, $2,861 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump`
+- 16:41Z hacked (MIGRATED, $157,259 mcap, $322 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
+- 16:37Z BRUME (MIGRATED, $87,179 mcap, $2,763 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 34.2% of supply (>20%) (V17)  
+  CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
 - 16:29Z EPEP (MIGRATED, $49,539 mcap, $4,424 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
   CA `6dULNa8LGuqRSbK4A3Vjn97ei47hTrM67nKb5UrMhkHS`
 - 16:03Z wizardcat (DIP, $50,171 mcap, $3,473 5m vol): PASS at conviction 2, PASS: Wizard Cat is a 19-day-old cat coin with a dead-story meta, $3.5k 5m volume and no printed higher low. Blocker "dead story" (V1, V6).  
@@ -90,16 +96,10 @@ Updated 2026-12-13T16:36:31Z (paper trading, never real money)
   CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
 - 15:15Z Vibed (MIGRATED, $51,355 mcap, $3,095 5m vol): REJECT, Top 10 hold 30.1% ex-pool (>25%) (V13)  
   CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-- 15:04Z MM (FINAL_STRETCH, $14,329 mcap, $16,802 5m vol): PASS at conviction 2, PASS. The coin's own website says its maker wallet trades the chart for the dev, so the 5m flow is manufactured. Too new, chasing a +636% spike, and 16 same-ticker copies. Blockers: farm by design, too new, chasing spike (V13, V6, V1).  
-  CA `DiMah4i8u7EiYJXYLDiVrqtCTrTK2UDgCRsK1JMxpump`
-- 14:46Z FUCKOFF (DIP, $36,901 mcap, $6,294 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
-  CA `6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo`
-- 14:46Z BRUME (MIGRATED, $118,167 mcap, $4,922 5m vol): PASS at conviction 2, PASS: 5m flow at 0.57x its hourly pace, no printed higher low, 71% down with no catalyst, and RugCheck didn't load. Pass. (V1, V6, V13)  
-  CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 5, dumped 48, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 48, flat 2, open 0 (saving losses: keep it)
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
@@ -132,10 +132,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- falling knife (code): blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 15, ran 0, dumped 14, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- bundles over the line: blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
 - dev share over 1%: blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
@@ -183,13 +183,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 Meta: fresh absurdist pump.fun jokes under an hour old are the only group pulling real 5-minute volume, led by joke names like Norovirus, Taotao and MiaoMiao. Rising: MiaoMiao ($15.7k mcap, $5.3k 5m, 63% buys, +675% in the hour) and TAOTAO (+140% in the hour, 68% buys, but only $425 5m). Fading or dead: NoV ($8.2k 5m but -70% in the hour at 46% buys, a dumped spike), the 2-6 hour philosophy and animal coins (BIRD $172 5m, DAEMON $5, PUMEGLE $120), and older names BRUME, Vibed and wizardcat, all down 27-34% in the hour. The only mature coin with real buyers is wizardcat (452h old, $3.5k 5m, 72% buys), so the cat theme is alive but thin, and the Trump dinner and gala news has no coin in the movers, so it isn't the trade. Setup to research, not buy: MiaoMiao only, and only if 5m volume holds above $10k with buys over 60%; these are under-1h new pairs, so I'm not entering on the spike (V1, V5), and holder, dev and bundle checks are still pending. The crawler's MM, Mymo and WISP calls don't appear in scan_movers, so I'm ignoring them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- NoV: $58,419 1h vol, $4,413 mcap, -81% 1h  
+- MiaoMiao: $143,556 1h vol, $32,636 mcap, +30% 1h  
+  CA `6WLvAcdtSW2yixsJ96tWB3DGHbgQXL2zHrVMFZsmpump`
+- NoV: $60,128 1h vol, $3,033 mcap, -87% 1h  
   CA `6t2RsnS2guHt3R45yU1i3YQNyvb1mpoxkdRZwjj2fEgt`
-- BRUME: $56,818 1h vol, $77,201 mcap, -36% 1h  
+- BRUME: $48,780 1h vol, $87,704 mcap, -34% 1h  
   CA `6rSz9pv4bBiNKu8vp6o53SLH6mcLkNhoTHUgVHrZpump`
-- TAOTAO: $37,103 1h vol, $1,870 mcap, -35% 1h  
-  CA `EwSDgNvnUBvneAwfNNM2d1WxNaP8WEuATwVEVe7Upump`
-- penisguy: $33,541 1h vol, $2,429 mcap, +29% 1h  
-  CA `28ngVnoVG4ss7TivaYENFw8t2nXRYA23bB82jv4Apump`
-- NoV: $32,607 1h vol, $2,493 mcap, -90% 1h  
+- NoV: $32,810 1h vol, $1,976 mcap, -92% 1h  
   CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
+- EPEP: $29,493 1h vol, $47,977 mcap, +106% 1h  
+  CA `6dULNa8LGuqRSbK4A3Vjn97ei47hTrM67nKb5UrMhkHS`
