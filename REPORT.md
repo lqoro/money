@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T00:13:40Z (paper trading, never real money)
+Updated 2026-12-13T00:28:49Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3381 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 241 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3381 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-13T00:13:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:12Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 00:28Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:26Z BOOM (MIGRATED, $83,547 mcap, $6,229 5m vol): PASS at conviction 2, PASS: BOOM is down 85.6% from a $579k peak with 5m flow at 0.12x its hourly pace and no printed higher low. It's a dead bounce on a fading heart/boom theme, not a dip. Blocker: "too deep, flow below pace". (V1, V6, V13)  
+  CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
+- 00:22Z CRAP (DIP, $68,184 mcap, $2,519 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
+  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
+- 00:20Z DECINTERN (MIGRATED, $134,195 mcap, $7,070 5m vol): PASS at conviction 3, PASS. Chasing a +31% five-minute spike on a $7k 5m, with no printed higher low and a CA the project's own site says is TBA. (V1, V3, V13)  
+  CA `GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump`
+- 00:14Z METH (MIGRATED, $147,065 mcap, $3,199 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
+  CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
+- 00:13Z QTN (FINAL_STRETCH, $15,340 mcap, $4,482 5m vol): REJECT, Dev holds 8.2% (>1%) (V13, V17)  
+  CA `F4Qagev31EhPa3oGwYQnBgnZM69z3XQtL5smoWDMpump`
+- 00:13Z BEATCAT (MIGRATED, $729,066 mcap, $10,290 5m vol): REJECT, LP only 81% burned/locked (V2, V3, V6)  
+  CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 - 00:09Z BEATMAS (MIGRATED, $115,700 mcap, $43,536 5m vol): REJECT, Top 10 hold 32.6% ex-pool (>25%) (V13)  
   CA `8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump`
 - 00:07Z SOVRA (FINAL_STRETCH, $14,265 mcap, $15,944 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
@@ -84,43 +96,31 @@ Updated 2026-12-13T00:13:40Z (paper trading, never real money)
   CA `9gpUapKiRq6XLC1mU8MBXH2BDy5Vg2nFaX4N9aHDpump`
 - 23:47Z CONCENTRIC (DIP, $237,818 mcap, $32,308 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
   CA `AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump`
-- 23:44Z BURNBALL (FINAL_STRETCH, $13,645 mcap, $23,614 5m vol): PASS at conviction 2, PASS: BURNBALL is one of three same-ticker coins in an 8-copy field, not the leader, and it's up 725% on the 5m. Chasing spike, split crowd (V1, V3, V6).  
-  CA `7HmYGXKZrjpCU8FW8sxxWji6tguJCfD6mDmmaobgpump`
-- 23:41Z BOOM (MIGRATED, $136,613 mcap, $237,744 5m vol): PASS at conviction 3, PASS: Heart BOOM is about 5 minutes old, 11.7x its hourly 5m pace, and 5% off a peak printed minutes ago. That's a spike chase with no higher low, inside a 9-copy same-ticker field (V1, V6, V13).  
-  CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
-- 23:39Z BLASTER (FINAL_STRETCH, $13,658 mcap, $2,258 5m vol): PASS at conviction 2, PASS: BLASTER is a 10-copy "blaster" ticker field, a +48% 5m spike on $2.3k of flow with the theme at 0.12x pace, and no X or site to check. Blocker: "chasing spike" plus "flow below pace" (V1, V6).  
-  CA `7ZtH2pmPhD6dPP3VuAevVYqSTiBpapP1Jhucf19pump`
-- 23:39Z HEARTBALL (FINAL_STRETCH, $13,302 mcap, $20,149 5m vol): REJECT, Top 10 hold 30.5% ex-pool (>25%) (V13)  
-  CA `HhyUQ5JphHmPpHmZBm36B1EtsEiregATHdCM3oVrBALL`
-- 23:35Z DECINTERN (MIGRATED, $98,478 mcap, $16,755 5m vol): PASS at conviction 4, PASS: no printed higher low, no catalyst, and the project's own site shows "CA: TBA" instead of this contract. Too new to bottom-buy. (V1, V3, V6, V13)  
-  CA `GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump`
-- 23:30Z hacked (MIGRATED, $401,090 mcap, $718 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 7, dumped 46, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 47, flat 0, open 3 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
-  - ran: METH up to 2.1x  
-    CA `2enanS4thZH5N4R93gfQdHGjp2Jkikte3JG9Zj4NbETH`
-- flow below pace: blocked 32, ran 6, dumped 24, flat 2, open 0 (saving losses: keep it)
+  - ran: ASI up to 1.86x  
+    CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
+- flow below pace: blocked 33, ran 6, dumped 24, flat 2, open 1 (saving losses: keep it)
   - ran: QWOJAK up to 1.62x  
     CA `3qq6eo1QGTAs9idejNJkLfjUFibRpQofHSozcjhQpump`
   - ran: Minechy up to 1.92x  
     CA `38LpejtCWvS7vcVaZThmhewdTSfaxVuJNgDFf75spump`
   - ran: keith up to 1.79x  
     CA `jCuB5YTp3xjaMCGxJ2Yy7APg34QgvQQHQ9yn82Wpump`
-- too new / sniping: blocked 30, ran 6, dumped 22, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 5, dumped 23, flat 0, open 1 (saving losses: keep it)
   - ran: Jack up to 1.59x  
     CA `GV1fx5zP5HgJu3E5kXRQR5MHvbr4SH2Ek94t9QNEpump`
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
-- near the high / chasing: blocked 19, ran 3, dumped 13, flat 3, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 3, dumped 13, flat 3, open 1 (saving losses: keep it)
   - ran: shrine up to 1.57x  
     CA `GSkt2iFermTb28Xqxzh4cUMisHNb5VsZvEr7Dm36pump`
   - ran: CASHPAD up to 1.62x  
@@ -195,13 +195,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Meta is fresh pump.fun launches with hearts and balls: BOOM (85% buys, $131k 5m, +145% 1h), HEARTBALL (+659% 1h, 58% buys) and BURNBALL (+725% 1h, 63% buys) lead, with GROW and BLASTER showing the same minutes-old launches taking volume (V1, V5). The holiday theme is split: DECINTERN (December Intern, 73% buys, +225%) is alive, while Santa and PUMPMAS are dead at zero 5m volume, so the Christmas names are fading. Old joke and animal coins are fading too: GAS -57%, AMM -93%, throwing cat -16% on about $1k 5m. Research now, not buys: BOOM, DECINTERN and CONCENTRIC ($243k, +154%, 2.1h) pass the MIGRATED screen, so each needs a first dip that holds with buys above 50% before any look; HEARTBALL and BURNBALL are still on the curve at $14-16k, well below bond, so they're early and not snipes. The second BOOM CA (5VdM...) is dead at -99% and is a vamp, so confirm DXU4... is the right token before anything (V1, V3). Numbers are from the scan array; the crawler's figures and Poppy weren't used.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CONCENTRIC: $658,916 1h vol, $243,324 mcap, +154% 1h  
-  CA `AejoXuZM4ATs1bv2wk8iKiBUKNoBnxnnS4bzUDPxpump`
+- BEATCAT: $961,847 1h vol, $738,615 mcap, +127% 1h  
+  CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
+- BOOM: $622,944 1h vol, $86,387 mcap, +52% 1h  
+  CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
+- DECINTERN: $139,935 1h vol, $134,195 mcap, +20% 1h  
+  CA `GhGTbUEdgr9jt94wcXnKuZRxYxkA6mTsQptqr9wwpump`
 - BEATMAS: $120,479 1h vol, $112,168 mcap, +285% 1h  
   CA `8vPGjeCgMLikMuBBocdw6KkQzZkx1SVcEqYXFTDapump`
-- AMM: $118,809 1h vol, $1,712 mcap, -93% 1h  
+- AMM: $118,933 1h vol, $1,415 mcap, -94% 1h  
   CA `w7ejvKjW4opcsq8uEfZ7PS6coijUNuYPVFVuCSWpump`
-- PUMPMAS: $109,084 1h vol, $1,100 mcap, -99% 1h  
-  CA `Hqz32dU5sz671gQgFJYsBBXVVhnxL4KxpNLTa77Vpump`
-- PUMPBEAT: $93,187 1h vol, $1,102 mcap, -100% 1h  
-  CA `FqwiCYEN3eimwFz3SJDLtrXN6aVU5iKjFpufMJG1pump`
