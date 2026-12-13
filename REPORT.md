@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T07:32:25Z (paper trading, never real money)
+Updated 2026-12-13T07:47:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3448 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 0 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 3456 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-13T07:32:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:32Z: 11 coins, 10 with pairs, 0 passed the market filters, 0 researched
+- 07:46Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:42Z ZKOIN (MIGRATED, $62,533 mcap, $21,253 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
+  CA `6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump`
+- 07:36Z hacked (MIGRATED, $203,914 mcap, $2,318 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 07:14Z ZKCOIN (MIGRATED, $30,597 mcap, $19,828 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
   CA `B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd`
 - 07:07Z zk256 (MIGRATED, $85,899 mcap, $35,808 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
@@ -92,20 +96,16 @@ Updated 2026-12-13T07:32:25Z (paper trading, never real money)
   CA `B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd`
 - 06:13Z CHEWNALD (DIP, $644,537 mcap, $19,440 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.53x the hour's pace, under 0.6x)  
   CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
-- 06:09Z CBUCKS (DIP, $2,379,374 mcap, $2,056 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 05:45Z -‿- (FINAL_STRETCH, $12,707 mcap, $12,543 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `2GGinycBPP13ABMyeXY7BFxZYyc5Y27mLnjhUFzepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 7, dumped 45, flat 1, open 1 (saving losses: keep it)
-  - ran: DOTSPAD up to 1.78x  
-    CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
+- top 10 over 25%: blocked 54, ran 6, dumped 45, flat 1, open 2 (saving losses: keep it)
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
+  - ran: COT up to 1.53x  
+    CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
 - flow below pace: blocked 36, ran 5, dumped 30, flat 1, open 0 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
@@ -201,13 +201,13 @@ Pass: JEWDOLPH (hate-coded name, pass regardless), and anything coined around a 
 This is a read, not a buy. No trades placed.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZKCOIN: $123,599 1h vol, $30,597 mcap, -16% 1h  
-  CA `B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd`
-- FAUCAT: $41,601 1h vol, $102,741 mcap, -4% 1h  
-  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
-- zk256: $40,383 1h vol, $86,018 mcap, +255% 1h  
-  CA `Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump`
-- ZKCOIN: $21,321 1h vol, $1,763 mcap, -39% 1h  
+- ZKOIN: $636,332 1h vol, $61,932 mcap, +68% 1h  
+  CA `6mS2DxtxdtHnWdKm4gdSSzYuhqjZ2oj4sC39VuMQpump`
+- ZKCOIN: $21,330 1h vol, $1,750 mcap, -39% 1h  
   CA `Ai9BSvdMFLC3zyezeoGFiNWYBXYCKTYonx3KX9x2pump`
-- Fatcoin: $16,623 1h vol, $33,003 mcap, +0% 1h  
+- CRAP: $12,622 1h vol, $67,953 mcap, +9% 1h  
+  CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
+- Fatcoin: $11,492 1h vol, $35,591 mcap, +29% 1h  
   CA `593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK`
+- CHEWNALD: $7,929 1h vol, $1,724 mcap, -35% 1h  
+  CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
