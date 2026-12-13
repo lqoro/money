@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T13:05:04Z (paper trading, never real money)
+Updated 2026-12-13T13:20:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3521 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 231 routine calls and 0 plan-limit hits in 48h
+- Watch log: 36 coins being followed, 3524 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-13T13:05:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:04Z: 9 coins, 9 with pairs, 0 passed the market filters, 0 researched
+- 13:19Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:14Z FUCKOFF (MIGRATED, $35,471 mcap, $36,517 5m vol): PASS at conviction 3, PASS: blocker "no catalyst". 14-minute-old copy in a 9-coin "fuckoff" field, no X buzz, no printed higher low, and it fails the bottom-buy owner rule. (V1, V6, V13)  
+  CA `6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo`
+- 13:09Z JEWDOLPH (MIGRATED, $129,655 mcap, $5,472 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
+  CA `Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump`
+- 13:08Z PULSE (DIP, $169,306 mcap, $5,086 5m vol): PASS at conviction 2, PASS. Dead story, 22-copy heart/pulse field, and 1h flow that looks like penny bots, not buyers. Blocker: "dead story" (V1, V3, V13).  
+  CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
 - 12:53Z zk256 (MIGRATED, $135,042 mcap, $5,227 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
 - 12:51Z PRINTER (MIGRATED, $41,925 mcap, $3,598 5m vol): PASS at conviction 2, PASS: flow below pace (0.46x), 5m volume $3.6k under $10k, no printed higher low, 79% off the high, and PRINTER isn't the leader of its 20-copy field. Blocker: flow below pace. (V1, V6, V3)  
@@ -90,12 +96,6 @@ Updated 2026-12-13T13:05:04Z (paper trading, never real money)
   CA `98nFrkJZYBLW6g6HJJEKdLoj7tZWsCVdKcf6D74wpump`
 - 12:15Z Brain (FINAL_STRETCH, $12,133 mcap, $20,190 5m vol): PASS at conviction 2, PASS: Brain ($BRAIN). Blockers: no printed higher low on a 5m spike at 3.9x pace, and no catalyst or rising story for a bottom buy. Crowded 7-copy field, brand-new domain. (V1, V6, V13)  
   CA `7nAVQ2a4WHecKbqhzytLkkVoxbcxrwhi9JzjL9sipump`
-- 12:14Z JEWDOLPH (MIGRATED, $73,010 mcap, $2,970 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
-  CA `Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump`
-- 11:55Z PRINTER (DIP, $82,048 mcap, $11,809 5m vol): PASS at conviction 2, PASS. Only real flow on the board is 58% off its high, 5m pace is 0.62x and the theme is at 0.19x with no catalyst. Blocked by flow and no structure. (V1, V6)  
-  CA `5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump`
-- 11:39Z hacked (MIGRATED, $173,795 mcap, $794 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
-- flow below pace: blocked 36, ran 4, dumped 29, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 36, ran 4, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: BCAT up to 1.57x  
     CA `BfYb7sdw9kLajKh4iRdtD4LT2bGgjN5k2MV7mPJ1ETCH`
   - ran: ENSHRINC up to 1.53x  
@@ -138,10 +138,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
+- thin 5m volume: blocked 8, ran 0, dumped 7, flat 0, open 1 (saving losses: keep it)
 - dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
-- thin 5m volume: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
 - other: blocked 6, ran 2, dumped 4, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
@@ -184,16 +184,16 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher read: not quiet at the top, thin below. The volume is in the freshest pump.fun launches: BTW (Buttway, about 6 minutes old, $11.7k mcap, $17.5k on the 5m, 63% buys) and Brain ($10k mcap, $15.2k on the 5m, 58% buys), both up 400-500% over 1h, almost all of it in the last five minutes. That is chase territory, and I don't snipe new pairs, so they go on watch for a later Final Stretch look with holder, bundle and trades-panel checks. The fading clusters are the Satoshi/Bitcoin-pun names (Catoshi at $5 on the 5m, Satoshi's Daemon at $73) and the ZK/AI copies (ZKOIN $441, ZKCOIN $29), and older joke coins past 12h (WHAT THE CRAP, MORPH, WAHA) are all under $1k on the 5m. PRINTER is not the setup the crawler described: scan_movers has it at $85k, $6.8k on the 5m (under my $10k line) and down 50% over 1h, so it's a reclaim watch only, and I'm ignoring the crawler's $128k, $34k 5m and +369% figures because they don't match. The Trump gala headlines have no Trump-named coin in the movers, so I'm not trading the news, and no trade was placed.
+Meta: not quiet at the top, and the volume is in pump.fun-age memes under about 12 hours old. VAGUEPOST (0.7h, $11.5k mcap, $7.5k 5m, 62% buys, +159% 1h), FUCKOFF hq (0.2h, $40k mcap, $41.9k 5m, 56% buys) and DAEMON "Satoshi's Daemon" (2.3h, $14.6k mcap, $6.8k 5m, 61% buys, +259% 1h) share fresh launches, real buy pressure and a short-lived attention story, so that's the rising cluster. The second theme is holiday animals: JEWDOLPH (11h, $132k, $5.7k 5m, 55% buys, +115% 1h) is a single reindeer-style coin, and I'm passing on its ticker because the name is a slur-adjacent pun regardless of the chart. Fading: the joke and AI/quantum names (CRAP, WAHA, GMBL, BTW, Brain, wizardcat, QI) have almost no 5m volume, and zk256 AI agent ($136k, 44% buys) is flat to selling. Setups to research now, pending the normal holder, dev and bundle checks: FUCKOFF as a MIGRATED-rule candidate (it meets $30k+ mcap, age under 12h and $10k+ 5m), but I won't chase a +74% hour, so only a hold-and-reclaim entry; VAGUEPOST and DAEMON on Final Stretch if 5m volume clears $10k; PULSE (89% buys) is a watch only, since its 5m is $5.2k under my line. The crawler summary's figures for BTW, Brain, PRINTER and DAEMON don't match scan_movers, so I used scan_movers only; the Trump gala has no Trump-named coin in the movers, so I'm not trading the news, and no trade was placed.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- JEWDOLPH: $102,003 1h vol, $124,040 mcap, +178% 1h  
+- JEWDOLPH: $107,057 1h vol, $132,184 mcap, +115% 1h  
   CA `Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump`
+- FUCKOFF: $99,065 1h vol, $40,403 mcap, +74% 1h  
+  CA `6axQz4Rw23HR3qwqiS4a9a5VV4zrXYfj7AW6aE2N1tUo`
 - PRINTER: $95,036 1h vol, $40,204 mcap, -52% 1h  
   CA `5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump`
-- Brain: $45,830 1h vol, $1,831 mcap, -93% 1h  
-  CA `7nAVQ2a4WHecKbqhzytLkkVoxbcxrwhi9JzjL9sipump`
-- zk256: $45,189 1h vol, $135,610 mcap, +4% 1h  
-  CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
-- VAGUEPOST: $33,994 1h vol, $6,895 mcap, +55% 1h  
+- VAGUEPOST: $52,491 1h vol, $9,083 mcap, +104% 1h  
   CA `6as3fdxYUK5Rh2DURFZcqDBq2hREREhairiYL5USpump`
+- Brain: $45,849 1h vol, $1,768 mcap, -94% 1h  
+  CA `7nAVQ2a4WHecKbqhzytLkkVoxbcxrwhi9JzjL9sipump`
