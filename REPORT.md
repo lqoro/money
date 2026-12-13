@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T07:02:18Z (paper trading, never real money)
+Updated 2026-12-13T07:17:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 3443 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
+- Watch log: 79 coins being followed, 3445 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-13T07:02:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:01Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 07:16Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:14Z ZKCOIN (MIGRATED, $30,597 mcap, $19,828 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
+  CA `B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd`
+- 07:07Z zk256 (MIGRATED, $85,899 mcap, $35,808 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
+  CA `Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump`
+- 07:04Z FAUCAT (DIP, $103,345 mcap, $6,161 5m vol): PASS at conviction 2, PASS: the site shows a different coin ($BEAT Heartbeat), not this CA, and the cat-pun lane is dying. A 18-copy vamp field with no catalyst is not a bottom buy. (V3, V13, V1)  
+  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
 - 06:35Z hacked (MIGRATED, $1,007,202 mcap, $815 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
   CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
 - 06:27Z Fatcoin (MIGRATED, $45,179 mcap, $6,418 5m vol): PASS at conviction 2, PASS — down 100% from an $848M peak to $45k, outside the 10–60% buy zone. Dead story, vamp field, no higher low. Blocker: "dead story". (V1, V6, V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-13T07:02:18Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 05:45Z -‿- (FINAL_STRETCH, $12,707 mcap, $12,543 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `2GGinycBPP13ABMyeXY7BFxZYyc5Y27mLnjhUFzepump`
-- 05:34Z hacked (DIP, $171,880 mcap, $449 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 05:32Z FAUCAT (DIP, $101,034 mcap, $2,004 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.28x the hour's pace, under 0.6x)  
-  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
-- 05:32Z PULSE (FINAL_STRETCH, $12,282 mcap, $2,890 5m vol): PASS at conviction 2, PASS: 5m flow is $2.9k at 0.66x its hourly pace, top 10 hold 21.7%, and PULSE is one of 19 "pulse" copies with no story behind it. Churn. (V1, V6, V13)  
-  CA `CMnDwBKAVC6i96jGDqF8QCVdynNqvy3qVtwpf3jypLse`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 7, dumped 46, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 7, dumped 45, flat 1, open 2 (saving losses: keep it)
   - ran: DOTSPAD up to 1.78x  
     CA `GjQxGckbzUAzZijYkcG9AkqKp4rnX1b16TZfd39zdots`
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
-- flow below pace: blocked 37, ran 5, dumped 30, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 36, ran 5, dumped 29, flat 1, open 1 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: BCAT up to 1.57x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 18, ran 1, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: pain up to 1.82x  
     CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
-- RugCheck danger: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 17, ran 2, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -188,16 +188,24 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the trenches are churning, not running one story. Holiday puns (Gooning Santa, JEWDOLPH) are fading, with Gooning Santa down 98% in an hour and no 5m volume. Big-name puns (BITPENGU, Beatcoin, Cat Take Over) are dead or dying, with 5m volume near zero and 1h moves of -92% to -100%. Face and emoticon tickers (Pumpfun Smiley, $12.9k mcap, $7.9k 5m, +253% in 1h) are rising but still under the $10k 5m bar. BeatMeat (MEAT, six minutes old, $21.6k 5m, 59% buys, +376% in 1h) is the only mover clearing $10k 5m, so it's a research candidate only: check original vs vamp of Beatcoin, then holders, dev and bundles before any entry. CHEWNALD is not in the mover array, so I can't research it from this data, and the Trump-name lane looks like it's fading on record-low headlines. JEWDOLPH's name is hate-coded, so it's a pass regardless of its numbers.
+Trencher meta read, from scan_movers first (not the news). Four themes show up across several movers: (1) Faces/emoticons: Pumpfun Smiley (-⁠‿-, $7.8k mcap, $1.5k 5m, 55% buys, 1.8h old) and the Trump-name lane (CHEWNALD at $1.6k mcap, 0% buys, -99.9% 1h) are the only ones in this set with a face or celebrity-name hook; Smiley is rising in 1h terms but still under the $10k 5m bar. (2) Pun/animal cats: Wizard Cat and Cat Takeover (CTO) plus FAUCAT are cat-coded; CTO shows 100% buys on $1 5m volume, so it's a thin, unproven print. (3) Launch-style pumpswap "AI/zk" plays: zk256 AI Agent (0.2h old, $86k mcap, $36k 5m, 72% buys, +255% 1h) and ZKCOIN ($16k mcap, $5.4k 5m, 63% buys, but -37% 1h) are the only new-age coins with real 5m volume. (4) Fading: holiday/pun coins (MEAT -73% 1h with 0 5m volume, MORPH 0 buys, CRAP $275 5m) are going dead.
+
+Rising: zk256 AI Agent is the strongest setup: it's the only mover over $10k 5m with a clear buy ratio and a tech-ish name. Research candidate only: check the tech for a LARP (V1, V3), holders, dev and bundles (V13). Probe-level at most; a stop near its recent low. Pumpfun Smiley and ZKCOIN are watch-and-check.
+
+Fading: Trump-name (CHEWNALD), holiday puns, and Beatcoin-style names. Web confirms: headlines say Trump's memecoin gala is at record lows and demand is down, so the Trump lane is fading on news too (V1, V5). I am not treating the news as the signal; the scan is.
+
+Pass: JEWDOLPH (hate-coded name, pass regardless), and anything coined around a hack/exploit (none appear here).
+
+This is a read, not a buy. No trades placed.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CHEWNALD: $160,051 1h vol, $1,601 mcap, -100% 1h  
+- ZKCOIN: $123,599 1h vol, $30,597 mcap, -16% 1h  
+  CA `B9TsyRbPvae5tQK1pEZ8yGAvNkC2ym4T3dGSbehADabd`
+- CHEWNALD: $52,468 1h vol, $12,558 mcap, -98% 1h  
   CA `AU54v1Ku7KCvRyMX5Zw3CCCAFKJgc5AZqYHH9Eugpump`
-- MEAT: $35,003 1h vol, $1,952 mcap, +15% 1h  
-  CA `G8vKacSXtBGFbp9wrgKoZt5fprjBZF1W1i92ve2gpump`
-- -‿-: $14,775 1h vol, $7,849 mcap, -41% 1h  
-  CA `2GGinycBPP13ABMyeXY7BFxZYyc5Y27mLnjhUFzepump`
-- MORPH: $9,385 1h vol, $48,551 mcap, +24% 1h  
-  CA `797qSCYL7HCUkNkHEAQqLLHZzp9BsY6KP438YkEGEWwe`
-- JEWDOLPH: $9,199 1h vol, $42,797 mcap, -14% 1h  
-  CA `Fm7akP4m7Am6NrmzQL7esqYr2gGbv4W3mzF1wF7opump`
+- FAUCAT: $41,601 1h vol, $102,741 mcap, -4% 1h  
+  CA `AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo`
+- zk256: $40,383 1h vol, $86,018 mcap, +255% 1h  
+  CA `Da6BZFeGQfvXe5msaUmqhMhXgZoAQRpqP9dpSM5pump`
+- Fatcoin: $24,644 1h vol, $29,668 mcap, -60% 1h  
+  CA `593oJpmpSuZX6eEiHURRQfkWVnRiMa8QLezgwFhQSTNK`
