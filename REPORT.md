@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T11:34:19Z (paper trading, never real money)
+Updated 2026-12-13T11:49:29Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 32 coins being followed, 3515 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 3516 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-13T11:34:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:33Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 11:48Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:39Z hacked (MIGRATED, $173,795 mcap, $794 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
+- 11:36Z PULSE (DIP, $178,654 mcap, $4,028 5m vol): PASS at conviction 2, PASS. Dip with no catalyst, no buzz, a 0.1-day-old site, and 1,600 buys against 137 sells at about $2.50 each. That's a treasury bot inflating volume (V3, V13).  
+  CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
+- 11:36Z zk256 (MIGRATED, $130,804 mcap, $4,635 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
 - 11:09Z PRINTER (MIGRATED, $127,376 mcap, $35,645 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst on a copy theme fading at 0.69x pace, and no printed higher low after a +366% hour. A fresh pump in an 18-coin copy field, not a dip (V1, V6).  
   CA `5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump`
 - 10:50Z PULSE (DIP, $199,741 mcap, $1,992 5m vol): REJECT, 5m volume $1,992 is dead (<$2,000) (V1)  
@@ -90,23 +96,17 @@ Updated 2026-12-13T11:34:19Z (paper trading, never real money)
   CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
 - 10:03Z WAHA (FINAL_STRETCH, $13,683 mcap, $2,232 5m vol): PASS at conviction 2, PASS: copy of a bigger WAHA field, not the leader. Chasing a +46% 5m candle on $2.2k flow with no catalyst (V6, V1, V13).  
   CA `7upa3ZgctPL7QNaXfaZ3F73JJjekbHQo9xnSarPopump`
-- 09:54Z QCAT (FINAL_STRETCH, $21,732 mcap, $4,941 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
-  CA `Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump`
-- 09:39Z hacked (MIGRATED, $195,200 mcap, $709 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump`
-- 09:34Z Crocothy (FINAL_STRETCH, $13,338 mcap, $29,659 5m vol): PASS at conviction 3, PASS — chasing spike: +544% in 5m at 12x the hourly pace, in a 7-copy same-ticker field with no radar mention and no catalyst. Wait for a retrace and a printed higher low, or pass. (V1, V6, V13)  
-  CA `29D5jpQgwhyDKj8FtABjj56b96P5rAtQ8f4J6pxBpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 5, dumped 48, flat 0, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 5, dumped 48, flat 0, open 3 (saving losses: keep it)
   - ran: Punch up to 2.48x  
     CA `DYxN4rtm6pdVpW523M2Pn9Ero3Rm6Wu3ciN49BcRpump`
   - ran: ASI up to 1.86x  
     CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
-- flow below pace: blocked 36, ran 5, dumped 29, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 36, ran 5, dumped 30, flat 1, open 0 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: BCAT up to 1.57x  
@@ -130,17 +130,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: pain up to 1.82x  
     CA `13BXomCJTE6Y6i2B9YGjmCfw4bzyuw1svSvTWetQpump`
+- RugCheck danger: blocked 16, ran 2, dumped 12, flat 1, open 1 (saving losses: keep it)
+  - ran: SMH up to 1.91x  
+    CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
+  - ran: BEATCAT up to 1.66x  
+    CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 - falling knife (code): blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: パンチ up to 1.51x  
     CA `7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- RugCheck danger: blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
-  - ran: SMH up to 1.91x  
-    CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
-  - ran: BEATCAT up to 1.66x  
-    CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- other: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
+- other: blocked 7, ran 2, dumped 5, flat 0, open 0 (saving losses: keep it)
   - ran: BF up to 1.91x  
     CA `BDRvftTVRckjufGAaLP7yaF2sG85e5XQ8hwq1hipump`
   - ran: ezra up to 1.85x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
-- thin 5m volume: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-12, claude-opus-5-5)
 Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% net, and every setup and every stage is negative. Even before costs the simple plan loses about 2.3%, because only 23.4% of coins reach 1.5x before -20%. With a 9.2% round trip the plan needs about 42% of coins to hit 1.5x first just to break even. With n=192 the 95% band on the overall net is roughly ±4 points, so "it loses" is about as solid as this data gets. Every sub-bucket under ~30 coins (DIP at -7.9%, for example) can't be told apart from noise. Nobody can say whether the routine model's would-buys beat its passes: it made zero would-buys in 24h (would_buy n=0). The 83 coins it passed on did exactly as badly as the 108 checklist failures (-11.8% net each). The passed coins also ran less (hit 2x 15.7% vs 25.0%), so the brain is filtering out volatility in both directions, not finding winners.
@@ -189,13 +189,13 @@ Nothing shows a positive after-cost edge. All 192 settled coins averaged -11.5% 
 Not quiet at the top, thin below. Only PRINTER (Stranger Printer, pumpswap, $128k mcap, 0.7h old) has real flow: $34k on the 5m, 52% buys, +369% over 1h. Themes from scan_movers: (1) absurd joke and face names (PRINTER, -‿-, WHAT THE CRAP, Satoshi's Daemon), mostly pumpswap or pumpfun and under 3h old. Only PRINTER has volume; the rest sit at $0 to $1k on the 5m. (2) Japanese and Korean character names (Kinako, DAEBONGI) look active on paper but are dying on volume, with Kinako at $0 on the 5m. (3) The ZK/AI copy cluster is fading: zk256 is down to $1.6k on the 5m and ZKOIN to $92, so zk256 is under the $2k dead line. The Trump gala headlines are loud, but no Trump-named coin is in the movers, so I'm not trading the news. Setup to research: PRINTER under the MIGRATED rules (age under 12h, mcap over $30k, 5m over $10k). It's up 369%, so no chase; wait for a dip that holds above $10k on the 5m, then run holder, bundle and vamp checks before any entry. Heart Pulse is 89% buys at $200k but only $2.1k on the 5m, so it stays on watch until volume comes back. The crawler summary had wrong numbers (zk256 $11.7k, Kinako $12k, AppInu direction), so I used scan_movers. No trades placed.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PRINTER: $353,246 1h vol, $128,239 mcap, +369% 1h  
-  CA `5By9EQgNte1A5LHUZMHU6pbL1qavMArzFgYqXLjTpump`
-- zk256: $37,849 1h vol, $117,517 mcap, +12% 1h  
+- PULSE: $45,506 1h vol, $180,176 mcap, -20% 1h  
+  CA `3G2vUkGfnWbgZ8uaZckGPD7vBkhBpazd77mC5bTZpump`
+- zk256: $36,058 1h vol, $129,927 mcap, +11% 1h  
   CA `7CNpCDPpg7dZ7Nx5HGb3PcPp4bfsV9ZoFBBgxPrdpump`
-- DAEMON: $15,947 1h vol, $3,049 mcap, -46% 1h  
+- gambling: $25,938 1h vol, $6,239 mcap, +275% 1h  
+  CA `2Ms9R1ZxWT7TgmfMxG91qaRHGxDwzCagABojZ2FqbUoK`
+- DAEMON: $14,820 1h vol, $5,180 mcap, -35% 1h  
   CA `7VRQ65PJMXwv7AVhyjKhSxQKHZm12unTBxAU3NYAETCH`
-- QCAT: $14,472 1h vol, $17,525 mcap, -20% 1h  
-  CA `Do19B14zpQW1QNXwbHc7rBcAA7kCorzTazSgrapZpump`
-- WAHA: $11,380 1h vol, $12,118 mcap, -4% 1h  
+- WAHA: $11,092 1h vol, $7,741 mcap, -43% 1h  
   CA `7upa3ZgctPL7QNaXfaZ3F73JJjekbHQo9xnSarPopump`
