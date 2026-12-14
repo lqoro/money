@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T01:26:01Z (paper trading, never real money)
+Updated 2026-12-14T01:41:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3326 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 62 coins being followed, 3328 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-14T01:26:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:25Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 01:40Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:38Z SOLAMAI (MIGRATED, $40,589 mcap, $4,181 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
+  CA `3srTEghGDmFBnrAEE9VhJxPgQt87WZd3kKjDU9mopump`
+- 01:37Z SI-01 (MIGRATED, $868,750 mcap, $2,313 5m vol): PASS at conviction 3, PASS: 5m flow at 0.75x pace with sellers ahead (47% buys), no printed higher low, and the first resistance is only 1.24x away. Site doesn't show this CA. Blocker: flow below pace. (V1, V6, V3)  
+  CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
+- 01:35Z snowball (MIGRATED, $492,338 mcap, $4,727 5m vol): REJECT, Top 10 hold 45.8% ex-pool (>25%) (V13)  
+  CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+- 01:33Z ALBINOMAS (no setup, $11,215 mcap, $3,551 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `FgQTDm1BcDRcbF2CCRyoKeuXbFas9qnkhTFmCEFjpump`
 - 01:23Z WOT (DIP, $40,672 mcap, $3,048 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
   CA `56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump`
 - 01:06Z Rizzmas (MIGRATED, $614,710 mcap, $4,060 5m vol): PASS at conviction 4, PASS: bottom buy with the Christmas theme at 0.4x its hourly pace, no printed higher low, and 5m flow at $4k under the $10k bar. Blocker: "no higher low" plus the bottom-buy narrative gate. (V1, V6)  
@@ -88,18 +96,10 @@ Updated 2026-12-14T01:26:01Z (paper trading, never real money)
   CA `3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump`
 - 00:53Z ASTRA (no setup, $22,736 mcap, $72,709 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- 00:51Z SI-01 (MIGRATED, $647,756 mcap, $3,113 5m vol): PASS at conviction 1, PASS. Flow is at 0.05x its hourly pace, there's no printed higher low, and the site doesn't show this CA. Blocker: "flow below pace" (V1, V6, V3).  
-  CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- 00:49Z snowball (MIGRATED, $532,173 mcap, $6,058 5m vol): REJECT, Top 10 hold 45.8% ex-pool (>25%) (V13)  
-  CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
-- 00:37Z WOT (DIP, $41,287 mcap, $2,529 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
-  CA `56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump`
-- 00:27Z RUNEX (FINAL_STRETCH, $22,782 mcap, $5,542 5m vol): PASS at conviction 2, PASS. Vamp field of 25 "runex" copies, theme volume at 0.08x pace, and no story. Nobody is arriving (V1, V3, V6).  
-  CA `Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 3, dumped 49, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 3, dumped 47, flat 2, open 3 (saving losses: keep it)
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
@@ -113,35 +113,41 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- flow below pace: blocked 28, ran 2, dumped 22, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 28, ran 3, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
-- near the high / chasing: blocked 23, ran 2, dumped 19, flat 1, open 1 (saving losses: keep it)
+  - ran: RUNEX up to 1.82x  
+    CA `Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH`
+- near the high / chasing: blocked 23, ran 3, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
+  - ran: Snowloop up to 3.26x  
+    CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
 - RugCheck danger: blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- falling knife (code): blocked 16, ran 1, dumped 11, flat 2, open 2 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 2, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
+  - ran: BROK up to 2.06x  
+    CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
 - bundles over the line: blocked 7, ran 0, dumped 6, flat 0, open 1 (saving losses: keep it)
-- dev share over 1%: blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
-  - ran: DOUBLE up to 1.67x  
-    CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
-- other: blocked 6, ran 3, dumped 3, flat 0, open 0 (mixed)
+- other: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
+- dev share over 1%: blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
+  - ran: DOUBLE up to 1.67x  
+    CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
 - falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-13, claude-opus-5-5)
@@ -180,16 +186,16 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The live meta is fresh-launch dog and holiday coins on PumpSwap, not finance-speak. BitDog (232k mcap, $51k 5m, 67% buys, about 12 min old) and XMAS (114k, $44k 5m, 69% buys, +295% 1h) carry real flow, and AgenC SI-01 (792k, $36k 5m, 61% buys, +747% 1h) is the biggest mover, with an AI-agent-style name I can't confirm from the data. The Christmas theme is splitting: XMAS is still rising, while Santa Inu (93% buys but only $7.3k 5m and -42% 1h) is below my $10k bar, and Rizzmas is a 26,046-hour-old coin with $399 of 5m volume. The quantum/finance theme is fading hard: QSATOSHI and ASSet both show zero 5m volume and are down about 99% in the hour, so the crawler's 271k and 88k mcap figures don't match the raw rows and I'm trusting the rows. Trump-dinner headlines aren't reaching the tape (MARKET is -81% 1h at $7k). Setups to research, not buy yet: BitDog and XMAS for the dog/holiday flow, with initials at 2x and a stop below the launch-range low written before entry (V1, V11); PUNCH ($305k, $28k 5m, 68% buys, 63h old on Raydium) as the lower-risk option if its meta fit checks out (V6).
+The meta is fresh pump.fun and PumpSwap launches, mostly under an hour old, riding holiday, dog and single-symbol novelty names. The Christmas theme is splitting. Snowloop is the only holiday-ish coin with real flow (135k mcap, $99k 5m, 82% buys, +136% 1h). XMAS is dead in its raw row (1.1k mcap, $0 5m, -99% 1h), not the 114k and +295% the crawler summary claimed, so I'm trusting the rows. Dog names are fading: BUDDY is -24% 1h on about $1.1k 5m and BITCAT has $55 5m. The Trump-dinner headlines aren't reaching the tape, since no Trump-named coin is in the movers and PUNCH shows $1k 5m, not the $28k the summary gave. The thin-volume 1h-gain crowd (PSI, ALBINOMAS, GENESIS) is where exit liquidity gets sold to you (V1, V7). Setups to research, not buy yet: Snowloop as a MIGRATED candidate (age under 12h, mcap over 30k, 5m over 10k), with initials at 2x and a stop below the launch-range low written before entry (V1, V11). GENESIS only if 5m volume holds above $10k while it climbs toward the 30-40k zone where new pairs usually die (V1). Nothing else clears the volume bar. Holder, dev and bundle checks still have to run on each of these.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Snowloop: $260,086 1h vol, $135,448 mcap, +136% 1h  
-  CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
+- ASTRA: $220,805 1h vol, $3,082 mcap, -87% 1h  
+  CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
+- BitDog: $176,395 1h vol, $1,704 mcap, -99% 1h  
+  CA `3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump`
+- Q-Proof: $92,348 1h vol, $7,680 mcap, -67% 1h  
+  CA `52ArHnmeDemeMe1W2Kfy379xAGvMAZ2EHaLbCG9XJPGN`
+- ALBINOMAS: $62,870 1h vol, $12,127 mcap, +400% 1h  
+  CA `FgQTDm1BcDRcbF2CCRyoKeuXbFas9qnkhTFmCEFjpump`
 - WOT: $62,500 1h vol, $40,736 mcap, +5% 1h  
   CA `56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump`
-- ALBINOMAS: $50,853 1h vol, $7,790 mcap, +221% 1h  
-  CA `FgQTDm1BcDRcbF2CCRyoKeuXbFas9qnkhTFmCEFjpump`
-- PSI: $50,137 1h vol, $8,679 mcap, +422% 1h  
-  CA `E4YZK2v1W67QgZkb7wb7Q675Zrq7Fkp9kdfzKdLepump`
-- PUNCH: $46,590 1h vol, $276,622 mcap, -11% 1h  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
