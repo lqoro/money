@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T18:05:03Z (paper trading, never real money)
+Updated 2026-12-14T18:20:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 242 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3489 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 241 routine calls and 0 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 3493 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-14T18:05:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:04Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 18:19Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:10Z snowball (MIGRATED, $674,377 mcap, $1,510 5m vol): REJECT, 5m volume $1,510 is dead (<$2,000) (V1)  
+  CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+- 18:10Z Solchy (MIGRATED, $133,451 mcap, $6,955 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump`
+- 18:09Z LEECH (no setup, $29,767 mcap, $7,319 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump`
 - 17:53Z WEIGHTS (MIGRATED, $462,026 mcap, $6,539 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 63.7% of supply (>20%) (V17)  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - 17:51Z BEIGHTS (MIGRATED, $307,584 mcap, $5,136 5m vol): PASS at conviction 3, PASS: flow at 0.12x its hourly pace, no printed higher low, and the site's own text says "Contract address: Not posted yet" (blocker: flow below pace). (V1, V3, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-14T18:05:03Z (paper trading, never real money)
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 - 17:37Z BROKCAT (MIGRATED, $189,253 mcap, $59,043 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `Dc8Hkiai2zA4c4SrE3t253EJszW5eShWJuBafrYipump`
-- 17:24Z Solchy (MIGRATED, $83,664 mcap, $12,923 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump`
-- 17:23Z LEECH (FINAL_STRETCH, $16,192 mcap, $9,003 5m vol): PASS at conviction 3, PASS: chasing spike. LEECH is up 43% on 5m, 4.2x its hourly pace and +881% in the hour, and 5m volume is $9k with 5 copies of the ticker out. The site doesn't show this CA. (V1, V3, V13)  
-  CA `FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump`
-- 17:15Z SB (DIP, $46,471 mcap, $3,924 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
-  CA `BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -116,14 +116,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- near the high / chasing: blocked 27, ran 4, dumped 22, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 3, dumped 22, flat 1, open 0 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- RugCheck danger: blocked 20, ran 5, dumped 12, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 4, dumped 13, flat 1, open 2 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -135,14 +135,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- thin 5m volume: blocked 11, ran 1, dumped 6, flat 3, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 12, ran 1, dumped 6, flat 3, open 2 (saving losses: keep it)
   - ran: Vibed up to 1.54x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
 - bundles over the line: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 - falling knife / no higher low: blocked 8, ran 0, dumped 7, flat 1, open 0 (saving losses: keep it)
-- other: blocked 6, ran 2, dumped 4, flat 0, open 0 (saving losses: keep it)
+- other: blocked 7, ran 2, dumped 5, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
@@ -189,11 +189,11 @@ Not quiet. Five movers have at least $9k of 5-minute volume and 56-93% buys, so 
 ## Moving most in its scans, last 30 min (1h volume)
 - BEIGHTS: $524,297 1h vol, $308,244 mcap, +446% 1h  
   CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
-- BROKCAT: $249,488 1h vol, $176,538 mcap, +124% 1h  
-  CA `Dc8Hkiai2zA4c4SrE3t253EJszW5eShWJuBafrYipump`
-- BitBalls: $206,529 1h vol, $120,059 mcap, +148% 1h  
-  CA `7ypbmixaH943vJo41mTGV487MposusBNv2Nt1kbmpump`
-- HIGHER: $157,251 1h vol, $1,156 mcap, -96% 1h  
+- Solchy: $392,727 1h vol, $138,939 mcap, +480% 1h  
+  CA `HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump`
+- WEIGHTS: $143,535 1h vol, $463,627 mcap, +39% 1h  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- LEECH: $137,113 1h vol, $30,424 mcap, +31% 1h  
+  CA `FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump`
+- HIGHER: $96,412 1h vol, $1,156 mcap, -99% 1h  
   CA `DM7SrW9ywygB6dThNmDhz5oThynjnpzGwGJps8pGpump`
-- CLANKER: $145,950 1h vol, $245,651 mcap, +377% 1h  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
