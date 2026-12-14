@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T06:28:21Z (paper trading, never real money)
+Updated 2026-12-14T06:43:24Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3376 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 62 coins being followed, 3378 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-14T06:28:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:27Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 06:43Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:42Z RUNE (FINAL_STRETCH, $18,766 mcap, $6,716 5m vol): REJECT, Top 10 hold 31.3% ex-pool (>25%) (V13)  
+  CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
+- 06:36Z GLOOSH (MIGRATED, $279,763 mcap, $33,184 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
 - 06:21Z BCAT (MIGRATED, $139,619 mcap, $2,541 5m vol): REJECT, LP only 49% burned/locked (V2, V3, V6)  
   CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
 - 06:21Z kitchen (MIGRATED, $40,850 mcap, $12,325 5m vol): PASS at conviction 2, PASS: chasing spike, too new, no higher low. A 3-minute-old copy of a 9-ticker field, 70% up in 5m, sitting at its high. (V1, V6, V13)  
@@ -92,28 +96,24 @@ Updated 2026-12-14T06:28:21Z (paper trading, never real money)
   CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
 - 05:14Z openweights (FINAL_STRETCH, $12,521 mcap, $31,119 5m vol): PASS at conviction 2, PASS: openweights is a 7-minute-old AI-chat wrapper with no catalyst, no printed higher low and a 5.9x volume spike that's already down 14% on the 5m. Blocker: "no higher low" and "dead story". (V1, V6, V13)  
   CA `Fi14axrwGvsvJ6AJadzvwLs1S8Hoz8BnZ8nVKyBKpump`
-- 05:11Z Thingy-Bob (DIP, $35,712 mcap, $6,294 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
-  CA `7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump`
-- 05:09Z Dogeball (MIGRATED, $861,212 mcap, $3,183 5m vol): PASS at conviction 2, PASS: flow below pace. 5m is $3.2k at 0.18x the hourly pace, no printed higher low, and it's one of 9 dog-name copies. The site doesn't show this CA ("CA TBA"). (V1, V6, V13)  
-  CA `42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 3, dumped 50, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 3, dumped 50, flat 2, open 2 (saving losses: keep it)
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
-- too new / sniping: blocked 34, ran 6, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 6, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
   - ran: DOOMSDAY up to 1.8x  
     CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
-- flow below pace: blocked 28, ran 4, dumped 23, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 27, ran 4, dumped 22, flat 1, open 0 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -125,13 +125,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- RugCheck danger: blocked 17, ran 3, dumped 11, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 17, ran 4, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-  - ran: BROKCAT up to 1.79x  
-    CA `83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump`
+  - ran: BCAT up to 1.73x  
+    CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
 - falling knife (code): blocked 15, ran 2, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
@@ -139,7 +139,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
 - falling knife / no higher low: blocked 7, ran 0, dumped 6, flat 1, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 7, ran 0, dumped 5, flat 1, open 1 (saving losses: keep it)
-- bundles over the line: blocked 6, ran 0, dumped 4, flat 0, open 2 (saving losses: keep it)
+- bundles over the line: blocked 6, ran 0, dumped 5, flat 0, open 1 (saving losses: keep it)
 - other: blocked 6, ran 3, dumped 3, flat 0, open 0 (mixed)
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
@@ -184,16 +184,16 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The meta in scan_movers is young "weights" and "runes" naming on pump.fun plus one-off joke tickers. Nothing trump-named is trading, so the dinner headlines aren't showing up in the tape. WEIGHTS (77k mcap, 23k 5m, 61% buys, 1.8h old) and openweights.fun (13.5k mcap, 25k 5m, 56% buys, 6 min old, still on the bonding curve) are the same idea twice, so one is probably a vamp; check Similar Tokens before touching either (V1, V17). GLOOSH (127k, 18k 5m, 62% buys, +431% 1h) has the strongest raw flow but is extended and under an hour old, so it's late. RUNE and PUNE are fading with near-zero 5m volume, and Adélie Penguin (-99.6%), Cross Paths, Who Said That and Dogeball (3.7k 5m on 828k mcap, under the $10k bar) are dead or dying (V6). The crawler's Thingy-Bob and BCAT figures don't match scan_movers (6.2k 5m and 124k mcap, not 12.2k and 110k), so I'm using the scan numbers. Setups to research now: WEIGHTS on a dip that holds 5m volume with buys above 55%, stop written before any entry; GLOOSH only as a small probe if it pulls back and holds. Holder, dev and bundle checks still run on each coin before any entry.
+Meta, from scan_movers: fresh animal-ticker launches on PumpSwap are the only thing pulling real volume and buyers. BROKCAT (67k mcap, 12.7k 5m, 96% buys, 6 min old) and "let them cook" / kitchen (38k mcap, 13.3k 5m, 59% buys, 6 min old) are rising, and BCAT (141k, 2.5h old, 95% buys) is still holding a buy-heavy tape but only has 3.5k on the 5-minute. Famous-name clones are fading: ELON -66% 1h, ADA at 25% buys, EI -89%, ElonCoin and Pench with near-zero 5m volume, and Hogecoin at 1.7k on 5m. The "weights/openweights" AI-naming idea is dead on the scan tape (WEIGHTS at 1.3k mcap with zero 5m volume, -98.7% 1h). The crawler's WEIGHTS figures (77k mcap, 23k 5m) don't match scan_movers, so I'm using the scan numbers and dropping that setup, and no Trump or dinner coin is in the movers, so those headlines aren't the tape. Setups to research now: BROKCAT and kitchen as small probes only if they dip and hold 5m volume with buys above 55%, with holder, dev and bundle checks deciding conviction (96% and 59% buy ratios on six-minute-old coins are a bundler question first) and the stop written before any entry; BCAT doesn't clear the $10k 5m bar yet. Not financial advice; paper only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WEIGHTS: $132,441 1h vol, $1,300 mcap, -99% 1h  
+- GLOOSH: $357,234 1h vol, $249,970 mcap, -34% 1h  
+  CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
+- WEIGHTS: $98,634 1h vol, $1,300 mcap, -98% 1h  
   CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
-- ELON: $113,758 1h vol, $16,676 mcap, -78% 1h  
-  CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
-- ADA: $87,521 1h vol, $2,985 mcap, +36% 1h  
+- ADA: $88,060 1h vol, $1,909 mcap, -13% 1h  
   CA `6PYSoyMHgsx3ScZWvNbbbLoDDkCH6cmRVu86WxFCpump`
-- EI: $70,004 1h vol, $2,802 mcap, -89% 1h  
+- EI: $70,407 1h vol, $1,962 mcap, -92% 1h  
   CA `J2NKLp3D8P5D1jVZMS4iachW2VouG3gdzB2EAKius9ma`
-- Pench: $42,809 1h vol, $1,560 mcap, -93% 1h  
-  CA `DrQ13Xe4j6Ja2eG4JHaV3jFuXLPKAU7iE6chyRyMpump`
+- ELON: $46,070 1h vol, $10,340 mcap, -75% 1h  
+  CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
