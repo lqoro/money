@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T00:25:44Z (paper trading, never real money)
+Updated 2026-12-14T00:40:49Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 3321 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3322 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-14T00:25:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:25Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 00:39Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:37Z WOT (DIP, $41,287 mcap, $2,529 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
+  CA `56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump`
+- 00:27Z RUNEX (FINAL_STRETCH, $22,782 mcap, $5,542 5m vol): PASS at conviction 2, PASS. Vamp field of 25 "runex" copies, theme volume at 0.08x pace, and no story. Nobody is arriving (V1, V3, V6).  
+  CA `Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH`
 - 00:22Z BUDDY (FINAL_STRETCH, $16,327 mcap, $4,252 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `bgF8pYuwNV6GK1mhWdTD2uwk5swzMDmtNHUkgZYDnYr`
 - 00:22Z PUNCH (MIGRATED, $305,260 mcap, $28,078 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.8% of supply (>20%) (V17)  
@@ -92,10 +96,6 @@ Updated 2026-12-14T00:25:44Z (paper trading, never real money)
   CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
 - 23:58Z SI (MIGRATED, $80,472 mcap, $7,246 5m vol): PASS at conviction 3, PASS. Santa Inu is a falling knife: down 38% in 5m, 79% off a $378k peak, 5m flow $7.2k under the $10k bar at 0.44x pace, and its Christmas theme is at 0.43x pace. Blocker: flow below pace, plus no catalyst for a bottom buy. (V1, V6)  
   CA `CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump`
-- 23:56Z XMAS (MIGRATED, $118,271 mcap, $39,848 5m vol): REJECT, Top 10 hold 44.3% ex-pool (>25%) (V13)  
-  CA `2ndLezp47MFFmvV7NNSQHMu9Sv654CXCNTARogTupump`
-- 23:54Z snowball (MIGRATED, $652,749 mcap, $3,162 5m vol): PASS at conviction 2, PASS: flow below pace (0.62x hourly), the team's own site says the creator wallet is selling its fees into new coins, and RugCheck never loaded. Not a dip, not a breakout. (V1, V6, V13)  
-  CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,19 +106,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
-- too new / sniping: blocked 37, ran 7, dumped 28, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 7, dumped 27, flat 0, open 2 (saving losses: keep it)
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- flow below pace: blocked 28, ran 2, dumped 25, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 28, ran 2, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
-- near the high / chasing: blocked 21, ran 2, dumped 17, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 2, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
@@ -128,10 +128,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- falling knife (code): blocked 15, ran 1, dumped 11, flat 2, open 1 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 1, dumped 11, flat 2, open 2 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- bundles over the line: blocked 8, ran 0, dumped 7, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 0, dumped 6, flat 0, open 1 (saving losses: keep it)
 - dev share over 1%: blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
@@ -178,16 +178,16 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The volume is on two themes: quantum/finance-speak and Christmas. QSATOSHI (271k mcap, 60k 5m, 68% buys, +266% 1h) and ASSet (88k, 46k 5m, 77% buys, +213% 1h) carry the biggest flow, with MARKET (53k, 29k 5m, 57% buys) riding the stock-market-as-memecoin story, and that theme is rising. Christmas is split: Santa Inu (48k, 8.8k 5m, 97% buys) has the cleanest buy pressure, while Snowloop (-66% 1h, 25% buys) and XMAS INU (146 5m) show it fading, and the one-liner jokes (NOCAP, son, CUM, Gincoin) are mostly zero-volume or sell-heavy. Research now, no size: QSATOSHI and ASSet first (fast, strong flow, but 12-minute-old coins where you may be buying the first run's top, so write initials and a stop before entry; V1, V6, V13), and Santa Inu only if its 5m volume clears $10k. The crawler's NOCAP, Susanito and PROMPTER numbers don't match the raw rows, so I'm using the rows; CALLDROP and wuf aren't in this scan, and the Trump-dinner headlines aren't moving anything here.
+The live meta is fresh-launch dog and holiday coins on PumpSwap, not finance-speak. BitDog (232k mcap, $51k 5m, 67% buys, about 12 min old) and XMAS (114k, $44k 5m, 69% buys, +295% 1h) carry real flow, and AgenC SI-01 (792k, $36k 5m, 61% buys, +747% 1h) is the biggest mover, with an AI-agent-style name I can't confirm from the data. The Christmas theme is splitting: XMAS is still rising, while Santa Inu (93% buys but only $7.3k 5m and -42% 1h) is below my $10k bar, and Rizzmas is a 26,046-hour-old coin with $399 of 5m volume. The quantum/finance theme is fading hard: QSATOSHI and ASSet both show zero 5m volume and are down about 99% in the hour, so the crawler's 271k and 88k mcap figures don't match the raw rows and I'm trusting the rows. Trump-dinner headlines aren't reaching the tape (MARKET is -81% 1h at $7k). Setups to research, not buy yet: BitDog and XMAS for the dog/holiday flow, with initials at 2x and a stop below the launch-range low written before entry (V1, V11); PUNCH ($305k, $28k 5m, 68% buys, 63h old on Raydium) as the lower-risk option if its meta fit checks out (V6).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SI-01: $679,817 1h vol, $791,797 mcap, +747% 1h  
-  CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- BROK: $369,895 1h vol, $625,754 mcap, +98% 1h  
-  CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- BitDog: $346,065 1h vol, $232,565 mcap, +254% 1h  
-  CA `3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump`
-- SI: $195,776 1h vol, $81,796 mcap, -43% 1h  
-  CA `CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump`
+- WOT: $202,100 1h vol, $37,669 mcap, +92% 1h  
+  CA `56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump`
 - BUDDY: $102,988 1h vol, $16,327 mcap, -26% 1h  
   CA `bgF8pYuwNV6GK1mhWdTD2uwk5swzMDmtNHUkgZYDnYr`
+- RUNEX: $55,339 1h vol, $22,782 mcap, +604% 1h  
+  CA `Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH`
+- QSATOSHI: $49,403 1h vol, $1,239 mcap, -99% 1h  
+  CA `QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump`
+- PUNCH: $44,001 1h vol, $304,543 mcap, +15% 1h  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
