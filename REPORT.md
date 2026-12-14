@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T02:41:41Z (paper trading, never real money)
+Updated 2026-12-14T02:56:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 3337 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 217 routine calls and 0 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 3339 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-14T02:41:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:41Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 02:56Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:52Z snowball (DIP, $468,719 mcap, $2,610 5m vol): REJECT, Top 10 hold 45.8% ex-pool (>25%) (V13)  
+  CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+- 02:52Z Dogeball (MIGRATED, $575,974 mcap, $50,207 5m vol): PASS at conviction 3, PASS: chasing spike at the high. Dogeball is 8.6% off its $630k peak after +52% in 5m, with 6 copies of the ticker and no printed higher low (V1, V6, V13).  
+  CA `42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump`
+- 02:51Z RUNEX (MIGRATED, $73,939 mcap, $3,508 5m vol): PASS at conviction 2, PASS: 5m flow is $3.5k at 0.68x pace on a 24-copy "runex" field, and the site is 0.4 days old and doesn't show this CA. Blocker: flow below pace. (V1, V6)  
+  CA `Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH`
+- 02:50Z Win (FINAL_STRETCH, $13,346 mcap, $12,201 5m vol): PASS at conviction 2, PASS: chasing spike, not the vamp leader, 8 minutes old. Blocker "chasing spike." Let the candle retrace first. (V1, V6)  
+  CA `GbYjHF587MnagPUbPG6EM94KbeDPcxqKu8sG3opkpump`
+- 02:48Z vVAULT (DIP, $67,167 mcap, $51,462 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
+  CA `3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump`
 - 02:39Z BDOG (FINAL_STRETCH, $15,563 mcap, $5,071 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
   CA `6nAcFsTtGG5h87dcK9TWBXkWbLoXyZLzEE5Ct6ZtKWkL`
 - 02:36Z Snowloop (MIGRATED, $683,380 mcap, $4,297 5m vol): PASS at conviction 2, PASS: 5m flow is 0.15x its hourly pace, and the site still says "CA: TBA" on a domain under three hours old. Blocker: flow below pace. (V1, V3, V6)  
@@ -86,39 +96,29 @@ Updated 2026-12-14T02:41:41Z (paper trading, never real money)
   CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
 - 02:14Z LOLCAT (FINAL_STRETCH, $14,864 mcap, $1,322 5m vol): REJECT, 5m volume $1,322 is dead (<$2,000) (V1)  
   CA `Ap4SBybBkkGmFsSJef2CLyq9CGbCQHiHRQTXXoT4ETCH`
-- 02:06Z Dogeball (MIGRATED, $407,419 mcap, $55,878 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump`
-- 02:05Z RUNEX (MIGRATED, $51,216 mcap, $5,178 5m vol): PASS at conviction 2, PASS: too new, sellers outnumber buyers, and it's the leader of a 25-copy "runex" field with no printed higher low. Blockers: "too new", "chasing", "no higher low", "split crowd" (V1, V3, V6).  
-  CA `Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH`
-- 02:03Z vVAULT (MIGRATED, $42,003 mcap, $100,524 5m vol): REJECT, Top 10 hold 31.0% ex-pool (>25%) (V13)  
-  CA `3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump`
-- 01:54Z BDOG (FINAL_STRETCH, $20,952 mcap, $14,613 5m vol): PASS at conviction 3, PASS: BDOG is the volume leader of a fading dog field with no catalyst, no printed higher low, and 5m flow falling. Blocker: "dead story" / "no catalyst" (V1, V6).  
-  CA `6nAcFsTtGG5h87dcK9TWBXkWbLoXyZLzEE5Ct6ZtKWkL`
-- 01:52Z Rizzmas (DIP, $493,565 mcap, $8,671 5m vol): PASS at conviction 3, PASS — no printed higher low. It's sitting on its 1h low after a -20% 5m candle, and the holiday story is splitting. This is a falling knife, not a DIP (V1, V6).  
-  CA `85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 4, dumped 47, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 3, dumped 47, flat 2, open 4 (saving losses: keep it)
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
-- too new / sniping: blocked 32, ran 7, dumped 24, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 7, dumped 24, flat 0, open 2 (saving losses: keep it)
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- flow below pace: blocked 28, ran 2, dumped 23, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 29, ran 2, dumped 23, flat 1, open 3 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
-- near the high / chasing: blocked 21, ran 2, dumped 18, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 2, dumped 18, flat 1, open 1 (saving losses: keep it)
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
@@ -187,13 +187,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 Meta right now is thin and fast. The only coins with real 5-minute money are two PumpSwap launches under 6 minutes old: Dogeball ($43k 5m, 59% buys, +440% 1h, $397k mcap) and vVAULT ($108k 5m, 50% buys, $43k mcap, +84% 1h). Dog and animal names are the most common theme (Dogeball, HOGE, BUDDY, BitDog), but only Dogeball clears volume; BUDDY is at $498 5m and BitDog at $0, so that theme is fading. AI-agent names (SI-01, SOLAMAI) are under $4k 5m and bleeding, and the thin 1h gainers (ALBINOMAS, GENESIS, LOLCAT) are where exit liquidity gets sold to you. The crawler summary doesn't match its own rows: Snowloop, XMAS, PUNCH and any Trump-named coin are not in this movers list, so I'm not treating the Trump-dinner story as a tape signal. Setups to research, not buy yet: Dogeball and vVAULT as MIGRATED-style candidates (age under 12h, mcap over 30k, 5m over 10k), but vVAULT's hourly volume is almost all in its last 5 minutes, so any entry needs a stop at the launch-range low written first; GENESIS only if its 5m volume climbs above $10k (it's at $25 now). Holder, dev and bundle checks still have to run on each before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Dogeball: $596,835 1h vol, $593,625 mcap, +708% 1h  
+  CA `42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump`
+- vVAULT: $414,499 1h vol, $67,167 mcap, +190% 1h  
+  CA `3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump`
 - Snowloop: $355,528 1h vol, $656,369 mcap, +94% 1h  
   CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
 - BDOG: $107,790 1h vol, $15,767 mcap, +340% 1h  
   CA `6nAcFsTtGG5h87dcK9TWBXkWbLoXyZLzEE5Ct6ZtKWkL`
-- SI-01: $47,512 1h vol, $552,745 mcap, -26% 1h  
-  CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- SUPPORT: $44,998 1h vol, $2,102 mcap, -76% 1h  
-  CA `CJsEnLmh1kNqx7gDXp1egDH5oqmQu3xMgxJQg16apump`
-- SOLAMAI: $33,971 1h vol, $20,764 mcap, -33% 1h  
-  CA `3srTEghGDmFBnrAEE9VhJxPgQt87WZd3kKjDU9mopump`
+- RUNEX: $62,143 1h vol, $70,023 mcap, +52% 1h  
+  CA `Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH`
