@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T05:27:44Z (paper trading, never real money)
+Updated 2026-12-14T05:42:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3362 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 68 coins being followed, 3365 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-14T05:27:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:27Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 05:42Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:37Z UGR (MIGRATED, $1,954,348 mcap, $3,471 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 93.0% of supply (>20%) (V17)  
+  CA `4QyhbX5xgY58VD9ZcXVJxbuiBTjLJeZsWDgmgg3mpump`
+- 05:31Z WEIGHTS (DIP, $100,816 mcap, $21,285 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.51x the hour's pace, under 0.6x)  
+  CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
 - 05:14Z openweights (FINAL_STRETCH, $12,521 mcap, $31,119 5m vol): PASS at conviction 2, PASS: openweights is a 7-minute-old AI-chat wrapper with no catalyst, no printed higher low and a 5.9x volume spike that's already down 14% on the 5m. Blocker: "no higher low" and "dead story". (V1, V6, V13)  
   CA `Fi14axrwGvsvJ6AJadzvwLs1S8Hoz8BnZ8nVKyBKpump`
 - 05:11Z Thingy-Bob (DIP, $35,712 mcap, $6,294 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
@@ -92,10 +96,6 @@ Updated 2026-12-14T05:27:44Z (paper trading, never real money)
   CA `FC773fdv7r7bppWD58tiVFheMZt2qpvQEmoVebHYpump`
 - 04:37Z ADELIE (DIP, $193,345 mcap, $6,662 5m vol): PASS at conviction 2, PASS. Penguin story with a brand-new domain, a CA-less site, and a 98% buy-ratio on 31 sells, with no live meta behind it. Blocker: "no catalyst / theme pace under 1x" on a bottom buy (V1, V3, V13).  
   CA `3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump`
-- 04:29Z snowball (DIP, $440,625 mcap, $2,232 5m vol): REJECT, Top 10 hold 45.8% ex-pool (>25%) (V13)  
-  CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
-- 04:25Z Thingy-Bob (MIGRATED, $34,700 mcap, $12,043 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
-  CA `7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
-- too new / sniping: blocked 34, ran 7, dumped 27, flat 0, open 0 (saving losses: keep it)
-  - ran: Pablo up to 1.51x  
-    CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
+- too new / sniping: blocked 33, ran 6, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
   - ran: DOOMSDAY up to 1.8x  
     CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
+  - ran: Uni up to 1.84x  
+    CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
 - flow below pace: blocked 28, ran 4, dumped 22, flat 1, open 1 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
@@ -125,21 +125,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- RugCheck danger: blocked 17, ran 2, dumped 11, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 17, ran 3, dumped 11, flat 2, open 1 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- falling knife (code): blocked 14, ran 2, dumped 10, flat 2, open 0 (saving losses: keep it)
+  - ran: GLOOSH up to 1.93x  
+    CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
+- falling knife (code): blocked 15, ran 2, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- bundles over the line: blocked 8, ran 2, dumped 4, flat 0, open 2 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 1, dumped 4, flat 0, open 2 (saving losses: keep it)
   - ran: PUNCH up to 1.53x  
     CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-  - ran: WEIGHTS up to 1.67x  
-    CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
 - falling knife / no higher low: blocked 7, ran 0, dumped 6, flat 1, open 0 (saving losses: keep it)
 - other: blocked 6, ran 3, dumped 3, flat 0, open 0 (mixed)
   - ran: ezra up to 1.85x  
@@ -186,16 +186,16 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: fresh animal and joke names with real flow, and that flow is very young. Thingy-Bob (ThingyMahBob, $37k mcap, $12.2k 5m, 57% buys, 18 min old, +52% 1h) is the only mover clearing the $10k 5m bar under $40k. BCAT (Bitcoin Cat, $110k, $5.3k 5m, +354% 1h), margin the moth, Cross Paths/PATHS, RUNE and "let them cook" (kitchen) follow the same pattern: $8k to $110k caps, under an hour old, 1h pumps of +257% to +684%. Fading: the dog names (BDOG -67% 1h on $273 5m; Dogeball has $6.4k 5m on a $599k cap), and the winter names (snowball at $440k with 44% buys, Rizzmas at $604 5m). Research only, not buys: Thingy-Bob if 5m holds above $10k with buys over 55%, and RUNE (85% buys) only if its 5m clears $10k. Both need a stop written before any entry, plus holder, dev and bundle checks. The crawler summary is unreliable: ADELIE, Snowloop and HOGE are not in scan_movers at all, so I'm ignoring those claims, and the Trump dinner headlines have no coin in the movers and no tape signal.
+Trencher: The meta in scan_movers is young "weights" and "runes" naming on pump.fun plus one-off joke tickers. Nothing trump-named is trading, so the dinner headlines aren't showing up in the tape. WEIGHTS (77k mcap, 23k 5m, 61% buys, 1.8h old) and openweights.fun (13.5k mcap, 25k 5m, 56% buys, 6 min old, still on the bonding curve) are the same idea twice, so one is probably a vamp; check Similar Tokens before touching either (V1, V17). GLOOSH (127k, 18k 5m, 62% buys, +431% 1h) has the strongest raw flow but is extended and under an hour old, so it's late. RUNE and PUNE are fading with near-zero 5m volume, and Adélie Penguin (-99.6%), Cross Paths, Who Said That and Dogeball (3.7k 5m on 828k mcap, under the $10k bar) are dead or dying (V6). The crawler's Thingy-Bob and BCAT figures don't match scan_movers (6.2k 5m and 124k mcap, not 12.2k and 110k), so I'm using the scan numbers. Setups to research now: WEIGHTS on a dip that holds 5m volume with buys above 55%, stop written before any entry; GLOOSH only as a small probe if it pulls back and holds. Holder, dev and bundle checks still run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Dogeball: $200,627 1h vol, $828,305 mcap, +30% 1h  
-  CA `42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump`
-- ELON: $136,779 1h vol, $46,965 mcap, +97% 1h  
-  CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
-- Thingy-Bob: $129,990 1h vol, $35,783 mcap, +106% 1h  
-  CA `7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump`
-- GLOOSH: $121,356 1h vol, $127,269 mcap, +431% 1h  
-  CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
-- ADELIE: $65,712 1h vol, $1,118 mcap, -100% 1h  
+- WEIGHTS: $502,658 1h vol, $77,177 mcap, +68% 1h  
+  CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
+- openweights: $65,309 1h vol, $13,511 mcap, +53% 1h  
+  CA `Fi14axrwGvsvJ6AJadzvwLs1S8Hoz8BnZ8nVKyBKpump`
+- ADELIE: $42,913 1h vol, $1,122 mcap, -99% 1h  
   CA `3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump`
+- margin: $25,900 1h vol, $1,654 mcap, -93% 1h  
+  CA `8oFqaiL2zC987XsHjsAtP6h1pToZDz4utLNfJAKWmoth`
+- PUNE: $17,525 1h vol, $4,355 mcap, +16% 1h  
+  CA `3uRTVTsM61ffE2wZchwYgrPFWVY11y136eFXV2rmETCH`
