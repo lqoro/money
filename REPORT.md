@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T15:03:09Z (paper trading, never real money)
+Updated 2026-12-14T15:18:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3462 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3466 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-14T15:03:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:02Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:17Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:09Z WAGMI (FINAL_STRETCH, $16,385 mcap, $4,181 5m vol): PASS at conviction 3, PASS — WAGMI is a $16k pump.fun curve copy with no story behind it: 0 mentions, 0 CA calls, 5 same-ticker copies, and 5m flow only at 0.84x pace with a 53% buy share. Blocker: "no narrative". (V1, V6, V13)  
+  CA `DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump`
+- 15:07Z TWENIGHT (DIP, $129,959 mcap, $2,572 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
+- 15:05Z SOLCAT (MIGRATED, $76,610 mcap, $2,102 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
+  CA `5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ`
+- 15:05Z BDOG (MIGRATED, $118,570 mcap, $81,394 5m vol): PASS at conviction 2, PASS: chasing a 1-minute-old spike. Up 160% on the 5m, 5.5% off a $125k peak, sellers outnumber buyers 769 to 718, no higher low. Blocker: "chasing spike" (V1, V6).  
+  CA `G4DCYVjNN7AwnCQsshMhRA2kcTMNGzS4wNm6oy8hETCH`
+- 15:03Z NIXY (MIGRATED, $51,253 mcap, $12,911 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `GCarbYn4HvE8cCbeYEPUwNpXoEcGR3QiQXAs9FLhyfEw`
 - 14:57Z SEALED (MIGRATED, $41,509 mcap, $3,601 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH`
 - 14:48Z SANTA (MIGRATED, $50,846 mcap, $4,272 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -86,20 +96,10 @@ Updated 2026-12-14T15:03:09Z (paper trading, never real money)
   CA `17CyL18PDkUEesHcTQjRSqVDTMQtzmXAe6sppuDpump`
 - 14:34Z GOHAN (FINAL_STRETCH, $14,514 mcap, $19,534 5m vol): PASS at conviction 2, PASS: chasing spike. GOHAN is up 624% in 5m, 11% off a $16.3k peak, 12 same-name copies, and nothing on my radar. Blocker: "chasing spike" (V1, V6).  
   CA `G58usaYni9xQN7dH42MKCXzwBZ4mYSuzA3wCNMv6pump`
-- 14:32Z SOLANA (MIGRATED, $34,766 mcap, $21,685 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `28qmEAvRVbuw33ZEv963vhZ6dyedM8TX1BnkE31Dpump`
-- 14:18Z q-proof (FINAL_STRETCH, $16,663 mcap, $3,654 5m vol): REJECT, Top 10 hold 30.5% ex-pool (>25%) (V13)  
-  CA `5taXap3NKj5Yiwi1rVuMhv8FoiWu7HJdEBBoxHhLpump`
-- 14:11Z SEALED (MIGRATED, $35,274 mcap, $7,618 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
-  CA `BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH`
-- 14:02Z SANTA (MIGRATED, $41,250 mcap, $4,647 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
-- 14:01Z Inscribe (DIP, $114,203 mcap, $10,962 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.58x the hour's pace, under 0.6x)  
-  CA `7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 2, dumped 47, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 2, dumped 50, flat 2, open 3 (saving losses: keep it)
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
   - ran: RUNE up to 1.63x  
@@ -111,14 +111,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 28, ran 4, dumped 23, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 29, ran 4, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- near the high / chasing: blocked 22, ran 2, dumped 19, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 2, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
@@ -183,13 +183,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 Not quiet. The scan has real flow, and the crawler's "nothing clears $10k 5m" is wrong: Steal a Solana ($19.8k 5m) and Gohancoin ($22.9k 5m) clear it. Theme one is fresh launches under an hour old with pop-culture, game or character names and buy-leaning flow (Steal a Solana 54% buys, Gohancoin 62%, q-proof 49%), and it's rising. Theme two is dog names, and it's fading: Pugcoin still has 55% buys but is down 30% on the hour, and RoboDog is down 67% with 29% buys. Joke names like ZkyLab, Vibed, WIAP and NOVARIS have buy ratios but under $1k 5m, which is dead by our bar. Setups to research now: Steal a Solana (pumpswap, $35k mcap, fits the MIGRATED profile, but six minutes old) and Gohancoin (pump.fun curve, $12.7k mcap, +536% in an hour with all of its 1h volume in the last 5m, so the stop must be written before entry). The crawler's Inscribe and XTC figures don't match the scan (Inscribe isn't in it, XTC is $19k mcap and $1.3k 5m), so I'm using scan numbers, and WIAP's 1h move also disagrees with the crawler. Holder, dev and bundle checks run on each coin before any entry. Trump dinner headlines have no mover behind them in the scan, so no trade there.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZERGING: $511,166 1h vol, $627,532 mcap, +181% 1h  
-  CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
+- NIXY: $186,846 1h vol, $57,091 mcap, +64% 1h  
+  CA `GCarbYn4HvE8cCbeYEPUwNpXoEcGR3QiQXAs9FLhyfEw`
+- BDOG: $95,042 1h vol, $100,147 mcap, +119% 1h  
+  CA `G4DCYVjNN7AwnCQsshMhRA2kcTMNGzS4wNm6oy8hETCH`
+- SOLANA: $61,768 1h vol, $1,536 mcap, -93% 1h  
+  CA `28qmEAvRVbuw33ZEv963vhZ6dyedM8TX1BnkE31Dpump`
 - SANTA: $54,786 1h vol, $50,846 mcap, +29% 1h  
   CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
-- SEALED: $39,269 1h vol, $42,422 mcap, -7% 1h  
-  CA `BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH`
-- DRIP: $36,470 1h vol, $14,599 mcap, +34% 1h  
-  CA `17CyL18PDkUEesHcTQjRSqVDTMQtzmXAe6sppuDpump`
-- Pulse: $35,415 1h vol, $7,248 mcap, +343% 1h  
-  CA `FCdzPcWxGNSNE4HJLeDNQeE773vJkpJM3Bu3fGWipump`
+- WAGMI: $50,468 1h vol, $16,658 mcap, +870% 1h  
+  CA `DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump`
