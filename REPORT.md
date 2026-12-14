@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T13:17:41Z (paper trading, never real money)
+Updated 2026-12-14T13:32:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3444 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 54 coins being followed, 3447 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-14T13:17:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:16Z: 3 coins, 3 with pairs, 2 passed the market filters, 2 researched
+- 13:32Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 13:16Z SANTA (MIGRATED, $45,508 mcap, $4,415 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -99,7 +99,7 @@ Updated 2026-12-14T13:17:41Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 2, dumped 45, flat 2, open 5 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 2, dumped 46, flat 2, open 4 (saving losses: keep it)
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
   - ran: RUNE up to 1.63x  
@@ -111,7 +111,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 30, ran 4, dumped 23, flat 0, open 3 (saving losses: keep it)
+- flow below pace: blocked 30, ran 4, dumped 24, flat 0, open 2 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- falling knife / no higher low: blocked 9, ran 0, dumped 6, flat 0, open 3 (saving losses: keep it)
+- falling knife / no higher low: blocked 9, ran 0, dumped 7, flat 0, open 2 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 0, dumped 5, flat 2, open 2 (saving losses: keep it)
 - bundles over the line: blocked 7, ran 0, dumped 5, flat 1, open 1 (saving losses: keep it)
 - dev share over 1%: blocked 6, ran 1, dumped 4, flat 0, open 1 (saving losses: keep it)
@@ -189,5 +189,5 @@ Not quiet. The scan shows real volume, so I'm correcting the crawler's claim tha
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - SANTA: $56,653 1h vol, $42,898 mcap, +26% 1h  
   CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
-- MONO: $44,076 1h vol, $39,964 mcap, +69% 1h  
-  CA `C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump`
+- Rex: $34,469 1h vol, $2,689 mcap, -5% 1h  
+  CA `7PSyBqJwY518igpcD7zVrWWoaYCdaft3cs7CniwFFsmD`
