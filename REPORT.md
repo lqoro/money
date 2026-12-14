@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T11:15:23Z (paper trading, never real money)
+Updated 2026-12-14T11:30:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3430 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 54 coins being followed, 3431 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-14T11:15:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:14Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 11:29Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:24Z JEPA (MIGRATED, $51,367 mcap, $5,165 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
+  CA `2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump`
 - 11:10Z snowball (DIP, $51,432 mcap, $6,044 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
   CA `6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump`
 - 11:04Z PRIME (FINAL_STRETCH, $16,928 mcap, $20,740 5m vol): PASS at conviction 2, PASS. PRIME is up 284% in an hour, 4.5x its hourly volume pace, 12 minutes old, and has no printed higher low. That's a chase on a copy field with no catalyst (V1, V6).  
@@ -94,18 +96,14 @@ Updated 2026-12-14T11:15:23Z (paper trading, never real money)
   CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
 - 10:35Z BALL (FINAL_STRETCH, $13,331 mcap, $10,769 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
   CA `BccxVzbgDyfaHBVrupfmnvLBsHw2pbWp3pt4VLEiba11`
-- 10:24Z snowball (DIP, $52,650 mcap, $2,982 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
-  CA `6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 3, dumped 47, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 2, dumped 47, flat 2, open 5 (saving losses: keep it)
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
-  - ran: JEPA up to 1.56x  
-    CA `2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump`
 - too new / sniping: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: DOOMSDAY up to 1.8x  
     CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
@@ -113,7 +111,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
-- flow below pace: blocked 30, ran 4, dumped 24, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 30, ran 4, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -125,7 +123,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
-- RugCheck danger: blocked 17, ran 4, dumped 11, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 17, ran 4, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -185,11 +183,11 @@ The movers show a fresh pump.fun micro-cap launch style with holiday and joke na
 ## Moving most in its scans, last 30 min (1h volume)
 - snowball: $87,814 1h vol, $53,796 mcap, -8% 1h  
   CA `6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump`
-- TWENIGHT: $77,296 1h vol, $211,499 mcap, -10% 1h  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
+- JEPA: $68,033 1h vol, $51,918 mcap, +195% 1h  
+  CA `2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump`
+- BALL: $58,712 1h vol, $1,948 mcap, +22% 1h  
+  CA `BccxVzbgDyfaHBVrupfmnvLBsHw2pbWp3pt4VLEiba11`
 - PRIME: $56,740 1h vol, $16,181 mcap, +267% 1h  
   CA `9oCoYcUnqzrqE1qsX9CiB3smRfTzHq2kVdDeb1espump`
-- TYCOON: $44,570 1h vol, $1,997 mcap, -55% 1h  
-  CA `HcLziFboTT5WB2QYAAPGTCpafsn8xi9NczKTFtwRpump`
-- TTA: $36,695 1h vol, $5,228 mcap, +220% 1h  
+- TTA: $42,633 1h vol, $6,525 mcap, +299% 1h  
   CA `7cp55Sm9kdWKGmfNuTKv5oLHrxNxtqNxd8J36xP2pump`
