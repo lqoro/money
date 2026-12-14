@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T21:06:44Z (paper trading, never real money)
+Updated 2026-12-14T21:21:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 249 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3518 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 250 routine calls and 0 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 3521 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-14T21:06:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:06Z: 3 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 21:20Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 21:20Z entropy (MIGRATED, $44,993 mcap, $91,783 5m vol): REJECT, Dev holds 1.3% (>1%) (V13, V17)  
+  CA `9yzeeFKkRxmDvRaQ9SW5mFDFYtP1o4zYGQfw8vz2pump`
+- 21:17Z DRKT (MIGRATED, $42,642 mcap, $4,893 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
+  CA `F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump`
+- 21:11Z SUPERBOWL (MIGRATED, $122,246 mcap, $5,303 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is up 28% at 7.5x its hourly pace, and the first resistance (prior high at $152k) is only 1.25x away. Blocker: "chasing spike", plus "target too close" (V1, V6).  
+  CA `9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P`
+- 21:07Z Phantom (MIGRATED, $30,107 mcap, $10,765 5m vol): PASS at conviction 2, PASS: too new, no higher low, and 19 copies of "Phantom" with this coin not leading the field. Blocker: "too new" (V1, V6).  
+  CA `BjZboRV3wbLRcrNhYxix3RnkTXAqht9WXw1oou293MwA`
 - 21:06Z SI (DIP, $108,164 mcap, $12,216 5m vol): PASS at conviction 2, PASS: falling knife, and not the leader of its ticker. Super Inu has the volume and the attention. Blocker: "no higher low" plus "split crowd" (V1, V3).  
   CA `6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump`
 - 20:55Z WEIGHTS (MIGRATED, $379,005 mcap, $7,784 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.9% of supply (>20%) (V17)  
@@ -88,14 +96,6 @@ Updated 2026-12-14T21:06:44Z (paper trading, never real money)
   CA `2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump`
 - 20:44Z CLANKER (MIGRATED, $281,291 mcap, $4,096 5m vol): REJECT, Dev holds 2.5% (>1%) (V13, V17)  
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- 20:31Z ANN (MIGRATED, $32,161 mcap, $24,250 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
-  CA `GX4mL8sVDJdCLtcvpTiaGGsCjxpQ9EY1foD1yMDACNXu`
-- 20:21Z SI (MIGRATED, $135,478 mcap, $4,852 5m vol): PASS at conviction 3, PASS: no printed higher low, 5m flow at 0.17x pace, coin 53 min old and still bleeding off its spike. Blockers: "flow below pace", "no higher low", "too new". Clean holders don't fix any of that. (V1, V6)  
-  CA `6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump`
-- 20:10Z WEIGHTS (MIGRATED, $367,958 mcap, $4,153 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.0% of supply (>20%) (V17)  
-  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- 19:58Z CLANKER (MIGRATED, $269,470 mcap, $9,271 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 83.05%  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -104,28 +104,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
-- too new / sniping: blocked 37, ran 4, dumped 31, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 38, ran 5, dumped 32, flat 0, open 1 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 34, ran 6, dumped 25, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 34, ran 6, dumped 25, flat 2, open 1 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- near the high / chasing: blocked 24, ran 3, dumped 19, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 3, dumped 19, flat 1, open 2 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- RugCheck danger: blocked 17, ran 4, dumped 12, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 4, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -146,11 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- other: blocked 7, ran 2, dumped 5, flat 0, open 0 (saving losses: keep it)
-  - ran: GIN up to 1.85x  
-    CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
-  - ran: ASTRA up to 2.03x  
-    CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
+- dev share over 1%: blocked 7, ran 0, dumped 3, flat 1, open 3 (saving losses: keep it)
 
 ## Daily review (2026-12-14, claude-opus-5-5)
 Nothing shows a positive edge after costs yet. All 152 settled coins and every setup and stage have negative net results under the simple plan. Before costs the overall result is about +1% (-8.5% net plus 9.3% average cost), so this is a break-even coin flip that costs turn into a loss. That is the same story as the 22 real trades, where fees and slippage were $18.83 of the $25.79 lost. The overall loss is real: with outcomes spread from +50% to -20%, the rough 95% range is about -13% to -3% for all coins and about -14% to -1% for MIGRATED (n=103). FINAL_STRETCH (n=37) and DIP (n=12) are too small to call. The routine model made zero would-buys in 24 hours, so there is nothing to compare against what it passed on. Coins it passed on did -11.4% against -6.3% for coins that failed the checklist, so coins that cleared the checklist did no better than coins it rejected (the gap is within noise).
@@ -191,13 +187,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 Trencher: The meta is split across three things, not one story. (1) Inu-style dog names with real buy flow: Super Inu (SI, CA 2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump) is $78k mcap, $34k 5m, 71% buys, +232% 1h, 0.4h old. Stable Inu, also ticker SI (CA 6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump), is $131k with only $5k 5m, so the CA decides which one you mean. (2) Sub-hour pump.fun and pumpswap launches with buy-heavy 5m flow: ANN (annboard.fun, $30.5k, $26.7k 5m, 60% buys, 0h old) and LAST (lastcountry, $34k, $2.3k 5m, 67% buys). (3) Fading: Stonkbox BOX (-27%, 12% buys), SuperBowl 2027 (-25%), Smoney SMY (-74%), Remember Punch (-31%), Construct dead, and Anime Bitcoin ABTC (+39% but only $691 5m). Setups to research, not buys: Super Inu as a MIGRATED candidate. It passes age under 12h, mcap over $30k and 5m over $10k, but its 5m is about 44% of mcap, so holder, dev and bundle checks decide it, and any entry needs a written stop. ANN is only a research item, since its 5m is about 88% of mcap, which reads as a farm until proven otherwise. Stable Inu fails the $10k 5m floor. Correction: the crawler's summary numbers don't match its own scan rows (it claims Stable Inu $95k 5m, BOX +460% 1h, SuperBowl +161% and ABTC $8.4k 5m). I used the raw scan rows. Hamunigiri, UPDUCK, HODL and the anime-cluster names aren't in the scan data, so I'm not naming them. No Trump-named coin is moving, so the dinner headlines are noise. Nothing has been entered; this is paper.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SI: $356,083 1h vol, $77,691 mcap, +232% 1h  
-  CA `2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump`
+- DRKT: $448,807 1h vol, $42,642 mcap, +81% 1h  
+  CA `F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump`
 - SI: $115,681 1h vol, $104,927 mcap, -33% 1h  
   CA `6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump`
-- CLANKER: $113,679 1h vol, $279,679 mcap, +18% 1h  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- LAST: $77,134 1h vol, $34,336 mcap, +37% 1h  
-  CA `5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump`
+- entropy: $92,164 1h vol, $47,908 mcap, +3% 1h  
+  CA `9yzeeFKkRxmDvRaQ9SW5mFDFYtP1o4zYGQfw8vz2pump`
+- ANN: $56,782 1h vol, $1,388 mcap, -94% 1h  
+  CA `GX4mL8sVDJdCLtcvpTiaGGsCjxpQ9EY1foD1yMDACNXu`
 - WEIGHTS: $46,811 1h vol, $380,972 mcap, +13% 1h  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
