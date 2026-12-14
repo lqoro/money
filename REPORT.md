@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T11:00:17Z (paper trading, never real money)
+Updated 2026-12-14T11:15:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 225 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3426 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3430 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-14T11:00:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:59Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 11:14Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:10Z snowball (DIP, $51,432 mcap, $6,044 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
+  CA `6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump`
+- 11:04Z PRIME (FINAL_STRETCH, $16,928 mcap, $20,740 5m vol): PASS at conviction 2, PASS. PRIME is up 284% in an hour, 4.5x its hourly volume pace, 12 minutes old, and has no printed higher low. That's a chase on a copy field with no catalyst (V1, V6).  
+  CA `9oCoYcUnqzrqE1qsX9CiB3smRfTzHq2kVdDeb1espump`
 - 10:54Z Solchy (MIGRATED, $81,511 mcap, $12,414 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `437JLi6vRptYUf18xQtE7EYQnqmvcosiphUFcy2Zpump`
 - 10:46Z TWENIGHT (DIP, $211,907 mcap, $4,504 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,21 +96,17 @@ Updated 2026-12-14T11:00:17Z (paper trading, never real money)
   CA `BccxVzbgDyfaHBVrupfmnvLBsHw2pbWp3pt4VLEiba11`
 - 10:24Z snowball (DIP, $52,650 mcap, $2,982 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
   CA `6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump`
-- 10:01Z TWENIGHT (MIGRATED, $274,497 mcap, $10,236 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- 09:58Z WEIGHTS (MIGRATED, $381,289 mcap, $4,520 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.61x hourly), no printed higher low, same-ticker field unresolved. A dip with no volume behind it is a falling knife. (V1, V6)  
-  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 3, dumped 47, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 3, dumped 47, flat 2, open 4 (saving losses: keep it)
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: JEPA up to 1.56x  
     CA `2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump`
-- too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: DOOMSDAY up to 1.8x  
     CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
   - ran: Uni up to 1.84x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
-- falling knife (code): blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
@@ -183,13 +183,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 The movers show a fresh pump.fun micro-cap launch style with holiday and joke names (snowball, MERRYNITE, BALL, TYCOON, SIGILLA, PEABRAIN), mostly at $2k to $15k mcap, and most of them are fading with sellers in control and $0 to $4k 5m volume. Only BALL clears the bar right now ($14.7k mcap, $11k 5m, 63% buys, +820% 1h, 12 min old), and that is extended, so it's a research-on-a-dip candidate, not a chase. JEPA ($30.6k mcap, $9.4k 5m, 54% buys, -53% 1h, 1.6h old) is the other setup to research: it needs its 5m back above $10k with buyers holding, and the stop gets written before entry. The cat theme doesn't hold up in scan data: GCAT shows $1.9k mcap, $0 5m and -99.6% 1h, which contradicts the crawler's $296k and $48k figures, so I'm using scan and not treating GCAT as a setup; BROKCAT, TWENIGHT, PIZZA, WEIGHTS, GLOOSH, monkey and iLLM aren't in scan and stay unconfirmed. The Trump dinner and gala headlines aren't in the movers, so I'm not trading them. The market isn't quiet, but the volume is concentrated in a few fresh coins, and holder, dev and bundle checks still run on BALL and JEPA before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- snowball: $82,787 1h vol, $676,844 mcap, +42% 1h  
-  CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+- snowball: $87,814 1h vol, $53,796 mcap, -8% 1h  
+  CA `6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump`
 - TWENIGHT: $77,296 1h vol, $211,499 mcap, -10% 1h  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- JEPA: $64,668 1h vol, $30,637 mcap, -53% 1h  
-  CA `2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump`
-- WEIGHTS: $54,380 1h vol, $379,867 mcap, -3% 1h  
-  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- MERRYNITE: $48,720 1h vol, $1,794 mcap, -59% 1h  
-  CA `BNath1TFdx3V1oL6PM5h66Y97dkUe7hhQZEDPVzWpump`
+- PRIME: $56,740 1h vol, $16,181 mcap, +267% 1h  
+  CA `9oCoYcUnqzrqE1qsX9CiB3smRfTzHq2kVdDeb1espump`
+- TYCOON: $44,570 1h vol, $1,997 mcap, -55% 1h  
+  CA `HcLziFboTT5WB2QYAAPGTCpafsn8xi9NczKTFtwRpump`
+- TTA: $36,695 1h vol, $5,228 mcap, +220% 1h  
+  CA `7cp55Sm9kdWKGmfNuTKv5oLHrxNxtqNxd8J36xP2pump`
