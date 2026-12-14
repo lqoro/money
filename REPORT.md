@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T08:29:29Z (paper trading, never real money)
+Updated 2026-12-14T08:44:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3401 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 220 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 3403 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-14T08:29:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:29Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 08:43Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:30Z TWENIGHT (MIGRATED, $110,287 mcap, $10,252 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - 08:27Z BROKCAT (MIGRATED, $135,621 mcap, $4,754 5m vol): PASS at conviction 3, PASS: flow below pace. 5m is $4.7k at 0.5x the hourly pace, the brokcat theme is also at 0.5x, and no higher low is printed. Four tokens share the ticker. (V1, V6, V13)  
   CA `83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump`
 - 08:26Z WEIGHTS (MIGRATED, $368,364 mcap, $7,477 5m vol): PASS at conviction 3, PASS: weights isn't the leader of its 13-coin field, the theme is running at 0.74x pace, and the AI pitch has no GitHub. (V1, V3, V6)  
@@ -94,19 +96,17 @@ Updated 2026-12-14T08:29:29Z (paper trading, never real money)
   CA `4haqnsB5EcdwzzMSETN1pvpXJcTakn21sUcNXGbcpump`
 - 07:42Z BROKCAT (MIGRATED, $118,984 mcap, $9,978 5m vol): PASS at conviction 3, PASS: no live flow, no printed higher low, no catalyst. The bounce is a sawtooth on a 2-hour-old AI-cat meme. (V1, V6, V13)  
   CA `83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump`
-- 07:40Z WEIGHTS (MIGRATED, $340,893 mcap, $4,634 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.57x hourly, 34% buys) with no printed higher low, a bottom buy on a theme not rising, and a LARP-style AI claim in a 15-copy field. Blocker: "flow below pace". (V1, V6, V13)  
-  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 4, dumped 47, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 4, dumped 46, flat 3, open 2 (saving losses: keep it)
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
-- too new / sniping: blocked 36, ran 5, dumped 29, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 7, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: DOOMSDAY up to 1.8x  
     CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
   - ran: Uni up to 1.84x  
@@ -123,7 +123,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - near the high / chasing: blocked 19, ran 1, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- RugCheck danger: blocked 16, ran 3, dumped 11, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 4, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -138,13 +138,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 8, ran 0, dumped 5, flat 1, open 2 (saving losses: keep it)
 - thin 5m volume: blocked 7, ran 0, dumped 5, flat 1, open 1 (saving losses: keep it)
 - bundles over the line: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
-- other: blocked 6, ran 3, dumped 3, flat 0, open 0 (mixed)
-  - ran: ezra up to 1.85x  
-    CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
-  - ran: GIN up to 1.85x  
-    CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
-  - ran: ASTRA up to 2.03x  
-    CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
+- dev share over 1%: blocked 5, ran 1, dumped 4, flat 0, open 0 (saving losses: keep it)
+  - ran: DOUBLE up to 1.67x  
+    CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
 
 ## Daily review (2026-12-13, claude-opus-5-5)
 No part of the data shows a profit after costs. All 168 settled coins averaged -7.2% net. Each setup and each stage was negative, from -4.8% to -10.0%. Before costs the simple plan made only about +2.2% (31% hit 1.5x first × +50%, minus 66.7% stopped × -20%). The estimated 9.4% round-trip cost on a $10 buy takes all of that and more. To break even at that cost, about 42% of coins would need to hit 1.5x before -20%. We saw 31%, with a 95% range of roughly 24–38%, so not breaking even is a fairly safe conclusion even at this sample size. I can't compare the routine model's would-buys with its passes, because it made zero would-buys in 24h. The 72 coins it reviewed and passed did worse than the 95 that failed the checklist (27.8% vs 33.7% ran; -10.0% vs -4.8% net). That 6-point gap is less than one standard error, so it's noise, not proof that either filter is wrong.
@@ -182,16 +178,16 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, read from scan_movers itself. The crawler summary's BROKCAT, kitchen and WEIGHTS figures don't match the scan (BROKCAT and WEIGHTS aren't in the movers at all, kitchen shows 10.9k mcap and 656 on 5m), so I'm dropping those numbers. The volume is in fresh pump.fun and PumpSwap launches under about 3 hours old, with buy-heavy tapes on animal tickers and joke or brainrot names. Four themes repeat across several coins: animal tickers (monkey, 18.3k 5m, 58% buys, +685% 1h; BCAT, 4.2k 5m, 94% buys, +146% 1h), brainrot sayings (PEABRAIN, 3.3k 5m, 59% buys, +430% 1h; kitchen, 60% buys but -54% 1h), an AI name (iLLM, 43.8k 5m, 62% buys, 6 minutes old, +101% 1h), and platform names (RUNE, runes.fun, 8.6k 5m, 61% buys, +89% 1h). Rising: iLLM, monkey, RUNE, PEABRAIN. Fading: ELON (-50% 1h, 22% buys, about $15 on 5m), GLOOSH (-32% 1h, 48% buys), and the old famous-name and holiday coins (snowball, Rizzmas, PUNCH) with almost no volume. Setups to research: iLLM and monkey are too fresh to enter under my no-new-pairs rule, so I'd watch for a dip that holds above $10k on 5m with buys above 55%, then run holder, dev and bundle checks and write the stop before any entry. BCAT and RUNE don't clear the $10k 5m bar yet. No Trump or dinner coin is in the movers, so I'm not trading those headlines. Paper only, not financial advice.
+Meta: animal tickers and joke/brainrot names launched on pump.fun and PumpSwap, mostly under about 4 hours old. The real volume sits on the cat coins and GLOOSH, not on the AI or old famous-name coins. Rising: GCAT (18 min old, $34k 5m, 64% buys, +100% 1h) and BROKCAT (95% buys, but only $4.8k 5m, under the bar); GLOOSH ($430k mcap, $32k 5m, 61% buys, 3.6h old, +164% 1h) is the only mover that clears the 5m bar with some age. Fading: monkey (-84% 1h, zero 5m volume), iLLM (AI name, -77%, no 5m trades), ITO and PEABRAIN (30% buys), and old PUNCH and Rizzmas (14% buys). Trump, the dinner and the other headlines aren't in the movers, so I'm not trading them. Setups: GLOOSH is the one to research now as a MIGRATED-style idea; it's extended, so I want a dip that holds above $10k 5m with buys over 55%, then holder, dev and bundle checks and the stop written before any entry. GCAT breaks my no-new-pairs rule for now, so I'd revisit it once it's a few hours old. Where the crawler summary disagreed with scan (monkey, iLLM), I used the scan numbers. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GLOOSH: $264,593 1h vol, $430,164 mcap, +164% 1h  
-  CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
 - GCAT: $192,504 1h vol, $48,765 mcap, +100% 1h  
   CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
 - BROKCAT: $113,368 1h vol, $136,001 mcap, +14% 1h  
   CA `83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump`
+- TWENIGHT: $109,417 1h vol, $114,846 mcap, +93% 1h  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - WEIGHTS: $84,826 1h vol, $368,364 mcap, +28% 1h  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- monkey: $38,430 1h vol, $1,817 mcap, -84% 1h  
-  CA `8q6anVjAfJZaoWm7tanEpP1DW6nfvZFQyBci2QeKpump`
+- AXON: $31,358 1h vol, $2,332 mcap, -35% 1h  
+  CA `4bigUJVQmcg4YF5HX752UAdAN7JKsQTLb2kkWv62pump`
