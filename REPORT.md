@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T16:18:52Z (paper trading, never real money)
+Updated 2026-12-14T16:34:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3474 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 231 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3475 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-14T16:18:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:18Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 16:33Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:29Z Steve (no setup, $27,590 mcap, $4,169 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `Evk3fBN2LHdsSDj1mbufFsdavmnfXTzAyi7TrPNwtbpe`
+- 16:22Z SOLCAT (MIGRATED, $72,461 mcap, $9,142 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is up 58.5% on 5.7x hourly pace, no printed higher low, and it's one of 27 cat copies with no radar mention (V1, V6).  
+  CA `5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ`
+- 16:20Z SANTA (MIGRATED, $43,779 mcap, $4,114 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
 - 16:18Z Node²  (MIGRATED, $35,855 mcap, $14,070 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
   CA `CdVAzq6Q5Uuj1dkCnF8Zawpyyn6hAspSqhQ9zuQ2node`
 - 16:10Z snowball (MIGRATED, $596,372 mcap, $2,357 5m vol): REJECT, Top 10 hold 45.2% ex-pool (>25%) (V13)  
@@ -90,16 +96,10 @@ Updated 2026-12-14T16:18:52Z (paper trading, never real money)
   CA `G1diKxUKY95SQBz1J4wbExrFYmiykg88ZEd5Cbyopump`
 - 15:44Z Steve (MIGRATED, $102,438 mcap, $110,896 5m vol): REJECT, Top 10 hold 32.1% ex-pool (>25%) (V13)  
   CA `Evk3fBN2LHdsSDj1mbufFsdavmnfXTzAyi7TrPNwtbpe`
-- 15:34Z SANTA (MIGRATED, $47,801 mcap, $4,121 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
-- 15:25Z Pulse (FINAL_STRETCH, $12,319 mcap, $4,837 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
-  CA `FCdzPcWxGNSNE4HJLeDNQeE773vJkpJM3Bu3fGWipump`
-- 15:19Z BDOG (MIGRATED, $71,696 mcap, $6,413 5m vol): PASS at conviction 3, PASS: BDOG is a copycat in a 21-coin dog field, not the leader. It's 23 seconds old, up 48% on one 5m candle, and has no printed higher low. (V6, V1, V3)  
-  CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 2, dumped 50, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 2, dumped 49, flat 3, open 2 (saving losses: keep it)
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
   - ran: RUNE up to 1.63x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- near the high / chasing: blocked 23, ran 2, dumped 20, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 2, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
@@ -140,9 +140,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- dev share over 1%: blocked 5, ran 1, dumped 3, flat 0, open 1 (saving losses: keep it)
-  - ran: DOUBLE up to 1.67x  
-    CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
+- other: blocked 6, ran 2, dumped 3, flat 0, open 1 (mixed)
+  - ran: GIN up to 1.85x  
+    CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
+  - ran: ASTRA up to 2.03x  
+    CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
 
 ## Daily review (2026-12-14, claude-opus-5-5)
 Nothing shows a positive edge after costs yet. All 152 settled coins and every setup and stage have negative net results under the simple plan. Before costs the overall result is about +1% (-8.5% net plus 9.3% average cost), so this is a break-even coin flip that costs turn into a loss. That is the same story as the 22 real trades, where fees and slippage were $18.83 of the $25.79 lost. The overall loss is real: with outcomes spread from +50% to -20%, the rough 95% range is about -13% to -3% for all coins and about -14% to -1% for MIGRATED (n=103). FINAL_STRETCH (n=37) and DIP (n=12) are too small to call. The routine model made zero would-buys in 24 hours, so there is nothing to compare against what it passed on. Coins it passed on did -11.4% against -6.3% for coins that failed the checklist, so coins that cleared the checklist did no better than coins it rejected (the gap is within noise).
@@ -185,11 +187,11 @@ Not quiet. The movers with real 5m flow are Steve Coin ($119k 5m, 54% buys, +341
 ## Moving most in its scans, last 30 min (1h volume)
 - BDOG: $642,641 1h vol, $176,948 mcap, +266% 1h  
   CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- BDOG: $270,964 1h vol, $6,817 mcap, -95% 1h  
-  CA `G4DCYVjNN7AwnCQsshMhRA2kcTMNGzS4wNm6oy8hETCH`
-- Fork: $78,411 1h vol, $1,503 mcap, -94% 1h  
-  CA `3uKPTCRLJP1QaTscxJ7oLu31A1XVnp3PVA7KbsYxpump`
-- BUNKER: $32,948 1h vol, $14,278 mcap, +631% 1h  
-  CA `G1diKxUKY95SQBz1J4wbExrFYmiykg88ZEd5Cbyopump`
-- WAGMI: $31,903 1h vol, $16,541 mcap, +2% 1h  
-  CA `DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump`
+- Steve: $464,623 1h vol, $30,475 mcap, +31% 1h  
+  CA `Evk3fBN2LHdsSDj1mbufFsdavmnfXTzAyi7TrPNwtbpe`
+- SANTA: $53,409 1h vol, $43,793 mcap, -8% 1h  
+  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
+- PICO: $29,785 1h vol, $5,823 mcap, +197% 1h  
+  CA `28qsRZYyX72qtdh56gymeyuRuj78RvyR44PAFNYKpump`
+- STEAMPAD: $27,279 1h vol, $1,704 mcap, +3% 1h  
+  CA `Y8hCiF9e6KZxH3sj9MTfJKiUaFVFc1t9tphq7eUpump`
