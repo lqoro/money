@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T02:11:24Z (paper trading, never real money)
+Updated 2026-12-14T02:26:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 215 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3331 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 67 coins being followed, 3334 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-14T02:11:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:10Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 02:25Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:24Z HOGE (DIP, $271,853 mcap, $4,823 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 34.5% of supply (>20%) (V17)  
+  CA `FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump`
+- 02:22Z SI-01 (DIP, $541,804 mcap, $3,579 5m vol): PASS at conviction 2, PASS: SI-01 is a DIP with no catalyst, a thin tech/LARP story, and no printed higher low. The site is 0.1 days old and doesn't show this CA. Blockers: "dead story", "no higher low", "flow below pace" on the theme (V1, V3, V6).  
+  CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
+- 02:14Z LOLCAT (FINAL_STRETCH, $14,864 mcap, $1,322 5m vol): REJECT, 5m volume $1,322 is dead (<$2,000) (V1)  
+  CA `Ap4SBybBkkGmFsSJef2CLyq9CGbCQHiHRQTXXoT4ETCH`
 - 02:06Z Dogeball (MIGRATED, $407,419 mcap, $55,878 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump`
 - 02:05Z RUNEX (MIGRATED, $51,216 mcap, $5,178 5m vol): PASS at conviction 2, PASS: too new, sellers outnumber buyers, and it's the leader of a 25-copy "runex" field with no printed higher low. Blockers: "too new", "chasing", "no higher low", "split crowd" (V1, V3, V6).  
@@ -90,30 +96,24 @@ Updated 2026-12-14T02:11:24Z (paper trading, never real money)
   CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
 - 01:49Z SUPPORT (FINAL_STRETCH, $15,954 mcap, $10,089 5m vol): PASS at conviction 2, PASS — chasing spike: +34% on 5m, +720% on the hour, no printed higher low, and it's one of four copies of "SUPPORT" with a day-old site. (V1, V6, V13)  
   CA `CJsEnLmh1kNqx7gDXp1egDH5oqmQu3xMgxJQg16apump`
-- 01:46Z Vibed (MIGRATED, $104,382 mcap, $3,904 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
-  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-- 01:38Z SOLAMAI (MIGRATED, $40,589 mcap, $4,181 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
-  CA `3srTEghGDmFBnrAEE9VhJxPgQt87WZd3kKjDU9mopump`
-- 01:37Z SI-01 (MIGRATED, $868,750 mcap, $2,313 5m vol): PASS at conviction 3, PASS: 5m flow at 0.75x pace with sellers ahead (47% buys), no printed higher low, and the first resistance is only 1.24x away. Site doesn't show this CA. Blocker: flow below pace. (V1, V6, V3)  
-  CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 3, dumped 47, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 4, dumped 47, flat 2, open 2 (saving losses: keep it)
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
-- too new / sniping: blocked 35, ran 7, dumped 26, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 8, dumped 24, flat 0, open 1 (saving losses: keep it)
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- flow below pace: blocked 27, ran 2, dumped 24, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 27, ran 2, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -133,10 +133,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- falling knife / no higher low: blocked 7, ran 0, dumped 4, flat 1, open 2 (saving losses: keep it)
-- bundles over the line: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 1, dumped 5, flat 0, open 1 (saving losses: keep it)
   - ran: PUNCH up to 1.53x  
     CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
+- falling knife / no higher low: blocked 7, ran 0, dumped 5, flat 1, open 1 (saving losses: keep it)
 - other: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
@@ -187,13 +187,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 The meta is fresh pump.fun and PumpSwap launches, mostly under an hour old, riding holiday, dog and single-symbol novelty names. The Christmas theme is splitting. Snowloop is the only holiday-ish coin with real flow (135k mcap, $99k 5m, 82% buys, +136% 1h). XMAS is dead in its raw row (1.1k mcap, $0 5m, -99% 1h), not the 114k and +295% the crawler summary claimed, so I'm trusting the rows. Dog names are fading: BUDDY is -24% 1h on about $1.1k 5m and BITCAT has $55 5m. The Trump-dinner headlines aren't reaching the tape, since no Trump-named coin is in the movers and PUNCH shows $1k 5m, not the $28k the summary gave. The thin-volume 1h-gain crowd (PSI, ALBINOMAS, GENESIS) is where exit liquidity gets sold to you (V1, V7). Setups to research, not buy yet: Snowloop as a MIGRATED candidate (age under 12h, mcap over 30k, 5m over 10k), with initials at 2x and a stop below the launch-range low written before entry (V1, V11). GENESIS only if 5m volume holds above $10k while it climbs toward the 30-40k zone where new pairs usually die (V1). Nothing else clears the volume bar. Holder, dev and bundle checks still have to run on each of these.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Snowloop: $680,444 1h vol, $442,327 mcap, +672% 1h  
-  CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
 - Dogeball: $346,375 1h vol, $396,803 mcap, +440% 1h  
   CA `42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump`
-- BitDog: $113,783 1h vol, $1,701 mcap, -99% 1h  
-  CA `3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump`
 - vVAULT: $113,506 1h vol, $42,663 mcap, +84% 1h  
   CA `3CJvRhpUuuuSWcbw44Mf6mCAmdpByTQrDpdnVxVKpump`
-- Q-Proof: $101,712 1h vol, $12,912 mcap, -44% 1h  
+- Q-Proof: $105,810 1h vol, $4,209 mcap, -82% 1h  
   CA `52ArHnmeDemeMe1W2Kfy379xAGvMAZ2EHaLbCG9XJPGN`
+- SI-01: $47,512 1h vol, $552,745 mcap, -26% 1h  
+  CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
+- SOLAMAI: $42,249 1h vol, $21,234 mcap, -8% 1h  
+  CA `3srTEghGDmFBnrAEE9VhJxPgQt87WZd3kKjDU9mopump`
