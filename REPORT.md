@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T18:50:35Z (paper trading, never real money)
+Updated 2026-12-14T19:05:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 244 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3496 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 243 routine calls and 0 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 3497 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-14T18:50:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:49Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 19:05Z: 6 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 19:05Z SATOSHI (FINAL_STRETCH, $13,771 mcap, $31,397 5m vol): PASS at conviction 2, PASS: falling knife in a 25-copy vamp field, down 66% from a peak printed 6 minutes ago, with zero radar mentions. Blocker "falling knife / no higher low" (V1, V6, V13).  
+  CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
+- 18:58Z BOX (MIGRATED, $118,768 mcap, $472 5m vol): REJECT, 5m volume $472 is dead (<$2,000) (V1)  
+  CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
 - 18:42Z ABTC (MIGRATED, $80,892 mcap, $17,293 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft`
 - 18:39Z WEIGHTS (MIGRATED, $353,833 mcap, $2,192 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 67.2% of supply (>20%) (V17)  
@@ -92,10 +96,6 @@ Updated 2026-12-14T18:50:35Z (paper trading, never real money)
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 - 18:26Z HODL (FINAL_STRETCH, $11,791 mcap, $22,054 5m vol): PASS at conviction 3, PASS: 15-copy "hodl" vamp field, a single bundle cluster at 8.07%, a $26k peak that never reached the $70k dip floor, and no catalyst. Falling knife at -43% on 5m. (V1, V3, V6, V13)  
   CA `AtuLZSMn9R4q49o6mShjgiCLCbNSfnJ4B1ZLvoZdDuK`
-- 18:25Z UPDUCK (MIGRATED, $112,154 mcap, $18,766 5m vol): PASS at conviction 3, PASS: UPDUCK is a shallow-band coin that isn't pushing into its high (5m -7.6%), has no printed higher low, and its site says the contract is "TBA." Blocker: "no breakout." (V1, V3, V6)  
-  CA `Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump`
-- 18:10Z snowball (MIGRATED, $674,377 mcap, $1,510 5m vol): REJECT, 5m volume $1,510 is dead (<$2,000) (V1)  
-  CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -116,14 +116,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- near the high / chasing: blocked 26, ran 3, dumped 22, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 3, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- RugCheck danger: blocked 19, ran 4, dumped 12, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 4, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -135,10 +135,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- thin 5m volume: blocked 12, ran 1, dumped 6, flat 3, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 13, ran 2, dumped 6, flat 3, open 2 (saving losses: keep it)
   - ran: Vibed up to 1.54x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-- falling knife / no higher low: blocked 10, ran 1, dumped 8, flat 1, open 0 (saving losses: keep it)
+  - ran: BOX up to 1.74x  
+    CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
+- falling knife / no higher low: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: UPDUCK up to 1.75x  
     CA `Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump`
 - bundles over the line: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
@@ -193,9 +195,9 @@ Trencher: The trenches are live, not quiet. Five scan_movers have at least $18k 
   CA `S1HfS6vHJSkik6C4F7i9J6W5kK4F9Wsw5x3cDURpump`
 - CALLING: $156,044 1h vol, $107,246 mcap, +46% 1h  
   CA `F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump`
-- UPDUCK: $128,023 1h vol, $112,154 mcap, +299% 1h  
-  CA `Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump`
-- BitBalls: $127,660 1h vol, $1,105 mcap, -99% 1h  
-  CA `7ypbmixaH943vJo41mTGV487MposusBNv2Nt1kbmpump`
-- Hamunigiri: $98,995 1h vol, $98,572 mcap, +257% 1h  
-  CA `6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump`
+- ABTC: $93,287 1h vol, $99,323 mcap, +124% 1h  
+  CA `BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft`
+- WEIGHTS: $90,574 1h vol, $346,348 mcap, -19% 1h  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- SATOSHI: $70,091 1h vol, $13,771 mcap, +194% 1h  
+  CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
