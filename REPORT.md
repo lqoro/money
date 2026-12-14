@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T14:02:54Z (paper trading, never real money)
+Updated 2026-12-14T14:17:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3453 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 52 coins being followed, 3456 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-14T14:02:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:02Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 14:16Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:11Z SEALED (MIGRATED, $35,274 mcap, $7,618 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
+  CA `BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH`
 - 14:02Z SANTA (MIGRATED, $41,250 mcap, $4,647 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
 - 14:01Z Inscribe (DIP, $114,203 mcap, $10,962 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.58x the hour's pace, under 0.6x)  
@@ -94,12 +96,10 @@ Updated 2026-12-14T14:02:54Z (paper trading, never real money)
   CA `5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump`
 - 13:15Z Inscribe (MIGRATED, $156,876 mcap, $19,090 5m vol): PASS at conviction 3, PASS: flow at 0.4x its hourly pace, a single 8.9% bundle, and +162% in 1h off a $47k-equivalent low (4.7e-5). That's a spike in a 27-copy field, not a base (V1, V3, V13).  
   CA `7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump`
-- 13:04Z TWENIGHT (DIP, $148,089 mcap, $7,180 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 2, dumped 46, flat 1, open 5 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 2, dumped 47, flat 2, open 4 (saving losses: keep it)
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
   - ran: RUNE up to 1.63x  
@@ -111,14 +111,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 28, ran 4, dumped 22, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 28, ran 4, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- near the high / chasing: blocked 22, ran 2, dumped 18, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 2, dumped 18, flat 1, open 1 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
@@ -130,13 +130,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
-- falling knife (code): blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- thin 5m volume: blocked 9, ran 0, dumped 5, flat 2, open 2 (saving losses: keep it)
-- falling knife / no higher low: blocked 8, ran 0, dumped 6, flat 0, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 0, dumped 5, flat 3, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 8, ran 0, dumped 7, flat 1, open 0 (saving losses: keep it)
 - bundles over the line: blocked 6, ran 0, dumped 4, flat 1, open 1 (saving losses: keep it)
 - dev share over 1%: blocked 6, ran 1, dumped 4, flat 0, open 1 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
@@ -183,11 +183,11 @@ Not quiet. Several movers have real flow, so the crawler's claim that nothing cl
 ## Moving most in its scans, last 30 min (1h volume)
 - Inscribe: $226,086 1h vol, $114,203 mcap, -22% 1h  
   CA `7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump`
-- XTC: $201,385 1h vol, $24,421 mcap, +7% 1h  
+- XTC: $133,862 1h vol, $20,473 mcap, -53% 1h  
   CA `5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump`
-- MONO: $98,692 1h vol, $2,809 mcap, -92% 1h  
-  CA `C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump`
-- Blackball: $57,847 1h vol, $8,573 mcap, +400% 1h  
+- Blackball: $72,316 1h vol, $7,212 mcap, +320% 1h  
   CA `CKoxbumpCdLURg5xFo2erTvHjwhnvxwypbEogkDHpump`
 - SANTA: $57,349 1h vol, $41,391 mcap, -1% 1h  
   CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
+- GBOX: $46,502 1h vol, $8,842 mcap, +146% 1h  
+  CA `GmznRMK6rSVuxhusVuANSZFzWxmTiaqASdc89pM6pump`
