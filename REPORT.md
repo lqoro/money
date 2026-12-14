@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T16:49:13Z (paper trading, never real money)
+Updated 2026-12-14T17:04:29Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 0 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 3481 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3482 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-14T16:49:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:48Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 17:04Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:58Z CONDUIT (FINAL_STRETCH, $13,405 mcap, $8,755 5m vol): PASS at conviction 3, PASS: Conduit is a tech "platform" coin with no GitHub, top 10 at 20.3% ex-pool, and it already ran 534% in an hour and sits 15% off a 13-minute-old peak. Chasing a launch spike, not a setup (V1, V6, V13).  
+  CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
+- 16:56Z INCOME (FINAL_STRETCH, $17,548 mcap, $9,143 5m vol): PASS at conviction 1, PASS. Falling knife in a copy field that's emptying. 5m is down 34% with no printed higher low, and the theme is at 0.46x pace. (V1, V6)  
+  CA `49owWXsLpJsJSqnYANyktJ3vQ8uLx25k4VpMjS7thiBg`
+- 16:55Z CLANKER (MIGRATED, $310,853 mcap, $49,728 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 86.04%  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
+- 16:51Z BDOG (MIGRATED, $232,095 mcap, $8,053 5m vol): PASS at conviction 3, PASS: BDOG is a 23-copy ticker field with a +26% 5m spike, 5m flow at 0.59x pace, and a dead theme at 0.19x. Blockers: "chasing spike", "flow below pace", "dead story". (V1, V6, V13)  
+  CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
 - 16:47Z unmet (FINAL_STRETCH, $12,086 mcap, $14,208 5m vol): PASS at conviction 2, PASS: four minutes old, up 617% with no X, no site, no mentions and top 10 at 21.8%. Too new, chasing a spike, no story (V1, V6, V13).  
   CA `39gH2hWtB29K8y6DRioZQzgwFKFQ8pjsib9nMX2Mpump`
 - 16:43Z Pulse (FINAL_STRETCH, $14,756 mcap, $2,039 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
@@ -88,14 +96,6 @@ Updated 2026-12-14T16:49:13Z (paper trading, never real money)
   CA `5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ`
 - 16:20Z SANTA (MIGRATED, $43,779 mcap, $4,114 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
-- 16:18Z Node²  (MIGRATED, $35,855 mcap, $14,070 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
-  CA `CdVAzq6Q5Uuj1dkCnF8Zawpyyn6hAspSqhQ9zuQ2node`
-- 16:10Z snowball (MIGRATED, $596,372 mcap, $2,357 5m vol): REJECT, Top 10 hold 45.2% ex-pool (>25%) (V13)  
-  CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
-- 16:05Z BDOG (MIGRATED, $172,456 mcap, $7,523 5m vol): PASS at conviction 2, PASS — flow at 0.14x pace, no printed higher low, and this is the second BDOG, not the vamp leader. Post-pump dump, not a buy. (V1, V3, V6)  
-  CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- 15:55Z WAGMI (FINAL_STRETCH, $16,634 mcap, $2,146 5m vol): PASS at conviction 2, PASS: no catalyst, theme pace 0.8x, vamp-field split crowd, 5m flow $2.1k. Blockers: "no catalyst" and "flow below pace" (V1, V6, V13).  
-  CA `DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -104,26 +104,26 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
-- too new / sniping: blocked 37, ran 4, dumped 31, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 4, dumped 32, flat 0, open 1 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 29, ran 4, dumped 22, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 30, ran 4, dumped 23, flat 1, open 2 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- near the high / chasing: blocked 24, ran 2, dumped 21, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 2, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
-- RugCheck danger: blocked 17, ran 4, dumped 11, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 18, ran 4, dumped 11, flat 1, open 2 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- other: blocked 6, ran 2, dumped 3, flat 0, open 1 (mixed)
+- other: blocked 6, ran 2, dumped 4, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
@@ -185,13 +185,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 Not quiet. The meta is fresh pump.fun and PumpSwap launches with real buyers, mostly character or joke names, with a thinner layer of pets and tool names. Movers with real 5m flow and 54-67% buys are Two Frens (2FRENS, $78k 5m, 65% buys, $131k mcap, 6 min old, +140% in the hour), Mysterious Source of Income (INCOME, $32k 5m, 54% buys, $28k mcap still on the curve, +514% in the hour), Node² Compute (raydium, $14k 5m, 66% buys, $36k mcap, under an hour old) and Solana Cat (SOLCAT, $8.8k 5m, 56% buys, $72k mcap, 3.8h old). Santa Claude (SANTA, $4.3k 5m, 60% buys) is the character-name tail. The crawler's Steve Coin figures ($119k 5m) don't match the scan ($4.7k 5m, $30k mcap), so I'm using the scan and Steve is not a setup yet. Fading or dead by our $1k bar: Vibed, WAGMI, ETCHY, PICO, STEAMPAD, and Pulse LP at $2k 5m. Trump-dinner news is loud but shows no mover in the trenches. Setups to research, none entered: INCOME as a FINAL_STRETCH candidate near bond if 5m holds near $10k; 2FRENS and Node² under the MIGRATED rules (age ≤12h, mcap ≥$30k, 5m ≥$10k), each needing a written stop plus holder, dev and bundle checks before any size. BDOG and RoboDog appear only in the crawler, not the scan, so they are unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Steve: $464,623 1h vol, $30,475 mcap, +31% 1h  
-  CA `Evk3fBN2LHdsSDj1mbufFsdavmnfXTzAyi7TrPNwtbpe`
 - 2FRENS: $239,126 1h vol, $131,200 mcap, +140% 1h  
   CA `7NNUpN8wDcnmytPJq5ZBeqCWufiL5kNCh9ZBTLVwpump`
-- BUNKER: $93,671 1h vol, $4,292 mcap, +120% 1h  
-  CA `G1diKxUKY95SQBz1J4wbExrFYmiykg88ZEd5Cbyopump`
-- INCOME: $88,998 1h vol, $28,245 mcap, +514% 1h  
+- BDOG: $164,756 1h vol, $232,095 mcap, +9% 1h  
+  CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
+- INCOME: $110,263 1h vol, $17,870 mcap, +288% 1h  
   CA `49owWXsLpJsJSqnYANyktJ3vQ8uLx25k4VpMjS7thiBg`
-- SANTA: $53,409 1h vol, $43,793 mcap, -8% 1h  
-  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
+- Node² : $58,969 1h vol, $9,506 mcap, -60% 1h  
+  CA `CdVAzq6Q5Uuj1dkCnF8Zawpyyn6hAspSqhQ9zuQ2node`
+- CLANKER: $50,385 1h vol, $294,122 mcap, +471% 1h  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
