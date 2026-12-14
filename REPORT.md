@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T22:37:24Z (paper trading, never real money)
+Updated 2026-12-14T22:52:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 253 routine calls and 0 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 3534 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 250 routine calls and 0 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3536 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-14T22:37:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:36Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 22:52Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 22:26Z WEIGHTS (DIP, $320,979 mcap, $12,128 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 72.3% of supply (>20%) (V17)  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- near the high / chasing: blocked 26, ran 3, dumped 19, flat 1, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 3, dumped 17, flat 1, open 3 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
@@ -193,13 +193,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 The meta is fresh pump.fun and PumpSwap launches with buy-heavy flow. 11 of the 15 scan movers are under about 1.6h old, and most of those show 54-66% buys on the 5m (Rise is the exception at 40%). Animal names with a tech-joke twist carry the top of the list: Super Inu (SI, $296k mcap, $31k 5m, 66% buys, +388% 1h) and Post-Quantum Cat (PQC, $60k mcap, $49k 5m, 55% buys, 0.2h old), and "quantum" also shows up in the crawler's narratives. Fading: older $120k-$270k tokens with almost no 5m flow (TWENIGHT $2.4k on $153k, CLANKER $518 on $267k, PUNCH $2.8k on $122k), and Daxter is down 71% on the hour. Setups to research, not buys: SI as a MIGRATED candidate (age 1.2h, mcap over $30k, 5m about 10% of mcap), with holder, dev and bundle checks and a written stop before any entry; and PQC as an early-age candidate, where 5m at about 82% of mcap reads as a farm until proven otherwise. entropy also shows 5m volume near 190% of its mcap, which is a farm flag. The crawler's summary numbers don't match its scan rows (it puts Super Inu at $78k), so I used the scan rows. Stable Inu, ANN, LAST and the other summary-only names aren't in the scan data, so I'm not naming them. Nothing has been entered; this is paper.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SI: $518,488 1h vol, $1,508 mcap, -99% 1h  
+- SI: $125,422 1h vol, $1,370 mcap, -99% 1h  
   CA `2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump`
-- HAMX: $422,132 1h vol, $134,184 mcap, +457% 1h  
-  CA `Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump`
-- PQC: $128,588 1h vol, $14,368 mcap, -79% 1h  
-  CA `6BJPH8VNVP7PkUMExiiUS6pz6ZVC1pkse4pvU5gRpump`
 - WEIGHTS: $111,876 1h vol, $320,979 mcap, -7% 1h  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- Rise: $50,436 1h vol, $2,377 mcap, -90% 1h  
+- PQC: $73,469 1h vol, $18,488 mcap, -72% 1h  
+  CA `6BJPH8VNVP7PkUMExiiUS6pz6ZVC1pkse4pvU5gRpump`
+- Rise: $50,638 1h vol, $1,738 mcap, -93% 1h  
   CA `4QqLKEN7XtthD3Ug9F32n16NgWMaKGE69bC1hBRWpump`
+- MONOLITH: $36,260 1h vol, $1,615 mcap, -15% 1h  
+  CA `Do6GzF6d5uMmVuLaKGqkzyjxmtpLybi9dLfBhyK2pump`
