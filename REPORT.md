@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T04:57:34Z (paper trading, never real money)
+Updated 2026-12-14T05:12:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3356 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 73 coins being followed, 3357 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-14T04:57:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:56Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 05:12Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:11Z Thingy-Bob (DIP, $35,712 mcap, $6,294 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
+  CA `7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump`
+- 05:09Z Dogeball (MIGRATED, $861,212 mcap, $3,183 5m vol): PASS at conviction 2, PASS: flow below pace. 5m is $3.2k at 0.18x the hourly pace, no printed higher low, and it's one of 9 dog-name copies. The site doesn't show this CA ("CA TBA"). (V1, V6, V13)  
+  CA `42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump`
+- 05:06Z GLOOSH (MIGRATED, $128,497 mcap, $18,085 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
+- 05:01Z ELON (MIGRATED, $49,005 mcap, $39,458 5m vol): PASS at conviction 3, PASS: chasing spike. ELON is up 48% on 5m at 3.5x its hourly pace, 14 minutes old, with no printed higher low. It's also one of 16 same-name copies. Wait for the retrace (V1, V6).  
+  CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
 - 04:45Z WEIGHTS (MIGRATED, $93,548 mcap, $33,361 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 93.4% of supply (>20%) (V17)  
   CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
 - 04:39Z WST (FINAL_STRETCH, $14,151 mcap, $3,099 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
@@ -88,32 +96,24 @@ Updated 2026-12-14T04:57:34Z (paper trading, never real money)
   CA `7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump`
 - 04:23Z Dogeball (MIGRATED, $649,438 mcap, $7,640 5m vol): PASS at conviction 3, PASS — flow at 0.6x pace with sellers ahead (488 buys vs 509 sells), no printed higher low, theme fading with no catalyst, and the site doesn't show this CA. Blockers: "flow below pace", "no higher low", "dead story". (V1, V6, V13)  
   CA `42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump`
-- 04:21Z BCAT (MIGRATED, $111,066 mcap, $5,784 5m vol): REJECT, LP only 49% burned/locked (V2, V3, V6)  
-  CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
-- 04:10Z kitchen (FINAL_STRETCH, $13,001 mcap, $2,563 5m vol): PASS at conviction 3, PASS: flow below pace, spike-and-dump shape, no printed higher low, and a dead theme. Blocker: "flow below pace". (V1, V6)  
-  CA `f6nHoaaSYHgcm6HPtep7xrwSyFwuEqvYJX1WG5xpump`
-- 03:59Z WEIGHTS (MIGRATED, $50,121 mcap, $19,019 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 70.4% of supply (>20%) (V17)  
-  CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
-- 03:55Z Vibed (DIP, $72,222 mcap, $2,799 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
-  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 4, dumped 51, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 3, dumped 51, flat 2, open 1 (saving losses: keep it)
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
-- too new / sniping: blocked 33, ran 6, dumped 27, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 7, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
   - ran: DOOMSDAY up to 1.8x  
     CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
-- flow below pace: blocked 29, ran 5, dumped 23, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 28, ran 4, dumped 22, flat 1, open 1 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -125,12 +125,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- RugCheck danger: blocked 16, ran 2, dumped 11, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 17, ran 2, dumped 11, flat 2, open 2 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- falling knife (code): blocked 14, ran 2, dumped 10, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 10, flat 2, open 1 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
@@ -140,14 +140,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
   - ran: WEIGHTS up to 1.67x  
     CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
-- other: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
+- falling knife / no higher low: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
+- other: blocked 6, ran 3, dumped 3, flat 0, open 0 (mixed)
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- falling knife / no higher low: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-13, claude-opus-5-5)
@@ -191,11 +191,11 @@ Meta: fresh animal and joke names with real flow, and that flow is very young. T
 ## Moving most in its scans, last 30 min (1h volume)
 - WEIGHTS: $358,732 1h vol, $114,119 mcap, +256% 1h  
   CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
-- ADELIE: $101,837 1h vol, $189,155 mcap, -15% 1h  
-  CA `3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump`
-- WEIGHTS: $91,492 1h vol, $3,576 mcap, -95% 1h  
-  CA `4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump`
-- ELON: $52,047 1h vol, $27,878 mcap, +17% 1h  
+- Dogeball: $200,627 1h vol, $828,305 mcap, +30% 1h  
+  CA `42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump`
+- ELON: $136,779 1h vol, $46,965 mcap, +97% 1h  
   CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
-- PATHS: $50,246 1h vol, $8,326 mcap, +324% 1h  
-  CA `SVXioPN5kJgqffKZNUGB88e2HuGH5iuW9qoscrkpump`
+- Thingy-Bob: $129,990 1h vol, $35,783 mcap, +106% 1h  
+  CA `7qiaDNLiPJadSkHmVDHaprqfvbCsCdiyojbgbhBRpump`
+- GLOOSH: $121,356 1h vol, $127,269 mcap, +431% 1h  
+  CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
