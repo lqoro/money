@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T09:14:45Z (paper trading, never real money)
+Updated 2026-12-14T09:29:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 222 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3409 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 223 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3412 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-14T09:14:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:14Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 09:28Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:15Z TWENIGHT (MIGRATED, $229,957 mcap, $11,544 5m vol): PASS at conviction 3, PASS: flow below pace (0.85x), no printed higher low, and a bottom buy with no catalyst on a theme nobody is calling. Twenight is a copy in a 6-coin field, not the story. (V1, V6)  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - 09:12Z WEIGHTS (MIGRATED, $383,197 mcap, $8,142 5m vol): PASS at conviction 3, PASS: flow below pace, no higher low, and an AI story that's fading. Blocker: "flow below pace". (V1, V6)  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - 09:11Z PIZZA (FINAL_STRETCH, $14,538 mcap, $6,427 5m vol): PASS at conviction 2, PASS: PIZZA is up 273% in 1h and 31% in 5m, sitting at its peak with no catalyst, in a 12-copy "pizza" vamp field. Chasing spike (V1, V6, V3).  
@@ -94,42 +96,42 @@ Updated 2026-12-14T09:14:45Z (paper trading, never real money)
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - 08:22Z GCAT (MIGRATED, $40,006 mcap, $28,167 5m vol): PASS at conviction 4, PASS: GCAT is 19 minutes old, has printed no higher low, and has no catalyst on a 15-copy cat field. Blockers: "too new", "no higher low", "no catalyst" (V1, V6).  
   CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
-- 08:09Z GLOOSH (MIGRATED, $431,591 mcap, $38,138 5m vol): PASS at conviction 3, PASS: mid-range entry 140% above the printed higher low, peak only 12 minutes old, narrative fading, and a 2-day-old website domain. (V1, V3, V6)  
-  CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 4, dumped 47, flat 3, open 1 (saving losses: keep it)
-  - ran: COT up to 1.53x  
-    CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
-  - ran: SCORCH up to 2.06x  
-    CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
+- top 10 over 25%: blocked 52, ran 2, dumped 46, flat 3, open 1 (saving losses: keep it)
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
-- too new / sniping: blocked 34, ran 5, dumped 28, flat 0, open 1 (saving losses: keep it)
+  - ran: RUNE up to 1.63x  
+    CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
+- too new / sniping: blocked 34, ran 6, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: DOOMSDAY up to 1.8x  
     CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
-- flow below pace: blocked 29, ran 4, dumped 23, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 30, ran 4, dumped 23, flat 0, open 3 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- near the high / chasing: blocked 21, ran 1, dumped 18, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 3, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- RugCheck danger: blocked 16, ran 4, dumped 10, flat 1, open 1 (saving losses: keep it)
+  - ran: GCAT up to 2x  
+    CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
+  - ran: PIZZA up to 1.67x  
+    CA `Zw5q644SQSyLcdGBYJmp9FQDFNsJnhukRyT551oETCH`
+- RugCheck danger: blocked 15, ran 4, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-  - ran: SPCX6900 up to 1.6x  
-    CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
+  - ran: BCAT up to 1.54x  
+    CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
 - falling knife (code): blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
@@ -183,11 +185,11 @@ Meta: animal tickers and joke/brainrot names launched on pump.fun and PumpSwap, 
 ## Moving most in its scans, last 30 min (1h volume)
 - GCAT: $848,227 1h vol, $296,186 mcap, +489% 1h  
   CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
-- GLOOSH: $395,286 1h vol, $746,632 mcap, +35% 1h  
-  CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
+- TWENIGHT: $159,927 1h vol, $238,091 mcap, +681% 1h  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - WEIGHTS: $142,948 1h vol, $391,186 mcap, +21% 1h  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- LUDO: $48,855 1h vol, $7,707 mcap, +75% 1h  
-  CA `9u38nWmdmNcCx69P19yrTansgsuALjvXD4x9pRuXpump`
-- JEPA: $44,738 1h vol, $17,198 mcap, +788% 1h  
-  CA `2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump`
+- AXON: $31,851 1h vol, $1,817 mcap, -50% 1h  
+  CA `4bigUJVQmcg4YF5HX752UAdAN7JKsQTLb2kkWv62pump`
+- BROKCAT: $26,694 1h vol, $1,243 mcap, -99% 1h  
+  CA `83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump`
