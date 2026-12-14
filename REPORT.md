@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T14:32:59Z (paper trading, never real money)
+Updated 2026-12-14T14:48:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3460 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3460 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-14T14:32:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:32Z: 2 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 14:47Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:44Z ZERGING (MIGRATED, $583,381 mcap, $41,597 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 52.6% of supply (>20%) (V17)  
+  CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
+- 14:37Z DRIP (FINAL_STRETCH, $14,161 mcap, $5,628 5m vol): PASS at conviction 2, PASS: 5m flow is $5.6k, under the $10k bar, with sellers ahead on the tape (48% buys) and no story behind the "drip" name. Top 10 at 22% is a warning, not a block. Nothing to hold. (V1, V6, V13)  
+  CA `17CyL18PDkUEesHcTQjRSqVDTMQtzmXAe6sppuDpump`
+- 14:34Z GOHAN (FINAL_STRETCH, $14,514 mcap, $19,534 5m vol): PASS at conviction 2, PASS: chasing spike. GOHAN is up 624% in 5m, 11% off a $16.3k peak, 12 same-name copies, and nothing on my radar. Blocker: "chasing spike" (V1, V6).  
+  CA `G58usaYni9xQN7dH42MKCXzwBZ4mYSuzA3wCNMv6pump`
 - 14:32Z SOLANA (MIGRATED, $34,766 mcap, $21,685 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `28qmEAvRVbuw33ZEv963vhZ6dyedM8TX1BnkE31Dpump`
 - 14:18Z q-proof (FINAL_STRETCH, $16,663 mcap, $3,654 5m vol): REJECT, Top 10 hold 30.5% ex-pool (>25%) (V13)  
@@ -90,20 +96,16 @@ Updated 2026-12-14T14:32:59Z (paper trading, never real money)
   CA `D9QQzruSJXGDgzUzkzuuRVpBnPNdHsC3EBqeMzWtMoNf`
 - 13:50Z TWENIGHT (DIP, $130,081 mcap, $2,521 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- 13:38Z Rosa (FINAL_STRETCH, $16,171 mcap, $31,267 5m vol): PASS at conviction 3, PASS. Rosa (RoboDog) is a 6-minute-old pump.fun launch up 466% on 5m, and ROSA is the leader of its 5-copy field, not this coin. Chasing a spike on a new pair with no catalyst. (V1, V6, V13)  
-  CA `HK3m2Xu9aXuySDNeVrXaFsf9cGE8jng7yz5Mg7u8pump`
-- 13:33Z CBUCKS (DIP, $2,353,229 mcap, $2,769 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 13:16Z SANTA (MIGRATED, $45,508 mcap, $4,415 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 2, dumped 48, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 3, dumped 47, flat 2, open 3 (saving losses: keep it)
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
+  - ran: SEALED up to 1.81x  
+    CA `BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH`
 - too new / sniping: blocked 34, ran 4, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
@@ -123,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
-- RugCheck danger: blocked 18, ran 4, dumped 11, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 18, ran 4, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -135,9 +137,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- thin 5m volume: blocked 9, ran 0, dumped 5, flat 3, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 0, dumped 5, flat 3, open 2 (saving losses: keep it)
 - falling knife / no higher low: blocked 8, ran 0, dumped 7, flat 1, open 0 (saving losses: keep it)
-- bundles over the line: blocked 6, ran 0, dumped 4, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 0, dumped 4, flat 1, open 2 (saving losses: keep it)
 - dev share over 1%: blocked 6, ran 1, dumped 4, flat 0, open 1 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
@@ -178,16 +180,16 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet. Several movers have real flow, so the crawler's claim that nothing clears the $10k 5m bar is wrong. Three themes: (1) pump.fun launches under about an hour old pumping on buy-leaning flow (XTC, RoboDog, SPECTRA, Inscribe), rising; (2) joke and parody names with high buy ratios but under $1k 5m (TTA, Vibed, ZkyLab, SATCHEL), failing our $10k bar and going nowhere; (3) Santa/winter names fading (SANTA +26% 1h on $4k 5m, WIAP -28%, Popen -24%). Trump dinner headlines have no mover behind them in the scan, so no trade there. Setups to research now: Inscribe (pumpswap, $142k mcap, $15.8k 5m, 51% buys, +184% 1h) fits the migrated profile, but it has already run, so only a pullback that holds 5m volume and buyers, with the stop written before entry. XTC (pumpswap, $50k, $34k 5m, 54% buys) has the volume but is six minutes old, and RoboDog (pump.fun curve, $15k, $24k 5m, 60% buys) is a new pair, so both are research-only. The crawler's Inscribe figures ($153k, 18 min, +520%) don't match the scan, so I'm using the scan numbers. Holder, dev and bundle checks still have to run on all three before any entry.
+Not quiet. The scan has real flow, and the crawler's "nothing clears $10k 5m" is wrong: Steal a Solana ($19.8k 5m) and Gohancoin ($22.9k 5m) clear it. Theme one is fresh launches under an hour old with pop-culture, game or character names and buy-leaning flow (Steal a Solana 54% buys, Gohancoin 62%, q-proof 49%), and it's rising. Theme two is dog names, and it's fading: Pugcoin still has 55% buys but is down 30% on the hour, and RoboDog is down 67% with 29% buys. Joke names like ZkyLab, Vibed, WIAP and NOVARIS have buy ratios but under $1k 5m, which is dead by our bar. Setups to research now: Steal a Solana (pumpswap, $35k mcap, fits the MIGRATED profile, but six minutes old) and Gohancoin (pump.fun curve, $12.7k mcap, +536% in an hour with all of its 1h volume in the last 5m, so the stop must be written before entry). The crawler's Inscribe and XTC figures don't match the scan (Inscribe isn't in it, XTC is $19k mcap and $1.3k 5m), so I'm using scan numbers, and WIAP's 1h move also disagrees with the crawler. Holder, dev and bundle checks run on each coin before any entry. Trump dinner headlines have no mover behind them in the scan, so no trade there.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Blackball: $83,644 1h vol, $4,343 mcap, +153% 1h  
+- ZERGING: $511,166 1h vol, $627,532 mcap, +181% 1h  
+  CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
+- Blackball: $85,132 1h vol, $3,185 mcap, +86% 1h  
   CA `CKoxbumpCdLURg5xFo2erTvHjwhnvxwypbEogkDHpump`
 - q-proof: $75,468 1h vol, $15,528 mcap, +751% 1h  
   CA `5taXap3NKj5Yiwi1rVuMhv8FoiWu7HJdEBBoxHhLpump`
-- XTC: $64,950 1h vol, $19,181 mcap, -57% 1h  
-  CA `5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump`
-- Rosa: $61,814 1h vol, $3,434 mcap, +20% 1h  
-  CA `HK3m2Xu9aXuySDNeVrXaFsf9cGE8jng7yz5Mg7u8pump`
+- DRIP: $36,470 1h vol, $14,599 mcap, +34% 1h  
+  CA `17CyL18PDkUEesHcTQjRSqVDTMQtzmXAe6sppuDpump`
 - SOLANA: $28,529 1h vol, $35,410 mcap, +52% 1h  
   CA `28qmEAvRVbuw33ZEv963vhZ6dyedM8TX1BnkE31Dpump`
