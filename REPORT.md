@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T00:55:59Z (paper trading, never real money)
+Updated 2026-12-14T01:10:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3325 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 3325 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-14T00:55:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:55Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 01:10Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:06Z Rizzmas (MIGRATED, $614,710 mcap, $4,060 5m vol): PASS at conviction 4, PASS: bottom buy with the Christmas theme at 0.4x its hourly pace, no printed higher low, and 5m flow at $4k under the $10k bar. Blocker: "no higher low" plus the bottom-buy narrative gate. (V1, V6)  
+  CA `85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg`
+- 01:05Z GENESIS (FINAL_STRETCH, $13,841 mcap, $13,272 5m vol): PASS at conviction 2, PASS — up 110% in 5m on 4.5x hourly pace, only 14% under its high, and the site is a Bitcoin-inscribed chatbot that doesn't show this CA. Chasing spike, target too close, thin story (V1, V6, V13).  
+  CA `BEwbnYKYYCUrWCvczNd31mjdKMmiLrie4dAK2yyjpsJm`
+- 01:05Z Snowloop (MIGRATED, $140,707 mcap, $94,152 5m vol): PASS at conviction 2, PASS: chasing. Snowloop is 2.5% off a peak that came after +146% in an hour, with 5m flow at 4.4x pace and no printed higher low. The site doesn't show the CA. (V1, V6, V13)  
+  CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
 - 00:54Z BitDog (MIGRATED, $249,376 mcap, $13,841 5m vol): PASS at conviction 4, PASS: flow below pace, 5m at 0.3x the hourly average, and the coin is 0.9h old and still bleeding off its bond spike. Blocker "flow below pace" (V1, V6).  
   CA `3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump`
 - 00:53Z ASTRA (no setup, $22,736 mcap, $72,709 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -90,16 +96,10 @@ Updated 2026-12-14T00:55:59Z (paper trading, never real money)
   CA `Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH`
 - 00:22Z BUDDY (FINAL_STRETCH, $16,327 mcap, $4,252 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `bgF8pYuwNV6GK1mhWdTD2uwk5swzMDmtNHUkgZYDnYr`
-- 00:22Z PUNCH (MIGRATED, $305,260 mcap, $28,078 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.8% of supply (>20%) (V17)  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- 00:09Z Vibed (MIGRATED, $100,262 mcap, $2,530 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
-  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-- 00:08Z BitDog (MIGRATED, $232,565 mcap, $51,281 5m vol): PASS at conviction 3, PASS. Target too close: the prior high is only 1.18x away, and the coin is 9 minutes old with a dog-parody story and a TBA contract address on its own site (V1, V3, V6).  
-  CA `3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 3, dumped 48, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 3, dumped 50, flat 2, open 1 (saving losses: keep it)
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
-- near the high / chasing: blocked 21, ran 2, dumped 18, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 2, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
@@ -135,11 +135,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
-- other: blocked 6, ran 2, dumped 3, flat 0, open 1 (mixed)
+- other: blocked 6, ran 3, dumped 3, flat 0, open 0 (mixed)
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
+  - ran: ASTRA up to 2.03x  
+    CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
 - falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-13, claude-opus-5-5)
@@ -185,9 +187,9 @@ The live meta is fresh-launch dog and holiday coins on PumpSwap, not finance-spe
   CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
 - BitDog: $546,837 1h vol, $262,443 mcap, +300% 1h  
   CA `3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump`
-- WOT: $202,100 1h vol, $37,669 mcap, +92% 1h  
-  CA `56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump`
-- XMAS: $184,928 1h vol, $1,073 mcap, -99% 1h  
+- Snowloop: $260,086 1h vol, $135,448 mcap, +136% 1h  
+  CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
+- XMAS: $114,750 1h vol, $1,073 mcap, -99% 1h  
   CA `2ndLezp47MFFmvV7NNSQHMu9Sv654CXCNTARogTupump`
 - ASTRA: $79,250 1h vol, $37,989 mcap, +64% 1h  
   CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
