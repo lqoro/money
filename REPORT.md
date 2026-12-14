@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T16:03:42Z (paper trading, never real money)
+Updated 2026-12-14T16:18:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3474 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 56 coins being followed, 3474 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-14T16:03:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:03Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 16:18Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 16:18Z Node²  (MIGRATED, $35,855 mcap, $14,070 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
+  CA `CdVAzq6Q5Uuj1dkCnF8Zawpyyn6hAspSqhQ9zuQ2node`
+- 16:10Z snowball (MIGRATED, $596,372 mcap, $2,357 5m vol): REJECT, Top 10 hold 45.2% ex-pool (>25%) (V13)  
+  CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+- 16:05Z BDOG (MIGRATED, $172,456 mcap, $7,523 5m vol): PASS at conviction 2, PASS — flow at 0.14x pace, no printed higher low, and this is the second BDOG, not the vamp leader. Post-pump dump, not a buy. (V1, V3, V6)  
+  CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
 - 15:55Z WAGMI (FINAL_STRETCH, $16,634 mcap, $2,146 5m vol): PASS at conviction 2, PASS: no catalyst, theme pace 0.8x, vamp-field split crowd, 5m flow $2.1k. Blockers: "no catalyst" and "flow below pace" (V1, V6, V13).  
   CA `DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump`
 - 15:53Z TWENIGHT (DIP, $133,938 mcap, $1,734 5m vol): REJECT, 5m volume $1,734 is dead (<$2,000) (V1)  
@@ -90,28 +96,22 @@ Updated 2026-12-14T16:03:42Z (paper trading, never real money)
   CA `FCdzPcWxGNSNE4HJLeDNQeE773vJkpJM3Bu3fGWipump`
 - 15:19Z BDOG (MIGRATED, $71,696 mcap, $6,413 5m vol): PASS at conviction 3, PASS: BDOG is a copycat in a 21-coin dog field, not the leader. It's 23 seconds old, up 48% on one 5m candle, and has no printed higher low. (V6, V1, V3)  
   CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- 15:09Z WAGMI (FINAL_STRETCH, $16,385 mcap, $4,181 5m vol): PASS at conviction 3, PASS — WAGMI is a $16k pump.fun curve copy with no story behind it: 0 mentions, 0 CA calls, 5 same-ticker copies, and 5m flow only at 0.84x pace with a 53% buy share. Blocker: "no narrative". (V1, V6, V13)  
-  CA `DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump`
-- 15:07Z TWENIGHT (DIP, $129,959 mcap, $2,572 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- 15:05Z SOLCAT (MIGRATED, $76,610 mcap, $2,102 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
-  CA `5dAtf9m4ibT8AExdz3RD1g6wukQz5rPtj9ovFZSzr8kZ`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 2, dumped 50, flat 4, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 2, dumped 50, flat 3, open 3 (saving losses: keep it)
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
-- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 4, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 28, ran 4, dumped 22, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 29, ran 4, dumped 22, flat 1, open 2 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- dev share over 1%: blocked 6, ran 1, dumped 4, flat 0, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 5, ran 1, dumped 3, flat 0, open 1 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
 
@@ -183,13 +183,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 Not quiet. The movers with real 5m flow are Steve Coin ($119k 5m, 54% buys, +341% in the hour, 12 minutes old), BDOG ($27k 5m, 48% buys, $70k mcap) and Santa Claude ($4.1k 5m, 56% buys). The themes are character and pop-culture names (Steve, Santa Claude), dog names (BDOG, and RoboDog at $2.8k 5m, 64% buys, +188% in the hour), and one tool-style fresh launch, Pulse LP ($4.9k 5m, 67% buys, +672%, still on the pump.fun curve at $12.6k). Fresh pumps are fading hard: Zerging, Fork, SEALED, Steal a Solana and GOT are down 60 to 99% in the hour, and joke names like Vibed, ZkyLab and Drip have buy ratios but under $1k 5m, which is dead by our bar. Setups to research: Steve Coin (the only coin near $100k 5m; it's 12 minutes old and already +341%, so the stop gets written before any entry), BDOG (volume at $70k mcap; watch whether buys hold above 50%), and Pulse LP only if its 5m volume clears $10k. The crawler's Steal a Solana ($19.8k 5m) and Gohancoin figures don't match the scan (Steal a Solana shows $0 5m and -76% in the hour; Gohancoin isn't in the scan), so I'm using scan numbers, and holder, dev and bundle checks run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BDOG: $715,982 1h vol, $8,019 mcap, -82% 1h  
+- BDOG: $642,641 1h vol, $176,948 mcap, +266% 1h  
+  CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
+- BDOG: $270,964 1h vol, $6,817 mcap, -95% 1h  
   CA `G4DCYVjNN7AwnCQsshMhRA2kcTMNGzS4wNm6oy8hETCH`
-- Steve: $165,042 1h vol, $102,640 mcap, +341% 1h  
-  CA `Evk3fBN2LHdsSDj1mbufFsdavmnfXTzAyi7TrPNwtbpe`
-- ZERGING: $101,627 1h vol, $1,477 mcap, -100% 1h  
-  CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- Fork: $78,404 1h vol, $1,522 mcap, -94% 1h  
+- Fork: $78,411 1h vol, $1,503 mcap, -94% 1h  
   CA `3uKPTCRLJP1QaTscxJ7oLu31A1XVnp3PVA7KbsYxpump`
-- Chiikawa: $76,992 1h vol, $255,049 mcap, +31% 1h  
-  CA `GWdyPxmcKGGHhEiK7ErC2zGSFSNgT9Xzq4PkgEzWpump`
+- BUNKER: $32,948 1h vol, $14,278 mcap, +631% 1h  
+  CA `G1diKxUKY95SQBz1J4wbExrFYmiykg88ZEd5Cbyopump`
+- WAGMI: $31,903 1h vol, $16,541 mcap, +2% 1h  
+  CA `DHoLTtC6dYryFKSnaLu81c2yUAdVmtdSUUYMRYFpump`
