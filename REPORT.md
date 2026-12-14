@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T01:10:59Z (paper trading, never real money)
+Updated 2026-12-14T01:26:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3325 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 3326 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-14T01:10:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:10Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 01:25Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:23Z WOT (DIP, $40,672 mcap, $3,048 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
+  CA `56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump`
 - 01:06Z Rizzmas (MIGRATED, $614,710 mcap, $4,060 5m vol): PASS at conviction 4, PASS: bottom buy with the Christmas theme at 0.4x its hourly pace, no printed higher low, and 5m flow at $4k under the $10k bar. Blocker: "no higher low" plus the bottom-buy narrative gate. (V1, V6)  
   CA `85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg`
 - 01:05Z GENESIS (FINAL_STRETCH, $13,841 mcap, $13,272 5m vol): PASS at conviction 2, PASS — up 110% in 5m on 4.5x hourly pace, only 14% under its high, and the site is a Bitcoin-inscribed chatbot that doesn't show this CA. Chasing spike, target too close, thin story (V1, V6, V13).  
@@ -94,12 +96,10 @@ Updated 2026-12-14T01:10:59Z (paper trading, never real money)
   CA `56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump`
 - 00:27Z RUNEX (FINAL_STRETCH, $22,782 mcap, $5,542 5m vol): PASS at conviction 2, PASS. Vamp field of 25 "runex" copies, theme volume at 0.08x pace, and no story. Nobody is arriving (V1, V3, V6).  
   CA `Fez4C1YAW77DvWrmB3Wzr4zqQWGgiBSWQGnD2gQAETCH`
-- 00:22Z BUDDY (FINAL_STRETCH, $16,327 mcap, $4,252 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `bgF8pYuwNV6GK1mhWdTD2uwk5swzMDmtNHUkgZYDnYr`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 3, dumped 50, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 3, dumped 49, flat 2, open 1 (saving losses: keep it)
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- flow below pace: blocked 29, ran 2, dumped 23, flat 1, open 3 (saving losses: keep it)
+- flow below pace: blocked 28, ran 2, dumped 22, flat 1, open 3 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -183,13 +183,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 The live meta is fresh-launch dog and holiday coins on PumpSwap, not finance-speak. BitDog (232k mcap, $51k 5m, 67% buys, about 12 min old) and XMAS (114k, $44k 5m, 69% buys, +295% 1h) carry real flow, and AgenC SI-01 (792k, $36k 5m, 61% buys, +747% 1h) is the biggest mover, with an AI-agent-style name I can't confirm from the data. The Christmas theme is splitting: XMAS is still rising, while Santa Inu (93% buys but only $7.3k 5m and -42% 1h) is below my $10k bar, and Rizzmas is a 26,046-hour-old coin with $399 of 5m volume. The quantum/finance theme is fading hard: QSATOSHI and ASSet both show zero 5m volume and are down about 99% in the hour, so the crawler's 271k and 88k mcap figures don't match the raw rows and I'm trusting the rows. Trump-dinner headlines aren't reaching the tape (MARKET is -81% 1h at $7k). Setups to research, not buy yet: BitDog and XMAS for the dog/holiday flow, with initials at 2x and a stop below the launch-range low written before entry (V1, V11); PUNCH ($305k, $28k 5m, 68% buys, 63h old on Raydium) as the lower-risk option if its meta fit checks out (V6).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SI-01: $710,823 1h vol, $655,382 mcap, +118% 1h  
-  CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- BitDog: $546,837 1h vol, $262,443 mcap, +300% 1h  
-  CA `3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump`
 - Snowloop: $260,086 1h vol, $135,448 mcap, +136% 1h  
   CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
-- XMAS: $114,750 1h vol, $1,073 mcap, -99% 1h  
-  CA `2ndLezp47MFFmvV7NNSQHMu9Sv654CXCNTARogTupump`
-- ASTRA: $79,250 1h vol, $37,989 mcap, +64% 1h  
-  CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
+- WOT: $62,500 1h vol, $40,736 mcap, +5% 1h  
+  CA `56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump`
+- ALBINOMAS: $50,853 1h vol, $7,790 mcap, +221% 1h  
+  CA `FgQTDm1BcDRcbF2CCRyoKeuXbFas9qnkhTFmCEFjpump`
+- PSI: $50,137 1h vol, $8,679 mcap, +422% 1h  
+  CA `E4YZK2v1W67QgZkb7wb7Q675Zrq7Fkp9kdfzKdLepump`
+- PUNCH: $46,590 1h vol, $276,622 mcap, -11% 1h  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
