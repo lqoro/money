@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T06:43:24Z (paper trading, never real money)
+Updated 2026-12-14T06:58:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3378 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 3382 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-14T06:43:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:43Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:57Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:55Z BROKCAT (MIGRATED, $99,060 mcap, $7,661 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
+  CA `83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump`
+- 06:54Z WEIGHTS (DIP, $301,852 mcap, $5,138 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.51x the hour's pace, under 0.6x)  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - 06:42Z RUNE (FINAL_STRETCH, $18,766 mcap, $6,716 5m vol): REJECT, Top 10 hold 31.3% ex-pool (>25%) (V13)  
   CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
 - 06:36Z GLOOSH (MIGRATED, $279,763 mcap, $33,184 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,14 +96,10 @@ Updated 2026-12-14T06:43:24Z (paper trading, never real money)
   CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
 - 05:37Z UGR (MIGRATED, $1,954,348 mcap, $3,471 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 93.0% of supply (>20%) (V17)  
   CA `4QyhbX5xgY58VD9ZcXVJxbuiBTjLJeZsWDgmgg3mpump`
-- 05:31Z WEIGHTS (DIP, $100,816 mcap, $21,285 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.51x the hour's pace, under 0.6x)  
-  CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
-- 05:14Z openweights (FINAL_STRETCH, $12,521 mcap, $31,119 5m vol): PASS at conviction 2, PASS: openweights is a 7-minute-old AI-chat wrapper with no catalyst, no printed higher low and a 5.9x volume spike that's already down 14% on the 5m. Blocker: "no higher low" and "dead story". (V1, V6, V13)  
-  CA `Fi14axrwGvsvJ6AJadzvwLs1S8Hoz8BnZ8nVKyBKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 3, dumped 50, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 4, dumped 50, flat 2, open 2 (saving losses: keep it)
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
-- flow below pace: blocked 27, ran 4, dumped 22, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 26, ran 4, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -125,14 +125,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
-- RugCheck danger: blocked 17, ran 4, dumped 11, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 3, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BCAT up to 1.73x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
-- falling knife (code): blocked 15, ran 2, dumped 11, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
@@ -189,11 +189,11 @@ Meta, from scan_movers: fresh animal-ticker launches on PumpSwap are the only th
 ## Moving most in its scans, last 30 min (1h volume)
 - GLOOSH: $357,234 1h vol, $249,970 mcap, -34% 1h  
   CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
-- WEIGHTS: $98,634 1h vol, $1,300 mcap, -98% 1h  
+- BROKCAT: $121,914 1h vol, $96,183 mcap, +300% 1h  
+  CA `83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump`
+- WEIGHTS: $120,696 1h vol, $301,740 mcap, -4% 1h  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- WEIGHTS: $74,458 1h vol, $1,300 mcap, -98% 1h  
   CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
-- ADA: $88,060 1h vol, $1,909 mcap, -13% 1h  
-  CA `6PYSoyMHgsx3ScZWvNbbbLoDDkCH6cmRVu86WxFCpump`
-- EI: $70,407 1h vol, $1,962 mcap, -92% 1h  
+- EI: $70,528 1h vol, $1,672 mcap, -93% 1h  
   CA `J2NKLp3D8P5D1jVZMS4iachW2VouG3gdzB2EAKius9ma`
-- ELON: $46,070 1h vol, $10,340 mcap, -75% 1h  
-  CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
