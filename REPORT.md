@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T12:31:17Z (paper trading, never real money)
+Updated 2026-12-14T12:46:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3438 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3440 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-14T12:31:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:31Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 12:45Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 12:31Z SANTA (MIGRATED, $34,646 mcap, $4,189 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -123,7 +123,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
-- RugCheck danger: blocked 17, ran 4, dumped 11, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 17, ran 4, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -178,7 +178,7 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the volume is in fresh pump.fun micro-caps, but most of it is one-sided selling. Holiday/winter names (snowball, Rizzmas) and zero-buyer launches (BALL, Solchy, Black, DAUNTLESS, PIZZA at 7-12% buys) are fading. The rising pocket is joke and parody names with real buy pressure: JEPA (63% buys, +195% 1h, $52k mcap, $5.2k 5m), TTA (Trench Theft Auto, 55% buys, +241% 1h, but only $1.9k 5m) and GENESIS BROK (61% buys, $8.8k mcap, 18 min old). Nothing in scan clears the $10k 5m bar, so this is PASS on entries; research-only on JEPA (needs 5m back above $10k with buyers holding, stop written before entry) and GENESIS BROK (needs buy ratio to hold). The crawler's BALL figures ($14.7k mcap, +820%) and GCAT figures don't match scan (BALL scan: $1.9k mcap, $7 5m, -87% 1h), so I'm using scan. Trump dinner and gala headlines aren't in the movers, so no trade there, and the cat theme is unconfirmed. Holder, dev and bundle checks still run on any name before entry.
+Not quiet. The scan shows real volume, so I'm correcting the crawler's claim that nothing clears the $10k 5m bar: Inscribe ($60.5k 5m) and TrimDex ($15k 5m) both do. The meta is fresh pump.fun launches with mostly one-sided flow (PRIME, GENESIS and VEGA have zero buys or no 5m volume, so they're dead), joke and parody names with decent buy ratios but thin volume (BOWIE 89% buys on $318 5m, TTA and Vibed 71-76% buys), and fading Santa/winter names (snowball -29% 1h, SANTA still holding about $33k). Trump dinner and gala headlines have no mover behind them, so no trade there. Setups to research now: Inscribe (pumpswap, $153k mcap, 18 min old, 56% buys) is the only one that fits the MIGRATED profile, but it's up 520% in 1h, so I won't chase it; I'd wait for a pullback that holds on 5m volume and buyers, and write the stop before entry. TrimDex ($6k mcap, 62% buys) is a brand-new pump.fun launch, so it's research-only under the no-new-pairs rule. JEPA and GENESIS BROK from the crawler aren't in scan and their figures don't match it, so they're unverified and not setups. Holder, dev and bundle checks still have to run on each name before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Inscribe: $284,563 1h vol, $153,157 mcap, +520% 1h  
@@ -187,7 +187,7 @@ Meta: the volume is in fresh pump.fun micro-caps, but most of it is one-sided se
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - SANTA: $59,674 1h vol, $33,255 mcap, +26% 1h  
   CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
-- JEPA: $32,284 1h vol, $52,040 mcap, -15% 1h  
-  CA `2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump`
 - snowball: $22,904 1h vol, $33,758 mcap, -29% 1h  
   CA `6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump`
+- VEGA: $16,414 1h vol, $1,627 mcap, -54% 1h  
+  CA `9A5Nf48kE9SwMsDVrsvZQfZPL5t9sbpSJ3ZvhjQ9pump`
