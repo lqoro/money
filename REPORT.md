@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T17:49:55Z (paper trading, never real money)
+Updated 2026-12-14T18:05:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 243 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3488 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 242 routine calls and 0 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 3489 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-14T17:49:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:49Z: 7 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 18:04Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:53Z WEIGHTS (MIGRATED, $462,026 mcap, $6,539 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 63.7% of supply (>20%) (V17)  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- 17:51Z BEIGHTS (MIGRATED, $307,584 mcap, $5,136 5m vol): PASS at conviction 3, PASS: flow at 0.12x its hourly pace, no printed higher low, and the site's own text says "Contract address: Not posted yet" (blocker: flow below pace). (V1, V3, V6)  
+  CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
 - 17:49Z CALLING (MIGRATED, $113,556 mcap, $17,611 5m vol): REJECT, Top 10 hold 34.2% ex-pool (>25%) (V13)  
   CA `F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump`
 - 17:47Z BitBalls (MIGRATED, $106,857 mcap, $75,122 5m vol): PASS at conviction 3, PASS: chasing spike. 5m volume is 4.5x the hourly pace, the coin is up 120% in the hour, and no higher low has printed. The site also shows the CA as TBA (V1, V3, V6).  
@@ -92,31 +96,27 @@ Updated 2026-12-14T17:49:55Z (paper trading, never real money)
   CA `FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump`
 - 17:15Z SB (DIP, $46,471 mcap, $3,924 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
   CA `BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH`
-- 17:15Z HIGHER (MIGRATED, $135,356 mcap, $106,095 5m vol): PASS at conviction 3, PASS — chasing spike, 9 minutes old, no printed higher low, and 27 copies of the ticker. Let it print a base or leave it. (V1, V6, V13)  
-  CA `DM7SrW9ywygB6dThNmDhz5oThynjnpzGwGJps8pGpump`
-- 17:14Z GARLIC (FINAL_STRETCH, $16,140 mcap, $58,860 5m vol): PASS at conviction 2, PASS: chasing spike. GARLIC is up 296% on 5m at 12x its hourly pace, 14 copies in the same field, and no story behind it. A lottery ticket, not a setup (V1, V6).  
-  CA `99s367Se4v72Y91C6WcbSswtkASMM8wpTu71wVZMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
 - top 10 over 25%: blocked 54, ran 1, dumped 46, flat 3, open 4 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
-- too new / sniping: blocked 37, ran 4, dumped 33, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 4, dumped 32, flat 0, open 0 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 29, ran 5, dumped 22, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 30, ran 5, dumped 22, flat 1, open 2 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- near the high / chasing: blocked 28, ran 5, dumped 21, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 4, dumped 22, flat 1, open 0 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
@@ -187,13 +187,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 Not quiet. Five movers have at least $9k of 5-minute volume and 56-93% buys, so the trenches are live. The strongest theme is animal and pet names: BROKCAT ($177k mcap, $62k 5m, 93% buys, about 18 minutes old) leads, with MONKE ($19k 5m) and LEECH ($9k 5m, +881% in the hour) behind it, and this is rising. The second theme is Sol-riffs and fresh pump.fun launches, with Solchy ($88k, $15k 5m, 61% buys) and Orechy ($27k 5m at $10k mcap) the best of them. The Santa/Christmas cluster is fading (SANTA -93% in the hour), and Two Frens and INCOME are down 84-99% on the scan even though the crawler still shows them up, so I trust the scan. Setups to research, none entered: BROKCAT and Solchy as MIGRATED candidates (age under 12h, mcap over $30k, 5m over $10k), each needing a written stop plus holder, dev and bundle checks; BROKCAT's 93% buy ratio looks like bundle or bot flow until the trades panel says otherwise. LEECH is a FINAL_STRETCH watch if its 5m holds above $10k while it climbs toward bond. CLANKER ($246k mcap, $4.9k 5m) and Unmet ($2.5k 5m) fail the volume bar, and the Trump-dinner news is loud but no Trump-named coin is moving in the trenches.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- BEIGHTS: $524,297 1h vol, $308,244 mcap, +446% 1h  
+  CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
 - BROKCAT: $249,488 1h vol, $176,538 mcap, +124% 1h  
   CA `Dc8Hkiai2zA4c4SrE3t253EJszW5eShWJuBafrYipump`
 - BitBalls: $206,529 1h vol, $120,059 mcap, +148% 1h  
   CA `7ypbmixaH943vJo41mTGV487MposusBNv2Nt1kbmpump`
+- HIGHER: $157,251 1h vol, $1,156 mcap, -96% 1h  
+  CA `DM7SrW9ywygB6dThNmDhz5oThynjnpzGwGJps8pGpump`
 - CLANKER: $145,950 1h vol, $245,651 mcap, +377% 1h  
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- CALLING: $107,156 1h vol, $123,343 mcap, +329% 1h  
-  CA `F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump`
-- SANTA: $91,866 1h vol, $1,513 mcap, -93% 1h  
-  CA `A6DPr65WMagLkdv5D8hei7cZLoHQmJZTtM9FRaTFxt6v`
