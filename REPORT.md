@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T08:44:33Z (paper trading, never real money)
+Updated 2026-12-14T08:59:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 220 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3403 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 221 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3408 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-14T08:44:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:43Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 08:59Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:56Z JEPA (FINAL_STRETCH, $17,244 mcap, $11,759 5m vol): PASS at conviction 3, PASS: chasing spike. JEPA is 14 minutes old, 5m is up 64% on 3.2x hourly pace, and it has no printed higher low. Blocker: "chasing spike" (V1, V6).  
+  CA `2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump`
+- 08:55Z GLOOSH (MIGRATED, $753,352 mcap, $20,507 5m vol): PASS at conviction 4, PASS: flow below pace (0.61x hourly), no breakout, no catalyst for a bottom buy. Clean holders, but the money shape isn't there. (V1, V6)  
+  CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
 - 08:30Z TWENIGHT (MIGRATED, $110,287 mcap, $10,252 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - 08:27Z BROKCAT (MIGRATED, $135,621 mcap, $4,754 5m vol): PASS at conviction 3, PASS: flow below pace. 5m is $4.7k at 0.5x the hourly pace, the brokcat theme is also at 0.5x, and no higher low is printed. Four tokens share the ticker. (V1, V6, V13)  
@@ -92,28 +96,24 @@ Updated 2026-12-14T08:44:33Z (paper trading, never real money)
   CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 - 07:52Z BCAT (MIGRATED, $420,166 mcap, $6,950 5m vol): REJECT, LP only 49% burned/locked (V2, V3, V6)  
   CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
-- 07:47Z PACTX (FINAL_STRETCH, $14,460 mcap, $15,613 5m vol): PASS at conviction 3, PASS — 16-minute-old pump.fun curve after a +607% hour, no narrative, no catalyst, 4-day-old domain. Snipe territory, not a setup (V1, V6, V13).  
-  CA `4haqnsB5EcdwzzMSETN1pvpXJcTakn21sUcNXGbcpump`
-- 07:42Z BROKCAT (MIGRATED, $118,984 mcap, $9,978 5m vol): PASS at conviction 3, PASS: no live flow, no printed higher low, no catalyst. The bounce is a sawtooth on a 2-hour-old AI-cat meme. (V1, V6, V13)  
-  CA `83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 4, dumped 46, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 4, dumped 47, flat 3, open 1 (saving losses: keep it)
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
-- too new / sniping: blocked 36, ran 7, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 6, dumped 29, flat 0, open 1 (saving losses: keep it)
   - ran: DOOMSDAY up to 1.8x  
     CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
-- flow below pace: blocked 28, ran 4, dumped 22, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 29, ran 5, dumped 23, flat 0, open 1 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -130,12 +130,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
-- falling knife (code): blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 3, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- falling knife / no higher low: blocked 8, ran 0, dumped 5, flat 1, open 2 (saving losses: keep it)
+  - ran: WEIGHTS up to 1.52x  
+    CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- falling knife / no higher low: blocked 8, ran 0, dumped 6, flat 1, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 7, ran 0, dumped 5, flat 1, open 1 (saving losses: keep it)
 - bundles over the line: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
 - dev share over 1%: blocked 5, ran 1, dumped 4, flat 0, open 0 (saving losses: keep it)
@@ -181,13 +183,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 Meta: animal tickers and joke/brainrot names launched on pump.fun and PumpSwap, mostly under about 4 hours old. The real volume sits on the cat coins and GLOOSH, not on the AI or old famous-name coins. Rising: GCAT (18 min old, $34k 5m, 64% buys, +100% 1h) and BROKCAT (95% buys, but only $4.8k 5m, under the bar); GLOOSH ($430k mcap, $32k 5m, 61% buys, 3.6h old, +164% 1h) is the only mover that clears the 5m bar with some age. Fading: monkey (-84% 1h, zero 5m volume), iLLM (AI name, -77%, no 5m trades), ITO and PEABRAIN (30% buys), and old PUNCH and Rizzmas (14% buys). Trump, the dinner and the other headlines aren't in the movers, so I'm not trading them. Setups: GLOOSH is the one to research now as a MIGRATED-style idea; it's extended, so I want a dip that holds above $10k 5m with buys over 55%, then holder, dev and bundle checks and the stop written before any entry. GCAT breaks my no-new-pairs rule for now, so I'd revisit it once it's a few hours old. Where the crawler summary disagreed with scan (monkey, iLLM), I used the scan numbers. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GCAT: $192,504 1h vol, $48,765 mcap, +100% 1h  
-  CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
-- BROKCAT: $113,368 1h vol, $136,001 mcap, +14% 1h  
-  CA `83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump`
+- GLOOSH: $395,286 1h vol, $746,632 mcap, +35% 1h  
+  CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
 - TWENIGHT: $109,417 1h vol, $114,846 mcap, +93% 1h  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- WEIGHTS: $84,826 1h vol, $368,364 mcap, +28% 1h  
-  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- AXON: $31,358 1h vol, $2,332 mcap, -35% 1h  
-  CA `4bigUJVQmcg4YF5HX752UAdAN7JKsQTLb2kkWv62pump`
+- LUDO: $48,855 1h vol, $7,707 mcap, +75% 1h  
+  CA `9u38nWmdmNcCx69P19yrTansgsuALjvXD4x9pRuXpump`
+- JEPA: $44,738 1h vol, $17,198 mcap, +788% 1h  
+  CA `2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump`
+- ape: $32,508 1h vol, $6,966 mcap, +55% 1h  
+  CA `5A2QZYsZfDRXoEBpQsqpLjSMqvceD2DYejLZAmGrpump`
