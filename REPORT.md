@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T00:10:33Z (paper trading, never real money)
+Updated 2026-12-14T00:25:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3320 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 55 coins being followed, 3321 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-14T00:10:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:09Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 00:25Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:22Z BUDDY (FINAL_STRETCH, $16,327 mcap, $4,252 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `bgF8pYuwNV6GK1mhWdTD2uwk5swzMDmtNHUkgZYDnYr`
+- 00:22Z PUNCH (MIGRATED, $305,260 mcap, $28,078 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.8% of supply (>20%) (V17)  
+  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 - 00:09Z Vibed (MIGRATED, $100,262 mcap, $2,530 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
   CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
 - 00:08Z BitDog (MIGRATED, $232,565 mcap, $51,281 5m vol): PASS at conviction 3, PASS. Target too close: the prior high is only 1.18x away, and the coin is 9 minutes old with a dog-parody story and a TBA contract address on its own site (V1, V3, V6).  
@@ -92,14 +96,10 @@ Updated 2026-12-14T00:10:33Z (paper trading, never real money)
   CA `2ndLezp47MFFmvV7NNSQHMu9Sv654CXCNTARogTupump`
 - 23:54Z snowball (MIGRATED, $652,749 mcap, $3,162 5m vol): PASS at conviction 2, PASS: flow below pace (0.62x hourly), the team's own site says the creator wallet is selling its fees into new coins, and RugCheck never loaded. Not a dip, not a breakout. (V1, V6, V13)  
   CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
-- 23:52Z WOT (MIGRATED, $58,344 mcap, $22,048 5m vol): PASS at conviction 2, PASS: WOT is a 15-minute-old migration up 152% on 5m, 8% off a six-minute-old peak, with no printed higher low. Blockers: chasing spike, too new, no higher low. Pass. (V1, V6)  
-  CA `56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump`
-- 23:36Z BUDDY (FINAL_STRETCH, $12,481 mcap, $7,347 5m vol): PASS at conviction 2, PASS: bottom-buy gate fails. Theme pace 0.63x, no radar mention, no catalyst, and the bounce off the hourly low isn't a printed higher low. Copy in a 15-coin dog field (V1, V3).  
-  CA `bgF8pYuwNV6GK1mhWdTD2uwk5swzMDmtNHUkgZYDnYr`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 3, dumped 47, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 3, dumped 47, flat 2, open 3 (saving losses: keep it)
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
@@ -113,12 +113,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- flow below pace: blocked 28, ran 2, dumped 24, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 28, ran 2, dumped 25, flat 1, open 0 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
-- near the high / chasing: blocked 21, ran 2, dumped 16, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 2, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
@@ -132,12 +132,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
 - bundles over the line: blocked 8, ran 0, dumped 7, flat 0, open 1 (saving losses: keep it)
-- falling knife / no higher low: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
-  - ran: BUDDY up to 2.33x  
-    CA `bgF8pYuwNV6GK1mhWdTD2uwk5swzMDmtNHUkgZYDnYr`
 - dev share over 1%: blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
+- falling knife / no higher low: blocked 5, ran 0, dumped 4, flat 1, open 0 (saving losses: keep it)
 - other: blocked 5, ran 2, dumped 3, flat 0, open 0 (mixed)
   - ran: ezra up to 1.85x  
     CA `6QEZSPzzAU2pHhWbmJRohZG3VJiWJPiVUNM2C3L6pump`
@@ -189,7 +187,7 @@ The volume is on two themes: quantum/finance-speak and Christmas. QSATOSHI (271k
   CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
 - BitDog: $346,065 1h vol, $232,565 mcap, +254% 1h  
   CA `3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump`
-- QSATOSHI: $272,593 1h vol, $1,222 mcap, -99% 1h  
-  CA `QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump`
 - SI: $195,776 1h vol, $81,796 mcap, -43% 1h  
   CA `CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump`
+- BUDDY: $102,988 1h vol, $16,327 mcap, -26% 1h  
+  CA `bgF8pYuwNV6GK1mhWdTD2uwk5swzMDmtNHUkgZYDnYr`
