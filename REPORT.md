@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T13:32:41Z (paper trading, never real money)
+Updated 2026-12-14T13:47:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3447 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3451 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-14T13:32:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:32Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 13:46Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:38Z Rosa (FINAL_STRETCH, $16,171 mcap, $31,267 5m vol): PASS at conviction 3, PASS. Rosa (RoboDog) is a 6-minute-old pump.fun launch up 466% on 5m, and ROSA is the leader of its 5-copy field, not this coin. Chasing a spike on a new pair with no catalyst. (V1, V6, V13)  
+  CA `HK3m2Xu9aXuySDNeVrXaFsf9cGE8jng7yz5Mg7u8pump`
+- 13:33Z CBUCKS (DIP, $2,353,229 mcap, $2,769 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 13:16Z SANTA (MIGRATED, $45,508 mcap, $4,415 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
 - 13:16Z XTC (MIGRATED, $51,043 mcap, $42,631 5m vol): PASS at conviction 2, PASS: XTC is 9 minutes old, up 124% in the hour, with 5m flow at 5.5x pace and no printed higher low, inside a six-copy XTC field. Chasing a spike in a split crowd (V1, V3, V6).  
@@ -92,19 +96,15 @@ Updated 2026-12-14T13:32:41Z (paper trading, never real money)
   CA `7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump`
 - 12:27Z snowball (DIP, $33,758 mcap, $2,517 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
   CA `6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump`
-- 12:19Z ZOGE (MIGRATED, $1,403,637 mcap, $1,901 5m vol): REJECT, 5m volume $1,901 is dead (<$2,000) (V1)  
-  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
-- 12:18Z TWENIGHT (DIP, $143,731 mcap, $5,680 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 2, dumped 46, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 2, dumped 46, flat 1, open 5 (saving losses: keep it)
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
-- too new / sniping: blocked 34, ran 4, dumped 29, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 4, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
 - falling knife / no higher low: blocked 9, ran 0, dumped 7, flat 0, open 2 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 0, dumped 5, flat 2, open 2 (saving losses: keep it)
-- bundles over the line: blocked 7, ran 0, dumped 5, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 6, ran 0, dumped 4, flat 1, open 1 (saving losses: keep it)
 - dev share over 1%: blocked 6, ran 1, dumped 4, flat 0, open 1 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
@@ -178,16 +178,16 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet. The scan shows real volume, so I'm correcting the crawler's claim that nothing clears the $10k 5m bar: Inscribe ($60.5k 5m) and TrimDex ($15k 5m) both do. The meta is fresh pump.fun launches with mostly one-sided flow (PRIME, GENESIS and VEGA have zero buys or no 5m volume, so they're dead), joke and parody names with decent buy ratios but thin volume (BOWIE 89% buys on $318 5m, TTA and Vibed 71-76% buys), and fading Santa/winter names (snowball -29% 1h, SANTA still holding about $33k). Trump dinner and gala headlines have no mover behind them, so no trade there. Setups to research now: Inscribe (pumpswap, $153k mcap, 18 min old, 56% buys) is the only one that fits the MIGRATED profile, but it's up 520% in 1h, so I won't chase it; I'd wait for a pullback that holds on 5m volume and buyers, and write the stop before entry. TrimDex ($6k mcap, 62% buys) is a brand-new pump.fun launch, so it's research-only under the no-new-pairs rule. JEPA and GENESIS BROK from the crawler aren't in scan and their figures don't match it, so they're unverified and not setups. Holder, dev and bundle checks still have to run on each name before any entry.
+Not quiet. Several movers have real flow, so the crawler's claim that nothing clears the $10k 5m bar is wrong. Three themes: (1) pump.fun launches under about an hour old pumping on buy-leaning flow (XTC, RoboDog, SPECTRA, Inscribe), rising; (2) joke and parody names with high buy ratios but under $1k 5m (TTA, Vibed, ZkyLab, SATCHEL), failing our $10k bar and going nowhere; (3) Santa/winter names fading (SANTA +26% 1h on $4k 5m, WIAP -28%, Popen -24%). Trump dinner headlines have no mover behind them in the scan, so no trade there. Setups to research now: Inscribe (pumpswap, $142k mcap, $15.8k 5m, 51% buys, +184% 1h) fits the migrated profile, but it has already run, so only a pullback that holds 5m volume and buyers, with the stop written before entry. XTC (pumpswap, $50k, $34k 5m, 54% buys) has the volume but is six minutes old, and RoboDog (pump.fun curve, $15k, $24k 5m, 60% buys) is a new pair, so both are research-only. The crawler's Inscribe figures ($153k, 18 min, +520%) don't match the scan, so I'm using the scan numbers. Holder, dev and bundle checks still have to run on all three before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Inscribe: $554,347 1h vol, $141,829 mcap, +184% 1h  
-  CA `7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump`
-- XTC: $95,746 1h vol, $49,652 mcap, +118% 1h  
-  CA `5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump`
-- TWENIGHT: $60,617 1h vol, $147,209 mcap, -16% 1h  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- SANTA: $56,653 1h vol, $42,898 mcap, +26% 1h  
-  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
-- Rex: $34,469 1h vol, $2,689 mcap, -5% 1h  
+- Rosa: $33,592 1h vol, $15,092 mcap, +429% 1h  
+  CA `HK3m2Xu9aXuySDNeVrXaFsf9cGE8jng7yz5Mg7u8pump`
+- Rex: $24,403 1h vol, $2,756 mcap, -50% 1h  
   CA `7PSyBqJwY518igpcD7zVrWWoaYCdaft3cs7CniwFFsmD`
+- SATCHEL: $22,107 1h vol, $6,614 mcap, +85% 1h  
+  CA `Btcuo5AfwRAhFKywcxZ7RwJbtV6hg3naEso1ygd2pump`
+- GBOX: $19,742 1h vol, $9,743 mcap, +172% 1h  
+  CA `GmznRMK6rSVuxhusVuANSZFzWxmTiaqASdc89pM6pump`
+- WIAP: $15,945 1h vol, $18,784 mcap, +1% 1h  
+  CA `G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump`
