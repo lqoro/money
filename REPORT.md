@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T10:45:13Z (paper trading, never real money)
+Updated 2026-12-14T11:00:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 225 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3425 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 56 coins being followed, 3426 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-14T10:45:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:44Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 10:59Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:54Z Solchy (MIGRATED, $81,511 mcap, $12,414 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `437JLi6vRptYUf18xQtE7EYQnqmvcosiphUFcy2Zpump`
+- 10:46Z TWENIGHT (DIP, $211,907 mcap, $4,504 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
+- 10:46Z Black (FINAL_STRETCH, $12,160 mcap, $20,586 5m vol): PASS at conviction 2, PASS: 13 copies of "Black" in the field, this one isn't the leader, one bundle holds 11%, and it's already up 330% in 5m at 12x pace. That's a spike in a crowded vamp field, not a setup (V1, V3, V13).  
+  CA `DMDuDZWi1HsYM1xJtD2NFugUa4eNvGhrL44QopH8eAHf`
 - 10:43Z WEIGHTS (MIGRATED, $379,142 mcap, $5,634 5m vol): PASS at conviction 3, PASS: first resistance is 1.28x away, 5m flow is $5.6k under the $10k bar, and there's no catalyst for a bottom buy. The higher low is forming but the bounce high isn't reclaimed. (V1, V6)  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - 10:38Z JEPA (DIP, $30,637 mcap, $9,373 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
@@ -90,20 +96,16 @@ Updated 2026-12-14T10:45:13Z (paper trading, never real money)
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - 09:58Z WEIGHTS (MIGRATED, $381,289 mcap, $4,520 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.61x hourly), no printed higher low, same-ticker field unresolved. A dip with no volume behind it is a falling knife. (V1, V6)  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- 09:56Z PIZZA (FINAL_STRETCH, $17,855 mcap, $2,555 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `Zw5q644SQSyLcdGBYJmp9FQDFNsJnhukRyT551oETCH`
-- 09:55Z Rizzmas (MIGRATED, $573,839 mcap, $2,519 5m vol): PASS at conviction 3, PASS. Rizzmas is a Christmas copy in a 21-coin field, and sellers own the tape (buy ratio 0.16 on 5m, 67 buys vs 218 sells on the hour). Blocker: flow, plus chasing spike. (V1, V6, V13)  
-  CA `85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg`
-- 09:50Z wizardcat (DIP, $34,744 mcap, $2,853 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
-  CA `6W3H5nEzuLUpTbcMrhRfMiDPCZ4QuBmZPBkeAMzypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 2, dumped 46, flat 2, open 5 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 3, dumped 47, flat 2, open 3 (saving losses: keep it)
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
+  - ran: JEPA up to 1.56x  
+    CA `2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump`
 - too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: DOOMSDAY up to 1.8x  
     CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
@@ -123,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
-- RugCheck danger: blocked 16, ran 4, dumped 10, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 17, ran 4, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -181,13 +183,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 The movers show a fresh pump.fun micro-cap launch style with holiday and joke names (snowball, MERRYNITE, BALL, TYCOON, SIGILLA, PEABRAIN), mostly at $2k to $15k mcap, and most of them are fading with sellers in control and $0 to $4k 5m volume. Only BALL clears the bar right now ($14.7k mcap, $11k 5m, 63% buys, +820% 1h, 12 min old), and that is extended, so it's a research-on-a-dip candidate, not a chase. JEPA ($30.6k mcap, $9.4k 5m, 54% buys, -53% 1h, 1.6h old) is the other setup to research: it needs its 5m back above $10k with buyers holding, and the stop gets written before entry. The cat theme doesn't hold up in scan data: GCAT shows $1.9k mcap, $0 5m and -99.6% 1h, which contradicts the crawler's $296k and $48k figures, so I'm using scan and not treating GCAT as a setup; BROKCAT, TWENIGHT, PIZZA, WEIGHTS, GLOOSH, monkey and iLLM aren't in scan and stay unconfirmed. The Trump dinner and gala headlines aren't in the movers, so I'm not trading them. The market isn't quiet, but the volume is concentrated in a few fresh coins, and holder, dev and bundle checks still run on BALL and JEPA before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- snowball: $108,202 1h vol, $49,145 mcap, -20% 1h  
-  CA `6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump`
 - snowball: $82,787 1h vol, $676,844 mcap, +42% 1h  
   CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+- TWENIGHT: $77,296 1h vol, $211,499 mcap, -10% 1h  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - JEPA: $64,668 1h vol, $30,637 mcap, -53% 1h  
   CA `2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump`
 - WEIGHTS: $54,380 1h vol, $379,867 mcap, -3% 1h  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- GCAT: $49,012 1h vol, $1,869 mcap, -100% 1h  
-  CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
+- MERRYNITE: $48,720 1h vol, $1,794 mcap, -59% 1h  
+  CA `BNath1TFdx3V1oL6PM5h66Y97dkUe7hhQZEDPVzWpump`
