@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T15:33:23Z (paper trading, never real money)
+Updated 2026-12-14T15:48:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3466 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3468 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-14T15:33:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:33Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 15:47Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:44Z Steve (MIGRATED, $102,438 mcap, $110,896 5m vol): REJECT, Top 10 hold 32.1% ex-pool (>25%) (V13)  
+  CA `Evk3fBN2LHdsSDj1mbufFsdavmnfXTzAyi7TrPNwtbpe`
+- 15:34Z SANTA (MIGRATED, $47,801 mcap, $4,121 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
 - 15:25Z Pulse (FINAL_STRETCH, $12,319 mcap, $4,837 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
   CA `FCdzPcWxGNSNE4HJLeDNQeE773vJkpJM3Bu3fGWipump`
 - 15:19Z BDOG (MIGRATED, $71,696 mcap, $6,413 5m vol): PASS at conviction 3, PASS: BDOG is a copycat in a 21-coin dog field, not the leader. It's 23 seconds old, up 48% on one 5m candle, and has no printed higher low. (V6, V1, V3)  
@@ -92,19 +96,15 @@ Updated 2026-12-14T15:33:23Z (paper trading, never real money)
   CA `GCarbYn4HvE8cCbeYEPUwNpXoEcGR3QiQXAs9FLhyfEw`
 - 14:57Z SEALED (MIGRATED, $41,509 mcap, $3,601 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH`
-- 14:48Z SANTA (MIGRATED, $50,846 mcap, $4,272 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
-- 14:44Z ZERGING (MIGRATED, $583,381 mcap, $41,597 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 52.6% of supply (>20%) (V17)  
-  CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 2, dumped 49, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 2, dumped 49, flat 2, open 5 (saving losses: keep it)
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
-- too new / sniping: blocked 35, ran 4, dumped 30, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 5, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
@@ -180,16 +180,16 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet. The scan has real flow, and the crawler's "nothing clears $10k 5m" is wrong: Steal a Solana ($19.8k 5m) and Gohancoin ($22.9k 5m) clear it. Theme one is fresh launches under an hour old with pop-culture, game or character names and buy-leaning flow (Steal a Solana 54% buys, Gohancoin 62%, q-proof 49%), and it's rising. Theme two is dog names, and it's fading: Pugcoin still has 55% buys but is down 30% on the hour, and RoboDog is down 67% with 29% buys. Joke names like ZkyLab, Vibed, WIAP and NOVARIS have buy ratios but under $1k 5m, which is dead by our bar. Setups to research now: Steal a Solana (pumpswap, $35k mcap, fits the MIGRATED profile, but six minutes old) and Gohancoin (pump.fun curve, $12.7k mcap, +536% in an hour with all of its 1h volume in the last 5m, so the stop must be written before entry). The crawler's Inscribe and XTC figures don't match the scan (Inscribe isn't in it, XTC is $19k mcap and $1.3k 5m), so I'm using scan numbers, and WIAP's 1h move also disagrees with the crawler. Holder, dev and bundle checks run on each coin before any entry. Trump dinner headlines have no mover behind them in the scan, so no trade there.
+Not quiet. The movers with real 5m flow are Steve Coin ($119k 5m, 54% buys, +341% in the hour, 12 minutes old), BDOG ($27k 5m, 48% buys, $70k mcap) and Santa Claude ($4.1k 5m, 56% buys). The themes are character and pop-culture names (Steve, Santa Claude), dog names (BDOG, and RoboDog at $2.8k 5m, 64% buys, +188% in the hour), and one tool-style fresh launch, Pulse LP ($4.9k 5m, 67% buys, +672%, still on the pump.fun curve at $12.6k). Fresh pumps are fading hard: Zerging, Fork, SEALED, Steal a Solana and GOT are down 60 to 99% in the hour, and joke names like Vibed, ZkyLab and Drip have buy ratios but under $1k 5m, which is dead by our bar. Setups to research: Steve Coin (the only coin near $100k 5m; it's 12 minutes old and already +341%, so the stop gets written before any entry), BDOG (volume at $70k mcap; watch whether buys hold above 50%), and Pulse LP only if its 5m volume clears $10k. The crawler's Steal a Solana ($19.8k 5m) and Gohancoin figures don't match the scan (Steal a Solana shows $0 5m and -76% in the hour; Gohancoin isn't in the scan), so I'm using scan numbers, and holder, dev and bundle checks run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZERGING: $627,504 1h vol, $1,351 mcap, -100% 1h  
+- ZERGING: $494,166 1h vol, $1,487 mcap, -100% 1h  
   CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- NIXY: $186,846 1h vol, $57,091 mcap, +64% 1h  
-  CA `GCarbYn4HvE8cCbeYEPUwNpXoEcGR3QiQXAs9FLhyfEw`
-- BDOG: $95,042 1h vol, $100,147 mcap, +119% 1h  
-  CA `G4DCYVjNN7AwnCQsshMhRA2kcTMNGzS4wNm6oy8hETCH`
-- Fork: $78,104 1h vol, $1,569 mcap, -94% 1h  
+- Steve: $165,042 1h vol, $102,640 mcap, +341% 1h  
+  CA `Evk3fBN2LHdsSDj1mbufFsdavmnfXTzAyi7TrPNwtbpe`
+- Fork: $78,333 1h vol, $1,467 mcap, -94% 1h  
   CA `3uKPTCRLJP1QaTscxJ7oLu31A1XVnp3PVA7KbsYxpump`
-- SOLANA: $52,996 1h vol, $1,520 mcap, -93% 1h  
-  CA `28qmEAvRVbuw33ZEv963vhZ6dyedM8TX1BnkE31Dpump`
+- SANTA: $52,867 1h vol, $47,801 mcap, -1% 1h  
+  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
+- Pulse: $50,858 1h vol, $12,645 mcap, +672% 1h  
+  CA `FCdzPcWxGNSNE4HJLeDNQeE773vJkpJM3Bu3fGWipump`
