@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-13T23:55:18Z (paper trading, never real money)
+Updated 2026-12-14T00:10:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3585 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3320 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,54 +73,52 @@ Updated 2026-12-13T23:55:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:54Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 00:09Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:09Z Vibed (MIGRATED, $100,262 mcap, $2,530 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
+  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
+- 00:08Z BitDog (MIGRATED, $232,565 mcap, $51,281 5m vol): PASS at conviction 3, PASS. Target too close: the prior high is only 1.18x away, and the coin is 9 minutes old with a dog-parody story and a TBA contract address on its own site (V1, V3, V6).  
+  CA `3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump`
+- 00:05Z SI-01 (MIGRATED, $791,797 mcap, $35,927 5m vol): PASS at conviction 3, PASS: too new, flow below pace, no higher low, and inside 10% of the high. Blocker "chasing" plus "too new" (V1, V6).  
+  CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
+- 00:04Z Higher (FINAL_STRETCH, $14,517 mcap, $24,649 5m vol): PASS at conviction 2, PASS: chasing spike on a five-minute-old pump.fun coin in a 27-copy field, and the site doesn't show this CA. Blockers: "chasing spike", "crowded field", "no catalyst". Farm risk until proven otherwise (V1, V3, V13).  
+  CA `H8265Pm36H9jFdeTi4y2XwQWHxwmZZzxSaSidWJypump`
+- 00:04Z BROK (DIP, $625,754 mcap, $5,498 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.18x the hour's pace, under 0.6x)  
+  CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+- 23:58Z SI (MIGRATED, $80,472 mcap, $7,246 5m vol): PASS at conviction 3, PASS. Santa Inu is a falling knife: down 38% in 5m, 79% off a $378k peak, 5m flow $7.2k under the $10k bar at 0.44x pace, and its Christmas theme is at 0.43x pace. Blocker: flow below pace, plus no catalyst for a bottom buy. (V1, V6)  
+  CA `CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump`
+- 23:56Z XMAS (MIGRATED, $118,271 mcap, $39,848 5m vol): REJECT, Top 10 hold 44.3% ex-pool (>25%) (V13)  
+  CA `2ndLezp47MFFmvV7NNSQHMu9Sv654CXCNTARogTupump`
 - 23:54Z snowball (MIGRATED, $652,749 mcap, $3,162 5m vol): PASS at conviction 2, PASS: flow below pace (0.62x hourly), the team's own site says the creator wallet is selling its fees into new coins, and RugCheck never loaded. Not a dip, not a breakout. (V1, V6, V13)  
   CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
 - 23:52Z WOT (MIGRATED, $58,344 mcap, $22,048 5m vol): PASS at conviction 2, PASS: WOT is a 15-minute-old migration up 152% on 5m, 8% off a six-minute-old peak, with no printed higher low. Blockers: chasing spike, too new, no higher low. Pass. (V1, V6)  
   CA `56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump`
 - 23:36Z BUDDY (FINAL_STRETCH, $12,481 mcap, $7,347 5m vol): PASS at conviction 2, PASS: bottom-buy gate fails. Theme pace 0.63x, no radar mention, no catalyst, and the bounce off the hourly low isn't a printed higher low. Copy in a 15-coin dog field (V1, V3).  
   CA `bgF8pYuwNV6GK1mhWdTD2uwk5swzMDmtNHUkgZYDnYr`
-- 23:36Z BTCRAFT (FINAL_STRETCH, $15,562 mcap, $8,502 5m vol): PASS at conviction 3, PASS: a Bitcoin-mining game with a 3-day-old site that doesn't show this CA, a ticker shared with a bigger token, top 10 at 17.8%, and it's already up 616% in an hour. Blocker: "no clean setup" (V1, V3, V6).  
-  CA `2unv5wccKWyLRE37ty6WAit62SeJRszqFa68i4GLpump`
-- 23:26Z PUNCH (MIGRATED, $268,905 mcap, $4,209 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.8% of supply (>20%) (V17)  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- 23:23Z Vibed (MIGRATED, $124,935 mcap, $2,605 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
-  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-- 23:18Z BROK (MIGRATED, $342,196 mcap, $23,666 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 31.0% of supply (>20%) (V17)  
-  CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- 23:17Z GIN (no setup, $9,428 mcap, $6,088 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
-- 23:13Z ASSet (MIGRATED, $88,019 mcap, $46,347 5m vol): REJECT, Top 10 hold 37.1% ex-pool (>25%) (V13)  
-  CA `318ceNhpGnZfjLMu1GvhmL1SjTYdLGHQvBj6jRMppump`
-- 23:13Z SI (MIGRATED, $46,188 mcap, $8,634 5m vol): PASS at conviction 2, PASS. SI is 82% off a $256k peak 30 minutes ago, with 5m flow at 0.22x pace and a theme at 0.25x. Falling knife in a 13-copy field. (V1, V6)  
-  CA `CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 4, dumped 47, flat 2, open 1 (saving losses: keep it)
-  - ran: ASI up to 1.86x  
-    CA `BZQNgbagwYnEUQULeeD2oZJvUP6zivXqz5eC9skWYfTE`
+- top 10 over 25%: blocked 54, ran 3, dumped 47, flat 2, open 2 (saving losses: keep it)
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
-- too new / sniping: blocked 36, ran 7, dumped 28, flat 0, open 1 (saving losses: keep it)
+  - ran: HERTZLINE up to 2.43x  
+    CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
+- too new / sniping: blocked 37, ran 7, dumped 28, flat 0, open 2 (saving losses: keep it)
   - ran: TRUMPMAS up to 2.19x  
     CA `A7V9zY7bMo1W9Yqp1SV6S4P3GturWXs9zZVxXteMpump`
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
-- flow below pace: blocked 28, ran 3, dumped 24, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 28, ran 2, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
-  - ran: SI up to 1.52x  
-    CA `CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump`
-- near the high / chasing: blocked 20, ran 2, dumped 16, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 2, dumped 16, flat 1, open 2 (saving losses: keep it)
   - ran: MM up to 1.59x  
     CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
   - ran: Obby up to 1.62x  
@@ -130,12 +128,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- falling knife (code): blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 1, dumped 11, flat 2, open 1 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
-- bundles over the line: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
-  - ran: BROK up to 2.03x  
-    CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+- bundles over the line: blocked 8, ran 0, dumped 7, flat 0, open 1 (saving losses: keep it)
 - falling knife / no higher low: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
   - ran: BUDDY up to 2.33x  
     CA `bgF8pYuwNV6GK1mhWdTD2uwk5swzMDmtNHUkgZYDnYr`
@@ -187,13 +183,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 The volume is on two themes: quantum/finance-speak and Christmas. QSATOSHI (271k mcap, 60k 5m, 68% buys, +266% 1h) and ASSet (88k, 46k 5m, 77% buys, +213% 1h) carry the biggest flow, with MARKET (53k, 29k 5m, 57% buys) riding the stock-market-as-memecoin story, and that theme is rising. Christmas is split: Santa Inu (48k, 8.8k 5m, 97% buys) has the cleanest buy pressure, while Snowloop (-66% 1h, 25% buys) and XMAS INU (146 5m) show it fading, and the one-liner jokes (NOCAP, son, CUM, Gincoin) are mostly zero-volume or sell-heavy. Research now, no size: QSATOSHI and ASSet first (fast, strong flow, but 12-minute-old coins where you may be buying the first run's top, so write initials and a stop before entry; V1, V6, V13), and Santa Inu only if its 5m volume clears $10k. The crawler's NOCAP, Susanito and PROMPTER numbers don't match the raw rows, so I'm using the rows; CALLDROP and wuf aren't in this scan, and the Trump-dinner headlines aren't moving anything here.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QSATOSHI: $565,576 1h vol, $1,221 mcap, -98% 1h  
+- SI-01: $679,817 1h vol, $791,797 mcap, +747% 1h  
+  CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
+- BROK: $369,895 1h vol, $625,754 mcap, +98% 1h  
+  CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+- BitDog: $346,065 1h vol, $232,565 mcap, +254% 1h  
+  CA `3BGAHr9UhrfnjwSpsjYzocV31HwfeXDmZJZPHnzhpump`
+- QSATOSHI: $272,593 1h vol, $1,222 mcap, -99% 1h  
   CA `QVjUFxgy8tNAiKyfEGZmFy2PPiMUpJWmCpjobMGpump`
-- BUDDY: $112,307 1h vol, $14,079 mcap, +272% 1h  
-  CA `bgF8pYuwNV6GK1mhWdTD2uwk5swzMDmtNHUkgZYDnYr`
-- MARKET: $84,643 1h vol, $15,150 mcap, -73% 1h  
-  CA `7ZyYXGe5UNdzbGoTb6w1o4YDwYeQEEq7fgswpqG9Rc39`
-- snowball: $61,523 1h vol, $652,749 mcap, +15% 1h  
-  CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
-- WOT: $59,564 1h vol, $57,304 mcap, +123% 1h  
-  CA `56TqELz3iQeV31Ka9gdpHuwTdbMFkM3L5vQUnnvypump`
+- SI: $195,776 1h vol, $81,796 mcap, -43% 1h  
+  CA `CfKa7btUGXoGtXf21JkorqwgMFd9kMTeJ5ZXr9Vbpump`
