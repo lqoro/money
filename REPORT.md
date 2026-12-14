@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T13:02:39Z (paper trading, never real money)
+Updated 2026-12-14T13:17:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 3442 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 3444 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-14T13:02:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:01Z: 10 coins, 10 with pairs, 1 passed the market filters, 1 researched
+- 13:16Z: 3 coins, 3 with pairs, 2 passed the market filters, 2 researched
 
 ## Coins it looked at, and why it passed
+- 13:16Z SANTA (MIGRATED, $45,508 mcap, $4,415 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
+- 13:16Z XTC (MIGRATED, $51,043 mcap, $42,631 5m vol): PASS at conviction 2, PASS: XTC is 9 minutes old, up 124% in the hour, with 5m flow at 5.5x pace and no printed higher low, inside a six-copy XTC field. Chasing a spike in a split crowd (V1, V3, V6).  
+  CA `5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump`
+- 13:15Z Inscribe (MIGRATED, $156,876 mcap, $19,090 5m vol): PASS at conviction 3, PASS: flow at 0.4x its hourly pace, a single 8.9% bundle, and +162% in 1h off a $47k-equivalent low (4.7e-5). That's a spike in a 27-copy field, not a base (V1, V3, V13).  
+  CA `7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump`
+- 13:04Z TWENIGHT (DIP, $148,089 mcap, $7,180 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - 13:02Z MONO (MIGRATED, $36,856 mcap, $25,059 5m vol): PASS at conviction 3, PASS: 5m up 29% at 6.9x hourly pace, no higher low, 7 minutes old. Chasing a spike, not buying a base. Blocker: chasing spike.  
   CA `C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump`
 - 12:31Z SANTA (MIGRATED, $34,646 mcap, $4,189 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -88,14 +96,6 @@ Updated 2026-12-14T13:02:39Z (paper trading, never real money)
   CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 - 12:18Z TWENIGHT (DIP, $143,731 mcap, $5,680 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- 12:14Z Vibed (DIP, $78,350 mcap, $2,363 5m vol): PASS at conviction 2, PASS: dead story. A DIP on a "vibed" coin with zero mentions, no catalyst, and a card-company site that doesn't show this CA. Blocker: "dead story" (V1, V13).  
-  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-- 12:09Z JEPA (MIGRATED, $51,008 mcap, $2,301 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
-  CA `2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump`
-- 11:53Z Rizzmas (MIGRATED, $597,649 mcap, $4,252 5m vol): PASS at conviction 2, PASS: Rizzmas is distribution, not a bottom. 14 buys vs 65 sells in 5m, no printed higher low, holiday meta fading. Blocker: flow below pace / no higher low / narrative fading. (V1, V6, V13)  
-  CA `85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg`
-- 11:44Z SANTA (MIGRATED, $34,745 mcap, $4,205 5m vol): REJECT, Dev holds 6.8% (>1%) (V13, V17)  
-  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -104,14 +104,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
-- too new / sniping: blocked 33, ran 4, dumped 28, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 4, dumped 29, flat 0, open 1 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 29, ran 4, dumped 23, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 30, ran 4, dumped 23, flat 0, open 3 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -123,7 +123,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
-- RugCheck danger: blocked 17, ran 4, dumped 12, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 17, ran 4, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -181,13 +181,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 Not quiet. The scan shows real volume, so I'm correcting the crawler's claim that nothing clears the $10k 5m bar: Inscribe ($60.5k 5m) and TrimDex ($15k 5m) both do. The meta is fresh pump.fun launches with mostly one-sided flow (PRIME, GENESIS and VEGA have zero buys or no 5m volume, so they're dead), joke and parody names with decent buy ratios but thin volume (BOWIE 89% buys on $318 5m, TTA and Vibed 71-76% buys), and fading Santa/winter names (snowball -29% 1h, SANTA still holding about $33k). Trump dinner and gala headlines have no mover behind them, so no trade there. Setups to research now: Inscribe (pumpswap, $153k mcap, 18 min old, 56% buys) is the only one that fits the MIGRATED profile, but it's up 520% in 1h, so I won't chase it; I'd wait for a pullback that holds on 5m volume and buyers, and write the stop before entry. TrimDex ($6k mcap, 62% buys) is a brand-new pump.fun launch, so it's research-only under the no-new-pairs rule. JEPA and GENESIS BROK from the crawler aren't in scan and their figures don't match it, so they're unverified and not setups. Holder, dev and bundle checks still have to run on each name before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Inscribe: $554,347 1h vol, $141,829 mcap, +184% 1h  
+  CA `7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump`
+- XTC: $95,746 1h vol, $49,652 mcap, +118% 1h  
+  CA `5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump`
+- TWENIGHT: $60,617 1h vol, $147,209 mcap, -16% 1h  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
+- SANTA: $56,653 1h vol, $42,898 mcap, +26% 1h  
+  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
 - MONO: $44,076 1h vol, $39,964 mcap, +69% 1h  
   CA `C69Trh2PsDqoBdRzwD8aoZ3naLQvPco81YtunqgKpump`
-- Rex: $25,317 1h vol, $9,102 mcap, +223% 1h  
-  CA `7PSyBqJwY518igpcD7zVrWWoaYCdaft3cs7CniwFFsmD`
-- WIAP: $16,719 1h vol, $21,019 mcap, -12% 1h  
-  CA `G8EnsDa8jDHTpDF7ac77fCjsMbd4i95NZPiYXkfjpump`
-- VEGA: $16,414 1h vol, $1,627 mcap, -54% 1h  
-  CA `9A5Nf48kE9SwMsDVrsvZQfZPL5t9sbpSJ3ZvhjQ9pump`
-- XTC: $15,704 1h vol, $6,852 mcap, +29% 1h  
-  CA `5Sig9zMJpaLF2KLBw8Fr42FuhxA2gsJSTV6FiCigpump`
