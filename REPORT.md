@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T04:42:31Z (paper trading, never real money)
+Updated 2026-12-14T04:57:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 216 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3354 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 3356 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-14T04:42:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:42Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 04:56Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:45Z WEIGHTS (MIGRATED, $93,548 mcap, $33,361 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 93.4% of supply (>20%) (V17)  
+  CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
 - 04:39Z WST (FINAL_STRETCH, $14,151 mcap, $3,099 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
   CA `FC773fdv7r7bppWD58tiVFheMZt2qpvQEmoVebHYpump`
 - 04:37Z ADELIE (DIP, $193,345 mcap, $6,662 5m vol): PASS at conviction 2, PASS. Penguin story with a brand-new domain, a CA-less site, and a 98% buy-ratio on 31 sells, with no live meta behind it. Blocker: "no catalyst / theme pace under 1x" on a bottom buy (V1, V3, V13).  
@@ -94,26 +96,24 @@ Updated 2026-12-14T04:42:31Z (paper trading, never real money)
   CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
 - 03:55Z Vibed (DIP, $72,222 mcap, $2,799 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
   CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-- 03:51Z ADELIE (MIGRATED, $273,457 mcap, $6,291 5m vol): PASS at conviction 3, PASS — blocker "flow below pace": 5m volume is $6.3k at 0.14x the hourly pace, the penguin theme is at 0.14x pace, no higher low has printed, and the site doesn't show this CA. Spike with no tape (V1, V6, V13).  
-  CA `3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 4, dumped 49, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 4, dumped 51, flat 2, open 1 (saving losses: keep it)
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
     CA `HJW5PNVpCfxe5EfmnEkBPsi44Gahrrweb3yxupf6pump`
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
-- too new / sniping: blocked 34, ran 6, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 6, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: Pablo up to 1.51x  
     CA `9TKhP1GyjztJucJNfzqEePMd7r2ffRemU8WfqWdupump`
   - ran: MM up to 1.79x  
     CA `AnXu9xA4ShbGrPAUoKx4ic91J7hTUxiRcB717chUpump`
   - ran: DOOMSDAY up to 1.8x  
     CA `EotGRtJaJ6BqzkZx2wsxS9p3MfG3Nebg9X1XuVxbpump`
-- flow below pace: blocked 30, ran 4, dumped 24, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 29, ran 5, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -138,7 +138,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 8, ran 2, dumped 4, flat 0, open 2 (saving losses: keep it)
   - ran: PUNCH up to 1.53x  
     CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-  - ran: WEIGHTS up to 1.94x  
+  - ran: WEIGHTS up to 1.67x  
     CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
 - other: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
   - ran: ezra up to 1.85x  
@@ -189,13 +189,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 Meta: fresh animal and joke names with real flow, and that flow is very young. Thingy-Bob (ThingyMahBob, $37k mcap, $12.2k 5m, 57% buys, 18 min old, +52% 1h) is the only mover clearing the $10k 5m bar under $40k. BCAT (Bitcoin Cat, $110k, $5.3k 5m, +354% 1h), margin the moth, Cross Paths/PATHS, RUNE and "let them cook" (kitchen) follow the same pattern: $8k to $110k caps, under an hour old, 1h pumps of +257% to +684%. Fading: the dog names (BDOG -67% 1h on $273 5m; Dogeball has $6.4k 5m on a $599k cap), and the winter names (snowball at $440k with 44% buys, Rizzmas at $604 5m). Research only, not buys: Thingy-Bob if 5m holds above $10k with buys over 55%, and RUNE (85% buys) only if its 5m clears $10k. Both need a stop written before any entry, plus holder, dev and bundle checks. The crawler summary is unreliable: ADELIE, Snowloop and HOGE are not in scan_movers at all, so I'm ignoring those claims, and the Trump dinner headlines have no coin in the movers and no tape signal.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WEIGHTS: $436,134 1h vol, $4,527 mcap, -91% 1h  
-  CA `4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump`
-- Dogeball: $152,598 1h vol, $598,849 mcap, +39% 1h  
-  CA `42obczZ5kJpSpyqUGpvvo9f4up6Csvk6pXbQmtXKpump`
+- WEIGHTS: $358,732 1h vol, $114,119 mcap, +256% 1h  
+  CA `E4h6B6miEHgvXFU5uRAHk5V8hzhDZ47mGJEZUHHspump`
 - ADELIE: $101,837 1h vol, $189,155 mcap, -15% 1h  
   CA `3hQNvPq1mQMxJ4gwHa1kqYmUNXo5FMyNpFndkCqXpump`
-- BCAT: $78,129 1h vol, $110,437 mcap, +354% 1h  
-  CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
-- SMASH: $51,613 1h vol, $3,104 mcap, -64% 1h  
-  CA `7zZuFhx4HPyWbUS6ApycbDrWtqC5HVzJxBdJWKTWpump`
+- WEIGHTS: $91,492 1h vol, $3,576 mcap, -95% 1h  
+  CA `4nTtT2y99Sm61ziBw3ZkXsQ5MXPsVNumbmuV75Pgpump`
+- ELON: $52,047 1h vol, $27,878 mcap, +17% 1h  
+  CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
+- PATHS: $50,246 1h vol, $8,326 mcap, +324% 1h  
+  CA `SVXioPN5kJgqffKZNUGB88e2HuGH5iuW9qoscrkpump`
