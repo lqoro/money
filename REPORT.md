@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T23:07:41Z (paper trading, never real money)
+Updated 2026-12-14T23:22:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 249 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3542 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 251 routine calls and 0 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 3548 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-14T23:07:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:06Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 23:22Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 23:22Z ZOGE (MIGRATED, $1,110,437 mcap, $2,225 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
+  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
+- 23:21Z LAST (MIGRATED, $71,773 mcap, $2,426 5m vol): PASS at conviction 3, PASS: chasing. LAST is 4% off a 3.4h-old peak, sellers outnumber buys on 5m (17 vs 25), 5m volume is $2.4k, and it's one of 13 same-word copies. Blocker: "chasing" (V1, V6, V3).  
+  CA `5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump`
+- 23:15Z SILKROAD (FINAL_STRETCH, $20,760 mcap, $25,484 5m vol): PASS at conviction 2, PASS: chasing spike. 5m is up 575% with 5m volume at 10.6x the hourly pace, and there is no X, no site and no catalyst. Blocker: "chasing spike" (V1, V6).  
+  CA `GQ8TeKJR8cXpz2gXVxpG6JurB81rpf9tRtpMEB1kLcnZ`
+- 23:12Z WEIGHTS (DIP, $229,803 mcap, $16,757 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 72.3% of supply (>20%) (V17)  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- 23:10Z HamX (MIGRATED, $61,128 mcap, $19,614 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 89.5% of supply (>20%) (V17)  
+  CA `8A16CbETL6h3vV3ygzbUd4C7pwsbVxFDPrN7GE3wpump`
+- 23:09Z Hamsey (MIGRATED, $129,739 mcap, $34,038 5m vol): PASS at conviction 3, PASS: nine minutes old, 27 coins share the ticker, no printed higher low, and the team's site doesn't show this CA. Blockers: "too new" and "split crowd" (V1, V3, V6).  
+  CA `Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump`
 - 22:57Z HAMX (MIGRATED, $311,027 mcap, $52,262 5m vol): PASS at conviction 3, PASS — 5m flow is 0.29x the hour's pace, the coin is 75% off a $1.25M peak with no printed higher low, and it's a 22-copy HAMX field with a 4.25% bundle cluster. Blockers: flow below pace, no higher low, split crowd (V1, V3, V6).  
   CA `Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump`
 - 22:26Z WEIGHTS (DIP, $320,979 mcap, $12,128 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 72.3% of supply (>20%) (V17)  
@@ -84,26 +96,21 @@ Updated 2026-12-14T23:07:41Z (paper trading, never real money)
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 - 22:11Z HAMX (MIGRATED, $134,184 mcap, $152,856 5m vol): PASS at conviction 3, PASS: too new, chasing a +66% 5m candle, and a 20-copy same-ticker field with a 4.25% bundle cluster. Blockers: "too new", "chasing spike", "split crowd" (V1, V3).  
   CA `Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump`
-- 22:03Z DRKT (MIGRATED, $49,559 mcap, $2,522 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
-  CA `F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump`
-- 21:58Z snowball (MIGRATED, $618,880 mcap, $4,617 5m vol): REJECT, Top 10 hold 45.3% ex-pool (>25%) (V13)  
-  CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
-- 21:51Z CLANKER (MIGRATED, $266,258 mcap, $2,442 5m vol): REJECT, Dev holds 2.5% (>1%) (V13, V17)  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- 21:45Z PUNCH (DIP, $122,295 mcap, $2,831 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.8% of supply (>20%) (V17)  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- 21:44Z TWENIGHT (DIP, $150,788 mcap, $2,308 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- 21:43Z ket (no setup, $10,115 mcap, $4,624 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `Be5q5zY2j7FGh5uwDfcdvxz5v7agfj8oWXNGXq5Cpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 2, dumped 48, flat 4, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 2, dumped 48, flat 3, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
+- too new / sniping: blocked 36, ran 4, dumped 31, flat 0, open 1 (saving losses: keep it)
+  - ran: Uni up to 1.84x  
+    CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
+  - ran: BIRD up to 2.5x  
+    CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
+  - ran: NoV up to 1.58x  
+    CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
 - flow below pace: blocked 35, ran 6, dumped 25, flat 2, open 2 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
@@ -111,20 +118,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- too new / sniping: blocked 35, ran 4, dumped 31, flat 0, open 0 (saving losses: keep it)
-  - ran: Uni up to 1.84x  
-    CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
-  - ran: BIRD up to 2.5x  
-    CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
-  - ran: NoV up to 1.58x  
-    CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- near the high / chasing: blocked 24, ran 3, dumped 17, flat 1, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 4, dumped 17, flat 1, open 4 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
+  - ran: Vibed up to 1.52x  
+    CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
-  - ran: CONDUIT up to 1.75x  
-    CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
 - RugCheck danger: blocked 16, ran 3, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
@@ -132,11 +132,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
-- thin 5m volume: blocked 13, ran 2, dumped 6, flat 3, open 2 (saving losses: keep it)
-  - ran: BOX up to 1.74x  
-    CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
-  - ran: LAST up to 1.54x  
-    CA `5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump`
 - falling knife (code): blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
@@ -145,7 +140,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
-- bundles over the line: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 6, flat 2, open 2 (saving losses: keep it)
+  - ran: BOX up to 1.74x  
+    CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
+- bundles over the line: blocked 10, ran 1, dumped 5, flat 2, open 2 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 - other: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
@@ -195,11 +193,11 @@ The trenches are fading, not running. The young pump.fun and PumpSwap animal and
 ## Moving most in its scans, last 30 min (1h volume)
 - HAMX: $2,155,068 1h vol, $306,290 mcap, +1171% 1h  
   CA `Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump`
-- ALTAR: $128,078 1h vol, $30,356 mcap, +543% 1h  
+- Hamsey: $206,906 1h vol, $126,003 mcap, +155% 1h  
+  CA `Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump`
+- ALTAR: $144,571 1h vol, $27,309 mcap, +478% 1h  
   CA `3JQFbt8kqT93twtptwmVyjN34yg3jc3Hw4ASAJ5zpump`
-- MONOLITH: $36,262 1h vol, $1,607 mcap, -16% 1h  
-  CA `Do6GzF6d5uMmVuLaKGqkzyjxmtpLybi9dLfBhyK2pump`
-- Rise: $31,775 1h vol, $1,703 mcap, -88% 1h  
-  CA `4QqLKEN7XtthD3Ug9F32n16NgWMaKGE69bC1hBRWpump`
-- Poppy: $27,887 1h vol, $196,738 mcap, -5% 1h  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
+- WEIGHTS: $113,445 1h vol, $229,803 mcap, -38% 1h  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- HamX: $109,881 1h vol, $61,813 mcap, +170% 1h  
+  CA `8A16CbETL6h3vV3ygzbUd4C7pwsbVxFDPrN7GE3wpump`
