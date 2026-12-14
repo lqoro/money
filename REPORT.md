@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T17:19:36Z (paper trading, never real money)
+Updated 2026-12-14T17:34:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3484 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 241 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3487 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-14T17:19:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:19Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 17:33Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:24Z Solchy (MIGRATED, $83,664 mcap, $12,923 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump`
+- 17:23Z LEECH (FINAL_STRETCH, $16,192 mcap, $9,003 5m vol): PASS at conviction 3, PASS: chasing spike. LEECH is up 43% on 5m, 4.2x its hourly pace and +881% in the hour, and 5m volume is $9k with 5 copies of the ticker out. The site doesn't show this CA. (V1, V3, V13)  
+  CA `FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump`
 - 17:15Z SB (DIP, $46,471 mcap, $3,924 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
   CA `BbYjj2mdcWfs7iy5xYhVwhifYAVKk5tg6rD8spTofWdH`
 - 17:15Z HIGHER (MIGRATED, $135,356 mcap, $106,095 5m vol): PASS at conviction 3, PASS — chasing spike, 9 minutes old, no printed higher low, and 27 copies of the ticker. Let it print a base or leave it. (V1, V6, V13)  
@@ -92,16 +96,10 @@ Updated 2026-12-14T17:19:36Z (paper trading, never real money)
   CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
 - 17:05Z BEIGHTS (MIGRATED, $135,492 mcap, $102,756 5m vol): PASS at conviction 3, PASS: chasing spike. 5m volume is 4.7x the hourly pace and price is up 22% in 5 minutes, with the first resistance only 1.18x away. Wait for a retrace and a printed higher low (V1, V6).  
   CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
-- 16:58Z CONDUIT (FINAL_STRETCH, $13,405 mcap, $8,755 5m vol): PASS at conviction 3, PASS: Conduit is a tech "platform" coin with no GitHub, top 10 at 20.3% ex-pool, and it already ran 534% in an hour and sits 15% off a 13-minute-old peak. Chasing a launch spike, not a setup (V1, V6, V13).  
-  CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- 16:56Z INCOME (FINAL_STRETCH, $17,548 mcap, $9,143 5m vol): PASS at conviction 1, PASS. Falling knife in a copy field that's emptying. 5m is down 34% with no printed higher low, and the theme is at 0.46x pace. (V1, V6)  
-  CA `49owWXsLpJsJSqnYANyktJ3vQ8uLx25k4VpMjS7thiBg`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 2, dumped 47, flat 3, open 3 (saving losses: keep it)
-  - ran: HERTZLINE up to 2.43x  
-    CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
+- top 10 over 25%: blocked 53, ran 1, dumped 46, flat 3, open 3 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
 - too new / sniping: blocked 38, ran 4, dumped 34, flat 0, open 0 (saving losses: keep it)
@@ -118,14 +116,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- near the high / chasing: blocked 26, ran 3, dumped 21, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 5, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- RugCheck danger: blocked 18, ran 4, dumped 12, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 4, dumped 12, flat 1, open 2 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -191,11 +189,11 @@ Not quiet. The meta is fresh pump.fun and PumpSwap launches with real buyers, mo
 ## Moving most in its scans, last 30 min (1h volume)
 - BEIGHTS: $261,838 1h vol, $146,416 mcap, +159% 1h  
   CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
-- BDOG: $164,756 1h vol, $232,095 mcap, +9% 1h  
-  CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
+- 2FRENS: $191,230 1h vol, $1,087 mcap, -99% 1h  
+  CA `7NNUpN8wDcnmytPJq5ZBeqCWufiL5kNCh9ZBTLVwpump`
 - WEIGHTS: $140,801 1h vol, $365,897 mcap, +31% 1h  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - HIGHER: $133,779 1h vol, $137,832 mcap, +380% 1h  
   CA `DM7SrW9ywygB6dThNmDhz5oThynjnpzGwGJps8pGpump`
-- INCOME: $110,263 1h vol, $17,870 mcap, +288% 1h  
-  CA `49owWXsLpJsJSqnYANyktJ3vQ8uLx25k4VpMjS7thiBg`
+- SANTA: $91,796 1h vol, $1,448 mcap, -94% 1h  
+  CA `A6DPr65WMagLkdv5D8hei7cZLoHQmJZTtM9FRaTFxt6v`
