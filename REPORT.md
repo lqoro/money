@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T22:22:16Z (paper trading, never real money)
+Updated 2026-12-14T22:37:24Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 253 routine calls and 0 plan-limit hits in 48h
-- Watch log: 80 coins being followed, 3531 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 78 coins being followed, 3534 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-14T22:22:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:21Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 22:36Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:26Z WEIGHTS (DIP, $320,979 mcap, $12,128 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 72.3% of supply (>20%) (V17)  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - 22:19Z Poppy (DIP, $255,100 mcap, $6,300 5m vol): PASS at conviction 2, PASS: chasing spike, and the first resistance is only 1.12x away. Top 10 at 25% and 5m flow under the $10k bar. A cause coin with 17 copies is not a setup yet. (V1, V6)  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 - 22:11Z HAMX (MIGRATED, $134,184 mcap, $152,856 5m vol): PASS at conviction 3, PASS: too new, chasing a +66% 5m candle, and a 20-copy same-ticker field with a 4.25% bundle cluster. Blockers: "too new", "chasing spike", "split crowd" (V1, V3).  
@@ -94,24 +96,22 @@ Updated 2026-12-14T22:22:16Z (paper trading, never real money)
   CA `Be5q5zY2j7FGh5uwDfcdvxz5v7agfj8oWXNGXq5Cpump`
 - 21:40Z WEIGHTS (MIGRATED, $345,689 mcap, $13,787 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 72.0% of supply (>20%) (V17)  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- 21:39Z PQC (MIGRATED, $61,231 mcap, $48,370 5m vol): PASS at conviction 3, PASS — 11 minutes old, a 22% spike at 3.6x pace, and 23 copies of the same theme. Blockers: too new, chasing spike, split crowd, target too close. (V1, V3, V6)  
-  CA `6BJPH8VNVP7PkUMExiiUS6pz6ZVC1pkse4pvU5gRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 2, dumped 51, flat 4, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 2, dumped 49, flat 4, open 0 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
-- too new / sniping: blocked 37, ran 4, dumped 32, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 5, dumped 32, flat 0, open 0 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 35, ran 6, dumped 26, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 34, ran 6, dumped 25, flat 2, open 1 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -145,7 +145,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
-- bundles over the line: blocked 9, ran 1, dumped 4, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 - other: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
@@ -193,13 +193,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 The meta is fresh pump.fun and PumpSwap launches with buy-heavy flow. 11 of the 15 scan movers are under about 1.6h old, and most of those show 54-66% buys on the 5m (Rise is the exception at 40%). Animal names with a tech-joke twist carry the top of the list: Super Inu (SI, $296k mcap, $31k 5m, 66% buys, +388% 1h) and Post-Quantum Cat (PQC, $60k mcap, $49k 5m, 55% buys, 0.2h old), and "quantum" also shows up in the crawler's narratives. Fading: older $120k-$270k tokens with almost no 5m flow (TWENIGHT $2.4k on $153k, CLANKER $518 on $267k, PUNCH $2.8k on $122k), and Daxter is down 71% on the hour. Setups to research, not buys: SI as a MIGRATED candidate (age 1.2h, mcap over $30k, 5m about 10% of mcap), with holder, dev and bundle checks and a written stop before any entry; and PQC as an early-age candidate, where 5m at about 82% of mcap reads as a farm until proven otherwise. entropy also shows 5m volume near 190% of its mcap, which is a farm flag. The crawler's summary numbers don't match its scan rows (it puts Super Inu at $78k), so I used the scan rows. Stable Inu, ANN, LAST and the other summary-only names aren't in the scan data, so I'm not naming them. Nothing has been entered; this is paper.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SI: $605,466 1h vol, $1,517 mcap, -99% 1h  
+- SI: $518,488 1h vol, $1,508 mcap, -99% 1h  
   CA `2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump`
 - HAMX: $422,132 1h vol, $134,184 mcap, +457% 1h  
   CA `Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump`
-- entropy: $162,226 1h vol, $2,215 mcap, -95% 1h  
-  CA `9yzeeFKkRxmDvRaQ9SW5mFDFYtP1o4zYGQfw8vz2pump`
-- DRKT: $46,377 1h vol, $49,579 mcap, +18% 1h  
-  CA `F9b1WdM5vBivjay9rJDeea3hWpiuZrncqVyPRiVDpump`
-- Rise: $40,041 1h vol, $27,757 mcap, +19% 1h  
+- PQC: $128,588 1h vol, $14,368 mcap, -79% 1h  
+  CA `6BJPH8VNVP7PkUMExiiUS6pz6ZVC1pkse4pvU5gRpump`
+- WEIGHTS: $111,876 1h vol, $320,979 mcap, -7% 1h  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- Rise: $50,436 1h vol, $2,377 mcap, -90% 1h  
   CA `4QqLKEN7XtthD3Ug9F32n16NgWMaKGE69bC1hBRWpump`
