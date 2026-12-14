@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T07:28:48Z (paper trading, never real money)
+Updated 2026-12-14T07:43:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3386 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3390 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-14T07:28:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:28Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 07:42Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:42Z BROKCAT (MIGRATED, $118,984 mcap, $9,978 5m vol): PASS at conviction 3, PASS: no live flow, no printed higher low, no catalyst. The bounce is a sawtooth on a 2-hour-old AI-cat meme. (V1, V6, V13)  
+  CA `83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump`
+- 07:40Z WEIGHTS (MIGRATED, $340,893 mcap, $4,634 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.57x hourly, 34% buys) with no printed higher low, a bottom buy on a theme not rising, and a LARP-style AI claim in a 15-copy field. Blocker: "flow below pace". (V1, V6, V13)  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- 07:39Z Vibed (DIP, $53,094 mcap, $2,911 5m vol): PASS at conviction 2, PASS: Vibed is a 17-copy vamp field with no radar mention, no catalyst and a card app with no GitHub. 5m flow is $2.9k, under the $10k bar (V1, V3, V6).  
+  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
+- 07:32Z monkey (FINAL_STRETCH, $13,624 mcap, $19,219 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `8q6anVjAfJZaoWm7tanEpP1DW6nfvZFQyBci2QeKpump`
 - 07:28Z RUNE (MIGRATED, $68,779 mcap, $8,238 5m vol): REJECT, Top 10 hold 30.2% ex-pool (>25%) (V13)  
   CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
 - 07:23Z GLOOSH (MIGRATED, $109,128 mcap, $12,409 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -88,18 +96,10 @@ Updated 2026-12-14T07:28:48Z (paper trading, never real money)
   CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
 - 06:55Z BROKCAT (MIGRATED, $99,060 mcap, $7,661 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
   CA `83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump`
-- 06:54Z WEIGHTS (DIP, $301,852 mcap, $5,138 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.51x the hour's pace, under 0.6x)  
-  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- 06:42Z RUNE (FINAL_STRETCH, $18,766 mcap, $6,716 5m vol): REJECT, Top 10 hold 31.3% ex-pool (>25%) (V13)  
-  CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
-- 06:36Z GLOOSH (MIGRATED, $279,763 mcap, $33,184 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
-- 06:21Z BCAT (MIGRATED, $139,619 mcap, $2,541 5m vol): REJECT, LP only 49% burned/locked (V2, V3, V6)  
-  CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 3, dumped 50, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 3, dumped 48, flat 3, open 3 (saving losses: keep it)
   - ran: COT up to 1.53x  
     CA `Gu3fRwuWAPRvoE6w95x9J94kjtEbT3yU1LXMUeEipump`
   - ran: SCORCH up to 2.06x  
@@ -113,16 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
-- flow below pace: blocked 26, ran 4, dumped 22, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 27, ran 4, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- near the high / chasing: blocked 20, ran 2, dumped 18, flat 0, open 0 (saving losses: keep it)
-  - ran: MM up to 1.59x  
-    CA `6i7uTfGPn92TPr6rixt1aHW6cdxT1V1WYsEds6cKqXMM`
+- near the high / chasing: blocked 19, ran 1, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
 - RugCheck danger: blocked 17, ran 3, dumped 11, flat 1, open 2 (saving losses: keep it)
@@ -132,12 +130,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
-- falling knife (code): blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- falling knife / no higher low: blocked 7, ran 0, dumped 6, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 8, ran 0, dumped 6, flat 1, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 7, ran 0, dumped 5, flat 1, open 1 (saving losses: keep it)
 - bundles over the line: blocked 6, ran 0, dumped 5, flat 0, open 1 (saving losses: keep it)
 - other: blocked 6, ran 3, dumped 3, flat 0, open 0 (mixed)
@@ -184,16 +182,16 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, from scan_movers: fresh animal-ticker launches on PumpSwap are the only thing pulling real volume and buyers. BROKCAT (67k mcap, 12.7k 5m, 96% buys, 6 min old) and "let them cook" / kitchen (38k mcap, 13.3k 5m, 59% buys, 6 min old) are rising, and BCAT (141k, 2.5h old, 95% buys) is still holding a buy-heavy tape but only has 3.5k on the 5-minute. Famous-name clones are fading: ELON -66% 1h, ADA at 25% buys, EI -89%, ElonCoin and Pench with near-zero 5m volume, and Hogecoin at 1.7k on 5m. The "weights/openweights" AI-naming idea is dead on the scan tape (WEIGHTS at 1.3k mcap with zero 5m volume, -98.7% 1h). The crawler's WEIGHTS figures (77k mcap, 23k 5m) don't match scan_movers, so I'm using the scan numbers and dropping that setup, and no Trump or dinner coin is in the movers, so those headlines aren't the tape. Setups to research now: BROKCAT and kitchen as small probes only if they dip and hold 5m volume with buys above 55%, with holder, dev and bundle checks deciding conviction (96% and 59% buy ratios on six-minute-old coins are a bundler question first) and the stop written before any entry; BCAT doesn't clear the $10k 5m bar yet. Not financial advice; paper only.
+Meta, read from scan_movers itself. The crawler summary's BROKCAT, kitchen and WEIGHTS figures don't match the scan (BROKCAT and WEIGHTS aren't in the movers at all, kitchen shows 10.9k mcap and 656 on 5m), so I'm dropping those numbers. The volume is in fresh pump.fun and PumpSwap launches under about 3 hours old, with buy-heavy tapes on animal tickers and joke or brainrot names. Four themes repeat across several coins: animal tickers (monkey, 18.3k 5m, 58% buys, +685% 1h; BCAT, 4.2k 5m, 94% buys, +146% 1h), brainrot sayings (PEABRAIN, 3.3k 5m, 59% buys, +430% 1h; kitchen, 60% buys but -54% 1h), an AI name (iLLM, 43.8k 5m, 62% buys, 6 minutes old, +101% 1h), and platform names (RUNE, runes.fun, 8.6k 5m, 61% buys, +89% 1h). Rising: iLLM, monkey, RUNE, PEABRAIN. Fading: ELON (-50% 1h, 22% buys, about $15 on 5m), GLOOSH (-32% 1h, 48% buys), and the old famous-name and holiday coins (snowball, Rizzmas, PUNCH) with almost no volume. Setups to research: iLLM and monkey are too fresh to enter under my no-new-pairs rule, so I'd watch for a dip that holds above $10k on 5m with buys above 55%, then run holder, dev and bundle checks and write the stop before any entry. BCAT and RUNE don't clear the $10k 5m bar yet. No Trump or dinner coin is in the movers, so I'm not trading those headlines. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - GLOOSH: $311,463 1h vol, $111,132 mcap, -32% 1h  
   CA `4di4YUpe8Fn3SFbN1hXw1ZipgscDh61WLbbYixegpump`
-- BCAT: $131,549 1h vol, $303,704 mcap, +146% 1h  
-  CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
+- BROKCAT: $155,009 1h vol, $118,984 mcap, +2% 1h  
+  CA `83MN9Y9Fkb8yjvbBuSssf7do6QS2FJquj5RRTQTkpump`
 - RUNE: $97,627 1h vol, $83,626 mcap, +89% 1h  
   CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
-- SPCX6900: $46,687 1h vol, $14,782 mcap, +652% 1h  
-  CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
+- WEIGHTS: $96,890 1h vol, $337,189 mcap, +2% 1h  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - kitchen: $45,503 1h vol, $10,916 mcap, -54% 1h  
   CA `f6nHoaaSYHgcm6HPtep7xrwSyFwuEqvYJX1WG5xpump`
