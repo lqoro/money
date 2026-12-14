@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T18:20:10Z (paper trading, never real money)
+Updated 2026-12-14T18:35:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 241 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3493 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 244 routine calls and 0 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 3496 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-14T18:20:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:19Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 18:34Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:27Z Hamunigiri (MIGRATED, $104,448 mcap, $26,934 5m vol): PASS at conviction 3, PASS: chasing spike, 13 minutes old, and no printed higher low. Blocker "chasing spike" plus "too new". Clean holders don't fix that (V1, V6).  
+  CA `6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump`
+- 18:26Z CLANKER (DIP, $201,173 mcap, $2,097 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.46x the hour's pace, under 0.6x)  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
+- 18:26Z HODL (FINAL_STRETCH, $11,791 mcap, $22,054 5m vol): PASS at conviction 3, PASS: 15-copy "hodl" vamp field, a single bundle cluster at 8.07%, a $26k peak that never reached the $70k dip floor, and no catalyst. Falling knife at -43% on 5m. (V1, V3, V6, V13)  
+  CA `AtuLZSMn9R4q49o6mShjgiCLCbNSfnJ4B1ZLvoZdDuK`
+- 18:25Z UPDUCK (MIGRATED, $112,154 mcap, $18,766 5m vol): PASS at conviction 3, PASS: UPDUCK is a shallow-band coin that isn't pushing into its high (5m -7.6%), has no printed higher low, and its site says the contract is "TBA." Blocker: "no breakout." (V1, V3, V6)  
+  CA `Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump`
 - 18:10Z snowball (MIGRATED, $674,377 mcap, $1,510 5m vol): REJECT, 5m volume $1,510 is dead (<$2,000) (V1)  
   CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
 - 18:10Z Solchy (MIGRATED, $133,451 mcap, $6,955 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
@@ -88,21 +96,13 @@ Updated 2026-12-14T18:20:10Z (paper trading, never real money)
   CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
 - 17:49Z CALLING (MIGRATED, $113,556 mcap, $17,611 5m vol): REJECT, Top 10 hold 34.2% ex-pool (>25%) (V13)  
   CA `F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump`
-- 17:47Z BitBalls (MIGRATED, $106,857 mcap, $75,122 5m vol): PASS at conviction 3, PASS: chasing spike. 5m volume is 4.5x the hourly pace, the coin is up 120% in the hour, and no higher low has printed. The site also shows the CA as TBA (V1, V3, V6).  
-  CA `7ypbmixaH943vJo41mTGV487MposusBNv2Nt1kbmpump`
-- 17:43Z unmet (FINAL_STRETCH, $12,057 mcap, $2,606 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
-  CA `39gH2hWtB29K8y6DRioZQzgwFKFQ8pjsib9nMX2Mpump`
-- 17:41Z CLANKER (MIGRATED, $247,532 mcap, $4,883 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 85.14%  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- 17:37Z BROKCAT (MIGRATED, $189,253 mcap, $59,043 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `Dc8Hkiai2zA4c4SrE3t253EJszW5eShWJuBafrYipump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
 - top 10 over 25%: blocked 54, ran 1, dumped 46, flat 3, open 4 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
-- too new / sniping: blocked 36, ran 4, dumped 32, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 4, dumped 32, flat 0, open 1 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
@@ -123,14 +123,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- RugCheck danger: blocked 20, ran 4, dumped 13, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 4, dumped 12, flat 1, open 2 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
-- falling knife (code): blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
@@ -138,10 +138,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 12, ran 1, dumped 6, flat 3, open 2 (saving losses: keep it)
   - ran: Vibed up to 1.54x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
+- falling knife / no higher low: blocked 10, ran 0, dumped 7, flat 1, open 2 (saving losses: keep it)
 - bundles over the line: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- falling knife / no higher low: blocked 8, ran 0, dumped 7, flat 1, open 0 (saving losses: keep it)
 - other: blocked 7, ran 2, dumped 5, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
@@ -187,13 +187,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 Not quiet. Five movers have at least $9k of 5-minute volume and 56-93% buys, so the trenches are live. The strongest theme is animal and pet names: BROKCAT ($177k mcap, $62k 5m, 93% buys, about 18 minutes old) leads, with MONKE ($19k 5m) and LEECH ($9k 5m, +881% in the hour) behind it, and this is rising. The second theme is Sol-riffs and fresh pump.fun launches, with Solchy ($88k, $15k 5m, 61% buys) and Orechy ($27k 5m at $10k mcap) the best of them. The Santa/Christmas cluster is fading (SANTA -93% in the hour), and Two Frens and INCOME are down 84-99% on the scan even though the crawler still shows them up, so I trust the scan. Setups to research, none entered: BROKCAT and Solchy as MIGRATED candidates (age under 12h, mcap over $30k, 5m over $10k), each needing a written stop plus holder, dev and bundle checks; BROKCAT's 93% buy ratio looks like bundle or bot flow until the trades panel says otherwise. LEECH is a FINAL_STRETCH watch if its 5m holds above $10k while it climbs toward bond. CLANKER ($246k mcap, $4.9k 5m) and Unmet ($2.5k 5m) fail the volume bar, and the Trump-dinner news is loud but no Trump-named coin is moving in the trenches.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BEIGHTS: $524,297 1h vol, $308,244 mcap, +446% 1h  
-  CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
 - Solchy: $392,727 1h vol, $138,939 mcap, +480% 1h  
   CA `HsZJzHBYQy2Z1goLskXTk68F6YTMh84vbM3zzUNvpump`
-- WEIGHTS: $143,535 1h vol, $463,627 mcap, +39% 1h  
-  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- BitBalls: $311,069 1h vol, $1,105 mcap, -98% 1h  
+  CA `7ypbmixaH943vJo41mTGV487MposusBNv2Nt1kbmpump`
 - LEECH: $137,113 1h vol, $30,424 mcap, +31% 1h  
   CA `FXnbVFe7VZHz2FaetZ61Fi4naCu6WmkEMMEihV38pump`
-- HIGHER: $96,412 1h vol, $1,156 mcap, -99% 1h  
-  CA `DM7SrW9ywygB6dThNmDhz5oThynjnpzGwGJps8pGpump`
+- UPDUCK: $128,023 1h vol, $112,154 mcap, +299% 1h  
+  CA `Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump`
+- Hamunigiri: $98,995 1h vol, $98,572 mcap, +257% 1h  
+  CA `6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump`
