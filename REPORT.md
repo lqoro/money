@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T19:51:04Z (paper trading, never real money)
+Updated 2026-12-14T20:06:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 246 routine calls and 0 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 3504 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 78 coins being followed, 3507 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-14T19:51:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:50Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 20:05Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:58Z CLANKER (MIGRATED, $269,470 mcap, $9,271 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 83.05%  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
+- 19:58Z Hamunigiri (MIGRATED, $218,088 mcap, $2,628 5m vol): PASS at conviction 3, PASS — chasing a +106% hour at the high, 5m flow under pace, no higher low, and a 2-day-old site with no CA. Blockers: chasing, flow below pace, no higher low. (V1, V6, V13)  
+  CA `6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump`
+- 19:54Z TWENIGHT (DIP, $143,219 mcap, $1,927 5m vol): REJECT, 5m volume $1,927 is dead (<$2,000) (V1)  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - 19:35Z SI (MIGRATED, $118,461 mcap, $93,124 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
   CA `6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump`
 - 19:33Z SUPERBOWL (MIGRATED, $100,559 mcap, $5,880 5m vol): PASS at conviction 3, PASS: flow below pace, sellers outnumber buyers, and the project site is 1.2 days old and doesn't show this CA. Blocker: "flow below pace." (V1, V6, V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-14T19:51:04Z (paper trading, never real money)
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - 19:21Z CALLING (MIGRATED, $112,033 mcap, $2,454 5m vol): PASS at conviction 3, PASS: flow at 0.57x its hourly pace on a 27-copy ticker, 23% off a $146k peak with no breakout, and the CA isn't on its own site. Caller-game page, farm shape (V1, V7, V13).  
   CA `F9GSAs2N9AgAdhNdBcp2GjrTrcrDakVhZ7Y3Pbq9pump`
-- 19:13Z CLANKER (DIP, $194,917 mcap, $3,002 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 80.39%  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- 19:13Z Hamunigiri (MIGRATED, $110,379 mcap, $3,436 5m vol): PASS at conviction 2, PASS. Blocker: flow below pace. 5m is $3.4k at 0.22x the hourly pace, with a 9-copy ticker field and a website that doesn't show this CA. (V1, V6, V13)  
-  CA `6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump`
-- 19:10Z UPDUCK (MIGRATED, $178,925 mcap, $5,702 5m vol): PASS at conviction 2, PASS: flow below pace (5m $5.7k at 0.35x the hour, theme at 0.34x), and the first resistance is only 1.22x away. Tickers crowded, site CA mismatch. (V1, V6, V13)  
-  CA `Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -104,7 +104,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
-- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 4, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- RugCheck danger: blocked 20, ran 4, dumped 13, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 4, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: SMH up to 1.91x  
     CA `EemqQ1v6bo5yb7Fpxrv2LiuWXHrRYPk9fhT7Qppip37Q`
   - ran: BEATCAT up to 1.66x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- thin 5m volume: blocked 14, ran 2, dumped 6, flat 4, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 14, ran 2, dumped 6, flat 3, open 3 (saving losses: keep it)
   - ran: Vibed up to 1.54x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: BOX up to 1.74x  
@@ -195,11 +195,11 @@ The trenches are live. The scan points to two themes, not the Trump dinner: (1) 
 ## Moving most in its scans, last 30 min (1h volume)
 - SI: $210,797 1h vol, $116,507 mcap, +133% 1h  
   CA `6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump`
-- ABTC: $182,195 1h vol, $68,731 mcap, +54% 1h  
-  CA `BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft`
-- SATOSHI: $129,129 1h vol, $5,527 mcap, +18% 1h  
+- SATOSHI: $86,117 1h vol, $8,197 mcap, -77% 1h  
   CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
-- SUPERBOWL: $83,065 1h vol, $106,347 mcap, +161% 1h  
-  CA `9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P`
-- BOX: $77,364 1h vol, $149,331 mcap, +460% 1h  
-  CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
+- CLANKER: $71,211 1h vol, $256,020 mcap, +16% 1h  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
+- Hamunigiri: $45,865 1h vol, $214,244 mcap, +103% 1h  
+  CA `6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump`
+- ENGRAM: $30,419 1h vol, $2,367 mcap, +10% 1h  
+  CA `CWaPseDdaJ81iqofdHa8Cw3BgC3esFgFqpLwBn8dpump`
