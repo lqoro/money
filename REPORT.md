@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T20:21:21Z (paper trading, never real money)
+Updated 2026-12-14T20:36:24Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 247 routine calls and 0 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 3509 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 77 coins being followed, 3511 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-14T20:21:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:20Z: 6 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 20:35Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:31Z ANN (MIGRATED, $32,161 mcap, $24,250 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
+  CA `GX4mL8sVDJdCLtcvpTiaGGsCjxpQ9EY1foD1yMDACNXu`
 - 20:21Z SI (MIGRATED, $135,478 mcap, $4,852 5m vol): PASS at conviction 3, PASS: no printed higher low, 5m flow at 0.17x pace, coin 53 min old and still bleeding off its spike. Blockers: "flow below pace", "no higher low", "too new". Clean holders don't fix any of that. (V1, V6)  
   CA `6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump`
 - 20:10Z WEIGHTS (MIGRATED, $367,958 mcap, $4,153 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.0% of supply (>20%) (V17)  
@@ -94,12 +96,10 @@ Updated 2026-12-14T20:21:21Z (paper trading, never real money)
   CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
 - 19:27Z ABTC (DIP, $49,784 mcap, $7,074 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
   CA `BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft`
-- 19:26Z SMY (FINAL_STRETCH, $19,855 mcap, $6,491 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
-  CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 2, dumped 48, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 2, dumped 48, flat 3, open 4 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -197,11 +197,11 @@ The trenches are live. The scan points to two themes, not the Trump dinner: (1) 
 ## Moving most in its scans, last 30 min (1h volume)
 - SI: $342,228 1h vol, $130,945 mcap, +162% 1h  
   CA `6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump`
-- SMY: $79,961 1h vol, $10,344 mcap, +14% 1h  
-  CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
-- CLANKER: $71,211 1h vol, $256,020 mcap, +16% 1h  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 - WEIGHTS: $64,982 1h vol, $367,216 mcap, +27% 1h  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- ABTC: $61,005 1h vol, $31,154 mcap, -38% 1h  
+- SMY: $52,275 1h vol, $7,124 mcap, -73% 1h  
+  CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
+- ABTC: $35,794 1h vol, $28,220 mcap, -48% 1h  
   CA `BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft`
+- ANN: $26,707 1h vol, $30,518 mcap, +31% 1h  
+  CA `GX4mL8sVDJdCLtcvpTiaGGsCjxpQ9EY1foD1yMDACNXu`
