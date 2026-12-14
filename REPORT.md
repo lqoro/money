@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T20:51:33Z (paper trading, never real money)
+Updated 2026-12-14T21:06:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 249 routine calls and 0 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3514 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 76 coins being followed, 3518 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-14T20:51:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:50Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 21:06Z: 3 coins, 2 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 21:06Z SI (DIP, $108,164 mcap, $12,216 5m vol): PASS at conviction 2, PASS: falling knife, and not the leader of its ticker. Super Inu has the volume and the attention. Blocker: "no higher low" plus "split crowd" (V1, V3).  
+  CA `6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump`
+- 20:55Z WEIGHTS (MIGRATED, $379,005 mcap, $7,784 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.9% of supply (>20%) (V17)  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- 20:53Z Vibed (MIGRATED, $148,734 mcap, $2,875 5m vol): PASS at conviction 3, PASS: 9.4% off the high with only $2.9k on the 5m, no catalyst, and no story on the radar. Blocker "chasing" plus thin flow. Wait. (V1, V6)  
+  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
 - 20:48Z LAST (MIGRATED, $32,810 mcap, $1,720 5m vol): REJECT, 5m volume $1,720 is dead (<$2,000) (V1)  
   CA `5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump`
 - 20:46Z SI (MIGRATED, $85,188 mcap, $32,185 5m vol): PASS at conviction 3, PASS — chasing spike: up 27% on the last 5m, 26 min old, no printed higher low, and 13 bigger same-ticker coins. Blocker "chasing spike" (V1, V6, V13).  
@@ -90,12 +96,6 @@ Updated 2026-12-14T20:51:33Z (paper trading, never real money)
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - 19:58Z CLANKER (MIGRATED, $269,470 mcap, $9,271 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 83.05%  
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- 19:58Z Hamunigiri (MIGRATED, $218,088 mcap, $2,628 5m vol): PASS at conviction 3, PASS — chasing a +106% hour at the high, 5m flow under pace, no higher low, and a 2-day-old site with no CA. Blockers: chasing, flow below pace, no higher low. (V1, V6, V13)  
-  CA `6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump`
-- 19:54Z TWENIGHT (DIP, $143,219 mcap, $1,927 5m vol): REJECT, 5m volume $1,927 is dead (<$2,000) (V1)  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- 19:35Z SI (MIGRATED, $118,461 mcap, $93,124 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
-  CA `6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-- near the high / chasing: blocked 24, ran 3, dumped 20, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 3, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: GCAT up to 2x  
@@ -132,17 +132,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
-- thin 5m volume: blocked 15, ran 2, dumped 6, flat 3, open 4 (saving losses: keep it)
-  - ran: Vibed up to 1.54x  
-    CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
+- thin 5m volume: blocked 14, ran 1, dumped 6, flat 3, open 4 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
-- falling knife (code): blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- falling knife / no higher low: blocked 10, ran 1, dumped 8, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
 - bundles over the line: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
@@ -195,11 +193,11 @@ Trencher: The meta is split across three things, not one story. (1) Inu-style do
 ## Moving most in its scans, last 30 min (1h volume)
 - SI: $356,083 1h vol, $77,691 mcap, +232% 1h  
   CA `2Ts79qFEV7drBzp4Ya7qs8EKkr7fkTgNXiVdFEaNpump`
-- SI: $342,228 1h vol, $130,945 mcap, +162% 1h  
+- SI: $115,681 1h vol, $104,927 mcap, -33% 1h  
   CA `6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump`
 - CLANKER: $113,679 1h vol, $279,679 mcap, +18% 1h  
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 - LAST: $77,134 1h vol, $34,336 mcap, +37% 1h  
   CA `5o84YapLYeiFujURZe6ACbhp4KtiCSNUPNdK1sNKpump`
-- SMY: $41,735 1h vol, $9,209 mcap, -74% 1h  
-  CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
+- WEIGHTS: $46,811 1h vol, $380,972 mcap, +13% 1h  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
