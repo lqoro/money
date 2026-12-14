@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T19:35:58Z (paper trading, never real money)
+Updated 2026-12-14T19:51:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 245 routine calls and 0 plan-limit hits in 48h
-- Watch log: 80 coins being followed, 3502 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 246 routine calls and 0 plan-limit hits in 48h
+- Watch log: 78 coins being followed, 3504 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-14T19:35:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:35Z: 6 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 19:50Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 19:35Z SI (MIGRATED, $118,461 mcap, $93,124 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
@@ -99,17 +99,19 @@ Updated 2026-12-14T19:35:58Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 1, dumped 47, flat 2, open 6 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 2, dumped 48, flat 3, open 3 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
-- too new / sniping: blocked 36, ran 4, dumped 31, flat 0, open 1 (saving losses: keep it)
+  - ran: SMY up to 1.69x  
+    CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
+- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 34, ran 5, dumped 22, flat 1, open 6 (saving losses: keep it)
+- flow below pace: blocked 34, ran 6, dumped 23, flat 1, open 4 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -130,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
-- falling knife (code): blocked 16, ran 2, dumped 11, flat 1, open 2 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 2, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: BEATCAT up to 1.66x  
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
@@ -188,16 +190,16 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The trenches are live, not quiet. Five scan_movers have at least $18k of 5-minute volume on $98k-$112k market caps, mostly under an hour old. The themes I can see in the scan: (1) Japanese and anime names, Hamunigiri (98k mcap, 21k 5m, 87% buys, +257% 1h) and ABTC Anime Bitcoin (99k, 22k 5m, 72% buys, +124%), both rising; (2) animal and joke names, UPDUCK (112k, 18.8k 5m, 69% buys, +299% 1h) rising while cockroach (-41%) fades; (3) crypto-culture self-reference, HODL (11.8k mcap, 22k 5m, 57% buys, +122%) rising, with CALLING (107k, 4.2k 5m) and CALL (-72%) weak. Fading: WEIGHTS (-19%, 44% buys), CLANKER (-22%, 2.1k 5m) and the dead BitBalls. Setups to research, none entered: Hamunigiri, ABTC, UPDUCK and Shitcoiners as MIGRATED candidates (age under 12h, mcap over $30k, 5m over $10k), each needing a written stop, holder, dev and bundle checks; the 87% buy ratio on Hamunigiri and the +299% on UPDUCK look like bundle or bot flow until the trades panel says otherwise. HODL is a watch only, since its 5m is almost twice its market cap and it is still far from bond. Data caveat: the crawler's meta_summary names coins (BROKCAT, Solchy, LEECH, SANTA, and others) that do not appear in the scan_movers data, so I can't verify them and won't name them as setups. Trump-dinner headlines are loud, but no Trump-named coin is in the movers.
+The trenches are live. The scan points to two themes, not the Trump dinner: (1) finance-parody names with real flow, SI (Stable Inu, $117k mcap, $95k 5m, 65% buys, +133% 1h, 0.1h old) and BOX (Stonkbox, +460% 1h but only $1.5k 5m now, fading), plus SUPERBOWL 2027 (+161% 1h, $2.9k 5m); (2) sub-$25k pump.fun launches under an hour old with buy-heavy 5m flow, SMY (65% buys, $6.6k 5m), STACKY (86% buys) and FOCK, which are too small and too new for our rules, so research only. Fading: WEIGHTS (-20%), TWENIGHT, and dead Shitcoiners. ABTC is up 54% on 1h but its 5m is $8.4k, under our $10k floor. The one setup to research is SI as a MIGRATED candidate: it passes age, mcap and 5m, but its 5m is about 80% of mcap, so holder, dev and bundle checks decide it, and any entry needs a written stop; nothing is entered. Caveat: the crawler's Hamunigiri, UPDUCK, HODL and anime-cluster names are not in the scan data, so I can't verify them and won't name them as setups. No Trump-named coin is in the movers, so those headlines are noise for now.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - SI: $210,797 1h vol, $116,507 mcap, +133% 1h  
   CA `6arRvXvZzRDKYS8NC5Hchi35mdjR91inBgmz2ym2pump`
-- UPDUCK: $194,976 1h vol, $181,767 mcap, +73% 1h  
-  CA `Bn31Hm4QWnZormMibGHCUEXKXJG56f2MV8zhcR1ipump`
-- Hamunigiri: $186,165 1h vol, $114,241 mcap, +314% 1h  
-  CA `6Z3U9t4uKxmCEGgtdfCwq4WUMYGXC2Mc9nBZUa6jpump`
 - ABTC: $182,195 1h vol, $68,731 mcap, +54% 1h  
   CA `BVxLZp89zQUqNL54ZVouABNqdUGgSVF5MZP76NpsXgft`
-- Shitcoiners: $148,641 1h vol, $1,376 mcap, -99% 1h  
-  CA `S1HfS6vHJSkik6C4F7i9J6W5kK4F9Wsw5x3cDURpump`
+- SATOSHI: $129,129 1h vol, $5,527 mcap, +18% 1h  
+  CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
+- SUPERBOWL: $83,065 1h vol, $106,347 mcap, +161% 1h  
+  CA `9PDVj6rGiFxQkHG1qLqZAXbfuzPCG8o9otNaL9Mfzo5P`
+- BOX: $77,364 1h vol, $149,331 mcap, +460% 1h  
+  CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
