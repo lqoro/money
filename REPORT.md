@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T12:00:55Z (paper trading, never real money)
+Updated 2026-12-14T12:16:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 3434 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3436 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-14T12:00:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:00Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 12:15Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:14Z Vibed (DIP, $78,350 mcap, $2,363 5m vol): PASS at conviction 2, PASS: dead story. A DIP on a "vibed" coin with zero mentions, no catalyst, and a card-company site that doesn't show this CA. Blocker: "dead story" (V1, V13).  
+  CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
+- 12:09Z JEPA (MIGRATED, $51,008 mcap, $2,301 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
+  CA `2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump`
 - 11:53Z Rizzmas (MIGRATED, $597,649 mcap, $4,252 5m vol): PASS at conviction 2, PASS: Rizzmas is distribution, not a bottom. 14 buys vs 65 sells in 5m, no printed higher low, holiday meta fading. Blocker: flow below pace / no higher low / narrative fading. (V1, V6, V13)  
   CA `85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg`
 - 11:44Z SANTA (MIGRATED, $34,745 mcap, $4,205 5m vol): REJECT, Dev holds 6.8% (>1%) (V13, V17)  
@@ -92,10 +96,6 @@ Updated 2026-12-14T12:00:55Z (paper trading, never real money)
   CA `9oCoYcUnqzrqE1qsX9CiB3smRfTzHq2kVdDeb1espump`
 - 10:54Z Solchy (MIGRATED, $81,511 mcap, $12,414 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `437JLi6vRptYUf18xQtE7EYQnqmvcosiphUFcy2Zpump`
-- 10:46Z TWENIGHT (DIP, $211,907 mcap, $4,504 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- 10:46Z Black (FINAL_STRETCH, $12,160 mcap, $20,586 5m vol): PASS at conviction 2, PASS: 13 copies of "Black" in the field, this one isn't the leader, one bundle holds 11%, and it's already up 330% in 5m at 12x pace. That's a spike in a crowded vamp field, not a setup (V1, V3, V13).  
-  CA `DMDuDZWi1HsYM1xJtD2NFugUa4eNvGhrL44QopH8eAHf`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -136,7 +136,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
 - falling knife / no higher low: blocked 8, ran 0, dumped 6, flat 0, open 2 (saving losses: keep it)
-- thin 5m volume: blocked 7, ran 0, dumped 5, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 0, dumped 5, flat 1, open 2 (saving losses: keep it)
 - bundles over the line: blocked 6, ran 0, dumped 5, flat 1, open 0 (saving losses: keep it)
 - dev share over 1%: blocked 6, ran 1, dumped 4, flat 0, open 1 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
@@ -181,13 +181,13 @@ No part of the data shows a profit after costs. All 168 settled coins averaged -
 Meta: the volume is in fresh pump.fun micro-caps, but most of it is one-sided selling. Holiday/winter names (snowball, Rizzmas) and zero-buyer launches (BALL, Solchy, Black, DAUNTLESS, PIZZA at 7-12% buys) are fading. The rising pocket is joke and parody names with real buy pressure: JEPA (63% buys, +195% 1h, $52k mcap, $5.2k 5m), TTA (Trench Theft Auto, 55% buys, +241% 1h, but only $1.9k 5m) and GENESIS BROK (61% buys, $8.8k mcap, 18 min old). Nothing in scan clears the $10k 5m bar, so this is PASS on entries; research-only on JEPA (needs 5m back above $10k with buyers holding, stop written before entry) and GENESIS BROK (needs buy ratio to hold). The crawler's BALL figures ($14.7k mcap, +820%) and GCAT figures don't match scan (BALL scan: $1.9k mcap, $7 5m, -87% 1h), so I'm using scan. Trump dinner and gala headlines aren't in the movers, so no trade there, and the cat theme is unconfirmed. Holder, dev and bundle checks still run on any name before entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TWENIGHT: $60,582 1h vol, $175,570 mcap, -15% 1h  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- PRIME: $48,141 1h vol, $2,204 mcap, -84% 1h  
-  CA `9oCoYcUnqzrqE1qsX9CiB3smRfTzHq2kVdDeb1espump`
-- Nova: $46,657 1h vol, $6,912 mcap, +305% 1h  
-  CA `CcTWkmckQZRdJqw2cXApEnkkkimN45uR9URGQ6p9pump`
-- GENESIS: $34,082 1h vol, $4,851 mcap, -23% 1h  
+- GENESIS: $34,446 1h vol, $4,348 mcap, -31% 1h  
   CA `BjQA8Aca5XXxuWxExfzxNrFMc8dRHbY72UXv1fcETCH`
-- snowball: $28,557 1h vol, $49,918 mcap, +1% 1h  
+- JEPA: $32,284 1h vol, $52,040 mcap, -15% 1h  
+  CA `2MQKK2bkQ2zxiS5gFHvSNAyniRDrZE3QLncZya34pump`
+- snowball: $22,271 1h vol, $48,843 mcap, +13% 1h  
   CA `6xk5fdddwWkzT2VwG27Ayh5avkBDENhBH4Ftj3q8pump`
+- PRIME: $19,164 1h vol, $2,091 mcap, -82% 1h  
+  CA `9oCoYcUnqzrqE1qsX9CiB3smRfTzHq2kVdDeb1espump`
+- BLAZAR: $18,404 1h vol, $1,699 mcap, -53% 1h  
+  CA `CfvJ83Dev3Ss8f6hZo754mzFBaUmip1WvU3NNrcepump`
