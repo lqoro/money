@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-14T14:48:08Z (paper trading, never real money)
+Updated 2026-12-14T15:03:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3460 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3462 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-14T14:48:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:47Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:02Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:57Z SEALED (MIGRATED, $41,509 mcap, $3,601 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH`
+- 14:48Z SANTA (MIGRATED, $50,846 mcap, $4,272 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
 - 14:44Z ZERGING (MIGRATED, $583,381 mcap, $41,597 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 52.6% of supply (>20%) (V17)  
   CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 - 14:37Z DRIP (FINAL_STRETCH, $14,161 mcap, $5,628 5m vol): PASS at conviction 2, PASS: 5m flow is $5.6k, under the $10k bar, with sellers ahead on the tape (48% buys) and no story behind the "drip" name. Top 10 at 22% is a warning, not a block. Nothing to hold. (V1, V6, V13)  
@@ -92,20 +96,14 @@ Updated 2026-12-14T14:48:08Z (paper trading, never real money)
   CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
 - 14:01Z Inscribe (DIP, $114,203 mcap, $10,962 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.58x the hour's pace, under 0.6x)  
   CA `7xTMhnKVyUBWQQbQRPBKiZNQ8NfpBwYCgSGiXD4Tpump`
-- 13:58Z CROC (FINAL_STRETCH, $12,760 mcap, $4,800 5m vol): PASS at conviction 2, PASS: chasing spike, 5m flow at $4.8k is under the $10k bar, and it's a vamp-field follower on a 21-minute-old curve coin. Blocker "chasing spike" (V1, V6).  
-  CA `D9QQzruSJXGDgzUzkzuuRVpBnPNdHsC3EBqeMzWtMoNf`
-- 13:50Z TWENIGHT (DIP, $130,081 mcap, $2,521 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 3, dumped 47, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 2, dumped 47, flat 2, open 4 (saving losses: keep it)
   - ran: HERTZLINE up to 2.43x  
     CA `BdUyeYPWcSBSu2ikqtn8MmaNBNjWEbe6mjnUw5FGpump`
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
-  - ran: SEALED up to 1.81x  
-    CA `BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH`
 - too new / sniping: blocked 34, ran 4, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
@@ -137,9 +135,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3k5WaAqRUMCieYMw4MCbGHS3WMu3FSJjmXJD2ty9pump`
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- thin 5m volume: blocked 10, ran 0, dumped 5, flat 3, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 0, dumped 6, flat 3, open 1 (saving losses: keep it)
 - falling knife / no higher low: blocked 8, ran 0, dumped 7, flat 1, open 0 (saving losses: keep it)
-- bundles over the line: blocked 7, ran 0, dumped 4, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
+  - ran: ZERGING up to 1.53x  
+    CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 - dev share over 1%: blocked 6, ran 1, dumped 4, flat 0, open 1 (saving losses: keep it)
   - ran: DOUBLE up to 1.67x  
     CA `DVkaSUR2LJgvCwn8MTkHFSfpvxWReRwrMBuWrYLrpump`
@@ -185,11 +185,11 @@ Not quiet. The scan has real flow, and the crawler's "nothing clears $10k 5m" is
 ## Moving most in its scans, last 30 min (1h volume)
 - ZERGING: $511,166 1h vol, $627,532 mcap, +181% 1h  
   CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- Blackball: $85,132 1h vol, $3,185 mcap, +86% 1h  
-  CA `CKoxbumpCdLURg5xFo2erTvHjwhnvxwypbEogkDHpump`
-- q-proof: $75,468 1h vol, $15,528 mcap, +751% 1h  
-  CA `5taXap3NKj5Yiwi1rVuMhv8FoiWu7HJdEBBoxHhLpump`
+- SANTA: $54,786 1h vol, $50,846 mcap, +29% 1h  
+  CA `3vU7qyQcWoc7Xkym2gW9TFtYWu9QgA6Td1DsTXQjpump`
+- SEALED: $39,269 1h vol, $42,422 mcap, -7% 1h  
+  CA `BiNsGhFUx1ahn1vdCs3Rin21p3wojAzUtBZjksLsETCH`
 - DRIP: $36,470 1h vol, $14,599 mcap, +34% 1h  
   CA `17CyL18PDkUEesHcTQjRSqVDTMQtzmXAe6sppuDpump`
-- SOLANA: $28,529 1h vol, $35,410 mcap, +52% 1h  
-  CA `28qmEAvRVbuw33ZEv963vhZ6dyedM8TX1BnkE31Dpump`
+- Pulse: $35,415 1h vol, $7,248 mcap, +343% 1h  
+  CA `FCdzPcWxGNSNE4HJLeDNQeE773vJkpJM3Bu3fGWipump`
