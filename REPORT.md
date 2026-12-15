@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T15:33:37Z (paper trading, never real money)
+Updated 2026-12-15T15:48:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3503 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
+- Watch log: 40 coins being followed, 3506 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-15T15:33:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:32Z: 6 coins, 6 with pairs, 2 passed the market filters, 2 researched
+- 15:48Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:38Z CLANKER (DIP, $331,468 mcap, $2,036 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
+- 15:36Z Up (FINAL_STRETCH, $12,797 mcap, $35,121 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump`
+- 15:34Z ORDISOL (MIGRATED, $45,309 mcap, $3,157 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump`
 - 15:33Z FOUR (no setup, $29,772 mcap, $2,522 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `4duLjE359JkRvVM5pFBkLfzMSUAtwTmCN6jLCkJ4Four`
 - 15:33Z BITCAT (MIGRATED, $95,831 mcap, $7,970 5m vol): PASS at conviction 3, PASS: chasing spike. BITCAT is up 44% in 5 minutes at 4.3x its hourly pace, sitting 2.4% off a high set 11 minutes ago, with no printed higher low. Blockers: "chasing spike", "chasing", "no higher low" (V1, V6).  
@@ -90,30 +96,24 @@ Updated 2026-12-15T15:33:37Z (paper trading, never real money)
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 - 14:45Z Tommie (FINAL_STRETCH, $16,445 mcap, $8,275 5m vol): PASS at conviction 3, PASS: 16-minute-old pump.fun copy that went +751% in an hour, 1 of 19 same-ticker copies, top 10 at 24.3%, no catalyst. Blocker "split crowd" plus "too new / sniping" (V1, V3, V6).  
   CA `3zR3LEHuWJiGvxHRmqKN838gDks9x7AdYNQeYAzqpump`
-- 14:44Z UEI (MIGRATED, $549,504 mcap, $15,893 5m vol): PASS at conviction 3, PASS — no printed higher low, the 5m is down 18.6% off a spike, and the story isn't on the radar. Clean holders don't make a falling knife (V1, V6).  
-  CA `KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump`
-- 14:35Z BI (DIP, $94,280 mcap, $2,561 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 14:07Z ORDISOL (FINAL_STRETCH, $18,133 mcap, $29,097 5m vol): PASS at conviction 3, PASS: chasing spike, no higher low, and a 4-copy ORDISOL field on a 7-minute-old pump.fun coin with a 0.6-day-old AI site. Churn, not a story. (V1, V3, V6)  
-  CA `7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 4, dumped 47, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 4, dumped 47, flat 2, open 2 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 31, ran 4, dumped 27, flat 0, open 0 (saving losses: keep it)
-  - ran: NoV up to 1.58x  
-    CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
+- too new / sniping: blocked 30, ran 3, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- near the high / chasing: blocked 28, ran 5, dumped 20, flat 2, open 1 (saving losses: keep it)
+  - ran: DYOR up to 1.55x  
+    CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
+- near the high / chasing: blocked 27, ran 4, dumped 20, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- RugCheck danger: blocked 16, ran 3, dumped 11, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 17, ran 4, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-- other: blocked 11, ran 2, dumped 8, flat 0, open 1 (saving losses: keep it)
+- other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
@@ -150,7 +150,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 10, ran 1, dumped 7, flat 2, open 0 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- dev share over 1%: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: PEARL up to 1.51x  
     CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
 
@@ -195,11 +195,11 @@ Meta: animal coins on fresh pump.fun launches are the only lane with real volume
 ## Moving most in its scans, last 30 min (1h volume)
 - UEI: $173,887 1h vol, $497,286 mcap, -12% 1h  
   CA `KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump`
-- charlie: $62,298 1h vol, $3,589 mcap, +60% 1h  
-  CA `8bxnS2TExJ2tVB1bzDBfSEFxEER8cvYHtbNePmqipump`
-- Miipʉvʉchi: $58,465 1h vol, $2,572 mcap, +21% 1h  
+- Up: $49,588 1h vol, $20,133 mcap, +143% 1h  
+  CA `FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump`
+- Lucy: $45,223 1h vol, $11,993 mcap, +3% 1h  
+  CA `LGmXVAFcytgjJ8nddxJ6cxwcgHuwENTBrQJJj1Gpump`
+- TrenchWorld: $33,915 1h vol, $4,834 mcap, +175% 1h  
+  CA `HbAXfijC1radeosfLzJaQEjoNi7vfVtEoDbCqxmwLbnt`
+- Miipʉvʉchi: $30,375 1h vol, $2,014 mcap, -81% 1h  
   CA `EUypfCsHHLSLgAseAfBZuP3bV1aiR4CQFvnpivQEGvAu`
-- PUMPC: $56,699 1h vol, $100,283 mcap, +337% 1h  
-  CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
-- Looksmaxing: $52,165 1h vol, $31,556 mcap, +37% 1h  
-  CA `HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43`
