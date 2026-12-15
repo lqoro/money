@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T16:18:56Z (paper trading, never real money)
+Updated 2026-12-15T16:34:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 41 coins being followed, 3508 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3513 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,33 +73,33 @@ Updated 2026-12-15T16:18:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:18Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 16:33Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:31Z Looksmaxing (MIGRATED, $312,060 mcap, $179,910 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `o7nPTaFR2TNGe11vjiygKiqZXDM93FtULyyWvMbpump`
+- 16:30Z Dogimus (MIGRATED, $30,728 mcap, $2,551 5m vol): PASS at conviction 3, PASS: no story to buy a bottom on. 42% dip with no catalyst, a 10.8% single bundle in a 20-copy vamp field, and a website about 2 hours old. Blocker: no narrative (V3, V6, V13).  
+  CA `Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD`
+- 16:29Z UpOnly (MIGRATED, $132,571 mcap, $18,769 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `CYPfpRH9p5Siq2kTm5FpohyjEAsv8CZXZh6iaqjCpump`
+- 16:29Z XCAT (MIGRATED, $46,463 mcap, $24,539 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
+- 16:28Z BITCAT (DIP, $58,413 mcap, $2,008 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
+  CA `HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW`
+- 16:25Z PUMPC (MIGRATED, $176,632 mcap, $2,506 5m vol): REJECT, RugCheck danger: Single holder ownership 48.28%  
+  CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
+- 16:25Z CLANKER (DIP, $310,195 mcap, $4,335 5m vol): PASS at conviction 3, PASS: DIP blocked. Down only 39% from the 24h peak, no catalyst, no radar mention, and the site is a template with no GitHub. Vamp field of 9 tickers. (V1, V3, V13)  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
+- 16:22Z Up (DIP, $136,634 mcap, $24,951 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.52x the hour's pace, under 0.6x)  
+  CA `FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump`
 - 16:01Z BI (DIP, $84,969 mcap, $5,056 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - 16:01Z 2BEATS (MIGRATED, $139,706 mcap, $54,727 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump`
-- 15:53Z TrenchWorld (FINAL_STRETCH, $13,559 mcap, $6,038 5m vol): PASS at conviction 2, PASS. Chasing spike: +98% on 5m and about 8x off the hour low, with a 2-hour-old domain and a CA that isn't on its own site. Blocker: "chasing spike" (V1, V6, V13).  
-  CA `HbAXfijC1radeosfLzJaQEjoNi7vfVtEoDbCqxmwLbnt`
-- 15:38Z CLANKER (DIP, $331,468 mcap, $2,036 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- 15:36Z Up (FINAL_STRETCH, $12,797 mcap, $35,121 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump`
-- 15:34Z ORDISOL (MIGRATED, $45,309 mcap, $3,157 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump`
-- 15:33Z FOUR (no setup, $29,772 mcap, $2,522 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `4duLjE359JkRvVM5pFBkLfzMSUAtwTmCN6jLCkJ4Four`
-- 15:33Z BITCAT (MIGRATED, $95,831 mcap, $7,970 5m vol): PASS at conviction 3, PASS: chasing spike. BITCAT is up 44% in 5 minutes at 4.3x its hourly pace, sitting 2.4% off a high set 11 minutes ago, with no printed higher low. Blockers: "chasing spike", "chasing", "no higher low" (V1, V6).  
-  CA `HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW`
-- 15:30Z UEI (DIP, $503,240 mcap, $12,297 5m vol): PASS at conviction 3, PASS: UEI is a 46%-off DIP with clean holders, but no catalyst, no rising narrative and theme pace 0.84x under the 1x bottom-buy gate. Blocker: "no catalyst". (V1, V6, V13)  
-  CA `KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump`
-- 15:18Z PUMPC (DIP, $100,492 mcap, $36,079 5m vol): REJECT, RugCheck danger: Single holder ownership 48.27%  
-  CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 4, dumped 47, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 4, dumped 48, flat 3, open 0 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 28, ran 4, dumped 22, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 4, dumped 21, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- RugCheck danger: blocked 18, ran 4, dumped 11, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 3, dumped 12, flat 1, open 3 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -137,19 +137,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
-- falling knife (code): blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
+- bundles over the line: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
+  - ran: ZERGING up to 1.53x  
+    CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 - other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- bundles over the line: blocked 10, ran 1, dumped 7, flat 2, open 0 (saving losses: keep it)
-  - ran: ZERGING up to 1.53x  
-    CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 - dev share over 1%: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: PEARL up to 1.51x  
     CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
@@ -193,13 +193,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta, from scan_movers: the volume is in pump.fun and PumpSwap launches under 25 minutes old, with $5-14k mcap and 56-60% buys (HODL, REPLY, WAVE, TrenchWorld), plus TwoBeats at $138k mcap doing $57k on 5m with 87% buys. The names are generic or self-aware (HODL, Reply, Tidal Wave, TrenchWorld), with a looksmaxing joke pair alongside. Only TwoBeats and HODL clear $10k on 5m; the crawler's charlie and UEI are not in scan_movers, so I'm not using them. Fading: the animal lane (Punch Cat -77% 1h, Sorex -69%), Pump Classic at 9% buys after a +867% hour, Srok at zero 5m, and ZOGE at $854 5m. The Trump news lane has no coins in the movers. Setups to research, not buy: TwoBeats on the migrated side, where +151% in 1h means no chase unless it pulls back on holding volume (V1, V6); HODL is far below bond, so it's a New Pairs watch, not a Final Stretch setup. Holder, dev and bundle checks still have to run on both.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 2BEATS: $252,672 1h vol, $138,321 mcap, +151% 1h  
-  CA `5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump`
-- Looksmaxing: $197,013 1h vol, $9,045 mcap, -57% 1h  
-  CA `HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43`
-- maxing: $162,895 1h vol, $19,282 mcap, +935% 1h  
+- Up: $577,267 1h vol, $138,248 mcap, +495% 1h  
+  CA `FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump`
+- Looksmaxing: $289,162 1h vol, $308,383 mcap, +386% 1h  
+  CA `o7nPTaFR2TNGe11vjiygKiqZXDM93FtULyyWvMbpump`
+- UpOnly: $219,624 1h vol, $135,939 mcap, +174% 1h  
+  CA `CYPfpRH9p5Siq2kTm5FpohyjEAsv8CZXZh6iaqjCpump`
+- maxing: $172,774 1h vol, $43,378 mcap, +2544% 1h  
   CA `9RMfZZYQyibWZoHa7WkLwUWNbKNu3SoSH7VGYzepump`
-- BITCAT: $84,205 1h vol, $50,404 mcap, -8% 1h  
-  CA `HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW`
-- PUMPC: $70,554 1h vol, $230,940 mcap, +173% 1h  
-  CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
+- XCAT: $94,736 1h vol, $49,572 mcap, +116% 1h  
+  CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
