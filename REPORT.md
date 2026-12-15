@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T20:06:16Z (paper trading, never real money)
+Updated 2026-12-15T20:21:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3533 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 65 coins being followed, 3534 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T20:06:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:05Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 20:20Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:18Z 2CATS (MIGRATED, $315,821 mcap, $115,033 5m vol): REJECT, Dev holds 2.1% (>1%) (V13, V17)  
+  CA `AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump`
+- 20:16Z BI (DIP, $113,047 mcap, $3,234 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - 20:05Z 벨라 (FINAL_STRETCH, $16,880 mcap, $26,572 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
   CA `7DyJbWLQTcE5f9K1KZH3YRz66cBQhV35rdSq2kJxpump`
 - 19:50Z F2F (DIP, $36,700 mcap, $1,870 5m vol): REJECT, 5m volume $1,870 is dead (<$2,000) (V1)  
@@ -92,27 +96,16 @@ Updated 2026-12-15T20:06:16Z (paper trading, never real money)
   CA `9qaj3NxuBaxCAvFg6PeJyhVwBdyn35fTx6z4bmSApump`
 - 19:30Z BI (DIP, $117,880 mcap, $2,461 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 19:29Z Jimmy (FINAL_STRETCH, $15,438 mcap, $3,586 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
-  CA `G79juUbtBn5RtKEMczWrZ3V6s5dPLHaZ61hvv3zp4HN5`
-- 19:17Z GRIPD (FINAL_STRETCH, $16,624 mcap, $32,537 5m vol): PASS at conviction 2, PASS: chasing spike. GRIPD is up 602% in 5 minutes at 12x its hourly pace, and it's a 5-minute-old launch with no catalyst. Blocker "chasing spike". (V1, V6)  
-  CA `CRNpZsMKmf4YkgZKp2Q2XNKBt6ba6XukFRpeDKNpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 5, dumped 49, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 5, dumped 49, flat 2, open 0 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 28, ran 3, dumped 25, flat 0, open 0 (saving losses: keep it)
-  - ran: ELON up to 2.12x  
-    CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
-  - ran: HAMX up to 1.52x  
-    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-  - ran: DYOR up to 1.55x  
-    CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
 - near the high / chasing: blocked 27, ran 4, dumped 21, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
@@ -120,6 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
+- too new / sniping: blocked 27, ran 3, dumped 24, flat 0, open 0 (saving losses: keep it)
+  - ran: ELON up to 2.12x  
+    CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
+  - ran: HAMX up to 1.52x  
+    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
+  - ran: DYOR up to 1.55x  
+    CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
 - flow below pace: blocked 26, ran 5, dumped 18, flat 3, open 0 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
@@ -127,21 +127,25 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- RugCheck danger: blocked 19, ran 3, dumped 13, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 4, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
-- falling knife (code): blocked 16, ran 2, dumped 12, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-- falling knife / no higher low: blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
+  - ran: ISO up to 1.66x  
+    CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
+- falling knife / no higher low: blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
+  - ran: FINU up to 1.57x  
+    CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
 - other: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
@@ -152,9 +156,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 11, ran 1, dumped 8, flat 2, open 0 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
-  - ran: BOX up to 1.74x  
-    CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
+- dev share over 1%: blocked 9, ran 1, dumped 6, flat 1, open 1 (saving losses: keep it)
+  - ran: PEARL up to 1.51x  
+    CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
 
 ## Daily review (2026-12-15, claude-opus-5-5)
 No bucket has a positive edge after costs. All 212 settled coins average -8.0% net on the simple plan, and the best bucket, MIGRATED (n=140), is still -6.7%. Before costs everything sits around zero: about +1.2% overall and +2.4% for MIGRATED. The estimated ~9.2% round trip on a $10 buy wipes that out. Per-coin outcomes swing about ±30%, so the standard error is roughly 2–2.5 points at n=140–212 and about 5 points at n=35. That makes "negative after costs" a fairly safe call for MIGRATED and for the sample overall. It doesn't prove that no edge exists anywhere, especially since duplicate coins shrink the real sample. The second question can't be answered: the routine model made zero would-buys, so there's nothing to compare against the coins it passed on. The coins it researched and passed on did no better on net than checklist failures (-7.2% vs -8.5%, which is noise). They did hit 2x far more often (23.3% vs 10.1%).
@@ -192,16 +196,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta in the movers is young PumpSwap and pump.fun launches with animal-pun and twin/number names: Squirrel (SpaceX Squirrel, $82k cap, $10k 5m, 85% buys), Frog Inu (FINU, $332k cap, +1348% 1h) and Two Xs (TWOX, $16k cap, $9.2k 5m, 59% buys). ZAZU ($70k cap, $68k 5m, under 3h old) is a churn outlier that needs a farm check before anyone reads it as organic (V13). The lane is fading in places: TwoIdiots (TWO) is down 99% on the hour with zero 5m volume, and Translan, The Real Finding Nemo (SMALLFRY, an animal name, -69%) and LUCI are bleeding, so this is a hours-long rotation, not a multi-day trend (V1, V5). The Trump dinner and gala headlines are news, not what's trading; none of the Trump names appear in the movers, so I'm not anchoring on them. Setups to research, not chase: Squirrel and TWOX, and only on a pullback that holds 5m volume with buyers stepping back in (V1). Treat Squirrel's 85% one-sided buy ratio as a bundle warning until holder and bundle checks clear. Discrepancy: the crawler summary lists TWO at $118k cap and $48k 5m, plus Looksmaxing, Riley Walz and Solence, none of which are in scan_movers; the scan says TWO is a $1k cap with $0 5m, so I'm using the scan and treating the rest as unverified.
+Meta from scan_movers: the trenches are running sub-2h-old pump.fun, PumpSwap and Meteora launches, with volume in three lanes. Rising: fresh people and cause names with live flow, Justice for Bella ($26.6k 5m, 55% buys, +692% 1h) and RPOW ($17.6k 5m, +1172% 1h, 0.1h old, buys near 50/50 so distribution is open). Holding but suspect: BLIZZARD (winter name, $8.7k 5m, 78% buys, one-sided, bundle warning). Fading: holiday names (Solana Claus -96%, Mega SantaHat $118 5m) and twin/number names (TWOX -70% 1h on $155 5m, TwoHolders $0 5m), so this is an hours-long rotation, not a multi-day trend. Setups to research, not chase: RPOW and Justice for Bella only on a pullback that holds 5m volume with buyers stepping back in; ZAZU needs a farm check first ($472k 1h volume on a $63k cap is churn). Crawler names (Squirrel, Frog Inu, TWOX at $16k) don't match scan_movers and stay unverified, Trump names aren't in the movers, and holder, dev and bundle checks run per coin at research time.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZAZU: $472,788 1h vol, $62,722 mcap, +176% 1h  
-  CA `7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC`
-- CLAUS: $248,624 1h vol, $1,736 mcap, -96% 1h  
+- 2CATS: $398,360 1h vol, $322,811 mcap, +315% 1h  
+  CA `AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump`
+- CLAUS: $173,315 1h vol, $1,700 mcap, -97% 1h  
   CA `8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump`
-- FINU: $102,082 1h vol, $194,522 mcap, -31% 1h  
-  CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- potato: $91,138 1h vol, $2,049 mcap, -93% 1h  
+- potato: $91,408 1h vol, $1,419 mcap, -95% 1h  
   CA `8Qs6dBPCw7EVcxXHpWJrNvUqYnMLfR4RivdWi3zFpump`
-- GRIPD: $62,802 1h vol, $1,825 mcap, -23% 1h  
-  CA `CRNpZsMKmf4YkgZKp2Q2XNKBt6ba6XukFRpeDKNpump`
+- BLIZZARD: $74,875 1h vol, $9,149 mcap, +129% 1h  
+  CA `7aeSwUKJc92tbiUEXvyuRtXdZQFpUDk1didBxkCrpump`
+- TWOX: $61,839 1h vol, $22,366 mcap, -70% 1h  
+  CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
