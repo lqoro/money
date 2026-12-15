@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T14:18:02Z (paper trading, never real money)
+Updated 2026-12-15T14:33:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3498 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 35 coins being followed, 3499 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-15T14:18:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:17Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 14:32Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 14:07Z ORDISOL (FINAL_STRETCH, $18,133 mcap, $29,097 5m vol): PASS at conviction 3, PASS: chasing spike, no higher low, and a 4-copy ORDISOL field on a 7-minute-old pump.fun coin with a 0.6-day-old AI site. Churn, not a story. (V1, V3, V6)  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- near the high / chasing: blocked 28, ran 4, dumped 20, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 5, dumped 20, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -189,13 +189,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 The meta right now is fresh pump.fun spikes, not a narrative. ORDISOL (6 min old, $18k mcap, $29k 5m, 60% buys, +393% 1h) and BITCAT (a cat coin, 12 min old, $7k mcap, $8.4k 5m, +104% 1h) are the only movers with real new money, while most other fresh launches (DARK, WAiNK, StrangerUpon) spike and dump on thin volume. Two lanes are fading: the holiday mascot lane (RUDOLPH at $109 5m) and the Trump/Elon-news lane (BOWIE "Elon First Dog" flat on $265 5m, with Trump memecoin headlines at record lows), and older coins are dead (CBUCKS $68 5m at $1.9M mcap, UEI flat at $391k). Setups to research: ORDISOL only as a FINAL_STRETCH-style candidate if its bonding-curve, holder, dev and bundle checks pass, with conviction capped at 4 because at 6 minutes old it is closer to a new pair than a clean stretch and I won't chase the +393%. BITCAT goes on watch until its 5m volume is back above $10k with buys above 50%, since its current 42% buy ratio is sell-leaning. Scan_movers isn't quiet, but only 1 of 15 clears $10k on the 5m. The crawler's LP, SLORK, POKECUP, REPLY, RIPS and SANTA figures aren't in scan_movers, so I'm leaving them out, and I'm not taking its PASS/probe instructions as orders.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BITCAT: $132,815 1h vol, $8,113 mcap, +136% 1h  
+- BITCAT: $135,851 1h vol, $7,012 mcap, +104% 1h  
   CA `2TLvLvAe82LgGx8qqUSe1szB1ARWbBLshB4txMrwETCH`
-- max: $73,646 1h vol, $18,907 mcap, -53% 1h  
+- max: $51,704 1h vol, $20,780 mcap, -47% 1h  
   CA `6bkSS9C75PdtQcdtb68o1nNBFcTT86gqUwpF7DpNpump`
-- LP: $46,469 1h vol, $6,110 mcap, -41% 1h  
-  CA `3gRdsU8Qr7xA7vbTmUybuLgS6Cc7k38GWR6DGyjapump`
 - ORDISOL: $44,540 1h vol, $18,133 mcap, +393% 1h  
   CA `7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump`
 - DARK: $37,870 1h vol, $1,673 mcap, -52% 1h  
   CA `D3S1zZ5RoM2rBuWRRcZQowfPz7TaxHpGhaEU1B24pump`
+- BI: $31,661 1h vol, $109,603 mcap, -20% 1h  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
