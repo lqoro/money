@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T05:11:31Z (paper trading, never real money)
+Updated 2026-12-15T05:26:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
-- Watch log: 79 coins being followed, 3393 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3397 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-15T05:11:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:10Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 05:25Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:20Z TWENIGHT (DIP, $132,994 mcap, $14,380 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - 05:07Z 2HEARTS (MIGRATED, $575,681 mcap, $25,340 5m vol): PASS at conviction 2, PASS: 2HEARTS is a 0.9h-old stranger-chat joke with 5m flow at 0.44x its hourly pace and no printed higher low. Blocker: "flow below pace" (V1, V6).  
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
 - 05:05Z BI (DIP, $92,386 mcap, $5,713 5m vol): REJECT, LP only 73% burned/locked (V2, V3, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-15T05:11:31Z (paper trading, never real money)
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
 - 04:20Z BI (DIP, $105,393 mcap, $4,957 5m vol): REJECT, LP only 73% burned/locked (V2, V3, V6)  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 04:16Z FRENS (MIGRATED, $146,887 mcap, $3,514 5m vol): REJECT, LP only 50% burned/locked (V2, V3, V6)  
-  CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 4, dumped 50, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 4, dumped 49, flat 2, open 2 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- flow below pace: blocked 26, ran 5, dumped 18, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 25, ran 5, dumped 17, flat 3, open 0 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
@@ -132,13 +132,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-- RugCheck danger: blocked 16, ran 3, dumped 9, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 2, dumped 9, flat 1, open 4 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
-  - ran: TWENIGHT up to 2.45x  
-    CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - falling knife / no higher low: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
@@ -193,11 +191,11 @@ Meta right now is fresh pump.fun joke and internet-lore names under about 2h old
 ## Moving most in its scans, last 30 min (1h volume)
 - 2HEARTS: $689,605 1h vol, $636,282 mcap, +734% 1h  
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
-- BASILISK: $519,224 1h vol, $294,165 mcap, +93% 1h  
-  CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
-- DOLLAR: $79,377 1h vol, $12,967 mcap, -79% 1h  
-  CA `FpmNqSwJUrY5TQiCQJ3MrfkzAoKh63TPyoZJ18BPpump`
+- TWENIGHT: $141,867 1h vol, $135,746 mcap, +39% 1h  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - BI: $64,722 1h vol, $90,349 mcap, -29% 1h  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- DOLLAR: $63,926 1h vol, $10,378 mcap, -82% 1h  
+  CA `FpmNqSwJUrY5TQiCQJ3MrfkzAoKh63TPyoZJ18BPpump`
 - FRENS: $58,615 1h vol, $149,008 mcap, +8% 1h  
   CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
