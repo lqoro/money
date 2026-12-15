@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T09:44:54Z (paper trading, never real money)
+Updated 2026-12-15T09:59:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 223 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3456 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 224 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3459 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T09:44:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:44Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 09:59Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:51Z CLANKER (MIGRATED, $384,193 mcap, $5,963 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
+- 09:47Z SNOWHEEL (MIGRATED, $35,767 mcap, $6,734 5m vol): PASS at conviction 3, PASS — the 5m candle is up 56% (chasing spike), 5m flow is 0.85x pace, one linked bundle holds 12%, and the website is 5 hours old. Snowball. (V1, V3, V6, V13)  
+  CA `5mk3EgAUndC1K6MnKe97YqKTr5tuefYAnadipsadpump`
 - 09:40Z BI (DIP, $105,592 mcap, $3,515 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - 09:38Z DYOR (FINAL_STRETCH, $11,776 mcap, $20,912 5m vol): PASS at conviction 3, PASS: DYOR is a 2-minute-old pump.fun launch with 0 buzz, no named narrative, and a 15.8% top-10 in a vamp field of 5 same-ticker coins. Blocker: too new / sniping. (V1, V3, V6)  
@@ -92,27 +96,30 @@ Updated 2026-12-15T09:44:54Z (paper trading, never real money)
   CA `H8K9LCgX4ziy8nqs6iYMq3HAYpnDzD6ni1qqW6uASTRA`
 - 08:13Z LUCI (MIGRATED, $76,107 mcap, $6,521 5m vol): PASS at conviction 3, PASS: chasing, 6.6% off the high inside the dead zone, $6.5k 5m, 23-copy vamp field, 0.4-day-old AI site. Blocker: "chasing". (V1, V6, V13)  
   CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
-- 08:08Z BI (DIP, $127,332 mcap, $2,713 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 07:56Z EMC (FINAL_STRETCH, $12,163 mcap, $2,709 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 46.2% of supply (>20%) (V17)  
-  CA `22dUDDD6nXsSKBPifdjbE1uDA8ErmA6UVLi5CuXaL4Ev`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 4, dumped 48, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 4, dumped 47, flat 3, open 0 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 32, ran 4, dumped 27, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
+- flow below pace: blocked 26, ran 5, dumped 18, flat 3, open 0 (saving losses: keep it)
+  - ran: SI-01 up to 2.16x  
+    CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
+  - ran: Snowloop up to 2.05x  
+    CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
+  - ran: BDOG up to 1.72x  
+    CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
 - near the high / chasing: blocked 25, ran 4, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
@@ -120,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- flow below pace: blocked 25, ran 5, dumped 16, flat 3, open 1 (saving losses: keep it)
-  - ran: SI-01 up to 2.16x  
-    CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-  - ran: Snowloop up to 2.05x  
-    CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
-  - ran: BDOG up to 1.72x  
-    CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
 - RugCheck danger: blocked 16, ran 2, dumped 11, flat 1, open 2 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- dev share over 1%: blocked 7, ran 0, dumped 4, flat 1, open 2 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 0, dumped 4, flat 2, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-14, claude-opus-5-5)
 Nothing shows a positive edge after costs yet. All 152 settled coins and every setup and stage have negative net results under the simple plan. Before costs the overall result is about +1% (-8.5% net plus 9.3% average cost), so this is a break-even coin flip that costs turn into a loss. That is the same story as the 22 real trades, where fees and slippage were $18.83 of the $25.79 lost. The overall loss is real: with outcomes spread from +50% to -20%, the rough 95% range is about -13% to -3% for all coins and about -14% to -1% for MIGRATED (n=103). FINAL_STRETCH (n=37) and DIP (n=12) are too small to call. The routine model made zero would-buys in 24 hours, so there is nothing to compare against what it passed on. Coins it passed on did -11.4% against -6.3% for coins that failed the checklist, so coins that cleared the checklist did no better than coins it rejected (the gap is within noise).
@@ -189,13 +189,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 Meta right now is small pump.fun launches with jokey or holiday names, not the Trump gala news, which shows up in none of the movers. The live themes are a winter/Christmas launch (SNOWHEEL: +746% in the hour, 75% buys, $13.4k 5m at $14k mcap, 0.2h old), tiny character-name launches (POCKET: 61% buys, +175%, $6.6k 5m; LUCI: 67% buys, +72%, $87k migrated, $6.7k 5m), and mood names (Euphoria: +227%, but only $1.3k 5m). Crude jokes and celebrity names are fading (BI and assface flat or down on $2.6k and $550 5m; EMC at $98 5m). The crawler's numbers for santa and ALLOD don't match scan_movers (scan shows santa at $582 5m and $9.4k mcap, not $5.6k and $34k), so I'm using the scan data. Research SNOWHEEL first: it's the only mover with real 5m volume and buy pressure on a fresh launch, but a burst that big in its first hour could be bundled, so bundle and top-10 checks decide it. My conviction is about 5, so at most a probe after those checks clear. POCKET and LUCI go on the list if their 5m clears $10k. Trencher is not calling this quiet; the movers are active, and most of the chart damage is on the -90% names.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- LUCI: $71,934 1h vol, $72,354 mcap, -43% 1h  
+- SNOWHEEL: $95,657 1h vol, $37,034 mcap, +70% 1h  
+  CA `5mk3EgAUndC1K6MnKe97YqKTr5tuefYAnadipsadpump`
+- LUCI: $69,689 1h vol, $73,702 mcap, -26% 1h  
   CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
 - BI: $41,454 1h vol, $107,231 mcap, -4% 1h  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- DYOR: $20,912 1h vol, $11,776 mcap, +175% 1h  
-  CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- CLANKER: $16,381 1h vol, $347,026 mcap, +30% 1h  
+- RIPS: $23,178 1h vol, $9,096 mcap, +111% 1h  
+  CA `Byaa1S6qqD4x1BW9arnZS7L6pxe5Gwp7MyWxKpGUrips`
+- CLANKER: $21,561 1h vol, $383,393 mcap, +43% 1h  
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- santa: $14,704 1h vol, $14,789 mcap, +146% 1h  
-  CA `CJvqWtBHX3N3esPCLy5GJv1Q3rGmvFqYG9Xaxjvypump`
