@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T09:14:33Z (paper trading, never real money)
+Updated 2026-12-15T09:29:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 223 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3450 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 51 coins being followed, 3452 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-15T09:14:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:14Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 09:28Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 09:01Z SNOWHEEL (FINAL_STRETCH, $13,758 mcap, $15,864 5m vol): PASS at conviction 2, PASS: chasing spike, 12 minutes old and up 710% on the hour, 24.8% top 10 with an 11.4% bundle cluster, and a site that calls itself "pre-launch SIM" (blocker: chasing spike). Farm until proven otherwise. (V1, V6, V13)  
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 31, ran 4, dumped 26, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 31, ran 4, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
@@ -189,13 +189,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 Meta right now is small pump.fun launches with jokey or holiday names, not the Trump gala news, which shows up in none of the movers. The live themes are a winter/Christmas launch (SNOWHEEL: +746% in the hour, 75% buys, $13.4k 5m at $14k mcap, 0.2h old), tiny character-name launches (POCKET: 61% buys, +175%, $6.6k 5m; LUCI: 67% buys, +72%, $87k migrated, $6.7k 5m), and mood names (Euphoria: +227%, but only $1.3k 5m). Crude jokes and celebrity names are fading (BI and assface flat or down on $2.6k and $550 5m; EMC at $98 5m). The crawler's numbers for santa and ALLOD don't match scan_movers (scan shows santa at $582 5m and $9.4k mcap, not $5.6k and $34k), so I'm using the scan data. Research SNOWHEEL first: it's the only mover with real 5m volume and buy pressure on a fresh launch, but a burst that big in its first hour could be bundled, so bundle and top-10 checks decide it. My conviction is about 5, so at most a probe after those checks clear. POCKET and LUCI go on the list if their 5m clears $10k. Trencher is not calling this quiet; the movers are active, and most of the chart damage is on the -90% names.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- LUCI: $80,320 1h vol, $87,716 mcap, +72% 1h  
-  CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
 - SNOWHEEL: $50,448 1h vol, $14,379 mcap, +746% 1h  
   CA `5mk3EgAUndC1K6MnKe97YqKTr5tuefYAnadipsadpump`
-- BI: $43,825 1h vol, $117,430 mcap, -7% 1h  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- ASTRA: $35,699 1h vol, $1,708 mcap, -84% 1h  
+- ASTRA: $18,494 1h vol, $1,656 mcap, -86% 1h  
   CA `H8K9LCgX4ziy8nqs6iYMq3HAYpnDzD6ni1qqW6uASTRA`
-- santa: $12,302 1h vol, $18,597 mcap, +154% 1h  
+- assface: $12,506 1h vol, $9,163 mcap, -45% 1h  
+  CA `7VdRBsP9RpjMRVTkpDiDSwY23SbffCP6osjrtUZqpump`
+- santa: $11,676 1h vol, $13,913 mcap, +105% 1h  
   CA `CJvqWtBHX3N3esPCLy5GJv1Q3rGmvFqYG9Xaxjvypump`
+- META: $11,223 1h vol, $6,446 mcap, +81% 1h  
+  CA `AoYByW1Xe2p1ybgnrCwDts44BBAWjR1Zk1eYQ8i6pump`
