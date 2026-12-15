@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T10:30:14Z (paper trading, never real money)
+Updated 2026-12-15T10:45:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3466 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 47 coins being followed, 3467 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-15T10:30:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:29Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 10:44Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:37Z CLANKER (MIGRATED, $510,529 mcap, $21,366 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 - 10:26Z RIPS (FINAL_STRETCH, $13,547 mcap, $5,910 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
   CA `Byaa1S6qqD4x1BW9arnZS7L6pxe5Gwp7MyWxKpGUrips`
 - 10:26Z BI (DIP, $113,729 mcap, $8,398 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-15T10:30:14Z (paper trading, never real money)
   CA `5mk3EgAUndC1K6MnKe97YqKTr5tuefYAnadipsadpump`
 - 09:40Z BI (DIP, $105,592 mcap, $3,515 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 09:38Z DYOR (FINAL_STRETCH, $11,776 mcap, $20,912 5m vol): PASS at conviction 3, PASS: DYOR is a 2-minute-old pump.fun launch with 0 buzz, no named narrative, and a 15.8% top-10 in a vamp field of 5 same-ticker coins. Blocker: too new / sniping. (V1, V3, V6)  
-  CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 32, ran 5, dumped 26, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
-- near the high / chasing: blocked 25, ran 4, dumped 18, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 4, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -189,13 +189,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 The movers are not quiet. The live meta is fresh pump.fun launches with buy-heavy 5-minute flow (DYOR, SNOWHEEL, RIPS), with a winter/holiday layer (SNOWHEEL, santa) and short jokey names, while crude and celebrity names fade (BI, LUCI, Euphoria at -80% with zero 5m volume) and the Trump gala news appears in none of the movers, so I'm not anchoring on it. The best-looking setup is DYOR ($20.9k 5m, 67% buys, $11.8k mcap), the only mover over the $10k 5m bar, but it is age zero, which is a brand-new pair we don't snipe, so it goes on the watch list until it has aged and held, then gets holder and bundle checks. SNOWHEEL ($6.9k 5m, 89% buys, $37k mcap) and RIPS ($4.6k 5m, 66% buys) are under the $10k bar, so they're watch-only, and SNOWHEEL is at most a conviction-5 probe after its checks clear. The crawler's SNOWHEEL numbers ($13.4k 5m, +746%) don't match scan_movers, so I'm using the scan data; META's 100% buy ratio sits on $4 of 5m volume and is noise. If any of these get a probe: initials at 2x, stop at -30%, and out if 5m volume falls to half its hourly pace.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- CLANKER: $63,264 1h vol, $579,557 mcap, +68% 1h  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
+- DYOR: $59,264 1h vol, $9,759 mcap, -54% 1h  
+  CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
 - BI: $58,736 1h vol, $115,449 mcap, +7% 1h  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- DYOR: $54,233 1h vol, $8,184 mcap, -62% 1h  
-  CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
 - RIPS: $49,785 1h vol, $13,990 mcap, +224% 1h  
   CA `Byaa1S6qqD4x1BW9arnZS7L6pxe5Gwp7MyWxKpGUrips`
 - Bluvvy: $48,284 1h vol, $83,658 mcap, +129% 1h  
   CA `9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump`
-- LUCI: $39,279 1h vol, $103,739 mcap, +16% 1h  
-  CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
