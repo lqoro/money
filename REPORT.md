@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T21:51:58Z (paper trading, never real money)
+Updated 2026-12-15T22:07:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3546 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 3549 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-15T21:51:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:51Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 22:06Z: 9 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:01Z ODALL (MIGRATED, $571,026 mcap, $4,530 5m vol): REJECT, RugCheck danger: Single holder ownership 44.12%  
+  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
+- 21:58Z VADER (MIGRATED, $71,479 mcap, $12,062 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 84.6% of supply (>20%) (V17)  
+  CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
+- 21:56Z TWOPAD (FINAL_STRETCH, $11,793 mcap, $3,392 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
+  CA `HkahWqk5M8n5rHrZxcpBdDbRvu56UB3eduZXpWSVbMSb`
 - 21:49Z DMR (MIGRATED, $83,594 mcap, $34,214 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump`
 - 21:39Z LC (MIGRATED, $526,578 mcap, $2,473 5m vol): REJECT, Top 10 hold 31.5% ex-pool (>25%) (V13)  
@@ -90,29 +96,16 @@ Updated 2026-12-15T21:51:58Z (paper trading, never real money)
   CA `Ear4Ru9CpxcdiyQZq6Ggq7f9NKzEgnQJjuioR683pump`
 - 21:21Z Jesus (MIGRATED, $221,111 mcap, $7,156 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 46.1% of supply (>20%) (V17)  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- 21:15Z ODALL (MIGRATED, $629,376 mcap, $119,814 5m vol): REJECT, RugCheck danger: Single holder ownership 42.39%  
-  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
-- 21:03Z 2CATS (DIP, $166,331 mcap, $11,343 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.23x the hour's pace, under 0.6x)  
-  CA `AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump`
-- 21:03Z DMR (MIGRATED, $50,541 mcap, $31,160 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 96.6% of supply (>20%) (V17)  
-  CA `HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 5, dumped 48, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 5, dumped 49, flat 2, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 28, ran 3, dumped 24, flat 0, open 1 (saving losses: keep it)
-  - ran: ELON up to 2.12x  
-    CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
-  - ran: HAMX up to 1.52x  
-    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-  - ran: DYOR up to 1.55x  
-    CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
 - flow below pace: blocked 27, ran 5, dumped 18, flat 3, open 1 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
@@ -120,6 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
+- too new / sniping: blocked 27, ran 3, dumped 23, flat 0, open 1 (saving losses: keep it)
+  - ran: ELON up to 2.12x  
+    CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
+  - ran: HAMX up to 1.52x  
+    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
+  - ran: DYOR up to 1.55x  
+    CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
 - near the high / chasing: blocked 26, ran 4, dumped 20, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- RugCheck danger: blocked 19, ran 4, dumped 14, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 4, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -146,6 +146,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
+- bundles over the line: blocked 14, ran 1, dumped 8, flat 2, open 3 (saving losses: keep it)
+  - ran: ZERGING up to 1.53x  
+    CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 - other: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
@@ -153,9 +156,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
-- bundles over the line: blocked 13, ran 1, dumped 8, flat 2, open 2 (saving losses: keep it)
-  - ran: ZERGING up to 1.53x  
-    CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 - dev share over 1%: blocked 8, ran 2, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: PEARL up to 1.51x  
     CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
@@ -203,11 +203,11 @@ Meta: the trenches are trading sub-2h-old pump.fun and PumpSwap launches in two 
 ## Moving most in its scans, last 30 min (1h volume)
 - DMR: $1,116,314 1h vol, $1,212,568 mcap, +36% 1h  
   CA `63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump`
-- PUMPGO: $419,170 1h vol, $153,605 mcap, +176% 1h  
-  CA `HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump`
+- ODALL: $671,607 1h vol, $571,026 mcap, +2318% 1h  
+  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
 - DMR: $387,961 1h vol, $92,476 mcap, +298% 1h  
   CA `HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump`
 - MM: $142,726 1h vol, $80,107 mcap, +52% 1h  
   CA `5VEM89VrzM4w9hsv6ZNszbp99tZCDx7JzxQ5StQMpump`
-- CATEMAS: $62,320 1h vol, $8,885 mcap, -65% 1h  
-  CA `CBLqYDkWJdDtD1TiUrCovWNWQdNrr39WMVgey6BJpump`
+- VADER: $88,854 1h vol, $71,479 mcap, +204% 1h  
+  CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
