@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T08:43:42Z (paper trading, never real money)
+Updated 2026-12-15T08:59:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 222 routine calls and 0 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 3444 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 223 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3448 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-15T08:43:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:42Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 08:58Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 08:58Z LUCI (MIGRATED, $94,521 mcap, $4,919 5m vol): PASS at conviction 2, PASS. 5m flow is under the hourly pace, the theme has 0.12x pace behind it, and it's a 0.4-day-old AI "virtual artist" site in a 21-copy vamp field. Blocker: flow below pace. (V1, V3, V6)  
+  CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
+- 08:54Z BI (DIP, $116,121 mcap, $2,461 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- 08:45Z CLANKER (MIGRATED, $268,679 mcap, $4,056 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 - 08:27Z ASTRA (FINAL_STRETCH, $15,857 mcap, $3,306 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
   CA `H8K9LCgX4ziy8nqs6iYMq3HAYpnDzD6ni1qqW6uASTRA`
 - 08:13Z LUCI (MIGRATED, $76,107 mcap, $6,521 5m vol): PASS at conviction 3, PASS: chasing, 6.6% off the high inside the dead zone, $6.5k 5m, 23-copy vamp field, 0.4-day-old AI site. Blocker: "chasing". (V1, V6, V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-15T08:43:42Z (paper trading, never real money)
   CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
 - 07:24Z 2HEARTS (MIGRATED, $197,202 mcap, $5,530 5m vol): PASS at conviction 2, PASS: falling knife. 74% off the high, 5m flow at 0.46x pace, no printed higher low, thin chat-site story with six copies of the ticker. (V1, V6)  
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
-- 07:23Z BI (DIP, $107,216 mcap, $2,699 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 07:18Z illusion (DIP, $1,103,061 mcap, $69,800 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 41.1% of supply (>20%) (V17)  
-  CA `HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump`
-- 07:10Z EMC (FINAL_STRETCH, $16,709 mcap, $18,537 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 31.8% of supply (>20%) (V17)  
-  CA `22dUDDD6nXsSKBPifdjbE1uDA8ErmA6UVLi5CuXaL4Ev`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,26 +113,26 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- near the high / chasing: blocked 27, ran 4, dumped 20, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 4, dumped 20, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- flow below pace: blocked 24, ran 5, dumped 16, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 25, ran 5, dumped 16, flat 3, open 1 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- RugCheck danger: blocked 16, ran 2, dumped 11, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 2, dumped 11, flat 1, open 2 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
-- falling knife (code): blocked 14, ran 2, dumped 10, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
@@ -189,12 +189,12 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 Meta: holiday/Christmas and fresh-launch jokes carry the flow, not AI. Christmas is about 10 days out, and metas front-run the holiday (V5). "santa" (just a chill santa, 0.2h old, $34k mcap, $5.6k 5m, 63% buys, +48% 1h) is the cleanest candidate to research, and ALLOD (0h, $8k mcap, $14.3k 5m, 69% buys) is the only coin in the movers clearing $10k 5m, but its 5m volume equals its whole 1h volume, so the launch burst may be bundled; research it and pass if bundles or top 10 fail. Claude is not a setup: scan_movers shows $194 5m and $20k mcap, not the $30k 5m and $61k mcap the crawler reported, and launchonclaude.fun borrows a real AI brand (vamp/impersonation risk, V1/V3). Fading: PACKMON -91%, EMOJIE -62%, KMS -47%, TWENIGHT -31% on the hour, so the crude-joke and feelings names are cooling; EMC (ElonMuskCoin, $2.7k 5m, 59% buys) is watch-only because a celebrity name doesn't guarantee a run (V1).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- illusion: $152,843 1h vol, $1,313 mcap, -100% 1h  
-  CA `HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump`
-- 2HEARTS: $114,722 1h vol, $1,245 mcap, -99% 1h  
+- LUCI: $80,320 1h vol, $87,716 mcap, +72% 1h  
+  CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
+- 2HEARTS: $50,046 1h vol, $1,208 mcap, -99% 1h  
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
-- santa: $57,769 1h vol, $4,989 mcap, -75% 1h  
-  CA `CJvqWtBHX3N3esPCLy5GJv1Q3rGmvFqYG9Xaxjvypump`
+- BI: $43,825 1h vol, $117,430 mcap, -7% 1h  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - POCKET: $39,224 1h vol, $9,428 mcap, +175% 1h  
   CA `7z7yAp1ygX9HgW932mvA5g5nxvc8Am6NQ9WDcHZXpump`
 - TWENIGHT: $34,680 1h vol, $1,542 mcap, -98% 1h  
