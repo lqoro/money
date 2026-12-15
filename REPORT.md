@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T18:19:48Z (paper trading, never real money)
+Updated 2026-12-15T18:34:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 231 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3525 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3526 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-15T18:19:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:18Z: 3 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 18:33Z: 9 coins, 7 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 18:33Z Looksmaxing (DIP, $171,079 mcap, $2,753 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.09x the hour's pace, under 0.6x)  
+  CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
+- 18:27Z ISO (DIP, $91,359 mcap, $8,106 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
+  CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
+- 18:26Z HACK (MIGRATED, $184,391 mcap, $3,212 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `WCv2LGZ7ySWhsEUuVzRzDQrN5qB1WaPZg4KLXRhHACK`
+- 18:23Z TWOX (MIGRATED, $41,119 mcap, $30,168 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
+  CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
 - 18:13Z FINU (MIGRATED, $103,410 mcap, $16,721 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
 - 18:12Z TWO (MIGRATED, $109,867 mcap, $70,726 5m vol): REJECT, Top 10 hold 46.7% ex-pool (>25%) (V13)  
@@ -88,25 +96,17 @@ Updated 2026-12-15T18:19:48Z (paper trading, never real money)
   CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
 - 17:59Z ZOGE (MIGRATED, $1,737,372 mcap, $2,058 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
   CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
-- 17:57Z LUCI (MIGRATED, $30,458 mcap, $28,329 5m vol): PASS at conviction 3, PASS: chasing spike, 5% off a 10-minute-old high, no printed higher low. The 22-copy LUCI theme is a vamp field, and the AI-artist LARP check is unverified. (V1, V6)  
-  CA `FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump`
-- 17:51Z BI (DIP, $114,622 mcap, $2,445 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 17:48Z Looksmaxing (MIGRATED, $236,673 mcap, $86,069 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
-- 17:42Z ISO (DIP, $75,383 mcap, $38,602 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
-  CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 4, dumped 48, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 5, dumped 49, flat 2, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 31, ran 3, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 30, ran 3, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
   - ran: HAMX up to 1.52x  
@@ -127,13 +127,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- RugCheck danger: blocked 22, ran 3, dumped 15, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 5, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
-  - ran: PUMPC up to 1.52x  
-    CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
+  - ran: BI up to 1.67x  
+    CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- falling knife (code): blocked 15, ran 2, dumped 11, flat 0, open 2 (saving losses: keep it)
+  - ran: BROK up to 2.06x  
+    CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+  - ran: BERD up to 2.01x  
+    CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
 - other: blocked 14, ran 2, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
@@ -142,11 +147,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
-- falling knife (code): blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
-  - ran: BROK up to 2.06x  
-    CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-  - ran: BERD up to 2.01x  
-    CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
 - bundles over the line: blocked 11, ran 1, dumped 8, flat 2, open 0 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
@@ -193,13 +193,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta right now is young PumpSwap launches built on number-and-twin jokes and animal/meme-pun names. TWO (TwoIdiots, $118k cap, $48.5k 5m, 80% buys, 0.3h old), TWOX (Two Xs) and Looksmaxing ($227k cap, $87k 5m, 65% buys, +890% 1h) are all under two hours old, and Squirrel (SpaceX Squirrel, 86% buys) and Frog Inu (FINU, 85% buys) show the animal lane running alongside them. Fading: Solence (-78% 1h, 46% buys), Riley Walz (-38%, 5m volume under $1k) and BI at 18h old with $2.5k 5m. Setups to research, not chase: TWO and Looksmaxing only on a pullback that holds 5m volume with buyers stepping back in, and Squirrel only if its 86% buy ratio survives a holder and bundle check, since that much one-sided buying is also what bundles look like. The crawler's other names (TwoBeats, Two Moon, Reflect, HODL) are not in the movers list, so I haven't verified them here. Holder, dev and bundle checks run on each coin before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- XCAT: $325,611 1h vol, $92,159 mcap, +35% 1h  
-  CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
+- Looksmaxing: $374,341 1h vol, $167,215 mcap, -12% 1h  
+  CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
 - Squirrel: $250,450 1h vol, $131,586 mcap, +139% 1h  
   CA `3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump`
-- SMALLFRY: $247,808 1h vol, $35,078 mcap, +47% 1h  
-  CA `95vCj6Yke2qWogABgFWvPbnAxEn52tTGLydf5Noyo53a`
 - TWO: $233,726 1h vol, $118,309 mcap, +105% 1h  
   CA `47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump`
-- LUCI: $81,937 1h vol, $30,458 mcap, +32% 1h  
-  CA `FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump`
+- ISO: $189,641 1h vol, $93,034 mcap, -32% 1h  
+  CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
+- SMALLFRY: $106,314 1h vol, $13,709 mcap, -80% 1h  
+  CA `95vCj6Yke2qWogABgFWvPbnAxEn52tTGLydf5Noyo53a`
