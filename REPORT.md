@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T15:03:29Z (paper trading, never real money)
+Updated 2026-12-15T15:18:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3503 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
+- Watch log: 37 coins being followed, 3503 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T15:03:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:03Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 15:18Z: 4 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 15:18Z PUMPC (DIP, $100,492 mcap, $36,079 5m vol): REJECT, RugCheck danger: Single holder ownership 48.27%  
+  CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
+- 15:14Z Looksmaxing (MIGRATED, $31,556 mcap, $52,165 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
+  CA `HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43`
 - 14:52Z CLANKER (DIP, $304,424 mcap, $2,277 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 - 14:45Z Tommie (FINAL_STRETCH, $16,445 mcap, $8,275 5m vol): PASS at conviction 3, PASS: 16-minute-old pump.fun copy that went +751% in an hour, 1 of 19 same-ticker copies, top 10 at 24.3%, no catalyst. Blocker "split crowd" plus "too new / sniping" (V1, V3, V6).  
@@ -92,21 +96,17 @@ Updated 2026-12-15T15:03:29Z (paper trading, never real money)
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - 13:26Z CLANKER (MIGRATED, $382,757 mcap, $2,220 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- 13:23Z LP (FINAL_STRETCH, $14,883 mcap, $4,518 5m vol): PASS at conviction 3, PASS: dead story in a 27-copy vamp field, top 10 at 23.5%, and the +844% hour already printed. Blocker: "no narrative". (V1, V3, V6)  
-  CA `3gRdsU8Qr7xA7vbTmUybuLgS6Cc7k38GWR6DGyjapump`
-- 13:09Z max (MIGRATED, $35,531 mcap, $7,361 5m vol): PASS at conviction 2, PASS: "max" is a copy in a 19-coin field, not the leader, and it's up 85% on 5m right at its high. Blockers: chasing spike, not the leader, no higher low, 5m flow under $10k (V1, V6).  
-  CA `6bkSS9C75PdtQcdtb68o1nNBFcTT86gqUwpF7DpNpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 4, dumped 46, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 4, dumped 46, flat 2, open 2 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 32, ran 4, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 31, ran 4, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
   - ran: ELON up to 2.12x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- RugCheck danger: blocked 15, ran 2, dumped 11, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 2, dumped 11, flat 2, open 1 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -188,16 +188,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta right now is fresh pump.fun spikes, not a narrative. ORDISOL (6 min old, $18k mcap, $29k 5m, 60% buys, +393% 1h) and BITCAT (a cat coin, 12 min old, $7k mcap, $8.4k 5m, +104% 1h) are the only movers with real new money, while most other fresh launches (DARK, WAiNK, StrangerUpon) spike and dump on thin volume. Two lanes are fading: the holiday mascot lane (RUDOLPH at $109 5m) and the Trump/Elon-news lane (BOWIE "Elon First Dog" flat on $265 5m, with Trump memecoin headlines at record lows), and older coins are dead (CBUCKS $68 5m at $1.9M mcap, UEI flat at $391k). Setups to research: ORDISOL only as a FINAL_STRETCH-style candidate if its bonding-curve, holder, dev and bundle checks pass, with conviction capped at 4 because at 6 minutes old it is closer to a new pair than a clean stretch and I won't chase the +393%. BITCAT goes on watch until its 5m volume is back above $10k with buys above 50%, since its current 42% buy ratio is sell-leaning. Scan_movers isn't quiet, but only 1 of 15 clears $10k on the 5m. The crawler's LP, SLORK, POKECUP, REPLY, RIPS and SANTA figures aren't in scan_movers, so I'm leaving them out, and I'm not taking its PASS/probe instructions as orders.
+Meta: animal coins on fresh pump.fun launches are the only lane with real volume and buyers in scan_movers, not a news narrative. charlie ("last pup standing", about 12 min old, $10k mcap, $17k 5m) and Tommie ("Punch Cat", about 18 min, $14k mcap, $8.6k 5m, 59% buys) lead, and Tommie is a riff on the older PUNCH token ($50k, 102h old, $896 5m), so find the original before anything else. Sorex miipuvuchi appears under two CAs (one $8k mcap with $4k 5m and 68% buys, one with $498 5m), a vamp pattern: wait for the copy that breaks out and don't buy both. Fading: holiday mascot RUDOLPH ($98 5m), cat coin BITCAT ($85 5m, 50% buys), and the Trump-news lane doesn't appear in the movers at all. Setups to research, not buys yet: charlie and Tommie on the new-launch side, and UEI ($552k mcap, 68h old, $13k 5m, 63% buys) on the MIGRATED side, where +43% in 1h means no chase. Crawler correction: only 2 of 15 movers clear $10k on 5m (charlie and UEI), not 1, and its ORDISOL and BITCAT figures don't match scan_movers (ORDISOL $868 5m, BITCAT $85), so I'm working from scan_movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- UEI: $90,875 1h vol, $551,855 mcap, +43% 1h  
-  CA `KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump`
-- Miipʉvʉchi: $53,703 1h vol, $8,060 mcap, +280% 1h  
-  CA `EUypfCsHHLSLgAseAfBZuP3bV1aiR4CQFvnpivQEGvAu`
-- ORDISOL: $52,445 1h vol, $41,561 mcap, +98% 1h  
-  CA `7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump`
-- charlie: $51,804 1h vol, $10,265 mcap, +359% 1h  
+- charlie: $62,298 1h vol, $3,589 mcap, +60% 1h  
   CA `8bxnS2TExJ2tVB1bzDBfSEFxEER8cvYHtbNePmqipump`
-- Tommie: $42,416 1h vol, $14,463 mcap, +648% 1h  
-  CA `3zR3LEHuWJiGvxHRmqKN838gDks9x7AdYNQeYAzqpump`
+- Miipʉvʉchi: $58,276 1h vol, $2,740 mcap, +29% 1h  
+  CA `EUypfCsHHLSLgAseAfBZuP3bV1aiR4CQFvnpivQEGvAu`
+- PUMPC: $56,699 1h vol, $100,283 mcap, +337% 1h  
+  CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
+- Looksmaxing: $52,165 1h vol, $31,556 mcap, +37% 1h  
+  CA `HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43`
+- ORDISOL: $37,166 1h vol, $41,849 mcap, +89% 1h  
+  CA `7xh2su9VC4znwnLSk6KzAocUs9uedVZRU8gJwusJpump`
