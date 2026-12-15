@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T19:51:03Z (paper trading, never real money)
+Updated 2026-12-15T20:06:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3532 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3533 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-15T19:51:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:49Z: 7 coins, 7 with pairs, 2 passed the market filters, 2 researched
+- 20:05Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 20:05Z 벨라 (FINAL_STRETCH, $16,880 mcap, $26,572 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
+  CA `7DyJbWLQTcE5f9K1KZH3YRz66cBQhV35rdSq2kJxpump`
 - 19:50Z F2F (DIP, $36,700 mcap, $1,870 5m vol): REJECT, 5m volume $1,870 is dead (<$2,000) (V1)  
   CA `9nnQQJ37VpHzbNpJCq2D37wF3sPkio2PkrS5fuxNpump`
 - 19:50Z ZAZU (DIP, $62,682 mcap, $8,143 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
@@ -94,8 +96,6 @@ Updated 2026-12-15T19:51:03Z (paper trading, never real money)
   CA `G79juUbtBn5RtKEMczWrZ3V6s5dPLHaZ61hvv3zp4HN5`
 - 19:17Z GRIPD (FINAL_STRETCH, $16,624 mcap, $32,537 5m vol): PASS at conviction 2, PASS: chasing spike. GRIPD is up 602% in 5 minutes at 12x its hourly pace, and it's a 5-minute-old launch with no catalyst. Blocker "chasing spike". (V1, V6)  
   CA `CRNpZsMKmf4YkgZKp2Q2XNKBt6ba6XukFRpeDKNpump`
-- 19:05Z ZAZU (MIGRATED, $76,036 mcap, $65,969 5m vol): PASS at conviction 2, PASS — chasing spike: 5m up 27% on 5x hourly pace, nine minutes old, in a 24-copy zazu field with no printed higher low. Not a pullback (V1, V6).  
-  CA `7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 29, ran 3, dumped 26, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 28, ran 3, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
   - ran: HAMX up to 1.52x  
@@ -197,11 +197,11 @@ The meta in the movers is young PumpSwap and pump.fun launches with animal-pun a
 ## Moving most in its scans, last 30 min (1h volume)
 - ZAZU: $472,788 1h vol, $62,722 mcap, +176% 1h  
   CA `7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC`
-- CLAUS: $248,364 1h vol, $2,098 mcap, -96% 1h  
+- CLAUS: $248,624 1h vol, $1,736 mcap, -96% 1h  
   CA `8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump`
-- TWOX: $119,298 1h vol, $22,096 mcap, -82% 1h  
-  CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
 - FINU: $102,082 1h vol, $194,522 mcap, -31% 1h  
   CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- potato: $89,502 1h vol, $3,781 mcap, -87% 1h  
+- potato: $91,138 1h vol, $2,049 mcap, -93% 1h  
   CA `8Qs6dBPCw7EVcxXHpWJrNvUqYnMLfR4RivdWi3zFpump`
+- GRIPD: $62,802 1h vol, $1,825 mcap, -23% 1h  
+  CA `CRNpZsMKmf4YkgZKp2Q2XNKBt6ba6XukFRpeDKNpump`
