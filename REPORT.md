@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T17:49:33Z (paper trading, never real money)
+Updated 2026-12-15T18:04:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3520 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3522 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-15T17:49:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:48Z: 6 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 18:03Z: 3 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:00Z XCAT (MIGRATED, $91,738 mcap, $52,078 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
+- 17:59Z ZOGE (MIGRATED, $1,737,372 mcap, $2,058 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
+  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
+- 17:57Z LUCI (MIGRATED, $30,458 mcap, $28,329 5m vol): PASS at conviction 3, PASS: chasing spike, 5% off a 10-minute-old high, no printed higher low. The 22-copy LUCI theme is a vamp field, and the AI-artist LARP check is unverified. (V1, V6)  
+  CA `FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump`
+- 17:51Z BI (DIP, $114,622 mcap, $2,445 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - 17:48Z Looksmaxing (MIGRATED, $236,673 mcap, $86,069 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
 - 17:42Z ISO (DIP, $75,383 mcap, $38,602 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
@@ -88,18 +96,10 @@ Updated 2026-12-15T17:49:33Z (paper trading, never real money)
   CA `WCv2LGZ7ySWhsEUuVzRzDQrN5qB1WaPZg4KLXRhHACK`
 - 17:20Z PUNT (FINAL_STRETCH, $11,914 mcap, $10,003 5m vol): PASS at conviction 3, PASS — 10 minutes old, up 662% on the hour and already -17% on the 5m, with 202 buys against 200 sells. No printed higher low and no story behind it. Blocker: "too new" / "flow below pace" on buy share. (V1, V6)  
   CA `AEsHsQEssWWjgCzdHXqGfbDcDtF56N8LzbvCKMdfpump`
-- 17:15Z XCAT (MIGRATED, $54,285 mcap, $7,730 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
-- 17:04Z 2MOON (MIGRATED, $141,997 mcap, $29,923 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `HbES1BS1i5kdMsPEvczVs2d4QJFiWbPpC2tDAYRgpump`
-- 17:03Z Looksmaxing (MIGRATED, $78,421 mcap, $13,259 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
-- 16:50Z Lucy (FINAL_STRETCH, $15,483 mcap, $1,930 5m vol): REJECT, 5m volume $1,930 is dead (<$2,000) (V1)  
-  CA `LGmXVAFcytgjJ8nddxJ6cxwcgHuwENTBrQJJj1Gpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 4, dumped 49, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 4, dumped 48, flat 2, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 27, ran 4, dumped 21, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 5, dumped 21, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- RugCheck danger: blocked 21, ran 3, dumped 14, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 3, dumped 15, flat 1, open 2 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -142,16 +142,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-- other: blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
+- other: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- bundles over the line: blocked 11, ran 2, dumped 7, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-  - ran: XCAT up to 1.93x  
-    CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
 - thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
@@ -197,11 +195,11 @@ Meta right now is very young pump.fun and PumpSwap launches with joke or generic
 ## Moving most in its scans, last 30 min (1h volume)
 - Looksmaxing: $598,493 1h vol, $227,232 mcap, +890% 1h  
   CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
+- XCAT: $325,611 1h vol, $92,159 mcap, +35% 1h  
+  CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
 - ISO: $204,168 1h vol, $82,079 mcap, +527% 1h  
   CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- SMALLFRY: $149,853 1h vol, $54,117 mcap, +142% 1h  
-  CA `95vCj6Yke2qWogABgFWvPbnAxEn52tTGLydf5Noyo53a`
-- Solence: $89,773 1h vol, $8,752 mcap, -65% 1h  
+- LUCI: $81,937 1h vol, $30,458 mcap, +32% 1h  
+  CA `FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump`
+- Solence: $56,003 1h vol, $5,413 mcap, -84% 1h  
   CA `4Z9Acs7Npe1rbwsRnemsviAJ8DKw6Jo5fq1d5Kf1pump`
-- PUNT: $40,669 1h vol, $11,464 mcap, +633% 1h  
-  CA `AEsHsQEssWWjgCzdHXqGfbDcDtF56N8LzbvCKMdfpump`
