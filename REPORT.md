@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T00:53:53Z (paper trading, never real money)
+Updated 2026-12-15T01:09:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 248 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3347 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 73 coins being followed, 3350 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-15T00:53:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:52Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 01:08Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:07Z HAMX (MIGRATED, $230,061 mcap, $6,235 5m vol): PASS at conviction 3, PASS — first resistance is 1.13x away, entry sits 16% above the higher low, and 5m flow is one-sided (99% buys, 16 sells) on $6k in a 22-copy Cupsey field running at 0.12x pace. Blocker: "target too close" (V1, V6, V13).  
+  CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
+- 01:00Z rayray (no setup, $29,154 mcap, $4,777 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `3sU4JXz62GUgrFD42qwdCZdYAWTxPc3xWedp99btpump`
+- 00:59Z BERD (MIGRATED, $34,047 mcap, $20,024 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
+  CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
+- 00:57Z CLANKER (MIGRATED, $263,950 mcap, $2,852 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
+- 00:54Z BITMAS (FINAL_STRETCH, $16,091 mcap, $40,944 5m vol): PASS at conviction 2, PASS — 5m just went +580% on a 6-minute-old pump.fun coin with a 2.4-hour-old website, no X, and the CA isn't on its own site. Chasing a burst with a shared ticker (V1, V3, V6, V13).  
+  CA `EC1JBUjqj8YwDC5NvU3QabSYYC8DekrgCmvaNzKDpump`
 - 00:42Z WEIGHTS (MIGRATED, $131,589 mcap, $2,488 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 86.1% of supply (>20%) (V17)  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - 00:39Z Hamsey (MIGRATED, $191,174 mcap, $11,340 5m vol): PASS at conviction 3, PASS: flow at 0.67x pace on a MIGRATED pullback, the entry sits mid-range, and it's one of 20 Hamster copies with its own site not showing this CA. Blocker: "flow below pace". (V1, V3, V6)  
@@ -86,24 +96,16 @@ Updated 2026-12-15T00:53:53Z (paper trading, never real money)
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - 00:29Z Pikku (MIGRATED, $48,236 mcap, $7,952 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 77.6% of supply (>20%) (V17)  
   CA `7hDkBt2HhcRJtMQrTVEVMY7XvJbekRrXxe1FbS39pump`
-- 00:28Z PUBLIC (MIGRATED, $64,386 mcap, $23,755 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
-  CA `3uQYkZWe74R7EpB1xqALksmuZ8YMcv8xEXnibhdqpump`
-- 00:27Z Pulse (FINAL_STRETCH, $15,209 mcap, $6,921 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `DgvJP8fBjJnH6rqEK9peQmRyDzpDL7C7VNdoVF3bpump`
-- 00:27Z HAMX (DIP, $133,812 mcap, $8,749 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.48x the hour's pace, under 0.6x)  
-  CA `Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump`
-- 00:23Z HAMX (MIGRATED, $231,413 mcap, $5,739 5m vol): PASS at conviction 3, PASS. Chasing at 8.8% off the $254k high, 5m flow $5.7k at 0.16x pace, and a 21-copy hamster field with the original down 70% on the hour (V1, V3, V6).  
-  CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- 00:05Z op (FINAL_STRETCH, $18,299 mcap, $4,427 5m vol): PASS at conviction 3, PASS: "op" is an AI coin on a 5-hour-old domain that says "not live yet" while it's already trading, with a saw-tooth 1h chart, $4.4k 5m flow under the $10k bar and no breakout printing. Farm-shaped. (V1, V3, V13)  
-  CA `wK197tdEUyZAvpiogkpNRDP5VSrqKpHnLqrYbn2pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 2, dumped 48, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 3, dumped 48, flat 3, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
+  - ran: BERD up to 2.14x  
+    CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
 - too new / sniping: blocked 36, ran 4, dumped 31, flat 0, open 1 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
@@ -111,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 32, ran 5, dumped 22, flat 2, open 3 (saving losses: keep it)
+- flow below pace: blocked 30, ran 5, dumped 21, flat 2, open 2 (saving losses: keep it)
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
-- near the high / chasing: blocked 25, ran 4, dumped 18, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 4, dumped 19, flat 1, open 2 (saving losses: keep it)
   - ran: Obby up to 1.62x  
     CA `BPgHF78rieEpbXYfGeZAgqprmABYwfBcE65e4CgGpump`
   - ran: Vibed up to 1.52x  
@@ -133,18 +135,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-- falling knife / no higher low: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
-  - ran: SATOSHI up to 1.5x  
-    CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
 - bundles over the line: blocked 11, ran 2, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: Pikku up to 1.81x  
     CA `7hDkBt2HhcRJtMQrTVEVMY7XvJbekRrXxe1FbS39pump`
+- falling knife / no higher low: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
+  - ran: SATOSHI up to 1.5x  
+    CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
 - thin 5m volume: blocked 11, ran 1, dumped 6, flat 2, open 2 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
-- other: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
+- other: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
@@ -186,16 +188,16 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The movers show three themes. The strongest is a Hamster cluster (HAMX, Hamsey, and a second HAMX-ticker token, all under 2h old): Cupsey Hunter is accelerating (5m volume $46k vs about $22k hourly pace, 92% buys), while Hamsey is fading (5m $8k vs about $30k pace) and the original HAMX is down 70% on the hour. Second, a cult/"Solana Cult" cluster is mixed: Solana Cult is up 282% on 56% buys, but Cult of Crypto has 0% buys and is dead. Third, joke names like Butthole Intelligence ($90k 5m, 60% buys, 0.3h old) show real flow, while DOOM's 5m volume equals its 1h volume at 0.0h age, which looks like a single burst. The crawler's Trump-dinner, referral and quantum stories appear in no scan row, so I'm not treating them as the meta. Setups to research, not buy yet: Cupsey Hunter first, since it's the one with accelerating buyers, and Butthole Intelligence second. Before any entry, I need to know which HAMX-named token is the original (vamp check), run the holder, dev and bundle checks, and write the stop (below the entry candle's low). Pass if 5m volume drops to half its hourly pace.
+The meta is fresh pump.fun/PumpSwap launches with joke or random names pulling real flow: Butthole Intelligence (5m $36k, 63% buys, $155k mcap, about 1h old), Public (5m $24k, 60% buys, $66k), rayray (5m $23.5k, 59% buys, $19k, 0.3h old) and BITMAS (5m $41k, 61% buys, $16k, 0.1h old). The Hamster cluster is split: Hamsey is live ($11.7k 5m, 69% buys, +60% 1h) while the HAMX row is weaker ($8.7k 5m, -25% 1h), and which HAMX is the original is unverified. The Solana Cult and dead-launch names (op, COMET, CARVE, AVENGERS, WEIGHTS) are fading with sub-35% buys and -60 to -90% on the hour, so those pumps are exit-liquidity exhaust. The crawler's Cupsey Hunter, Cult of Crypto and DOOM figures match no scan row, and the Trump-dinner news is not in the movers, so I'm not treating either as the meta. Setups to research, not buy yet: Butthole Intelligence first (highest 5m volume with 63% buys, but already +130% on the hour, so late risk), then BITMAS and rayray only after they survive their first hour; Hamsey only after the vamp check, holder, dev and bundle checks, and a stop below the entry candle's low. Conviction is under 5 on all three right now, so these are PASS until the checks come back.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BI: $485,278 1h vol, $155,203 mcap, +130% 1h  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- HAMX: $217,754 1h vol, $133,812 mcap, -25% 1h  
-  CA `Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump`
 - Hamsey: $202,175 1h vol, $198,080 mcap, +60% 1h  
   CA `Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump`
-- PUBLIC: $135,902 1h vol, $66,041 mcap, +184% 1h  
-  CA `3uQYkZWe74R7EpB1xqALksmuZ8YMcv8xEXnibhdqpump`
-- Pikku: $89,081 1h vol, $49,182 mcap, +111% 1h  
-  CA `7hDkBt2HhcRJtMQrTVEVMY7XvJbekRrXxe1FbS39pump`
+- rayray: $109,221 1h vol, $31,257 mcap, +41% 1h  
+  CA `3sU4JXz62GUgrFD42qwdCZdYAWTxPc3xWedp99btpump`
+- WEIGHTS: $76,061 1h vol, $130,869 mcap, -32% 1h  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- HAMX: $67,435 1h vol, $227,816 mcap, +8% 1h  
+  CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
+- op: $41,765 1h vol, $3,313 mcap, -86% 1h  
+  CA `wK197tdEUyZAvpiogkpNRDP5VSrqKpHnLqrYbn2pump`
