@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T02:09:50Z (paper trading, never real money)
+Updated 2026-12-15T02:24:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 241 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3363 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 77 coins being followed, 3365 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-15T02:09:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:09Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 02:24Z: 9 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:16Z TWENIGHT (DIP, $155,651 mcap, $2,379 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
+- 02:13Z snowball (MIGRATED, $628,704 mcap, $3,239 5m vol): REJECT, Top 10 hold 45.4% ex-pool (>25%) (V13)  
+  CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
+- 02:12Z WEIGHTS (MIGRATED, $152,293 mcap, $6,935 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 86.3% of supply (>20%) (V17)  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - 02:03Z BI (DIP, $103,005 mcap, $4,336 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - 02:00Z Pikku (DIP, $52,024 mcap, $24,941 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -90,16 +96,10 @@ Updated 2026-12-15T02:09:50Z (paper trading, never real money)
   CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
 - 01:39Z PUNCH (DIP, $112,684 mcap, $4,660 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.8% of supply (>20%) (V17)  
   CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- 01:39Z DOMINO (FINAL_STRETCH, $16,095 mcap, $4,673 5m vol): PASS at conviction 3, PASS. Chasing spike: DOMINO is up 895% on the hour and +33% on the last 5m candle, with no printed higher low. Blocker: "chasing spike." (V1, V6)  
-  CA `BUAik8v51DU5ooAn3Ybx7Wmfx511CFdcFqwXPK6Fpump`
-- 01:37Z BABYPINO (FINAL_STRETCH, $16,459 mcap, $57,466 5m vol): PASS at conviction 2, PASS: BABYPINO is a pump.fun pump-and-dump spike with sellers winning the 5m (43% buys), no printed higher low, and no story on the radar. Blocker: "no higher low" plus "no narrative". (V1, V6, V13)  
-  CA `AA16HzqLDBCECkU5Xs64EebrVYajoxoZ7vUPcBoTpump`
-- 01:28Z TRENCHES (FINAL_STRETCH, $14,201 mcap, $7,445 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `HLSZxBtsx4hhLv2xACtS2wySNMzVHr5r2Yf3ZwPPMihQ`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 3, dumped 49, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 3, dumped 51, flat 2, open 2 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-- RugCheck danger: blocked 13, ran 2, dumped 9, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 13, ran 2, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -140,15 +140,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
-- bundles over the line: blocked 11, ran 1, dumped 6, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 1, dumped 5, flat 2, open 3 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- other: blocked 11, ran 2, dumped 8, flat 0, open 1 (saving losses: keep it)
+- other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- thin 5m volume: blocked 10, ran 1, dumped 5, flat 4, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
 
@@ -193,11 +193,11 @@ The trenches are trading fresh pump.fun launches under about an hour old with jo
 ## Moving most in its scans, last 30 min (1h volume)
 - Pikku: $317,097 1h vol, $54,187 mcap, -46% 1h  
   CA `7hDkBt2HhcRJtMQrTVEVMY7XvJbekRrXxe1FbS39pump`
-- BERD: $278,417 1h vol, $52,120 mcap, +135% 1h  
-  CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
 - XDOGE: $184,634 1h vol, $116,238 mcap, +133% 1h  
   CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
+- WEIGHTS: $101,964 1h vol, $152,293 mcap, +33% 1h  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - BI: $88,852 1h vol, $100,620 mcap, -30% 1h  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- FRANK: $48,129 1h vol, $2,176 mcap, -80% 1h  
-  CA `BPna4hXHewEjt9X67FZZs3tx6cqSbjCBRoneWqMxpump`
+- BABYPINO: $75,857 1h vol, $4,132 mcap, -15% 1h  
+  CA `AA16HzqLDBCECkU5Xs64EebrVYajoxoZ7vUPcBoTpump`
