@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T12:30:58Z (paper trading, never real money)
+Updated 2026-12-15T12:45:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3482 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 3486 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T12:30:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:30Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 12:45Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:43Z BI (DIP, $100,138 mcap, $2,468 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- 12:34Z WAiNK (FINAL_STRETCH, $14,236 mcap, $5,064 5m vol): PASS at conviction 2, PASS. Pump.fun meme with no catalyst, a 6.1% bundle cluster, and a theme running at 0.07x pace. Blocker: no catalyst, theme pace under 1x (V1, V6, V13).  
+  CA `4U1MyABUHajTUpckpwTXUpf5EmtSi5dQ3WPwui3xdDC1`
 - 12:19Z CLANKER (MIGRATED, $562,226 mcap, $7,697 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 - 12:16Z SCRONTY (FINAL_STRETCH, $11,504 mcap, $4,991 5m vol): PASS at conviction 2, PASS: SCRONTY is a falling knife with no printed higher low, a 72% drawdown, and a meta that's noise. Blocker: "no higher low." (V1, V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-15T12:30:58Z (paper trading, never real money)
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 - 11:16Z PEARL (DIP, $133,842 mcap, $13,207 5m vol): REJECT, Dev holds 4.2% (>1%) (V13, V17)  
   CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
-- 11:11Z BI (DIP, $108,806 mcap, $3,608 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 11:11Z LUCI (MIGRATED, $155,331 mcap, $4,887 5m vol): PASS at conviction 3, PASS: chasing (2.6% off a 12-minute-old peak, last candle +34%), theme pace 0.08x, 5m $4.9k under $10k. Vamp field of 24. (V1, V6)  
-  CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
-- flow below pace: blocked 26, ran 5, dumped 17, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 27, ran 5, dumped 17, flat 3, open 2 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
@@ -189,13 +189,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 The tape is thin: 14 of 15 movers are under $5k 5m, and only WAiNK IN PUBLIC clears the $10k bar ($19.6k 5m, 0.1h old, +362% in 1h). Four themes show up in scan_movers. (1) Fresh pump.fun launches with a sudden pump: WAiNK and REPLY (+222%, 71% buys, but only $514 5m). (2) Crypto-meta jokes about trading itself (DYOR, HODLCURVE, "The Man Behind the ₿", WAiNK IN PUBLIC): buy-heavy ratios on almost no volume, so noise. (3) The holiday/santa lane is fading (santa at 23% buys and $76 5m). (4) Old coins are bleeding or dead (PEARL at 764h, 25% buys; CBUCKS at $57 5m). Setups to research, not buy: WAiNK, which I'd only watch until it ages and holds $10k+ 5m, since +362% in an hour makes a chase exit liquidity; and SCRONTY ($24k mcap, +77% in 1h, 65% buys), which needs its $1.8k 5m to reach the bar. The crawler's AGENT MODE, CLANKER and the $20.9k DYOR figure don't appear in scan_movers, so I'm discarding them, and the Trump-dinner and referral-code stories aren't showing up in the flow. No probe. Conviction is below 5 until holder and bundle checks run on each coin.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WAiNK: $78,567 1h vol, $6,411 mcap, +93% 1h  
+- WAiNK: $54,743 1h vol, $14,690 mcap, +10% 1h  
   CA `4U1MyABUHajTUpckpwTXUpf5EmtSi5dQ3WPwui3xdDC1`
-- LUCI: $61,451 1h vol, $139,033 mcap, -12% 1h  
-  CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
 - SCRONTY: $50,348 1h vol, $11,504 mcap, -26% 1h  
   CA `4wGrWALZQjZy9rLwHp3pJBuqub42hfE694ez5jpFETCH`
 - CLANKER: $41,797 1h vol, $562,226 mcap, +22% 1h  
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- PEARL: $25,807 1h vol, $158,517 mcap, -14% 1h  
-  CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
+- BI: $37,965 1h vol, $102,070 mcap, -4% 1h  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- POKECUP: $33,890 1h vol, $1,837 mcap, -47% 1h  
+  CA `Ex8HN74ZCk7VvJLBiAHcPkB9peuNGz3z5G6pEwe5pump`
