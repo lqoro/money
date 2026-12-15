@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T19:20:35Z (paper trading, never real money)
+Updated 2026-12-15T19:35:49Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3529 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 231 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 3531 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-15T19:20:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:19Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 19:34Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:31Z NEURON (MIGRATED, $43,506 mcap, $6,124 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
+  CA `9qaj3NxuBaxCAvFg6PeJyhVwBdyn35fTx6z4bmSApump`
+- 19:30Z BI (DIP, $117,880 mcap, $2,461 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- 19:29Z Jimmy (FINAL_STRETCH, $15,438 mcap, $3,586 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
+  CA `G79juUbtBn5RtKEMczWrZ3V6s5dPLHaZ61hvv3zp4HN5`
 - 19:17Z GRIPD (FINAL_STRETCH, $16,624 mcap, $32,537 5m vol): PASS at conviction 2, PASS: chasing spike. GRIPD is up 602% in 5 minutes at 12x its hourly pace, and it's a 5-minute-old launch with no catalyst. Blocker "chasing spike". (V1, V6)  
   CA `CRNpZsMKmf4YkgZKp2Q2XNKBt6ba6XukFRpeDKNpump`
 - 19:05Z ZAZU (MIGRATED, $76,036 mcap, $65,969 5m vol): PASS at conviction 2, PASS — chasing spike: 5m up 27% on 5x hourly pace, nine minutes old, in a 24-copy zazu field with no printed higher low. Not a pullback (V1, V6).  
@@ -90,50 +96,44 @@ Updated 2026-12-15T19:20:35Z (paper trading, never real money)
   CA `9nnQQJ37VpHzbNpJCq2D37wF3sPkio2PkrS5fuxNpump`
 - 18:33Z Looksmaxing (DIP, $171,079 mcap, $2,753 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.09x the hour's pace, under 0.6x)  
   CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
-- 18:27Z ISO (DIP, $91,359 mcap, $8,106 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
-  CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- 18:26Z HACK (MIGRATED, $184,391 mcap, $3,212 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `WCv2LGZ7ySWhsEUuVzRzDQrN5qB1WaPZg4KLXRhHACK`
-- 18:23Z TWOX (MIGRATED, $41,119 mcap, $30,168 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
-  CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 5, dumped 48, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 5, dumped 48, flat 2, open 3 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 31, ran 4, dumped 27, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 30, ran 4, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 28, ran 4, dumped 21, flat 2, open 1 (saving losses: keep it)
-  - ran: Vibed up to 1.52x  
-    CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-  - ran: GCAT up to 2x  
-    CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
-  - ran: CONDUIT up to 1.75x  
-    CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- flow below pace: blocked 28, ran 5, dumped 17, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 28, ran 5, dumped 20, flat 3, open 0 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- RugCheck danger: blocked 19, ran 4, dumped 13, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 4, dumped 21, flat 2, open 0 (saving losses: keep it)
+  - ran: Vibed up to 1.52x  
+    CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
+  - ran: GCAT up to 2x  
+    CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
+  - ran: CONDUIT up to 1.75x  
+    CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
+- RugCheck danger: blocked 19, ran 3, dumped 13, flat 1, open 2 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
-  - ran: BI up to 1.67x  
-    CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+  - ran: PUMPC up to 1.52x  
+    CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
 - falling knife (code): blocked 15, ran 2, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
@@ -195,13 +195,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 The meta in the movers is young PumpSwap and pump.fun launches with animal-pun and twin/number names: Squirrel (SpaceX Squirrel, $82k cap, $10k 5m, 85% buys), Frog Inu (FINU, $332k cap, +1348% 1h) and Two Xs (TWOX, $16k cap, $9.2k 5m, 59% buys). ZAZU ($70k cap, $68k 5m, under 3h old) is a churn outlier that needs a farm check before anyone reads it as organic (V13). The lane is fading in places: TwoIdiots (TWO) is down 99% on the hour with zero 5m volume, and Translan, The Real Finding Nemo (SMALLFRY, an animal name, -69%) and LUCI are bleeding, so this is a hours-long rotation, not a multi-day trend (V1, V5). The Trump dinner and gala headlines are news, not what's trading; none of the Trump names appear in the movers, so I'm not anchoring on them. Setups to research, not chase: Squirrel and TWOX, and only on a pullback that holds 5m volume with buyers stepping back in (V1). Treat Squirrel's 85% one-sided buy ratio as a bundle warning until holder and bundle checks clear. Discrepancy: the crawler summary lists TWO at $118k cap and $48k 5m, plus Looksmaxing, Riley Walz and Solence, none of which are in scan_movers; the scan says TWO is a $1k cap with $0 5m, so I'm using the scan and treating the rest as unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Squirrel: $467,022 1h vol, $82,132 mcap, +49% 1h  
-  CA `3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump`
-- FINU: $443,198 1h vol, $331,866 mcap, +1348% 1h  
-  CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- TWOX: $284,591 1h vol, $27,542 mcap, -44% 1h  
+- TWOX: $164,307 1h vol, $19,630 mcap, -80% 1h  
   CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
 - ZAZU: $161,560 1h vol, $69,770 mcap, +207% 1h  
   CA `7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC`
-- Jimmy: $75,308 1h vol, $11,521 mcap, +188% 1h  
+- CLAUS: $144,098 1h vol, $53,929 mcap, +13% 1h  
+  CA `8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump`
+- Jimmy: $81,228 1h vol, $15,030 mcap, +276% 1h  
   CA `G79juUbtBn5RtKEMczWrZ3V6s5dPLHaZ61hvv3zp4HN5`
+- F2F: $72,982 1h vol, $37,072 mcap, +15% 1h  
+  CA `9nnQQJ37VpHzbNpJCq2D37wF3sPkio2PkrS5fuxNpump`
