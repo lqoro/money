@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T06:11:53Z (paper trading, never real money)
+Updated 2026-12-15T06:27:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3409 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 3410 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-15T06:11:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:11Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 06:26Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:16Z BASILISK (MIGRATED, $399,396 mcap, $2,756 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
+  CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
 - 06:06Z TWENIGHT (MIGRATED, $81,872 mcap, $4,885 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - 06:05Z CLANKER (MIGRATED, $295,049 mcap, $2,056 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
@@ -94,8 +96,6 @@ Updated 2026-12-15T06:11:53Z (paper trading, never real money)
   CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
 - 05:20Z TWENIGHT (DIP, $132,994 mcap, $14,380 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- 05:07Z 2HEARTS (MIGRATED, $575,681 mcap, $25,340 5m vol): PASS at conviction 2, PASS: 2HEARTS is a 0.9h-old stranger-chat joke with 5m flow at 0.44x its hourly pace and no printed higher low. Blocker: "flow below pace" (V1, V6).  
-  CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,16 +127,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- falling knife (code): blocked 17, ran 2, dumped 12, flat 1, open 2 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-- RugCheck danger: blocked 16, ran 2, dumped 9, flat 1, open 4 (saving losses: keep it)
+  - ran: 2HEARTS up to 1.54x  
+    CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
+- RugCheck danger: blocked 16, ran 3, dumped 9, flat 1, open 3 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
+  - ran: BASILISK up to 1.63x  
+    CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
 - falling knife / no higher low: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
@@ -148,7 +152,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- dev share over 1%: blocked 8, ran 0, dumped 4, flat 1, open 3 (saving losses: keep it)
+- dev share over 1%: blocked 8, ran 1, dumped 4, flat 1, open 2 (saving losses: keep it)
+  - ran: BASILISK up to 1.63x  
+    CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
 
 ## Daily review (2026-12-14, claude-opus-5-5)
 Nothing shows a positive edge after costs yet. All 152 settled coins and every setup and stage have negative net results under the simple plan. Before costs the overall result is about +1% (-8.5% net plus 9.3% average cost), so this is a break-even coin flip that costs turn into a loss. That is the same story as the 22 real trades, where fees and slippage were $18.83 of the $25.79 lost. The overall loss is real: with outcomes spread from +50% to -20%, the rough 95% range is about -13% to -3% for all coins and about -14% to -1% for MIGRATED (n=103). FINAL_STRETCH (n=37) and DIP (n=12) are too small to call. The routine model made zero would-buys in 24 hours, so there is nothing to compare against what it passed on. Coins it passed on did -11.4% against -6.3% for coins that failed the checklist, so coins that cleared the checklist did no better than coins it rejected (the gap is within noise).
@@ -189,13 +195,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 Meta: crude shock-humor names and feel-good "friends/feelings" names are the two themes showing up across several coins in scan_movers. Crude: BI, assface, moralfagging, HOMELESS. Feelings: 2HEARTS, FRENS, Euphoria, I Hate Dating. The Trump gala headlines aren't in scan_movers, so I'm not treating them as the meta. Rising or holding: moralfagging +27% 1h, p(Orwell) +28% 1h (111h old, thin volume), and PUNCH (92h-old Raydium coin, 80% buys, most of its hourly volume printed in the last 5 minutes). Fading: DOLLAR -82%, Euphoria -93%, RUNESHARE -93%, Dating -69%, and 2HEARTS and FRENS are down 15-20% on the hour. Setups to research, not buys: BI ($113k mcap, 61% buys, $2.6k 5m, which is below its hourly pace, so it needs a dip that holds with buyers), FRENS ($137k, 90% buys, $3.1k 5m, -15% 1h), and 2HEARTS ($341k, $9.1k 5m, closest to the $10k bar but running at about half its hourly pace). Holder, dev and bundle checks still have to run on each. BASILISK isn't in scan_movers, and the crawler's assface figures ($17.8k, 18 min old) conflict with scan_movers ($10.4k, 1.4h old), so I'm not using either as a setup.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 2HEARTS: $213,637 1h vol, $341,355 mcap, -20% 1h  
-  CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
 - TWENIGHT: $98,409 1h vol, $85,195 mcap, -57% 1h  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- BI: $79,368 1h vol, $113,254 mcap, +2% 1h  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- FRENS: $56,566 1h vol, $136,795 mcap, -15% 1h  
-  CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
 - EMOJIE: $54,286 1h vol, $17,731 mcap, +551% 1h  
   CA `E1XMja2Q1PtQREe7d7jZNWwHqhJcQPpGs1YxUYrtpump`
+- STEVE: $49,414 1h vol, $6,705 mcap, +57% 1h  
+  CA `3XVFew69FGyeNv6sfSCRU45YUheXixbMdURcievcDGwW`
+- BASILISK: $48,614 1h vol, $394,336 mcap, -0% 1h  
+  CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
+- EUPHORIA: $23,070 1h vol, $1,516 mcap, -94% 1h  
+  CA `EvLbrd8sCLrdmUBwZFAGXYDQ8xzGvDQDgUHxbU6sEUPH`
