@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T15:48:41Z (paper trading, never real money)
+Updated 2026-12-15T16:03:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3506 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 42 coins being followed, 3507 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-15T15:48:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:48Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 16:02Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:01Z BI (DIP, $84,969 mcap, $5,056 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- 16:01Z 2BEATS (MIGRATED, $139,706 mcap, $54,727 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump`
+- 15:53Z TrenchWorld (FINAL_STRETCH, $13,559 mcap, $6,038 5m vol): PASS at conviction 2, PASS. Chasing spike: +98% on 5m and about 8x off the hour low, with a 2-hour-old domain and a CA that isn't on its own site. Blocker: "chasing spike" (V1, V6, V13).  
+  CA `HbAXfijC1radeosfLzJaQEjoNi7vfVtEoDbCqxmwLbnt`
 - 15:38Z CLANKER (DIP, $331,468 mcap, $2,036 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 - 15:36Z Up (FINAL_STRETCH, $12,797 mcap, $35,121 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -90,12 +96,6 @@ Updated 2026-12-15T15:48:41Z (paper trading, never real money)
   CA `KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump`
 - 15:18Z PUMPC (DIP, $100,492 mcap, $36,079 5m vol): REJECT, RugCheck danger: Single holder ownership 48.27%  
   CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
-- 15:14Z Looksmaxing (MIGRATED, $31,556 mcap, $52,165 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
-  CA `HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43`
-- 14:52Z CLANKER (DIP, $304,424 mcap, $2,277 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- 14:45Z Tommie (FINAL_STRETCH, $16,445 mcap, $8,275 5m vol): PASS at conviction 3, PASS: 16-minute-old pump.fun copy that went +751% in an hour, 1 of 19 same-ticker copies, top 10 at 24.3%, no catalyst. Blocker "split crowd" plus "too new / sniping" (V1, V3, V6).  
-  CA `3zR3LEHuWJiGvxHRmqKN838gDks9x7AdYNQeYAzqpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,21 +113,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 27, ran 4, dumped 20, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 4, dumped 22, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- flow below pace: blocked 26, ran 5, dumped 17, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 26, ran 5, dumped 18, flat 3, open 0 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- RugCheck danger: blocked 17, ran 4, dumped 11, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 18, ran 4, dumped 11, flat 1, open 2 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -193,13 +193,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta: animal coins on fresh pump.fun launches are the only lane with real volume and buyers in scan_movers, not a news narrative. charlie ("last pup standing", about 12 min old, $10k mcap, $17k 5m) and Tommie ("Punch Cat", about 18 min, $14k mcap, $8.6k 5m, 59% buys) lead, and Tommie is a riff on the older PUNCH token ($50k, 102h old, $896 5m), so find the original before anything else. Sorex miipuvuchi appears under two CAs (one $8k mcap with $4k 5m and 68% buys, one with $498 5m), a vamp pattern: wait for the copy that breaks out and don't buy both. Fading: holiday mascot RUDOLPH ($98 5m), cat coin BITCAT ($85 5m, 50% buys), and the Trump-news lane doesn't appear in the movers at all. Setups to research, not buys yet: charlie and Tommie on the new-launch side, and UEI ($552k mcap, 68h old, $13k 5m, 63% buys) on the MIGRATED side, where +43% in 1h means no chase. Crawler correction: only 2 of 15 movers clear $10k on 5m (charlie and UEI), not 1, and its ORDISOL and BITCAT figures don't match scan_movers (ORDISOL $868 5m, BITCAT $85), so I'm working from scan_movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- UEI: $173,887 1h vol, $497,286 mcap, -12% 1h  
-  CA `KnJQ51d3Bw8tUrt3fvLXJH11mcBvs4ckccb9SSBpump`
+- 2BEATS: $252,672 1h vol, $138,321 mcap, +151% 1h  
+  CA `5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump`
+- Looksmaxing: $200,592 1h vol, $8,375 mcap, -64% 1h  
+  CA `HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43`
+- maxing: $149,200 1h vol, $43,101 mcap, +3722% 1h  
+  CA `9RMfZZYQyibWZoHa7WkLwUWNbKNu3SoSH7VGYzepump`
 - Up: $49,588 1h vol, $20,133 mcap, +143% 1h  
   CA `FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump`
-- Lucy: $45,223 1h vol, $11,993 mcap, +3% 1h  
-  CA `LGmXVAFcytgjJ8nddxJ6cxwcgHuwENTBrQJJj1Gpump`
-- TrenchWorld: $33,915 1h vol, $4,834 mcap, +175% 1h  
+- TrenchWorld: $42,337 1h vol, $13,559 mcap, +671% 1h  
   CA `HbAXfijC1radeosfLzJaQEjoNi7vfVtEoDbCqxmwLbnt`
-- Miipʉvʉchi: $30,375 1h vol, $2,014 mcap, -81% 1h  
-  CA `EUypfCsHHLSLgAseAfBZuP3bV1aiR4CQFvnpivQEGvAu`
