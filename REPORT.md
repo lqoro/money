@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T01:39:34Z (paper trading, never real money)
+Updated 2026-12-15T01:54:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 246 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3360 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 244 routine calls and 0 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 3360 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T01:39:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:38Z: 4 coins, 3 with pairs, 2 passed the market filters, 2 researched
+- 01:53Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:45Z BERD (DIP, $34,907 mcap, $10,796 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
+  CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
+- 01:41Z PEARL (DIP, $174,852 mcap, $2,634 5m vol): REJECT, Dev holds 4.2% (>1%) (V13, V17)  
+  CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
 - 01:39Z PUNCH (DIP, $112,684 mcap, $4,660 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.8% of supply (>20%) (V17)  
   CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
 - 01:39Z DOMINO (FINAL_STRETCH, $16,095 mcap, $4,673 5m vol): PASS at conviction 3, PASS. Chasing spike: DOMINO is up 895% on the hour and +33% on the last 5m candle, with no printed higher low. Blocker: "chasing spike." (V1, V6)  
@@ -92,20 +96,14 @@ Updated 2026-12-15T01:39:34Z (paper trading, never real money)
   CA `AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump`
 - 01:18Z BI (DIP, $131,200 mcap, $13,027 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.53x the hour's pace, under 0.6x)  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 01:15Z Pikku (MIGRATED, $127,564 mcap, $39,385 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `7hDkBt2HhcRJtMQrTVEVMY7XvJbekRrXxe1FbS39pump`
-- 01:09Z TWENIGHT (DIP, $152,200 mcap, $2,312 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 3, dumped 48, flat 3, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 2, dumped 49, flat 3, open 3 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
-  - ran: BERD up to 2.14x  
-    CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
 - too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
@@ -113,7 +111,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 30, ran 6, dumped 21, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 29, ran 6, dumped 20, flat 3, open 0 (saving losses: keep it)
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
@@ -127,24 +125,26 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- RugCheck danger: blocked 15, ran 2, dumped 10, flat 1, open 2 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
+  - ran: BROK up to 2.06x  
+    CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+  - ran: BERD up to 2.01x  
+    CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
+- RugCheck danger: blocked 14, ran 2, dumped 9, flat 1, open 2 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
-- falling knife (code): blocked 14, ran 1, dumped 11, flat 1, open 1 (saving losses: keep it)
-  - ran: BROK up to 2.06x  
-    CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
 - falling knife / no higher low: blocked 12, ran 1, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
 - bundles over the line: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- thin 5m volume: blocked 11, ran 1, dumped 6, flat 3, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 5, flat 3, open 1 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
-- other: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
+- other: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
@@ -189,13 +189,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 The meta is fresh pump.fun/PumpSwap launches with joke or random names pulling real flow: Butthole Intelligence (5m $36k, 63% buys, $155k mcap, about 1h old), Public (5m $24k, 60% buys, $66k), rayray (5m $23.5k, 59% buys, $19k, 0.3h old) and BITMAS (5m $41k, 61% buys, $16k, 0.1h old). The Hamster cluster is split: Hamsey is live ($11.7k 5m, 69% buys, +60% 1h) while the HAMX row is weaker ($8.7k 5m, -25% 1h), and which HAMX is the original is unverified. The Solana Cult and dead-launch names (op, COMET, CARVE, AVENGERS, WEIGHTS) are fading with sub-35% buys and -60 to -90% on the hour, so those pumps are exit-liquidity exhaust. The crawler's Cupsey Hunter, Cult of Crypto and DOOM figures match no scan row, and the Trump-dinner news is not in the movers, so I'm not treating either as the meta. Setups to research, not buy yet: Butthole Intelligence first (highest 5m volume with 63% buys, but already +130% on the hour, so late risk), then BITMAS and rayray only after they survive their first hour; Hamsey only after the vamp check, holder, dev and bundle checks, and a stop below the entry candle's low. Conviction is under 5 on all three right now, so these are PASS until the checks come back.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Pikku: $351,453 1h vol, $110,953 mcap, +240% 1h  
-  CA `7hDkBt2HhcRJtMQrTVEVMY7XvJbekRrXxe1FbS39pump`
-- BI: $293,608 1h vol, $131,200 mcap, -29% 1h  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- FRANK: $86,259 1h vol, $2,061 mcap, +19% 1h  
+- BERD: $278,417 1h vol, $52,120 mcap, +135% 1h  
+  CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
+- FRANK: $87,371 1h vol, $2,333 mcap, +35% 1h  
   CA `BPna4hXHewEjt9X67FZZs3tx6cqSbjCBRoneWqMxpump`
-- BITMAS: $76,856 1h vol, $1,933 mcap, -18% 1h  
-  CA `EC1JBUjqj8YwDC5NvU3QabSYYC8DekrgCmvaNzKDpump`
 - pppps: $69,239 1h vol, $17,937 mcap, +799% 1h  
   CA `7uqxWNRc6j5Ybiao9it86kzHhGfmKgDAJn2yNy2Jpump`
+- rayray: $65,068 1h vol, $21,746 mcap, -43% 1h  
+  CA `3sU4JXz62GUgrFD42qwdCZdYAWTxPc3xWedp99btpump`
+- BABYPINO: $59,007 1h vol, $15,760 mcap, +225% 1h  
+  CA `AA16HzqLDBCECkU5Xs64EebrVYajoxoZ7vUPcBoTpump`
