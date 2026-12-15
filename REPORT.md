@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T05:56:41Z (paper trading, never real money)
+Updated 2026-12-15T06:11:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3406 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 3409 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-15T05:56:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:55Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 06:11Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:06Z TWENIGHT (MIGRATED, $81,872 mcap, $4,885 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
+- 06:05Z CLANKER (MIGRATED, $295,049 mcap, $2,056 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
+- 06:04Z EMOJIE (FINAL_STRETCH, $17,731 mcap, $5,750 5m vol): PASS at conviction 2, PASS: EMOJIE is a 34-minute-old pump.fun copy with no story, no catalyst, and a 5m candle up 41% into the high. Blocker: chasing spike, dead story. (V1, V6, V13)  
+  CA `E1XMja2Q1PtQREe7d7jZNWwHqhJcQPpGs1YxUYrtpump`
 - 05:52Z 2HEARTS (DIP, $337,587 mcap, $8,471 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.48x the hour's pace, under 0.6x)  
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
 - 05:51Z BI (DIP, $113,567 mcap, $2,447 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.37x the hour's pace, under 0.6x)  
@@ -90,12 +96,6 @@ Updated 2026-12-15T05:56:41Z (paper trading, never real money)
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - 05:07Z 2HEARTS (MIGRATED, $575,681 mcap, $25,340 5m vol): PASS at conviction 2, PASS: 2HEARTS is a 0.9h-old stranger-chat joke with 5m flow at 0.44x its hourly pace and no printed higher low. Blocker: "flow below pace" (V1, V6).  
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
-- 05:05Z BI (DIP, $92,386 mcap, $5,713 5m vol): REJECT, LP only 73% burned/locked (V2, V3, V6)  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 05:01Z FRENS (MIGRATED, $149,942 mcap, $5,180 5m vol): REJECT, LP only 50% burned/locked (V2, V3, V6)  
-  CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
-- 04:54Z assface (FINAL_STRETCH, $16,419 mcap, $9,343 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
-  CA `7VdRBsP9RpjMRVTkpDiDSwY23SbffCP6osjrtUZqpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- near the high / chasing: blocked 26, ran 4, dumped 19, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 4, dumped 20, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-- RugCheck danger: blocked 16, ran 2, dumped 10, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 2, dumped 9, flat 1, open 4 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- dev share over 1%: blocked 8, ran 0, dumped 4, flat 2, open 2 (saving losses: keep it)
+- dev share over 1%: blocked 8, ran 0, dumped 4, flat 1, open 3 (saving losses: keep it)
 
 ## Daily review (2026-12-14, claude-opus-5-5)
 Nothing shows a positive edge after costs yet. All 152 settled coins and every setup and stage have negative net results under the simple plan. Before costs the overall result is about +1% (-8.5% net plus 9.3% average cost), so this is a break-even coin flip that costs turn into a loss. That is the same story as the 22 real trades, where fees and slippage were $18.83 of the $25.79 lost. The overall loss is real: with outcomes spread from +50% to -20%, the rough 95% range is about -13% to -3% for all coins and about -14% to -1% for MIGRATED (n=103). FINAL_STRETCH (n=37) and DIP (n=12) are too small to call. The routine model made zero would-buys in 24 hours, so there is nothing to compare against what it passed on. Coins it passed on did -11.4% against -6.3% for coins that failed the checklist, so coins that cleared the checklist did no better than coins it rejected (the gap is within noise).
@@ -186,16 +186,16 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now is fresh pump.fun joke and internet-lore names under about 2h old. BASILISK ($294k mcap, $33k 5m, 64% buys, +93% 1h, 1h old) and assface ($17.8k mcap, $10.2k 5m, 64% buys, +918% 1h, 18 min old) are the only coins pulling real volume and buyers. Older PumpSwap names are fading: TWENIGHT -24% 1h, LUCI -62%, PEARL, WEIGHTS, ZOGE and Poppy all sit under $800 of 5m volume, and Poppy has 17% buys. Fresh launches are bleeding out with zero buys (mossling, GLOW, Estela, ROBUX, RUNESHARE at -54% to -93% 1h). The crawler's Trump gala, FRENS, LOL and "RUNESHARE +470%" numbers are not in scan_movers and conflict with it (RUNESHARE is -77% 1h with zero 5m volume), so I'm ignoring them and Trump is not the meta here. Setups to research now: BASILISK, only on a pullback that holds with buyers stepping back in, stop below that dip's low, conviction 5 at most until holder, dev and bundle checks run; assface is an 18-minute-old spike, research only, no chase. Holder, dev and bundle checks are still unrun on both, so no buy decision yet.
+Meta: crude shock-humor names and feel-good "friends/feelings" names are the two themes showing up across several coins in scan_movers. Crude: BI, assface, moralfagging, HOMELESS. Feelings: 2HEARTS, FRENS, Euphoria, I Hate Dating. The Trump gala headlines aren't in scan_movers, so I'm not treating them as the meta. Rising or holding: moralfagging +27% 1h, p(Orwell) +28% 1h (111h old, thin volume), and PUNCH (92h-old Raydium coin, 80% buys, most of its hourly volume printed in the last 5 minutes). Fading: DOLLAR -82%, Euphoria -93%, RUNESHARE -93%, Dating -69%, and 2HEARTS and FRENS are down 15-20% on the hour. Setups to research, not buys: BI ($113k mcap, 61% buys, $2.6k 5m, which is below its hourly pace, so it needs a dip that holds with buyers), FRENS ($137k, 90% buys, $3.1k 5m, -15% 1h), and 2HEARTS ($341k, $9.1k 5m, closest to the $10k bar but running at about half its hourly pace). Holder, dev and bundle checks still have to run on each. BASILISK isn't in scan_movers, and the crawler's assface figures ($17.8k, 18 min old) conflict with scan_movers ($10.4k, 1.4h old), so I'm not using either as a setup.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - 2HEARTS: $213,637 1h vol, $341,355 mcap, -20% 1h  
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
-- BASILISK: $165,744 1h vol, $390,179 mcap, +16% 1h  
-  CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
+- TWENIGHT: $98,409 1h vol, $85,195 mcap, -57% 1h  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - BI: $79,368 1h vol, $113,254 mcap, +2% 1h  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- assface: $59,112 1h vol, $11,886 mcap, -15% 1h  
-  CA `7VdRBsP9RpjMRVTkpDiDSwY23SbffCP6osjrtUZqpump`
 - FRENS: $56,566 1h vol, $136,795 mcap, -15% 1h  
   CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
+- EMOJIE: $54,286 1h vol, $17,731 mcap, +551% 1h  
+  CA `E1XMja2Q1PtQREe7d7jZNWwHqhJcQPpGs1YxUYrtpump`
