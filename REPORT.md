@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T00:38:42Z (paper trading, never real money)
+Updated 2026-12-15T00:53:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 249 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3345 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 248 routine calls and 0 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 3347 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T00:38:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:38Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 00:52Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:42Z WEIGHTS (MIGRATED, $131,589 mcap, $2,488 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 86.1% of supply (>20%) (V17)  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- 00:39Z Hamsey (MIGRATED, $191,174 mcap, $11,340 5m vol): PASS at conviction 3, PASS: flow at 0.67x pace on a MIGRATED pullback, the entry sits mid-range, and it's one of 20 Hamster copies with its own site not showing this CA. Blocker: "flow below pace". (V1, V3, V6)  
+  CA `Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump`
 - 00:35Z PEARL (DIP, $162,549 mcap, $18,727 5m vol): REJECT, Dev holds 4.2% (>1%) (V13, V17)  
   CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
 - 00:32Z BI (DIP, $153,687 mcap, $35,404 5m vol): REJECT, LP only 73% burned/locked (V2, V3, V6)  
@@ -92,26 +96,22 @@ Updated 2026-12-15T00:38:42Z (paper trading, never real money)
   CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
 - 00:05Z op (FINAL_STRETCH, $18,299 mcap, $4,427 5m vol): PASS at conviction 3, PASS: "op" is an AI coin on a 5-hour-old domain that says "not live yet" while it's already trading, with a saw-tooth 1h chart, $4.4k 5m flow under the $10k bar and no breakout printing. Farm-shaped. (V1, V3, V13)  
   CA `wK197tdEUyZAvpiogkpNRDP5VSrqKpHnLqrYbn2pump`
-- 00:04Z PINO (FINAL_STRETCH, $14,457 mcap, $29,037 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
-  CA `5tsjsU6fbH6yEQmB2vjxpUTfXuxCamazgqwzq7Gxpump`
-- 23:57Z WEIGHTS (DIP, $178,168 mcap, $3,316 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.27x the hour's pace, under 0.6x)  
-  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 2, dumped 46, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 2, dumped 48, flat 3, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
-- too new / sniping: blocked 37, ran 5, dumped 31, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 4, dumped 31, flat 0, open 1 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 33, ran 6, dumped 23, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 22, flat 2, open 3 (saving losses: keep it)
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
@@ -130,18 +130,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
-- falling knife (code): blocked 14, ran 1, dumped 11, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
 - falling knife / no higher low: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
+- bundles over the line: blocked 11, ran 2, dumped 6, flat 2, open 1 (saving losses: keep it)
+  - ran: ZERGING up to 1.53x  
+    CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
+  - ran: Pikku up to 1.81x  
+    CA `7hDkBt2HhcRJtMQrTVEVMY7XvJbekRrXxe1FbS39pump`
 - thin 5m volume: blocked 11, ran 1, dumped 6, flat 2, open 2 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
-- bundles over the line: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
-  - ran: ZERGING up to 1.53x  
-    CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 - other: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
@@ -189,10 +191,10 @@ The movers show three themes. The strongest is a Hamster cluster (HAMX, Hamsey, 
 ## Moving most in its scans, last 30 min (1h volume)
 - BI: $485,278 1h vol, $155,203 mcap, +130% 1h  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- HAMX: $418,727 1h vol, $232,425 mcap, +266% 1h  
-  CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
 - HAMX: $217,754 1h vol, $133,812 mcap, -25% 1h  
   CA `Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump`
+- Hamsey: $202,175 1h vol, $198,080 mcap, +60% 1h  
+  CA `Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump`
 - PUBLIC: $135,902 1h vol, $66,041 mcap, +184% 1h  
   CA `3uQYkZWe74R7EpB1xqALksmuZ8YMcv8xEXnibhdqpump`
 - Pikku: $89,081 1h vol, $49,182 mcap, +111% 1h  
