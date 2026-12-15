@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T08:28:28Z (paper trading, never real money)
+Updated 2026-12-15T08:43:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 224 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3443 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 222 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3444 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-15T08:28:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:27Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 08:42Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 08:27Z ASTRA (FINAL_STRETCH, $15,857 mcap, $3,306 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
@@ -99,21 +99,21 @@ Updated 2026-12-15T08:28:28Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 4, dumped 47, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 4, dumped 48, flat 3, open 0 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- near the high / chasing: blocked 27, ran 4, dumped 19, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 4, dumped 20, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -189,13 +189,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 Meta: holiday/Christmas and fresh-launch jokes carry the flow, not AI. Christmas is about 10 days out, and metas front-run the holiday (V5). "santa" (just a chill santa, 0.2h old, $34k mcap, $5.6k 5m, 63% buys, +48% 1h) is the cleanest candidate to research, and ALLOD (0h, $8k mcap, $14.3k 5m, 69% buys) is the only coin in the movers clearing $10k 5m, but its 5m volume equals its whole 1h volume, so the launch burst may be bundled; research it and pass if bundles or top 10 fail. Claude is not a setup: scan_movers shows $194 5m and $20k mcap, not the $30k 5m and $61k mcap the crawler reported, and launchonclaude.fun borrows a real AI brand (vamp/impersonation risk, V1/V3). Fading: PACKMON -91%, EMOJIE -62%, KMS -47%, TWENIGHT -31% on the hour, so the crude-joke and feelings names are cooling; EMC (ElonMuskCoin, $2.7k 5m, 59% buys) is watch-only because a celebrity name doesn't guarantee a run (V1).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- illusion: $246,023 1h vol, $1,377 mcap, -100% 1h  
+- illusion: $152,843 1h vol, $1,313 mcap, -100% 1h  
   CA `HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump`
-- 2HEARTS: $212,515 1h vol, $1,206 mcap, -100% 1h  
+- 2HEARTS: $114,722 1h vol, $1,245 mcap, -99% 1h  
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
-- KMS: $48,548 1h vol, $15,743 mcap, -32% 1h  
-  CA `6kJ59aCzAjgFHjuZSxm15Ap7y4749pvjjVqRH3bnr5uE`
-- TWENIGHT: $43,721 1h vol, $1,567 mcap, -97% 1h  
+- santa: $57,769 1h vol, $4,989 mcap, -75% 1h  
+  CA `CJvqWtBHX3N3esPCLy5GJv1Q3rGmvFqYG9Xaxjvypump`
+- POCKET: $39,224 1h vol, $9,428 mcap, +175% 1h  
+  CA `7z7yAp1ygX9HgW932mvA5g5nxvc8Am6NQ9WDcHZXpump`
+- TWENIGHT: $34,680 1h vol, $1,542 mcap, -98% 1h  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- BI: $43,332 1h vol, $129,687 mcap, +25% 1h  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
