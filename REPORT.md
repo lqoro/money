@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T06:27:09Z (paper trading, never real money)
+Updated 2026-12-15T06:42:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3410 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 3417 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-15T06:27:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:26Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:41Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:38Z 2HEARTS (DIP, $449,053 mcap, $7,710 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.41x the hour's pace, under 0.6x)  
+  CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
+- 06:37Z BI (DIP, $116,394 mcap, $3,328 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- 06:34Z claude (MIGRATED, $60,812 mcap, $29,780 5m vol): PASS at conviction 3, PASS: 17-copy CLAUDE vamp field, a 6.5% bundle cluster, and no catalyst or printed higher low. Split crowd. (V1, V3, V13)  
+  CA `6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i`
+- 06:33Z illusion (DIP, $567,842 mcap, $11,701 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 37.8% of supply (>20%) (V17)  
+  CA `HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump`
 - 06:16Z BASILISK (MIGRATED, $399,396 mcap, $2,756 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
   CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
 - 06:06Z TWENIGHT (MIGRATED, $81,872 mcap, $4,885 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -88,18 +96,10 @@ Updated 2026-12-15T06:27:09Z (paper trading, never real money)
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
 - 05:51Z BI (DIP, $113,567 mcap, $2,447 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.37x the hour's pace, under 0.6x)  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 05:47Z FRENS (MIGRATED, $136,673 mcap, $3,774 5m vol): REJECT, LP only 50% burned/locked (V2, V3, V6)  
-  CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
-- 05:33Z PUNCH (MIGRATED, $92,549 mcap, $2,319 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 71.8% of supply (>20%) (V17)  
-  CA `9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc`
-- 05:30Z BASILISK (MIGRATED, $389,083 mcap, $4,267 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
-  CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
-- 05:20Z TWENIGHT (DIP, $132,994 mcap, $14,380 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 4, dumped 48, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 4, dumped 49, flat 3, open 0 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -127,21 +127,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- falling knife (code): blocked 16, ran 3, dumped 11, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 2, dumped 11, flat 1, open 2 (saving losses: keep it)
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-  - ran: 2HEARTS up to 1.54x  
-    CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
-- RugCheck danger: blocked 16, ran 3, dumped 9, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 3, dumped 10, flat 1, open 2 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
   - ran: BASILISK up to 1.63x  
     CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
-- falling knife / no higher low: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
 - other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
@@ -149,9 +147,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- bundles over the line: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 9, ran 2, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
+  - ran: illusion up to 1.7x  
+    CA `HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump`
 - dev share over 1%: blocked 8, ran 1, dumped 4, flat 1, open 2 (saving losses: keep it)
   - ran: BASILISK up to 1.63x  
     CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
@@ -195,13 +195,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 Meta: crude shock-humor names and feel-good "friends/feelings" names are the two themes showing up across several coins in scan_movers. Crude: BI, assface, moralfagging, HOMELESS. Feelings: 2HEARTS, FRENS, Euphoria, I Hate Dating. The Trump gala headlines aren't in scan_movers, so I'm not treating them as the meta. Rising or holding: moralfagging +27% 1h, p(Orwell) +28% 1h (111h old, thin volume), and PUNCH (92h-old Raydium coin, 80% buys, most of its hourly volume printed in the last 5 minutes). Fading: DOLLAR -82%, Euphoria -93%, RUNESHARE -93%, Dating -69%, and 2HEARTS and FRENS are down 15-20% on the hour. Setups to research, not buys: BI ($113k mcap, 61% buys, $2.6k 5m, which is below its hourly pace, so it needs a dip that holds with buyers), FRENS ($137k, 90% buys, $3.1k 5m, -15% 1h), and 2HEARTS ($341k, $9.1k 5m, closest to the $10k bar but running at about half its hourly pace). Holder, dev and bundle checks still have to run on each. BASILISK isn't in scan_movers, and the crawler's assface figures ($17.8k, 18 min old) conflict with scan_movers ($10.4k, 1.4h old), so I'm not using either as a setup.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TWENIGHT: $98,409 1h vol, $85,195 mcap, -57% 1h  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- EMOJIE: $54,286 1h vol, $17,731 mcap, +551% 1h  
-  CA `E1XMja2Q1PtQREe7d7jZNWwHqhJcQPpGs1YxUYrtpump`
-- STEVE: $49,414 1h vol, $6,705 mcap, +57% 1h  
+- 2HEARTS: $220,114 1h vol, $435,705 mcap, +37% 1h  
+  CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
+- claude: $133,950 1h vol, $61,185 mcap, +176% 1h  
+  CA `6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i`
+- STEVE: $75,560 1h vol, $2,132 mcap, -50% 1h  
   CA `3XVFew69FGyeNv6sfSCRU45YUheXixbMdURcievcDGwW`
 - BASILISK: $48,614 1h vol, $394,336 mcap, -0% 1h  
   CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
-- EUPHORIA: $23,070 1h vol, $1,516 mcap, -94% 1h  
-  CA `EvLbrd8sCLrdmUBwZFAGXYDQ8xzGvDQDgUHxbU6sEUPH`
+- BI: $44,278 1h vol, $117,448 mcap, +10% 1h  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
