@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T06:42:18Z (paper trading, never real money)
+Updated 2026-12-15T06:57:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3417 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 67 coins being followed, 3419 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-15T06:42:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:41Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 06:57Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:38Z 2HEARTS (DIP, $449,053 mcap, $7,710 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.41x the hour's pace, under 0.6x)  
@@ -199,9 +199,9 @@ Meta: crude shock-humor names and feel-good "friends/feelings" names are the two
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
 - claude: $133,950 1h vol, $61,185 mcap, +176% 1h  
   CA `6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i`
-- STEVE: $75,560 1h vol, $2,132 mcap, -50% 1h  
+- TWENIGHT: $86,762 1h vol, $66,152 mcap, -29% 1h  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
+- STEVE: $75,612 1h vol, $1,996 mcap, -53% 1h  
   CA `3XVFew69FGyeNv6sfSCRU45YUheXixbMdURcievcDGwW`
-- BASILISK: $48,614 1h vol, $394,336 mcap, -0% 1h  
-  CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
 - BI: $44,278 1h vol, $117,448 mcap, +10% 1h  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
