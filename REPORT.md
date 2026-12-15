@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T17:04:18Z (paper trading, never real money)
+Updated 2026-12-15T17:19:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3515 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 231 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3518 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T17:04:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:03Z: 7 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 17:18Z: 6 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:15Z XCAT (MIGRATED, $54,285 mcap, $7,730 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
+- 17:04Z 2MOON (MIGRATED, $141,997 mcap, $29,923 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `HbES1BS1i5kdMsPEvczVs2d4QJFiWbPpC2tDAYRgpump`
 - 17:03Z Looksmaxing (MIGRATED, $78,421 mcap, $13,259 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
 - 16:50Z Lucy (FINAL_STRETCH, $15,483 mcap, $1,930 5m vol): REJECT, 5m volume $1,930 is dead (<$2,000) (V1)  
@@ -92,14 +96,10 @@ Updated 2026-12-15T17:04:18Z (paper trading, never real money)
   CA `3Q6cD5BbY1Ysrk34McM6RBAcXWYPV8XDDUixqa39pump`
 - 16:31Z Looksmaxing (MIGRATED, $312,060 mcap, $179,910 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `o7nPTaFR2TNGe11vjiygKiqZXDM93FtULyyWvMbpump`
-- 16:30Z Dogimus (MIGRATED, $30,728 mcap, $2,551 5m vol): PASS at conviction 3, PASS: no story to buy a bottom on. 42% dip with no catalyst, a 10.8% single bundle in a 20-copy vamp field, and a website about 2 hours old. Blocker: no narrative (V3, V6, V13).  
-  CA `Gq6ytZgLNEhkLtjE1KGxq28Js4P2AkzLG6NUhiexAZRD`
-- 16:29Z UpOnly (MIGRATED, $132,571 mcap, $18,769 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `CYPfpRH9p5Siq2kTm5FpohyjEAsv8CZXZh6iaqjCpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 4, dumped 49, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 4, dumped 49, flat 3, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- RugCheck danger: blocked 20, ran 3, dumped 14, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 4, dumped 15, flat 1, open 1 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -190,16 +190,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, from scan_movers: the volume is in pump.fun and PumpSwap launches under 25 minutes old, with $5-14k mcap and 56-60% buys (HODL, REPLY, WAVE, TrenchWorld), plus TwoBeats at $138k mcap doing $57k on 5m with 87% buys. The names are generic or self-aware (HODL, Reply, Tidal Wave, TrenchWorld), with a looksmaxing joke pair alongside. Only TwoBeats and HODL clear $10k on 5m; the crawler's charlie and UEI are not in scan_movers, so I'm not using them. Fading: the animal lane (Punch Cat -77% 1h, Sorex -69%), Pump Classic at 9% buys after a +867% hour, Srok at zero 5m, and ZOGE at $854 5m. The Trump news lane has no coins in the movers. Setups to research, not buy: TwoBeats on the migrated side, where +151% in 1h means no chase unless it pulls back on holding volume (V1, V6); HODL is far below bond, so it's a New Pairs watch, not a Final Stretch setup. Holder, dev and bundle checks still have to run on both.
+Meta right now is very young pump.fun and PumpSwap launches with joke or generic names, riding 150-260% hours on real buy pressure. Looksmaxing (+264% 1h, $83k mcap, $14.6k 5m, 64% buys) and TwoBeats ($150k, $54k 5m, 80% buys) are the clearest, with Two Moon (2MOON, +230%, 72% buys) as the number-pair twin. Sub-hour launches with 53-62% buys (Reflect, XSolana, FROK, Solence) are rising too, but only Reflect's $8k 5m clears volume at a $6k cap and that is new-pair territory I don't snipe. Fading is the generic-name tail: HODL at -88% with zero 5m buys, TrenchWorld -65%, ORDISOL -63% with 31% buys, and Reply -29%; the Trump news lane has no coins in the movers, so it is not the story. Setups to research, not chase: TwoBeats and Looksmaxing on the migrated side (V1, V6), entry only on a pullback that holds 5m volume with buyers stepping back in. Holder, dev and bundle checks still have to run on each before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 2BEATS: $447,577 1h vol, $150,506 mcap, +173% 1h  
-  CA `5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump`
-- maxing: $53,548 1h vol, $39,348 mcap, +17% 1h  
+- XCAT: $344,821 1h vol, $52,372 mcap, +129% 1h  
+  CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
+- Looksmaxing: $316,184 1h vol, $1,061 mcap, -98% 1h  
+  CA `o7nPTaFR2TNGe11vjiygKiqZXDM93FtULyyWvMbpump`
+- UpOnly: $218,837 1h vol, $1,036 mcap, -99% 1h  
+  CA `CYPfpRH9p5Siq2kTm5FpohyjEAsv8CZXZh6iaqjCpump`
+- 2MOON: $178,770 1h vol, $156,049 mcap, +230% 1h  
+  CA `HbES1BS1i5kdMsPEvczVs2d4QJFiWbPpC2tDAYRgpump`
+- maxing: $44,756 1h vol, $56,649 mcap, +109% 1h  
   CA `9RMfZZYQyibWZoHa7WkLwUWNbKNu3SoSH7VGYzepump`
-- Solence: $46,165 1h vol, $17,249 mcap, +909% 1h  
-  CA `4Z9Acs7Npe1rbwsRnemsviAJ8DKw6Jo5fq1d5Kf1pump`
-- HODL: $43,545 1h vol, $2,772 mcap, -88% 1h  
-  CA `4r718dsJM4N2CzuEmWmi5feSBPDTAS9rT4Fo6tUzpump`
-- BI: $38,981 1h vol, $116,947 mcap, +34% 1h  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
