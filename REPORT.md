@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T22:07:08Z (paper trading, never real money)
+Updated 2026-12-15T22:22:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3549 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 3549 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-15T22:07:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:06Z: 9 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 22:21Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:17Z PUMPGO (DIP, $151,588 mcap, $6,328 5m vol): PASS at conviction 3, PASS — no catalyst, the story isn't on the radar, and it's a 0.1-day-old site with "pay anyone" copy. Blocker: "dead story" (V1, V13).  
+  CA `HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump`
+- 22:13Z Anthropig (MIGRATED, $291,790 mcap, $32,663 5m vol): PASS at conviction 3, PASS: no printed higher low, and the 5m is dumping -26% with a bottom buy that doesn't meet the owner rule. Blocker: "no higher low" (V1, V6).  
+  CA `EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump`
+- 22:07Z DEADMANROLIN (MIGRATED, $612,950 mcap, $118,431 5m vol): REJECT, Top 10 hold 50.3% ex-pool (>25%) (V13)  
+  CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
 - 22:01Z ODALL (MIGRATED, $571,026 mcap, $4,530 5m vol): REJECT, RugCheck danger: Single holder ownership 44.12%  
   CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
 - 21:58Z VADER (MIGRATED, $71,479 mcap, $12,062 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 84.6% of supply (>20%) (V17)  
@@ -90,23 +96,17 @@ Updated 2026-12-15T22:07:08Z (paper trading, never real money)
   CA `63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump`
 - 21:37Z MM (MIGRATED, $91,465 mcap, $11,572 5m vol): PASS at conviction 2, PASS: too new, no catalyst, and a bottom buy on a theme with no news behind it. Blockers: "too new", "no catalyst", "no higher low". Toy-site cat game, 18 min old. (V1, V6)  
   CA `5VEM89VrzM4w9hsv6ZNszbp99tZCDx7JzxQ5StQMpump`
-- 21:31Z PUMPGO (MIGRATED, $153,183 mcap, $3,311 5m vol): PASS at conviction 2, PASS: PUMPGO's 5m flow is 0.09x its hourly pace ($3.3k on a $419k hour). The buys are one-sided, the coin has no printed higher low, and nothing outside is pushing the story. Blocker: flow below pace. (V1, V6)  
-  CA `HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump`
-- 21:23Z ORDBRANCH (FINAL_STRETCH, $12,751 mcap, $2,364 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
-  CA `Ear4Ru9CpxcdiyQZq6Ggq7f9NKzEgnQJjuioR683pump`
-- 21:21Z Jesus (MIGRATED, $221,111 mcap, $7,156 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 46.1% of supply (>20%) (V17)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 5, dumped 49, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 6, dumped 49, flat 2, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 27, ran 5, dumped 18, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 27, ran 5, dumped 19, flat 3, open 0 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 26, ran 4, dumped 20, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 4, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -134,6 +134,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
+- falling knife / no higher low: blocked 16, ran 2, dumped 12, flat 1, open 1 (saving losses: keep it)
+  - ran: SATOSHI up to 1.5x  
+    CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
+  - ran: FINU up to 1.57x  
+    CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
 - falling knife (code): blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
@@ -141,26 +146,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- falling knife / no higher low: blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
-  - ran: SATOSHI up to 1.5x  
-    CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
-  - ran: FINU up to 1.57x  
-    CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- bundles over the line: blocked 14, ran 1, dumped 8, flat 2, open 3 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 2, dumped 8, flat 2, open 2 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- other: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
+  - ran: DMR up to 1.7x  
+    CA `HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump`
+- other: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
-- dev share over 1%: blocked 8, ran 2, dumped 5, flat 1, open 0 (saving losses: keep it)
-  - ran: PEARL up to 1.51x  
-    CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
-  - ran: DMR up to 1.55x  
-    CA `63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump`
+- thin 5m volume: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
+  - ran: BOX up to 1.74x  
+    CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
 
 ## Daily review (2026-12-15, claude-opus-5-5)
 No bucket has a positive edge after costs. All 212 settled coins average -8.0% net on the simple plan, and the best bucket, MIGRATED (n=140), is still -6.7%. Before costs everything sits around zero: about +1.2% overall and +2.4% for MIGRATED. The estimated ~9.2% round trip on a $10 buy wipes that out. Per-coin outcomes swing about ±30%, so the standard error is roughly 2–2.5 points at n=140–212 and about 5 points at n=35. That makes "negative after costs" a fairly safe call for MIGRATED and for the sample overall. It doesn't prove that no edge exists anywhere, especially since duplicate coins shrink the real sample. The second question can't be answered: the routine model made zero would-buys, so there's nothing to compare against the coins it passed on. The coins it researched and passed on did no better on net than checklist failures (-7.2% vs -8.5%, which is noise). They did hit 2x far more often (23.3% vs 10.1%).
@@ -198,16 +198,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the trenches are trading sub-2h-old pump.fun and PumpSwap launches in two lanes. The first is doubled identities: DeadManRolln (DMR) and Odall each have two live CAs, so this is a vamp lane and the original has to be identified first (V1, V3). The second is pet and cause names (Two Cats, chonk) mixed with fading AI-branded names (Uncensored AI, Neuron Network). Rising: DMR's PumpSwap CA (63hc…pump) at $861k cap with $42.5k 5m volume, 64% buys and +280% 1h, and 2CATS at $166k with 97% buys, which is one-sided and needs a bundle check. Odall on Raydium is up 2565% in 1h at 0.1h age with 44% buys, which looks like distribution, so PASS unless holders come back clean. Most of the rest is dead by the $2k 5m floor (Genesis, Bread, ORDBRANCH, Avon, lumio, TRENCHES, Uncensored), and the second Odall CA is at $1.3k cap and -94%. Setups to research, not chase: DMR's original only on a pullback that holds 5m volume with buyers stepping back in, and 2CATS only as a probe if its checks come back clean. Not used: Justice for Bella, RPOW, BLIZZARD, ZAZU and the holiday and Trump names are in the crawler summary but not in the scan_movers array, so they are unverified here. Trump news is not what the trenches are trading right now. Nothing has been bought.
+The trenches are trading sub-2h PumpSwap launches in three lanes: doubled names (vamps), AI-branded names, and pet/character names. Most of the rest is dead under the $2k 5m floor (TOMMIE, BI, DD, YETI). In the vamp lane, DEADMANROLIN (74rk…pump, $537k cap, $139k 5m, 61% buys) leads on volume, while Odall (BEQp…, Raydium, $571k cap, $4.5k 5m, +2318% 1h, 44% buys) looks like distribution, so PASS. The AI lane's Anthropig (EosY…pump, $302k, $33k 5m, 91% buys, +322% 1h) has the strongest one-sided buying but borrows a real company's name, so it's research only, with impersonation and bundle checks first and at most a probe. Pet/character coins VADER ($71k, $12k 5m, 56% buys) and PUMPGO ($126k, $8.4k 5m, 81% buys, -11% 1h) show buyers stepping in on pullbacks, though PUMPGO is still under the $10k bar. Setups to research, not chase: DEADMANROLIN's original only on a pullback that holds 5m volume, and PUMPGO only if its dip holds and 5m volume rebuilds toward $10k. The crawler's 63hc DMR CA, 2CATS and Odall's second CA are not in the scan array, so they are unverified, and the crawler's Odall numbers (0.1h, +2565%) don't match the scan (0.9h, +2318%), so I'm using the scan. Trump and holiday names are news, not what's trading. Nothing has been bought.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DMR: $1,116,314 1h vol, $1,212,568 mcap, +36% 1h  
-  CA `63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump`
 - ODALL: $671,607 1h vol, $571,026 mcap, +2318% 1h  
   CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
-- DMR: $387,961 1h vol, $92,476 mcap, +298% 1h  
-  CA `HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump`
-- MM: $142,726 1h vol, $80,107 mcap, +52% 1h  
-  CA `5VEM89VrzM4w9hsv6ZNszbp99tZCDx7JzxQ5StQMpump`
-- VADER: $88,854 1h vol, $71,479 mcap, +204% 1h  
-  CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
+- Anthropig: $398,541 1h vol, $302,079 mcap, +322% 1h  
+  CA `EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump`
+- DEADMANROLIN: $393,538 1h vol, $536,540 mcap, +531% 1h  
+  CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
+- PIXEL: $105,488 1h vol, $20,352 mcap, -12% 1h  
+  CA `Eo6RwenB5deZctjUWhjQUFnk1ax51gK6fA5jXWm6pump`
+- PUMPGO: $103,006 1h vol, $125,704 mcap, -11% 1h  
+  CA `HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump`
