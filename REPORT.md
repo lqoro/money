@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T19:05:24Z (paper trading, never real money)
+Updated 2026-12-15T19:20:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3528 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3529 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-15T19:05:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:04Z: 7 coins, 7 with pairs, 1 passed the market filters, 1 researched
+- 19:19Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:17Z GRIPD (FINAL_STRETCH, $16,624 mcap, $32,537 5m vol): PASS at conviction 2, PASS: chasing spike. GRIPD is up 602% in 5 minutes at 12x its hourly pace, and it's a 5-minute-old launch with no catalyst. Blocker "chasing spike". (V1, V6)  
+  CA `CRNpZsMKmf4YkgZKp2Q2XNKBt6ba6XukFRpeDKNpump`
 - 19:05Z ZAZU (MIGRATED, $76,036 mcap, $65,969 5m vol): PASS at conviction 2, PASS — chasing spike: 5m up 27% on 5x hourly pace, nine minutes old, in a 24-copy zazu field with no printed higher low. Not a pullback (V1, V6).  
   CA `7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC`
 - 19:04Z LUCI (MIGRATED, $31,323 mcap, $2,972 5m vol): PASS at conviction 3, PASS: LUCI is a 22-copy vamp field with a $3k 5m flow that's under pace, no printed higher low, and an AI-artist LARP on a day-old domain. Blocker: flow below pace (V1, V6, V13).  
@@ -94,8 +96,6 @@ Updated 2026-12-15T19:05:24Z (paper trading, never real money)
   CA `WCv2LGZ7ySWhsEUuVzRzDQrN5qB1WaPZg4KLXRhHACK`
 - 18:23Z TWOX (MIGRATED, $41,119 mcap, $30,168 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
   CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
-- 18:13Z FINU (MIGRATED, $103,410 mcap, $16,721 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 31, ran 3, dumped 27, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 31, ran 4, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
+- near the high / chasing: blocked 28, ran 4, dumped 21, flat 2, open 1 (saving losses: keep it)
+  - ran: Vibed up to 1.52x  
+    CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
+  - ran: GCAT up to 2x  
+    CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
+  - ran: CONDUIT up to 1.75x  
+    CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
 - flow below pace: blocked 28, ran 5, dumped 17, flat 3, open 3 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
@@ -120,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- near the high / chasing: blocked 27, ran 4, dumped 21, flat 2, open 0 (saving losses: keep it)
-  - ran: Vibed up to 1.52x  
-    CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-  - ran: GCAT up to 2x  
-    CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
-  - ran: CONDUIT up to 1.75x  
-    CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
 - RugCheck danger: blocked 19, ran 4, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
@@ -192,16 +192,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now is young PumpSwap launches built on number-and-twin jokes and animal/meme-pun names. TWO (TwoIdiots, $118k cap, $48.5k 5m, 80% buys, 0.3h old), TWOX (Two Xs) and Looksmaxing ($227k cap, $87k 5m, 65% buys, +890% 1h) are all under two hours old, and Squirrel (SpaceX Squirrel, 86% buys) and Frog Inu (FINU, 85% buys) show the animal lane running alongside them. Fading: Solence (-78% 1h, 46% buys), Riley Walz (-38%, 5m volume under $1k) and BI at 18h old with $2.5k 5m. Setups to research, not chase: TWO and Looksmaxing only on a pullback that holds 5m volume with buyers stepping back in, and Squirrel only if its 86% buy ratio survives a holder and bundle check, since that much one-sided buying is also what bundles look like. The crawler's other names (TwoBeats, Two Moon, Reflect, HODL) are not in the movers list, so I haven't verified them here. Holder, dev and bundle checks run on each coin before any size.
+The meta in the movers is young PumpSwap and pump.fun launches with animal-pun and twin/number names: Squirrel (SpaceX Squirrel, $82k cap, $10k 5m, 85% buys), Frog Inu (FINU, $332k cap, +1348% 1h) and Two Xs (TWOX, $16k cap, $9.2k 5m, 59% buys). ZAZU ($70k cap, $68k 5m, under 3h old) is a churn outlier that needs a farm check before anyone reads it as organic (V13). The lane is fading in places: TwoIdiots (TWO) is down 99% on the hour with zero 5m volume, and Translan, The Real Finding Nemo (SMALLFRY, an animal name, -69%) and LUCI are bleeding, so this is a hours-long rotation, not a multi-day trend (V1, V5). The Trump dinner and gala headlines are news, not what's trading; none of the Trump names appear in the movers, so I'm not anchoring on them. Setups to research, not chase: Squirrel and TWOX, and only on a pullback that holds 5m volume with buyers stepping back in (V1). Treat Squirrel's 85% one-sided buy ratio as a bundle warning until holder and bundle checks clear. Discrepancy: the crawler summary lists TWO at $118k cap and $48k 5m, plus Looksmaxing, Riley Walz and Solence, none of which are in scan_movers; the scan says TWO is a $1k cap with $0 5m, so I'm using the scan and treating the rest as unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Squirrel: $467,022 1h vol, $82,132 mcap, +49% 1h  
   CA `3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump`
 - FINU: $443,198 1h vol, $331,866 mcap, +1348% 1h  
   CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- TWO: $253,580 1h vol, $1,047 mcap, -99% 1h  
-  CA `47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump`
+- TWOX: $284,591 1h vol, $27,542 mcap, -44% 1h  
+  CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
 - ZAZU: $161,560 1h vol, $69,770 mcap, +207% 1h  
   CA `7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC`
-- Translan: $56,826 1h vol, $7,075 mcap, -68% 1h  
-  CA `69vvioMuhhPeL6EZjSHxgDecy7Xu4n37KtPt5MtgCwtX`
+- Jimmy: $75,308 1h vol, $11,521 mcap, +188% 1h  
+  CA `G79juUbtBn5RtKEMczWrZ3V6s5dPLHaZ61hvv3zp4HN5`
