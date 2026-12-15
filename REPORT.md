@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T04:41:16Z (paper trading, never real money)
+Updated 2026-12-15T04:56:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 0 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3390 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
+- Watch log: 79 coins being followed, 3390 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T04:41:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:40Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 04:56Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:54Z assface (FINAL_STRETCH, $16,419 mcap, $9,343 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
+  CA `7VdRBsP9RpjMRVTkpDiDSwY23SbffCP6osjrtUZqpump`
+- 04:45Z BASILISK (DIP, $298,648 mcap, $32,020 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
+  CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
 - 04:34Z TWENIGHT (MIGRATED, $106,315 mcap, $8,058 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - 04:29Z Dating (FINAL_STRETCH, $12,747 mcap, $15,695 5m vol): PASS at conviction 3, PASS. Six-minute-old pump.fun copy that went +713% in an hour, with a 60% 5m candle and no printed higher low. Chasing, split crowd, no X. (V1, V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-15T04:41:16Z (paper trading, never real money)
   CA `4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK`
 - 03:59Z BASILISK (MIGRATED, $284,545 mcap, $86,987 5m vol): REJECT, Dev holds 4.4% (>1%) (V13, V17)  
   CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
-- 03:54Z WEIGHTS (MIGRATED, $121,632 mcap, $2,028 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 86.7% of supply (>20%) (V17)  
-  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- 03:52Z Poppy (DIP, $186,089 mcap, $2,487 5m vol): PASS at conviction 3, PASS. Poppy is a real news story, but its catalyst printed a week ago, there's no higher low, and the bottom-buy gate fails. Blocker: "no higher low" plus "chasing a dead story." (V1, V6)  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,20 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 27, ran 6, dumped 18, flat 3, open 0 (saving losses: keep it)
-  - ran: CTO up to 1.58x  
-    CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
-  - ran: SI-01 up to 2.16x  
-    CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-  - ran: Snowloop up to 2.05x  
-    CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
 - near the high / chasing: blocked 26, ran 4, dumped 18, flat 2, open 2 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
@@ -127,12 +120,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
+- flow below pace: blocked 26, ran 5, dumped 18, flat 3, open 0 (saving losses: keep it)
+  - ran: SI-01 up to 2.16x  
+    CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
+  - ran: Snowloop up to 2.05x  
+    CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
+  - ran: BDOG up to 1.72x  
+    CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
 - falling knife (code): blocked 16, ran 2, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-- RugCheck danger: blocked 15, ran 2, dumped 9, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 2, dumped 9, flat 1, open 4 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -189,13 +189,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 Trencher, meta read from scan_movers (crawler numbers ignored where they don't match the scan): the trenches are trading fresh pump.fun launches under about 1h old, community and self-referential names like FRENS, Butthole Intelligence, Justice For Poppy and Larp Or Legit, with 58-78% buys, while older PumpSwap names (TWENIGHT -44%, LUCI -53%, WEIGHTS, PEARL) and joke/animal names (moralfagging -77%, pppps 141 on 5m) are fading. The Trump gala news isn't showing up in the movers, so I'm not calling it the meta. The movers are thin: the best 5-minute volume on the list is about $6.4k, and nothing clears the $10k bar. FRENS ($156k, $3.7k 5m, 78% buys, 1.3h old) is the only setup I'd research, and only on a dip that holds with buyers stepping back in, stop under that dip's low; the 5m volume fails the rule today, so conviction is under 5. Poppy ($186k, 75% buys, $2.5k 5m, 180h old) is a dip-watch, same volume problem. RUNESHARE and LOL are early pumps (+470% and +492% 1h) on $3-4k of 5m volume, so pass for now. Holder, dev and bundle checks still need to run on any of these before a real decision.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 2HEARTS: $425,240 1h vol, $398,403 mcap, +422% 1h  
-  CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
-- DOLLAR: $375,847 1h vol, $49,505 mcap, +101% 1h  
-  CA `FpmNqSwJUrY5TQiCQJ3MrfkzAoKh63TPyoZJ18BPpump`
-- Estela: $274,870 1h vol, $4,612 mcap, -80% 1h  
+- BASILISK: $519,224 1h vol, $294,165 mcap, +93% 1h  
+  CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
+- Estela: $275,916 1h vol, $3,659 mcap, -84% 1h  
   CA `3nVaq7LajxbrwV2uxY64Qx8K5ZbU71qskfvtPzC2BD4M`
 - TWENIGHT: $81,264 1h vol, $108,065 mcap, -24% 1h  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- FRENS: $72,881 1h vol, $146,887 mcap, -0% 1h  
-  CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
+- assface: $44,080 1h vol, $17,833 mcap, +918% 1h  
+  CA `7VdRBsP9RpjMRVTkpDiDSwY23SbffCP6osjrtUZqpump`
+- mossling: $41,247 1h vol, $1,643 mcap, -93% 1h  
+  CA `cTTTani3yVVVUPTofCWWTDeippUjaDm6KGSY2d5pump`
