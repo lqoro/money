@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T18:04:47Z (paper trading, never real money)
+Updated 2026-12-15T18:19:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3522 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 231 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3525 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-15T18:04:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:03Z: 3 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 18:18Z: 3 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:13Z FINU (MIGRATED, $103,410 mcap, $16,721 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
+- 18:12Z TWO (MIGRATED, $109,867 mcap, $70,726 5m vol): REJECT, Top 10 hold 46.7% ex-pool (>25%) (V13)  
+  CA `47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump`
+- 18:06Z ORBIT (no setup, $10,862 mcap, $16,616 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
+- 18:06Z Squirrel (MIGRATED, $126,391 mcap, $69,087 5m vol): PASS at conviction 3, PASS — chasing: 9.6% off the $140k high on 3.3x hourly-pace volume, and six coins share the name. Wait for a retrace and a printed higher low (V1, V6).  
+  CA `3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump`
 - 18:00Z XCAT (MIGRATED, $91,738 mcap, $52,078 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
 - 17:59Z ZOGE (MIGRATED, $1,737,372 mcap, $2,058 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
@@ -88,18 +96,10 @@ Updated 2026-12-15T18:04:47Z (paper trading, never real money)
   CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
 - 17:42Z ISO (DIP, $75,383 mcap, $38,602 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
   CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- 17:30Z edgekit (no setup, $27,444 mcap, $7,303 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `3Q6cD5BbY1Ysrk34McM6RBAcXWYPV8XDDUixqa39pump`
-- 17:26Z SMALLFRY (MIGRATED, $51,144 mcap, $29,772 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
-  CA `95vCj6Yke2qWogABgFWvPbnAxEn52tTGLydf5Noyo53a`
-- 17:26Z HACK (MIGRATED, $53,388 mcap, $472 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
-  CA `WCv2LGZ7ySWhsEUuVzRzDQrN5qB1WaPZg4KLXRhHACK`
-- 17:20Z PUNT (FINAL_STRETCH, $11,914 mcap, $10,003 5m vol): PASS at conviction 3, PASS — 10 minutes old, up 662% on the hour and already -17% on the 5m, with 202 buys against 200 sells. No printed higher low and no story behind it. Blocker: "too new" / "flow below pace" on buy share. (V1, V6)  
-  CA `AEsHsQEssWWjgCzdHXqGfbDcDtF56N8LzbvCKMdfpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 4, dumped 48, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 4, dumped 48, flat 2, open 2 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 28, ran 5, dumped 21, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 29, ran 5, dumped 22, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -127,13 +127,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- RugCheck danger: blocked 21, ran 3, dumped 15, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 22, ran 3, dumped 15, flat 1, open 3 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
+- other: blocked 14, ran 2, dumped 11, flat 0, open 1 (saving losses: keep it)
+  - ran: GIN up to 1.85x  
+    CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
+  - ran: ASTRA up to 2.03x  
+    CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
 - falling knife / no higher low: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
@@ -142,12 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-- other: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
-  - ran: GIN up to 1.85x  
-    CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
-  - ran: ASTRA up to 2.03x  
-    CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- bundles over the line: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 1, dumped 8, flat 2, open 0 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 - thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
@@ -190,16 +190,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now is very young pump.fun and PumpSwap launches with joke or generic names, riding 150-260% hours on real buy pressure. Looksmaxing (+264% 1h, $83k mcap, $14.6k 5m, 64% buys) and TwoBeats ($150k, $54k 5m, 80% buys) are the clearest, with Two Moon (2MOON, +230%, 72% buys) as the number-pair twin. Sub-hour launches with 53-62% buys (Reflect, XSolana, FROK, Solence) are rising too, but only Reflect's $8k 5m clears volume at a $6k cap and that is new-pair territory I don't snipe. Fading is the generic-name tail: HODL at -88% with zero 5m buys, TrenchWorld -65%, ORDISOL -63% with 31% buys, and Reply -29%; the Trump news lane has no coins in the movers, so it is not the story. Setups to research, not chase: TwoBeats and Looksmaxing on the migrated side (V1, V6), entry only on a pullback that holds 5m volume with buyers stepping back in. Holder, dev and bundle checks still have to run on each before any size.
+Meta right now is young PumpSwap launches built on number-and-twin jokes and animal/meme-pun names. TWO (TwoIdiots, $118k cap, $48.5k 5m, 80% buys, 0.3h old), TWOX (Two Xs) and Looksmaxing ($227k cap, $87k 5m, 65% buys, +890% 1h) are all under two hours old, and Squirrel (SpaceX Squirrel, 86% buys) and Frog Inu (FINU, 85% buys) show the animal lane running alongside them. Fading: Solence (-78% 1h, 46% buys), Riley Walz (-38%, 5m volume under $1k) and BI at 18h old with $2.5k 5m. Setups to research, not chase: TWO and Looksmaxing only on a pullback that holds 5m volume with buyers stepping back in, and Squirrel only if its 86% buy ratio survives a holder and bundle check, since that much one-sided buying is also what bundles look like. The crawler's other names (TwoBeats, Two Moon, Reflect, HODL) are not in the movers list, so I haven't verified them here. Holder, dev and bundle checks run on each coin before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Looksmaxing: $598,493 1h vol, $227,232 mcap, +890% 1h  
-  CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
 - XCAT: $325,611 1h vol, $92,159 mcap, +35% 1h  
   CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
-- ISO: $204,168 1h vol, $82,079 mcap, +527% 1h  
-  CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
+- Squirrel: $250,450 1h vol, $131,586 mcap, +139% 1h  
+  CA `3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump`
+- SMALLFRY: $247,808 1h vol, $35,078 mcap, +47% 1h  
+  CA `95vCj6Yke2qWogABgFWvPbnAxEn52tTGLydf5Noyo53a`
+- TWO: $233,726 1h vol, $118,309 mcap, +105% 1h  
+  CA `47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump`
 - LUCI: $81,937 1h vol, $30,458 mcap, +32% 1h  
   CA `FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump`
-- Solence: $56,003 1h vol, $5,413 mcap, -84% 1h  
-  CA `4Z9Acs7Npe1rbwsRnemsviAJ8DKw6Jo5fq1d5Kf1pump`
