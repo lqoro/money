@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T19:35:49Z (paper trading, never real money)
+Updated 2026-12-15T19:51:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 231 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3531 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3532 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-15T19:35:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:34Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 19:49Z: 7 coins, 7 with pairs, 2 passed the market filters, 2 researched
 
 ## Coins it looked at, and why it passed
+- 19:50Z F2F (DIP, $36,700 mcap, $1,870 5m vol): REJECT, 5m volume $1,870 is dead (<$2,000) (V1)  
+  CA `9nnQQJ37VpHzbNpJCq2D37wF3sPkio2PkrS5fuxNpump`
+- 19:50Z ZAZU (DIP, $62,682 mcap, $8,143 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
+  CA `7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC`
+- 19:46Z Limitless (FINAL_STRETCH, $12,431 mcap, $6,374 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
+  CA `8jLR5ruRhxR9oCJM5qib5nPBNyDBYoZJchpT8u68pump`
+- 19:45Z FINU (DIP, $214,826 mcap, $14,103 5m vol): PASS at conviction 4, PASS: no printed higher low, no catalyst, and the project site still says "CA TBA" on a 2-hour-old domain. Blocker: "no higher low" plus the bottom-buy catalyst rule (V1, V3, V6).  
+  CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
+- 19:37Z Squirrel (MIGRATED, $38,411 mcap, $5,543 5m vol): PASS at conviction 2, PASS: falling knife, down 90% from its $371k peak with 5m volume under $10k and the site doesn't show this CA. (V1, V3, V6)  
+  CA `3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump`
 - 19:31Z NEURON (MIGRATED, $43,506 mcap, $6,124 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
   CA `9qaj3NxuBaxCAvFg6PeJyhVwBdyn35fTx6z4bmSApump`
 - 19:30Z BI (DIP, $117,880 mcap, $2,461 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
@@ -86,40 +96,23 @@ Updated 2026-12-15T19:35:49Z (paper trading, never real money)
   CA `CRNpZsMKmf4YkgZKp2Q2XNKBt6ba6XukFRpeDKNpump`
 - 19:05Z ZAZU (MIGRATED, $76,036 mcap, $65,969 5m vol): PASS at conviction 2, PASS — chasing spike: 5m up 27% on 5x hourly pace, nine minutes old, in a 24-copy zazu field with no printed higher low. Not a pullback (V1, V6).  
   CA `7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC`
-- 19:04Z LUCI (MIGRATED, $31,323 mcap, $2,972 5m vol): PASS at conviction 3, PASS: LUCI is a 22-copy vamp field with a $3k 5m flow that's under pace, no printed higher low, and an AI-artist LARP on a day-old domain. Blocker: flow below pace (V1, V6, V13).  
-  CA `FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump`
-- 18:59Z FINU (MIGRATED, $333,684 mcap, $8,446 5m vol): PASS at conviction 3, PASS — Frog Inu is a 1.2x-from-peak copy in a 16-coin ticker field, 5m flow at 0.23x its hourly pace, and its site shows "CA TBA" on a day-old domain. Blockers: flow below pace, target too close, crowded meta, no CA on site (V1, V3, V13).  
-  CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- 18:52Z Squirrel (MIGRATED, $106,993 mcap, $8,160 5m vol): PASS at conviction 3, PASS: 5m flow at 0.21x hourly pace, down 43% in the last 5 minutes, and no printed higher low. Falling knife with no live flow. (V1, V6)  
-  CA `3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump`
-- 18:43Z F2F (MIGRATED, $72,803 mcap, $6,231 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
-  CA `9nnQQJ37VpHzbNpJCq2D37wF3sPkio2PkrS5fuxNpump`
-- 18:33Z Looksmaxing (DIP, $171,079 mcap, $2,753 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.09x the hour's pace, under 0.6x)  
-  CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 5, dumped 48, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 5, dumped 49, flat 2, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 30, ran 4, dumped 26, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 3, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- flow below pace: blocked 28, ran 5, dumped 20, flat 3, open 0 (saving losses: keep it)
-  - ran: SI-01 up to 2.16x  
-    CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-  - ran: Snowloop up to 2.05x  
-    CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
-  - ran: BDOG up to 1.72x  
-    CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
 - near the high / chasing: blocked 27, ran 4, dumped 21, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
@@ -127,6 +120,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
+- flow below pace: blocked 26, ran 5, dumped 18, flat 3, open 0 (saving losses: keep it)
+  - ran: SI-01 up to 2.16x  
+    CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
+  - ran: Snowloop up to 2.05x  
+    CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
+  - ran: BDOG up to 1.72x  
+    CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
 - RugCheck danger: blocked 19, ran 3, dumped 13, flat 1, open 2 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
@@ -134,11 +134,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
-- falling knife (code): blocked 15, ran 2, dumped 12, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 2, dumped 12, flat 0, open 2 (saving losses: keep it)
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
+- falling knife / no higher low: blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
+  - ran: SATOSHI up to 1.5x  
+    CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
 - other: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
@@ -146,13 +149,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
-- falling knife / no higher low: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
-  - ran: SATOSHI up to 1.5x  
-    CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
 - bundles over the line: blocked 11, ran 1, dumped 8, flat 2, open 0 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
 
@@ -195,13 +195,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 The meta in the movers is young PumpSwap and pump.fun launches with animal-pun and twin/number names: Squirrel (SpaceX Squirrel, $82k cap, $10k 5m, 85% buys), Frog Inu (FINU, $332k cap, +1348% 1h) and Two Xs (TWOX, $16k cap, $9.2k 5m, 59% buys). ZAZU ($70k cap, $68k 5m, under 3h old) is a churn outlier that needs a farm check before anyone reads it as organic (V13). The lane is fading in places: TwoIdiots (TWO) is down 99% on the hour with zero 5m volume, and Translan, The Real Finding Nemo (SMALLFRY, an animal name, -69%) and LUCI are bleeding, so this is a hours-long rotation, not a multi-day trend (V1, V5). The Trump dinner and gala headlines are news, not what's trading; none of the Trump names appear in the movers, so I'm not anchoring on them. Setups to research, not chase: Squirrel and TWOX, and only on a pullback that holds 5m volume with buyers stepping back in (V1). Treat Squirrel's 85% one-sided buy ratio as a bundle warning until holder and bundle checks clear. Discrepancy: the crawler summary lists TWO at $118k cap and $48k 5m, plus Looksmaxing, Riley Walz and Solence, none of which are in scan_movers; the scan says TWO is a $1k cap with $0 5m, so I'm using the scan and treating the rest as unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TWOX: $164,307 1h vol, $19,630 mcap, -80% 1h  
-  CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
-- ZAZU: $161,560 1h vol, $69,770 mcap, +207% 1h  
+- ZAZU: $472,788 1h vol, $62,722 mcap, +176% 1h  
   CA `7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC`
-- CLAUS: $144,098 1h vol, $53,929 mcap, +13% 1h  
+- CLAUS: $248,364 1h vol, $2,098 mcap, -96% 1h  
   CA `8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump`
-- Jimmy: $81,228 1h vol, $15,030 mcap, +276% 1h  
-  CA `G79juUbtBn5RtKEMczWrZ3V6s5dPLHaZ61hvv3zp4HN5`
-- F2F: $72,982 1h vol, $37,072 mcap, +15% 1h  
-  CA `9nnQQJ37VpHzbNpJCq2D37wF3sPkio2PkrS5fuxNpump`
+- TWOX: $119,298 1h vol, $22,096 mcap, -82% 1h  
+  CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
+- FINU: $102,082 1h vol, $194,522 mcap, -31% 1h  
+  CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
+- potato: $89,502 1h vol, $3,781 mcap, -87% 1h  
+  CA `8Qs6dBPCw7EVcxXHpWJrNvUqYnMLfR4RivdWi3zFpump`
