@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T11:30:36Z (paper trading, never real money)
+Updated 2026-12-15T11:45:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3473 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 45 coins being followed, 3475 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-15T11:30:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:30Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 11:44Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:38Z WAiNK (FINAL_STRETCH, $14,637 mcap, $25,549 5m vol): PASS at conviction 3, PASS — seven minutes old, +341% in an hour, 6.9x its hourly pace, no catalyst, and a 0.6-day-old site that doesn't show this CA. Parabolic copy-theme leader with nothing under it. (V1, V6, V13)  
+  CA `4U1MyABUHajTUpckpwTXUpf5EmtSi5dQ3WPwui3xdDC1`
 - 11:23Z CLANKER (MIGRATED, $439,732 mcap, $4,478 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 - 11:16Z PEARL (DIP, $133,842 mcap, $13,207 5m vol): REJECT, Dev holds 4.2% (>1%) (V13, V17)  
@@ -94,8 +96,6 @@ Updated 2026-12-15T11:30:36Z (paper trading, never real money)
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - 10:21Z Bluvvy (MIGRATED, $85,827 mcap, $4,304 5m vol): PASS at conviction 3, PASS: chasing. Bluvvy is 4.5% off its $89.8k high after +135% in 1h, with no buzz behind it. That's a spike near the top, not a pullback (V1, V6).  
   CA `9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump`
-- 10:21Z CBUCKS (MIGRATED, $1,853,643 mcap, $6,254 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 5, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
@@ -191,11 +191,11 @@ The movers are not quiet. Two themes carry real flow: fresh pump.fun AI/agent-st
 ## Moving most in its scans, last 30 min (1h volume)
 - CLANKER: $98,015 1h vol, $433,134 mcap, +21% 1h  
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- BI: $57,465 1h vol, $108,160 mcap, -23% 1h  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- LUCI: $43,669 1h vol, $152,458 mcap, +71% 1h  
-  CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
-- Pool: $38,051 1h vol, $1,815 mcap, -92% 1h  
-  CA `HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump`
-- Bluvvy: $34,455 1h vol, $1,290 mcap, -98% 1h  
-  CA `9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump`
+- WAiNK: $45,491 1h vol, $15,342 mcap, +362% 1h  
+  CA `4U1MyABUHajTUpckpwTXUpf5EmtSi5dQ3WPwui3xdDC1`
+- SCRONTY: $38,406 1h vol, $32,584 mcap, +108% 1h  
+  CA `4wGrWALZQjZy9rLwHp3pJBuqub42hfE694ez5jpFETCH`
+- Obee: $28,950 1h vol, $1,483 mcap, -93% 1h  
+  CA `Ap6rbs1rtGeLnanY5412u42JCjcvGQEH1zeugUMsLpdG`
+- TWO: $22,254 1h vol, $12,489 mcap, -46% 1h  
+  CA `63Y1khPxWFSZFUsDsTAMhgB896hFZqmGuf1seR5zpump`
