@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T16:03:52Z (paper trading, never real money)
+Updated 2026-12-15T16:18:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3507 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 41 coins being followed, 3508 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-15T16:03:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:02Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 16:18Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 16:01Z BI (DIP, $84,969 mcap, $5,056 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
-- falling knife / no higher low: blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
 - falling knife (code): blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
@@ -190,16 +190,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: animal coins on fresh pump.fun launches are the only lane with real volume and buyers in scan_movers, not a news narrative. charlie ("last pup standing", about 12 min old, $10k mcap, $17k 5m) and Tommie ("Punch Cat", about 18 min, $14k mcap, $8.6k 5m, 59% buys) lead, and Tommie is a riff on the older PUNCH token ($50k, 102h old, $896 5m), so find the original before anything else. Sorex miipuvuchi appears under two CAs (one $8k mcap with $4k 5m and 68% buys, one with $498 5m), a vamp pattern: wait for the copy that breaks out and don't buy both. Fading: holiday mascot RUDOLPH ($98 5m), cat coin BITCAT ($85 5m, 50% buys), and the Trump-news lane doesn't appear in the movers at all. Setups to research, not buys yet: charlie and Tommie on the new-launch side, and UEI ($552k mcap, 68h old, $13k 5m, 63% buys) on the MIGRATED side, where +43% in 1h means no chase. Crawler correction: only 2 of 15 movers clear $10k on 5m (charlie and UEI), not 1, and its ORDISOL and BITCAT figures don't match scan_movers (ORDISOL $868 5m, BITCAT $85), so I'm working from scan_movers.
+Meta, from scan_movers: the volume is in pump.fun and PumpSwap launches under 25 minutes old, with $5-14k mcap and 56-60% buys (HODL, REPLY, WAVE, TrenchWorld), plus TwoBeats at $138k mcap doing $57k on 5m with 87% buys. The names are generic or self-aware (HODL, Reply, Tidal Wave, TrenchWorld), with a looksmaxing joke pair alongside. Only TwoBeats and HODL clear $10k on 5m; the crawler's charlie and UEI are not in scan_movers, so I'm not using them. Fading: the animal lane (Punch Cat -77% 1h, Sorex -69%), Pump Classic at 9% buys after a +867% hour, Srok at zero 5m, and ZOGE at $854 5m. The Trump news lane has no coins in the movers. Setups to research, not buy: TwoBeats on the migrated side, where +151% in 1h means no chase unless it pulls back on holding volume (V1, V6); HODL is far below bond, so it's a New Pairs watch, not a Final Stretch setup. Holder, dev and bundle checks still have to run on both.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - 2BEATS: $252,672 1h vol, $138,321 mcap, +151% 1h  
   CA `5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump`
-- Looksmaxing: $200,592 1h vol, $8,375 mcap, -64% 1h  
+- Looksmaxing: $197,013 1h vol, $9,045 mcap, -57% 1h  
   CA `HoEuh7e2BDC2dCPCDCp5mYiipBif7ByGH9UNJFawck43`
-- maxing: $149,200 1h vol, $43,101 mcap, +3722% 1h  
+- maxing: $162,895 1h vol, $19,282 mcap, +935% 1h  
   CA `9RMfZZYQyibWZoHa7WkLwUWNbKNu3SoSH7VGYzepump`
-- Up: $49,588 1h vol, $20,133 mcap, +143% 1h  
-  CA `FnBYAP263e1wpEo4ra2D8UwQepZhRuhUYrSESFGjpump`
-- TrenchWorld: $42,337 1h vol, $13,559 mcap, +671% 1h  
-  CA `HbAXfijC1radeosfLzJaQEjoNi7vfVtEoDbCqxmwLbnt`
+- BITCAT: $84,205 1h vol, $50,404 mcap, -8% 1h  
+  CA `HtbjrqziB8cobeTTwdZyycpy5Mi38iFaCxMGRXnCvrYW`
+- PUMPC: $70,554 1h vol, $230,940 mcap, +173% 1h  
+  CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
