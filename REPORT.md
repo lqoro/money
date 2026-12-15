@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T21:06:45Z (paper trading, never real money)
+Updated 2026-12-15T21:21:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3538 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 68 coins being followed, 3540 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T21:06:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:06Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 21:21Z: 2 coins, 2 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 21:21Z Jesus (MIGRATED, $221,111 mcap, $7,156 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 46.1% of supply (>20%) (V17)  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 21:15Z ODALL (MIGRATED, $629,376 mcap, $119,814 5m vol): REJECT, RugCheck danger: Single holder ownership 42.39%  
+  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
 - 21:03Z 2CATS (DIP, $166,331 mcap, $11,343 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.23x the hour's pace, under 0.6x)  
   CA `AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump`
 - 21:03Z DMR (MIGRATED, $50,541 mcap, $31,160 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 96.6% of supply (>20%) (V17)  
@@ -92,10 +96,6 @@ Updated 2026-12-15T21:06:45Z (paper trading, never real money)
   CA `BwonVvwdfExiJrCMLnoUrBvGpviRUTVRr23oY287pump`
 - 20:18Z 2CATS (MIGRATED, $315,821 mcap, $115,033 5m vol): REJECT, Dev holds 2.1% (>1%) (V13, V17)  
   CA `AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump`
-- 20:16Z BI (DIP, $113,047 mcap, $3,234 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 20:05Z 벨라 (FINAL_STRETCH, $16,880 mcap, $26,572 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
-  CA `7DyJbWLQTcE5f9K1KZH3YRz66cBQhV35rdSq2kJxpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 27, ran 5, dumped 18, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 27, ran 5, dumped 19, flat 3, open 0 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
@@ -127,14 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- RugCheck danger: blocked 18, ran 4, dumped 12, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 4, dumped 12, flat 1, open 2 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
-- falling knife (code): blocked 16, ran 3, dumped 12, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
@@ -153,7 +153,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
-- bundles over the line: blocked 12, ran 1, dumped 8, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 1, dumped 8, flat 2, open 2 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
@@ -196,16 +196,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta from scan_movers: the trenches are running sub-2h-old pump.fun, PumpSwap and Meteora launches, with volume in three lanes. Rising: fresh people and cause names with live flow, Justice for Bella ($26.6k 5m, 55% buys, +692% 1h) and RPOW ($17.6k 5m, +1172% 1h, 0.1h old, buys near 50/50 so distribution is open). Holding but suspect: BLIZZARD (winter name, $8.7k 5m, 78% buys, one-sided, bundle warning). Fading: holiday names (Solana Claus -96%, Mega SantaHat $118 5m) and twin/number names (TWOX -70% 1h on $155 5m, TwoHolders $0 5m), so this is an hours-long rotation, not a multi-day trend. Setups to research, not chase: RPOW and Justice for Bella only on a pullback that holds 5m volume with buyers stepping back in; ZAZU needs a farm check first ($472k 1h volume on a $63k cap is churn). Crawler names (Squirrel, Frog Inu, TWOX at $16k) don't match scan_movers and stay unverified, Trump names aren't in the movers, and holder, dev and bundle checks run per coin at research time.
+Meta: the trenches are trading sub-2h-old pump.fun and PumpSwap launches in two lanes. The first is doubled identities: DeadManRolln (DMR) and Odall each have two live CAs, so this is a vamp lane and the original has to be identified first (V1, V3). The second is pet and cause names (Two Cats, chonk) mixed with fading AI-branded names (Uncensored AI, Neuron Network). Rising: DMR's PumpSwap CA (63hc…pump) at $861k cap with $42.5k 5m volume, 64% buys and +280% 1h, and 2CATS at $166k with 97% buys, which is one-sided and needs a bundle check. Odall on Raydium is up 2565% in 1h at 0.1h age with 44% buys, which looks like distribution, so PASS unless holders come back clean. Most of the rest is dead by the $2k 5m floor (Genesis, Bread, ORDBRANCH, Avon, lumio, TRENCHES, Uncensored), and the second Odall CA is at $1.3k cap and -94%. Setups to research, not chase: DMR's original only on a pullback that holds 5m volume with buyers stepping back in, and 2CATS only as a probe if its checks come back clean. Not used: Justice for Bella, RPOW, BLIZZARD, ZAZU and the holiday and Trump names are in the crawler summary but not in the scan_movers array, so they are unverified here. Trump news is not what the trenches are trading right now. Nothing has been bought.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - DMR: $1,866,079 1h vol, $860,866 mcap, +280% 1h  
   CA `63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump`
 - 2CATS: $587,527 1h vol, $166,331 mcap, +114% 1h  
   CA `AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump`
-- PUMPGO: $262,280 1h vol, $57,535 mcap, +3% 1h  
-  CA `HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump`
-- BLIZZARD: $94,446 1h vol, $12,036 mcap, +201% 1h  
-  CA `7aeSwUKJc92tbiUEXvyuRtXdZQFpUDk1didBxkCrpump`
+- ODALL: $405,751 1h vol, $629,376 mcap, +2565% 1h  
+  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
 - DMR: $80,161 1h vol, $53,390 mcap, +130% 1h  
   CA `HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump`
+- GENESIS: $66,882 1h vol, $3,491 mcap, +47% 1h  
+  CA `GkfoFzSLoWqpjq49GKafPfxuRjL1r1zPm6Bg4snupump`
