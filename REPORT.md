@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T08:59:14Z (paper trading, never real money)
+Updated 2026-12-15T09:14:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 223 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3448 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 53 coins being followed, 3450 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-15T08:59:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:58Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 09:14Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:01Z SNOWHEEL (FINAL_STRETCH, $13,758 mcap, $15,864 5m vol): PASS at conviction 2, PASS: chasing spike, 12 minutes old and up 710% on the hour, 24.8% top 10 with an 11.4% bundle cluster, and a site that calls itself "pre-launch SIM" (blocker: chasing spike). Farm until proven otherwise. (V1, V6, V13)  
+  CA `5mk3EgAUndC1K6MnKe97YqKTr5tuefYAnadipsadpump`
 - 08:58Z LUCI (MIGRATED, $94,521 mcap, $4,919 5m vol): PASS at conviction 2, PASS. 5m flow is under the hourly pace, the theme has 0.12x pace behind it, and it's a 0.4-day-old AI "virtual artist" site in a 21-copy vamp field. Blocker: flow below pace. (V1, V3, V6)  
   CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
 - 08:54Z BI (DIP, $116,121 mcap, $2,461 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-15T08:59:14Z (paper trading, never real money)
   CA `CJvqWtBHX3N3esPCLy5GJv1Q3rGmvFqYG9Xaxjvypump`
 - 07:47Z BASILISK (MIGRATED, $550,050 mcap, $2,841 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
   CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
-- 07:24Z 2HEARTS (MIGRATED, $197,202 mcap, $5,530 5m vol): PASS at conviction 2, PASS: falling knife. 74% off the high, 5m flow at 0.46x pace, no printed higher low, thin chat-site story with six copies of the ticker. (V1, V6)  
-  CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
-  - ran: Uni up to 1.84x  
-    CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
+- too new / sniping: blocked 31, ran 4, dumped 26, flat 0, open 1 (saving losses: keep it)
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
+  - ran: ELON up to 2.12x  
+    CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
 - near the high / chasing: blocked 26, ran 4, dumped 20, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
@@ -186,16 +186,16 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: holiday/Christmas and fresh-launch jokes carry the flow, not AI. Christmas is about 10 days out, and metas front-run the holiday (V5). "santa" (just a chill santa, 0.2h old, $34k mcap, $5.6k 5m, 63% buys, +48% 1h) is the cleanest candidate to research, and ALLOD (0h, $8k mcap, $14.3k 5m, 69% buys) is the only coin in the movers clearing $10k 5m, but its 5m volume equals its whole 1h volume, so the launch burst may be bundled; research it and pass if bundles or top 10 fail. Claude is not a setup: scan_movers shows $194 5m and $20k mcap, not the $30k 5m and $61k mcap the crawler reported, and launchonclaude.fun borrows a real AI brand (vamp/impersonation risk, V1/V3). Fading: PACKMON -91%, EMOJIE -62%, KMS -47%, TWENIGHT -31% on the hour, so the crude-joke and feelings names are cooling; EMC (ElonMuskCoin, $2.7k 5m, 59% buys) is watch-only because a celebrity name doesn't guarantee a run (V1).
+Meta right now is small pump.fun launches with jokey or holiday names, not the Trump gala news, which shows up in none of the movers. The live themes are a winter/Christmas launch (SNOWHEEL: +746% in the hour, 75% buys, $13.4k 5m at $14k mcap, 0.2h old), tiny character-name launches (POCKET: 61% buys, +175%, $6.6k 5m; LUCI: 67% buys, +72%, $87k migrated, $6.7k 5m), and mood names (Euphoria: +227%, but only $1.3k 5m). Crude jokes and celebrity names are fading (BI and assface flat or down on $2.6k and $550 5m; EMC at $98 5m). The crawler's numbers for santa and ALLOD don't match scan_movers (scan shows santa at $582 5m and $9.4k mcap, not $5.6k and $34k), so I'm using the scan data. Research SNOWHEEL first: it's the only mover with real 5m volume and buy pressure on a fresh launch, but a burst that big in its first hour could be bundled, so bundle and top-10 checks decide it. My conviction is about 5, so at most a probe after those checks clear. POCKET and LUCI go on the list if their 5m clears $10k. Trencher is not calling this quiet; the movers are active, and most of the chart damage is on the -90% names.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - LUCI: $80,320 1h vol, $87,716 mcap, +72% 1h  
   CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
-- 2HEARTS: $50,046 1h vol, $1,208 mcap, -99% 1h  
-  CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
+- SNOWHEEL: $50,448 1h vol, $14,379 mcap, +746% 1h  
+  CA `5mk3EgAUndC1K6MnKe97YqKTr5tuefYAnadipsadpump`
 - BI: $43,825 1h vol, $117,430 mcap, -7% 1h  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- POCKET: $39,224 1h vol, $9,428 mcap, +175% 1h  
-  CA `7z7yAp1ygX9HgW932mvA5g5nxvc8Am6NQ9WDcHZXpump`
-- TWENIGHT: $34,680 1h vol, $1,542 mcap, -98% 1h  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
+- ASTRA: $35,699 1h vol, $1,708 mcap, -84% 1h  
+  CA `H8K9LCgX4ziy8nqs6iYMq3HAYpnDzD6ni1qqW6uASTRA`
+- santa: $12,302 1h vol, $18,597 mcap, +154% 1h  
+  CA `CJvqWtBHX3N3esPCLy5GJv1Q3rGmvFqYG9Xaxjvypump`
