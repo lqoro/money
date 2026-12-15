@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T13:17:19Z (paper trading, never real money)
+Updated 2026-12-15T13:32:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
-- Watch log: 39 coins being followed, 3490 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
+- Watch log: 38 coins being followed, 3493 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T13:17:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:16Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 13:32Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:26Z CLANKER (MIGRATED, $382,757 mcap, $2,220 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
+- 13:23Z LP (FINAL_STRETCH, $14,883 mcap, $4,518 5m vol): PASS at conviction 3, PASS: dead story in a 27-copy vamp field, top 10 at 23.5%, and the +844% hour already printed. Blocker: "no narrative". (V1, V3, V6)  
+  CA `3gRdsU8Qr7xA7vbTmUybuLgS6Cc7k38GWR6DGyjapump`
 - 13:09Z max (MIGRATED, $35,531 mcap, $7,361 5m vol): PASS at conviction 2, PASS: "max" is a copy in a 19-coin field, not the leader, and it's up 85% on 5m right at its high. Blockers: chasing spike, not the leader, no higher low, 5m flow under $10k (V1, V6).  
   CA `6bkSS9C75PdtQcdtb68o1nNBFcTT86gqUwpF7DpNpump`
 - 13:04Z LUCI (MIGRATED, $119,597 mcap, $3,341 5m vol): PASS at conviction 3, PASS: 5m flow at 0.94x pace on $3.3k volume, a 21-copy vamp field, and a 0.6-day-old AI "artist" site with no GitHub. The narrative isn't on the radar, so the bottom-buy gate has no catalyst. (V1, V6, V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-15T13:17:19Z (paper trading, never real money)
   CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
 - 12:02Z PEARL (DIP, $158,517 mcap, $4,519 5m vol): REJECT, Dev holds 4.2% (>1%) (V13, V17)  
   CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
-- 11:57Z BI (DIP, $103,032 mcap, $2,661 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 11:38Z WAiNK (FINAL_STRETCH, $14,637 mcap, $25,549 5m vol): PASS at conviction 3, PASS — seven minutes old, +341% in an hour, 6.9x its hourly pace, no catalyst, and a 0.6-day-old site that doesn't show this CA. Parabolic copy-theme leader with nothing under it. (V1, V6, V13)  
-  CA `4U1MyABUHajTUpckpwTXUpf5EmtSi5dQ3WPwui3xdDC1`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 4, dumped 47, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 4, dumped 46, flat 2, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- dev share over 1%: blocked 7, ran 0, dumped 5, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 0, dumped 4, flat 1, open 2 (saving losses: keep it)
 
 ## Daily review (2026-12-15, claude-opus-5-5)
 No bucket has a positive edge after costs. All 212 settled coins average -8.0% net on the simple plan, and the best bucket, MIGRATED (n=140), is still -6.7%. Before costs everything sits around zero: about +1.2% overall and +2.4% for MIGRATED. The estimated ~9.2% round trip on a $10 buy wipes that out. Per-coin outcomes swing about ±30%, so the standard error is roughly 2–2.5 points at n=140–212 and about 5 points at n=35. That makes "negative after costs" a fairly safe call for MIGRATED and for the sample overall. It doesn't prove that no edge exists anywhere, especially since duplicate coins shrink the real sample. The second question can't be answered: the routine model made zero would-buys, so there's nothing to compare against the coins it passed on. The coins it researched and passed on did no better on net than checklist failures (-7.2% vs -8.5%, which is noise). They did hit 2x far more often (23.3% vs 10.1%).
@@ -189,13 +189,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Tape is thin: 14 of 15 movers sit under $10k on the 5-minute, and only LP (Liquid Pools, $5.7k mcap, 0.1h old, $10.8k 5m, 52% buys, +261% in 1h) clears the bar. The rising pattern is brand-new pump.fun launches spiking and then collapsing (SLORK, POKECUP, REPLY and RIPS are all down 45-85% in 1h on $59 to $2k of 5m volume). That's churn, not a meta. Fading: the holiday lane (SANTA at $650 5m, 422h old), the Trump/Elon-news lane (headlines put TRUMP at record lows, and BOWIE "Elon First Dog" is flat on $251 5m), and old coins bleeding (CLANKER -25% at $382k mcap on $744 5m). The crawler's WAiNK and SCRONTY figures don't match scan_movers (SCRONTY is -59% on $321 5m), so I'm discarding them. Setup to research only: LP, conviction 4 until holder, dev and bundle checks run. Don't chase the +261%. PASS if its 5m volume drops under $10k or its top 10 hold over 15%. No probe.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- LP: $42,913 1h vol, $11,422 mcap, +624% 1h  
+- LP: $55,781 1h vol, $14,658 mcap, +830% 1h  
   CA `3gRdsU8Qr7xA7vbTmUybuLgS6Cc7k38GWR6DGyjapump`
+- EVERYTHING: $44,159 1h vol, $1,872 mcap, -47% 1h  
+  CA `2JZgM2F1ZwouS1RgmcRRt1DxFT87oXSHNmtwg1pXpump`
 - LUCI: $42,620 1h vol, $117,035 mcap, -24% 1h  
   CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
-- SLORK: $37,804 1h vol, $1,809 mcap, -49% 1h  
+- BI: $39,027 1h vol, $136,806 mcap, +23% 1h  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- SLORK: $37,836 1h vol, $1,749 mcap, -50% 1h  
   CA `77vepTBLvix8rv7pA1dANJy59V4oLJqR1nYHRqSApump`
-- max: $35,688 1h vol, $33,069 mcap, +44% 1h  
-  CA `6bkSS9C75PdtQcdtb68o1nNBFcTT86gqUwpF7DpNpump`
-- CLANKER: $34,887 1h vol, $428,711 mcap, -23% 1h  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
