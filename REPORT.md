@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T02:40:05Z (paper trading, never real money)
+Updated 2026-12-15T02:55:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 241 routine calls and 0 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 3366 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 0 plan-limit hits in 48h
+- Watch log: 78 coins being followed, 3369 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-15T02:40:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:39Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 02:54Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:49Z BI (DIP, $145,868 mcap, $4,179 5m vol): REJECT, LP only 73% burned/locked (V2, V3, V6)  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- 02:45Z ZOGE (MIGRATED, $1,022,329 mcap, $2,441 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
+  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
+- 02:45Z FRENS (MIGRATED, $178,707 mcap, $11,508 5m vol): REJECT, LP only 50% burned/locked (V2, V3, V6)  
+  CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
 - 02:38Z CSC (MIGRATED, $58,886 mcap, $27,104 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK`
 - 02:27Z LUCI (MIGRATED, $45,351 mcap, $19,613 5m vol): PASS at conviction 2, PASS: chasing spike, sellers outnumber buyers, six minutes old, 1 of 20 copies. Blocker "chasing spike". (V1, V6)  
@@ -90,16 +96,10 @@ Updated 2026-12-15T02:40:05Z (paper trading, never real money)
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - 02:00Z Pikku (DIP, $52,024 mcap, $24,941 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `7hDkBt2HhcRJtMQrTVEVMY7XvJbekRrXxe1FbS39pump`
-- 01:58Z Basilisk (no setup, $28,368 mcap, $3,386 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `2oa38LraV7FWTbF4vfiuAHvYMAgPoC6em4RuGPuvFYR3`
-- 01:58Z XDOGE (MIGRATED, $116,238 mcap, $88,945 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
-  CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- 01:45Z BERD (DIP, $34,907 mcap, $10,796 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
-  CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 3, dumped 51, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 4, dumped 51, flat 2, open 2 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -120,23 +120,23 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
-- near the high / chasing: blocked 26, ran 3, dumped 20, flat 3, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 3, dumped 19, flat 3, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- falling knife (code): blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
-  - ran: BROK up to 2.06x  
-    CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
-  - ran: BERD up to 2.01x  
-    CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-- RugCheck danger: blocked 13, ran 2, dumped 9, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 15, ran 2, dumped 9, flat 1, open 3 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
+- falling knife (code): blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
+  - ran: BROK up to 2.06x  
+    CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
+  - ran: BERD up to 2.01x  
+    CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
 - falling knife / no higher low: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
@@ -191,13 +191,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 The trenches are trading fresh pump.fun launches under about an hour old with joke or crude names and buy-heavy 5-minute flow: DOMINO (+923% 1h, 66% buys, $5.3k 5m), pppps (+799%, 67% buys, $7.4k 5m), Anime Trenches/TRENCHES (+654%, 63% buys, $7.3k 5m) and BABYPINO ($59k 5m but only 44% buys, so sellers are taking it). That launch-style theme is rising, but it's the same fast-pump pattern that is already fading in BITMAS (0% buys, -83% 1h) and rayray (-43% 1h), and the older names (PEARL, Poppy, PUNCH, TWENIGHT) have almost no 5-minute flow, so they are dead for trading. The Trump dinner and gala news isn't in the movers (no Trump-named coin on the list), so I'm not calling it the meta, and the crawler's Butthole Intelligence, Hamsey and HAMX names don't match any scan row, so they stay unverified. Setups to research, not buy yet: BERD (Raydium, $52k mcap, 0.8h old, $14.6k 5m, 59% buys) is the cleanest fit to the MIGRATED rules, and I'd only take it on a dip with buyers stepping back in, with a stop below that dip's low. TRENCHES and DOMINO are new-pair-style plays after +650–900% hours, so chasing them is late risk; I'd need holder, dev and bundle checks before any size. Conviction is under 5 on all of them until those checks come back, so they stay in research.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WEIGHTS: $101,964 1h vol, $152,293 mcap, +33% 1h  
-  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- BERD: $95,967 1h vol, $36,252 mcap, -17% 1h  
-  CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-- BABYPINO: $75,881 1h vol, $4,088 mcap, -16% 1h  
-  CA `AA16HzqLDBCECkU5Xs64EebrVYajoxoZ7vUPcBoTpump`
+- FRENS: $256,082 1h vol, $178,707 mcap, +263% 1h  
+  CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
+- XDOGE: $198,127 1h vol, $1,086 mcap, -99% 1h  
+  CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
+- BI: $69,645 1h vol, $145,868 mcap, +8% 1h  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - CSC: $50,334 1h vol, $58,886 mcap, +157% 1h  
   CA `4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK`
-- USEFUL: $34,780 1h vol, $2,491 mcap, -89% 1h  
-  CA `2qARZ7dAp31qG13EvaMXUdsNY5EWBbfPymAdp1Xkp3wM`
+- BERD: $45,807 1h vol, $13,248 mcap, -62% 1h  
+  CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
