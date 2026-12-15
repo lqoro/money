@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T07:57:49Z (paper trading, never real money)
+Updated 2026-12-15T08:13:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 225 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3435 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 224 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3439 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T07:57:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:57Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 08:12Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 08:13Z LUCI (MIGRATED, $76,107 mcap, $6,521 5m vol): PASS at conviction 3, PASS: chasing, 6.6% off the high inside the dead zone, $6.5k 5m, 23-copy vamp field, 0.4-day-old AI site. Blocker: "chasing". (V1, V6, V13)  
+  CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
+- 08:08Z BI (DIP, $127,332 mcap, $2,713 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - 07:56Z EMC (FINAL_STRETCH, $12,163 mcap, $2,709 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 46.2% of supply (>20%) (V17)  
   CA `22dUDDD6nXsSKBPifdjbE1uDA8ErmA6UVLi5CuXaL4Ev`
 - 07:52Z santa (MIGRATED, $34,184 mcap, $5,399 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-15T07:57:49Z (paper trading, never real money)
   CA `22dUDDD6nXsSKBPifdjbE1uDA8ErmA6UVLi5CuXaL4Ev`
 - 07:02Z PEARL (DIP, $222,624 mcap, $3,597 5m vol): REJECT, Dev holds 4.2% (>1%) (V13, V17)  
   CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
-- 07:02Z BASILISK (MIGRATED, $510,420 mcap, $4,200 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
-  CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
-- 07:02Z TWENIGHT (MIGRATED, $70,877 mcap, $5,435 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 4, dumped 48, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 4, dumped 47, flat 3, open 0 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- near the high / chasing: blocked 27, ran 4, dumped 20, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 4, dumped 19, flat 2, open 2 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- flow below pace: blocked 24, ran 5, dumped 15, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 5, dumped 16, flat 3, open 0 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
@@ -140,14 +140,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
-- other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
+  - ran: ZERGING up to 1.53x  
+    CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
+- other: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- bundles over the line: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
-  - ran: ZERGING up to 1.53x  
-    CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 - dev share over 1%: blocked 7, ran 0, dumped 4, flat 1, open 2 (saving losses: keep it)
 
 ## Daily review (2026-12-14, claude-opus-5-5)
@@ -186,16 +186,16 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta from scan_movers: AI-branded fresh launches are the only theme with real flow. claude (12 min old, $61k mcap, $30k 5m, 72% buys, +176% 1h) and DEARAI (0.4h, $6k mcap, 100% buys, but only $377 5m) both ride the AI name; claude is the one with money behind it, but a name borrowed from a real AI brand makes it a vamp or impersonation risk until proven otherwise. Feelings names (2HEARTS, $6.5k 5m) and crude-joke names (BI $2.8k 5m, assface $389 5m) are showing up, but none clear the $10k 5m bar, so they are watch-and-see, not setups. Fading: STEVE -53%, NFA -93%, EMOJIE -33%, p(Orwell) -52%, TWENIGHT -29% on the hour; where the crawler's percentages conflict with scan_movers (DOLLAR, 2HEARTS), I used scan_movers, and the Trump gala headlines are not in the flow, so I'm not trading the news. Setup to research: claude only. Initials at 2x, stop around -30% from entry, and PASS if top 10 holders, dev or bundles fail the checklist (V1, V13). illusion ($543k, $13.4k 5m, 52% buys) has volume but no clear theme, so it's research-only.
+Meta: holiday/Christmas and fresh-launch jokes carry the flow, not AI. Christmas is about 10 days out, and metas front-run the holiday (V5). "santa" (just a chill santa, 0.2h old, $34k mcap, $5.6k 5m, 63% buys, +48% 1h) is the cleanest candidate to research, and ALLOD (0h, $8k mcap, $14.3k 5m, 69% buys) is the only coin in the movers clearing $10k 5m, but its 5m volume equals its whole 1h volume, so the launch burst may be bundled; research it and pass if bundles or top 10 fail. Claude is not a setup: scan_movers shows $194 5m and $20k mcap, not the $30k 5m and $61k mcap the crawler reported, and launchonclaude.fun borrows a real AI brand (vamp/impersonation risk, V1/V3). Fading: PACKMON -91%, EMOJIE -62%, KMS -47%, TWENIGHT -31% on the hour, so the crude-joke and feelings names are cooling; EMC (ElonMuskCoin, $2.7k 5m, 59% buys) is watch-only because a celebrity name doesn't guarantee a run (V1).
 
 ## Moving most in its scans, last 30 min (1h volume)
+- illusion: $839,815 1h vol, $1,478 mcap, -100% 1h  
+  CA `HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump`
+- 2HEARTS: $228,077 1h vol, $2,039 mcap, -99% 1h  
+  CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
 - EMC: $135,518 1h vol, $12,163 mcap, +261% 1h  
   CA `22dUDDD6nXsSKBPifdjbE1uDA8ErmA6UVLi5CuXaL4Ev`
-- TWENIGHT: $61,243 1h vol, $46,073 mcap, -31% 1h  
+- TWENIGHT: $57,516 1h vol, $1,516 mcap, -98% 1h  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- PACKMON: $50,189 1h vol, $1,983 mcap, -91% 1h  
+- PACKMON: $50,344 1h vol, $1,924 mcap, -92% 1h  
   CA `9htTbgtHzi1y3Df6uuF27CDzoMoUk7s7TLWQkNcEpump`
-- claude: $46,258 1h vol, $20,837 mcap, -24% 1h  
-  CA `6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i`
-- BASILISK: $43,791 1h vol, $550,036 mcap, +30% 1h  
-  CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
