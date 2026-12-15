@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T03:25:30Z (paper trading, never real money)
+Updated 2026-12-15T03:40:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 0 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 3377 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 76 coins being followed, 3380 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-15T03:25:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:25Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 03:39Z: 5 coins, 4 with pairs, 2 passed the market filters, 2 researched
 
 ## Coins it looked at, and why it passed
+- 03:40Z PEARL (DIP, $160,855 mcap, $2,244 5m vol): REJECT, Dev holds 4.2% (>1%) (V13, V17)  
+  CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
+- 03:40Z LOL (FINAL_STRETCH, $11,611 mcap, $3,200 5m vol): PASS at conviction 2, PASS: chasing spike. LOL is up 84% in 5m and 492% in 1h, sitting 6% under its own high, with no printed higher low and a vamp-field copy whose site points at another CA (V1, V6, V13).  
+  CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
+- 03:34Z BI (DIP, $127,121 mcap, $4,052 5m vol): REJECT, LP only 73% burned/locked (V2, V3, V6)  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- 03:30Z FRENS (MIGRATED, $155,801 mcap, $4,215 5m vol): REJECT, LP only 50% burned/locked (V2, V3, V6)  
+  CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
 - 03:24Z CSC (MIGRATED, $30,615 mcap, $8,700 5m vol): PASS at conviction 2, PASS — 81% off its high is past the 70% dip line, the theme is at 0.16x pace, and the ticker is a joke name in a 15-copy field. Falling knife (V1, V6, V13).  
   CA `4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK`
 - 03:17Z MINTMIND (FINAL_STRETCH, $13,395 mcap, $4,506 5m vol): REJECT, Top 10 hold 36.3% ex-pool (>25%) (V13)  
@@ -88,14 +96,6 @@ Updated 2026-12-15T03:25:30Z (paper trading, never real money)
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
 - 02:49Z BI (DIP, $145,868 mcap, $4,179 5m vol): REJECT, LP only 73% burned/locked (V2, V3, V6)  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 02:45Z ZOGE (MIGRATED, $1,022,329 mcap, $2,441 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
-  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
-- 02:45Z FRENS (MIGRATED, $178,707 mcap, $11,508 5m vol): REJECT, LP only 50% burned/locked (V2, V3, V6)  
-  CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
-- 02:38Z CSC (MIGRATED, $58,886 mcap, $27,104 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK`
-- 02:27Z LUCI (MIGRATED, $45,351 mcap, $19,613 5m vol): PASS at conviction 2, PASS: chasing spike, sellers outnumber buyers, six minutes old, 1 of 20 copies. Blocker "chasing spike". (V1, V6)  
-  CA `22jFpmMc5E5jHzry8ncTCSwd5UyMQ2mQguEy2pqHpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 5, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 29, ran 6, dumped 19, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 29, ran 7, dumped 19, flat 3, open 0 (saving losses: keep it)
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
-- near the high / chasing: blocked 24, ran 3, dumped 19, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 3, dumped 19, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -193,11 +193,11 @@ The trenches are trading fresh pump.fun/PumpSwap launches under about an hour ol
 ## Moving most in its scans, last 30 min (1h volume)
 - CSC: $266,796 1h vol, $30,615 mcap, +34% 1h  
   CA `4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK`
-- WEIGHTS: $114,606 1h vol, $131,332 mcap, +25% 1h  
-  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- TWENIGHT: $99,769 1h vol, $141,649 mcap, -3% 1h  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- LUCI: $97,583 1h vol, $26,328 mcap, -14% 1h  
+- FRENS: $126,678 1h vol, $155,956 mcap, +3% 1h  
+  CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
+- BI: $56,184 1h vol, $133,446 mcap, -3% 1h  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- moralfagging: $52,987 1h vol, $6,301 mcap, -72% 1h  
+  CA `5LdBrXQstFPNf1Jf7DBG3urmAFJ7gAK6zdV6LgVPk7Gg`
+- LUCI: $45,725 1h vol, $21,100 mcap, +7% 1h  
   CA `22jFpmMc5E5jHzry8ncTCSwd5UyMQ2mQguEy2pqHpump`
-- MIND: $41,786 1h vol, $1,610 mcap, -32% 1h  
-  CA `41Ct549FgNJreLTcuBhekDE1umDXCKXJueffiftzpump`
