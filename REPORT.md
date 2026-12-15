@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T17:19:23Z (paper trading, never real money)
+Updated 2026-12-15T17:34:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 231 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3518 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 3519 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-15T17:19:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:18Z: 6 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 17:33Z: 8 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:30Z edgekit (no setup, $27,444 mcap, $7,303 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `3Q6cD5BbY1Ysrk34McM6RBAcXWYPV8XDDUixqa39pump`
+- 17:26Z SMALLFRY (MIGRATED, $51,144 mcap, $29,772 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
+  CA `95vCj6Yke2qWogABgFWvPbnAxEn52tTGLydf5Noyo53a`
+- 17:26Z HACK (MIGRATED, $53,388 mcap, $472 5m vol): REJECT, Hack story ("hack" in the name or ticker): these tend to go down, owner rule  
+  CA `WCv2LGZ7ySWhsEUuVzRzDQrN5qB1WaPZg4KLXRhHACK`
+- 17:20Z PUNT (FINAL_STRETCH, $11,914 mcap, $10,003 5m vol): PASS at conviction 3, PASS — 10 minutes old, up 662% on the hour and already -17% on the 5m, with 202 buys against 200 sells. No printed higher low and no story behind it. Blocker: "too new" / "flow below pace" on buy share. (V1, V6)  
+  CA `AEsHsQEssWWjgCzdHXqGfbDcDtF56N8LzbvCKMdfpump`
 - 17:15Z XCAT (MIGRATED, $54,285 mcap, $7,730 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
 - 17:04Z 2MOON (MIGRATED, $141,997 mcap, $29,923 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -88,25 +96,17 @@ Updated 2026-12-15T17:19:23Z (paper trading, never real money)
   CA `5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump`
 - 16:45Z Solence (FINAL_STRETCH, $18,871 mcap, $4,026 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `4Z9Acs7Npe1rbwsRnemsviAJ8DKw6Jo5fq1d5Kf1pump`
-- 16:39Z AGENT (no setup, $10,543 mcap, $3,200 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `HbPRftNyYFknbQqaEZ7epNBYuKwVijgnp6NW3Qr7pump`
-- 16:38Z Riley (FINAL_STRETCH, $11,414 mcap, $2,220 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
-  CA `6LXxscMuPsqrnYpkFYYJgNW2zLAMDL4hGnHhkFKn9HS9`
-- 16:34Z edgekit (MIGRATED, $34,489 mcap, $2,236 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
-  CA `3Q6cD5BbY1Ysrk34McM6RBAcXWYPV8XDDUixqa39pump`
-- 16:31Z Looksmaxing (MIGRATED, $312,060 mcap, $179,910 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `o7nPTaFR2TNGe11vjiygKiqZXDM93FtULyyWvMbpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 4, dumped 49, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 4, dumped 48, flat 3, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 30, ran 3, dumped 27, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 31, ran 3, dumped 27, flat 0, open 1 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
   - ran: HAMX up to 1.52x  
@@ -127,14 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- RugCheck danger: blocked 21, ran 4, dumped 15, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 4, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
-- falling knife / no higher low: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
 - falling knife (code): blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
@@ -142,14 +142,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-- other: blocked 12, ran 2, dumped 10, flat 0, open 0 (saving losses: keep it)
+- other: blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- bundles over the line: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 2, dumped 7, flat 2, open 0 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
+  - ran: XCAT up to 1.93x  
+    CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
 - thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
@@ -195,11 +197,11 @@ Meta right now is very young pump.fun and PumpSwap launches with joke or generic
 ## Moving most in its scans, last 30 min (1h volume)
 - XCAT: $344,821 1h vol, $52,372 mcap, +129% 1h  
   CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
-- Looksmaxing: $316,184 1h vol, $1,061 mcap, -98% 1h  
-  CA `o7nPTaFR2TNGe11vjiygKiqZXDM93FtULyyWvMbpump`
-- UpOnly: $218,837 1h vol, $1,036 mcap, -99% 1h  
-  CA `CYPfpRH9p5Siq2kTm5FpohyjEAsv8CZXZh6iaqjCpump`
 - 2MOON: $178,770 1h vol, $156,049 mcap, +230% 1h  
   CA `HbES1BS1i5kdMsPEvczVs2d4QJFiWbPpC2tDAYRgpump`
-- maxing: $44,756 1h vol, $56,649 mcap, +109% 1h  
-  CA `9RMfZZYQyibWZoHa7WkLwUWNbKNu3SoSH7VGYzepump`
+- Looksmaxing: $162,154 1h vol, $1,061 mcap, -99% 1h  
+  CA `o7nPTaFR2TNGe11vjiygKiqZXDM93FtULyyWvMbpump`
+- SMALLFRY: $149,853 1h vol, $54,117 mcap, +142% 1h  
+  CA `95vCj6Yke2qWogABgFWvPbnAxEn52tTGLydf5Noyo53a`
+- Solence: $85,285 1h vol, $13,257 mcap, -47% 1h  
+  CA `4Z9Acs7Npe1rbwsRnemsviAJ8DKw6Jo5fq1d5Kf1pump`
