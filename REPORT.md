@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T20:36:33Z (paper trading, never real money)
+Updated 2026-12-15T20:51:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3535 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 65 coins being followed, 3537 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-15T20:36:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:35Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 20:51Z: 15 coins, 15 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:47Z BLIZZARD (FINAL_STRETCH, $12,202 mcap, $5,220 5m vol): PASS at conviction 3, PASS: chasing a +60% five-minute spike on a $12k bonding-curve coin, with the theme running at 0.29x pace and no catalyst. Pass (V1, V6, V13).  
+  CA `7aeSwUKJc92tbiUEXvyuRtXdZQFpUDk1didBxkCrpump`
+- 20:45Z PUMPGO (DIP, $70,036 mcap, $45,542 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
+  CA `HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump`
+- 20:42Z TOMMIE (FINAL_STRETCH, $14,070 mcap, $3,236 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
+  CA `BwonVvwdfExiJrCMLnoUrBvGpviRUTVRr23oY287pump`
 - 20:18Z 2CATS (MIGRATED, $315,821 mcap, $115,033 5m vol): REJECT, Dev holds 2.1% (>1%) (V13, V17)  
   CA `AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump`
 - 20:16Z BI (DIP, $113,047 mcap, $3,234 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
@@ -90,22 +96,23 @@ Updated 2026-12-15T20:36:33Z (paper trading, never real money)
   CA `8jLR5ruRhxR9oCJM5qib5nPBNyDBYoZJchpT8u68pump`
 - 19:45Z FINU (DIP, $214,826 mcap, $14,103 5m vol): PASS at conviction 4, PASS: no printed higher low, no catalyst, and the project site still says "CA TBA" on a 2-hour-old domain. Blocker: "no higher low" plus the bottom-buy catalyst rule (V1, V3, V6).  
   CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- 19:37Z Squirrel (MIGRATED, $38,411 mcap, $5,543 5m vol): PASS at conviction 2, PASS: falling knife, down 90% from its $371k peak with 5m volume under $10k and the site doesn't show this CA. (V1, V3, V6)  
-  CA `3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump`
-- 19:31Z NEURON (MIGRATED, $43,506 mcap, $6,124 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
-  CA `9qaj3NxuBaxCAvFg6PeJyhVwBdyn35fTx6z4bmSApump`
-- 19:30Z BI (DIP, $117,880 mcap, $2,461 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 5, dumped 48, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 48, flat 2, open 0 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
+- flow below pace: blocked 27, ran 5, dumped 18, flat 3, open 1 (saving losses: keep it)
+  - ran: SI-01 up to 2.16x  
+    CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
+  - ran: Snowloop up to 2.05x  
+    CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
+  - ran: BDOG up to 1.72x  
+    CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
 - too new / sniping: blocked 27, ran 3, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
@@ -120,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- flow below pace: blocked 26, ran 5, dumped 18, flat 3, open 0 (saving losses: keep it)
-  - ran: SI-01 up to 2.16x  
-    CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
-  - ran: Snowloop up to 2.05x  
-    CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
-  - ran: BDOG up to 1.72x  
-    CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
 - RugCheck danger: blocked 18, ran 4, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
@@ -156,7 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 11, ran 1, dumped 8, flat 2, open 0 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-- dev share over 1%: blocked 9, ran 1, dumped 6, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 9, ran 1, dumped 7, flat 1, open 0 (saving losses: keep it)
   - ran: PEARL up to 1.51x  
     CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
 
@@ -199,13 +199,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta from scan_movers: the trenches are running sub-2h-old pump.fun, PumpSwap and Meteora launches, with volume in three lanes. Rising: fresh people and cause names with live flow, Justice for Bella ($26.6k 5m, 55% buys, +692% 1h) and RPOW ($17.6k 5m, +1172% 1h, 0.1h old, buys near 50/50 so distribution is open). Holding but suspect: BLIZZARD (winter name, $8.7k 5m, 78% buys, one-sided, bundle warning). Fading: holiday names (Solana Claus -96%, Mega SantaHat $118 5m) and twin/number names (TWOX -70% 1h on $155 5m, TwoHolders $0 5m), so this is an hours-long rotation, not a multi-day trend. Setups to research, not chase: RPOW and Justice for Bella only on a pullback that holds 5m volume with buyers stepping back in; ZAZU needs a farm check first ($472k 1h volume on a $63k cap is churn). Crawler names (Squirrel, Frog Inu, TWOX at $16k) don't match scan_movers and stay unverified, Trump names aren't in the movers, and holder, dev and bundle checks run per coin at research time.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 2CATS: $398,360 1h vol, $322,811 mcap, +315% 1h  
-  CA `AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump`
-- CLAUS: $105,865 1h vol, $1,656 mcap, -97% 1h  
-  CA `8MXutEfRLTZ6XW2EEFvGTtyjKGYLXmnAAiMENE2kpump`
+- PUMPGO: $262,280 1h vol, $57,535 mcap, +3% 1h  
+  CA `HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump`
 - ZAZU: $103,233 1h vol, $28,765 mcap, -73% 1h  
   CA `7M4JXANsFVBB7MwF3BGE13Fr86k1nTAb2oKZvTDBSXaC`
-- BLIZZARD: $87,986 1h vol, $7,321 mcap, +83% 1h  
+- BLIZZARD: $94,446 1h vol, $12,036 mcap, +201% 1h  
   CA `7aeSwUKJc92tbiUEXvyuRtXdZQFpUDk1didBxkCrpump`
-- potato: $73,804 1h vol, $1,394 mcap, -94% 1h  
-  CA `8Qs6dBPCw7EVcxXHpWJrNvUqYnMLfR4RivdWi3zFpump`
+- 벨라: $83,900 1h vol, $2,495 mcap, +17% 1h  
+  CA `7DyJbWLQTcE5f9K1KZH3YRz66cBQhV35rdSq2kJxpump`
+- GENESIS: $62,908 1h vol, $4,516 mcap, +90% 1h  
+  CA `GkfoFzSLoWqpjq49GKafPfxuRjL1r1zPm6Bg4snupump`
