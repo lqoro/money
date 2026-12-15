@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T06:57:19Z (paper trading, never real money)
+Updated 2026-12-15T07:12:24Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3419 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 3424 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-15T06:57:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:57Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 07:11Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:10Z EMC (FINAL_STRETCH, $16,709 mcap, $18,537 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 31.8% of supply (>20%) (V17)  
+  CA `22dUDDD6nXsSKBPifdjbE1uDA8ErmA6UVLi5CuXaL4Ev`
+- 07:02Z PEARL (DIP, $222,624 mcap, $3,597 5m vol): REJECT, Dev holds 4.2% (>1%) (V13, V17)  
+  CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
+- 07:02Z BASILISK (MIGRATED, $510,420 mcap, $4,200 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
+  CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
+- 07:02Z TWENIGHT (MIGRATED, $70,877 mcap, $5,435 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - 06:38Z 2HEARTS (DIP, $449,053 mcap, $7,710 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.41x the hour's pace, under 0.6x)  
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
 - 06:37Z BI (DIP, $116,394 mcap, $3,328 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
@@ -88,14 +96,6 @@ Updated 2026-12-15T06:57:19Z (paper trading, never real money)
   CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
 - 06:06Z TWENIGHT (MIGRATED, $81,872 mcap, $4,885 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- 06:05Z CLANKER (MIGRATED, $295,049 mcap, $2,056 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- 06:04Z EMOJIE (FINAL_STRETCH, $17,731 mcap, $5,750 5m vol): PASS at conviction 2, PASS: EMOJIE is a 34-minute-old pump.fun copy with no story, no catalyst, and a 5m candle up 41% into the high. Blocker: chasing spike, dead story. (V1, V6, V13)  
-  CA `E1XMja2Q1PtQREe7d7jZNWwHqhJcQPpGs1YxUYrtpump`
-- 05:52Z 2HEARTS (DIP, $337,587 mcap, $8,471 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.48x the hour's pace, under 0.6x)  
-  CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
-- 05:51Z BI (DIP, $113,567 mcap, $2,447 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.37x the hour's pace, under 0.6x)  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -132,13 +132,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-- RugCheck danger: blocked 16, ran 3, dumped 10, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 16, ran 2, dumped 9, flat 1, open 4 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
-  - ran: BASILISK up to 1.63x  
-    CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
 - falling knife / no higher low: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
@@ -147,14 +145,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- bundles over the line: blocked 9, ran 2, dumped 5, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 10, ran 2, dumped 5, flat 2, open 1 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: illusion up to 1.7x  
     CA `HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump`
-- dev share over 1%: blocked 8, ran 1, dumped 4, flat 1, open 2 (saving losses: keep it)
-  - ran: BASILISK up to 1.63x  
-    CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
+- dev share over 1%: blocked 7, ran 0, dumped 4, flat 1, open 2 (saving losses: keep it)
 
 ## Daily review (2026-12-14, claude-opus-5-5)
 Nothing shows a positive edge after costs yet. All 152 settled coins and every setup and stage have negative net results under the simple plan. Before costs the overall result is about +1% (-8.5% net plus 9.3% average cost), so this is a break-even coin flip that costs turn into a loss. That is the same story as the 22 real trades, where fees and slippage were $18.83 of the $25.79 lost. The overall loss is real: with outcomes spread from +50% to -20%, the rough 95% range is about -13% to -3% for all coins and about -14% to -1% for MIGRATED (n=103). FINAL_STRETCH (n=37) and DIP (n=12) are too small to call. The routine model made zero would-buys in 24 hours, so there is nothing to compare against what it passed on. Coins it passed on did -11.4% against -6.3% for coins that failed the checklist, so coins that cleared the checklist did no better than coins it rejected (the gap is within noise).
@@ -192,16 +188,16 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: crude shock-humor names and feel-good "friends/feelings" names are the two themes showing up across several coins in scan_movers. Crude: BI, assface, moralfagging, HOMELESS. Feelings: 2HEARTS, FRENS, Euphoria, I Hate Dating. The Trump gala headlines aren't in scan_movers, so I'm not treating them as the meta. Rising or holding: moralfagging +27% 1h, p(Orwell) +28% 1h (111h old, thin volume), and PUNCH (92h-old Raydium coin, 80% buys, most of its hourly volume printed in the last 5 minutes). Fading: DOLLAR -82%, Euphoria -93%, RUNESHARE -93%, Dating -69%, and 2HEARTS and FRENS are down 15-20% on the hour. Setups to research, not buys: BI ($113k mcap, 61% buys, $2.6k 5m, which is below its hourly pace, so it needs a dip that holds with buyers), FRENS ($137k, 90% buys, $3.1k 5m, -15% 1h), and 2HEARTS ($341k, $9.1k 5m, closest to the $10k bar but running at about half its hourly pace). Holder, dev and bundle checks still have to run on each. BASILISK isn't in scan_movers, and the crawler's assface figures ($17.8k, 18 min old) conflict with scan_movers ($10.4k, 1.4h old), so I'm not using either as a setup.
+Meta from scan_movers: AI-branded fresh launches are the only theme with real flow. claude (12 min old, $61k mcap, $30k 5m, 72% buys, +176% 1h) and DEARAI (0.4h, $6k mcap, 100% buys, but only $377 5m) both ride the AI name; claude is the one with money behind it, but a name borrowed from a real AI brand makes it a vamp or impersonation risk until proven otherwise. Feelings names (2HEARTS, $6.5k 5m) and crude-joke names (BI $2.8k 5m, assface $389 5m) are showing up, but none clear the $10k 5m bar, so they are watch-and-see, not setups. Fading: STEVE -53%, NFA -93%, EMOJIE -33%, p(Orwell) -52%, TWENIGHT -29% on the hour; where the crawler's percentages conflict with scan_movers (DOLLAR, 2HEARTS), I used scan_movers, and the Trump gala headlines are not in the flow, so I'm not trading the news. Setup to research: claude only. Initials at 2x, stop around -30% from entry, and PASS if top 10 holders, dev or bundles fail the checklist (V1, V13). illusion ($543k, $13.4k 5m, 52% buys) has volume but no clear theme, so it's research-only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 2HEARTS: $220,114 1h vol, $435,705 mcap, +37% 1h  
-  CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
-- claude: $133,950 1h vol, $61,185 mcap, +176% 1h  
-  CA `6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i`
-- TWENIGHT: $86,762 1h vol, $66,152 mcap, -29% 1h  
+- TWENIGHT: $90,872 1h vol, $70,311 mcap, -15% 1h  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- STEVE: $75,612 1h vol, $1,996 mcap, -53% 1h  
+- STEVE: $75,613 1h vol, $1,989 mcap, -53% 1h  
   CA `3XVFew69FGyeNv6sfSCRU45YUheXixbMdURcievcDGwW`
-- BI: $44,278 1h vol, $117,448 mcap, +10% 1h  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- EMC: $66,718 1h vol, $16,709 mcap, +396% 1h  
+  CA `22dUDDD6nXsSKBPifdjbE1uDA8ErmA6UVLi5CuXaL4Ev`
+- BASILISK: $55,196 1h vol, $518,536 mcap, +27% 1h  
+  CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
+- EMOJIE: $18,348 1h vol, $9,498 mcap, -33% 1h  
+  CA `E1XMja2Q1PtQREe7d7jZNWwHqhJcQPpGs1YxUYrtpump`
