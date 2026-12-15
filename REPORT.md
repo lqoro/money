@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T04:26:02Z (paper trading, never real money)
+Updated 2026-12-15T04:41:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3389 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 0 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 3390 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T04:26:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:25Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 04:40Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:34Z TWENIGHT (MIGRATED, $106,315 mcap, $8,058 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
+- 04:29Z Dating (FINAL_STRETCH, $12,747 mcap, $15,695 5m vol): PASS at conviction 3, PASS. Six-minute-old pump.fun copy that went +713% in an hour, with a 60% 5m candle and no printed higher low. Chasing, split crowd, no X. (V1, V6, V13)  
+  CA `ANEvqGDf75obqNuYtze9QE3mai14mqqJmZqTKJdTpump`
 - 04:21Z 2HEARTS (MIGRATED, $401,745 mcap, $139,840 5m vol): REJECT, Top 10 hold 32.4% ex-pool (>25%) (V13)  
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
 - 04:20Z BI (DIP, $105,393 mcap, $4,957 5m vol): REJECT, LP only 73% burned/locked (V2, V3, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-15T04:26:02Z (paper trading, never real money)
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - 03:52Z Poppy (DIP, $186,089 mcap, $2,487 5m vol): PASS at conviction 3, PASS. Poppy is a real news story, but its catalyst printed a week ago, there's no higher low, and the bottom-buy gate fails. Blocker: "no higher low" plus "chasing a dead story." (V1, V6)  
   CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- 03:48Z TWENIGHT (MIGRATED, $93,717 mcap, $5,968 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- 03:40Z PEARL (DIP, $160,855 mcap, $2,244 5m vol): REJECT, Dev holds 4.2% (>1%) (V13, V17)  
-  CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
-- near the high / chasing: blocked 25, ran 4, dumped 18, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 4, dumped 18, flat 2, open 2 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- falling knife (code): blocked 16, ran 2, dumped 11, flat 1, open 2 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 2, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: BROK up to 2.06x  
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
@@ -193,9 +193,9 @@ Trencher, meta read from scan_movers (crawler numbers ignored where they don't m
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
 - DOLLAR: $375,847 1h vol, $49,505 mcap, +101% 1h  
   CA `FpmNqSwJUrY5TQiCQJ3MrfkzAoKh63TPyoZJ18BPpump`
-- Estela: $268,901 1h vol, $7,908 mcap, -66% 1h  
+- Estela: $274,870 1h vol, $4,612 mcap, -80% 1h  
   CA `3nVaq7LajxbrwV2uxY64Qx8K5ZbU71qskfvtPzC2BD4M`
-- BASILISK: $250,579 1h vol, $285,262 mcap, +394% 1h  
-  CA `9dx8gaSoreRFRWrpsPhgVd2GzpTdMyGco898fsD8pump`
-- CSC: $86,180 1h vol, $73,772 mcap, -10% 1h  
-  CA `4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK`
+- TWENIGHT: $81,264 1h vol, $108,065 mcap, -24% 1h  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
+- FRENS: $72,881 1h vol, $146,887 mcap, -0% 1h  
+  CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
