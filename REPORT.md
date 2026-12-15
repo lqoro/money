@@ -1,12 +1,12 @@
 # Trencher live report
 
-Updated 2026-12-15T12:45:59Z (paper trading, never real money)
+Updated 2026-12-15T13:02:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
 - Watch log: 41 coins being followed, 3486 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
@@ -73,7 +73,7 @@ Updated 2026-12-15T12:45:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:45Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 13:01Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 12:43Z BI (DIP, $100,138 mcap, $2,468 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
-- flow below pace: blocked 27, ran 5, dumped 17, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 26, ran 5, dumped 16, flat 3, open 2 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
@@ -148,20 +148,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- dev share over 1%: blocked 7, ran 0, dumped 4, flat 1, open 2 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 0, dumped 5, flat 1, open 1 (saving losses: keep it)
 
-## Daily review (2026-12-14, claude-opus-5-5)
-Nothing shows a positive edge after costs yet. All 152 settled coins and every setup and stage have negative net results under the simple plan. Before costs the overall result is about +1% (-8.5% net plus 9.3% average cost), so this is a break-even coin flip that costs turn into a loss. That is the same story as the 22 real trades, where fees and slippage were $18.83 of the $25.79 lost. The overall loss is real: with outcomes spread from +50% to -20%, the rough 95% range is about -13% to -3% for all coins and about -14% to -1% for MIGRATED (n=103). FINAL_STRETCH (n=37) and DIP (n=12) are too small to call. The routine model made zero would-buys in 24 hours, so there is nothing to compare against what it passed on. Coins it passed on did -11.4% against -6.3% for coins that failed the checklist, so coins that cleared the checklist did no better than coins it rejected (the gap is within noise).
-- finding: Costs decide the result. Average round-trip cost is 9.3% (9.2–9.5% in every setup) on a $10 buy. Overall: ran 28.3%, dumped 66.4%, so roughly 0.283×50 − 0.664×20 ≈ +0.9% before costs and −8.5% after. With a 1.5x / −20% exit and 9.3% cost, about 42% of coins would have to hit 1.5x first just to break even. The observed rate is 28%.
-- finding: By setup, all negative: MIGRATED n=103, ran 29.1%, net −7.7%. FINAL_STRETCH n=37, ran 29.7%, net −8.7%. DIP n=12, ran 16.7%, net −14.9%. DIP is the worst and least tested. 12 coins can't support it, and they don't argue for keeping it either.
-- finding: By stage: checklist_failed n=85, ran 31.8%, net −6.3%. Brain PASS n=67, ran 23.9%, net −11.4%. would_buy n=0. Coins that cleared the checklist and reached the brain did no better than coins the checklist rejected, possibly worse. The checklist shows no stock-picking value in this window, only safety value.
-- finding: Big moves are common but the 1.5x take-profit caps them: 24.3% of coins hit 2x somewhere in the 6h window (37/152, the same share in each setup), and the median peak is 1.37x. Hitting 2x is counted regardless of whether −20% came first, so this overstates what a 2x exit would capture. It is still the only lever in the data that could cover a 9% cost.
-- finding: Top runners were all rejected: Snowloop 10.75x (MIGRATED, 135k mcap, 8 min old, brain PASS), GLOOSH 9.06x (MIGRATED, 127k, checklist fail), RUNE 7.18x (checklist fail), SI 5.91x in 11 min (DIP, brain PASS), BIRD 5.82x (brain PASS). That's 5 coins: anecdote, not a pattern. The fat tail sits in the rejects, and the simple plan would have sold all of them at 1.5x anyway.
-- idea to test: Exit test before any entry test: same logged entries, compare (a) 1.5x / −20%, (b) 2x / −20%, (c) sell half at 1.5x and trail the rest 30% below the peak, stop −20%. Use first-touch ordering on the sampled path and charge cost per sell leg. If no exit beats −3% net across the whole week's sample, no entry filter will rescue it.
-- idea to test: Cost gate: only count coins where avg_cost_pct ≤ 5 (deep pools). Compare net against coins with cost above 6%. If the cheap-pool group is still negative before costs, the problem is the coins, not the fees.
-- idea to test: MIGRATED, mcap ≥ 100k, age_hours ≤ 1, 5m volume ≥ $20k, flow ratio (5m volume ÷ hourly pace) ≥ 1.0. Suggested only by Snowloop and GLOOSH (n=2), so treat it as a hypothesis and require n ≥ 100 before trusting any result.
-- idea to test: FINAL_STRETCH only when bonding progress ≥ 70% (or mcap ≥ 0.7 × bond level). Coins tagged FINAL_STRETCH at 13–17k mcap are not in the final stretch (V1). Compare net for properly tagged FINAL_STRETCH coins against the rest.
-- idea to test: DIP only when drawdown from the high is 40–60%, peak mcap ≥ 70k, buy ratio ≥ 0.55 and 5m volume ≥ hourly pace (V1, V6). If that subset is still negative at n ≥ 50, drop DIP for now.
+## Daily review (2026-12-15, claude-opus-5-5)
+No bucket has a positive edge after costs. All 212 settled coins average -8.0% net on the simple plan, and the best bucket, MIGRATED (n=140), is still -6.7%. Before costs everything sits around zero: about +1.2% overall and +2.4% for MIGRATED. The estimated ~9.2% round trip on a $10 buy wipes that out. Per-coin outcomes swing about ±30%, so the standard error is roughly 2–2.5 points at n=140–212 and about 5 points at n=35. That makes "negative after costs" a fairly safe call for MIGRATED and for the sample overall. It doesn't prove that no edge exists anywhere, especially since duplicate coins shrink the real sample. The second question can't be answered: the routine model made zero would-buys, so there's nothing to compare against the coins it passed on. The coins it researched and passed on did no better on net than checklist failures (-7.2% vs -8.5%, which is noise). They did hit 2x far more often (23.3% vs 10.1%).
+- finding: Costs decide the result. avg_cost_pct is 9.1–9.5% in every bucket, and gross before costs is between -2.4% and +2.4%. The simple plan risks about 20% to make 50%, with ~12% of coins flat. At that payoff, breaking even after a 9.2% round trip needs about 38% of coins to hit 1.5x first. All coins: 25.9%. MIGRATED: 28.6%. Even if costs were halved, you'd still need about 32%.
+- finding: MIGRATED, n=140: 28.6% ran, 62.1% dumped, median peak 1.28x, 15.7% hit 2x, net -6.7%. It's the least bad setup. Gross is about +2.4%, inside one standard error of zero.
+- finding: FINAL_STRETCH, n=37: 24.3% ran, 70.3% dumped (the highest), 16.2% hit 2x, net -11.9% (the worst). A -20% stop on bonding-curve coins runs straight into the pre-bond dump (V1). The setup produces tails, but the stop gets you out before them.
+- finding: DIP, n=35: 17.1% ran, 54.3% dumped, only 8.6% hit 2x, net -9.4%. It dumps less but rarely runs. Most of these dips just drift.
+- finding: Checklist versus brain: checklist_failed (n=139) 23.7% ran, 10.1% hit 2x, net -8.5%. brain_passed (n=73) 30.1% ran, 23.3% hit 2x, net -7.2%. The 2x gap is the one difference that looks real (z about 2.6). The checklist seems to pick coins with fatter upside, but the simple plan caps at 1.5x, so that upside never reaches net.
+- idea to test: Cost filter first: setup=MIGRATED AND checklist passed AND est_round_trip_cost_pct ≤ 5 AND mcap between 70k and 11M AND 5m volume ≥ $10k (V6 range). Tests whether deeper pools turn the roughly +2.4% gross into a positive net. If net is still negative, MIGRATED has no edge at $10 size.
+- idea to test: Exit variant on the same coins, to capture the fat tail: for checklist-passed coins (brain_passed plus any would-buys), sell 50% at 2x, trail the rest with a 35% drop from peak, hard stop -30%, time stop 6h. Compare with the simple plan coin by coin. Only adopt it if the gain survives costs on n ≥ 150 unique CAs.
+- idea to test: FINAL_STRETCH stop test: setup=FINAL_STRETCH AND bond progress ≥ 60% AND 5m volume ≥ $10k AND buy ratio ≥ 0.55. Test stops of -20% vs -35%, plus a 45-minute stall exit. If no version is positive after costs, drop the setup.
+- idea to test: Young migrated coins: setup=MIGRATED AND age_hours ≤ 1 AND checklist passed AND flow ratio (5m vs 1h pace) ≥ 1.5 AND buy ratio ≥ 0.6. Matches the age profile of the top runners. Check it against the 84% dump rate of the too-new skips before trusting it.
+- idea to test: Tighter DIP: setup=DIP AND drawdown from high between 40% and 60% AND 5m volume ≥ its 1h pace AND buy ratio ≥ 0.55. Set no-drawdown-cap DIPs aside as a control. If net is still below -5% on the week's data, drop DIP.
 
 ## Rules it changed from results and skips
 - 11-02 23:38Z tightened: DIP gate: flow at least 0.7x the hourly pace plus a printed higher low (DIPs 0 for 5 (-$6.70), every one bought before the higher low held (HEXN x2, SIS, Something, Leverhedge). The code line is now aligned to the owner's 0.7x.)
@@ -191,11 +191,11 @@ The tape is thin: 14 of 15 movers are under $5k 5m, and only WAiNK IN PUBLIC cle
 ## Moving most in its scans, last 30 min (1h volume)
 - WAiNK: $54,743 1h vol, $14,690 mcap, +10% 1h  
   CA `4U1MyABUHajTUpckpwTXUpf5EmtSi5dQ3WPwui3xdDC1`
-- SCRONTY: $50,348 1h vol, $11,504 mcap, -26% 1h  
-  CA `4wGrWALZQjZy9rLwHp3pJBuqub42hfE694ez5jpFETCH`
-- CLANKER: $41,797 1h vol, $562,226 mcap, +22% 1h  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
+- LUCI: $47,685 1h vol, $118,903 mcap, -19% 1h  
+  CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
 - BI: $37,965 1h vol, $102,070 mcap, -4% 1h  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- SLORK: $37,757 1h vol, $1,912 mcap, -46% 1h  
+  CA `77vepTBLvix8rv7pA1dANJy59V4oLJqR1nYHRqSApump`
 - POKECUP: $33,890 1h vol, $1,837 mcap, -47% 1h  
   CA `Ex8HN74ZCk7VvJLBiAHcPkB9peuNGz3z5G6pEwe5pump`
