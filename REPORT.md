@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T07:27:29Z (paper trading, never real money)
+Updated 2026-12-15T07:42:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 3427 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 59 coins being followed, 3434 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-15T07:27:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:27Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 07:41Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 07:24Z 2HEARTS (MIGRATED, $197,202 mcap, $5,530 5m vol): PASS at conviction 2, PASS: falling knife. 74% off the high, 5m flow at 0.46x pace, no printed higher low, thin chat-site story with six copies of the ticker. (V1, V6)  
@@ -99,7 +99,7 @@ Updated 2026-12-15T07:27:29Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 4, dumped 48, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 4, dumped 47, flat 3, open 0 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -145,7 +145,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- bundles over the line: blocked 10, ran 1, dumped 5, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 10, ran 1, dumped 7, flat 2, open 0 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
 - dev share over 1%: blocked 7, ran 0, dumped 4, flat 1, open 2 (saving losses: keep it)
@@ -191,11 +191,11 @@ Meta from scan_movers: AI-branded fresh launches are the only theme with real fl
 ## Moving most in its scans, last 30 min (1h volume)
 - illusion: $1,326,705 1h vol, $1,064,759 mcap, +131% 1h  
   CA `HSQirrvXW3CDg5jrL9JdQp97KW6Uzk7Xfkp7Z9PQpump`
-- claude: $221,683 1h vol, $25,649 mcap, +16% 1h  
-  CA `6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i`
 - 2HEARTS: $145,459 1h vol, $204,645 mcap, -69% 1h  
   CA `6HwpemtFrhdLXzrPtFLY9w4FkjbQCTvrkv4gDpUVpump`
-- TWENIGHT: $90,872 1h vol, $70,311 mcap, -15% 1h  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- STEVE: $75,613 1h vol, $1,989 mcap, -53% 1h  
-  CA `3XVFew69FGyeNv6sfSCRU45YUheXixbMdURcievcDGwW`
+- claude: $59,137 1h vol, $19,327 mcap, -18% 1h  
+  CA `6W277f4vrbzeHH8BaPvbX1GQHhef5KJedFzhcVt6L84i`
+- BI: $49,069 1h vol, $107,227 mcap, -13% 1h  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- PACKMON: $48,393 1h vol, $3,321 mcap, -85% 1h  
+  CA `9htTbgtHzi1y3Df6uuF27CDzoMoUk7s7TLWQkNcEpump`
