@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T11:45:42Z (paper trading, never real money)
+Updated 2026-12-15T12:00:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3475 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 3478 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-15T11:45:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:44Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 12:00Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:57Z BI (DIP, $103,032 mcap, $2,661 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - 11:38Z WAiNK (FINAL_STRETCH, $14,637 mcap, $25,549 5m vol): PASS at conviction 3, PASS — seven minutes old, +341% in an hour, 6.9x its hourly pace, no catalyst, and a 0.6-day-old site that doesn't show this CA. Parabolic copy-theme leader with nothing under it. (V1, V6, V13)  
   CA `4U1MyABUHajTUpckpwTXUpf5EmtSi5dQ3WPwui3xdDC1`
 - 11:23Z CLANKER (MIGRATED, $439,732 mcap, $4,478 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
@@ -94,8 +96,6 @@ Updated 2026-12-15T11:45:42Z (paper trading, never real money)
   CA `Byaa1S6qqD4x1BW9arnZS7L6pxe5Gwp7MyWxKpGUrips`
 - 10:26Z BI (DIP, $113,729 mcap, $8,398 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- 10:21Z Bluvvy (MIGRATED, $85,827 mcap, $4,304 5m vol): PASS at conviction 3, PASS: chasing. Bluvvy is 4.5% off its $89.8k high after +135% in 1h, with no buzz behind it. That's a spike near the top, not a pullback (V1, V6).  
-  CA `9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 34, ran 5, dumped 28, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
@@ -189,13 +189,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 The movers are not quiet. Two themes carry real flow: fresh pump.fun AI/agent-style names (AGENT MODE, $18.4k 5m, 63% buys, about 6 minutes old, +958% in 1h; TwoCameras, $3.2k 5m, 66% buys, about 12 minutes old) and tool-named coins with depth (CLANKER, $21.7k 5m on $580k mcap, 18h old, 52% buys, +68% in 1h). Jokey crypto-speak names (DYOR, ALPHA, HODLCURVE, META) show buy-heavy ratios but only hundreds of dollars of 5m volume, so they're noise for now. The winter/holiday lane is fading (SNOWHEEL -87% in 1h at 14% buys, santa at 20% buys), celebrity names are dead (ElonMuskCoin at $0 5m), and old coins like ZOGE and PEARL have no flow. The crawler's DYOR ($20.9k 5m) and SNOWHEEL ($6.9k 5m) figures don't match scan_movers ($388 and $121), so I'm using the scan data; the only movers over the $10k 5m bar are AGENT MODE and CLANKER, and the Trump gala is in none of them. Setups to look at: AGENT MODE is a watch, not a snipe; revisit once it has aged, if it holds above $10k 5m and sits near the ~34k bond, then run holder and bundle checks. CLANKER is the research candidate (inside the V6 range at $70k+ with $10k+ 5m), but it's up 68% in an hour, so I'd want a pullback and clean holder and bundle checks before any entry, with a stop at -30%. No probe yet; I pass on DYOR until its 5m volume is real.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CLANKER: $98,015 1h vol, $433,134 mcap, +21% 1h  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
+- LUCI: $57,494 1h vol, $130,782 mcap, +8% 1h  
+  CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
+- BI: $48,200 1h vol, $105,290 mcap, -17% 1h  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - WAiNK: $45,491 1h vol, $15,342 mcap, +362% 1h  
   CA `4U1MyABUHajTUpckpwTXUpf5EmtSi5dQ3WPwui3xdDC1`
-- SCRONTY: $38,406 1h vol, $32,584 mcap, +108% 1h  
+- SCRONTY: $44,044 1h vol, $28,039 mcap, +98% 1h  
   CA `4wGrWALZQjZy9rLwHp3pJBuqub42hfE694ez5jpFETCH`
-- Obee: $28,950 1h vol, $1,483 mcap, -93% 1h  
+- Obee: $29,794 1h vol, $2,088 mcap, -91% 1h  
   CA `Ap6rbs1rtGeLnanY5412u42JCjcvGQEH1zeugUMsLpdG`
-- TWO: $22,254 1h vol, $12,489 mcap, -46% 1h  
-  CA `63Y1khPxWFSZFUsDsTAMhgB896hFZqmGuf1seR5zpump`
