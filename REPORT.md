@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T23:23:13Z (paper trading, never real money)
+Updated 2026-12-15T23:38:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3567 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 3569 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-15T23:23:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:22Z: 3 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 23:38Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:32Z ODALL (MIGRATED, $688,152 mcap, $4,813 5m vol): REJECT, RugCheck danger: Single holder ownership 43.12%  
+  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
+- 23:29Z VADER (MIGRATED, $118,861 mcap, $14,925 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
+- 23:27Z BAGWORK (MIGRATED, $43,738 mcap, $21,858 5m vol): PASS at conviction 3, PASS: 29 minutes old, 15x off its hour low, no printed higher low, and the site pays people to post the ticker. Blocker: too new. (V1, V13)  
+  CA `GSRafbd98Pjtd8eJuQo5i4ntt5RSJjg8X5Duizeapump`
 - 23:22Z Jesus (MIGRATED, $185,178 mcap, $2,338 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 46.5% of supply (>20%) (V17)  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 23:19Z CIA (MIGRATED, $115,526 mcap, $8,247 5m vol): REJECT, Dev holds 3.4% (>1%) (V13, V17)  
@@ -90,12 +96,6 @@ Updated 2026-12-15T23:23:13Z (paper trading, never real money)
   CA `EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump`
 - 22:47Z ODALL (MIGRATED, $745,842 mcap, $2,246 5m vol): REJECT, RugCheck danger: Single holder ownership 44.12%  
   CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
-- 22:43Z VADER (MIGRATED, $105,377 mcap, $8,741 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
-- 22:38Z Flipside (MIGRATED, $35,278 mcap, $19,055 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `9A1ocGbmLRVpMj7ZyciNCopdqSA2TMzefy1uHdUUpump`
-- 22:34Z DMR (DIP, $101,744 mcap, $11,068 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.27x the hour's pace, under 0.6x)  
-  CA `HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 30, ran 5, dumped 20, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 30, ran 5, dumped 21, flat 3, open 1 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- too new / sniping: blocked 26, ran 3, dumped 23, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 3, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
   - ran: HAMX up to 1.52x  
@@ -146,11 +146,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- bundles over the line: blocked 14, ran 2, dumped 9, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 1, dumped 9, flat 2, open 2 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-  - ran: VADER up to 1.78x  
-    CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
 - other: blocked 12, ran 2, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
@@ -199,13 +197,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Trencher: The movers are all under 2h old and fall into three lanes: animal/pet characters (Meeko x2, ROACH, PAWS, wifmas), doubled-name vamps (Meeko, MM and MMCNS "Memecoins", wifmas), and AI/tech-branded names (Anthropig, DEADMANROLIN). The animal and vamp lanes are fading: both Meeko CAs are down 76-87% in 1h, ROACH is down 84%, MMCNS is down 65%. The AI lane is the only one with strong one-sided buying, with Anthropig at 94% buys on $9k 5m. Setups to research, not buy: BitBalls ($258k cap, $12.5k 5m clears the bar, 75% buys, +419% 1h) is the cleanest numbers on the list, and CIA (79% buys, +128% 1h) is still under the $10k 5m floor, so at most a probe after checks. Anthropig is research-only because it borrows a real company's name, and Orb's $89k 5m on 52% buys looks like two-sided churn. The crawler's DEADMANROLIN ($537k cap) and Anthropig ($302k) figures don't match the scan ($1.6k and $427k), so I'm using the scan. Trump and dinner headlines aren't what's trading; no mover carries a Trump name. Holder, dev and bundle checks have not run on any of these yet, and nothing has been bought.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DEADMANROLIN: $604,469 1h vol, $1,590 mcap, -100% 1h  
-  CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
+- VADER: $421,158 1h vol, $117,240 mcap, +59% 1h  
+  CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
 - BitBalls: $388,704 1h vol, $258,458 mcap, +419% 1h  
   CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
-- ∅: $342,530 1h vol, $158,940 mcap, +286% 1h  
-  CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
-- Anthropig: $198,819 1h vol, $426,636 mcap, +70% 1h  
-  CA `EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump`
-- Meeko: $179,273 1h vol, $2,989 mcap, -87% 1h  
-  CA `BYLL7ct9HDz9u8vQwdS11KHfCDdwh2znSNZgdsTpump`
+- BAGWORK: $172,401 1h vol, $44,853 mcap, +98% 1h  
+  CA `GSRafbd98Pjtd8eJuQo5i4ntt5RSJjg8X5Duizeapump`
+- Flipside: $170,534 1h vol, $20,027 mcap, -16% 1h  
+  CA `9A1ocGbmLRVpMj7ZyciNCopdqSA2TMzefy1uHdUUpump`
+- CIA: $152,561 1h vol, $115,896 mcap, +128% 1h  
+  CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
