@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T03:10:22Z (paper trading, never real money)
+Updated 2026-12-15T03:25:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 241 routine calls and 0 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3373 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 0 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 3377 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T03:10:22Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:09Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 03:25Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:24Z CSC (MIGRATED, $30,615 mcap, $8,700 5m vol): PASS at conviction 2, PASS — 81% off its high is past the 70% dip line, the theme is at 0.16x pace, and the ticker is a joke name in a 15-copy field. Falling knife (V1, V6, V13).  
+  CA `4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK`
+- 03:17Z MINTMIND (FINAL_STRETCH, $13,395 mcap, $4,506 5m vol): REJECT, Top 10 hold 36.3% ex-pool (>25%) (V13)  
+  CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
 - 03:02Z TWENIGHT (DIP, $144,509 mcap, $9,691 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - 02:58Z WEIGHTS (MIGRATED, $136,033 mcap, $4,508 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 86.6% of supply (>20%) (V17)  
@@ -92,10 +96,6 @@ Updated 2026-12-15T03:10:22Z (paper trading, never real money)
   CA `4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK`
 - 02:27Z LUCI (MIGRATED, $45,351 mcap, $19,613 5m vol): PASS at conviction 2, PASS: chasing spike, sellers outnumber buyers, six minutes old, 1 of 20 copies. Blocker "chasing spike". (V1, V6)  
   CA `22jFpmMc5E5jHzry8ncTCSwd5UyMQ2mQguEy2pqHpump`
-- 02:16Z TWENIGHT (DIP, $155,651 mcap, $2,379 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- 02:13Z snowball (MIGRATED, $628,704 mcap, $3,239 5m vol): REJECT, Top 10 hold 45.4% ex-pool (>25%) (V13)  
-  CA `Gbu7JAKhTVtGyRryg8cYPiKNhonXpUqbrZuCDjfUpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 37, ran 5, dumped 32, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 28, ran 6, dumped 19, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 29, ran 6, dumped 19, flat 3, open 1 (saving losses: keep it)
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- RugCheck danger: blocked 15, ran 2, dumped 9, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 15, ran 2, dumped 10, flat 1, open 2 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -191,13 +191,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 The trenches are trading fresh pump.fun/PumpSwap launches under about an hour old with community and joke names, and the ones with real flow are FRENS (0.6h, $179k mcap, $11.5k 5m, 73% buys), CSC (0.2h, $59k, $27k 5m, 58% buys) and LUCI (0.1h, $52k, $21k 5m, but only 43% buys). In this snapshot the rising theme is "frens"/community and self-referential crypto names with volume, and the fading ones are dog and space names (XDOGE -99%, dead), AI/Basilisk (-84%), joke names with no flow (rayray -91%, pppps $1.5k 5m), and TRENCHES and DOMINO (-55% and -32%, $0.2k and $2.8k 5m). The Trump gala news isn't in the movers and no Trump coin is on the list, so I'm not calling it the meta; the crawler's DOMINO/pppps +800-900% and BERD ($52k, $14.6k 5m) figures don't match the scan rows (DOMINO -32%, pppps +2%, BERD $13k mcap, $2.6k 5m), so I'm using the scan numbers. Setups to research, not buy: FRENS fits the MIGRATED rules (under 12h, over $30k, $10k+ 5m) but it's already +263%, so only on a dip with buyers stepping back in and a stop below that dip's low; CSC and LUCI are next, though CSC's name is a scam joke and LUCI's buys are under half. Conviction is under 5 on all of them until holder, dev and bundle checks come back. PASS on BERD and DOMINO for now.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FRENS: $256,082 1h vol, $178,707 mcap, +263% 1h  
-  CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
+- CSC: $266,796 1h vol, $30,615 mcap, +34% 1h  
+  CA `4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK`
 - WEIGHTS: $114,606 1h vol, $131,332 mcap, +25% 1h  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
 - TWENIGHT: $99,769 1h vol, $141,649 mcap, -3% 1h  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- XDOGE: $80,289 1h vol, $1,086 mcap, -99% 1h  
-  CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- BI: $69,645 1h vol, $145,868 mcap, +8% 1h  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- LUCI: $97,583 1h vol, $26,328 mcap, -14% 1h  
+  CA `22jFpmMc5E5jHzry8ncTCSwd5UyMQ2mQguEy2pqHpump`
+- MIND: $41,786 1h vol, $1,610 mcap, -32% 1h  
+  CA `41Ct549FgNJreLTcuBhekDE1umDXCKXJueffiftzpump`
