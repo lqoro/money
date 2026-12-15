@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T11:00:16Z (paper trading, never real money)
+Updated 2026-12-15T11:15:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3469 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 45 coins being followed, 3472 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T11:00:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:59Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 11:14Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:11Z BI (DIP, $108,806 mcap, $3,608 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- 11:11Z LUCI (MIGRATED, $155,331 mcap, $4,887 5m vol): PASS at conviction 3, PASS: chasing (2.6% off a 12-minute-old peak, last candle +34%), theme pace 0.08x, 5m $4.9k under $10k. Vamp field of 24. (V1, V6)  
+  CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
 - 10:49Z AGENT (FINAL_STRETCH, $14,185 mcap, $17,229 5m vol): PASS at conviction 3, PASS: "AGENT MODE" is four minutes old, up 779% on 5m, and one of 17 "agent mode" copies with no socials. Blocker: chasing spike, too new. (V1, V3, V6)  
   CA `8DUC3xZyRaTa7yw19HWrRouYqCc8hCPzQ152q7gVpump`
 - 10:37Z CLANKER (MIGRATED, $510,529 mcap, $21,366 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
@@ -92,10 +96,6 @@ Updated 2026-12-15T11:00:16Z (paper trading, never real money)
   CA `HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump`
 - 10:16Z LUCI (MIGRATED, $108,134 mcap, $5,948 5m vol): PASS at conviction 3, PASS — target too close (prior high is only 1.27x away) and it's a bottom-zone buy with no catalyst on a 2-day-old AI "artist" site. Vamp field. (V1, V3, V6, V13)  
   CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
-- 09:51Z CLANKER (MIGRATED, $384,193 mcap, $5,963 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- 09:47Z SNOWHEEL (MIGRATED, $35,767 mcap, $6,734 5m vol): PASS at conviction 3, PASS — the 5m candle is up 56% (chasing spike), 5m flow is 0.85x pace, one linked bundle holds 12%, and the website is 5 hours old. Snowball. (V1, V3, V6, V13)  
-  CA `5mk3EgAUndC1K6MnKe97YqKTr5tuefYAnadipsadpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 33, ran 5, dumped 27, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
-- near the high / chasing: blocked 25, ran 4, dumped 19, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 4, dumped 19, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -186,16 +186,16 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The movers are not quiet. The live meta is fresh pump.fun launches with buy-heavy 5-minute flow (DYOR, SNOWHEEL, RIPS), with a winter/holiday layer (SNOWHEEL, santa) and short jokey names, while crude and celebrity names fade (BI, LUCI, Euphoria at -80% with zero 5m volume) and the Trump gala news appears in none of the movers, so I'm not anchoring on it. The best-looking setup is DYOR ($20.9k 5m, 67% buys, $11.8k mcap), the only mover over the $10k 5m bar, but it is age zero, which is a brand-new pair we don't snipe, so it goes on the watch list until it has aged and held, then gets holder and bundle checks. SNOWHEEL ($6.9k 5m, 89% buys, $37k mcap) and RIPS ($4.6k 5m, 66% buys) are under the $10k bar, so they're watch-only, and SNOWHEEL is at most a conviction-5 probe after its checks clear. The crawler's SNOWHEEL numbers ($13.4k 5m, +746%) don't match scan_movers, so I'm using the scan data; META's 100% buy ratio sits on $4 of 5m volume and is noise. If any of these get a probe: initials at 2x, stop at -30%, and out if 5m volume falls to half its hourly pace.
+The movers are not quiet. Two themes carry real flow: fresh pump.fun AI/agent-style names (AGENT MODE, $18.4k 5m, 63% buys, about 6 minutes old, +958% in 1h; TwoCameras, $3.2k 5m, 66% buys, about 12 minutes old) and tool-named coins with depth (CLANKER, $21.7k 5m on $580k mcap, 18h old, 52% buys, +68% in 1h). Jokey crypto-speak names (DYOR, ALPHA, HODLCURVE, META) show buy-heavy ratios but only hundreds of dollars of 5m volume, so they're noise for now. The winter/holiday lane is fading (SNOWHEEL -87% in 1h at 14% buys, santa at 20% buys), celebrity names are dead (ElonMuskCoin at $0 5m), and old coins like ZOGE and PEARL have no flow. The crawler's DYOR ($20.9k 5m) and SNOWHEEL ($6.9k 5m) figures don't match scan_movers ($388 and $121), so I'm using the scan data; the only movers over the $10k 5m bar are AGENT MODE and CLANKER, and the Trump gala is in none of them. Setups to look at: AGENT MODE is a watch, not a snipe; revisit once it has aged, if it holds above $10k 5m and sits near the ~34k bond, then run holder and bundle checks. CLANKER is the research candidate (inside the V6 range at $70k+ with $10k+ 5m), but it's up 68% in an hour, so I'd want a pullback and clean holder and bundle checks before any entry, with a stop at -30%. No probe yet; I pass on DYOR until its 5m volume is real.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CLANKER: $63,264 1h vol, $579,557 mcap, +68% 1h  
-  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
-- DYOR: $51,302 1h vol, $8,949 mcap, -54% 1h  
+- BI: $57,465 1h vol, $108,160 mcap, -23% 1h  
+  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
+- Bluvvy: $52,961 1h vol, $1,300 mcap, -98% 1h  
+  CA `9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump`
+- LUCI: $43,669 1h vol, $152,458 mcap, +71% 1h  
+  CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
+- Pool: $37,825 1h vol, $1,653 mcap, -93% 1h  
+  CA `HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump`
+- DYOR: $29,915 1h vol, $10,098 mcap, -59% 1h  
   CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- SNOWHEEL: $27,402 1h vol, $2,887 mcap, -85% 1h  
-  CA `5mk3EgAUndC1K6MnKe97YqKTr5tuefYAnadipsadpump`
-- AGENT: $18,440 1h vol, $17,079 mcap, +958% 1h  
-  CA `8DUC3xZyRaTa7yw19HWrRouYqCc8hCPzQ152q7gVpump`
-- TWO: $14,664 1h vol, $14,781 mcap, -36% 1h  
-  CA `63Y1khPxWFSZFUsDsTAMhgB896hFZqmGuf1seR5zpump`
