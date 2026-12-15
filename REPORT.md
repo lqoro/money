@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T21:21:45Z (paper trading, never real money)
+Updated 2026-12-15T21:36:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3540 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 66 coins being followed, 3544 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T21:21:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:21Z: 2 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 21:36Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:31Z PUMPGO (MIGRATED, $153,183 mcap, $3,311 5m vol): PASS at conviction 2, PASS: PUMPGO's 5m flow is 0.09x its hourly pace ($3.3k on a $419k hour). The buys are one-sided, the coin has no printed higher low, and nothing outside is pushing the story. Blocker: flow below pace. (V1, V6)  
+  CA `HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump`
+- 21:23Z ORDBRANCH (FINAL_STRETCH, $12,751 mcap, $2,364 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
+  CA `Ear4Ru9CpxcdiyQZq6Ggq7f9NKzEgnQJjuioR683pump`
 - 21:21Z Jesus (MIGRATED, $221,111 mcap, $7,156 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 46.1% of supply (>20%) (V17)  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 21:15Z ODALL (MIGRATED, $629,376 mcap, $119,814 5m vol): REJECT, RugCheck danger: Single holder ownership 42.39%  
@@ -92,21 +96,17 @@ Updated 2026-12-15T21:21:45Z (paper trading, never real money)
   CA `7aeSwUKJc92tbiUEXvyuRtXdZQFpUDk1didBxkCrpump`
 - 20:45Z PUMPGO (DIP, $70,036 mcap, $45,542 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
   CA `HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump`
-- 20:42Z TOMMIE (FINAL_STRETCH, $14,070 mcap, $3,236 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
-  CA `BwonVvwdfExiJrCMLnoUrBvGpviRUTVRr23oY287pump`
-- 20:18Z 2CATS (MIGRATED, $315,821 mcap, $115,033 5m vol): REJECT, Dev holds 2.1% (>1%) (V13, V17)  
-  CA `AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 6, dumped 48, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 5, dumped 48, flat 2, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 27, ran 5, dumped 19, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 28, ran 5, dumped 19, flat 3, open 1 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- RugCheck danger: blocked 19, ran 4, dumped 12, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 4, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -153,9 +153,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
-- bundles over the line: blocked 13, ran 1, dumped 8, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 2, dumped 8, flat 2, open 1 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
+  - ran: DMR up to 1.76x  
+    CA `HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump`
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
@@ -199,13 +201,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta: the trenches are trading sub-2h-old pump.fun and PumpSwap launches in two lanes. The first is doubled identities: DeadManRolln (DMR) and Odall each have two live CAs, so this is a vamp lane and the original has to be identified first (V1, V3). The second is pet and cause names (Two Cats, chonk) mixed with fading AI-branded names (Uncensored AI, Neuron Network). Rising: DMR's PumpSwap CA (63hc…pump) at $861k cap with $42.5k 5m volume, 64% buys and +280% 1h, and 2CATS at $166k with 97% buys, which is one-sided and needs a bundle check. Odall on Raydium is up 2565% in 1h at 0.1h age with 44% buys, which looks like distribution, so PASS unless holders come back clean. Most of the rest is dead by the $2k 5m floor (Genesis, Bread, ORDBRANCH, Avon, lumio, TRENCHES, Uncensored), and the second Odall CA is at $1.3k cap and -94%. Setups to research, not chase: DMR's original only on a pullback that holds 5m volume with buyers stepping back in, and 2CATS only as a probe if its checks come back clean. Not used: Justice for Bella, RPOW, BLIZZARD, ZAZU and the holiday and Trump names are in the crawler summary but not in the scan_movers array, so they are unverified here. Trump news is not what the trenches are trading right now. Nothing has been bought.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DMR: $1,866,079 1h vol, $860,866 mcap, +280% 1h  
-  CA `63hc4n3M1wjJCie9Ri1t78971Ky51uH3MBkr1dYBpump`
-- 2CATS: $587,527 1h vol, $166,331 mcap, +114% 1h  
-  CA `AHeqsFYqdm7eKa1hgdjbZ68AgNEq3Kr8c7E72eo9pump`
+- PUMPGO: $419,170 1h vol, $153,605 mcap, +176% 1h  
+  CA `HUCoWuiKZGJtQmHzapYZ3vFEgZvbGxLLkdiqYvTzpump`
 - ODALL: $405,751 1h vol, $629,376 mcap, +2565% 1h  
   CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
-- DMR: $80,161 1h vol, $53,390 mcap, +130% 1h  
-  CA `HADoDJ838psmzCr8B6jtHBXfgoE5rkgEZLBji4Khpump`
-- GENESIS: $66,882 1h vol, $3,491 mcap, +47% 1h  
+- GENESIS: $67,571 1h vol, $2,200 mcap, -8% 1h  
   CA `GkfoFzSLoWqpjq49GKafPfxuRjL1r1zPm6Bg4snupump`
+- ORDBRANCH: $50,814 1h vol, $12,751 mcap, +664% 1h  
+  CA `Ear4Ru9CpxcdiyQZq6Ggq7f9NKzEgnQJjuioR683pump`
+- ODALL: $32,278 1h vol, $1,409 mcap, -94% 1h  
+  CA `BZZvZHAduhzQTSR3YszUdPvDS6xR79Uk6ihkPyUyWoX7`
