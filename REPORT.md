@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T11:15:30Z (paper trading, never real money)
+Updated 2026-12-15T11:30:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3472 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 46 coins being followed, 3473 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T11:15:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:14Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 11:30Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:23Z CLANKER (MIGRATED, $439,732 mcap, $4,478 5m vol): REJECT, Dev holds 2.6% (>1%) (V13, V17)  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
+- 11:16Z PEARL (DIP, $133,842 mcap, $13,207 5m vol): REJECT, Dev holds 4.2% (>1%) (V13, V17)  
+  CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
 - 11:11Z BI (DIP, $108,806 mcap, $3,608 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 - 11:11Z LUCI (MIGRATED, $155,331 mcap, $4,887 5m vol): PASS at conviction 3, PASS: chasing (2.6% off a 12-minute-old peak, last candle +34%), theme pace 0.08x, 5m $4.9k under $10k. Vamp field of 24. (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-15T11:15:30Z (paper trading, never real money)
   CA `9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump`
 - 10:21Z CBUCKS (MIGRATED, $1,853,643 mcap, $6,254 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 10:21Z Pool (FINAL_STRETCH, $15,684 mcap, $25,842 5m vol): PASS at conviction 3, PASS: chasing spike. POOL is 5 minutes old, up 205% on 5m at 12x its hourly pace, and sitting 18% off a peak it printed seconds ago. No higher low exists yet. Blocker: "chasing spike" (V1, V6).  
-  CA `HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump`
-- 10:16Z LUCI (MIGRATED, $108,134 mcap, $5,948 5m vol): PASS at conviction 3, PASS — target too close (prior high is only 1.27x away) and it's a bottom-zone buy with no catalyst on a 2-day-old AI "artist" site. Vamp field. (V1, V3, V6, V13)  
-  CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
-- near the high / chasing: blocked 26, ran 4, dumped 19, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 5, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
-- dev share over 1%: blocked 7, ran 0, dumped 4, flat 2, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 0, dumped 4, flat 1, open 2 (saving losses: keep it)
 
 ## Daily review (2026-12-14, claude-opus-5-5)
 Nothing shows a positive edge after costs yet. All 152 settled coins and every setup and stage have negative net results under the simple plan. Before costs the overall result is about +1% (-8.5% net plus 9.3% average cost), so this is a break-even coin flip that costs turn into a loss. That is the same story as the 22 real trades, where fees and slippage were $18.83 of the $25.79 lost. The overall loss is real: with outcomes spread from +50% to -20%, the rough 95% range is about -13% to -3% for all coins and about -14% to -1% for MIGRATED (n=103). FINAL_STRETCH (n=37) and DIP (n=12) are too small to call. The routine model made zero would-buys in 24 hours, so there is nothing to compare against what it passed on. Coins it passed on did -11.4% against -6.3% for coins that failed the checklist, so coins that cleared the checklist did no better than coins it rejected (the gap is within noise).
@@ -189,13 +189,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 The movers are not quiet. Two themes carry real flow: fresh pump.fun AI/agent-style names (AGENT MODE, $18.4k 5m, 63% buys, about 6 minutes old, +958% in 1h; TwoCameras, $3.2k 5m, 66% buys, about 12 minutes old) and tool-named coins with depth (CLANKER, $21.7k 5m on $580k mcap, 18h old, 52% buys, +68% in 1h). Jokey crypto-speak names (DYOR, ALPHA, HODLCURVE, META) show buy-heavy ratios but only hundreds of dollars of 5m volume, so they're noise for now. The winter/holiday lane is fading (SNOWHEEL -87% in 1h at 14% buys, santa at 20% buys), celebrity names are dead (ElonMuskCoin at $0 5m), and old coins like ZOGE and PEARL have no flow. The crawler's DYOR ($20.9k 5m) and SNOWHEEL ($6.9k 5m) figures don't match scan_movers ($388 and $121), so I'm using the scan data; the only movers over the $10k 5m bar are AGENT MODE and CLANKER, and the Trump gala is in none of them. Setups to look at: AGENT MODE is a watch, not a snipe; revisit once it has aged, if it holds above $10k 5m and sits near the ~34k bond, then run holder and bundle checks. CLANKER is the research candidate (inside the V6 range at $70k+ with $10k+ 5m), but it's up 68% in an hour, so I'd want a pullback and clean holder and bundle checks before any entry, with a stop at -30%. No probe yet; I pass on DYOR until its 5m volume is real.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- CLANKER: $98,015 1h vol, $433,134 mcap, +21% 1h  
+  CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 - BI: $57,465 1h vol, $108,160 mcap, -23% 1h  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- Bluvvy: $52,961 1h vol, $1,300 mcap, -98% 1h  
-  CA `9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump`
 - LUCI: $43,669 1h vol, $152,458 mcap, +71% 1h  
   CA `r8RGDh3Seubp9cZwj45mVXwCqGkmswKFEcVHcbnpump`
-- Pool: $37,825 1h vol, $1,653 mcap, -93% 1h  
+- Pool: $38,051 1h vol, $1,815 mcap, -92% 1h  
   CA `HsqCUdkx8daWofk5bMmbJnbJhm3BG2MAp27NwzoSpump`
-- DYOR: $29,915 1h vol, $10,098 mcap, -59% 1h  
-  CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
+- Bluvvy: $34,455 1h vol, $1,290 mcap, -98% 1h  
+  CA `9cPvxRyo2LfhYARyvojVwfDKFs7hKXzQKcKHjLVjpump`
