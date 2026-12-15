@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T00:08:18Z (paper trading, never real money)
+Updated 2026-12-15T00:23:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 252 routine calls and 0 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 3557 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 72 coins being followed, 3338 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-15T00:08:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:07Z: 9 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 00:22Z: 3 coins, 2 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 00:23Z HAMX (MIGRATED, $231,413 mcap, $5,739 5m vol): PASS at conviction 3, PASS. Chasing at 8.8% off the $254k high, 5m flow $5.7k at 0.16x pace, and a 21-copy hamster field with the original down 70% on the hour (V1, V3, V6).  
+  CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
 - 00:05Z op (FINAL_STRETCH, $18,299 mcap, $4,427 5m vol): PASS at conviction 3, PASS: "op" is an AI coin on a 5-hour-old domain that says "not live yet" while it's already trading, with a saw-tooth 1h chart, $4.4k 5m flow under the $10k bar and no breakout printing. Farm-shaped. (V1, V3, V13)  
   CA `wK197tdEUyZAvpiogkpNRDP5VSrqKpHnLqrYbn2pump`
 - 00:04Z PINO (FINAL_STRETCH, $14,457 mcap, $29,037 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
@@ -94,24 +96,22 @@ Updated 2026-12-15T00:08:18Z (paper trading, never real money)
   CA `jnBQ9iMRbJDWWTTXQYGy6tsDMb3pqkrvtnC8xMjSRAY`
 - 23:36Z HAMX (MIGRATED, $175,016 mcap, $54,049 5m vol): PASS at conviction 2, PASS: chasing spike, too new, and one of 22 copies with no story behind it. Blocker: "chasing spike". (V1, V6)  
   CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- 23:33Z PUBLIC (no setup, $10,549 mcap, $4,455 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `3uQYkZWe74R7EpB1xqALksmuZ8YMcv8xEXnibhdqpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 2, dumped 47, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 2, dumped 46, flat 3, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
-- too new / sniping: blocked 37, ran 4, dumped 31, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 37, ran 5, dumped 31, flat 0, open 1 (saving losses: keep it)
   - ran: Uni up to 1.84x  
     CA `79sQTKMAW5VwP2RuvrBzzQspmE3cvtNSf5UjR5fJpump`
   - ran: BIRD up to 2.5x  
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 35, ran 7, dumped 24, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 36, ran 8, dumped 24, flat 2, open 2 (saving losses: keep it)
   - ran: BOOM up to 1.7x  
     CA `DXU4Vn8S8gL9G1zJhMMrup2HY6GLoPDbvdr1ngvMpump`
   - ran: CTO up to 1.58x  
@@ -139,7 +139,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 11, ran 1, dumped 6, flat 2, open 2 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
-- other: blocked 10, ran 3, dumped 6, flat 0, open 1 (saving losses: keep it)
+- other: blocked 10, ran 3, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
@@ -189,13 +189,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 The movers show three themes. The strongest is a Hamster cluster (HAMX, Hamsey, and a second HAMX-ticker token, all under 2h old): Cupsey Hunter is accelerating (5m volume $46k vs about $22k hourly pace, 92% buys), while Hamsey is fading (5m $8k vs about $30k pace) and the original HAMX is down 70% on the hour. Second, a cult/"Solana Cult" cluster is mixed: Solana Cult is up 282% on 56% buys, but Cult of Crypto has 0% buys and is dead. Third, joke names like Butthole Intelligence ($90k 5m, 60% buys, 0.3h old) show real flow, while DOOM's 5m volume equals its 1h volume at 0.0h age, which looks like a single burst. The crawler's Trump-dinner, referral and quantum stories appear in no scan row, so I'm not treating them as the meta. Setups to research, not buy yet: Cupsey Hunter first, since it's the one with accelerating buyers, and Butthole Intelligence second. Before any entry, I need to know which HAMX-named token is the original (vamp check), run the holder, dev and bundle checks, and write the stop (below the entry candle's low). Pass if 5m volume drops to half its hourly pace.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- HAMX: $588,158 1h vol, $79,593 mcap, -70% 1h  
-  CA `Qs37PWxDELar6hguZk5yo7Tp1rmaPUrxbZ9b2U6pump`
+- HAMX: $418,727 1h vol, $232,425 mcap, +266% 1h  
+  CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
 - Hamsey: $357,173 1h vol, $152,215 mcap, +208% 1h  
   CA `Ary73sgj15mLkebtYr3hHCcu9q3FHt46eYudTwJNpump`
+- ◎: $232,683 1h vol, $11,772 mcap, -49% 1h  
+  CA `oQZM44fUc32JX2Mxv9wQKc22ndu1Ak2AhZ8zF1ipump`
 - WEIGHTS: $144,425 1h vol, $177,591 mcap, -31% 1h  
   CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- BI: $128,837 1h vol, $170,395 mcap, +272% 1h  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- HamX: $91,056 1h vol, $1,137 mcap, -98% 1h  
-  CA `8A16CbETL6h3vV3ygzbUd4C7pwsbVxFDPrN7GE3wpump`
+- PUBLIC: $105,926 1h vol, $32,416 mcap, +40% 1h  
+  CA `3uQYkZWe74R7EpB1xqALksmuZ8YMcv8xEXnibhdqpump`
