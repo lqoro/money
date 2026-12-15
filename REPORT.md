@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T18:34:57Z (paper trading, never real money)
+Updated 2026-12-15T18:50:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3526 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 56 coins being followed, 3527 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-15T18:34:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:33Z: 9 coins, 7 with pairs, 1 passed the market filters, 1 researched
+- 18:49Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:43Z F2F (MIGRATED, $72,803 mcap, $6,231 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
+  CA `9nnQQJ37VpHzbNpJCq2D37wF3sPkio2PkrS5fuxNpump`
 - 18:33Z Looksmaxing (DIP, $171,079 mcap, $2,753 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.09x the hour's pace, under 0.6x)  
   CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
 - 18:27Z ISO (DIP, $91,359 mcap, $8,106 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
@@ -94,12 +96,10 @@ Updated 2026-12-15T18:34:57Z (paper trading, never real money)
   CA `3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump`
 - 18:00Z XCAT (MIGRATED, $91,738 mcap, $52,078 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
-- 17:59Z ZOGE (MIGRATED, $1,737,372 mcap, $2,058 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
-  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 5, dumped 49, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 5, dumped 47, flat 2, open 2 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- RugCheck danger: blocked 21, ran 5, dumped 14, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 5, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -139,11 +139,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2eqFvLZTCUNxNPSKVdcpjFPuudvP44fHSQVJHyVgETCH`
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-- other: blocked 14, ran 2, dumped 11, flat 0, open 1 (saving losses: keep it)
+- other: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: GIN up to 1.85x  
     CA `3GLVUd1bJk1LwmBkyuLmBQijpMZtPvNjNZF9qDVqpump`
   - ran: ASTRA up to 2.03x  
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
+  - ran: ORBIT up to 2.2x  
+    CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
 - falling knife / no higher low: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
@@ -195,11 +197,11 @@ Meta right now is young PumpSwap launches built on number-and-twin jokes and ani
 ## Moving most in its scans, last 30 min (1h volume)
 - Looksmaxing: $374,341 1h vol, $167,215 mcap, -12% 1h  
   CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
-- Squirrel: $250,450 1h vol, $131,586 mcap, +139% 1h  
-  CA `3qzJwTTzDrHKxb4WNy9j7R24vhTqJL8CzK6PVz3Kpump`
-- TWO: $233,726 1h vol, $118,309 mcap, +105% 1h  
-  CA `47CfRhKSnUNdL4GnRTy5tcXiNKqXdua3pDg49Fhipump`
 - ISO: $189,641 1h vol, $93,034 mcap, -32% 1h  
   CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- SMALLFRY: $106,314 1h vol, $13,709 mcap, -80% 1h  
-  CA `95vCj6Yke2qWogABgFWvPbnAxEn52tTGLydf5Noyo53a`
+- LUCI: $134,416 1h vol, $17,084 mcap, -26% 1h  
+  CA `FkpP5ZotzSiL36F752hxMEjaxJWFrx9rmk23k7MNpump`
+- TWOX: $74,182 1h vol, $37,282 mcap, +46% 1h  
+  CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
+- Translan: $54,476 1h vol, $10,783 mcap, -51% 1h  
+  CA `69vvioMuhhPeL6EZjSHxgDecy7Xu4n37KtPt5MtgCwtX`
