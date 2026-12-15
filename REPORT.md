@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T17:34:27Z (paper trading, never real money)
+Updated 2026-12-15T17:49:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3519 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3520 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-15T17:34:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:33Z: 8 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 17:48Z: 6 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 17:48Z Looksmaxing (MIGRATED, $236,673 mcap, $86,069 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
+- 17:42Z ISO (DIP, $75,383 mcap, $38,602 5m vol): REJECT, LP only 34% burned/locked (V2, V3, V6)  
+  CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
 - 17:30Z edgekit (no setup, $27,444 mcap, $7,303 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `3Q6cD5BbY1Ysrk34McM6RBAcXWYPV8XDDUixqa39pump`
 - 17:26Z SMALLFRY (MIGRATED, $51,144 mcap, $29,772 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
@@ -92,21 +96,17 @@ Updated 2026-12-15T17:34:27Z (paper trading, never real money)
   CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
 - 16:50Z Lucy (FINAL_STRETCH, $15,483 mcap, $1,930 5m vol): REJECT, 5m volume $1,930 is dead (<$2,000) (V1)  
   CA `LGmXVAFcytgjJ8nddxJ6cxwcgHuwENTBrQJJj1Gpump`
-- 16:47Z 2BEATS (MIGRATED, $158,588 mcap, $63,598 5m vol): PASS at conviction 3, PASS: 2BEATS fails the bottom-buy rule. No catalyst, no buzz, no printed higher low, and it's 1.38x above its structure. Blocker: "dead story" plus "mid-range". Flow is strong, but the story is empty. (V1, V6)  
-  CA `5PR6Fc92TzatQ1DzAJe2hKVtWSQbZTUtiwpXXN5spump`
-- 16:45Z Solence (FINAL_STRETCH, $18,871 mcap, $4,026 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `4Z9Acs7Npe1rbwsRnemsviAJ8DKw6Jo5fq1d5Kf1pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 4, dumped 48, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 4, dumped 49, flat 3, open 0 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- too new / sniping: blocked 31, ran 3, dumped 27, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 31, ran 3, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
   - ran: HAMX up to 1.52x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- flow below pace: blocked 26, ran 5, dumped 18, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 25, ran 5, dumped 17, flat 3, open 0 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- RugCheck danger: blocked 20, ran 4, dumped 14, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 3, dumped 14, flat 1, open 3 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -195,13 +195,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta right now is very young pump.fun and PumpSwap launches with joke or generic names, riding 150-260% hours on real buy pressure. Looksmaxing (+264% 1h, $83k mcap, $14.6k 5m, 64% buys) and TwoBeats ($150k, $54k 5m, 80% buys) are the clearest, with Two Moon (2MOON, +230%, 72% buys) as the number-pair twin. Sub-hour launches with 53-62% buys (Reflect, XSolana, FROK, Solence) are rising too, but only Reflect's $8k 5m clears volume at a $6k cap and that is new-pair territory I don't snipe. Fading is the generic-name tail: HODL at -88% with zero 5m buys, TrenchWorld -65%, ORDISOL -63% with 31% buys, and Reply -29%; the Trump news lane has no coins in the movers, so it is not the story. Setups to research, not chase: TwoBeats and Looksmaxing on the migrated side (V1, V6), entry only on a pullback that holds 5m volume with buyers stepping back in. Holder, dev and bundle checks still have to run on each before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- XCAT: $344,821 1h vol, $52,372 mcap, +129% 1h  
-  CA `8atToNdNZjh5xHK69AxqnrScJTvEThscyRChSpDqpump`
-- 2MOON: $178,770 1h vol, $156,049 mcap, +230% 1h  
-  CA `HbES1BS1i5kdMsPEvczVs2d4QJFiWbPpC2tDAYRgpump`
-- Looksmaxing: $162,154 1h vol, $1,061 mcap, -99% 1h  
-  CA `o7nPTaFR2TNGe11vjiygKiqZXDM93FtULyyWvMbpump`
+- Looksmaxing: $598,493 1h vol, $227,232 mcap, +890% 1h  
+  CA `2d4fEzEMtyiTHvGt54aMEAgeUJ7pkt2Bq1wVtmm7pump`
+- ISO: $204,168 1h vol, $82,079 mcap, +527% 1h  
+  CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
 - SMALLFRY: $149,853 1h vol, $54,117 mcap, +142% 1h  
   CA `95vCj6Yke2qWogABgFWvPbnAxEn52tTGLydf5Noyo53a`
-- Solence: $85,285 1h vol, $13,257 mcap, -47% 1h  
+- Solence: $89,773 1h vol, $8,752 mcap, -65% 1h  
   CA `4Z9Acs7Npe1rbwsRnemsviAJ8DKw6Jo5fq1d5Kf1pump`
+- PUNT: $40,669 1h vol, $11,464 mcap, +633% 1h  
+  CA `AEsHsQEssWWjgCzdHXqGfbDcDtF56N8LzbvCKMdfpump`
