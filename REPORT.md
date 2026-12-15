@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-15T03:40:44Z (paper trading, never real money)
+Updated 2026-12-15T03:55:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3380 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 3385 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-15T03:40:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:39Z: 5 coins, 4 with pairs, 2 passed the market filters, 2 researched
+- 03:55Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:54Z WEIGHTS (MIGRATED, $121,632 mcap, $2,028 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 86.7% of supply (>20%) (V17)  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
+- 03:52Z Poppy (DIP, $186,089 mcap, $2,487 5m vol): PASS at conviction 3, PASS. Poppy is a real news story, but its catalyst printed a week ago, there's no higher low, and the bottom-buy gate fails. Blocker: "no higher low" plus "chasing a dead story." (V1, V6)  
+  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
+- 03:48Z TWENIGHT (MIGRATED, $93,717 mcap, $5,968 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
 - 03:40Z PEARL (DIP, $160,855 mcap, $2,244 5m vol): REJECT, Dev holds 4.2% (>1%) (V13, V17)  
   CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
 - 03:40Z LOL (FINAL_STRETCH, $11,611 mcap, $3,200 5m vol): PASS at conviction 2, PASS: chasing spike. LOL is up 84% in 5m and 492% in 1h, sitting 6% under its own high, with no printed higher low and a vamp-field copy whose site points at another CA (V1, V6, V13).  
@@ -90,12 +96,6 @@ Updated 2026-12-15T03:40:44Z (paper trading, never real money)
   CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
 - 03:02Z TWENIGHT (DIP, $144,509 mcap, $9,691 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
-- 02:58Z WEIGHTS (MIGRATED, $136,033 mcap, $4,508 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 86.6% of supply (>20%) (V17)  
-  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
-- 02:55Z Poppy (DIP, $213,103 mcap, $2,692 5m vol): PASS at conviction 3, PASS. Real story, thin coin: 18 same-ticker copies, $2.7k 5m, top 10 at 23%, and the news that drove it already printed a week ago. Blocker: no live catalyst (V1, V6, V13).  
-  CA `6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8`
-- 02:49Z BI (DIP, $145,868 mcap, $4,179 5m vol): REJECT, LP only 73% burned/locked (V2, V3, V6)  
-  CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C2Qmxp4NnVKWF6nFE3s79n9XUFZVJEozikvrH77spump`
   - ran: NoV up to 1.58x  
     CA `eQpkpuXZwsXBSzqpNGN5rRbWvjABhHfaH31ESjVpump`
-- flow below pace: blocked 29, ran 7, dumped 19, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 28, ran 7, dumped 18, flat 3, open 0 (saving losses: keep it)
   - ran: CTO up to 1.58x  
     CA `Fr1sapx829MkojZPSKVzmbeFqk6yQBBa8EmVo4Vpump`
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
-- near the high / chasing: blocked 25, ran 3, dumped 19, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 4, dumped 18, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -191,13 +191,13 @@ Nothing shows a positive edge after costs yet. All 152 settled coins and every s
 The trenches are trading fresh pump.fun/PumpSwap launches under about an hour old with community and joke names, and the ones with real flow are FRENS (0.6h, $179k mcap, $11.5k 5m, 73% buys), CSC (0.2h, $59k, $27k 5m, 58% buys) and LUCI (0.1h, $52k, $21k 5m, but only 43% buys). In this snapshot the rising theme is "frens"/community and self-referential crypto names with volume, and the fading ones are dog and space names (XDOGE -99%, dead), AI/Basilisk (-84%), joke names with no flow (rayray -91%, pppps $1.5k 5m), and TRENCHES and DOMINO (-55% and -32%, $0.2k and $2.8k 5m). The Trump gala news isn't in the movers and no Trump coin is on the list, so I'm not calling it the meta; the crawler's DOMINO/pppps +800-900% and BERD ($52k, $14.6k 5m) figures don't match the scan rows (DOMINO -32%, pppps +2%, BERD $13k mcap, $2.6k 5m), so I'm using the scan numbers. Setups to research, not buy: FRENS fits the MIGRATED rules (under 12h, over $30k, $10k+ 5m) but it's already +263%, so only on a dip with buyers stepping back in and a stop below that dip's low; CSC and LUCI are next, though CSC's name is a scam joke and LUCI's buys are under half. Conviction is under 5 on all of them until holder, dev and bundle checks come back. PASS on BERD and DOMINO for now.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CSC: $266,796 1h vol, $30,615 mcap, +34% 1h  
-  CA `4Grbb8nHgJQytMp4HQGSHEFH3CUfYboenWC5jiX4STNK`
 - FRENS: $126,678 1h vol, $155,956 mcap, +3% 1h  
   CA `E1xPujss771TsCU8Fntvi1Ca9RGSWuaZtoJTYMbQpump`
+- TWENIGHT: $111,506 1h vol, $96,461 mcap, -44% 1h  
+  CA `3vWQUNi1pgS4Dgx6yhXhmdSNUGRNc63T6yguj5UMpump`
+- moralfagging: $56,390 1h vol, $5,927 mcap, -74% 1h  
+  CA `5LdBrXQstFPNf1Jf7DBG3urmAFJ7gAK6zdV6LgVPk7Gg`
 - BI: $56,184 1h vol, $133,446 mcap, -3% 1h  
   CA `DTpb42Q9HCnYwWMm1eoEE2CV3BgMD5DpkkSjhWw6pump`
-- moralfagging: $52,987 1h vol, $6,301 mcap, -72% 1h  
-  CA `5LdBrXQstFPNf1Jf7DBG3urmAFJ7gAK6zdV6LgVPk7Gg`
-- LUCI: $45,725 1h vol, $21,100 mcap, +7% 1h  
-  CA `22jFpmMc5E5jHzry8ncTCSwd5UyMQ2mQguEy2pqHpump`
+- WEIGHTS: $55,796 1h vol, $124,415 mcap, -13% 1h  
+  CA `9vv3fTog9tHyUV14QyxoRf1zT8WaerH7pLfCbYj6pump`
