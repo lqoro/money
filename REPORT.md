@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T16:52:03Z (paper trading, never real money)
+Updated 2026-12-16T17:07:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
-- Watch log: 34 coins being followed, 3437 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 203 routine calls and 0 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 3439 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T16:52:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:51Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 17:06Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:58Z ONPAPER (DIP, $48,003 mcap, $15,087 5m vol): PASS at conviction 2, PASS: falling knife with no higher low, no catalyst, and a 5-hour-old site that doesn't show the CA. Blockers: "no higher low", "no catalyst", "dead story" (V1, V6).  
+  CA `oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump`
 - 16:50Z RiskOn (MIGRATED, $76,274 mcap, $9,573 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
   CA `qzZu6Vxtjsk7nZnuyqX56tTkz2J9LJT2e6o4CM2pump`
 - 16:47Z DOOMSDAY (MIGRATED, $218,789 mcap, $16,319 5m vol): REJECT, LP only 62% burned/locked (V2, V3, V6)  
@@ -94,33 +96,31 @@ Updated 2026-12-16T16:52:03Z (paper trading, never real money)
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 15:52Z AGENCPAD (MIGRATED, $38,314 mcap, $2,212 5m vol): REJECT, Top 10 hold 30.7% ex-pool (>25%) (V13)  
   CA `2Lj5dYGURzG8pLZPNTvvG97bXNMKBbap1hy1Lthp76LK`
-- 15:52Z TROIKA (MIGRATED, $31,243 mcap, $2,544 5m vol): PASS at conviction 2, PASS: TROIKA is a 15-copy vamp field with a theme at 0.02x pace, no catalyst, and a site that says its balances are test money. Blocker: "dead story". (V1, V6, V13)  
-  CA `TroVUEQvsPY7wpSaawUZiKC1VBUxu95wC795sP9oCka`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 6, dumped 42, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 6, dumped 43, flat 2, open 0 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
-- flow below pace: blocked 29, ran 4, dumped 22, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 28, ran 4, dumped 21, flat 2, open 1 (saving losses: keep it)
   - ran: BEIGHTS up to 1.55x  
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
-- near the high / chasing: blocked 28, ran 5, dumped 18, flat 2, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 4, dumped 20, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-  - ran: CONDUIT up to 1.75x  
-    CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
   - ran: LOL up to 1.52x  
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
-- RugCheck danger: blocked 21, ran 2, dumped 15, flat 2, open 2 (saving losses: keep it)
+  - ran: Matrioshka up to 3.07x  
+    CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
+- RugCheck danger: blocked 21, ran 2, dumped 17, flat 2, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -137,6 +137,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
+- falling knife / no higher low: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
+  - ran: SATOSHI up to 1.5x  
+    CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
+  - ran: FINU up to 1.57x  
+    CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
 - other: blocked 14, ran 3, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
@@ -149,11 +154,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- falling knife / no higher low: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
-  - ran: SATOSHI up to 1.5x  
-    CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
-  - ran: FINU up to 1.57x  
-    CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
 - bundles over the line: blocked 12, ran 3, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
@@ -203,11 +203,11 @@ Not quiet. The movers show real money going into fresh pump.fun and PumpSwap lau
 ## Moving most in its scans, last 30 min (1h volume)
 - DOOMSDAY: $221,128 1h vol, $214,320 mcap, +353% 1h  
   CA `FnZe71E34eAn1fbdBZHz3cYQuHvhejsaz7jV2CUtpump`
-- EVE: $197,442 1h vol, $148,571 mcap, +200% 1h  
-  CA `ACGSV7aC9whDCcjvRij7T1vGAtrRAqzEr7x7TqrUpump`
 - BROK: $182,380 1h vol, $2,267,002 mcap, +60% 1h  
   CA `AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump`
+- ONPAPER: $146,297 1h vol, $46,345 mcap, -12% 1h  
+  CA `oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump`
 - RiskOn: $67,622 1h vol, $72,054 mcap, +205% 1h  
   CA `qzZu6Vxtjsk7nZnuyqX56tTkz2J9LJT2e6o4CM2pump`
-- AGEN/V2: $60,670 1h vol, $13,336 mcap, +733% 1h  
-  CA `HYi3Kg8mBRXxu4sFKB5mVFPbia3NJbgPE9a1bzPApump`
+- wifmas: $49,066 1h vol, $53,091 mcap, -45% 1h  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
