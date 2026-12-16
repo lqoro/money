@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T23:29:07Z (paper trading, never real money)
+Updated 2026-12-16T23:48:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3472 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 197 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3475 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-16T23:29:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:22Z: 43 coins, 43 with pairs, 2 passed the market filters, 2 researched
+- 23:47Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:41Z SHIBU (MIGRATED, $104,235 mcap, $19,828 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
+  CA `7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump`
+- 23:38Z HandsOn (DIP, $42,333 mcap, $2,393 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.56x the hour's pace, under 0.6x)  
+  CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
+- 23:38Z BROKBTC (DIP, $685,863 mcap, $3,394 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.51x the hour's pace, under 0.6x)  
+  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
+- 23:38Z UNEMPLOYED (no setup, $19,637 mcap, $1,736 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `2i7tabhEUvfNXCb9Nz2Pgruxq2orYoXiVv1D699jpump`
+- 23:38Z stonks (MIGRATED, $335,800 mcap, $115,273 5m vol): REJECT, Top 10 hold 28.5% ex-pool (>25%) (V13)  
+  CA `H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump`
 - 23:28Z Memeland (DIP, $72,361 mcap, $198 5m vol): REJECT, 5m volume $198 is dead (<$2,000) (V1)  
   CA `CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S`
 - 23:27Z BrokAgenC (DIP, $127,451 mcap, $16,050 5m vol): PASS, PASS — brain unavailable, not trading blind.  
@@ -86,20 +96,10 @@ Updated 2026-12-16T23:29:07Z (paper trading, never real money)
   CA `21vTacMRGBPBQN8zrRjmgWcC4wkM2DVUSbxagEQ9pump`
 - 22:55Z INHERIT (FINAL_STRETCH, $13,703 mcap, $27,625 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `3KcbRRuX2fHKcaxtcNgP68pmCaPT7826jektpFmHpump`
-- 22:48Z HandsOn (DIP, $42,440 mcap, $9,195 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- 22:39Z BROKBTC (DIP, $636,956 mcap, $6,712 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.08x the hour's pace, under 0.6x)  
-  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
-- 22:38Z Memeland (MIGRATED, $96,790 mcap, $2,733 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S`
-- 22:24Z ASSTRA (MIGRATED, $233,291 mcap, $3,813 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 22:24Z BrokAgenC (MIGRATED, $195,367 mcap, $34,955 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is up 28% on a coin 0.9h old that printed its high 6 minutes ago. Wait for the retrace and a printed higher low (V1, V6).  
-  CA `7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 5, dumped 39, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 5, dumped 40, flat 2, open 1 (saving losses: keep it)
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
@@ -113,35 +113,33 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
   - ran: MOTION up to 1.88x  
     CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
-- flow below pace: blocked 24, ran 4, dumped 19, flat 1, open 0 (saving losses: keep it)
-  - ran: HAMX up to 1.52x  
-    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-  - ran: CIA up to 1.88x  
-    CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
-  - ran: PARTY up to 1.75x  
-    CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-- RugCheck danger: blocked 23, ran 5, dumped 15, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 6, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- falling knife (code): blocked 21, ran 3, dumped 17, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 23, ran 3, dumped 19, flat 1, open 0 (saving losses: keep it)
+  - ran: CIA up to 1.88x  
+    CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
+  - ran: PARTY up to 1.75x  
+    CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+  - ran: AI up to 2.05x  
+    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+- falling knife (code): blocked 22, ran 3, dumped 17, flat 0, open 2 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- too new / sniping: blocked 19, ran 3, dumped 15, flat 0, open 1 (saving losses: keep it)
-  - ran: HAMX up to 1.52x  
-    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
+- too new / sniping: blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- other: blocked 15, ran 4, dumped 10, flat 1, open 0 (saving losses: keep it)
+- other: blocked 16, ran 4, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
@@ -158,7 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- falling knife / no higher low: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
 
@@ -201,13 +199,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet, but the tape is thin and mostly dying. The one live cluster is AI-agent/"Brok" naming: BrokAgenC ($143k mcap, $34k 5m, 82% buys, +196% 1h, 0.2h old on PumpSwap) is the only coin in it with real volume, while the copies Pocket Brok ($1k, -99% 1h) and agorIA (-90% 1h) are dead, so the original is the one to research. Creator and archive names are a second, thinner theme: Tobby "The Pump Tuber" (+382% 1h on $8k mcap, 54% buys) and Anna's Archive ($33k, 49% buys, $3.9k 5m) are early and still under the $10k 5m bar. Rising: BrokAgenC and Tobby; fading: the Santa cluster (SANTA -98%), the animal/creature names, and most of the pump.fun tail. Setup to research now is BrokAgenC as a probe at conviction 5, initials at 2x, stop below the launch range (roughly -30%), with LP burn, holders and bundles verified before any buy. The crawler's Shielded Cat ($36k, $14.8k 5m) and BEANIE/OpenNeon figures don't match this scan (Shielded Cat prints $2.3k and $7 5m), so I'm ignoring them. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- XingXing: $424,595 1h vol, $106,626 mcap, +374% 1h  
-  CA `Eyzgw7E9hbQk2ZE9wJnw6SsRS5XqWD4rCF7tMvhgpump`
+- stonks: $350,706 1h vol, $330,951 mcap, +1410% 1h  
+  CA `H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump`
 - BrokAgenC: $182,138 1h vol, $129,228 mcap, -40% 1h  
   CA `7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump`
-- SpaceChip: $148,197 1h vol, $1,266 mcap, -98% 1h  
-  CA `2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump`
-- GHANISTAN: $58,986 1h vol, $3,898 mcap, -8% 1h  
-  CA `8cMht2kPkhdoeFMuZfkSXFNjU6c5zfqtR2j34wnspump`
-- PYRE: $51,468 1h vol, $7,574 mcap, -35% 1h  
-  CA `pyreSUEUVX7nnkGz36w8ZXtUarJqQvhhdcL8ovfUPN7`
+- SHIBU: $174,523 1h vol, $103,769 mcap, +329% 1h  
+  CA `7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump`
+- REVV: $163,383 1h vol, $8,468 mcap, -86% 1h  
+  CA `21vTacMRGBPBQN8zrRjmgWcC4wkM2DVUSbxagEQ9pump`
+- BROKBTC: $80,591 1h vol, $687,392 mcap, +6% 1h  
+  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
