@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T02:24:38Z (paper trading, never real money)
+Updated 2026-12-16T02:39:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 81 coins being followed, 3292 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 83 coins being followed, 3292 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-16T02:24:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:23Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 02:39Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:34Z MIMI (MIGRATED, $49,129 mcap, $30,939 5m vol): REJECT, Top 10 hold 34.9% ex-pool (>25%) (V13)  
+  CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
+- 02:25Z GIVEMAS (DIP, $88,490 mcap, $3,408 5m vol): PASS at conviction 2, PASS — GIVEMAS is a 0.1-day-old frog gift page with no catalyst, no CA calls, 22 same-ticker copies and 0.8x theme pace. A bottom buy with nothing under it. Blocker: no catalyst. (V1, V13)  
+  CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
 - 02:18Z Flood (FINAL_STRETCH, $15,233 mcap, $7,635 5m vol): PASS at conviction 3, PASS: FloodPad is a $15k pump.fun coin that spiked 10x in the last hour on $7.6k of 5m volume, its flood theme is running at 0.25x pace, and no catalyst. Blocker "chasing spike" plus "flow below pace". (V1, V6)  
   CA `HT3AsG95kZWbAF9hycXJVN7qF8MBhQ8xhFWPZne6pump`
 - 02:08Z FAIR (DIP, $30,936 mcap, $3,658 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
@@ -92,27 +96,23 @@ Updated 2026-12-16T02:24:38Z (paper trading, never real money)
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 01:56Z Jesus (MIGRATED, $201,788 mcap, $2,577 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 46.7% of supply (>20%) (V17)  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- 01:52Z PARTY (MIGRATED, $34,645 mcap, $6,898 5m vol): PASS at conviction 3, PASS: PARTY is 86% off its $246k peak, the "party" theme is at 0.16x its hourly pace, and the domain is 1.4 days old. Bottom-buy gate fails on three counts, and the 5m floor is missed. (V1, V6, V13)  
-  CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-- 01:39Z GIVEMAS (MIGRATED, $116,097 mcap, $6,759 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and a bottom buy with no catalyst on a fading 22-copy theme. Clean holders don't fix that. (V1, V6, V13)  
-  CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 6, dumped 47, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 7, dumped 47, flat 2, open 3 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 31, ran 4, dumped 21, flat 3, open 3 (saving losses: keep it)
-  - ran: Snowloop up to 2.05x  
-    CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
+- flow below pace: blocked 29, ran 3, dumped 21, flat 3, open 2 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
   - ran: BEIGHTS up to 1.55x  
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
+  - ran: HAMX up to 1.52x  
+    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
 - too new / sniping: blocked 28, ran 3, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
@@ -144,7 +144,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- bundles over the line: blocked 13, ran 2, dumped 8, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 3, dumped 8, flat 1, open 1 (saving losses: keep it)
+  - ran: Jesus up to 1.63x  
+    CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: VADER up to 1.58x  
@@ -152,7 +154,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - other: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
-- thin 5m volume: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
+  - ran: Jesus up to 1.63x  
+    CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
 
@@ -192,16 +196,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The scan's meta is name and culture coins: person names (Zach, Albert) and self-describing product names (ANIMAKER, CALLOTO, OMNI "Omnibus", FAIR "Fair Start"), with most of the hour's volume in pumpswap tokens only 0.1 to 0.9h old. Rising: ANIMAKER (+342% 1h, $50k 5m, but only 45% buys, so sellers lead), OMNI ($34k 5m, 56% buys, +34% 1h), and CALLOTO ($24.5k 5m, 51% buys, though its 5m volume equals its 1h volume, which looks like one burst; check the trades panel). Fading: the wifmas, backrooms, MMM, DSMC and SWARMED dumps, the 2027 New Year coin (-40% on $1k 5m), and MEMEVIRUS (-50%). The crawler's MIM, PARTY, MEMEVIRUS and animal-coin figures don't match the scan, and MIM, CIA, Meeko and PAWS aren't in it at all, so I'm using the scan only. Setups to research, not buys: OMNI first (clears the $10k 5m floor with buyers above half), then ANIMAKER only on a pullback that holds with buys back above 50%; Zach and Albert are under the 5m floor, so recheck only. Holder, dev and bundle checks haven't run on any of these, so none is a buy yet, but the scan is loud, not quiet.
+Meta right now is person names and playful self-named coins, with a "-mas" cluster that looks like a Christmas riff (Zach, Albert, Freefall, wifmas, Givemas). Most of the hour's volume is in pumpswap tokens 0.1 to 3.7h old, and fresh pumpfun launches (Flood, Bella, PRINTED) are pumping on thin 5-minute volume. Rising: Freefall (+1216% 1h, $53.8k 5m, 60% buys) is the only mover clearing the $10k 5m floor with real buyers, and Zach ($11.3k 5m, 61% buys, -27% 1h) is a pullback candidate; Flood and Bella are rising but under the floor. Fading: MIM (2% buys), skydive, CALLOTO, OMNI, FAIR, wifmas and DSMC. The crawler's numbers for OMNI, ANIMAKER and CALLOTO don't match the scan (OMNI shows $402 5m, CALLOTO $0, ANIMAKER isn't in the scan), so I'm ignoring them. Setups to research: Freefall on a pullback that holds with buys back above 50%, and Zach if its 5m volume stays above $10k. Holder, dev and bundle checks haven't run on either, so neither is a buy yet, and the trenches are loud, not quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Freefall: $213,785 1h vol, $134,623 mcap, +1216% 1h  
-  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
-- Zach: $122,814 1h vol, $165,503 mcap, -27% 1h  
-  CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
-- MIM: $66,363 1h vol, $1,102 mcap, -100% 1h  
+- MIMI: $159,421 1h vol, $53,711 mcap, +139% 1h  
+  CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
+- MIM: $58,555 1h vol, $1,100 mcap, -100% 1h  
   CA `GUBEregBj5VpqCqHNrKXVzRTm1yXnzudwwBbioiZpump`
-- FAIR: $64,841 1h vol, $31,060 mcap, -43% 1h  
-  CA `Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair`
-- CALLOTO: $59,446 1h vol, $1,599 mcap, -93% 1h  
-  CA `HrK7sN23EQRRp7DKhHBuW6iXGS4kf9UYWRNaqWzbpump`
+- GIVEMAS: $51,125 1h vol, $87,527 mcap, -30% 1h  
+  CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
+- Flood: $37,642 1h vol, $15,566 mcap, +878% 1h  
+  CA `HT3AsG95kZWbAF9hycXJVN7qF8MBhQ8xhFWPZne6pump`
+- PARTY: $37,211 1h vol, $38,651 mcap, +189% 1h  
+  CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
