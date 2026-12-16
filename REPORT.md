@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T04:56:21Z (paper trading, never real money)
+Updated 2026-12-16T05:11:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 224 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3322 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 79 coins being followed, 3325 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-16T04:56:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:55Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 05:11Z: 10 coins, 9 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:10Z MIMI (DIP, $44,598 mcap, $2,439 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
+  CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
+- 05:08Z Freefall (DIP, $94,323 mcap, $2,396 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
+  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
+- 05:05Z Jesus (MIGRATED, $264,614 mcap, $4,127 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 47.1% of supply (>20%) (V17)  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 05:03Z Achi (MIGRATED, $169,219 mcap, $36,367 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 25.9% of supply (>20%) (V17)  
+  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+- 05:00Z UNCLEMILO (MIGRATED, $355,445 mcap, $5,143 5m vol): PASS at conviction 3, PASS: chasing. UNCLEMILO is 6.9% off its $381k high, and that high is only 1.07x away. Target too close. Not a probe, not a buy. (V1, V6)  
+  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
+- 04:59Z BitBalls (MIGRATED, $2,057,442 mcap, $78,996 5m vol): PASS at conviction 3, PASS: big cap, no room. First resistance is 1.39x away, the 5m tape is net selling (42% buys), and the copy-meme story isn't on the radar. (V1, V6)  
+  CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
 - 04:52Z MOTION (FINAL_STRETCH, $11,463 mcap, $3,833 5m vol): PASS at conviction 3, PASS — chasing spike: +504% in 1h and +55% on the last 5m candle, at a $11k mcap, in a 17-copy "motion" field with $3.8k 5m volume. Blocker: "chasing spike" (V1, V6).  
   CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
 - 04:49Z NEURALINK (MIGRATED, $249,210 mcap, $4,908 5m vol): PASS at conviction 2, PASS — vamp field, the contract isn't on its own website, 5m flow at 0.12x theme pace, no catalyst. Blocker: bottom-buy rule and "too new" (V1, V3, V6).  
@@ -84,18 +96,6 @@ Updated 2026-12-16T04:56:21Z (paper trading, never real money)
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 04:30Z 2027 (MIGRATED, $39,830 mcap, $312 5m vol): REJECT, 5m volume $312 is dead (<$2,000) (V1)  
   CA `FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump`
-- 04:25Z MIMI (MIGRATED, $70,095 mcap, $6,424 5m vol): PASS at conviction 3, PASS: too new and bleeding off its spike. 77% off a $301k peak, 5m flow at 0.17x hourly pace, theme at 0.24x across 22 copies, no printed higher low. Blocker: "too new" plus "flow below pace". (V1, V6)  
-  CA `AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump`
-- 04:24Z MIMI (DIP, $31,611 mcap, $2,438 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
-  CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
-- 04:22Z Freefall (DIP, $143,054 mcap, $5,077 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
-  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
-- 04:18Z Achi (MIGRATED, $46,563 mcap, $9,859 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 21.2% of supply (>20%) (V17)  
-  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- 04:10Z Jesus (MIGRATED, $294,416 mcap, $3,494 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 47.1% of supply (>20%) (V17)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- 04:02Z NEURALINK (MIGRATED, $249,365 mcap, $181,925 5m vol): REJECT, Dev holds 15.7% (>1%) (V13, V17)  
-  CA `GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,27 +106,25 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 30, ran 5, dumped 22, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 28, ran 5, dumped 20, flat 3, open 0 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
   - ran: BEIGHTS up to 1.55x  
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- too new / sniping: blocked 27, ran 3, dumped 23, flat 0, open 1 (saving losses: keep it)
-  - ran: ELON up to 2.12x  
-    CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
-  - ran: HAMX up to 1.52x  
-    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-  - ran: DYOR up to 1.55x  
-    CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 25, ran 5, dumped 17, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 6, dumped 17, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
+- too new / sniping: blocked 26, ran 2, dumped 23, flat 0, open 1 (saving losses: keep it)
+  - ran: HAMX up to 1.52x  
+    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
+  - ran: DYOR up to 1.55x  
+    CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
 - RugCheck danger: blocked 20, ran 4, dumped 12, flat 2, open 2 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
@@ -134,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
-- falling knife (code): blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 2, dumped 13, flat 0, open 2 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
@@ -144,14 +142,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- bundles over the line: blocked 13, ran 4, dumped 7, flat 1, open 1 (mixed)
+- bundles over the line: blocked 13, ran 3, dumped 7, flat 1, open 2 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
   - ran: ∅ up to 1.53x  
     CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
-- other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
+- other: blocked 12, ran 2, dumped 9, flat 0, open 1 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
@@ -201,11 +199,11 @@ Not quiet. The movers show fresh pump.fun launches with famous-name or brand hoo
 ## Moving most in its scans, last 30 min (1h volume)
 - NEURALINK: $476,924 1h vol, $258,023 mcap, +234% 1h  
   CA `GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump`
-- POPCAT: $84,409 1h vol, $2,091 mcap, -60% 1h  
-  CA `GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump`
-- COMEBACK: $29,004 1h vol, $11,303 mcap, +118% 1h  
+- BitBalls: $338,485 1h vol, $2,062,760 mcap, +72% 1h  
+  CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
+- Achi: $226,125 1h vol, $171,888 mcap, +357% 1h  
+  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+- MIMI: $81,613 1h vol, $1,105 mcap, -99% 1h  
+  CA `AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump`
+- COMEBACK: $75,980 1h vol, $3,886 mcap, -25% 1h  
   CA `FDyjYFZbxHnLsxqfF18y8GAi1NXYVnCm64uSThHFpump`
-- ORDERS: $28,978 1h vol, $9,085 mcap, -62% 1h  
-  CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
-- MOTION: $27,633 1h vol, $12,178 mcap, +541% 1h  
-  CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
