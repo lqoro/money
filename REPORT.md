@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T20:39:11Z (paper trading, never real money)
+Updated 2026-12-16T20:54:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 201 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3453 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 199 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 3455 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-16T20:39:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:38Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 20:53Z: 16 coins, 16 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:52Z PocketBrok (DIP, $98,597 mcap, $3,955 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.13x the hour's pace, under 0.6x)  
+  CA `EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump`
+- 20:52Z ASSTRA (MIGRATED, $216,407 mcap, $3,739 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- 20:47Z LOOT (MIGRATED, $110,031 mcap, $4,740 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump`
+- 20:44Z OpenNeon (FINAL_STRETCH, $13,822 mcap, $18,433 5m vol): REJECT, Top 10 hold 31.9% ex-pool (>25%) (V13)  
+  CA `3qkgqwfe8QiySfXXx358CKKSftbJknmcseKvRqyGpump`
+- 20:42Z Anna (no setup, $10,687 mcap, $12,202 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump`
 - 20:33Z BEANIE (DIP, $115,893 mcap, $32,090 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme pace 0.81x under the 1x gate, and 5m still falling -38% with no printed higher low. Blocker: no catalyst / theme pace. (V1, V6, V13)  
   CA `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
 - 20:30Z 🛡️ (no setup, $27,360 mcap, $15,979 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -86,41 +96,31 @@ Updated 2026-12-16T20:39:11Z (paper trading, never real money)
   CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
 - 20:07Z PocketBrok (MIGRATED, $215,050 mcap, $35,284 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump`
-- 20:07Z ASSTRA (MIGRATED, $87,170 mcap, $113,451 5m vol): REJECT, LP only 68% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 20:03Z DOOMSDAY (MIGRATED, $199,598 mcap, $12,516 5m vol): REJECT, LP only 55% burned/locked (V2, V3, V6)  
-  CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
-- 20:02Z LOOT (MIGRATED, $51,128 mcap, $7,537 5m vol): PASS at conviction 2, PASS: flow below pace, no higher low, 27-minute-old migration still bleeding, and a dead theme with zero buzz. (V1, V6)  
-  CA `E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump`
-- 19:57Z AI (MIGRATED, $205,104 mcap, $5,158 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.13x its hour, theme at 0.19x), no printed higher low, and a tech/AI story with no GitHub. Blocker: flow below pace (V1, V6).  
-  CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-- 19:55Z SNIBBU (MIGRATED, $241,646 mcap, $2,305 5m vol): PASS at conviction 2, PASS: SNIBBU is at its high after a +387% hour, with $2.3k of 5m flow and a crab theme nobody is talking about. Chasing, dead story (V1, V6).  
-  CA `F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 5, dumped 39, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 5, dumped 38, flat 2, open 2 (saving losses: keep it)
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
-- near the high / chasing: blocked 27, ran 5, dumped 20, flat 1, open 1 (saving losses: keep it)
-  - ran: Vibed up to 1.52x  
-    CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
+- near the high / chasing: blocked 26, ran 4, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: LOL up to 1.52x  
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
-- flow below pace: blocked 27, ran 6, dumped 19, flat 1, open 1 (saving losses: keep it)
+  - ran: MOTION up to 1.88x  
+    CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
+- flow below pace: blocked 26, ran 5, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-- RugCheck danger: blocked 22, ran 4, dumped 15, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 22, ran 3, dumped 15, flat 2, open 2 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -134,14 +134,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- falling knife (code): blocked 17, ran 4, dumped 13, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 4, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- other: blocked 16, ran 4, dumped 11, flat 1, open 0 (saving losses: keep it)
+- other: blocked 17, ran 5, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
@@ -158,7 +158,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- falling knife / no higher low: blocked 11, ran 1, dumped 9, flat 0, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
 
@@ -198,16 +198,16 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now is fresh, sub-hour pump.fun/PumpSwap and Raydium launches with buyer majorities and real 5-minute flow, while the animal and joke names that ran earlier are bleeding (ZOO -90% in an hour, VAPE -98% with zero 5m volume, VIBECAT -71%, Solmon -77%) and the holiday name SANTA has gone flat at $2.9k 5m. The crawler's summary is wrong on the numbers that matter: its ZOO ($101k 5m) and VAPE ($34k 5m) don't match the raw scan ($629 and $0 5m, both under $5k cap), so I'm dropping both. The only coins clearing the $10k 5m bar with buyers ahead are BEANIE (about 6 minutes old, 58% buys, $79k 5m, $92k mcap, already on PumpSwap, +102% in an hour) and NOAH (Raydium, $1.17M mcap, $27k 5m, 56% buys, about 48 minutes old); MCU clears the volume and 94% buy bar but at $2.7B it's outside the memecoin recon range, so it's a research note, not a trench setup. Setups to research: BEANIE first, NOAH second, with initials at 2x and a stop below the launch range, since both are minutes-to-hours tapes that can flip in one candle; NOAH's change_1h field (5245) looks broken, so verify on the chart before sizing. Trump and doge are in the headlines, not the tape, so they confirm nothing here.
+Meta is fresh pump.fun/PumpSwap launches with buyers in the majority and real 5-minute flow, plus a creature sub-theme: Shielded Cat (Raydium, $36k mcap, $14.8k 5m, 53% buys, +60% 1h), Snibbu the Crab and Nole Muskdeer, though Snibbu is 130h old on $1.1k 5m and fading. Rising: BEANIE ($116k mcap, $32k 5m, 57% buys, +154% 1h, under an hour old, on PumpSwap) and OpenNeon ($13.8k mcap, $18k 5m, 56% buys, +173% 1h, minutes old), with Anna's Archive ($11k mcap, $12k 5m, 54% buys) in the same tier. Fading: CITEY (-84%, 17% buys), AGENTA (-51%), BAND (20% buys), and CATEMAS, +938% on 13% buys, a bounce with no buyers behind it. Setups to research: Shielded Cat first, since it clears the $30k cap and $10k 5m bars on the migrated tier (verify the 0.1h age on Raydium), then BEANIE as a probe at conviction 5-6 because it's already up 154% and has no holder data yet; initials at 2x and a stop below the launch range. I'm ignoring the crawler's ZOO, VAPE, NOAH and SANTA figures because they don't appear in this scan, and MCU at $2.9B is outside recon range. Trump and doge are headlines, not tape, so they confirm nothing here. This is paper, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- ASSTRA: $531,966 1h vol, $216,407 mcap, +568% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - BEANIE: $503,033 1h vol, $115,893 mcap, +154% 1h  
   CA `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
-- NOAH: $187,354 1h vol, $1,410,569 mcap, -22% 1h  
-  CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
-- MCU: $77,305 1h vol, $2,868,962,286 mcap, +11% 1h  
-  CA `nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump`
-- CITEY: $46,816 1h vol, $4,409 mcap, -83% 1h  
+- PocketBrok: $376,772 1h vol, $98,222 mcap, +98% 1h  
+  CA `EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump`
+- LOOT: $241,957 1h vol, $110,031 mcap, +88% 1h  
+  CA `E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump`
+- CITEY: $48,033 1h vol, $4,203 mcap, -84% 1h  
   CA `AKydXiscuXiKxSH5roYXRY2v4zqYMjheoaJzPQmxpump`
-- AGENTA: $33,330 1h vol, $1,609 mcap, -51% 1h  
-  CA `4YcdxvaKHvbwYMmochL3LLfgH6qYV1G7oeHX67dXpump`
