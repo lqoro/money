@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T07:27:48Z (paper trading, never real money)
+Updated 2026-12-16T07:43:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3360 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 223 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3364 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-16T07:27:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:27Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 07:42Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 07:26Z nobody (FINAL_STRETCH, $17,360 mcap, $44,570 5m vol): PASS at conviction 2, PASS — 3.5 minutes old, up 107% on a 12x volume spike, and sellers outnumber buyers 700 to 672. Blockers: too new, chasing spike, flow below pace, no higher low. Lottery ticket with a LARP story (V1, V6).  
@@ -99,13 +99,13 @@ Updated 2026-12-16T07:27:48Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 6, dumped 47, flat 2, open 2 (saving losses: keep it)
-  - ran: RUNE up to 1.63x  
-    CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
+- top 10 over 25%: blocked 55, ran 5, dumped 46, flat 2, open 2 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
+  - ran: MINTMIND up to 1.62x  
+    CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
 - flow below pace: blocked 30, ran 5, dumped 21, flat 3, open 1 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
@@ -120,11 +120,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- too new / sniping: blocked 25, ran 2, dumped 22, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 3, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
+  - ran: nobody up to 2.75x  
+    CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
 - RugCheck danger: blocked 18, ran 2, dumped 14, flat 2, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
@@ -192,16 +194,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet. Five coins on scan_movers clear $5k 5m, and three clear the $10k floor: SONNY ($16.7k), POPCAT ($13.5k), COMPOUND ($11.2k). Two themes are rising. Cat and animal names are the strongest flow: SONNY (Cybercat) is +244% in 1h at $78.7k mcap with 52% buys, and POPCAT is 54% buys but -57% in 1h and reuses a famous coin's name, so check for a vamp first. AI-agent names are next: AVA (Ava AGI) is +881% in 1h at $18.7k mcap with 63% buys, and 2AGENTS is +276% at $67k mcap but only $6.2k 5m, under the floor. Holiday -mas coins are fading (2027 has $141 5m despite 92% buys), and joke names with no animal or AI hook are dead on flow (BitBalls -99.9%, Glance -80%, BQC zero buys). Setups to research, not buys: SONNY (a chase after +244%; invalidation if 5m buys drop under 50%), COMPOUND (72% buys at $8k mcap, a pre-bond candidate to check), and AVA (run Similar Tokens before anything, since most of the move is in the last hour). I ignored the crawler's Achi, 2AGENTS, MIMI and NEURALINK figures because they don't match scan_movers.
+Not quiet, but the flow is thin and mostly fresh. Cat/animal names are the one theme rising on scan_movers: SONNY (Cybercat) is +517% in 1h at $172k mcap with $11.2k 5m and 63% buys, and DI (Doomsday Inu) has 75% buys on only $1.8k 5m. Fresh pump.fun launches are pulling volume without much conviction: "nobody inc." is 6 minutes old with $44.6k 5m at 49% buys, which reads like bot churn until bundle checks say otherwise, and CG is 0h old at $10.4k with 64% buys. AI-agent names are fading (AVA -21% in 1h at $2.2k 5m, 2AGENTS at $770 5m), and reused famous names like POPCAT are dead (-66% in 1h, $33 on 5m, a vamp-looking copy on a tiny sample). Setups to research, not buy: SONNY is a chase after +517%, so only with an invalidation if the 5m buy ratio drops under 50%; Achi ($41k 5m, 54% buys, $348k mcap, +158% in 1h) has the cleanest organic-looking flow and fits the MIGRATED lane, pending holder and bundle checks. The crawler's SONNY figures didn't match scan_movers, and COMPOUND isn't in the scan at all, so I'm dropping it.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - SONNY: $466,280 1h vol, $171,984 mcap, +517% 1h  
   CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
 - Achi: $245,594 1h vol, $348,092 mcap, +158% 1h  
   CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- GAMEJAM: $59,855 1h vol, $9,977 mcap, +135% 1h  
+- GAMEJAM: $82,645 1h vol, $4,172 mcap, -2% 1h  
   CA `3QQ9sshntpLryRbSurdFcykUKfwBiMGBHTLmRMeppump`
+- tora: $63,080 1h vol, $10,778 mcap, +579% 1h  
+  CA `yVbdSW4RGcqMvVrfjuLTXozjGZq6rrRerWLUcKNpump`
 - UNCLEMILO: $56,627 1h vol, $469,954 mcap, +0% 1h  
   CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- nobody: $44,570 1h vol, $17,360 mcap, +107% 1h  
-  CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
