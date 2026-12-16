@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T16:06:52Z (paper trading, never real money)
+Updated 2026-12-16T16:21:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 29 coins being followed, 3435 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
+- Watch log: 30 coins being followed, 3435 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T16:06:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:06Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 16:20Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:12Z ONPAPER (MIGRATED, $97,314 mcap, $10,978 5m vol): PASS at conviction 3, PASS: chasing spike. ON PAPER is up 32.5% on the 5m and sits 7% off its $105k high with no printed higher low. Its site says "CA: to be announced" and the domain is about 5 hours old. Same shape as PILLSEY (V1, V6).  
+  CA `oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump`
 - 16:02Z wifmas (MIGRATED, $87,988 mcap, $3,797 5m vol): REJECT, Dev holds 1.5% (>1%) (V13, V17)  
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 15:52Z AGENCPAD (MIGRATED, $38,314 mcap, $2,212 5m vol): REJECT, Top 10 hold 30.7% ex-pool (>25%) (V13)  
@@ -87,21 +89,21 @@ Updated 2026-12-16T16:06:52Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 6, dumped 42, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 6, dumped 42, flat 2, open 0 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
-- flow below pace: blocked 29, ran 4, dumped 21, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 29, ran 4, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: BEIGHTS up to 1.55x  
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
-- near the high / chasing: blocked 26, ran 5, dumped 18, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 5, dumped 18, flat 2, open 2 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: CONDUIT up to 1.75x  
@@ -191,11 +193,11 @@ Not quiet. The raw scan shows a cluster of pump.fun launches under about two hou
 ## Moving most in its scans, last 30 min (1h volume)
 - BROK: $96,170 1h vol, $1,460,532 mcap, +12% 1h  
   CA `AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump`
-- SHIBA: $76,546 1h vol, $3,427 mcap, -85% 1h  
+- ONPAPER: $84,265 1h vol, $92,855 mcap, -6% 1h  
+  CA `oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump`
+- SHIBA: $77,416 1h vol, $3,140 mcap, -86% 1h  
   CA `BBEA3iNH5r8xA6RYdkFtCDPGs5wzJzJXd6j6N1P3y8Nx`
-- PLOG: $44,005 1h vol, $13,576 mcap, +669% 1h  
-  CA `Gu1CMryCDwkACFnUFYjaCR9QtjvRSURDEPRak2q9pump`
 - TROIKA: $32,490 1h vol, $31,240 mcap, +2% 1h  
   CA `TroVUEQvsPY7wpSaawUZiKC1VBUxu95wC795sP9oCka`
-- VOMO: $25,891 1h vol, $5,467 mcap, -58% 1h  
-  CA `7smqRxkFoLKjUbPqDe4Qvf5cYVJQkG9d5nJRhc6vomo`
+- MUSK: $27,400 1h vol, $74,162 mcap, -26% 1h  
+  CA `DGNqUqWshGKqxXaQ6cxS7gvDDSTUwpesKa1dbaCwZkht`
