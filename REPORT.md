@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T19:08:26Z (paper trading, never real money)
+Updated 2026-12-16T19:23:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3446 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 194 routine calls and 0 plan-limit hits in 48h
+- Watch log: 37 coins being followed, 3447 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-16T19:08:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:07Z: 2 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 19:22Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:17Z DOOMSDAY (MIGRATED, $179,241 mcap, $15,827 5m vol): REJECT, LP only 55% burned/locked (V2, V3, V6)  
+  CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
+- 19:11Z AI (MIGRATED, $152,158 mcap, $45,989 5m vol): PASS at conviction 3, PASS: chasing. AI sits 8% under a $166k high, nine minutes after migration, with no printed higher low. Several "Agent Inu" tokens exist, so this is a vamp field. (V1, V6, V3)  
+  CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
 - 18:59Z deg (FINAL_STRETCH, $16,737 mcap, $15,464 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `R4cfTb4wPZukVYLCaRYt6LJhcDaMiUQuK1UbuXWpump`
 - 18:38Z POPDOG (no setup, $8,459 mcap, $19,690 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -92,35 +96,31 @@ Updated 2026-12-16T19:08:26Z (paper trading, never real money)
   CA `DHSwtr6rKTt9uiEaZ9hwHJMjkjJ4rAEDTBTg5xtCpump`
 - 17:46Z Solmon (MIGRATED, $33,547 mcap, $26,132 5m vol): PASS at conviction 3, PASS: Solmon is two minutes old, up 34% on the 5m, with no printed higher low and 9 copies of its name in the field. Blocker "too new" (V1, V6).  
   CA `GjGbCCki4vwcQcteFDB7tVcEQQ2nCwmVxGCVwhj9pump`
-- 17:27Z MIMI (MIGRATED, $158,654 mcap, $48,686 5m vol): PASS at conviction 3, PASS — 13 minutes old, one of 21 copies of the same ticker, and no printed higher low on a coin that ran from 5.8e-5 to 1.8e-4 in an hour. Blocker: too new / no higher low. Flow is real (V1, V6), the structure isn't.  
-  CA `6KUQAFrQ1h27cRnefot2o9xMH5fyrH2LNxwGrnDHpump`
-- 17:23Z BROK (MIGRATED, $2,034,208 mcap, $2,443 5m vol): PASS at conviction 3, PASS: flow at 0.29x pace on $2.4k 5m, $2M mcap with the first resistance only 1.27x away, and no catalyst for a bottom buy. Farm-shaped field. (V1, V6)  
-  CA `AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 6, dumped 40, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 7, dumped 40, flat 2, open 0 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
-- near the high / chasing: blocked 26, ran 4, dumped 20, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 4, dumped 20, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: LOL up to 1.52x  
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
-- flow below pace: blocked 26, ran 3, dumped 21, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 25, ran 3, dumped 20, flat 2, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-- RugCheck danger: blocked 20, ran 3, dumped 15, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 3, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet. The movers have real 5-minute volume, but it's concentrated in coins under 15 minutes old on pump.fun and PumpSwap, while the older names bleed. Rising: fresh animal and joke launches with buyer majorities: ZOO (58% buys, $101k 5m, $33k mcap), VAPE "Cocaine Vape" (67% buys, $34k 5m, $47k mcap), POPDOG (60% buys, $23k 5m), VIBECAT (56% buys, $14k 5m). Fading: animal and movie names that already ran and are down 60-86% in an hour (MUSK, jef, TALENT, Solmon, DEGO), AI-agent names with thin flow (AGEN/V2 at $283 5m, 37% buys), and holiday names (wifmas, Rizzmas). Trump and doge are in the headlines, not the movers, so they confirm nothing. Setups to research: ZOO and VAPE first (both clear the $10k 5m bar with buyers ahead, both already on PumpSwap so past bond), POPDOG and VIBECAT second. Exits: initials at 2x, stop below the launch range, and these are minutes-old tapes that can flip in one candle. MIMICOIN is not in the raw scan, so the crawler's 85% buys claim is unverified and I won't trade it from this. TetsuoPad and FEE are research-only (5m volume under $10k). The crawler also misreported AGEN/V2 (raw +7.5% 1h, not -26%) and TTS and EVE aren't in the data, so I weight its summary low.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ASSTRA: $427,561 1h vol, $1,187 mcap, -98% 1h  
+- ZOO: $323,216 1h vol, $11,529 mcap, -49% 1h  
+  CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
+- AI: $306,959 1h vol, $157,793 mcap, +167% 1h  
+  CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+- DOOMSDAY: $215,104 1h vol, $177,967 mcap, +273% 1h  
+  CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
+- VAPE: $193,280 1h vol, $1,081 mcap, -95% 1h  
+  CA `NLDbMmaHhhbWQuztauZYZXYHnyzxUcrDQ2du4kopump`
+- ASSTRA: $117,420 1h vol, $1,139 mcap, -99% 1h  
   CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- VIBECAT: $60,978 1h vol, $13,955 mcap, -35% 1h  
-  CA `3E3GsKNSA7a3Q9USa8PRHwqoh9DmDfxEZFqFuwy9pump`
-- SANTA: $53,541 1h vol, $207,255 mcap, +11% 1h  
-  CA `ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump`
-- SPEND: $46,753 1h vol, $10,504 mcap, -52% 1h  
-  CA `9hDZ2z6N1dRwARrfh2KaFFN1ZPUgFJ6VfDReeo1Xpump`
-- Solmon: $36,943 1h vol, $7,424 mcap, -40% 1h  
-  CA `GjGbCCki4vwcQcteFDB7tVcEQQ2nCwmVxGCVwhj9pump`
