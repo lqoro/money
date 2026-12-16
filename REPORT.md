@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T13:01:52Z (paper trading, never real money)
+Updated 2026-12-16T13:16:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 28 coins being followed, 3418 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
+- Watch log: 29 coins being followed, 3418 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T13:01:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:01Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 13:16Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:06Z DEGO (DIP, $1,665,402 mcap, $3,306 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
+  CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - 12:52Z TETSUO (MIGRATED, $103,240 mcap, $7,359 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
   CA `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump`
 - 12:23Z Token (FINAL_STRETCH, $13,543 mcap, $3,196 5m vol): PASS at conviction 3, PASS: "Token" is a generic word copied 19 times on pump.fun, with $3.2k on the 5m (under the $10k bar) and a +51% 5m spike. Blocker: chasing spike / split crowd. (V1, V3, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-16T13:01:52Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 11:00Z GPU (MIGRATED, $39,735 mcap, $13,776 5m vol): PASS at conviction 3, PASS: chasing spike, no higher low, 21-copy vamp field, holders unverified. Blocker: "chasing spike" (V1, V6).  
   CA `FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump`
-- 10:38Z dumsday (MIGRATED, $36,505 mcap, $2,190 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
-  CA `4NSMiRhE314iDC3oZ621AP5Rf1UoqzRtLKJg1ANXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 45, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 45, flat 2, open 0 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- too new / sniping: blocked 23, ran 2, dumped 21, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 21, ran 2, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- falling knife (code): blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Meta, read from scan_movers rather than the crawler: fresh pump.fun and pumpswap launches around $10k-30k market cap with doom, death and dog-ish names are where the volume is, but the doom theme is bleeding (RIP Edgar -44% in 1h, Doomsday Inu -85%, ThreeStrangers -91%, dumsday -19%). Human-job and joke names are mixed to fading: SalaryMan is the one holding (+8.6% in 1h, 60% buys, but only $2.4k 5m), while nobody inc. and Calla are flat to down on thin 5m. The AI-tool theme (PumpGPT, $11.8k 5m, the only mover clearing the $10k floor) is down 55% in an hour, so that's volume into a dump, not a setup. The strongest rising flow is Token (DHS3...hbpump, pump.fun, +544% in 1h, 68% buys) but it has only $3.2k 5m. Setups to research, not buy: Token if 5m clears $10k with buys holding above 55%; SalaryMan if its 5m climbs past $10k; PumpGPT only if it stabilizes with buys above 55% after the dump. Not trading the Trump memecoin story, which is absent from the trenches. The crawler's summary doesn't match the scan data (Bitcoin Dog isn't in scan_movers, Doomsday Inu and ThreeStrangers buy ratios are wrong, GPU Coin is in the scan, and nothing is said about PumpGPT clearing the floor), so I'm ignoring its numbers and using the raw scan.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Maxing: $180,111 1h vol, $15,461 mcap, -35% 1h  
+- DEGO: $90,619 1h vol, $1,675,487 mcap, +285% 1h  
+  CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
+- Maxing: $69,027 1h vol, $10,422 mcap, -37% 1h  
   CA `79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump`
-- PUMPGPT: $55,857 1h vol, $1,682 mcap, -92% 1h  
+- PUMPGPT: $55,903 1h vol, $1,607 mcap, -93% 1h  
   CA `2GRPWGfdqETWXPV5ARBhKXkwu53f98wRxct7uxcZpump`
 - PIPDECK: $43,768 1h vol, $6,724 mcap, -19% 1h  
   CA `FSo8RQoQqjBTioveFhggJk4FfXETfgVuzRxQiXSQpump`
-- BDOG: $22,682 1h vol, $15,689 mcap, -54% 1h  
-  CA `7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH`
-- Edgar: $17,629 1h vol, $8,020 mcap, -40% 1h  
-  CA `2eKWfdmFE89MBg6s562V7uqsz26qbvB8XrtTdSampump`
+- SALARY: $20,408 1h vol, $14,079 mcap, -48% 1h  
+  CA `DCzzuggk7cQz5u7N6Cacba9Gg8ebPTL6UM5y5xiLpump`
