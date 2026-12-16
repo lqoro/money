@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T13:46:56Z (paper trading, never real money)
+Updated 2026-12-16T14:01:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
-- Watch log: 26 coins being followed, 3422 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
+- Watch log: 28 coins being followed, 3423 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-16T13:46:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:46Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 14:01Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:56Z TITS (MIGRATED, $52,425 mcap, $25,977 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 90.7% of supply (>20%) (V17)  
+  CA `BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump`
+- 13:49Z FREEDOM (MIGRATED, $32,221 mcap, $6,004 5m vol): REJECT, Top 10 hold 34.1% ex-pool (>25%) (V13)  
+  CA `9iwBzNxnJ242dvFH9s9DjxLN27ar7kTEUCn6ow2s5DUv`
+- 13:48Z TETSUO (MIGRATED, $290,545 mcap, $3,956 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
+  CA `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump`
 - 13:26Z wifmas (DIP, $207,331 mcap, $3,679 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 13:06Z DEGO (DIP, $1,665,402 mcap, $3,306 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
@@ -90,29 +96,16 @@ Updated 2026-12-16T13:46:56Z (paper trading, never real money)
   CA `79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump`
 - 11:30Z THREE (FINAL_STRETCH, $16,806 mcap, $2,435 5m vol): PASS at conviction 2, PASS: 21-minute pump.fun launch, up 986% in an hour and +27% in 5m with no printed higher low, sharing its name with 15 other tokens. Chasing a spike in a split crowd (V1, V6, V3).  
   CA `BNeheeQr6NNtt2gHYHVyCYBGYJuNKY25XRe9qUs3pump`
-- 11:18Z BDOG (MIGRATED, $33,086 mcap, $7,663 5m vol): PASS at conviction 3, PASS: BDOG is a falling knife in an 18-copy same-ticker field, down 23% on 5m with no printed higher low and no catalyst. Blocker: too new, no higher low. (V1, V3, V6)  
-  CA `7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH`
-- 11:10Z DI (MIGRATED, $71,175 mcap, $1,970 5m vol): REJECT, 5m volume $1,970 is dead (<$2,000) (V1)  
-  CA `8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump`
-- 11:00Z CBUCKS (MIGRATED, $1,934,777 mcap, $2,755 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 45, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 45, flat 2, open 1 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
-- near the high / chasing: blocked 28, ran 5, dumped 21, flat 2, open 0 (saving losses: keep it)
-  - ran: Vibed up to 1.52x  
-    CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
-  - ran: CONDUIT up to 1.75x  
-    CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-  - ran: LOL up to 1.52x  
-    CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
 - flow below pace: blocked 28, ran 5, dumped 20, flat 3, open 0 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
@@ -120,19 +113,24 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- RugCheck danger: blocked 20, ran 3, dumped 15, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 5, dumped 20, flat 2, open 0 (saving losses: keep it)
+  - ran: Vibed up to 1.52x  
+    CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
+  - ran: CONDUIT up to 1.75x  
+    CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
+  - ran: LOL up to 1.52x  
+    CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
+- RugCheck danger: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-  - ran: TETSUO up to 2.83x  
-    CA `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump`
 - too new / sniping: blocked 20, ran 2, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- falling knife (code): blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
@@ -142,18 +140,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
-- falling knife / no higher low: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
-  - ran: SATOSHI up to 1.5x  
-    CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
-  - ran: FINU up to 1.57x  
-    CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- bundles over the line: blocked 12, ran 4, dumped 7, flat 1, open 0 (mixed)
+- bundles over the line: blocked 13, ran 4, dumped 7, flat 1, open 1 (mixed)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
   - ran: ∅ up to 1.53x  
     CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
+- falling knife / no higher low: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
+  - ran: SATOSHI up to 1.5x  
+    CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
+  - ran: FINU up to 1.57x  
+    CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
 - thin 5m volume: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
@@ -197,13 +195,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The trenches are quiet: 12 of 15 movers do under $500 on the 5-minute, and only wifmas clears the $10k floor ($10.4k 5m, 59% buys, $264k mcap, 15h old, +79% in the hour). Doom/death names are bleeding (RIP Edgar -40% in 1h, dumsday -23%, Bitcoin Dog -37%), and the AI-tool pump is dumping (PumpGPT -84% on $52 of 5m volume; the crawler's $11.8k claim isn't in the raw scan, so I'm using the scan). Job-joke names are mixed to fading: SalaryMan has 83% buys but $91 of 5m after -79%, and coworker sits on $165 at 87h old. The one theme holding is the wif-style dog-meme lane through wifmas, so that's the only setup to research, under the MIGRATED rules with a clean holder check and a stop below the recent low. Tetsuo (+1173% in 1h on $1.9k 5m with 46% buys) is a chase, so PASS. Token, PumpGPT and SalaryMan don't qualify until 5m clears $10k with buys above 55%.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TETSUO: $49,922 1h vol, $304,804 mcap, +1173% 1h  
+- DEGO: $96,415 1h vol, $1,892,206 mcap, +48% 1h  
+  CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
+- TITS: $88,383 1h vol, $49,443 mcap, +117% 1h  
+  CA `BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump`
+- TETSUO: $47,229 1h vol, $291,212 mcap, +140% 1h  
   CA `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump`
-- COMPANY: $37,843 1h vol, $1,988 mcap, -91% 1h  
+- COMPANY: $38,065 1h vol, $1,399 mcap, -94% 1h  
   CA `KQBDAU6nn1X6LMoHiv4BKV2vU6FoafUh5Q7hzKipump`
-- wifmas: $21,603 1h vol, $263,917 mcap, +79% 1h  
-  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- Maxing: $15,502 1h vol, $9,110 mcap, -56% 1h  
-  CA `79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump`
-- SALARY: $13,247 1h vol, $5,422 mcap, -79% 1h  
-  CA `DCzzuggk7cQz5u7N6Cacba9Gg8ebPTL6UM5y5xiLpump`
+- AGENQ: $13,031 1h vol, $17,018 mcap, -21% 1h  
+  CA `BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump`
