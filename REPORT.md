@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T15:02:26Z (paper trading, never real money)
+Updated 2026-12-16T15:17:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 25 coins being followed, 3431 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
+- Watch log: 26 coins being followed, 3431 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T15:02:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:02Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 15:16Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 15:16Z FREEDOM (MIGRATED, $43,348 mcap, $3,104 5m vol): REJECT, Top 10 hold 34.0% ex-pool (>25%) (V13)  
+  CA `9iwBzNxnJ242dvFH9s9DjxLN27ar7kTEUCn6ow2s5DUv`
 - 14:58Z wifmas (MIGRATED, $98,593 mcap, $1,341 5m vol): REJECT, 5m volume $1,341 is dead (<$2,000) (V1)  
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 14:44Z TETSUO (MIGRATED, $196,098 mcap, $2,340 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
@@ -94,26 +96,24 @@ Updated 2026-12-16T15:02:26Z (paper trading, never real money)
   CA `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump`
 - 13:26Z wifmas (DIP, $207,331 mcap, $3,679 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- 13:06Z DEGO (DIP, $1,665,402 mcap, $3,306 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
-  CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 6, dumped 42, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 6, dumped 41, flat 2, open 1 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
-- flow below pace: blocked 28, ran 5, dumped 20, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 27, ran 5, dumped 20, flat 2, open 0 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
   - ran: BEIGHTS up to 1.55x  
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- near the high / chasing: blocked 26, ran 5, dumped 19, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 5, dumped 18, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: CONDUIT up to 1.75x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- RugCheck danger: blocked 19, ran 2, dumped 14, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 2, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The trenches are quiet, and the movers say so: the best 5-minute volume is TITS at $6.9k, and everything else is under $2k. DEGO has real buy pressure (94%) but is a 70-day-old $2M Raydium coin, so it isn't a trench setup. The themes in the raw scan are: 1h pumps with no 5m flow (XARA +222% on $0, Maxing +121%, VOMO +111% on $901), which are fading; doom and job-joke names with zero buys (LEVIATHAN, TWOPUMPS, SALARY), which are dying; and dog/animal names (BDOG, Floki Santa) flat on $140 to $400 of 5m. The Trump/doge news lane is also fading (TRUMP at record lows, DOGE at a 5-year low), but I'm not anchoring on the news. The crawler summary doesn't match its raw scan: wifmas, Tetsuo's +1173%, PumpGPT and the Edgar figures aren't in scan_movers, and dumsday is +57% in the raw data, not -23%, so I'm discarding those claims. The only setup to research now is TITS ($38k mcap, +68% 1h, $6.9k 5m, 47% buys). It qualifies only if 5m clears $10k with buys above 55%; FREEDOM is the next one to watch, but $179 of 5m is too thin.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TITS: $219,893 1h vol, $38,129 mcap, +68% 1h  
-  CA `BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump`
 - wifmas: $50,226 1h vol, $87,549 mcap, -42% 1h  
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- TWOPUMPS: $21,305 1h vol, $3,367 mcap, -19% 1h  
-  CA `CFZbTs6RZdd3Kueba11Y2Fm1xrXDyYpGpgs4Ku15pump`
-- VOMO: $20,666 1h vol, $13,152 mcap, +69% 1h  
+- EDGAR: $28,884 1h vol, $13,230 mcap, +277% 1h  
+  CA `2Y4gMcaK7M5s1DA6pMVSgao6LnGXimrVehdpSv2Spump`
+- PLOG: $24,718 1h vol, $8,601 mcap, +387% 1h  
+  CA `Gu1CMryCDwkACFnUFYjaCR9QtjvRSURDEPRak2q9pump`
+- VOMO: $19,525 1h vol, $14,222 mcap, +15% 1h  
   CA `7smqRxkFoLKjUbPqDe4Qvf5cYVJQkG9d5nJRhc6vomo`
-- LEVIATHAN: $19,080 1h vol, $1,641 mcap, -52% 1h  
-  CA `3J3L5jvaFSk4jtnzsHCHxYhH58qst9Ekzft3AbuBpump`
+- TROIKA: $18,430 1h vol, $24,279 mcap, -21% 1h  
+  CA `TroVUEQvsPY7wpSaawUZiKC1VBUxu95wC795sP9oCka`
