@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T12:30:29Z (paper trading, never real money)
+Updated 2026-12-16T12:45:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 32 coins being followed, 3413 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 29 coins being followed, 3416 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-16T12:30:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:29Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 12:45Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 12:23Z Token (FINAL_STRETCH, $13,543 mcap, $3,196 5m vol): PASS at conviction 3, PASS: "Token" is a generic word copied 19 times on pump.fun, with $3.2k on the 5m (under the $10k bar) and a +51% 5m spike. Blocker: chasing spike / split crowd. (V1, V3, V6)  
@@ -99,14 +99,14 @@ Updated 2026-12-16T12:30:29Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 44, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 45, flat 1, open 1 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
-- near the high / chasing: blocked 28, ran 5, dumped 19, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 5, dumped 20, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: CONDUIT up to 1.75x  
@@ -192,16 +192,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, per scan_movers: fresh pump.fun and pumpswap dog/doom/animal launches, mostly under 6 hours old at $15k-75k market cap, are where the volume and buyers are (Bitcoin Dog $7.3k 5m at 61% buys, Doomsday Inu 64% buys, ThreeStrangers 66% buys at 0.3h old). Joke and human-name coins are fading (nobody inc. at -55% per the crawler and 33% buys on Calla, which is down 27.5% in 1h), and the Trump memecoin news is absent from the trenches, so I'm not trading it. The crawler's "rising" picks don't hold up: GPU Coin isn't in scan_movers at all, and Yumicoin is -64% with 0% buys on 5m, so I'm discarding both, and I'd check the original Calla by CA before touching any Calla. Setups to research, not buy: Bitcoin Dog if 5m clears $10k with buys holding above 55%, Doomsday Inu if its 5m climbs from $2.3k, and ThreeStrangers as a fresh-curve watch; invalidation is buys under 50% or 5m volume halving. Nothing clears the $10k 5m floor yet, so the block is volume, not holders, and the market is active, not quiet.
+Meta, read from scan_movers rather than the crawler: fresh pump.fun and pumpswap launches around $10k-30k market cap with doom, death and dog-ish names are where the volume is, but the doom theme is bleeding (RIP Edgar -44% in 1h, Doomsday Inu -85%, ThreeStrangers -91%, dumsday -19%). Human-job and joke names are mixed to fading: SalaryMan is the one holding (+8.6% in 1h, 60% buys, but only $2.4k 5m), while nobody inc. and Calla are flat to down on thin 5m. The AI-tool theme (PumpGPT, $11.8k 5m, the only mover clearing the $10k floor) is down 55% in an hour, so that's volume into a dump, not a setup. The strongest rising flow is Token (DHS3...hbpump, pump.fun, +544% in 1h, 68% buys) but it has only $3.2k 5m. Setups to research, not buy: Token if 5m clears $10k with buys holding above 55%; SalaryMan if its 5m climbs past $10k; PumpGPT only if it stabilizes with buys above 55% after the dump. Not trading the Trump memecoin story, which is absent from the trenches. The crawler's summary doesn't match the scan data (Bitcoin Dog isn't in scan_movers, Doomsday Inu and ThreeStrangers buy ratios are wrong, GPU Coin is in the scan, and nothing is said about PumpGPT clearing the floor), so I'm ignoring its numbers and using the raw scan.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Edgar: $132,759 1h vol, $13,090 mcap, -45% 1h  
-  CA `2eKWfdmFE89MBg6s562V7uqsz26qbvB8XrtTdSampump`
-- BDOG: $81,670 1h vol, $36,148 mcap, -20% 1h  
-  CA `7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH`
+- PUMPGPT: $51,134 1h vol, $9,943 mcap, -55% 1h  
+  CA `2GRPWGfdqETWXPV5ARBhKXkwu53f98wRxct7uxcZpump`
 - Token: $37,923 1h vol, $13,543 mcap, +544% 1h  
   CA `DHS3hm6NXfxLKfa9uTEcnFcPBURrmD3uwm4b2Lhbpump`
-- Maxing: $20,439 1h vol, $58,857 mcap, +146% 1h  
-  CA `79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump`
-- THREE: $14,685 1h vol, $3,279 mcap, -86% 1h  
+- Edgar: $32,177 1h vol, $10,200 mcap, -46% 1h  
+  CA `2eKWfdmFE89MBg6s562V7uqsz26qbvB8XrtTdSampump`
+- THREE: $15,653 1h vol, $2,162 mcap, -91% 1h  
   CA `BNeheeQr6NNtt2gHYHVyCYBGYJuNKY25XRe9qUs3pump`
+- DI: $14,807 1h vol, $10,817 mcap, -85% 1h  
+  CA `8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump`
