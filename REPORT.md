@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T10:44:16Z (paper trading, never real money)
+Updated 2026-12-16T10:59:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 41 coins being followed, 3396 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
+- Watch log: 39 coins being followed, 3398 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-16T10:44:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:43Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 10:58Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:38Z dumsday (MIGRATED, $36,505 mcap, $2,190 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-16T10:44:16Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 6, dumped 44, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 46, flat 1, open 1 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- RugCheck danger: blocked 20, ran 2, dumped 16, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 2, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -195,13 +195,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta: the trenches are trading pump.fun launches under about an hour old, with volume going to doom/animal names and work-joke names while AI-agent names fade. Rising: GPU Coin (28k mcap, +755% 1h, $7.9k 5m, 64% buys) and Yumicoin (12k mcap, +529% 1h, $4.8k 5m, 69% buys), both still on the pump.fun curve. Doom/animal names are split: dumsday is -25% on $1.3k 5m, and Doomsday Inu has 82% buys but only $608 5m, so buyers are there and volume isn't. Fading: the two Calla tokens (-75% and -92%), nobody inc. (-55%, $290 5m, 30% buys), coworker, Ava AGI and Cybercat (-98%). Setups to research, not buy: GPU as the closest final-stretch candidate, blocked by $7.9k 5m against the $10k floor, invalidated if buys drop under 50% or 5m volume halves; Yumicoin as an early watch, blocked by $4.8k 5m. Check the original Calla by CA before touching any Calla, and note the crawler's CALLA, nobody and ZERO figures don't match scan_movers, so I used scan_movers only. This is active, not quiet, though most of the list sits under $1k on 5m.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Calla: $90,509 1h vol, $18,547 mcap, -75% 1h  
-  CA `2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump`
+- GPU: $95,599 1h vol, $26,020 mcap, +689% 1h  
+  CA `FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump`
 - dumsday: $84,505 1h vol, $36,688 mcap, +63% 1h  
   CA `4NSMiRhE314iDC3oZ621AP5Rf1UoqzRtLKJg1ANXpump`
-- GPU: $74,047 1h vol, $29,267 mcap, +788% 1h  
-  CA `FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump`
-- YUMI: $44,256 1h vol, $11,860 mcap, +529% 1h  
-  CA `6wa6iCANb5qni9siD6m1mcBnvqavYM2nbRP8nTJsQyay`
-- bench: $41,604 1h vol, $19,624 mcap, -14% 1h  
+- bench: $30,330 1h vol, $20,867 mcap, +45% 1h  
   CA `LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump`
+- UNCLEMILO: $25,365 1h vol, $489,700 mcap, +4% 1h  
+  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
+- Calla: $23,339 1h vol, $14,353 mcap, -43% 1h  
+  CA `2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump`
