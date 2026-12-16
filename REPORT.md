@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T18:38:10Z (paper trading, never real money)
+Updated 2026-12-16T18:53:24Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3445 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 36 coins being followed, 3445 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T18:38:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:37Z: 17 coins, 15 with pairs, 0 passed the market filters, 0 researched
+- 18:52Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:38Z POPDOG (no setup, $8,459 mcap, $19,690 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `Ese9ctb8jDaArBttkJHPQUYSMxLNohuzB1UNukpPpump`
 - 18:33Z ZOO (no setup, $20,834 mcap, $92,228 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
 - 18:29Z VAPE (MIGRATED, $46,557 mcap, $34,328 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 55.2% of supply (>20%) (V17)  
@@ -94,8 +96,6 @@ Updated 2026-12-16T18:38:10Z (paper trading, never real money)
   CA `AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump`
 - 16:58Z ONPAPER (DIP, $48,003 mcap, $15,087 5m vol): PASS at conviction 2, PASS: falling knife with no higher low, no catalyst, and a 5-hour-old site that doesn't show the CA. Blockers: "no higher low", "no catalyst", "dead story" (V1, V6).  
   CA `oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump`
-- 16:50Z RiskOn (MIGRATED, $76,274 mcap, $9,573 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
-  CA `qzZu6Vxtjsk7nZnuyqX56tTkz2J9LJT2e6o4CM2pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -139,7 +139,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- other: blocked 14, ran 3, dumped 9, flat 1, open 1 (saving losses: keep it)
+- other: blocked 15, ran 4, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
@@ -200,16 +200,16 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but it's a fast-spin tape. The coins with real money are under an hour old on pump.fun and PumpSwap, while the older names are bleeding. Four themes recur: fresh launches with live buy flow (MIMICOIN 85% buys, $50k 5m; TetsuoPad and FEE, both under $4k 5m); AI-agent names with thin flow and falling prices (AGEN/V2 -26% 1h, AGENCPAD -36%); animal and movie-name memes that already ran and are now down 80-99% (PNUT, wifmas, ONPAPER, DOOMSDAY); and the Trump/doge news, which isn't in the movers and confirms nothing. The crawler's summary doesn't match its own raw list: EVE isn't in the scan at all, and TTS and AGEN/V2 are much weaker than it claims, so I'm working from the raw numbers. Setup to research: MIMICOIN, the only mover with real 5m dollars, conviction about 4 because it's about 12 minutes old and up 156% in an hour, so it needs an original-token check, a holder and bundle pass, and a stop below the launch range before any probe. TetsuoPad and FEE are research-only, since their 5m volume is below the $10k bar. Nothing here is a hack-named coin.
+Not quiet. The movers have real 5-minute volume, but it's concentrated in coins under 15 minutes old on pump.fun and PumpSwap, while the older names bleed. Rising: fresh animal and joke launches with buyer majorities: ZOO (58% buys, $101k 5m, $33k mcap), VAPE "Cocaine Vape" (67% buys, $34k 5m, $47k mcap), POPDOG (60% buys, $23k 5m), VIBECAT (56% buys, $14k 5m). Fading: animal and movie names that already ran and are down 60-86% in an hour (MUSK, jef, TALENT, Solmon, DEGO), AI-agent names with thin flow (AGEN/V2 at $283 5m, 37% buys), and holiday names (wifmas, Rizzmas). Trump and doge are in the headlines, not the movers, so they confirm nothing. Setups to research: ZOO and VAPE first (both clear the $10k 5m bar with buyers ahead, both already on PumpSwap so past bond), POPDOG and VIBECAT second. Exits: initials at 2x, stop below the launch range, and these are minutes-old tapes that can flip in one candle. MIMICOIN is not in the raw scan, so the crawler's 85% buys claim is unverified and I won't trade it from this. TetsuoPad and FEE are research-only (5m volume under $10k). The crawler also misreported AGEN/V2 (raw +7.5% 1h, not -26%) and TTS and EVE aren't in the data, so I weight its summary low.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- ASSTRA: $434,446 1h vol, $1,154 mcap, -96% 1h  
+  CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
 - ZOO: $197,206 1h vol, $32,740 mcap, +46% 1h  
   CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
-- Solmon: $151,871 1h vol, $18,798 mcap, -25% 1h  
-  CA `GjGbCCki4vwcQcteFDB7tVcEQQ2nCwmVxGCVwhj9pump`
 - VAPE: $80,554 1h vol, $46,649 mcap, +112% 1h  
   CA `NLDbMmaHhhbWQuztauZYZXYHnyzxUcrDQ2du4kopump`
-- TALENT: $74,586 1h vol, $1,666 mcap, -85% 1h  
+- Solmon: $79,668 1h vol, $6,551 mcap, -83% 1h  
+  CA `GjGbCCki4vwcQcteFDB7tVcEQQ2nCwmVxGCVwhj9pump`
+- TALENT: $74,600 1h vol, $1,635 mcap, -86% 1h  
   CA `36RwhNgh61HbBb3HUZUBpJWuur4baytt1e9gfFVLpump`
-- jef: $73,588 1h vol, $2,185 mcap, +15% 1h  
-  CA `DHSwtr6rKTt9uiEaZ9hwHJMjkjJ4rAEDTBTg5xtCpump`
