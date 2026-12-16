@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T05:11:26Z (paper trading, never real money)
+Updated 2026-12-16T05:26:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 224 routine calls and 0 plan-limit hits in 48h
-- Watch log: 79 coins being followed, 3325 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 223 routine calls and 0 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 3328 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T05:11:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:11Z: 10 coins, 9 with pairs, 0 passed the market filters, 0 researched
+- 05:26Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:21Z 2AGENTS (MIGRATED, $51,677 mcap, $22,407 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
+  CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
 - 05:10Z MIMI (DIP, $44,598 mcap, $2,439 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
   CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
 - 05:08Z Freefall (DIP, $94,323 mcap, $2,396 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
@@ -94,12 +96,10 @@ Updated 2026-12-16T05:11:26Z (paper trading, never real money)
   CA `GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump`
 - 04:34Z wifmas (DIP, $197,439 mcap, $4,539 5m vol): REJECT, Top 10 hold 29.3% ex-pool (>25%) (V13)  
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- 04:30Z 2027 (MIGRATED, $39,830 mcap, $312 5m vol): REJECT, 5m volume $312 is dead (<$2,000) (V1)  
-  CA `FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 6, dumped 45, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 6, dumped 45, flat 3, open 3 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -120,24 +120,24 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- too new / sniping: blocked 26, ran 2, dumped 23, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 26, ran 2, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- RugCheck danger: blocked 20, ran 4, dumped 12, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 4, dumped 14, flat 2, open 0 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
-- falling knife (code): blocked 17, ran 2, dumped 13, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- falling knife / no higher low: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
@@ -197,13 +197,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Not quiet. The movers show fresh pump.fun launches with famous-name or brand hooks and buy-heavy flow, led by NEURALINK ($183k 5m, 87% buys, but +268% in an hour, so the flow is real and the entry is chasing) and Achi ($10.4k 5m, 65% buys, barely over the floor). Joke copies are fading: Noble, Matrioshka Brain, Chudstool, POPCAT and Bella all have under $500 of 5m volume, and MIMI is trading under two CAs, so the $30.8k copy is a vamp to skip. Holiday coins are mixed: 2027 has 80% buys at $2.1k 5m with flat price, and wifmas is thin, so the "-mas" wave isn't driving flow. The news (Trump dinner, Doge lows) is loud but absent from the movers, and the crawler's numbers don't match scan_movers (ant-01 is $1k 5m, not $53.9k; Matrioshka is -77%, not +588%), so I'm using the raw data only. Setups to research, not buys: NEURALINK and the $70.8k MIMI if Similar Tokens confirms it's the original, with holder, dev and bundle checks still to run; invalidation if 5m buys fall under 50%, and I won't chase NEURALINK after its 1h pump unless it holds (V1, V5, V6).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- NEURALINK: $476,924 1h vol, $258,023 mcap, +234% 1h  
-  CA `GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump`
 - BitBalls: $338,485 1h vol, $2,062,760 mcap, +72% 1h  
   CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
 - Achi: $226,125 1h vol, $171,888 mcap, +357% 1h  
   CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- MIMI: $81,613 1h vol, $1,105 mcap, -99% 1h  
-  CA `AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump`
-- COMEBACK: $75,980 1h vol, $3,886 mcap, -25% 1h  
+- 2AGENTS: $107,940 1h vol, $55,159 mcap, +138% 1h  
+  CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
+- COMEBACK: $76,303 1h vol, $3,961 mcap, -24% 1h  
   CA `FDyjYFZbxHnLsxqfF18y8GAi1NXYVnCm64uSThHFpump`
+- Freefall: $74,140 1h vol, $102,117 mcap, -26% 1h  
+  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
