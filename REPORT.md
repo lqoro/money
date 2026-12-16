@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T10:14:11Z (paper trading, never real money)
+Updated 2026-12-16T10:29:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 215 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3390 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 42 coins being followed, 3394 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T10:14:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:13Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 10:28Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:25Z YUMI (no setup, $11,024 mcap, $5,051 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `6wa6iCANb5qni9siD6m1mcBnvqavYM2nbRP8nTJsQyay`
 - 09:43Z wifmas (MIGRATED, $114,341 mcap, $6,243 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 09:39Z Calla (MIGRATED, $38,448 mcap, $29,207 5m vol): PASS, PASS — brain unavailable, not trading blind.  
@@ -94,8 +96,6 @@ Updated 2026-12-16T10:14:11Z (paper trading, never real money)
   CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
 - 08:15Z ZERO (MIGRATED, $90,081 mcap, $21,846 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump`
-- 08:12Z nobody (DIP, $45,570 mcap, $10,798 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
-  CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -135,6 +135,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
+- other: blocked 14, ran 2, dumped 10, flat 0, open 2 (saving losses: keep it)
+  - ran: ORBIT up to 2.2x  
+    CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
+  - ran: ORDERS up to 2.03x  
+    CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
 - bundles over the line: blocked 13, ran 4, dumped 7, flat 2, open 0 (mixed)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
@@ -147,11 +152,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- other: blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
-  - ran: ORBIT up to 2.2x  
-    CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
-  - ran: ORDERS up to 2.03x  
-    CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
 - thin 5m volume: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
@@ -195,13 +195,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta: the trenches are trading fresh pump.fun launches under about 2 hours old, not news. The Trump gala and memecoin-winter headlines are not in the movers at all. Flow is concentrated: CALLA on pump.fun (12 min old, +576% 1h, $11k 5m, 58% buys) and nobody inc. (2h, $16.9k mcap, $3.6k 5m, 73% buys) are the only coins over $3k on 5m. catwifbag (BAG, +305% 1h, $1k 5m, 80% buys) is the cat-name play rising, while dog/animal names (DI at $323 5m) and AI-agent names (AVA, 2AGENTS) are fading. Setups to research, not buy: nobody inc. as a migrated-lane candidate, with invalidation at 5m buys under 50%; the blocker is $3.6k 5m against the $10k floor, so it's a pass for now. CALLA is watch-only because it's too new for us to touch, and its name is shared with a pumpswap "Calla" (-84% 1h, $707 5m), so check the original and any vamp by CA first. The crawler's ZERO and Chuchu figures don't match scan_movers (ZERO shows $0 5m on $1.2k mcap), so I'm using scan_movers numbers only. This is active, not quiet, but most of the list is under $1k on 5m.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- dumsday: $65,101 1h vol, $26,729 mcap, +19% 1h  
+- Calla: $108,842 1h vol, $21,754 mcap, -74% 1h  
+  CA `2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump`
+- dumsday: $80,117 1h vol, $16,845 mcap, -25% 1h  
   CA `4NSMiRhE314iDC3oZ621AP5Rf1UoqzRtLKJg1ANXpump`
-- UNCLEMILO: $24,443 1h vol, $461,806 mcap, +16% 1h  
-  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- bench: $23,843 1h vol, $7,887 mcap, -65% 1h  
-  CA `LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump`
-- nobody: $17,370 1h vol, $11,210 mcap, -53% 1h  
-  CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
-- CALLA: $16,360 1h vol, $1,933 mcap, -92% 1h  
-  CA `HkTkGWuLXE8wk8FEaiizR9RH8iZWS9794azTQF87pump`
+- GPU: $54,303 1h vol, $28,172 mcap, +755% 1h  
+  CA `FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump`
+- SONNY: $46,874 1h vol, $1,539 mcap, -98% 1h  
+  CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
+- YUMI: $44,256 1h vol, $11,860 mcap, +529% 1h  
+  CA `6wa6iCANb5qni9siD6m1mcBnvqavYM2nbRP8nTJsQyay`
