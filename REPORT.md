@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T02:09:29Z (paper trading, never real money)
+Updated 2026-12-16T02:24:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 82 coins being followed, 3290 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 81 coins being followed, 3292 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T02:09:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:09Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 02:23Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:18Z Flood (FINAL_STRETCH, $15,233 mcap, $7,635 5m vol): PASS at conviction 3, PASS: FloodPad is a $15k pump.fun coin that spiked 10x in the last hour on $7.6k of 5m volume, its flood theme is running at 0.25x pace, and no catalyst. Blocker "chasing spike" plus "flow below pace". (V1, V6)  
+  CA `HT3AsG95kZWbAF9hycXJVN7qF8MBhQ8xhFWPZne6pump`
 - 02:08Z FAIR (DIP, $30,936 mcap, $3,658 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
   CA `Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair`
 - 02:06Z Freefall (MIGRATED, $127,904 mcap, $52,707 5m vol): PASS at conviction 3, PASS: Freefall is up 1150% in an hour, the price is about 16x above its last printed higher low, and one bundle cluster holds 12.5% in a 25-copy field. Chasing the spike (V1, V6, V13).  
@@ -94,8 +96,6 @@ Updated 2026-12-16T02:09:29Z (paper trading, never real money)
   CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
 - 01:39Z GIVEMAS (MIGRATED, $116,097 mcap, $6,759 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and a bottom buy with no catalyst on a fading 22-copy theme. Clean holders don't fix that. (V1, V6, V13)  
   CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
-- 01:36Z CIA (MIGRATED, $150,087 mcap, $5,369 5m vol): PASS at conviction 2, PASS: target too close. The $174.8k prior high is only 1.16x from $150k, and the 5m isn't pushing into it. The site says "CA TBA" on a 5-hour-old domain (V1, V3, V13).  
-  CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 31, ran 5, dumped 21, flat 3, open 2 (saving losses: keep it)
-  - ran: SI-01 up to 2.16x  
-    CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
+- flow below pace: blocked 31, ran 4, dumped 21, flat 3, open 3 (saving losses: keep it)
   - ran: Snowloop up to 2.05x  
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
+  - ran: BEIGHTS up to 1.55x  
+    CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
 - too new / sniping: blocked 28, ran 3, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 24, ran 4, dumped 17, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 4, dumped 18, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -144,17 +144,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- bundles over the line: blocked 14, ran 2, dumped 8, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 2, dumped 8, flat 1, open 2 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
-- thin 5m volume: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
-  - ran: BOX up to 1.74x  
-    CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
 - other: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
+- thin 5m volume: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+  - ran: BOX up to 1.74x  
+    CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
 
 ## Daily review (2026-12-15, claude-opus-5-5)
 No bucket has a positive edge after costs. All 212 settled coins average -8.0% net on the simple plan, and the best bucket, MIGRATED (n=140), is still -6.7%. Before costs everything sits around zero: about +1.2% overall and +2.4% for MIGRATED. The estimated ~9.2% round trip on a $10 buy wipes that out. Per-coin outcomes swing about ±30%, so the standard error is roughly 2–2.5 points at n=140–212 and about 5 points at n=35. That makes "negative after costs" a fairly safe call for MIGRATED and for the sample overall. It doesn't prove that no edge exists anywhere, especially since duplicate coins shrink the real sample. The second question can't be answered: the routine model made zero would-buys, so there's nothing to compare against the coins it passed on. The coins it researched and passed on did no better on net than checklist failures (-7.2% vs -8.5%, which is noise). They did hit 2x far more often (23.3% vs 10.1%).
@@ -197,11 +197,11 @@ The scan's meta is name and culture coins: person names (Zach, Albert) and self-
 ## Moving most in its scans, last 30 min (1h volume)
 - Freefall: $213,785 1h vol, $134,623 mcap, +1216% 1h  
   CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
-- GIVEMAS: $208,689 1h vol, $116,097 mcap, +9% 1h  
-  CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
 - Zach: $122,814 1h vol, $165,503 mcap, -27% 1h  
   CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
-- OMNI: $100,449 1h vol, $10,362 mcap, -65% 1h  
-  CA `3VHH1zAvjLKDpZ9andwPx8Dq7xXbe8TfrfEu7ZeBpump`
+- MIM: $66,363 1h vol, $1,102 mcap, -100% 1h  
+  CA `GUBEregBj5VpqCqHNrKXVzRTm1yXnzudwwBbioiZpump`
 - FAIR: $64,841 1h vol, $31,060 mcap, -43% 1h  
   CA `Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair`
+- CALLOTO: $59,446 1h vol, $1,599 mcap, -93% 1h  
+  CA `HrK7sN23EQRRp7DKhHBuW6iXGS4kf9UYWRNaqWzbpump`
