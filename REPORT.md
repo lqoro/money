@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T17:22:23Z (paper trading, never real money)
+Updated 2026-12-16T17:37:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 200 routine calls and 0 plan-limit hits in 48h
-- Watch log: 31 coins being followed, 3441 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 201 routine calls and 0 plan-limit hits in 48h
+- Watch log: 32 coins being followed, 3442 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-16T17:22:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:22Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 17:36Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:27Z MIMI (MIGRATED, $158,654 mcap, $48,686 5m vol): PASS at conviction 3, PASS — 13 minutes old, one of 21 copies of the same ticker, and no printed higher low on a coin that ran from 5.8e-5 to 1.8e-4 in an hour. Blocker: too new / no higher low. Flow is real (V1, V6), the structure isn't.  
+  CA `6KUQAFrQ1h27cRnefot2o9xMH5fyrH2LNxwGrnDHpump`
+- 17:23Z BROK (MIGRATED, $2,034,208 mcap, $2,443 5m vol): PASS at conviction 3, PASS: flow at 0.29x pace on $2.4k 5m, $2M mcap with the first resistance only 1.27x away, and no catalyst for a bottom buy. Farm-shaped field. (V1, V6)  
+  CA `AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump`
 - 16:58Z ONPAPER (DIP, $48,003 mcap, $15,087 5m vol): PASS at conviction 2, PASS: falling knife with no higher low, no catalyst, and a 5-hour-old site that doesn't show the CA. Blockers: "no higher low", "no catalyst", "dead story" (V1, V6).  
   CA `oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump`
 - 16:50Z RiskOn (MIGRATED, $76,274 mcap, $9,573 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
@@ -92,10 +96,6 @@ Updated 2026-12-16T17:22:23Z (paper trading, never real money)
   CA `HYi3Kg8mBRXxu4sFKB5mVFPbia3NJbgPE9a1bzPApump`
 - 16:12Z ONPAPER (MIGRATED, $97,314 mcap, $10,978 5m vol): PASS at conviction 3, PASS: chasing spike. ON PAPER is up 32.5% on the 5m and sits 7% off its $105k high with no printed higher low. Its site says "CA: to be announced" and the domain is about 5 hours old. Same shape as PILLSEY (V1, V6).  
   CA `oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump`
-- 16:02Z wifmas (MIGRATED, $87,988 mcap, $3,797 5m vol): REJECT, Dev holds 1.5% (>1%) (V13, V17)  
-  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- 15:52Z AGENCPAD (MIGRATED, $38,314 mcap, $2,212 5m vol): REJECT, Top 10 hold 30.7% ex-pool (>25%) (V13)  
-  CA `2Lj5dYGURzG8pLZPNTvvG97bXNMKBbap1hy1Lthp76LK`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,11 +120,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
-- RugCheck danger: blocked 21, ran 2, dumped 17, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 2, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
+- too new / sniping: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
+  - ran: HAMX up to 1.52x  
+    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
+  - ran: DYOR up to 1.55x  
+    CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
 - falling knife (code): blocked 17, ran 3, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
@@ -132,11 +137,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- too new / sniping: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
-  - ran: HAMX up to 1.52x  
-    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-  - ran: DYOR up to 1.55x  
-    CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
 - other: blocked 14, ran 3, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet. The movers show real money going into fresh pump.fun and PumpSwap launches, but it's a fast-spin meta, not a story. Rising: short, fresh names bought in their first hour, led by EVE ($148k mcap, $41.6k 5m, 78% buys, +200% 1h, minutes old) and AGEN/V2 ($13.3k mcap, $11.1k 5m, 58% buys, +733% 1h). AI-agent naming (AGEN/V2, AGENCPAD, LapisAI) has flow only in AGEN/V2, and AI claims need real GitHub work or they're a LARP (V1). Fading: animal and meme names that already ran (PNUT -56%, SHIBA -82% with zero 5m buys) and the "RIP Edgar" memorial name. TTS (152h old, +467% 1h, $3.1k 5m, 66% buys) is the one older coin reviving, a watch, not a chase. Setups to research now are EVE and AGEN/V2: conviction about 4 and 5, so no entry until bundle and holder checks run, and any probe needs a stop below the launch range. Data note: the crawler's MOSAIC $15.7k 5m figure is wrong (raw shows $0 5m, -93% 1h), and the Trump/doge news isn't in the movers, so it confirms nothing.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- EVE: $238,536 1h vol, $1,130 mcap, -98% 1h  
-  CA `ACGSV7aC9whDCcjvRij7T1vGAtrRAqzEr7x7TqrUpump`
-- ONPAPER: $146,297 1h vol, $46,345 mcap, -12% 1h  
-  CA `oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump`
-- AGEN/V2: $54,602 1h vol, $9,657 mcap, -0% 1h  
-  CA `HYi3Kg8mBRXxu4sFKB5mVFPbia3NJbgPE9a1bzPApump`
-- wifmas: $49,240 1h vol, $21,984 mcap, -74% 1h  
+- MIMI: $336,667 1h vol, $150,547 mcap, +156% 1h  
+  CA `6KUQAFrQ1h27cRnefot2o9xMH5fyrH2LNxwGrnDHpump`
+- BROK: $98,601 1h vol, $1,988,950 mcap, -0% 1h  
+  CA `AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump`
+- RiskOn: $96,963 1h vol, $30,771 mcap, +30% 1h  
+  CA `qzZu6Vxtjsk7nZnuyqX56tTkz2J9LJT2e6o4CM2pump`
+- DOOMSDAY: $79,073 1h vol, $1,052 mcap, -99% 1h  
+  CA `FnZe71E34eAn1fbdBZHz3cYQuHvhejsaz7jV2CUtpump`
+- wifmas: $54,186 1h vol, $20,550 mcap, -75% 1h  
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- FEE: $32,877 1h vol, $9,235 mcap, -59% 1h  
-  CA `4MoNjUbTtTHkJgKygWCPD48JsnbdShy5WqppxX8Kpump`
