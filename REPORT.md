@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T06:27:25Z (paper trading, never real money)
+Updated 2026-12-16T06:42:29Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 224 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3343 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 225 routine calls and 0 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 3347 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-16T06:27:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:26Z: 6 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 06:41Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:35Z Achi (MIGRATED, $236,060 mcap, $28,152 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 32.6% of supply (>20%) (V17)  
+  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+- 06:34Z SONNY (MIGRATED, $74,865 mcap, $15,614 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
+- 06:31Z UNCLEMILO (MIGRATED, $463,199 mcap, $3,750 5m vol): PASS at conviction 3, PASS: MIGRATED pullback with 5m flow at 0.71x pace and $3.75k 5m, under the $10k floor. One joke post, four tickers in the field. (V1, V6, V13)  
+  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
 - 06:26Z AVA (FINAL_STRETCH, $18,697 mcap, $6,073 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump`
 - 06:07Z 2AGENTS (MIGRATED, $65,139 mcap, $5,981 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-16T06:27:25Z (paper trading, never real money)
   CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
 - 05:45Z UNCLEMILO (MIGRATED, $467,289 mcap, $5,256 5m vol): PASS at conviction 4, PASS — UNCLEMILO is sitting 0.4% under its peak after a +37% hour, with no printed higher low and 4 same-ticker copies. Clean holders, but this is chasing (V1, V6).  
   CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- 05:37Z Glance (FINAL_STRETCH, $15,383 mcap, $2,759 5m vol): PASS at conviction 2, PASS: flow below pace (0.74x hourly, $2.7k 5m), theme dead at 0.07x, no catalyst, 2.7% off a spike high. Video-chat clone on a 5-hour-old domain (V1, V6, V13).  
-  CA `HRiBcsSqM8TZZmjGNHmHHHKBYYzEvth7JPyUAECqpump`
-- 05:21Z 2AGENTS (MIGRATED, $51,677 mcap, $22,407 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
-  CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
-- 05:10Z MIMI (DIP, $44,598 mcap, $2,439 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
-  CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 30, ran 5, dumped 22, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 31, ran 5, dumped 22, flat 3, open 1 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
   - ran: BEIGHTS up to 1.55x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- RugCheck danger: blocked 20, ran 4, dumped 14, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 4, dumped 14, flat 2, open 1 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- bundles over the line: blocked 13, ran 3, dumped 8, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 3, dumped 7, flat 1, open 2 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: VADER up to 1.58x  
@@ -194,16 +194,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but thin. Only Achi ($38.4k 5m, 63% buys, $172k mcap, 1.5h old) and 2AGENTS ($22.6k 5m, 50% buys, $55k mcap, 0.7h old) clear the $10k 5m floor; the rest of the movers are under $4k. The themes across several coins are AI/social-agent names (2AGENTS, and Onchain Social/YAPP at +382% 1h but only $1.3k 5m), copycat splits (two MIMI CAs: one at $45.7k with $2.7k 5m, one at $1.1k with zero 5m volume, plus Comeback at -33%), and holiday/-mas coins, which are fading (2027 at 0% buys, wifmas at $328 5m with 29% buys). Joke and animal hooks are mostly dead on flow: ant-01, orders, Flood and SPLINE sit under $400 5m, and Jesus has 86% buys but only $4.1k 5m at 288h old. Setups to research, not buys: Achi, which already ran +357% in an hour, so entry is a chase unless it holds (invalidation if 5m buys drop under 50%); and 2AGENTS, which needs a Similar Tokens check for the original plus holder, dev and bundle checks before anything (V1, V5, V6). The crawler's NEURALINK, MIMI $70.8k and Achi $10.4k figures don't match scan_movers, so I'm ignoring them; the Trump and Doge headlines are loud but absent from the flow.
+Not quiet. Five coins on scan_movers clear $5k 5m, and three clear the $10k floor: SONNY ($16.7k), POPCAT ($13.5k), COMPOUND ($11.2k). Two themes are rising. Cat and animal names are the strongest flow: SONNY (Cybercat) is +244% in 1h at $78.7k mcap with 52% buys, and POPCAT is 54% buys but -57% in 1h and reuses a famous coin's name, so check for a vamp first. AI-agent names are next: AVA (Ava AGI) is +881% in 1h at $18.7k mcap with 63% buys, and 2AGENTS is +276% at $67k mcap but only $6.2k 5m, under the floor. Holiday -mas coins are fading (2027 has $141 5m despite 92% buys), and joke names with no animal or AI hook are dead on flow (BitBalls -99.9%, Glance -80%, BQC zero buys). Setups to research, not buys: SONNY (a chase after +244%; invalidation if 5m buys drop under 50%), COMPOUND (72% buys at $8k mcap, a pre-bond candidate to check), and AVA (run Similar Tokens before anything, since most of the move is in the last hour). I ignored the crawler's Achi, 2AGENTS, MIMI and NEURALINK figures because they don't match scan_movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 2AGENTS: $140,050 1h vol, $67,420 mcap, +276% 1h  
-  CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
+- Achi: $264,574 1h vol, $236,060 mcap, +10% 1h  
+  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+- BitBalls: $81,651 1h vol, $1,489 mcap, -100% 1h  
+  CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
+- UNCLEMILO: $63,247 1h vol, $467,243 mcap, +14% 1h  
+  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
 - AVA: $50,651 1h vol, $18,697 mcap, +881% 1h  
   CA `BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump`
-- POPCAT: $41,227 1h vol, $8,695 mcap, -57% 1h  
-  CA `GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump`
-- Glance: $30,540 1h vol, $2,583 mcap, -74% 1h  
-  CA `HRiBcsSqM8TZZmjGNHmHHHKBYYzEvth7JPyUAECqpump`
-- COMPOUND: $28,277 1h vol, $8,580 mcap, +147% 1h  
+- COMPOUND: $50,467 1h vol, $8,066 mcap, +132% 1h  
   CA `4kavVHfrStK9LfpBUkrfJoyRuqWFU6H99jU9igkVpump`
