@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T14:32:17Z (paper trading, never real money)
+Updated 2026-12-16T14:47:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 25 coins being followed, 3427 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
+- Watch log: 28 coins being followed, 3427 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-16T14:32:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:31Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 14:46Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:44Z TETSUO (MIGRATED, $196,098 mcap, $2,340 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
+  CA `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump`
+- 14:42Z TITS (MIGRATED, $38,129 mcap, $6,963 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump`
+- 14:34Z DEGO (DIP, $2,038,164 mcap, $2,008 5m vol): PASS at conviction 2, PASS — DIP with no live story and no catalyst. The team's own site shows the pair address, not this CA, and the name collides with Dego Finance. Blocker: "dead story" plus "no catalyst" (V1, V3, V6).  
+  CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - 14:12Z wifmas (MIGRATED, $141,508 mcap, $3,490 5m vol): REJECT, Top 10 hold 30.3% ex-pool (>25%) (V13)  
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 13:56Z TITS (MIGRATED, $52,425 mcap, $25,977 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 90.7% of supply (>20%) (V17)  
@@ -90,16 +96,10 @@ Updated 2026-12-16T14:32:17Z (paper trading, never real money)
   CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - 12:52Z TETSUO (MIGRATED, $103,240 mcap, $7,359 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
   CA `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump`
-- 12:23Z Token (FINAL_STRETCH, $13,543 mcap, $3,196 5m vol): PASS at conviction 3, PASS: "Token" is a generic word copied 19 times on pump.fun, with $3.2k on the 5m (under the $10k bar) and a +51% 5m spike. Blocker: chasing spike / split crowd. (V1, V3, V6)  
-  CA `DHS3hm6NXfxLKfa9uTEcnFcPBURrmD3uwm4b2Lhbpump`
-- 12:03Z BDOG (MIGRATED, $34,935 mcap, $3,164 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH`
-- 12:03Z Maxing (DIP, $36,017 mcap, $3,057 5m vol): PASS at conviction 2, PASS: a minute-old spike that's already dropped 50% from a $72k peak, with sellers ahead of buyers, 5m flow of $3k against a $10k floor, and no radar presence for the "maxing" story. Blockers: too new, chasing spike, flow below pace, no catalyst (V1, V6, V13).  
-  CA `79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 43, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 44, flat 2, open 1 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
@@ -113,23 +113,23 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- near the high / chasing: blocked 27, ran 5, dumped 20, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 5, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
   - ran: LOL up to 1.52x  
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
-- RugCheck danger: blocked 20, ran 2, dumped 16, flat 2, open 0 (saving losses: keep it)
-  - ran: PUMPC up to 1.52x  
-    CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
-  - ran: ISO up to 1.66x  
-    CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
 - too new / sniping: blocked 20, ran 2, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
+- RugCheck danger: blocked 19, ran 2, dumped 14, flat 2, open 1 (saving losses: keep it)
+  - ran: PUMPC up to 1.52x  
+    CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
+  - ran: ISO up to 1.66x  
+    CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
 - falling knife (code): blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
@@ -140,19 +140,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
-- bundles over the line: blocked 13, ran 4, dumped 7, flat 1, open 1 (mixed)
-  - ran: ZERGING up to 1.53x  
-    CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
-  - ran: VADER up to 1.58x  
-    CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
-  - ran: ∅ up to 1.53x  
-    CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
 - falling knife / no higher low: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- thin 5m volume: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 12, ran 3, dumped 8, flat 1, open 0 (saving losses: keep it)
+  - ran: VADER up to 1.58x  
+    CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
+  - ran: ∅ up to 1.53x  
+    CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
+  - ran: Achi up to 1.53x  
+    CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+- thin 5m volume: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
 
@@ -192,16 +192,16 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are quiet: 12 of 15 movers do under $500 on the 5-minute, and only wifmas clears the $10k floor ($10.4k 5m, 59% buys, $264k mcap, 15h old, +79% in the hour). Doom/death names are bleeding (RIP Edgar -40% in 1h, dumsday -23%, Bitcoin Dog -37%), and the AI-tool pump is dumping (PumpGPT -84% on $52 of 5m volume; the crawler's $11.8k claim isn't in the raw scan, so I'm using the scan). Job-joke names are mixed to fading: SalaryMan has 83% buys but $91 of 5m after -79%, and coworker sits on $165 at 87h old. The one theme holding is the wif-style dog-meme lane through wifmas, so that's the only setup to research, under the MIGRATED rules with a clean holder check and a stop below the recent low. Tetsuo (+1173% in 1h on $1.9k 5m with 46% buys) is a chase, so PASS. Token, PumpGPT and SalaryMan don't qualify until 5m clears $10k with buys above 55%.
+The trenches are quiet, and the movers say so: the best 5-minute volume is TITS at $6.9k, and everything else is under $2k. DEGO has real buy pressure (94%) but is a 70-day-old $2M Raydium coin, so it isn't a trench setup. The themes in the raw scan are: 1h pumps with no 5m flow (XARA +222% on $0, Maxing +121%, VOMO +111% on $901), which are fading; doom and job-joke names with zero buys (LEVIATHAN, TWOPUMPS, SALARY), which are dying; and dog/animal names (BDOG, Floki Santa) flat on $140 to $400 of 5m. The Trump/doge news lane is also fading (TRUMP at record lows, DOGE at a 5-year low), but I'm not anchoring on the news. The crawler summary doesn't match its raw scan: wifmas, Tetsuo's +1173%, PumpGPT and the Edgar figures aren't in scan_movers, and dumsday is +57% in the raw data, not -23%, so I'm discarding those claims. The only setup to research now is TITS ($38k mcap, +68% 1h, $6.9k 5m, 47% buys). It qualifies only if 5m clears $10k with buys above 55%; FREEDOM is the next one to watch, but $179 of 5m is too thin.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- wifmas: $62,452 1h vol, $141,508 mcap, -14% 1h  
-  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- TWOPUMPS: $21,151 1h vol, $3,605 mcap, -14% 1h  
+- TITS: $219,893 1h vol, $38,129 mcap, +68% 1h  
+  CA `BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump`
+- FREEDOM: $25,404 1h vol, $41,472 mcap, +69% 1h  
+  CA `9iwBzNxnJ242dvFH9s9DjxLN27ar7kTEUCn6ow2s5DUv`
+- TWOPUMPS: $21,305 1h vol, $3,367 mcap, -19% 1h  
   CA `CFZbTs6RZdd3Kueba11Y2Fm1xrXDyYpGpgs4Ku15pump`
-- LEVIATHAN: $19,071 1h vol, $1,683 mcap, -51% 1h  
+- LEVIATHAN: $19,080 1h vol, $1,641 mcap, -52% 1h  
   CA `3J3L5jvaFSk4jtnzsHCHxYhH58qst9Ekzft3AbuBpump`
-- AGENQ: $16,372 1h vol, $11,782 mcap, -45% 1h  
-  CA `BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump`
-- XARA: $12,698 1h vol, $13,966 mcap, +206% 1h  
-  CA `Ga1gjvbTtr2FjuEKxmwKhXTbxhJgFySmXNvQfubKyypo`
+- VOMO: $18,796 1h vol, $12,310 mcap, +111% 1h  
+  CA `7smqRxkFoLKjUbPqDe4Qvf5cYVJQkG9d5nJRhc6vomo`
