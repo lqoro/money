@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T02:39:50Z (paper trading, never real money)
+Updated 2026-12-16T02:55:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 83 coins being followed, 3292 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 224 routine calls and 0 plan-limit hits in 48h
+- Watch log: 84 coins being followed, 3296 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-16T02:39:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:39Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 02:54Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:52Z Jesus (MIGRATED, $273,465 mcap, $2,208 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 47.0% of supply (>20%) (V17)  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 02:51Z Freefall (MIGRATED, $187,690 mcap, $18,422 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 42.3% of supply (>20%) (V17)  
+  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
+- 02:47Z Bella (MIGRATED, $37,303 mcap, $5,938 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
+  CA `BxhRFAin3NykXQ8PmWsktSnLqBYo4TUKosg7byLspump`
+- 02:46Z Zach (DIP, $128,887 mcap, $5,116 5m vol): REJECT, LP only 77% burned/locked (V2, V3, V6)  
+  CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
+- 02:45Z wifmas (MIGRATED, $152,778 mcap, $2,894 5m vol): REJECT, Top 10 hold 29.3% ex-pool (>25%) (V13)  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 02:34Z MIMI (MIGRATED, $49,129 mcap, $30,939 5m vol): REJECT, Top 10 hold 34.9% ex-pool (>25%) (V13)  
   CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
 - 02:25Z GIVEMAS (DIP, $88,490 mcap, $3,408 5m vol): PASS at conviction 2, PASS — GIVEMAS is a 0.1-day-old frog gift page with no catalyst, no CA calls, 22 same-ticker copies and 0.8x theme pace. A bottom buy with nothing under it. Blocker: no catalyst. (V1, V13)  
@@ -86,20 +96,10 @@ Updated 2026-12-16T02:39:50Z (paper trading, never real money)
   CA `Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair`
 - 02:06Z Freefall (MIGRATED, $127,904 mcap, $52,707 5m vol): PASS at conviction 3, PASS: Freefall is up 1150% in an hour, the price is about 16x above its last printed higher low, and one bundle cluster holds 12.5% in a 25-copy field. Chasing the spike (V1, V6, V13).  
   CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
-- 02:02Z Bella (FINAL_STRETCH, $14,996 mcap, $4,211 5m vol): REJECT, Top 10 hold 30.3% ex-pool (>25%) (V13)  
-  CA `BxhRFAin3NykXQ8PmWsktSnLqBYo4TUKosg7byLspump`
-- 02:00Z Zach (MIGRATED, $165,503 mcap, $11,342 5m vol): REJECT, LP only 77% burned/locked (V2, V3, V6)  
-  CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
-- 01:59Z Albert (MIGRATED, $226,160 mcap, $3,537 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
-  CA `DhtquuK4LEWH2J21DFr2sso5EEyiwZdfR1CJrNGspump`
-- 01:59Z wifmas (MIGRATED, $140,300 mcap, $4,530 5m vol): REJECT, Top 10 hold 29.3% ex-pool (>25%) (V13)  
-  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- 01:56Z Jesus (MIGRATED, $201,788 mcap, $2,577 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 46.7% of supply (>20%) (V17)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 59, ran 7, dumped 47, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 6, dumped 46, flat 2, open 4 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- too new / sniping: blocked 28, ran 3, dumped 25, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 3, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 24, ran 4, dumped 18, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 4, dumped 17, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -144,9 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- bundles over the line: blocked 13, ran 3, dumped 8, flat 1, open 1 (saving losses: keep it)
-  - ran: Jesus up to 1.63x  
-    CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- bundles over the line: blocked 14, ran 2, dumped 8, flat 1, open 3 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: VADER up to 1.58x  
@@ -154,11 +152,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - other: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
-- thin 5m volume: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
-  - ran: Jesus up to 1.63x  
-    CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-  - ran: BOX up to 1.74x  
-    CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
+- dev share over 1%: blocked 9, ran 1, dumped 7, flat 1, open 0 (saving losses: keep it)
+  - ran: PEARL up to 1.51x  
+    CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
 
 ## Daily review (2026-12-15, claude-opus-5-5)
 No bucket has a positive edge after costs. All 212 settled coins average -8.0% net on the simple plan, and the best bucket, MIGRATED (n=140), is still -6.7%. Before costs everything sits around zero: about +1.2% overall and +2.4% for MIGRATED. The estimated ~9.2% round trip on a $10 buy wipes that out. Per-coin outcomes swing about ±30%, so the standard error is roughly 2–2.5 points at n=140–212 and about 5 points at n=35. That makes "negative after costs" a fairly safe call for MIGRATED and for the sample overall. It doesn't prove that no edge exists anywhere, especially since duplicate coins shrink the real sample. The second question can't be answered: the routine model made zero would-buys, so there's nothing to compare against the coins it passed on. The coins it researched and passed on did no better on net than checklist failures (-7.2% vs -8.5%, which is noise). They did hit 2x far more often (23.3% vs 10.1%).
@@ -199,13 +195,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta right now is person names and playful self-named coins, with a "-mas" cluster that looks like a Christmas riff (Zach, Albert, Freefall, wifmas, Givemas). Most of the hour's volume is in pumpswap tokens 0.1 to 3.7h old, and fresh pumpfun launches (Flood, Bella, PRINTED) are pumping on thin 5-minute volume. Rising: Freefall (+1216% 1h, $53.8k 5m, 60% buys) is the only mover clearing the $10k 5m floor with real buyers, and Zach ($11.3k 5m, 61% buys, -27% 1h) is a pullback candidate; Flood and Bella are rising but under the floor. Fading: MIM (2% buys), skydive, CALLOTO, OMNI, FAIR, wifmas and DSMC. The crawler's numbers for OMNI, ANIMAKER and CALLOTO don't match the scan (OMNI shows $402 5m, CALLOTO $0, ANIMAKER isn't in the scan), so I'm ignoring them. Setups to research: Freefall on a pullback that holds with buys back above 50%, and Zach if its 5m volume stays above $10k. Holder, dev and bundle checks haven't run on either, so neither is a buy yet, and the trenches are loud, not quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Freefall: $417,116 1h vol, $188,018 mcap, +238% 1h  
+  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
 - MIMI: $159,421 1h vol, $53,711 mcap, +139% 1h  
   CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
-- MIM: $58,555 1h vol, $1,100 mcap, -100% 1h  
-  CA `GUBEregBj5VpqCqHNrKXVzRTm1yXnzudwwBbioiZpump`
+- Zach: $81,846 1h vol, $128,588 mcap, -17% 1h  
+  CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
 - GIVEMAS: $51,125 1h vol, $87,527 mcap, -30% 1h  
   CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
-- Flood: $37,642 1h vol, $15,566 mcap, +878% 1h  
-  CA `HT3AsG95kZWbAF9hycXJVN7qF8MBhQ8xhFWPZne6pump`
-- PARTY: $37,211 1h vol, $38,651 mcap, +189% 1h  
-  CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+- Bella: $41,213 1h vol, $37,157 mcap, +63% 1h  
+  CA `BxhRFAin3NykXQ8PmWsktSnLqBYo4TUKosg7byLspump`
