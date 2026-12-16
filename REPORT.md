@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T00:08:39Z (paper trading, never real money)
+Updated 2026-12-16T00:23:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3270 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 3273 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-16T00:08:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:08Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 00:23Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:16Z MEMEVIRUS (FINAL_STRETCH, $12,032 mcap, $8,272 5m vol): PASS at conviction 3, PASS: bottom buy with no story behind it (narrative_trend none, no catalyst), top 10 at 20.5%, 5m volume $8.3k under the $10k bar, and a 0-day-old site that doesn't show this CA. (V1, V6, V13)  
+  CA `TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump`
+- 00:13Z 2027 (MIGRATED, $41,695 mcap, $3,678 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
+  CA `FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump`
 - 00:05Z CIA (MIGRATED, $153,882 mcap, $5,033 5m vol): PASS at conviction 2, PASS: flow below pace, 7% off a $166k high, and it's not the leader of an 11-copy field. Blocker: "flow below pace" (V1, V6).  
   CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
 - 00:03Z PARTY (DIP, $109,073 mcap, $22,401 5m vol): PASS at conviction 3, PASS — bottom buy with no catalyst, theme at 0.27x pace, 5m flow at 0.6x (under the 0.7x DIP gate), and a +28% spike on a 1-day-old site. Vamp field, no story. (V1, V6, V13)  
@@ -92,21 +96,17 @@ Updated 2026-12-16T00:08:39Z (paper trading, never real money)
   CA `D8E6urp9idPBAM7qrbTvGL8RzNJp2XQZZPvnJbzspump`
 - 23:45Z Anthropig (MIGRATED, $648,818 mcap, $16,855 5m vol): PASS at conviction 3, PASS. Bottom buy with no catalyst, a 0.1-day-old site with no CA, and a copy field. Blocker: no catalyst, narrative not rising (V1, V6, V13).  
   CA `EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump`
-- 23:42Z Albert (MIGRATED, $209,015 mcap, $5,882 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
-  CA `DhtquuK4LEWH2J21DFr2sso5EEyiwZdfR1CJrNGspump`
-- 23:42Z wifmas (MIGRATED, $256,123 mcap, $11,779 5m vol): REJECT, Top 10 hold 30.6% ex-pool (>25%) (V13)  
-  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 6, dumped 46, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 7, dumped 45, flat 2, open 3 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 31, ran 5, dumped 19, flat 3, open 4 (saving losses: keep it)
+- flow below pace: blocked 31, ran 5, dumped 20, flat 3, open 3 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 25, ran 4, dumped 18, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 4, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -152,9 +152,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AgM8fMcxRcUoJ2qrRJrhfG7jzX841YbmnQmbjkx7pump`
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
-- dev share over 1%: blocked 9, ran 1, dumped 6, flat 1, open 1 (saving losses: keep it)
-  - ran: PEARL up to 1.51x  
-    CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
+- thin 5m volume: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+  - ran: BOX up to 1.74x  
+    CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
 
 ## Daily review (2026-12-15, claude-opus-5-5)
 No bucket has a positive edge after costs. All 212 settled coins average -8.0% net on the simple plan, and the best bucket, MIGRATED (n=140), is still -6.7%. Before costs everything sits around zero: about +1.2% overall and +2.4% for MIGRATED. The estimated ~9.2% round trip on a $10 buy wipes that out. Per-coin outcomes swing about ±30%, so the standard error is roughly 2–2.5 points at n=140–212 and about 5 points at n=35. That makes "negative after costs" a fairly safe call for MIGRATED and for the sample overall. It doesn't prove that no edge exists anywhere, especially since duplicate coins shrink the real sample. The second question can't be answered: the routine model made zero would-buys, so there's nothing to compare against the coins it passed on. The coins it researched and passed on did no better on net than checklist failures (-7.2% vs -8.5%, which is noise). They did hit 2x far more often (23.3% vs 10.1%).
@@ -197,11 +197,11 @@ Trencher: The movers are all under 2h old and fall into three lanes: animal/pet 
 ## Moving most in its scans, last 30 min (1h volume)
 - PARTY: $445,508 1h vol, $109,073 mcap, +372% 1h  
   CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-- ∅: $395,291 1h vol, $48,073 mcap, -65% 1h  
-  CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
 - MIM: $237,290 1h vol, $79,659 mcap, +46% 1h  
   CA `GUBEregBj5VpqCqHNrKXVzRTm1yXnzudwwBbioiZpump`
 - BitBalls: $210,872 1h vol, $378,138 mcap, +44% 1h  
   CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
 - CIA: $177,582 1h vol, $153,882 mcap, +50% 1h  
   CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
+- FAIR: $122,181 1h vol, $24,085 mcap, +7% 1h  
+  CA `Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair`
