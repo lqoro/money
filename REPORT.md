@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T03:10:12Z (paper trading, never real money)
+Updated 2026-12-16T03:25:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 225 routine calls and 0 plan-limit hits in 48h
-- Watch log: 82 coins being followed, 3299 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 81 coins being followed, 3302 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-16T03:10:12Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:09Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 03:25Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:13Z ant (FINAL_STRETCH, $16,296 mcap, $53,913 5m vol): PASS at conviction 2, PASS: 4-minute-old pump.fun curve with a "self-improving AI trader" site on a 2-hour-old domain, no GitHub, and the name is not on the radar. Blocker: LARP / dead story (V1, V6).  
+  CA `7FQwKAKopnP7J5jSwMc44un4yrmKnsSmeGdh4t9GH1nj`
+- 03:10Z GIVEMAS (DIP, $70,989 mcap, $3,027 5m vol): PASS at conviction 2, PASS — DIP with no printed higher low: price is sitting on its hourly low ($7.06e-5 low vs $7.10e-5 now), 5m volume is $3k against a $10k bar, and the theme runs at 0.96x its hourly pace under the 1x bottom-buy gate. 22 tickers share the name. Crowded copycat field (V1, V13).  
+  CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
 - 03:00Z Matrioshka (FINAL_STRETCH, $13,434 mcap, $4,284 5m vol): PASS at conviction 2, PASS: chasing spike, theme pace 0.27x, no catalyst. A 13k-mcap copy of a brain token with a 66% candle and $4k of 5m flow is a bag waiting to be sold into (V1, V6, V13).  
   CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
 - 02:52Z Jesus (MIGRATED, $273,465 mcap, $2,208 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 47.0% of supply (>20%) (V17)  
@@ -92,10 +96,6 @@ Updated 2026-12-16T03:10:12Z (paper trading, never real money)
   CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
 - 02:25Z GIVEMAS (DIP, $88,490 mcap, $3,408 5m vol): PASS at conviction 2, PASS — GIVEMAS is a 0.1-day-old frog gift page with no catalyst, no CA calls, 22 same-ticker copies and 0.8x theme pace. A bottom buy with nothing under it. Blocker: no catalyst. (V1, V13)  
   CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
-- 02:18Z Flood (FINAL_STRETCH, $15,233 mcap, $7,635 5m vol): PASS at conviction 3, PASS: FloodPad is a $15k pump.fun coin that spiked 10x in the last hour on $7.6k of 5m volume, its flood theme is running at 0.25x pace, and no catalyst. Blocker "chasing spike" plus "flow below pace". (V1, V6)  
-  CA `HT3AsG95kZWbAF9hycXJVN7qF8MBhQ8xhFWPZne6pump`
-- 02:08Z FAIR (DIP, $30,936 mcap, $3,658 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
-  CA `Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 29, ran 4, dumped 21, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 30, ran 4, dumped 21, flat 3, open 2 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
   - ran: BEIGHTS up to 1.55x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- RugCheck danger: blocked 21, ran 4, dumped 13, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 4, dumped 12, flat 1, open 3 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -152,9 +152,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - other: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
-- dev share over 1%: blocked 9, ran 1, dumped 7, flat 1, open 0 (saving losses: keep it)
-  - ran: PEARL up to 1.51x  
-    CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
+- thin 5m volume: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
+  - ran: BOX up to 1.74x  
+    CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
 
 ## Daily review (2026-12-15, claude-opus-5-5)
 No bucket has a positive edge after costs. All 212 settled coins average -8.0% net on the simple plan, and the best bucket, MIGRATED (n=140), is still -6.7%. Before costs everything sits around zero: about +1.2% overall and +2.4% for MIGRATED. The estimated ~9.2% round trip on a $10 buy wipes that out. Per-coin outcomes swing about ±30%, so the standard error is roughly 2–2.5 points at n=140–212 and about 5 points at n=35. That makes "negative after costs" a fairly safe call for MIGRATED and for the sample overall. It doesn't prove that no edge exists anywhere, especially since duplicate coins shrink the real sample. The second question can't be answered: the routine model made zero would-buys, so there's nothing to compare against the coins it passed on. The coins it researched and passed on did no better on net than checklist failures (-7.2% vs -8.5%, which is noise). They did hit 2x far more often (23.3% vs 10.1%).
@@ -195,13 +195,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta right now is person names and playful self-named coins, with a "-mas" cluster that looks like a Christmas riff (Zach, Albert, Freefall, wifmas, Givemas). Most of the hour's volume is in pumpswap tokens 0.1 to 3.7h old, and fresh pumpfun launches (Flood, Bella, PRINTED) are pumping on thin 5-minute volume. Rising: Freefall (+1216% 1h, $53.8k 5m, 60% buys) is the only mover clearing the $10k 5m floor with real buyers, and Zach ($11.3k 5m, 61% buys, -27% 1h) is a pullback candidate; Flood and Bella are rising but under the floor. Fading: MIM (2% buys), skydive, CALLOTO, OMNI, FAIR, wifmas and DSMC. The crawler's numbers for OMNI, ANIMAKER and CALLOTO don't match the scan (OMNI shows $402 5m, CALLOTO $0, ANIMAKER isn't in the scan), so I'm ignoring them. Setups to research: Freefall on a pullback that holds with buys back above 50%, and Zach if its 5m volume stays above $10k. Holder, dev and bundle checks haven't run on either, so neither is a buy yet, and the trenches are loud, not quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Freefall: $417,116 1h vol, $188,018 mcap, +238% 1h  
-  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
-- Zach: $81,846 1h vol, $128,588 mcap, -17% 1h  
-  CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
+- MIMI: $289,590 1h vol, $16,743 mcap, -25% 1h  
+  CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
+- ant: $53,913 1h vol, $16,296 mcap, +93% 1h  
+  CA `7FQwKAKopnP7J5jSwMc44un4yrmKnsSmeGdh4t9GH1nj`
 - Matrioshka: $52,049 1h vol, $13,434 mcap, +588% 1h  
   CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
-- Flood: $41,375 1h vol, $7,696 mcap, +4% 1h  
-  CA `HT3AsG95kZWbAF9hycXJVN7qF8MBhQ8xhFWPZne6pump`
-- Bella: $41,213 1h vol, $37,157 mcap, +63% 1h  
-  CA `BxhRFAin3NykXQ8PmWsktSnLqBYo4TUKosg7byLspump`
+- ELF: $39,143 1h vol, $1,855 mcap, +9% 1h  
+  CA `J15AAMwZY1vaKtxUsjug8Tgxw9ksWeAYQV5J84tepump`
+- GIVEMAS: $37,818 1h vol, $70,802 mcap, -40% 1h  
+  CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
