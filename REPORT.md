@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T03:55:52Z (paper trading, never real money)
+Updated 2026-12-16T04:10:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 224 routine calls and 0 plan-limit hits in 48h
-- Watch log: 80 coins being followed, 3307 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 223 routine calls and 0 plan-limit hits in 48h
+- Watch log: 79 coins being followed, 3311 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-16T03:55:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:55Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 04:10Z: 9 coins, 8 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 04:10Z Jesus (MIGRATED, $294,416 mcap, $3,494 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 47.1% of supply (>20%) (V17)  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 04:02Z NEURALINK (MIGRATED, $249,365 mcap, $181,925 5m vol): REJECT, Dev holds 15.7% (>1%) (V13, V17)  
+  CA `GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump`
+- 03:58Z ORDERS (no setup, $9,993 mcap, $24,706 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
 - 03:39Z MIMI (MIGRATED, $133,535 mcap, $67,217 5m vol): PASS at conviction 3, PASS. MIMI is a 7-minute-old copy with 23 same-ticker clones, and it's 7% off a peak it hit minutes ago. Chasing a spike in a crowded field (V1, V3, V6).  
   CA `AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump`
 - 03:36Z Freefall (MIGRATED, $153,459 mcap, $24,892 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 44.1% of supply (>20%) (V17)  
@@ -90,12 +96,6 @@ Updated 2026-12-16T03:55:52Z (paper trading, never real money)
   CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
 - 03:00Z Matrioshka (FINAL_STRETCH, $13,434 mcap, $4,284 5m vol): PASS at conviction 2, PASS: chasing spike, theme pace 0.27x, no catalyst. A 13k-mcap copy of a brain token with a 66% candle and $4k of 5m flow is a bag waiting to be sold into (V1, V6, V13).  
   CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
-- 02:52Z Jesus (MIGRATED, $273,465 mcap, $2,208 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 47.0% of supply (>20%) (V17)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- 02:51Z Freefall (MIGRATED, $187,690 mcap, $18,422 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 42.3% of supply (>20%) (V17)  
-  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
-- 02:47Z Bella (MIGRATED, $37,303 mcap, $5,938 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
-  CA `BxhRFAin3NykXQ8PmWsktSnLqBYo4TUKosg7byLspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- RugCheck danger: blocked 20, ran 4, dumped 12, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 4, dumped 12, flat 2, open 2 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -151,12 +151,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
   - ran: ∅ up to 1.53x  
     CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
-- other: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
+- other: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
-- thin 5m volume: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
-  - ran: BOX up to 1.74x  
-    CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
+  - ran: ORDERS up to 2.03x  
+    CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
+- dev share over 1%: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
+  - ran: PEARL up to 1.51x  
+    CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
 
 ## Daily review (2026-12-15, claude-opus-5-5)
 No bucket has a positive edge after costs. All 212 settled coins average -8.0% net on the simple plan, and the best bucket, MIGRATED (n=140), is still -6.7%. Before costs everything sits around zero: about +1.2% overall and +2.4% for MIGRATED. The estimated ~9.2% round trip on a $10 buy wipes that out. Per-coin outcomes swing about ±30%, so the standard error is roughly 2–2.5 points at n=140–212 and about 5 points at n=35. That makes "negative after costs" a fairly safe call for MIGRATED and for the sample overall. It doesn't prove that no edge exists anywhere, especially since duplicate coins shrink the real sample. The second question can't be answered: the routine model made zero would-buys, so there's nothing to compare against the coins it passed on. The coins it researched and passed on did no better on net than checklist failures (-7.2% vs -8.5%, which is noise). They did hit 2x far more often (23.3% vs 10.1%).
@@ -197,13 +199,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta is loud but thin, not quiet: volume is concentrated, and only ant-01 clears the $10k 5m floor ($53.9k, 61% buys, +93% 1h, 16k mcap, 0.1h old). Three themes show in scan_movers: fresh pump.fun absurd-concept launches with buy-heavy flow (ant-01, Matrioshka Brain at $4.3k 5m, 65% buys, +588% 1h), a Christmas "-mas" cluster that is fading late in the season (Givemas -40% 1h, Santa's Helpers at $4 5m with 0% buys, Happy New Year 2027 at 20% buys), and dead copy-jokes with zero 5m volume (MIM, DSMC, PRINTED). Freefall and Zach from the crawler summary are not in scan_movers, so I'm not counting them, and the crawler's own numbers have already been wrong once. Setups to research, not buys: ant-01 only if holder, dev and bundle checks come back clean and 5m volume holds above $10k, with a stop where buys fall back under 50%; Matrioshka Brain only if its 5m clears $10k with buyers holding; Givemas only if it holds its recent low with buys back above 50%, otherwise pass (V1, V5, V6).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MIMI: $244,174 1h vol, $133,535 mcap, +141% 1h  
-  CA `AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump`
-- Freefall: $210,588 1h vol, $157,023 mcap, +5% 1h  
-  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
-- Matrioshka: $102,374 1h vol, $7,987 mcap, -72% 1h  
+- NEURALINK: $325,188 1h vol, $284,274 mcap, +268% 1h  
+  CA `GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump`
+- POPCAT: $76,689 1h vol, $9,974 mcap, +90% 1h  
+  CA `GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump`
+- Matrioshka: $71,375 1h vol, $8,266 mcap, -77% 1h  
   CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
-- MIMI: $91,579 1h vol, $23,807 mcap, -57% 1h  
+- MIMI: $60,648 1h vol, $23,288 mcap, +23% 1h  
   CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
-- Zach: $71,445 1h vol, $143,683 mcap, -9% 1h  
-  CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
+- ORDERS: $36,848 1h vol, $12,458 mcap, +663% 1h  
+  CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
