@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T06:57:34Z (paper trading, never real money)
+Updated 2026-12-16T07:12:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 225 routine calls and 0 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 3351 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 63 coins being followed, 3355 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-16T06:57:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:57Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 07:11Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:00Z CBUCKS (MIGRATED, $2,208,504 mcap, $13,109 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 06:59Z wifmas (DIP, $181,283 mcap, $20,206 5m vol): REJECT, Top 10 hold 30.1% ex-pool (>25%) (V13)  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 06:35Z Achi (MIGRATED, $236,060 mcap, $28,152 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 32.6% of supply (>20%) (V17)  
   CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
 - 06:34Z SONNY (MIGRATED, $74,865 mcap, $15,614 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,14 +96,10 @@ Updated 2026-12-16T06:57:34Z (paper trading, never real money)
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 05:49Z Achi (DIP, $131,050 mcap, $36,180 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 30.9% of supply (>20%) (V17)  
   CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- 05:46Z BitBalls (MIGRATED, $1,961,203 mcap, $4,320 5m vol): PASS at conviction 2, PASS — 5m flow at 0.25x its hourly pace, sellers 59%, and the team's own site says "CONTRACT TBA" with a 1.5-day-old domain. A ball with no story behind it. Blocker: flow below pace. (V1, V6)  
-  CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
-- 05:45Z UNCLEMILO (MIGRATED, $467,289 mcap, $5,256 5m vol): PASS at conviction 4, PASS — UNCLEMILO is sitting 0.4% under its peak after a +37% hour, with no printed higher low and 4 same-ticker copies. Clean holders, but this is chasing (V1, V6).  
-  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 6, dumped 47, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 6, dumped 47, flat 2, open 2 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -125,13 +125,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- RugCheck danger: blocked 21, ran 5, dumped 14, flat 2, open 0 (saving losses: keep it)
-  - ran: BCAT up to 1.54x  
-    CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
-  - ran: SPCX6900 up to 1.6x  
-    CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
+- RugCheck danger: blocked 19, ran 3, dumped 14, flat 2, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
+  - ran: ISO up to 1.66x  
+    CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
+  - ran: SONNY up to 2.58x  
+    CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
 - falling knife (code): blocked 16, ran 2, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
@@ -197,13 +197,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Not quiet. Five coins on scan_movers clear $5k 5m, and three clear the $10k floor: SONNY ($16.7k), POPCAT ($13.5k), COMPOUND ($11.2k). Two themes are rising. Cat and animal names are the strongest flow: SONNY (Cybercat) is +244% in 1h at $78.7k mcap with 52% buys, and POPCAT is 54% buys but -57% in 1h and reuses a famous coin's name, so check for a vamp first. AI-agent names are next: AVA (Ava AGI) is +881% in 1h at $18.7k mcap with 63% buys, and 2AGENTS is +276% at $67k mcap but only $6.2k 5m, under the floor. Holiday -mas coins are fading (2027 has $141 5m despite 92% buys), and joke names with no animal or AI hook are dead on flow (BitBalls -99.9%, Glance -80%, BQC zero buys). Setups to research, not buys: SONNY (a chase after +244%; invalidation if 5m buys drop under 50%), COMPOUND (72% buys at $8k mcap, a pre-bond candidate to check), and AVA (run Similar Tokens before anything, since most of the move is in the last hour). I ignored the crawler's Achi, 2AGENTS, MIMI and NEURALINK figures because they don't match scan_movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Achi: $264,574 1h vol, $236,060 mcap, +10% 1h  
-  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- 2AGENTS: $67,214 1h vol, $25,965 mcap, -55% 1h  
-  CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
-- UNCLEMILO: $63,247 1h vol, $467,243 mcap, +14% 1h  
-  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- BitBalls: $61,782 1h vol, $1,485 mcap, -100% 1h  
-  CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
-- POPCAT: $51,004 1h vol, $3,449 mcap, -83% 1h  
+- POPCAT: $51,992 1h vol, $2,865 mcap, -86% 1h  
   CA `GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump`
+- 2AGENTS: $46,890 1h vol, $28,305 mcap, -66% 1h  
+  CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
+- AVA: $35,589 1h vol, $12,868 mcap, -43% 1h  
+  CA `BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump`
+- wifmas: $35,107 1h vol, $167,933 mcap, +29% 1h  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
+- COLOSSUS: $34,064 1h vol, $1,557 mcap, -93% 1h  
+  CA `AQHkCgCjh9A92WNLTC94GGP4K7pEQtFPbTY1hoeQpump`
