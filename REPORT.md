@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T07:58:05Z (paper trading, never real money)
+Updated 2026-12-16T08:13:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 222 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3366 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 54 coins being followed, 3372 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-16T07:58:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:57Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 08:12Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 08:12Z nobody (DIP, $45,570 mcap, $10,798 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
+  CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
+- 08:06Z SONNY (DIP, $136,465 mcap, $8,753 5m vol): REJECT, LP only 55% burned/locked (V2, V3, V6)  
+  CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
+- 08:02Z UNCLEMILO (MIGRATED, $402,800 mcap, $4,578 5m vol): PASS at conviction 4, PASS: target too close. First resistance is 1.22x away, and 5m flow is under pace at $4.6k. This is a meme with no radar story behind it. (V1, V6)  
+  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
+- 08:00Z UP (FINAL_STRETCH, $13,906 mcap, $4,230 5m vol): PASS at conviction 3, PASS. 15-minute-old pump.fun launch with $4.2k 5m flow, under the $10k line, top 10 at 24.9% against a 25% hard line, and no meta behind it. Blocker: "too new" plus "no narrative" (V1, V6, V13).  
+  CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
 - 07:26Z nobody (FINAL_STRETCH, $17,360 mcap, $44,570 5m vol): PASS at conviction 2, PASS — 3.5 minutes old, up 107% on a 12x volume spike, and sellers outnumber buyers 700 to 672. Blockers: too new, chasing spike, flow below pace, no higher low. Lottery ticket with a LARP story (V1, V6).  
   CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
 - 07:21Z Achi (MIGRATED, $338,148 mcap, $39,506 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 33.0% of supply (>20%) (V17)  
@@ -88,46 +96,36 @@ Updated 2026-12-16T07:58:05Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 06:59Z wifmas (DIP, $181,283 mcap, $20,206 5m vol): REJECT, Top 10 hold 30.1% ex-pool (>25%) (V13)  
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- 06:35Z Achi (MIGRATED, $236,060 mcap, $28,152 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 32.6% of supply (>20%) (V17)  
-  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- 06:34Z SONNY (MIGRATED, $74,865 mcap, $15,614 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
-- 06:31Z UNCLEMILO (MIGRATED, $463,199 mcap, $3,750 5m vol): PASS at conviction 3, PASS: MIGRATED pullback with 5m flow at 0.71x pace and $3.75k 5m, under the $10k floor. One joke post, four tickers in the field. (V1, V6, V13)  
-  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- 06:26Z AVA (FINAL_STRETCH, $18,697 mcap, $6,073 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 5, dumped 46, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 5, dumped 46, flat 3, open 2 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
-- flow below pace: blocked 30, ran 5, dumped 21, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 29, ran 5, dumped 21, flat 2, open 1 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
   - ran: BEIGHTS up to 1.55x  
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- near the high / chasing: blocked 26, ran 6, dumped 17, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 6, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- too new / sniping: blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 2, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-  - ran: nobody up to 2.75x  
-    CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
-- RugCheck danger: blocked 18, ran 2, dumped 14, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 19, ran 2, dumped 14, flat 2, open 1 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -137,11 +135,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- falling knife / no higher low: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
-  - ran: SATOSHI up to 1.5x  
-    CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
-  - ran: FINU up to 1.57x  
-    CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
 - bundles over the line: blocked 13, ran 4, dumped 7, flat 1, open 1 (mixed)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
@@ -149,7 +142,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
   - ran: ∅ up to 1.53x  
     CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
-- other: blocked 12, ran 2, dumped 10, flat 0, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
+  - ran: SATOSHI up to 1.5x  
+    CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
+  - ran: FINU up to 1.57x  
+    CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
+- other: blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
@@ -197,13 +195,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Not quiet, but the flow is thin and mostly fresh. Cat/animal names are the one theme rising on scan_movers: SONNY (Cybercat) is +517% in 1h at $172k mcap with $11.2k 5m and 63% buys, and DI (Doomsday Inu) has 75% buys on only $1.8k 5m. Fresh pump.fun launches are pulling volume without much conviction: "nobody inc." is 6 minutes old with $44.6k 5m at 49% buys, which reads like bot churn until bundle checks say otherwise, and CG is 0h old at $10.4k with 64% buys. AI-agent names are fading (AVA -21% in 1h at $2.2k 5m, 2AGENTS at $770 5m), and reused famous names like POPCAT are dead (-66% in 1h, $33 on 5m, a vamp-looking copy on a tiny sample). Setups to research, not buy: SONNY is a chase after +517%, so only with an invalidation if the 5m buy ratio drops under 50%; Achi ($41k 5m, 54% buys, $348k mcap, +158% in 1h) has the cleanest organic-looking flow and fits the MIGRATED lane, pending holder and bundle checks. The crawler's SONNY figures didn't match scan_movers, and COMPOUND isn't in the scan at all, so I'm dropping it.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GAMEJAM: $83,389 1h vol, $3,722 mcap, -12% 1h  
-  CA `3QQ9sshntpLryRbSurdFcykUKfwBiMGBHTLmRMeppump`
-- tora: $66,822 1h vol, $8,871 mcap, +459% 1h  
+- nobody: $273,862 1h vol, $44,429 mcap, +91% 1h  
+  CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
+- SONNY: $153,049 1h vol, $136,482 mcap, -20% 1h  
+  CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
+- tora: $70,440 1h vol, $7,032 mcap, +343% 1h  
   CA `yVbdSW4RGcqMvVrfjuLTXozjGZq6rrRerWLUcKNpump`
-- YAPP: $55,124 1h vol, $8,749 mcap, -60% 1h  
-  CA `8c8XRT9TUyLZyhRPs7gC5vo7zaHPUQfPBhvxpAYypump`
-- wifmas: $37,355 1h vol, $136,720 mcap, -17% 1h  
-  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- IPAD: $18,639 1h vol, $1,570 mcap, -63% 1h  
-  CA `DRDXMPP5aufbPqXPwzj2ksRSB3FbQFYRj4RQ3ZUopump`
+- UNCLEMILO: $58,928 1h vol, $400,637 mcap, -7% 1h  
+  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
+- GAMEJAM: $53,202 1h vol, $2,644 mcap, -57% 1h  
+  CA `3QQ9sshntpLryRbSurdFcykUKfwBiMGBHTLmRMeppump`
