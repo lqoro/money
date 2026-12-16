@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T14:47:26Z (paper trading, never real money)
+Updated 2026-12-16T15:02:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 28 coins being followed, 3427 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 25 coins being followed, 3431 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T14:47:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:46Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 15:02Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:58Z wifmas (MIGRATED, $98,593 mcap, $1,341 5m vol): REJECT, 5m volume $1,341 is dead (<$2,000) (V1)  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 14:44Z TETSUO (MIGRATED, $196,098 mcap, $2,340 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
   CA `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump`
 - 14:42Z TITS (MIGRATED, $38,129 mcap, $6,963 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -94,12 +96,10 @@ Updated 2026-12-16T14:47:26Z (paper trading, never real money)
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 13:06Z DEGO (DIP, $1,665,402 mcap, $3,306 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
   CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- 12:52Z TETSUO (MIGRATED, $103,240 mcap, $7,359 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
-  CA `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 44, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 6, dumped 42, flat 2, open 1 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
@@ -130,11 +130,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- falling knife (code): blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 3, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - other: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
@@ -152,9 +154,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
   - ran: Achi up to 1.53x  
     CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- thin 5m volume: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 12, ran 2, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 
 ## Daily review (2026-12-16, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% net on the simple plan. Estimated round-trip cost averaged 9.3%, so the pre-cost result was about -0.7%. In other words, there is no edge even before fees, and costs only make it worse. Every setup was negative: MIGRATED -9.3% (n=145), DIP -9.3% (n=22), FINAL_STRETCH -13.6% (n=31). Roughly, the overall mean has a 95% interval of about -14% to -6%, so I'm fairly confident the population as a whole loses. The subsets of 22–31 are too small to read anything into, and duplicate contract addresses mean the real sample is smaller than it looks. The routine model made zero would-buys in 24h (214 brain calls in 48h), so we can't compare its picks with anything. The 66 coins it researched and passed on did the same as the 132 that failed the checklist: 25.8% vs 26.5% ran, -10.6% vs -9.7% net. Right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -197,11 +201,11 @@ The trenches are quiet, and the movers say so: the best 5-minute volume is TITS 
 ## Moving most in its scans, last 30 min (1h volume)
 - TITS: $219,893 1h vol, $38,129 mcap, +68% 1h  
   CA `BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump`
-- FREEDOM: $25,404 1h vol, $41,472 mcap, +69% 1h  
-  CA `9iwBzNxnJ242dvFH9s9DjxLN27ar7kTEUCn6ow2s5DUv`
+- wifmas: $50,226 1h vol, $87,549 mcap, -42% 1h  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - TWOPUMPS: $21,305 1h vol, $3,367 mcap, -19% 1h  
   CA `CFZbTs6RZdd3Kueba11Y2Fm1xrXDyYpGpgs4Ku15pump`
+- VOMO: $20,666 1h vol, $13,152 mcap, +69% 1h  
+  CA `7smqRxkFoLKjUbPqDe4Qvf5cYVJQkG9d5nJRhc6vomo`
 - LEVIATHAN: $19,080 1h vol, $1,641 mcap, -52% 1h  
   CA `3J3L5jvaFSk4jtnzsHCHxYhH58qst9Ekzft3AbuBpump`
-- VOMO: $18,796 1h vol, $12,310 mcap, +111% 1h  
-  CA `7smqRxkFoLKjUbPqDe4Qvf5cYVJQkG9d5nJRhc6vomo`
