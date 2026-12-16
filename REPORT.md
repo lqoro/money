@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T05:41:42Z (paper trading, never real money)
+Updated 2026-12-16T05:56:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 224 routine calls and 0 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 3331 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 225 routine calls and 0 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 3337 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-16T05:41:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:41Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 05:56Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:51Z Jesus (MIGRATED, $298,363 mcap, $2,116 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 47.1% of supply (>20%) (V17)  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 05:49Z Achi (DIP, $131,050 mcap, $36,180 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 30.9% of supply (>20%) (V17)  
+  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+- 05:46Z BitBalls (MIGRATED, $1,961,203 mcap, $4,320 5m vol): PASS at conviction 2, PASS — 5m flow at 0.25x its hourly pace, sellers 59%, and the team's own site says "CONTRACT TBA" with a 1.5-day-old domain. A ball with no story behind it. Blocker: flow below pace. (V1, V6)  
+  CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
+- 05:45Z UNCLEMILO (MIGRATED, $467,289 mcap, $5,256 5m vol): PASS at conviction 4, PASS — UNCLEMILO is sitting 0.4% under its peak after a +37% hour, with no printed higher low and 4 same-ticker copies. Clean holders, but this is chasing (V1, V6).  
+  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
 - 05:37Z Glance (FINAL_STRETCH, $15,383 mcap, $2,759 5m vol): PASS at conviction 2, PASS: flow below pace (0.74x hourly, $2.7k 5m), theme dead at 0.07x, no catalyst, 2.7% off a spike high. Video-chat clone on a 5-hour-old domain (V1, V6, V13).  
   CA `HRiBcsSqM8TZZmjGNHmHHHKBYYzEvth7JPyUAECqpump`
 - 05:21Z 2AGENTS (MIGRATED, $51,677 mcap, $22,407 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
@@ -88,14 +96,6 @@ Updated 2026-12-16T05:41:42Z (paper trading, never real money)
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 05:03Z Achi (MIGRATED, $169,219 mcap, $36,367 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 25.9% of supply (>20%) (V17)  
   CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- 05:00Z UNCLEMILO (MIGRATED, $355,445 mcap, $5,143 5m vol): PASS at conviction 3, PASS: chasing. UNCLEMILO is 6.9% off its $381k high, and that high is only 1.07x away. Target too close. Not a probe, not a buy. (V1, V6)  
-  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- 04:59Z BitBalls (MIGRATED, $2,057,442 mcap, $78,996 5m vol): PASS at conviction 3, PASS: big cap, no room. First resistance is 1.39x away, the 5m tape is net selling (42% buys), and the copy-meme story isn't on the radar. (V1, V6)  
-  CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
-- 04:52Z MOTION (FINAL_STRETCH, $11,463 mcap, $3,833 5m vol): PASS at conviction 3, PASS — chasing spike: +504% in 1h and +55% on the last 5m candle, at a $11k mcap, in a 17-copy "motion" field with $3.8k 5m volume. Blocker: "chasing spike" (V1, V6).  
-  CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
-- 04:49Z NEURALINK (MIGRATED, $249,210 mcap, $4,908 5m vol): PASS at conviction 2, PASS — vamp field, the contract isn't on its own website, 5m flow at 0.12x theme pace, no catalyst. Blocker: bottom-buy rule and "too new" (V1, V3, V6).  
-  CA `GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 29, ran 5, dumped 20, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 30, ran 5, dumped 21, flat 3, open 1 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
   - ran: BEIGHTS up to 1.55x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- bundles over the line: blocked 13, ran 3, dumped 7, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 3, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: VADER up to 1.58x  
@@ -197,13 +197,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Not quiet, but thin. Only Achi ($38.4k 5m, 63% buys, $172k mcap, 1.5h old) and 2AGENTS ($22.6k 5m, 50% buys, $55k mcap, 0.7h old) clear the $10k 5m floor; the rest of the movers are under $4k. The themes across several coins are AI/social-agent names (2AGENTS, and Onchain Social/YAPP at +382% 1h but only $1.3k 5m), copycat splits (two MIMI CAs: one at $45.7k with $2.7k 5m, one at $1.1k with zero 5m volume, plus Comeback at -33%), and holiday/-mas coins, which are fading (2027 at 0% buys, wifmas at $328 5m with 29% buys). Joke and animal hooks are mostly dead on flow: ant-01, orders, Flood and SPLINE sit under $400 5m, and Jesus has 86% buys but only $4.1k 5m at 288h old. Setups to research, not buys: Achi, which already ran +357% in an hour, so entry is a chase unless it holds (invalidation if 5m buys drop under 50%); and 2AGENTS, which needs a Similar Tokens check for the original plus holder, dev and bundle checks before anything (V1, V5, V6). The crawler's NEURALINK, MIMI $70.8k and Achi $10.4k figures don't match scan_movers, so I'm ignoring them; the Trump and Doge headlines are loud but absent from the flow.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 2AGENTS: $107,940 1h vol, $55,159 mcap, +138% 1h  
-  CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
-- COMEBACK: $76,997 1h vol, $3,942 mcap, -24% 1h  
-  CA `FDyjYFZbxHnLsxqfF18y8GAi1NXYVnCm64uSThHFpump`
-- YAPP: $74,391 1h vol, $7,946 mcap, +382% 1h  
-  CA `8c8XRT9TUyLZyhRPs7gC5vo7zaHPUQfPBhvxpAYypump`
-- NEURALINK: $72,424 1h vol, $1,168 mcap, -100% 1h  
-  CA `GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump`
+- Achi: $371,548 1h vol, $132,955 mcap, +23% 1h  
+  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+- BitBalls: $204,906 1h vol, $1,945,076 mcap, -1% 1h  
+  CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
+- UNCLEMILO: $65,278 1h vol, $456,274 mcap, +34% 1h  
+  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
 - Glance: $44,661 1h vol, $15,383 mcap, +762% 1h  
   CA `HRiBcsSqM8TZZmjGNHmHHHKBYYzEvth7JPyUAECqpump`
+- YAPP: $43,427 1h vol, $10,618 mcap, -33% 1h  
+  CA `8c8XRT9TUyLZyhRPs7gC5vo7zaHPUQfPBhvxpAYypump`
