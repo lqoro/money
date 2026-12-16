@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T09:43:53Z (paper trading, never real money)
+Updated 2026-12-16T09:58:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 217 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3387 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 215 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3387 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T09:43:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:42Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 09:58Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:43Z wifmas (MIGRATED, $114,341 mcap, $6,243 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 09:39Z Calla (MIGRATED, $38,448 mcap, $29,207 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump`
 - 09:37Z SONNY (MIGRATED, $85,853 mcap, $3,031 5m vol): REJECT, LP only 55% burned/locked (V2, V3, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-16T09:43:53Z (paper trading, never real money)
   CA `FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump`
 - 08:12Z nobody (DIP, $45,570 mcap, $10,798 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
   CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
-- 08:06Z SONNY (DIP, $136,465 mcap, $8,753 5m vol): REJECT, LP only 55% burned/locked (V2, V3, V6)  
-  CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 6, dumped 46, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 45, flat 1, open 2 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- RugCheck danger: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 2, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -197,11 +197,11 @@ Meta: the trenches are trading fresh pump.fun launches under about 2 hours old, 
 ## Moving most in its scans, last 30 min (1h volume)
 - Calla: $453,688 1h vol, $37,265 mcap, +62% 1h  
   CA `2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump`
-- Calla: $71,347 1h vol, $4,136 mcap, -82% 1h  
-  CA `13rkgSU3DYpPiabS7nMi9tWvkL2n744KXDdEtmfHpump`
 - SONNY: $51,087 1h vol, $87,028 mcap, -32% 1h  
   CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
-- UNCLEMILO: $34,419 1h vol, $393,082 mcap, -6% 1h  
+- dumsday: $48,174 1h vol, $26,801 mcap, +19% 1h  
+  CA `4NSMiRhE314iDC3oZ621AP5Rf1UoqzRtLKJg1ANXpump`
+- Calla: $46,499 1h vol, $2,428 mcap, -84% 1h  
+  CA `13rkgSU3DYpPiabS7nMi9tWvkL2n744KXDdEtmfHpump`
+- UNCLEMILO: $24,264 1h vol, $455,700 mcap, +17% 1h  
   CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- CALLA: $28,667 1h vol, $13,027 mcap, +576% 1h  
-  CA `HkTkGWuLXE8wk8FEaiizR9RH8iZWS9794azTQF87pump`
