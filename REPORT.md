@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T03:25:28Z (paper trading, never real money)
+Updated 2026-12-16T03:40:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 225 routine calls and 0 plan-limit hits in 48h
-- Watch log: 81 coins being followed, 3302 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 226 routine calls and 0 plan-limit hits in 48h
+- Watch log: 81 coins being followed, 3306 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-16T03:25:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:25Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 03:40Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:39Z MIMI (MIGRATED, $133,535 mcap, $67,217 5m vol): PASS at conviction 3, PASS. MIMI is a 7-minute-old copy with 23 same-ticker clones, and it's 7% off a peak it hit minutes ago. Chasing a spike in a crowded field (V1, V3, V6).  
+  CA `AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump`
+- 03:36Z Freefall (MIGRATED, $153,459 mcap, $24,892 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 44.1% of supply (>20%) (V17)  
+  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
+- 03:33Z Achi (FINAL_STRETCH, $18,242 mcap, $33,728 5m vol): PASS at conviction 3, PASS: Achi is up 563% in 5 minutes, 12x its hourly pace, four minutes old, with no printed higher low and no catalyst. Chasing a spike in a same-ticker field (V1, V6).  
+  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+- 03:31Z Zach (DIP, $142,532 mcap, $5,477 5m vol): REJECT, LP only 77% burned/locked (V2, V3, V6)  
+  CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
 - 03:13Z ant (FINAL_STRETCH, $16,296 mcap, $53,913 5m vol): PASS at conviction 2, PASS: 4-minute-old pump.fun curve with a "self-improving AI trader" site on a 2-hour-old domain, no GitHub, and the name is not on the radar. Blocker: LARP / dead story (V1, V6).  
   CA `7FQwKAKopnP7J5jSwMc44un4yrmKnsSmeGdh4t9GH1nj`
 - 03:10Z GIVEMAS (DIP, $70,989 mcap, $3,027 5m vol): PASS at conviction 2, PASS — DIP with no printed higher low: price is sitting on its hourly low ($7.06e-5 low vs $7.10e-5 now), 5m volume is $3k against a $10k bar, and the theme runs at 0.96x its hourly pace under the 1x bottom-buy gate. 22 tickers share the name. Crowded copycat field (V1, V13).  
@@ -88,39 +96,31 @@ Updated 2026-12-16T03:25:28Z (paper trading, never real money)
   CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
 - 02:47Z Bella (MIGRATED, $37,303 mcap, $5,938 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
   CA `BxhRFAin3NykXQ8PmWsktSnLqBYo4TUKosg7byLspump`
-- 02:46Z Zach (DIP, $128,887 mcap, $5,116 5m vol): REJECT, LP only 77% burned/locked (V2, V3, V6)  
-  CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
-- 02:45Z wifmas (MIGRATED, $152,778 mcap, $2,894 5m vol): REJECT, Top 10 hold 29.3% ex-pool (>25%) (V13)  
-  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- 02:34Z MIMI (MIGRATED, $49,129 mcap, $30,939 5m vol): REJECT, Top 10 hold 34.9% ex-pool (>25%) (V13)  
-  CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
-- 02:25Z GIVEMAS (DIP, $88,490 mcap, $3,408 5m vol): PASS at conviction 2, PASS — GIVEMAS is a 0.1-day-old frog gift page with no catalyst, no CA calls, 22 same-ticker copies and 0.8x theme pace. A bottom buy with nothing under it. Blocker: no catalyst. (V1, V13)  
-  CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 6, dumped 48, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 6, dumped 48, flat 3, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 30, ran 4, dumped 21, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 30, ran 5, dumped 22, flat 3, open 0 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
   - ran: BEIGHTS up to 1.55x  
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- too new / sniping: blocked 27, ran 3, dumped 24, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 28, ran 4, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 24, ran 5, dumped 17, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 5, dumped 17, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -144,11 +144,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- bundles over the line: blocked 14, ran 2, dumped 8, flat 1, open 3 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 3, dumped 8, flat 1, open 2 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
+  - ran: ∅ up to 1.53x  
+    CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
 - other: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
@@ -192,16 +194,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now is person names and playful self-named coins, with a "-mas" cluster that looks like a Christmas riff (Zach, Albert, Freefall, wifmas, Givemas). Most of the hour's volume is in pumpswap tokens 0.1 to 3.7h old, and fresh pumpfun launches (Flood, Bella, PRINTED) are pumping on thin 5-minute volume. Rising: Freefall (+1216% 1h, $53.8k 5m, 60% buys) is the only mover clearing the $10k 5m floor with real buyers, and Zach ($11.3k 5m, 61% buys, -27% 1h) is a pullback candidate; Flood and Bella are rising but under the floor. Fading: MIM (2% buys), skydive, CALLOTO, OMNI, FAIR, wifmas and DSMC. The crawler's numbers for OMNI, ANIMAKER and CALLOTO don't match the scan (OMNI shows $402 5m, CALLOTO $0, ANIMAKER isn't in the scan), so I'm ignoring them. Setups to research: Freefall on a pullback that holds with buys back above 50%, and Zach if its 5m volume stays above $10k. Holder, dev and bundle checks haven't run on either, so neither is a buy yet, and the trenches are loud, not quiet.
+Meta is loud but thin, not quiet: volume is concentrated, and only ant-01 clears the $10k 5m floor ($53.9k, 61% buys, +93% 1h, 16k mcap, 0.1h old). Three themes show in scan_movers: fresh pump.fun absurd-concept launches with buy-heavy flow (ant-01, Matrioshka Brain at $4.3k 5m, 65% buys, +588% 1h), a Christmas "-mas" cluster that is fading late in the season (Givemas -40% 1h, Santa's Helpers at $4 5m with 0% buys, Happy New Year 2027 at 20% buys), and dead copy-jokes with zero 5m volume (MIM, DSMC, PRINTED). Freefall and Zach from the crawler summary are not in scan_movers, so I'm not counting them, and the crawler's own numbers have already been wrong once. Setups to research, not buys: ant-01 only if holder, dev and bundle checks come back clean and 5m volume holds above $10k, with a stop where buys fall back under 50%; Matrioshka Brain only if its 5m clears $10k with buyers holding; Givemas only if it holds its recent low with buys back above 50%, otherwise pass (V1, V5, V6).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MIMI: $289,590 1h vol, $16,743 mcap, -25% 1h  
+- MIMI: $244,174 1h vol, $133,535 mcap, +141% 1h  
+  CA `AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump`
+- Freefall: $210,588 1h vol, $157,023 mcap, +5% 1h  
+  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
+- MIMI: $178,875 1h vol, $21,427 mcap, -55% 1h  
   CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
-- ant: $53,913 1h vol, $16,296 mcap, +93% 1h  
-  CA `7FQwKAKopnP7J5jSwMc44un4yrmKnsSmeGdh4t9GH1nj`
-- Matrioshka: $52,049 1h vol, $13,434 mcap, +588% 1h  
-  CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
-- ELF: $39,143 1h vol, $1,855 mcap, +9% 1h  
-  CA `J15AAMwZY1vaKtxUsjug8Tgxw9ksWeAYQV5J84tepump`
-- GIVEMAS: $37,818 1h vol, $70,802 mcap, -40% 1h  
-  CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
+- Zach: $71,445 1h vol, $143,683 mcap, -9% 1h  
+  CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
+- Bella: $60,746 1h vol, $26,244 mcap, -0% 1h  
+  CA `BxhRFAin3NykXQ8PmWsktSnLqBYo4TUKosg7byLspump`
