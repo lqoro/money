@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T06:42:29Z (paper trading, never real money)
+Updated 2026-12-16T06:57:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 225 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3347 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 65 coins being followed, 3351 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-16T06:42:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:41Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 06:57Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:35Z Achi (MIGRATED, $236,060 mcap, $28,152 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 32.6% of supply (>20%) (V17)  
@@ -99,14 +99,14 @@ Updated 2026-12-16T06:42:29Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 6, dumped 47, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 6, dumped 47, flat 3, open 1 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 31, ran 5, dumped 22, flat 3, open 1 (saving losses: keep it)
+- flow below pace: blocked 30, ran 5, dumped 21, flat 3, open 1 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
   - ran: BEIGHTS up to 1.55x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- RugCheck danger: blocked 21, ran 4, dumped 14, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 5, dumped 14, flat 2, open 0 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -137,12 +137,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- falling knife / no higher low: blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- bundles over the line: blocked 13, ran 3, dumped 7, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 3, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: VADER up to 1.58x  
@@ -199,11 +199,11 @@ Not quiet. Five coins on scan_movers clear $5k 5m, and three clear the $10k floo
 ## Moving most in its scans, last 30 min (1h volume)
 - Achi: $264,574 1h vol, $236,060 mcap, +10% 1h  
   CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- BitBalls: $81,651 1h vol, $1,489 mcap, -100% 1h  
-  CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
+- 2AGENTS: $67,214 1h vol, $25,965 mcap, -55% 1h  
+  CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
 - UNCLEMILO: $63,247 1h vol, $467,243 mcap, +14% 1h  
   CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- AVA: $50,651 1h vol, $18,697 mcap, +881% 1h  
-  CA `BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump`
-- COMPOUND: $50,467 1h vol, $8,066 mcap, +132% 1h  
-  CA `4kavVHfrStK9LfpBUkrfJoyRuqWFU6H99jU9igkVpump`
+- BitBalls: $61,782 1h vol, $1,485 mcap, -100% 1h  
+  CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
+- POPCAT: $51,004 1h vol, $3,449 mcap, -83% 1h  
+  CA `GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump`
