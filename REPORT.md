@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T19:38:34Z (paper trading, never real money)
+Updated 2026-12-16T19:53:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 193 routine calls and 0 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 3448 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 197 routine calls and 0 plan-limit hits in 48h
+- Watch log: 40 coins being followed, 3450 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-16T19:38:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:38Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 19:52Z: 4 coins, 2 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 19:53Z LLM (FINAL_STRETCH, $11,734 mcap, $6,867 5m vol): PASS at conviction 2, PASS — chasing spike: 5m up 60% on $6.9k volume, six minutes old, in a seven-copy field. The AI-on-Solana site is 1.2 days old with no GitHub, so it's a probable LARP (V1, V3, V13).  
+  CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
+- 19:47Z BEANIE (MIGRATED, $93,824 mcap, $94,558 5m vol): PASS at conviction 3, PASS: chasing spike. BEANIE is up 34% on 5m at 7.1x its hourly pace, eight minutes old, with no printed higher low and 26 copies of the ticker. Come back if it pulls back and prints a higher low. (V1, V6, V13)  
+  CA `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+- 19:45Z deg (MIGRATED, $32,648 mcap, $6,162 5m vol): PASS at conviction 2, PASS: target too close (peak is only 1.25x away), 5m flow $6.2k under the $10k bar, and the site shows a different CA in a 16-copy "deg" field. Vamp risk, not a breakout. (V1, V6, V3)  
+  CA `R4cfTb4wPZukVYLCaRYt6LJhcDaMiUQuK1UbuXWpump`
+- 19:43Z RUNEFI (FINAL_STRETCH, $12,158 mcap, $2,093 5m vol): PASS at conviction 3, PASS: chasing spike. RUNEFI is up 647% in an hour off a $1.6e-6 low, 5m flow is $2.1k, and it's the original in a 14-copy field on a dead theme (0.36x pace). Blocker: chasing spike (V1, V6, V13).  
+  CA `DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump`
 - 19:31Z NOAH (DIP, $1,016,068 mcap, $23,981 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.18x the hour's pace, under 0.6x)  
   CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
 - 19:30Z SANTA (MIGRATED, $223,950 mcap, $2,343 5m vol): REJECT, Dev holds 1.9% (>1%) (V13, V17)  
@@ -88,18 +96,10 @@ Updated 2026-12-16T19:38:34Z (paper trading, never real money)
   CA `R4cfTb4wPZukVYLCaRYt6LJhcDaMiUQuK1UbuXWpump`
 - 18:38Z POPDOG (no setup, $8,459 mcap, $19,690 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `Ese9ctb8jDaArBttkJHPQUYSMxLNohuzB1UNukpPpump`
-- 18:33Z ZOO (no setup, $20,834 mcap, $92,228 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
-- 18:29Z VAPE (MIGRATED, $46,557 mcap, $34,328 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 55.2% of supply (>20%) (V17)  
-  CA `NLDbMmaHhhbWQuztauZYZXYHnyzxUcrDQ2du4kopump`
-- 18:25Z TetsuoPad (FINAL_STRETCH, $17,173 mcap, $2,509 5m vol): PASS at conviction 3, PASS — launchpad-of-launchpads with a 5-hour-old domain, 5m flow at $2.5k and under pace, top 10 at 22.5%, and the Tetsuo theme isn't moving (0.06x theme pace). Dead story. (V1, V3, V6)  
-  CA `9MYpp915f7cRpsnKsGA46bTuy73Vu6JGbcTLoqDcpump`
-- 18:02Z ASSTRA (MIGRATED, $78,471 mcap, $32,407 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 6, dumped 39, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 5, dumped 39, flat 2, open 0 (saving losses: keep it)
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
-- flow below pace: blocked 24, ran 3, dumped 20, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 25, ran 3, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: CIA up to 1.88x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- too new / sniping: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 20, ran 2, dumped 16, flat 0, open 2 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
@@ -196,16 +196,16 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet. The movers have real 5-minute volume, but it's concentrated in coins under 15 minutes old on pump.fun and PumpSwap, while the older names bleed. Rising: fresh animal and joke launches with buyer majorities: ZOO (58% buys, $101k 5m, $33k mcap), VAPE "Cocaine Vape" (67% buys, $34k 5m, $47k mcap), POPDOG (60% buys, $23k 5m), VIBECAT (56% buys, $14k 5m). Fading: animal and movie names that already ran and are down 60-86% in an hour (MUSK, jef, TALENT, Solmon, DEGO), AI-agent names with thin flow (AGEN/V2 at $283 5m, 37% buys), and holiday names (wifmas, Rizzmas). Trump and doge are in the headlines, not the movers, so they confirm nothing. Setups to research: ZOO and VAPE first (both clear the $10k 5m bar with buyers ahead, both already on PumpSwap so past bond), POPDOG and VIBECAT second. Exits: initials at 2x, stop below the launch range, and these are minutes-old tapes that can flip in one candle. MIMICOIN is not in the raw scan, so the crawler's 85% buys claim is unverified and I won't trade it from this. TetsuoPad and FEE are research-only (5m volume under $10k). The crawler also misreported AGEN/V2 (raw +7.5% 1h, not -26%) and TTS and EVE aren't in the data, so I weight its summary low.
+Meta right now is fresh, sub-hour pump.fun/PumpSwap and Raydium launches with buyer majorities and real 5-minute flow, while the animal and joke names that ran earlier are bleeding (ZOO -90% in an hour, VAPE -98% with zero 5m volume, VIBECAT -71%, Solmon -77%) and the holiday name SANTA has gone flat at $2.9k 5m. The crawler's summary is wrong on the numbers that matter: its ZOO ($101k 5m) and VAPE ($34k 5m) don't match the raw scan ($629 and $0 5m, both under $5k cap), so I'm dropping both. The only coins clearing the $10k 5m bar with buyers ahead are BEANIE (about 6 minutes old, 58% buys, $79k 5m, $92k mcap, already on PumpSwap, +102% in an hour) and NOAH (Raydium, $1.17M mcap, $27k 5m, 56% buys, about 48 minutes old); MCU clears the volume and 94% buy bar but at $2.7B it's outside the memecoin recon range, so it's a research note, not a trench setup. Setups to research: BEANIE first, NOAH second, with initials at 2x and a stop below the launch range, since both are minutes-to-hours tapes that can flip in one candle; NOAH's change_1h field (5245) looks broken, so verify on the chart before sizing. Trump and doge are in the headlines, not the tape, so they confirm nothing here.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - NOAH: $1,582,383 1h vol, $1,170,777 mcap, +5245% 1h  
   CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
-- AI: $306,959 1h vol, $157,793 mcap, +167% 1h  
-  CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-- MCU: $231,733 1h vol, $2,409,455,451 mcap, +42% 1h  
+- MCU: $310,105 1h vol, $2,749,044,214 mcap, +53% 1h  
   CA `nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump`
-- DOOMSDAY: $215,104 1h vol, $177,967 mcap, +273% 1h  
-  CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
-- ZOO: $212,016 1h vol, $11,091 mcap, -83% 1h  
-  CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
+- BEANIE: $167,425 1h vol, $92,227 mcap, +102% 1h  
+  CA `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+- deg: $41,153 1h vol, $32,653 mcap, +46% 1h  
+  CA `R4cfTb4wPZukVYLCaRYt6LJhcDaMiUQuK1UbuXWpump`
+- Spread: $38,910 1h vol, $7,466 mcap, -65% 1h  
+  CA `Ea2fKcPFQMB2iQocARQEWqKTiaKTSzxnK4QSsyp8pump`
