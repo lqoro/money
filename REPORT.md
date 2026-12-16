@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T00:23:46Z (paper trading, never real money)
+Updated 2026-12-16T00:38:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3273 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 3275 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-16T00:23:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:23Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 00:38Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:36Z ∅ (DIP, $96,263 mcap, $10,993 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 27.8% of supply (>20%) (V17)  
+  CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
+- 00:29Z Zach (DIP, $89,246 mcap, $62,884 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
+- 00:28Z wifmas (DIP, $320,261 mcap, $4,783 5m vol): REJECT, Top 10 hold 30.6% ex-pool (>25%) (V13)  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
+- 00:28Z Albert (MIGRATED, $212,821 mcap, $9,153 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
+  CA `DhtquuK4LEWH2J21DFr2sso5EEyiwZdfR1CJrNGspump`
 - 00:16Z MEMEVIRUS (FINAL_STRETCH, $12,032 mcap, $8,272 5m vol): PASS at conviction 3, PASS: bottom buy with no story behind it (narrative_trend none, no catalyst), top 10 at 20.5%, 5m volume $8.3k under the $10k bar, and a 0-day-old site that doesn't show this CA. (V1, V6, V13)  
   CA `TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump`
 - 00:13Z 2027 (MIGRATED, $41,695 mcap, $3,678 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
@@ -88,25 +96,17 @@ Updated 2026-12-16T00:23:46Z (paper trading, never real money)
   CA `GUBEregBj5VpqCqHNrKXVzRTm1yXnzudwwBbioiZpump`
 - 23:56Z BitBalls (MIGRATED, $378,138 mcap, $7,476 5m vol): PASS at conviction 3, PASS: flow below pace (5m $7.5k at 0.43x the hourly average, 546 buys vs 815 sells). Crowded ticker, no catalyst. Farm-shaped until proven otherwise. (V1, V6, V13)  
   CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
-- 23:52Z Chudstool (DIP, $42,855 mcap, $44,333 5m vol): REJECT, Top 10 hold 33.7% ex-pool (>25%) (V13)  
-  CA `9ACJivErcKxqSLkdntHpT5WLYbuWGsKqXenpCJ9Gpump`
-- 23:50Z ∅ (MIGRATED, $48,073 mcap, $3,180 5m vol): REJECT, Bundles: 9 linked wallet cluster(s) hold 27.7% of supply (>20%) (V17)  
-  CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
-- 23:50Z MESH (FINAL_STRETCH, $13,105 mcap, $6,447 5m vol): PASS at conviction 2, PASS: chasing a +87% 5m spike at 4.8x hourly pace, 2.8% off a 9-minute-old peak, with top 10 at 20.4% and no narrative behind it. Blocker: chasing spike. (V1, V6)  
-  CA `D8E6urp9idPBAM7qrbTvGL8RzNJp2XQZZPvnJbzspump`
-- 23:45Z Anthropig (MIGRATED, $648,818 mcap, $16,855 5m vol): PASS at conviction 3, PASS. Bottom buy with no catalyst, a 0.1-day-old site with no CA, and a copy field. Blocker: no catalyst, narrative not rising (V1, V6, V13).  
-  CA `EosYjDWQHJzA2C51gxPCasWikezu1MEcZBiPexfYpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 7, dumped 45, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 6, dumped 45, flat 2, open 4 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 31, ran 5, dumped 20, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 31, ran 5, dumped 21, flat 3, open 2 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- RugCheck danger: blocked 20, ran 4, dumped 13, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 5, dumped 13, flat 1, open 2 (saving losses: keep it)
   - ran: BCAT up to 1.54x  
     CA `8M8o86wSg5Gsx3VjhmMcBBeWF8cfTKj6b3gD2kDspump`
   - ran: SPCX6900 up to 1.6x  
@@ -139,7 +139,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- falling knife (code): blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
@@ -192,16 +192,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The movers are all under 2h old and fall into three lanes: animal/pet characters (Meeko x2, ROACH, PAWS, wifmas), doubled-name vamps (Meeko, MM and MMCNS "Memecoins", wifmas), and AI/tech-branded names (Anthropig, DEADMANROLIN). The animal and vamp lanes are fading: both Meeko CAs are down 76-87% in 1h, ROACH is down 84%, MMCNS is down 65%. The AI lane is the only one with strong one-sided buying, with Anthropig at 94% buys on $9k 5m. Setups to research, not buy: BitBalls ($258k cap, $12.5k 5m clears the bar, 75% buys, +419% 1h) is the cleanest numbers on the list, and CIA (79% buys, +128% 1h) is still under the $10k 5m floor, so at most a probe after checks. Anthropig is research-only because it borrows a real company's name, and Orb's $89k 5m on 52% buys looks like two-sided churn. The crawler's DEADMANROLIN ($537k cap) and Anthropig ($302k) figures don't match the scan ($1.6k and $427k), so I'm using the scan. Trump and dinner headlines aren't what's trading; no mover carries a Trump name. Holder, dev and bundle checks have not run on any of these yet, and nothing has been bought.
+Trencher: The meta on the scan is self-referential memecoin-culture names: Memes Into Money (MIM, $80k cap, $37k 5m, 86% buys, +46% 1h), The Meme Virus (MEMEVIRUS, $11k cap, $8.4k 5m, +440% 1h) and Afterparty (PARTY, $109k cap, $22k 5m, 60% buys, +372% 1h). Those are rising, but the 1h gains mean the easy entry is gone, so the work is finding a pullback, not chasing. Animal coins are fading: Meeko has $9 of 5m volume and zero buys, and PAWS is down 92% in an hour on 26% buys. The date lane (Happy New Year 2027, +79% 1h on $3.7k 5m) and the geopolitics-name lane (CIA, +50% 1h on $5k 5m) are small, and CIA is under the $10k 5m floor. Setups to research, not buy: MIM first (volume and buy ratio clear the bar, but it is 0.4h old), then PARTY with initials at 2x and a stop below its pre-pump base, and MEMEVIRUS only as a probe if its 5m holds above $10k. The crawler's BitBalls figures ($12.5k 5m, 75% buys) don't match the scan ($7.5k 5m, 40% buys), so I'm using the scan and BitBalls fails the floor. Holder, dev and bundle checks haven't run on any of these yet, and nothing has been bought.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PARTY: $445,508 1h vol, $109,073 mcap, +372% 1h  
-  CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-- MIM: $237,290 1h vol, $79,659 mcap, +46% 1h  
-  CA `GUBEregBj5VpqCqHNrKXVzRTm1yXnzudwwBbioiZpump`
-- BitBalls: $210,872 1h vol, $378,138 mcap, +44% 1h  
-  CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
-- CIA: $177,582 1h vol, $153,882 mcap, +50% 1h  
-  CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
-- FAIR: $122,181 1h vol, $24,085 mcap, +7% 1h  
+- Chudstool: $200,910 1h vol, $47,217 mcap, -1% 1h  
+  CA `9ACJivErcKxqSLkdntHpT5WLYbuWGsKqXenpCJ9Gpump`
+- Zach: $150,242 1h vol, $127,773 mcap, +159% 1h  
+  CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
+- FAIR: $134,596 1h vol, $23,742 mcap, +6% 1h  
   CA `Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair`
+- Albert: $95,405 1h vol, $212,821 mcap, +15% 1h  
+  CA `DhtquuK4LEWH2J21DFr2sso5EEyiwZdfR1CJrNGspump`
+- ∅: $84,221 1h vol, $96,263 mcap, +108% 1h  
+  CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
