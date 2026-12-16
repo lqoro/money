@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T06:12:11Z (paper trading, never real money)
+Updated 2026-12-16T06:27:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 225 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3341 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 224 routine calls and 0 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 3343 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T06:12:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:11Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 06:26Z: 6 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 06:26Z AVA (FINAL_STRETCH, $18,697 mcap, $6,073 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump`
 - 06:07Z 2AGENTS (MIGRATED, $65,139 mcap, $5,981 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
   CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
 - 06:03Z wifmas (MIGRATED, $137,728 mcap, $6,024 5m vol): REJECT, Top 10 hold 28.9% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-16T06:12:11Z (paper trading, never real money)
   CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
 - 05:10Z MIMI (DIP, $44,598 mcap, $2,439 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
   CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
-- 05:08Z Freefall (DIP, $94,323 mcap, $2,396 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
-  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 6, dumped 46, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 6, dumped 47, flat 3, open 2 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- too new / sniping: blocked 26, ran 2, dumped 24, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 2, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
@@ -197,13 +197,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Not quiet, but thin. Only Achi ($38.4k 5m, 63% buys, $172k mcap, 1.5h old) and 2AGENTS ($22.6k 5m, 50% buys, $55k mcap, 0.7h old) clear the $10k 5m floor; the rest of the movers are under $4k. The themes across several coins are AI/social-agent names (2AGENTS, and Onchain Social/YAPP at +382% 1h but only $1.3k 5m), copycat splits (two MIMI CAs: one at $45.7k with $2.7k 5m, one at $1.1k with zero 5m volume, plus Comeback at -33%), and holiday/-mas coins, which are fading (2027 at 0% buys, wifmas at $328 5m with 29% buys). Joke and animal hooks are mostly dead on flow: ant-01, orders, Flood and SPLINE sit under $400 5m, and Jesus has 86% buys but only $4.1k 5m at 288h old. Setups to research, not buys: Achi, which already ran +357% in an hour, so entry is a chase unless it holds (invalidation if 5m buys drop under 50%); and 2AGENTS, which needs a Similar Tokens check for the original plus holder, dev and bundle checks before anything (V1, V5, V6). The crawler's NEURALINK, MIMI $70.8k and Achi $10.4k figures don't match scan_movers, so I'm ignoring them; the Trump and Doge headlines are loud but absent from the flow.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Achi: $371,548 1h vol, $132,955 mcap, +23% 1h  
-  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- BitBalls: $204,906 1h vol, $1,945,076 mcap, -1% 1h  
-  CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
 - 2AGENTS: $140,050 1h vol, $67,420 mcap, +276% 1h  
   CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
-- UNCLEMILO: $65,278 1h vol, $456,274 mcap, +34% 1h  
-  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- POPCAT: $24,885 1h vol, $5,197 mcap, +151% 1h  
+- AVA: $50,651 1h vol, $18,697 mcap, +881% 1h  
+  CA `BeVMtMnsHfKKUYPWceLS7YFRjjcniszFo9HLqPE2pump`
+- POPCAT: $41,227 1h vol, $8,695 mcap, -57% 1h  
   CA `GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump`
+- Glance: $30,540 1h vol, $2,583 mcap, -74% 1h  
+  CA `HRiBcsSqM8TZZmjGNHmHHHKBYYzEvth7JPyUAECqpump`
+- COMPOUND: $28,277 1h vol, $8,580 mcap, +147% 1h  
+  CA `4kavVHfrStK9LfpBUkrfJoyRuqWFU6H99jU9igkVpump`
