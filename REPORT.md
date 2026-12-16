@@ -1,12 +1,12 @@
 # Trencher live report
 
-Updated 2026-12-16T13:31:55Z (paper trading, never real money)
+Updated 2026-12-16T13:46:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
 - Watch log: 26 coins being followed, 3422 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
@@ -73,7 +73,7 @@ Updated 2026-12-16T13:31:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:31Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 13:46Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 13:26Z wifmas (DIP, $207,331 mcap, $3,679 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-16T13:31:55Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 44, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 45, flat 2, open 0 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
@@ -120,11 +120,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- too new / sniping: blocked 21, ran 2, dumped 19, flat 0, open 0 (saving losses: keep it)
-  - ran: HAMX up to 1.52x  
-    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-  - ran: DYOR up to 1.55x  
-    CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
 - RugCheck danger: blocked 20, ran 3, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
@@ -132,6 +127,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: TETSUO up to 2.83x  
     CA `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump`
+- too new / sniping: blocked 20, ran 2, dumped 18, flat 0, open 0 (saving losses: keep it)
+  - ran: HAMX up to 1.52x  
+    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
+  - ran: DYOR up to 1.55x  
+    CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
 - falling knife (code): blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
@@ -194,16 +194,16 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, read from scan_movers rather than the crawler: fresh pump.fun and pumpswap launches around $10k-30k market cap with doom, death and dog-ish names are where the volume is, but the doom theme is bleeding (RIP Edgar -44% in 1h, Doomsday Inu -85%, ThreeStrangers -91%, dumsday -19%). Human-job and joke names are mixed to fading: SalaryMan is the one holding (+8.6% in 1h, 60% buys, but only $2.4k 5m), while nobody inc. and Calla are flat to down on thin 5m. The AI-tool theme (PumpGPT, $11.8k 5m, the only mover clearing the $10k floor) is down 55% in an hour, so that's volume into a dump, not a setup. The strongest rising flow is Token (DHS3...hbpump, pump.fun, +544% in 1h, 68% buys) but it has only $3.2k 5m. Setups to research, not buy: Token if 5m clears $10k with buys holding above 55%; SalaryMan if its 5m climbs past $10k; PumpGPT only if it stabilizes with buys above 55% after the dump. Not trading the Trump memecoin story, which is absent from the trenches. The crawler's summary doesn't match the scan data (Bitcoin Dog isn't in scan_movers, Doomsday Inu and ThreeStrangers buy ratios are wrong, GPU Coin is in the scan, and nothing is said about PumpGPT clearing the floor), so I'm ignoring its numbers and using the raw scan.
+The trenches are quiet: 12 of 15 movers do under $500 on the 5-minute, and only wifmas clears the $10k floor ($10.4k 5m, 59% buys, $264k mcap, 15h old, +79% in the hour). Doom/death names are bleeding (RIP Edgar -40% in 1h, dumsday -23%, Bitcoin Dog -37%), and the AI-tool pump is dumping (PumpGPT -84% on $52 of 5m volume; the crawler's $11.8k claim isn't in the raw scan, so I'm using the scan). Job-joke names are mixed to fading: SalaryMan has 83% buys but $91 of 5m after -79%, and coworker sits on $165 at 87h old. The one theme holding is the wif-style dog-meme lane through wifmas, so that's the only setup to research, under the MIGRATED rules with a clean holder check and a stop below the recent low. Tetsuo (+1173% in 1h on $1.9k 5m with 46% buys) is a chase, so PASS. Token, PumpGPT and SalaryMan don't qualify until 5m clears $10k with buys above 55%.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DEGO: $90,619 1h vol, $1,675,487 mcap, +285% 1h  
-  CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- COMPANY: $37,730 1h vol, $1,932 mcap, -91% 1h  
+- TETSUO: $49,922 1h vol, $304,804 mcap, +1173% 1h  
+  CA `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump`
+- COMPANY: $37,843 1h vol, $1,988 mcap, -91% 1h  
   CA `KQBDAU6nn1X6LMoHiv4BKV2vU6FoafUh5Q7hzKipump`
-- PUMPGPT: $26,817 1h vol, $1,615 mcap, -88% 1h  
-  CA `2GRPWGfdqETWXPV5ARBhKXkwu53f98wRxct7uxcZpump`
 - wifmas: $21,603 1h vol, $263,917 mcap, +79% 1h  
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- Token: $18,432 1h vol, $1,542 mcap, -93% 1h  
-  CA `DHS3hm6NXfxLKfa9uTEcnFcPBURrmD3uwm4b2Lhbpump`
+- Maxing: $15,502 1h vol, $9,110 mcap, -56% 1h  
+  CA `79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump`
+- SALARY: $13,247 1h vol, $5,422 mcap, -79% 1h  
+  CA `DCzzuggk7cQz5u7N6Cacba9Gg8ebPTL6UM5y5xiLpump`
