@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T00:53:57Z (paper trading, never real money)
+Updated 2026-12-16T01:09:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3277 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 3280 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-16T00:53:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:53Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 01:08Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:05Z OMNI (MIGRATED, $34,530 mcap, $33,049 5m vol): PASS at conviction 2, PASS. Bottom buy with no catalyst, 12 minutes old, 19-copy vamp field, and 5m flow is falling. Blocker: "too new" plus "no catalyst". (V1, V3, V6)  
+  CA `3VHH1zAvjLKDpZ9andwPx8Dq7xXbe8TfrfEu7ZeBpump`
+- 01:00Z FAIR (MIGRATED, $44,967 mcap, $3,840 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
+  CA `Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair`
+- 00:59Z Jesus (MIGRATED, $160,760 mcap, $1,885 5m vol): REJECT, 5m volume $1,885 is dead (<$2,000) (V1)  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 00:59Z ANIMAKER (MIGRATED, $101,765 mcap, $50,071 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `9HvgCPxXawes335xDyrHeR6BMPggcciXBEazAM81pump`
+- 00:54Z GIVEMAS (MIGRATED, $116,091 mcap, $12,737 5m vol): PASS at conviction 2, PASS — MIGRATED flow is at 0.78x its hourly pace, the givemas theme is at 0.5x, and the project's own site doesn't show its CA. Twenty-one copies share the ticker. Crowd, not conviction (V1, V6, V13).  
+  CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
 - 00:51Z CIA (MIGRATED, $147,462 mcap, $3,517 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.62x hourly), no breakout, and it's one of 10 copies in a vamp field. Joke coin, CA not on its own site. Farm-shaped until proven otherwise. (V1, V3, V6)  
   CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
 - 00:49Z MIM (MIGRATED, $293,864 mcap, $26,489 5m vol): PASS at conviction 3, PASS: no printed higher low, 5m flow is -21.7% into the pullback, no catalyst for a bottom buy, and it's a 15-copy vamp field with a 0.1-day-old domain. Let it print a base first (V1, V6).  
@@ -86,20 +96,10 @@ Updated 2026-12-16T00:53:57Z (paper trading, never real money)
   CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
 - 00:29Z Zach (DIP, $89,246 mcap, $62,884 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
-- 00:28Z wifmas (DIP, $320,261 mcap, $4,783 5m vol): REJECT, Top 10 hold 30.6% ex-pool (>25%) (V13)  
-  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- 00:28Z Albert (MIGRATED, $212,821 mcap, $9,153 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
-  CA `DhtquuK4LEWH2J21DFr2sso5EEyiwZdfR1CJrNGspump`
-- 00:16Z MEMEVIRUS (FINAL_STRETCH, $12,032 mcap, $8,272 5m vol): PASS at conviction 3, PASS: bottom buy with no story behind it (narrative_trend none, no catalyst), top 10 at 20.5%, 5m volume $8.3k under the $10k bar, and a 0-day-old site that doesn't show this CA. (V1, V6, V13)  
-  CA `TwEp1d7VrdUwxSMpodNg8PtFEm96ybxehiTd4kEpump`
-- 00:13Z 2027 (MIGRATED, $41,695 mcap, $3,678 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
-  CA `FfyvE49zLkAHTu6ENVBzKDykBr8tQija34JeKvjapump`
-- 00:05Z CIA (MIGRATED, $153,882 mcap, $5,033 5m vol): PASS at conviction 2, PASS: flow below pace, 7% off a $166k high, and it's not the leader of an 11-copy field. Blocker: "flow below pace" (V1, V6).  
-  CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 6, dumped 46, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 6, dumped 47, flat 2, open 3 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6exBe7DWtZrpJvwELS6tHFkp42LXY5qisxVeCZBipump`
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
-- too new / sniping: blocked 27, ran 3, dumped 24, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 28, ran 3, dumped 24, flat 0, open 1 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 25, ran 4, dumped 19, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 4, dumped 18, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -144,13 +144,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- bundles over the line: blocked 14, ran 1, dumped 9, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 2, dumped 9, flat 2, open 0 (saving losses: keep it)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
+  - ran: VADER up to 1.58x  
+    CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
 - other: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
-- thin 5m volume: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
 
@@ -195,11 +197,11 @@ Trencher: The meta on the scan is self-referential memecoin-culture names: Memes
 ## Moving most in its scans, last 30 min (1h volume)
 - MIM: $309,314 1h vol, $297,502 mcap, +1124% 1h  
   CA `GUBEregBj5VpqCqHNrKXVzRTm1yXnzudwwBbioiZpump`
-- Zach: $150,242 1h vol, $127,773 mcap, +159% 1h  
-  CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
-- FAIR: $143,664 1h vol, $26,260 mcap, +17% 1h  
+- ANIMAKER: $197,949 1h vol, $102,940 mcap, +342% 1h  
+  CA `9HvgCPxXawes335xDyrHeR6BMPggcciXBEazAM81pump`
+- GIVEMAS: $195,815 1h vol, $115,614 mcap, +111% 1h  
+  CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
+- FAIR: $149,926 1h vol, $44,967 mcap, +100% 1h  
   CA `Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair`
-- PARTY: $130,841 1h vol, $39,349 mcap, -62% 1h  
-  CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-- Chudstool: $101,562 1h vol, $41,992 mcap, -11% 1h  
-  CA `9ACJivErcKxqSLkdntHpT5WLYbuWGsKqXenpCJ9Gpump`
+- OMNI: $112,879 1h vol, $38,164 mcap, +34% 1h  
+  CA `3VHH1zAvjLKDpZ9andwPx8Dq7xXbe8TfrfEu7ZeBpump`
