@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T21:40:00Z (paper trading, never real money)
+Updated 2026-12-16T21:55:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3460 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 197 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3463 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T21:40:00Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:39Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 21:54Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:52Z BROKBTC (MIGRATED, $292,225 mcap, $92,600 5m vol): PASS at conviction 3, PASS: chasing. BROKBTC is 2.6% off its 7-minute-old peak, with no printed higher low, a 0.2-day-old site that doesn't show this CA, and 5 same-name copies splitting the crowd (V1, V6, V13).  
+  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
 - 21:39Z Anna (MIGRATED, $40,247 mcap, $3,316 5m vol): REJECT, Top 10 hold 32.2% ex-pool (>25%) (V13)  
   CA `BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump`
 - 21:38Z ASSTRA (MIGRATED, $203,745 mcap, $3,532 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
@@ -94,19 +96,17 @@ Updated 2026-12-16T21:40:00Z (paper trading, never real money)
   CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
 - 20:52Z PocketBrok (DIP, $98,597 mcap, $3,955 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.13x the hour's pace, under 0.6x)  
   CA `EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump`
-- 20:52Z ASSTRA (MIGRATED, $216,407 mcap, $3,739 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 5, dumped 38, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 5, dumped 39, flat 2, open 0 (saving losses: keep it)
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
-- near the high / chasing: blocked 27, ran 4, dumped 20, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 4, dumped 20, flat 1, open 3 (saving losses: keep it)
   - ran: LOL up to 1.52x  
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
   - ran: Matrioshka up to 3.07x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- other: blocked 16, ran 4, dumped 11, flat 1, open 0 (saving losses: keep it)
+- other: blocked 15, ran 4, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
@@ -198,11 +198,11 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta is fresh pump.fun/PumpSwap launches with buyers in the majority and real 5-minute flow, plus a creature sub-theme: Shielded Cat (Raydium, $36k mcap, $14.8k 5m, 53% buys, +60% 1h), Snibbu the Crab and Nole Muskdeer, though Snibbu is 130h old on $1.1k 5m and fading. Rising: BEANIE ($116k mcap, $32k 5m, 57% buys, +154% 1h, under an hour old, on PumpSwap) and OpenNeon ($13.8k mcap, $18k 5m, 56% buys, +173% 1h, minutes old), with Anna's Archive ($11k mcap, $12k 5m, 54% buys) in the same tier. Fading: CITEY (-84%, 17% buys), AGENTA (-51%), BAND (20% buys), and CATEMAS, +938% on 13% buys, a bounce with no buyers behind it. Setups to research: Shielded Cat first, since it clears the $30k cap and $10k 5m bars on the migrated tier (verify the 0.1h age on Raydium), then BEANIE as a probe at conviction 5-6 because it's already up 154% and has no holder data yet; initials at 2x and a stop below the launch range. I'm ignoring the crawler's ZOO, VAPE, NOAH and SANTA figures because they don't appear in this scan, and MCU at $2.9B is outside recon range. Trump and doge are headlines, not tape, so they confirm nothing here. This is paper, not advice.
+Not quiet, but the tape is thin and mostly dying. The one live cluster is AI-agent/"Brok" naming: BrokAgenC ($143k mcap, $34k 5m, 82% buys, +196% 1h, 0.2h old on PumpSwap) is the only coin in it with real volume, while the copies Pocket Brok ($1k, -99% 1h) and agorIA (-90% 1h) are dead, so the original is the one to research. Creator and archive names are a second, thinner theme: Tobby "The Pump Tuber" (+382% 1h on $8k mcap, 54% buys) and Anna's Archive ($33k, 49% buys, $3.9k 5m) are early and still under the $10k 5m bar. Rising: BrokAgenC and Tobby; fading: the Santa cluster (SANTA -98%), the animal/creature names, and most of the pump.fun tail. Setup to research now is BrokAgenC as a probe at conviction 5, initials at 2x, stop below the launch range (roughly -30%), with LP burn, holders and bundles verified before any buy. The crawler's Shielded Cat ($36k, $14.8k 5m) and BEANIE/OpenNeon figures don't match this scan (Shielded Cat prints $2.3k and $7 5m), so I'm ignoring them. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BEANIE: $533,895 1h vol, $168,503 mcap, -7% 1h  
-  CA `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+- BROKBTC: $431,052 1h vol, $308,988 mcap, +313% 1h  
+  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
 - BrokAgenC: $208,313 1h vol, $142,707 mcap, +196% 1h  
   CA `7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump`
 - ASSTRA: $151,088 1h vol, $200,085 mcap, -1% 1h  
