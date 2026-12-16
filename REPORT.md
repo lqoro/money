@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T10:59:21Z (paper trading, never real money)
+Updated 2026-12-16T11:14:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
-- Watch log: 39 coins being followed, 3398 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 36 coins being followed, 3404 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-16T10:59:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:58Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 11:14Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:10Z DI (MIGRATED, $71,175 mcap, $1,970 5m vol): REJECT, 5m volume $1,970 is dead (<$2,000) (V1)  
+  CA `8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump`
+- 11:00Z CBUCKS (MIGRATED, $1,934,777 mcap, $2,755 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 11:00Z GPU (MIGRATED, $39,735 mcap, $13,776 5m vol): PASS at conviction 3, PASS: chasing spike, no higher low, 21-copy vamp field, holders unverified. Blocker: "chasing spike" (V1, V6).  
+  CA `FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump`
 - 10:38Z dumsday (MIGRATED, $36,505 mcap, $2,190 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
   CA `4NSMiRhE314iDC3oZ621AP5Rf1UoqzRtLKJg1ANXpump`
 - 10:25Z YUMI (no setup, $11,024 mcap, $5,051 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -90,12 +96,6 @@ Updated 2026-12-16T10:59:21Z (paper trading, never real money)
   CA `HkTkGWuLXE8wk8FEaiizR9RH8iZWS9794azTQF87pump`
 - 08:57Z wifmas (MIGRATED, $145,298 mcap, $2,071 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- 08:53Z Calla (MIGRATED, $53,583 mcap, $62,730 5m vol): PASS at conviction 3, PASS — chasing spike: +111% on 5m at 8.4x the hourly pace, 6 minutes old, no printed higher low, and one of 27 same-ticker copies. Blocker: "chasing spike" plus "too new" (V1, V6, V13).  
-  CA `2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump`
-- 08:51Z SONNY (DIP, $119,338 mcap, $5,215 5m vol): REJECT, LP only 55% burned/locked (V2, V3, V6)  
-  CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
-- 08:47Z UNCLEMILO (MIGRATED, $422,136 mcap, $3,774 5m vol): PASS at conviction 3, PASS: flow below pace (0.85x hourly, $3.8k on 5m), no printed higher low, not pushing the high. Fine coin, wrong moment. (V1, V6)  
-  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
-- flow below pace: blocked 28, ran 5, dumped 20, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 28, ran 5, dumped 20, flat 3, open 0 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
   - ran: BEIGHTS up to 1.55x  
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- near the high / chasing: blocked 25, ran 5, dumped 18, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 5, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
   - ran: LOL up to 1.52x  
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
-- too new / sniping: blocked 23, ran 2, dumped 21, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- other: blocked 14, ran 2, dumped 11, flat 0, open 1 (saving losses: keep it)
+- other: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
@@ -152,7 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- thin 5m volume: blocked 10, ran 1, dumped 8, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
 
@@ -195,13 +195,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta: the trenches are trading pump.fun launches under about an hour old, with volume going to doom/animal names and work-joke names while AI-agent names fade. Rising: GPU Coin (28k mcap, +755% 1h, $7.9k 5m, 64% buys) and Yumicoin (12k mcap, +529% 1h, $4.8k 5m, 69% buys), both still on the pump.fun curve. Doom/animal names are split: dumsday is -25% on $1.3k 5m, and Doomsday Inu has 82% buys but only $608 5m, so buyers are there and volume isn't. Fading: the two Calla tokens (-75% and -92%), nobody inc. (-55%, $290 5m, 30% buys), coworker, Ava AGI and Cybercat (-98%). Setups to research, not buy: GPU as the closest final-stretch candidate, blocked by $7.9k 5m against the $10k floor, invalidated if buys drop under 50% or 5m volume halves; Yumicoin as an early watch, blocked by $4.8k 5m. Check the original Calla by CA before touching any Calla, and note the crawler's CALLA, nobody and ZERO figures don't match scan_movers, so I used scan_movers only. This is active, not quiet, though most of the list sits under $1k on 5m.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GPU: $95,599 1h vol, $26,020 mcap, +689% 1h  
+- BDOG: $41,257 1h vol, $36,304 mcap, +352% 1h  
+  CA `7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH`
+- YUMI: $30,136 1h vol, $2,064 mcap, -80% 1h  
+  CA `6wa6iCANb5qni9siD6m1mcBnvqavYM2nbRP8nTJsQyay`
+- GPU: $26,854 1h vol, $37,901 mcap, -14% 1h  
   CA `FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump`
-- dumsday: $84,505 1h vol, $36,688 mcap, +63% 1h  
-  CA `4NSMiRhE314iDC3oZ621AP5Rf1UoqzRtLKJg1ANXpump`
-- bench: $30,330 1h vol, $20,867 mcap, +45% 1h  
-  CA `LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump`
-- UNCLEMILO: $25,365 1h vol, $489,700 mcap, +4% 1h  
+- UNCLEMILO: $26,189 1h vol, $484,023 mcap, +4% 1h  
   CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- Calla: $23,339 1h vol, $14,353 mcap, -43% 1h  
-  CA `2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump`
+- bench: $23,954 1h vol, $19,965 mcap, +206% 1h  
+  CA `LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump`
