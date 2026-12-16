@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T14:01:59Z (paper trading, never real money)
+Updated 2026-12-16T14:17:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 28 coins being followed, 3423 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 26 coins being followed, 3426 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T14:01:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:01Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 14:16Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:12Z wifmas (MIGRATED, $141,508 mcap, $3,490 5m vol): REJECT, Top 10 hold 30.3% ex-pool (>25%) (V13)  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 13:56Z TITS (MIGRATED, $52,425 mcap, $25,977 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 90.7% of supply (>20%) (V17)  
   CA `BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump`
 - 13:49Z FREEDOM (MIGRATED, $32,221 mcap, $6,004 5m vol): REJECT, Top 10 hold 34.1% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-16T14:01:59Z (paper trading, never real money)
   CA `7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH`
 - 12:03Z Maxing (DIP, $36,017 mcap, $3,057 5m vol): PASS at conviction 2, PASS: a minute-old spike that's already dropped 50% from a $72k peak, with sellers ahead of buyers, 5m flow of $3k against a $10k floor, and no radar presence for the "maxing" story. Blockers: too new, chasing spike, flow below pace, no catalyst (V1, V6, V13).  
   CA `79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump`
-- 11:30Z THREE (FINAL_STRETCH, $16,806 mcap, $2,435 5m vol): PASS at conviction 2, PASS: 21-minute pump.fun launch, up 986% in an hour and +27% in 5m with no printed higher low, sharing its name with 15 other tokens. Chasing a spike in a split crowd (V1, V6, V3).  
-  CA `BNeheeQr6NNtt2gHYHVyCYBGYJuNKY25XRe9qUs3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 6, dumped 45, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 44, flat 2, open 2 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
   - ran: LOL up to 1.52x  
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
-- RugCheck danger: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 2, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The trenches are quiet: 12 of 15 movers do under $500 on the 5-minute, and only wifmas clears the $10k floor ($10.4k 5m, 59% buys, $264k mcap, 15h old, +79% in the hour). Doom/death names are bleeding (RIP Edgar -40% in 1h, dumsday -23%, Bitcoin Dog -37%), and the AI-tool pump is dumping (PumpGPT -84% on $52 of 5m volume; the crawler's $11.8k claim isn't in the raw scan, so I'm using the scan). Job-joke names are mixed to fading: SalaryMan has 83% buys but $91 of 5m after -79%, and coworker sits on $165 at 87h old. The one theme holding is the wif-style dog-meme lane through wifmas, so that's the only setup to research, under the MIGRATED rules with a clean holder check and a stop below the recent low. Tetsuo (+1173% in 1h on $1.9k 5m with 46% buys) is a chase, so PASS. Token, PumpGPT and SalaryMan don't qualify until 5m clears $10k with buys above 55%.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DEGO: $96,415 1h vol, $1,892,206 mcap, +48% 1h  
-  CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - TITS: $88,383 1h vol, $49,443 mcap, +117% 1h  
   CA `BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump`
+- wifmas: $62,452 1h vol, $141,508 mcap, -14% 1h  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - TETSUO: $47,229 1h vol, $291,212 mcap, +140% 1h  
   CA `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump`
-- COMPANY: $38,065 1h vol, $1,399 mcap, -94% 1h  
+- COMPANY: $38,706 1h vol, $1,485 mcap, -93% 1h  
   CA `KQBDAU6nn1X6LMoHiv4BKV2vU6FoafUh5Q7hzKipump`
-- AGENQ: $13,031 1h vol, $17,018 mcap, -21% 1h  
-  CA `BKMyFzciBErUTmjiJvBWfDSHmH3CeND4dPnKx14ypump`
+- LEVIATHAN: $19,050 1h vol, $1,725 mcap, -50% 1h  
+  CA `3J3L5jvaFSk4jtnzsHCHxYhH58qst9Ekzft3AbuBpump`
