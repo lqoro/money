@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T07:43:02Z (paper trading, never real money)
+Updated 2026-12-16T07:58:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 223 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3364 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 222 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3366 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-16T07:43:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:42Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 07:57Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 07:26Z nobody (FINAL_STRETCH, $17,360 mcap, $44,570 5m vol): PASS at conviction 2, PASS — 3.5 minutes old, up 107% on a 12x volume spike, and sellers outnumber buyers 700 to 672. Blockers: too new, chasing spike, flow below pace, no higher low. Lottery ticket with a LARP story (V1, V6).  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- too new / sniping: blocked 25, ran 3, dumped 22, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- bundles over the line: blocked 13, ran 3, dumped 7, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 4, dumped 7, flat 1, open 1 (mixed)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: VADER up to 1.58x  
@@ -197,13 +197,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Not quiet, but the flow is thin and mostly fresh. Cat/animal names are the one theme rising on scan_movers: SONNY (Cybercat) is +517% in 1h at $172k mcap with $11.2k 5m and 63% buys, and DI (Doomsday Inu) has 75% buys on only $1.8k 5m. Fresh pump.fun launches are pulling volume without much conviction: "nobody inc." is 6 minutes old with $44.6k 5m at 49% buys, which reads like bot churn until bundle checks say otherwise, and CG is 0h old at $10.4k with 64% buys. AI-agent names are fading (AVA -21% in 1h at $2.2k 5m, 2AGENTS at $770 5m), and reused famous names like POPCAT are dead (-66% in 1h, $33 on 5m, a vamp-looking copy on a tiny sample). Setups to research, not buy: SONNY is a chase after +517%, so only with an invalidation if the 5m buy ratio drops under 50%; Achi ($41k 5m, 54% buys, $348k mcap, +158% in 1h) has the cleanest organic-looking flow and fits the MIGRATED lane, pending holder and bundle checks. The crawler's SONNY figures didn't match scan_movers, and COMPOUND isn't in the scan at all, so I'm dropping it.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SONNY: $466,280 1h vol, $171,984 mcap, +517% 1h  
-  CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
-- Achi: $245,594 1h vol, $348,092 mcap, +158% 1h  
-  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- GAMEJAM: $82,645 1h vol, $4,172 mcap, -2% 1h  
+- GAMEJAM: $83,389 1h vol, $3,722 mcap, -12% 1h  
   CA `3QQ9sshntpLryRbSurdFcykUKfwBiMGBHTLmRMeppump`
-- tora: $63,080 1h vol, $10,778 mcap, +579% 1h  
+- tora: $66,822 1h vol, $8,871 mcap, +459% 1h  
   CA `yVbdSW4RGcqMvVrfjuLTXozjGZq6rrRerWLUcKNpump`
-- UNCLEMILO: $56,627 1h vol, $469,954 mcap, +0% 1h  
-  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
+- YAPP: $55,124 1h vol, $8,749 mcap, -60% 1h  
+  CA `8c8XRT9TUyLZyhRPs7gC5vo7zaHPUQfPBhvxpAYypump`
+- wifmas: $37,355 1h vol, $136,720 mcap, -17% 1h  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
+- IPAD: $18,639 1h vol, $1,570 mcap, -63% 1h  
+  CA `DRDXMPP5aufbPqXPwzj2ksRSB3FbQFYRj4RQ3ZUopump`
