@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T19:53:48Z (paper trading, never real money)
+Updated 2026-12-16T20:08:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 197 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3450 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 199 routine calls and 0 plan-limit hits in 48h
+- Watch log: 45 coins being followed, 3451 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-16T19:53:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:52Z: 4 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 20:08Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:07Z PocketBrok (MIGRATED, $215,050 mcap, $35,284 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump`
+- 20:07Z ASSTRA (MIGRATED, $87,170 mcap, $113,451 5m vol): REJECT, LP only 68% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- 20:03Z DOOMSDAY (MIGRATED, $199,598 mcap, $12,516 5m vol): REJECT, LP only 55% burned/locked (V2, V3, V6)  
+  CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
+- 20:02Z LOOT (MIGRATED, $51,128 mcap, $7,537 5m vol): PASS at conviction 2, PASS: flow below pace, no higher low, 27-minute-old migration still bleeding, and a dead theme with zero buzz. (V1, V6)  
+  CA `E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump`
+- 19:57Z AI (MIGRATED, $205,104 mcap, $5,158 5m vol): PASS at conviction 2, PASS: flow below pace (5m at 0.13x its hour, theme at 0.19x), no printed higher low, and a tech/AI story with no GitHub. Blocker: flow below pace (V1, V6).  
+  CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+- 19:55Z SNIBBU (MIGRATED, $241,646 mcap, $2,305 5m vol): PASS at conviction 2, PASS: SNIBBU is at its high after a +387% hour, with $2.3k of 5m flow and a crab theme nobody is talking about. Chasing, dead story (V1, V6).  
+  CA `F6DxCAvktqoKKjQaHgs8AWzo8VRyemGq58TqKnZGzNgh`
 - 19:53Z LLM (FINAL_STRETCH, $11,734 mcap, $6,867 5m vol): PASS at conviction 2, PASS — chasing spike: 5m up 60% on $6.9k volume, six minutes old, in a seven-copy field. The AI-on-Solana site is 1.2 days old with no GitHub, so it's a probable LARP (V1, V3, V13).  
   CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - 19:47Z BEANIE (MIGRATED, $93,824 mcap, $94,558 5m vol): PASS at conviction 3, PASS: chasing spike. BEANIE is up 34% on 5m at 7.1x its hourly pace, eight minutes old, with no printed higher low and 26 copies of the ticker. Come back if it pulls back and prints a higher low. (V1, V6, V13)  
@@ -84,43 +96,31 @@ Updated 2026-12-16T19:53:48Z (paper trading, never real money)
   CA `R4cfTb4wPZukVYLCaRYt6LJhcDaMiUQuK1UbuXWpump`
 - 19:43Z RUNEFI (FINAL_STRETCH, $12,158 mcap, $2,093 5m vol): PASS at conviction 3, PASS: chasing spike. RUNEFI is up 647% in an hour off a $1.6e-6 low, 5m flow is $2.1k, and it's the original in a 14-copy field on a dead theme (0.36x pace). Blocker: chasing spike (V1, V6, V13).  
   CA `DsS9kavAZrHmsNNEJWSZ65kBBJSbrRXWZMjBVBAzpump`
-- 19:31Z NOAH (DIP, $1,016,068 mcap, $23,981 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.18x the hour's pace, under 0.6x)  
-  CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
-- 19:30Z SANTA (MIGRATED, $223,950 mcap, $2,343 5m vol): REJECT, Dev holds 1.9% (>1%) (V13, V17)  
-  CA `ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump`
-- 19:17Z DOOMSDAY (MIGRATED, $179,241 mcap, $15,827 5m vol): REJECT, LP only 55% burned/locked (V2, V3, V6)  
-  CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
-- 19:11Z AI (MIGRATED, $152,158 mcap, $45,989 5m vol): PASS at conviction 3, PASS: chasing. AI sits 8% under a $166k high, nine minutes after migration, with no printed higher low. Several "Agent Inu" tokens exist, so this is a vamp field. (V1, V6, V3)  
-  CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-- 18:59Z deg (FINAL_STRETCH, $16,737 mcap, $15,464 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `R4cfTb4wPZukVYLCaRYt6LJhcDaMiUQuK1UbuXWpump`
-- 18:38Z POPDOG (no setup, $8,459 mcap, $19,690 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `Ese9ctb8jDaArBttkJHPQUYSMxLNohuzB1UNukpPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 5, dumped 39, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 5, dumped 39, flat 2, open 1 (saving losses: keep it)
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
-- near the high / chasing: blocked 26, ran 4, dumped 20, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 4, dumped 20, flat 1, open 2 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: LOL up to 1.52x  
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
-- flow below pace: blocked 25, ran 3, dumped 20, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 26, ran 3, dumped 19, flat 1, open 3 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-- RugCheck danger: blocked 21, ran 3, dumped 15, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 22, ran 3, dumped 15, flat 2, open 2 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -156,7 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- dev share over 1%: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: PEARL up to 1.51x  
     CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
 
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Meta right now is fresh, sub-hour pump.fun/PumpSwap and Raydium launches with buyer majorities and real 5-minute flow, while the animal and joke names that ran earlier are bleeding (ZOO -90% in an hour, VAPE -98% with zero 5m volume, VIBECAT -71%, Solmon -77%) and the holiday name SANTA has gone flat at $2.9k 5m. The crawler's summary is wrong on the numbers that matter: its ZOO ($101k 5m) and VAPE ($34k 5m) don't match the raw scan ($629 and $0 5m, both under $5k cap), so I'm dropping both. The only coins clearing the $10k 5m bar with buyers ahead are BEANIE (about 6 minutes old, 58% buys, $79k 5m, $92k mcap, already on PumpSwap, +102% in an hour) and NOAH (Raydium, $1.17M mcap, $27k 5m, 56% buys, about 48 minutes old); MCU clears the volume and 94% buy bar but at $2.7B it's outside the memecoin recon range, so it's a research note, not a trench setup. Setups to research: BEANIE first, NOAH second, with initials at 2x and a stop below the launch range, since both are minutes-to-hours tapes that can flip in one candle; NOAH's change_1h field (5245) looks broken, so verify on the chart before sizing. Trump and doge are in the headlines, not the tape, so they confirm nothing here.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- NOAH: $1,582,383 1h vol, $1,170,777 mcap, +5245% 1h  
-  CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
-- MCU: $310,105 1h vol, $2,749,044,214 mcap, +53% 1h  
+- AI: $470,782 1h vol, $205,104 mcap, +248% 1h  
+  CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+- MCU: $271,340 1h vol, $2,817,358,548 mcap, +44% 1h  
   CA `nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump`
+- PocketBrok: $213,634 1h vol, $221,664 mcap, +347% 1h  
+  CA `EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump`
 - BEANIE: $167,425 1h vol, $92,227 mcap, +102% 1h  
   CA `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
-- deg: $41,153 1h vol, $32,653 mcap, +46% 1h  
-  CA `R4cfTb4wPZukVYLCaRYt6LJhcDaMiUQuK1UbuXWpump`
-- Spread: $38,910 1h vol, $7,466 mcap, -65% 1h  
-  CA `Ea2fKcPFQMB2iQocARQEWqKTiaKTSzxnK4QSsyp8pump`
+- DOOMSDAY: $143,255 1h vol, $200,334 mcap, +75% 1h  
+  CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
