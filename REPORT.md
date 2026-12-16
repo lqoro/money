@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T08:43:21Z (paper trading, never real money)
+Updated 2026-12-16T08:58:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3375 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 51 coins being followed, 3380 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-16T08:43:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:42Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 08:57Z: 8 coins, 7 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 08:57Z wifmas (MIGRATED, $145,298 mcap, $2,071 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
+- 08:53Z Calla (MIGRATED, $53,583 mcap, $62,730 5m vol): PASS at conviction 3, PASS — chasing spike: +111% on 5m at 8.4x the hourly pace, 6 minutes old, no printed higher low, and one of 27 same-ticker copies. Blocker: "chasing spike" plus "too new" (V1, V6, V13).  
+  CA `2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump`
+- 08:51Z SONNY (DIP, $119,338 mcap, $5,215 5m vol): REJECT, LP only 55% burned/locked (V2, V3, V6)  
+  CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
+- 08:47Z UNCLEMILO (MIGRATED, $422,136 mcap, $3,774 5m vol): PASS at conviction 3, PASS: flow below pace (0.85x hourly, $3.8k on 5m), no printed higher low, not pushing the high. Fine coin, wrong moment. (V1, V6)  
+  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
 - 08:15Z ZERO (MIGRATED, $90,081 mcap, $21,846 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump`
 - 08:12Z nobody (DIP, $45,570 mcap, $10,798 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
@@ -88,25 +96,17 @@ Updated 2026-12-16T08:43:21Z (paper trading, never real money)
   CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
 - 07:26Z nobody (FINAL_STRETCH, $17,360 mcap, $44,570 5m vol): PASS at conviction 2, PASS — 3.5 minutes old, up 107% on a 12x volume spike, and sellers outnumber buyers 700 to 672. Blockers: too new, chasing spike, flow below pace, no higher low. Lottery ticket with a LARP story (V1, V6).  
   CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
-- 07:21Z Achi (MIGRATED, $338,148 mcap, $39,506 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 33.0% of supply (>20%) (V17)  
-  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- 07:20Z SONNY (DIP, $176,003 mcap, $10,614 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.27x the hour's pace, under 0.6x)  
-  CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
-- 07:16Z UNCLEMILO (MIGRATED, $469,954 mcap, $4,113 5m vol): PASS at conviction 3, PASS: chasing (8.8% off the $515k high, inside the 10% no-buy zone) and flow below pace (5m 0.87x hourly). The joke has no higher low yet. (V1, V6)  
-  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- 07:00Z CBUCKS (MIGRATED, $2,208,504 mcap, $13,109 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 6, dumped 46, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 46, flat 2, open 2 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
-- flow below pace: blocked 29, ran 5, dumped 21, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 28, ran 5, dumped 20, flat 2, open 1 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
   - ran: BEIGHTS up to 1.55x  
@@ -120,12 +120,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4F3GzggqKquHDUkVXCqv6L1Mp9RjpyrdK4tsmp9Ypump`
   - ran: CONDUIT up to 1.75x  
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
-- too new / sniping: blocked 23, ran 2, dumped 21, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 24, ran 2, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- RugCheck danger: blocked 20, ran 2, dumped 16, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- bundles over the line: blocked 13, ran 4, dumped 7, flat 1, open 1 (mixed)
+- bundles over the line: blocked 13, ran 4, dumped 7, flat 2, open 0 (mixed)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: VADER up to 1.58x  
@@ -195,13 +195,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta: the trenches are running on fresh pump.fun launches, not on news. ZERO (Zerocoin, 0.3h old, $94k mcap, $18.9k 5m, 86% buys, +308% 1h) and nobody inc. (0.7h, $44k mcap, $11.3k 5m, 57% buys, +91% 1h) are the only coins with 5m volume near our floor, and Chuchu (+347% 1h, $3.6k 5m) has the move but not the flow. Animal names are fading: SONNY is -20% in 1h at $136k on $8.8k 5m, and DI has $275 on 5m. AI-agent names are fading too (AVA -24%, 2AGENTS -70%, both under $200 on 5m), and copies of old famous names (wifmas, Jesus) are dead. Most of the list is under $1k on 5m, so the top is active and the rest is thin. Setups to research, not buy yet: ZERO as a MIGRATED-lane candidate (86% buys on a coin already up 308% is a chase, so invalidation is 5m buys falling under 50%, and bundles are the first check), and nobody inc. as a second candidate. The crawler's SONNY +517%, 6-minute nobody inc., and Achi/COMPOUND figures don't match scan_movers, so I'm ignoring them. The Trump gala and memecoin-winter headlines are not showing up in what's trading.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Chuchu: $61,207 1h vol, $6,335 mcap, +199% 1h  
+- nobody: $99,023 1h vol, $20,573 mcap, -76% 1h  
+  CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
+- Calla: $93,479 1h vol, $43,602 mcap, +90% 1h  
+  CA `2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump`
+- Chuchu: $67,226 1h vol, $3,658 mcap, +73% 1h  
   CA `2iqU4EBXofKydgVXsKnHcUhkEkdhpe63ckwkfbnwpump`
-- ZERO: $46,120 1h vol, $94,222 mcap, +308% 1h  
-  CA `FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump`
-- tora: $16,964 1h vol, $6,172 mcap, -24% 1h  
-  CA `yVbdSW4RGcqMvVrfjuLTXozjGZq6rrRerWLUcKNpump`
-- 2AGENTS: $11,496 1h vol, $6,630 mcap, -66% 1h  
-  CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
-- DI: $9,224 1h vol, $46,518 mcap, +19% 1h  
-  CA `8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump`
+- SONNY: $59,604 1h vol, $120,625 mcap, -33% 1h  
+  CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
+- Calla: $54,468 1h vol, $8,708 mcap, -62% 1h  
+  CA `13rkgSU3DYpPiabS7nMi9tWvkL2n744KXDdEtmfHpump`
