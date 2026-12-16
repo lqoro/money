@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T22:56:22Z (paper trading, never real money)
+Updated 2026-12-16T23:12:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 199 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3470 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 52 coins being followed, 3472 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T22:56:22Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:49Z: 24 coins, 24 with pairs, 2 passed the market filters, 2 researched
+- 23:06Z: 23 coins, 23 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 23:11Z XingXing (MIGRATED, $113,574 mcap, $70,738 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `Eyzgw7E9hbQk2ZE9wJnw6SsRS5XqWD4rCF7tMvhgpump`
 - 22:55Z REVV (DIP, $78,377 mcap, $15,379 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.37x the hour's pace, under 0.6x)  
   CA `21vTacMRGBPBQN8zrRjmgWcC4wkM2DVUSbxagEQ9pump`
 - 22:55Z INHERIT (FINAL_STRETCH, $13,703 mcap, $27,625 5m vol): PASS, PASS — brain unavailable, not trading blind.  
@@ -94,8 +96,6 @@ Updated 2026-12-16T22:56:22Z (paper trading, never real money)
   CA `CVGWTtePvdHWwM5hpn4K7R9eF9GmUE9rBf8dxzVwpump`
 - 22:08Z SpaceChip (MIGRATED, $49,429 mcap, $7,884 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 77.4% of supply (>20%) (V17)  
   CA `2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump`
-- 21:52Z BROKBTC (MIGRATED, $292,225 mcap, $92,600 5m vol): PASS at conviction 3, PASS: chasing. BROKBTC is 2.6% off its 7-minute-old peak, with no printed higher low, a 0.2-day-old site that doesn't show this CA, and 5 same-name copies splitting the crowd (V1, V6, V13).  
-  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
-- bundles over the line: blocked 14, ran 3, dumped 10, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 3, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
   - ran: ∅ up to 1.53x  
@@ -205,9 +205,9 @@ Not quiet, but the tape is thin and mostly dying. The one live cluster is AI-age
   CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
 - REVV: $484,023 1h vol, $70,650 mcap, +206% 1h  
   CA `21vTacMRGBPBQN8zrRjmgWcC4wkM2DVUSbxagEQ9pump`
-- BrokAgenC: $417,337 1h vol, $195,367 mcap, +305% 1h  
-  CA `7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump`
+- XingXing: $424,595 1h vol, $106,626 mcap, +374% 1h  
+  CA `Eyzgw7E9hbQk2ZE9wJnw6SsRS5XqWD4rCF7tMvhgpump`
+- SpaceChip: $221,276 1h vol, $1,239 mcap, -96% 1h  
+  CA `2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump`
 - HandsOn: $162,324 1h vol, $46,493 mcap, +104% 1h  
   CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- Memeland: $101,617 1h vol, $96,790 mcap, +151% 1h  
-  CA `CWxtrJCpjYvXEfRrKcAoCH5EckuEtaJ7taqMXP6gM53S`
