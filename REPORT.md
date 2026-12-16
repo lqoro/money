@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T04:41:08Z (paper trading, never real money)
+Updated 2026-12-16T04:56:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 222 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3320 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 224 routine calls and 0 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3322 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-16T04:41:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:40Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 04:55Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:52Z MOTION (FINAL_STRETCH, $11,463 mcap, $3,833 5m vol): PASS at conviction 3, PASS — chasing spike: +504% in 1h and +55% on the last 5m candle, at a $11k mcap, in a 17-copy "motion" field with $3.8k 5m volume. Blocker: "chasing spike" (V1, V6).  
+  CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
+- 04:49Z NEURALINK (MIGRATED, $249,210 mcap, $4,908 5m vol): PASS at conviction 2, PASS — vamp field, the contract isn't on its own website, 5m flow at 0.12x theme pace, no catalyst. Blocker: bottom-buy rule and "too new" (V1, V3, V6).  
+  CA `GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump`
 - 04:34Z wifmas (DIP, $197,439 mcap, $4,539 5m vol): REJECT, Top 10 hold 29.3% ex-pool (>25%) (V13)  
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 04:30Z 2027 (MIGRATED, $39,830 mcap, $312 5m vol): REJECT, 5m volume $312 is dead (<$2,000) (V1)  
@@ -92,10 +96,6 @@ Updated 2026-12-16T04:41:08Z (paper trading, never real money)
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 04:02Z NEURALINK (MIGRATED, $249,365 mcap, $181,925 5m vol): REJECT, Dev holds 15.7% (>1%) (V13, V17)  
   CA `GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump`
-- 03:58Z ORDERS (no setup, $9,993 mcap, $24,706 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
-- 03:39Z MIMI (MIGRATED, $133,535 mcap, $67,217 5m vol): PASS at conviction 3, PASS. MIMI is a 7-minute-old copy with 23 same-ticker clones, and it's 7% off a peak it hit minutes ago. Chasing a spike in a crowded field (V1, V3, V6).  
-  CA `AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- too new / sniping: blocked 26, ran 3, dumped 23, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 3, dumped 23, flat 0, open 1 (saving losses: keep it)
   - ran: ELON up to 2.12x  
     CA `AeQofNN41VhTLzXg3akv6fYWiHPHfmoknwKwfEPjMqX7`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 24, ran 5, dumped 17, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 5, dumped 17, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
-- falling knife (code): blocked 18, ran 2, dumped 14, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
@@ -144,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
-- bundles over the line: blocked 13, ran 3, dumped 7, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 4, dumped 7, flat 1, open 1 (mixed)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: VADER up to 1.58x  
@@ -199,13 +199,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Not quiet. The movers show fresh pump.fun launches with famous-name or brand hooks and buy-heavy flow, led by NEURALINK ($183k 5m, 87% buys, but +268% in an hour, so the flow is real and the entry is chasing) and Achi ($10.4k 5m, 65% buys, barely over the floor). Joke copies are fading: Noble, Matrioshka Brain, Chudstool, POPCAT and Bella all have under $500 of 5m volume, and MIMI is trading under two CAs, so the $30.8k copy is a vamp to skip. Holiday coins are mixed: 2027 has 80% buys at $2.1k 5m with flat price, and wifmas is thin, so the "-mas" wave isn't driving flow. The news (Trump dinner, Doge lows) is loud but absent from the movers, and the crawler's numbers don't match scan_movers (ant-01 is $1k 5m, not $53.9k; Matrioshka is -77%, not +588%), so I'm using the raw data only. Setups to research, not buys: NEURALINK and the $70.8k MIMI if Similar Tokens confirms it's the original, with holder, dev and bundle checks still to run; invalidation if 5m buys fall under 50%, and I won't chase NEURALINK after its 1h pump unless it holds (V1, V5, V6).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MIMI: $457,011 1h vol, $70,809 mcap, +28% 1h  
-  CA `AcYu4BAEuaFpD5C9cnRYE7fv9fvkU8dSLdFqwPjqpump`
-- Achi: $199,439 1h vol, $47,238 mcap, +78% 1h  
-  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- Freefall: $130,007 1h vol, $142,941 mcap, -25% 1h  
-  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
-- POPCAT: $84,404 1h vol, $2,079 mcap, -60% 1h  
+- NEURALINK: $476,924 1h vol, $258,023 mcap, +234% 1h  
+  CA `GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump`
+- POPCAT: $84,409 1h vol, $2,091 mcap, -60% 1h  
   CA `GWkbhtAjLQTommK3Wcc5sozmMsD31inYheGC7xgkpump`
-- MIMI: $35,277 1h vol, $30,765 mcap, +26% 1h  
-  CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
+- COMEBACK: $29,004 1h vol, $11,303 mcap, +118% 1h  
+  CA `FDyjYFZbxHnLsxqfF18y8GAi1NXYVnCm64uSThHFpump`
+- ORDERS: $28,978 1h vol, $9,085 mcap, -62% 1h  
+  CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
+- MOTION: $27,633 1h vol, $12,178 mcap, +541% 1h  
+  CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
