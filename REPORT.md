@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T21:09:36Z (paper trading, never real money)
+Updated 2026-12-16T21:24:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 199 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3456 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3458 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T21:09:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:09Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 21:24Z: 16 coins, 16 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:19Z BEANIE (DIP, $176,264 mcap, $26,641 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
+  CA `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
 - 21:03Z NOAH (MIGRATED, $1,722,592 mcap, $7,653 5m vol): PASS at conviction 3, PASS: NOAH sits 1.3% off its $1.8M high, 5m flow is under $10k with sellers ahead, and it's one of 21 same-ticker copies. Blocker: chasing. (V1, V6, V13)  
   CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
 - 20:59Z AGORIA (FINAL_STRETCH, $14,197 mcap, $6,779 5m vol): PASS at conviction 3, PASS: 10 minutes old, no printed higher low, and a 7-copy vamp field with no clear leader. Blocker "too new" (V1, V3).  
@@ -94,12 +96,10 @@ Updated 2026-12-16T21:09:36Z (paper trading, never real money)
   CA `BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump`
 - 20:33Z BEANIE (DIP, $115,893 mcap, $32,090 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme pace 0.81x under the 1x gate, and 5m still falling -38% with no printed higher low. Blocker: no catalyst / theme pace. (V1, V6, V13)  
   CA `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
-- 20:30Z 🛡️ (no setup, $27,360 mcap, $15,979 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `53Ls9xiSTZd1P4RwkqeTbHdWo5pGLeQwqFrQi5FdSTNK`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 5, dumped 40, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 5, dumped 39, flat 2, open 0 (saving losses: keep it)
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-- RugCheck danger: blocked 23, ran 4, dumped 15, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 5, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -134,6 +134,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
+- falling knife (code): blocked 18, ran 3, dumped 14, flat 0, open 1 (saving losses: keep it)
+  - ran: BERD up to 2.01x  
+    CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
+  - ran: ISO up to 1.66x  
+    CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - other: blocked 17, ran 5, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
@@ -141,13 +148,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
-- falling knife (code): blocked 17, ran 3, dumped 14, flat 0, open 0 (saving losses: keep it)
-  - ran: BERD up to 2.01x  
-    CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-  - ran: ISO up to 1.66x  
-    CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - bundles over the line: blocked 13, ran 3, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
@@ -158,7 +158,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- falling knife / no higher low: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
 
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Meta is fresh pump.fun/PumpSwap launches with buyers in the majority and real 5-minute flow, plus a creature sub-theme: Shielded Cat (Raydium, $36k mcap, $14.8k 5m, 53% buys, +60% 1h), Snibbu the Crab and Nole Muskdeer, though Snibbu is 130h old on $1.1k 5m and fading. Rising: BEANIE ($116k mcap, $32k 5m, 57% buys, +154% 1h, under an hour old, on PumpSwap) and OpenNeon ($13.8k mcap, $18k 5m, 56% buys, +173% 1h, minutes old), with Anna's Archive ($11k mcap, $12k 5m, 54% buys) in the same tier. Fading: CITEY (-84%, 17% buys), AGENTA (-51%), BAND (20% buys), and CATEMAS, +938% on 13% buys, a bounce with no buyers behind it. Setups to research: Shielded Cat first, since it clears the $30k cap and $10k 5m bars on the migrated tier (verify the 0.1h age on Raydium), then BEANIE as a probe at conviction 5-6 because it's already up 154% and has no holder data yet; initials at 2x and a stop below the launch range. I'm ignoring the crawler's ZOO, VAPE, NOAH and SANTA figures because they don't appear in this scan, and MCU at $2.9B is outside recon range. Trump and doge are headlines, not tape, so they confirm nothing here. This is paper, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ASSTRA: $531,966 1h vol, $216,407 mcap, +568% 1h  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- PocketBrok: $376,772 1h vol, $98,222 mcap, +98% 1h  
-  CA `EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump`
-- LOOT: $241,957 1h vol, $110,031 mcap, +88% 1h  
-  CA `E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump`
+- BEANIE: $533,895 1h vol, $168,503 mcap, -7% 1h  
+  CA `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
+- 🛡️: $95,035 1h vol, $2,077 mcap, -91% 1h  
+  CA `53Ls9xiSTZd1P4RwkqeTbHdWo5pGLeQwqFrQi5FdSTNK`
 - NOAH: $88,983 1h vol, $1,737,576 mcap, +34% 1h  
   CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
-- Anna: $47,562 1h vol, $11,259 mcap, +122% 1h  
-  CA `BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump`
+- AGORIA: $40,513 1h vol, $14,537 mcap, +862% 1h  
+  CA `Jeov6rEAFXH2bAtoh4uNBqUcs4ALJn9ZQt1qZ3zpump`
+- LLM: $37,531 1h vol, $21,452 mcap, -28% 1h  
+  CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
