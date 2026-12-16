@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T02:55:01Z (paper trading, never real money)
+Updated 2026-12-16T03:10:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 224 routine calls and 0 plan-limit hits in 48h
-- Watch log: 84 coins being followed, 3296 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 225 routine calls and 0 plan-limit hits in 48h
+- Watch log: 82 coins being followed, 3299 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T02:55:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:54Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 03:09Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:00Z Matrioshka (FINAL_STRETCH, $13,434 mcap, $4,284 5m vol): PASS at conviction 2, PASS: chasing spike, theme pace 0.27x, no catalyst. A 13k-mcap copy of a brain token with a 66% candle and $4k of 5m flow is a bag waiting to be sold into (V1, V6, V13).  
+  CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
 - 02:52Z Jesus (MIGRATED, $273,465 mcap, $2,208 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 47.0% of supply (>20%) (V17)  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 02:51Z Freefall (MIGRATED, $187,690 mcap, $18,422 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 42.3% of supply (>20%) (V17)  
@@ -94,19 +96,17 @@ Updated 2026-12-16T02:55:01Z (paper trading, never real money)
   CA `HT3AsG95kZWbAF9hycXJVN7qF8MBhQ8xhFWPZne6pump`
 - 02:08Z FAIR (DIP, $30,936 mcap, $3,658 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
   CA `Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair`
-- 02:06Z Freefall (MIGRATED, $127,904 mcap, $52,707 5m vol): PASS at conviction 3, PASS: Freefall is up 1150% in an hour, the price is about 16x above its last printed higher low, and one bundle cluster holds 12.5% in a 25-copy field. Chasing the spike (V1, V6, V13).  
-  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 6, dumped 46, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 6, dumped 48, flat 2, open 2 (saving losses: keep it)
   - ran: RUNE up to 1.63x  
     CA `BviYtfn4ZEvqvuPf5DVsyzDuEU8mFNipLAfasFStpump`
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 29, ran 3, dumped 21, flat 3, open 2 (saving losses: keep it)
+- flow below pace: blocked 29, ran 4, dumped 21, flat 3, open 1 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
   - ran: BEIGHTS up to 1.55x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 23, ran 4, dumped 17, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 5, dumped 17, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -197,11 +197,11 @@ Meta right now is person names and playful self-named coins, with a "-mas" clust
 ## Moving most in its scans, last 30 min (1h volume)
 - Freefall: $417,116 1h vol, $188,018 mcap, +238% 1h  
   CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
-- MIMI: $159,421 1h vol, $53,711 mcap, +139% 1h  
-  CA `qWig6qBPhVStpR9sUrPwaG5r5LyFs1X4ciPdCNAKuj5`
 - Zach: $81,846 1h vol, $128,588 mcap, -17% 1h  
   CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
-- GIVEMAS: $51,125 1h vol, $87,527 mcap, -30% 1h  
-  CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
+- Matrioshka: $52,049 1h vol, $13,434 mcap, +588% 1h  
+  CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
+- Flood: $41,375 1h vol, $7,696 mcap, +4% 1h  
+  CA `HT3AsG95kZWbAF9hycXJVN7qF8MBhQ8xhFWPZne6pump`
 - Bella: $41,213 1h vol, $37,157 mcap, +63% 1h  
   CA `BxhRFAin3NykXQ8PmWsktSnLqBYo4TUKosg7byLspump`
