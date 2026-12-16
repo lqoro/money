@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T15:51:44Z (paper trading, never real money)
+Updated 2026-12-16T16:06:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 26 coins being followed, 3435 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
+- Watch log: 29 coins being followed, 3435 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,27 +73,34 @@ Updated 2026-12-16T15:51:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- no scan yet since the last restart
+- 16:06Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
-- none since the last restart
+- 16:02Z wifmas (MIGRATED, $87,988 mcap, $3,797 5m vol): REJECT, Dev holds 1.5% (>1%) (V13, V17)  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
+- 15:52Z AGENCPAD (MIGRATED, $38,314 mcap, $2,212 5m vol): REJECT, Top 10 hold 30.7% ex-pool (>25%) (V13)  
+  CA `2Lj5dYGURzG8pLZPNTvvG97bXNMKBbap1hy1Lthp76LK`
+- 15:52Z TROIKA (MIGRATED, $31,243 mcap, $2,544 5m vol): PASS at conviction 2, PASS: TROIKA is a 15-copy vamp field with a theme at 0.02x pace, no catalyst, and a site that says its balances are test money. Blocker: "dead story". (V1, V6, V13)  
+  CA `TroVUEQvsPY7wpSaawUZiKC1VBUxu95wC795sP9oCka`
+- 15:52Z BROK (MIGRATED, $1,460,532 mcap, $15,794 5m vol): PASS at conviction 3, PASS — bottom buy with no catalyst, theme at 0.89x pace, and the first resistance (prior high) is only 1.37x away, under my 1.5x initials. Blockers: no catalyst, big cap no room, target below initials. Farm-shaped sell side. (V1, V6, V13)  
+  CA `AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 6, dumped 41, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 6, dumped 42, flat 2, open 1 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
-- flow below pace: blocked 28, ran 5, dumped 21, flat 2, open 0 (saving losses: keep it)
-  - ran: BDOG up to 1.72x  
-    CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
+- flow below pace: blocked 29, ran 4, dumped 21, flat 2, open 2 (saving losses: keep it)
   - ran: BEIGHTS up to 1.55x  
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
+  - ran: CIA up to 1.88x  
+    CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
 - near the high / chasing: blocked 26, ran 5, dumped 18, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
@@ -101,16 +108,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `59NoRcEBYdDHiEADvQHwLd94R48KLwJPouCwjEDcpump`
   - ran: LOL up to 1.52x  
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
-- too new / sniping: blocked 20, ran 2, dumped 18, flat 0, open 0 (saving losses: keep it)
-  - ran: HAMX up to 1.52x  
-    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-  - ran: DYOR up to 1.55x  
-    CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
 - RugCheck danger: blocked 19, ran 2, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
+- too new / sniping: blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
+  - ran: HAMX up to 1.52x  
+    CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
+  - ran: DYOR up to 1.55x  
+    CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
 - falling knife (code): blocked 17, ran 3, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
@@ -182,13 +189,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet. The raw scan shows a cluster of pump.fun launches under about two hours old, with $6k-$27k market caps, real 5m volume (MOSAIC $15.7k, OBELISK $7.9k, PLOG $2.7k), 55-71% buy ratios, and 1h pumps of +200-600% on the freshest names. The older movers are fading: BROK is 19% buys on 67h age, and TETSUO is -56% on 1h. The meta is fresh, short-named launches getting bought in their first hour and fading fast, with no animal, joke or news theme in scan_movers. The crawler's Trump/doge news, dog names and doom names are not in scan_movers, so the news is not confirming anything. I'm discarding its TITS setup (raw: $1.1k mcap, $0 5m, -97% 1h) and its FREEDOM $179 figure (raw: $3.1k 5m). PASS on everything right now. MOSAIC is the only coin over the $10k 5m bar, but at about six minutes old it's a new-pair spike, so it's a watch, not a setup (blocker: age, and it needs to hold $10k with buys above 55% past its first hour before the checklist runs). OBELISK ($7.9k 5m, 64% buys) and FREEDOM ($42.9k mcap, $3.1k 5m) are watch-only until 5m volume crosses $10k.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BROK: $91,716 1h vol, $1,428,254 mcap, -0% 1h  
+- BROK: $96,170 1h vol, $1,460,532 mcap, +12% 1h  
   CA `AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump`
-- PLOG: $37,460 1h vol, $12,506 mcap, +609% 1h  
+- SHIBA: $76,546 1h vol, $3,427 mcap, -85% 1h  
+  CA `BBEA3iNH5r8xA6RYdkFtCDPGs5wzJzJXd6j6N1P3y8Nx`
+- PLOG: $44,005 1h vol, $13,576 mcap, +669% 1h  
   CA `Gu1CMryCDwkACFnUFYjaCR9QtjvRSURDEPRak2q9pump`
-- TITS: $31,979 1h vol, $1,108 mcap, -97% 1h  
-  CA `BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump`
-- TROIKA: $27,201 1h vol, $27,025 mcap, -12% 1h  
+- TROIKA: $32,490 1h vol, $31,240 mcap, +2% 1h  
   CA `TroVUEQvsPY7wpSaawUZiKC1VBUxu95wC795sP9oCka`
-- EDGAR: $26,193 1h vol, $13,941 mcap, +78% 1h  
-  CA `2Y4gMcaK7M5s1DA6pMVSgao6LnGXimrVehdpSv2Spump`
+- VOMO: $25,891 1h vol, $5,467 mcap, -58% 1h  
+  CA `7smqRxkFoLKjUbPqDe4Qvf5cYVJQkG9d5nJRhc6vomo`
