@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T09:58:57Z (paper trading, never real money)
+Updated 2026-12-16T10:14:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 215 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3387 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 45 coins being followed, 3390 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-16T09:58:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:58Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 10:13Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 09:43Z wifmas (MIGRATED, $114,341 mcap, $6,243 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
@@ -195,13 +195,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta: the trenches are trading fresh pump.fun launches under about 2 hours old, not news. The Trump gala and memecoin-winter headlines are not in the movers at all. Flow is concentrated: CALLA on pump.fun (12 min old, +576% 1h, $11k 5m, 58% buys) and nobody inc. (2h, $16.9k mcap, $3.6k 5m, 73% buys) are the only coins over $3k on 5m. catwifbag (BAG, +305% 1h, $1k 5m, 80% buys) is the cat-name play rising, while dog/animal names (DI at $323 5m) and AI-agent names (AVA, 2AGENTS) are fading. Setups to research, not buy: nobody inc. as a migrated-lane candidate, with invalidation at 5m buys under 50%; the blocker is $3.6k 5m against the $10k floor, so it's a pass for now. CALLA is watch-only because it's too new for us to touch, and its name is shared with a pumpswap "Calla" (-84% 1h, $707 5m), so check the original and any vamp by CA first. The crawler's ZERO and Chuchu figures don't match scan_movers (ZERO shows $0 5m on $1.2k mcap), so I'm using scan_movers numbers only. This is active, not quiet, but most of the list is under $1k on 5m.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Calla: $453,688 1h vol, $37,265 mcap, +62% 1h  
-  CA `2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump`
-- SONNY: $51,087 1h vol, $87,028 mcap, -32% 1h  
-  CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
-- dumsday: $48,174 1h vol, $26,801 mcap, +19% 1h  
+- dumsday: $65,101 1h vol, $26,729 mcap, +19% 1h  
   CA `4NSMiRhE314iDC3oZ621AP5Rf1UoqzRtLKJg1ANXpump`
-- Calla: $46,499 1h vol, $2,428 mcap, -84% 1h  
-  CA `13rkgSU3DYpPiabS7nMi9tWvkL2n744KXDdEtmfHpump`
-- UNCLEMILO: $24,264 1h vol, $455,700 mcap, +17% 1h  
+- UNCLEMILO: $24,443 1h vol, $461,806 mcap, +16% 1h  
   CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
+- bench: $23,843 1h vol, $7,887 mcap, -65% 1h  
+  CA `LvQNPC7aNG9rdri6ZQeszBzfg4ZK8r7nmaEtcfKpump`
+- nobody: $17,370 1h vol, $11,210 mcap, -53% 1h  
+  CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
+- CALLA: $16,360 1h vol, $1,933 mcap, -92% 1h  
+  CA `HkTkGWuLXE8wk8FEaiizR9RH8iZWS9794azTQF87pump`
