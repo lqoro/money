@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T11:29:45Z (paper trading, never real money)
+Updated 2026-12-16T11:45:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3405 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 215 routine calls and 0 plan-limit hits in 48h
+- Watch log: 36 coins being followed, 3406 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T11:29:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:28Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 11:43Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:30Z THREE (FINAL_STRETCH, $16,806 mcap, $2,435 5m vol): PASS at conviction 2, PASS: 21-minute pump.fun launch, up 986% in an hour and +27% in 5m with no printed higher low, sharing its name with 15 other tokens. Chasing a spike in a split crowd (V1, V6, V3).  
+  CA `BNeheeQr6NNtt2gHYHVyCYBGYJuNKY25XRe9qUs3pump`
 - 11:18Z BDOG (MIGRATED, $33,086 mcap, $7,663 5m vol): PASS at conviction 3, PASS: BDOG is a falling knife in an 18-copy same-ticker field, down 23% on 5m with no printed higher low and no catalyst. Blocker: too new, no higher low. (V1, V3, V6)  
   CA `7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH`
 - 11:10Z DI (MIGRATED, $71,175 mcap, $1,970 5m vol): REJECT, 5m volume $1,970 is dead (<$2,000) (V1)  
@@ -94,8 +96,6 @@ Updated 2026-12-16T11:29:45Z (paper trading, never real money)
   CA `2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump`
 - 09:37Z SONNY (MIGRATED, $85,853 mcap, $3,031 5m vol): REJECT, LP only 55% burned/locked (V2, V3, V6)  
   CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
-- 09:25Z CALLA (FINAL_STRETCH, $13,256 mcap, $10,379 5m vol): PASS at conviction 2, PASS — 27-copy name field, and this copy isn't the leader. It's up 60% in 5 minutes on 4.5x pace, a chase on a 10-minute-old launch (V1, V6, V13).  
-  CA `HkTkGWuLXE8wk8FEaiizR9RH8iZWS9794azTQF87pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- near the high / chasing: blocked 26, ran 5, dumped 19, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 5, dumped 19, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: CONDUIT up to 1.75x  
@@ -142,18 +142,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
-- bundles over the line: blocked 13, ran 4, dumped 7, flat 2, open 0 (mixed)
+- falling knife / no higher low: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
+  - ran: SATOSHI up to 1.5x  
+    CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
+  - ran: FINU up to 1.57x  
+    CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
+- bundles over the line: blocked 12, ran 4, dumped 7, flat 1, open 0 (mixed)
   - ran: ZERGING up to 1.53x  
     CA `BQHRuZixm7GNyYrzVwf92tayDs1kC54dQB6LoryTpump`
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
   - ran: ∅ up to 1.53x  
     CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
-- falling knife / no higher low: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
-  - ran: SATOSHI up to 1.5x  
-    CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
-  - ran: FINU up to 1.57x  
-    CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
 - thin 5m volume: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
@@ -194,16 +194,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the trenches are trading pump.fun launches under about an hour old, with volume going to doom/animal names and work-joke names while AI-agent names fade. Rising: GPU Coin (28k mcap, +755% 1h, $7.9k 5m, 64% buys) and Yumicoin (12k mcap, +529% 1h, $4.8k 5m, 69% buys), both still on the pump.fun curve. Doom/animal names are split: dumsday is -25% on $1.3k 5m, and Doomsday Inu has 82% buys but only $608 5m, so buyers are there and volume isn't. Fading: the two Calla tokens (-75% and -92%), nobody inc. (-55%, $290 5m, 30% buys), coworker, Ava AGI and Cybercat (-98%). Setups to research, not buy: GPU as the closest final-stretch candidate, blocked by $7.9k 5m against the $10k floor, invalidated if buys drop under 50% or 5m volume halves; Yumicoin as an early watch, blocked by $4.8k 5m. Check the original Calla by CA before touching any Calla, and note the crawler's CALLA, nobody and ZERO figures don't match scan_movers, so I used scan_movers only. This is active, not quiet, though most of the list sits under $1k on 5m.
+Meta, per scan_movers: fresh pump.fun and pumpswap dog/doom/animal launches, mostly under 6 hours old at $15k-75k market cap, are where the volume and buyers are (Bitcoin Dog $7.3k 5m at 61% buys, Doomsday Inu 64% buys, ThreeStrangers 66% buys at 0.3h old). Joke and human-name coins are fading (nobody inc. at -55% per the crawler and 33% buys on Calla, which is down 27.5% in 1h), and the Trump memecoin news is absent from the trenches, so I'm not trading it. The crawler's "rising" picks don't hold up: GPU Coin isn't in scan_movers at all, and Yumicoin is -64% with 0% buys on 5m, so I'm discarding both, and I'd check the original Calla by CA before touching any Calla. Setups to research, not buy: Bitcoin Dog if 5m clears $10k with buys holding above 55%, Doomsday Inu if its 5m climbs from $2.3k, and ThreeStrangers as a fresh-curve watch; invalidation is buys under 50% or 5m volume halving. Nothing clears the $10k 5m floor yet, so the block is volume, not holders, and the market is active, not quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- dumsday: $30,850 1h vol, $19,581 mcap, +14% 1h  
+- Edgar: $100,358 1h vol, $17,738 mcap, -26% 1h  
+  CA `2eKWfdmFE89MBg6s562V7uqsz26qbvB8XrtTdSampump`
+- THREE: $30,129 1h vol, $16,806 mcap, +986% 1h  
+  CA `BNeheeQr6NNtt2gHYHVyCYBGYJuNKY25XRe9qUs3pump`
+- dumsday: $28,825 1h vol, $18,924 mcap, -27% 1h  
   CA `4NSMiRhE314iDC3oZ621AP5Rf1UoqzRtLKJg1ANXpump`
-- GPU: $26,854 1h vol, $37,901 mcap, -14% 1h  
-  CA `FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump`
 - UNCLEMILO: $25,729 1h vol, $494,632 mcap, +6% 1h  
   CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- THREE: $23,669 1h vol, $10,452 mcap, +575% 1h  
-  CA `BNeheeQr6NNtt2gHYHVyCYBGYJuNKY25XRe9qUs3pump`
 - BDOG: $20,581 1h vol, $36,262 mcap, -19% 1h  
   CA `7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH`
