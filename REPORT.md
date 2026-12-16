@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T15:17:37Z (paper trading, never real money)
+Updated 2026-12-16T15:32:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 26 coins being followed, 3431 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 27 coins being followed, 3432 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-16T15:17:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:16Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 15:32Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:28Z BROK (MIGRATED, $1,447,236 mcap, $12,050 5m vol): PASS at conviction 2, PASS: BROK, 19% buy share on 5m, +27% spike, no catalyst, and the ticker/mint identity is contested. Blocker: "chasing spike" plus bottom-buy gate. (V1, V3, V6)  
+  CA `AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump`
+- 15:20Z VOMO (FINAL_STRETCH, $19,694 mcap, $1,892 5m vol): REJECT, 5m volume $1,892 is dead (<$2,000) (V1)  
+  CA `7smqRxkFoLKjUbPqDe4Qvf5cYVJQkG9d5nJRhc6vomo`
 - 15:16Z FREEDOM (MIGRATED, $43,348 mcap, $3,104 5m vol): REJECT, Top 10 hold 34.0% ex-pool (>25%) (V13)  
   CA `9iwBzNxnJ242dvFH9s9DjxLN27ar7kTEUCn6ow2s5DUv`
 - 14:58Z wifmas (MIGRATED, $98,593 mcap, $1,341 5m vol): REJECT, 5m volume $1,341 is dead (<$2,000) (V1)  
@@ -92,10 +96,6 @@ Updated 2026-12-16T15:17:37Z (paper trading, never real money)
   CA `BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump`
 - 13:49Z FREEDOM (MIGRATED, $32,221 mcap, $6,004 5m vol): REJECT, Top 10 hold 34.1% ex-pool (>25%) (V13)  
   CA `9iwBzNxnJ242dvFH9s9DjxLN27ar7kTEUCn6ow2s5DUv`
-- 13:48Z TETSUO (MIGRATED, $290,545 mcap, $3,956 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
-  CA `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump`
-- 13:26Z wifmas (DIP, $207,331 mcap, $3,679 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
-  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8RinAUyF2GWjXWKn825STramYj5PN1ZJArJRLtkypump`
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
-- near the high / chasing: blocked 25, ran 5, dumped 18, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 5, dumped 18, flat 2, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: CONDUIT up to 1.75x  
@@ -142,6 +142,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
+- thin 5m volume: blocked 13, ran 2, dumped 8, flat 1, open 2 (saving losses: keep it)
+  - ran: BOX up to 1.74x  
+    CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - falling knife / no higher low: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: SATOSHI up to 1.5x  
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
@@ -154,11 +159,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
   - ran: Achi up to 1.53x  
     CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- thin 5m volume: blocked 12, ran 2, dumped 8, flat 1, open 1 (saving losses: keep it)
-  - ran: BOX up to 1.74x  
-    CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 
 ## Daily review (2026-12-16, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% net on the simple plan. Estimated round-trip cost averaged 9.3%, so the pre-cost result was about -0.7%. In other words, there is no edge even before fees, and costs only make it worse. Every setup was negative: MIGRATED -9.3% (n=145), DIP -9.3% (n=22), FINAL_STRETCH -13.6% (n=31). Roughly, the overall mean has a 95% interval of about -14% to -6%, so I'm fairly confident the population as a whole loses. The subsets of 22–31 are too small to read anything into, and duplicate contract addresses mean the real sample is smaller than it looks. The routine model made zero would-buys in 24h (214 brain calls in 48h), so we can't compare its picks with anything. The 66 coins it researched and passed on did the same as the 132 that failed the checklist: 25.8% vs 26.5% ran, -10.6% vs -9.7% net. Right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The trenches are quiet, and the movers say so: the best 5-minute volume is TITS at $6.9k, and everything else is under $2k. DEGO has real buy pressure (94%) but is a 70-day-old $2M Raydium coin, so it isn't a trench setup. The themes in the raw scan are: 1h pumps with no 5m flow (XARA +222% on $0, Maxing +121%, VOMO +111% on $901), which are fading; doom and job-joke names with zero buys (LEVIATHAN, TWOPUMPS, SALARY), which are dying; and dog/animal names (BDOG, Floki Santa) flat on $140 to $400 of 5m. The Trump/doge news lane is also fading (TRUMP at record lows, DOGE at a 5-year low), but I'm not anchoring on the news. The crawler summary doesn't match its raw scan: wifmas, Tetsuo's +1173%, PumpGPT and the Edgar figures aren't in scan_movers, and dumsday is +57% in the raw data, not -23%, so I'm discarding those claims. The only setup to research now is TITS ($38k mcap, +68% 1h, $6.9k 5m, 47% buys). It qualifies only if 5m clears $10k with buys above 55%; FREEDOM is the next one to watch, but $179 of 5m is too thin.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- wifmas: $50,226 1h vol, $87,549 mcap, -42% 1h  
-  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- EDGAR: $28,884 1h vol, $13,230 mcap, +277% 1h  
-  CA `2Y4gMcaK7M5s1DA6pMVSgao6LnGXimrVehdpSv2Spump`
-- PLOG: $24,718 1h vol, $8,601 mcap, +387% 1h  
+- BROK: $91,716 1h vol, $1,428,254 mcap, -0% 1h  
+  CA `AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump`
+- TITS: $45,392 1h vol, $1,112 mcap, -98% 1h  
+  CA `BR8R9S2psoJehA5DRDQqcYsjH8j5dtcuxADqvmFpump`
+- PLOG: $32,528 1h vol, $10,822 mcap, +513% 1h  
   CA `Gu1CMryCDwkACFnUFYjaCR9QtjvRSURDEPRak2q9pump`
-- VOMO: $19,525 1h vol, $14,222 mcap, +15% 1h  
-  CA `7smqRxkFoLKjUbPqDe4Qvf5cYVJQkG9d5nJRhc6vomo`
-- TROIKA: $18,430 1h vol, $24,279 mcap, -21% 1h  
+- EDGAR: $28,130 1h vol, $13,709 mcap, +175% 1h  
+  CA `2Y4gMcaK7M5s1DA6pMVSgao6LnGXimrVehdpSv2Spump`
+- TROIKA: $21,972 1h vol, $17,554 mcap, -43% 1h  
   CA `TroVUEQvsPY7wpSaawUZiKC1VBUxu95wC795sP9oCka`
