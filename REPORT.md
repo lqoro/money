@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T05:26:34Z (paper trading, never real money)
+Updated 2026-12-16T05:41:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 223 routine calls and 0 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3328 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 224 routine calls and 0 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 3331 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T05:26:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:26Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 05:41Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:37Z Glance (FINAL_STRETCH, $15,383 mcap, $2,759 5m vol): PASS at conviction 2, PASS: flow below pace (0.74x hourly, $2.7k 5m), theme dead at 0.07x, no catalyst, 2.7% off a spike high. Video-chat clone on a 5-hour-old domain (V1, V6, V13).  
+  CA `HRiBcsSqM8TZZmjGNHmHHHKBYYzEvth7JPyUAECqpump`
 - 05:21Z 2AGENTS (MIGRATED, $51,677 mcap, $22,407 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
   CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
 - 05:10Z MIMI (DIP, $44,598 mcap, $2,439 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-16T05:26:34Z (paper trading, never real money)
   CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
 - 04:49Z NEURALINK (MIGRATED, $249,210 mcap, $4,908 5m vol): PASS at conviction 2, PASS — vamp field, the contract isn't on its own website, 5m flow at 0.12x theme pace, no catalyst. Blocker: bottom-buy rule and "too new" (V1, V3, V6).  
   CA `GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump`
-- 04:34Z wifmas (DIP, $197,439 mcap, $4,539 5m vol): REJECT, Top 10 hold 29.3% ex-pool (>25%) (V13)  
-  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 28, ran 5, dumped 20, flat 3, open 0 (saving losses: keep it)
+- flow below pace: blocked 29, ran 5, dumped 20, flat 3, open 1 (saving losses: keep it)
   - ran: BDOG up to 1.72x  
     CA `Ft6GmRyPbmxEY5hmsGzXdrm4iB2AQXTmEMDoDD7QETCH`
   - ran: BEIGHTS up to 1.55x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4E3XK82sBVgxxPSSQuZh4MLEG9wVH9CJiQ7LDw8tpump`
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
-- falling knife (code): blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 2, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
@@ -194,16 +194,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet. The movers show fresh pump.fun launches with famous-name or brand hooks and buy-heavy flow, led by NEURALINK ($183k 5m, 87% buys, but +268% in an hour, so the flow is real and the entry is chasing) and Achi ($10.4k 5m, 65% buys, barely over the floor). Joke copies are fading: Noble, Matrioshka Brain, Chudstool, POPCAT and Bella all have under $500 of 5m volume, and MIMI is trading under two CAs, so the $30.8k copy is a vamp to skip. Holiday coins are mixed: 2027 has 80% buys at $2.1k 5m with flat price, and wifmas is thin, so the "-mas" wave isn't driving flow. The news (Trump dinner, Doge lows) is loud but absent from the movers, and the crawler's numbers don't match scan_movers (ant-01 is $1k 5m, not $53.9k; Matrioshka is -77%, not +588%), so I'm using the raw data only. Setups to research, not buys: NEURALINK and the $70.8k MIMI if Similar Tokens confirms it's the original, with holder, dev and bundle checks still to run; invalidation if 5m buys fall under 50%, and I won't chase NEURALINK after its 1h pump unless it holds (V1, V5, V6).
+Not quiet, but thin. Only Achi ($38.4k 5m, 63% buys, $172k mcap, 1.5h old) and 2AGENTS ($22.6k 5m, 50% buys, $55k mcap, 0.7h old) clear the $10k 5m floor; the rest of the movers are under $4k. The themes across several coins are AI/social-agent names (2AGENTS, and Onchain Social/YAPP at +382% 1h but only $1.3k 5m), copycat splits (two MIMI CAs: one at $45.7k with $2.7k 5m, one at $1.1k with zero 5m volume, plus Comeback at -33%), and holiday/-mas coins, which are fading (2027 at 0% buys, wifmas at $328 5m with 29% buys). Joke and animal hooks are mostly dead on flow: ant-01, orders, Flood and SPLINE sit under $400 5m, and Jesus has 86% buys but only $4.1k 5m at 288h old. Setups to research, not buys: Achi, which already ran +357% in an hour, so entry is a chase unless it holds (invalidation if 5m buys drop under 50%); and 2AGENTS, which needs a Similar Tokens check for the original plus holder, dev and bundle checks before anything (V1, V5, V6). The crawler's NEURALINK, MIMI $70.8k and Achi $10.4k figures don't match scan_movers, so I'm ignoring them; the Trump and Doge headlines are loud but absent from the flow.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BitBalls: $338,485 1h vol, $2,062,760 mcap, +72% 1h  
-  CA `9yABYQpocMmrJq3HNvLUKeN3MdHsxeaj1XUY5x6Ppump`
-- Achi: $226,125 1h vol, $171,888 mcap, +357% 1h  
-  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
 - 2AGENTS: $107,940 1h vol, $55,159 mcap, +138% 1h  
   CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
-- COMEBACK: $76,303 1h vol, $3,961 mcap, -24% 1h  
+- COMEBACK: $76,997 1h vol, $3,942 mcap, -24% 1h  
   CA `FDyjYFZbxHnLsxqfF18y8GAi1NXYVnCm64uSThHFpump`
-- Freefall: $74,140 1h vol, $102,117 mcap, -26% 1h  
-  CA `4f7zwn4ddRc7ahPNk6q6N7kfb5em6Ltjq3A5RyibKoya`
+- YAPP: $74,391 1h vol, $7,946 mcap, +382% 1h  
+  CA `8c8XRT9TUyLZyhRPs7gC5vo7zaHPUQfPBhvxpAYypump`
+- NEURALINK: $72,424 1h vol, $1,168 mcap, -100% 1h  
+  CA `GJLKtW15jjnzZyZzbLvZmT4H9ioxhcMRJu9KutHDpump`
+- Glance: $44,661 1h vol, $15,383 mcap, +762% 1h  
+  CA `HRiBcsSqM8TZZmjGNHmHHHKBYYzEvth7JPyUAECqpump`
