@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T01:39:19Z (paper trading, never real money)
+Updated 2026-12-16T01:54:24Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
-- Watch log: 78 coins being followed, 3285 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3289 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-16T01:39:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:38Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 01:54Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:52Z PARTY (MIGRATED, $34,645 mcap, $6,898 5m vol): PASS at conviction 3, PASS: PARTY is 86% off its $246k peak, the "party" theme is at 0.16x its hourly pace, and the domain is 1.4 days old. Bottom-buy gate fails on three counts, and the 5m floor is missed. (V1, V6, V13)  
+  CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+- 01:39Z GIVEMAS (MIGRATED, $116,097 mcap, $6,759 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and a bottom buy with no catalyst on a fading 22-copy theme. Clean holders don't fix that. (V1, V6, V13)  
+  CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
 - 01:36Z CIA (MIGRATED, $150,087 mcap, $5,369 5m vol): PASS at conviction 2, PASS: target too close. The $174.8k prior high is only 1.16x from $150k, and the 5m isn't pushing into it. The site says "CA TBA" on a 5-hour-old domain (V1, V3, V13).  
   CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
 - 01:34Z MIM (MIGRATED, $264,632 mcap, $4,138 5m vol): PASS at conviction 3, PASS: MIM flow is at 0.33x its hourly pace and no higher low has printed. Blockers: "flow below pace", "no higher low", "theme dead". Clean holders don't fix the flow. (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-16T01:39:19Z (paper trading, never real money)
   CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 01:13Z Albert (MIGRATED, $214,337 mcap, $3,112 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
   CA `DhtquuK4LEWH2J21DFr2sso5EEyiwZdfR1CJrNGspump`
-- 01:05Z OMNI (MIGRATED, $34,530 mcap, $33,049 5m vol): PASS at conviction 2, PASS. Bottom buy with no catalyst, 12 minutes old, 19-copy vamp field, and 5m flow is falling. Blocker: "too new" plus "no catalyst". (V1, V3, V6)  
-  CA `3VHH1zAvjLKDpZ9andwPx8Dq7xXbe8TfrfEu7ZeBpump`
-- 01:00Z FAIR (MIGRATED, $44,967 mcap, $3,840 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
-  CA `Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
-- flow below pace: blocked 32, ran 5, dumped 21, flat 3, open 3 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 22, flat 3, open 2 (saving losses: keep it)
   - ran: SI-01 up to 2.16x  
     CA `BgbZcbdbcdfigFtdqQjYzBSoJMUY8akNhdRMStzPpump`
   - ran: Snowloop up to 2.05x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- near the high / chasing: blocked 24, ran 4, dumped 18, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 4, dumped 17, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: GCAT up to 2x  
@@ -195,13 +195,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 The scan's meta is name and culture coins: person names (Zach, Albert) and self-describing product names (ANIMAKER, CALLOTO, OMNI "Omnibus", FAIR "Fair Start"), with most of the hour's volume in pumpswap tokens only 0.1 to 0.9h old. Rising: ANIMAKER (+342% 1h, $50k 5m, but only 45% buys, so sellers lead), OMNI ($34k 5m, 56% buys, +34% 1h), and CALLOTO ($24.5k 5m, 51% buys, though its 5m volume equals its 1h volume, which looks like one burst; check the trades panel). Fading: the wifmas, backrooms, MMM, DSMC and SWARMED dumps, the 2027 New Year coin (-40% on $1k 5m), and MEMEVIRUS (-50%). The crawler's MIM, PARTY, MEMEVIRUS and animal-coin figures don't match the scan, and MIM, CIA, Meeko and PAWS aren't in it at all, so I'm using the scan only. Setups to research, not buys: OMNI first (clears the $10k 5m floor with buyers above half), then ANIMAKER only on a pullback that holds with buys back above 50%; Zach and Albert are under the 5m floor, so recheck only. Holder, dev and bundle checks haven't run on any of these, so none is a buy yet, but the scan is loud, not quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Zach: $429,494 1h vol, $155,532 mcap, +216% 1h  
-  CA `3QX2tBDRVPBTFpiLKXU41KAKJSk3hWArgVBsKjg7pump`
+- ANIMAKER: $219,357 1h vol, $56,804 mcap, +144% 1h  
+  CA `9HvgCPxXawes335xDyrHeR6BMPggcciXBEazAM81pump`
+- GIVEMAS: $208,689 1h vol, $116,097 mcap, +9% 1h  
+  CA `8rSfvR7p61uyQ1P9Z3zqfeszSxGWv7bKYsu3wkacpump`
+- OMNI: $193,811 1h vol, $26,067 mcap, -8% 1h  
+  CA `3VHH1zAvjLKDpZ9andwPx8Dq7xXbe8TfrfEu7ZeBpump`
 - MIM: $148,429 1h vol, $266,371 mcap, +80% 1h  
   CA `GUBEregBj5VpqCqHNrKXVzRTm1yXnzudwwBbioiZpump`
-- wifmas: $107,121 1h vol, $226,463 mcap, -41% 1h  
-  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
-- backrooms: $95,575 1h vol, $3,729 mcap, -83% 1h  
-  CA `FFgf7FD9XZGrMrx26yx3QCsXoKocHSAnSuTDrYV3RB13`
-- Albert: $74,909 1h vol, $211,001 mcap, +8% 1h  
-  CA `DhtquuK4LEWH2J21DFr2sso5EEyiwZdfR1CJrNGspump`
+- FAIR: $81,874 1h vol, $14,834 mcap, -38% 1h  
+  CA `Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair`
