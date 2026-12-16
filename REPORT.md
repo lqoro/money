@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T17:52:35Z (paper trading, never real money)
+Updated 2026-12-16T18:07:49Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 201 routine calls and 0 plan-limit hits in 48h
-- Watch log: 34 coins being followed, 3442 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 33 coins being followed, 3444 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T17:52:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:52Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 18:06Z: 16 coins, 16 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:02Z ASSTRA (MIGRATED, $78,471 mcap, $32,407 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
 - 17:49Z jef (FINAL_STRETCH, $14,538 mcap, $8,113 5m vol): PASS at conviction 3, PASS: chasing a 15-minute-old pump.fun spike. Last 5m candle +26%, +666% in 1h, $8.1k 5m volume under the $10k bar, and no story behind "jef" across 20 same-ticker copies. Blocker: "chasing spike" (V1, V6, V13).  
   CA `DHSwtr6rKTt9uiEaZ9hwHJMjkjJ4rAEDTBTg5xtCpump`
 - 17:46Z Solmon (MIGRATED, $33,547 mcap, $26,132 5m vol): PASS at conviction 3, PASS: Solmon is two minutes old, up 34% on the 5m, with no printed higher low and 9 copies of its name in the field. Blocker "too new" (V1, V6).  
@@ -94,8 +96,6 @@ Updated 2026-12-16T17:52:35Z (paper trading, never real money)
   CA `BGUh8UGVX15No6JvfgqoboygtsDkUkmfu5522osqpump`
 - 16:38Z BROK (MIGRATED, $2,220,970 mcap, $25,414 5m vol): PASS at conviction 3, PASS — BROK is a $2.2M migrated coin only 1.17x below its own $2.59M high, with sellers beating buyers 34% to 66% on 5m. Big cap, no room (V6, learned rules).  
   CA `AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump`
-- 16:35Z EVE (MIGRATED, $148,571 mcap, $41,607 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
-  CA `ACGSV7aC9whDCcjvRij7T1vGAtrRAqzEr7x7TqrUpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,26 +106,26 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
-- near the high / chasing: blocked 26, ran 4, dumped 18, flat 2, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 4, dumped 20, flat 2, open 0 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: LOL up to 1.52x  
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
-- flow below pace: blocked 26, ran 3, dumped 20, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 26, ran 3, dumped 21, flat 2, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-- RugCheck danger: blocked 20, ran 2, dumped 16, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 21, ran 2, dumped 16, flat 2, open 1 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- too new / sniping: blocked 19, ran 2, dumped 16, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet, but it's a fast-spin tape. The coins with real money are under an hour old on pump.fun and PumpSwap, while the older names are bleeding. Four themes recur: fresh launches with live buy flow (MIMICOIN 85% buys, $50k 5m; TetsuoPad and FEE, both under $4k 5m); AI-agent names with thin flow and falling prices (AGEN/V2 -26% 1h, AGENCPAD -36%); animal and movie-name memes that already ran and are now down 80-99% (PNUT, wifmas, ONPAPER, DOOMSDAY); and the Trump/doge news, which isn't in the movers and confirms nothing. The crawler's summary doesn't match its own raw list: EVE isn't in the scan at all, and TTS and AGEN/V2 are much weaker than it claims, so I'm working from the raw numbers. Setup to research: MIMICOIN, the only mover with real 5m dollars, conviction about 4 because it's about 12 minutes old and up 156% in an hour, so it needs an original-token check, a holder and bundle pass, and a stop below the launch range before any probe. TetsuoPad and FEE are research-only, since their 5m volume is below the $10k bar. Nothing here is a hack-named coin.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MIMI: $336,667 1h vol, $150,547 mcap, +156% 1h  
-  CA `6KUQAFrQ1h27cRnefot2o9xMH5fyrH2LNxwGrnDHpump`
-- BROK: $98,601 1h vol, $1,988,950 mcap, -0% 1h  
-  CA `AhEQuwVHmBufqe9kNpsPah7qUEdAx4kETLD4R4R9pump`
-- ONPAPER: $87,335 1h vol, $1,149 mcap, -99% 1h  
+- TALENT: $67,343 1h vol, $5,756 mcap, -50% 1h  
+  CA `36RwhNgh61HbBb3HUZUBpJWuur4baytt1e9gfFVLpump`
+- ONPAPER: $64,504 1h vol, $1,149 mcap, -99% 1h  
   CA `oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump`
 - jef: $52,318 1h vol, $13,197 mcap, +595% 1h  
   CA `DHSwtr6rKTt9uiEaZ9hwHJMjkjJ4rAEDTBTg5xtCpump`
-- DOOMSDAY: $46,786 1h vol, $1,052 mcap, -100% 1h  
-  CA `FnZe71E34eAn1fbdBZHz3cYQuHvhejsaz7jV2CUtpump`
+- ASSTRA: $51,198 1h vol, $80,950 mcap, +265% 1h  
+  CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
+- wifmas: $37,890 1h vol, $13,490 mcap, -73% 1h  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
