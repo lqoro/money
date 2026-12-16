@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T21:55:07Z (paper trading, never real money)
+Updated 2026-12-16T22:10:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 197 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3463 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 51 coins being followed, 3464 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T21:55:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:54Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 22:10Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:08Z SpaceChip (MIGRATED, $49,429 mcap, $7,884 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 77.4% of supply (>20%) (V17)  
+  CA `2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump`
 - 21:52Z BROKBTC (MIGRATED, $292,225 mcap, $92,600 5m vol): PASS at conviction 3, PASS: chasing. BROKBTC is 2.6% off its 7-minute-old peak, with no printed higher low, a 0.2-day-old site that doesn't show this CA, and 5 same-name copies splitting the crowd (V1, V6, V13).  
   CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
 - 21:39Z Anna (MIGRATED, $40,247 mcap, $3,316 5m vol): REJECT, Top 10 hold 32.2% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-16T21:55:07Z (paper trading, never real money)
   CA `Jeov6rEAFXH2bAtoh4uNBqUcs4ALJn9ZQt1qZ3zpump`
 - 20:56Z FROK (FINAL_STRETCH, $11,399 mcap, $2,129 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- 20:52Z PocketBrok (DIP, $98,597 mcap, $3,955 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.13x the hour's pace, under 0.6x)  
-  CA `EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
-- near the high / chasing: blocked 28, ran 4, dumped 20, flat 1, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 6, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: LOL up to 1.52x  
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
   - ran: MOTION up to 1.88x  
     CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
-- flow below pace: blocked 24, ran 4, dumped 18, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 4, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: CIA up to 1.88x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- falling knife (code): blocked 19, ran 3, dumped 14, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 19, ran 3, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
-- bundles over the line: blocked 13, ran 3, dumped 9, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 3, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
   - ran: ∅ up to 1.53x  
@@ -203,11 +203,11 @@ Not quiet, but the tape is thin and mostly dying. The one live cluster is AI-age
 ## Moving most in its scans, last 30 min (1h volume)
 - BROKBTC: $431,052 1h vol, $308,988 mcap, +313% 1h  
   CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
-- BrokAgenC: $208,313 1h vol, $142,707 mcap, +196% 1h  
-  CA `7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump`
-- ASSTRA: $151,088 1h vol, $200,085 mcap, -1% 1h  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- Anna: $109,399 1h vol, $33,178 mcap, +49% 1h  
-  CA `BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump`
-- LOOT: $97,409 1h vol, $74,134 mcap, -35% 1h  
-  CA `E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump`
+- SpaceChip: $82,076 1h vol, $51,706 mcap, +129% 1h  
+  CA `2Aw8X6U6QYefzEt17tSpFks1rd8p4EtzaeFPgpvupump`
+- Tobby: $62,959 1h vol, $7,253 mcap, +323% 1h  
+  CA `tobbUPT1c7o5QrSi63sieMZXHDRurKSzqgJwtfy4y3R`
+- FROK: $47,032 1h vol, $3,147 mcap, -85% 1h  
+  CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
+- SLM: $45,080 1h vol, $1,991 mcap, -48% 1h  
+  CA `G36AZ9Kve9tFsVdyRAf3uCsSgMSc26Gw5xND6EWipump`
