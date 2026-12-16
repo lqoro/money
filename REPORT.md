@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T08:28:17Z (paper trading, never real money)
+Updated 2026-12-16T08:43:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3374 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 52 coins being followed, 3375 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-16T08:28:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:27Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 08:42Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 08:15Z ZERO (MIGRATED, $90,081 mcap, $21,846 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- RugCheck danger: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 2, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -192,16 +192,16 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but the flow is thin and mostly fresh. Cat/animal names are the one theme rising on scan_movers: SONNY (Cybercat) is +517% in 1h at $172k mcap with $11.2k 5m and 63% buys, and DI (Doomsday Inu) has 75% buys on only $1.8k 5m. Fresh pump.fun launches are pulling volume without much conviction: "nobody inc." is 6 minutes old with $44.6k 5m at 49% buys, which reads like bot churn until bundle checks say otherwise, and CG is 0h old at $10.4k with 64% buys. AI-agent names are fading (AVA -21% in 1h at $2.2k 5m, 2AGENTS at $770 5m), and reused famous names like POPCAT are dead (-66% in 1h, $33 on 5m, a vamp-looking copy on a tiny sample). Setups to research, not buy: SONNY is a chase after +517%, so only with an invalidation if the 5m buy ratio drops under 50%; Achi ($41k 5m, 54% buys, $348k mcap, +158% in 1h) has the cleanest organic-looking flow and fits the MIGRATED lane, pending holder and bundle checks. The crawler's SONNY figures didn't match scan_movers, and COMPOUND isn't in the scan at all, so I'm dropping it.
+Meta: the trenches are running on fresh pump.fun launches, not on news. ZERO (Zerocoin, 0.3h old, $94k mcap, $18.9k 5m, 86% buys, +308% 1h) and nobody inc. (0.7h, $44k mcap, $11.3k 5m, 57% buys, +91% 1h) are the only coins with 5m volume near our floor, and Chuchu (+347% 1h, $3.6k 5m) has the move but not the flow. Animal names are fading: SONNY is -20% in 1h at $136k on $8.8k 5m, and DI has $275 on 5m. AI-agent names are fading too (AVA -24%, 2AGENTS -70%, both under $200 on 5m), and copies of old famous names (wifmas, Jesus) are dead. Most of the list is under $1k on 5m, so the top is active and the rest is thin. Setups to research, not buy yet: ZERO as a MIGRATED-lane candidate (86% buys on a coin already up 308% is a chase, so invalidation is 5m buys falling under 50%, and bundles are the first check), and nobody inc. as a second candidate. The crawler's SONNY +517%, 6-minute nobody inc., and Achi/COMPOUND figures don't match scan_movers, so I'm ignoring them. The Trump gala and memecoin-winter headlines are not showing up in what's trading.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- nobody: $273,862 1h vol, $44,429 mcap, +91% 1h  
-  CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
-- SONNY: $153,049 1h vol, $136,482 mcap, -20% 1h  
-  CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
-- UNCLEMILO: $58,928 1h vol, $400,637 mcap, -7% 1h  
-  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- Chuchu: $54,627 1h vol, $9,469 mcap, +347% 1h  
+- Chuchu: $61,207 1h vol, $6,335 mcap, +199% 1h  
   CA `2iqU4EBXofKydgVXsKnHcUhkEkdhpe63ckwkfbnwpump`
-- UP: $48,886 1h vol, $15,968 mcap, +896% 1h  
-  CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
+- ZERO: $46,120 1h vol, $94,222 mcap, +308% 1h  
+  CA `FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump`
+- tora: $16,964 1h vol, $6,172 mcap, -24% 1h  
+  CA `yVbdSW4RGcqMvVrfjuLTXozjGZq6rrRerWLUcKNpump`
+- 2AGENTS: $11,496 1h vol, $6,630 mcap, -66% 1h  
+  CA `CacK7Whp7tomTrmFpkeuUfx2BZ1kjhH2atnfnbq9pump`
+- DI: $9,224 1h vol, $46,518 mcap, +19% 1h  
+  CA `8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump`
