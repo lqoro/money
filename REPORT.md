@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T13:16:54Z (paper trading, never real money)
+Updated 2026-12-16T13:31:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 29 coins being followed, 3418 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 26 coins being followed, 3422 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T13:16:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:16Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 13:31Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:26Z wifmas (DIP, $207,331 mcap, $3,679 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 - 13:06Z DEGO (DIP, $1,665,402 mcap, $3,306 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
   CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - 12:52Z TETSUO (MIGRATED, $103,240 mcap, $7,359 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
@@ -94,12 +96,10 @@ Updated 2026-12-16T13:16:54Z (paper trading, never real money)
   CA `8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump`
 - 11:00Z CBUCKS (MIGRATED, $1,934,777 mcap, $2,755 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 11:00Z GPU (MIGRATED, $39,735 mcap, $13,776 5m vol): PASS at conviction 3, PASS: chasing spike, no higher low, 21-copy vamp field, holders unverified. Blocker: "chasing spike" (V1, V6).  
-  CA `FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 45, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 44, flat 2, open 1 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
@@ -125,11 +125,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- RugCheck danger: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 3, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
+  - ran: TETSUO up to 2.83x  
+    CA `8rKiSyuAzmjK47AiMcR8nxjca3XHmFzFpsL4rjYspump`
 - falling knife (code): blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
@@ -197,11 +199,11 @@ Meta, read from scan_movers rather than the crawler: fresh pump.fun and pumpswap
 ## Moving most in its scans, last 30 min (1h volume)
 - DEGO: $90,619 1h vol, $1,675,487 mcap, +285% 1h  
   CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- Maxing: $69,027 1h vol, $10,422 mcap, -37% 1h  
-  CA `79ubShUkQFqNmGycif7CfVekAHXjDv2KHx3HFD6Hpump`
-- PUMPGPT: $55,903 1h vol, $1,607 mcap, -93% 1h  
+- COMPANY: $37,730 1h vol, $1,932 mcap, -91% 1h  
+  CA `KQBDAU6nn1X6LMoHiv4BKV2vU6FoafUh5Q7hzKipump`
+- PUMPGPT: $26,817 1h vol, $1,615 mcap, -88% 1h  
   CA `2GRPWGfdqETWXPV5ARBhKXkwu53f98wRxct7uxcZpump`
-- PIPDECK: $43,768 1h vol, $6,724 mcap, -19% 1h  
-  CA `FSo8RQoQqjBTioveFhggJk4FfXETfgVuzRxQiXSQpump`
-- SALARY: $20,408 1h vol, $14,079 mcap, -48% 1h  
-  CA `DCzzuggk7cQz5u7N6Cacba9Gg8ebPTL6UM5y5xiLpump`
+- wifmas: $21,603 1h vol, $263,917 mcap, +79% 1h  
+  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
+- Token: $18,432 1h vol, $1,542 mcap, -93% 1h  
+  CA `DHS3hm6NXfxLKfa9uTEcnFcPBURrmD3uwm4b2Lhbpump`
