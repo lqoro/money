@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T21:24:53Z (paper trading, never real money)
+Updated 2026-12-16T21:40:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3458 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3460 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-16T21:24:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:24Z: 16 coins, 16 with pairs, 0 passed the market filters, 0 researched
+- 21:39Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 21:39Z Anna (MIGRATED, $40,247 mcap, $3,316 5m vol): REJECT, Top 10 hold 32.2% ex-pool (>25%) (V13)  
+  CA `BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump`
+- 21:38Z ASSTRA (MIGRATED, $203,745 mcap, $3,532 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- 21:38Z BrokAgenC (MIGRATED, $142,707 mcap, $34,378 5m vol): PASS at conviction 4, PASS: too new, and no printed higher low. Ten minutes old, up 196% in an hour, and the story isn't on the radar. Top 10 at 24%. Watch it, don't buy it. (V1, V6)  
+  CA `7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump`
+- 21:34Z LOOT (DIP, $74,134 mcap, $2,390 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
+  CA `E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump`
 - 21:19Z BEANIE (DIP, $176,264 mcap, $26,641 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
   CA `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
 - 21:03Z NOAH (MIGRATED, $1,722,592 mcap, $7,653 5m vol): PASS at conviction 3, PASS: NOAH sits 1.3% off its $1.8M high, 5m flow is under $10k with sellers ahead, and it's one of 21 same-ticker copies. Blocker: chasing. (V1, V6, V13)  
@@ -88,18 +96,10 @@ Updated 2026-12-16T21:24:53Z (paper trading, never real money)
   CA `EQ4DWJ7mqYh1f1k5bGHeG7prsGmE8KUV9VjyC9jgpump`
 - 20:52Z ASSTRA (MIGRATED, $216,407 mcap, $3,739 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 20:47Z LOOT (MIGRATED, $110,031 mcap, $4,740 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump`
-- 20:44Z OpenNeon (FINAL_STRETCH, $13,822 mcap, $18,433 5m vol): REJECT, Top 10 hold 31.9% ex-pool (>25%) (V13)  
-  CA `3qkgqwfe8QiySfXXx358CKKSftbJknmcseKvRqyGpump`
-- 20:42Z Anna (no setup, $10,687 mcap, $12,202 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump`
-- 20:33Z BEANIE (DIP, $115,893 mcap, $32,090 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme pace 0.81x under the 1x gate, and 5m still falling -38% with no printed higher low. Blocker: no catalyst / theme pace. (V1, V6, V13)  
-  CA `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 5, dumped 39, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 5, dumped 38, flat 2, open 1 (saving losses: keep it)
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
   - ran: MOTION up to 1.88x  
     CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
-- flow below pace: blocked 25, ran 4, dumped 19, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 4, dumped 18, flat 1, open 1 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: CIA up to 1.88x  
@@ -127,6 +127,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
+- falling knife (code): blocked 19, ran 3, dumped 14, flat 0, open 2 (saving losses: keep it)
+  - ran: BERD up to 2.01x  
+    CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
+  - ran: ISO up to 1.66x  
+    CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - too new / sniping: blocked 19, ran 3, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
@@ -134,14 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- falling knife (code): blocked 18, ran 3, dumped 14, flat 0, open 1 (saving losses: keep it)
-  - ran: BERD up to 2.01x  
-    CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
-  - ran: ISO up to 1.66x  
-    CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- other: blocked 17, ran 5, dumped 11, flat 1, open 0 (saving losses: keep it)
+- other: blocked 16, ran 4, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
@@ -203,11 +203,11 @@ Meta is fresh pump.fun/PumpSwap launches with buyers in the majority and real 5-
 ## Moving most in its scans, last 30 min (1h volume)
 - BEANIE: $533,895 1h vol, $168,503 mcap, -7% 1h  
   CA `jHT5o1s9yMBgjfeGEUAsVxfmLDN6YBKtTL5eMJCpump`
-- 🛡️: $95,035 1h vol, $2,077 mcap, -91% 1h  
-  CA `53Ls9xiSTZd1P4RwkqeTbHdWo5pGLeQwqFrQi5FdSTNK`
-- NOAH: $88,983 1h vol, $1,737,576 mcap, +34% 1h  
-  CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
-- AGORIA: $40,513 1h vol, $14,537 mcap, +862% 1h  
-  CA `Jeov6rEAFXH2bAtoh4uNBqUcs4ALJn9ZQt1qZ3zpump`
-- LLM: $37,531 1h vol, $21,452 mcap, -28% 1h  
-  CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
+- BrokAgenC: $208,313 1h vol, $142,707 mcap, +196% 1h  
+  CA `7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump`
+- ASSTRA: $151,088 1h vol, $200,085 mcap, -1% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- Anna: $109,399 1h vol, $33,178 mcap, +49% 1h  
+  CA `BAyzxtgJV82un3DLaWMUC9vwinpt5xofCbiEaij9pump`
+- LOOT: $97,409 1h vol, $74,134 mcap, -35% 1h  
+  CA `E5zTAfCtH1LADYc8DRPADcdtEByZhka9nHCVCjXjpump`
