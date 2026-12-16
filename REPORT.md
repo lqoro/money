@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T11:45:00Z (paper trading, never real money)
+Updated 2026-12-16T12:00:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 215 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3406 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
+- Watch log: 32 coins being followed, 3410 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-16T11:45:00Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:43Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 11:59Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 11:30Z THREE (FINAL_STRETCH, $16,806 mcap, $2,435 5m vol): PASS at conviction 2, PASS: 21-minute pump.fun launch, up 986% in an hour and +27% in 5m with no printed higher low, sharing its name with 15 other tokens. Chasing a spike in a split crowd (V1, V6, V3).  
@@ -154,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
   - ran: ∅ up to 1.53x  
     CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
-- thin 5m volume: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
 
@@ -197,13 +197,13 @@ No bucket has a positive edge after costs. All 212 settled coins average -8.0% n
 Meta, per scan_movers: fresh pump.fun and pumpswap dog/doom/animal launches, mostly under 6 hours old at $15k-75k market cap, are where the volume and buyers are (Bitcoin Dog $7.3k 5m at 61% buys, Doomsday Inu 64% buys, ThreeStrangers 66% buys at 0.3h old). Joke and human-name coins are fading (nobody inc. at -55% per the crawler and 33% buys on Calla, which is down 27.5% in 1h), and the Trump memecoin news is absent from the trenches, so I'm not trading it. The crawler's "rising" picks don't hold up: GPU Coin isn't in scan_movers at all, and Yumicoin is -64% with 0% buys on 5m, so I'm discarding both, and I'd check the original Calla by CA before touching any Calla. Setups to research, not buy: Bitcoin Dog if 5m clears $10k with buys holding above 55%, Doomsday Inu if its 5m climbs from $2.3k, and ThreeStrangers as a fresh-curve watch; invalidation is buys under 50% or 5m volume halving. Nothing clears the $10k 5m floor yet, so the block is volume, not holders, and the market is active, not quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Edgar: $100,358 1h vol, $17,738 mcap, -26% 1h  
+- Edgar: $115,925 1h vol, $16,662 mcap, -31% 1h  
   CA `2eKWfdmFE89MBg6s562V7uqsz26qbvB8XrtTdSampump`
+- GPU: $48,249 1h vol, $8,231 mcap, -73% 1h  
+  CA `FU8uQGWnfvoBny11ttED3WBFiKuNTi3udDV1JAXtpump`
 - THREE: $30,129 1h vol, $16,806 mcap, +986% 1h  
   CA `BNeheeQr6NNtt2gHYHVyCYBGYJuNKY25XRe9qUs3pump`
-- dumsday: $28,825 1h vol, $18,924 mcap, -27% 1h  
-  CA `4NSMiRhE314iDC3oZ621AP5Rf1UoqzRtLKJg1ANXpump`
-- UNCLEMILO: $25,729 1h vol, $494,632 mcap, +6% 1h  
-  CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- BDOG: $20,581 1h vol, $36,262 mcap, -19% 1h  
-  CA `7iPC3r6vN5f7VDvYYziD7oQcuW6PJpaTEWSq5ruzETCH`
+- DI: $14,055 1h vol, $40,308 mcap, -49% 1h  
+  CA `8nX5WMTxoaS5AxAtEELSVMGzmntJno4mys9bzfKKpump`
+- Calla: $11,093 1h vol, $14,643 mcap, -9% 1h  
+  CA `2mQGg1PANyFh9njExUknKQQmaQKpWc4vQtFtEhLVpump`
