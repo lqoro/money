@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T19:23:31Z (paper trading, never real money)
+Updated 2026-12-16T19:38:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 194 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3447 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 193 routine calls and 0 plan-limit hits in 48h
+- Watch log: 38 coins being followed, 3448 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-16T19:23:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:22Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 19:38Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:31Z NOAH (DIP, $1,016,068 mcap, $23,981 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.18x the hour's pace, under 0.6x)  
+  CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
+- 19:30Z SANTA (MIGRATED, $223,950 mcap, $2,343 5m vol): REJECT, Dev holds 1.9% (>1%) (V13, V17)  
+  CA `ANX6HY9pJMMpbvDVcZsAqeRLKf1mpSn66DELevyipump`
 - 19:17Z DOOMSDAY (MIGRATED, $179,241 mcap, $15,827 5m vol): REJECT, LP only 55% burned/locked (V2, V3, V6)  
   CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
 - 19:11Z AI (MIGRATED, $152,158 mcap, $45,989 5m vol): PASS at conviction 3, PASS: chasing. AI sits 8% under a $166k high, nine minutes after migration, with no printed higher low. Several "Agent Inu" tokens exist, so this is a vamp field. (V1, V6, V3)  
@@ -92,28 +96,24 @@ Updated 2026-12-16T19:23:31Z (paper trading, never real money)
   CA `9MYpp915f7cRpsnKsGA46bTuy73Vu6JGbcTLoqDcpump`
 - 18:02Z ASSTRA (MIGRATED, $78,471 mcap, $32,407 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- 17:49Z jef (FINAL_STRETCH, $14,538 mcap, $8,113 5m vol): PASS at conviction 3, PASS: chasing a 15-minute-old pump.fun spike. Last 5m candle +26%, +666% in 1h, $8.1k 5m volume under the $10k bar, and no story behind "jef" across 20 same-ticker copies. Blocker: "chasing spike" (V1, V6, V13).  
-  CA `DHSwtr6rKTt9uiEaZ9hwHJMjkjJ4rAEDTBTg5xtCpump`
-- 17:46Z Solmon (MIGRATED, $33,547 mcap, $26,132 5m vol): PASS at conviction 3, PASS: Solmon is two minutes old, up 34% on the 5m, with no printed higher low and 9 copies of its name in the field. Blocker "too new" (V1, V6).  
-  CA `GjGbCCki4vwcQcteFDB7tVcEQQ2nCwmVxGCVwhj9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 7, dumped 40, flat 2, open 0 (saving losses: keep it)
-  - ran: SMY up to 1.69x  
-    CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
+- top 10 over 25%: blocked 47, ran 6, dumped 39, flat 2, open 0 (saving losses: keep it)
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
-- near the high / chasing: blocked 27, ran 4, dumped 20, flat 2, open 1 (saving losses: keep it)
+  - ran: TWOX up to 2.29x  
+    CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
+- near the high / chasing: blocked 26, ran 4, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: Vibed up to 1.52x  
     CA `3maK8amcCxaCg21BBdMyJeBjcUcWcLDzMNmAG8nupump`
   - ran: LOL up to 1.52x  
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
-- flow below pace: blocked 25, ran 3, dumped 20, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 24, ran 3, dumped 20, flat 1, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: CIA up to 1.88x  
@@ -127,12 +127,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- too new / sniping: blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: HAMX up to 1.52x  
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- falling knife (code): blocked 17, ran 3, dumped 14, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 3, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
@@ -156,9 +156,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- falling knife / no higher low: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
-  - ran: FINU up to 1.57x  
-    CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
+- dev share over 1%: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
+  - ran: PEARL up to 1.51x  
+    CA `ZEZr9GMaP65S7a4mYMmVgxJaQGtkdpxEW4hp3UQpump`
 
 ## Daily review (2026-12-16, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% net on the simple plan. Estimated round-trip cost averaged 9.3%, so the pre-cost result was about -0.7%. In other words, there is no edge even before fees, and costs only make it worse. Every setup was negative: MIGRATED -9.3% (n=145), DIP -9.3% (n=22), FINAL_STRETCH -13.6% (n=31). Roughly, the overall mean has a 95% interval of about -14% to -6%, so I'm fairly confident the population as a whole loses. The subsets of 22–31 are too small to read anything into, and duplicate contract addresses mean the real sample is smaller than it looks. The routine model made zero would-buys in 24h (214 brain calls in 48h), so we can't compare its picks with anything. The 66 coins it researched and passed on did the same as the 132 that failed the checklist: 25.8% vs 26.5% ran, -10.6% vs -9.7% net. Right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet. The movers have real 5-minute volume, but it's concentrated in coins under 15 minutes old on pump.fun and PumpSwap, while the older names bleed. Rising: fresh animal and joke launches with buyer majorities: ZOO (58% buys, $101k 5m, $33k mcap), VAPE "Cocaine Vape" (67% buys, $34k 5m, $47k mcap), POPDOG (60% buys, $23k 5m), VIBECAT (56% buys, $14k 5m). Fading: animal and movie names that already ran and are down 60-86% in an hour (MUSK, jef, TALENT, Solmon, DEGO), AI-agent names with thin flow (AGEN/V2 at $283 5m, 37% buys), and holiday names (wifmas, Rizzmas). Trump and doge are in the headlines, not the movers, so they confirm nothing. Setups to research: ZOO and VAPE first (both clear the $10k 5m bar with buyers ahead, both already on PumpSwap so past bond), POPDOG and VIBECAT second. Exits: initials at 2x, stop below the launch range, and these are minutes-old tapes that can flip in one candle. MIMICOIN is not in the raw scan, so the crawler's 85% buys claim is unverified and I won't trade it from this. TetsuoPad and FEE are research-only (5m volume under $10k). The crawler also misreported AGEN/V2 (raw +7.5% 1h, not -26%) and TTS and EVE aren't in the data, so I weight its summary low.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZOO: $323,216 1h vol, $11,529 mcap, -49% 1h  
-  CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
+- NOAH: $1,582,383 1h vol, $1,170,777 mcap, +5245% 1h  
+  CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
 - AI: $306,959 1h vol, $157,793 mcap, +167% 1h  
   CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+- MCU: $231,733 1h vol, $2,409,455,451 mcap, +42% 1h  
+  CA `nti5rQLTGsoxTLGzQq4eyvBFZ8bGxX12yFYQbuMpump`
 - DOOMSDAY: $215,104 1h vol, $177,967 mcap, +273% 1h  
   CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
-- VAPE: $193,280 1h vol, $1,081 mcap, -95% 1h  
-  CA `NLDbMmaHhhbWQuztauZYZXYHnyzxUcrDQ2du4kopump`
-- ASSTRA: $117,420 1h vol, $1,139 mcap, -99% 1h  
-  CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
+- ZOO: $212,016 1h vol, $11,091 mcap, -83% 1h  
+  CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
