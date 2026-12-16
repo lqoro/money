@@ -1,6 +1,6 @@
 # Trencher live report
 
-Updated 2026-12-16T18:07:49Z (paper trading, never real money)
+Updated 2026-12-16T18:23:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
@@ -73,7 +73,7 @@ Updated 2026-12-16T18:07:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:06Z: 16 coins, 16 with pairs, 0 passed the market filters, 0 researched
+- 18:22Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 18:02Z ASSTRA (MIGRATED, $78,471 mcap, $32,407 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-- RugCheck danger: blocked 21, ran 2, dumped 16, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -137,13 +137,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- other: blocked 14, ran 3, dumped 10, flat 1, open 0 (saving losses: keep it)
-  - ran: ORBIT up to 2.2x  
-    CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
-  - ran: ORDERS up to 2.03x  
-    CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
-  - ran: MOSAIC up to 1.71x  
-    CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
 - thin 5m volume: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: BOX up to 1.74x  
     CA `CggcHtuXYwMpHywaQLb5HMfedX3Ww7nEe5yntgBfU1Mc`
@@ -154,6 +147,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ByCrFtB4K6pcNgyAtuXkRiCSR9u8KPsb3WSWmLjtxRaH`
   - ran: FINU up to 1.57x  
     CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
+- other: blocked 13, ran 3, dumped 9, flat 1, open 0 (saving losses: keep it)
+  - ran: ORBIT up to 2.2x  
+    CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
+  - ran: ORDERS up to 2.03x  
+    CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
+  - ran: MOSAIC up to 1.71x  
+    CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
 - bundles over the line: blocked 12, ran 3, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet, but it's a fast-spin tape. The coins with real money are under an hour old on pump.fun and PumpSwap, while the older names are bleeding. Four themes recur: fresh launches with live buy flow (MIMICOIN 85% buys, $50k 5m; TetsuoPad and FEE, both under $4k 5m); AI-agent names with thin flow and falling prices (AGEN/V2 -26% 1h, AGENCPAD -36%); animal and movie-name memes that already ran and are now down 80-99% (PNUT, wifmas, ONPAPER, DOOMSDAY); and the Trump/doge news, which isn't in the movers and confirms nothing. The crawler's summary doesn't match its own raw list: EVE isn't in the scan at all, and TTS and AGEN/V2 are much weaker than it claims, so I'm working from the raw numbers. Setup to research: MIMICOIN, the only mover with real 5m dollars, conviction about 4 because it's about 12 minutes old and up 156% in an hour, so it needs an original-token check, a holder and bundle pass, and a stop below the launch range before any probe. TetsuoPad and FEE are research-only, since their 5m volume is below the $10k bar. Nothing here is a hack-named coin.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TALENT: $67,343 1h vol, $5,756 mcap, -50% 1h  
+- MIMI: $350,024 1h vol, $1,004 mcap, -98% 1h  
+  CA `6KUQAFrQ1h27cRnefot2o9xMH5fyrH2LNxwGrnDHpump`
+- TALENT: $74,270 1h vol, $2,229 mcap, -80% 1h  
   CA `36RwhNgh61HbBb3HUZUBpJWuur4baytt1e9gfFVLpump`
 - ONPAPER: $64,504 1h vol, $1,149 mcap, -99% 1h  
   CA `oBt1ZWZDm4cP5uV35PtdcpqaiRHcaHyfLPGhbCYpump`
-- jef: $52,318 1h vol, $13,197 mcap, +595% 1h  
-  CA `DHSwtr6rKTt9uiEaZ9hwHJMjkjJ4rAEDTBTg5xtCpump`
 - ASSTRA: $51,198 1h vol, $80,950 mcap, +265% 1h  
   CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- wifmas: $37,890 1h vol, $13,490 mcap, -73% 1h  
-  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
+- TetsuoPad: $35,380 1h vol, $15,073 mcap, +872% 1h  
+  CA `9MYpp915f7cRpsnKsGA46bTuy73Vu6JGbcTLoqDcpump`
