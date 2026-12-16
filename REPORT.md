@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T08:13:14Z (paper trading, never real money)
+Updated 2026-12-16T08:28:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 222 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3372 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3374 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-16T08:13:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:12Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 08:27Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:15Z ZERO (MIGRATED, $90,081 mcap, $21,846 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `FEB24gXFQgv88RZB49dSGLR4g6yBohaYpKkRBvp9pump`
 - 08:12Z nobody (DIP, $45,570 mcap, $10,798 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
   CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
 - 08:06Z SONNY (DIP, $136,465 mcap, $8,753 5m vol): REJECT, LP only 55% burned/locked (V2, V3, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-16T08:13:14Z (paper trading, never real money)
   CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
 - 07:00Z CBUCKS (MIGRATED, $2,208,504 mcap, $13,109 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 06:59Z wifmas (DIP, $181,283 mcap, $20,206 5m vol): REJECT, Top 10 hold 30.1% ex-pool (>25%) (V13)  
-  CA `8FL7YmzAjy25AbsF4Nw9S3dqpBF8F8hVmVC5H15cpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 5, dumped 46, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 46, flat 3, open 1 (saving losses: keep it)
   - ran: SMY up to 1.69x  
     CA `CRzK94rxyp56is5izhPBt8mxRRoAuVHL4SCaTWxezhSq`
   - ran: XDOGE up to 1.91x  
@@ -125,12 +125,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HWAZ8ny55YTUpwWCKWUZd4V8QbemXQPWS4vPFT3Upump`
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
-- RugCheck danger: blocked 19, ran 2, dumped 14, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-- falling knife (code): blocked 17, ran 2, dumped 13, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: BERD up to 2.01x  
     CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
   - ran: ISO up to 1.66x  
@@ -199,9 +199,9 @@ Not quiet, but the flow is thin and mostly fresh. Cat/animal names are the one t
   CA `8Yj3i4QXjTjXk4981722rMurZb3B5DiddgKWp9FYpump`
 - SONNY: $153,049 1h vol, $136,482 mcap, -20% 1h  
   CA `5Lb4LYNjtpzgagrcKR6vxvkMfwjs4wovt4XX8podpump`
-- tora: $70,440 1h vol, $7,032 mcap, +343% 1h  
-  CA `yVbdSW4RGcqMvVrfjuLTXozjGZq6rrRerWLUcKNpump`
 - UNCLEMILO: $58,928 1h vol, $400,637 mcap, -7% 1h  
   CA `jE95BeKU4gbn2jsBvwWfT8dmGZhAuFUrfg5CzH5pump`
-- GAMEJAM: $53,202 1h vol, $2,644 mcap, -57% 1h  
-  CA `3QQ9sshntpLryRbSurdFcykUKfwBiMGBHTLmRMeppump`
+- Chuchu: $54,627 1h vol, $9,469 mcap, +347% 1h  
+  CA `2iqU4EBXofKydgVXsKnHcUhkEkdhpe63ckwkfbnwpump`
+- UP: $48,886 1h vol, $15,968 mcap, +896% 1h  
+  CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
