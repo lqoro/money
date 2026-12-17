@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T08:31:38Z (paper trading, never real money)
+Updated 2026-12-17T08:46:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 218 routine calls and 0 plan-limit hits in 48h
-- Watch log: 31 coins being followed, 3251 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
+- Watch log: 31 coins being followed, 3253 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-17T08:31:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:31Z: 26 coins, 25 with pairs, 0 passed the market filters, 0 researched
+- 08:45Z: 6 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 08:45Z ASSTRA (MIGRATED, $880,093 mcap, $13,303 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- 08:44Z TOYS (MIGRATED, $350,643 mcap, $7,064 5m vol): REJECT, RugCheck danger: Single holder ownership 50.30%  
+  CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
 - 08:23Z GrinchInu (MIGRATED, $48,717 mcap, $2,661 5m vol): REJECT, Top 10 hold 38.5% ex-pool (>25%) (V13)  
   CA `9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump`
 - 08:07Z PS2FEEL (FINAL_STRETCH, $13,435 mcap, $4,833 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-17T08:31:38Z (paper trading, never real money)
   CA `GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM`
 - 07:17Z GrinchInu (MIGRATED, $42,330 mcap, $2,460 5m vol): REJECT, Top 10 hold 40.1% ex-pool (>25%) (V13)  
   CA `9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump`
-- 07:14Z ASSTRA (MIGRATED, $750,988 mcap, $11,842 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 07:13Z TOYS (DIP, $168,725 mcap, $6,843 5m vol): REJECT, RugCheck danger: Single holder ownership 50.30%  
-  CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 23, ran 6, dumped 15, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 5, dumped 15, flat 1, open 2 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -198,16 +198,16 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but thin. Five movers clear the $10k 5m bar with buyers on top: 1nu (60% buys), guthib (60%), FORTMAS (58%), ASSTRA (58%) and swarmed mm (54%). The themes are holiday/charity names (FORTMAS, Grinch Inu, Souvenir Toy Drive), developer and market-maker puns (guthib, swarmed mm), and a cooling AI-name cluster (ASSTRA is still at $771k with $12k 5m but only +8% on the hour). Animal names (SEA, Pixel) and HODL are dead. The crawler's meta_summary contradicts the scan: TOYS shows $7.2k 5m and -37% 1h (not $15k and +407%), HODL shows $18 of 5m volume (not $27k), and NEMO, BROKBTC, SHITCOIN and ALPHA are not in the scan at all, so I trust the scan. Setups to research now, none bought: 1nu as a MIGRATED-style probe at conviction 5 (0.3h old, $61k mcap, $16k 5m, initials at 2x, stop at -30%); guthib only on a pullback, since +576% in an hour is chasing. swarmed mm and ASSTRA score below 5 on the narrative and name, so they are passes unless their research changes that. Holder, dev and bundle checks run on each coin at research time. Paper only, not advice.
+Not quiet, but thin, and most of the movers are bleeding. The live theme is fresh "swarm" and viral-phrase launches: SWARM ($9.7k mcap, about 6 minutes old, $20.8k 5m, 62% buys, +87% 1h) and "What it must feel like" (PS2FEEL, $12k, $5.1k 5m, 55% buys, +602% 1h) are the only rising names with real flow. Holiday names (FORTMAS, Tutu, Grinch Inu) and animal/people names (SEA, Pixel, WEE, MEGA) are fading, most down 70-90% in an hour with near-zero 5m volume, and 1nu is down 70% on $840 of 5m. The crawler's summary contradicted the scan on guthib, 1nu and TOYS, so I'm using the scan. Nothing clears the $10k 5m bar with buyers on a migrated chart; the only setups to research are SWARM and PS2FEEL, and neither is a buy under my rules (SWARM is too new to touch, PS2FEEL's $5.1k 5m fails the bar). The Trump dinner headlines aren't showing up in the movers, so I'm not anchoring on them. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 1nu: $107,550 1h vol, $19,743 mcap, -72% 1h  
+- ASSTRA: $243,115 1h vol, $817,964 mcap, +24% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- TOYS: $99,119 1h vol, $350,643 mcap, +107% 1h  
+  CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+- 1nu: $56,592 1h vol, $20,700 mcap, -66% 1h  
   CA `GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump`
-- WEE: $49,848 1h vol, $1,857 mcap, -92% 1h  
+- WEE: $50,109 1h vol, $1,662 mcap, -93% 1h  
   CA `YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3`
-- swarmed: $45,244 1h vol, $2,393 mcap, -89% 1h  
-  CA `GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM`
-- FORTMAS: $34,384 1h vol, $2,050 mcap, -82% 1h  
-  CA `GsQThduEoKsWaia5Xu6BtcBXHAn94m5vfDKHWdixpump`
-- PS2FEEL: $27,477 1h vol, $12,367 mcap, +602% 1h  
-  CA `2mWxzVN19wom4D38fUgqTNPuYKAcPU1LuNHxJRzspump`
+- SWARM: $39,790 1h vol, $2,151 mcap, -59% 1h  
+  CA `EcEdGVt61QTyhxMqkDMwBHE15NMWjKQPU2atpgzRpump`
