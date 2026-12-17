@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T01:04:03Z (paper trading, never real money)
+Updated 2026-12-17T01:20:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 200 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3181 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 201 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3182 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-17T01:04:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:02Z: 45 coins, 44 with pairs, 1 passed the market filters, 1 researched
+- 01:14Z: 42 coins, 41 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 01:19Z PQC (MIGRATED, $61,119 mcap, $8,756 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump`
 - 01:03Z whale (MIGRATED, $115,098 mcap, $34,914 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
 - 00:55Z bonsai (FINAL_STRETCH, $20,362 mcap, $4,689 5m vol): PASS, PASS — brain unavailable, not trading blind.  
@@ -94,8 +96,6 @@ Updated 2026-12-17T01:04:03Z (paper trading, never real money)
   CA `9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump`
 - 00:14Z FNTG (FINAL_STRETCH, $17,570 mcap, $3,466 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
   CA `2D32YSkEQnHvtvQudoinDbaievZfHKzPDhyBFr7tpump`
-- 00:14Z eˣ (MIGRATED, $38,216 mcap, $24,680 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
-  CA `6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -201,11 +201,11 @@ Not quiet, but the tape is thin and mostly dying. The one live cluster is AI-age
 ## Moving most in its scans, last 30 min (1h volume)
 - whale: $228,801 1h vol, $112,951 mcap, +56% 1h  
   CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
-- eˣ: $77,081 1h vol, $1,679 mcap, -92% 1h  
-  CA `6AStjgsngCFg6n7ghvVPzSxtDsA9tSKws3Q5Yuvjpump`
-- stonks: $65,548 1h vol, $9,954 mcap, -90% 1h  
-  CA `H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump`
-- OUTBID: $62,815 1h vol, $1,386 mcap, -94% 1h  
+- RIKO: $80,626 1h vol, $2,672 mcap, -91% 1h  
+  CA `BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump`
+- OUTBID: $62,815 1h vol, $1,393 mcap, -94% 1h  
   CA `HVDqvBBmRBdKoF4n7uWRPNEi5UGjmhJBLEcpEnKgpump`
-- BOBO: $62,315 1h vol, $1,230 mcap, -94% 1h  
+- BOBO: $62,342 1h vol, $1,169 mcap, -95% 1h  
   CA `97CmEePZLCt2zYoFRCTFrg2p24GBNFuipqqBo1uVn9qQ`
+- stonks: $53,905 1h vol, $14,799 mcap, -87% 1h  
+  CA `H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump`
