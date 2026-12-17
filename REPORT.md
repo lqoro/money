@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T13:06:09Z (paper trading, never real money)
+Updated 2026-12-17T13:21:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 220 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3271 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 3275 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-17T13:06:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:05Z: 28 coins, 28 with pairs, 1 passed the market filters, 1 researched
+- 13:19Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:17Z ON1 (MIGRATED, $38,154 mcap, $6,767 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump`
 - 13:05Z PNUT (MIGRATED, $193,729 mcap, $11,523 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 21.9% of supply (>20%) (V17)  
   CA `23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump`
 - 12:48Z Jesus (MIGRATED, $211,666 mcap, $3,275 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 47.9% of supply (>20%) (V17)  
@@ -94,8 +96,6 @@ Updated 2026-12-17T13:06:09Z (paper trading, never real money)
   CA `9SZCfAn9Y7FxFSVZdANFeGrGhrJDAD7fHsE9rxmupump`
 - 11:58Z AI (MIGRATED, $218,671 mcap, $4,419 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
-- 11:54Z Binu (DIP, $61,405 mcap, $9,128 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
-  CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,13 +113,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- near the high / chasing: blocked 21, ran 4, dumped 15, flat 2, open 0 (saving losses: keep it)
-  - ran: Matrioshka up to 3.07x  
-    CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
-  - ran: MOTION up to 1.88x  
-    CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
-  - ran: AI up to 2.05x  
-    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
 - falling knife (code): blocked 20, ran 3, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
@@ -127,14 +120,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- flow below pace: blocked 20, ran 3, dumped 14, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 4, dumped 14, flat 2, open 0 (saving losses: keep it)
+  - ran: Matrioshka up to 3.07x  
+    CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
+  - ran: MOTION up to 1.88x  
+    CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
+  - ran: AI up to 2.05x  
+    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+- flow below pace: blocked 19, ran 3, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-- brain paced: blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
+- brain paced: blocked 18, ran 2, dumped 14, flat 0, open 2 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
@@ -152,7 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
-- bundles over the line: blocked 10, ran 4, dumped 4, flat 0, open 2 (mixed)
+- bundles over the line: blocked 10, ran 4, dumped 5, flat 0, open 1 (mixed)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
   - ran: ∅ up to 1.53x  
@@ -201,11 +201,11 @@ Trencher read, from scan_movers only: the trenches are thin but not dead, and th
 ## Moving most in its scans, last 30 min (1h volume)
 - PNUT: $289,725 1h vol, $197,918 mcap, -54% 1h  
   CA `23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump`
-- ASSTRA: $59,878 1h vol, $184,409 mcap, -46% 1h  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- Binu: $58,697 1h vol, $16,967 mcap, -74% 1h  
+- ON1: $121,584 1h vol, $38,154 mcap, -69% 1h  
+  CA `ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump`
+- TAC: $82,401 1h vol, $2,573 mcap, -89% 1h  
+  CA `8gMZFeKAWecZamfkTuL3TMWRJH9Ljfx4jHSHH4Tipump`
+- PAWN: $55,890 1h vol, $9,449 mcap, +10% 1h  
+  CA `AbEcJaHie4VvKZwMnsKYmcxt1AT2epmGYaBtTAHSpump`
+- Binu: $46,170 1h vol, $20,112 mcap, -60% 1h  
   CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
-- eepy: $46,317 1h vol, $11,657 mcap, +526% 1h  
-  CA `3GpMLv5hQv71QB4MvKq3tG67tvLKAGY49mNZDvtspump`
-- XMAS: $35,132 1h vol, $1,833 mcap, +8% 1h  
-  CA `GP5YGb1sXyXWyAsEaGMM2j7Y3uKcD8fuHTdNU3BHxmas`
