@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T18:28:09Z (paper trading, never real money)
+Updated 2026-12-17T18:43:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3314 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 43 coins being followed, 3315 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-17T18:28:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:27Z: 4 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 18:42Z: 19 coins, 16 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:38Z SSPS (DIP, $38,803 mcap, $8,572 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `8byNzD8cQNBssqALYE5pMrtr4rUXnhRBdd4Mn7m79vDp`
 - 18:17Z ASSTRA (MIGRATED, $88,694 mcap, $2,454 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - 18:17Z PUMPERS (MIGRATED, $88,039 mcap, $51,145 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -94,8 +96,6 @@ Updated 2026-12-17T18:28:09Z (paper trading, never real money)
   CA `DXQAYifRgHmmqe6kJBxEuTovfftRVTxTjhTCmwZWpump`
 - 17:47Z ETCH (MIGRATED, $67,347 mcap, $3,475 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `jYLKSZvgMKXaYhBjdEwmierdcCd76eAg2UExt6jpump`
-- 17:43Z SUPERBOWL (FINAL_STRETCH, $13,982 mcap, $24,482 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `5ibK65294xJww65izpeB1oVFVaHfoqMMhXSXaMmepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- RugCheck danger: blocked 33, ran 4, dumped 24, flat 1, open 4 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 5, dumped 24, flat 1, open 4 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- falling knife (code): blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
@@ -199,11 +199,11 @@ Meta from the movers is animal and character names, and the flow is thin: George
 ## Moving most in its scans, last 30 min (1h volume)
 - XMAS: $234,158 1h vol, $142,260 mcap, +223% 1h  
   CA `HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump`
+- SSPS: $162,417 1h vol, $35,158 mcap, +89% 1h  
+  CA `8byNzD8cQNBssqALYE5pMrtr4rUXnhRBdd4Mn7m79vDp`
 - PUMPERS: $63,426 1h vol, $87,237 mcap, +270% 1h  
   CA `EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump`
-- DMM: $55,784 1h vol, $15,686 mcap, +618% 1h  
-  CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
+- SUPERBOWL: $55,998 1h vol, $1,729 mcap, +3% 1h  
+  CA `5ibK65294xJww65izpeB1oVFVaHfoqMMhXSXaMmepump`
 - GIFTY: $45,695 1h vol, $130,627 mcap, -8% 1h  
   CA `UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump`
-- ASSTRA: $44,681 1h vol, $88,292 mcap, -12% 1h  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
