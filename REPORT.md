@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T19:45:07Z (paper trading, never real money)
+Updated 2026-12-17T20:00:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3321 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 44 coins being followed, 3322 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-17T19:45:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:43Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 19:59Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:54Z TITTY (MIGRATED, $50,342 mcap, $3,159 5m vol): REJECT, LP only 0% burned/locked (V2, V3, V6)  
+  CA `C7g4u9n9vx6RMteZ5HRNacKoC5eG3yo5gCaaW27epump`
+- 19:53Z DOOM (MIGRATED, $196,110 mcap, $13,900 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump`
+- 19:52Z ASSTRA (MIGRATED, $85,326 mcap, $5,157 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - 19:41Z NEMOCHONK (MIGRATED, $36,911 mcap, $12,332 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump`
 - 19:08Z BITCAT (MIGRATED, $154,818 mcap, $4,983 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -90,15 +96,16 @@ Updated 2026-12-17T19:45:07Z (paper trading, never real money)
   CA `8byNzD8cQNBssqALYE5pMrtr4rUXnhRBdd4Mn7m79vDp`
 - 18:17Z ASSTRA (MIGRATED, $88,694 mcap, $2,454 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 18:17Z PUMPERS (MIGRATED, $88,039 mcap, $51,145 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump`
-- 18:16Z GIFTY (DIP, $153,613 mcap, $10,566 5m vol): PASS at conviction 3, PASS: GIFTY is a 43%-off-peak DIP with clean holders and 2.8x flow, but nothing is telling its story. Blocker: "dead story". No catalyst, no buzz, no CA calls. (DIP rule, owner bottom-buy rule)  
-  CA `UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump`
-- 18:15Z XMAS (MIGRATED, $142,637 mcap, $130,812 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
+- RugCheck danger: blocked 37, ran 5, dumped 27, flat 1, open 4 (saving losses: keep it)
+  - ran: ASSTRA up to 2.05x  
+    CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
+  - ran: DOOMSDAY up to 1.56x  
+    CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
+  - ran: FROK up to 1.52x  
+    CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
 - top 10 over 25%: blocked 35, ran 3, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: DEADMANROLIN up to 1.84x  
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
@@ -106,13 +113,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- RugCheck danger: blocked 35, ran 5, dumped 27, flat 1, open 2 (saving losses: keep it)
-  - ran: ASSTRA up to 2.05x  
-    CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-  - ran: DOOMSDAY up to 1.56x  
-    CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
-  - ran: FROK up to 1.52x  
-    CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
 - near the high / chasing: blocked 21, ran 4, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
@@ -132,17 +132,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- falling knife (code): blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- thin 5m volume: blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - too new / sniping: blocked 14, ran 1, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
+- thin 5m volume: blocked 13, ran 1, dumped 10, flat 2, open 0 (saving losses: keep it)
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - other: blocked 11, ran 3, dumped 7, flat 1, open 0 (saving losses: keep it)
   - ran: ORDERS up to 2.03x  
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The movers show three things: dog/cat animal names on fresh pump.fun launches (POPDOG $14k 5m, 61% buys, $5.2k cap; PERPETCHY $8k 5m, 66% buys, +238% in the hour), joke or absurd names with some flow (SSPS, FOOLPROOF), and holiday names that are dying (XMAS -97% with $3 of 5m volume, HOLDMAS -29%). The older animal coins are fading: BITCAT is down to $369 on 5m and GIGABART is -55%. The strongest mover is SI-02 "AgenC" ($26k 5m, 88% buys, $93k cap, about 18 minutes old on PumpSwap), which is the only clear tech-branded name here and needs its tech claims and holders checked before anything else. Setups to research, not buy yet: POPDOG as a final-stretch candidate, only if its 5m volume holds and the mint/freeze, dev, top-10 and bundle checks come back clean (fresh animal launches attract bundlers, V13), and SI-02 as a migrated runner with a written exit at the first 2x. The crawler's SUPERBOWL, George and ASSTRA figures do not appear in these movers, so I'm not using them, and the Trump, dinner and sports headlines are not showing up in the trench.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SI-02: $180,470 1h vol, $1,134 mcap, -98% 1h  
+- DOOM: $266,940 1h vol, $195,213 mcap, +280% 1h  
+  CA `AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump`
+- PUMPERS: $150,586 1h vol, $1,170 mcap, -99% 1h  
+  CA `EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump`
+- SI-02: $121,808 1h vol, $1,169 mcap, -98% 1h  
   CA `6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump`
-- pixel: $72,547 1h vol, $16,500 mcap, -28% 1h  
-  CA `7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump`
-- vik: $52,920 1h vol, $8,947 mcap, +430% 1h  
+- ASSTRA: $81,342 1h vol, $84,135 mcap, +2% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- vik: $64,473 1h vol, $2,589 mcap, +54% 1h  
   CA `H2yLM5jMsficKgxQLARen64WiHcuwGuaLQ5Zr43hpump`
-- GYRO: $38,678 1h vol, $6,719 mcap, +63% 1h  
-  CA `J2mfirATGrFM6hjN6beL7kv262NhvZkyDJqLMhHxpump`
-- SSPS: $35,089 1h vol, $3,724 mcap, -90% 1h  
-  CA `8byNzD8cQNBssqALYE5pMrtr4rUXnhRBdd4Mn7m79vDp`
