@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T10:02:40Z (paper trading, never real money)
+Updated 2026-12-17T10:17:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3260 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 217 routine calls and 0 plan-limit hits in 48h
+- Watch log: 32 coins being followed, 3262 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-17T10:02:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:02Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 10:16Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 10:16Z ASSTRA (MIGRATED, $716,435 mcap, $2,865 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - 09:46Z ADM (MIGRATED, $33,226 mcap, $8,966 5m vol): PASS at conviction 3, PASS: ADM is a 1.22x-to-high shallow-band coin with no printed higher low, and it isn't the leader of its 13-copy "adm" field. Blockers: target too close, no higher low, split crowd. (V1, V3, V6)  
   CA `8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM`
 - 09:40Z AI (MIGRATED, $222,232 mcap, $39,353 5m vol): PASS at conviction 3, PASS — 12 minutes off a 13x spike, no printed higher low, theme flow at 0.9x pace, no catalyst, website down, four same-ticker copies. Chasing the bounce, not buying a base. (V1, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-17T10:02:40Z (paper trading, never real money)
   CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
 - 08:51Z SI (MIGRATED, $83,015 mcap, $9,138 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump`
-- 08:45Z ASSTRA (MIGRATED, $880,093 mcap, $13,303 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet, just thin. Several movers have real 1h volume, but 5-minute flow is mostly under the $10k bar. I'm trusting the scan over the crawler, which contradicted it on SWARM, PS2FEEL and 1nu. Rising: a buyer-led name/ticker group (ORDOK at $82k, 68% buys, +190% 1h, $2.4k 5m; ALPHA at 60% buys) and a holiday/toy theme (TOYS at $373k, +49% 1h, but only 25% buys on the 5m, so sellers are in control). Fading: the animal and holiday names (Grinch Inu, GOATCOIN -90% 1h, Pixel and 1nu with near-zero 5m) and the swarm/viral-phrase launches (SWARM -66% 1h at $2.4k with 70% buys, PS2FEEL -49% with $57 on the 5m). The AI-name group is mixed: ASSTRA ($739k, 13.7h old, $5.5k 5m, 55% buys, -16% 1h) is the closest setup. I'd research it for a dip entry only if 5m volume reaches $10k with buyers holding; ORDOK is second on the same rule. Nothing clears the volume bar today, and the Trump dinner headlines aren't moving any of these, so I'm not anchoring on them. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SI: $436,487 1h vol, $170,247 mcap, +629% 1h  
-  CA `5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump`
-- AI: $430,619 1h vol, $225,458 mcap, +859% 1h  
-  CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
-- ADM: $45,921 1h vol, $34,443 mcap, +56% 1h  
-  CA `8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM`
-- DUPLEX: $19,714 1h vol, $5,269 mcap, +214% 1h  
+- ASSTRA: $69,632 1h vol, $728,941 mcap, -5% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- ORDOK: $36,073 1h vol, $64,705 mcap, +3% 1h  
+  CA `38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH`
+- DUPLEX: $16,358 1h vol, $6,491 mcap, +29% 1h  
   CA `5g43KNC1Yu8oQYherhBrBhsyR7DRjVxzaUGFpenNpump`
-- GrinchInu: $8,674 1h vol, $50,518 mcap, +30% 1h  
+- GrinchInu: $6,677 1h vol, $49,369 mcap, -2% 1h  
   CA `9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump`
+- HITLER: $4,750 1h vol, $33,741 mcap, +123% 1h  
+  CA `HitLERYp7Z5m1RLNnqCJGQv8JGJrxonvmcWEr5ccMLaM`
