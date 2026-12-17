@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T17:42:47Z (paper trading, never real money)
+Updated 2026-12-17T17:58:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3304 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 42 coins being followed, 3308 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-17T17:42:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:42Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 17:57Z: 2 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:49Z GIGABART  (FINAL_STRETCH, $12,832 mcap, $2,985 5m vol): PASS at conviction 2, PASS: Gigabart is at its peak after a +683% hour, on a saw-tooth chart with $3k of 5m volume and no story behind it. Blocker: chasing spike. That's a pump, not a pullback (V13, V1, V6).  
+  CA `DXQAYifRgHmmqe6kJBxEuTovfftRVTxTjhTCmwZWpump`
+- 17:47Z ETCH (MIGRATED, $67,347 mcap, $3,475 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `jYLKSZvgMKXaYhBjdEwmierdcCd76eAg2UExt6jpump`
+- 17:43Z SUPERBOWL (FINAL_STRETCH, $13,982 mcap, $24,482 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `5ibK65294xJww65izpeB1oVFVaHfoqMMhXSXaMmepump`
 - 17:41Z George (MIGRATED, $64,589 mcap, $20,552 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump`
 - 17:32Z ASSTRA (MIGRATED, $101,191 mcap, $2,016 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-17T17:42:47Z (paper trading, never real money)
   CA `8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump`
 - 16:47Z ASSTRA (MIGRATED, $205,630 mcap, $2,033 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 16:41Z HOS (MIGRATED, $35,217 mcap, $2,294 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
-  CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- 16:25Z HOLDMAS (FINAL_STRETCH, $16,584 mcap, $2,800 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
-  CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
-- 16:24Z ANIMUS (FINAL_STRETCH, $17,357 mcap, $2,215 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 28, ran 4, dumped 21, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 30, ran 4, dumped 22, flat 1, open 3 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- near the high / chasing: blocked 21, ran 4, dumped 15, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 4, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
   - ran: MOTION up to 1.88x  
@@ -199,11 +199,11 @@ Meta from the movers: no single theme, but one pocket has real flow. Animal and 
 ## Moving most in its scans, last 30 min (1h volume)
 - George: $247,133 1h vol, $64,589 mcap, -59% 1h  
   CA `8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump`
-- Totem: $46,703 1h vol, $2,059 mcap, +12% 1h  
+- GIFTY: $77,793 1h vol, $141,444 mcap, +54% 1h  
+  CA `UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump`
+- Totem: $46,767 1h vol, $1,930 mcap, +5% 1h  
   CA `F7WHfqi9EnUkT6YVrKRyoGTwv7CMJaZbH7GzMqgipump`
 - ASSTRA: $39,627 1h vol, $101,191 mcap, -44% 1h  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- GIGABART : $25,434 1h vol, $7,118 mcap, +334% 1h  
-  CA `DXQAYifRgHmmqe6kJBxEuTovfftRVTxTjhTCmwZWpump`
-- George: $21,240 1h vol, $5,859 mcap, -74% 1h  
-  CA `H3wbaX1bs6Djv5waLCpjVWn8Q1oPnvTBdfzZfk8npump`
+- EMBEDIT: $35,416 1h vol, $7,076 mcap, -69% 1h  
+  CA `Z9wtF3JzXSJeG4X6JtkqAe4i8ZBW8KLr7H4hU5mh568`
