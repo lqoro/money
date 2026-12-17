@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T14:52:09Z (paper trading, never real money)
+Updated 2026-12-17T15:07:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 216 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3284 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 39 coins being followed, 3287 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-17T14:52:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:51Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 15:06Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 14:33Z ASSTRA (MIGRATED, $212,077 mcap, $2,371 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The meta in scan_movers is fresh pump.fun-style launches: coins under about 2 hours old with real 5-minute flow, all at $10k to $37k market cap. Raul ($36.6k mcap, $47.8k 5m, 53% buys, 0.1h old) and AIHUB ($10.6k mcap, $19.9k 5m, 59% buys, under 1h old) are the only two that clear the $10k 5m bar. REEF ($3.6k 5m) and ARCA ($1.6k 5m) are rising on thin volume, and BLOCK ($1.1k 5m) is under the dead line. Fading: tokens over 9 hours old (ASSTRA, Jesus, Miip, ALPHA, TBC) are near zero on 5m, and the animal and fox names are thin, with eepy dog the only one with real flow. No Trump-name coins are in the movers, so the crawler's Trump and gala headlines aren't showing up in the trench. Its Binu figures don't match the scan either (scan: $8.4k, $593 5m, -77% in 1h), so I'm using the scan numbers. Setups to research, not buy yet: Raul as a probe with the exit planned around $30-35k (V1 die zone), and AIHUB only if bundle and dev checks come back clean, since it's a brand-new launch (V13). AIHUB's name suggests AI; if it claims tech, check for real GitHub work or treat it as a LARP (V1).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ASSTRA: $98,841 1h vol, $212,768 mcap, +5% 1h  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- Raul: $59,854 1h vol, $36,611 mcap, +71% 1h  
-  CA `AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg`
-- Ladder: $33,989 1h vol, $7,003 mcap, +12% 1h  
+- Lab: $165,363 1h vol, $1,195 mcap, -95% 1h  
+  CA `EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump`
+- Ladder: $46,742 1h vol, $2,543 mcap, -59% 1h  
   CA `tt9ddvanaP81FYJC5oZHS1zgfdyA1MCPzs72ZqWpump`
-- AIHUB: $30,727 1h vol, $4,158 mcap, +149% 1h  
+- AIHUB: $32,286 1h vol, $1,948 mcap, +16% 1h  
   CA `6pYbgZMmrZecjv3fjS9ev3bsLR4MVqPkYAK8caNNpump`
-- REEF: $27,882 1h vol, $12,838 mcap, -7% 1h  
+- REEF: $31,670 1h vol, $10,270 mcap, -26% 1h  
   CA `PNkQjmFG6mbWUeb2r4m3FJerspM9wRXftkS8Vs2AAfu`
+- ARCA: $17,825 1h vol, $5,364 mcap, +112% 1h  
+  CA `W9p5SYREcxJPbjpvFKUC2RbzcaJcwK52aDR82uDtech`
