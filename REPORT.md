@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T05:16:54Z (paper trading, never real money)
+Updated 2026-12-17T05:38:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3223 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 217 routine calls and 0 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 3225 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-17T05:16:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:16Z: 42 coins, 42 with pairs, 0 passed the market filters, 0 researched
+- 05:31Z: 43 coins, 43 with pairs, 2 passed the market filters, 2 researched
 
 ## Coins it looked at, and why it passed
+- 05:37Z BROKBTC (DIP, $734,327 mcap, $2,042 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
+- 05:32Z ASSTRA (MIGRATED, $734,785 mcap, $3,751 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- 05:24Z NEMO (FINAL_STRETCH, $18,478 mcap, $26,476 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
 - 05:08Z Achimas (MIGRATED, $100,719 mcap, $5,526 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `95fAz1D5BdMhsbB3S7tZSCuPxZHNHNHFPb3NCtzGpump`
 - 04:39Z ASSTRA (MIGRATED, $700,530 mcap, $6,281 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-17T05:16:54Z (paper trading, never real money)
   CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
 - 03:51Z ASSTRA (MIGRATED, $642,793 mcap, $2,763 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 03:43Z Kabosu (FINAL_STRETCH, $13,060 mcap, $2,432 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
-  CA `AfzpYmK2piDEs5jedA99UBryyzUxT32SRqUQ6uyupump`
-- 03:40Z BI (MIGRATED, $173,975 mcap, $2,649 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump`
-- 03:40Z FUMI (MIGRATED, $37,336 mcap, $7,774 5m vol): REJECT, Top 10 hold 35.2% ex-pool (>25%) (V13)  
-  CA `DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 24, ran 5, dumped 15, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 24, ran 5, dumped 16, flat 2, open 1 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -127,24 +127,26 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-- falling knife (code): blocked 19, ran 3, dumped 15, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 3, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- thin 5m volume: blocked 16, ran 1, dumped 11, flat 2, open 2 (saving losses: keep it)
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - too new / sniping: blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- brain paced: blocked 15, ran 1, dumped 13, flat 1, open 0 (saving losses: keep it)
+- brain paced: blocked 16, ran 2, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
+  - ran: NEMO up to 2.44x  
+    CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
+- thin 5m volume: blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - other: blocked 13, ran 4, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
@@ -201,11 +203,11 @@ Not quiet, but the tape is thin and mostly dying. The one live cluster is AI-age
 ## Moving most in its scans, last 30 min (1h volume)
 - Achimas: $336,809 1h vol, $100,719 mcap, -52% 1h  
   CA `95fAz1D5BdMhsbB3S7tZSCuPxZHNHNHFPb3NCtzGpump`
-- XCALL: $29,184 1h vol, $1,711 mcap, -14% 1h  
-  CA `4VAxyBuMc249pNpuUL1JnpSzmP1mKzDw3LV3CXtvCALL`
-- spinn: $25,840 1h vol, $29,579 mcap, +30% 1h  
+- ASSTRA: $61,641 1h vol, $734,785 mcap, +3% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- spinn: $32,037 1h vol, $27,042 mcap, +63% 1h  
   CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
-- BROKBTC: $23,915 1h vol, $725,147 mcap, -4% 1h  
-  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
-- BI: $22,711 1h vol, $133,470 mcap, -25% 1h  
-  CA `EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump`
+- XCALL: $27,944 1h vol, $1,678 mcap, -67% 1h  
+  CA `4VAxyBuMc249pNpuUL1JnpSzmP1mKzDw3LV3CXtvCALL`
+- NEMO: $26,476 1h vol, $18,478 mcap, +414% 1h  
+  CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
