@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T10:33:08Z (paper trading, never real money)
+Updated 2026-12-17T10:48:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 217 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3263 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 218 routine calls and 0 plan-limit hits in 48h
+- Watch log: 34 coins being followed, 3264 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-17T10:33:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:32Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 10:47Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:31Z ADM (DIP, $35,960 mcap, $2,176 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.26x the hour's pace, under 0.6x)  
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 23, ran 5, dumped 15, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 5, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-- falling knife (code): blocked 19, ran 3, dumped 15, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 19, ran 3, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: DEGO up to 1.5x  
@@ -196,7 +196,7 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, just thin. Several movers have real 1h volume, but 5-minute flow is mostly under the $10k bar. I'm trusting the scan over the crawler, which contradicted it on SWARM, PS2FEEL and 1nu. Rising: a buyer-led name/ticker group (ORDOK at $82k, 68% buys, +190% 1h, $2.4k 5m; ALPHA at 60% buys) and a holiday/toy theme (TOYS at $373k, +49% 1h, but only 25% buys on the 5m, so sellers are in control). Fading: the animal and holiday names (Grinch Inu, GOATCOIN -90% 1h, Pixel and 1nu with near-zero 5m) and the swarm/viral-phrase launches (SWARM -66% 1h at $2.4k with 70% buys, PS2FEEL -49% with $57 on the 5m). The AI-name group is mixed: ASSTRA ($739k, 13.7h old, $5.5k 5m, 55% buys, -16% 1h) is the closest setup. I'd research it for a dip entry only if 5m volume reaches $10k with buyers holding; ORDOK is second on the same rule. Nothing clears the volume bar today, and the Trump dinner headlines aren't moving any of these, so I'm not anchoring on them. Paper only, not advice.
+Not quiet, but thin. AI ($167k 1h), Santa Inu ($136k 1h) and ADM ($101k 1h) have real hourly flow, but only Binu clears the $10k 5-minute bar, and it's a 12-minute-old pump.fun launch at $15k mcap, which is New Pairs territory we don't trade (PASS on Binu). Four themes show up across several coins: (1) Inu/animal names (Anthropic Inu, Santa Inu, Grinch Inu, Binu), where only the brand-new Binu is rising; (2) an AI-name pair (AI, ASSTRA) holding 57-67% buys on $3-6k of 5m flow, not dumping hard; (3) a Christmas theme (Santa Inu -20% 1h, Grinch Inu at $273 on 5m) that's fading as the holiday passes, the late-meta pattern V5 warns about; (4) tiny short-name and viral-phrase launches (ORDOK, ALPHA, WEE, 1nu, PS2FEEL, SWARM) that are mostly dead on 5m. Setups to research: AI, if its 5m reaches $10k with buyers holding; and ASSTRA, but it's only -5% 1h and not a DIP yet (it needs a 40-50% pullback from peak). The crawler's ORDOK and TOYS numbers don't match the scan, so I'm using the scan. The Trump dinner headlines aren't in these movers, so I'm ignoring them. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - AI: $167,515 1h vol, $225,338 mcap, -9% 1h  
@@ -205,7 +205,7 @@ Not quiet, just thin. Several movers have real 1h volume, but 5-minute flow is m
   CA `5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump`
 - ADM: $101,160 1h vol, $36,841 mcap, +87% 1h  
   CA `8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM`
-- ASSTRA: $69,632 1h vol, $728,941 mcap, -5% 1h  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - Binu: $29,304 1h vol, $14,856 mcap, +595% 1h  
   CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
+- ORDOK: $23,148 1h vol, $58,354 mcap, -25% 1h  
+  CA `38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH`
