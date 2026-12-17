@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T21:08:24Z",
+ "updated_at": "2026-12-17T21:29:27Z",
  "paused_new_trades": true,
  "watch_only": true,
  "brain": {
@@ -9,7 +9,7 @@
   "paused_until": null,
   "usage_48h": {
    "hours": 48,
-   "brain_calls": 209,
+   "brain_calls": 210,
    "plan_limit_hits": 0,
    "candidates_skipped_no_brain": 0,
    "stop_reviews_without_brain": 0
@@ -590,38 +590,38 @@
    "blockworks intel",
    "record",
    "ethereum",
-   "pepe",
-   "zcash",
    "dogecoin",
+   "pepe",
    "features",
+   "zcash",
    "fee",
    "stocks",
    "app"
   ],
   "trending_categories": [
    "Stablecoin Issuer",
-   "AI Applications",
-   "Directed Acyclic Graph (DAG)",
-   "Binance Alpha Spotlight",
-   "Artificial Intelligence (AI)",
-   "Internet of Things (IOT)"
+   "Venice Ecosystem",
+   "AI Agents",
+   "Privacy Coins",
+   "Pons Launchpad",
+   "Zero Knowledge (ZK)"
   ],
   "trending_coins": [
-   "USDE",
-   "TAO",
-   "ETH",
-   "BTC",
-   "SOL",
    "NATIX",
    "ZEC",
+   "TAO",
+   "ETH",
+   "USDE",
+   "BTC",
+   "SOL",
    "ENA",
    "PONS",
-   "VVV",
+   "NEAR",
    "LINK",
-   "WLD",
-   "INIT",
-   "XRP",
-   "KAS"
+   "VVV",
+   "AAVE",
+   "PEPE",
+   "DOT"
   ],
   "hot_tickers": [
    {
@@ -665,11 +665,11 @@
     "mentions": 1
    },
    {
-    "ticker": "$AGENC",
+    "ticker": "$FAKE",
     "mentions": 1
    },
    {
-    "ticker": "$XMAS",
+    "ticker": "$TINFOIL",
     "mentions": 1
    }
   ],
@@ -682,64 +682,52 @@
   ],
   "scan_movers": [
    {
-    "symbol": "XMAS",
-    "name": "XMAS",
-    "ca": "DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump",
+    "symbol": "ASSTRA",
+    "name": "GPT Astra 6.3",
+    "ca": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
     "dex": "pumpswap",
-    "mcap_usd": 138143,
-    "vol_5m": 36213,
-    "vol_1h": 283183,
-    "change_1h": 277,
-    "buy_ratio_5m": 0.89,
+    "mcap_usd": 93665,
+    "vol_5m": 2601,
+    "vol_1h": 450183,
+    "change_1h": 9.38,
+    "buy_ratio_5m": 0.56,
+    "age_hours": 25.6
+   },
+   {
+    "symbol": "TOYS",
+    "name": "Toycoin",
+    "ca": "JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump",
+    "dex": "pumpswap",
+    "mcap_usd": 330846,
+    "vol_5m": 1690,
+    "vol_1h": 181998,
+    "change_1h": 316,
+    "buy_ratio_5m": 0.72,
     "age_hours": 1.1
    },
    {
-    "symbol": "CHRISTMASS",
-    "name": "ChristmASS",
-    "ca": "35yYMzNEDdaLpYxrwbE2iWVa2gUCn6oPP6xFe52Apump",
+    "symbol": "AssCoin",
+    "name": "AssCoin",
+    "ca": "6CTVRy1pZ31NwcToLHndZfrVwrtwuZCm2VeFr9J6pump",
     "dex": "pumpswap",
-    "mcap_usd": 119906,
-    "vol_5m": 15885,
-    "vol_1h": 196818,
-    "change_1h": 130,
-    "buy_ratio_5m": 0.81,
-    "age_hours": 0.3
+    "mcap_usd": 139139,
+    "vol_5m": 12554,
+    "vol_1h": 143609,
+    "change_1h": 47.42,
+    "buy_ratio_5m": 0.48,
+    "age_hours": 2.4
    },
    {
-    "symbol": "DOOM",
-    "name": "Doctor Doom",
-    "ca": "AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump",
+    "symbol": "line",
+    "name": "hold the line",
+    "ca": "brYf6eevEv15cSkXwYG4ktLC2jBjZeKHXm9b2Wepump",
     "dex": "pumpswap",
-    "mcap_usd": 240408,
-    "vol_5m": 7736,
-    "vol_1h": 140562,
-    "change_1h": 39.86,
-    "buy_ratio_5m": 0.92,
-    "age_hours": 1.3
-   },
-   {
-    "symbol": "AgenX",
-    "name": "AgenC Xmas",
-    "ca": "5mJhHDuJepx5trMZ52BD3JVsGuNCY37sH4bL7pUipump",
-    "dex": "pumpswap",
-    "mcap_usd": 92914,
-    "vol_5m": 6505,
-    "vol_1h": 126014,
-    "change_1h": 96.17,
-    "buy_ratio_5m": 0.88,
-    "age_hours": 0.3
-   },
-   {
-    "symbol": "SYNC",
-    "name": "In Sync",
-    "ca": "7GEBLsetPAbkAfCVxCjpWgCw7KXj5GvwzyksixrLpump",
-    "dex": "pumpfun",
-    "mcap_usd": 1699,
-    "vol_5m": 0,
-    "vol_1h": 52957,
-    "change_1h": 3.24,
-    "buy_ratio_5m": 0.0,
-    "age_hours": 0.8
+    "mcap_usd": 10518,
+    "vol_5m": 2651,
+    "vol_1h": 82813,
+    "change_1h": -56.3,
+    "buy_ratio_5m": 0.58,
+    "age_hours": 0.6
    },
    {
     "symbol": "SHROOM",
@@ -754,168 +742,136 @@
     "age_hours": 0.5
    },
    {
-    "symbol": "POPDOG",
-    "name": "Popdog",
-    "ca": "By2faUMiwxCggns5A8g3UxZeyBEzVQTCcNebSs5kpump",
-    "dex": "pumpfun",
-    "mcap_usd": 18594,
-    "vol_5m": 23560,
-    "vol_1h": 34872,
-    "change_1h": 549,
-    "buy_ratio_5m": 0.6,
-    "age_hours": 0.1
-   },
-   {
-    "symbol": "Santa",
-    "name": "Santa Claus",
-    "ca": "56zDkaS1BfTovSfnqAEepFoQJHAo94A3tLAkS7vbpump",
-    "dex": "pumpswap",
-    "mcap_usd": 1502,
-    "vol_5m": 46,
-    "vol_1h": 33880,
-    "change_1h": -93.7,
-    "buy_ratio_5m": 0.0,
-    "age_hours": 0.8
-   },
-   {
-    "symbol": "CHUCHU",
-    "name": "Chuchu",
-    "ca": "4ysG9Jfqg5Zm1h3Q9bFPrgp7csYsSTjDak9CNs1Rpump",
-    "dex": "pumpfun",
-    "mcap_usd": 17616,
-    "vol_5m": 32763,
-    "vol_1h": 32763,
-    "change_1h": 515,
-    "buy_ratio_5m": 0.64,
-    "age_hours": 0.0
-   },
-   {
-    "symbol": "JUMBO",
-    "name": "Jumbo",
-    "ca": "5wKCsCxNisceNKS49rwoWMqM9YALyFua3b4Jz7qNpump",
-    "dex": "pumpfun",
-    "mcap_usd": 2064,
-    "vol_5m": 0,
-    "vol_1h": 32132,
-    "change_1h": 5.29,
-    "buy_ratio_5m": null,
-    "age_hours": 0.8
-   },
-   {
     "symbol": "bob",
     "name": "bob",
     "ca": "AtzmPjrmpCW8fedgMJsQ9F7ft6nkp1zDGDGEzVqzpump",
     "dex": "pumpfun",
-    "mcap_usd": 7262,
-    "vol_5m": 3487,
-    "vol_1h": 31197,
-    "change_1h": 293,
-    "buy_ratio_5m": 0.64,
-    "age_hours": 0.5
-   },
-   {
-    "symbol": "NEMOCHONK",
-    "name": "NemoChonk",
-    "ca": "5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump",
-    "dex": "pumpswap",
-    "mcap_usd": 12812,
-    "vol_5m": 557,
-    "vol_1h": 27446,
-    "change_1h": -72.16,
-    "buy_ratio_5m": 0.56,
-    "age_hours": 1.5
-   },
-   {
-    "symbol": "absorb",
-    "name": "absorb",
-    "ca": "E6J6Ud1NdwGuKcKDGtVqkYnMioeyDHkK1FEXCppfpump",
-    "dex": "pumpswap",
-    "mcap_usd": 1981,
-    "vol_5m": 0,
-    "vol_1h": 24232,
-    "change_1h": -91.75,
-    "buy_ratio_5m": null,
-    "age_hours": 0.6
+    "mcap_usd": 1830,
+    "vol_5m": 82,
+    "vol_1h": 35913,
+    "change_1h": -1.07,
+    "buy_ratio_5m": 0.0,
+    "age_hours": 0.9
    },
    {
     "symbol": "Ouro",
     "name": "Ouro",
     "ca": "J85bCN8vAWk3Q72oqi9KCGuBaLxN5gWgPFc15WHUkghF",
     "dex": "raydium",
-    "mcap_usd": 27942,
-    "vol_5m": 4453,
-    "vol_1h": 12541,
-    "change_1h": 17.73,
-    "buy_ratio_5m": 0.54,
+    "mcap_usd": 34979,
+    "vol_5m": 3741,
+    "vol_1h": 31460,
+    "change_1h": 47.39,
+    "buy_ratio_5m": 0.58,
+    "age_hours": 0.5
+   },
+   {
+    "symbol": "P27",
+    "name": "PROJECT 2027",
+    "ca": "5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump",
+    "dex": "pumpswap",
+    "mcap_usd": 455559,
+    "vol_5m": 7655,
+    "vol_1h": 28748,
+    "change_1h": -44.27,
+    "buy_ratio_5m": 0.48,
+    "age_hours": 0.4
+   },
+   {
+    "symbol": "NEMOCHONK",
+    "name": "NemoChonk",
+    "ca": "5tfzX8sjwQPW7beebUGWtsQk5pF3MuA4rvpbmpELpump",
+    "dex": "pumpswap",
+    "mcap_usd": 15535,
+    "vol_5m": 723,
+    "vol_1h": 27686,
+    "change_1h": -32.99,
+    "buy_ratio_5m": 0.58,
+    "age_hours": 1.7
+   },
+   {
+    "symbol": "absorb",
+    "name": "absorb",
+    "ca": "E6J6Ud1NdwGuKcKDGtVqkYnMioeyDHkK1FEXCppfpump",
+    "dex": "pumpswap",
+    "mcap_usd": 1629,
+    "vol_5m": 114,
+    "vol_1h": 24372,
+    "change_1h": -93.21,
+    "buy_ratio_5m": 0.5,
+    "age_hours": 0.9
+   },
+   {
+    "symbol": "kit",
+    "name": "kit",
+    "ca": "BpqKHfAiqGPvXtaib6gTtxi6CzVA1xdrz8oWArvCpump",
+    "dex": "pumpfun",
+    "mcap_usd": 9553,
+    "vol_5m": 1147,
+    "vol_1h": 15615,
+    "change_1h": 59.57,
+    "buy_ratio_5m": 0.65,
+    "age_hours": 3.4
+   },
+   {
+    "symbol": "JUMBO",
+    "name": "Jumbo",
+    "ca": "5wKCsCxNisceNKS49rwoWMqM9YALyFua3b4Jz7qNpump",
+    "dex": "pumpfun",
+    "mcap_usd": 1987,
+    "vol_5m": 0,
+    "vol_1h": 13497,
+    "change_1h": -72.9,
+    "buy_ratio_5m": null,
+    "age_hours": 1.1
+   },
+   {
+    "symbol": "SYNC",
+    "name": "In Sync",
+    "ca": "7GEBLsetPAbkAfCVxCjpWgCw7KXj5GvwzyksixrLpump",
+    "dex": "pumpfun",
+    "mcap_usd": 1690,
+    "vol_5m": 0,
+    "vol_1h": 12624,
+    "change_1h": -89.46,
+    "buy_ratio_5m": null,
+    "age_hours": 1.1
+   },
+   {
+    "symbol": "CARDEX",
+    "name": "Cardex",
+    "ca": "CfzXXxkd38mM9G2wYp7TuJBfmnc6d3y4D6GyEGtJpump",
+    "dex": "pumpfun",
+    "mcap_usd": 4164,
+    "vol_5m": 5800,
+    "vol_1h": 11613,
+    "change_1h": 90.21,
+    "buy_ratio_5m": 0.38,
     "age_hours": 0.1
    },
    {
-    "symbol": "TITTY",
-    "name": "Hello Titty",
-    "ca": "C7g4u9n9vx6RMteZ5HRNacKoC5eG3yo5gCaaW27epump",
+    "symbol": "BITCAT",
+    "name": "Bitcoin Cat",
+    "ca": "44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump",
     "dex": "pumpswap",
-    "mcap_usd": 28075,
-    "vol_5m": 805,
-    "vol_1h": 10452,
-    "change_1h": 22.12,
-    "buy_ratio_5m": 0.67,
-    "age_hours": 1.5
+    "mcap_usd": 192341,
+    "vol_5m": 299,
+    "vol_1h": 10453,
+    "change_1h": 24.34,
+    "buy_ratio_5m": 0.79,
+    "age_hours": 3.9
    }
   ]
  },
  "goal": null,
  "last_scan": {
-  "at": 1797541660.4283352,
-  "tokens": 5,
-  "pairs": 5,
+  "at": 1797542920.7142222,
+  "tokens": 9,
+  "pairs": 9,
   "passed_market_filters": 1,
   "researched": 1
  },
  "recent_looks": [
-  {
-   "ts": "2026-12-17T19:52:17Z",
-   "symbol": "ASSTRA",
-   "ca": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
-   "setup": "MIGRATED",
-   "mcap_usd": 85326,
-   "vol_5m": 5157,
-   "outcome": "REJECT",
-   "conviction": null,
-   "reason": "LP only 59% burned/locked (V2, V3, V6)"
-  },
-  {
-   "ts": "2026-12-17T19:53:15Z",
-   "symbol": "DOOM",
-   "ca": "AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump",
-   "setup": "MIGRATED",
-   "mcap_usd": 196110,
-   "vol_5m": 13900,
-   "outcome": "REJECT",
-   "conviction": null,
-   "reason": "RugCheck danger: Low Liquidity $0.00"
-  },
-  {
-   "ts": "2026-12-17T19:54:29Z",
-   "symbol": "TITTY",
-   "ca": "C7g4u9n9vx6RMteZ5HRNacKoC5eG3yo5gCaaW27epump",
-   "setup": "MIGRATED",
-   "mcap_usd": 50342,
-   "vol_5m": 3159,
-   "outcome": "REJECT",
-   "conviction": null,
-   "reason": "LP only 0% burned/locked (V2, V3, V6)"
-  },
-  {
-   "ts": "2026-12-17T20:11:58Z",
-   "symbol": "XMAS",
-   "ca": "DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump",
-   "setup": "MIGRATED",
-   "mcap_usd": 82756,
-   "vol_5m": 17202,
-   "outcome": "REJECT",
-   "conviction": null,
-   "reason": "RugCheck danger: Low Liquidity $0.00"
-  },
   {
    "ts": "2026-12-17T20:34:08Z",
    "symbol": "TOYS",
@@ -1036,13 +992,57 @@
    "outcome": "REJECT",
    "conviction": null,
    "reason": "RugCheck danger: Low Liquidity $0.00"
+  },
+  {
+   "ts": "2026-12-17T21:19:43Z",
+   "symbol": "AssCoin",
+   "ca": "6CTVRy1pZ31NwcToLHndZfrVwrtwuZCm2VeFr9J6pump",
+   "setup": "MIGRATED",
+   "mcap_usd": 139139,
+   "vol_5m": 12554,
+   "outcome": "REJECT",
+   "conviction": null,
+   "reason": "RugCheck danger: Low Liquidity $0.00"
+  },
+  {
+   "ts": "2026-12-17T21:20:31Z",
+   "symbol": "Ouro",
+   "ca": "J85bCN8vAWk3Q72oqi9KCGuBaLxN5gWgPFc15WHUkghF",
+   "setup": "MIGRATED",
+   "mcap_usd": 32092,
+   "vol_5m": 4178,
+   "outcome": "REJECT",
+   "conviction": null,
+   "reason": "RugCheck danger: Low Liquidity $0.00"
+  },
+  {
+   "ts": "2026-12-17T21:22:48Z",
+   "symbol": "ASSTRA",
+   "ca": "9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump",
+   "setup": "MIGRATED",
+   "mcap_usd": 92093,
+   "vol_5m": 2389,
+   "outcome": "REJECT",
+   "conviction": null,
+   "reason": "LP only 59% burned/locked (V2, V3, V6)"
+  },
+  {
+   "ts": "2026-12-17T21:28:52Z",
+   "symbol": "P27",
+   "ca": "5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump",
+   "setup": "DIP",
+   "mcap_usd": 455559,
+   "vol_5m": 7655,
+   "outcome": "REJECT",
+   "conviction": null,
+   "reason": "RugCheck danger: Low Liquidity $0.00"
   }
  ],
  "skip_review": {
   "RugCheck danger": {
-   "blocked": 44,
-   "ran": 6,
-   "dumped": 30,
+   "blocked": 46,
+   "ran": 7,
+   "dumped": 31,
    "flat": 1,
    "pending": 7,
    "ran_examples": [
@@ -1087,9 +1087,9 @@
    ]
   },
   "top 10 over 25%": {
-   "blocked": 34,
+   "blocked": 33,
    "ran": 5,
-   "dumped": 28,
+   "dumped": 27,
    "flat": 1,
    "pending": 0,
    "ran_examples": [
@@ -1114,12 +1114,6 @@
    ],
    "dumped_examples": [
     {
-     "symbol": "ORDBRANCH",
-     "ca": "Ear4Ru9CpxcdiyQZq6Ggq7f9NKzEgnQJjuioR683pump",
-     "best_x": 1.14,
-     "worst_x": 0.59
-    },
-    {
      "symbol": "TWOPAD",
      "ca": "HkahWqk5M8n5rHrZxcpBdDbRvu56UB3eduZXpWSVbMSb",
      "best_x": 1.0,
@@ -1130,6 +1124,12 @@
      "ca": "9ACJivErcKxqSLkdntHpT5WLYbuWGsKqXenpCJ9Gpump",
      "best_x": 1.35,
      "worst_x": 0.79
+    },
+    {
+     "symbol": "FAIR",
+     "ca": "Cowcn9F4PPbLM2wuV7BseWKeesFyZHAB9DPfPpWvfair",
+     "best_x": 1.29,
+     "worst_x": 0.77
     }
    ]
   },
@@ -1666,8 +1666,8 @@
  ],
  "watch": {
   "on": true,
-  "live": 52,
-  "settled": 3326,
+  "live": 53,
+  "settled": 3329,
   "brain_reads": 1509,
   "would_buys": 0,
   "days": [
