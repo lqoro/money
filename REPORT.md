@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T01:20:18Z (paper trading, never real money)
+Updated 2026-12-17T01:36:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 201 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3182 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 203 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3183 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-17T01:20:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:14Z: 42 coins, 41 with pairs, 1 passed the market filters, 1 researched
+- 01:30Z: 43 coins, 42 with pairs, 3 passed the market filters, 3 researched
 
 ## Coins it looked at, and why it passed
+- 01:36Z BROKBTC (DIP, $700,037 mcap, $1,794 5m vol): REJECT, 5m volume $1,794 is dead (<$2,000) (V1)  
+  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
+- 01:36Z AgenTWO (MIGRATED, $356,529 mcap, $9,468 5m vol): REJECT, Dev holds 1.6% (>1%) (V13, V17)  
+  CA `7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump`
+- 01:35Z Anthropug (MIGRATED, $173,209 mcap, $25,943 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump`
 - 01:19Z PQC (MIGRATED, $61,119 mcap, $8,756 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `4ABYVsSbLq7gHLVo7xtDnqF9HG2bXFYPELytMCzbpump`
 - 01:03Z whale (MIGRATED, $115,098 mcap, $34,914 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -90,16 +96,10 @@ Updated 2026-12-17T01:20:18Z (paper trading, never real money)
   CA `7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump`
 - 00:35Z AgenTWO (MIGRATED, $297,928 mcap, $14,006 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump`
-- 00:34Z lil (MIGRATED, $38,227 mcap, $51,099 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `Ew8HeL67Tuek2xmJ988qjBB9cwii5BH5EpBpgMgmpump`
-- 00:19Z WIN (MIGRATED, $31,423 mcap, $2,736 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `9QvRgJU4orfQacN2jWQ9jzU4nLHWuVqi8RT1udnepump`
-- 00:14Z FNTG (FINAL_STRETCH, $17,570 mcap, $3,466 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
-  CA `2D32YSkEQnHvtvQudoinDbaievZfHKzPDhyBFr7tpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 5, dumped 39, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 43, ran 5, dumped 36, flat 2, open 0 (saving losses: keep it)
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
@@ -139,6 +139,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
+- thin 5m volume: blocked 15, ran 1, dumped 11, flat 1, open 2 (saving losses: keep it)
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - bundles over the line: blocked 14, ran 3, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
@@ -146,9 +149,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
   - ran: Achi up to 1.53x  
     CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- thin 5m volume: blocked 14, ran 1, dumped 10, flat 1, open 2 (saving losses: keep it)
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - other: blocked 14, ran 4, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
@@ -156,9 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
-- falling knife / no higher low: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
-  - ran: FINU up to 1.57x  
-    CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
+- brain paced: blocked 11, ran 0, dumped 9, flat 0, open 2 (saving losses: keep it)
 
 ## Daily review (2026-12-16, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% net on the simple plan. Estimated round-trip cost averaged 9.3%, so the pre-cost result was about -0.7%. In other words, there is no edge even before fees, and costs only make it worse. Every setup was negative: MIGRATED -9.3% (n=145), DIP -9.3% (n=22), FINAL_STRETCH -13.6% (n=31). Roughly, the overall mean has a 95% interval of about -14% to -6%, so I'm fairly confident the population as a whole loses. The subsets of 22–31 are too small to read anything into, and duplicate contract addresses mean the real sample is smaller than it looks. The routine model made zero would-buys in 24h (214 brain calls in 48h), so we can't compare its picks with anything. The 66 coins it researched and passed on did the same as the 132 that failed the checklist: 25.8% vs 26.5% ran, -10.6% vs -9.7% net. Right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -199,13 +197,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet, but the tape is thin and mostly dying. The one live cluster is AI-agent/"Brok" naming: BrokAgenC ($143k mcap, $34k 5m, 82% buys, +196% 1h, 0.2h old on PumpSwap) is the only coin in it with real volume, while the copies Pocket Brok ($1k, -99% 1h) and agorIA (-90% 1h) are dead, so the original is the one to research. Creator and archive names are a second, thinner theme: Tobby "The Pump Tuber" (+382% 1h on $8k mcap, 54% buys) and Anna's Archive ($33k, 49% buys, $3.9k 5m) are early and still under the $10k 5m bar. Rising: BrokAgenC and Tobby; fading: the Santa cluster (SANTA -98%), the animal/creature names, and most of the pump.fun tail. Setup to research now is BrokAgenC as a probe at conviction 5, initials at 2x, stop below the launch range (roughly -30%), with LP burn, holders and bundles verified before any buy. The crawler's Shielded Cat ($36k, $14.8k 5m) and BEANIE/OpenNeon figures don't match this scan (Shielded Cat prints $2.3k and $7 5m), so I'm ignoring them. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Anthropug: $287,634 1h vol, $174,356 mcap, +255% 1h  
+  CA `6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump`
 - whale: $228,801 1h vol, $112,951 mcap, +56% 1h  
   CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
-- RIKO: $80,626 1h vol, $2,672 mcap, -91% 1h  
+- Joyride: $193,463 1h vol, $3,784 mcap, -83% 1h  
+  CA `9NHNgWqdL6Q5fdxC2G75C1HSc5FRt2YVmVUnhp7epump`
+- AgenTWO: $160,200 1h vol, $361,370 mcap, +25% 1h  
+  CA `7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump`
+- RIKO: $82,342 1h vol, $3,528 mcap, -88% 1h  
   CA `BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump`
-- OUTBID: $62,815 1h vol, $1,393 mcap, -94% 1h  
-  CA `HVDqvBBmRBdKoF4n7uWRPNEi5UGjmhJBLEcpEnKgpump`
-- BOBO: $62,342 1h vol, $1,169 mcap, -95% 1h  
-  CA `97CmEePZLCt2zYoFRCTFrg2p24GBNFuipqqBo1uVn9qQ`
-- stonks: $53,905 1h vol, $14,799 mcap, -87% 1h  
-  CA `H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump`
