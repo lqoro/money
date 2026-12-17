@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T13:21:18Z (paper trading, never real money)
+Updated 2026-12-17T13:36:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3275 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 218 routine calls and 0 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 3277 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-17T13:21:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:19Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 13:35Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:28Z Binu (MIGRATED, $31,764 mcap, $10,527 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump`
+- 13:23Z BLOCK (FINAL_STRETCH, $15,508 mcap, $34,334 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `C6vMRHz6J7oPG36chnEHi3rLyToQoco1tz2kXdyRpump`
 - 13:17Z ON1 (MIGRATED, $38,154 mcap, $6,767 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump`
 - 13:05Z PNUT (MIGRATED, $193,729 mcap, $11,523 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 21.9% of supply (>20%) (V17)  
@@ -92,21 +96,17 @@ Updated 2026-12-17T13:21:18Z (paper trading, never real money)
   CA `23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump`
 - 12:01Z ORDOK (DIP, $45,452 mcap, $3,400 5m vol): REJECT, Top 10 hold 35.1% ex-pool (>25%) (V13)  
   CA `38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH`
-- 11:59Z CHAPPY (FINAL_STRETCH, $12,335 mcap, $8,355 5m vol): PASS at conviction 3, PASS — 15-minute-old pump.fun copy in a 19-coin "chappy" field, top 10 at 22%, 5m flow $8.4k under the $10k bar, no printed higher low after a +470% hour. Blocker: too new / sniping. (V1, V6, V13)  
-  CA `9SZCfAn9Y7FxFSVZdANFeGrGhrJDAD7fHsE9rxmupump`
-- 11:58Z AI (MIGRATED, $218,671 mcap, $4,419 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 42, ran 3, dumped 37, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 3, dumped 38, flat 1, open 0 (saving losses: keep it)
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
   - ran: DEADMANROLIN up to 1.84x  
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 24, ran 5, dumped 18, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 26, ran 5, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -134,17 +134,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-- brain paced: blocked 18, ran 2, dumped 14, flat 0, open 2 (saving losses: keep it)
+- brain paced: blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- thin 5m volume: blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - too new / sniping: blocked 15, ran 1, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
+- thin 5m volume: blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - other: blocked 14, ran 4, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Trencher read, from scan_movers only: the trenches are thin but not dead, and the loudest theme is Trump-named launches, not the Inu/Christmas story the crawler led with. Trump Account Coin is the only fresh token with real money: the new pump.fun CA (8gMZ...pump) is $20.9k mcap, $34k 5m volume, 0.59 buy ratio and 0.1h old, and the older TAC (9uWL...) is up 339% in an hour on $6k of 5m volume. PNUT ($566k mcap, $32k 5m, 0.68 buys, 1.9h old) is the other real flow, an animal meme on PumpSwap that is up 311% in an hour, so it's a chase unless it pulls back 40-50% and holds volume. Fading: the tiny viral-phrase launches (ELEMENTS, Veyryn, Duplex, trust me bro, ALPHA, Jesus) have under $300 of 5m volume, GrinchInu is down 95%, and ASSTRA is down 59% in an hour, so the Christmas sub-theme isn't showing in the movers. Setups to research: the new TAC CA as a FINAL_STRETCH probe only (political-figure name risk, and the gala headlines say demand is down, so the news is fading while the trench still trades), and PNUT only on a pullback that holds volume; ON1 ($104k mcap, $7.9k 5m) is a watch until 5m clears $10k. Binu, Santa Inu and Anthropic Inu don't appear in scan_movers, so the crawler's numbers on them are unverified. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PNUT: $289,725 1h vol, $197,918 mcap, -54% 1h  
-  CA `23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump`
 - ON1: $121,584 1h vol, $38,154 mcap, -69% 1h  
   CA `ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump`
-- TAC: $82,401 1h vol, $2,573 mcap, -89% 1h  
-  CA `8gMZFeKAWecZamfkTuL3TMWRJH9Ljfx4jHSHH4Tipump`
-- PAWN: $55,890 1h vol, $9,449 mcap, +10% 1h  
+- PAWN: $67,047 1h vol, $6,962 mcap, -19% 1h  
   CA `AbEcJaHie4VvKZwMnsKYmcxt1AT2epmGYaBtTAHSpump`
-- Binu: $46,170 1h vol, $20,112 mcap, -60% 1h  
+- Binu: $57,510 1h vol, $30,227 mcap, +23% 1h  
+  CA `28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump`
+- Binu: $39,897 1h vol, $9,646 mcap, -74% 1h  
   CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
+- XMAS: $35,149 1h vol, $1,800 mcap, +6% 1h  
+  CA `GP5YGb1sXyXWyAsEaGMM2j7Y3uKcD8fuHTdNU3BHxmas`
