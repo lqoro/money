@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T06:05:14Z (paper trading, never real money)
+Updated 2026-12-17T06:30:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 217 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3231 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 218 routine calls and 0 plan-limit hits in 48h
+- Watch log: 35 coins being followed, 3235 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-17T06:05:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:02Z: 42 coins, 41 with pairs, 0 passed the market filters, 0 researched
+- 06:27Z: 47 coins, 46 with pairs, 2 passed the market filters, 2 researched
 
 ## Coins it looked at, and why it passed
+- 06:30Z ASSTRA (MIGRATED, $750,648 mcap, $3,899 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- 06:29Z TOYS (MIGRATED, $234,381 mcap, $15,013 5m vol): REJECT, RugCheck danger: Single holder ownership 50.30%  
+  CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
 - 05:37Z BROKBTC (DIP, $734,327 mcap, $2,042 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
 - 05:32Z ASSTRA (MIGRATED, $734,785 mcap, $3,751 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-17T06:05:14Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 04:17Z Achimas (MIGRATED, $310,144 mcap, $79,482 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `95fAz1D5BdMhsbB3S7tZSCuPxZHNHNHFPb3NCtzGpump`
-- 04:01Z BROKBTC (DIP, $768,965 mcap, $2,579 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.30x the hour's pace, under 0.6x)  
-  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
-- 03:51Z ASSTRA (MIGRATED, $642,793 mcap, $2,763 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 24, ran 5, dumped 16, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 25, ran 5, dumped 16, flat 2, open 2 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet, but the tape is thin and mostly dying. The one live cluster is AI-agent/"Brok" naming: BrokAgenC ($143k mcap, $34k 5m, 82% buys, +196% 1h, 0.2h old on PumpSwap) is the only coin in it with real volume, while the copies Pocket Brok ($1k, -99% 1h) and agorIA (-90% 1h) are dead, so the original is the one to research. Creator and archive names are a second, thinner theme: Tobby "The Pump Tuber" (+382% 1h on $8k mcap, 54% buys) and Anna's Archive ($33k, 49% buys, $3.9k 5m) are early and still under the $10k 5m bar. Rising: BrokAgenC and Tobby; fading: the Santa cluster (SANTA -98%), the animal/creature names, and most of the pump.fun tail. Setup to research now is BrokAgenC as a probe at conviction 5, initials at 2x, stop below the launch range (roughly -30%), with LP burn, holders and bundles verified before any buy. The crawler's Shielded Cat ($36k, $14.8k 5m) and BEANIE/OpenNeon figures don't match this scan (Shielded Cat prints $2.3k and $7 5m), so I'm ignoring them. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SHITCOIN: $88,968 1h vol, $1,822 mcap, -78% 1h  
+- TOYS: $225,255 1h vol, $232,422 mcap, +407% 1h  
+  CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+- SHITCOIN: $89,098 1h vol, $1,636 mcap, -81% 1h  
   CA `7kNH6HaTzmSbnNMEoCRwhc2RYHxyt7nNrp8ia7vhpump`
-- spinn: $33,579 1h vol, $24,173 mcap, -32% 1h  
-  CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
-- MCU: $9,473 1h vol, $3,177,742 mcap, +4% 1h  
-  CA `DuQSvqMLJr19fkhzr6w9UGGbSjpizKZ3N4bW3fdVpump`
-- FUMI: $9,230 1h vol, $10,234 mcap, -37% 1h  
-  CA `DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump`
-- Humanoit: $2,341 1h vol, $9,980 mcap, +4% 1h  
-  CA `HxtHgFx4afy8YFSQdLH6bvWJdGbQZ692Rra5rJRLpump`
+- NEMO: $70,646 1h vol, $5,858 mcap, -87% 1h  
+  CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
+- LEANR: $52,413 1h vol, $25,974 mcap, +133% 1h  
+  CA `5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3`
+- ASSTRA: $47,984 1h vol, $756,490 mcap, +3% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
