@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T02:43:38Z (paper trading, never real money)
+Updated 2026-12-17T03:03:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3199 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 47 coins being followed, 3206 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-17T02:43:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:36Z: 41 coins, 41 with pairs, 2 passed the market filters, 2 researched
+- 03:02Z: 39 coins, 39 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 02:42Z BI (MIGRATED, $149,811 mcap, $1,768 5m vol): REJECT, 5m volume $1,768 is dead (<$2,000) (V1)  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- near the high / chasing: blocked 24, ran 5, dumped 17, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 5, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: LOL up to 1.52x  
     CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
   - ran: Matrioshka up to 3.07x  
@@ -134,14 +134,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- thin 5m volume: blocked 16, ran 1, dumped 12, flat 1, open 2 (saving losses: keep it)
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - too new / sniping: blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
+- thin 5m volume: blocked 15, ran 1, dumped 11, flat 1, open 2 (saving losses: keep it)
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - other: blocked 13, ran 4, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
@@ -149,7 +149,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
-- brain paced: blocked 12, ran 0, dumped 9, flat 0, open 3 (saving losses: keep it)
+- brain paced: blocked 12, ran 0, dumped 10, flat 0, open 2 (saving losses: keep it)
 - bundles over the line: blocked 11, ran 4, dumped 6, flat 1, open 0 (mixed)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
@@ -199,11 +199,11 @@ Not quiet, but the tape is thin and mostly dying. The one live cluster is AI-age
 ## Moving most in its scans, last 30 min (1h volume)
 - BI: $243,186 1h vol, $147,570 mcap, -5% 1h  
   CA `EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump`
-- Anthropug: $218,220 1h vol, $132,465 mcap, +7% 1h  
-  CA `6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump`
-- AgenTWO: $177,655 1h vol, $248,722 mcap, -34% 1h  
-  CA `7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump`
-- ASSTRA: $129,011 1h vol, $633,898 mcap, +89% 1h  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- BROKBTC: $84,379 1h vol, $706,162 mcap, -11% 1h  
-  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
+- BERRY: $82,981 1h vol, $6,755 mcap, -20% 1h  
+  CA `Aun8RNDsyPxMXmNo6BzLfsh33SPPco1jR66zPyP6pump`
+- ROUTR: $47,644 1h vol, $16,242 mcap, -29% 1h  
+  CA `8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump`
+- PAIN: $36,022 1h vol, $5,332 mcap, +51% 1h  
+  CA `3cSQv6ptisQTg2Y6fRGyxKxHpCppuWbeh9hPRQsgpump`
+- Humanoit: $35,526 1h vol, $16,590 mcap, +691% 1h  
+  CA `HxtHgFx4afy8YFSQdLH6bvWJdGbQZ692Rra5rJRLpump`
