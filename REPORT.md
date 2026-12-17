@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T21:29:27Z (paper trading, never real money)
+Updated 2026-12-17T21:44:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3329 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 3330 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-17T21:29:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:28Z: 9 coins, 9 with pairs, 1 passed the market filters, 1 researched
+- 21:43Z: 4 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 21:43Z CHRISTMASS (MIGRATED, $104,633 mcap, $7,064 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `35yYMzNEDdaLpYxrwbE2iWVa2gUCn6oPP6xFe52Apump`
+- 21:40Z ODALL (MIGRATED, $678,124 mcap, $3,736 5m vol): REJECT, RugCheck danger: Single holder ownership 43.79%  
+  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
+- 21:31Z BITCAT (MIGRATED, $198,649 mcap, $2,619 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump`
+- 21:31Z AgenX (MIGRATED, $141,197 mcap, $6,435 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `5mJhHDuJepx5trMZ52BD3JVsGuNCY37sH4bL7pUipump`
+- 21:31Z TOYS (MIGRATED, $429,137 mcap, $10,835 5m vol): REJECT, Top 10 hold 34.5% ex-pool (>25%) (V13)  
+  CA `JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump`
 - 21:28Z P27 (DIP, $455,559 mcap, $7,655 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump`
 - 21:22Z ASSTRA (MIGRATED, $92,093 mcap, $2,389 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
@@ -86,27 +96,17 @@ Updated 2026-12-17T21:29:27Z (paper trading, never real money)
   CA `6CTVRy1pZ31NwcToLHndZfrVwrtwuZCm2VeFr9J6pump`
 - 21:07Z SHROOM (FINAL_STRETCH, $20,237 mcap, $10,173 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `E49uyRUfYvtFpm6HJsbmky8fEMVppYP7P2zyLSiXpump`
-- 20:57Z CHRISTMASS (MIGRATED, $117,014 mcap, $15,566 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `35yYMzNEDdaLpYxrwbE2iWVa2gUCn6oPP6xFe52Apump`
-- 20:57Z CHUCHU (FINAL_STRETCH, $17,616 mcap, $32,763 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `4ysG9Jfqg5Zm1h3Q9bFPrgp7csYsSTjDak9CNs1Rpump`
-- 20:57Z XMAS (MIGRATED, $137,952 mcap, $36,187 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- 20:45Z AgenX (MIGRATED, $96,549 mcap, $5,859 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `5mJhHDuJepx5trMZ52BD3JVsGuNCY37sH4bL7pUipump`
-- 20:45Z POPDOG (FINAL_STRETCH, $17,411 mcap, $24,691 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `By2faUMiwxCggns5A8g3UxZeyBEzVQTCcNebSs5kpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 46, ran 7, dumped 31, flat 1, open 7 (saving losses: keep it)
+- RugCheck danger: blocked 46, ran 6, dumped 33, flat 0, open 7 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 33, ran 5, dumped 27, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 4, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: DEADMANROLIN up to 1.84x  
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- flow below pace: blocked 18, ran 3, dumped 14, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 17, ran 3, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - too new / sniping: blocked 14, ran 1, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- thin 5m volume: blocked 13, ran 1, dumped 10, flat 2, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 12, ran 1, dumped 9, flat 2, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - other: blocked 11, ran 3, dumped 7, flat 1, open 0 (saving losses: keep it)
@@ -199,11 +199,11 @@ The movers show three things: dog/cat animal names on fresh pump.fun launches (P
 ## Moving most in its scans, last 30 min (1h volume)
 - ASSTRA: $450,183 1h vol, $93,665 mcap, +9% 1h  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- TOYS: $181,998 1h vol, $330,846 mcap, +316% 1h  
-  CA `JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump`
+- CHRISTMASS: $233,636 1h vol, $110,819 mcap, +4% 1h  
+  CA `35yYMzNEDdaLpYxrwbE2iWVa2gUCn6oPP6xFe52Apump`
+- AgenX: $178,504 1h vol, $134,226 mcap, +48% 1h  
+  CA `5mJhHDuJepx5trMZ52BD3JVsGuNCY37sH4bL7pUipump`
 - AssCoin: $143,609 1h vol, $139,139 mcap, +47% 1h  
   CA `6CTVRy1pZ31NwcToLHndZfrVwrtwuZCm2VeFr9J6pump`
-- line: $82,813 1h vol, $10,518 mcap, -56% 1h  
-  CA `brYf6eevEv15cSkXwYG4ktLC2jBjZeKHXm9b2Wepump`
-- SHROOM: $46,061 1h vol, $19,930 mcap, +805% 1h  
-  CA `E49uyRUfYvtFpm6HJsbmky8fEMVppYP7P2zyLSiXpump`
+- TOYS: $139,406 1h vol, $431,664 mcap, +425% 1h  
+  CA `JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump`
