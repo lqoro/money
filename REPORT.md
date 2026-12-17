@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T21:44:35Z (paper trading, never real money)
+Updated 2026-12-17T22:03:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3330 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3332 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-17T21:44:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:43Z: 4 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 22:02Z: 30 coins, 28 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 22:02Z EARTH (MIGRATED, $33,606 mcap, $25,415 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump`
+- 21:52Z Jesus (MIGRATED, $202,352 mcap, $2,202 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 47.9% of supply (>20%) (V17)  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 21:52Z MDX (MIGRATED, $174,836 mcap, $32,557 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch`
 - 21:43Z CHRISTMASS (MIGRATED, $104,633 mcap, $7,064 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `35yYMzNEDdaLpYxrwbE2iWVa2gUCn6oPP6xFe52Apump`
 - 21:40Z ODALL (MIGRATED, $678,124 mcap, $3,736 5m vol): REJECT, RugCheck danger: Single holder ownership 43.79%  
@@ -90,23 +96,17 @@ Updated 2026-12-17T21:44:35Z (paper trading, never real money)
   CA `5YE3wKbTJouRucsHUKVbmwYfsMkhD8tL2Lj71Hgtpump`
 - 21:22Z ASSTRA (MIGRATED, $92,093 mcap, $2,389 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 21:20Z Ouro (MIGRATED, $32,092 mcap, $4,178 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `J85bCN8vAWk3Q72oqi9KCGuBaLxN5gWgPFc15WHUkghF`
-- 21:19Z AssCoin (MIGRATED, $139,139 mcap, $12,554 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `6CTVRy1pZ31NwcToLHndZfrVwrtwuZCm2VeFr9J6pump`
-- 21:07Z SHROOM (FINAL_STRETCH, $20,237 mcap, $10,173 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `E49uyRUfYvtFpm6HJsbmky8fEMVppYP7P2zyLSiXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 46, ran 6, dumped 33, flat 0, open 7 (saving losses: keep it)
+- RugCheck danger: blocked 48, ran 7, dumped 33, flat 0, open 8 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 32, ran 4, dumped 28, flat 0, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 4, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: DEADMANROLIN up to 1.84x  
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
@@ -150,7 +150,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
   - ran: ZOO up to 2.13x  
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
-- bundles over the line: blocked 9, ran 4, dumped 4, flat 1, open 0 (mixed)
+- bundles over the line: blocked 9, ran 4, dumped 4, flat 0, open 1 (mixed)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
   - ran: ∅ up to 1.53x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The movers show three things: dog/cat animal names on fresh pump.fun launches (POPDOG $14k 5m, 61% buys, $5.2k cap; PERPETCHY $8k 5m, 66% buys, +238% in the hour), joke or absurd names with some flow (SSPS, FOOLPROOF), and holiday names that are dying (XMAS -97% with $3 of 5m volume, HOLDMAS -29%). The older animal coins are fading: BITCAT is down to $369 on 5m and GIGABART is -55%. The strongest mover is SI-02 "AgenC" ($26k 5m, 88% buys, $93k cap, about 18 minutes old on PumpSwap), which is the only clear tech-branded name here and needs its tech claims and holders checked before anything else. Setups to research, not buy yet: POPDOG as a final-stretch candidate, only if its 5m volume holds and the mint/freeze, dev, top-10 and bundle checks come back clean (fresh animal launches attract bundlers, V13), and SI-02 as a migrated runner with a written exit at the first 2x. The crawler's SUPERBOWL, George and ASSTRA figures do not appear in these movers, so I'm not using them, and the Trump, dinner and sports headlines are not showing up in the trench.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ASSTRA: $450,183 1h vol, $93,665 mcap, +9% 1h  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- MDX: $375,561 1h vol, $171,294 mcap, +10252% 1h  
+  CA `AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch`
 - CHRISTMASS: $233,636 1h vol, $110,819 mcap, +4% 1h  
   CA `35yYMzNEDdaLpYxrwbE2iWVa2gUCn6oPP6xFe52Apump`
-- AgenX: $178,504 1h vol, $134,226 mcap, +48% 1h  
-  CA `5mJhHDuJepx5trMZ52BD3JVsGuNCY37sH4bL7pUipump`
-- AssCoin: $143,609 1h vol, $139,139 mcap, +47% 1h  
-  CA `6CTVRy1pZ31NwcToLHndZfrVwrtwuZCm2VeFr9J6pump`
-- TOYS: $139,406 1h vol, $431,664 mcap, +425% 1h  
-  CA `JAup4CEo5oRvFdEaLQY55cfV7j1SGZAMFtMSfyPipump`
+- EARTH: $116,839 1h vol, $33,606 mcap, +46% 1h  
+  CA `9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump`
+- line: $89,038 1h vol, $2,701 mcap, -89% 1h  
+  CA `brYf6eevEv15cSkXwYG4ktLC2jBjZeKHXm9b2Wepump`
+- CHUCHU: $67,245 1h vol, $1,800 mcap, -37% 1h  
+  CA `4ysG9Jfqg5Zm1h3Q9bFPrgp7csYsSTjDak9CNs1Rpump`
