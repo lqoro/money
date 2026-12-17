@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T09:17:08Z (paper trading, never real money)
+Updated 2026-12-17T09:32:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 217 routine calls and 0 plan-limit hits in 48h
-- Watch log: 32 coins being followed, 3255 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 35 coins being followed, 3255 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-17T09:17:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:16Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 09:31Z: 4 coins, 3 with pairs, 2 passed the market filters, 2 researched
 
 ## Coins it looked at, and why it passed
+- 09:31Z ORDOK (MIGRATED, $69,709 mcap, $2,081 5m vol): REJECT, Top 10 hold 35.4% ex-pool (>25%) (V13)  
+  CA `38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH`
+- 09:31Z ASSTRA (MIGRATED, $745,399 mcap, $5,397 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- 09:30Z TOYS (MIGRATED, $373,488 mcap, $3,984 5m vol): REJECT, RugCheck danger: Single holder ownership 50.30%  
+  CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
 - 09:00Z ADM (FINAL_STRETCH, $14,998 mcap, $17,988 5m vol): PASS at conviction 3, PASS: chasing spike on a 7-minute-old, socials-less ADM in a six-copy vamp field. Farm until proven otherwise (V1, V13).  
   CA `8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM`
 - 08:55Z AI (MIGRATED, $77,261 mcap, $14,269 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -90,16 +96,10 @@ Updated 2026-12-17T09:17:08Z (paper trading, never real money)
   CA `9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump`
 - 08:07Z PS2FEEL (FINAL_STRETCH, $13,435 mcap, $4,833 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
   CA `2mWxzVN19wom4D38fUgqTNPuYKAcPU1LuNHxJRzspump`
-- 08:00Z ASSTRA (MIGRATED, $869,624 mcap, $18,874 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 07:59Z TOYS (DIP, $172,145 mcap, $4,718 5m vol): REJECT, RugCheck danger: Single holder ownership 50.30%  
-  CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
-- 07:35Z Tutu (no setup, $10,276 mcap, $4,922 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 3, dumped 36, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 3, dumped 36, flat 1, open 2 (saving losses: keep it)
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
   - ran: DEADMANROLIN up to 1.84x  
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet, but thin, and most of the movers are bleeding. The live theme is fresh "swarm" and viral-phrase launches: SWARM ($9.7k mcap, about 6 minutes old, $20.8k 5m, 62% buys, +87% 1h) and "What it must feel like" (PS2FEEL, $12k, $5.1k 5m, 55% buys, +602% 1h) are the only rising names with real flow. Holiday names (FORTMAS, Tutu, Grinch Inu) and animal/people names (SEA, Pixel, WEE, MEGA) are fading, most down 70-90% in an hour with near-zero 5m volume, and 1nu is down 70% on $840 of 5m. The crawler's summary contradicted the scan on guthib, 1nu and TOYS, so I'm using the scan. Nothing clears the $10k 5m bar with buyers on a migrated chart; the only setups to research are SWARM and PS2FEEL, and neither is a buy under my rules (SWARM is too new to touch, PS2FEEL's $5.1k 5m fails the bar). The Trump dinner headlines aren't showing up in the movers, so I'm not anchoring on them. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SWARM: $42,948 1h vol, $2,562 mcap, -51% 1h  
+- TOYS: $124,211 1h vol, $373,488 mcap, +49% 1h  
+  CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+- ASSTRA: $98,459 1h vol, $739,250 mcap, -16% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- SWARM: $44,103 1h vol, $2,460 mcap, -53% 1h  
   CA `EcEdGVt61QTyhxMqkDMwBHE15NMWjKQPU2atpgzRpump`
-- ADM: $33,092 1h vol, $14,998 mcap, +818% 1h  
-  CA `8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM`
-- PS2FEEL: $19,052 1h vol, $5,907 mcap, -57% 1h  
+- ORDOK: $25,286 1h vol, $82,478 mcap, +190% 1h  
+  CA `38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH`
+- PS2FEEL: $15,972 1h vol, $5,571 mcap, -49% 1h  
   CA `2mWxzVN19wom4D38fUgqTNPuYKAcPU1LuNHxJRzspump`
-- AI: $17,860 1h vol, $77,182 mcap, +228% 1h  
-  CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
-- GrinchInu: $14,114 1h vol, $44,525 mcap, -1% 1h  
-  CA `9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump`
