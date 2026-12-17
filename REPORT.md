@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T16:57:17Z (paper trading, never real money)
+Updated 2026-12-17T17:12:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3298 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 42 coins being followed, 3302 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-17T16:57:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:56Z: 22 coins, 20 with pairs, 0 passed the market filters, 0 researched
+- 17:12Z: 2 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:10Z GIFTY (MIGRATED, $229,487 mcap, $13,019 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump`
+- 17:01Z EMBEDIT (FINAL_STRETCH, $17,957 mcap, $4,027 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `Z9wtF3JzXSJeG4X6JtkqAe4i8ZBW8KLr7H4hU5mh568`
 - 16:55Z George (DIP, $145,887 mcap, $43,685 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
   CA `8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump`
 - 16:47Z ASSTRA (MIGRATED, $205,630 mcap, $2,033 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-17T16:57:17Z (paper trading, never real money)
   CA `H3wbaX1bs6Djv5waLCpjVWn8Q1oPnvTBdfzZfk8npump`
 - 16:10Z 404 (DIP, $44,655 mcap, $2,128 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.09x the hour's pace, under 0.6x)  
   CA `7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx`
-- 16:10Z XMASPEPE (MIGRATED, $115,597 mcap, $5,904 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `5Eeibc3j5P6bDXnccuNynbmeu4jrfhKfx2xBLJh2pump`
-- 16:10Z George (MIGRATED, $131,625 mcap, $93,099 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 27, ran 4, dumped 20, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 28, ran 4, dumped 20, flat 1, open 3 (saving losses: keep it)
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
@@ -196,16 +196,16 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta right now is fresh pump.fun-style launches with real flow, not a theme. HOS (HumanityOS, 0.4h old, $37k mcap, $20.7k 5m, 58% buys, +51% 1h) and Raul ($48.9k mcap, $21k 5m, 54% buys, -19.5% 1h) are the only two clearing the $10k 5m bar, and OPERATOR, TOKENS and ANIMUS are under 1h old with 5m buy flow. OPERATOR's $7.7k 5m on a $4.9k cap is churn until proven otherwise. The holiday theme is fading: SANTA is -51% in 1h on $2.3k 5m and HOLDMAS is $663 5m. Animal and fox names are dead (catfish $0 5m at 12.7h, Whim $49 5m), Benjamin Netaninu is about 88% sells on $3.9k 5m, and no Trump-name coins are in the movers, so the crawler's Trump headlines aren't showing up in the trench. Setups to research, not buy yet: HOS as a MIGRATED candidate, since it passes the $30k cap and $10k 5m bars, so run mint/freeze, LP burn, dev, top-10 and bundle checks before any entry; and Raul as a pullback probe only if its buyers hold. The crawler summary's Raul figures and AIHUB don't match the scan (AIHUB isn't in it at all), so I'm using scan numbers only.
+Meta from the movers: no single theme, but one pocket has real flow. Animal and character names are the only ones with money. George The Hare ($143k cap, $41k 5m, 56% buys, +504% 1h) is carrying it, the second George ($12k, -47%) is a vamp, and the rest are dying (Cheeks -77%, walter -90%). Holiday is fading hard: XMASPEPE -94%, SANTA -43% on $793 5m, and the crawler's HOLDMAS isn't in this scan. Most movers are pumpswap coins under 4h old, and the only tech-branded coin is ASSTRA ("GPT Astra 6.3", $208k, 68% buys, $2k 5m). No Trump-named coins are moving in the trench, so the Trump headlines aren't telling us anything here. Setups to research, not buy yet: George The Hare on its original CA (8gfks7...), full mint/freeze, LP, dev, top-10 and bundle checks, and an entry only if it holds volume after the +504% hour instead of chasing the spike. Popcat ($48k, 81% buys) and ASSTRA are watch-only because their 5m volume ($1.8k, $2k) is under the $10k bar. HOS is dropped: the crawler's $20.7k 5m doesn't match the scan, which shows $2.4k, so it fails the MIGRATED volume bar.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - George: $1,113,321 1h vol, $142,785 mcap, +504% 1h  
   CA `8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump`
-- HOS: $89,683 1h vol, $34,586 mcap, +39% 1h  
-  CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- XMASPEPE: $57,733 1h vol, $1,695 mcap, -94% 1h  
-  CA `5Eeibc3j5P6bDXnccuNynbmeu4jrfhKfx2xBLJh2pump`
-- 404: $42,286 1h vol, $13,797 mcap, -65% 1h  
-  CA `7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx`
-- VANTA: $38,397 1h vol, $1,719 mcap, -47% 1h  
+- George: $290,241 1h vol, $6,550 mcap, -93% 1h  
+  CA `H3wbaX1bs6Djv5waLCpjVWn8Q1oPnvTBdfzZfk8npump`
+- TAMA: $148,122 1h vol, $2,603 mcap, -90% 1h  
+  CA `H8yLngPFEQA8sUs6C7KvZXpjfVd5LvgBv24z9xfWpump`
+- GIFTY: $90,655 1h vol, $243,813 mcap, +1074% 1h  
+  CA `UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump`
+- VANTA: $38,411 1h vol, $1,702 mcap, -47% 1h  
   CA `CKQhVo6guuxFig5yBhCrhKFGravYPPGbj7CHkg4Npump`
