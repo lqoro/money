@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T20:00:55Z (paper trading, never real money)
+Updated 2026-12-17T20:16:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3322 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3323 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-17T20:00:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:59Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 20:15Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:11Z XMAS (MIGRATED, $82,756 mcap, $17,202 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
 - 19:54Z TITTY (MIGRATED, $50,342 mcap, $3,159 5m vol): REJECT, LP only 0% burned/locked (V2, V3, V6)  
   CA `C7g4u9n9vx6RMteZ5HRNacKoC5eG3yo5gCaaW27epump`
 - 19:53Z DOOM (MIGRATED, $196,110 mcap, $13,900 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -94,25 +96,23 @@ Updated 2026-12-17T20:00:55Z (paper trading, never real money)
   CA `6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump`
 - 18:38Z SSPS (DIP, $38,803 mcap, $8,572 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `8byNzD8cQNBssqALYE5pMrtr4rUXnhRBdd4Mn7m79vDp`
-- 18:17Z ASSTRA (MIGRATED, $88,694 mcap, $2,454 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 37, ran 5, dumped 27, flat 1, open 4 (saving losses: keep it)
+- RugCheck danger: blocked 38, ran 5, dumped 28, flat 1, open 4 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 35, ran 3, dumped 30, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 34, ran 4, dumped 29, flat 1, open 0 (saving losses: keep it)
   - ran: DEADMANROLIN up to 1.84x  
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-  - ran: HOS up to 1.51x  
-    CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
+  - ran: HOLDMAS up to 1.76x  
+    CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
 - near the high / chasing: blocked 21, ran 4, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
@@ -199,11 +199,11 @@ The movers show three things: dog/cat animal names on fresh pump.fun launches (P
 ## Moving most in its scans, last 30 min (1h volume)
 - DOOM: $266,940 1h vol, $195,213 mcap, +280% 1h  
   CA `AfBoqdfR2Fop1ktGjXrv91Yr8v5dGx26y9uuRz8Ypump`
+- XMAS: $255,011 1h vol, $83,368 mcap, +92% 1h  
+  CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
 - PUMPERS: $150,586 1h vol, $1,170 mcap, -99% 1h  
   CA `EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump`
-- SI-02: $121,808 1h vol, $1,169 mcap, -98% 1h  
-  CA `6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump`
 - ASSTRA: $81,342 1h vol, $84,135 mcap, +2% 1h  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- vik: $64,473 1h vol, $2,589 mcap, +54% 1h  
+- vik: $64,771 1h vol, $1,968 mcap, +17% 1h  
   CA `H2yLM5jMsficKgxQLARen64WiHcuwGuaLQ5Zr43hpump`
