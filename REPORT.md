@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T01:36:50Z (paper trading, never real money)
+Updated 2026-12-17T01:54:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 203 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3183 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 58 coins being followed, 3189 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-17T01:36:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:30Z: 43 coins, 42 with pairs, 3 passed the market filters, 3 researched
+- 01:53Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:44Z BI (MIGRATED, $136,523 mcap, $65,665 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump`
 - 01:36Z BROKBTC (DIP, $700,037 mcap, $1,794 5m vol): REJECT, 5m volume $1,794 is dead (<$2,000) (V1)  
   CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
 - 01:36Z AgenTWO (MIGRATED, $356,529 mcap, $9,468 5m vol): REJECT, Dev holds 1.6% (>1%) (V13, V17)  
@@ -94,8 +96,6 @@ Updated 2026-12-17T01:36:50Z (paper trading, never real money)
   CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
 - 00:40Z SHIBU (MIGRATED, $53,108 mcap, $7,185 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump`
-- 00:35Z AgenTWO (MIGRATED, $297,928 mcap, $14,006 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,20 +106,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
-- near the high / chasing: blocked 25, ran 5, dumped 18, flat 1, open 1 (saving losses: keep it)
-  - ran: LOL up to 1.52x  
-    CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
-  - ran: Matrioshka up to 3.07x  
-    CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
-  - ran: MOTION up to 1.88x  
-    CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
-- RugCheck danger: blocked 24, ran 6, dumped 15, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 25, ran 6, dumped 15, flat 2, open 2 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
+- near the high / chasing: blocked 24, ran 5, dumped 17, flat 1, open 1 (saving losses: keep it)
+  - ran: LOL up to 1.52x  
+    CA `F2Acnc14S5x2pXLC65rL9cBXppZxMrmGc8i4cLAGpump`
+  - ran: Matrioshka up to 3.07x  
+    CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
+  - ran: MOTION up to 1.88x  
+    CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
 - flow below pace: blocked 22, ran 3, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
@@ -127,13 +127,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-- falling knife (code): blocked 21, ran 4, dumped 16, flat 0, open 1 (saving losses: keep it)
-  - ran: BERD up to 2.01x  
-    CA `3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S`
+- falling knife (code): blocked 20, ran 3, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
+  - ran: HandsOn up to 1.89x  
+    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
 - too new / sniping: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
@@ -142,13 +142,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 15, ran 1, dumped 11, flat 1, open 2 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- bundles over the line: blocked 14, ran 3, dumped 9, flat 1, open 1 (saving losses: keep it)
-  - ran: VADER up to 1.58x  
-    CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
-  - ran: ∅ up to 1.53x  
-    CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
-  - ran: Achi up to 1.53x  
-    CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
 - other: blocked 14, ran 4, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
@@ -156,7 +149,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
-- brain paced: blocked 11, ran 0, dumped 9, flat 0, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 4, dumped 8, flat 1, open 0 (saving losses: keep it)
+  - ran: VADER up to 1.58x  
+    CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
+  - ran: ∅ up to 1.53x  
+    CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
+  - ran: Achi up to 1.53x  
+    CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+- brain paced: blocked 11, ran 0, dumped 10, flat 0, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-16, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% net on the simple plan. Estimated round-trip cost averaged 9.3%, so the pre-cost result was about -0.7%. In other words, there is no edge even before fees, and costs only make it worse. Every setup was negative: MIGRATED -9.3% (n=145), DIP -9.3% (n=22), FINAL_STRETCH -13.6% (n=31). Roughly, the overall mean has a 95% interval of about -14% to -6%, so I'm fairly confident the population as a whole loses. The subsets of 22–31 are too small to read anything into, and duplicate contract addresses mean the real sample is smaller than it looks. The routine model made zero would-buys in 24h (214 brain calls in 48h), so we can't compare its picks with anything. The 66 coins it researched and passed on did the same as the 132 that failed the checklist: 25.8% vs 26.5% ran, -10.6% vs -9.7% net. Right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -199,11 +199,11 @@ Not quiet, but the tape is thin and mostly dying. The one live cluster is AI-age
 ## Moving most in its scans, last 30 min (1h volume)
 - Anthropug: $287,634 1h vol, $174,356 mcap, +255% 1h  
   CA `6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump`
-- whale: $228,801 1h vol, $112,951 mcap, +56% 1h  
-  CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
-- Joyride: $193,463 1h vol, $3,784 mcap, -83% 1h  
+- BI: $284,988 1h vol, $139,431 mcap, +519% 1h  
+  CA `EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump`
+- Joyride: $195,485 1h vol, $2,374 mcap, -90% 1h  
   CA `9NHNgWqdL6Q5fdxC2G75C1HSc5FRt2YVmVUnhp7epump`
 - AgenTWO: $160,200 1h vol, $361,370 mcap, +25% 1h  
   CA `7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump`
-- RIKO: $82,342 1h vol, $3,528 mcap, -88% 1h  
+- RIKO: $85,303 1h vol, $5,319 mcap, -81% 1h  
   CA `BqLeFhWuXEdnrwNzo7sKUoFvyiU5Uaq3QqyFAPzPpump`
