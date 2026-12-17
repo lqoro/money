@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T07:46:00Z (paper trading, never real money)
+Updated 2026-12-17T08:01:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 220 routine calls and 0 plan-limit hits in 48h
-- Watch log: 31 coins being followed, 3247 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 33 coins being followed, 3247 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-17T07:46:00Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:44Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 08:00Z: 30 coins, 29 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 08:00Z ASSTRA (MIGRATED, $869,624 mcap, $18,874 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- 07:59Z TOYS (DIP, $172,145 mcap, $4,718 5m vol): REJECT, RugCheck danger: Single holder ownership 50.30%  
+  CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
 - 07:35Z Tutu (no setup, $10,276 mcap, $4,922 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump`
 - 07:26Z 1nu (MIGRATED, $55,535 mcap, $18,704 5m vol): PASS at conviction 2, PASS: 1nu is a 17-minute-old pump.fun migrant bleeding -27% on 5m with no printed higher low, no story and 16 same-name copies. Blocker: "too new" plus "no higher low" (V1, V6).  
@@ -92,14 +96,10 @@ Updated 2026-12-17T07:46:00Z (paper trading, never real money)
   CA `8u7hGwY78oTCdgpHWy9HaVf7FcbiwjW8aC6nUbnPpump`
 - 06:58Z ALPHA (MIGRATED, $35,387 mcap, $2,482 5m vol): PASS at conviction 3, PASS: no printed higher low (bounce high 4.97e-5 not reclaimed), 5m flow sellers-heavy, narrative not rising, and the CA doesn't match the team's site. Blocker: "no higher low". (V1, V3, V6)  
   CA `FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa`
-- 06:30Z ASSTRA (MIGRATED, $750,648 mcap, $3,899 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 06:29Z TOYS (MIGRATED, $234,381 mcap, $15,013 5m vol): REJECT, RugCheck danger: Single holder ownership 50.30%  
-  CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 42, ran 3, dumped 37, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 41, ran 3, dumped 36, flat 1, open 1 (saving losses: keep it)
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
   - ran: DEADMANROLIN up to 1.84x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- too new / sniping: blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
   - ran: LLM up to 2.18x  
@@ -154,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
-- bundles over the line: blocked 10, ran 4, dumped 5, flat 1, open 0 (mixed)
+- bundles over the line: blocked 9, ran 4, dumped 4, flat 1, open 0 (mixed)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
   - ran: ∅ up to 1.53x  
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet, but thin. Five movers clear the $10k 5m bar with buyers on top: 1nu (60% buys), guthib (60%), FORTMAS (58%), ASSTRA (58%) and swarmed mm (54%). The themes are holiday/charity names (FORTMAS, Grinch Inu, Souvenir Toy Drive), developer and market-maker puns (guthib, swarmed mm), and a cooling AI-name cluster (ASSTRA is still at $771k with $12k 5m but only +8% on the hour). Animal names (SEA, Pixel) and HODL are dead. The crawler's meta_summary contradicts the scan: TOYS shows $7.2k 5m and -37% 1h (not $15k and +407%), HODL shows $18 of 5m volume (not $27k), and NEMO, BROKBTC, SHITCOIN and ALPHA are not in the scan at all, so I trust the scan. Setups to research now, none bought: 1nu as a MIGRATED-style probe at conviction 5 (0.3h old, $61k mcap, $16k 5m, initials at 2x, stop at -30%); guthib only on a pullback, since +576% in an hour is chasing. swarmed mm and ASSTRA score below 5 on the narrative and name, so they are passes unless their research changes that. Holder, dev and bundle checks run on each coin at research time. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Pixel: $84,998 1h vol, $3,872 mcap, -84% 1h  
-  CA `5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump`
-- 1nu: $68,223 1h vol, $61,219 mcap, +37% 1h  
-  CA `GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump`
-- FORTMAS: $55,555 1h vol, $3,020 mcap, -24% 1h  
+- ASSTRA: $85,005 1h vol, $869,624 mcap, +11% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- TOYS: $71,478 1h vol, $171,741 mcap, +0% 1h  
+  CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
+- guthib: $68,770 1h vol, $4,757 mcap, +168% 1h  
+  CA `8u7hGwY78oTCdgpHWy9HaVf7FcbiwjW8aC6nUbnPpump`
+- FORTMAS: $55,796 1h vol, $3,040 mcap, -23% 1h  
   CA `GsQThduEoKsWaia5Xu6BtcBXHAn94m5vfDKHWdixpump`
-- swarmed: $33,128 1h vol, $36,832 mcap, +56% 1h  
-  CA `GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM`
-- Tutu: $28,854 1h vol, $11,515 mcap, +597% 1h  
-  CA `DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump`
+- Pixel: $43,132 1h vol, $1,980 mcap, -87% 1h  
+  CA `5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump`
