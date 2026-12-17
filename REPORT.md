@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T18:13:07Z (paper trading, never real money)
+Updated 2026-12-17T18:28:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3311 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 43 coins being followed, 3314 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-17T18:13:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:12Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 18:27Z: 4 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:17Z ASSTRA (MIGRATED, $88,694 mcap, $2,454 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- 18:17Z PUMPERS (MIGRATED, $88,039 mcap, $51,145 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump`
+- 18:16Z GIFTY (DIP, $153,613 mcap, $10,566 5m vol): PASS at conviction 3, PASS: GIFTY is a 43%-off-peak DIP with clean holders and 2.8x flow, but nothing is telling its story. Blocker: "dead story". No catalyst, no buzz, no CA calls. (DIP rule, owner bottom-buy rule)  
+  CA `UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump`
+- 18:15Z XMAS (MIGRATED, $142,637 mcap, $130,812 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump`
 - 18:09Z SATOSHI (MIGRATED, $36,964 mcap, $3,327 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
   CA `5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH`
 - 18:02Z DMM (FINAL_STRETCH, $15,428 mcap, $5,039 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -88,25 +96,17 @@ Updated 2026-12-17T18:13:07Z (paper trading, never real money)
   CA `jYLKSZvgMKXaYhBjdEwmierdcCd76eAg2UExt6jpump`
 - 17:43Z SUPERBOWL (FINAL_STRETCH, $13,982 mcap, $24,482 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `5ibK65294xJww65izpeB1oVFVaHfoqMMhXSXaMmepump`
-- 17:41Z George (MIGRATED, $64,589 mcap, $20,552 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump`
-- 17:32Z ASSTRA (MIGRATED, $101,191 mcap, $2,016 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 17:14Z SATOSHI (MIGRATED, $46,519 mcap, $2,895 5m vol): PASS at conviction 3, PASS: 2-minute-old copy in a 24-coin "Satoshi" vamp field, $2.9k 5m, no printed higher low, 12x hourly spike. Blocker: too new / chasing spike / split crowd. (V1, V3, V6)  
-  CA `5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH`
-- 17:10Z GIFTY (MIGRATED, $229,487 mcap, $13,019 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 38, ran 4, dumped 31, flat 1, open 2 (saving losses: keep it)
-  - ran: TWOX up to 2.29x  
-    CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
+- top 10 over 25%: blocked 37, ran 3, dumped 32, flat 1, open 1 (saving losses: keep it)
   - ran: DEADMANROLIN up to 1.84x  
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 32, ran 4, dumped 23, flat 1, open 4 (saving losses: keep it)
+  - ran: HOS up to 1.51x  
+    CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
+- RugCheck danger: blocked 33, ran 4, dumped 24, flat 1, open 4 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -137,12 +137,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- too new / sniping: blocked 14, ran 1, dumped 12, flat 0, open 1 (saving losses: keep it)
-  - ran: LLM up to 2.18x  
-    CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- thin 5m volume: blocked 13, ran 1, dumped 10, flat 2, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
+- too new / sniping: blocked 14, ran 1, dumped 13, flat 0, open 0 (saving losses: keep it)
+  - ran: LLM up to 2.18x  
+    CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - other: blocked 11, ran 3, dumped 7, flat 1, open 0 (saving losses: keep it)
   - ran: ORDERS up to 2.03x  
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Meta from the movers is animal and character names, and the flow is thin: George The Hare (original CA), BITCAT, Popcat and Gigabart are the animal/cartoon coins, and only SUPERBOWL ($24.5k 5m, 59% buys, launched minutes ago) and the original George ($20.5k 5m) clear the $10k volume bar. Rising: event-hype names on fresh pump.fun launches, with SUPERBOWL at a $14k cap and +729% in the last hour, all of it inside the last 5 minutes. Fading: holiday names, the second George vamp (-46%), and small launches like Embedit (-68%) bleeding out. ASSTRA ("GPT Astra 6.3", $2k 5m, 83% buys) is the only tech-branded mover, but it is 22 hours old and unverified, and no Trump coins are moving in the trench, so the Trump headlines aren't reflected here. Setups to research, not buy yet: SUPERBOWL on pump.fun as a final-stretch candidate, only if its 5m volume holds after the spike and mint/freeze, dev, top-10 and bundle checks come back clean; and the original George (8gfks...) as a dip candidate, only if its prior peak was roughly $70k+ and volume holds after the -59% hour. The crawler's George figures (+504% hour, $143k cap) and Popcat's 81% buys don't match the scan, so I'm not using them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GIFTY: $61,976 1h vol, $135,246 mcap, -27% 1h  
-  CA `UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump`
+- XMAS: $234,158 1h vol, $142,260 mcap, +223% 1h  
+  CA `HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump`
+- PUMPERS: $63,426 1h vol, $87,237 mcap, +270% 1h  
+  CA `EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump`
 - DMM: $55,784 1h vol, $15,686 mcap, +618% 1h  
   CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
-- Totem: $46,780 1h vol, $1,902 mcap, +4% 1h  
-  CA `F7WHfqi9EnUkT6YVrKRyoGTwv7CMJaZbH7GzMqgipump`
-- SATOSHI: $39,146 1h vol, $36,585 mcap, -21% 1h  
-  CA `5h61bz1Yj4qGGkmESpZQF9Bkob6mJjrpHFYpy6tHETCH`
-- GIGABART : $29,140 1h vol, $12,832 mcap, +683% 1h  
-  CA `DXQAYifRgHmmqe6kJBxEuTovfftRVTxTjhTCmwZWpump`
+- GIFTY: $45,695 1h vol, $130,627 mcap, -8% 1h  
+  CA `UZckfiUcey6YzHDKJ4J9XGDXkPF8i9WuxNZADaWpump`
+- ASSTRA: $44,681 1h vol, $88,292 mcap, -12% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
