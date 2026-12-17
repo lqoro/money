@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T22:38:52Z (paper trading, never real money)
+Updated 2026-12-17T22:59:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3339 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3342 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-17T22:38:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:37Z: 36 coins, 34 with pairs, 2 passed the market filters, 2 researched
+- 22:58Z: 32 coins, 30 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:53Z katakana (MIGRATED, $62,154 mcap, $6,649 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump`
+- 22:48Z EARTH (MIGRATED, $84,020 mcap, $12,648 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump`
 - 22:38Z ODALL (MIGRATED, $702,203 mcap, $2,523 5m vol): REJECT, RugCheck danger: Single holder ownership 43.79%  
   CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
 - 22:37Z MDX (MIGRATED, $273,686 mcap, $14,696 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -92,14 +96,10 @@ Updated 2026-12-17T22:38:52Z (paper trading, never real money)
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 21:52Z MDX (MIGRATED, $174,836 mcap, $32,557 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch`
-- 21:43Z CHRISTMASS (MIGRATED, $104,633 mcap, $7,064 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `35yYMzNEDdaLpYxrwbE2iWVa2gUCn6oPP6xFe52Apump`
-- 21:40Z ODALL (MIGRATED, $678,124 mcap, $3,736 5m vol): REJECT, RugCheck danger: Single holder ownership 43.79%  
-  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 49, ran 8, dumped 34, flat 0, open 7 (saving losses: keep it)
+- RugCheck danger: blocked 50, ran 8, dumped 35, flat 0, open 7 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- flow below pace: blocked 17, ran 3, dumped 13, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 16, ran 3, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
@@ -199,11 +199,11 @@ The movers show three things: dog/cat animal names on fresh pump.fun launches (P
 ## Moving most in its scans, last 30 min (1h volume)
 - MDX: $447,830 1h vol, $268,667 mcap, +159% 1h  
   CA `AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch`
-- ASSTRA: $122,401 1h vol, $35,802 mcap, -62% 1h  
+- EARTH: $208,244 1h vol, $76,104 mcap, +230% 1h  
+  CA `9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump`
+- ASSTRA: $125,939 1h vol, $2,213 mcap, -98% 1h  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- BELIEF: $58,876 1h vol, $18,619 mcap, +247% 1h  
-  CA `DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump`
-- DMM: $44,895 1h vol, $2,249 mcap, +3% 1h  
-  CA `BN7q2bKqRWKyevhDT2wCBxMxPsLj5ZDUaptUkhkDEGEN`
-- ROBMAS: $40,458 1h vol, $6,777 mcap, +293% 1h  
-  CA `J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump`
+- katakana: $100,065 1h vol, $65,084 mcap, +174% 1h  
+  CA `6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump`
+- frub: $37,534 1h vol, $7,520 mcap, +80% 1h  
+  CA `28Q17C9Wihha8s2HBs8A8ggyR8kGXMZGzaKR8KEfpump`
