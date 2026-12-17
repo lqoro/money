@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T03:03:09Z (paper trading, never real money)
+Updated 2026-12-17T03:20:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3206 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3207 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-17T03:03:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:02Z: 39 coins, 39 with pairs, 0 passed the market filters, 0 researched
+- 03:13Z: 39 coins, 39 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 03:19Z BROKBTC (DIP, $696,498 mcap, $3,241 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
+- 03:06Z ASSTRA (MIGRATED, $731,064 mcap, $9,322 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - 02:42Z BI (MIGRATED, $149,811 mcap, $1,768 5m vol): REJECT, 5m volume $1,768 is dead (<$2,000) (V1)  
   CA `EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump`
 - 02:42Z Humanoit (FINAL_STRETCH, $15,333 mcap, $11,233 5m vol): PASS, PASS — brain unavailable, not trading blind.  
@@ -92,21 +96,17 @@ Updated 2026-12-17T03:03:09Z (paper trading, never real money)
   CA `EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump`
 - 01:36Z BROKBTC (DIP, $700,037 mcap, $1,794 5m vol): REJECT, 5m volume $1,794 is dead (<$2,000) (V1)  
   CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
-- 01:36Z AgenTWO (MIGRATED, $356,529 mcap, $9,468 5m vol): REJECT, Dev holds 1.6% (>1%) (V13, V17)  
-  CA `7cwo7LoeYjFbckRZzem2VykmPUQQUFv7MFLN2jKdpump`
-- 01:35Z Anthropug (MIGRATED, $173,209 mcap, $25,943 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 4, dumped 35, flat 2, open 0 (saving losses: keep it)
-  - ran: MINTMIND up to 1.62x  
-    CA `3HMKkuufN8dJzbHFcbsuUFchqzCFmzxKm1wvwSsBpump`
+- top 10 over 25%: blocked 40, ran 3, dumped 35, flat 2, open 0 (saving losses: keep it)
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
   - ran: DEADMANROLIN up to 1.84x  
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
-- RugCheck danger: blocked 25, ran 5, dumped 15, flat 2, open 3 (saving losses: keep it)
+  - ran: UP up to 1.54x  
+    CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
+- RugCheck danger: blocked 25, ran 5, dumped 16, flat 2, open 2 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -149,7 +149,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
-- brain paced: blocked 12, ran 0, dumped 10, flat 0, open 2 (saving losses: keep it)
+- brain paced: blocked 13, ran 0, dumped 11, flat 0, open 2 (saving losses: keep it)
 - bundles over the line: blocked 11, ran 4, dumped 6, flat 1, open 0 (mixed)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet, but the tape is thin and mostly dying. The one live cluster is AI-agent/"Brok" naming: BrokAgenC ($143k mcap, $34k 5m, 82% buys, +196% 1h, 0.2h old on PumpSwap) is the only coin in it with real volume, while the copies Pocket Brok ($1k, -99% 1h) and agorIA (-90% 1h) are dead, so the original is the one to research. Creator and archive names are a second, thinner theme: Tobby "The Pump Tuber" (+382% 1h on $8k mcap, 54% buys) and Anna's Archive ($33k, 49% buys, $3.9k 5m) are early and still under the $10k 5m bar. Rising: BrokAgenC and Tobby; fading: the Santa cluster (SANTA -98%), the animal/creature names, and most of the pump.fun tail. Setup to research now is BrokAgenC as a probe at conviction 5, initials at 2x, stop below the launch range (roughly -30%), with LP burn, holders and bundles verified before any buy. The crawler's Shielded Cat ($36k, $14.8k 5m) and BEANIE/OpenNeon figures don't match this scan (Shielded Cat prints $2.3k and $7 5m), so I'm ignoring them. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BI: $243,186 1h vol, $147,570 mcap, -5% 1h  
-  CA `EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump`
-- BERRY: $82,981 1h vol, $6,755 mcap, -20% 1h  
+- ASSTRA: $842,546 1h vol, $686,859 mcap, +94% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- BERRY: $87,032 1h vol, $2,433 mcap, -71% 1h  
   CA `Aun8RNDsyPxMXmNo6BzLfsh33SPPco1jR66zPyP6pump`
-- ROUTR: $47,644 1h vol, $16,242 mcap, -29% 1h  
+- Anthropug: $57,164 1h vol, $1,071 mcap, -99% 1h  
+  CA `6mF1RVnBaWkT1sNBF95MkxWypLrySuUuDXTKUgExpump`
+- ROUTR: $52,494 1h vol, $24,087 mcap, +5% 1h  
   CA `8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump`
-- PAIN: $36,022 1h vol, $5,332 mcap, +51% 1h  
+- PAIN: $32,385 1h vol, $8,692 mcap, +58% 1h  
   CA `3cSQv6ptisQTg2Y6fRGyxKxHpCppuWbeh9hPRQsgpump`
-- Humanoit: $35,526 1h vol, $16,590 mcap, +691% 1h  
-  CA `HxtHgFx4afy8YFSQdLH6bvWJdGbQZ692Rra5rJRLpump`
