@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T06:45:32Z (paper trading, never real money)
+Updated 2026-12-17T07:00:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 218 routine calls and 0 plan-limit hits in 48h
-- Watch log: 30 coins being followed, 3240 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
+- Watch log: 30 coins being followed, 3241 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-17T06:45:32Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:44Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 07:00Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:58Z ALPHA (MIGRATED, $35,387 mcap, $2,482 5m vol): PASS at conviction 3, PASS: no printed higher low (bounce high 4.97e-5 not reclaimed), 5m flow sellers-heavy, narrative not rising, and the CA doesn't match the team's site. Blocker: "no higher low". (V1, V3, V6)  
+  CA `FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa`
 - 06:30Z ASSTRA (MIGRATED, $750,648 mcap, $3,899 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - 06:29Z TOYS (MIGRATED, $234,381 mcap, $15,013 5m vol): REJECT, RugCheck danger: Single holder ownership 50.30%  
@@ -94,8 +96,6 @@ Updated 2026-12-17T06:45:32Z (paper trading, never real money)
   CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
 - 04:17Z CBUCKS (DIP, $2,414,442 mcap, $0 5m vol): REJECT, 5m volume $0 is dead (<$2,000) (V1)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 04:17Z Achimas (MIGRATED, $310,144 mcap, $79,482 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `95fAz1D5BdMhsbB3S7tZSCuPxZHNHNHFPb3NCtzGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 25, ran 5, dumped 16, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 25, ran 5, dumped 17, flat 2, open 1 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -201,13 +201,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet, but thin: most of the tape is dying, and 1h volume is mostly gone from the 5m on SHITCOIN, NEMO, BROKBTC and ALPHA, which are down 30-99% on the hour. The rising theme is seasonal/charity naming: Souvenir Toy Drive (TOYS) is the only mover clearing the $10k 5m bar with a buy majority ($15k 5m, 59% buys, +407% 1h, $232k mcap, PumpSwap, 0.7h old), while the crawler's Santa cluster is fading, so the open question is whether this is a holiday meta or one coin. Fading: animal/creature names (NEMO -87%), crypto-joke names (SHITCOIN -80%), and the AI-agent naming, where ASSTRA is cooling at $756k with $3.7k 5m and BROKBTC is dead at $1.2k; the crawler's BrokAgenC and Trump-dinner headlines don't appear in this scan, so they're unverified here and Trump is news, not tape. Setup I'd research: TOYS as a MIGRATED-style probe at conviction 5, initials at 2x, stop at -30% from entry, with LP burn, holders and bundles checked before any buy. HODL ($27k mcap, $27.6k 5m, 0.1h old) is a second look only if its volume holds past the first hour, since all of its volume landed in the last five minutes. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TOYS: $225,255 1h vol, $232,422 mcap, +407% 1h  
-  CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
-- SHITCOIN: $89,098 1h vol, $1,636 mcap, -81% 1h  
-  CA `7kNH6HaTzmSbnNMEoCRwhc2RYHxyt7nNrp8ia7vhpump`
-- HODL: $62,139 1h vol, $12,117 mcap, -47% 1h  
+- HODL: $86,047 1h vol, $5,320 mcap, -77% 1h  
   CA `EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump`
-- LEANR: $53,840 1h vol, $26,228 mcap, +135% 1h  
+- LEANR: $56,438 1h vol, $30,801 mcap, +176% 1h  
   CA `5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3`
-- ASSTRA: $47,984 1h vol, $756,490 mcap, +3% 1h  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- SEA: $31,102 1h vol, $4,642 mcap, +187% 1h  
+  CA `6FvyJT9rEy5XMQicRp8vDE7Az8r7uyq6E8qxyhVnpump`
+- ALPHA: $26,020 1h vol, $35,985 mcap, -0% 1h  
+  CA `FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa`
+- Pixel: $22,276 1h vol, $28,036 mcap, +16% 1h  
+  CA `5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump`
