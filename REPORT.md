@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T15:41:32Z (paper trading, never real money)
+Updated 2026-12-17T15:56:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 39 coins being followed, 3291 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 39 coins being followed, 3293 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-17T15:41:32Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:37Z: 2 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 15:56Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:52Z Netaninu (FINAL_STRETCH, $18,599 mcap, $3,863 5m vol): PASS at conviction 3, PASS: 12% buy share on 5m (147 buys, 1,120 sells), and sellers own the hour (1,333 buys vs 12,861 sells). That's a dump into the bond, not a base. Blocker: "flow below pace" plus "no higher low" (V1, V6).  
+  CA `9L7GLpQvCAMPk5sYnoSiQmrTzxQLCqzpXcKSgbCmpump`
+- 15:45Z HOS (MIGRATED, $38,880 mcap, $20,227 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
+  CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
 - 15:41Z Raul (DIP, $43,985 mcap, $17,997 5m vol): PASS at conviction 2, PASS: up 90% on 5m after a 44% drawdown, 15m candles are saw-tooth, and the name sits in a 23-copy vamp field with no catalyst. Chasing a fandom-wiki meme (V1, V6, V13).  
   CA `AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg`
 - 15:24Z 404 (MIGRATED, $58,535 mcap, $37,012 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -92,32 +96,35 @@ Updated 2026-12-17T15:41:32Z (paper trading, never real money)
   CA `3GpMLv5hQv71QB4MvKq3tG67tvLKAGY49mNZDvtspump`
 - 14:12Z Lab (MIGRATED, $64,499 mcap, $57,071 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump`
-- 14:01Z CATFISH (FINAL_STRETCH, $11,697 mcap, $3,196 5m vol): PASS at conviction 2, PASS: chasing spike. CATFISH is up 63% in 5m on 6.7x its hourly pace, at the top of a 3-4x run off its 1h low, with $3.2k of 5m volume in a 21-copy ticker field nobody on the radar mentions. Wait for the retrace and a printed higher low (V1, V6, V13).  
-  CA `HM3kDq7KEjyGVoHSesCCsMEaP7tFen9DvbJRFNTKpump`
-- 13:38Z ASSTRA (MIGRATED, $205,513 mcap, $2,022 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 3, dumped 36, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 3, dumped 36, flat 1, open 2 (saving losses: keep it)
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
   - ran: DEADMANROLIN up to 1.84x  
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 28, ran 5, dumped 20, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 28, ran 6, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- near the high / chasing: blocked 22, ran 4, dumped 15, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 4, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
   - ran: MOTION up to 1.88x  
     CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
+  - ran: AI up to 2.05x  
+    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+- flow below pace: blocked 20, ran 3, dumped 15, flat 1, open 1 (saving losses: keep it)
+  - ran: CIA up to 1.88x  
+    CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
+  - ran: PARTY up to 1.75x  
+    CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
 - falling knife (code): blocked 19, ran 3, dumped 16, flat 0, open 0 (saving losses: keep it)
@@ -127,13 +134,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- flow below pace: blocked 19, ran 3, dumped 15, flat 1, open 0 (saving losses: keep it)
-  - ran: CIA up to 1.88x  
-    CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
-  - ran: PARTY up to 1.75x  
-    CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-  - ran: AI up to 2.05x  
-    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
 - brain paced: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
@@ -201,11 +201,11 @@ The meta in scan_movers is fresh pump.fun-style launches: coins under about 2 ho
 ## Moving most in its scans, last 30 min (1h volume)
 - Raul: $186,303 1h vol, $48,931 mcap, -20% 1h  
   CA `AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg`
-- SANTA: $94,965 1h vol, $21,012 mcap, -10% 1h  
+- SANTA: $109,299 1h vol, $11,394 mcap, -51% 1h  
   CA `14hPpXudRLAiMRirrJCQGwdvYceYJ3M4cQWN1CDriP8h`
-- 404: $80,098 1h vol, $75,877 mcap, +218% 1h  
-  CA `7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx`
-- ASSTRA: $58,419 1h vol, $169,013 mcap, -13% 1h  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- Ladder: $47,016 1h vol, $1,866 mcap, -70% 1h  
-  CA `tt9ddvanaP81FYJC5oZHS1zgfdyA1MCPzs72ZqWpump`
+- HOS: $64,108 1h vol, $37,188 mcap, +51% 1h  
+  CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
+- ANIMUS: $39,174 1h vol, $10,305 mcap, +191% 1h  
+  CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
+- TOKENS: $30,415 1h vol, $4,383 mcap, +157% 1h  
+  CA `3bLtUFFqDmNiXnNzA6S62L1mMGkN1cShiY378soppump`
