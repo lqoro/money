@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T11:33:37Z (paper trading, never real money)
+Updated 2026-12-17T11:48:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3266 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 37 coins being followed, 3268 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-17T11:33:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:33Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 11:47Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:44Z GrinchInu (MIGRATED, $31,068 mcap, $2,485 5m vol): REJECT, Top 10 hold 38.2% ex-pool (>25%) (V13)  
+  CA `9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump`
+- 11:40Z ON1 (MIGRATED, $107,305 mcap, $661 5m vol): REJECT, 5m volume $661 is dead (<$2,000) (V1)  
+  CA `ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump`
 - 11:12Z AI (MIGRATED, $257,603 mcap, $6,291 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.67x the hourly average), SI is the theme leader and not AI, and no breakout. The name-theme is thin and the dossier site is down. (V1, V6)  
   CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
 - 11:11Z ALPHA (MIGRATED, $35,779 mcap, $2,153 5m vol): PASS at conviction 2, PASS: peak never cleared $70k (69.6k), 5m flow is an 8x-pace spike on $2.2k with sellers ahead 24 to 16, and the project site doesn't show this CA. Blocker: "chasing spike" plus "never proved". (V1, V3, V6)  
@@ -92,14 +96,10 @@ Updated 2026-12-17T11:33:37Z (paper trading, never real money)
   CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
 - 10:23Z Binu (FINAL_STRETCH, $15,649 mcap, $10,903 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
   CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
-- 10:22Z SI (MIGRATED, $203,186 mcap, $2,876 5m vol): PASS at conviction 3, PASS: flow below pace, 5m volume $2.9k on a 15-copy "Inu" vamp field, theme fading. Blocker: "flow below pace" (V1, V6).  
-  CA `5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump`
-- 10:16Z ASSTRA (MIGRATED, $716,435 mcap, $2,865 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 3, dumped 35, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 41, ran 3, dumped 36, flat 1, open 1 (saving losses: keep it)
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
   - ran: DEADMANROLIN up to 1.84x  
@@ -134,14 +134,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
+- thin 5m volume: blocked 16, ran 1, dumped 12, flat 2, open 1 (saving losses: keep it)
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - brain paced: blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- thin 5m volume: blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - too new / sniping: blocked 15, ran 1, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
@@ -196,16 +196,16 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but thin. AI ($167k 1h), Santa Inu ($136k 1h) and ADM ($101k 1h) have real hourly flow, but only Binu clears the $10k 5-minute bar, and it's a 12-minute-old pump.fun launch at $15k mcap, which is New Pairs territory we don't trade (PASS on Binu). Four themes show up across several coins: (1) Inu/animal names (Anthropic Inu, Santa Inu, Grinch Inu, Binu), where only the brand-new Binu is rising; (2) an AI-name pair (AI, ASSTRA) holding 57-67% buys on $3-6k of 5m flow, not dumping hard; (3) a Christmas theme (Santa Inu -20% 1h, Grinch Inu at $273 on 5m) that's fading as the holiday passes, the late-meta pattern V5 warns about; (4) tiny short-name and viral-phrase launches (ORDOK, ALPHA, WEE, 1nu, PS2FEEL, SWARM) that are mostly dead on 5m. Setups to research: AI, if its 5m reaches $10k with buyers holding; and ASSTRA, but it's only -5% 1h and not a DIP yet (it needs a 40-50% pullback from peak). The crawler's ORDOK and TOYS numbers don't match the scan, so I'm using the scan. The Trump dinner headlines aren't in these movers, so I'm ignoring them. Paper only, not advice.
+The trenches are thin, not dead. Two themes show up across several movers: Inu/animal names (Binu, Anthropic Inu, Santa Inu, Grinch Inu) and a Christmas sub-theme (Santa Inu -27% 1h, Grinch Inu -20% 1h). Tiny viral-phrase launches (ALPHA, PS2FEEL, Snowball, Mianmian) are mostly dead on 5m. Binu is the only mover over the $10k 5m bar, but the scan shows it on PumpSwap at about $101k and 36 minutes old, not the 12-minute, $15k New Pairs launch the crawler described, so it isn't a New Pairs pass. It's up 325% in an hour with only a 0.54 buy ratio, so it's a chase risk; research holders and bundles and only consider it after a pullback holds on volume. Santa Inu is the setup to watch: $14.7k of 5m volume at $70k mcap with a 0.91 buy ratio after a -27% hour, but that's a shallow pullback against the 40-50% DIP norm, so wait for a reclaim rather than buying the first bounce. Anthropic Inu has $111k of 1h flow but only $4.8k on 5m, so it's a watch until 5m clears $10k. The crawler's 'Christmas fading as the holiday passes' is premature, since Christmas is about eight days away. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Binu: $192,159 1h vol, $100,833 mcap, +325% 1h  
-  CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
-- AI: $111,344 1h vol, $260,695 mcap, +15% 1h  
-  CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
-- SI: $83,735 1h vol, $69,568 mcap, -27% 1h  
-  CA `5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump`
-- Mianmian: $41,217 1h vol, $2,805 mcap, +17% 1h  
+- Mianmian: $41,643 1h vol, $1,950 mcap, -19% 1h  
   CA `Gmfb6E3sXp2eXK214h1xR2maqS3WNM5hfAeDUxXXoho3`
-- Snowball: $33,195 1h vol, $1,739 mcap, -93% 1h  
+- ON1: $37,678 1h vol, $106,626 mcap, +153% 1h  
+  CA `ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump`
+- Snowball: $33,390 1h vol, $1,768 mcap, -93% 1h  
   CA `5wmwzrNA59FY2nmQ5XjJ6ALDS6TbSakEVegK9kLspump`
+- ADM: $24,923 1h vol, $27,309 mcap, -3% 1h  
+  CA `8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM`
+- ZCAT: $9,674 1h vol, $3,675 mcap, -21% 1h  
+  CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
