@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T09:47:29Z (paper trading, never real money)
+Updated 2026-12-17T10:02:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3258 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 33 coins being followed, 3260 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-17T09:47:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:46Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 10:02Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 09:46Z ADM (MIGRATED, $33,226 mcap, $8,966 5m vol): PASS at conviction 3, PASS: ADM is a 1.22x-to-high shallow-band coin with no printed higher low, and it isn't the leader of its 13-copy "adm" field. Blockers: target too close, no higher low, split crowd. (V1, V3, V6)  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- flow below pace: blocked 22, ran 3, dumped 16, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 22, ran 3, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
@@ -199,9 +199,9 @@ Not quiet, just thin. Several movers have real 1h volume, but 5-minute flow is m
   CA `5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump`
 - AI: $430,619 1h vol, $225,458 mcap, +859% 1h  
   CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
-- TOYS: $124,211 1h vol, $373,488 mcap, +49% 1h  
-  CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
-- ASSTRA: $98,459 1h vol, $739,250 mcap, -16% 1h  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - ADM: $45,921 1h vol, $34,443 mcap, +56% 1h  
   CA `8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM`
+- DUPLEX: $19,714 1h vol, $5,269 mcap, +214% 1h  
+  CA `5g43KNC1Yu8oQYherhBrBhsyR7DRjVxzaUGFpenNpump`
+- GrinchInu: $8,674 1h vol, $50,518 mcap, +30% 1h  
+  CA `9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump`
