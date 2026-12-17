@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T04:18:41Z (paper trading, never real money)
+Updated 2026-12-17T04:40:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3214 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 3218 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-17T04:18:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:11Z: 39 coins, 39 with pairs, 2 passed the market filters, 2 researched
+- 04:39Z: 41 coins, 41 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 04:39Z ASSTRA (MIGRATED, $700,530 mcap, $6,281 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- 04:32Z spinn (FINAL_STRETCH, $20,155 mcap, $6,130 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
 - 04:17Z CBUCKS (DIP, $2,414,442 mcap, $0 5m vol): REJECT, 5m volume $0 is dead (<$2,000) (V1)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 04:17Z Achimas (MIGRATED, $310,144 mcap, $79,482 5m vol): PASS, PASS — brain unavailable, not trading blind.  
@@ -92,10 +96,6 @@ Updated 2026-12-17T04:18:41Z (paper trading, never real money)
   CA `DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump`
 - 03:19Z BROKBTC (DIP, $696,498 mcap, $3,241 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
-- 03:06Z ASSTRA (MIGRATED, $731,064 mcap, $9,322 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 02:42Z BI (MIGRATED, $149,811 mcap, $1,768 5m vol): REJECT, 5m volume $1,768 is dead (<$2,000) (V1)  
-  CA `EcuqMJ3d56KhArgYaFt8XmacEgV7Hg8jQyHgDEPWpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-- near the high / chasing: blocked 22, ran 4, dumped 16, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 4, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
   - ran: MOTION up to 1.88x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- brain paced: blocked 14, ran 0, dumped 12, flat 0, open 2 (saving losses: keep it)
+- brain paced: blocked 15, ran 0, dumped 12, flat 0, open 3 (saving losses: keep it)
 - other: blocked 13, ran 4, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
@@ -199,11 +199,11 @@ Not quiet, but the tape is thin and mostly dying. The one live cluster is AI-age
 ## Moving most in its scans, last 30 min (1h volume)
 - Achimas: $426,168 1h vol, $307,409 mcap, +332% 1h  
   CA `95fAz1D5BdMhsbB3S7tZSCuPxZHNHNHFPb3NCtzGpump`
-- ASSTRA: $104,717 1h vol, $642,793 mcap, -11% 1h  
+- ASSTRA: $67,282 1h vol, $700,530 mcap, +2% 1h  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- BROKBTC: $103,365 1h vol, $761,775 mcap, +19% 1h  
-  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
-- ROUTR: $17,585 1h vol, $27,277 mcap, +28% 1h  
-  CA `8fokARvWdburBTtUjLXiMUGDBa6noLdVseqMi7iNpump`
-- Kabosu: $13,236 1h vol, $13,060 mcap, +761% 1h  
-  CA `AfzpYmK2piDEs5jedA99UBryyzUxT32SRqUQ6uyupump`
+- FUMI: $41,693 1h vol, $20,403 mcap, -43% 1h  
+  CA `DzZi5Sys7JiPFSp7m1VHEweDSKQDteiTVVEC9DAUpump`
+- spinn: $38,651 1h vol, $20,501 mcap, +1199% 1h  
+  CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
+- Token: $31,095 1h vol, $8,379 mcap, +299% 1h  
+  CA `CG2NCK6mwDC8qukWthGG39PGecSPu3eS718aYoo3pump`
