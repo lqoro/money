@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T22:59:13Z (paper trading, never real money)
+Updated 2026-12-17T23:14:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 3342 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3344 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-17T22:59:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:58Z: 32 coins, 30 with pairs, 0 passed the market filters, 0 researched
+- 23:13Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 22:53Z katakana (MIGRATED, $62,154 mcap, $6,649 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -99,7 +99,7 @@ Updated 2026-12-17T22:59:13Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 50, ran 8, dumped 35, flat 0, open 7 (saving losses: keep it)
+- RugCheck danger: blocked 50, ran 9, dumped 35, flat 0, open 6 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- flow below pace: blocked 16, ran 3, dumped 12, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The movers show three things: dog/cat animal names on fresh pump.fun launches (POPDOG $14k 5m, 61% buys, $5.2k cap; PERPETCHY $8k 5m, 66% buys, +238% in the hour), joke or absurd names with some flow (SSPS, FOOLPROOF), and holiday names that are dying (XMAS -97% with $3 of 5m volume, HOLDMAS -29%). The older animal coins are fading: BITCAT is down to $369 on 5m and GIGABART is -55%. The strongest mover is SI-02 "AgenC" ($26k 5m, 88% buys, $93k cap, about 18 minutes old on PumpSwap), which is the only clear tech-branded name here and needs its tech claims and holders checked before anything else. Setups to research, not buy yet: POPDOG as a final-stretch candidate, only if its 5m volume holds and the mint/freeze, dev, top-10 and bundle checks come back clean (fresh animal launches attract bundlers, V13), and SI-02 as a migrated runner with a written exit at the first 2x. The crawler's SUPERBOWL, George and ASSTRA figures do not appear in these movers, so I'm not using them, and the Trump, dinner and sports headlines are not showing up in the trench.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MDX: $447,830 1h vol, $268,667 mcap, +159% 1h  
-  CA `AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch`
 - EARTH: $208,244 1h vol, $76,104 mcap, +230% 1h  
   CA `9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump`
-- ASSTRA: $125,939 1h vol, $2,213 mcap, -98% 1h  
+- ASSTRA: $122,028 1h vol, $2,310 mcap, -98% 1h  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - katakana: $100,065 1h vol, $65,084 mcap, +174% 1h  
   CA `6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump`
-- frub: $37,534 1h vol, $7,520 mcap, +80% 1h  
-  CA `28Q17C9Wihha8s2HBs8A8ggyR8kGXMZGzaKR8KEfpump`
+- BELIEF: $84,312 1h vol, $2,530 mcap, -89% 1h  
+  CA `DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump`
+- STAR: $47,774 1h vol, $18,827 mcap, +1029% 1h  
+  CA `Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump`
