@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T07:30:56Z (paper trading, never real money)
+Updated 2026-12-17T07:46:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 34 coins being followed, 3243 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 220 routine calls and 0 plan-limit hits in 48h
+- Watch log: 31 coins being followed, 3247 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-17T07:30:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:30Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 07:44Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:35Z Tutu (no setup, $10,276 mcap, $4,922 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump`
 - 07:26Z 1nu (MIGRATED, $55,535 mcap, $18,704 5m vol): PASS at conviction 2, PASS: 1nu is a 17-minute-old pump.fun migrant bleeding -27% on 5m with no printed higher low, no story and 16 same-name copies. Blocker: "too new" plus "no higher low" (V1, V6).  
   CA `GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump`
 - 07:20Z swarmed (MIGRATED, $34,575 mcap, $26,866 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-17T07:30:56Z (paper trading, never real money)
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - 06:29Z TOYS (MIGRATED, $234,381 mcap, $15,013 5m vol): REJECT, RugCheck danger: Single holder ownership 50.30%  
   CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
-- 05:37Z BROKBTC (DIP, $734,327 mcap, $2,042 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 42, ran 3, dumped 36, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 3, dumped 37, flat 1, open 1 (saving losses: keep it)
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
   - ran: DEADMANROLIN up to 1.84x  
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- other: blocked 13, ran 4, dumped 8, flat 1, open 0 (saving losses: keep it)
+- other: blocked 14, ran 4, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
@@ -198,16 +198,16 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but thin: most of the tape is dying, and 1h volume is mostly gone from the 5m on SHITCOIN, NEMO, BROKBTC and ALPHA, which are down 30-99% on the hour. The rising theme is seasonal/charity naming: Souvenir Toy Drive (TOYS) is the only mover clearing the $10k 5m bar with a buy majority ($15k 5m, 59% buys, +407% 1h, $232k mcap, PumpSwap, 0.7h old), while the crawler's Santa cluster is fading, so the open question is whether this is a holiday meta or one coin. Fading: animal/creature names (NEMO -87%), crypto-joke names (SHITCOIN -80%), and the AI-agent naming, where ASSTRA is cooling at $756k with $3.7k 5m and BROKBTC is dead at $1.2k; the crawler's BrokAgenC and Trump-dinner headlines don't appear in this scan, so they're unverified here and Trump is news, not tape. Setup I'd research: TOYS as a MIGRATED-style probe at conviction 5, initials at 2x, stop at -30% from entry, with LP burn, holders and bundles checked before any buy. HODL ($27k mcap, $27.6k 5m, 0.1h old) is a second look only if its volume holds past the first hour, since all of its volume landed in the last five minutes. Paper only, not advice.
+Not quiet, but thin. Five movers clear the $10k 5m bar with buyers on top: 1nu (60% buys), guthib (60%), FORTMAS (58%), ASSTRA (58%) and swarmed mm (54%). The themes are holiday/charity names (FORTMAS, Grinch Inu, Souvenir Toy Drive), developer and market-maker puns (guthib, swarmed mm), and a cooling AI-name cluster (ASSTRA is still at $771k with $12k 5m but only +8% on the hour). Animal names (SEA, Pixel) and HODL are dead. The crawler's meta_summary contradicts the scan: TOYS shows $7.2k 5m and -37% 1h (not $15k and +407%), HODL shows $18 of 5m volume (not $27k), and NEMO, BROKBTC, SHITCOIN and ALPHA are not in the scan at all, so I trust the scan. Setups to research now, none bought: 1nu as a MIGRATED-style probe at conviction 5 (0.3h old, $61k mcap, $16k 5m, initials at 2x, stop at -30%); guthib only on a pullback, since +576% in an hour is chasing. swarmed mm and ASSTRA score below 5 on the narrative and name, so they are passes unless their research changes that. Holder, dev and bundle checks run on each coin at research time. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TOYS: $126,459 1h vol, $167,506 mcap, -37% 1h  
-  CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
-- Pixel: $79,881 1h vol, $9,329 mcap, -61% 1h  
+- Pixel: $84,998 1h vol, $3,872 mcap, -84% 1h  
   CA `5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump`
 - 1nu: $68,223 1h vol, $61,219 mcap, +37% 1h  
   CA `GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump`
-- ASSTRA: $64,226 1h vol, $770,958 mcap, +9% 1h  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- HODL: $52,951 1h vol, $2,608 mcap, -89% 1h  
-  CA `EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump`
+- FORTMAS: $55,555 1h vol, $3,020 mcap, -24% 1h  
+  CA `GsQThduEoKsWaia5Xu6BtcBXHAn94m5vfDKHWdixpump`
+- swarmed: $33,128 1h vol, $36,832 mcap, +56% 1h  
+  CA `GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM`
+- Tutu: $28,854 1h vol, $11,515 mcap, +597% 1h  
+  CA `DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump`
