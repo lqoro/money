@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T07:15:43Z (paper trading, never real money)
+Updated 2026-12-17T07:30:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 31 coins being followed, 3243 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 34 coins being followed, 3243 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-17T07:15:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:14Z: 2 coins, 1 with pairs, 1 passed the market filters, 1 researched
+- 07:30Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:26Z 1nu (MIGRATED, $55,535 mcap, $18,704 5m vol): PASS at conviction 2, PASS: 1nu is a 17-minute-old pump.fun migrant bleeding -27% on 5m with no printed higher low, no story and 16 same-name copies. Blocker: "too new" plus "no higher low" (V1, V6).  
+  CA `GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump`
+- 07:20Z swarmed (MIGRATED, $34,575 mcap, $26,866 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM`
+- 07:17Z GrinchInu (MIGRATED, $42,330 mcap, $2,460 5m vol): REJECT, Top 10 hold 40.1% ex-pool (>25%) (V13)  
+  CA `9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump`
 - 07:14Z ASSTRA (MIGRATED, $750,988 mcap, $11,842 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - 07:13Z TOYS (DIP, $168,725 mcap, $6,843 5m vol): REJECT, RugCheck danger: Single holder ownership 50.30%  
@@ -90,16 +96,10 @@ Updated 2026-12-17T07:15:43Z (paper trading, never real money)
   CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
 - 05:37Z BROKBTC (DIP, $734,327 mcap, $2,042 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
-- 05:32Z ASSTRA (MIGRATED, $734,785 mcap, $3,751 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 05:24Z NEMO (FINAL_STRETCH, $18,478 mcap, $26,476 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- 05:08Z Achimas (MIGRATED, $100,719 mcap, $5,526 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `95fAz1D5BdMhsbB3S7tZSCuPxZHNHNHFPb3NCtzGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 40, ran 3, dumped 36, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 3, dumped 36, flat 1, open 2 (saving losses: keep it)
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
   - ran: DEADMANROLIN up to 1.84x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- flow below pace: blocked 22, ran 3, dumped 18, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 21, ran 3, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- too new / sniping: blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: DYOR up to 1.55x  
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
   - ran: LLM up to 2.18x  
@@ -154,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
-- bundles over the line: blocked 11, ran 4, dumped 6, flat 1, open 0 (mixed)
+- bundles over the line: blocked 10, ran 4, dumped 5, flat 1, open 0 (mixed)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
   - ran: ∅ up to 1.53x  
@@ -203,11 +203,11 @@ Not quiet, but thin: most of the tape is dying, and 1h volume is mostly gone fro
 ## Moving most in its scans, last 30 min (1h volume)
 - TOYS: $126,459 1h vol, $167,506 mcap, -37% 1h  
   CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
-- HODL: $88,019 1h vol, $3,026 mcap, -87% 1h  
-  CA `EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump`
-- Pixel: $75,477 1h vol, $9,896 mcap, -59% 1h  
+- Pixel: $79,881 1h vol, $9,329 mcap, -61% 1h  
   CA `5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump`
+- 1nu: $68,223 1h vol, $61,219 mcap, +37% 1h  
+  CA `GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump`
 - ASSTRA: $64,226 1h vol, $770,958 mcap, +9% 1h  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- guthib: $45,628 1h vol, $11,981 mcap, +576% 1h  
-  CA `8u7hGwY78oTCdgpHWy9HaVf7FcbiwjW8aC6nUbnPpump`
+- HODL: $52,951 1h vol, $2,608 mcap, -89% 1h  
+  CA `EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump`
