@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T11:48:38Z (paper trading, never real money)
+Updated 2026-12-17T12:03:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3268 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 222 routine calls and 0 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 3268 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-17T11:48:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:47Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 12:03Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:01Z ORDOK (DIP, $45,452 mcap, $3,400 5m vol): REJECT, Top 10 hold 35.1% ex-pool (>25%) (V13)  
+  CA `38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH`
+- 11:59Z CHAPPY (FINAL_STRETCH, $12,335 mcap, $8,355 5m vol): PASS at conviction 3, PASS — 15-minute-old pump.fun copy in a 19-coin "chappy" field, top 10 at 22%, 5m flow $8.4k under the $10k bar, no printed higher low after a +470% hour. Blocker: too new / sniping. (V1, V6, V13)  
+  CA `9SZCfAn9Y7FxFSVZdANFeGrGhrJDAD7fHsE9rxmupump`
+- 11:58Z AI (MIGRATED, $218,671 mcap, $4,419 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
+- 11:54Z Binu (DIP, $61,405 mcap, $9,128 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
+  CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
+- 11:48Z ASSTRA (MIGRATED, $301,766 mcap, $2,730 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- 11:48Z ADM (DIP, $39,508 mcap, $2,777 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, sellers in control, 11-copy vamp field, and a 1.2-day-old domain. Blocker "dead story" plus "no higher low". Let it go. (V1, V3, V6, V13)  
+  CA `8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM`
 - 11:44Z GrinchInu (MIGRATED, $31,068 mcap, $2,485 5m vol): REJECT, Top 10 hold 38.2% ex-pool (>25%) (V13)  
   CA `9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump`
 - 11:40Z ON1 (MIGRATED, $107,305 mcap, $661 5m vol): REJECT, 5m volume $661 is dead (<$2,000) (V1)  
@@ -84,18 +96,6 @@ Updated 2026-12-17T11:48:38Z (paper trading, never real money)
   CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
 - 11:11Z ALPHA (MIGRATED, $35,779 mcap, $2,153 5m vol): PASS at conviction 2, PASS: peak never cleared $70k (69.6k), 5m flow is an 8x-pace spike on $2.2k with sellers ahead 24 to 16, and the project site doesn't show this CA. Blocker: "chasing spike" plus "never proved". (V1, V3, V6)  
   CA `FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa`
-- 11:09Z Binu (MIGRATED, $106,261 mcap, $31,852 5m vol): PASS at conviction 3, PASS. Binu is 38 minutes past migration, still 11% off a 119k spike, and 69% above its last printed higher low. Too new and mid-range. (V1, V6)  
-  CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
-- 11:08Z SI (MIGRATED, $69,568 mcap, $14,665 5m vol): PASS at conviction 2, PASS: down 75% off the $281k peak, last 5m candle -41% with no printed higher low, and the Christmas theme is fading. Falling knife (V1, V6).  
-  CA `5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump`
-- 11:02Z ASSTRA (DIP, $366,281 mcap, $2,777 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 10:31Z ADM (DIP, $35,960 mcap, $2,176 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.26x the hour's pace, under 0.6x)  
-  CA `8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM`
-- 10:26Z AI (MIGRATED, $204,533 mcap, $5,831 5m vol): PASS at conviction 3, PASS: flow below pace (0.39x), no printed higher low, theme at 0.39x of its hourly pace and no catalyst. Blockers: "flow below pace" and "no higher low". Wait. (V1, V6)  
-  CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
-- 10:23Z Binu (FINAL_STRETCH, $15,649 mcap, $10,903 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
-  CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 22, ran 5, dumped 16, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 23, ran 5, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -134,15 +134,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- thin 5m volume: blocked 16, ran 1, dumped 12, flat 2, open 1 (saving losses: keep it)
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- brain paced: blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
+- brain paced: blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- too new / sniping: blocked 15, ran 1, dumped 14, flat 0, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 16, ran 1, dumped 12, flat 2, open 1 (saving losses: keep it)
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
+- too new / sniping: blocked 15, ran 1, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - other: blocked 14, ran 4, dumped 9, flat 1, open 0 (saving losses: keep it)
@@ -152,13 +152,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
-- bundles over the line: blocked 9, ran 4, dumped 4, flat 1, open 0 (mixed)
-  - ran: VADER up to 1.58x  
-    CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
-  - ran: ∅ up to 1.53x  
-    CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
-  - ran: Achi up to 1.53x  
-    CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+- falling knife / no higher low: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
+  - ran: FINU up to 1.57x  
+    CA `AhkqDUmmfxzZnMbmVV54UsQPu6nvtJQMro3jmSQJpump`
 
 ## Daily review (2026-12-16, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% net on the simple plan. Estimated round-trip cost averaged 9.3%, so the pre-cost result was about -0.7%. In other words, there is no edge even before fees, and costs only make it worse. Every setup was negative: MIGRATED -9.3% (n=145), DIP -9.3% (n=22), FINAL_STRETCH -13.6% (n=31). Roughly, the overall mean has a 95% interval of about -14% to -6%, so I'm fairly confident the population as a whole loses. The subsets of 22–31 are too small to read anything into, and duplicate contract addresses mean the real sample is smaller than it looks. The routine model made zero would-buys in 24h (214 brain calls in 48h), so we can't compare its picks with anything. The 66 coins it researched and passed on did the same as the 132 that failed the checklist: 25.8% vs 26.5% ran, -10.6% vs -9.7% net. Right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -199,13 +195,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The trenches are thin, not dead. Two themes show up across several movers: Inu/animal names (Binu, Anthropic Inu, Santa Inu, Grinch Inu) and a Christmas sub-theme (Santa Inu -27% 1h, Grinch Inu -20% 1h). Tiny viral-phrase launches (ALPHA, PS2FEEL, Snowball, Mianmian) are mostly dead on 5m. Binu is the only mover over the $10k 5m bar, but the scan shows it on PumpSwap at about $101k and 36 minutes old, not the 12-minute, $15k New Pairs launch the crawler described, so it isn't a New Pairs pass. It's up 325% in an hour with only a 0.54 buy ratio, so it's a chase risk; research holders and bundles and only consider it after a pullback holds on volume. Santa Inu is the setup to watch: $14.7k of 5m volume at $70k mcap with a 0.91 buy ratio after a -27% hour, but that's a shallow pullback against the 40-50% DIP norm, so wait for a reclaim rather than buying the first bounce. Anthropic Inu has $111k of 1h flow but only $4.8k on 5m, so it's a watch until 5m clears $10k. The crawler's 'Christmas fading as the holiday passes' is premature, since Christmas is about eight days away. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Mianmian: $41,643 1h vol, $1,950 mcap, -19% 1h  
-  CA `Gmfb6E3sXp2eXK214h1xR2maqS3WNM5hfAeDUxXXoho3`
-- ON1: $37,678 1h vol, $106,626 mcap, +153% 1h  
-  CA `ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump`
-- Snowball: $33,390 1h vol, $1,768 mcap, -93% 1h  
-  CA `5wmwzrNA59FY2nmQ5XjJ6ALDS6TbSakEVegK9kLspump`
-- ADM: $24,923 1h vol, $27,309 mcap, -3% 1h  
-  CA `8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM`
-- ZCAT: $9,674 1h vol, $3,675 mcap, -21% 1h  
-  CA `6urf983ZvvzXC3pw5PySt2MhZgTWynPwvUZiSbAidjnD`
+- Binu: $271,481 1h vol, $63,605 mcap, -15% 1h  
+  CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
+- ASSTRA: $81,725 1h vol, $303,236 mcap, -20% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- AI: $80,605 1h vol, $218,515 mcap, +3% 1h  
+  CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
+- CHAPPY: $54,244 1h vol, $12,335 mcap, +470% 1h  
+  CA `9SZCfAn9Y7FxFSVZdANFeGrGhrJDAD7fHsE9rxmupump`
+- SI: $51,006 1h vol, $1,362 mcap, -99% 1h  
+  CA `5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump`
