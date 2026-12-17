@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T11:03:21Z (paper trading, never real money)
+Updated 2026-12-17T11:18:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 217 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3264 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
+- Watch log: 38 coins being followed, 3265 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-17T11:03:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:02Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 11:17Z: 13 coins, 13 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:12Z AI (MIGRATED, $257,603 mcap, $6,291 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.67x the hourly average), SI is the theme leader and not AI, and no breakout. The name-theme is thin and the dossier site is down. (V1, V6)  
+  CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
+- 11:11Z ALPHA (MIGRATED, $35,779 mcap, $2,153 5m vol): PASS at conviction 2, PASS: peak never cleared $70k (69.6k), 5m flow is an 8x-pace spike on $2.2k with sellers ahead 24 to 16, and the project site doesn't show this CA. Blocker: "chasing spike" plus "never proved". (V1, V3, V6)  
+  CA `FBwrG2WKqZXvULrJSxyaNVe1aaXRowVJMAnRgmrea1fa`
+- 11:09Z Binu (MIGRATED, $106,261 mcap, $31,852 5m vol): PASS at conviction 3, PASS. Binu is 38 minutes past migration, still 11% off a 119k spike, and 69% above its last printed higher low. Too new and mid-range. (V1, V6)  
+  CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
+- 11:08Z SI (MIGRATED, $69,568 mcap, $14,665 5m vol): PASS at conviction 2, PASS: down 75% off the $281k peak, last 5m candle -41% with no printed higher low, and the Christmas theme is fading. Falling knife (V1, V6).  
+  CA `5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump`
 - 11:02Z ASSTRA (DIP, $366,281 mcap, $2,777 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - 10:31Z ADM (DIP, $35,960 mcap, $2,176 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.26x the hour's pace, under 0.6x)  
@@ -88,39 +96,31 @@ Updated 2026-12-17T11:03:21Z (paper trading, never real money)
   CA `5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump`
 - 10:16Z ASSTRA (MIGRATED, $716,435 mcap, $2,865 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 09:46Z ADM (MIGRATED, $33,226 mcap, $8,966 5m vol): PASS at conviction 3, PASS: ADM is a 1.22x-to-high shallow-band coin with no printed higher low, and it isn't the leader of its 13-copy "adm" field. Blockers: target too close, no higher low, split crowd. (V1, V3, V6)  
-  CA `8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM`
-- 09:40Z AI (MIGRATED, $222,232 mcap, $39,353 5m vol): PASS at conviction 3, PASS — 12 minutes off a 13x spike, no printed higher low, theme flow at 0.9x pace, no catalyst, website down, four same-ticker copies. Chasing the bounce, not buying a base. (V1, V6)  
-  CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
-- 09:36Z SI (MIGRATED, $170,247 mcap, $8,727 5m vol): PASS at conviction 2, PASS: 5m flow is at 0.24x its hourly pace, the Santa theme is at 0.55x and fading, and 15 same-ticker copies split the crowd. Bleeding with no higher low. (V1, V6, V13)  
-  CA `5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump`
-- 09:31Z ORDOK (MIGRATED, $69,709 mcap, $2,081 5m vol): REJECT, Top 10 hold 35.4% ex-pool (>25%) (V13)  
-  CA `38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 42, ran 3, dumped 36, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 41, ran 3, dumped 35, flat 1, open 2 (saving losses: keep it)
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
   - ran: DEADMANROLIN up to 1.84x  
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 22, ran 5, dumped 15, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 22, ran 5, dumped 16, flat 1, open 0 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- flow below pace: blocked 22, ran 3, dumped 17, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 21, ran 3, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-- near the high / chasing: blocked 20, ran 4, dumped 14, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 4, dumped 14, flat 2, open 1 (saving losses: keep it)
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
   - ran: MOTION up to 1.88x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 15, ran 1, dumped 12, flat 2, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- too new / sniping: blocked 14, ran 1, dumped 13, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 15, ran 1, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - other: blocked 14, ran 4, dumped 9, flat 1, open 0 (saving losses: keep it)
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet, but thin. AI ($167k 1h), Santa Inu ($136k 1h) and ADM ($101k 1h) have real hourly flow, but only Binu clears the $10k 5-minute bar, and it's a 12-minute-old pump.fun launch at $15k mcap, which is New Pairs territory we don't trade (PASS on Binu). Four themes show up across several coins: (1) Inu/animal names (Anthropic Inu, Santa Inu, Grinch Inu, Binu), where only the brand-new Binu is rising; (2) an AI-name pair (AI, ASSTRA) holding 57-67% buys on $3-6k of 5m flow, not dumping hard; (3) a Christmas theme (Santa Inu -20% 1h, Grinch Inu at $273 on 5m) that's fading as the holiday passes, the late-meta pattern V5 warns about; (4) tiny short-name and viral-phrase launches (ORDOK, ALPHA, WEE, 1nu, PS2FEEL, SWARM) that are mostly dead on 5m. Setups to research: AI, if its 5m reaches $10k with buyers holding; and ASSTRA, but it's only -5% 1h and not a DIP yet (it needs a 40-50% pullback from peak). The crawler's ORDOK and TOYS numbers don't match the scan, so I'm using the scan. The Trump dinner headlines aren't in these movers, so I'm ignoring them. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Binu: $192,159 1h vol, $100,833 mcap, +325% 1h  
+  CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
+- AI: $111,344 1h vol, $260,695 mcap, +15% 1h  
+  CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
 - ASSTRA: $110,131 1h vol, $422,058 mcap, -45% 1h  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- ORDOK: $14,873 1h vol, $56,545 mcap, -29% 1h  
-  CA `38g8dcuzVFdoKNm61HVjnJp1KTb1mwewQ7sDrsfUETCH`
-- oskkpu: $14,842 1h vol, $1,623 mcap, -16% 1h  
-  CA `28x2WyU7vG6UZJC58dT9qFNaLBLUqr2witNnuoEDpump`
-- DUPLEX: $9,836 1h vol, $9,611 mcap, +63% 1h  
-  CA `5g43KNC1Yu8oQYherhBrBhsyR7DRjVxzaUGFpenNpump`
-- GrinchInu: $5,954 1h vol, $53,962 mcap, +4% 1h  
-  CA `9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump`
+- SI: $83,735 1h vol, $69,568 mcap, -27% 1h  
+  CA `5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump`
+- Snowball: $51,487 1h vol, $10,530 mcap, +68% 1h  
+  CA `5wmwzrNA59FY2nmQ5XjJ6ALDS6TbSakEVegK9kLspump`
