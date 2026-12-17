@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-16T23:48:38Z (paper trading, never real money)
+Updated 2026-12-17T00:04:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 197 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3475 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 56 coins being followed, 3176 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-16T23:48:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:47Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 00:03Z: 41 coins, 41 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 00:03Z whale (MIGRATED, $75,558 mcap, $41,729 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
+- 23:56Z PGC (FINAL_STRETCH, $15,370 mcap, $5,143 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `Hee4D6vrAfv7xr48Bw5dUSzwAjDKzJCcKajoq2KBpump`
 - 23:41Z SHIBU (MIGRATED, $104,235 mcap, $19,828 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
   CA `7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump`
 - 23:38Z HandsOn (DIP, $42,333 mcap, $2,393 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.56x the hour's pace, under 0.6x)  
@@ -92,14 +96,10 @@ Updated 2026-12-16T23:48:38Z (paper trading, never real money)
   CA `7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump`
 - 23:11Z XingXing (MIGRATED, $113,574 mcap, $70,738 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `Eyzgw7E9hbQk2ZE9wJnw6SsRS5XqWD4rCF7tMvhgpump`
-- 22:55Z REVV (DIP, $78,377 mcap, $15,379 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.37x the hour's pace, under 0.6x)  
-  CA `21vTacMRGBPBQN8zrRjmgWcC4wkM2DVUSbxagEQ9pump`
-- 22:55Z INHERIT (FINAL_STRETCH, $13,703 mcap, $27,625 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `3KcbRRuX2fHKcaxtcNgP68pmCaPT7826jektpFmHpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 5, dumped 40, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 5, dumped 39, flat 2, open 1 (saving losses: keep it)
   - ran: XDOGE up to 1.91x  
     CA `8FaDLCNcAhaXX56ExXn3FKvNavN9y8q3UDbMmFg2pump`
   - ran: MINTMIND up to 1.62x  
@@ -139,14 +139,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AyeHrMgTup734ppVUgh4nDowLeMjkzCdK7X6auSMpump`
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- other: blocked 16, ran 4, dumped 10, flat 1, open 1 (saving losses: keep it)
+- other: blocked 16, ran 4, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
-- bundles over the line: blocked 13, ran 3, dumped 9, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 3, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
   - ran: ∅ up to 1.53x  
@@ -201,11 +201,11 @@ Not quiet, but the tape is thin and mostly dying. The one live cluster is AI-age
 ## Moving most in its scans, last 30 min (1h volume)
 - stonks: $350,706 1h vol, $330,951 mcap, +1410% 1h  
   CA `H3suh4YhZxUtPTRBmRnJh36c6sLRo2PAKJk4PsNApump`
-- BrokAgenC: $182,138 1h vol, $129,228 mcap, -40% 1h  
-  CA `7nMmCqmtjFqSZYroFUsAzUdkyvVCNyKqeCpUmASWpump`
+- XingXing: $197,469 1h vol, $1,552 mcap, -98% 1h  
+  CA `Eyzgw7E9hbQk2ZE9wJnw6SsRS5XqWD4rCF7tMvhgpump`
 - SHIBU: $174,523 1h vol, $103,769 mcap, +329% 1h  
   CA `7HTwXEv4o6iNzFgkhVGnR14QwtWaL2dwSdVLmdN1pump`
-- REVV: $163,383 1h vol, $8,468 mcap, -86% 1h  
+- whale: $159,305 1h vol, $73,613 mcap, +224% 1h  
+  CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
+- REVV: $89,981 1h vol, $6,859 mcap, -93% 1h  
   CA `21vTacMRGBPBQN8zrRjmgWcC4wkM2DVUSbxagEQ9pump`
-- BROKBTC: $80,591 1h vol, $687,392 mcap, +6% 1h  
-  CA `FipaxjcrHW4JAXmVua6coN8F9qfNsTCBDoGNRTCepump`
