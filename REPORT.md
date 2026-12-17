@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T15:07:15Z (paper trading, never real money)
+Updated 2026-12-17T15:22:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 216 routine calls and 0 plan-limit hits in 48h
-- Watch log: 39 coins being followed, 3287 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 215 routine calls and 0 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 3287 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-17T15:07:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:06Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 15:21Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:19Z ASSTRA (MIGRATED, $166,732 mcap, $7,576 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- 15:08Z HOLDMAS (FINAL_STRETCH, $15,025 mcap, $4,032 5m vol): REJECT, Top 10 hold 47.6% ex-pool (>25%) (V13)  
+  CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
 - 14:33Z ASSTRA (MIGRATED, $212,077 mcap, $2,371 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - 14:30Z Raul (MIGRATED, $36,611 mcap, $47,816 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -92,21 +96,17 @@ Updated 2026-12-17T15:07:15Z (paper trading, never real money)
   CA `28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump`
 - 13:23Z BLOCK (FINAL_STRETCH, $15,508 mcap, $34,334 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `C6vMRHz6J7oPG36chnEHi3rLyToQoco1tz2kXdyRpump`
-- 13:17Z ON1 (MIGRATED, $38,154 mcap, $6,767 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump`
-- 13:05Z PNUT (MIGRATED, $193,729 mcap, $11,523 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 21.9% of supply (>20%) (V17)  
-  CA `23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 42, ran 3, dumped 38, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 3, dumped 37, flat 1, open 1 (saving losses: keep it)
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
   - ran: DEADMANROLIN up to 1.84x  
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 28, ran 5, dumped 20, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 28, ran 5, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The meta in scan_movers is fresh pump.fun-style launches: coins under about 2 hours old with real 5-minute flow, all at $10k to $37k market cap. Raul ($36.6k mcap, $47.8k 5m, 53% buys, 0.1h old) and AIHUB ($10.6k mcap, $19.9k 5m, 59% buys, under 1h old) are the only two that clear the $10k 5m bar. REEF ($3.6k 5m) and ARCA ($1.6k 5m) are rising on thin volume, and BLOCK ($1.1k 5m) is under the dead line. Fading: tokens over 9 hours old (ASSTRA, Jesus, Miip, ALPHA, TBC) are near zero on 5m, and the animal and fox names are thin, with eepy dog the only one with real flow. No Trump-name coins are in the movers, so the crawler's Trump and gala headlines aren't showing up in the trench. Its Binu figures don't match the scan either (scan: $8.4k, $593 5m, -77% in 1h), so I'm using the scan numbers. Setups to research, not buy yet: Raul as a probe with the exit planned around $30-35k (V1 die zone), and AIHUB only if bundle and dev checks come back clean, since it's a brand-new launch (V13). AIHUB's name suggests AI; if it claims tech, check for real GitHub work or treat it as a LARP (V1).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Lab: $165,363 1h vol, $1,195 mcap, -95% 1h  
-  CA `EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump`
-- Ladder: $46,742 1h vol, $2,543 mcap, -59% 1h  
+- Raul: $283,866 1h vol, $21,077 mcap, -2% 1h  
+  CA `AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg`
+- ASSTRA: $58,419 1h vol, $169,013 mcap, -13% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- SANTA: $54,320 1h vol, $21,036 mcap, -10% 1h  
+  CA `14hPpXudRLAiMRirrJCQGwdvYceYJ3M4cQWN1CDriP8h`
+- Ladder: $46,995 1h vol, $1,920 mcap, -69% 1h  
   CA `tt9ddvanaP81FYJC5oZHS1zgfdyA1MCPzs72ZqWpump`
-- AIHUB: $32,286 1h vol, $1,948 mcap, +16% 1h  
-  CA `6pYbgZMmrZecjv3fjS9ev3bsLR4MVqPkYAK8caNNpump`
-- REEF: $31,670 1h vol, $10,270 mcap, -26% 1h  
-  CA `PNkQjmFG6mbWUeb2r4m3FJerspM9wRXftkS8Vs2AAfu`
-- ARCA: $17,825 1h vol, $5,364 mcap, +112% 1h  
-  CA `W9p5SYREcxJPbjpvFKUC2RbzcaJcwK52aDR82uDtech`
+- Lab: $44,355 1h vol, $1,173 mcap, -97% 1h  
+  CA `EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump`
