@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T23:29:46Z (paper trading, never real money)
+Updated 2026-12-17T23:45:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3345 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3348 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-17T23:29:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:28Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 23:44Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:39Z katakana (MIGRATED, $98,373 mcap, $20,085 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump`
+- 23:37Z Groksia (DIP, $69,958 mcap, $13,634 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `3NXic2JXgRsz8Bk6zHPzsG8aDknVhuzJDtgTZpGipump`
+- 23:36Z Worgl (MIGRATED, $53,442 mcap, $27,913 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump`
 - 23:24Z ODALL (MIGRATED, $590,865 mcap, $1,489 5m vol): REJECT, 5m volume $1,489 is dead (<$2,000) (V1)  
   CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
 - 22:53Z katakana (MIGRATED, $62,154 mcap, $6,649 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -90,16 +96,10 @@ Updated 2026-12-17T23:29:46Z (paper trading, never real money)
   CA `DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump`
 - 22:27Z STAR (FINAL_STRETCH, $12,003 mcap, $26,919 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump`
-- 22:13Z CBUCKS (DIP, $2,423,494 mcap, $2,792 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 22:02Z EARTH (MIGRATED, $33,606 mcap, $25,415 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump`
-- 21:52Z Jesus (MIGRATED, $202,352 mcap, $2,202 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 47.9% of supply (>20%) (V17)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 50, ran 10, dumped 37, flat 0, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 51, ran 10, dumped 36, flat 0, open 5 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The rising side of the movers is fresh pump.fun and PumpSwap remixes under about an hour old. EARTH ("Earth modded," $76k cap, $12k 5m, 51% buys, 0.9h, PumpSwap) meets the migrated filter (age under 12h, cap over $30k, 5m volume over $10k), so it's the setup to research now, with a vamp check against the original. Air Katakana (katakana, $65k cap, $7k 5m, 57% buys) has the same shape but is under the $10k volume bar, so watch it and don't chase. The fading side is event and seasonal naming: Super Bowl LXI is down 43% on $6 of 5m volume, GPT Astra (ASSTRA) is down 98% on $24, and BITCAT still carries a $198k cap on $924 of 5m, so the old animal coins are holding on market cap, not flow. POPDOG, PERPETCHY and SI-02 from the crawler summary don't appear in the mover data, so I'm not using them as setups until they show up on the scan. Trump, dinner and gala headlines aren't in the trench, so I'm not treating them as the meta.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ASSTRA: $111,332 1h vol, $3,519 mcap, -97% 1h  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- BELIEF: $85,110 1h vol, $2,545 mcap, -89% 1h  
+- katakana: $310,730 1h vol, $100,745 mcap, +101% 1h  
+  CA `6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump`
+- Worgl: $103,926 1h vol, $47,927 mcap, +112% 1h  
+  CA `CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump`
+- EARTH: $97,724 1h vol, $28,242 mcap, +30% 1h  
+  CA `9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump`
+- Groksia: $80,289 1h vol, $71,872 mcap, +41% 1h  
+  CA `3NXic2JXgRsz8Bk6zHPzsG8aDknVhuzJDtgTZpGipump`
+- BELIEF: $76,005 1h vol, $2,113 mcap, -92% 1h  
   CA `DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump`
-- MDX: $62,579 1h vol, $228,593 mcap, -2% 1h  
-  CA `AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch`
-- ODALL: $32,037 1h vol, $710,119 mcap, -7% 1h  
-  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
-- frub: $24,434 1h vol, $2,118 mcap, -65% 1h  
-  CA `28Q17C9Wihha8s2HBs8A8ggyR8kGXMZGzaKR8KEfpump`
