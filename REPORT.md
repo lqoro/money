@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T14:36:55Z (paper trading, never real money)
+Updated 2026-12-17T14:52:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 217 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3282 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 216 routine calls and 0 plan-limit hits in 48h
+- Watch log: 42 coins being followed, 3284 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-17T14:36:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:36Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 14:51Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 14:33Z ASSTRA (MIGRATED, $212,077 mcap, $2,371 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
@@ -127,21 +127,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- flow below pace: blocked 19, ran 3, dumped 14, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 19, ran 3, dumped 15, flat 1, open 0 (saving losses: keep it)
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-- brain paced: blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
+- brain paced: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- too new / sniping: blocked 15, ran 1, dumped 14, flat 0, open 0 (saving losses: keep it)
-  - ran: LLM up to 2.18x  
-    CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - other: blocked 15, ran 4, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
@@ -152,6 +149,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
+- too new / sniping: blocked 14, ran 1, dumped 13, flat 0, open 0 (saving losses: keep it)
+  - ran: LLM up to 2.18x  
+    CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - bundles over the line: blocked 10, ran 4, dumped 5, flat 0, open 1 (mixed)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
@@ -196,16 +196,16 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The movers are not quiet. The live flow is a launch-style meta: fresh pump.fun tokens with real 5-minute buying, mostly under an hour old and $5k to $15k market cap. BLOCK ($15.5k mcap, $34k 5m, 0.65 buy ratio, 0.0h old, +624% in 1h), TABLET ($5.1k mcap, $13.9k 5m, 0.57 buys, 0.1h old) and Binu 28xB ($30k mcap, $11k 5m, 0.58 buys, +23% 1h) show it, with PAWN ($2.8k 5m) still short of the $10k bar. The Trump-name theme is fading: the 8gMZ TAC is $2.4k mcap with $9 of 5m volume and a 0.0 buy ratio, and the 9uWL TAC is down 22% in 1h on $204 of 5m volume, so the crawler's gala headlines are not showing up in the trench. The viral-phrase and Christmas tokens are mixed to dying: Jesus, ALPHA, ORDOK and TBC are bleeding, XMAS has zero 5m volume, and eepy dog is the only animal with flow. The crawler's summary does not match scan_movers (it cites 8gMZ at $20.9k and PNUT, which are not in the scan, and says Binu is absent when it is there), so I trust the scan numbers. Research now, not buy: BLOCK and TABLET as FINAL_STRETCH-style probes only if bundle, holder and dev checks come back clean, with initials at 2x and a stop below the launch low; Binu 28xB as a watch until it holds $10k 5m; no Trump-name entries given the political-figure risk and the fading flow.
+The meta in scan_movers is fresh pump.fun-style launches: coins under about 2 hours old with real 5-minute flow, all at $10k to $37k market cap. Raul ($36.6k mcap, $47.8k 5m, 53% buys, 0.1h old) and AIHUB ($10.6k mcap, $19.9k 5m, 59% buys, under 1h old) are the only two that clear the $10k 5m bar. REEF ($3.6k 5m) and ARCA ($1.6k 5m) are rising on thin volume, and BLOCK ($1.1k 5m) is under the dead line. Fading: tokens over 9 hours old (ASSTRA, Jesus, Miip, ALPHA, TBC) are near zero on 5m, and the animal and fox names are thin, with eepy dog the only one with real flow. No Trump-name coins are in the movers, so the crawler's Trump and gala headlines aren't showing up in the trench. Its Binu figures don't match the scan either (scan: $8.4k, $593 5m, -77% in 1h), so I'm using the scan numbers. Setups to research, not buy yet: Raul as a probe with the exit planned around $30-35k (V1 die zone), and AIHUB only if bundle and dev checks come back clean, since it's a brand-new launch (V13). AIHUB's name suggests AI; if it claims tech, check for real GitHub work or treat it as a LARP (V1).
 
 ## Moving most in its scans, last 30 min (1h volume)
 - ASSTRA: $98,841 1h vol, $212,768 mcap, +5% 1h  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- Lab: $96,271 1h vol, $64,499 mcap, +174% 1h  
-  CA `EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump`
 - Raul: $59,854 1h vol, $36,611 mcap, +71% 1h  
   CA `AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg`
-- BLOCK: $46,610 1h vol, $8,205 mcap, +19% 1h  
-  CA `C6vMRHz6J7oPG36chnEHi3rLyToQoco1tz2kXdyRpump`
-- Whim: $42,035 1h vol, $2,251 mcap, -12% 1h  
-  CA `8wT1uCXdqtScu5ULARkkKqzXy7SZ95wkAJRQwn1apump`
+- Ladder: $33,989 1h vol, $7,003 mcap, +12% 1h  
+  CA `tt9ddvanaP81FYJC5oZHS1zgfdyA1MCPzs72ZqWpump`
+- AIHUB: $30,727 1h vol, $4,158 mcap, +149% 1h  
+  CA `6pYbgZMmrZecjv3fjS9ev3bsLR4MVqPkYAK8caNNpump`
+- REEF: $27,882 1h vol, $12,838 mcap, -7% 1h  
+  CA `PNkQjmFG6mbWUeb2r4m3FJerspM9wRXftkS8Vs2AAfu`
