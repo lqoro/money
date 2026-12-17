@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T06:30:50Z (paper trading, never real money)
+Updated 2026-12-17T06:45:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 218 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3235 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 30 coins being followed, 3240 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-17T06:30:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:27Z: 47 coins, 46 with pairs, 2 passed the market filters, 2 researched
+- 06:44Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:30Z ASSTRA (MIGRATED, $750,648 mcap, $3,899 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
@@ -198,16 +198,16 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but the tape is thin and mostly dying. The one live cluster is AI-agent/"Brok" naming: BrokAgenC ($143k mcap, $34k 5m, 82% buys, +196% 1h, 0.2h old on PumpSwap) is the only coin in it with real volume, while the copies Pocket Brok ($1k, -99% 1h) and agorIA (-90% 1h) are dead, so the original is the one to research. Creator and archive names are a second, thinner theme: Tobby "The Pump Tuber" (+382% 1h on $8k mcap, 54% buys) and Anna's Archive ($33k, 49% buys, $3.9k 5m) are early and still under the $10k 5m bar. Rising: BrokAgenC and Tobby; fading: the Santa cluster (SANTA -98%), the animal/creature names, and most of the pump.fun tail. Setup to research now is BrokAgenC as a probe at conviction 5, initials at 2x, stop below the launch range (roughly -30%), with LP burn, holders and bundles verified before any buy. The crawler's Shielded Cat ($36k, $14.8k 5m) and BEANIE/OpenNeon figures don't match this scan (Shielded Cat prints $2.3k and $7 5m), so I'm ignoring them. Paper only, not advice.
+Not quiet, but thin: most of the tape is dying, and 1h volume is mostly gone from the 5m on SHITCOIN, NEMO, BROKBTC and ALPHA, which are down 30-99% on the hour. The rising theme is seasonal/charity naming: Souvenir Toy Drive (TOYS) is the only mover clearing the $10k 5m bar with a buy majority ($15k 5m, 59% buys, +407% 1h, $232k mcap, PumpSwap, 0.7h old), while the crawler's Santa cluster is fading, so the open question is whether this is a holiday meta or one coin. Fading: animal/creature names (NEMO -87%), crypto-joke names (SHITCOIN -80%), and the AI-agent naming, where ASSTRA is cooling at $756k with $3.7k 5m and BROKBTC is dead at $1.2k; the crawler's BrokAgenC and Trump-dinner headlines don't appear in this scan, so they're unverified here and Trump is news, not tape. Setup I'd research: TOYS as a MIGRATED-style probe at conviction 5, initials at 2x, stop at -30% from entry, with LP burn, holders and bundles checked before any buy. HODL ($27k mcap, $27.6k 5m, 0.1h old) is a second look only if its volume holds past the first hour, since all of its volume landed in the last five minutes. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - TOYS: $225,255 1h vol, $232,422 mcap, +407% 1h  
   CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
 - SHITCOIN: $89,098 1h vol, $1,636 mcap, -81% 1h  
   CA `7kNH6HaTzmSbnNMEoCRwhc2RYHxyt7nNrp8ia7vhpump`
-- NEMO: $70,646 1h vol, $5,858 mcap, -87% 1h  
-  CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- LEANR: $52,413 1h vol, $25,974 mcap, +133% 1h  
+- HODL: $62,139 1h vol, $12,117 mcap, -47% 1h  
+  CA `EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump`
+- LEANR: $53,840 1h vol, $26,228 mcap, +135% 1h  
   CA `5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3`
 - ASSTRA: $47,984 1h vol, $756,490 mcap, +3% 1h  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
