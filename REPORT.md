@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T19:14:19Z (paper trading, never real money)
+Updated 2026-12-17T19:29:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3318 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 3319 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-17T19:14:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:13Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 19:28Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 19:08Z BITCAT (MIGRATED, $154,818 mcap, $4,983 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -99,7 +99,7 @@ Updated 2026-12-17T19:14:19Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 37, ran 3, dumped 32, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 36, ran 3, dumped 31, flat 1, open 1 (saving losses: keep it)
   - ran: DEADMANROLIN up to 1.84x  
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- near the high / chasing: blocked 22, ran 4, dumped 16, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 4, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
   - ran: MOTION up to 1.88x  
@@ -199,11 +199,11 @@ The movers show three things: dog/cat animal names on fresh pump.fun launches (P
 ## Moving most in its scans, last 30 min (1h volume)
 - PUMPERS: $339,820 1h vol, $96,685 mcap, +310% 1h  
   CA `EGyNbGXUGf1V7it2d9tvbUhVKKo65Z6XqGqL4pL8pump`
-- DMM: $144,560 1h vol, $8,775 mcap, -63% 1h  
+- DMM: $147,115 1h vol, $7,215 mcap, -70% 1h  
   CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
-- SI-02: $124,857 1h vol, $93,215 mcap, +144% 1h  
-  CA `6LWxAQkCzLka3YfKp3QrChpKaB73E8h1d3ovz8D7pump`
-- XMAS: $101,894 1h vol, $1,184 mcap, -99% 1h  
-  CA `HtQi8mJHJrMVo7tGenkDf9Hu9DbxmqCWP2h7FT2fpump`
-- Dog: $63,534 1h vol, $12,208 mcap, -35% 1h  
-  CA `nNNofAtiZNdkw15VHjstw31dyC5WSkPwjr3rj2EZ3ia`
+- pixel: $71,464 1h vol, $17,065 mcap, -25% 1h  
+  CA `7yV9JzdVQoE5NA6A9fpU82kHoZhYJ5YV7ejuND6Kpump`
+- ASSTRA: $56,225 1h vol, $98,864 mcap, +11% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- SSPS: $50,839 1h vol, $3,820 mcap, -77% 1h  
+  CA `8byNzD8cQNBssqALYE5pMrtr4rUXnhRBdd4Mn7m79vDp`
