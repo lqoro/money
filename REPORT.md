@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T14:21:48Z (paper trading, never real money)
+Updated 2026-12-17T14:36:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 217 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3281 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 44 coins being followed, 3282 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-17T14:21:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:21Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 14:36Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:33Z ASSTRA (MIGRATED, $212,077 mcap, $2,371 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
+- 14:30Z Raul (MIGRATED, $36,611 mcap, $47,816 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg`
+- 14:23Z eepy (no setup, $10,611 mcap, $3,602 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `3GpMLv5hQv71QB4MvKq3tG67tvLKAGY49mNZDvtspump`
 - 14:12Z Lab (MIGRATED, $64,499 mcap, $57,071 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump`
 - 14:01Z CATFISH (FINAL_STRETCH, $11,697 mcap, $3,196 5m vol): PASS at conviction 2, PASS: chasing spike. CATFISH is up 63% in 5m on 6.7x its hourly pace, at the top of a 3-4x run off its 1h low, with $3.2k of 5m volume in a 21-copy ticker field nobody on the radar mentions. Wait for the retrace and a printed higher low (V1, V6, V13).  
@@ -90,12 +96,6 @@ Updated 2026-12-17T14:21:48Z (paper trading, never real money)
   CA `ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump`
 - 13:05Z PNUT (MIGRATED, $193,729 mcap, $11,523 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 21.9% of supply (>20%) (V17)  
   CA `23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump`
-- 12:48Z Jesus (MIGRATED, $211,666 mcap, $3,275 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 47.9% of supply (>20%) (V17)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- 12:40Z TBC (FINAL_STRETCH, $20,870 mcap, $4,920 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
-  CA `43Bv9LrTd3DHbuTHicbhaid72K8R5CdLb2btC2XAETCH`
-- 12:26Z ON1 (DIP, $104,275 mcap, $7,876 5m vol): PASS at conviction 3, PASS: this is a 12-minute-old spike dumping, not a DIP. Flow is below pace, there's no printed higher low, and no catalyst (V1, V6).  
-  CA `ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 27, ran 5, dumped 20, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 28, ran 5, dumped 20, flat 1, open 2 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
@@ -142,16 +142,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - too new / sniping: blocked 15, ran 1, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- thin 5m volume: blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- other: blocked 14, ran 4, dumped 9, flat 1, open 0 (saving losses: keep it)
+- other: blocked 15, ran 4, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: ORBIT up to 2.2x  
     CA `CeiRGoyAim3QTDctJyTEMxxXWQ6rE3JjQ9YwYVCTpump`
   - ran: ORDERS up to 2.03x  
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
+- thin 5m volume: blocked 14, ran 1, dumped 11, flat 2, open 0 (saving losses: keep it)
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - bundles over the line: blocked 10, ran 4, dumped 5, flat 0, open 1 (mixed)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The movers are not quiet. The live flow is a launch-style meta: fresh pump.fun tokens with real 5-minute buying, mostly under an hour old and $5k to $15k market cap. BLOCK ($15.5k mcap, $34k 5m, 0.65 buy ratio, 0.0h old, +624% in 1h), TABLET ($5.1k mcap, $13.9k 5m, 0.57 buys, 0.1h old) and Binu 28xB ($30k mcap, $11k 5m, 0.58 buys, +23% 1h) show it, with PAWN ($2.8k 5m) still short of the $10k bar. The Trump-name theme is fading: the 8gMZ TAC is $2.4k mcap with $9 of 5m volume and a 0.0 buy ratio, and the 9uWL TAC is down 22% in 1h on $204 of 5m volume, so the crawler's gala headlines are not showing up in the trench. The viral-phrase and Christmas tokens are mixed to dying: Jesus, ALPHA, ORDOK and TBC are bleeding, XMAS has zero 5m volume, and eepy dog is the only animal with flow. The crawler's summary does not match scan_movers (it cites 8gMZ at $20.9k and PNUT, which are not in the scan, and says Binu is absent when it is there), so I trust the scan numbers. Research now, not buy: BLOCK and TABLET as FINAL_STRETCH-style probes only if bundle, holder and dev checks come back clean, with initials at 2x and a stop below the launch low; Binu 28xB as a watch until it holds $10k 5m; no Trump-name entries given the political-figure risk and the fading flow.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BLOCK: $111,992 1h vol, $7,207 mcap, +237% 1h  
-  CA `C6vMRHz6J7oPG36chnEHi3rLyToQoco1tz2kXdyRpump`
-- Binu: $109,238 1h vol, $11,351 mcap, -54% 1h  
-  CA `28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump`
+- ASSTRA: $98,841 1h vol, $212,768 mcap, +5% 1h  
+  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - Lab: $96,271 1h vol, $64,499 mcap, +174% 1h  
   CA `EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump`
-- PNUT: $41,935 1h vol, $1,188 mcap, -99% 1h  
-  CA `23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump`
-- Whim: $41,763 1h vol, $2,033 mcap, -20% 1h  
+- Raul: $59,854 1h vol, $36,611 mcap, +71% 1h  
+  CA `AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg`
+- BLOCK: $46,610 1h vol, $8,205 mcap, +19% 1h  
+  CA `C6vMRHz6J7oPG36chnEHi3rLyToQoco1tz2kXdyRpump`
+- Whim: $42,035 1h vol, $2,251 mcap, -12% 1h  
   CA `8wT1uCXdqtScu5ULARkkKqzXy7SZ95wkAJRQwn1apump`
