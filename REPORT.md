@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T16:11:57Z (paper trading, never real money)
+Updated 2026-12-17T16:27:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3293 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 3296 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-17T16:11:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:11Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 16:26Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:25Z HOLDMAS (FINAL_STRETCH, $16,584 mcap, $2,800 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
+  CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
+- 16:24Z ANIMUS (FINAL_STRETCH, $17,357 mcap, $2,215 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
+- 16:13Z TAMA (MIGRATED, $46,809 mcap, $85,470 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `H8yLngPFEQA8sUs6C7KvZXpjfVd5LvgBv24z9xfWpump`
+- 16:12Z George (DIP, $48,383 mcap, $64,000 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `H3wbaX1bs6Djv5waLCpjVWn8Q1oPnvTBdfzZfk8npump`
 - 16:10Z 404 (DIP, $44,655 mcap, $2,128 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.09x the hour's pace, under 0.6x)  
   CA `7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx`
 - 16:10Z XMASPEPE (MIGRATED, $115,597 mcap, $5,904 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -88,14 +96,6 @@ Updated 2026-12-17T16:11:57Z (paper trading, never real money)
   CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
 - 15:41Z Raul (DIP, $43,985 mcap, $17,997 5m vol): PASS at conviction 2, PASS: up 90% on 5m after a 44% drawdown, 15m candles are saw-tooth, and the name sits in a 23-copy vamp field with no catalyst. Chasing a fandom-wiki meme (V1, V6, V13).  
   CA `AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg`
-- 15:24Z 404 (MIGRATED, $58,535 mcap, $37,012 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx`
-- 15:19Z ASSTRA (MIGRATED, $166,732 mcap, $7,576 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- 15:08Z HOLDMAS (FINAL_STRETCH, $15,025 mcap, $4,032 5m vol): REJECT, Top 10 hold 47.6% ex-pool (>25%) (V13)  
-  CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
-- 14:33Z ASSTRA (MIGRATED, $212,077 mcap, $2,371 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 28, ran 5, dumped 19, flat 1, open 3 (saving losses: keep it)
-  - ran: PUMPC up to 1.52x  
-    CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
+- RugCheck danger: blocked 30, ran 4, dumped 21, flat 1, open 4 (saving losses: keep it)
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
+  - ran: DOOMSDAY up to 1.56x  
+    CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
 - near the high / chasing: blocked 21, ran 4, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
@@ -120,13 +120,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-- falling knife (code): blocked 20, ran 3, dumped 16, flat 0, open 1 (saving losses: keep it)
-  - ran: ISO up to 1.66x  
-    CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-  - ran: HandsOn up to 1.89x  
-    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
 - flow below pace: blocked 20, ran 3, dumped 16, flat 1, open 0 (saving losses: keep it)
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
@@ -134,6 +127,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+- falling knife (code): blocked 19, ran 3, dumped 16, flat 0, open 0 (saving losses: keep it)
+  - ran: ISO up to 1.66x  
+    CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
+  - ran: HandsOn up to 1.89x  
+    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
 - brain paced: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
@@ -203,9 +203,9 @@ The meta right now is fresh pump.fun-style launches with real flow, not a theme.
   CA `8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump`
 - 404: $291,328 1h vol, $39,269 mcap, +65% 1h  
   CA `7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx`
-- SANTA: $113,889 1h vol, $14,893 mcap, -36% 1h  
-  CA `14hPpXudRLAiMRirrJCQGwdvYceYJ3M4cQWN1CDriP8h`
-- HOS: $64,108 1h vol, $37,188 mcap, +51% 1h  
-  CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- Cheeks: $46,569 1h vol, $13,459 mcap, -42% 1h  
-  CA `GLvPKtdpomqJZWVuzEXWTnDMa1V894QY5zrBS8TVpump`
+- George: $171,460 1h vol, $48,383 mcap, +111% 1h  
+  CA `H3wbaX1bs6Djv5waLCpjVWn8Q1oPnvTBdfzZfk8npump`
+- TAMA: $112,903 1h vol, $46,234 mcap, +94% 1h  
+  CA `H8yLngPFEQA8sUs6C7KvZXpjfVd5LvgBv24z9xfWpump`
+- Raul: $82,547 1h vol, $23,692 mcap, -6% 1h  
+  CA `AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg`
