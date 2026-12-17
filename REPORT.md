@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T08:46:38Z (paper trading, never real money)
+Updated 2026-12-17T09:01:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 31 coins being followed, 3253 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 218 routine calls and 0 plan-limit hits in 48h
+- Watch log: 34 coins being followed, 3253 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-17T08:46:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:45Z: 6 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 09:01Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:00Z ADM (FINAL_STRETCH, $14,998 mcap, $17,988 5m vol): PASS at conviction 3, PASS: chasing spike on a 7-minute-old, socials-less ADM in a six-copy vamp field. Farm until proven otherwise (V1, V13).  
+  CA `8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM`
+- 08:55Z AI (MIGRATED, $77,261 mcap, $14,269 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
+- 08:51Z SI (MIGRATED, $83,015 mcap, $9,138 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump`
 - 08:45Z ASSTRA (MIGRATED, $880,093 mcap, $13,303 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - 08:44Z TOYS (MIGRATED, $350,643 mcap, $7,064 5m vol): REJECT, RugCheck danger: Single holder ownership 50.30%  
@@ -90,12 +96,6 @@ Updated 2026-12-17T08:46:38Z (paper trading, never real money)
   CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
 - 07:35Z Tutu (no setup, $10,276 mcap, $4,922 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump`
-- 07:26Z 1nu (MIGRATED, $55,535 mcap, $18,704 5m vol): PASS at conviction 2, PASS: 1nu is a 17-minute-old pump.fun migrant bleeding -27% on 5m with no printed higher low, no story and 16 same-name copies. Blocker: "too new" plus "no higher low" (V1, V6).  
-  CA `GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump`
-- 07:20Z swarmed (MIGRATED, $34,575 mcap, $26,866 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM`
-- 07:17Z GrinchInu (MIGRATED, $42,330 mcap, $2,460 5m vol): REJECT, Top 10 hold 40.1% ex-pool (>25%) (V13)  
-  CA `9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,25 +106,25 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `74rkaHLpErF19tC17LJ8JtVJn9gnRomaPHw6DEuwpump`
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
-- RugCheck danger: blocked 23, ran 5, dumped 15, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 25, ran 5, dumped 15, flat 1, open 4 (saving losses: keep it)
   - ran: PUMPC up to 1.52x  
     CA `tBCWSK2tXFbCAhXTRFMG5sBdmb4XPVBe8AdSSWpumpc`
   - ran: ISO up to 1.66x  
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
+- near the high / chasing: blocked 22, ran 4, dumped 15, flat 2, open 1 (saving losses: keep it)
+  - ran: Matrioshka up to 3.07x  
+    CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
+  - ran: MOTION up to 1.88x  
+    CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
+  - ran: AI up to 2.05x  
+    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
 - flow below pace: blocked 21, ran 3, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: CIA up to 1.88x  
     CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
   - ran: PARTY up to 1.75x  
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-  - ran: AI up to 2.05x  
-    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-- near the high / chasing: blocked 21, ran 4, dumped 15, flat 2, open 0 (saving losses: keep it)
-  - ran: Matrioshka up to 3.07x  
-    CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
-  - ran: MOTION up to 1.88x  
-    CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
 - falling knife (code): blocked 18, ran 3, dumped 15, flat 0, open 0 (saving losses: keep it)
@@ -205,9 +205,9 @@ Not quiet, but thin, and most of the movers are bleeding. The live theme is fres
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - TOYS: $99,119 1h vol, $350,643 mcap, +107% 1h  
   CA `Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M`
-- 1nu: $56,592 1h vol, $20,700 mcap, -66% 1h  
-  CA `GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump`
-- WEE: $50,109 1h vol, $1,662 mcap, -93% 1h  
+- WEE: $50,507 1h vol, $1,565 mcap, -93% 1h  
   CA `YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3`
-- SWARM: $39,790 1h vol, $2,151 mcap, -59% 1h  
+- PS2FEEL: $48,282 1h vol, $12,253 mcap, +595% 1h  
+  CA `2mWxzVN19wom4D38fUgqTNPuYKAcPU1LuNHxJRzspump`
+- SWARM: $40,224 1h vol, $1,937 mcap, -63% 1h  
   CA `EcEdGVt61QTyhxMqkDMwBHE15NMWjKQPU2atpgzRpump`
