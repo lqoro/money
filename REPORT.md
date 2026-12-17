@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T11:18:25Z (paper trading, never real money)
+Updated 2026-12-17T11:33:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 3265 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 37 coins being followed, 3266 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-17T11:18:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:17Z: 13 coins, 13 with pairs, 0 passed the market filters, 0 researched
+- 11:33Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 11:12Z AI (MIGRATED, $257,603 mcap, $6,291 5m vol): PASS at conviction 3, PASS: flow below pace (5m at 0.67x the hourly average), SI is the theme leader and not AI, and no breakout. The name-theme is thin and the dossier site is down. (V1, V6)  
@@ -203,9 +203,9 @@ Not quiet, but thin. AI ($167k 1h), Santa Inu ($136k 1h) and ADM ($101k 1h) have
   CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
 - AI: $111,344 1h vol, $260,695 mcap, +15% 1h  
   CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
-- ASSTRA: $110,131 1h vol, $422,058 mcap, -45% 1h  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - SI: $83,735 1h vol, $69,568 mcap, -27% 1h  
   CA `5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump`
-- Snowball: $51,487 1h vol, $10,530 mcap, +68% 1h  
+- Mianmian: $41,217 1h vol, $2,805 mcap, +17% 1h  
+  CA `Gmfb6E3sXp2eXK214h1xR2maqS3WNM5hfAeDUxXXoho3`
+- Snowball: $33,195 1h vol, $1,739 mcap, -93% 1h  
   CA `5wmwzrNA59FY2nmQ5XjJ6ALDS6TbSakEVegK9kLspump`
