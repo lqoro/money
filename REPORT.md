@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T12:49:03Z (paper trading, never real money)
+Updated 2026-12-17T13:06:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 221 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3270 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 220 routine calls and 0 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 3271 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-17T12:49:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:48Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 13:05Z: 28 coins, 28 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 13:05Z PNUT (MIGRATED, $193,729 mcap, $11,523 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 21.9% of supply (>20%) (V17)  
+  CA `23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump`
 - 12:48Z Jesus (MIGRATED, $211,666 mcap, $3,275 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 47.9% of supply (>20%) (V17)  
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 12:40Z TBC (FINAL_STRETCH, $20,870 mcap, $4,920 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-17T12:49:03Z (paper trading, never real money)
   CA `JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump`
 - 11:54Z Binu (DIP, $61,405 mcap, $9,128 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
   CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
-- 11:48Z ASSTRA (MIGRATED, $301,766 mcap, $2,730 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 42, ran 3, dumped 36, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 3, dumped 37, flat 1, open 1 (saving losses: keep it)
   - ran: TWOX up to 2.29x  
     CA `y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump`
   - ran: DEADMANROLIN up to 1.84x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- near the high / chasing: blocked 22, ran 4, dumped 15, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 4, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
   - ran: MOTION up to 1.88x  
@@ -152,7 +152,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
-- bundles over the line: blocked 9, ran 4, dumped 4, flat 0, open 1 (mixed)
+- bundles over the line: blocked 10, ran 4, dumped 4, flat 0, open 2 (mixed)
   - ran: VADER up to 1.58x  
     CA `GBZLDDZdLuHyaUoZkKfHgmtZ48WLbCMd2zPYQei8pump`
   - ran: ∅ up to 1.53x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Trencher read, from scan_movers only: the trenches are thin but not dead, and the loudest theme is Trump-named launches, not the Inu/Christmas story the crawler led with. Trump Account Coin is the only fresh token with real money: the new pump.fun CA (8gMZ...pump) is $20.9k mcap, $34k 5m volume, 0.59 buy ratio and 0.1h old, and the older TAC (9uWL...) is up 339% in an hour on $6k of 5m volume. PNUT ($566k mcap, $32k 5m, 0.68 buys, 1.9h old) is the other real flow, an animal meme on PumpSwap that is up 311% in an hour, so it's a chase unless it pulls back 40-50% and holds volume. Fading: the tiny viral-phrase launches (ELEMENTS, Veyryn, Duplex, trust me bro, ALPHA, Jesus) have under $300 of 5m volume, GrinchInu is down 95%, and ASSTRA is down 59% in an hour, so the Christmas sub-theme isn't showing in the movers. Setups to research: the new TAC CA as a FINAL_STRETCH probe only (political-figure name risk, and the gala headlines say demand is down, so the news is fading while the trench still trades), and PNUT only on a pullback that holds volume; ON1 ($104k mcap, $7.9k 5m) is a watch until 5m clears $10k. Binu, Santa Inu and Anthropic Inu don't appear in scan_movers, so the crawler's numbers on them are unverified. Paper only, not advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ON1: $121,803 1h vol, $104,275 mcap, +223% 1h  
-  CA `ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump`
-- ASSTRA: $87,588 1h vol, $190,557 mcap, -36% 1h  
+- PNUT: $289,725 1h vol, $197,918 mcap, -54% 1h  
+  CA `23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump`
+- ASSTRA: $59,878 1h vol, $184,409 mcap, -46% 1h  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
-- Binu: $77,219 1h vol, $28,504 mcap, -61% 1h  
+- Binu: $58,697 1h vol, $16,967 mcap, -74% 1h  
   CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
-- KOLWHEEL: $51,185 1h vol, $2,013 mcap, -35% 1h  
-  CA `3aq4E5ear5MYjc2Z1sD7Bt8t3A7fKtSBiMLaR7XgTKoL`
-- XMAS: $35,117 1h vol, $1,899 mcap, +12% 1h  
+- eepy: $46,317 1h vol, $11,657 mcap, +526% 1h  
+  CA `3GpMLv5hQv71QB4MvKq3tG67tvLKAGY49mNZDvtspump`
+- XMAS: $35,132 1h vol, $1,833 mcap, +8% 1h  
   CA `GP5YGb1sXyXWyAsEaGMM2j7Y3uKcD8fuHTdNU3BHxmas`
