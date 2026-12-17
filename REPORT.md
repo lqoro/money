@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-17T13:51:26Z (paper trading, never real money)
+Updated 2026-12-17T14:06:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3278 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 42 coins being followed, 3280 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-17T13:51:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:50Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 14:05Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:01Z CATFISH (FINAL_STRETCH, $11,697 mcap, $3,196 5m vol): PASS at conviction 2, PASS: chasing spike. CATFISH is up 63% in 5m on 6.7x its hourly pace, at the top of a 3-4x run off its 1h low, with $3.2k of 5m volume in a 21-copy ticker field nobody on the radar mentions. Wait for the retrace and a printed higher low (V1, V6, V13).  
+  CA `HM3kDq7KEjyGVoHSesCCsMEaP7tFen9DvbJRFNTKpump`
 - 13:38Z ASSTRA (MIGRATED, $205,513 mcap, $2,022 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `9XoRJNkmc5zQ1BvZdQU8jMTj2UA6uYJmH728AYTopump`
 - 13:28Z Binu (MIGRATED, $31,764 mcap, $10,527 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,8 +96,6 @@ Updated 2026-12-17T13:51:26Z (paper trading, never real money)
   CA `ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump`
 - 12:25Z TAC (FINAL_STRETCH, $20,861 mcap, $34,482 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `8gMZFeKAWecZamfkTuL3TMWRJH9Ljfx4jHSHH4Tipump`
-- 12:18Z PNUT (MIGRATED, $525,816 mcap, $31,176 5m vol): PASS at conviction 2, PASS: chasing spike. PNUT is up 49% on the 5m after a 14x run off the $4e-5 low, and a copy of the ticker sits at a bigger mcap. (V1, V6)  
-  CA `23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `isouatHtvGjStvKwcXfDdveDsFvBD1JpYh3DzQGGnKc`
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
-- near the high / chasing: blocked 20, ran 4, dumped 14, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 4, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: Matrioshka up to 3.07x  
     CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
   - ran: MOTION up to 1.88x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The movers are not quiet. The live flow is a launch-style meta: fresh pump.fun tokens with real 5-minute buying, mostly under an hour old and $5k to $15k market cap. BLOCK ($15.5k mcap, $34k 5m, 0.65 buy ratio, 0.0h old, +624% in 1h), TABLET ($5.1k mcap, $13.9k 5m, 0.57 buys, 0.1h old) and Binu 28xB ($30k mcap, $11k 5m, 0.58 buys, +23% 1h) show it, with PAWN ($2.8k 5m) still short of the $10k bar. The Trump-name theme is fading: the 8gMZ TAC is $2.4k mcap with $9 of 5m volume and a 0.0 buy ratio, and the 9uWL TAC is down 22% in 1h on $204 of 5m volume, so the crawler's gala headlines are not showing up in the trench. The viral-phrase and Christmas tokens are mixed to dying: Jesus, ALPHA, ORDOK and TBC are bleeding, XMAS has zero 5m volume, and eepy dog is the only animal with flow. The crawler's summary does not match scan_movers (it cites 8gMZ at $20.9k and PNUT, which are not in the scan, and says Binu is absent when it is there), so I trust the scan numbers. Research now, not buy: BLOCK and TABLET as FINAL_STRETCH-style probes only if bundle, holder and dev checks come back clean, with initials at 2x and a stop below the launch low; Binu 28xB as a watch until it holds $10k 5m; no Trump-name entries given the political-figure risk and the fading flow.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PNUT: $110,429 1h vol, $1,196 mcap, -100% 1h  
-  CA `23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump`
-- PAWN: $76,046 1h vol, $6,991 mcap, -18% 1h  
+- PAWN: $82,818 1h vol, $2,639 mcap, -69% 1h  
   CA `AbEcJaHie4VvKZwMnsKYmcxt1AT2epmGYaBtTAHSpump`
-- Binu: $57,510 1h vol, $30,227 mcap, +23% 1h  
-  CA `28xBVb2B9J3Khf8zCoowNPu6k61iADGb4PFEt4oKpump`
-- BLOCK: $34,334 1h vol, $15,508 mcap, +624% 1h  
-  CA `C6vMRHz6J7oPG36chnEHi3rLyToQoco1tz2kXdyRpump`
+- PNUT: $64,006 1h vol, $1,187 mcap, -99% 1h  
+  CA `23FGSWoSu4btCULQUutnM7kn2UQBfHfoiGLQZGt3pump`
+- ON1: $42,514 1h vol, $1,253 mcap, -99% 1h  
+  CA `ygUTcDWE2SfCL1SqVTtUHefWHvcRYekBDwjcdBkpump`
+- Whim: $41,367 1h vol, $2,466 mcap, -3% 1h  
+  CA `8wT1uCXdqtScu5ULARkkKqzXy7SZ95wkAJRQwn1apump`
 - Binu: $30,420 1h vol, $11,548 mcap, -57% 1h  
   CA `2n88o8Wzzw3csDAxvm7vAu2e2dANoAAyUeZZoiLepump`
