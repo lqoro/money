@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T22:58:37Z (paper trading, never real money)
+Updated 2026-12-18T23:13:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 194 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3240 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 193 routine calls and 0 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 3242 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T22:58:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:57Z: 7 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 23:13Z: 9 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:59Z CLANKER (MIGRATED, $254,783 mcap, $3,005 5m vol): REJECT, LP only 75% burned/locked (V2, V3, V6)  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 22:56Z ATTENTION (MIGRATED, $87,442 mcap, $2,557 5m vol): PASS at conviction 2, PASS — blocker "flow below pace": 5m volume is $2.6k, 0.11x its own hourly pace and 0.09x the theme's. The attention story is going quiet and 16 copies split what's left. (V1, V6)  
   CA `AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump`
 - 22:49Z AGI (MIGRATED, $84,183 mcap, $10,624 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 83.2% of supply (>20%) (V17)  
@@ -94,12 +96,10 @@ Updated 2026-12-18T22:58:37Z (paper trading, never real money)
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 22:10Z ATTENTION (DIP, $81,524 mcap, $70,760 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
   CA `AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump`
-- 21:55Z CHEPE (DIP, $46,494 mcap, $3,188 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
-  CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 74, ran 11, dumped 62, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 74, ran 11, dumped 61, flat 1, open 1 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
   - ran: TRD up to 1.88x  
     CA `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
-- brain paced: blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
+- brain paced: blocked 15, ran 2, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
@@ -128,7 +128,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 14, ran 1, dumped 10, flat 0, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 14, ran 1, dumped 11, flat 0, open 2 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
 - thin 5m volume: blocked 10, ran 0, dumped 9, flat 1, open 0 (saving losses: keep it)
@@ -180,16 +180,16 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher, scan_movers read, 2026-12-18. The trenches are trading sub-2h pump.fun/PumpSwap launches with jokey or self-referential names and an AI-agent/builder lean: AGNTS (agnts.fun, +246% 1h, 68% buys), rawr (+541% 1h, 67% buys), iSWARM (infinite swarm, 68% buys but only $621 5m), and TRD (The Roblox Dev, $37k cap, $16k 5m, 57% buys, +58% 1h). The other side is launch-and-dumps: SLOP -72%, Gitmog -65%, SILAS (Hope For Silas) -93%, MONEYBALL -81%, buildrs -94%, with 5m volume of 0 to 52 on the dead ones, so those are dead flow, not buys. Old memes are fading (CHEPE at 5.9h, 0.35 buy ratio). The web's Trump-dinner and Trump-hosts headlines are attention I can't see in these movers, and the crawler's named coins (Retail, UP, LOOP, NEEL, 20267, ERIN) are not in scan_movers, so I'm not using them. Setups to research, not buy: TRD first, the only mover clearing the $10k 5m bar with buyers ahead, but it's about 12 minutes old, so holder, dev and bundle checks come before any size and the exit is set before entry. Then AGNTS and rawr only if 5m volume reaches $10k and buy ratio holds above 0.6. SLOP only if buyers flip back above 0.6 after the -72% hour.
+The movers are mostly sub-2h pump.fun/PumpSwap launches between about $7k and $90k market cap, and the flow falls into three themes: AI/attention names (AGI, ATTENTION), self-referential phrase coins (1CLICK "All it takes is", LIT, rawr) and mascots (BAWK, CLANKER). The phrase coins and AI/attention names are rising with buyers ahead (buy ratios 0.62 to 0.69 on LIT, ATTENTION, 1CLICK), while pop-culture and older names are fading (Young Sheldon, CHEPE at 7h with 0.38 buys, tism -72%, CLANKER -58%, rawr -62%). Only BAWK clears the $10k 5m bar ($13.9k, 0.62 buys, $234k cap, 2.4h), so it's the first setup to research, with holder, dev and bundle checks and the exit set before any size. AGI ($8.3k 5m but 0.5 buys) and ATTENTION ($2.7k 5m) only qualify if 5m volume reaches $10k with buys holding above 0.6, and LIT (+610% in 1h) is a chase, not an entry. TRD, AGNTS and Gitmog aren't in scan_movers, and the crawler's SLOP figure (-72%) doesn't match the scan (-94%), so I'm not using the crawler's coin list and the Trump-dinner headlines aren't visible in these movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - ATTENTION: $268,673 1h vol, $87,773 mcap, +255% 1h  
   CA `AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump`
-- TRD: $268,128 1h vol, $56,224 mcap, +142% 1h  
-  CA `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
-- BAWK: $152,853 1h vol, $234,027 mcap, +49% 1h  
-  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
+- CLANKER: $164,004 1h vol, $252,898 mcap, -58% 1h  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - AGI: $102,983 1h vol, $82,975 mcap, +245% 1h  
   CA `Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump`
-- SLOP: $76,742 1h vol, $1,480 mcap, -94% 1h  
-  CA `EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump`
+- tism: $67,949 1h vol, $4,050 mcap, -83% 1h  
+  CA `292DwoPq5nSFcMHmSQQ1gnUTtXaCvkxaeUjpepu4pump`
+- JIMMY: $64,675 1h vol, $260,214 mcap, -20% 1h  
+  CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
