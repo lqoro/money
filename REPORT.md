@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T12:21:20Z (paper trading, never real money)
+Updated 2026-12-18T12:36:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 179 routine calls and 0 plan-limit hits in 48h
-- Watch log: 23 coins being followed, 3175 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 22 coins being followed, 3178 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-18T12:21:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:20Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 12:36Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 12:36Z EARTH (MIGRATED, $542,158 mcap, $30,221 5m vol): REJECT, Top 10 hold 34.8% ex-pool (>25%) (V13)  
+  CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
+- 12:23Z GRINCH (FINAL_STRETCH, $20,691 mcap, $39,297 5m vol): PASS at conviction 3, PASS: chasing a spike, 5 minutes old, 1236% in 5m at 12x the theme's pace, no printed higher low, zero narrative buzz. Blocker: "chasing spike". (V1, V6)  
+  CA `AB5KKjmEsLmCAJzLa2RqJgaodsoR31b7M63dVyHopump`
 - 11:56Z Candle (FINAL_STRETCH, $11,932 mcap, $24,426 5m vol): PASS at conviction 2, PASS: God Candle is a 4-minute-old pump.fun copy in a 6-coin "candle" field, up 181% in 5m at 12x its theme's hourly pace, with a site that says "CA soon" on a day-old domain. Chasing spike, no structure, dev-controlled volume pitch (V1, V6, V13).  
   CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
 - 11:50Z EARTH (MIGRATED, $237,336 mcap, $4,921 5m vol): REJECT, Top 10 hold 34.5% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-18T12:21:20Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 08:53Z SAN (FINAL_STRETCH, $14,031 mcap, $6,308 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump`
-- 08:35Z e/opt (MIGRATED, $215,098 mcap, $4,319 5m vol): REJECT, LP only 70% burned/locked (V2, V3, V6)  
-  CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-- 08:21Z E (DIP, $38,042 mcap, $12,903 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,19 +106,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 25, ran 3, dumped 21, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 25, ran 2, dumped 21, flat 0, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-  - ran: EARTH up to 1.53x  
-    CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
 - brain paced: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- near the high / chasing: blocked 16, ran 3, dumped 12, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: NOAH up to 1.52x  
@@ -145,14 +143,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
+- too new / sniping: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
+  - ran: LLM up to 2.18x  
+    CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - bundles over the line: blocked 8, ran 2, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: whale up to 1.73x  
     CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
   - ran: Ah-Dai up to 2.13x  
     CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
-- too new / sniping: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
-  - ran: LLM up to 2.18x  
-    CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 
 ## Daily review (2026-12-16, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% net on the simple plan. Estimated round-trip cost averaged 9.3%, so the pre-cost result was about -0.7%. In other words, there is no edge even before fees, and costs only make it worse. Every setup was negative: MIGRATED -9.3% (n=145), DIP -9.3% (n=22), FINAL_STRETCH -13.6% (n=31). Roughly, the overall mean has a 95% interval of about -14% to -6%, so I'm fairly confident the population as a whole loses. The subsets of 22–31 are too small to read anything into, and duplicate contract addresses mean the real sample is smaller than it looks. The routine model made zero would-buys in 24h (214 brain calls in 48h), so we can't compare its picks with anything. The 66 coins it researched and passed on did the same as the 132 that failed the checklist: 25.8% vs 26.5% ran, -10.6% vs -9.7% net. Right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -193,13 +191,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 PASS on everything. The movers are quiet: nothing clears the $10k 5-minute bar, and the best is EARTH at about $5.0k (PEERSWAP $5.8k). Two themes run across several coins. Fresh pump.fun micro-launches under about $30k with plain word names (gitworth +320% in 1h, LFILES, ragebait, copium, PEERSWAP, MAROCOIN) are rising on price but thin on volume, and old legacy coins (Jesus, DOOM, DSP, ZOGE) with near-zero 5m volume are fading. The crawler's animal-ticker story isn't in the scan data (SAN is -4.7% in 1h on $0 5m volume), and its numbers conflict with the scan (Lean Files: summary says 54% buys and $1.2k 5m, scan says 14% buys and $233), so I'm discounting its figures. The one setup to research is EARTH ("Earth (modded)", $237k cap, +57% in 1h, 50% buys, 13.9h old): it needs 5m volume at $10k with buyers holding, and "modded" means I must confirm it is the original and not a vamp before any entry (V1, V6). gitworth and ragebait stay on the radar until real 5m flow shows up. The Trump-dinner and tokenized-stock headlines don't appear in the movers, so I'm not trading them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Candle: $24,426 1h vol, $11,932 mcap, +181% 1h  
-  CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- Mangify: $18,534 1h vol, $1,820 mcap, -89% 1h  
-  CA `EgZnAaGvBTpeNaqWwBS8QTNJToVnfGmFxkwg9mLfpump`
-- gitworth: $15,795 1h vol, $7,910 mcap, -29% 1h  
-  CA `DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump`
-- Loom: $13,244 1h vol, $9,301 mcap, +312% 1h  
+- EARTH: $201,286 1h vol, $535,881 mcap, +77% 1h  
+  CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
+- PEERSWAP: $50,603 1h vol, $43,708 mcap, +44% 1h  
+  CA `2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH`
+- GRINCH: $39,297 1h vol, $20,691 mcap, +1236% 1h  
+  CA `AB5KKjmEsLmCAJzLa2RqJgaodsoR31b7M63dVyHopump`
+- SPIRAL: $26,883 1h vol, $9,791 mcap, +18% 1h  
+  CA `HWDiTDLXDZHSG5qns2zsVPZGb9jrGSomUAsh9cbzpump`
+- Loom: $17,681 1h vol, $14,442 mcap, +540% 1h  
   CA `D5DoRyEp3kBWJFwyKHnycCQxDg4TGwTCcs1XjBcMcd37`
-- LFILES: $5,953 1h vol, $6,784 mcap, -24% 1h  
-  CA `Bx3hBSL7cMs2Y7QRzpLkx25K7SH8vUct5VPZYhdcpump`
