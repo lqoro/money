@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T15:07:38Z (paper trading, never real money)
+Updated 2026-12-18T15:22:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
-- Watch log: 32 coins being followed, 3191 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 191 routine calls and 0 plan-limit hits in 48h
+- Watch log: 34 coins being followed, 3191 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-18T15:07:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:07Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 15:22Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:18Z BALL (MIGRATED, $37,790 mcap, $2,232 5m vol): PASS at conviction 3, PASS: flow below pace, 82% off the high past the 70% deep limit, and no bottom-buy catalyst. Thin story, domain 0.2 days old. (V1, V3, V6)  
+  CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
+- 15:15Z RTM (MIGRATED, $52,373 mcap, $9,332 5m vol): PASS at conviction 2, PASS: RTM is a fresh launch-farm theme with 5m flow at 0.35x pace, no printed higher low, and a $9.3k 5m. Blockers: flow below pace, no higher low, theme dead at 0.31x. (V1, V6, V13)  
+  CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
 - 15:02Z SLUSH (MIGRATED, $784,631 mcap, $1,045 5m vol): REJECT, 5m volume $1,045 is dead (<$2,000) (V1)  
   CA `HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump`
 - 14:54Z PEERSWAP (MIGRATED, $56,253 mcap, $2,037 5m vol): PASS at conviction 2, PASS: the story is dead. The site says the upstream PeerSwap project is being retired, the token has $2k of 5m flow, and five bigger same-ticker coins split the crowd. Blocker: "dead story" (V1, V3, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-18T15:07:38Z (paper trading, never real money)
   CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
 - 14:26Z Ah-Dai (DIP, $63,242 mcap, $1,992 5m vol): REJECT, 5m volume $1,992 is dead (<$2,000) (V1)  
   CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
-- 14:21Z BALL (DIP, $70,560 mcap, $6,738 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
-  CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
-- 14:09Z PEERSWAP (MIGRATED, $55,040 mcap, $3,955 5m vol): PASS at conviction 3, PASS — the project's own site says the token isn't part of the software and the upstream is being retired. No live narrative, no catalyst, entry 78% above its printed higher low, and 5m flow is under $10k. Farm-shaped chart. (V1, V3, V6, V13)  
-  CA `2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -116,22 +116,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- near the high / chasing: blocked 17, ran 3, dumped 13, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 16, ran 3, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: NOAH up to 1.52x  
     CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- falling knife (code): blocked 13, ran 1, dumped 11, flat 0, open 1 (saving losses: keep it)
-  - ran: HandsOn up to 1.89x  
-    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- thin 5m volume: blocked 10, ran 0, dumped 7, flat 0, open 3 (saving losses: keep it)
-- flow below pace: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 12, ran 2, dumped 8, flat 0, open 2 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
+- falling knife (code): blocked 12, ran 1, dumped 10, flat 0, open 1 (saving losses: keep it)
+  - ran: HandsOn up to 1.89x  
+    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
 - too new / sniping: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
@@ -142,6 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
+- thin 5m volume: blocked 9, ran 0, dumped 7, flat 0, open 2 (saving losses: keep it)
 - bundles over the line: blocked 8, ran 1, dumped 4, flat 1, open 2 (saving losses: keep it)
   - ran: whale up to 1.73x  
     CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
@@ -185,13 +185,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 Meta, going by the scan_movers rows and not the news: fresh pump.fun/PumpSwap launches under about 90 minutes old with plain or self-explaining names are getting real flow. Lip Reader ($65k cap, $26.5k 5m, 64% buys) and Return To Memes ($59k cap, $45k 5m, 49% buys) are the self-referential "memes and code" cluster, gitworth ($149k cap, $21.7k 5m, only 46% buys) is in the same group but sell-heavy, and Cheegyu (+502% in 1h on a $12k cap, $18k 5m, 56% buys) is the Asian-name cluster, which KUMAMON (-70% in 1h) and SoonChae (only $742 5m) show is already cooling. Fading: the sub-hour pumps, the 17-hour EARTH and 289-hour SLUSH on thin 5m flow, and Pepe's Christmas at $1.5k 5m on a $28k cap, so the holiday meta looks late. Setups to research now: Lip Reader first (best buy ratio with real volume, already on PumpSwap so the MIGRATED rules apply), RTM only if buyers hold above 50% on a dip, and gitworth as a watch until sells stop dominating; Cheegyu is still on the bonding curve under $12k, so it's a watch, not a setup. Holder, dev and bundle checks run on every one before any entry. The crawler's figures for BALL, HALO and RELAY don't match the scan rows (BALL isn't in the scan at all), so I'm ignoring them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- gitworth: $295,297 1h vol, $149,012 mcap, +580% 1h  
-  CA `DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump`
-- LIPREADER: $113,766 1h vol, $64,681 mcap, +184% 1h  
-  CA `Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump`
-- BALL: $82,306 1h vol, $38,519 mcap, -64% 1h  
-  CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
+- RTM: $320,464 1h vol, $54,039 mcap, +147% 1h  
+  CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
+- Cheegyu: $78,036 1h vol, $6,380 mcap, +225% 1h  
+  CA `GGfNHKvBrRGheJnCeZExQzqYpVh259MsgFes9CEDqHyS`
 - EARTH: $62,778 1h vol, $293,659 mcap, -12% 1h  
   CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
-- HALO: $44,983 1h vol, $21,812 mcap, -45% 1h  
-  CA `BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1`
+- EDGE: $46,979 1h vol, $33,798 mcap, +57% 1h  
+  CA `5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge`
+- BALL: $46,635 1h vol, $37,790 mcap, -32% 1h  
+  CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
