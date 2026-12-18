@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T14:07:09Z (paper trading, never real money)
+Updated 2026-12-18T14:22:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 185 routine calls and 0 plan-limit hits in 48h
-- Watch log: 25 coins being followed, 3187 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 186 routine calls and 0 plan-limit hits in 48h
+- Watch log: 27 coins being followed, 3188 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-18T14:07:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:06Z: 10 coins, 9 with pairs, 1 passed the market filters, 1 researched
+- 14:21Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 14:21Z BALL (DIP, $70,560 mcap, $6,738 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
+  CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
+- 14:09Z PEERSWAP (MIGRATED, $55,040 mcap, $3,955 5m vol): PASS at conviction 3, PASS — the project's own site says the token isn't part of the software and the upstream is being retired. No live narrative, no catalyst, entry 78% above its printed higher low, and 5m flow is under $10k. Farm-shaped chart. (V1, V3, V6, V13)  
+  CA `2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH`
+- 14:07Z EARTH (DIP, $378,258 mcap, $6,373 5m vol): REJECT, Top 10 hold 34.9% ex-pool (>25%) (V13)  
+  CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
 - 14:06Z SLUSH (MIGRATED, $783,122 mcap, $2,366 5m vol): PASS at conviction 3, PASS. Old MIGRATED coin, down 27% and still falling, with 5m flow below pace and no printed higher low. Blocker: "flow below pace" and "no higher low" (V1, V6).  
   CA `HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump`
 - 13:55Z gitworth (MIGRATED, $57,995 mcap, $48,479 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is up 50% and printing 7x hourly pace, and there's no printed higher low under a price 3.5x above the hour's low. Name-only GitHub tool with no repo (V1, V13).  
@@ -90,12 +96,6 @@ Updated 2026-12-18T14:07:09Z (paper trading, never real money)
   CA `BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1`
 - 13:21Z EARTH (DIP, $351,817 mcap, $3,640 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
   CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
-- 13:12Z PEERSWAP (DIP, $34,446 mcap, $6,659 5m vol): PASS at conviction 3, PASS: dead story. Upstream PeerSwap is being retired and its own site carries a security notice, with no catalyst to buy into. Blocker "dead story" (V1, V6).  
-  CA `2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH`
-- 13:10Z SLUSH (MIGRATED, $863,552 mcap, $2,350 5m vol): PASS at conviction 3, PASS: target too close, no catalyst, and the 5m is thin at $2.3k. The first resistance is 2% above price. Blockers: "target too close" and "dead story" (V1, V6).  
-  CA `HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump`
-- 12:51Z BALL (MIGRATED, $30,768 mcap, $23,595 5m vol): PASS at conviction 3, PASS: too new, spike-chasing, 15-copy field, no catalyst. Blocker "too new" (BALL migrated under an hour ago and is +99% on the 5m). Let it print a base. (V1, V6)  
-  CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,36 +106,32 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 24, ran 3, dumped 20, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 24, ran 2, dumped 20, flat 0, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-  - ran: BALL up to 1.59x  
-    CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
 - brain paced: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- near the high / chasing: blocked 16, ran 3, dumped 11, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 16, ran 4, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: NOAH up to 1.52x  
     CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- falling knife (code): blocked 12, ran 1, dumped 10, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 1, dumped 10, flat 0, open 2 (saving losses: keep it)
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- thin 5m volume: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
-  - ran: PEERSWAP up to 1.64x  
-    CA `2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH`
 - flow below pace: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
+- thin 5m volume: blocked 9, ran 0, dumped 8, flat 0, open 1 (saving losses: keep it)
 - other: blocked 9, ran 4, dumped 5, flat 0, open 0 (mixed)
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
@@ -189,13 +185,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 Meta, going by the raw scan_movers rows and not the crawler's summary: fresh pump.fun/pumpswap launches under about an hour old with plain, self-explaining names are getting real buy flow (gitworth $36.5k 5m at 60% buys on a $62k cap, RELAY $11.9k 5m at 52% on $20k, BALL $20.7k 5m at 71% on $102k, HALO $6.6k 5m at 57% on $42k). Sub-hour pumps are already fading (Ponta -88% in 1h on $16 of 5m volume, God Candle at $296 5m), and the legacy coins (DSP, ZOGE, BCAT, XARA, COPE, ROBMAS, MARO) are dead money with near-zero 5m volume. The crawler's animal, Trump-dinner and tokenized-stock stories don't show up in the flow, so I'm not building on them. Research, not buy: gitworth first for the most real flow (about 12 minutes old, so bundle and holder checks come first), then BALL only if its 5m flow holds on a dip since it's already up 455% in an hour and an acronym is a weak meme; HALO sits under the $10k 5m bar, so it's a watch until volume catches up. The crawler's summary is wrong: EARTH isn't in the scan at all, and BALL and HALO show different caps and volumes than it claims, so I'm ignoring those figures. Holder, dev and bundle checks still have to run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BALL: $174,485 1h vol, $102,413 mcap, +455% 1h  
+- BALL: $254,870 1h vol, $71,281 mcap, +68% 1h  
   CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
-- KUMAMON: $118,111 1h vol, $18,284 mcap, -20% 1h  
+- KUMAMON: $125,157 1h vol, $14,160 mcap, -38% 1h  
   CA `69zXAQ7YWRkU4mqDDpAMx3mmJ979q5TsoajrosUbAf2f`
 - gitworth: $82,600 1h vol, $62,080 mcap, +183% 1h  
   CA `DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump`
-- Ponta: $73,131 1h vol, $2,100 mcap, -83% 1h  
-  CA `CzjfqbWQ8bv3ZdhehavuLPPdkmS9SGKFdSSuesgX1Tea`
-- RELAY: $41,772 1h vol, $20,217 mcap, +1146% 1h  
-  CA `A44LesBhEetzeGovSxV7rYCSg2Q9qdNgrqv8N6UGpump`
+- EARTH: $81,465 1h vol, $378,258 mcap, +6% 1h  
+  CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
+- HALO: $61,244 1h vol, $29,565 mcap, -59% 1h  
+  CA `BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1`
