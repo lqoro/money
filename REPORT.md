@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T11:05:40Z (paper trading, never real money)
+Updated 2026-12-18T11:20:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 179 routine calls and 0 plan-limit hits in 48h
-- Watch log: 27 coins being followed, 3167 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 178 routine calls and 0 plan-limit hits in 48h
+- Watch log: 26 coins being followed, 3168 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-18T11:05:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:04Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 11:20Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:04Z ragebait (MIGRATED, $31,103 mcap, $4,819 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
@@ -126,7 +126,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- thin 5m volume: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - too new / sniping: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The board is quiet, and the movers say so: nothing clears the $10k 5-minute bar, the best is ragebait at about $2.3k, and most coins sit under $1k. Two themes run across several coins: fresh pump.fun micro-launches under about $30k with plain utility or meme-word names (CollegeCoin, PeerSwap, Pulse LP, Gnomon, Myriad, Lean Files), and cute animal tickers (SAN, Birb on Kat, Blubinu, Mine Cat). The animal group is fading, with SAN -82% and Blubinu -94% in an hour, while Lean Files (+245% in 1h, $5.5k cap, 54% buys, $1.2k 5m) and ragebait ($25k cap, 51% buys, flat hour) are the rising names. Both are under the volume bar and under two hours old, so they're research candidates, not buys (V1, V6). I'd research Lean Files and ragebait only if 5-minute volume reaches $10k with buyers holding up; the blocker today is volume, not holder data. The Trump-dinner and tokenized-stock stories don't show up in the movers, so I'm not trading them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ragebait: $21,233 1h vol, $23,474 mcap, -25% 1h  
-  CA `4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump`
-- LFILES: $19,214 1h vol, $6,812 mcap, +168% 1h  
+- Mangify: $19,689 1h vol, $9,486 mcap, +507% 1h  
+  CA `EgZnAaGvBTpeNaqWwBS8QTNJToVnfGmFxkwg9mLfpump`
+- LFILES: $16,340 1h vol, $6,865 mcap, +111% 1h  
   CA `Bx3hBSL7cMs2Y7QRzpLkx25K7SH8vUct5VPZYhdcpump`
-- MYRIAD: $8,532 1h vol, $1,801 mcap, -69% 1h  
-  CA `4DQDbQu9B7cUJdPwz4ETD4iWsevi431Va7hmAQWepump`
-- PEERSWAP: $7,289 1h vol, $4,693 mcap, +36% 1h  
+- ragebait: $16,174 1h vol, $29,696 mcap, +9% 1h  
+  CA `4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump`
+- PEERSWAP: $4,932 1h vol, $4,167 mcap, -43% 1h  
   CA `2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump`
-- Blubinu: $6,922 1h vol, $1,260 mcap, -95% 1h  
-  CA `2tuwyPqe1i9yg3Uox2kb8fMbp4AhRcSwaXNLKQmepump`
+- Jesus: $3,286 1h vol, $224,578 mcap, +0% 1h  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
