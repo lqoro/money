@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T18:54:57Z (paper trading, never real money)
+Updated 2026-12-18T19:09:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 192 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3203 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 193 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3203 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T18:54:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:53Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 19:08Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:58Z vibe (MIGRATED, $49,633 mcap, $16,153 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump`
 - 18:46Z SI (MIGRATED, $382,169 mcap, $7,545 5m vol): PASS at conviction 3, PASS: flow at 0.21x its hourly pace, and the coin is up 37% in 5m, so it's a spike with no higher low. Blockers: "flow below pace" and "chasing spike". Also a 13-copy vamp field, top 10 at 21.6%, and a domain created today. (V1, V6, V13)  
   CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
 - 18:42Z CHEPE (MIGRATED, $63,966 mcap, $2,480 5m vol): PASS at conviction 3, PASS: CHEPE is not the leader of its 17-copy "chepe" field, 5m flow is under pace, and 5m volume is $2.5k. Blocker: split crowd (V1, V3).  
@@ -94,8 +96,6 @@ Updated 2026-12-18T18:54:57Z (paper trading, never real money)
   CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
 - 17:47Z 2SAKURAS (MIGRATED, $71,777 mcap, $60,980 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
   CA `CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump`
-- 17:45Z CHEPE (DIP, $57,936 mcap, $5,123 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
-  CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
-- top 10 over 25%: blocked 24, ran 2, dumped 20, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 25, ran 2, dumped 20, flat 1, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -184,16 +184,16 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: fresh pump.fun/PumpSwap launches under about 2 hours old with one-word jokes or real-person names are where the flow is, and it's spread thin. Two themes are running. Holiday: Santa Inu (SI) at $244k cap, $80k 5m volume, 82% buys, about a week before Christmas. Vic's guide says holiday metas come early (V5), so it may already be late. Real-person names: LUIGI, WALTER, and Roaring Kitty (fading). One-shot jokes are fading: MULTIPOOL -92%, PERP -94%, Carl -79%, kiti -64% over 1h, and MAYDAY and PPV have near-zero 5m volume. Setups to research: SI as a MIGRATED probe (over $10k 5m, buys dominant, holiday fit), with a stop below the pre-run base and a Grok check first. 2SAKURAS and WALTER are under an hour old with $44k+ 5m volume, so they're probe candidates only if the holder and bundle checks come back clean. LUIGI is a real person tied to an active criminal case, so it needs a Grok check and a reputational sanity check before anything. The crawler's figures for LUIGI, kiti, and BingBing don't match the scan rows. BingBing's 5m volume is $831 against $25k over 1h, the opposite of the launch spike it claimed, so I used the scan rows. Nothing on this list is named for a hack or exploit.
+Trencher, meta read at 2026-12-18 from scan_movers (scan rows used where the crawler disagrees). Three themes: real-person names, holiday, and one-word or cute-name launches. Real-person names are the volume leader but thinning: WALTER does $26.8k on 5m with 60% buys, while LUIGI (Luigi Mangione) is dead at a $1.2k cap with zero 5m, so pass it. Holiday is SI (Santa Inu), 65% buys and +64% over 1h, but $7.5k on 5m is under the $10k bar and with Christmas a week out it is probably late (V5). One-word and cute-name jokes are mostly fading (Looooong, Wicko, CHAINMIND, FUDFI), except the sub-hour spikes FRAGG (+941%, 7.2k 5m) and vibe ($16.2k 5m, 57% buys). Setups to research: vibe first, since on paper it clears the migrated bars (under 12h old, $48k cap, $16k 5m, buyers ahead); then WALTER, only after holder, bundle and Grok checks come back clean; SI and 2SAKURAS only if 5m volume clears $10k on a pullback. The trenches are active, not quiet, but the flow is spread thin across many sub-hour launches.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WALTER: $739,332 1h vol, $242,512 mcap, -27% 1h  
-  CA `Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm`
-- WALTER: $430,790 1h vol, $60,940 mcap, +158% 1h  
-  CA `G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump`
 - SI: $421,248 1h vol, $382,169 mcap, +64% 1h  
   CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- 2SAKURAS: $383,499 1h vol, $194,340 mcap, +353% 1h  
-  CA `CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump`
-- LUIGI: $113,237 1h vol, $1,208 mcap, -98% 1h  
+- vibe: $96,311 1h vol, $48,266 mcap, +104% 1h  
+  CA `5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump`
+- LUIGI: $61,012 1h vol, $1,208 mcap, -99% 1h  
   CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
+- CHEPE: $34,075 1h vol, $65,997 mcap, +22% 1h  
+  CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
+- FRAGG: $33,543 1h vol, $16,804 mcap, +941% 1h  
+  CA `3pmD6Q8MaZMx8Za4RqJKfZ2zU2m2XawtnqiBhPqopump`
