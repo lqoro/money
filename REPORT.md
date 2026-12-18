@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T07:03:13Z (paper trading, never real money)
+Updated 2026-12-18T07:18:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3120 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 186 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3124 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T07:03:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:02Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 07:17Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:03Z e/opt (MIGRATED, $183,306 mcap, $5,586 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
 - 06:57Z Ah-Dai (MIGRATED, $83,407 mcap, $3,521 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
   CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
 - 06:56Z NETWORK (MIGRATED, $50,720 mcap, $6,178 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -94,12 +96,10 @@ Updated 2026-12-18T07:03:13Z (paper trading, never real money)
   CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
 - 06:11Z NETWORK (MIGRATED, $64,048 mcap, $28,503 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
-- 06:06Z LOVEBENCH (FINAL_STRETCH, $11,870 mcap, $3,772 5m vol): PASS at conviction 3, PASS — AI dating-agent LARP on a domain 2 hours old, 20.7% top 10, 7 same-ticker copies and a saw-tooth chart. Blocker: "dead story" and "no catalyst." (V1, V6, V13)  
-  CA `AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 71, ran 13, dumped 55, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 71, ran 12, dumped 56, flat 1, open 2 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -128,7 +128,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- thin 5m volume: blocked 11, ran 1, dumped 8, flat 0, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 9, flat 0, open 1 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - other: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
@@ -191,13 +191,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Meta from scan_movers, not the news. Two live themes: AI/"intellect" jokes (The Decider, Effective Optimism, The Network; Singularity is fading at -31%) and anime/cute (ChibiNekoCoin, Girlxiom; ANIME is fading at -25%). Copium/cope jokes are fading (copium -46%). The strongest current flow is The Network ($62k cap, $23k 5m, 75% buys, about 36 min old) and The Decider ($36k cap, $23k 5m, 78% buys, about 12 min old). Both fit the MIGRATED filter, so I'd research them first, probe at most at conviction 5, with stops under their first pullback low. Effective Optimism is the biggest mover (+304% 1h, $53k 5m) but only 44% buys, so it stays on the radar until buys come back above half. The crawler's BITTY (+845%, $42k 5m) and Ah-Dai figures conflict with scan_movers (BITTY -93%, $31 5m; Ah-Dai $1.7k 5m), so I'm ignoring them. Trump dinner and holiday headlines aren't showing up in the movers, so they aren't the meta. Holder, dev and bundle checks still have to run on each coin before any entry, and most of these will be dead within hours.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ARUNIKA: $283,420 1h vol, $294,711 mcap, +86% 1h  
-  CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
+- e/opt: $449,973 1h vol, $183,306 mcap, +262% 1h  
+  CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
+- Decider: $230,201 1h vol, $15,207 mcap, -32% 1h  
+  CA `Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump`
 - NETWORK: $216,593 1h vol, $50,405 mcap, +369% 1h  
   CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
-- ANIME: $122,316 1h vol, $6,861 mcap, -69% 1h  
+- ANIME: $123,515 1h vol, $6,855 mcap, -69% 1h  
   CA `9HsH1qc3puePchqiHHQpznE63JF8E83hrVSS8G5dpump`
 - Ah-Dai: $70,740 1h vol, $82,672 mcap, +124% 1h  
   CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
-- Pulse: $38,219 1h vol, $14,321 mcap, +804% 1h  
-  CA `8AFKncSUjSJhYbLV3U7NrU27DhJN9urQgusYF7cjpump`
