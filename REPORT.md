@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T06:47:58Z (paper trading, never real money)
+Updated 2026-12-18T07:03:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3118 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 62 coins being followed, 3120 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-18T06:47:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:47Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 07:02Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:57Z Ah-Dai (MIGRATED, $83,407 mcap, $3,521 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
+  CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
+- 06:56Z NETWORK (MIGRATED, $50,720 mcap, $6,178 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
+- 06:49Z Pulse (FINAL_STRETCH, $14,242 mcap, $2,278 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `8AFKncSUjSJhYbLV3U7NrU27DhJN9urQgusYF7cjpump`
 - 06:45Z ARUNIKA (MIGRATED, $294,711 mcap, $13,559 5m vol): PASS at conviction 3, PASS. ARUNIKA flow is at 0.57x its hourly pace and its theme has no catalyst. Blocker: flow below pace. Its site is 5.6 days old. (V1, V3, V6)  
   CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
 - 06:33Z GTUBE (FINAL_STRETCH, $12,982 mcap, $2,575 5m vol): PASS at conviction 2, PASS: no story, 14 copies, and a saw-tooth chart. Blocker "dead story" with flow under the $10k bar. Farm-shaped. (V1, V3, V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-18T06:47:58Z (paper trading, never real money)
   CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
 - 06:06Z LOVEBENCH (FINAL_STRETCH, $11,870 mcap, $3,772 5m vol): PASS at conviction 3, PASS — AI dating-agent LARP on a domain 2 hours old, 20.7% top 10, 7 same-ticker copies and a saw-tooth chart. Blocker: "dead story" and "no catalyst." (V1, V6, V13)  
   CA `AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump`
-- 06:00Z ARUNIKA (MIGRATED, $220,772 mcap, $16,981 5m vol): PASS at conviction 4, PASS: mid-range entry, 39% above the printed higher low, bottom buy on a story nobody is telling, and the site doesn't show its own CA (V3, V6).  
-  CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
-- 05:50Z Ah-Dai (MIGRATED, $42,713 mcap, $4,949 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
-- 05:42Z SINGULARITY (MIGRATED, $155,402 mcap, $4,745 5m vol): REJECT, Dev holds 3.1% (>1%) (V13, V17)  
-  CA `5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 71, ran 12, dumped 56, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 71, ran 13, dumped 55, flat 1, open 2 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 26, ran 3, dumped 22, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 27, ran 3, dumped 22, flat 1, open 1 (saving losses: keep it)
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
   - ran: HOLDMAS up to 1.76x  
@@ -193,11 +193,11 @@ Meta from scan_movers, not the news. Two live themes: AI/"intellect" jokes (The 
 ## Moving most in its scans, last 30 min (1h volume)
 - ARUNIKA: $283,420 1h vol, $294,711 mcap, +86% 1h  
   CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
-- ANIME: $110,342 1h vol, $15,945 mcap, -29% 1h  
+- NETWORK: $216,593 1h vol, $50,405 mcap, +369% 1h  
+  CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
+- ANIME: $122,316 1h vol, $6,861 mcap, -69% 1h  
   CA `9HsH1qc3puePchqiHHQpznE63JF8E83hrVSS8G5dpump`
-- Decider: $95,734 1h vol, $36,384 mcap, +63% 1h  
-  CA `Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump`
-- e/opt: $88,813 1h vol, $94,171 mcap, +304% 1h  
-  CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-- Ah-Dai: $54,756 1h vol, $56,922 mcap, +53% 1h  
+- Ah-Dai: $70,740 1h vol, $82,672 mcap, +124% 1h  
   CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
+- Pulse: $38,219 1h vol, $14,321 mcap, +804% 1h  
+  CA `8AFKncSUjSJhYbLV3U7NrU27DhJN9urQgusYF7cjpump`
