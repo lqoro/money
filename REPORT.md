@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T08:19:13Z (paper trading, never real money)
+Updated 2026-12-18T08:34:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 184 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3139 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 48 coins being followed, 3141 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T08:19:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:18Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 08:33Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:21Z E (DIP, $38,042 mcap, $12,903 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump`
 - 08:14Z ASTRA (FINAL_STRETCH, $12,335 mcap, $34,112 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `6FvL9iXAnCDaa3ZTj9ZaM6fffZKDrNGJsKgo77Bwpump`
 - 07:49Z e/opt (MIGRATED, $203,873 mcap, $3,661 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
@@ -94,12 +96,10 @@ Updated 2026-12-18T08:19:13Z (paper trading, never real money)
   CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
 - 06:49Z Pulse (FINAL_STRETCH, $14,242 mcap, $2,278 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `8AFKncSUjSJhYbLV3U7NrU27DhJN9urQgusYF7cjpump`
-- 06:45Z ARUNIKA (MIGRATED, $294,711 mcap, $13,559 5m vol): PASS at conviction 3, PASS. ARUNIKA flow is at 0.57x its hourly pace and its theme has no catalyst. Blocker: flow below pace. Its site is 5.6 days old. (V1, V3, V6)  
-  CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 72, ran 12, dumped 57, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 73, ran 12, dumped 59, flat 1, open 1 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Meta from scan_movers: anime/cute and copium jokes are fading hard (ChibiNeko -50%, ANIME -78%, Girlxiom -67%), and Christmas Elves is -55% with zero 5m volume, so the holiday play is done for now. The live flow is tech-celebrity/AI jokes (Niko, "Jensen Huang's Dog," +177% 1h on $4.6k 5m, 40% buys; ProximaAI +57% but only 22% buys), dog/animal tokens, and fresh pumps with buyers (WARBAND +355% at 0.2h old, 59% buys; LOVEBENCH +54% with 69% buys on $4.9k 5m). The crawler's AI "intellect" story is fading on the tape: The Decider is -92% in an hour with 30% buys and $601 5m, so I'm dropping it. LOVEBENCH is the only coin that fits our rules (pump.fun, 4.1h old, $18.5k cap, strongest buy ratio), but its 5m volume is under the ~$10k bar, so it's research-only; I'd probe at conviction 5 only if 5m volume climbs toward $10k with buys holding above half, stop under the first pullback low. Niko and WARBAND are sub-hour new pairs, which we don't snipe. The crawler's Network and Decider figures don't match scan_movers, so I used scan_movers; holder, dev and bundle checks still run before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- e/opt: $90,104 1h vol, $205,223 mcap, -1% 1h  
-  CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-- Niko: $42,225 1h vol, $3,134 mcap, -26% 1h  
-  CA `EqRYhmre7h56vDL7dqFmKfTGGGEtMBsR8oL133topump`
-- PALLAS: $36,169 1h vol, $14,483 mcap, -33% 1h  
-  CA `H2iWBVC6Dvw2rovQ4fs7avc19xRDVfefL5K2Z7JDTVmn`
+- E: $86,558 1h vol, $37,948 mcap, +68% 1h  
+  CA `DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump`
+- LOVEBENCH: $34,343 1h vol, $9,177 mcap, -62% 1h  
+  CA `AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump`
 - ASTRA: $34,112 1h vol, $12,335 mcap, +46% 1h  
   CA `6FvL9iXAnCDaa3ZTj9ZaM6fffZKDrNGJsKgo77Bwpump`
-- WARBAND: $30,996 1h vol, $8,428 mcap, +328% 1h  
-  CA `2ahnYZGy6rJB2LAKYzhJMXzBRy2kepjTnkUbVXkkpump`
+- PALLAS: $28,433 1h vol, $20,570 mcap, +22% 1h  
+  CA `H2iWBVC6Dvw2rovQ4fs7avc19xRDVfefL5K2Z7JDTVmn`
+- NETWORK: $25,321 1h vol, $16,828 mcap, -63% 1h  
+  CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
