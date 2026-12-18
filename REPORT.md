@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T12:36:30Z (paper trading, never real money)
+Updated 2026-12-18T12:51:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 179 routine calls and 0 plan-limit hits in 48h
-- Watch log: 22 coins being followed, 3178 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 23 coins being followed, 3180 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-18T12:36:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:36Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 12:50Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 12:51Z BALL (MIGRATED, $30,768 mcap, $23,595 5m vol): PASS at conviction 3, PASS: too new, spike-chasing, 15-copy field, no catalyst. Blocker "too new" (BALL migrated under an hour ago and is +99% on the 5m). Let it print a base. (V1, V6)  
+  CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
+- 12:45Z ragebait (MIGRATED, $38,467 mcap, $4,562 5m vol): REJECT, Top 10 hold 27.0% ex-pool (>25%) (V13)  
+  CA `4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump`
+- 12:45Z HALO (MIGRATED, $64,318 mcap, $19,220 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
+  CA `BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1`
 - 12:36Z EARTH (MIGRATED, $542,158 mcap, $30,221 5m vol): REJECT, Top 10 hold 34.8% ex-pool (>25%) (V13)  
   CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
 - 12:23Z GRINCH (FINAL_STRETCH, $20,691 mcap, $39,297 5m vol): PASS at conviction 3, PASS: chasing a spike, 5 minutes old, 1236% in 5m at 12x the theme's pace, no printed higher low, zero narrative buzz. Blocker: "chasing spike". (V1, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-18T12:36:30Z (paper trading, never real money)
   CA `EgZnAaGvBTpeNaqWwBS8QTNJToVnfGmFxkwg9mLfpump`
 - 10:04Z ragebait (MIGRATED, $31,103 mcap, $4,819 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump`
-- 10:02Z Blubinu (FINAL_STRETCH, $14,772 mcap, $2,988 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `2tuwyPqe1i9yg3Uox2kb8fMbp4AhRcSwaXNLKQmepump`
-- 09:35Z CBUCKS (MIGRATED, $2,146,405 mcap, $2,303 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 08:53Z SAN (FINAL_STRETCH, $14,031 mcap, $6,308 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 25, ran 2, dumped 21, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 26, ran 2, dumped 20, flat 0, open 4 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -128,6 +128,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
+- too new / sniping: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
+  - ran: LLM up to 2.18x  
+    CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - thin 5m volume: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
@@ -143,9 +146,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
-- too new / sniping: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
-  - ran: LLM up to 2.18x  
-    CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - bundles over the line: blocked 8, ran 2, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: whale up to 1.73x  
     CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
@@ -193,11 +193,11 @@ PASS on everything. The movers are quiet: nothing clears the $10k 5-minute bar, 
 ## Moving most in its scans, last 30 min (1h volume)
 - EARTH: $201,286 1h vol, $535,881 mcap, +77% 1h  
   CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
-- PEERSWAP: $50,603 1h vol, $43,708 mcap, +44% 1h  
-  CA `2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH`
+- Candle: $125,294 1h vol, $6,187 mcap, -69% 1h  
+  CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
+- SPIRAL: $58,918 1h vol, $1,781 mcap, -79% 1h  
+  CA `HWDiTDLXDZHSG5qns2zsVPZGb9jrGSomUAsh9cbzpump`
+- BALL: $39,595 1h vol, $30,797 mcap, +67% 1h  
+  CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
 - GRINCH: $39,297 1h vol, $20,691 mcap, +1236% 1h  
   CA `AB5KKjmEsLmCAJzLa2RqJgaodsoR31b7M63dVyHopump`
-- SPIRAL: $26,883 1h vol, $9,791 mcap, +18% 1h  
-  CA `HWDiTDLXDZHSG5qns2zsVPZGb9jrGSomUAsh9cbzpump`
-- Loom: $17,681 1h vol, $14,442 mcap, +540% 1h  
-  CA `D5DoRyEp3kBWJFwyKHnycCQxDg4TGwTCcs1XjBcMcd37`
