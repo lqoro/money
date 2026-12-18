@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T08:04:04Z (paper trading, never real money)
+Updated 2026-12-18T08:19:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 184 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3136 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 49 coins being followed, 3139 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T08:04:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:03Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 08:18Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:14Z ASTRA (FINAL_STRETCH, $12,335 mcap, $34,112 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `6FvL9iXAnCDaa3ZTj9ZaM6fffZKDrNGJsKgo77Bwpump`
 - 07:49Z e/opt (MIGRATED, $203,873 mcap, $3,661 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
   CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
 - 07:43Z Ah-Dai (DIP, $37,169 mcap, $4,040 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 20.7% of supply (>20%) (V17)  
@@ -94,12 +96,10 @@ Updated 2026-12-18T08:04:04Z (paper trading, never real money)
   CA `8AFKncSUjSJhYbLV3U7NrU27DhJN9urQgusYF7cjpump`
 - 06:45Z ARUNIKA (MIGRATED, $294,711 mcap, $13,559 5m vol): PASS at conviction 3, PASS. ARUNIKA flow is at 0.57x its hourly pace and its theme has no catalyst. Blocker: flow below pace. Its site is 5.6 days old. (V1, V3, V6)  
   CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
-- 06:33Z GTUBE (FINAL_STRETCH, $12,982 mcap, $2,575 5m vol): PASS at conviction 2, PASS: no story, 14 copies, and a saw-tooth chart. Blocker "dead story" with flow under the $10k bar. Farm-shaped. (V1, V3, V13)  
-  CA `Dtq69sS8jH66NotpbwaGvFQpSG1qtCMG6QpBrC4Jpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 72, ran 12, dumped 58, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 72, ran 12, dumped 57, flat 1, open 2 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -121,7 +121,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: NOAH up to 1.52x  
     CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
-- falling knife (code): blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 12, ran 2, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
@@ -144,9 +144,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
-- bundles over the line: blocked 8, ran 1, dumped 5, flat 0, open 2 (saving losses: keep it)
+- bundles over the line: blocked 8, ran 2, dumped 5, flat 0, open 1 (saving losses: keep it)
   - ran: whale up to 1.73x  
     CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
+  - ran: Ah-Dai up to 2.13x  
+    CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
 
 ## Daily review (2026-12-16, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% net on the simple plan. Estimated round-trip cost averaged 9.3%, so the pre-cost result was about -0.7%. In other words, there is no edge even before fees, and costs only make it worse. Every setup was negative: MIGRATED -9.3% (n=145), DIP -9.3% (n=22), FINAL_STRETCH -13.6% (n=31). Roughly, the overall mean has a 95% interval of about -14% to -6%, so I'm fairly confident the population as a whole loses. The subsets of 22–31 are too small to read anything into, and duplicate contract addresses mean the real sample is smaller than it looks. The routine model made zero would-buys in 24h (214 brain calls in 48h), so we can't compare its picks with anything. The 66 coins it researched and passed on did the same as the 132 that failed the checklist: 25.8% vs 26.5% ran, -10.6% vs -9.7% net. Right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -189,11 +191,11 @@ Meta from scan_movers: anime/cute and copium jokes are fading hard (ChibiNeko -5
 ## Moving most in its scans, last 30 min (1h volume)
 - e/opt: $90,104 1h vol, $205,223 mcap, -1% 1h  
   CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-- Ah-Dai: $76,924 1h vol, $38,175 mcap, -27% 1h  
-  CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
-- Decider: $38,215 1h vol, $2,981 mcap, -88% 1h  
-  CA `Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump`
-- NETWORK: $37,089 1h vol, $31,788 mcap, -52% 1h  
-  CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
+- Niko: $42,225 1h vol, $3,134 mcap, -26% 1h  
+  CA `EqRYhmre7h56vDL7dqFmKfTGGGEtMBsR8oL133topump`
+- PALLAS: $36,169 1h vol, $14,483 mcap, -33% 1h  
+  CA `H2iWBVC6Dvw2rovQ4fs7avc19xRDVfefL5K2Z7JDTVmn`
+- ASTRA: $34,112 1h vol, $12,335 mcap, +46% 1h  
+  CA `6FvL9iXAnCDaa3ZTj9ZaM6fffZKDrNGJsKgo77Bwpump`
 - WARBAND: $30,996 1h vol, $8,428 mcap, +328% 1h  
   CA `2ahnYZGy6rJB2LAKYzhJMXzBRy2kepjTnkUbVXkkpump`
