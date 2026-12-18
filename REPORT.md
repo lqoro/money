@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T02:46:35Z (paper trading, never real money)
+Updated 2026-12-18T03:01:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 195 routine calls and 0 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 3080 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 194 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3085 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-18T02:46:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:46Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 03:00Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 02:39Z BTC (MIGRATED, $103,874 mcap, $5,991 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -106,31 +106,31 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 30, ran 3, dumped 25, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 3, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- near the high / chasing: blocked 20, ran 4, dumped 14, flat 2, open 0 (saving losses: keep it)
-  - ran: Matrioshka up to 3.07x  
-    CA `9HPjA1uhgKdtGet6DRQaKX7LRNGRKpTEH7M9bcNEpump`
+- near the high / chasing: blocked 19, ran 3, dumped 14, flat 2, open 0 (saving losses: keep it)
   - ran: MOTION up to 1.88x  
     CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+  - ran: NOAH up to 1.52x  
+    CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
 - brain paced: blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- falling knife (code): blocked 14, ran 2, dumped 11, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- other: blocked 13, ran 4, dumped 7, flat 1, open 1 (mixed)
+- other: blocked 13, ran 5, dumped 7, flat 1, open 0 (mixed)
   - ran: ORDERS up to 2.03x  
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
@@ -195,9 +195,9 @@ Meta is churn, not one story. The movers are mostly 0.1 to 2 hour old pump.fun l
   CA `4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump`
 - ABTC: $226,888 1h vol, $138,810 mcap, +119% 1h  
   CA `9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump`
+- e/opt: $220,062 1h vol, $1,211 mcap, -98% 1h  
+  CA `6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump`
 - BTC: $212,971 1h vol, $93,956 mcap, +108% 1h  
   CA `2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump`
-- BTCAT: $104,916 1h vol, $1,100 mcap, -99% 1h  
-  CA `GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump`
-- Ollie: $67,795 1h vol, $64,971 mcap, -27% 1h  
-  CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
+- Permanent: $70,062 1h vol, $15,162 mcap, -33% 1h  
+  CA `BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump`
