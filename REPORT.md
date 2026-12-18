@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T14:52:31Z (paper trading, never real money)
+Updated 2026-12-18T15:07:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
-- Watch log: 30 coins being followed, 3190 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
+- Watch log: 32 coins being followed, 3191 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-18T14:52:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:52Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 15:07Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:02Z SLUSH (MIGRATED, $784,631 mcap, $1,045 5m vol): REJECT, 5m volume $1,045 is dead (<$2,000) (V1)  
+  CA `HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump`
+- 14:54Z PEERSWAP (MIGRATED, $56,253 mcap, $2,037 5m vol): PASS at conviction 2, PASS: the story is dead. The site says the upstream PeerSwap project is being retired, the token has $2k of 5m flow, and five bigger same-ticker coins split the crowd. Blocker: "dead story" (V1, V3, V6).  
+  CA `2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH`
+- 14:53Z EARTH (DIP, $292,800 mcap, $3,877 5m vol): REJECT, Top 10 hold 34.9% ex-pool (>25%) (V13)  
+  CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
 - 14:44Z LIPREADER (MIGRATED, $60,883 mcap, $23,693 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 96.0% of supply (>20%) (V17)  
   CA `Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump`
 - 14:38Z gitworth (MIGRATED, $120,985 mcap, $17,806 5m vol): PASS at conviction 2, PASS: gitworth is 58 minutes old, still bleeding off a $152k spike, up 28% on the 5m with sells beating buys at 0.73x pace. Too new and chasing, with no printed higher low (V1, V6).  
@@ -90,12 +96,6 @@ Updated 2026-12-18T14:52:31Z (paper trading, never real money)
   CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
 - 14:09Z PEERSWAP (MIGRATED, $55,040 mcap, $3,955 5m vol): PASS at conviction 3, PASS — the project's own site says the token isn't part of the software and the upstream is being retired. No live narrative, no catalyst, entry 78% above its printed higher low, and 5m flow is under $10k. Farm-shaped chart. (V1, V3, V6, V13)  
   CA `2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH`
-- 14:07Z EARTH (DIP, $378,258 mcap, $6,373 5m vol): REJECT, Top 10 hold 34.9% ex-pool (>25%) (V13)  
-  CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
-- 14:06Z SLUSH (MIGRATED, $783,122 mcap, $2,366 5m vol): PASS at conviction 3, PASS. Old MIGRATED coin, down 27% and still falling, with 5m flow below pace and no printed higher low. Blocker: "flow below pace" and "no higher low" (V1, V6).  
-  CA `HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump`
-- 13:55Z gitworth (MIGRATED, $57,995 mcap, $48,479 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is up 50% and printing 7x hourly pace, and there's no printed higher low under a price 3.5x above the hour's low. Name-only GitHub tool with no repo (V1, V13).  
-  CA `DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -116,7 +116,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- near the high / chasing: blocked 17, ran 3, dumped 12, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 17, ran 3, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: NOAH up to 1.52x  
@@ -126,13 +126,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 13, ran 1, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- thin 5m volume: blocked 10, ran 0, dumped 8, flat 0, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 0, dumped 7, flat 0, open 3 (saving losses: keep it)
 - flow below pace: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
-- too new / sniping: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - other: blocked 9, ran 4, dumped 5, flat 0, open 0 (mixed)
@@ -182,16 +182,16 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, going by the raw scan_movers rows and not the crawler's summary: fresh pump.fun/pumpswap launches under about an hour old with plain, self-explaining names are getting real buy flow (gitworth $36.5k 5m at 60% buys on a $62k cap, RELAY $11.9k 5m at 52% on $20k, BALL $20.7k 5m at 71% on $102k, HALO $6.6k 5m at 57% on $42k). Sub-hour pumps are already fading (Ponta -88% in 1h on $16 of 5m volume, God Candle at $296 5m), and the legacy coins (DSP, ZOGE, BCAT, XARA, COPE, ROBMAS, MARO) are dead money with near-zero 5m volume. The crawler's animal, Trump-dinner and tokenized-stock stories don't show up in the flow, so I'm not building on them. Research, not buy: gitworth first for the most real flow (about 12 minutes old, so bundle and holder checks come first), then BALL only if its 5m flow holds on a dip since it's already up 455% in an hour and an acronym is a weak meme; HALO sits under the $10k 5m bar, so it's a watch until volume catches up. The crawler's summary is wrong: EARTH isn't in the scan at all, and BALL and HALO show different caps and volumes than it claims, so I'm ignoring those figures. Holder, dev and bundle checks still have to run on each coin before any entry.
+Meta, going by the scan_movers rows and not the news: fresh pump.fun/PumpSwap launches under about 90 minutes old with plain or self-explaining names are getting real flow. Lip Reader ($65k cap, $26.5k 5m, 64% buys) and Return To Memes ($59k cap, $45k 5m, 49% buys) are the self-referential "memes and code" cluster, gitworth ($149k cap, $21.7k 5m, only 46% buys) is in the same group but sell-heavy, and Cheegyu (+502% in 1h on a $12k cap, $18k 5m, 56% buys) is the Asian-name cluster, which KUMAMON (-70% in 1h) and SoonChae (only $742 5m) show is already cooling. Fading: the sub-hour pumps, the 17-hour EARTH and 289-hour SLUSH on thin 5m flow, and Pepe's Christmas at $1.5k 5m on a $28k cap, so the holiday meta looks late. Setups to research now: Lip Reader first (best buy ratio with real volume, already on PumpSwap so the MIGRATED rules apply), RTM only if buyers hold above 50% on a dip, and gitworth as a watch until sells stop dominating; Cheegyu is still on the bonding curve under $12k, so it's a watch, not a setup. Holder, dev and bundle checks run on every one before any entry. The crawler's figures for BALL, HALO and RELAY don't match the scan rows (BALL isn't in the scan at all), so I'm ignoring them.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - gitworth: $295,297 1h vol, $149,012 mcap, +580% 1h  
   CA `DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump`
 - LIPREADER: $113,766 1h vol, $64,681 mcap, +184% 1h  
   CA `Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump`
-- RTM: $106,029 1h vol, $58,915 mcap, +170% 1h  
-  CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
+- BALL: $82,306 1h vol, $38,519 mcap, -64% 1h  
+  CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
+- EARTH: $62,778 1h vol, $293,659 mcap, -12% 1h  
+  CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
 - HALO: $44,983 1h vol, $21,812 mcap, -45% 1h  
   CA `BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1`
-- KUMAMON: $32,807 1h vol, $10,006 mcap, -18% 1h  
-  CA `69zXAQ7YWRkU4mqDDpAMx3mmJ979q5TsoajrosUbAf2f`
