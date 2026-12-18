@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T13:36:55Z (paper trading, never real money)
+Updated 2026-12-18T13:52:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 183 routine calls and 0 plan-limit hits in 48h
-- Watch log: 23 coins being followed, 3185 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 182 routine calls and 0 plan-limit hits in 48h
+- Watch log: 23 coins being followed, 3187 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-18T13:36:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:36Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 13:51Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:40Z Ah-Dai (DIP, $56,559 mcap, $3,048 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
+  CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
+- 13:37Z RELAY (FINAL_STRETCH, $19,177 mcap, $11,916 5m vol): REJECT, Dev holds 1.3% (>1%) (V13, V17)  
+  CA `A44LesBhEetzeGovSxV7rYCSg2Q9qdNgrqv8N6UGpump`
 - 13:36Z BALL (MIGRATED, $102,413 mcap, $20,689 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
 - 13:31Z HALO (MIGRATED, $42,289 mcap, $6,436 5m vol): PASS at conviction 2, PASS: HALO spiked to $170k, dumped 75%, and has no printed higher low, no live theme, and a 0.4-day-old LARP site. Blocker: "no higher low" plus "dead story." (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-18T13:36:55Z (paper trading, never real money)
   CA `4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump`
 - 12:45Z HALO (MIGRATED, $64,318 mcap, $19,220 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
   CA `BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1`
-- 12:36Z EARTH (MIGRATED, $542,158 mcap, $30,221 5m vol): REJECT, Top 10 hold 34.8% ex-pool (>25%) (V13)  
-  CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
-- 12:23Z GRINCH (FINAL_STRETCH, $20,691 mcap, $39,297 5m vol): PASS at conviction 3, PASS: chasing a spike, 5 minutes old, 1236% in 5m at 12x the theme's pace, no printed higher low, zero narrative buzz. Blocker: "chasing spike". (V1, V6)  
-  CA `AB5KKjmEsLmCAJzLa2RqJgaodsoR31b7M63dVyHopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,11 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 25, ran 2, dumped 20, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 24, ran 3, dumped 19, flat 0, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
+  - ran: BALL up to 1.59x  
+    CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
 - brain paced: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
@@ -142,11 +144,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - too new / sniping: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- bundles over the line: blocked 8, ran 2, dumped 5, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: whale up to 1.73x  
     CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
-  - ran: Ah-Dai up to 2.13x  
-    CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
 
 ## Daily review (2026-12-18, claude-opus-5-5)
 No cut of the data has a positive edge after costs. Across all 158 settled coins the simple plan averaged -13.4% net. That is about -4.1% before the 9.3% round-trip cost, so the plan loses money even with zero fees. The 1.5x/-20% plan at 9.3% cost needs about 42% of coins to hit 1.5x just to break even, and only 21.5% did (95% CI roughly 15–28%). Even MIGRATED, the best setup at n=114, ran 24.6% and netted -11.7%, so the 'no edge' result is solid; any positive-looking subset would not be at these sample sizes. The question of whether the routine model's would-buys beat its passes has no answer: it logged zero would-buys. The 18 coins it looked at and declined did worse than the checklist rejects (11.1% ran, -21.7% net vs 22.9%, -12.3%). That points toward its passes being right, but n=18 can't separate that from noise, and the stop model flatters the rejects (see data issues).
@@ -193,7 +193,7 @@ The movers are not quiet. EARTH ($536k cap, $26.8k 5m, 61% buys), HALO ($64k, $1
   CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
 - HALO: $135,759 1h vol, $41,962 mcap, +52% 1h  
   CA `BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1`
-- Ponta: $90,854 1h vol, $4,266 mcap, -77% 1h  
+- Ponta: $92,454 1h vol, $2,229 mcap, -88% 1h  
   CA `CzjfqbWQ8bv3ZdhehavuLPPdkmS9SGKFdSSuesgX1Tea`
-- PEERSWAP: $22,654 1h vol, $34,446 mcap, -19% 1h  
-  CA `2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH`
+- RELAY: $41,772 1h vol, $20,217 mcap, +1146% 1h  
+  CA `A44LesBhEetzeGovSxV7rYCSg2Q9qdNgrqv8N6UGpump`
