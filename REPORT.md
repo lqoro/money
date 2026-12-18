@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T17:38:49Z (paper trading, never real money)
+Updated 2026-12-18T17:54:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 190 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3195 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3197 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-18T17:38:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:38Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 17:53Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:47Z 2SAKURAS (MIGRATED, $71,777 mcap, $60,980 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
+  CA `CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump`
+- 17:45Z CHEPE (DIP, $57,936 mcap, $5,123 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
+  CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
+- 17:45Z WALTER (MIGRATED, $42,398 mcap, $55,768 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 62.7% of supply (>20%) (V17)  
+  CA `G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump`
+- 17:43Z LUIGI (MIGRATED, $68,242 mcap, $10,809 5m vol): PASS at conviction 3, PASS: LUIGI's 5m flow is 0.73x its hourly pace and buy share is only 0.54, with no confirmed higher low in a 22-copy name field. Blocker: flow below pace. Probe not allowed on MIGRATED (V1, V6, V13).  
+  CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
+- 17:40Z 豆豆 (MIGRATED, $30,819 mcap, $5,211 5m vol): PASS at conviction 2, PASS: chasing spike, too new, 5m under $10k, 17-copy vamp field, no higher low. Blockers: chasing spike, too new, flow below pace, no higher low. A 0.9h-old copy with a 58% five-minute candle and a choppy 15m tape is a farm setup, not a bottom buy (V1, V6, V13).  
+  CA `kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump`
 - 17:27Z OFF (MIGRATED, $38,465 mcap, $5,302 5m vol): REJECT, Top 10 hold 38.5% ex-pool (>25%) (V13)  
   CA `HrrPMWPWkKDAu36fAo29K34SRRAoecXYm63oXGH5U4cG`
 - 17:00Z CHEPE (MIGRATED, $69,907 mcap, $8,863 5m vol): PASS at conviction 3, PASS: flow below pace, a vamp field, and no catalyst for a bottom buy. CHEPE is a joke-name copy coin at $70k with $8.9k of 5m volume, 0.38x its hourly pace. (V1, V3, V6)  
@@ -86,16 +96,6 @@ Updated 2026-12-18T17:38:49Z (paper trading, never real money)
   CA `J7GaFabEEZ5y6Dn4V629fvrnzcMuAdqCsHnb8XuCpump`
 - 16:43Z 豆豆 (FINAL_STRETCH, $17,571 mcap, $2,250 5m vol): PASS at conviction 2, PASS: 豆豆 is at the high after a +826% hour, on 0.5x its hourly flow, in a 16-copy vamp field. Blockers: chasing spike, flow below pace, too new. (V1, V6)  
   CA `kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump`
-- 16:37Z BingBing (FINAL_STRETCH, $13,990 mcap, $69,871 5m vol): PASS at conviction 2, PASS. Four-minute-old pump.fun copy of "bingbing" (20 copies), up 161% on a 12x-pace spike with no printed higher low and no story on the radar. Chasing spike, too new (V1, V6, V13).  
-  CA `7p5MK13EaMV9y9n6GXEgykZzUzU38pCK6GpobtEnpump`
-- 16:21Z Donut (DIP, $49,813 mcap, $2,039 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump`
-- 16:15Z CHEPE (MIGRATED, $75,402 mcap, $36,252 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is +80% at 5.6x the hourly pace, the prior high is only 1.13x away, and there's no printed higher low. Copy-field farm risk too (V1, V3, V13).  
-  CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
-- 16:05Z Pnut  (MIGRATED, $6,337,785 mcap, $3,021 5m vol): REJECT, Top 10 hold 63.7% ex-pool (>25%) (V13)  
-  CA `2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump`
-- 16:05Z CLADE (FINAL_STRETCH, $13,773 mcap, $8,029 5m vol): PASS at conviction 4, PASS: bottom-buy rule failed, theme pace 0.31x with no catalyst, and the AI-agent story is a 0.9-day-old site with no GitHub. A 1.3x-to-peak pump is not a bottom. (V1, V6, V13)  
-  CA `J516DKnbdZPFVWeaV29Sn1FN258kvZfZbv2zZPoMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,39 +106,40 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 24, ran 2, dumped 19, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 25, ran 3, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
+  - ran: 2SAKURAS up to 2.38x  
+    CA `CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump`
 - brain paced: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- too new / sniping: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
-  - ran: LLM up to 2.18x  
-    CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-  - ran: 豆豆 up to 1.64x  
-    CA `kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump`
-  - ran: LUIGI up to 1.54x  
-    CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
-- near the high / chasing: blocked 13, ran 3, dumped 9, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 1, dumped 11, flat 0, open 1 (saving losses: keep it)
+  - ran: HandsOn up to 1.89x  
+    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
+- near the high / chasing: blocked 12, ran 3, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: NOAH up to 1.52x  
     CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- falling knife (code): blocked 12, ran 1, dumped 11, flat 0, open 0 (saving losses: keep it)
-  - ran: HandsOn up to 1.89x  
-    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
 - flow below pace: blocked 11, ran 2, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
+- too new / sniping: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
+  - ran: LLM up to 2.18x  
+    CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - thin 5m volume: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 9, ran 1, dumped 6, flat 1, open 1 (saving losses: keep it)
+  - ran: whale up to 1.73x  
+    CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
 - other: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: ZOO up to 2.13x  
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
@@ -146,9 +147,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
   - ran: COLOSSE up to 2.09x  
     CA `8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump`
-- bundles over the line: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
-  - ran: whale up to 1.73x  
-    CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
 
 ## Daily review (2026-12-18, claude-opus-5-5)
 No cut of the data has a positive edge after costs. Across all 158 settled coins the simple plan averaged -13.4% net. That is about -4.1% before the 9.3% round-trip cost, so the plan loses money even with zero fees. The 1.5x/-20% plan at 9.3% cost needs about 42% of coins to hit 1.5x just to break even, and only 21.5% did (95% CI roughly 15–28%). Even MIGRATED, the best setup at n=114, ran 24.6% and netted -11.7%, so the 'no edge' result is solid; any positive-looking subset would not be at these sample sizes. The question of whether the routine model's would-buys beat its passes has no answer: it logged zero would-buys. The 18 coins it looked at and declined did worse than the checklist rejects (11.1% ran, -21.7% net vs 22.9%, -12.3%). That points toward its passes being right, but n=18 can't separate that from noise, and the stop model flatters the rejects (see data issues).
@@ -189,13 +187,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 Meta from scan_movers: fresh pump.fun/PumpSwap launches under about 2 hours old with joke, body-humor or self-explaining names (ASS, 豆豆, Zitto, bob, Clade), plus a real-person name (LUIGI, two tokens). Most of the fast pumps are already fading: bob (-93%), Marin (-90%), CLADE (-92%) and RTM (-91%) have 5m volume near zero against $20-70k of 1h volume, so the flow has left. The movers still running are 豆豆 (+771%, 73% buys), ZITTO (+290%, 81% buys) and kiti (+154%), but 豆豆 and ZITTO are under $2.5k of 5m volume and fail the floor. Setups to research: LUIGI at $42.3k on PumpSwap (age 0.2h, $11k 5m, 53% buys, +80% 1h) as a MIGRATED probe, with a stop where the thesis breaks and a Grok scam check first; kiti ($49.6k cap, $8.9k 5m) as a watch until 5m volume clears $10k. Pass on BingBing: all of its 1h volume landed in 5 minutes on a 6-minute-old coin, which looks like a launch spike rather than organic flow. The crawler's figures for Lip Reader, Roaring Kitty, Fibonacci, Sol and the fading list do not appear in the scan rows, so I ignored them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BingBing: $113,889 1h vol, $7,664 mcap, +43% 1h  
-  CA `7p5MK13EaMV9y9n6GXEgykZzUzU38pCK6GpobtEnpump`
-- Carl: $85,367 1h vol, $8,731 mcap, -66% 1h  
+- LUIGI: $177,234 1h vol, $68,242 mcap, +191% 1h  
+  CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
+- 2SAKURAS: $127,156 1h vol, $72,893 mcap, +70% 1h  
+  CA `CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump`
+- CHEPE: $122,017 1h vol, $57,369 mcap, -32% 1h  
+  CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
+- Carl: $87,958 1h vol, $5,823 mcap, -77% 1h  
   CA `addphXrNrgKwSBhHQvkRsJefPjVdfkXc9zTVvxapump`
-- OFF: $60,865 1h vol, $32,730 mcap, +169% 1h  
-  CA `HrrPMWPWkKDAu36fAo29K34SRRAoecXYm63oXGH5U4cG`
-- MULTIPOOL: $58,412 1h vol, $11,788 mcap, -83% 1h  
-  CA `HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3`
-- 豆豆: $53,524 1h vol, $29,816 mcap, +29% 1h  
-  CA `kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump`
+- WALTER: $71,158 1h vol, $42,082 mcap, +78% 1h  
+  CA `G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump`
