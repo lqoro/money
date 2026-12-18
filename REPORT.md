@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T00:00:26Z (paper trading, never real money)
+Updated 2026-12-18T00:15:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3350 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 203 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 3061 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-18T00:00:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:59Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 00:15Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:03Z givooor (no setup, $11,278 mcap, $16,772 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
+- 00:02Z NULL403 (FINAL_STRETCH, $12,488 mcap, $3,437 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
+  CA `4rS8TV8wNz6enktAkgXRXRrwgFCr4MHYxNcUdTwapump`
 - 23:39Z katakana (MIGRATED, $98,373 mcap, $20,085 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump`
 - 23:37Z Groksia (DIP, $69,958 mcap, $13,634 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -92,21 +96,17 @@ Updated 2026-12-18T00:00:26Z (paper trading, never real money)
   CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
 - 22:37Z MDX (MIGRATED, $273,686 mcap, $14,696 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch`
-- 22:28Z BELIEF (FINAL_STRETCH, $14,037 mcap, $6,245 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump`
-- 22:27Z STAR (FINAL_STRETCH, $12,003 mcap, $26,919 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 51, ran 10, dumped 37, flat 0, open 4 (saving losses: keep it)
+- RugCheck danger: blocked 51, ran 11, dumped 37, flat 0, open 3 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 30, ran 3, dumped 26, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 3, dumped 26, flat 0, open 2 (saving losses: keep it)
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
   - ran: HOLDMAS up to 1.76x  
@@ -138,18 +138,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 12, ran 1, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- falling knife (code): blocked 12, ran 2, dumped 10, flat 0, open 0 (saving losses: keep it)
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-  - ran: HandsOn up to 1.89x  
-    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- other: blocked 11, ran 3, dumped 7, flat 1, open 0 (saving losses: keep it)
+- other: blocked 12, ran 4, dumped 7, flat 1, open 0 (mixed)
   - ran: ORDERS up to 2.03x  
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
   - ran: ZOO up to 2.13x  
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
+- falling knife (code): blocked 12, ran 2, dumped 10, flat 0, open 0 (saving losses: keep it)
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
+  - ran: HandsOn up to 1.89x  
+    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
 - bundles over the line: blocked 8, ran 3, dumped 4, flat 0, open 1 (mixed)
   - ran: ∅ up to 1.53x  
     CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The rising side of the movers is fresh pump.fun and PumpSwap remixes under about an hour old. EARTH ("Earth modded," $76k cap, $12k 5m, 51% buys, 0.9h, PumpSwap) meets the migrated filter (age under 12h, cap over $30k, 5m volume over $10k), so it's the setup to research now, with a vamp check against the original. Air Katakana (katakana, $65k cap, $7k 5m, 57% buys) has the same shape but is under the $10k volume bar, so watch it and don't chase. The fading side is event and seasonal naming: Super Bowl LXI is down 43% on $6 of 5m volume, GPT Astra (ASSTRA) is down 98% on $24, and BITCAT still carries a $198k cap on $924 of 5m, so the old animal coins are holding on market cap, not flow. POPDOG, PERPETCHY and SI-02 from the crawler summary don't appear in the mover data, so I'm not using them as setups until they show up on the scan. Trump, dinner and gala headlines aren't in the trench, so I'm not treating them as the meta.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- katakana: $310,730 1h vol, $100,745 mcap, +101% 1h  
-  CA `6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump`
-- Worgl: $103,926 1h vol, $47,927 mcap, +112% 1h  
-  CA `CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump`
-- Groksia: $80,289 1h vol, $71,872 mcap, +41% 1h  
-  CA `3NXic2JXgRsz8Bk6zHPzsG8aDknVhuzJDtgTZpGipump`
-- EARTH: $51,798 1h vol, $28,790 mcap, -33% 1h  
+- EARTH: $35,268 1h vol, $18,053 mcap, -53% 1h  
   CA `9jbz87yNFp2DvMY6kkRyALDtcVjA46RnfiLk3XKbpump`
 - MDX: $30,748 1h vol, $235,165 mcap, -1% 1h  
   CA `AqiLGoAsmrXbaL5dS6NQWWyCua1c8nAYP4N1hj4p3Kch`
+- ODALL: $21,978 1h vol, $598,078 mcap, -11% 1h  
+  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
+- givooor: $17,258 1h vol, $12,015 mcap, +531% 1h  
+  CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
+- BITCAT: $11,797 1h vol, $218,291 mcap, +8% 1h  
+  CA `44oR3fN9iKuuYVoDoTSsPm9wWDFGZ1BfmsnT7bAhpump`
