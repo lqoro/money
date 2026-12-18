@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T07:49:02Z (paper trading, never real money)
+Updated 2026-12-18T08:04:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 186 routine calls and 0 plan-limit hits in 48h
-- Watch log: 55 coins being followed, 3131 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 184 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3136 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T07:49:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:48Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 08:03Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:49Z e/opt (MIGRATED, $203,873 mcap, $3,661 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
+  CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
 - 07:43Z Ah-Dai (DIP, $37,169 mcap, $4,040 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 20.7% of supply (>20%) (V17)  
   CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
 - 07:33Z LOVEBENCH (FINAL_STRETCH, $18,486 mcap, $4,883 5m vol): PASS at conviction 3, PASS: split crowd. LOVEBENCH leads a 16-copy same-ticker field with a 6% bundle cluster, a sawtooth chart and a 4-hour-old AI-dating LARP story (V1, V3, V13).  
@@ -94,8 +96,6 @@ Updated 2026-12-18T07:49:02Z (paper trading, never real money)
   CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
 - 06:33Z GTUBE (FINAL_STRETCH, $12,982 mcap, $2,575 5m vol): PASS at conviction 2, PASS: no story, 14 copies, and a saw-tooth chart. Blocker "dead story" with flow under the $10k bar. Farm-shaped. (V1, V3, V13)  
   CA `Dtq69sS8jH66NotpbwaGvFQpSG1qtCMG6QpBrC4Jpump`
-- 06:31Z Decider (MIGRATED, $36,384 mcap, $22,991 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,9 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 26, ran 3, dumped 22, flat 1, open 0 (saving losses: keep it)
-  - ran: UP up to 1.54x  
-    CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
+- top 10 over 25%: blocked 25, ran 2, dumped 22, flat 1, open 0 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -189,13 +187,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Meta from scan_movers: anime/cute and copium jokes are fading hard (ChibiNeko -50%, ANIME -78%, Girlxiom -67%), and Christmas Elves is -55% with zero 5m volume, so the holiday play is done for now. The live flow is tech-celebrity/AI jokes (Niko, "Jensen Huang's Dog," +177% 1h on $4.6k 5m, 40% buys; ProximaAI +57% but only 22% buys), dog/animal tokens, and fresh pumps with buyers (WARBAND +355% at 0.2h old, 59% buys; LOVEBENCH +54% with 69% buys on $4.9k 5m). The crawler's AI "intellect" story is fading on the tape: The Decider is -92% in an hour with 30% buys and $601 5m, so I'm dropping it. LOVEBENCH is the only coin that fits our rules (pump.fun, 4.1h old, $18.5k cap, strongest buy ratio), but its 5m volume is under the ~$10k bar, so it's research-only; I'd probe at conviction 5 only if 5m volume climbs toward $10k with buys holding above half, stop under the first pullback low. Niko and WARBAND are sub-hour new pairs, which we don't snipe. The crawler's Network and Decider figures don't match scan_movers, so I used scan_movers; holder, dev and bundle checks still run before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- e/opt: $90,104 1h vol, $205,223 mcap, -1% 1h  
+  CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
 - Ah-Dai: $76,924 1h vol, $38,175 mcap, -27% 1h  
   CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
-- Decider: $71,172 1h vol, $3,189 mcap, -92% 1h  
+- Decider: $38,215 1h vol, $2,981 mcap, -88% 1h  
   CA `Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump`
-- NETWORK: $59,861 1h vol, $30,613 mcap, -2% 1h  
+- NETWORK: $37,089 1h vol, $31,788 mcap, -52% 1h  
   CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
-- Niko: $32,269 1h vol, $11,686 mcap, +177% 1h  
-  CA `EqRYhmre7h56vDL7dqFmKfTGGGEtMBsR8oL133topump`
-- GTUBE: $26,793 1h vol, $7,837 mcap, -54% 1h  
-  CA `Dtq69sS8jH66NotpbwaGvFQpSG1qtCMG6QpBrC4Jpump`
+- WARBAND: $30,996 1h vol, $8,428 mcap, +328% 1h  
+  CA `2ahnYZGy6rJB2LAKYzhJMXzBRy2kepjTnkUbVXkkpump`
