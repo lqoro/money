@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T10:50:37Z (paper trading, never real money)
+Updated 2026-12-18T11:05:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 179 routine calls and 0 plan-limit hits in 48h
-- Watch log: 30 coins being followed, 3164 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 27 coins being followed, 3167 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-18T10:50:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:50Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 11:04Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:04Z ragebait (MIGRATED, $31,103 mcap, $4,819 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
@@ -116,7 +116,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- near the high / chasing: blocked 17, ran 2, dumped 14, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: NOAH up to 1.52x  
@@ -186,16 +186,16 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Quiet board, and I'm calling it quiet because the movers are: SAN ($8.2k 5m, -36% in an hour) is the only one near the $10k 5m bar, and the rest sit under $5k with several near zero. Two themes recur: fresh pump.fun/PumpSwap micro-launches under about $30k with plain utility or meme-word names (CollegeCoin, ragebait, PeerSwap, Pulse LP, GopherTube, Gnomon), and animal or cute tickers (SAN, Mine Cat), with the animal one fading. Rising: CollegeCoin (+98% in 1h, 64% buys, $5.2k 5m, 0.1h old) and ragebait (+26%, 55% buys), but both are under the bar and too new to read, so no setup today (V1, V6, V13). Fading: qChat (-90%, zero 5m buys), WHO (-68%), PeerSwap (-65%), ECOIN (-53%, 25% buys). The crawler's ECOIN ($38k cap, $13.9k 5m, 79% buys) and qChat ($7k 5m, 80% buys) numbers don't match scan_movers (ECOIN $5k cap and $18 5m; qChat $0 5m), so I'm not using them. The Trump-dinner and tokenized-stock stories don't show up in the movers, so they stay unconfirmed.
+The board is quiet, and the movers say so: nothing clears the $10k 5-minute bar, the best is ragebait at about $2.3k, and most coins sit under $1k. Two themes run across several coins: fresh pump.fun micro-launches under about $30k with plain utility or meme-word names (CollegeCoin, PeerSwap, Pulse LP, Gnomon, Myriad, Lean Files), and cute animal tickers (SAN, Birb on Kat, Blubinu, Mine Cat). The animal group is fading, with SAN -82% and Blubinu -94% in an hour, while Lean Files (+245% in 1h, $5.5k cap, 54% buys, $1.2k 5m) and ragebait ($25k cap, 51% buys, flat hour) are the rising names. Both are under the volume bar and under two hours old, so they're research candidates, not buys (V1, V6). I'd research Lean Files and ragebait only if 5-minute volume reaches $10k with buyers holding up; the blocker today is volume, not holder data. The Trump-dinner and tokenized-stock stories don't show up in the movers, so I'm not trading them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MYRIAD: $31,746 1h vol, $1,799 mcap, -70% 1h  
-  CA `4DQDbQu9B7cUJdPwz4ETD4iWsevi431Va7hmAQWepump`
-- SAN: $30,937 1h vol, $1,926 mcap, -84% 1h  
-  CA `DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump`
-- ragebait: $22,536 1h vol, $25,115 mcap, -4% 1h  
+- ragebait: $21,233 1h vol, $23,474 mcap, -25% 1h  
   CA `4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump`
-- LFILES: $19,888 1h vol, $5,493 mcap, +245% 1h  
+- LFILES: $19,214 1h vol, $6,812 mcap, +168% 1h  
   CA `Bx3hBSL7cMs2Y7QRzpLkx25K7SH8vUct5VPZYhdcpump`
-- PEERSWAP: $7,478 1h vol, $4,794 mcap, +15% 1h  
+- MYRIAD: $8,532 1h vol, $1,801 mcap, -69% 1h  
+  CA `4DQDbQu9B7cUJdPwz4ETD4iWsevi431Va7hmAQWepump`
+- PEERSWAP: $7,289 1h vol, $4,693 mcap, +36% 1h  
   CA `2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump`
+- Blubinu: $6,922 1h vol, $1,260 mcap, -95% 1h  
+  CA `2tuwyPqe1i9yg3Uox2kb8fMbp4AhRcSwaXNLKQmepump`
