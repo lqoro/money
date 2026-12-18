@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T21:43:25Z (paper trading, never real money)
+Updated 2026-12-18T21:58:22Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 195 routine calls and 0 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 3228 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 194 routine calls and 0 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 3231 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-18T21:43:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:43Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 21:58Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:55Z CHEPE (DIP, $46,494 mcap, $3,188 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
+  CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
+- 21:55Z rawr (FINAL_STRETCH, $12,812 mcap, $7,618 5m vol): REJECT, Top 10 hold 28.9% ex-pool (>25%) (V13)  
+  CA `2928yCrr43GjEWm7L2rpr4xUo5RTGhzEkrCkXAaPpump`
+- 21:54Z BAWK (MIGRATED, $138,547 mcap, $7,576 5m vol): REJECT, Dev holds 3.6% (>1%) (V13, V17)  
+  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
+- 21:47Z TRD (no setup, $25,886 mcap, $10,024 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+- 21:45Z HIGHER (MIGRATED, $109,388 mcap, $4,132 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, 21 copies on the ticker, and the site doesn't show this CA. Blocker: "flow below pace" (V1, V6, V13).  
+  CA `EVYrvi8aFbeGTkbxwxd1bHUUPdXV6ENUra3VB4Hipump`
 - 21:38Z JIMMY (MIGRATED, $234,527 mcap, $2,868 5m vol): PASS at conviction 3, PASS — 4.7% off the high, 12 buys against 31 sells in the last 5m, and 17 copies of the ticker. Chasing a copy. Blockers: chasing, no higher low (V1, V6, V13).  
   CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
 - 21:28Z CLANKER (DIP, $705,693 mcap, $10,637 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.08x the hour's pace, under 0.6x)  
@@ -86,16 +96,6 @@ Updated 2026-12-18T21:43:25Z (paper trading, never real money)
   CA `J8Z4fqKPsTiVCXF1yKAnBxbq3eQVWr39BWK91XpLpump`
 - 21:14Z PQCA (MIGRATED, $287,399 mcap, $2,935 5m vol): REJECT, LP only 52% burned/locked (V2, V3, V6)  
   CA `2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump`
-- 21:13Z Gitmog (FINAL_STRETCH, $15,920 mcap, $14,044 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `7ARm5e74xCdqM64as6H4hDPTreM6MxPhaQHixRFNpump`
-- 21:10Z FINE (MIGRATED, $708,850 mcap, $2,064 5m vol): PASS at conviction 3, PASS: target too close, spike chasing, thin flow, and a crowded old meme. Blockers: "target too close", "chasing spike", "thin 5m volume". (V1, V6, V13)  
-  CA `2czA996zn3KGDrdfjvFnm7WzSv212gGSp8M5ptsRTxFH`
-- 21:09Z BAWK (MIGRATED, $140,012 mcap, $22,888 5m vol): REJECT, Dev holds 3.6% (>1%) (V13, V17)  
-  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
-- 21:08Z MONEYBALL (FINAL_STRETCH, $15,215 mcap, $16,126 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `4AAgaZoYQd8Axdv93s1dXZ9qapbX6MANo9aS5pXmoney`
-- 20:59Z HIGHER (MIGRATED, $104,159 mcap, $6,245 5m vol): PASS at conviction 2, PASS: flow at 0.29x hourly pace, no printed higher low, and a 20-copy field. The crowd is leaving, not arriving (V1, V6, V13).  
-  CA `EVYrvi8aFbeGTkbxwxd1bHUUPdXV6ENUra3VB4Hipump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,20 +106,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 26, ran 2, dumped 22, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 27, ran 2, dumped 21, flat 0, open 4 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- falling knife (code): blocked 18, ran 1, dumped 16, flat 0, open 1 (saving losses: keep it)
-  - ran: HandsOn up to 1.89x  
-    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
 - brain paced: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- flow below pace: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 1, dumped 15, flat 0, open 1 (saving losses: keep it)
+  - ran: HandsOn up to 1.89x  
+    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
+- flow below pace: blocked 14, ran 3, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -129,8 +129,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - near the high / chasing: blocked 13, ran 1, dumped 10, flat 0, open 2 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- thin 5m volume: blocked 11, ran 0, dumped 10, flat 0, open 1 (saving losses: keep it)
-- other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
+- thin 5m volume: blocked 10, ran 0, dumped 9, flat 1, open 0 (saving losses: keep it)
+- other: blocked 9, ran 4, dumped 5, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
   - ran: COLOSSE up to 2.09x  
@@ -183,11 +183,11 @@ Trencher meta read (scan_movers, 2026-12-18). Volume and buyers are concentrated
 ## Moving most in its scans, last 30 min (1h volume)
 - CLANKER: $1,534,601 1h vol, $707,900 mcap, +789% 1h  
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- iSWARM: $149,029 1h vol, $28,166 mcap, +10% 1h  
+- BAWK: $311,159 1h vol, $136,881 mcap, +2% 1h  
+  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
+- iSWARM: $157,031 1h vol, $20,249 mcap, -21% 1h  
   CA `HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM`
-- 20267: $89,275 1h vol, $43,990 mcap, -1% 1h  
-  CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
-- nima: $88,752 1h vol, $16,697 mcap, -47% 1h  
-  CA `3fgsLfzg2MnkNmoC5FmhkhgCo1wmg8iETDAU9V1Lpump`
-- PQCA: $86,269 1h vol, $286,749 mcap, +54% 1h  
-  CA `2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump`
+- HIGHER: $76,564 1h vol, $105,995 mcap, +4% 1h  
+  CA `EVYrvi8aFbeGTkbxwxd1bHUUPdXV6ENUra3VB4Hipump`
+- SILAS: $76,234 1h vol, $2,321 mcap, -90% 1h  
+  CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
