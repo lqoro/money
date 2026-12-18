@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T16:53:23Z (paper trading, never real money)
+Updated 2026-12-18T17:08:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 190 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3194 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 192 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3194 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-18T16:53:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:52Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 17:07Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:00Z CHEPE (MIGRATED, $69,907 mcap, $8,863 5m vol): PASS at conviction 3, PASS: flow below pace, a vamp field, and no catalyst for a bottom buy. CHEPE is a joke-name copy coin at $70k with $8.9k of 5m volume, 0.38x its hourly pace. (V1, V3, V6)  
+  CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
+- 16:58Z LUIGI (MIGRATED, $40,077 mcap, $10,669 5m vol): PASS at conviction 2, PASS: theme is 0.1x its hourly pace across 22 LUIGI copies, and the coin is 11 minutes old with no higher low printed. Blocked on the bottom-buy gate and "too new" (V1, V3, V6).  
+  CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
+- 16:55Z kiti (MIGRATED, $48,766 mcap, $8,874 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `J7GaFabEEZ5y6Dn4V629fvrnzcMuAdqCsHnb8XuCpump`
 - 16:43Z 豆豆 (FINAL_STRETCH, $17,571 mcap, $2,250 5m vol): PASS at conviction 2, PASS: 豆豆 is at the high after a +826% hour, on 0.5x its hourly flow, in a 16-copy vamp field. Blockers: chasing spike, flow below pace, too new. (V1, V6)  
   CA `kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump`
 - 16:37Z BingBing (FINAL_STRETCH, $13,990 mcap, $69,871 5m vol): PASS at conviction 2, PASS. Four-minute-old pump.fun copy of "bingbing" (20 copies), up 161% on a 12x-pace spike with no printed higher low and no story on the radar. Chasing spike, too new (V1, V6, V13).  
@@ -90,16 +96,10 @@ Updated 2026-12-18T16:53:23Z (paper trading, never real money)
   CA `J516DKnbdZPFVWeaV29Sn1FN258kvZfZbv2zZPoMpump`
 - 16:03Z MULTIPOOL (MIGRATED, $109,514 mcap, $13,289 5m vol): PASS at conviction 2, PASS: MULTIPOOL is up 383% in 1h, 27.7% in the last 5m, on 0.59x its hourly pace, with no printed higher low and 12 same-name copies splitting the crowd. Chasing a spike in a vamp field (V1, V3, V6).  
   CA `HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3`
-- 16:00Z RTM (MIGRATED, $54,228 mcap, $4,967 5m vol): PASS at conviction 2, PASS: flow at 0.45x its hourly pace, no printed higher low, and the site advertises a launch flood with no catalyst. Farm-shaped. (V1, V3, V6, V13)  
-  CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
-- 15:50Z FIBONACCI (no setup, $9,445 mcap, $12,987 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `ERD6XFdeFTPK7Fz6fs86y181ogzYAWorKqt89RWMpump`
-- 15:48Z ZOGE (MIGRATED, $1,145,332 mcap, $1,866 5m vol): REJECT, 5m volume $1,866 is dead (<$2,000) (V1)  
-  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 72, ran 14, dumped 57, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 73, ran 14, dumped 58, flat 1, open 0 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -116,25 +116,29 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- near the high / chasing: blocked 14, ran 3, dumped 10, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
+  - ran: LLM up to 2.18x  
+    CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
+  - ran: 豆豆 up to 1.64x  
+    CA `kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump`
+  - ran: LUIGI up to 1.54x  
+    CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
+- near the high / chasing: blocked 13, ran 3, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: NOAH up to 1.52x  
     CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- too new / sniping: blocked 13, ran 1, dumped 11, flat 0, open 1 (saving losses: keep it)
-  - ran: LLM up to 2.18x  
-    CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - falling knife (code): blocked 12, ran 1, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- thin 5m volume: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
-- flow below pace: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 11, ran 2, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
+- thin 5m volume: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
 - other: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: ZOO up to 2.13x  
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
@@ -182,16 +186,16 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, going by the scan_movers rows: fresh PumpSwap and pump.fun launches under about 2 hours old with plain or self-explaining names, joke and body-humor names (ASS: $14.8k cap, +64% 1h, 65% buys), and a real-person name (Roaring Kitty: $44.7k cap, 5.9h old, 72% buys). Rising: Lip Reader ($102.6k cap, $58k 5m, 65% buys, +380% 1h, already on PumpSwap) is the cleanest flow in the scan, and sub-hour pumps like Fibonacci (+543%) and CellWork (+424%) are still running on thin flow. Fading: Sol (-71% 1h), Cheegyu (-56%), Edgenet (-45%), Freedom Index (-46%) and kiti (-37%), so the fastest pumps are cooling. The crawler's figures for Lip Reader ($65k cap), Return To Memes, gitworth and Cheegyu's +502% don't match the scan rows, so I'm ignoring them. The Pepe/Christmas holiday idea isn't in the movers and I can't verify it. Setups to research: Lip Reader only as a DIP (MIGRATED/DIP rules, peak above $70k) if 5m volume holds and buyers step back in on a pullback from the spike, at probe size with a stop where the thesis breaks. Roaring Kitty is a watch because its 5m volume is $2.7k, under the $10k floor. Fibonacci is still a bonding-curve new pair at $13.6k, so it's a watch, not a setup (V1, V6).
+Meta from scan_movers: fresh pump.fun/PumpSwap launches under about 2 hours old with joke, body-humor or self-explaining names (ASS, 豆豆, Zitto, bob, Clade), plus a real-person name (LUIGI, two tokens). Most of the fast pumps are already fading: bob (-93%), Marin (-90%), CLADE (-92%) and RTM (-91%) have 5m volume near zero against $20-70k of 1h volume, so the flow has left. The movers still running are 豆豆 (+771%, 73% buys), ZITTO (+290%, 81% buys) and kiti (+154%), but 豆豆 and ZITTO are under $2.5k of 5m volume and fail the floor. Setups to research: LUIGI at $42.3k on PumpSwap (age 0.2h, $11k 5m, 53% buys, +80% 1h) as a MIGRATED probe, with a stop where the thesis breaks and a Grok scam check first; kiti ($49.6k cap, $8.9k 5m) as a watch until 5m volume clears $10k. Pass on BingBing: all of its 1h volume landed in 5 minutes on a 6-minute-old coin, which looks like a launch spike rather than organic flow. The crawler's figures for Lip Reader, Roaring Kitty, Fibonacci, Sol and the fading list do not appear in the scan rows, so I ignored them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- LIPREADER: $172,197 1h vol, $1,444 mcap, -98% 1h  
-  CA `Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump`
-- MULTIPOOL: $160,165 1h vol, $58,567 mcap, -29% 1h  
+- CHEPE: $279,856 1h vol, $70,955 mcap, +208% 1h  
+  CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
+- MULTIPOOL: $146,941 1h vol, $26,824 mcap, -68% 1h  
   CA `HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3`
-- RTM: $76,068 1h vol, $5,701 mcap, -89% 1h  
+- RTM: $56,420 1h vol, $3,132 mcap, -94% 1h  
   CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
-- BingBing: $71,624 1h vol, $12,138 mcap, +127% 1h  
-  CA `7p5MK13EaMV9y9n6GXEgykZzUzU38pCK6GpobtEnpump`
-- DogFi: $57,432 1h vol, $3,591 mcap, -18% 1h  
-  CA `9R5bu8VxZPkNLxheKpWMdkGifeBMV4gZPFkb9Rmepump`
+- 豆豆: $54,212 1h vol, $16,528 mcap, +771% 1h  
+  CA `kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump`
+- bob: $43,335 1h vol, $1,514 mcap, -94% 1h  
+  CA `3Mqu7Dkxcw8ThVKwkPXER4JP9B291ct71FRicCvjpump`
