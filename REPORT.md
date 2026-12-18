@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T22:13:27Z (paper trading, never real money)
+Updated 2026-12-18T22:28:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 195 routine calls and 0 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 3235 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 194 routine calls and 0 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 3237 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-18T22:13:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:12Z: 8 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 22:27Z: 10 coins, 7 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 22:27Z AGNTS (FINAL_STRETCH, $16,834 mcap, $5,050 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
+  CA `CjwG7yK7t4imQS37eCYAUkWgjYmRjbZmkkHxWRbAGNTS`
+- 22:23Z JIMMY (MIGRATED, $287,542 mcap, $5,617 5m vol): PASS at conviction 3, PASS: split crowd. JIMMY is one of 17 same-ticker copies with an 8.3% bundle cluster, its site doesn't show this CA, and there's no catalyst. Blockers: split crowd, no catalyst, no reclaim of the bounce high (V1, V3, V13).  
+  CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
+- 22:13Z CLANKER (MIGRATED, $293,132 mcap, $30,098 5m vol): REJECT, LP only 75% burned/locked (V2, V3, V6)  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 22:10Z ATTENTION (DIP, $81,524 mcap, $70,760 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
   CA `AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump`
 - 21:55Z CHEPE (DIP, $46,494 mcap, $3,188 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-18T22:13:27Z (paper trading, never real money)
   CA `EVYrvi8aFbeGTkbxwxd1bHUUPdXV6ENUra3VB4Hipump`
 - 21:38Z JIMMY (MIGRATED, $234,527 mcap, $2,868 5m vol): PASS at conviction 3, PASS — 4.7% off the high, 12 buys against 31 sells in the last 5m, and 17 copies of the ticker. Chasing a copy. Blockers: chasing, no higher low (V1, V6, V13).  
   CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
-- 21:28Z CLANKER (DIP, $705,693 mcap, $10,637 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.08x the hour's pace, under 0.6x)  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- 21:22Z 20267 (DIP, $42,973 mcap, $2,012 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.27x the hour's pace, under 0.6x)  
-  CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
-- 21:20Z buildrs (FINAL_STRETCH, $18,000 mcap, $11,655 5m vol): PASS at conviction 3, PASS. buildrs is a 18-minute-old pump.fun coin with a 4-day-old domain, 22% top 10 and no narrative on the radar. Blocker: no narrative. (V1, V3, V6)  
-  CA `J8Z4fqKPsTiVCXF1yKAnBxbq3eQVWr39BWK91XpLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 73, ran 11, dumped 60, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 74, ran 11, dumped 62, flat 1, open 0 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 27, ran 2, dumped 22, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 28, ran 2, dumped 22, flat 1, open 3 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -116,7 +116,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- falling knife (code): blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
 - flow below pace: blocked 14, ran 3, dumped 10, flat 0, open 1 (saving losses: keep it)
@@ -126,11 +126,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 12, ran 1, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-  - ran: JIMMY up to 1.53x  
-    CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
 - thin 5m volume: blocked 10, ran 0, dumped 9, flat 1, open 0 (saving losses: keep it)
 - other: blocked 9, ran 4, dumped 5, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
@@ -140,7 +138,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
 - too new / sniping: blocked 8, ran 0, dumped 8, flat 0, open 0 (saving losses: keep it)
-- dev share over 1%: blocked 7, ran 0, dumped 4, flat 1, open 2 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
+  - ran: BAWK up to 1.84x  
+    CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
 
 ## Daily review (2026-12-18, claude-opus-5-5)
 No cut of the data has a positive edge after costs. Across all 158 settled coins the simple plan averaged -13.4% net. That is about -4.1% before the 9.3% round-trip cost, so the plan loses money even with zero fees. The 1.5x/-20% plan at 9.3% cost needs about 42% of coins to hit 1.5x just to break even, and only 21.5% did (95% CI roughly 15–28%). Even MIGRATED, the best setup at n=114, ran 24.6% and netted -11.7%, so the 'no edge' result is solid; any positive-looking subset would not be at these sample sizes. The question of whether the routine model's would-buys beat its passes has no answer: it logged zero would-buys. The 18 coins it looked at and declined did worse than the checklist rejects (11.1% ran, -21.7% net vs 22.9%, -12.3%). That points toward its passes being right, but n=18 can't separate that from noise, and the stop model flatters the rejects (see data issues).
@@ -181,13 +181,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 Trencher, scan_movers read, 2026-12-18. The trenches are trading sub-2h pump.fun/PumpSwap launches with jokey or self-referential names and an AI-agent/builder lean: AGNTS (agnts.fun, +246% 1h, 68% buys), rawr (+541% 1h, 67% buys), iSWARM (infinite swarm, 68% buys but only $621 5m), and TRD (The Roblox Dev, $37k cap, $16k 5m, 57% buys, +58% 1h). The other side is launch-and-dumps: SLOP -72%, Gitmog -65%, SILAS (Hope For Silas) -93%, MONEYBALL -81%, buildrs -94%, with 5m volume of 0 to 52 on the dead ones, so those are dead flow, not buys. Old memes are fading (CHEPE at 5.9h, 0.35 buy ratio). The web's Trump-dinner and Trump-hosts headlines are attention I can't see in these movers, and the crawler's named coins (Retail, UP, LOOP, NEEL, 20267, ERIN) are not in scan_movers, so I'm not using them. Setups to research, not buy: TRD first, the only mover clearing the $10k 5m bar with buyers ahead, but it's about 12 minutes old, so holder, dev and bundle checks come before any size and the exit is set before entry. Then AGNTS and rawr only if 5m volume reaches $10k and buy ratio holds above 0.6. SLOP only if buyers flip back above 0.6 after the -72% hour.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BAWK: $311,159 1h vol, $136,881 mcap, +2% 1h  
-  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
+- CLANKER: $216,692 1h vol, $306,217 mcap, -61% 1h  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - ATTENTION: $125,600 1h vol, $83,090 mcap, +236% 1h  
   CA `AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump`
-- HIGHER: $76,564 1h vol, $105,995 mcap, +4% 1h  
-  CA `EVYrvi8aFbeGTkbxwxd1bHUUPdXV6ENUra3VB4Hipump`
-- SLOP: $73,975 1h vol, $7,052 mcap, -72% 1h  
+- SLOP: $76,681 1h vol, $1,545 mcap, -94% 1h  
   CA `EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump`
-- TRD: $69,586 1h vol, $36,712 mcap, +58% 1h  
-  CA `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
+- AGNTS: $75,772 1h vol, $22,596 mcap, +698% 1h  
+  CA `CjwG7yK7t4imQS37eCYAUkWgjYmRjbZmkkHxWRbAGNTS`
+- JIMMY: $56,932 1h vol, $292,936 mcap, +34% 1h  
+  CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
