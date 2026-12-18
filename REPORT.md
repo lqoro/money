@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T06:32:49Z (paper trading, never real money)
+Updated 2026-12-18T06:47:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 185 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3117 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3118 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-18T06:32:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:32Z: 12 coins, 12 with pairs, 0 passed the market filters, 0 researched
+- 06:47Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:45Z ARUNIKA (MIGRATED, $294,711 mcap, $13,559 5m vol): PASS at conviction 3, PASS. ARUNIKA flow is at 0.57x its hourly pace and its theme has no catalyst. Blocker: flow below pace. Its site is 5.6 days old. (V1, V3, V6)  
+  CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
+- 06:33Z GTUBE (FINAL_STRETCH, $12,982 mcap, $2,575 5m vol): PASS at conviction 2, PASS: no story, 14 copies, and a saw-tooth chart. Blocker "dead story" with flow under the $10k bar. Farm-shaped. (V1, V3, V13)  
+  CA `Dtq69sS8jH66NotpbwaGvFQpSG1qtCMG6QpBrC4Jpump`
 - 06:31Z Decider (MIGRATED, $36,384 mcap, $22,991 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump`
 - 06:27Z SINGULARITY (DIP, $114,787 mcap, $2,733 5m vol): REJECT, Dev holds 3.1% (>1%) (V13, V17)  
@@ -92,14 +96,10 @@ Updated 2026-12-18T06:32:49Z (paper trading, never real money)
   CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
 - 05:42Z SINGULARITY (MIGRATED, $155,402 mcap, $4,745 5m vol): REJECT, Dev holds 3.1% (>1%) (V13, V17)  
   CA `5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K`
-- 05:29Z BITTY (FINAL_STRETCH, $12,427 mcap, $43,549 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
-- 05:14Z ARUNIKA (MIGRATED, $206,593 mcap, $19,539 5m vol): PASS at conviction 3, PASS: mid-range, no catalyst, flow 0.97x pace. Arunika is a six-day-old web game riding nothing on the radar. (V1, V6)  
-  CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 71, ran 11, dumped 56, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 71, ran 12, dumped 56, flat 1, open 2 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -128,7 +128,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- thin 5m volume: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 8, flat 0, open 2 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - other: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
@@ -141,16 +141,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - too new / sniping: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
+- flow below pace: blocked 9, ran 2, dumped 6, flat 0, open 1 (saving losses: keep it)
+  - ran: AI up to 2.05x  
+    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+  - ran: Ollie up to 1.51x  
+    CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
 - bundles over the line: blocked 8, ran 2, dumped 5, flat 0, open 1 (saving losses: keep it)
   - ran: Achi up to 1.53x  
     CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
   - ran: whale up to 1.73x  
     CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
-- flow below pace: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
-  - ran: AI up to 2.05x  
-    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-  - ran: Ollie up to 1.51x  
-    CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
 
 ## Daily review (2026-12-16, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% net on the simple plan. Estimated round-trip cost averaged 9.3%, so the pre-cost result was about -0.7%. In other words, there is no edge even before fees, and costs only make it worse. Every setup was negative: MIGRATED -9.3% (n=145), DIP -9.3% (n=22), FINAL_STRETCH -13.6% (n=31). Roughly, the overall mean has a 95% interval of about -14% to -6%, so I'm fairly confident the population as a whole loses. The subsets of 22–31 are too small to read anything into, and duplicate contract addresses mean the real sample is smaller than it looks. The routine model made zero would-buys in 24h (214 brain calls in 48h), so we can't compare its picks with anything. The 66 coins it researched and passed on did the same as the 132 that failed the checklist: 25.8% vs 26.5% ran, -10.6% vs -9.7% net. Right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -188,16 +188,16 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta right now: the holiday-pun cluster is finished. Santa Claudia, Avengers Doomsday, RAYDEON and Robmas fell 41-99% in the last hour with almost no 5-minute volume, so the Christmas-style meta has run its course and those names are exit liquidity now (V5). What still has live flow is young pump.fun and PumpSwap launches with buyers: ARUNIKA ($207k cap, $19.5k 5m, 66% buys, 2h old) is the cleanest setup and fits the MIGRATED filter, so it's the one to research first at conviction 5 as a probe, with a stop under its recent pre-run low. Ah-Dai ($29k cap, $11.7k 5m, 51% buys, six minutes old) is too fresh to chase, and BITTY ($15k cap with $42k of 5m volume, +845% in 1h) has more volume than market cap, which is a bot or farm signature to check before anything else. LOVEBENCH is fading (43% buys, -4% in 1h), and the crawler's SINGULARITY, Santadia ($189k) and twin-LOVEBENCH figures don't appear in scan_movers, so I'm treating them as unverified. Holder, dev and bundle checks still have to run on each coin before any entry, and most young coins are dead within hours.
+Meta from scan_movers, not the news. Two live themes: AI/"intellect" jokes (The Decider, Effective Optimism, The Network; Singularity is fading at -31%) and anime/cute (ChibiNekoCoin, Girlxiom; ANIME is fading at -25%). Copium/cope jokes are fading (copium -46%). The strongest current flow is The Network ($62k cap, $23k 5m, 75% buys, about 36 min old) and The Decider ($36k cap, $23k 5m, 78% buys, about 12 min old). Both fit the MIGRATED filter, so I'd research them first, probe at most at conviction 5, with stops under their first pullback low. Effective Optimism is the biggest mover (+304% 1h, $53k 5m) but only 44% buys, so it stays on the radar until buys come back above half. The crawler's BITTY (+845%, $42k 5m) and Ah-Dai figures conflict with scan_movers (BITTY -93%, $31 5m; Ah-Dai $1.7k 5m), so I'm ignoring them. Trump dinner and holiday headlines aren't showing up in the movers, so they aren't the meta. Holder, dev and bundle checks still have to run on each coin before any entry, and most of these will be dead within hours.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- NETWORK: $222,409 1h vol, $61,933 mcap, +167% 1h  
-  CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
+- ARUNIKA: $283,420 1h vol, $294,711 mcap, +86% 1h  
+  CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
+- ANIME: $110,342 1h vol, $15,945 mcap, -29% 1h  
+  CA `9HsH1qc3puePchqiHHQpznE63JF8E83hrVSS8G5dpump`
 - Decider: $95,734 1h vol, $36,384 mcap, +63% 1h  
   CA `Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump`
 - e/opt: $88,813 1h vol, $94,171 mcap, +304% 1h  
   CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-- ANIME: $84,018 1h vol, $16,634 mcap, -26% 1h  
-  CA `9HsH1qc3puePchqiHHQpznE63JF8E83hrVSS8G5dpump`
-- BITTY: $63,625 1h vol, $1,610 mcap, -93% 1h  
-  CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
+- Ah-Dai: $54,756 1h vol, $56,922 mcap, +53% 1h  
+  CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
