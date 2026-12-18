@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T02:31:27Z (paper trading, never real money)
+Updated 2026-12-18T02:46:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 193 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3075 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 195 routine calls and 0 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 3080 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,33 +73,33 @@ Updated 2026-12-18T02:31:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:31Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 02:46Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:39Z BTC (MIGRATED, $103,874 mcap, $5,991 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump`
+- 02:39Z COLOSSE (no setup, $10,884 mcap, $24,247 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump`
+- 02:36Z Jesus (MIGRATED, $271,280 mcap, $20,760 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 48.2% of supply (>20%) (V17)  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 02:36Z Santadia (MIGRATED, $256,686 mcap, $85,365 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump`
+- 02:34Z Ollie (MIGRATED, $57,489 mcap, $4,326 5m vol): PASS at conviction 2, PASS: flow below pace, no catalyst, and an 88% bottom-buy on a 16-copy 'ollie' theme running at 0.72x pace. (V1, V6, V13)  
+  CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
+- 02:32Z ROBMAS (MIGRATED, $34,857 mcap, $3,411 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump`
+- 02:32Z ABTC (MIGRATED, $140,069 mcap, $115,313 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump`
 - 02:14Z numen (FINAL_STRETCH, $12,015 mcap, $2,412 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `A89QgfwY1feHL9qe47p6Nx14UcEpfoo4ofjDsERupump`
 - 02:09Z Parody (FINAL_STRETCH, $11,533 mcap, $2,251 5m vol): PASS at conviction 2, PASS. Parody copy #15 in a 14-coin "parody" field, $2.3k 5m, holders unchecked, and the site doesn't show this CA. Blocker: "split crowd" plus "dead story". (V1, V3, V13)  
   CA `DeThnLgX35nhHfAQCpTH51kpypZuWP6cA56gSUzWpump`
 - 02:09Z e/opt (DIP, $50,126 mcap, $8,565 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
   CA `6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump`
-- 02:00Z Permanent (FINAL_STRETCH, $15,038 mcap, $54,545 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump`
-- 01:58Z Worgl (DIP, $63,349 mcap, $2,575 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump`
-- 01:58Z ODALL (MIGRATED, $664,995 mcap, $3,621 5m vol): REJECT, Dev holds 3.9% (>1%) (V13, V17)  
-  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
-- 01:54Z BTC (MIGRATED, $102,401 mcap, $84,686 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump`
-- 01:48Z Ollie (MIGRATED, $67,635 mcap, $5,301 5m vol): PASS at conviction 2, PASS: 85% off the high with 5m flow at 0.26x pace, no higher low, and a 21-copy ticker field with no catalyst. Blockers: "too deep", "flow below pace", "no higher low", "crowded field" (V1, V6, V13).  
-  CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
-- 01:43Z BTCAT (DIP, $72,025 mcap, $18,222 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump`
-- 01:29Z Jesus (MIGRATED, $307,166 mcap, $2,846 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 48.1% of supply (>20%) (V17)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 57, ran 10, dumped 44, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 60, ran 10, dumped 46, flat 1, open 3 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -130,17 +130,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- other: blocked 12, ran 4, dumped 7, flat 1, open 0 (mixed)
+- other: blocked 13, ran 4, dumped 7, flat 1, open 1 (mixed)
   - ran: ORDERS up to 2.03x  
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
   - ran: ZOO up to 2.13x  
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
-- thin 5m volume: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- flow below pace: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
 - too new / sniping: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
@@ -188,16 +188,16 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, live: holiday puns and internet-joke names are carrying the volume. The Christmas theme is the strongest: CHADMAS ($127k cap, $37k 5m, 87% buys) and SANTANA (likely Santa-flavored, $221k cap, $60k 5m, 90% buys), both 12-18 minutes old and already up 200%+ in the hour, while ROBMAS ($23k cap, $271 5m, flat) is fading. The second theme is ironic internet and finance jokes (effective optimism at $45k with $33k 5m, numen Computer, buy and retire at +947%), and Boom cat ($7k cap, $8.8k 5m, +326%) is the only animal showing flow. Fading: Groksia is dead (scan shows $1.1k cap, zero 5m volume, -99% in 1h, so the crawler's $104k figure is wrong), Digital Gold is down 54% with 28% buys, and the 52-hour-old ODALL on Raydium is thin. Setups to research, not buy yet: e/opt (66% buys, but 5m volume is about 70% of its cap, so check for wash) and CHADMAS (a cleaner buy ratio than SANTANA, but late after a 199% run). Every entry still needs holder, dev and bundle checks at research time, and none of these coins are hack-named.
+Meta is churn, not one story. The movers are mostly 0.1 to 2 hour old pump.fun launches. The ones with real flow lean ironic-joke/parody (effective optimism, numen Computer, Parody, ORBITAS) plus one Bitcoin-pun anime coin (Anime Bitcoin). The Christmas pun is fading (CHADMAS -97% at $1.1k cap, ROBMAS flat at $35k with $2.9k 5m), the cat plays are dead (BTCAT -98%, Boom cat -67%), and EDGE is -79%. The crawler's numbers don't match the scan (CHADMAS is $1.1k, not $127k; e/opt is 42% buys with 5m volume about 14% of cap, not 66% and 70%; SANTANA isn't in the scan), so I'm trusting scan_movers. Setups to research now: ABTC (Anime Bitcoin, $139k cap, $101k 5m, 90% buys, but six minutes old after +119% in the hour, so it's a chase unless a dip holds with buyers coming back; probe size at most). ORBITAS ($6.1k cap, $11.2k 5m, 71% buys, +280% in the hour, 12 min old) is the highest-risk ride and needs holder and bundle checks before anything. e/opt and numen fail the flow gate on current data. This isn't quiet; the trenches are moving hard, and the trade is speed plus exit discipline, not a reason to pass.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BTCAT: $261,307 1h vol, $1,100 mcap, -98% 1h  
+- Santadia: $309,985 1h vol, $257,878 mcap, +299% 1h  
+  CA `4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump`
+- ABTC: $226,888 1h vol, $138,810 mcap, +119% 1h  
+  CA `9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump`
+- BTC: $212,971 1h vol, $93,956 mcap, +108% 1h  
+  CA `2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump`
+- BTCAT: $104,916 1h vol, $1,100 mcap, -99% 1h  
   CA `GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump`
-- e/opt: $255,833 1h vol, $50,326 mcap, +104% 1h  
-  CA `6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump`
-- CHADMAS: $140,015 1h vol, $1,097 mcap, -99% 1h  
-  CA `BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump`
-- numen: $67,652 1h vol, $12,015 mcap, +196% 1h  
-  CA `A89QgfwY1feHL9qe47p6Nx14UcEpfoo4ofjDsERupump`
-- EDGE: $37,132 1h vol, $12,299 mcap, -79% 1h  
-  CA `49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump`
+- Ollie: $67,795 1h vol, $64,971 mcap, -27% 1h  
+  CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
