@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T03:46:44Z (paper trading, never real money)
+Updated 2026-12-18T04:01:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 191 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3095 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 59 coins being followed, 3097 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T03:46:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:46Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 04:00Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:51Z DOOMSDAY (MIGRATED, $168,440 mcap, $7,498 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump`
 - 03:42Z ARUNIKA (MIGRATED, $130,165 mcap, $13,178 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
 - 03:37Z Daniel (FINAL_STRETCH, $14,683 mcap, $5,211 5m vol): PASS at conviction 3, PASS — 9x in the last hour on 10 holders, no story behind it, and it's sitting on the peak with no higher low. Blocker: chasing spike + no narrative. Farm-shaped until proven otherwise (V1, V6).  
@@ -94,8 +96,6 @@ Updated 2026-12-18T03:46:44Z (paper trading, never real money)
   CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
 - 03:03Z SENTIEL (FINAL_STRETCH, $18,504 mcap, $9,310 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `7Q54fKGZ7p95Ny5vRs8GzjNGRav8jJNDTivqYZbYpump`
-- 02:39Z BTC (MIGRATED, $103,874 mcap, $5,991 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- near the high / chasing: blocked 20, ran 3, dumped 14, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 3, dumped 15, flat 2, open 0 (saving losses: keep it)
   - ran: MOTION up to 1.88x  
     CA `4MK5fnyijNkPhWPgPzjz1qYnuUtcuN1TgdfLePT1pump`
   - ran: AI up to 2.05x  
@@ -130,13 +130,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- other: blocked 13, ran 5, dumped 7, flat 1, open 0 (mixed)
-  - ran: ORDERS up to 2.03x  
-    CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
+- other: blocked 12, ran 4, dumped 7, flat 1, open 0 (mixed)
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
   - ran: ZOO up to 2.13x  
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
+  - ran: givooor up to 1.66x  
+    CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
 - flow below pace: blocked 11, ran 2, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
@@ -193,13 +193,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet. The scan shows real flow, but it's young pump.fun-to-PumpSwap churn across three themes. Holiday pun names still carry the most volume: Santadia ($186k cap, 79% buys, $11k 5m) and Big Titty Christmas ($110k, 81% buys, but only $2.2k 5m and down 13% in the hour). Pop-culture tie-ins are hot: Avengers Doomsday ($159k, +590% in the hour, 74% buys, $11.8k 5m). AI/tech-concept names are getting flow: Singularity ($67k, $22k 5m, 56% buys, about 6 minutes old). Fading or dead: animal and parody plays (e/opt -98%, FruitBasket, qat, ORBITAS at $3.6k with zero 5m buys). The crawler's ABTC and ORBITAS figures (ABTC at $139k, ORBITAS up 280%) contradict scan_movers, which shows ABTC at $1.1k and -99%, so I'm dropping both as setups and trusting the scan. Research now: DOOMSDAY and Santadia (chase risk after big hourly pumps; probe size only if the checks pass, stop below the pre-pump low) and Singularity (best flow relative to cap, weaker buy ratio). All three are already on PumpSwap with 5m volume above $10k, so they pass the flow gate, but conviction is only 5 until holder, dev and bundle checks come back, so these are probes at most. Trencher's read: the meta is holiday and pop-culture churn, and the trade is speed plus exit discipline (V1, V6).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Santadia: $471,940 1h vol, $186,038 mcap, +188% 1h  
-  CA `4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump`
-- SINGULARITY: $67,251 1h vol, $66,994 mcap, +190% 1h  
-  CA `5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K`
-- BTC: $62,555 1h vol, $110,357 mcap, -13% 1h  
-  CA `2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump`
+- DOOMSDAY: $149,009 1h vol, $168,440 mcap, +69% 1h  
+  CA `4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump`
 - ARUNIKA: $60,326 1h vol, $130,165 mcap, +464% 1h  
   CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
-- e/opt: $56,494 1h vol, $1,237 mcap, -98% 1h  
-  CA `6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump`
+- FruitBasket: $39,918 1h vol, $1,950 mcap, -51% 1h  
+  CA `AY3mwfbd1YtAhPDEPePErH1acm9QXiMbx6J3SS2Vpump`
+- EAGLE: $35,340 1h vol, $1,723 mcap, -37% 1h  
+  CA `AdDwMvGuhS6NRKMQoN7fcJUP59CPVb6LPwDS86wHpump`
+- PARW: $32,636 1h vol, $22,722 mcap, +1315% 1h  
+  CA `441puudpJjRmdBNPDFEtMSYcQsa7XgDCmfEHwVcZpump`
