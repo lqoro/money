@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T04:17:00Z (paper trading, never real money)
+Updated 2026-12-18T04:32:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 191 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3099 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3101 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T04:17:00Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:16Z: 13 coins, 13 with pairs, 0 passed the market filters, 0 researched
+- 04:31Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:27Z ARUNIKA (DIP, $126,757 mcap, $8,181 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
 - 04:14Z LOVEBENCH (FINAL_STRETCH, $11,973 mcap, $22,866 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `6d6eQuyQoP1rZu1HPxcKF9BoQBaHZR9oqE1Ky97tpump`
 - 04:11Z SINGULARITY (MIGRATED, $104,131 mcap, $8,052 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -94,19 +96,17 @@ Updated 2026-12-18T04:17:00Z (paper trading, never real money)
   CA `77HtTVbUhR3PsH38EXG7U1ZZjAYFuph8k6z3BBBspump`
 - 03:32Z DOOM (DIP, $98,849 mcap, $2,506 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 29.7% of supply (>20%) (V17)  
   CA `5Kjxg6X13axntM98AxJGjNQCB82YZWhSnvJVX78cpump`
-- 03:25Z BTC (MIGRATED, $108,920 mcap, $2,073 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 67, ran 11, dumped 47, flat 2, open 7 (saving losses: keep it)
+- RugCheck danger: blocked 67, ran 11, dumped 52, flat 2, open 2 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 29, ran 3, dumped 25, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 28, ran 3, dumped 24, flat 1, open 0 (saving losses: keep it)
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
   - ran: HOLDMAS up to 1.76x  
@@ -142,10 +142,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
-- thin 5m volume: blocked 10, ran 1, dumped 8, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- too new / sniping: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - bundles over the line: blocked 8, ran 2, dumped 4, flat 0, open 2 (saving losses: keep it)
@@ -195,10 +195,10 @@ Not quiet. The scan shows real flow, but it's young pump.fun-to-PumpSwap churn a
 ## Moving most in its scans, last 30 min (1h volume)
 - SINGULARITY: $227,010 1h vol, $104,131 mcap, +351% 1h  
   CA `5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K`
+- ARUNIKA: $162,822 1h vol, $125,769 mcap, +79% 1h  
+  CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
 - Santadia: $160,246 1h vol, $189,089 mcap, +1% 1h  
   CA `4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump`
-- DOOMSDAY: $149,009 1h vol, $168,440 mcap, +69% 1h  
-  CA `4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump`
 - RAYDEON: $115,935 1h vol, $95,183 mcap, +315% 1h  
   CA `4ARkx7EpF43o5AtZMPtixXjCvudoFyor9kNvYGPmpump`
 - LOVEBENCH: $67,883 1h vol, $15,625 mcap, +319% 1h  
