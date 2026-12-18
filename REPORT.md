@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T21:58:22Z (paper trading, never real money)
+Updated 2026-12-18T22:13:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 194 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3231 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 195 routine calls and 0 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 3235 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T21:58:22Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:58Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 22:12Z: 8 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:10Z ATTENTION (DIP, $81,524 mcap, $70,760 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
+  CA `AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump`
 - 21:55Z CHEPE (DIP, $46,494 mcap, $3,188 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
   CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
 - 21:55Z rawr (FINAL_STRETCH, $12,812 mcap, $7,618 5m vol): REJECT, Top 10 hold 28.9% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-18T21:58:22Z (paper trading, never real money)
   CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
 - 21:20Z buildrs (FINAL_STRETCH, $18,000 mcap, $11,655 5m vol): PASS at conviction 3, PASS. buildrs is a 18-minute-old pump.fun coin with a 4-day-old domain, 22% top 10 and no narrative on the radar. Blocker: no narrative. (V1, V3, V6)  
   CA `J8Z4fqKPsTiVCXF1yKAnBxbq3eQVWr39BWK91XpLpump`
-- 21:14Z PQCA (MIGRATED, $287,399 mcap, $2,935 5m vol): REJECT, LP only 52% burned/locked (V2, V3, V6)  
-  CA `2kt3KXz3LBf7sh4hcDmDUgN3mDck8jGg8t46gjmXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 27, ran 2, dumped 21, flat 0, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 27, ran 2, dumped 22, flat 1, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -116,7 +116,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- falling knife (code): blocked 17, ran 1, dumped 15, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
 - flow below pace: blocked 14, ran 3, dumped 10, flat 0, open 1 (saving losses: keep it)
@@ -126,9 +126,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 13, ran 1, dumped 10, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
+  - ran: JIMMY up to 1.53x  
+    CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
 - thin 5m volume: blocked 10, ran 0, dumped 9, flat 1, open 0 (saving losses: keep it)
 - other: blocked 9, ran 4, dumped 5, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
@@ -138,9 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
 - too new / sniping: blocked 8, ran 0, dumped 8, flat 0, open 0 (saving losses: keep it)
-- bundles over the line: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
-  - ran: whale up to 1.73x  
-    CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
+- dev share over 1%: blocked 7, ran 0, dumped 4, flat 1, open 2 (saving losses: keep it)
 
 ## Daily review (2026-12-18, claude-opus-5-5)
 No cut of the data has a positive edge after costs. Across all 158 settled coins the simple plan averaged -13.4% net. That is about -4.1% before the 9.3% round-trip cost, so the plan loses money even with zero fees. The 1.5x/-20% plan at 9.3% cost needs about 42% of coins to hit 1.5x just to break even, and only 21.5% did (95% CI roughly 15–28%). Even MIGRATED, the best setup at n=114, ran 24.6% and netted -11.7%, so the 'no edge' result is solid; any positive-looking subset would not be at these sample sizes. The question of whether the routine model's would-buys beat its passes has no answer: it logged zero would-buys. The 18 coins it looked at and declined did worse than the checklist rejects (11.1% ran, -21.7% net vs 22.9%, -12.3%). That points toward its passes being right, but n=18 can't separate that from noise, and the stop model flatters the rejects (see data issues).
@@ -178,16 +178,16 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher meta read (scan_movers, 2026-12-18). Volume and buyers are concentrated in sub-hour launches with generic everyday-word and person-style names: Retail, 20267, UP, LOOP ("Law Of Open Pools"), NEEL, ERIN, plus "Be Like Neel" and "Hope For Silas" for personal-story names. Two themes are moving across several coins: (1) generic/everyday-word tickers on fresh launches (Retail, UP, 20267, LOOP, TIME), and (2) person and story names (NEEL, SILAS, nima). Clanker Memes and CLANKER-style copies are a separate vamp cluster to avoid until you find the original. Old memes (CHEPE, FINE, JIMMY, Dou Dou) are fading with sell-heavy buy ratios of 0.2 to 0.35, and launch-and-dumps are live (LOOP -85%, UP -99%, Bagwork -72%), so the exit has to be planned before entry. The web read is weak support: Trump-dinner and "trump hosts" narratives are in the headlines and the trending tickers, but none of the scan_movers are Trump-linked, so I'm treating that as attention I can't see in the trenches yet. Setups to research, not buys: Retail (migrated, 1.1h old, $99k cap, $7.4k 5m, 73% buys, down 23% in the hour, so only on a bounce that holds); 20267 ($40k cap, $15k 5m, 57% buys, +55% in the hour, so check for the original); NEEL (still on the curve at $4.4k cap, but only $138 5m and 50% buys, so only if buyers flip). The crawler's named coins (WALTER, SI, FRAGG, vibe) are not in scan_movers, and vibe is $5.4k on 5m, under the $10k bar, so they don't qualify. Holder, dev and bundle checks run on each coin at research time, and the movers themselves are not quiet.
+Trencher, scan_movers read, 2026-12-18. The trenches are trading sub-2h pump.fun/PumpSwap launches with jokey or self-referential names and an AI-agent/builder lean: AGNTS (agnts.fun, +246% 1h, 68% buys), rawr (+541% 1h, 67% buys), iSWARM (infinite swarm, 68% buys but only $621 5m), and TRD (The Roblox Dev, $37k cap, $16k 5m, 57% buys, +58% 1h). The other side is launch-and-dumps: SLOP -72%, Gitmog -65%, SILAS (Hope For Silas) -93%, MONEYBALL -81%, buildrs -94%, with 5m volume of 0 to 52 on the dead ones, so those are dead flow, not buys. Old memes are fading (CHEPE at 5.9h, 0.35 buy ratio). The web's Trump-dinner and Trump-hosts headlines are attention I can't see in these movers, and the crawler's named coins (Retail, UP, LOOP, NEEL, 20267, ERIN) are not in scan_movers, so I'm not using them. Setups to research, not buy: TRD first, the only mover clearing the $10k 5m bar with buyers ahead, but it's about 12 minutes old, so holder, dev and bundle checks come before any size and the exit is set before entry. Then AGNTS and rawr only if 5m volume reaches $10k and buy ratio holds above 0.6. SLOP only if buyers flip back above 0.6 after the -72% hour.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CLANKER: $1,534,601 1h vol, $707,900 mcap, +789% 1h  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - BAWK: $311,159 1h vol, $136,881 mcap, +2% 1h  
   CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
-- iSWARM: $157,031 1h vol, $20,249 mcap, -21% 1h  
-  CA `HF2ggiVYxMYxS4gnGWgQGjPfnAFoPqcxTmEjx6RCSWRM`
+- ATTENTION: $125,600 1h vol, $83,090 mcap, +236% 1h  
+  CA `AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump`
 - HIGHER: $76,564 1h vol, $105,995 mcap, +4% 1h  
   CA `EVYrvi8aFbeGTkbxwxd1bHUUPdXV6ENUra3VB4Hipump`
-- SILAS: $76,234 1h vol, $2,321 mcap, -90% 1h  
-  CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
+- SLOP: $73,975 1h vol, $7,052 mcap, -72% 1h  
+  CA `EN4hG5VuaF4Fd5RZx8mfja39fyiVRkgNAnuE3VCKpump`
+- TRD: $69,586 1h vol, $36,712 mcap, +58% 1h  
+  CA `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
