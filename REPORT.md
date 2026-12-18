@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T08:34:16Z (paper trading, never real money)
+Updated 2026-12-18T08:49:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 184 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3141 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 182 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3146 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T08:34:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:33Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 08:48Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:35Z e/opt (MIGRATED, $215,098 mcap, $4,319 5m vol): REJECT, LP only 70% burned/locked (V2, V3, V6)  
+  CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
 - 08:21Z E (DIP, $38,042 mcap, $12,903 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump`
 - 08:14Z ASTRA (FINAL_STRETCH, $12,335 mcap, $34,112 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -94,8 +96,6 @@ Updated 2026-12-18T08:34:16Z (paper trading, never real money)
   CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
 - 06:56Z NETWORK (MIGRATED, $50,720 mcap, $6,178 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
-- 06:49Z Pulse (FINAL_STRETCH, $14,242 mcap, $2,278 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `8AFKncSUjSJhYbLV3U7NrU27DhJN9urQgusYF7cjpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -191,11 +191,11 @@ Meta from scan_movers: anime/cute and copium jokes are fading hard (ChibiNeko -5
 ## Moving most in its scans, last 30 min (1h volume)
 - E: $86,558 1h vol, $37,948 mcap, +68% 1h  
   CA `DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump`
-- LOVEBENCH: $34,343 1h vol, $9,177 mcap, -62% 1h  
-  CA `AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump`
-- ASTRA: $34,112 1h vol, $12,335 mcap, +46% 1h  
-  CA `6FvL9iXAnCDaa3ZTj9ZaM6fffZKDrNGJsKgo77Bwpump`
-- PALLAS: $28,433 1h vol, $20,570 mcap, +22% 1h  
+- e/opt: $65,374 1h vol, $213,654 mcap, +48% 1h  
+  CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
+- PEERSWAP: $35,711 1h vol, $20,925 mcap, -8% 1h  
+  CA `2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump`
+- PQCS: $25,481 1h vol, $1,144 mcap, -95% 1h  
+  CA `3J9NNHXmZvdnjty9TVmTFyVybCcrMbFrgbEF2Qotpump`
+- PALLAS: $23,424 1h vol, $14,516 mcap, -9% 1h  
   CA `H2iWBVC6Dvw2rovQ4fs7avc19xRDVfefL5K2Z7JDTVmn`
-- NETWORK: $25,321 1h vol, $16,828 mcap, -63% 1h  
-  CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
