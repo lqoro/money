@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T16:08:08Z (paper trading, never real money)
+Updated 2026-12-18T16:23:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 191 routine calls and 0 plan-limit hits in 48h
-- Watch log: 41 coins being followed, 3194 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 43 coins being followed, 3194 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-18T16:08:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:07Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 16:22Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:21Z Donut (DIP, $49,813 mcap, $2,039 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump`
+- 16:15Z CHEPE (MIGRATED, $75,402 mcap, $36,252 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is +80% at 5.6x the hourly pace, the prior high is only 1.13x away, and there's no printed higher low. Copy-field farm risk too (V1, V3, V13).  
+  CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
 - 16:05Z Pnut  (MIGRATED, $6,337,785 mcap, $3,021 5m vol): REJECT, Top 10 hold 63.7% ex-pool (>25%) (V13)  
   CA `2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump`
 - 16:05Z CLADE (FINAL_STRETCH, $13,773 mcap, $8,029 5m vol): PASS at conviction 4, PASS: bottom-buy rule failed, theme pace 0.31x with no catalyst, and the AI-agent story is a 0.9-day-old site with no GitHub. A 1.3x-to-peak pump is not a bottom. (V1, V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-18T16:08:08Z (paper trading, never real money)
   CA `GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f`
 - 15:35Z Donut (DIP, $44,207 mcap, $2,476 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump`
-- 15:32Z ASS (FINAL_STRETCH, $15,372 mcap, $3,447 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `HxTGBE2kV2K59GCCFuma9n7geFRYG2YyL4jvu941pump`
-- 15:30Z LIPREADER (MIGRATED, $104,444 mcap, $56,342 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - thin 5m volume: blocked 10, ran 0, dumped 7, flat 0, open 3 (saving losses: keep it)
-- flow below pace: blocked 10, ran 2, dumped 6, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: Ollie up to 1.51x  
@@ -187,11 +187,11 @@ Meta, going by the scan_movers rows: fresh PumpSwap and pump.fun launches under 
 ## Moving most in its scans, last 30 min (1h volume)
 - MULTIPOOL: $272,602 1h vol, $118,823 mcap, +424% 1h  
   CA `HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3`
+- LIPREADER: $202,566 1h vol, $1,321 mcap, -98% 1h  
+  CA `Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump`
 - RTM: $132,784 1h vol, $54,228 mcap, +7% 1h  
   CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
-- Marin: $103,699 1h vol, $43,104 mcap, +87% 1h  
-  CA `GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f`
+- CHEPE: $89,393 1h vol, $73,523 mcap, +219% 1h  
+  CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
 - CLADE: $55,692 1h vol, $15,866 mcap, +242% 1h  
   CA `J516DKnbdZPFVWeaV29Sn1FN258kvZfZbv2zZPoMpump`
-- FIBONACCI: $54,053 1h vol, $13,650 mcap, +543% 1h  
-  CA `ERD6XFdeFTPK7Fz6fs86y181ogzYAWorKqt89RWMpump`
