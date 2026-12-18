@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T03:01:36Z (paper trading, never real money)
+Updated 2026-12-18T03:16:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 194 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3085 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 192 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3086 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-18T03:01:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:00Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 03:16Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:05Z DOOMSDAY (MIGRATED, $165,114 mcap, $11,327 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump`
+- 03:04Z ODALL (MIGRATED, $673,938 mcap, $2,169 5m vol): REJECT, Dev holds 3.9% (>1%) (V13, V17)  
+  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
+- 03:03Z SENTIEL (FINAL_STRETCH, $18,504 mcap, $9,310 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `7Q54fKGZ7p95Ny5vRs8GzjNGRav8jJNDTivqYZbYpump`
 - 02:39Z BTC (MIGRATED, $103,874 mcap, $5,991 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump`
 - 02:39Z COLOSSE (no setup, $10,884 mcap, $24,247 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -90,16 +96,10 @@ Updated 2026-12-18T03:01:36Z (paper trading, never real money)
   CA `J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump`
 - 02:32Z ABTC (MIGRATED, $140,069 mcap, $115,313 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump`
-- 02:14Z numen (FINAL_STRETCH, $12,015 mcap, $2,412 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `A89QgfwY1feHL9qe47p6Nx14UcEpfoo4ofjDsERupump`
-- 02:09Z Parody (FINAL_STRETCH, $11,533 mcap, $2,251 5m vol): PASS at conviction 2, PASS. Parody copy #15 in a 14-coin "parody" field, $2.3k 5m, holders unchecked, and the site doesn't show this CA. Blocker: "split crowd" plus "dead story". (V1, V3, V13)  
-  CA `DeThnLgX35nhHfAQCpTH51kpypZuWP6cA56gSUzWpump`
-- 02:09Z e/opt (DIP, $50,126 mcap, $8,565 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
-  CA `6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 60, ran 10, dumped 46, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 62, ran 10, dumped 47, flat 1, open 4 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -137,15 +137,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
   - ran: ZOO up to 2.13x  
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
-- thin 5m volume: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - flow below pace: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
 - too new / sniping: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
+- thin 5m volume: blocked 10, ran 1, dumped 8, flat 1, open 0 (saving losses: keep it)
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - bundles over the line: blocked 7, ran 2, dumped 4, flat 0, open 1 (saving losses: keep it)
   - ran: Achi up to 1.53x  
     CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
@@ -191,13 +191,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Meta is churn, not one story. The movers are mostly 0.1 to 2 hour old pump.fun launches. The ones with real flow lean ironic-joke/parody (effective optimism, numen Computer, Parody, ORBITAS) plus one Bitcoin-pun anime coin (Anime Bitcoin). The Christmas pun is fading (CHADMAS -97% at $1.1k cap, ROBMAS flat at $35k with $2.9k 5m), the cat plays are dead (BTCAT -98%, Boom cat -67%), and EDGE is -79%. The crawler's numbers don't match the scan (CHADMAS is $1.1k, not $127k; e/opt is 42% buys with 5m volume about 14% of cap, not 66% and 70%; SANTANA isn't in the scan), so I'm trusting scan_movers. Setups to research now: ABTC (Anime Bitcoin, $139k cap, $101k 5m, 90% buys, but six minutes old after +119% in the hour, so it's a chase unless a dip holds with buyers coming back; probe size at most). ORBITAS ($6.1k cap, $11.2k 5m, 71% buys, +280% in the hour, 12 min old) is the highest-risk ride and needs holder and bundle checks before anything. e/opt and numen fail the flow gate on current data. This isn't quiet; the trenches are moving hard, and the trade is speed plus exit discipline, not a reason to pass.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Santadia: $309,985 1h vol, $257,878 mcap, +299% 1h  
-  CA `4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump`
-- ABTC: $226,888 1h vol, $138,810 mcap, +119% 1h  
-  CA `9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump`
-- e/opt: $220,062 1h vol, $1,211 mcap, -98% 1h  
+- DOOMSDAY: $185,848 1h vol, $158,789 mcap, +590% 1h  
+  CA `4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump`
+- e/opt: $157,418 1h vol, $1,215 mcap, -98% 1h  
   CA `6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump`
-- BTC: $212,971 1h vol, $93,956 mcap, +108% 1h  
-  CA `2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump`
-- Permanent: $70,062 1h vol, $15,162 mcap, -33% 1h  
+- HAMI: $69,015 1h vol, $7,433 mcap, +348% 1h  
+  CA `BLCHGGVJGrnn8PG3C2tkyT2mhv9ycZVYRcY5aKESXfsr`
+- Permanent: $63,332 1h vol, $17,013 mcap, -9% 1h  
   CA `BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump`
+- ORBITAS: $58,918 1h vol, $4,409 mcap, +173% 1h  
+  CA `EsDmBpbCFkM7NSFwtYyYCEK1sp5Dm7DmCDRqMGhuSLRu`
