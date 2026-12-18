@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T16:23:10Z (paper trading, never real money)
+Updated 2026-12-18T16:38:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 191 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3194 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 190 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3194 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T16:23:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:22Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 16:37Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:37Z BingBing (FINAL_STRETCH, $13,990 mcap, $69,871 5m vol): PASS at conviction 2, PASS. Four-minute-old pump.fun copy of "bingbing" (20 copies), up 161% on a 12x-pace spike with no printed higher low and no story on the radar. Chasing spike, too new (V1, V6, V13).  
+  CA `7p5MK13EaMV9y9n6GXEgykZzUzU38pCK6GpobtEnpump`
 - 16:21Z Donut (DIP, $49,813 mcap, $2,039 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump`
 - 16:15Z CHEPE (MIGRATED, $75,402 mcap, $36,252 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is +80% at 5.6x the hourly pace, the prior high is only 1.13x away, and there's no printed higher low. Copy-field farm risk too (V1, V3, V13).  
@@ -94,8 +96,6 @@ Updated 2026-12-18T16:23:10Z (paper trading, never real money)
   CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 - 15:43Z Marin (MIGRATED, $43,780 mcap, $10,443 5m vol): PASS at conviction 3, PASS: split crowd. 23 copies of "marin" and this coin isn't the theme leader by 5m volume. Also no catalyst for a bottom buy and no printed higher low at 17 minutes old (V1, V3, V6).  
   CA `GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f`
-- 15:35Z Donut (DIP, $44,207 mcap, $2,476 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 25, ran 2, dumped 21, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 24, ran 2, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -116,21 +116,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- near the high / chasing: blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 14, ran 3, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: NOAH up to 1.52x  
     CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
+- too new / sniping: blocked 12, ran 1, dumped 10, flat 0, open 1 (saving losses: keep it)
+  - ran: LLM up to 2.18x  
+    CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - falling knife (code): blocked 12, ran 1, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- too new / sniping: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
-  - ran: LLM up to 2.18x  
-    CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- thin 5m volume: blocked 10, ran 0, dumped 7, flat 0, open 3 (saving losses: keep it)
-- flow below pace: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 0, dumped 8, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: Ollie up to 1.51x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
   - ran: COLOSSE up to 2.09x  
     CA `8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump`
-- bundles over the line: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: whale up to 1.73x  
     CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
 
@@ -185,13 +185,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 Meta, going by the scan_movers rows: fresh PumpSwap and pump.fun launches under about 2 hours old with plain or self-explaining names, joke and body-humor names (ASS: $14.8k cap, +64% 1h, 65% buys), and a real-person name (Roaring Kitty: $44.7k cap, 5.9h old, 72% buys). Rising: Lip Reader ($102.6k cap, $58k 5m, 65% buys, +380% 1h, already on PumpSwap) is the cleanest flow in the scan, and sub-hour pumps like Fibonacci (+543%) and CellWork (+424%) are still running on thin flow. Fading: Sol (-71% 1h), Cheegyu (-56%), Edgenet (-45%), Freedom Index (-46%) and kiti (-37%), so the fastest pumps are cooling. The crawler's figures for Lip Reader ($65k cap), Return To Memes, gitworth and Cheegyu's +502% don't match the scan rows, so I'm ignoring them. The Pepe/Christmas holiday idea isn't in the movers and I can't verify it. Setups to research: Lip Reader only as a DIP (MIGRATED/DIP rules, peak above $70k) if 5m volume holds and buyers step back in on a pullback from the spike, at probe size with a stop where the thesis breaks. Roaring Kitty is a watch because its 5m volume is $2.7k, under the $10k floor. Fibonacci is still a bonding-curve new pair at $13.6k, so it's a watch, not a setup (V1, V6).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MULTIPOOL: $272,602 1h vol, $118,823 mcap, +424% 1h  
-  CA `HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3`
-- LIPREADER: $202,566 1h vol, $1,321 mcap, -98% 1h  
+- LIPREADER: $172,197 1h vol, $1,444 mcap, -98% 1h  
   CA `Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump`
-- RTM: $132,784 1h vol, $54,228 mcap, +7% 1h  
-  CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
+- Marin: $128,013 1h vol, $3,243 mcap, -90% 1h  
+  CA `GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f`
 - CHEPE: $89,393 1h vol, $73,523 mcap, +219% 1h  
   CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
-- CLADE: $55,692 1h vol, $15,866 mcap, +242% 1h  
-  CA `J516DKnbdZPFVWeaV29Sn1FN258kvZfZbv2zZPoMpump`
+- BingBing: $71,624 1h vol, $12,138 mcap, +127% 1h  
+  CA `7p5MK13EaMV9y9n6GXEgykZzUzU38pCK6GpobtEnpump`
+- FIBONACCI: $68,434 1h vol, $1,738 mcap, -18% 1h  
+  CA `ERD6XFdeFTPK7Fz6fs86y181ogzYAWorKqt89RWMpump`
