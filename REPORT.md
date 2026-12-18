@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T01:46:11Z (paper trading, never real money)
+Updated 2026-12-18T02:01:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3071 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 62 coins being followed, 3074 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-18T01:46:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:45Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 02:00Z: 20 coins, 20 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 02:00Z Permanent (FINAL_STRETCH, $15,038 mcap, $54,545 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump`
+- 01:58Z Worgl (DIP, $63,349 mcap, $2,575 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
+  CA `CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump`
+- 01:58Z ODALL (MIGRATED, $664,995 mcap, $3,621 5m vol): REJECT, Dev holds 3.9% (>1%) (V13, V17)  
+  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
+- 01:54Z BTC (MIGRATED, $102,401 mcap, $84,686 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump`
+- 01:48Z Ollie (MIGRATED, $67,635 mcap, $5,301 5m vol): PASS at conviction 2, PASS: 85% off the high with 5m flow at 0.26x pace, no higher low, and a 21-copy ticker field with no catalyst. Blockers: "too deep", "flow below pace", "no higher low", "crowded field" (V1, V6, V13).  
+  CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
 - 01:43Z BTCAT (DIP, $72,025 mcap, $18,222 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump`
 - 01:29Z Jesus (MIGRATED, $307,166 mcap, $2,846 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 48.1% of supply (>20%) (V17)  
@@ -86,27 +96,17 @@ Updated 2026-12-18T01:46:11Z (paper trading, never real money)
   CA `BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump`
 - 01:23Z EDGE (DIP, $44,594 mcap, $5,109 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.16x the hour's pace, under 0.6x)  
   CA `49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump`
-- 01:23Z e/opt (MIGRATED, $43,011 mcap, $44,764 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump`
-- 01:20Z 401k (FINAL_STRETCH, $17,245 mcap, $14,220 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `v1zLmLe8qvjhHpBButDSJ1qUj7W54MMYEfPrRNrpump`
-- 01:13Z ODALL (MIGRATED, $632,042 mcap, $2,700 5m vol): REJECT, Dev holds 3.9% (>1%) (V13, V17)  
-  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
-- 01:13Z Worgl (MIGRATED, $87,232 mcap, $5,242 5m vol): PASS at conviction 3, PASS — 5m flow at 0.49x its hourly pace, no printed higher low, and a bottom buy on a theme trading at 0.49x with no catalyst. The site doesn't show the CA. (V1, V6, V13)  
-  CA `CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump`
-- 01:06Z SANTANA (MIGRATED, $197,751 mcap, $55,182 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `GbS7XqzuTk92E7kTVaoJ9isEuh7N31a2AiSN4sUFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 56, ran 10, dumped 42, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 58, ran 11, dumped 43, flat 1, open 3 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 30, ran 3, dumped 26, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 3, dumped 26, flat 0, open 2 (saving losses: keep it)
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
   - ran: HOLDMAS up to 1.76x  
@@ -125,16 +125,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- falling knife (code): blocked 15, ran 2, dumped 12, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
+  - ran: AI up to 2.05x  
+    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+- falling knife (code): blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- flow below pace: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
-  - ran: PARTY up to 1.75x  
-    CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-  - ran: AI up to 2.05x  
-    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
 - other: blocked 12, ran 4, dumped 7, flat 1, open 0 (mixed)
   - ran: ORDERS up to 2.03x  
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
@@ -193,13 +191,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Meta, live: holiday puns and internet-joke names are carrying the volume. The Christmas theme is the strongest: CHADMAS ($127k cap, $37k 5m, 87% buys) and SANTANA (likely Santa-flavored, $221k cap, $60k 5m, 90% buys), both 12-18 minutes old and already up 200%+ in the hour, while ROBMAS ($23k cap, $271 5m, flat) is fading. The second theme is ironic internet and finance jokes (effective optimism at $45k with $33k 5m, numen Computer, buy and retire at +947%), and Boom cat ($7k cap, $8.8k 5m, +326%) is the only animal showing flow. Fading: Groksia is dead (scan shows $1.1k cap, zero 5m volume, -99% in 1h, so the crawler's $104k figure is wrong), Digital Gold is down 54% with 28% buys, and the 52-hour-old ODALL on Raydium is thin. Setups to research, not buy yet: e/opt (66% buys, but 5m volume is about 70% of its cap, so check for wash) and CHADMAS (a cleaner buy ratio than SANTANA, but late after a 199% run). Every entry still needs holder, dev and bundle checks at research time, and none of these coins are hack-named.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- EDGE: $363,574 1h vol, $44,652 mcap, +97% 1h  
-  CA `49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump`
-- edge: $238,135 1h vol, $1,518 mcap, -94% 1h  
+- SANTANA: $370,183 1h vol, $1,068 mcap, -98% 1h  
+  CA `GbS7XqzuTk92E7kTVaoJ9isEuh7N31a2AiSN4sUFpump`
+- Ollie: $241,204 1h vol, $64,894 mcap, -58% 1h  
+  CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
+- edge: $203,595 1h vol, $1,639 mcap, -93% 1h  
   CA `84MdTUvU3qhrDF4SZPgU3BmRY6eGNcgQw24aetNtpump`
-- CHADMAS: $194,162 1h vol, $127,236 mcap, +199% 1h  
-  CA `BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump`
 - BTCAT: $171,059 1h vol, $72,025 mcap, +35% 1h  
   CA `GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump`
-- e/opt: $84,646 1h vol, $45,029 mcap, +91% 1h  
-  CA `6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump`
+- BTC: $128,872 1h vol, $101,287 mcap, +124% 1h  
+  CA `2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump`
