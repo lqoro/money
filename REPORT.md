@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T10:05:16Z (paper trading, never real money)
+Updated 2026-12-18T10:20:29Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 180 routine calls and 0 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 3156 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 33 coins being followed, 3161 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-18T10:05:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:04Z: 8 coins, 8 with pairs, 1 passed the market filters, 1 researched
+- 10:20Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:04Z ragebait (MIGRATED, $31,103 mcap, $4,819 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Quiet board, and I'm calling it quiet because the movers are: SAN ($8.2k 5m, -36% in an hour) is the only one near the $10k 5m bar, and the rest sit under $5k with several near zero. Two themes recur: fresh pump.fun/PumpSwap micro-launches under about $30k with plain utility or meme-word names (CollegeCoin, ragebait, PeerSwap, Pulse LP, GopherTube, Gnomon), and animal or cute tickers (SAN, Mine Cat), with the animal one fading. Rising: CollegeCoin (+98% in 1h, 64% buys, $5.2k 5m, 0.1h old) and ragebait (+26%, 55% buys), but both are under the bar and too new to read, so no setup today (V1, V6, V13). Fading: qChat (-90%, zero 5m buys), WHO (-68%), PeerSwap (-65%), ECOIN (-53%, 25% buys). The crawler's ECOIN ($38k cap, $13.9k 5m, 79% buys) and qChat ($7k 5m, 80% buys) numbers don't match scan_movers (ECOIN $5k cap and $18 5m; qChat $0 5m), so I'm not using them. The Trump-dinner and tokenized-stock stories don't show up in the movers, so they stay unconfirmed.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SAN: $49,877 1h vol, $9,293 mcap, -60% 1h  
+- SAN: $54,841 1h vol, $2,390 mcap, -89% 1h  
   CA `DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump`
-- WHO: $48,532 1h vol, $1,720 mcap, -79% 1h  
+- WHO: $48,537 1h vol, $1,701 mcap, -80% 1h  
   CA `42UdAeBXTgmw1yLUrBs142T1aru922myUmkMu1jSpump`
-- COLLEGE: $23,786 1h vol, $1,654 mcap, -55% 1h  
+- MYRIAD: $31,697 1h vol, $1,916 mcap, -69% 1h  
+  CA `4DQDbQu9B7cUJdPwz4ETD4iWsevi431Va7hmAQWepump`
+- COLLEGE: $23,878 1h vol, $1,620 mcap, -56% 1h  
   CA `AbLfCSnpRsDk2aBfg8uftLr5PtuwrW8zr2anhKADpump`
 - Blubinu: $22,793 1h vol, $14,772 mcap, +605% 1h  
   CA `2tuwyPqe1i9yg3Uox2kb8fMbp4AhRcSwaXNLKQmepump`
-- MYRIAD: $20,923 1h vol, $4,549 mcap, -25% 1h  
-  CA `4DQDbQu9B7cUJdPwz4ETD4iWsevi431Va7hmAQWepump`
