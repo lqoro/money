@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T05:02:02Z (paper trading, never real money)
+Updated 2026-12-18T05:17:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 186 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3105 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3105 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T05:02:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:01Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 05:16Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:14Z ARUNIKA (MIGRATED, $206,593 mcap, $19,539 5m vol): PASS at conviction 3, PASS: mid-range, no catalyst, flow 0.97x pace. Arunika is a six-day-old web game riding nothing on the radar. (V1, V6)  
+  CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
 - 05:00Z Zerocoin (MIGRATED, $46,887 mcap, $54,197 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump`
 - 04:58Z BITCAT (MIGRATED, $231,335 mcap, $2,579 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,12 +96,10 @@ Updated 2026-12-18T05:02:02Z (paper trading, never real money)
   CA `5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K`
 - 04:08Z LOVEBENCH (FINAL_STRETCH, $17,056 mcap, $3,324 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump`
-- 04:08Z Santadia (MIGRATED, $185,647 mcap, $9,312 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 69, ran 11, dumped 54, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 68, ran 10, dumped 55, flat 1, open 2 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -123,11 +123,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: NOAH up to 1.52x  
     CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
-- falling knife (code): blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
+- flow below pace: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
+  - ran: AI up to 2.05x  
+    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+  - ran: Ollie up to 1.51x  
+    CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
 - other: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
@@ -138,11 +143,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- flow below pace: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
-  - ran: AI up to 2.05x  
-    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-  - ran: Ollie up to 1.51x  
-    CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
 - too new / sniping: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
@@ -191,13 +191,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Not quiet. scan_movers shows real flow, mostly on young PumpSwap and pump.fun coins, and the crawler's Trump/DOGE headlines don't explain it. Three themes repeat: holiday-pun names (Santadia, $189k cap, 9.5k 5m, 83% buys, flat over the hour), one-word tech/concept names (SINGULARITY, $104k, 8k 5m, 81% buys, +351% in 1h, under an hour old), and copycat clusters (two LOVEBENCH CAs live at once, with the $13k one doing 23.8k 5m and +700% in an hour). Rising: SINGULARITY, LOVEBENCH and RAYDEON, though RAYDEON's +315% on only 52% buys looks like distribution. Fading: animal and parody plays (BITCAT at 353 5m and down 7%), plus Sentiel, Permanent, Polsia, AUTO and old Jesus, all under about $1.5k 5m or with sub-40% buys. Setups to research, not buy: SINGULARITY (best flow relative to cap, stop below its pre-pump low), Santadia (cleanest flow, but holder, dev and bundle checks decide it), and LOVEBENCH only if the 23.8k CA outlasts its twin; conviction is 5 until checks come back, so probe size at most. The crawler's ABTC, ORBITAS and Doomsday figures don't match scan_movers, so I'm not using them. This is speed plus exit discipline (V1, V6).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- RAYDEON: $145,009 1h vol, $1,202 mcap, -98% 1h  
+- ARUNIKA: $241,544 1h vol, $206,593 mcap, +18% 1h  
+  CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
+- RAYDEON: $111,367 1h vol, $1,227 mcap, -99% 1h  
   CA `4ARkx7EpF43o5AtZMPtixXjCvudoFyor9kNvYGPmpump`
 - SINGULARITY: $105,898 1h vol, $128,764 mcap, +34% 1h  
   CA `5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K`
-- Santadia: $102,823 1h vol, $1,085 mcap, -100% 1h  
-  CA `4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump`
-- DOOMSDAY: $78,169 1h vol, $154,749 mcap, -21% 1h  
-  CA `4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump`
 - Zerocoin: $71,801 1h vol, $44,256 mcap, +93% 1h  
   CA `41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump`
+- Santadia: $55,753 1h vol, $1,117 mcap, -99% 1h  
+  CA `4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump`
