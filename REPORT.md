@@ -1,12 +1,12 @@
 # Trencher live report
 
-Updated 2026-12-18T02:16:26Z (paper trading, never real money)
+Updated 2026-12-18T02:31:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 193 routine calls and 0 plan-limit hits in 48h
 - Watch log: 64 coins being followed, 3075 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
@@ -73,7 +73,7 @@ Updated 2026-12-18T02:16:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:15Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 02:31Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 02:14Z numen (FINAL_STRETCH, $12,015 mcap, $2,412 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -99,7 +99,7 @@ Updated 2026-12-18T02:16:26Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 57, ran 10, dumped 42, flat 1, open 4 (saving losses: keep it)
+- RugCheck danger: blocked 57, ran 10, dumped 44, flat 1, open 2 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -130,9 +130,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- flow below pace: blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
-  - ran: AI up to 2.05x  
-    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
 - other: blocked 12, ran 4, dumped 7, flat 1, open 0 (mixed)
   - ran: ORDERS up to 2.03x  
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
@@ -143,6 +140,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
+- flow below pace: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
+  - ran: AI up to 2.05x  
+    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
 - too new / sniping: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
@@ -191,13 +191,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Meta, live: holiday puns and internet-joke names are carrying the volume. The Christmas theme is the strongest: CHADMAS ($127k cap, $37k 5m, 87% buys) and SANTANA (likely Santa-flavored, $221k cap, $60k 5m, 90% buys), both 12-18 minutes old and already up 200%+ in the hour, while ROBMAS ($23k cap, $271 5m, flat) is fading. The second theme is ironic internet and finance jokes (effective optimism at $45k with $33k 5m, numen Computer, buy and retire at +947%), and Boom cat ($7k cap, $8.8k 5m, +326%) is the only animal showing flow. Fading: Groksia is dead (scan shows $1.1k cap, zero 5m volume, -99% in 1h, so the crawler's $104k figure is wrong), Digital Gold is down 54% with 28% buys, and the 52-hour-old ODALL on Raydium is thin. Setups to research, not buy yet: e/opt (66% buys, but 5m volume is about 70% of its cap, so check for wash) and CHADMAS (a cleaner buy ratio than SANTANA, but late after a 199% run). Every entry still needs holder, dev and bundle checks at research time, and none of these coins are hack-named.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- BTCAT: $261,307 1h vol, $1,100 mcap, -98% 1h  
+  CA `GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump`
 - e/opt: $255,833 1h vol, $50,326 mcap, +104% 1h  
   CA `6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump`
-- Ollie: $241,204 1h vol, $64,894 mcap, -58% 1h  
-  CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
-- CHADMAS: $183,023 1h vol, $1,097 mcap, -98% 1h  
+- CHADMAS: $140,015 1h vol, $1,097 mcap, -99% 1h  
   CA `BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump`
-- BTC: $128,872 1h vol, $101,287 mcap, +124% 1h  
-  CA `2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump`
-- edge: $127,675 1h vol, $1,499 mcap, -97% 1h  
-  CA `84MdTUvU3qhrDF4SZPgU3BmRY6eGNcgQw24aetNtpump`
+- numen: $67,652 1h vol, $12,015 mcap, +196% 1h  
+  CA `A89QgfwY1feHL9qe47p6Nx14UcEpfoo4ofjDsERupump`
+- EDGE: $37,132 1h vol, $12,299 mcap, -79% 1h  
+  CA `49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump`
