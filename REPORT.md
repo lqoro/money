@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T15:37:54Z (paper trading, never real money)
+Updated 2026-12-18T15:52:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3192 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
+- Watch log: 39 coins being followed, 3192 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-18T15:37:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:36Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:52Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:50Z FIBONACCI (no setup, $9,445 mcap, $12,987 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `ERD6XFdeFTPK7Fz6fs86y181ogzYAWorKqt89RWMpump`
+- 15:48Z ZOGE (MIGRATED, $1,145,332 mcap, $1,866 5m vol): REJECT, 5m volume $1,866 is dead (<$2,000) (V1)  
+  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
+- 15:43Z Marin (MIGRATED, $43,780 mcap, $10,443 5m vol): PASS at conviction 3, PASS: split crowd. 23 copies of "marin" and this coin isn't the theme leader by 5m volume. Also no catalyst for a bottom buy and no printed higher low at 17 minutes old (V1, V3, V6).  
+  CA `GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f`
 - 15:35Z Donut (DIP, $44,207 mcap, $2,476 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump`
 - 15:32Z ASS (FINAL_STRETCH, $15,372 mcap, $3,447 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-18T15:37:54Z (paper trading, never real money)
   CA `HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump`
 - 14:54Z PEERSWAP (MIGRATED, $56,253 mcap, $2,037 5m vol): PASS at conviction 2, PASS: the story is dead. The site says the upstream PeerSwap project is being retired, the token has $2k of 5m flow, and five bigger same-ticker coins split the crowd. Blocker: "dead story" (V1, V3, V6).  
   CA `2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH`
-- 14:53Z EARTH (DIP, $292,800 mcap, $3,877 5m vol): REJECT, Top 10 hold 34.9% ex-pool (>25%) (V13)  
-  CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
-- 14:44Z LIPREADER (MIGRATED, $60,883 mcap, $23,693 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 96.0% of supply (>20%) (V17)  
-  CA `Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump`
-- 14:38Z gitworth (MIGRATED, $120,985 mcap, $17,806 5m vol): PASS at conviction 2, PASS: gitworth is 58 minutes old, still bleeding off a $152k spike, up 28% on the 5m with sells beating buys at 0.73x pace. Too new and chasing, with no printed higher low (V1, V6).  
-  CA `DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 25, ran 2, dumped 21, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 24, ran 2, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -126,23 +126,23 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 12, ran 1, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- flow below pace: blocked 10, ran 2, dumped 6, flat 0, open 2 (saving losses: keep it)
-  - ran: AI up to 2.05x  
-    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-  - ran: Ollie up to 1.51x  
-    CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
-- too new / sniping: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- other: blocked 9, ran 4, dumped 5, flat 0, open 0 (mixed)
-  - ran: MOSAIC up to 1.71x  
-    CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
+- thin 5m volume: blocked 10, ran 0, dumped 7, flat 0, open 3 (saving losses: keep it)
+- other: blocked 9, ran 3, dumped 5, flat 0, open 1 (mixed)
   - ran: ZOO up to 2.13x  
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
-- thin 5m volume: blocked 9, ran 0, dumped 7, flat 0, open 2 (saving losses: keep it)
-- bundles over the line: blocked 8, ran 1, dumped 4, flat 1, open 2 (saving losses: keep it)
+  - ran: COLOSSE up to 2.09x  
+    CA `8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump`
+- flow below pace: blocked 9, ran 2, dumped 6, flat 0, open 1 (saving losses: keep it)
+  - ran: AI up to 2.05x  
+    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+  - ran: Ollie up to 1.51x  
+    CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
+- bundles over the line: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: whale up to 1.73x  
     CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
 
@@ -187,11 +187,11 @@ Meta, going by the scan_movers rows and not the news: fresh pump.fun/PumpSwap la
 ## Moving most in its scans, last 30 min (1h volume)
 - LIPREADER: $408,489 1h vol, $102,606 mcap, +380% 1h  
   CA `Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump`
-- RTM: $320,464 1h vol, $54,039 mcap, +147% 1h  
-  CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
-- Cheegyu: $62,343 1h vol, $5,965 mcap, -36% 1h  
-  CA `GGfNHKvBrRGheJnCeZExQzqYpVh259MsgFes9CEDqHyS`
-- EDGE: $58,710 1h vol, $22,331 mcap, +4% 1h  
+- Marin: $103,699 1h vol, $43,104 mcap, +87% 1h  
+  CA `GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f`
+- FIBONACCI: $54,053 1h vol, $13,650 mcap, +543% 1h  
+  CA `ERD6XFdeFTPK7Fz6fs86y181ogzYAWorKqt89RWMpump`
+- EDGE: $48,232 1h vol, $16,975 mcap, -45% 1h  
   CA `5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge`
-- SOL: $55,308 1h vol, $10,526 mcap, +0% 1h  
+- SOL: $37,609 1h vol, $8,313 mcap, -10% 1h  
   CA `CnqY5KYYoyRsZ4rHj8Urv8af4eRVgGX2XFbothFSpump`
