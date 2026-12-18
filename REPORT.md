@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T07:18:17Z (paper trading, never real money)
+Updated 2026-12-18T07:33:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 186 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3124 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 55 coins being followed, 3130 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-18T07:18:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:17Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 07:32Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 07:33Z LOVEBENCH (FINAL_STRETCH, $18,486 mcap, $4,883 5m vol): PASS at conviction 3, PASS: split crowd. LOVEBENCH leads a 16-copy same-ticker field with a 6% bundle cluster, a sawtooth chart and a 4-hour-old AI-dating LARP story (V1, V3, V13).  
+  CA `AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump`
+- 07:23Z Niko (FINAL_STRETCH, $11,686 mcap, $4,610 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `EqRYhmre7h56vDL7dqFmKfTGGGEtMBsR8oL133topump`
 - 07:03Z e/opt (MIGRATED, $183,306 mcap, $5,586 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
 - 06:57Z Ah-Dai (MIGRATED, $83,407 mcap, $3,521 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
@@ -92,21 +96,17 @@ Updated 2026-12-18T07:18:17Z (paper trading, never real money)
   CA `Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump`
 - 06:27Z SINGULARITY (DIP, $114,787 mcap, $2,733 5m vol): REJECT, Dev holds 3.1% (>1%) (V13, V17)  
   CA `5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K`
-- 06:18Z e/opt (MIGRATED, $120,953 mcap, $51,943 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-- 06:11Z NETWORK (MIGRATED, $64,048 mcap, $28,503 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 71, ran 12, dumped 56, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 72, ran 12, dumped 57, flat 1, open 2 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 27, ran 3, dumped 22, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 27, ran 3, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
   - ran: HOLDMAS up to 1.76x  
@@ -128,7 +128,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
-- thin 5m volume: blocked 11, ran 1, dumped 9, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - other: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
@@ -141,14 +141,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - too new / sniping: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- flow below pace: blocked 9, ran 2, dumped 6, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
-- bundles over the line: blocked 8, ran 2, dumped 5, flat 0, open 1 (saving losses: keep it)
-  - ran: Achi up to 1.53x  
-    CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+- bundles over the line: blocked 7, ran 1, dumped 5, flat 0, open 1 (saving losses: keep it)
   - ran: whale up to 1.73x  
     CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
 
@@ -193,11 +191,11 @@ Meta from scan_movers, not the news. Two live themes: AI/"intellect" jokes (The 
 ## Moving most in its scans, last 30 min (1h volume)
 - e/opt: $449,973 1h vol, $183,306 mcap, +262% 1h  
   CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-- Decider: $230,201 1h vol, $15,207 mcap, -32% 1h  
+- Decider: $154,272 1h vol, $11,142 mcap, -68% 1h  
   CA `Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump`
-- NETWORK: $216,593 1h vol, $50,405 mcap, +369% 1h  
-  CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
-- ANIME: $123,515 1h vol, $6,855 mcap, -69% 1h  
-  CA `9HsH1qc3puePchqiHHQpznE63JF8E83hrVSS8G5dpump`
-- Ah-Dai: $70,740 1h vol, $82,672 mcap, +124% 1h  
-  CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
+- CHIBINEKO: $39,808 1h vol, $22,195 mcap, -5% 1h  
+  CA `Hhaa2v793tr5kkzoSe9LwMX6V7XA7PHDwYDoW4Nypump`
+- Niko: $32,269 1h vol, $11,686 mcap, +177% 1h  
+  CA `EqRYhmre7h56vDL7dqFmKfTGGGEtMBsR8oL133topump`
+- GTUBE: $31,196 1h vol, $8,617 mcap, -42% 1h  
+  CA `Dtq69sS8jH66NotpbwaGvFQpSG1qtCMG6QpBrC4Jpump`
