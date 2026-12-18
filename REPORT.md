@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T05:47:29Z (paper trading, never real money)
+Updated 2026-12-18T06:02:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 184 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3109 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 185 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3109 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-18T05:47:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:47Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 06:01Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:00Z ARUNIKA (MIGRATED, $220,772 mcap, $16,981 5m vol): PASS at conviction 4, PASS: mid-range entry, 39% above the printed higher low, bottom buy on a story nobody is telling, and the site doesn't show its own CA (V3, V6).  
+  CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
+- 05:50Z Ah-Dai (MIGRATED, $42,713 mcap, $4,949 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
 - 05:42Z SINGULARITY (MIGRATED, $155,402 mcap, $4,745 5m vol): REJECT, Dev holds 3.1% (>1%) (V13, V17)  
   CA `5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K`
 - 05:29Z BITTY (FINAL_STRETCH, $12,427 mcap, $43,549 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -92,10 +96,6 @@ Updated 2026-12-18T05:47:29Z (paper trading, never real money)
   CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
 - 04:36Z DOOMSDAY (MIGRATED, $154,749 mcap, $3,028 5m vol): REJECT, Dev holds 28.9% (>1%) (V13, V17)  
   CA `4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump`
-- 04:27Z ARUNIKA (DIP, $126,757 mcap, $8,181 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
-- 04:14Z LOVEBENCH (FINAL_STRETCH, $11,973 mcap, $22,866 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `6d6eQuyQoP1rZu1HPxcKF9BoQBaHZR9oqE1Ky97tpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -141,16 +141,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - too new / sniping: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
-- flow below pace: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
-  - ran: AI up to 2.05x  
-    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-  - ran: Ollie up to 1.51x  
-    CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
 - bundles over the line: blocked 8, ran 2, dumped 5, flat 0, open 1 (saving losses: keep it)
   - ran: Achi up to 1.53x  
     CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
   - ran: whale up to 1.73x  
     CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
+- flow below pace: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
+  - ran: AI up to 2.05x  
+    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+  - ran: Ollie up to 1.51x  
+    CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
 
 ## Daily review (2026-12-16, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% net on the simple plan. Estimated round-trip cost averaged 9.3%, so the pre-cost result was about -0.7%. In other words, there is no edge even before fees, and costs only make it worse. Every setup was negative: MIGRATED -9.3% (n=145), DIP -9.3% (n=22), FINAL_STRETCH -13.6% (n=31). Roughly, the overall mean has a 95% interval of about -14% to -6%, so I'm fairly confident the population as a whole loses. The subsets of 22–31 are too small to read anything into, and duplicate contract addresses mean the real sample is smaller than it looks. The routine model made zero would-buys in 24h (214 brain calls in 48h), so we can't compare its picks with anything. The 66 coins it researched and passed on did the same as the 132 that failed the checklist: 25.8% vs 26.5% ran, -10.6% vs -9.7% net. Right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -191,13 +191,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Meta right now: the holiday-pun cluster is finished. Santa Claudia, Avengers Doomsday, RAYDEON and Robmas fell 41-99% in the last hour with almost no 5-minute volume, so the Christmas-style meta has run its course and those names are exit liquidity now (V5). What still has live flow is young pump.fun and PumpSwap launches with buyers: ARUNIKA ($207k cap, $19.5k 5m, 66% buys, 2h old) is the cleanest setup and fits the MIGRATED filter, so it's the one to research first at conviction 5 as a probe, with a stop under its recent pre-run low. Ah-Dai ($29k cap, $11.7k 5m, 51% buys, six minutes old) is too fresh to chase, and BITTY ($15k cap with $42k of 5m volume, +845% in 1h) has more volume than market cap, which is a bot or farm signature to check before anything else. LOVEBENCH is fading (43% buys, -4% in 1h), and the crawler's SINGULARITY, Santadia ($189k) and twin-LOVEBENCH figures don't appear in scan_movers, so I'm treating them as unverified. Holder, dev and bundle checks still have to run on each coin before any entry, and most young coins are dead within hours.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Zerocoin: $265,800 1h vol, $13,961 mcap, -39% 1h  
+- Zerocoin: $238,709 1h vol, $5,046 mcap, -89% 1h  
   CA `41HXaK31TuWnUod3YsygkQrfKymDKpBzsGYVpGFNpump`
-- NETWORK: $84,712 1h vol, $11,364 mcap, -51% 1h  
+- ARUNIKA: $188,756 1h vol, $220,772 mcap, +4% 1h  
+  CA `ByMS9y2nee85wFi8H1iFLebY5YZDrnQZqutjSTQnpump`
+- NETWORK: $99,999 1h vol, $10,946 mcap, -53% 1h  
   CA `AJrzaZhWvG9ctD9EjkMGJJNWk6r3pQnGc5w3dSropump`
 - SINGULARITY: $67,897 1h vol, $154,387 mcap, -14% 1h  
   CA `5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K`
-- BITTY: $46,521 1h vol, $15,205 mcap, +845% 1h  
-  CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
-- Santadia: $36,567 1h vol, $1,117 mcap, -99% 1h  
-  CA `4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump`
+- Ah-Dai: $37,515 1h vol, $42,657 mcap, +85% 1h  
+  CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
