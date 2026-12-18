@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T15:52:57Z (paper trading, never real money)
+Updated 2026-12-18T16:08:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
-- Watch log: 39 coins being followed, 3192 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 191 routine calls and 0 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 3194 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-18T15:52:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:52Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 16:07Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:05Z Pnut  (MIGRATED, $6,337,785 mcap, $3,021 5m vol): REJECT, Top 10 hold 63.7% ex-pool (>25%) (V13)  
+  CA `2qEHjDLDLbuBgRYvsxhc5D6uDWAivNFZGan56P1tpump`
+- 16:05Z CLADE (FINAL_STRETCH, $13,773 mcap, $8,029 5m vol): PASS at conviction 4, PASS: bottom-buy rule failed, theme pace 0.31x with no catalyst, and the AI-agent story is a 0.9-day-old site with no GitHub. A 1.3x-to-peak pump is not a bottom. (V1, V6, V13)  
+  CA `J516DKnbdZPFVWeaV29Sn1FN258kvZfZbv2zZPoMpump`
+- 16:03Z MULTIPOOL (MIGRATED, $109,514 mcap, $13,289 5m vol): PASS at conviction 2, PASS: MULTIPOOL is up 383% in 1h, 27.7% in the last 5m, on 0.59x its hourly pace, with no printed higher low and 12 same-name copies splitting the crowd. Chasing a spike in a vamp field (V1, V3, V6).  
+  CA `HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3`
+- 16:00Z RTM (MIGRATED, $54,228 mcap, $4,967 5m vol): PASS at conviction 2, PASS: flow at 0.45x its hourly pace, no printed higher low, and the site advertises a launch flood with no catalyst. Farm-shaped. (V1, V3, V6, V13)  
+  CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
 - 15:50Z FIBONACCI (no setup, $9,445 mcap, $12,987 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `ERD6XFdeFTPK7Fz6fs86y181ogzYAWorKqt89RWMpump`
 - 15:48Z ZOGE (MIGRATED, $1,145,332 mcap, $1,866 5m vol): REJECT, 5m volume $1,866 is dead (<$2,000) (V1)  
@@ -88,14 +96,6 @@ Updated 2026-12-18T15:52:57Z (paper trading, never real money)
   CA `HxTGBE2kV2K59GCCFuma9n7geFRYG2YyL4jvu941pump`
 - 15:30Z LIPREADER (MIGRATED, $104,444 mcap, $56,342 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump`
-- 15:18Z BALL (MIGRATED, $37,790 mcap, $2,232 5m vol): PASS at conviction 3, PASS: flow below pace, 82% off the high past the 70% deep limit, and no bottom-buy catalyst. Thin story, domain 0.2 days old. (V1, V3, V6)  
-  CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
-- 15:15Z RTM (MIGRATED, $52,373 mcap, $9,332 5m vol): PASS at conviction 2, PASS: RTM is a fresh launch-farm theme with 5m flow at 0.35x pace, no printed higher low, and a $9.3k 5m. Blockers: flow below pace, no higher low, theme dead at 0.31x. (V1, V6, V13)  
-  CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
-- 15:02Z SLUSH (MIGRATED, $784,631 mcap, $1,045 5m vol): REJECT, 5m volume $1,045 is dead (<$2,000) (V1)  
-  CA `HPitGrdotHxv5jqqtDirEGhXJKiM1Tyw8zWNa8Apump`
-- 14:54Z PEERSWAP (MIGRATED, $56,253 mcap, $2,037 5m vol): PASS at conviction 2, PASS: the story is dead. The site says the upstream PeerSwap project is being retired, the token has $2k of 5m flow, and five bigger same-ticker coins split the crowd. Blocker: "dead story" (V1, V3, V6).  
-  CA `2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 24, ran 2, dumped 21, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 25, ran 2, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -130,18 +130,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - thin 5m volume: blocked 10, ran 0, dumped 7, flat 0, open 3 (saving losses: keep it)
-- other: blocked 9, ran 3, dumped 5, flat 0, open 1 (mixed)
+- flow below pace: blocked 10, ran 2, dumped 6, flat 0, open 2 (saving losses: keep it)
+  - ran: AI up to 2.05x  
+    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+  - ran: Ollie up to 1.51x  
+    CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
+- other: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: ZOO up to 2.13x  
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
   - ran: COLOSSE up to 2.09x  
     CA `8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump`
-- flow below pace: blocked 9, ran 2, dumped 6, flat 0, open 1 (saving losses: keep it)
-  - ran: AI up to 2.05x  
-    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-  - ran: Ollie up to 1.51x  
-    CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
 - bundles over the line: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: whale up to 1.73x  
     CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
@@ -182,16 +182,16 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, going by the scan_movers rows and not the news: fresh pump.fun/PumpSwap launches under about 90 minutes old with plain or self-explaining names are getting real flow. Lip Reader ($65k cap, $26.5k 5m, 64% buys) and Return To Memes ($59k cap, $45k 5m, 49% buys) are the self-referential "memes and code" cluster, gitworth ($149k cap, $21.7k 5m, only 46% buys) is in the same group but sell-heavy, and Cheegyu (+502% in 1h on a $12k cap, $18k 5m, 56% buys) is the Asian-name cluster, which KUMAMON (-70% in 1h) and SoonChae (only $742 5m) show is already cooling. Fading: the sub-hour pumps, the 17-hour EARTH and 289-hour SLUSH on thin 5m flow, and Pepe's Christmas at $1.5k 5m on a $28k cap, so the holiday meta looks late. Setups to research now: Lip Reader first (best buy ratio with real volume, already on PumpSwap so the MIGRATED rules apply), RTM only if buyers hold above 50% on a dip, and gitworth as a watch until sells stop dominating; Cheegyu is still on the bonding curve under $12k, so it's a watch, not a setup. Holder, dev and bundle checks run on every one before any entry. The crawler's figures for BALL, HALO and RELAY don't match the scan rows (BALL isn't in the scan at all), so I'm ignoring them.
+Meta, going by the scan_movers rows: fresh PumpSwap and pump.fun launches under about 2 hours old with plain or self-explaining names, joke and body-humor names (ASS: $14.8k cap, +64% 1h, 65% buys), and a real-person name (Roaring Kitty: $44.7k cap, 5.9h old, 72% buys). Rising: Lip Reader ($102.6k cap, $58k 5m, 65% buys, +380% 1h, already on PumpSwap) is the cleanest flow in the scan, and sub-hour pumps like Fibonacci (+543%) and CellWork (+424%) are still running on thin flow. Fading: Sol (-71% 1h), Cheegyu (-56%), Edgenet (-45%), Freedom Index (-46%) and kiti (-37%), so the fastest pumps are cooling. The crawler's figures for Lip Reader ($65k cap), Return To Memes, gitworth and Cheegyu's +502% don't match the scan rows, so I'm ignoring them. The Pepe/Christmas holiday idea isn't in the movers and I can't verify it. Setups to research: Lip Reader only as a DIP (MIGRATED/DIP rules, peak above $70k) if 5m volume holds and buyers step back in on a pullback from the spike, at probe size with a stop where the thesis breaks. Roaring Kitty is a watch because its 5m volume is $2.7k, under the $10k floor. Fibonacci is still a bonding-curve new pair at $13.6k, so it's a watch, not a setup (V1, V6).
 
 ## Moving most in its scans, last 30 min (1h volume)
-- LIPREADER: $408,489 1h vol, $102,606 mcap, +380% 1h  
-  CA `Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump`
+- MULTIPOOL: $272,602 1h vol, $118,823 mcap, +424% 1h  
+  CA `HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3`
+- RTM: $132,784 1h vol, $54,228 mcap, +7% 1h  
+  CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
 - Marin: $103,699 1h vol, $43,104 mcap, +87% 1h  
   CA `GdXEyGUtMZMHYJiA5ZL8yiTHtW64YWCep3b9nnAHF82f`
+- CLADE: $55,692 1h vol, $15,866 mcap, +242% 1h  
+  CA `J516DKnbdZPFVWeaV29Sn1FN258kvZfZbv2zZPoMpump`
 - FIBONACCI: $54,053 1h vol, $13,650 mcap, +543% 1h  
   CA `ERD6XFdeFTPK7Fz6fs86y181ogzYAWorKqt89RWMpump`
-- EDGE: $48,232 1h vol, $16,975 mcap, -45% 1h  
-  CA `5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge`
-- SOL: $37,609 1h vol, $8,313 mcap, -10% 1h  
-  CA `CnqY5KYYoyRsZ4rHj8Urv8af4eRVgGX2XFbothFSpump`
