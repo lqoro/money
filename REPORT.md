@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T09:34:59Z (paper trading, never real money)
+Updated 2026-12-18T09:50:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 181 routine calls and 0 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 3153 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 179 routine calls and 0 plan-limit hits in 48h
+- Watch log: 37 coins being followed, 3155 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T09:34:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:33Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 09:49Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:35Z CBUCKS (MIGRATED, $2,146,405 mcap, $2,303 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 08:53Z SAN (FINAL_STRETCH, $14,031 mcap, $6,308 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump`
 - 08:35Z e/opt (MIGRATED, $215,098 mcap, $4,319 5m vol): REJECT, LP only 70% burned/locked (V2, V3, V6)  
@@ -94,24 +96,22 @@ Updated 2026-12-18T09:34:59Z (paper trading, never real money)
   CA `EqRYhmre7h56vDL7dqFmKfTGGGEtMBsR8oL133topump`
 - 07:03Z e/opt (MIGRATED, $183,306 mcap, $5,586 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-- 06:57Z Ah-Dai (MIGRATED, $83,407 mcap, $3,521 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
-  CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 74, ran 13, dumped 59, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 73, ran 13, dumped 58, flat 1, open 1 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 25, ran 2, dumped 22, flat 1, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 25, ran 2, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- brain paced: blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
+- brain paced: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Meta, from scan_movers rather than the crawler: the live flow is small, fresh (mostly under 3h old, under $40k) pump.fun/PumpSwap launches with utility or protocol names (ECOIN, qChat, PeerSwap), and they are the only movers getting buyers at 70-80%. Old animal, anime and cute jokes are fading hard (ChibiNeko -66%, Edgenet -50% with 12% buys, Sibyl and PQCS at zero 5m volume), and the legacy names like Jesus are dead on volume. The setup I'd look at is ECOIN ($38k cap, $13.9k 5m, 79% buys, 0.3h old) under MIGRATED rules: it's the only mover that clears the 5m bar, but +68% in an hour is chase territory, so run holders, dev and bundle checks, and if they're clean, probe at 5-6 conviction with the stop under the first pullback low. qChat ($7k 5m, 80% buys) is under an hour old and I don't snipe new pairs, so it goes on watch for a few hours, and Effective Optimism has the cap and 1h volume but only $4.4k 5m, so it's research only. The crawler's LOVEBENCH, WARBAND, Niko and Decider stories don't match scan_movers (LOVEBENCH is actually $3.7k, -65% in 1h, $205 of 5m volume), so I'm discarding them, and its AI-celebrity and Christmas Elves themes don't show up in the movers and stay unverified. Net: not dead, but thin, with one fresh utility-name cluster rising and most of the board fading.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WHO: $40,619 1h vol, $6,366 mcap, -23% 1h  
+- WHO: $47,945 1h vol, $2,689 mcap, -68% 1h  
   CA `42UdAeBXTgmw1yLUrBs142T1aru922myUmkMu1jSpump`
-- E: $34,998 1h vol, $4,410 mcap, -90% 1h  
-  CA `DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump`
-- qChat: $30,131 1h vol, $1,367 mcap, -94% 1h  
+- SAN: $43,182 1h vol, $14,645 mcap, -36% 1h  
+  CA `DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump`
+- qChat: $24,666 1h vol, $1,463 mcap, -90% 1h  
   CA `AhAbfQfcagTntjf5Wvurfma4Y66ikEQb3Jk5gbVSpump`
-- PEERSWAP: $24,683 1h vol, $3,841 mcap, -75% 1h  
-  CA `2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump`
-- CLICKER: $22,798 1h vol, $1,648 mcap, -61% 1h  
-  CA `DAnzFpR6a5C7LdRnwvNjTtLfXL3bmgRYAA8SYL7Jpump`
+- ragebait: $20,050 1h vol, $27,111 mcap, +26% 1h  
+  CA `4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump`
+- COLLEGE: $16,727 1h vol, $7,341 mcap, +98% 1h  
+  CA `AbLfCSnpRsDk2aBfg8uftLr5PtuwrW8zr2anhKADpump`
