@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T23:43:52Z (paper trading, never real money)
+Updated 2026-12-18T23:58:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 190 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3245 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 3248 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-18T23:43:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:43Z: 4 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 23:58Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:46Z 1B (MIGRATED, $31,056 mcap, $20,933 5m vol): PASS at conviction 3, PASS — chasing spike on an 11-minute-old pumpswap migration, sellers ahead 835 to 590, no printed higher low, and the high is only 1.12x away. Blockers: "chasing spike", "too new", "flow below pace", "no higher low", "target too close" (V1, V6).  
+  CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
+- 23:45Z CLANKER (MIGRATED, $203,612 mcap, $5,285 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 23:42Z ATTENTION (MIGRATED, $85,863 mcap, $1,982 5m vol): REJECT, 5m volume $1,982 is dead (<$2,000) (V1)  
   CA `AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump`
 - 23:40Z JIMMY (MIGRATED, $274,457 mcap, $3,880 5m vol): PASS at conviction 3, PASS — no catalyst for a bottom buy, single bundle at 8.3% (V3), and the site doesn't show this CA. Crowded ticker, 17 copies (V13). Pass.  
@@ -92,30 +96,21 @@ Updated 2026-12-18T23:43:52Z (paper trading, never real money)
   CA `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
 - 22:59Z CLANKER (MIGRATED, $254,783 mcap, $3,005 5m vol): REJECT, LP only 75% burned/locked (V2, V3, V6)  
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- 22:56Z ATTENTION (MIGRATED, $87,442 mcap, $2,557 5m vol): PASS at conviction 2, PASS — blocker "flow below pace": 5m volume is $2.6k, 0.11x its own hourly pace and 0.09x the theme's. The attention story is going quiet and 16 copies split what's left. (V1, V6)  
-  CA `AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump`
-- 22:49Z AGI (MIGRATED, $84,183 mcap, $10,624 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 83.2% of supply (>20%) (V17)  
-  CA `Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 75, ran 11, dumped 63, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 75, ran 11, dumped 62, flat 1, open 1 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 28, ran 2, dumped 23, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 28, ran 2, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- brain paced: blocked 15, ran 2, dumped 13, flat 0, open 0 (saving losses: keep it)
-  - ran: spinn up to 1.8x  
-    CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
-  - ran: NEMO up to 2.44x  
-    CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
 - falling knife (code): blocked 15, ran 0, dumped 14, flat 0, open 1 (saving losses: keep it)
 - flow below pace: blocked 15, ran 3, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
@@ -124,11 +119,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
+- brain paced: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
+  - ran: spinn up to 1.8x  
+    CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
+  - ran: NEMO up to 2.44x  
+    CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
 - near the high / chasing: blocked 14, ran 1, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
 - thin 5m volume: blocked 10, ran 0, dumped 8, flat 1, open 1 (saving losses: keep it)
-- too new / sniping: blocked 8, ran 0, dumped 8, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
+  - ran: 1B up to 1.54x  
+    CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
 - dev share over 1%: blocked 7, ran 0, dumped 4, flat 1, open 2 (saving losses: keep it)
 - other: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
@@ -179,11 +181,11 @@ The movers are mostly sub-2h pump.fun/PumpSwap launches between about $7k and $9
 ## Moving most in its scans, last 30 min (1h volume)
 - AGI: $297,775 1h vol, $89,352 mcap, +84% 1h  
   CA `Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump`
-- TRD: $276,411 1h vol, $136,135 mcap, +16% 1h  
-  CA `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
 - KING: $127,120 1h vol, $31,140 mcap, +27% 1h  
   CA `z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking`
-- SAFEMARS: $86,886 1h vol, $210,581 mcap, +640% 1h  
-  CA `8eNnUZEQdgUCStLkaPhckdGsMwRPkpQjEf7sW43suFyV`
-- tism: $70,283 1h vol, $1,815 mcap, -93% 1h  
-  CA `292DwoPq5nSFcMHmSQQ1gnUTtXaCvkxaeUjpepu4pump`
+- CLANKER: $82,042 1h vol, $200,320 mcap, -25% 1h  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- KONTORA: $67,521 1h vol, $19,876 mcap, -19% 1h  
+  CA `4BrdhDkPha3WqRnWhCbHPc51U33ZogcMmgrAYnYKpump`
+- 1B: $65,905 1h vol, $32,041 mcap, +37% 1h  
+  CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
