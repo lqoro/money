@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T09:04:44Z (paper trading, never real money)
+Updated 2026-12-18T09:19:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 182 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3147 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 42 coins being followed, 3149 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-18T09:04:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:03Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 09:19Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 08:53Z SAN (FINAL_STRETCH, $14,031 mcap, $6,308 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Meta, from scan_movers rather than the crawler: the live flow is small, fresh (mostly under 3h old, under $40k) pump.fun/PumpSwap launches with utility or protocol names (ECOIN, qChat, PeerSwap), and they are the only movers getting buyers at 70-80%. Old animal, anime and cute jokes are fading hard (ChibiNeko -66%, Edgenet -50% with 12% buys, Sibyl and PQCS at zero 5m volume), and the legacy names like Jesus are dead on volume. The setup I'd look at is ECOIN ($38k cap, $13.9k 5m, 79% buys, 0.3h old) under MIGRATED rules: it's the only mover that clears the 5m bar, but +68% in an hour is chase territory, so run holders, dev and bundle checks, and if they're clean, probe at 5-6 conviction with the stop under the first pullback low. qChat ($7k 5m, 80% buys) is under an hour old and I don't snipe new pairs, so it goes on watch for a few hours, and Effective Optimism has the cap and 1h volume but only $4.4k 5m, so it's research only. The crawler's LOVEBENCH, WARBAND, Niko and Decider stories don't match scan_movers (LOVEBENCH is actually $3.7k, -65% in 1h, $205 of 5m volume), so I'm discarding them, and its AI-celebrity and Christmas Elves themes don't show up in the movers and stay unverified. Net: not dead, but thin, with one fresh utility-name cluster rising and most of the board fading.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ASTRA: $67,302 1h vol, $1,822 mcap, -78% 1h  
+- ASTRA: $67,401 1h vol, $1,620 mcap, -81% 1h  
   CA `6FvL9iXAnCDaa3ZTj9ZaM6fffZKDrNGJsKgo77Bwpump`
-- e/opt: $65,374 1h vol, $213,654 mcap, +48% 1h  
-  CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-- PEERSWAP: $44,540 1h vol, $4,661 mcap, -80% 1h  
+- E: $59,463 1h vol, $4,932 mcap, -90% 1h  
+  CA `DraXHqB1oAr6WySp1WZQG625STobAPsQhRK1Bjxnpump`
+- PEERSWAP: $42,858 1h vol, $2,657 mcap, -86% 1h  
   CA `2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump`
-- PQCS: $25,481 1h vol, $1,143 mcap, -95% 1h  
-  CA `3J9NNHXmZvdnjty9TVmTFyVybCcrMbFrgbEF2Qotpump`
-- qChat: $21,155 1h vol, $16,562 mcap, -30% 1h  
+- qChat: $29,981 1h vol, $1,762 mcap, -93% 1h  
   CA `AhAbfQfcagTntjf5Wvurfma4Y66ikEQb3Jk5gbVSpump`
+- PQCS: $25,493 1h vol, $1,180 mcap, -95% 1h  
+  CA `3J9NNHXmZvdnjty9TVmTFyVybCcrMbFrgbEF2Qotpump`
