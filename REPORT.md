@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T18:09:17Z (paper trading, never real money)
+Updated 2026-12-18T18:24:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 190 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3198 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 51 coins being followed, 3199 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T18:09:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:08Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 18:24Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:23Z OFF (MIGRATED, $43,918 mcap, $4,722 5m vol): REJECT, Top 10 hold 39.8% ex-pool (>25%) (V13)  
+  CA `HrrPMWPWkKDAu36fAo29K34SRRAoecXYm63oXGH5U4cG`
 - 17:59Z SI (MIGRATED, $246,493 mcap, $81,357 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
 - 17:47Z 2SAKURAS (MIGRATED, $71,777 mcap, $60,980 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
@@ -94,19 +96,17 @@ Updated 2026-12-18T18:09:17Z (paper trading, never real money)
   CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
 - 16:58Z LUIGI (MIGRATED, $40,077 mcap, $10,669 5m vol): PASS at conviction 2, PASS: theme is 0.1x its hourly pace across 22 LUIGI copies, and the coin is 11 minutes old with no higher low printed. Blocked on the bottom-buy gate and "too new" (V1, V3, V6).  
   CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
-- 16:55Z kiti (MIGRATED, $48,766 mcap, $8,874 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `J7GaFabEEZ5y6Dn4V629fvrnzcMuAdqCsHnb8XuCpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 73, ran 13, dumped 58, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 73, ran 14, dumped 58, flat 1, open 0 (saving losses: keep it)
   - ran: DOOMSDAY up to 1.56x  
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
-- top 10 over 25%: blocked 25, ran 3, dumped 20, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 25, ran 3, dumped 19, flat 1, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -193,11 +193,11 @@ Meta: fresh pump.fun/PumpSwap launches under about 2 hours old with one-word jok
 ## Moving most in its scans, last 30 min (1h volume)
 - SI: $388,294 1h vol, $244,472 mcap, +211% 1h  
   CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- LUIGI: $177,234 1h vol, $68,242 mcap, +191% 1h  
-  CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
-- 2SAKURAS: $127,156 1h vol, $72,893 mcap, +70% 1h  
-  CA `CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump`
-- CHEPE: $122,017 1h vol, $57,369 mcap, -32% 1h  
-  CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
-- Carl: $90,148 1h vol, $4,263 mcap, -83% 1h  
+- OFF: $37,101 1h vol, $43,948 mcap, +33% 1h  
+  CA `HrrPMWPWkKDAu36fAo29K34SRRAoecXYm63oXGH5U4cG`
+- Carl: $36,634 1h vol, $4,747 mcap, -65% 1h  
   CA `addphXrNrgKwSBhHQvkRsJefPjVdfkXc9zTVvxapump`
+- LYX: $29,594 1h vol, $8,260 mcap, +323% 1h  
+  CA `AZBKAUGLiWRCt5obp8GEmjLkJAGyWCkdz69RYA1Qpump`
+- BingBing: $19,547 1h vol, $10,298 mcap, +119% 1h  
+  CA `7p5MK13EaMV9y9n6GXEgykZzUzU38pCK6GpobtEnpump`
