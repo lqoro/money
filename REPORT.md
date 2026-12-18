@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T01:16:00Z (paper trading, never real money)
+Updated 2026-12-18T01:31:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 200 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3070 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 3070 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-18T01:16:00Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:15Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 01:30Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:29Z Jesus (MIGRATED, $307,166 mcap, $2,846 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 48.1% of supply (>20%) (V17)  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 01:28Z numen (FINAL_STRETCH, $12,533 mcap, $7,660 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `A89QgfwY1feHL9qe47p6Nx14UcEpfoo4ofjDsERupump`
+- 01:26Z CHADMAS (MIGRATED, $127,236 mcap, $37,343 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump`
+- 01:23Z EDGE (DIP, $44,594 mcap, $5,109 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.16x the hour's pace, under 0.6x)  
+  CA `49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump`
+- 01:23Z e/opt (MIGRATED, $43,011 mcap, $44,764 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump`
+- 01:20Z 401k (FINAL_STRETCH, $17,245 mcap, $14,220 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `v1zLmLe8qvjhHpBButDSJ1qUj7W54MMYEfPrRNrpump`
 - 01:13Z ODALL (MIGRATED, $632,042 mcap, $2,700 5m vol): REJECT, Dev holds 3.9% (>1%) (V13, V17)  
   CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
 - 01:13Z Worgl (MIGRATED, $87,232 mcap, $5,242 5m vol): PASS at conviction 3, PASS — 5m flow at 0.49x its hourly pace, no printed higher low, and a bottom buy on a theme trading at 0.49x with no catalyst. The site doesn't show the CA. (V1, V6, V13)  
@@ -84,29 +96,17 @@ Updated 2026-12-18T01:16:00Z (paper trading, never real money)
   CA `GbS7XqzuTk92E7kTVaoJ9isEuh7N31a2AiSN4sUFpump`
 - 01:02Z Ollie (DIP, $159,028 mcap, $25,418 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.31x the hour's pace, under 0.6x)  
   CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
-- 00:59Z edge (MIGRATED, $44,320 mcap, $18,120 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `84MdTUvU3qhrDF4SZPgU3BmRY6eGNcgQw24aetNtpump`
-- 00:49Z 笨笨 (MIGRATED, $36,616 mcap, $4,055 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `5x9EL9vMrcKqZE76evqL7enJ3WcLm86kNNx9gn9pump`
-- 00:37Z EDGE (DIP, $63,285 mcap, $113,813 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump`
-- 00:27Z ODALL (MIGRATED, $545,822 mcap, $1,965 5m vol): REJECT, 5m volume $1,965 is dead (<$2,000) (V1)  
-  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
-- 00:27Z katakana (DIP, $57,613 mcap, $3,697 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.17x the hour's pace, under 0.6x)  
-  CA `6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump`
-- 00:27Z GOLD (FINAL_STRETCH, $13,855 mcap, $7,398 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `6tQQDDusqCNcivQnPKHKifG9wVi2hXb4T1c4LMB2ogg4`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 52, ran 9, dumped 39, flat 0, open 4 (saving losses: keep it)
+- RugCheck danger: blocked 55, ran 9, dumped 41, flat 1, open 4 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 31, ran 3, dumped 27, flat 0, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 30, ran 3, dumped 26, flat 0, open 1 (saving losses: keep it)
   - ran: UP up to 1.54x  
     CA `8nVNRa6kuadimSniA6xuyBJTvmeP1dQw2Ke6Gg3wpump`
   - ran: HOLDMAS up to 1.76x  
@@ -125,16 +125,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
+- falling knife (code): blocked 15, ran 2, dumped 11, flat 0, open 2 (saving losses: keep it)
+  - ran: DEGO up to 1.5x  
+    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
+  - ran: HandsOn up to 1.89x  
+    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
 - flow below pace: blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: PARTY up to 1.75x  
     CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
-- falling knife (code): blocked 14, ran 2, dumped 10, flat 0, open 2 (saving losses: keep it)
-  - ran: DEGO up to 1.5x  
-    CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-  - ran: HandsOn up to 1.89x  
-    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
 - other: blocked 12, ran 4, dumped 7, flat 1, open 0 (mixed)
   - ran: ORDERS up to 2.03x  
     CA `4NotR4KQN8c3XsQxQ5L9tmvjkWFskgD8b8TsmkoRDeRs`
@@ -142,19 +142,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
   - ran: ZOO up to 2.13x  
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
-- too new / sniping: blocked 12, ran 1, dumped 11, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - thin 5m volume: blocked 10, ran 1, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
-- bundles over the line: blocked 8, ran 4, dumped 4, flat 0, open 0 (mixed)
-  - ran: Jesus up to 1.66x  
-    CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- bundles over the line: blocked 8, ran 3, dumped 4, flat 0, open 1 (mixed)
   - ran: ∅ up to 1.53x  
     CA `GWMNRrVvApffoz4uao3sykWKaaTiugvYX9aGinFSpump`
   - ran: Achi up to 1.53x  
     CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+  - ran: whale up to 1.73x  
+    CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
 
 ## Daily review (2026-12-16, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% net on the simple plan. Estimated round-trip cost averaged 9.3%, so the pre-cost result was about -0.7%. In other words, there is no edge even before fees, and costs only make it worse. Every setup was negative: MIGRATED -9.3% (n=145), DIP -9.3% (n=22), FINAL_STRETCH -13.6% (n=31). Roughly, the overall mean has a 95% interval of about -14% to -6%, so I'm fairly confident the population as a whole loses. The subsets of 22–31 are too small to read anything into, and duplicate contract addresses mean the real sample is smaller than it looks. The routine model made zero would-buys in 24h (214 brain calls in 48h), so we can't compare its picks with anything. The 66 coins it researched and passed on did the same as the 132 that failed the checklist: 25.8% vs 26.5% ran, -10.6% vs -9.7% net. Right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -197,11 +197,11 @@ Rising: fresh pump.fun and PumpSwap launches under about an hour old with buy-he
 ## Moving most in its scans, last 30 min (1h volume)
 - Ollie: $973,247 1h vol, $159,028 mcap, +60% 1h  
   CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
+- EDGE: $363,574 1h vol, $44,652 mcap, +97% 1h  
+  CA `49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump`
 - SANTANA: $213,374 1h vol, $220,932 mcap, +243% 1h  
   CA `GbS7XqzuTk92E7kTVaoJ9isEuh7N31a2AiSN4sUFpump`
+- CHADMAS: $194,162 1h vol, $127,236 mcap, +199% 1h  
+  CA `BXDaQiQRQrkE3rUihGyiKr6V9qw3GfWWC1bgu9pbpump`
 - Worgl: $125,789 1h vol, $87,032 mcap, -9% 1h  
   CA `CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump`
-- Groksia: $105,626 1h vol, $1,100 mcap, -99% 1h  
-  CA `3NXic2JXgRsz8Bk6zHPzsG8aDknVhuzJDtgTZpGipump`
-- Parody: $57,814 1h vol, $10,016 mcap, +59% 1h  
-  CA `DeThnLgX35nhHfAQCpTH51kpypZuWP6cA56gSUzWpump`
