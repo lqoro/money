@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T15:22:45Z (paper trading, never real money)
+Updated 2026-12-18T15:37:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 191 routine calls and 0 plan-limit hits in 48h
-- Watch log: 34 coins being followed, 3191 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
+- Watch log: 36 coins being followed, 3192 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-18T15:22:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:22Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 15:36Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:35Z Donut (DIP, $44,207 mcap, $2,476 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump`
+- 15:32Z ASS (FINAL_STRETCH, $15,372 mcap, $3,447 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `HxTGBE2kV2K59GCCFuma9n7geFRYG2YyL4jvu941pump`
+- 15:30Z LIPREADER (MIGRATED, $104,444 mcap, $56,342 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump`
 - 15:18Z BALL (MIGRATED, $37,790 mcap, $2,232 5m vol): PASS at conviction 3, PASS: flow below pace, 82% off the high past the 70% deep limit, and no bottom-buy catalyst. Thin story, domain 0.2 days old. (V1, V3, V6)  
   CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
 - 15:15Z RTM (MIGRATED, $52,373 mcap, $9,332 5m vol): PASS at conviction 2, PASS: RTM is a fresh launch-farm theme with 5m flow at 0.35x pace, no printed higher low, and a $9.3k 5m. Blockers: flow below pace, no higher low, theme dead at 0.31x. (V1, V6, V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-18T15:22:45Z (paper trading, never real money)
   CA `Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump`
 - 14:38Z gitworth (MIGRATED, $120,985 mcap, $17,806 5m vol): PASS at conviction 2, PASS: gitworth is 58 minutes old, still bleeding off a $152k spike, up 28% on the 5m with sells beating buys at 0.73x pace. Too new and chasing, with no printed higher low (V1, V6).  
   CA `DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump`
-- 14:34Z Cheegyu (FINAL_STRETCH, $11,521 mcap, $19,864 5m vol): PASS at conviction 2, PASS: chasing spike. Cheegyu is up 79% on 5m and 486% on the hour at 8x hourly pace, with no catalyst and zero buzz. Blocker: "chasing spike" (V1, V6).  
-  CA `GGfNHKvBrRGheJnCeZExQzqYpVh259MsgFes9CEDqHyS`
-- 14:29Z RTM (MIGRATED, $62,899 mcap, $50,290 5m vol): PASS at conviction 2, PASS: chasing a +81% five-minute spike 3.5% off a ten-minute-old high, with 5m flow under pace and no higher low. The site is a 0.3-day-old "Soon" page pitching a launch farm (V1, V6, V13).  
-  CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
-- 14:26Z Ah-Dai (DIP, $63,242 mcap, $1,992 5m vol): REJECT, 5m volume $1,992 is dead (<$2,000) (V1)  
-  CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 73, ran 14, dumped 58, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 74, ran 14, dumped 58, flat 1, open 1 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 24, ran 2, dumped 20, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 25, ran 2, dumped 21, flat 0, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -116,21 +116,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- near the high / chasing: blocked 16, ran 3, dumped 12, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: NOAH up to 1.52x  
     CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- flow below pace: blocked 12, ran 2, dumped 8, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 12, ran 1, dumped 11, flat 0, open 0 (saving losses: keep it)
+  - ran: HandsOn up to 1.89x  
+    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
+- flow below pace: blocked 10, ran 2, dumped 6, flat 0, open 2 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
-- falling knife (code): blocked 12, ran 1, dumped 10, flat 0, open 1 (saving losses: keep it)
-  - ran: HandsOn up to 1.89x  
-    CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
 - too new / sniping: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
@@ -185,13 +185,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 Meta, going by the scan_movers rows and not the news: fresh pump.fun/PumpSwap launches under about 90 minutes old with plain or self-explaining names are getting real flow. Lip Reader ($65k cap, $26.5k 5m, 64% buys) and Return To Memes ($59k cap, $45k 5m, 49% buys) are the self-referential "memes and code" cluster, gitworth ($149k cap, $21.7k 5m, only 46% buys) is in the same group but sell-heavy, and Cheegyu (+502% in 1h on a $12k cap, $18k 5m, 56% buys) is the Asian-name cluster, which KUMAMON (-70% in 1h) and SoonChae (only $742 5m) show is already cooling. Fading: the sub-hour pumps, the 17-hour EARTH and 289-hour SLUSH on thin 5m flow, and Pepe's Christmas at $1.5k 5m on a $28k cap, so the holiday meta looks late. Setups to research now: Lip Reader first (best buy ratio with real volume, already on PumpSwap so the MIGRATED rules apply), RTM only if buyers hold above 50% on a dip, and gitworth as a watch until sells stop dominating; Cheegyu is still on the bonding curve under $12k, so it's a watch, not a setup. Holder, dev and bundle checks run on every one before any entry. The crawler's figures for BALL, HALO and RELAY don't match the scan rows (BALL isn't in the scan at all), so I'm ignoring them.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- LIPREADER: $408,489 1h vol, $102,606 mcap, +380% 1h  
+  CA `Dx29CyJ3g5DgJRarMQM5Xcnm7hPEEMiQgQ3eMahXpump`
 - RTM: $320,464 1h vol, $54,039 mcap, +147% 1h  
   CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
-- Cheegyu: $78,036 1h vol, $6,380 mcap, +225% 1h  
+- Cheegyu: $62,343 1h vol, $5,965 mcap, -36% 1h  
   CA `GGfNHKvBrRGheJnCeZExQzqYpVh259MsgFes9CEDqHyS`
-- EARTH: $62,778 1h vol, $293,659 mcap, -12% 1h  
-  CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
-- EDGE: $46,979 1h vol, $33,798 mcap, +57% 1h  
+- EDGE: $58,710 1h vol, $22,331 mcap, +4% 1h  
   CA `5RLfuXNGArPGHwcCk1wsBWwdJ8cN6Wf97bRj2va7edge`
-- BALL: $46,635 1h vol, $37,790 mcap, -32% 1h  
-  CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
+- SOL: $55,308 1h vol, $10,526 mcap, +0% 1h  
+  CA `CnqY5KYYoyRsZ4rHj8Urv8af4eRVgGX2XFbothFSpump`
