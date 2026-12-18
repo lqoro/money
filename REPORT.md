@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T03:16:40Z (paper trading, never real money)
+Updated 2026-12-18T03:31:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 192 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3086 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 191 routine calls and 0 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 3090 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-18T03:16:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:16Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 03:30Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:25Z BTC (MIGRATED, $108,920 mcap, $2,073 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump`
+- 03:25Z SINGULARITY (MIGRATED, $63,187 mcap, $20,886 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K`
+- 03:22Z Santadia (MIGRATED, $201,347 mcap, $12,140 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump`
 - 03:05Z DOOMSDAY (MIGRATED, $165,114 mcap, $11,327 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump`
 - 03:04Z ODALL (MIGRATED, $673,938 mcap, $2,169 5m vol): REJECT, Dev holds 3.9% (>1%) (V13, V17)  
@@ -90,16 +96,10 @@ Updated 2026-12-18T03:16:40Z (paper trading, never real money)
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 02:36Z Santadia (MIGRATED, $256,686 mcap, $85,365 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump`
-- 02:34Z Ollie (MIGRATED, $57,489 mcap, $4,326 5m vol): PASS at conviction 2, PASS: flow below pace, no catalyst, and an 88% bottom-buy on a 16-copy 'ollie' theme running at 0.72x pace. (V1, V6, V13)  
-  CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
-- 02:32Z ROBMAS (MIGRATED, $34,857 mcap, $3,411 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump`
-- 02:32Z ABTC (MIGRATED, $140,069 mcap, $115,313 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 62, ran 10, dumped 47, flat 1, open 4 (saving losses: keep it)
+- RugCheck danger: blocked 63, ran 11, dumped 46, flat 2, open 4 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -137,9 +137,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
   - ran: ZOO up to 2.13x  
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
-- flow below pace: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 11, ran 2, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
+  - ran: Ollie up to 1.51x  
+    CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
 - too new / sniping: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
@@ -191,13 +193,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Meta is churn, not one story. The movers are mostly 0.1 to 2 hour old pump.fun launches. The ones with real flow lean ironic-joke/parody (effective optimism, numen Computer, Parody, ORBITAS) plus one Bitcoin-pun anime coin (Anime Bitcoin). The Christmas pun is fading (CHADMAS -97% at $1.1k cap, ROBMAS flat at $35k with $2.9k 5m), the cat plays are dead (BTCAT -98%, Boom cat -67%), and EDGE is -79%. The crawler's numbers don't match the scan (CHADMAS is $1.1k, not $127k; e/opt is 42% buys with 5m volume about 14% of cap, not 66% and 70%; SANTANA isn't in the scan), so I'm trusting scan_movers. Setups to research now: ABTC (Anime Bitcoin, $139k cap, $101k 5m, 90% buys, but six minutes old after +119% in the hour, so it's a chase unless a dip holds with buyers coming back; probe size at most). ORBITAS ($6.1k cap, $11.2k 5m, 71% buys, +280% in the hour, 12 min old) is the highest-risk ride and needs holder and bundle checks before anything. e/opt and numen fail the flow gate on current data. This isn't quiet; the trenches are moving hard, and the trade is speed plus exit discipline, not a reason to pass.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Santadia: $471,940 1h vol, $186,038 mcap, +188% 1h  
+  CA `4JEX9Js1GAEc54wf2c8uV9fHAUVpUFxdFZY5VAscpump`
+- ABTC: $225,617 1h vol, $1,093 mcap, -99% 1h  
+  CA `9VgxBSbNXQNqLXeuiB5Rc5zrZKvTTzVBbdHdqewcpump`
 - DOOMSDAY: $185,848 1h vol, $158,789 mcap, +590% 1h  
   CA `4J4YCfa1AoYgd6h4RhREYa1tCjKT4cLGHzzedQTRpump`
-- e/opt: $157,418 1h vol, $1,215 mcap, -98% 1h  
-  CA `6DHFFGa2RnsUFQAGfbc6Wv1woNsnUrydzXihJqxbpump`
-- HAMI: $69,015 1h vol, $7,433 mcap, +348% 1h  
-  CA `BLCHGGVJGrnn8PG3C2tkyT2mhv9ycZVYRcY5aKESXfsr`
-- Permanent: $63,332 1h vol, $17,013 mcap, -9% 1h  
-  CA `BqfTfd6E5MafeyQDzNtC15QZzx5K34DXMAymLr2hpump`
-- ORBITAS: $58,918 1h vol, $4,409 mcap, +173% 1h  
-  CA `EsDmBpbCFkM7NSFwtYyYCEK1sp5Dm7DmCDRqMGhuSLRu`
+- SINGULARITY: $67,251 1h vol, $66,994 mcap, +190% 1h  
+  CA `5cFa6gLj1ah8h1b5eQVNnt8be6fJiBcgJMuV6foU3Z9K`
+- BTC: $62,555 1h vol, $110,357 mcap, -13% 1h  
+  CA `2WqJ35eJnJwL7tLxqnJxip74qs6SFRuskkmzk5fMpump`
