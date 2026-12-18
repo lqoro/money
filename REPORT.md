@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T23:13:40Z (paper trading, never real money)
+Updated 2026-12-18T23:28:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 193 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3242 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 191 routine calls and 0 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 3242 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-18T23:13:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:13Z: 9 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 23:27Z: 6 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:26Z 1CLICK (FINAL_STRETCH, $13,820 mcap, $2,725 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump`
+- 23:23Z CHEPE (DIP, $40,167 mcap, $2,035 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
+- 23:19Z TRD (MIGRATED, $134,523 mcap, $17,874 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
 - 22:59Z CLANKER (MIGRATED, $254,783 mcap, $3,005 5m vol): REJECT, LP only 75% burned/locked (V2, V3, V6)  
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 22:56Z ATTENTION (MIGRATED, $87,442 mcap, $2,557 5m vol): PASS at conviction 2, PASS — blocker "flow below pace": 5m volume is $2.6k, 0.11x its own hourly pace and 0.09x the theme's. The attention story is going quiet and 16 copies split what's left. (V1, V6)  
@@ -90,29 +96,21 @@ Updated 2026-12-18T23:13:40Z (paper trading, never real money)
   CA `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
 - 22:27Z AGNTS (FINAL_STRETCH, $16,834 mcap, $5,050 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
   CA `CjwG7yK7t4imQS37eCYAUkWgjYmRjbZmkkHxWRbAGNTS`
-- 22:23Z JIMMY (MIGRATED, $287,542 mcap, $5,617 5m vol): PASS at conviction 3, PASS: split crowd. JIMMY is one of 17 same-ticker copies with an 8.3% bundle cluster, its site doesn't show this CA, and there's no catalyst. Blockers: split crowd, no catalyst, no reclaim of the bounce high (V1, V3, V13).  
-  CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
-- 22:13Z CLANKER (MIGRATED, $293,132 mcap, $30,098 5m vol): REJECT, LP only 75% burned/locked (V2, V3, V6)  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- 22:10Z ATTENTION (DIP, $81,524 mcap, $70,760 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
-  CA `AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 74, ran 11, dumped 61, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 75, ran 11, dumped 62, flat 1, open 1 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 29, ran 3, dumped 23, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 2, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-  - ran: TRD up to 1.88x  
-    CA `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
 - brain paced: blocked 15, ran 2, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
@@ -128,10 +126,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 14, ran 1, dumped 11, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 14, ran 1, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- thin 5m volume: blocked 10, ran 0, dumped 9, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 0, dumped 8, flat 1, open 0 (saving losses: keep it)
 - other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
@@ -140,9 +138,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
 - too new / sniping: blocked 8, ran 0, dumped 8, flat 0, open 0 (saving losses: keep it)
-- bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 2, dumped 4, flat 1, open 0 (saving losses: keep it)
   - ran: whale up to 1.73x  
     CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
+  - ran: AGI up to 1.74x  
+    CA `Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump`
 
 ## Daily review (2026-12-18, claude-opus-5-5)
 No cut of the data has a positive edge after costs. Across all 158 settled coins the simple plan averaged -13.4% net. That is about -4.1% before the 9.3% round-trip cost, so the plan loses money even with zero fees. The 1.5x/-20% plan at 9.3% cost needs about 42% of coins to hit 1.5x just to break even, and only 21.5% did (95% CI roughly 15–28%). Even MIGRATED, the best setup at n=114, ran 24.6% and netted -11.7%, so the 'no edge' result is solid; any positive-looking subset would not be at these sample sizes. The question of whether the routine model's would-buys beat its passes has no answer: it logged zero would-buys. The 18 coins it looked at and declined did worse than the checklist rejects (11.1% ran, -21.7% net vs 22.9%, -12.3%). That points toward its passes being right, but n=18 can't separate that from noise, and the stop model flatters the rejects (see data issues).
@@ -183,13 +183,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 The movers are mostly sub-2h pump.fun/PumpSwap launches between about $7k and $90k market cap, and the flow falls into three themes: AI/attention names (AGI, ATTENTION), self-referential phrase coins (1CLICK "All it takes is", LIT, rawr) and mascots (BAWK, CLANKER). The phrase coins and AI/attention names are rising with buyers ahead (buy ratios 0.62 to 0.69 on LIT, ATTENTION, 1CLICK), while pop-culture and older names are fading (Young Sheldon, CHEPE at 7h with 0.38 buys, tism -72%, CLANKER -58%, rawr -62%). Only BAWK clears the $10k 5m bar ($13.9k, 0.62 buys, $234k cap, 2.4h), so it's the first setup to research, with holder, dev and bundle checks and the exit set before any size. AGI ($8.3k 5m but 0.5 buys) and ATTENTION ($2.7k 5m) only qualify if 5m volume reaches $10k with buys holding above 0.6, and LIT (+610% in 1h) is a chase, not an entry. TRD, AGNTS and Gitmog aren't in scan_movers, and the crawler's SLOP figure (-72%) doesn't match the scan (-94%), so I'm not using the crawler's coin list and the Trump-dinner headlines aren't visible in these movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ATTENTION: $268,673 1h vol, $87,773 mcap, +255% 1h  
-  CA `AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump`
+- TRD: $276,411 1h vol, $136,135 mcap, +16% 1h  
+  CA `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
 - CLANKER: $164,004 1h vol, $252,898 mcap, -58% 1h  
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- AGI: $102,983 1h vol, $82,975 mcap, +245% 1h  
-  CA `Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump`
-- tism: $67,949 1h vol, $4,050 mcap, -83% 1h  
+- KING: $102,607 1h vol, $22,396 mcap, -9% 1h  
+  CA `z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking`
+- tism: $68,961 1h vol, $2,061 mcap, -92% 1h  
   CA `292DwoPq5nSFcMHmSQQ1gnUTtXaCvkxaeUjpepu4pump`
-- JIMMY: $64,675 1h vol, $260,214 mcap, -20% 1h  
+- JIMMY: $44,144 1h vol, $280,830 mcap, -11% 1h  
   CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
