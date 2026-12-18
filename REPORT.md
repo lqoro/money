@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T00:45:52Z (paper trading, never real money)
+Updated 2026-12-18T01:00:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 203 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3066 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 200 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3067 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-18T00:45:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:45Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 01:00Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:59Z edge (MIGRATED, $44,320 mcap, $18,120 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `84MdTUvU3qhrDF4SZPgU3BmRY6eGNcgQw24aetNtpump`
+- 00:49Z 笨笨 (MIGRATED, $36,616 mcap, $4,055 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `5x9EL9vMrcKqZE76evqL7enJ3WcLm86kNNx9gn9pump`
 - 00:37Z EDGE (DIP, $63,285 mcap, $113,813 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump`
 - 00:27Z ODALL (MIGRATED, $545,822 mcap, $1,965 5m vol): REJECT, 5m volume $1,965 is dead (<$2,000) (V1)  
@@ -92,14 +96,10 @@ Updated 2026-12-18T00:45:52Z (paper trading, never real money)
   CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
 - 00:03Z givooor (no setup, $11,278 mcap, $16,772 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
-- 00:02Z NULL403 (FINAL_STRETCH, $12,488 mcap, $3,437 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
-  CA `4rS8TV8wNz6enktAkgXRXRrwgFCr4MHYxNcUdTwapump`
-- 23:39Z katakana (MIGRATED, $98,373 mcap, $20,085 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 52, ran 9, dumped 37, flat 0, open 6 (saving losses: keep it)
+- RugCheck danger: blocked 54, ran 9, dumped 41, flat 0, open 4 (saving losses: keep it)
   - ran: ASSTRA up to 2.05x  
     CA `7Z1rLv1HX9eW4GAXSaCdiBjXeBDSKm97WgEFj3Typump`
   - ran: DOOMSDAY up to 1.56x  
@@ -125,18 +125,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- flow below pace: blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
-  - ran: CIA up to 1.88x  
-    CA `HkkuEcYRReuqqkcSgPaz5f6RCn66qo68fqThAwwfpump`
-  - ran: PARTY up to 1.75x  
-    CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
-  - ran: AI up to 2.05x  
-    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
 - falling knife (code): blocked 14, ran 2, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
+- flow below pace: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
+  - ran: PARTY up to 1.75x  
+    CA `5T9YnDW64hib7tHBagDSZzW1EALswEX2qpG2d9GHpump`
+  - ran: AI up to 2.05x  
+    CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
 - too new / sniping: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
@@ -147,7 +145,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
   - ran: ZOO up to 2.13x  
     CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
-- thin 5m volume: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: DEGO up to 1.5x  
     CA `DGNHqQS2buSPcNzZDhDkzUfpMe6syWzb8hrjv9yJqUQc`
 - bundles over the line: blocked 8, ran 3, dumped 4, flat 0, open 1 (mixed)
@@ -197,13 +195,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 Rising: fresh pump.fun and PumpSwap launches under about an hour old with buy-heavy 5-minute flow and joke or pop-culture names (Groksia riffing on Grok, givooor, Ollie, Worgl). Fading: old animal, religious and event names that are down to market cap with no flow (BITCAT $198k cap on about $650 5m, So Did Jesus at 331h with 19% buys, Happy New Year 2027 at 30 dollars 5m with zero buys). Trump, dinner and gala headlines are not showing up in the movers, so I'm not treating them as the meta. Setups to research now: Groksia ($104k cap, $17k 5m, 83% buys, age 1h, flat over 1h; it passes the migrated filter, so check for a vamp against the original). Ollie ($257k cap, $117k 5m, but up 986% in 1h and 49% buys, so late-pump risk; research only with a hard stop). Crawler summary is wrong on EARTH: the scan shows $11.5k cap, $828 5m and down 57% in 1h, so that number is not a setup. givooor and NULL403 are too new for the migrated filter and are not snipe targets. Holder, dev and bundle checks run on each coin at research time.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Ollie: $808,968 1h vol, $256,729 mcap, +986% 1h  
-  CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
-- Worgl: $336,220 1h vol, $77,457 mcap, +199% 1h  
-  CA `CJFoEkY1hMN4Am8ERgPdTCTuh81SVvn2VkcTgiBDpump`
-- Groksia: $315,369 1h vol, $104,451 mcap, -6% 1h  
-  CA `3NXic2JXgRsz8Bk6zHPzsG8aDknVhuzJDtgTZpGipump`
 - EDGE: $278,541 1h vol, $63,285 mcap, +170% 1h  
   CA `49pemrXqNejW2M26UvCHaCyidukMfWaen4M9WAaqpump`
-- katakana: $255,254 1h vol, $57,189 mcap, -36% 1h  
-  CA `6QqBQebUsqon1yBLXD3o8DUY18oduPFLsvdUdx4mpump`
+- edge: $52,295 1h vol, $45,688 mcap, +93% 1h  
+  CA `84MdTUvU3qhrDF4SZPgU3BmRY6eGNcgQw24aetNtpump`
+- givooor: $35,819 1h vol, $12,439 mcap, -57% 1h  
+  CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
+- EDGEPAD: $34,578 1h vol, $7,141 mcap, +181% 1h  
+  CA `HVQoDAEZhPhMSJ9aWSoFKPoJDK7YHCb5jVBAMCdXedge`
+- Parody: $25,552 1h vol, $8,643 mcap, +37% 1h  
+  CA `DeThnLgX35nhHfAQCpTH51kpypZuWP6cA56gSUzWpump`
