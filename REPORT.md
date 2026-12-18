@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T12:06:05Z (paper trading, never real money)
+Updated 2026-12-18T12:21:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 179 routine calls and 0 plan-limit hits in 48h
-- Watch log: 26 coins being followed, 3172 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 23 coins being followed, 3175 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-18T12:06:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:05Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 12:20Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 11:56Z Candle (FINAL_STRETCH, $11,932 mcap, $24,426 5m vol): PASS at conviction 2, PASS: God Candle is a 4-minute-old pump.fun copy in a 6-coin "candle" field, up 181% in 5m at 12x its theme's hourly pace, with a site that says "CA soon" on a day-old domain. Chasing spike, no structure, dev-controlled volume pitch (V1, V6, V13).  
@@ -106,11 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `A5uMwz778DYFkJedsNvGeYddiaEYgvs4HtF9LW3Cpump`
   - ran: FROK up to 1.52x  
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
-- top 10 over 25%: blocked 25, ran 2, dumped 21, flat 0, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 25, ran 3, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
+  - ran: EARTH up to 1.53x  
+    CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
 - brain paced: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
@@ -191,13 +193,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 PASS on everything. The movers are quiet: nothing clears the $10k 5-minute bar, and the best is EARTH at about $5.0k (PEERSWAP $5.8k). Two themes run across several coins. Fresh pump.fun micro-launches under about $30k with plain word names (gitworth +320% in 1h, LFILES, ragebait, copium, PEERSWAP, MAROCOIN) are rising on price but thin on volume, and old legacy coins (Jesus, DOOM, DSP, ZOGE) with near-zero 5m volume are fading. The crawler's animal-ticker story isn't in the scan data (SAN is -4.7% in 1h on $0 5m volume), and its numbers conflict with the scan (Lean Files: summary says 54% buys and $1.2k 5m, scan says 14% buys and $233), so I'm discounting its figures. The one setup to research is EARTH ("Earth (modded)", $237k cap, +57% in 1h, 50% buys, 13.9h old): it needs 5m volume at $10k with buyers holding, and "modded" means I must confirm it is the original and not a vamp before any entry (V1, V6). gitworth and ragebait stay on the radar until real 5m flow shows up. The Trump-dinner and tokenized-stock headlines don't appear in the movers, so I'm not trading them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- EARTH: $116,589 1h vol, $237,189 mcap, +58% 1h  
-  CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
-- PEERSWAP: $89,147 1h vol, $44,153 mcap, -33% 1h  
-  CA `2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH`
 - Candle: $24,426 1h vol, $11,932 mcap, +181% 1h  
   CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- gitworth: $16,526 1h vol, $5,763 mcap, -13% 1h  
+- Mangify: $18,534 1h vol, $1,820 mcap, -89% 1h  
+  CA `EgZnAaGvBTpeNaqWwBS8QTNJToVnfGmFxkwg9mLfpump`
+- gitworth: $15,795 1h vol, $7,910 mcap, -29% 1h  
   CA `DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump`
-- LFILES: $8,664 1h vol, $6,617 mcap, +7% 1h  
+- Loom: $13,244 1h vol, $9,301 mcap, +312% 1h  
+  CA `D5DoRyEp3kBWJFwyKHnycCQxDg4TGwTCcs1XjBcMcd37`
+- LFILES: $5,953 1h vol, $6,784 mcap, -24% 1h  
   CA `Bx3hBSL7cMs2Y7QRzpLkx25K7SH8vUct5VPZYhdcpump`
