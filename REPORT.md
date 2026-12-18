@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T11:20:45Z (paper trading, never real money)
+Updated 2026-12-18T11:35:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 178 routine calls and 0 plan-limit hits in 48h
-- Watch log: 26 coins being followed, 3168 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 26 coins being followed, 3169 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-18T11:20:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:20Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 11:35Z: 9 coins, 9 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:22Z Mangify (FINAL_STRETCH, $16,990 mcap, $7,221 5m vol): PASS at conviction 3, PASS: 14-copy "mangify" vamp field, and this one isn't the leader by volume. It's up 988% in an hour, and the "AI anime studio" is a LARP until shown otherwise (V1, V3, V6, V13).  
+  CA `EgZnAaGvBTpeNaqWwBS8QTNJToVnfGmFxkwg9mLfpump`
 - 10:04Z ragebait (MIGRATED, $31,103 mcap, $4,819 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump`
 - 10:02Z Blubinu (FINAL_STRETCH, $14,772 mcap, $2,988 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -94,8 +96,6 @@ Updated 2026-12-18T11:20:45Z (paper trading, never real money)
   CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
 - 07:43Z Ah-Dai (DIP, $37,169 mcap, $4,040 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 20.7% of supply (>20%) (V17)  
   CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
-- 07:33Z LOVEBENCH (FINAL_STRETCH, $18,486 mcap, $4,883 5m vol): PASS at conviction 3, PASS: split crowd. LOVEBENCH leads a 16-copy same-ticker field with a 6% bundle cluster, a sawtooth chart and a 4-hour-old AI-dating LARP story (V1, V3, V13).  
-  CA `AQvbywLHoTPYZ7R5ZBQn4JjHqhXw9mRqzrSiyvwYpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -116,7 +116,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- near the high / chasing: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: NOAH up to 1.52x  
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% ne
 The board is quiet, and the movers say so: nothing clears the $10k 5-minute bar, the best is ragebait at about $2.3k, and most coins sit under $1k. Two themes run across several coins: fresh pump.fun micro-launches under about $30k with plain utility or meme-word names (CollegeCoin, PeerSwap, Pulse LP, Gnomon, Myriad, Lean Files), and cute animal tickers (SAN, Birb on Kat, Blubinu, Mine Cat). The animal group is fading, with SAN -82% and Blubinu -94% in an hour, while Lean Files (+245% in 1h, $5.5k cap, 54% buys, $1.2k 5m) and ragebait ($25k cap, 51% buys, flat hour) are the rising names. Both are under the volume bar and under two hours old, so they're research candidates, not buys (V1, V6). I'd research Lean Files and ragebait only if 5-minute volume reaches $10k with buyers holding up; the blocker today is volume, not holder data. The Trump-dinner and tokenized-stock stories don't show up in the movers, so I'm not trading them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Mangify: $19,689 1h vol, $9,486 mcap, +507% 1h  
+- PEERSWAP: $97,558 1h vol, $29,029 mcap, -50% 1h  
+  CA `2RyufpHpe6XYU93a2eqzwkoCsc8RshSWtKoFRXD6ETCH`
+- Mangify: $43,193 1h vol, $16,362 mcap, +947% 1h  
   CA `EgZnAaGvBTpeNaqWwBS8QTNJToVnfGmFxkwg9mLfpump`
-- LFILES: $16,340 1h vol, $6,865 mcap, +111% 1h  
-  CA `Bx3hBSL7cMs2Y7QRzpLkx25K7SH8vUct5VPZYhdcpump`
-- ragebait: $16,174 1h vol, $29,696 mcap, +9% 1h  
+- gitworth: $14,402 1h vol, $10,614 mcap, +546% 1h  
+  CA `DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump`
+- ragebait: $12,066 1h vol, $26,303 mcap, -16% 1h  
   CA `4MiBYuxWEJFxtB98nQNuUqaRxFuY4DCS1J7iopVxpump`
-- PEERSWAP: $4,932 1h vol, $4,167 mcap, -43% 1h  
-  CA `2tHDKt41JBqLnHXPdjZcELE8qKLMBHgqPrVed2TRpump`
-- Jesus: $3,286 1h vol, $224,578 mcap, +0% 1h  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- LFILES: $10,082 1h vol, $8,174 mcap, +46% 1h  
+  CA `Bx3hBSL7cMs2Y7QRzpLkx25K7SH8vUct5VPZYhdcpump`
