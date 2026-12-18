@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T18:24:25Z (paper trading, never real money)
+Updated 2026-12-18T18:39:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 190 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3199 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 53 coins being followed, 3200 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-18T18:24:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:24Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 18:38Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 18:38Z WALTER (DIP, $249,500 mcap, $26,374 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.43x the hour's pace, under 0.6x)  
+  CA `Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm`
+- 18:32Z 2SAKURAS (MIGRATED, $196,512 mcap, $8,470 5m vol): PASS at conviction 3, PASS: flow below pace, 5m under $10k, and no catalyst in a 23-copy field. The +358% hour came off a 6.5e-5 low with no base printed. (V1, V6, V13)  
+  CA `CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump`
+- 18:31Z WALTER (DIP, $60,940 mcap, $8,896 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.25x the hour's pace, under 0.6x)  
+  CA `G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump`
 - 18:23Z OFF (MIGRATED, $43,918 mcap, $4,722 5m vol): REJECT, Top 10 hold 39.8% ex-pool (>25%) (V13)  
   CA `HrrPMWPWkKDAu36fAo29K34SRRAoecXYm63oXGH5U4cG`
 - 17:59Z SI (MIGRATED, $246,493 mcap, $81,357 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -90,12 +96,6 @@ Updated 2026-12-18T18:24:25Z (paper trading, never real money)
   CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
 - 17:40Z 豆豆 (MIGRATED, $30,819 mcap, $5,211 5m vol): PASS at conviction 2, PASS: chasing spike, too new, 5m under $10k, 17-copy vamp field, no higher low. Blockers: chasing spike, too new, flow below pace, no higher low. A 0.9h-old copy with a 58% five-minute candle and a choppy 15m tape is a farm setup, not a bottom buy (V1, V6, V13).  
   CA `kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump`
-- 17:27Z OFF (MIGRATED, $38,465 mcap, $5,302 5m vol): REJECT, Top 10 hold 38.5% ex-pool (>25%) (V13)  
-  CA `HrrPMWPWkKDAu36fAo29K34SRRAoecXYm63oXGH5U4cG`
-- 17:00Z CHEPE (MIGRATED, $69,907 mcap, $8,863 5m vol): PASS at conviction 3, PASS: flow below pace, a vamp field, and no catalyst for a bottom buy. CHEPE is a joke-name copy coin at $70k with $8.9k of 5m volume, 0.38x its hourly pace. (V1, V3, V6)  
-  CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
-- 16:58Z LUIGI (MIGRATED, $40,077 mcap, $10,669 5m vol): PASS at conviction 2, PASS: theme is 0.1x its hourly pace across 22 LUIGI copies, and the coin is 11 minutes old with no higher low printed. Blocked on the bottom-buy gate and "too new" (V1, V3, V6).  
-  CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,19 +106,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `28tfMDJpxtMX2ALs6rsA6g6doyrqVh3hoDFsLgEmpump`
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
-- top 10 over 25%: blocked 25, ran 3, dumped 19, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 24, ran 2, dumped 19, flat 1, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-  - ran: 2SAKURAS up to 2.38x  
-    CA `CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump`
 - brain paced: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- falling knife (code): blocked 13, ran 1, dumped 11, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 1, dumped 11, flat 0, open 3 (saving losses: keep it)
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
 - near the high / chasing: blocked 12, ran 3, dumped 8, flat 1, open 0 (saving losses: keep it)
@@ -128,7 +126,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- flow below pace: blocked 11, ran 3, dumped 8, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 12, ran 3, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: Ollie up to 1.51x  
@@ -139,14 +137,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: LLM up to 2.18x  
     CA `EMEbUKFjJbnUifZJQEXkaRqrTd7cbwgocniMX5VPpump`
 - thin 5m volume: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
-- bundles over the line: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: whale up to 1.73x  
     CA `76e82AeE59hPAA68jStcXkGpsNC1C4Cog4EvL9f1pump`
-  - ran: WALTER up to 1.62x  
-    CA `G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump`
-- other: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
-  - ran: ZOO up to 2.13x  
-    CA `CGGdJJSKHzsrKpAt6czj55F5Ci5gjLGzzgL6qZ3Rpump`
+- other: blocked 7, ran 2, dumped 5, flat 0, open 0 (saving losses: keep it)
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
   - ran: COLOSSE up to 2.09x  
@@ -191,13 +185,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 Meta: fresh pump.fun/PumpSwap launches under about 2 hours old with one-word jokes or real-person names are where the flow is, and it's spread thin. Two themes are running. Holiday: Santa Inu (SI) at $244k cap, $80k 5m volume, 82% buys, about a week before Christmas. Vic's guide says holiday metas come early (V5), so it may already be late. Real-person names: LUIGI, WALTER, and Roaring Kitty (fading). One-shot jokes are fading: MULTIPOOL -92%, PERP -94%, Carl -79%, kiti -64% over 1h, and MAYDAY and PPV have near-zero 5m volume. Setups to research: SI as a MIGRATED probe (over $10k 5m, buys dominant, holiday fit), with a stop below the pre-run base and a Grok check first. 2SAKURAS and WALTER are under an hour old with $44k+ 5m volume, so they're probe candidates only if the holder and bundle checks come back clean. LUIGI is a real person tied to an active criminal case, so it needs a Grok check and a reputational sanity check before anything. The crawler's figures for LUIGI, kiti, and BingBing don't match the scan rows. BingBing's 5m volume is $831 against $25k over 1h, the opposite of the launch spike it claimed, so I used the scan rows. Nothing on this list is named for a hack or exploit.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SI: $388,294 1h vol, $244,472 mcap, +211% 1h  
-  CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- OFF: $37,101 1h vol, $43,948 mcap, +33% 1h  
-  CA `HrrPMWPWkKDAu36fAo29K34SRRAoecXYm63oXGH5U4cG`
-- Carl: $36,634 1h vol, $4,747 mcap, -65% 1h  
-  CA `addphXrNrgKwSBhHQvkRsJefPjVdfkXc9zTVvxapump`
-- LYX: $29,594 1h vol, $8,260 mcap, +323% 1h  
-  CA `AZBKAUGLiWRCt5obp8GEmjLkJAGyWCkdz69RYA1Qpump`
-- BingBing: $19,547 1h vol, $10,298 mcap, +119% 1h  
-  CA `7p5MK13EaMV9y9n6GXEgykZzUzU38pCK6GpobtEnpump`
+- WALTER: $739,332 1h vol, $242,512 mcap, -27% 1h  
+  CA `Huz7Gpt3PEc3EZk1agjJ4hyFCSZssay62MLXkzJuNfKm`
+- WALTER: $430,790 1h vol, $60,940 mcap, +158% 1h  
+  CA `G3Zya822cBKp5YofAm9v3RQbnC355mkfDpnzdpVNpump`
+- 2SAKURAS: $383,499 1h vol, $194,340 mcap, +353% 1h  
+  CA `CPDSosiow8g8WDneQbEsp6zdsQWrM2uhLomBDi3Fpump`
+- LUIGI: $136,471 1h vol, $1,148 mcap, -98% 1h  
+  CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
+- vibe: $53,441 1h vol, $26,436 mcap, +12% 1h  
+  CA `5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump`
