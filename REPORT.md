@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T14:22:15Z (paper trading, never real money)
+Updated 2026-12-18T14:37:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 186 routine calls and 0 plan-limit hits in 48h
-- Watch log: 27 coins being followed, 3188 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
+- Watch log: 29 coins being followed, 3189 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-18T14:22:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:21Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 14:36Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:34Z Cheegyu (FINAL_STRETCH, $11,521 mcap, $19,864 5m vol): PASS at conviction 2, PASS: chasing spike. Cheegyu is up 79% on 5m and 486% on the hour at 8x hourly pace, with no catalyst and zero buzz. Blocker: "chasing spike" (V1, V6).  
+  CA `GGfNHKvBrRGheJnCeZExQzqYpVh259MsgFes9CEDqHyS`
+- 14:29Z RTM (MIGRATED, $62,899 mcap, $50,290 5m vol): PASS at conviction 2, PASS: chasing a +81% five-minute spike 3.5% off a ten-minute-old high, with 5m flow under pace and no higher low. The site is a 0.3-day-old "Soon" page pitching a launch farm (V1, V6, V13).  
+  CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
+- 14:26Z Ah-Dai (DIP, $63,242 mcap, $1,992 5m vol): REJECT, 5m volume $1,992 is dead (<$2,000) (V1)  
+  CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
 - 14:21Z BALL (DIP, $70,560 mcap, $6,738 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
   CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
 - 14:09Z PEERSWAP (MIGRATED, $55,040 mcap, $3,955 5m vol): PASS at conviction 3, PASS — the project's own site says the token isn't part of the software and the upstream is being retired. No live narrative, no catalyst, entry 78% above its printed higher low, and 5m flow is under $10k. Farm-shaped chart. (V1, V3, V6, V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-18T14:22:15Z (paper trading, never real money)
   CA `Ck9GN2bVMaXUHYo7tXFsPYt6YqW7ceJ1XBT1E6WFpump`
 - 13:37Z RELAY (FINAL_STRETCH, $19,177 mcap, $11,916 5m vol): REJECT, Dev holds 1.3% (>1%) (V13, V17)  
   CA `A44LesBhEetzeGovSxV7rYCSg2Q9qdNgrqv8N6UGpump`
-- 13:36Z BALL (MIGRATED, $102,413 mcap, $20,689 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
-- 13:31Z HALO (MIGRATED, $42,289 mcap, $6,436 5m vol): PASS at conviction 2, PASS: HALO spiked to $170k, dumped 75%, and has no printed higher low, no live theme, and a 0.4-day-old LARP site. Blocker: "no higher low" plus "dead story." (V1, V6)  
-  CA `BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1`
-- 13:21Z EARTH (DIP, $351,817 mcap, $3,640 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
-  CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -111,27 +111,27 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- brain paced: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
-  - ran: spinn up to 1.8x  
-    CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
-  - ran: NEMO up to 2.44x  
-    CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- near the high / chasing: blocked 16, ran 4, dumped 11, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 18, ran 4, dumped 11, flat 1, open 2 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: NOAH up to 1.52x  
     CA `5ncjxroYnJJ9DaXQA3gCNRCVDx6XgdioHb1BCXxrcMYt`
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
+- brain paced: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
+  - ran: spinn up to 1.8x  
+    CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
+  - ran: NEMO up to 2.44x  
+    CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
 - falling knife (code): blocked 13, ran 1, dumped 10, flat 0, open 2 (saving losses: keep it)
   - ran: HandsOn up to 1.89x  
     CA `H5kV1L18LbAZM1PhkfGaviUS32DLYnKxchbc6dCZfHwY`
+- thin 5m volume: blocked 10, ran 0, dumped 8, flat 0, open 2 (saving losses: keep it)
 - flow below pace: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: AI up to 2.05x  
     CA `EJoG4mp1UFo5aaiuuW8Y9MVHgNYbPReqd7fUanNZpump`
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
-- thin 5m volume: blocked 9, ran 0, dumped 8, flat 0, open 1 (saving losses: keep it)
 - other: blocked 9, ran 4, dumped 5, flat 0, open 0 (mixed)
   - ran: MOSAIC up to 1.71x  
     CA `Cd6Df1bsx7pF2YASZvefVQeWv4Q2VWxYcAnKAuJnpump`
@@ -187,11 +187,11 @@ Meta, going by the raw scan_movers rows and not the crawler's summary: fresh pum
 ## Moving most in its scans, last 30 min (1h volume)
 - BALL: $254,870 1h vol, $71,281 mcap, +68% 1h  
   CA `3mpLFcLx7dbr7KtffUsjTeqSZnjiQp176jyNr3MDpump`
-- KUMAMON: $125,157 1h vol, $14,160 mcap, -38% 1h  
-  CA `69zXAQ7YWRkU4mqDDpAMx3mmJ979q5TsoajrosUbAf2f`
-- gitworth: $82,600 1h vol, $62,080 mcap, +183% 1h  
-  CA `DAgjw1fWCZCgoXm8Y6nRj7Xzo32jBwmihg9WBALzpump`
+- RTM: $106,029 1h vol, $58,915 mcap, +170% 1h  
+  CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
 - EARTH: $81,465 1h vol, $378,258 mcap, +6% 1h  
   CA `HvLwpXgHhy4xJLX7B8wi8KDHr2nrVpqqftzWzMhfpump`
-- HALO: $61,244 1h vol, $29,565 mcap, -59% 1h  
+- KUMAMON: $57,029 1h vol, $11,867 mcap, -46% 1h  
+  CA `69zXAQ7YWRkU4mqDDpAMx3mmJ979q5TsoajrosUbAf2f`
+- HALO: $51,469 1h vol, $28,939 mcap, -37% 1h  
   CA `BqnbPDaFdQ1zEa9As4vNqmghzyQEuLi46yBy22B3nAh1`
