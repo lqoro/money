@@ -1,12 +1,12 @@
 # Trencher live report
 
-Updated 2026-12-18T17:08:30Z (paper trading, never real money)
+Updated 2026-12-18T17:23:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 192 routine calls and 0 plan-limit hits in 48h
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 191 routine calls and 0 plan-limit hits in 48h
 - Watch log: 48 coins being followed, 3194 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
@@ -73,7 +73,7 @@ Updated 2026-12-18T17:08:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:07Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 17:23Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 17:00Z CHEPE (MIGRATED, $69,907 mcap, $8,863 5m vol): PASS at conviction 3, PASS: flow below pace, a vamp field, and no catalyst for a bottom buy. CHEPE is a joke-name copy coin at $70k with $8.9k of 5m volume, 0.38x its hourly pace. (V1, V3, V6)  
@@ -191,11 +191,11 @@ Meta from scan_movers: fresh pump.fun/PumpSwap launches under about 2 hours old 
 ## Moving most in its scans, last 30 min (1h volume)
 - CHEPE: $279,856 1h vol, $70,955 mcap, +208% 1h  
   CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
-- MULTIPOOL: $146,941 1h vol, $26,824 mcap, -68% 1h  
+- BingBing: $104,966 1h vol, $7,877 mcap, +47% 1h  
+  CA `7p5MK13EaMV9y9n6GXEgykZzUzU38pCK6GpobtEnpump`
+- MULTIPOOL: $74,688 1h vol, $15,233 mcap, -81% 1h  
   CA `HmC6344wii22uWfY2GvQ64JzzFXrfiV2d2wYFttgbXc3`
-- RTM: $56,420 1h vol, $3,132 mcap, -94% 1h  
+- Carl: $72,732 1h vol, $16,133 mcap, -37% 1h  
+  CA `addphXrNrgKwSBhHQvkRsJefPjVdfkXc9zTVvxapump`
+- RTM: $50,555 1h vol, $3,016 mcap, -94% 1h  
   CA `QsRnKwEEsF4xEcBc5HmooynCkjHHi2hkBdCWmRxpump`
-- 豆豆: $54,212 1h vol, $16,528 mcap, +771% 1h  
-  CA `kSdrZDM3gWvFAF3d92vMZijB67UN5pXKoHzeSp1pump`
-- bob: $43,335 1h vol, $1,514 mcap, -94% 1h  
-  CA `3Mqu7Dkxcw8ThVKwkPXER4JP9B291ct71FRicCvjpump`
