@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T23:13:27Z (paper trading, never real money)
+Updated 2026-12-19T23:28:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3227 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 56 coins being followed, 3229 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T23:13:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:13Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 23:27Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:19Z CA (MIGRATED, $125,792 mcap, $8,077 5m vol): PASS at conviction 2, PASS: flow below pace. 5m volume is $8k at 0.33x the hourly pace, in a 20-copy Christmas field, and the project's site shows "Contract address: Solana TBA" with a domain about 5 hours old. Not a probe. (V1, V6, V13)  
+  CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
+- 23:14Z Achi (DIP, $153,356 mcap, $2,583 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 48.9% of supply (>20%) (V17)  
+  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
 - 23:03Z rovers (MIGRATED, $32,368 mcap, $4,844 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
   CA `AspeYeNtymGNq2WAL4rCM3Q1L6H7pEZJf82pQzKfpump`
 - 23:00Z Donut (MIGRATED, $166,847 mcap, $2,671 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
@@ -92,28 +96,24 @@ Updated 2026-12-19T23:13:27Z (paper trading, never real money)
   CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
 - 22:38Z Santa (DIP, $104,203 mcap, $408 5m vol): REJECT, 5m volume $408 is dead (<$2,000) (V1)  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- 22:34Z CA (MIGRATED, $84,922 mcap, $58,398 5m vol): REJECT, Top 10 hold 28.8% ex-pool (>25%) (V13)  
-  CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
-- 22:29Z three (MIGRATED, $1,102,502 mcap, $8,518 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 28.9% of supply (>20%) (V17)  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 53, ran 7, dumped 44, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 53, ran 8, dumped 44, flat 0, open 1 (saving losses: keep it)
   - ran: BTCAT up to 1.66x  
     CA `GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump`
   - ran: BITTY up to 2.22x  
     CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
   - ran: e/opt up to 1.69x  
     CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-- top 10 over 25%: blocked 37, ran 4, dumped 26, flat 3, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 37, ran 4, dumped 28, flat 3, open 2 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
   - ran: DECLAUDE up to 1.84x  
     CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
-- flow below pace: blocked 20, ran 5, dumped 14, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 21, ran 5, dumped 14, flat 0, open 2 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
-- too new / sniping: blocked 18, ran 3, dumped 14, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 3, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
@@ -135,8 +135,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
 - falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
-- bundles over the line: blocked 13, ran 0, dumped 11, flat 1, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 12, ran 1, dumped 8, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 0, dumped 10, flat 1, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - dev share over 1%: blocked 9, ran 0, dumped 6, flat 0, open 3 (saving losses: keep it)
@@ -195,13 +195,13 @@ Setups to research, not buy: WAGMI (needs 5m flow to hold above $10k with buys o
 Verdict on the tape: not quiet. Volume is concentrated in a handful of fresh pumpswap launches, and most of the rest is dying.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WAGMI: $266,043 1h vol, $1,158 mcap, -99% 1h  
-  CA `6AybprY6rWvPh6RLazzH6zmsmmziYYgL6zvYG5vmpump`
-- DECLAUDE: $254,376 1h vol, $168,059 mcap, +296% 1h  
-  CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
-- STONKMAS: $153,629 1h vol, $130,090 mcap, +134% 1h  
-  CA `Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump`
+- CA: $291,254 1h vol, $124,921 mcap, +176% 1h  
+  CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
 - rovers: $151,831 1h vol, $32,492 mcap, +40% 1h  
   CA `AspeYeNtymGNq2WAL4rCM3Q1L6H7pEZJf82pQzKfpump`
-- SANTADOGE: $147,842 1h vol, $76,547 mcap, +80% 1h  
-  CA `A1q8LYpFrsaUVjAwzbag1PSFvpGd5HmPtV24y1Dupump`
+- SATL: $147,567 1h vol, $4,149 mcap, -83% 1h  
+  CA `4dG6nXqcKymN2RmJkB8ZgmZGuFEAWyei4ugPetqspump`
+- WAGMI: $75,001 1h vol, $1,158 mcap, -99% 1h  
+  CA `6AybprY6rWvPh6RLazzH6zmsmmziYYgL6zvYG5vmpump`
+- DECLAUDE: $37,726 1h vol, $4,497 mcap, -82% 1h  
+  CA `8PiwTcVadReBStse5CFcacK9Z9eRDo9AYRZ3JfhcKW9y`
