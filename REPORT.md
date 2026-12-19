@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T13:07:41Z (paper trading, never real money)
+Updated 2026-12-19T13:23:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 181 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3135 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 182 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 3136 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T13:07:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:06Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 13:22Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:19Z SHRINK (FINAL_STRETCH, $15,756 mcap, $18,058 5m vol): PASS at conviction 3, PASS: 12-minute-old pump.fun coin, up 59% on the 5m at 4.4x its hourly pace, no printed higher low, and its own site doesn't show this CA. Blocker: "chasing spike." (V1, V3, V6)  
+  CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
+- 13:12Z Achi (MIGRATED, $194,250 mcap, $1,501 5m vol): REJECT, 5m volume $1,501 is dead (<$2,000) (V1)  
+  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
 - 13:04Z SANTAMUS (DIP, $180,656 mcap, $13,877 5m vol): PASS at conviction 4, PASS — DIP with a fading holiday story and no rising catalyst. Blocker "narrative not rising". The tape is fine, the story isn't. (V1, V6, V13)  
   CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
 - 12:57Z WHOSRIGHT (DIP, $133,385 mcap, $7,002 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.54x the hour's pace, under 0.6x)  
@@ -92,10 +96,6 @@ Updated 2026-12-19T13:07:41Z (paper trading, never real money)
   CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
 - 12:15Z Achi (MIGRATED, $211,254 mcap, $2,035 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 48.3% of supply (>20%) (V17)  
   CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- 12:12Z WHOSRIGHT (MIGRATED, $192,837 mcap, $11,947 5m vol): PASS at conviction 3, PASS: flow below pace (0.44x hourly), vamp field with 15 copies, no printed higher low, and a 1.1-day-old site that doesn't show this CA. (V1, V3, V6)  
-  CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
-- 12:10Z BAWK (DIP, $210,941 mcap, $3,981 5m vol): PASS at conviction 3, PASS — BAWK is a DIP with no printed higher low, 5m volume under the $10k bar, and no live narrative for a bottom buy. Top 10 at 21.9% is above the 15% warning. (V1, V6, V13)  
-  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,11 +120,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 15, ran 1, dumped 13, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 16, ran 1, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
 - falling knife (code): blocked 15, ran 0, dumped 14, flat 0, open 1 (saving losses: keep it)
-- too new / sniping: blocked 14, ran 3, dumped 9, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 14, ran 4, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
   - ran: three up to 1.54x  
     CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- thin 5m volume: blocked 9, ran 1, dumped 7, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
@@ -182,16 +182,16 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The live trench meta is person and discourse names plus one AI/utility name, not the holiday or the news. The real money is in SOWHOSRIGHT (WHOSRIGHT, pumpswap, $189k mcap, $13.9k 5m, 0.58 buy ratio, 1.6h old), the only mover that clears the $10k bar on a migrated chart. INUTILITY has the volume ($66k 5m on a raydium pool at $87k), but it is 12 minutes old, up 245% on the hour, and shares its symbol with a pump.fun CA, so it needs a right-token check before anything. Santa/holiday (SANTAMUS, Santa) and mascots (BAWK, Horse, donk) are fading: Santa coins are red on the hour with $1.6k to $5k 5m, and Horse and BAWK are under the $2k floor or have sellers in control. Setups to research now: WHOSRIGHT only on a pullback that holds volume, stop under the pullback low; INUTILITY pump.fun CA ($10.8k mcap, $7.7k 5m, 0.65 buy ratio) as a watch until it clears the original-token check. WAVE, the $140k CLAV version, and BAEK's +444% are not in scan_movers, so I am not using them. The CLAV CA that is listed ($1.3k, -99%) is dead.
+Trencher: The live meta is one-word concept and discourse names on fresh pump.fun and migrated pairs (WHOSRIGHT, INUTILITY, SHRINK, SIDE), not the holiday and not the Trump news. Rising: INUTILITY (Raydium, $159k mcap, $10.8k 5m, 0.64 buy ratio, +534% on the hour) and SHRINK (pump.fun, $15k mcap, $13.7k 5m, 0.66 buy ratio, +579% on the hour). Both are an hour old or less, so they are chase risk. Fading: Santa and mascot coins. SANTAMUS is still at $13.8k 5m but down 36% on the hour, Santa is at $1.9k 5m, and BAWK, donk and Grotlings have dead 5m volume. Setups to research, not buys yet: INUTILITY Raydium CA 595qbn... only after a right-token check, since the pumpswap INUTILITY at $2k and -92% is a copycat; WHOSRIGHT only on a pullback where the 5m buy ratio climbs back above 0.5 with volume holding, stop under the pullback low; SHRINK only as a probe if its 5m volume holds above $10k through its first dip. The crawler's WHOSRIGHT numbers ($189k mcap, $13.9k 5m, 0.58) do not match the scan rows ($128.5k, $7.2k, 0.48), so I used the scan rows. Holder, dev and bundle checks still run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- INUTILITY: $423,273 1h vol, $159,163 mcap, +534% 1h  
-  CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
-- 𝕏troverts: $159,452 1h vol, $103,365 mcap, +54% 1h  
-  CA `8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump`
 - WHOSRIGHT: $155,237 1h vol, $128,521 mcap, -29% 1h  
   CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
 - SANTAMUS: $73,382 1h vol, $173,909 mcap, -36% 1h  
   CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
-- MEMESZN: $40,835 1h vol, $15,427 mcap, +732% 1h  
-  CA `F2TFj8ZDxfojLMWLopcTaNzkeWoBxLQiM2dDSR6Zpump`
+- SHRINK: $50,540 1h vol, $15,366 mcap, +579% 1h  
+  CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
+- MOMENTUM: $43,259 1h vol, $2,004 mcap, -78% 1h  
+  CA `2Pahv4MaTZvqsxQ8igWQB21Xr6wvsT1Fug7aTojqpump`
+- CAC: $38,766 1h vol, $1,726 mcap, -63% 1h  
+  CA `FxHyxjwmtGoXzc1UP1BqinncinWFMFCu23oKtMGNpump`
