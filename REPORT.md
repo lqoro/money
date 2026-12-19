@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T13:38:10Z (paper trading, never real money)
+Updated 2026-12-19T13:53:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 183 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3139 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 182 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3143 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T13:38:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:37Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 13:52Z: 2 coins, 1 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 13:52Z Rizzmas (MIGRATED, $390,392 mcap, $1,602 5m vol): REJECT, 5m volume $1,602 is dead (<$2,000) (V1)  
+  CA `85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg`
+- 13:44Z CBUCKS (DIP, $2,927,539 mcap, $3,733 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 13:37Z INUTILITY (MIGRATED, $226,244 mcap, $5,598 5m vol): PASS at conviction 2, PASS: flow below pace, sellers winning 107 to 62 on 5m, no printed higher low, and it's a 21-copy vamp field with no catalyst. Blocker: flow below pace. (V1, V3, V6)  
   CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
 - 13:34Z 𝕏troverts (DIP, $48,047 mcap, $17,810 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 49.2% of supply (>20%) (V17)  
@@ -92,10 +96,6 @@ Updated 2026-12-19T13:38:10Z (paper trading, never real money)
   CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
 - 12:57Z WHOSRIGHT (DIP, $133,385 mcap, $7,002 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.54x the hour's pace, under 0.6x)  
   CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
-- 12:51Z INUTILITY (MIGRATED, $159,163 mcap, $10,821 5m vol): PASS at conviction 3, PASS: flow below pace, too new, no higher low, split crowd. Vamp field of 22 with the same-ticker pump.fun CA still unchecked. (V1, V3, V6)  
-  CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
-- 12:48Z 𝕏troverts (MIGRATED, $104,281 mcap, $7,362 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 40.3% of supply (>20%) (V17)  
-  CA `8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -133,10 +133,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- bundles over the line: blocked 10, ran 0, dumped 6, flat 1, open 3 (saving losses: keep it)
-- thin 5m volume: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 7, flat 1, open 2 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
+- bundles over the line: blocked 10, ran 0, dumped 7, flat 1, open 2 (saving losses: keep it)
 - other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
@@ -189,9 +189,9 @@ Trencher: The live meta is one-word concept and discourse names on fresh pump.fu
   CA `8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump`
 - INUTILITY: $150,391 1h vol, $219,241 mcap, +43% 1h  
   CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
-- MEMESZN: $61,659 1h vol, $2,096 mcap, +13% 1h  
-  CA `F2TFj8ZDxfojLMWLopcTaNzkeWoBxLQiM2dDSR6Zpump`
+- WHOSRIGHT: $78,132 1h vol, $178,332 mcap, +22% 1h  
+  CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
+- SANTAMUS: $66,905 1h vol, $1,514 mcap, -99% 1h  
+  CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
 - three: $52,575 1h vol, $919,770 mcap, +14% 1h  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- SHRINK: $50,540 1h vol, $15,366 mcap, +579% 1h  
-  CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
