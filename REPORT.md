@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T19:42:05Z (paper trading, never real money)
+Updated 2026-12-19T19:57:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3197 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 49 coins being followed, 3200 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T19:42:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:41Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 19:56Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:51Z RUCKUS (FINAL_STRETCH, $14,800 mcap, $2,849 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
+- 19:44Z three (MIGRATED, $817,677 mcap, $3,160 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 28.4% of supply (>20%) (V17)  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 19:37Z INSTAR (MIGRATED, $137,268 mcap, $28,696 5m vol): PASS at conviction 3, PASS: 5m flow at 0.74x the hourly pace, 13 same-name copies in the field, and a day-old GitHub repo with zero stars. Blocker: "flow below pace" plus "split crowd" (V1, V3, V6).  
   CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
 - 19:35Z Rotabo (FINAL_STRETCH, $21,806 mcap, $2,366 5m vol): REJECT, Dev holds 20.2% (>1%) (V13, V17)  
@@ -92,14 +96,10 @@ Updated 2026-12-19T19:42:05Z (paper trading, never real money)
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 18:39Z NR (MIGRATED, $153,191 mcap, $40,847 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
-- 18:34Z PIKACHU (MIGRATED, $75,018 mcap, $2,063 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
-  CA `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
-- 18:31Z HUG (DIP, $48,252 mcap, $3,851 5m vol): PASS at conviction 3, PASS — HUG is a dead-story DIP in a 22-copy cuddle/hug field, not the leader, flow at 0.64x pace with no catalyst and a saw-tooth chart. (V1, V3, V6, V13)  
-  CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 68, ran 10, dumped 57, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 67, ran 10, dumped 55, flat 1, open 1 (saving losses: keep it)
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
   - ran: line up to 1.8x  
@@ -111,7 +111,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- flow below pace: blocked 19, ran 5, dumped 13, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 19, ran 6, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -131,8 +131,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- bundles over the line: blocked 13, ran 0, dumped 10, flat 2, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 0, dumped 10, flat 1, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - dev share over 1%: blocked 9, ran 0, dumped 6, flat 1, open 2 (saving losses: keep it)
@@ -185,11 +185,11 @@ Tape is fast, not quiet, and most of it is dying: NR -99%, CHIPS -66% after a $4
 ## Moving most in its scans, last 30 min (1h volume)
 - INSTAR: $465,516 1h vol, $132,973 mcap, +357% 1h  
   CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
-- NR: $330,907 1h vol, $1,379 mcap, -99% 1h  
+- NR: $303,729 1h vol, $1,440 mcap, -99% 1h  
   CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
-- Bella: $69,132 1h vol, $7,001 mcap, +236% 1h  
+- WEWO: $149,667 1h vol, $26,478 mcap, +6% 1h  
+  CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
+- Bella: $72,903 1h vol, $3,725 mcap, +79% 1h  
   CA `135pedVecbZsrWmxrxUwF7n4b8QjkU1VyL9QzaQupump`
-- Swooplet: $62,964 1h vol, $6,031 mcap, +115% 1h  
+- Swooplet: $66,106 1h vol, $8,904 mcap, +217% 1h  
   CA `96ZSmmN5WMdvwpdEBCyW6TcrB3dh3af1G3FgP2N3pump`
-- CHIPS: $56,773 1h vol, $1,780 mcap, -94% 1h  
-  CA `EyrxoJbqA8CB9mpMFJCG7jPPo3zwTTiXBSueZa8bpump`
