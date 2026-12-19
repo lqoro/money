@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T15:24:54Z (paper trading, never real money)
+Updated 2026-12-19T15:39:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3161 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 51 coins being followed, 3162 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-19T15:24:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:24Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:39Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 15:23Z Santa (DIP, $121,541 mcap, $3,064 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- flow below pace: blocked 18, ran 4, dumped 12, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 18, ran 4, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
-- falling knife (code): blocked 15, ran 0, dumped 14, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
 - too new / sniping: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
@@ -182,16 +182,16 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: one-word discourse and concept names on Raydium and pump.fun pairs are where the 5m buyers are (INUTILITY $4.4k 5m at 0.74 buy ratio, SHRINK $2.1k at 0.74, WHOSRIGHT $4.4k at 0.48). A second thread is fresh animal jokes that pumped in the last hour on thin volume (monke +634% 1h, 0.56 buys; RENTR 0.64 buys). Fading: the Santa/holiday set (SANTAMUS -99%, Santa $710 5m, Robmas -53% 1h) and the old mascots (BAWK, Grotlings) with near-dead 5m. Nothing on the scan clears the $10k 5m bar, so this is a thin, choppy tape, not a runner, and the crawler's INUTILITY and SHRINK numbers don't match the scan rows, so I used the scan. Setups to research, not buy yet: INUTILITY Raydium CA 595qbn... after a right-token check against the pumpswap copycat; WHOSRIGHT only on a pullback where the 5m buy ratio climbs back above 0.5 with volume holding, stop under the pullback low; SHRINK and monke are chase risk until 5m volume reaches about $10k. Holder, dev and bundle checks still run on each before any entry.
+Meta: the tape is mostly thin jokes with one real outlier. The crawler said nothing clears the $10k 5m bar, but TAYA ("taya popstar", pumpswap, $101k mcap, $50k 5m, 0.66 buy ratio, +301% 1h, under 1h old) does, so this is not quiet. Rising but thin: animal and mascot jokes (monke, CLAWTUM, RENTR) on $0.4k to $2k 5m, and one-word concept names, INUTILITY ($3.7k 5m, 0.67 buys, -43% 1h, Raydium) and SHRINK ($283 5m, 0.80 buys, too thin to trust). Fading: the Santa/holiday set (Santa 0.48 buys, SANTACLAWDE $234 5m, Robmas $20 5m despite +35% 1h) and the old BAWK mascot. The Trump headlines are not on the tape. Setups to research, not buy yet: TAYA only on a pullback where 5m buy ratio holds above 0.5 and volume stays up, stop under the pullback low, after holder, dev and bundle checks and a check that it is the original (chasing +301% is the V1 mistake; "popstar" may point at a real person, unverified). INUTILITY only if its 5m climbs back toward $10k with buyers holding, after the right-token check against the pumpswap copycat. Crawler's INUTILITY and SHRINK numbers don't match the scan, so I used the scan.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TAYA: $221,425 1h vol, $100,789 mcap, +301% 1h  
-  CA `CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump`
-- three: $96,922 1h vol, $1,124,188 mcap, +7% 1h  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- INUTILITY: $85,027 1h vol, $168,133 mcap, -43% 1h  
-  CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
-- BAWK: $31,642 1h vol, $203,760 mcap, +11% 1h  
-  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
+- MOTH: $75,678 1h vol, $8,684 mcap, +74% 1h  
+  CA `8wDq5ScyAr2gnxpEZP8iPZadVvYAK4jpnaWLuoHupump`
+- HOLD: $54,528 1h vol, $2,536 mcap, +12% 1h  
+  CA `8J1Y1HgeVf9sbF5jiAZW7GChjkH7WT5ak8oqzGMtpump`
+- mao: $30,674 1h vol, $11,447 mcap, +456% 1h  
+  CA `293AHhgKS3VXMsdgk1iWY9uUWzpXvu8UEoFg3JSrpump`
 - Santa: $25,229 1h vol, $121,773 mcap, -1% 1h  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- BAWK: $24,999 1h vol, $176,609 mcap, -1% 1h  
+  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
