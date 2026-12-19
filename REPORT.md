@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T03:16:54Z (paper trading, never real money)
+Updated 2026-12-19T03:32:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 178 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3036 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 179 routine calls and 0 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 3039 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T03:16:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:16Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 03:31Z: 4 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 03:32Z MERSE (FINAL_STRETCH, $15,570 mcap, $29,787 5m vol): PASS at conviction 3, PASS: MERSE is a 2-minute-old pump.fun copy in a "chain/merse" field, up 803% on 5m, with a site that's 0.1 days old and doesn't show this CA. Blockers: too new, chasing spike, no catalyst (V1, V6, V13).  
+  CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
+- 03:30Z three (MIGRATED, $427,474 mcap, $2,040 5m vol): PASS at conviction 2, PASS: chasing spike at the high, 5m flow $2k on 4.2x pace with sellers ahead, and one bundle cluster holds 9.9%. Name is a vamp field. (V1, V3, V6)  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 03:09Z Santa (FINAL_STRETCH, $12,632 mcap, $16,869 5m vol): PASS at conviction 3, PASS: split crowd. SANTA is the 17-copy claus/santa field's leader and this is not it, and the holiday meta is cooling (HOLDMAS -91%). Chasing too: +355% 1h, 6x off its hourly low, 16 min old. (V1, V6)  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 03:06Z JIMMY (MIGRATED, $294,185 mcap, $2,706 5m vol): PASS at conviction 3, PASS — first resistance is 1.29x away, 5m flow is 39% buys, and the project site doesn't show the CA. Blocker: target too close. (V1, V3, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-19T03:16:54Z (paper trading, never real money)
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 02:47Z Stonkuals (MIGRATED, $39,748 mcap, $3,781 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
   CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
-- 02:47Z tip (MIGRATED, $248,352 mcap, $5,631 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
-- 02:44Z Claude (MIGRATED, $308,046 mcap, $4,572 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
-  CA `ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -118,11 +118,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
-- too new / sniping: blocked 11, ran 2, dumped 9, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 12, ran 2, dumped 9, flat 0, open 1 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: Santa up to 1.51x  
@@ -179,13 +179,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 The tape is not quiet, but it's split. Four themes show up across several movers: fresh one-word and joke pump.fun launches (tipcoin $250k, +205% 1h, $5.7k 5m, 0.95 buys; Link +841% 1h on $16.8k; Monktopuna +305% 1h), Christmas/holiday names (Santa +355% 1h at $12.6k, but Holdmas -91% with $12 on 5m, so the early leg is spent), pet names (Claude the Golden Retriever, 0.88 buys but only $4.6k 5m and flat 1h), and public-person names (CLAVICULAR +229% 1h with a 0.41 buy ratio, so sellers are in control now). Fading: SCHLONG -80%, SHAO -44%, ROBMAS -46%, ASTRABLOX -39%. Setups to research, not buys: tipcoin only on a 40-50% pullback with 5m back above $10k and buys holding above 0.6; Santa at most as a probe, since $17k of 5m volume on a $12k coin looks like churn; Claude only once 5m clears $10k. The crawler's figures for tipcoin, SHAO and ANGELS, and its MEOW call, don't match scan_movers, so I used scan numbers and treat MEOW as unverified. Holder, dev and bundle checks still gate every name before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- tip: $482,410 1h vol, $250,600 mcap, +205% 1h  
-  CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
-- CLAVICULAR: $310,347 1h vol, $132,696 mcap, +229% 1h  
-  CA `CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump`
-- Monktopuna: $169,919 1h vol, $99,961 mcap, +305% 1h  
-  CA `6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump`
-- CLANKER: $51,917 1h vol, $158,773 mcap, -34% 1h  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - Santa: $48,579 1h vol, $12,632 mcap, +355% 1h  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- SCHLONG: $44,024 1h vol, $2,667 mcap, -91% 1h  
+  CA `xmzxmnBnMhXip15sqa6XhoEC5biqmMR4hDPYvwJperp`
+- MERSE: $29,787 1h vol, $15,570 mcap, +803% 1h  
+  CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
+- ASTRABLOX: $15,241 1h vol, $11,867 mcap, -43% 1h  
+  CA `DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump`
+- SHAO: $14,387 1h vol, $13,602 mcap, -16% 1h  
+  CA `GMPxf6tfBenCCaWmGDWkuXmYVFqwgGFv19e3ka9Upump`
