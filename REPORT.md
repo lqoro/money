@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T16:10:26Z (paper trading, never real money)
+Updated 2026-12-19T16:25:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 185 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3166 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 52 coins being followed, 3169 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T16:10:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:10Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 16:24Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:19Z Santa (DIP, $137,794 mcap, $3,740 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- 16:12Z Oatmeow (MIGRATED, $85,719 mcap, $5,035 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
+  CA `H6DhsqVVrLdN6bGn6JjaanMVkuQ4A4U8UQ9kqx8Ypump`
 - 16:04Z HUG (FINAL_STRETCH, $16,119 mcap, $8,746 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
   CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
 - 16:01Z ANY (FINAL_STRETCH, $22,650 mcap, $4,168 5m vol): REJECT, Dev holds 2.4% (>1%) (V13, V17)  
@@ -92,20 +96,16 @@ Updated 2026-12-19T16:10:26Z (paper trading, never real money)
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 15:09Z INUTILITY (DIP, $158,629 mcap, $5,015 5m vol): PASS at conviction 2, PASS — 19 copies of "inutility" share the field, the theme is at 0.8x pace, and the only catalyst is the tweet that already pumped it. Blocker: split crowd, bottom-buy gate failed (V1, V3).  
   CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
-- 15:05Z TAYA (MIGRATED, $100,789 mcap, $50,268 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 45.7% of supply (>20%) (V17)  
-  CA `CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump`
-- 14:57Z three (MIGRATED, $1,122,900 mcap, $3,700 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 27.4% of supply (>20%) (V17)  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 77, ran 12, dumped 64, flat 1, open 0 (saving losses: keep it)
-  - ran: ANIMUS up to 1.54x  
-    CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
+- RugCheck danger: blocked 75, ran 11, dumped 62, flat 1, open 1 (saving losses: keep it)
   - ran: DMM up to 4.57x  
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
+  - ran: line up to 1.8x  
+    CA `brYf6eevEv15cSkXwYG4ktLC2jBjZeKHXm9b2Wepump`
 - top 10 over 25%: blocked 33, ran 3, dumped 24, flat 4, open 2 (saving losses: keep it)
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: ANY up to 1.65x  
     CA `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`
-- other: blocked 8, ran 3, dumped 4, flat 0, open 1 (mixed)
+- other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
   - ran: COLOSSE up to 2.09x  
@@ -187,13 +187,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Meta: the tape is mostly thin jokes with one real outlier. The crawler said nothing clears the $10k 5m bar, but TAYA ("taya popstar", pumpswap, $101k mcap, $50k 5m, 0.66 buy ratio, +301% 1h, under 1h old) does, so this is not quiet. Rising but thin: animal and mascot jokes (monke, CLAWTUM, RENTR) on $0.4k to $2k 5m, and one-word concept names, INUTILITY ($3.7k 5m, 0.67 buys, -43% 1h, Raydium) and SHRINK ($283 5m, 0.80 buys, too thin to trust). Fading: the Santa/holiday set (Santa 0.48 buys, SANTACLAWDE $234 5m, Robmas $20 5m despite +35% 1h) and the old BAWK mascot. The Trump headlines are not on the tape. Setups to research, not buy yet: TAYA only on a pullback where 5m buy ratio holds above 0.5 and volume stays up, stop under the pullback low, after holder, dev and bundle checks and a check that it is the original (chasing +301% is the V1 mistake; "popstar" may point at a real person, unverified). INUTILITY only if its 5m climbs back toward $10k with buyers holding, after the right-token check against the pumpswap copycat. Crawler's INUTILITY and SHRINK numbers don't match the scan, so I used the scan.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TAYA: $381,002 1h vol, $1,337 mcap, -98% 1h  
-  CA `CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump`
 - WAVE: $249,404 1h vol, $260,863 mcap, +389% 1h  
   CA `F613QubA4Xk4s8gj1K4dKyZP8hy6yKDZ1gMQAPCypump`
+- TAYA: $214,874 1h vol, $1,327 mcap, -99% 1h  
+  CA `CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump`
 - ANY: $57,523 1h vol, $22,251 mcap, +278% 1h  
   CA `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`
-- three: $55,904 1h vol, $976,664 mcap, -17% 1h  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- HOLD: $54,916 1h vol, $1,737 mcap, -23% 1h  
+- HOLD: $54,969 1h vol, $1,802 mcap, -21% 1h  
   CA `8J1Y1HgeVf9sbF5jiAZW7GChjkH7WT5ak8oqzGMtpump`
+- HUG: $43,162 1h vol, $18,792 mcap, +676% 1h  
+  CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
