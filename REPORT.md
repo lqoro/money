@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T17:11:08Z (paper trading, never real money)
+Updated 2026-12-19T17:26:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 186 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3176 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 188 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3177 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T17:11:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:10Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 17:25Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:24Z DPAD (MIGRATED, $30,989 mcap, $5,257 5m vol): PASS at conviction 3, PASS — DPAD is a 16-minute-old migration pumping 3.75x its hourly pace after a spike, on a launchpad story with a 1-day-old domain. Blocker: chasing spike. (V1, V6, V13)  
+  CA `AsRDTtPK5UiY8y6rjFrGyoJnirLC4VHoDyyZTtbapump`
+- 17:18Z catmas (FINAL_STRETCH, $20,907 mcap, $4,177 5m vol): PASS at conviction 2, PASS: catmas, 136 buys vs 894 sells on 5m (0.13 buy ratio), after a +128% hour off a $6k low. Holiday meta is fading and there is no catalyst. Farm-shaped bounce (V1, V6, V13).  
+  CA `6aVcJscMcn9sPpqzSxJf52grcq9hd3bFtzsMzmUFpump`
+- 17:11Z PISTON (FINAL_STRETCH, $17,130 mcap, $16,440 5m vol): PASS at conviction 3, PASS: PISTON is up 795% in 1h, 111% on 5m and sitting 1.1% off its high at 6.6x hourly pace. That's chasing a spike, not a pullback. No higher low exists yet, and the coin is 7 minutes old (chasing spike, no higher low). (V1, V6)  
+  CA `PSTN8kdNcwjPEk7Qz39k6wzmTffzwfQ3UYR8mhM96Fm`
 - 17:08Z ANY (DIP, $37,331 mcap, $3,165 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.30x the hour's pace, under 0.6x)  
   CA `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`
 - 17:05Z Santa (MIGRATED, $94,603 mcap, $2,095 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 29.2% of supply (>20%) (V17)  
@@ -90,12 +96,6 @@ Updated 2026-12-19T17:11:08Z (paper trading, never real money)
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 16:12Z Oatmeow (MIGRATED, $85,719 mcap, $5,035 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
   CA `H6DhsqVVrLdN6bGn6JjaanMVkuQ4A4U8UQ9kqx8Ypump`
-- 16:04Z HUG (FINAL_STRETCH, $16,119 mcap, $8,746 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
-  CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
-- 16:01Z ANY (FINAL_STRETCH, $22,650 mcap, $4,168 5m vol): REJECT, Dev holds 2.4% (>1%) (V13, V17)  
-  CA `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`
-- 15:59Z WAVE (MIGRATED, $259,051 mcap, $6,040 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
-  CA `F613QubA4Xk4s8gj1K4dKyZP8hy6yKDZ1gMQAPCypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
   - ran: line up to 1.8x  
     CA `brYf6eevEv15cSkXwYG4ktLC2jBjZeKHXm9b2Wepump`
-- top 10 over 25%: blocked 30, ran 2, dumped 23, flat 4, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 2, dumped 22, flat 4, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -118,7 +118,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- falling knife (code): blocked 15, ran 0, dumped 14, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
+  - ran: Candle up to 1.83x  
+    CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
+  - ran: SHRINK up to 2.3x  
+    CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
+- falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
 - too new / sniping: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
@@ -126,11 +131,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- near the high / chasing: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
-  - ran: Candle up to 1.83x  
-    CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-  - ran: SHRINK up to 2.3x  
-    CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
 - thin 5m volume: blocked 12, ran 1, dumped 8, flat 1, open 2 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
@@ -187,9 +187,9 @@ The tape isn't quiet, but it's mostly cute and thin. Two themes repeat across se
   CA `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`
 - HUG: $124,939 1h vol, $70,471 mcap, +178% 1h  
   CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
-- FIX6900: $117,237 1h vol, $15,179 mcap, -65% 1h  
+- FIX6900: $121,844 1h vol, $12,034 mcap, -72% 1h  
   CA `7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump`
-- Oatmeow: $62,423 1h vol, $93,038 mcap, +13% 1h  
-  CA `H6DhsqVVrLdN6bGn6JjaanMVkuQ4A4U8UQ9kqx8Ypump`
+- VYCKA: $85,669 1h vol, $24,137 mcap, +1% 1h  
+  CA `6zTURyeQWuepGKh3KcsPQgJT8AfSg2fNrwE1UAaipump`
 - Santa: $52,900 1h vol, $94,637 mcap, -25% 1h  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
