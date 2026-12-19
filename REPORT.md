@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T14:54:13Z (paper trading, never real money)
+Updated 2026-12-19T15:09:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 186 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3153 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 3155 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T14:54:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:53Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:08Z: 3 coins, 2 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 15:09Z INUTILITY (DIP, $158,629 mcap, $5,015 5m vol): PASS at conviction 2, PASS — 19 copies of "inutility" share the field, the theme is at 0.8x pace, and the only catalyst is the tweet that already pumped it. Blocker: split crowd, bottom-buy gate failed (V1, V3).  
+  CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
+- 15:05Z TAYA (MIGRATED, $100,789 mcap, $50,268 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 45.7% of supply (>20%) (V17)  
+  CA `CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump`
+- 14:57Z three (MIGRATED, $1,122,900 mcap, $3,700 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 27.4% of supply (>20%) (V17)  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 14:50Z MOTH (FINAL_STRETCH, $13,184 mcap, $7,313 5m vol): PASS at conviction 2, PASS: chasing spike, 14 minutes old, 5m volume under $10k, no higher low. Blocker "chasing spike" (V1, V6).  
   CA `8wDq5ScyAr2gnxpEZP8iPZadVvYAK4jpnaWLuoHupump`
 - 14:40Z WHOSRIGHT (DIP, $124,295 mcap, $3,210 5m vol): PASS at conviction 3, PASS. Blocker: no catalyst and no printed higher low. It's a dip with sellers in control, 5m flow at 0.69x pace, and it isn't the theme leader in a vamp field. (V1, V3, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-19T14:54:13Z (paper trading, never real money)
   CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
 - 14:19Z BAWK (DIP, $174,463 mcap, $4,083 5m vol): PASS at conviction 3, PASS: blocker "no higher low" and "no catalyst" on a mascot coin the radar calls fading. 5m flow is $4k, under the $10k bar. Not a probe. (V1, V6)  
   CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
-- 14:16Z monke (FINAL_STRETCH, $17,836 mcap, $2,882 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
-  CA `2CdkX9BtZEHZWvELMhqNs1BDEZAsDUhPZar1ixLo9pVF`
-- 14:11Z three (MIGRATED, $1,067,604 mcap, $4,090 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 26.7% of supply (>20%) (V17)  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 13:54Z WHOSRIGHT (MIGRATED, $156,620 mcap, $4,377 5m vol): PASS at conviction 2, PASS: 5m flow is 0.6x pace on a vamp field where four bigger tokens share the ticker, and the site doesn't show this CA. Not the original, not the flow. (V1, V3, V6)  
-  CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 32, ran 4, dumped 23, flat 4, open 1 (saving losses: keep it)
-  - ran: HOLDMAS up to 1.76x  
-    CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
+- top 10 over 25%: blocked 31, ran 3, dumped 23, flat 4, open 1 (saving losses: keep it)
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
+  - ran: Demy up to 1.69x  
+    CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
 - flow below pace: blocked 18, ran 4, dumped 12, flat 0, open 2 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
@@ -126,17 +126,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
 - falling knife (code): blocked 15, ran 0, dumped 14, flat 0, open 1 (saving losses: keep it)
-- too new / sniping: blocked 14, ran 3, dumped 10, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- thin 5m volume: blocked 11, ran 1, dumped 7, flat 1, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
-- bundles over the line: blocked 10, ran 0, dumped 7, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 0, dumped 8, flat 1, open 2 (saving losses: keep it)
 - dev share over 1%: blocked 7, ran 0, dumped 6, flat 1, open 0 (saving losses: keep it)
 - other: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
@@ -185,13 +185,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Meta: one-word discourse and concept names on Raydium and pump.fun pairs are where the 5m buyers are (INUTILITY $4.4k 5m at 0.74 buy ratio, SHRINK $2.1k at 0.74, WHOSRIGHT $4.4k at 0.48). A second thread is fresh animal jokes that pumped in the last hour on thin volume (monke +634% 1h, 0.56 buys; RENTR 0.64 buys). Fading: the Santa/holiday set (SANTAMUS -99%, Santa $710 5m, Robmas -53% 1h) and the old mascots (BAWK, Grotlings) with near-dead 5m. Nothing on the scan clears the $10k 5m bar, so this is a thin, choppy tape, not a runner, and the crawler's INUTILITY and SHRINK numbers don't match the scan rows, so I used the scan. Setups to research, not buy yet: INUTILITY Raydium CA 595qbn... after a right-token check against the pumpswap copycat; WHOSRIGHT only on a pullback where the 5m buy ratio climbs back above 0.5 with volume holding, stop under the pullback low; SHRINK and monke are chase risk until 5m volume reaches about $10k. Holder, dev and bundle checks still run on each before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- TAYA: $221,425 1h vol, $100,789 mcap, +301% 1h  
+  CA `CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump`
+- three: $96,922 1h vol, $1,124,188 mcap, +7% 1h  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- INUTILITY: $85,027 1h vol, $168,133 mcap, -43% 1h  
+  CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
 - WHOSRIGHT: $56,130 1h vol, $121,337 mcap, -35% 1h  
   CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
-- Santa: $45,259 1h vol, $137,799 mcap, +2% 1h  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - MOTH: $44,037 1h vol, $13,184 mcap, +164% 1h  
   CA `8wDq5ScyAr2gnxpEZP8iPZadVvYAK4jpnaWLuoHupump`
-- SHRINK: $28,798 1h vol, $16,713 mcap, -21% 1h  
-  CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
-- CLAWTUM: $28,025 1h vol, $17,679 mcap, +273% 1h  
-  CA `5uQhZS4itpbgSQsTZCnhYhYPA7mkp7GDMaM1EKkBETCH`
