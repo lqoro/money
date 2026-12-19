@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T06:48:49Z (paper trading, never real money)
+Updated 2026-12-19T07:03:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 175 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3072 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 176 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3074 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-19T06:48:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:47Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 07:03Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:59Z SCLAUDE (DIP, $157,559 mcap, $14,782 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.37x the hour's pace, under 0.6x)  
+  CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
+- 06:58Z Santa (MIGRATED, $57,741 mcap, $15,321 5m vol): PASS at conviction 3, PASS. Santa is 82% off a $319k peak, bleeding -71% in 1h, with no catalyst and holiday theme volume at 0.89x pace. Falling knife in a 19-copy field (V1, V6, V13).  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- 06:57Z EYEKLO (MIGRATED, $88,045 mcap, $19,497 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `7fajjh4tgjtTKyNS2L4CSDbc7GzmBeWszVhuxGDKpump`
+- 06:52Z BAWK (MIGRATED, $232,343 mcap, $6,455 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, sellers 101 to 48 on 5m, and the first resistance is only 1.16x away. A bawk copy field, not a setup (V1, V6).  
+  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
 - 06:36Z CLANKER (MIGRATED, $89,834 mcap, $2,763 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 06:29Z three (MIGRATED, $777,666 mcap, $2,432 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 21.3% of supply (>20%) (V17)  
@@ -88,18 +96,10 @@ Updated 2026-12-19T06:48:49Z (paper trading, never real money)
   CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
 - 06:12Z Santa (DIP, $153,937 mcap, $14,560 5m vol): PASS at conviction 2, PASS: the bottom-buy gate fails on theme pace (0.8x), a fading holiday story, and no catalyst. No printed higher low either. (V1, V6, V13)  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- 05:50Z CLANKER (MIGRATED, $85,033 mcap, $2,338 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- 05:43Z three (MIGRATED, $536,844 mcap, $1,027 5m vol): REJECT, 5m volume $1,027 is dead (<$2,000) (V1)  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 05:39Z ZOGE (MIGRATED, $1,182,158 mcap, $3,015 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
-  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
-- 05:32Z Demy (FINAL_STRETCH, $16,254 mcap, $9,704 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 78, ran 13, dumped 63, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 78, ran 12, dumped 63, flat 1, open 2 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
@@ -113,27 +113,24 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
-- flow below pace: blocked 17, ran 4, dumped 13, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 17, ran 4, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
+- falling knife (code): blocked 15, ran 0, dumped 14, flat 0, open 1 (saving losses: keep it)
 - near the high / chasing: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: CATEMAS up to 1.71x  
     CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
-- falling knife (code): blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
 - too new / sniping: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
-- falling knife / no higher low: blocked 10, ran 1, dumped 8, flat 1, open 0 (saving losses: keep it)
-  - ran: ANGELS up to 1.65x  
-    CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 - thin 5m volume: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
@@ -145,6 +142,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump`
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
+- falling knife / no higher low: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
+  - ran: ANGELS up to 1.65x  
+    CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 
 ## Daily review (2026-12-18, claude-opus-5-5)
 No cut of the data has a positive edge after costs. Across all 158 settled coins the simple plan averaged -13.4% net. That is about -4.1% before the 9.3% round-trip cost, so the plan loses money even with zero fees. The 1.5x/-20% plan at 9.3% cost needs about 42% of coins to hit 1.5x just to break even, and only 21.5% did (95% CI roughly 15–28%). Even MIGRATED, the best setup at n=114, ran 24.6% and netted -11.7%, so the 'no edge' result is solid; any positive-looking subset would not be at these sample sizes. The question of whether the routine model's would-buys beat its passes has no answer: it logged zero would-buys. The 18 coins it looked at and declined did worse than the checklist rejects (11.1% ran, -21.7% net vs 22.9%, -12.3%). That points toward its passes being right, but n=18 can't separate that from noise, and the stop model flatters the rejects (see data issues).
@@ -191,13 +191,13 @@ Rising: SCLAUDE and Santa (live 5m volume and buyers). Fading: fresh pump.fun ho
 Setups to research, not buys: Santa (CA EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump) is the strongest candidate if the buy ratio holds above 0.6 and 5m volume stays above $10k. CLANKER is a second candidate if 5m clears $10k. SCLAUDE only gets a look after it has survived a few cycles; it's too fresh to size. Blocker today is 5m volume on everything except SCLAUDE. Holder, dev and bundle checks run only on whatever I actually research.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- three: $118,499 1h vol, $797,855 mcap, +48% 1h  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- CATEMAS: $54,260 1h vol, $5,702 mcap, -79% 1h  
+- SCLAUDE: $482,135 1h vol, $162,862 mcap, +555% 1h  
+  CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
+- Santa: $182,025 1h vol, $55,318 mcap, -73% 1h  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- EYEKLO: $102,936 1h vol, $89,383 mcap, +258% 1h  
+  CA `7fajjh4tgjtTKyNS2L4CSDbc7GzmBeWszVhuxGDKpump`
+- CATEMAS: $56,825 1h vol, $3,109 mcap, -89% 1h  
   CA `6VAnSL5RbAtYuky4FZWRUg9fCY8Q4H72ySirVPj5pump`
 - CLANKER: $32,127 1h vol, $89,834 mcap, +5% 1h  
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- CATEMAS: $31,534 1h vol, $21,354 mcap, +494% 1h  
-  CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
-- BAWK: $25,268 1h vol, $184,622 mcap, +6% 1h  
-  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
