@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T11:21:29Z (paper trading, never real money)
+Updated 2026-12-19T11:36:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 178 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3119 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 179 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3122 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T11:21:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:21Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 11:35Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:32Z SANTAMUS (MIGRATED, $263,972 mcap, $4,334 5m vol): PASS at conviction 2, PASS — flow below pace, 5m $4.3k under the $10k bar, and the Elon-tweet holiday theme is already fading. Blocker: flow below pace (V1, V6).  
+  CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
+- 11:28Z Santa (DIP, $138,816 mcap, $2,669 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- 11:26Z WHOSRIGHT (MIGRATED, $225,789 mcap, $53,492 5m vol): PASS at conviction 3, PASS: chasing. Nine percent off a $249k peak after an +842% hour, 5m buys under sells, and no printed higher low. A 15-copy vamp field with a 1-day-old site that doesn't show the CA. (V1, V6, V13)  
+  CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
 - 11:15Z CLAV (MIGRATED, $135,454 mcap, $8,329 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 50.7% of supply (>20%) (V17)  
   CA `nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump`
 - 11:08Z Achi (MIGRATED, $249,515 mcap, $3,360 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 48.3% of supply (>20%) (V17)  
@@ -90,12 +96,6 @@ Updated 2026-12-19T11:21:29Z (paper trading, never real money)
   CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
 - 10:37Z donk (FINAL_STRETCH, $16,880 mcap, $19,623 5m vol): PASS at conviction 2, PASS: donk is a copy, not the leader. DONK holds the ticker, and this one is up 43% in 5m at 5.2x pace, so it's chasing a spike (V1, V6).  
   CA `HZbakqQVRdLCRjQp33uG7AULNkW74QF84BiEZFUTpump`
-- 10:30Z CLAV (MIGRATED, $154,085 mcap, $14,463 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 50.7% of supply (>20%) (V17)  
-  CA `nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump`
-- 10:16Z FINNBAGS (MIGRATED, $32,834 mcap, $9,227 5m vol): REJECT, Top 10 hold 46.6% ex-pool (>25%) (V13)  
-  CA `4P9gGvK8YvvDwAvGynkUfXv748iuPdA99i3aHZ4pBAGS`
-- 10:16Z SANTARALLY (MIGRATED, $77,380 mcap, $10,089 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,11 +120,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 16, ran 1, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-  - ran: WHOSRIGHT up to 2.85x  
-    CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
 - falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
 - too new / sniping: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
@@ -189,13 +187,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 Meta from scan_movers, not the news: person-named and animal-mascot launches are rising and fading, and the holiday theme is dead. The movers are loud on the 1h (WAVE +566%, BAEK +444%, CLAV -66%) but thin on 5m, and only WAVE ($9.8k, 0.67 buy ratio) and CLAV ($8.6k, 0.40 buy ratio) come close to the $10k bar. Clavicular (CLAV) has two CAs in the list, and the $140k one is the only version with real flow; it is down 66% with sellers in control, a deep dip that needs buyers back before it's a DIP candidate. Tetsuo Wave (WAVE, $165k mcap, 0.6h old) is the cleanest flow but chase risk after +566%; research it only on a pullback that holds volume. Ragatha's Horse (Horse, $1.6k 5m) and BAEK ($1.2k 5m) fail the $2k floor, Honse is a vamp with a 0.03 buy ratio, SANTARALLY is -98% with zero 5m, and FINNBAGS is a Meteora pool just under the bar, so no buys here; holder, dev and bundle checks still run on any name before entry. Not used: the crawler's SANTAMUS, EQUIL, WCR and Q48 figures don't appear in scan_movers and can't be verified, and the Trump gala news isn't what's trading.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SANTARALLY: $184,291 1h vol, $1,323 mcap, -98% 1h  
-  CA `8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump`
+- WHOSRIGHT: $376,352 1h vol, $225,999 mcap, +842% 1h  
+  CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
 - CLAV: $119,993 1h vol, $140,316 mcap, -66% 1h  
   CA `nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump`
-- FINNBAGS: $45,883 1h vol, $17,861 mcap, -40% 1h  
-  CA `4P9gGvK8YvvDwAvGynkUfXv748iuPdA99i3aHZ4pBAGS`
-- BAWK: $23,803 1h vol, $245,040 mcap, -17% 1h  
-  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
-- Horse: $16,628 1h vol, $19,482 mcap, +56% 1h  
-  CA `B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump`
+- SANTAMUS: $70,237 1h vol, $246,812 mcap, -12% 1h  
+  CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
+- WAVE: $51,198 1h vol, $1,208 mcap, -99% 1h  
+  CA `6BgFiUdaG25qtaWopx64w8HnmS5ESMgNyQ4UNeaKpump`
+- donk: $37,120 1h vol, $3,525 mcap, -86% 1h  
+  CA `HZbakqQVRdLCRjQp33uG7AULNkW74QF84BiEZFUTpump`
