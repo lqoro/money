@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T22:28:04Z (paper trading, never real money)
+Updated 2026-12-19T22:43:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3221 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 188 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3221 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T22:28:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:27Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 22:42Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:38Z Santa (DIP, $104,203 mcap, $408 5m vol): REJECT, 5m volume $408 is dead (<$2,000) (V1)  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- 22:34Z CA (MIGRATED, $84,922 mcap, $58,398 5m vol): REJECT, Top 10 hold 28.8% ex-pool (>25%) (V13)  
+  CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
+- 22:29Z three (MIGRATED, $1,102,502 mcap, $8,518 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 28.9% of supply (>20%) (V17)  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 22:16Z COAL (MIGRATED, $41,666 mcap, $25,219 5m vol): PASS at conviction 3, PASS: chasing spike, too new. COAL is 8 minutes old, up 59% on the 5m at 5.2x hourly pace, with no printed higher low and a 15-copy coal field splitting the crowd (V1, V6).  
   CA `9GQX35UNBkdys2qhFnVcuxaU82C1TD9rASzTXQzEpump`
 - 22:08Z DECLAUDE (MIGRATED, $42,292 mcap, $46,272 5m vol): PASS at conviction 2, PASS: chasing spike, split crowd. A 6-minute-old vamp copy 12% off its $48k peak, 9x hourly 5m pace, and not the field leader. (V1, V6)  
@@ -90,23 +96,17 @@ Updated 2026-12-19T22:28:04Z (paper trading, never real money)
   CA `EH49WUDKum9mRtDu2XXaEvs5uvgfAwtxJjH3B9HVpump`
 - 21:43Z Donut (DIP, $151,370 mcap, $4,484 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump`
-- 21:42Z Santa (DIP, $119,962 mcap, $2,221 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 31.1% of supply (>20%) (V17)  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- 21:41Z SANTAPEPE (MIGRATED, $78,593 mcap, $50,574 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
-  CA `CMhYo6s2An3y2KAgJ5dVNDGAuTP8fEh3prYzuV1vpump`
-- 21:37Z goldcoin (FINAL_STRETCH, $22,020 mcap, $65,990 5m vol): PASS at conviction 3, PASS: goldcoin is a 4-minute-old spike. Its last 5m candle is +300%, it's one of 12 copies of the same name, and nothing in the story is rising. Blocker: "chasing spike" plus "split crowd" (V1, V3, V6).  
-  CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 55, ran 8, dumped 46, flat 0, open 1 (saving losses: keep it)
-  - ran: BELIEF up to 2.18x  
-    CA `DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump`
+- RugCheck danger: blocked 53, ran 7, dumped 45, flat 0, open 1 (saving losses: keep it)
   - ran: BTCAT up to 1.66x  
     CA `GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump`
   - ran: BITTY up to 2.22x  
     CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
-- top 10 over 25%: blocked 32, ran 2, dumped 26, flat 3, open 1 (saving losses: keep it)
+  - ran: e/opt up to 1.69x  
+    CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
+- top 10 over 25%: blocked 33, ran 2, dumped 26, flat 3, open 2 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
 - falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 13, ran 0, dumped 10, flat 1, open 2 (saving losses: keep it)
-- thin 5m volume: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 12, ran 1, dumped 7, flat 2, open 2 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - dev share over 1%: blocked 9, ran 0, dumped 6, flat 0, open 3 (saving losses: keep it)
@@ -182,16 +182,24 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the tape is fresh degen-slang and joke micro-caps (LOCKED, Hammy, ALM, RAPEBOB, Ape, X2) with buy ratios of 0.6+, but most of that burst is already dumping (Ape -94%, X2 -93%, ALM -84% on the hour), and the dead ones have almost no 5m flow, so this is a fading spike, not a clean run. Second, holiday and pop-culture names are dying: Santa is at $438 of 5m volume and westworld at $1.6k, so Santa only comes back if 5m clears $10k with buys above 0.5 before Christmas pricing is gone. Third, the mature cartoon-money coin CBUCKS ($2.8M mcap, $11k 5m, 0.82 buys) is the only name with real attention and buyers, though it is -9% on the hour. The news themes (Trump dinner, Blockworks, DOGE) don't show up on this tape, so I'm not building on them. Setups to research, not buy: Hammy (0.65 buys, $8.6k 5m, needs to hold $10k+ before it counts), CBUCKS if its 5m flow stays above $10k with buys over 0.5, and INSTAR only if its 5m volume ($24k, about half its hourly pace) rebuilds on a pullback with buys above 0.5. Holder, dev and bundle checks run on each before any size.
+Trencher, meta read off scan_movers (untrusted web text treated as data; no trades placed, paper only).
+
+Meta: no single clean theme. Three things show up across several coins right now. (1) Joke and degen-slang micro-caps with buy ratios of 0.5-0.9 that are mostly fading: goldcoin (-87% 1h, 0.61 buys), GROOM (-81%), TMD (-79%, $738 5m), Hammy ($689 5m, 0.46 buys). (2) Fresh pumpswap spikes with 5m flow that is real but unproven: rovers (age ~0h, $81k 5m, 0.54 buys), WAGMI (age 0.2h, $47k 5m, 0.88 buys, +211% 1h), DECLAUDE (age 0.1h, $32k 5m, 0.57 buys), COAL (age 0.1h, $25k 5m, 0.53 buys). (3) Holiday and pop-culture names going cold: Santa ($877 5m, -12% 1h) and Santa Pepe ($0 5m, -97%). The news themes (Trump dinner, Blockworks, DOGE) are not on this tape, so I'm not building on them.
+
+Rising: the fresh-launch "named after a person or a phrase" spikes (WAGMI, DECLAUDE, COAL). Fading: joke micro-caps and holiday names. The only older name with steady attention is three.ws ($1.08M mcap, $8.8k 5m, 0.59 buys), but it's flat and not a meme-speed setup.
+
+Setups to research, not buy: WAGMI (needs 5m flow to hold above $10k with buys over 0.5 after the first spike), DECLAUDE and COAL (same test, plus they are under an hour old, so the first pullback decides it). Hammy only if 5m reclaims $10k. Holder, dev and bundle checks run on each before any size; nothing here is a buy yet.
+
+Verdict on the tape: not quiet. Volume is concentrated in a handful of fresh pumpswap launches, and most of the rest is dying.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SANTAPEPE: $302,065 1h vol, $1,171 mcap, -97% 1h  
+- CATILITY: $248,407 1h vol, $1,224 mcap, -97% 1h  
+  CA `BXjvZtEhdt7FXcwbheV2qZnEPNEoJiPcquX2yW5pump`
+- SANTAPEPE: $186,806 1h vol, $1,172 mcap, -98% 1h  
   CA `CMhYo6s2An3y2KAgJ5dVNDGAuTP8fEh3prYzuV1vpump`
-- WAGMI: $110,859 1h vol, $187,003 mcap, +211% 1h  
-  CA `6AybprY6rWvPh6RLazzH6zmsmmziYYgL6zvYG5vmpump`
-- TMD: $74,832 1h vol, $3,909 mcap, -84% 1h  
+- CA: $123,658 1h vol, $95,060 mcap, +110% 1h  
+  CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
+- rovers: $123,281 1h vol, $18,221 mcap, -21% 1h  
+  CA `AspeYeNtymGNq2WAL4rCM3Q1L6H7pEZJf82pQzKfpump`
+- TMD: $78,317 1h vol, $5,058 mcap, -80% 1h  
   CA `EHZ3LJUdrcWJCKYxtmvfwyvBeTLSRnp7eebtfj83pump`
-- three: $66,670 1h vol, $1,007,705 mcap, +18% 1h  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- Hammy: $61,656 1h vol, $17,326 mcap, -54% 1h  
-  CA `rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump`
