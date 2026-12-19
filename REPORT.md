@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T21:57:52Z (paper trading, never real money)
+Updated 2026-12-19T22:13:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3215 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 53 coins being followed, 3219 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T21:57:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:56Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 22:12Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:08Z DECLAUDE (MIGRATED, $42,292 mcap, $46,272 5m vol): PASS at conviction 2, PASS: chasing spike, split crowd. A 6-minute-old vamp copy 12% off its $48k peak, 9x hourly 5m pace, and not the field leader. (V1, V6)  
+  CA `8PiwTcVadReBStse5CFcacK9Z9eRDo9AYRZ3JfhcKW9y`
+- 22:07Z WAGMI (MIGRATED, $196,183 mcap, $56,845 5m vol): REJECT, Top 10 hold 54.5% ex-pool (>25%) (V13)  
+  CA `6AybprY6rWvPh6RLazzH6zmsmmziYYgL6zvYG5vmpump`
+- 22:01Z ODALL (MIGRATED, $968,716 mcap, $3,927 5m vol): REJECT, Dev holds 2.8% (>1%) (V13, V17)  
+  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
 - 21:55Z CATILITY (MIGRATED, $72,846 mcap, $83,978 5m vol): REJECT, Top 10 hold 52.3% ex-pool (>25%) (V13)  
   CA `BXjvZtEhdt7FXcwbheV2qZnEPNEoJiPcquX2yW5pump`
 - 21:54Z COMPUTE (FINAL_STRETCH, $19,459 mcap, $33,975 5m vol): PASS at conviction 3, PASS: a 2-minute-old pump.fun launch up 715% on the 5m at 12x its hourly pace. That's a spike, not a pullback, and the ticker has two bigger copies. Blocker: chasing spike. (V1, V6, V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-19T21:57:52Z (paper trading, never real money)
   CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
 - 21:33Z SixM (MIGRATED, $192,236 mcap, $2,201 5m vol): PASS at conviction 2, PASS. SixM 5m flow is $2.2k, about 0.19x its hourly pace, the theme runs at 0.54x, and there's no catalyst for a bottom buy. Flow below pace (V1, V6).  
   CA `HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump`
-- 21:22Z Hammy (MIGRATED, $43,642 mcap, $7,916 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
-  CA `rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump`
-- 21:22Z three (MIGRATED, $965,190 mcap, $19,569 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 28.6% of supply (>20%) (V17)  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 21:14Z CBUCKS (DIP, $2,770,507 mcap, $11,193 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump`
   - ran: BTCAT up to 1.66x  
     CA `GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump`
-- top 10 over 25%: blocked 31, ran 2, dumped 23, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 2, dumped 26, flat 3, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 17, ran 3, dumped 12, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 18, ran 3, dumped 14, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
@@ -185,13 +185,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Meta: the tape is fresh degen-slang and joke micro-caps (LOCKED, Hammy, ALM, RAPEBOB, Ape, X2) with buy ratios of 0.6+, but most of that burst is already dumping (Ape -94%, X2 -93%, ALM -84% on the hour), and the dead ones have almost no 5m flow, so this is a fading spike, not a clean run. Second, holiday and pop-culture names are dying: Santa is at $438 of 5m volume and westworld at $1.6k, so Santa only comes back if 5m clears $10k with buys above 0.5 before Christmas pricing is gone. Third, the mature cartoon-money coin CBUCKS ($2.8M mcap, $11k 5m, 0.82 buys) is the only name with real attention and buyers, though it is -9% on the hour. The news themes (Trump dinner, Blockworks, DOGE) don't show up on this tape, so I'm not building on them. Setups to research, not buy: Hammy (0.65 buys, $8.6k 5m, needs to hold $10k+ before it counts), CBUCKS if its 5m flow stays above $10k with buys over 0.5, and INSTAR only if its 5m volume ($24k, about half its hourly pace) rebuilds on a pullback with buys above 0.5. Holder, dev and bundle checks run on each before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SANTAPEPE: $150,230 1h vol, $77,523 mcap, +96% 1h  
-  CA `CMhYo6s2An3y2KAgJ5dVNDGAuTP8fEh3prYzuV1vpump`
-- SixM: $139,057 1h vol, $189,761 mcap, +30% 1h  
-  CA `HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump`
+- WAGMI: $110,859 1h vol, $187,003 mcap, +211% 1h  
+  CA `6AybprY6rWvPh6RLazzH6zmsmmziYYgL6zvYG5vmpump`
 - CATILITY: $101,934 1h vol, $80,463 mcap, +89% 1h  
   CA `BXjvZtEhdt7FXcwbheV2qZnEPNEoJiPcquX2yW5pump`
-- goldcoin: $65,990 1h vol, $22,020 mcap, +300% 1h  
-  CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
-- LOCKED: $60,769 1h vol, $2,232 mcap, -39% 1h  
-  CA `wN7psFgAjMUJ7iNoHVQPrBTjDzVb3eU4N7U8xARATTL`
+- Hammy: $85,686 1h vol, $20,973 mcap, -15% 1h  
+  CA `rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump`
+- TMD: $71,882 1h vol, $4,736 mcap, -81% 1h  
+  CA `EHZ3LJUdrcWJCKYxtmvfwyvBeTLSRnp7eebtfj83pump`
+- three: $65,422 1h vol, $992,327 mcap, +18% 1h  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
