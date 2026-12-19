@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T01:46:02Z (paper trading, never real money)
+Updated 2026-12-19T02:01:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 183 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3013 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 181 routine calls and 0 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 3018 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-19T01:46:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:45Z: 7 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 02:00Z: 8 coins, 7 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 02:00Z ASTRABLOX (MIGRATED, $31,507 mcap, $2,691 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
+  CA `DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump`
+- 01:58Z Claude (MIGRATED, $301,927 mcap, $5,373 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
+  CA `ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump`
+- 01:56Z ROBMAS (DIP, $58,686 mcap, $423 5m vol): REJECT, 5m volume $423 is dead (<$2,000) (V1)  
+  CA `J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump`
+- 01:54Z SHAO (FINAL_STRETCH, $15,257 mcap, $6,865 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
+  CA `GMPxf6tfBenCCaWmGDWkuXmYVFqwgGFv19e3ka9Upump`
 - 01:45Z ANGELS (MIGRATED, $227,547 mcap, $39,285 5m vol): PASS at conviction 3, PASS — 11 tokens share the ticker, the site says "CA TBA", and the angel meta is holding, not rising, with no catalyst. Bottom buy with no printed higher low. (V1, V3, V6, V13)  
   CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 - 01:22Z Clavicular (MIGRATED, $39,352 mcap, $51,628 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 27.0% of supply (>20%) (V17)  
@@ -88,25 +96,17 @@ Updated 2026-12-19T01:46:02Z (paper trading, never real money)
   CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - 01:14Z ASTRABLOX (FINAL_STRETCH, $16,953 mcap, $13,202 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
   CA `DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump`
-- 01:13Z Claude (MIGRATED, $250,313 mcap, $81,986 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
-  CA `ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump`
-- 01:01Z e/opt (no setup, $28,999 mcap, $2,083 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `8itbFG8WBaKffiYZs9oLfVKLQK61PaPCNDSk1XyFwjUz`
-- 01:00Z ANGELS (MIGRATED, $212,485 mcap, $10,098 5m vol): PASS at conviction 3, PASS. Flow is at 0.28x hourly pace, no printed higher low, no catalyst, and the site doesn't show this CA. Blocker: flow below pace. (V1, V3, V6)  
-  CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
-- 00:30Z CLANKER (MIGRATED, $180,912 mcap, $21,903 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 74, ran 11, dumped 60, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 73, ran 11, dumped 59, flat 1, open 2 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 27, ran 2, dumped 22, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 28, ran 2, dumped 22, flat 2, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -119,10 +119,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
 - falling knife (code): blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
-- near the high / chasing: blocked 14, ran 1, dumped 12, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- thin 5m volume: blocked 10, ran 1, dumped 6, flat 1, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 6, flat 1, open 3 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - too new / sniping: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
@@ -183,11 +183,11 @@ Meta is animal and angel mascots on fresh pump.fun launches. The ones holding ar
 ## Moving most in its scans, last 30 min (1h volume)
 - ANGELS: $339,893 1h vol, $204,995 mcap, -16% 1h  
   CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
-- ORICA: $122,160 1h vol, $8,339 mcap, -71% 1h  
-  CA `7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump`
-- Clavicular: $101,393 1h vol, $38,278 mcap, +54% 1h  
-  CA `57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC`
-- CLANKER: $79,707 1h vol, $185,005 mcap, -20% 1h  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- Claude: $180,981 1h vol, $306,281 mcap, +42% 1h  
+  CA `ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump`
 - MEOW: $67,688 1h vol, $1,781 mcap, -21% 1h  
   CA `8MeA29diN798jN8iL6V34kV4wCkB7hacAm2cLfxFpump`
+- Hex: $43,596 1h vol, $23,764 mcap, +1314% 1h  
+  CA `Fj5JPdkcYqxsa7hMLjeLs9YaG7LeEeFhYxg2rbW2XPRT`
+- SHAO: $42,966 1h vol, $15,489 mcap, +630% 1h  
+  CA `GMPxf6tfBenCCaWmGDWkuXmYVFqwgGFv19e3ka9Upump`
