@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T19:26:53Z (paper trading, never real money)
+Updated 2026-12-19T19:42:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 188 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3193 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 3197 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T19:26:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:25Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 19:41Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:37Z INSTAR (MIGRATED, $137,268 mcap, $28,696 5m vol): PASS at conviction 3, PASS: 5m flow at 0.74x the hourly pace, 13 same-name copies in the field, and a day-old GitHub repo with zero stars. Blocker: "flow below pace" plus "split crowd" (V1, V3, V6).  
+  CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+- 19:35Z Rotabo (FINAL_STRETCH, $21,806 mcap, $2,366 5m vol): REJECT, Dev holds 20.2% (>1%) (V13, V17)  
+  CA `9gP7HzCe5bhwZbE1XWhAn1yQjcKYqdCEdYgoig5Tpump`
 - 19:21Z SANTARALLY (MIGRATED, $80,845 mcap, $18,310 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `HJBYhpWYxmSQHQjySRvZFDwpN98F9RQPn9tdBQmmpump`
 - 19:14Z WASTED (MIGRATED, $293,555 mcap, $2,054 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
@@ -92,14 +96,10 @@ Updated 2026-12-19T19:26:53Z (paper trading, never real money)
   CA `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
 - 18:31Z HUG (DIP, $48,252 mcap, $3,851 5m vol): PASS at conviction 3, PASS — HUG is a dead-story DIP in a 22-copy cuddle/hug field, not the leader, flow at 0.64x pace with no catalyst and a saw-tooth chart. (V1, V3, V6, V13)  
   CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
-- 18:16Z WAVE (MIGRATED, $177,364 mcap, $7,012 5m vol): REJECT, LP only 60% burned/locked (V2, V3, V6)  
-  CA `G6nkNVy5sXK1eLWdV2o59dKDnk58sFtRcbMRGmk5pump`
-- 18:12Z CBUCKS (DIP, $3,027,378 mcap, $5,430 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 68, ran 10, dumped 56, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 68, ran 10, dumped 57, flat 1, open 0 (saving losses: keep it)
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
   - ran: line up to 1.8x  
@@ -111,7 +111,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- flow below pace: blocked 18, ran 5, dumped 13, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 19, ran 5, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -119,13 +119,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
 - falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
-- near the high / chasing: blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
-  - ran: INSTAR up to 1.55x  
-    CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
 - too new / sniping: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
@@ -133,18 +131,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- bundles over the line: blocked 13, ran 0, dumped 10, flat 1, open 2 (saving losses: keep it)
-- thin 5m volume: blocked 11, ran 1, dumped 7, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 0, dumped 10, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
-- other: blocked 9, ran 3, dumped 5, flat 0, open 1 (mixed)
+- dev share over 1%: blocked 9, ran 0, dumped 6, flat 1, open 2 (saving losses: keep it)
+- other: blocked 9, ran 4, dumped 5, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
   - ran: COLOSSE up to 2.09x  
     CA `8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump`
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
-- dev share over 1%: blocked 8, ran 0, dumped 6, flat 1, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-19, claude-opus-5-5)
 Nothing shows a positive after-cost edge. Every setup and every stage loses money under the simple plan: all coins -10.9% (n=185), MIGRATED -9.4% (n=138), FINAL_STRETCH -13.5% (n=35), DIP -20.0% (n=12). The losses are clearly real, not noise. With n=185 and a standard error of about 2 points, -10.9% is far from zero. The problem is mostly cost. Before costs the universe is about flat (-1.5% overall, about 0% on MIGRATED), and the estimated 9.4% round trip on a $10 buy turns that into a loss. That matches the 22 real trades, where fees and slippage ($18.83) did far more damage than price ($6.96). I can't say whether the routine model's would-buys beat its passes, because it logged zero would-buys in 24h (all 74 researched coins got PASS). Its passes also did no better than the checklist failures: 23.0% ran / -11.2% versus 25.2% / -10.6%. So right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -182,16 +180,16 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: Not quiet, but it's a fast tape. The movers are mostly fresh pump.fun launches and cheap gag coins, and most die within an hour. Four themes show up. Gaming/Roblox (RTM: age 0h, $16k 5m, 0.6 buys, +386% 1h) and anime/meme-culture references (WAVE: $177k mcap, $7k 5m, 0.77 buys, +236% 1h, 0.3h old) are the ones with buyers. Cute animals and one-word jokes are dying (Oatmeow -98%, DPAD -96%, PISTON -89%, catmas -88%, ANY -43%). Holiday is fading: Santa is about +18% 1h on 0.54 buys and $3.8k 5m at 15h old, and the crawler's -25% doesn't match the scan. The crawler's HUG and VYCKA numbers don't appear in the scan, so I'm not using them. Setups to research, not buy: RTM, only if 5m volume holds above $10k after the launch spike with buy ratio above 0.5; WAVE, only if 5m volume climbs back above $10k on a pullback that holds its buy ratio. Holder, dev, bundle and vamp-to-original checks run on each before any size. The Trump and dinner headlines are not on this tape, so they're context only.
+Tape is fast, not quiet, and most of it is dying: NR -99%, CHIPS -66% after a $42k 5m spike, Christmas coin -41% on $178 of 5m volume. Three live themes: (1) fandom and pop-culture names with buyers, led by WEWO (Westworld, $37k mcap, $29k 5m, 0.56 buy ratio, +48% 1h); (2) holiday, split, with SANTARALLY ($83k mcap, $19k 5m, 0.68 buys, +234% 1h) alive while the other Christmas-named coins fade; (3) cute and joke pump.fun launches (Swooplet, Bella) up about 260% on under $3k of 5m volume, which is below the $10k line (V6), so they're not setups. The crawler's Trump and dinner headlines aren't on this tape, so they're context only. Setups to research, not buy: WEWO, only if 5m volume holds above $10k on a pullback with buy ratio above 0.5; SANTARALLY, only if buyers stay above 0.5 after the spike, and it's on a clock since Christmas is days away. Holder, dev, bundle and vamp-to-original checks run on each before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- NR: $454,997 1h vol, $1,368 mcap, -99% 1h  
+- INSTAR: $465,516 1h vol, $132,973 mcap, +357% 1h  
+  CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+- NR: $330,907 1h vol, $1,379 mcap, -99% 1h  
   CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
-- WEWO: $111,067 1h vol, $36,728 mcap, +48% 1h  
-  CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
-- Bella: $60,295 1h vol, $7,467 mcap, +259% 1h  
+- Bella: $69,132 1h vol, $7,001 mcap, +236% 1h  
   CA `135pedVecbZsrWmxrxUwF7n4b8QjkU1VyL9QzaQupump`
-- Swooplet: $49,133 1h vol, $12,130 mcap, +332% 1h  
+- Swooplet: $62,964 1h vol, $6,031 mcap, +115% 1h  
   CA `96ZSmmN5WMdvwpdEBCyW6TcrB3dh3af1G3FgP2N3pump`
-- CHIPS: $42,312 1h vol, $10,600 mcap, -66% 1h  
+- CHIPS: $56,773 1h vol, $1,780 mcap, -94% 1h  
   CA `EyrxoJbqA8CB9mpMFJCG7jPPo3zwTTiXBSueZa8bpump`
