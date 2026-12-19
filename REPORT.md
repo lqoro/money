@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T23:28:35Z (paper trading, never real money)
+Updated 2026-12-19T23:43:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3229 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3230 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-19T23:28:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:27Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 23:42Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:35Z OSTR (MIGRATED, $209,432 mcap, $22,891 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.6% of supply (>20%) (V17)  
+  CA `5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump`
+- 23:33Z SANTABALLS (MIGRATED, $80,452 mcap, $96,514 5m vol): REJECT, Top 10 hold 29.6% ex-pool (>25%) (V13)  
+  CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
+- 23:31Z STONKMAS (MIGRATED, $117,121 mcap, $5,437 5m vol): PASS at conviction 2, PASS: 5m flow at 0.28x its hourly pace, the coin is under an hour old and still bleeding off a spike, and the holiday theme is cold at 0.23x. Blocker: "flow below pace." Not a probe. (V1, V6)  
+  CA `Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump`
+- 23:30Z DECLAUDE (DIP, $242,246 mcap, $16,106 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.35x the hour's pace, under 0.6x)  
+  CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
 - 23:19Z CA (MIGRATED, $125,792 mcap, $8,077 5m vol): PASS at conviction 2, PASS: flow below pace. 5m volume is $8k at 0.33x the hourly pace, in a 20-copy Christmas field, and the project's site shows "Contract address: Solana TBA" with a domain about 5 hours old. Not a probe. (V1, V6, V13)  
   CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
 - 23:14Z Achi (DIP, $153,356 mcap, $2,583 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 48.9% of supply (>20%) (V17)  
@@ -88,14 +96,6 @@ Updated 2026-12-19T23:28:35Z (paper trading, never real money)
   CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
 - 22:55Z SANTADOGE (MIGRATED, $76,547 mcap, $12,828 5m vol): PASS at conviction 2, PASS: the official site says "CA coming Dec 24" and doesn't show this contract, so this may be a copycat. Also too new, no higher low, no breakout. (V3, V13, V6)  
   CA `A1q8LYpFrsaUVjAwzbag1PSFvpGd5HmPtV24y1Dupump`
-- 22:50Z OSTR (MIGRATED, $115,370 mcap, $82,651 5m vol): REJECT, Top 10 hold 33.2% ex-pool (>25%) (V13)  
-  CA `5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump`
-- 22:45Z STONKMAS (MIGRATED, $133,447 mcap, $22,721 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
-  CA `Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump`
-- 22:45Z DECLAUDE (MIGRATED, $141,365 mcap, $73,028 5m vol): REJECT, Top 10 hold 35.9% ex-pool (>25%) (V13)  
-  CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
-- 22:38Z Santa (DIP, $104,203 mcap, $408 5m vol): REJECT, 5m volume $408 is dead (<$2,000) (V1)  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
   - ran: e/opt up to 1.69x  
     CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-- top 10 over 25%: blocked 37, ran 4, dumped 28, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 35, ran 3, dumped 27, flat 3, open 2 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-  - ran: DECLAUDE up to 1.84x  
-    CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
-- flow below pace: blocked 21, ran 5, dumped 14, flat 0, open 2 (saving losses: keep it)
+  - ran: CA up to 1.74x  
+    CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
+- flow below pace: blocked 22, ran 6, dumped 14, flat 0, open 2 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -134,8 +134,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
-- bundles over the line: blocked 13, ran 0, dumped 10, flat 1, open 2 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 0, dumped 15, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 0, dumped 10, flat 1, open 3 (saving losses: keep it)
 - thin 5m volume: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
@@ -184,24 +184,16 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher, meta read off scan_movers (untrusted web text treated as data; no trades placed, paper only).
-
-Meta: no single clean theme. Three things show up across several coins right now. (1) Joke and degen-slang micro-caps with buy ratios of 0.5-0.9 that are mostly fading: goldcoin (-87% 1h, 0.61 buys), GROOM (-81%), TMD (-79%, $738 5m), Hammy ($689 5m, 0.46 buys). (2) Fresh pumpswap spikes with 5m flow that is real but unproven: rovers (age ~0h, $81k 5m, 0.54 buys), WAGMI (age 0.2h, $47k 5m, 0.88 buys, +211% 1h), DECLAUDE (age 0.1h, $32k 5m, 0.57 buys), COAL (age 0.1h, $25k 5m, 0.53 buys). (3) Holiday and pop-culture names going cold: Santa ($877 5m, -12% 1h) and Santa Pepe ($0 5m, -97%). The news themes (Trump dinner, Blockworks, DOGE) are not on this tape, so I'm not building on them.
-
-Rising: the fresh-launch "named after a person or a phrase" spikes (WAGMI, DECLAUDE, COAL). Fading: joke micro-caps and holiday names. The only older name with steady attention is three.ws ($1.08M mcap, $8.8k 5m, 0.59 buys), but it's flat and not a meme-speed setup.
-
-Setups to research, not buy: WAGMI (needs 5m flow to hold above $10k with buys over 0.5 after the first spike), DECLAUDE and COAL (same test, plus they are under an hour old, so the first pullback decides it). Hammy only if 5m reclaims $10k. Holder, dev and bundle checks run on each before any size; nothing here is a buy yet.
-
-Verdict on the tape: not quiet. Volume is concentrated in a handful of fresh pumpswap launches, and most of the rest is dying.
+Not quiet. Volume is concentrated in a few fresh pumpswap launches, and two themes carry it. (1) Christmas names are the hottest group: SANTABALLS ($98k 5m, 0.81 buys, 0.1h old), Christmas Asset ($8.2k 5m, 0.70 buys) and STONKmas ($5.6k 5m, 0.85 buys) are rising, while the 20h-old Santa Claus is fading (-24% 1h, $316 5m). Christmas is six days out, so this can peak early and die (V5). (2) Person- and AI-named launches: DECLAUDE (CA EAyUeqx...) has the real flow ($16.6k 5m, 0.61 buys, +484% 1h). A second "Yann deClaude" token is already -82%, so treat it as a copy (V1). Fading: joke micro-caps (SATL -83%, COAL -55%, WAGMI -99% with $0 5m) and the old three.ws ($1.03M, $549 5m), which is flat. The crawler summary doesn't match the raw rows: it lists WAGMI at $47k 5m and rovers at $81k, but scan_movers shows $0 and $4.9k, so I'm going by the rows. Setups to research, not buy: SANTABALLS (must hold 5m above $10k with buys over 0.5; under an hour old, so the first pullback decides it), DECLAUDE original (confirm via Similar tokens before any size), and CA or STONKmas only if one breaks out of the holiday pack. Holder, dev and bundle checks run on each before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- OSTR: $796,113 1h vol, $209,432 mcap, +684% 1h  
+  CA `5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump`
+- DECLAUDE: $552,670 1h vol, $250,764 mcap, +484% 1h  
+  CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
 - CA: $291,254 1h vol, $124,921 mcap, +176% 1h  
   CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
-- rovers: $151,831 1h vol, $32,492 mcap, +40% 1h  
-  CA `AspeYeNtymGNq2WAL4rCM3Q1L6H7pEZJf82pQzKfpump`
-- SATL: $147,567 1h vol, $4,149 mcap, -83% 1h  
-  CA `4dG6nXqcKymN2RmJkB8ZgmZGuFEAWyei4ugPetqspump`
-- WAGMI: $75,001 1h vol, $1,158 mcap, -99% 1h  
-  CA `6AybprY6rWvPh6RLazzH6zmsmmziYYgL6zvYG5vmpump`
-- DECLAUDE: $37,726 1h vol, $4,497 mcap, -82% 1h  
-  CA `8PiwTcVadReBStse5CFcacK9Z9eRDo9AYRZ3JfhcKW9y`
+- SANTADOGE: $241,317 1h vol, $1,220 mcap, -97% 1h  
+  CA `A1q8LYpFrsaUVjAwzbag1PSFvpGd5HmPtV24y1Dupump`
+- STONKMAS: $230,463 1h vol, $119,625 mcap, +115% 1h  
+  CA `Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump`
