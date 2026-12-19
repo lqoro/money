@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T17:56:17Z (paper trading, never real money)
+Updated 2026-12-19T18:11:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 188 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3180 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3182 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T17:56:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:55Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 18:10Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:01Z Santa (DIP, $116,135 mcap, $3,918 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 29.2% of supply (>20%) (V17)  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- 17:56Z three (MIGRATED, $952,623 mcap, $2,510 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 28.2% of supply (>20%) (V17)  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 17:54Z NR (MIGRATED, $110,932 mcap, $38,448 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 45.5% of supply (>20%) (V17)  
   CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
 - 17:49Z PIKACHU (MIGRATED, $75,726 mcap, $8,934 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
@@ -92,20 +96,16 @@ Updated 2026-12-19T17:56:17Z (paper trading, never real money)
   CA `PSTN8kdNcwjPEk7Qz39k6wzmTffzwfQ3UYR8mhM96Fm`
 - 17:08Z ANY (DIP, $37,331 mcap, $3,165 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.30x the hour's pace, under 0.6x)  
   CA `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`
-- 17:05Z Santa (MIGRATED, $94,603 mcap, $2,095 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 29.2% of supply (>20%) (V17)  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- 17:03Z PIKACHU (MIGRATED, $34,731 mcap, $2,156 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
-  CA `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 71, ran 11, dumped 59, flat 1, open 0 (saving losses: keep it)
-  - ran: DMM up to 4.57x  
-    CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
+- RugCheck danger: blocked 70, ran 10, dumped 59, flat 1, open 0 (saving losses: keep it)
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
   - ran: line up to 1.8x  
     CA `brYf6eevEv15cSkXwYG4ktLC2jBjZeKHXm9b2Wepump`
+  - ran: STAR up to 1.9x  
+    CA `Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump`
 - top 10 over 25%: blocked 29, ran 2, dumped 22, flat 4, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
@@ -187,9 +187,9 @@ Not quiet. Five movers clear $10k on 5m or are spiking, and they share cheap cut
   CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
 - NR: $161,304 1h vol, $105,947 mcap, +324% 1h  
   CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
-- VYCKA: $136,256 1h vol, $8,113 mcap, -66% 1h  
+- VYCKA: $91,954 1h vol, $4,595 mcap, -65% 1h  
   CA `6zTURyeQWuepGKh3KcsPQgJT8AfSg2fNrwE1UAaipump`
+- UNEMPLOYED: $90,837 1h vol, $1,761 mcap, -93% 1h  
+  CA `g7LeRtS2RgHET8UgTG5KUtx7khxUDJmiAkabN2vpump`
 - PIKACHU: $57,681 1h vol, $72,926 mcap, +82% 1h  
   CA `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
-- ANY: $33,928 1h vol, $16,713 mcap, -63% 1h  
-  CA `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`
