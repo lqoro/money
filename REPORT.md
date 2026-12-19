@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T13:53:28Z (paper trading, never real money)
+Updated 2026-12-19T14:08:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 182 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3143 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 55 coins being followed, 3145 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-19T13:53:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:52Z: 2 coins, 1 with pairs, 1 passed the market filters, 1 researched
+- 14:07Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:54Z WHOSRIGHT (MIGRATED, $156,620 mcap, $4,377 5m vol): PASS at conviction 2, PASS: 5m flow is 0.6x pace on a vamp field where four bigger tokens share the ticker, and the site doesn't show this CA. Not the original, not the flow. (V1, V3, V6)  
+  CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
 - 13:52Z Rizzmas (MIGRATED, $390,392 mcap, $1,602 5m vol): REJECT, 5m volume $1,602 is dead (<$2,000) (V1)  
   CA `85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg`
 - 13:44Z CBUCKS (DIP, $2,927,539 mcap, $3,733 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-19T13:53:28Z (paper trading, never real money)
   CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
 - 13:04Z SANTAMUS (DIP, $180,656 mcap, $13,877 5m vol): PASS at conviction 4, PASS — DIP with a fading holiday story and no rising catalyst. Blocker "narrative not rising". The tape is fine, the story isn't. (V1, V6, V13)  
   CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
-- 12:57Z WHOSRIGHT (DIP, $133,385 mcap, $7,002 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.54x the hour's pace, under 0.6x)  
-  CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
-- flow below pace: blocked 18, ran 4, dumped 12, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 19, ran 4, dumped 12, flat 1, open 2 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
@@ -185,13 +185,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Trencher: The live meta is one-word concept and discourse names on fresh pump.fun and migrated pairs (WHOSRIGHT, INUTILITY, SHRINK, SIDE), not the holiday and not the Trump news. Rising: INUTILITY (Raydium, $159k mcap, $10.8k 5m, 0.64 buy ratio, +534% on the hour) and SHRINK (pump.fun, $15k mcap, $13.7k 5m, 0.66 buy ratio, +579% on the hour). Both are an hour old or less, so they are chase risk. Fading: Santa and mascot coins. SANTAMUS is still at $13.8k 5m but down 36% on the hour, Santa is at $1.9k 5m, and BAWK, donk and Grotlings have dead 5m volume. Setups to research, not buys yet: INUTILITY Raydium CA 595qbn... only after a right-token check, since the pumpswap INUTILITY at $2k and -92% is a copycat; WHOSRIGHT only on a pullback where the 5m buy ratio climbs back above 0.5 with volume holding, stop under the pullback low; SHRINK only as a probe if its 5m volume holds above $10k through its first dip. The crawler's WHOSRIGHT numbers ($189k mcap, $13.9k 5m, 0.58) do not match the scan rows ($128.5k, $7.2k, 0.48), so I used the scan rows. Holder, dev and bundle checks still run on each coin before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 𝕏troverts: $159,483 1h vol, $50,449 mcap, -49% 1h  
-  CA `8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump`
-- INUTILITY: $150,391 1h vol, $219,241 mcap, +43% 1h  
-  CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
-- WHOSRIGHT: $78,132 1h vol, $178,332 mcap, +22% 1h  
+- SHRINK: $102,871 1h vol, $15,827 mcap, -35% 1h  
+  CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
+- WHOSRIGHT: $87,611 1h vol, $153,333 mcap, +30% 1h  
   CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
-- SANTAMUS: $66,905 1h vol, $1,514 mcap, -99% 1h  
+- RENTR: $55,393 1h vol, $10,059 mcap, +459% 1h  
+  CA `Cubs37keTQZ5yPi8ojBXBg9V3reX2rvxLYYU6as7gMHN`
+- SANTAMUS: $54,872 1h vol, $1,573 mcap, -99% 1h  
   CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
-- three: $52,575 1h vol, $919,770 mcap, +14% 1h  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- BAWK: $23,178 1h vol, $211,750 mcap, -2% 1h  
+  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
