@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T00:29:59Z (paper trading, never real money)
+Updated 2026-12-19T00:45:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 2996 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 3001 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T00:29:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:29Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 00:44Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:30Z CLANKER (MIGRATED, $180,912 mcap, $21,903 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- 00:30Z AGI (DIP, $91,913 mcap, $27,612 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump`
 - 00:27Z Claude (MIGRATED, $200,804 mcap, $5,008 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
   CA `ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump`
 - 00:25Z JIMMY (MIGRATED, $247,933 mcap, $2,352 5m vol): PASS at conviction 3, PASS: JIMMY is a 35% pullback bottom-buy with no catalyst, no printed higher low, and 17 same-ticker copies. The site doesn't even show this CA. (V1, V3, V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-19T00:29:59Z (paper trading, never real money)
   CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
 - 23:45Z CLANKER (MIGRATED, $203,612 mcap, $5,285 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- 23:42Z ATTENTION (MIGRATED, $85,863 mcap, $1,982 5m vol): REJECT, 5m volume $1,982 is dead (<$2,000) (V1)  
-  CA `AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump`
-- 23:40Z JIMMY (MIGRATED, $274,457 mcap, $3,880 5m vol): PASS at conviction 3, PASS — no catalyst for a bottom buy, single bundle at 8.3% (V3), and the site doesn't show this CA. Crowded ticker, 17 copies (V13). Pass.  
-  CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 76, ran 11, dumped 62, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 75, ran 11, dumped 61, flat 1, open 2 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
@@ -111,7 +111,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
 - flow below pace: blocked 15, ran 3, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
@@ -119,19 +118,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
+- falling knife (code): blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
 - near the high / chasing: blocked 14, ran 1, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- brain paced: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
+  - ran: 1B up to 1.54x  
+    CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
+- brain paced: blocked 10, ran 2, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
     CA `7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump`
-- too new / sniping: blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
-  - ran: 1B up to 1.54x  
-    CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
-- thin 5m volume: blocked 10, ran 0, dumped 8, flat 1, open 1 (saving losses: keep it)
-- dev share over 1%: blocked 8, ran 0, dumped 5, flat 1, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 0, dumped 7, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 0, dumped 5, flat 1, open 1 (saving losses: keep it)
 - other: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
@@ -183,9 +183,9 @@ Meta right now is AI/agent-attention names plus fresh pump.fun spikes, with old-
   CA `6BE1gx1fsRkUehSkwsXs468wqgQWfRMaCprHBaA5pump`
 - Claude: $298,418 1h vol, $208,193 mcap, +308% 1h  
   CA `ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump`
-- ANGELS: $236,403 1h vol, $241,070 mcap, +391% 1h  
-  CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
-- AGI: $97,471 1h vol, $71,247 mcap, -53% 1h  
+- 1B: $185,774 1h vol, $10,543 mcap, -46% 1h  
+  CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
+- CLANKER: $91,028 1h vol, $183,527 mcap, -9% 1h  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- AGI: $88,300 1h vol, $96,337 mcap, -19% 1h  
   CA `Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump`
-- KONTORA: $76,387 1h vol, $1,457 mcap, -94% 1h  
-  CA `4BrdhDkPha3WqRnWhCbHPc51U33ZogcMmgrAYnYKpump`
