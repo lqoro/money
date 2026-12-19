@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T23:43:43Z (paper trading, never real money)
+Updated 2026-12-19T23:58:49Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3230 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 190 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3234 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T23:43:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:42Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 23:58Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:49Z SANTANA (MIGRATED, $104,967 mcap, $39,169 5m vol): PASS at conviction 3, PASS: chasing. SANTANA is 1.7% off its high, up 321% in an hour, with no printed higher low. Its own site says CA: TBA. (Chasing, V1/V6)  
+  CA `EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump`
+- 23:49Z BOOBILLIONS (MIGRATED, $205,422 mcap, $46,094 5m vol): REJECT, Top 10 hold 66.7% ex-pool (>25%) (V13)  
+  CA `9ey1Gmz9391ptEEiBDLJCg5JAVjQZ1faAeYxusBwpump`
+- 23:45Z Solmas (FINAL_STRETCH, $17,248 mcap, $23,730 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `4fRsMSjHLCGqbDDSHQ8heTvvZqKe9Y9MX63omch6pump`
 - 23:35Z OSTR (MIGRATED, $209,432 mcap, $22,891 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.6% of supply (>20%) (V17)  
   CA `5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump`
 - 23:33Z SANTABALLS (MIGRATED, $80,452 mcap, $96,514 5m vol): REJECT, Top 10 hold 29.6% ex-pool (>25%) (V13)  
@@ -90,37 +96,31 @@ Updated 2026-12-19T23:43:43Z (paper trading, never real money)
   CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
 - 23:03Z rovers (MIGRATED, $32,368 mcap, $4,844 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
   CA `AspeYeNtymGNq2WAL4rCM3Q1L6H7pEZJf82pQzKfpump`
-- 23:00Z Donut (MIGRATED, $166,847 mcap, $2,671 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump`
-- 22:56Z 2he (MIGRATED, $37,597 mcap, $3,102 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
-  CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-- 22:55Z SANTADOGE (MIGRATED, $76,547 mcap, $12,828 5m vol): PASS at conviction 2, PASS: the official site says "CA coming Dec 24" and doesn't show this contract, so this may be a copycat. Also too new, no higher low, no breakout. (V3, V13, V6)  
-  CA `A1q8LYpFrsaUVjAwzbag1PSFvpGd5HmPtV24y1Dupump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 53, ran 8, dumped 44, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 54, ran 8, dumped 45, flat 0, open 1 (saving losses: keep it)
   - ran: BTCAT up to 1.66x  
     CA `GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump`
   - ran: BITTY up to 2.22x  
     CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
   - ran: e/opt up to 1.69x  
     CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-- top 10 over 25%: blocked 35, ran 3, dumped 27, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 36, ran 4, dumped 28, flat 3, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
   - ran: CA up to 1.74x  
     CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
-- flow below pace: blocked 22, ran 6, dumped 14, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 22, ran 6, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 18, ran 3, dumped 14, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 19, ran 3, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
@@ -191,9 +191,9 @@ Not quiet. Volume is concentrated in a few fresh pumpswap launches, and two them
   CA `5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump`
 - DECLAUDE: $552,670 1h vol, $250,764 mcap, +484% 1h  
   CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
-- CA: $291,254 1h vol, $124,921 mcap, +176% 1h  
-  CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
-- SANTADOGE: $241,317 1h vol, $1,220 mcap, -97% 1h  
-  CA `A1q8LYpFrsaUVjAwzbag1PSFvpGd5HmPtV24y1Dupump`
 - STONKMAS: $230,463 1h vol, $119,625 mcap, +115% 1h  
   CA `Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump`
+- SANTANA: $195,686 1h vol, $102,400 mcap, +311% 1h  
+  CA `EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump`
+- SANTABALLS: $119,814 1h vol, $79,500 mcap, +94% 1h  
+  CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
