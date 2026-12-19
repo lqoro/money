@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T18:41:30Z (paper trading, never real money)
+Updated 2026-12-19T18:56:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 188 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3186 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3189 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T18:41:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:40Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 18:55Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:51Z INSTAR (MIGRATED, $50,570 mcap, $77,036 5m vol): PASS at conviction 3, PASS: chasing spike. INSTAR is up 74% in 5 minutes on 12x its hourly pace, with no printed higher low and a 0-star repo created today behind an "AI with a wallet" pitch (V1, V6).  
+  CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+- 18:47Z Santa (DIP, $165,389 mcap, $5,692 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 29.9% of supply (>20%) (V17)  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 18:39Z NR (MIGRATED, $153,191 mcap, $40,847 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
 - 18:34Z PIKACHU (MIGRATED, $75,018 mcap, $2,063 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-19T18:41:30Z (paper trading, never real money)
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 17:54Z NR (MIGRATED, $110,932 mcap, $38,448 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 45.5% of supply (>20%) (V17)  
   CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
-- 17:49Z PIKACHU (MIGRATED, $75,726 mcap, $8,934 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
-  CA `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
-- 17:45Z HUG (DIP, $63,543 mcap, $3,581 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.18x the hour's pace, under 0.6x)  
-  CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 68, ran 10, dumped 57, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 67, ran 10, dumped 56, flat 1, open 0 (saving losses: keep it)
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
   - ran: line up to 1.8x  
@@ -111,7 +111,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- flow below pace: blocked 18, ran 5, dumped 12, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 18, ran 5, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -119,7 +119,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
 - falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
-- near the high / chasing: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
@@ -185,11 +185,11 @@ Trencher: Not quiet, but it's a fast tape. The movers are mostly fresh pump.fun 
 ## Moving most in its scans, last 30 min (1h volume)
 - NR: $481,248 1h vol, $159,112 mcap, +119% 1h  
   CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
-- WAVE: $221,138 1h vol, $177,364 mcap, +236% 1h  
-  CA `G6nkNVy5sXK1eLWdV2o59dKDnk58sFtRcbMRGmk5pump`
-- UNEMPLOYED: $91,017 1h vol, $1,620 mcap, -93% 1h  
+- UNEMPLOYED: $91,028 1h vol, $1,578 mcap, -94% 1h  
   CA `g7LeRtS2RgHET8UgTG5KUtx7khxUDJmiAkabN2vpump`
+- INSTAR: $77,036 1h vol, $50,570 mcap, +74% 1h  
+  CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+- Santa: $76,553 1h vol, $167,143 mcap, +102% 1h  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - PIKACHU: $72,600 1h vol, $73,873 mcap, -10% 1h  
   CA `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
-- HUG: $72,085 1h vol, $50,277 mcap, +14% 1h  
-  CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
