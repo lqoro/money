@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T09:19:59Z (paper trading, never real money)
+Updated 2026-12-19T09:35:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 180 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3099 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 58 coins being followed, 3104 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T09:19:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:19Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 09:34Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:26Z BAWK (MIGRATED, $271,530 mcap, $4,701 5m vol): PASS at conviction 3, PASS: prior high is only 1.17x away, not the 1.3x minimum (blocker "target too close"), and 5m flow at 3.1x pace is a spike with no printed higher low. The same-ticker field of 11 copies with bundle clusters splits the crowd. (V1, V6)  
+  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
+- 09:20Z Honse (FINAL_STRETCH, $19,824 mcap, $2,423 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
+  CA `5aAjoNGFMsVUVSeTSyF7zLwrUnC6R1Mw5RgDf8qbvfBF`
+- 09:20Z COMPUTE (FINAL_STRETCH, $12,417 mcap, $7,751 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
+  CA `FYoP8ir7bWTkeEaHSDXJCqMS2mNJoEhLdPrNs2ZgNt1H`
 - 09:19Z CLAV (MIGRATED, $193,791 mcap, $3,578 5m vol): PASS at conviction 2, PASS: flow below pace, split crowd, and the theme is dead at 0.29x. CLAV's 5m is $3.6k on a 28-copy vamp field, and the leader is the other CA. (V1, V3, V6)  
   CA `g89ibGpVUshzePfrq57QY8YMUF2Tfr9NiNE9vP6pump`
 - 09:15Z SANTAMUS (MIGRATED, $86,049 mcap, $15,607 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -90,12 +96,6 @@ Updated 2026-12-19T09:19:59Z (paper trading, never real money)
   CA `nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump`
 - 08:51Z RATTLE (FINAL_STRETCH, $13,529 mcap, $4,231 5m vol): PASS at conviction 3, PASS: chasing spike. RATTLE is +614% on the hour, 12% off a peak printed 24 min ago, in a 24-copy "rattle" vamp field, with no catalyst. Blocker: "chasing spike." (V1, V6)  
   CA `FFDqKkCEACkzRNHSj9TEQHzzJnbJSs2hiYuGoC3HeJtU`
-- 08:41Z CBUCKS (DIP, $2,708,232 mcap, $2,542 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 08:41Z coal (MIGRATED, $37,675 mcap, $19,662 5m vol): PASS at conviction 4, PASS: chasing spike. coal is up 23% on 5m with 4.3x its hourly pace, no higher low printed, and it's one of 22 "coal" copies with no story behind it. Watch, don't buy. (V1, V6)  
-  CA `CRfusAGWhYPRExJNoKMJW2abCGPFZ2kYLU9AqGYXpump`
-- 08:33Z CLAV (MIGRATED, $77,355 mcap, $14,359 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
-  CA `g89ibGpVUshzePfrq57QY8YMUF2Tfr9NiNE9vP6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 29, ran 4, dumped 20, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 4, dumped 20, flat 2, open 5 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
-- flow below pace: blocked 18, ran 4, dumped 13, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -191,11 +191,11 @@ Trencher, meta read from scan_movers. The flow is fresh pump.fun/pumpswap names 
 ## Moving most in its scans, last 30 min (1h volume)
 - CLAV: $468,269 1h vol, $193,791 mcap, +678% 1h  
   CA `g89ibGpVUshzePfrq57QY8YMUF2Tfr9NiNE9vP6pump`
-- CLAV: $273,946 1h vol, $167,012 mcap, +565% 1h  
-  CA `nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump`
-- WAVE: $82,908 1h vol, $1,172 mcap, -99% 1h  
-  CA `ogfEL2SVZJpsux98m17EVdEgzXLv8mhoDdHGB7cpump`
-- EYEKLO: $50,731 1h vol, $1,363 mcap, -98% 1h  
-  CA `7fajjh4tgjtTKyNS2L4CSDbc7GzmBeWszVhuxGDKpump`
-- XMASBALL: $46,784 1h vol, $2,604 mcap, +4% 1h  
-  CA `2UYgMhvZmKCaijzsyLsuNSXTVhvZnJKKZZ2FENcfpump`
+- coal: $160,533 1h vol, $12,901 mcap, -48% 1h  
+  CA `CRfusAGWhYPRExJNoKMJW2abCGPFZ2kYLU9AqGYXpump`
+- COMPUTE: $53,171 1h vol, $12,417 mcap, +590% 1h  
+  CA `FYoP8ir7bWTkeEaHSDXJCqMS2mNJoEhLdPrNs2ZgNt1H`
+- Collective: $40,200 1h vol, $30,828 mcap, +27% 1h  
+  CA `7rBgRwajyC9ZCKLu9Nr1jenY2Kz46dSmmaJAvuV2pump`
+- CLANKER: $38,038 1h vol, $94,929 mcap, -10% 1h  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
