@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T08:19:28Z (paper trading, never real money)
+Updated 2026-12-19T08:34:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 178 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3089 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 177 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3089 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T08:19:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:19Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 08:33Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 08:33Z CLAV (MIGRATED, $77,355 mcap, $14,359 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
+  CA `g89ibGpVUshzePfrq57QY8YMUF2Tfr9NiNE9vP6pump`
+- 08:26Z WAVE (MIGRATED, $176,756 mcap, $17,392 5m vol): REJECT, LP only 50% burned/locked (V2, V3, V6)  
+  CA `ogfEL2SVZJpsux98m17EVdEgzXLv8mhoDdHGB7cpump`
 - 08:18Z Achi (MIGRATED, $167,146 mcap, $2,510 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 48.3% of supply (>20%) (V17)  
   CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
 - 08:18Z CLANKER (MIGRATED, $84,676 mcap, $6,480 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,14 +96,10 @@ Updated 2026-12-19T08:19:28Z (paper trading, never real money)
   CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
 - 07:42Z EYEKLO (DIP, $37,596 mcap, $12,638 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `7fajjh4tgjtTKyNS2L4CSDbc7GzmBeWszVhuxGDKpump`
-- 07:37Z BAWK (MIGRATED, $253,869 mcap, $3,369 5m vol): PASS at conviction 2, PASS — 5m flow is 36% buys, the $314k high is only 1.24x away, and top 10 hold 21.9%. Vamp field with sellers in control. (V1, V6)  
-  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
-- 07:33Z CATEMAS (FINAL_STRETCH, $19,767 mcap, $9,525 5m vol): PASS at conviction 3, PASS. CATEMAS is a 22-copy vamp field with its theme running at 0.38x pace, 5m flow under $10k, and 14.6% in RugCheck bundles. Blocker: "split crowd" plus "flow below pace" (V1, V3, V13).  
-  CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 79, ran 12, dumped 65, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 81, ran 12, dumped 65, flat 1, open 3 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
@@ -179,13 +179,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 The meta in scan_movers is fresh pump.fun names with short numbered or joke titles, while the holiday names are fading: Santa is down 33% over 1h, and SANTACLAWDE and ROBMAS have under $110 of 5m volume between them. The volume is in Q48 "Quindecillionaire" (age 0h, $11.6k 5m, 0.61 buy ratio) and WCR "World Callout Record" (0.2h, $17.8k 5m, 0.55 buy ratio, +644% 1h), and older big names like three.ws, CBUCKS and ZOGE are dead on 5m volume. Only two movers clear $10k 5m, not three as the crawler summary said, so the blocker is thin flow. I'd research WCR and Q48 only, not buy: both are brand-new and spiking, with no holder, dev or bundle checks run yet, and WCR's +644% hour is where bundles hide (V1, V13). EYEKLO, SCLAUDE and Lip Light appear only in the crawler summary, not in scan_movers, so they're unverified and not setups. If WCR passes research, the plan is initials at 2x, a stop at -30% from entry, and out if 5m volume drops under $10k.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- WAVE: $240,619 1h vol, $184,281 mcap, +246% 1h  
+  CA `ogfEL2SVZJpsux98m17EVdEgzXLv8mhoDdHGB7cpump`
+- EYEKLO: $185,857 1h vol, $1,669 mcap, -97% 1h  
+  CA `7fajjh4tgjtTKyNS2L4CSDbc7GzmBeWszVhuxGDKpump`
+- Q48: $163,341 1h vol, $6,020 mcap, -75% 1h  
+  CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
+- SCLAUDE: $54,590 1h vol, $1,389 mcap, -99% 1h  
+  CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
 - CLANKER: $46,511 1h vol, $84,669 mcap, -22% 1h  
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- WCR: $36,865 1h vol, $15,141 mcap, +644% 1h  
-  CA `DPdwMWXyo8tn4cVEP4G5znxKjL5NqsaHiRMGajhjpump`
-- Santa: $33,538 1h vol, $41,699 mcap, -33% 1h  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- CATEMAS: $31,864 1h vol, $17,281 mcap, -53% 1h  
-  CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
-- three: $29,663 1h vol, $607,440 mcap, -7% 1h  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
