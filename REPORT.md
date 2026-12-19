@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T04:48:13Z (paper trading, never real money)
+Updated 2026-12-19T05:03:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 178 routine calls and 0 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 3052 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 63 coins being followed, 3055 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-19T04:48:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:47Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 05:02Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:57Z three (MIGRATED, $503,539 mcap, $2,494 5m vol): PASS at conviction 3, PASS — three.ws is 2.4% off its $516k peak after a fast bounce, on only $2.5k of 5m flow. That's chasing, and the first resistance is the high itself (V1, V6).  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 04:41Z Santa (MIGRATED, $217,068 mcap, $23,196 5m vol): PASS at conviction 3, PASS. Santa is 19% off a $268k peak with 5m flow at 0.61x its hourly pace, and the first resistance is only 1.24x away. Blockers: flow below pace, target too close, and a holiday meta that is splitting. (V1, V5, V6)  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 04:34Z SC (DIP, $49,875 mcap, $3,236 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-19T04:48:13Z (paper trading, never real money)
   CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
 - 04:14Z GRINCH (FINAL_STRETCH, $15,769 mcap, $15,901 5m vol): PASS at conviction 3, PASS — 10 minutes old, up 37% in the last 5m on 5.7x its hourly flow, no printed higher low, and 22 copies of the name. Chasing a spike in a crowded holiday field (V1, V6).  
   CA `HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump`
-- 03:55Z Santa (MIGRATED, $148,265 mcap, $22,305 5m vol): PASS at conviction 3, PASS — too new, no printed higher low. Santa is up about 10x off its hourly low in 41 min, with no base and no bounce-and-hold yet. Blocker: "too new" / "no higher low" (V1, V6).  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -121,7 +121,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - near the high / chasing: blocked 14, ran 1, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- falling knife (code): blocked 14, ran 0, dumped 13, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
 - too new / sniping: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
@@ -185,11 +185,11 @@ The tape is split, not quiet. Holiday names are the only group with real volume 
 ## Moving most in its scans, last 30 min (1h volume)
 - Santa: $458,415 1h vol, $211,917 mcap, +174% 1h  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- Monktopuna: $316,920 1h vol, $183,965 mcap, +210% 1h  
-  CA `6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump`
-- tip: $92,836 1h vol, $306,835 mcap, -42% 1h  
-  CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
+- GRINCH: $60,322 1h vol, $10,009 mcap, -58% 1h  
+  CA `HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump`
 - OP: $56,096 1h vol, $2,597 mcap, -44% 1h  
   CA `EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR`
-- CLANKER: $53,772 1h vol, $146,499 mcap, -5% 1h  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- SC: $40,985 1h vol, $51,082 mcap, -21% 1h  
+  CA `HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump`
+- RIZZMAS3: $39,173 1h vol, $1,893 mcap, -94% 1h  
+  CA `41YhJmtHEXiWNSaX4tvno4V8TCt1XbD8yGXi67Q6pump`
