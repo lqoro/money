@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T22:13:03Z (paper trading, never real money)
+Updated 2026-12-19T22:28:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3219 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 52 coins being followed, 3221 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-19T22:13:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:12Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 22:27Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:16Z COAL (MIGRATED, $41,666 mcap, $25,219 5m vol): PASS at conviction 3, PASS: chasing spike, too new. COAL is 8 minutes old, up 59% on the 5m at 5.2x hourly pace, with no printed higher low and a 15-copy coal field splitting the crowd (V1, V6).  
+  CA `9GQX35UNBkdys2qhFnVcuxaU82C1TD9rASzTXQzEpump`
 - 22:08Z DECLAUDE (MIGRATED, $42,292 mcap, $46,272 5m vol): PASS at conviction 2, PASS: chasing spike, split crowd. A 6-minute-old vamp copy 12% off its $48k peak, 9x hourly 5m pace, and not the field leader. (V1, V6)  
   CA `8PiwTcVadReBStse5CFcacK9Z9eRDo9AYRZ3JfhcKW9y`
 - 22:07Z WAGMI (MIGRATED, $196,183 mcap, $56,845 5m vol): REJECT, Top 10 hold 54.5% ex-pool (>25%) (V13)  
@@ -94,18 +96,16 @@ Updated 2026-12-19T22:13:03Z (paper trading, never real money)
   CA `CMhYo6s2An3y2KAgJ5dVNDGAuTP8fEh3prYzuV1vpump`
 - 21:37Z goldcoin (FINAL_STRETCH, $22,020 mcap, $65,990 5m vol): PASS at conviction 3, PASS: goldcoin is a 4-minute-old spike. Its last 5m candle is +300%, it's one of 12 copies of the same name, and nothing in the story is rising. Blocker: "chasing spike" plus "split crowd" (V1, V3, V6).  
   CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
-- 21:33Z SixM (MIGRATED, $192,236 mcap, $2,201 5m vol): PASS at conviction 2, PASS. SixM 5m flow is $2.2k, about 0.19x its hourly pace, the theme runs at 0.54x, and there's no catalyst for a bottom buy. Flow below pace (V1, V6).  
-  CA `HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 56, ran 9, dumped 46, flat 0, open 1 (saving losses: keep it)
-  - ran: STAR up to 1.9x  
-    CA `Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump`
+- RugCheck danger: blocked 55, ran 8, dumped 46, flat 0, open 1 (saving losses: keep it)
   - ran: BELIEF up to 2.18x  
     CA `DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump`
   - ran: BTCAT up to 1.66x  
     CA `GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump`
+  - ran: BITTY up to 2.22x  
+    CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
 - top 10 over 25%: blocked 32, ran 2, dumped 26, flat 3, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
-- too new / sniping: blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 17, ran 3, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
@@ -185,13 +185,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Meta: the tape is fresh degen-slang and joke micro-caps (LOCKED, Hammy, ALM, RAPEBOB, Ape, X2) with buy ratios of 0.6+, but most of that burst is already dumping (Ape -94%, X2 -93%, ALM -84% on the hour), and the dead ones have almost no 5m flow, so this is a fading spike, not a clean run. Second, holiday and pop-culture names are dying: Santa is at $438 of 5m volume and westworld at $1.6k, so Santa only comes back if 5m clears $10k with buys above 0.5 before Christmas pricing is gone. Third, the mature cartoon-money coin CBUCKS ($2.8M mcap, $11k 5m, 0.82 buys) is the only name with real attention and buyers, though it is -9% on the hour. The news themes (Trump dinner, Blockworks, DOGE) don't show up on this tape, so I'm not building on them. Setups to research, not buy: Hammy (0.65 buys, $8.6k 5m, needs to hold $10k+ before it counts), CBUCKS if its 5m flow stays above $10k with buys over 0.5, and INSTAR only if its 5m volume ($24k, about half its hourly pace) rebuilds on a pullback with buys above 0.5. Holder, dev and bundle checks run on each before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SANTAPEPE: $302,065 1h vol, $1,171 mcap, -97% 1h  
+  CA `CMhYo6s2An3y2KAgJ5dVNDGAuTP8fEh3prYzuV1vpump`
 - WAGMI: $110,859 1h vol, $187,003 mcap, +211% 1h  
   CA `6AybprY6rWvPh6RLazzH6zmsmmziYYgL6zvYG5vmpump`
-- CATILITY: $101,934 1h vol, $80,463 mcap, +89% 1h  
-  CA `BXjvZtEhdt7FXcwbheV2qZnEPNEoJiPcquX2yW5pump`
-- Hammy: $85,686 1h vol, $20,973 mcap, -15% 1h  
-  CA `rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump`
-- TMD: $71,882 1h vol, $4,736 mcap, -81% 1h  
+- TMD: $74,832 1h vol, $3,909 mcap, -84% 1h  
   CA `EHZ3LJUdrcWJCKYxtmvfwyvBeTLSRnp7eebtfj83pump`
-- three: $65,422 1h vol, $992,327 mcap, +18% 1h  
+- three: $66,670 1h vol, $1,007,705 mcap, +18% 1h  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- Hammy: $61,656 1h vol, $17,326 mcap, -54% 1h  
+  CA `rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump`
