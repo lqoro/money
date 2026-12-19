@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T15:55:11Z (paper trading, never real money)
+Updated 2026-12-19T16:10:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 186 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3164 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 185 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3166 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-19T15:55:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:54Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 16:10Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:04Z HUG (FINAL_STRETCH, $16,119 mcap, $8,746 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
+  CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
+- 16:01Z ANY (FINAL_STRETCH, $22,650 mcap, $4,168 5m vol): REJECT, Dev holds 2.4% (>1%) (V13, V17)  
+  CA `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`
+- 15:59Z WAVE (MIGRATED, $259,051 mcap, $6,040 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
+  CA `F613QubA4Xk4s8gj1K4dKyZP8hy6yKDZ1gMQAPCypump`
+- 15:56Z PIKACHU (MIGRATED, $46,925 mcap, $11,393 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
+  CA `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
 - 15:46Z mao (no setup, $11,660 mcap, $4,092 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `293AHhgKS3VXMsdgk1iWY9uUWzpXvu8UEoFg3JSrpump`
 - 15:43Z three (MIGRATED, $976,664 mcap, $3,551 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 28.0% of supply (>20%) (V17)  
@@ -88,14 +96,6 @@ Updated 2026-12-19T15:55:11Z (paper trading, never real money)
   CA `CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump`
 - 14:57Z three (MIGRATED, $1,122,900 mcap, $3,700 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 27.4% of supply (>20%) (V17)  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 14:50Z MOTH (FINAL_STRETCH, $13,184 mcap, $7,313 5m vol): PASS at conviction 2, PASS: chasing spike, 14 minutes old, 5m volume under $10k, no higher low. Blocker "chasing spike" (V1, V6).  
-  CA `8wDq5ScyAr2gnxpEZP8iPZadVvYAK4jpnaWLuoHupump`
-- 14:40Z WHOSRIGHT (DIP, $124,295 mcap, $3,210 5m vol): PASS at conviction 3, PASS. Blocker: no catalyst and no printed higher low. It's a dip with sellers in control, 5m flow at 0.69x pace, and it isn't the theme leader in a vamp field. (V1, V3, V6)  
-  CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
-- 14:30Z CBUCKS (DIP, $3,279,686 mcap, $3,716 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 14:28Z Achi (MIGRATED, $174,019 mcap, $2,602 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 48.6% of supply (>20%) (V17)  
-  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 31, ran 3, dumped 24, flat 4, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 33, ran 3, dumped 24, flat 4, open 2 (saving losses: keep it)
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
   - ran: Stonkuals up to 1.53x  
@@ -120,7 +120,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
 - too new / sniping: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
@@ -133,10 +132,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
+- falling knife (code): blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - bundles over the line: blocked 11, ran 0, dumped 9, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
+  - ran: ANY up to 1.65x  
+    CA `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`
 - other: blocked 8, ran 3, dumped 4, flat 0, open 1 (mixed)
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
@@ -144,7 +147,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump`
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
-- dev share over 1%: blocked 7, ran 0, dumped 6, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-19, claude-opus-5-5)
 Nothing shows a positive after-cost edge. Every setup and every stage loses money under the simple plan: all coins -10.9% (n=185), MIGRATED -9.4% (n=138), FINAL_STRETCH -13.5% (n=35), DIP -20.0% (n=12). The losses are clearly real, not noise. With n=185 and a standard error of about 2 points, -10.9% is far from zero. The problem is mostly cost. Before costs the universe is about flat (-1.5% overall, about 0% on MIGRATED), and the estimated 9.4% round trip on a $10 buy turns that into a loss. That matches the 22 real trades, where fees and slippage ($18.83) did far more damage than price ($6.96). I can't say whether the routine model's would-buys beat its passes, because it logged zero would-buys in 24h (all 74 researched coins got PASS). Its passes also did no better than the checklist failures: 23.0% ran / -11.2% versus 25.2% / -10.6%. So right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -185,13 +187,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Meta: the tape is mostly thin jokes with one real outlier. The crawler said nothing clears the $10k 5m bar, but TAYA ("taya popstar", pumpswap, $101k mcap, $50k 5m, 0.66 buy ratio, +301% 1h, under 1h old) does, so this is not quiet. Rising but thin: animal and mascot jokes (monke, CLAWTUM, RENTR) on $0.4k to $2k 5m, and one-word concept names, INUTILITY ($3.7k 5m, 0.67 buys, -43% 1h, Raydium) and SHRINK ($283 5m, 0.80 buys, too thin to trust). Fading: the Santa/holiday set (Santa 0.48 buys, SANTACLAWDE $234 5m, Robmas $20 5m despite +35% 1h) and the old BAWK mascot. The Trump headlines are not on the tape. Setups to research, not buy yet: TAYA only on a pullback where 5m buy ratio holds above 0.5 and volume stays up, stop under the pullback low, after holder, dev and bundle checks and a check that it is the original (chasing +301% is the V1 mistake; "popstar" may point at a real person, unverified). INUTILITY only if its 5m climbs back toward $10k with buyers holding, after the right-token check against the pumpswap copycat. Crawler's INUTILITY and SHRINK numbers don't match the scan, so I used the scan.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TAYA: $409,772 1h vol, $1,396 mcap, -98% 1h  
+- TAYA: $381,002 1h vol, $1,337 mcap, -98% 1h  
   CA `CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump`
+- WAVE: $249,404 1h vol, $260,863 mcap, +389% 1h  
+  CA `F613QubA4Xk4s8gj1K4dKyZP8hy6yKDZ1gMQAPCypump`
+- ANY: $57,523 1h vol, $22,251 mcap, +278% 1h  
+  CA `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`
 - three: $55,904 1h vol, $976,664 mcap, -17% 1h  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- HOLD: $54,913 1h vol, $1,731 mcap, -24% 1h  
+- HOLD: $54,916 1h vol, $1,737 mcap, -23% 1h  
   CA `8J1Y1HgeVf9sbF5jiAZW7GChjkH7WT5ak8oqzGMtpump`
-- MOTH: $41,561 1h vol, $8,330 mcap, -20% 1h  
-  CA `8wDq5ScyAr2gnxpEZP8iPZadVvYAK4jpnaWLuoHupump`
-- mao: $41,561 1h vol, $13,545 mcap, +557% 1h  
-  CA `293AHhgKS3VXMsdgk1iWY9uUWzpXvu8UEoFg3JSrpump`
