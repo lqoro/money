@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T21:12:40Z (paper trading, never real money)
+Updated 2026-12-19T21:27:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 190 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3212 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 188 routine calls and 0 plan-limit hits in 48h
+- Watch log: 49 coins being followed, 3213 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T21:12:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:11Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 21:27Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:22Z Hammy (MIGRATED, $43,642 mcap, $7,916 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
+  CA `rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump`
+- 21:22Z three (MIGRATED, $965,190 mcap, $19,569 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 28.6% of supply (>20%) (V17)  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- 21:14Z CBUCKS (DIP, $2,770,507 mcap, $11,193 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 21:07Z INSTAR (MIGRATED, $469,386 mcap, $22,369 5m vol): PASS at conviction 3, PASS. INSTAR is down 33% off a $701k peak with 5m flow at 0.46x its hourly pace and no printed higher low. The "AI with a wallet" repo was created today with zero stars, and 12 tokens share the ticker (V1, V6, V13).  
   CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
 - 20:54Z ODALL (MIGRATED, $805,872 mcap, $2,417 5m vol): REJECT, Dev holds 2.7% (>1%) (V13, V17)  
@@ -90,23 +96,17 @@ Updated 2026-12-19T21:12:40Z (paper trading, never real money)
   CA `D9ZkSxnh9jKVFeXjSGoiZxPtQFmQAWVFxyofvqDwpump`
 - 20:22Z INSTAR (MIGRATED, $413,615 mcap, $19,997 5m vol): PASS at conviction 3, PASS: chasing. 9.5% off a $457k peak after a ~7x 15m bounce, 5m flow at 0.45x pace, and the repo is 2 hours old. Vamp field. (V1, V6, V13)  
   CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
-- 20:13Z pege (FINAL_STRETCH, $18,501 mcap, $50,600 5m vol): PASS at conviction 2, PASS: chasing spike, and not the leader of its own vamp field. 5m is +539% on 12x hourly pace, and PEGE leads the 10-copy pepe/doge field. (V1, V6)  
-  CA `HaxcfFDQcpD7aVtnv8bFyR8vDPXagpLtiPpXPtp7pump`
-- 20:04Z Santa (DIP, $106,275 mcap, $8,382 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 30.7% of supply (>20%) (V17)  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- 20:01Z SixM (MIGRATED, $185,275 mcap, $10,949 5m vol): PASS at conviction 3, PASS: flow below pace, first resistance only 1.18x away, and SixM is one of 11 same-ticker copies with a 4.4% bundle cluster. Blocker: "flow below pace". (V1, V6, V13)  
-  CA `HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 59, ran 9, dumped 49, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 57, ran 9, dumped 47, flat 1, open 0 (saving losses: keep it)
   - ran: STAR up to 1.9x  
     CA `Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump`
   - ran: BELIEF up to 2.18x  
     CA `DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump`
   - ran: BTCAT up to 1.66x  
     CA `GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump`
-- top 10 over 25%: blocked 29, ran 2, dumped 23, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 30, ran 2, dumped 23, flat 3, open 2 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -187,11 +187,11 @@ Meta right now is fresh degen-slang launches with buyers: Ape, pege, X2 and CANO
 ## Moving most in its scans, last 30 min (1h volume)
 - INSTAR: $589,354 1h vol, $443,591 mcap, +51% 1h  
   CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
-- SixM: $152,315 1h vol, $131,223 mcap, -2% 1h  
-  CA `HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump`
-- LOCKED: $43,267 1h vol, $8,569 mcap, +133% 1h  
+- Ape: $101,454 1h vol, $2,202 mcap, -94% 1h  
+  CA `D9ZkSxnh9jKVFeXjSGoiZxPtQFmQAWVFxyofvqDwpump`
+- LOCKED: $52,164 1h vol, $8,192 mcap, +123% 1h  
   CA `wN7psFgAjMUJ7iNoHVQPrBTjDzVb3eU4N7U8xARATTL`
-- ALM: $42,193 1h vol, $3,588 mcap, -88% 1h  
+- Hammy: $49,453 1h vol, $40,112 mcap, +55% 1h  
+  CA `rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump`
+- ALM: $47,891 1h vol, $4,873 mcap, -84% 1h  
   CA `45iYZhxXkXvN8nH8By39WHdJfnBH4dsVg6fs4Kxxpump`
-- pege: $35,910 1h vol, $1,675 mcap, -93% 1h  
-  CA `HaxcfFDQcpD7aVtnv8bFyR8vDPXagpLtiPpXPtp7pump`
