@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T02:16:08Z (paper trading, never real money)
+Updated 2026-12-19T02:31:22Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 181 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3021 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 179 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3025 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-19T02:16:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:15Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 02:31Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:16Z Horse (FINAL_STRETCH, $18,003 mcap, $2,462 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
+  CA `B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump`
 - 02:12Z Holdmas (FINAL_STRETCH, $17,488 mcap, $5,208 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
 - 02:02Z CLANKER (MIGRATED, $169,559 mcap, $3,629 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,19 +96,17 @@ Updated 2026-12-19T02:16:08Z (paper trading, never real money)
   CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 - 01:22Z Clavicular (MIGRATED, $39,352 mcap, $51,628 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 27.0% of supply (>20%) (V17)  
   CA `57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC`
-- 01:20Z Horse (FINAL_STRETCH, $14,220 mcap, $1,968 5m vol): REJECT, 5m volume $1,968 is dead (<$2,000) (V1)  
-  CA `B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 74, ran 11, dumped 59, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 74, ran 12, dumped 60, flat 1, open 1 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 28, ran 2, dumped 23, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 2, dumped 23, flat 2, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -118,10 +118,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- falling knife (code): blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
 - near the high / chasing: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
+- falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 11, ran 1, dumped 7, flat 1, open 2 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
@@ -183,11 +183,11 @@ The meta is fresh pump.fun and PumpSwap launches with animal, angel and one-word
 ## Moving most in its scans, last 30 min (1h volume)
 - tip: $246,076 1h vol, $224,927 mcap, +174% 1h  
   CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
-- Claude: $180,981 1h vol, $306,281 mcap, +42% 1h  
-  CA `ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump`
-- Clavicular: $176,842 1h vol, $13,329 mcap, -46% 1h  
-  CA `57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC`
 - CLANKER: $58,099 1h vol, $170,131 mcap, -14% 1h  
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- TRUCADO: $43,764 1h vol, $1,932 mcap, -34% 1h  
-  CA `HTPS55SNi8E2wbEto4QWB9Lh5t6B57a2F2k7Wn6qpump`
+- Clavicular: $44,171 1h vol, $14,842 mcap, -66% 1h  
+  CA `57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC`
+- RigTop: $41,881 1h vol, $5,670 mcap, +160% 1h  
+  CA `Fm9oWmpi71d8bwVyFoYcNB2cpVb2WBdq5pfUpbuppump`
+- RATTLE: $38,472 1h vol, $1,653 mcap, -93% 1h  
+  CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
