@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T08:04:25Z (paper trading, never real money)
+Updated 2026-12-19T08:19:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 177 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3087 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 178 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3089 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-19T08:04:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:03Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 08:19Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:18Z Achi (MIGRATED, $167,146 mcap, $2,510 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 48.3% of supply (>20%) (V17)  
+  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+- 08:18Z CLANKER (MIGRATED, $84,676 mcap, $6,480 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- 08:10Z three (MIGRATED, $603,843 mcap, $4,632 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 21.6% of supply (>20%) (V17)  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- 08:05Z WCR (FINAL_STRETCH, $13,798 mcap, $17,811 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `DPdwMWXyo8tn4cVEP4G5znxKjL5NqsaHiRMGajhjpump`
+- 08:04Z Santa (MIGRATED, $41,699 mcap, $3,303 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.8% of supply (>20%) (V17)  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 07:48Z Q48 (MIGRATED, $32,000 mcap, $11,609 5m vol): PASS at conviction 3, PASS: too new, no higher low, and a 10-copy "Quindecillionaire" vamp field with a theme running at 0.41x pace. Blocker: "too new". Wait. (V1, V6)  
   CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
 - 07:45Z SCLAUDE (DIP, $174,410 mcap, $5,065 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
@@ -86,41 +96,31 @@ Updated 2026-12-19T08:04:25Z (paper trading, never real money)
   CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
 - 07:33Z CATEMAS (FINAL_STRETCH, $19,767 mcap, $9,525 5m vol): PASS at conviction 3, PASS. CATEMAS is a 22-copy vamp field with its theme running at 0.38x pace, 5m flow under $10k, and 14.6% in RugCheck bundles. Blocker: "split crowd" plus "flow below pace" (V1, V3, V13).  
   CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
-- 07:25Z three (MIGRATED, $663,735 mcap, $1,996 5m vol): REJECT, 5m volume $1,996 is dead (<$2,000) (V1)  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 07:22Z CLANKER (MIGRATED, $105,255 mcap, $4,515 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- 07:11Z LIPLIGHT (FINAL_STRETCH, $13,628 mcap, $6,450 5m vol): REJECT, Top 10 hold 30.5% ex-pool (>25%) (V13)  
-  CA `9yLfpV8TyuCV9Q6HZSeJBgrHuLe6CbVZHg8jjXKkpump`
-- 06:59Z SCLAUDE (DIP, $157,559 mcap, $14,782 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.37x the hour's pace, under 0.6x)  
-  CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
-- 06:58Z Santa (MIGRATED, $57,741 mcap, $15,321 5m vol): PASS at conviction 3, PASS. Santa is 82% off a $319k peak, bleeding -71% in 1h, with no catalyst and holiday theme volume at 0.89x pace. Falling knife in a 19-copy field (V1, V6, V13).  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 78, ran 12, dumped 64, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 79, ran 12, dumped 65, flat 1, open 1 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 30, ran 4, dumped 21, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 4, dumped 20, flat 3, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
-- flow below pace: blocked 18, ran 4, dumped 13, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 17, ran 4, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- falling knife (code): blocked 15, ran 0, dumped 14, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
 - too new / sniping: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
@@ -131,10 +131,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - near the high / chasing: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- thin 5m volume: blocked 10, ran 1, dumped 8, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 10, ran 0, dumped 6, flat 1, open 3 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 1, dumped 7, flat 1, open 0 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
-- bundles over the line: blocked 8, ran 0, dumped 7, flat 1, open 0 (saving losses: keep it)
 - falling knife / no higher low: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
@@ -176,16 +176,16 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, read from scan_movers volume: holiday pump.fun names are the only theme with real buyers, but only the fresh ones. SCLAUDE (Santa Claude, 0.9h, $163k mcap, $16.5k 5m, 0.66 buy ratio, +555% 1h) and Santa ($55k mcap, $17.8k 5m, 0.64 buys, -73% 1h) are rising, while older holiday names (Robmas 30h, 2027 at 79h, Santa Clawde 16h) are fading on under $500 of 5m volume. A smaller cluster of fresh cartoon-object and face names is live: EYEKLO (0.5h, $89k, $20.9k 5m, 0.58 buys) and Lip Light (21h, $13.6k, $6.5k 5m, 0.79 buys, +732% 1h). Person and animal names with sellers in control (BAWK at 0.33 buys) and older big coins with near-zero 5m (CBUCKS, three.ws) are fading. CATEMAS shows up twice under the same ticker, a vamp warning. None of the web's Trump, dinner or referral narratives appear in these movers, so I'm not counting them as meta. Setups to research, not buys: EYEKLO (only one with 5m above $10k at a fresh age), Santa if buys hold above 0.6 through the -73% drop (falling-knife risk), and SCLAUDE only after it survives more cycles with 5m above $10k. Blocker today: only three movers clear $10k 5m. The crawler summary's Santa ($153k) and SCLAUDE (0.1h, +217%) figures don't match scan_movers, so I used the scan numbers and treat the rest as unverified. Holder, dev and bundle checks have not been run on any of these.
+The meta in scan_movers is fresh pump.fun names with short numbered or joke titles, while the holiday names are fading: Santa is down 33% over 1h, and SANTACLAWDE and ROBMAS have under $110 of 5m volume between them. The volume is in Q48 "Quindecillionaire" (age 0h, $11.6k 5m, 0.61 buy ratio) and WCR "World Callout Record" (0.2h, $17.8k 5m, 0.55 buy ratio, +644% 1h), and older big names like three.ws, CBUCKS and ZOGE are dead on 5m volume. Only two movers clear $10k 5m, not three as the crawler summary said, so the blocker is thin flow. I'd research WCR and Q48 only, not buy: both are brand-new and spiking, with no holder, dev or bundle checks run yet, and WCR's +644% hour is where bundles hide (V1, V13). EYEKLO, SCLAUDE and Lip Light appear only in the crawler summary, not in scan_movers, so they're unverified and not setups. If WCR passes research, the plan is initials at 2x, a stop at -30% from entry, and out if 5m volume drops under $10k.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- EYEKLO: $224,246 1h vol, $37,596 mcap, -33% 1h  
-  CA `7fajjh4tgjtTKyNS2L4CSDbc7GzmBeWszVhuxGDKpump`
-- SCLAUDE: $137,188 1h vol, $174,924 mcap, -17% 1h  
-  CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
-- Santa: $50,100 1h vol, $54,708 mcap, -41% 1h  
+- CLANKER: $46,511 1h vol, $84,669 mcap, -22% 1h  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- WCR: $36,865 1h vol, $15,141 mcap, +644% 1h  
+  CA `DPdwMWXyo8tn4cVEP4G5znxKjL5NqsaHiRMGajhjpump`
+- Santa: $33,538 1h vol, $41,699 mcap, -33% 1h  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- BAWK: $26,348 1h vol, $249,317 mcap, +42% 1h  
-  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
-- QED: $21,314 1h vol, $9,996 mcap, +33% 1h  
-  CA `8xonavGw7EMbG1EySj3VQcxNQ86SZCTCWX3DGVe7pump`
+- CATEMAS: $31,864 1h vol, $17,281 mcap, -53% 1h  
+  CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
+- three: $29,663 1h vol, $607,440 mcap, -7% 1h  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
