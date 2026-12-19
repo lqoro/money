@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T04:02:39Z (paper trading, never real money)
+Updated 2026-12-19T04:17:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 179 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3045 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 62 coins being followed, 3047 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-19T04:02:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:02Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 04:16Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:14Z GRINCH (FINAL_STRETCH, $15,769 mcap, $15,901 5m vol): PASS at conviction 3, PASS — 10 minutes old, up 37% in the last 5m on 5.7x its hourly flow, no printed higher low, and 22 copies of the name. Chasing a spike in a crowded holiday field (V1, V6).  
+  CA `HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump`
 - 03:55Z Santa (MIGRATED, $148,265 mcap, $22,305 5m vol): PASS at conviction 3, PASS — too new, no printed higher low. Santa is up about 10x off its hourly low in 41 min, with no base and no bounce-and-hold yet. Blocker: "too new" / "no higher low" (V1, V6).  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 03:46Z BAWK (MIGRATED, $219,055 mcap, $2,921 5m vol): PASS at conviction 2, PASS: BAWK flow below pace (5m $2.9k at 0.79x hourly, under the $10k bar) and no catalyst for a 30%-off bottom buy. Blocker: flow below pace. (V1, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-19T04:02:39Z (paper trading, never real money)
   CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
 - 03:30Z three (MIGRATED, $427,474 mcap, $2,040 5m vol): PASS at conviction 2, PASS: chasing spike at the high, 5m flow $2k on 4.2x pace with sellers ahead, and one bundle cluster holds 9.9%. Name is a vamp field. (V1, V3, V6)  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 03:09Z Santa (FINAL_STRETCH, $12,632 mcap, $16,869 5m vol): PASS at conviction 3, PASS: split crowd. SANTA is the 17-copy claus/santa field's leader and this is not it, and the holiday meta is cooling (HOLDMAS -91%). Chasing too: +355% 1h, 6x off its hourly low, 16 min old. (V1, V6)  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -122,9 +122,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
 - falling knife (code): blocked 14, ran 0, dumped 13, flat 0, open 1 (saving losses: keep it)
-- too new / sniping: blocked 12, ran 1, dumped 9, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 13, ran 2, dumped 9, flat 0, open 2 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
+  - ran: MERSE up to 1.7x  
+    CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
 - thin 5m volume: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
@@ -176,16 +178,16 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The tape is not quiet, but it's split. Four themes show up across several movers: fresh one-word and joke pump.fun launches (tipcoin $250k, +205% 1h, $5.7k 5m, 0.95 buys; Link +841% 1h on $16.8k; Monktopuna +305% 1h), Christmas/holiday names (Santa +355% 1h at $12.6k, but Holdmas -91% with $12 on 5m, so the early leg is spent), pet names (Claude the Golden Retriever, 0.88 buys but only $4.6k 5m and flat 1h), and public-person names (CLAVICULAR +229% 1h with a 0.41 buy ratio, so sellers are in control now). Fading: SCHLONG -80%, SHAO -44%, ROBMAS -46%, ASTRABLOX -39%. Setups to research, not buys: tipcoin only on a 40-50% pullback with 5m back above $10k and buys holding above 0.6; Santa at most as a probe, since $17k of 5m volume on a $12k coin looks like churn; Claude only once 5m clears $10k. The crawler's figures for tipcoin, SHAO and ANGELS, and its MEOW call, don't match scan_movers, so I used scan numbers and treat MEOW as unverified. Holder, dev and bundle checks still gate every name before any entry.
+The tape is split, not quiet. Holiday names are the only group with real volume still leaning up, led by Santa ($152k mcap, $23.8k 5m, 0.58 buys, +514% 1h), but Mrs. Claus has $1.9k 5m and RIZZMAS3 is down 37% on $9.9k 5m, so the family is breaking apart. Animal names (BAWK, BGB, WIBWOB) and public-person names (Clavicular -38%, Chepe with a 0.21 buy ratio, so sellers are in control) are fading or flat, Roblox-style names (ASTRABLOX, RTM) have almost no 5m volume, and fresh pump.fun launches like OP (+81% 1h, $3.4k 5m) are too small to matter yet. Setups to research, not buys: Santa only as a probe, and only if holder, dev and bundle checks clear, since $231k of 1h volume on a $152k coin looks like churn; RIZZMAS3 only if it reclaims with 5m back above $10k; BAWK only once 5m clears $10k with buys holding above 0.6. The crawler's Link, Clavicular and tipcoin figures don't match scan_movers, so I used the scan numbers and ignored the crawler's versions.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CLAVICULAR: $533,142 1h vol, $209,581 mcap, +187% 1h  
-  CA `CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump`
 - Santa: $230,935 1h vol, $152,004 mcap, +514% 1h  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- Monktopuna: $211,964 1h vol, $138,312 mcap, +35% 1h  
-  CA `6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump`
-- tip: $201,087 1h vol, $411,988 mcap, +97% 1h  
-  CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
-- Stonkuals: $58,375 1h vol, $16,959 mcap, -60% 1h  
+- WIBWOB: $43,957 1h vol, $8,774 mcap, -65% 1h  
+  CA `zGakjxLn32EMmrFzfvYRqo317ziUxjyAf1kcvSRpump`
+- GRINCH: $36,406 1h vol, $19,612 mcap, +999% 1h  
+  CA `HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump`
+- OP: $36,121 1h vol, $8,365 mcap, +81% 1h  
+  CA `EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR`
+- Stonkuals: $34,253 1h vol, $18,233 mcap, -44% 1h  
   CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
