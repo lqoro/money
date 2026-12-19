@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T10:51:07Z (paper trading, never real money)
+Updated 2026-12-19T11:06:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 181 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3117 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 57 coins being followed, 3118 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-19T10:51:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:50Z: 7 coins, 7 with pairs, 1 passed the market filters, 1 researched
+- 11:05Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:50Z WAVE (MIGRATED, $161,223 mcap, $9,702 5m vol): REJECT, LP only 58% burned/locked (V2, V3, V6)  
@@ -99,7 +99,7 @@ Updated 2026-12-19T10:51:07Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 81, ran 12, dumped 66, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 81, ran 12, dumped 67, flat 1, open 1 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
@@ -120,9 +120,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 17, ran 1, dumped 13, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 17, ran 2, dumped 14, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
+  - ran: WHOSRIGHT up to 2.85x  
+    CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
 - falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
 - too new / sniping: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
@@ -187,13 +189,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 The trenches are running two themes: holiday names (SANTAMUS, SANTARALLY) with real 5m volume and buy ratios of 0.66 to 0.69, and a person-named launch (CLAV, 1.7h old, $12.4k 5m, 0.88 buy ratio). Most of the rest is under $500 of 5m flow: 1-2h-old concept launches (COMPUTE, Collective, RATTLE, KANTARO, Reorientation, DARWIN) that are fading, while older CLANKER and BAWK have thinned out. Setups to research, not buys: CLAV, down 82% in an hour with 88% buys on the dip, and SANTAMUS, which has real flow but is up 1,017% in an hour, so only on a pullback. SANTARALLY (+213% in its first 12 minutes) is chase risk, and FINNBAGS is a Meteora pool, not pump.fun, sitting just under the $10k 5m bar. Correction: the crawler's meta_summary doesn't match scan_movers. EQUIL, WCR and Q48 aren't in the list, Collective Engine is $2.3k mcap with $5 of 5m volume (not $30.8k and $25.6k), and SANTAMUS is $277k mcap with $8.9k 5m (not $104k and $16.7k), so I'm not using those numbers. The Trump news isn't what's trading. Holder, dev and bundle checks still run on each coin before any entry. The movers are not quiet, so this isn't a watchlist-only read.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CLAV: $415,254 1h vol, $157,986 mcap, -68% 1h  
-  CA `nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump`
+- SANTARALLY: $202,303 1h vol, $1,349 mcap, -95% 1h  
+  CA `8rrdKVUAMdE1ZXmz98rhAra4Midj4iG8Rvy62gQ6pump`
 - WAVE: $176,016 1h vol, $165,469 mcap, +566% 1h  
   CA `6BgFiUdaG25qtaWopx64w8HnmS5ESMgNyQ4UNeaKpump`
 - SANTAMUS: $134,582 1h vol, $289,019 mcap, +14% 1h  
   CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
 - donk: $46,345 1h vol, $19,189 mcap, +658% 1h  
   CA `HZbakqQVRdLCRjQp33uG7AULNkW74QF84BiEZFUTpump`
-- Santa: $32,236 1h vol, $155,324 mcap, +33% 1h  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- FINNBAGS: $45,150 1h vol, $13,082 mcap, -56% 1h  
+  CA `4P9gGvK8YvvDwAvGynkUfXv748iuPdA99i3aHZ4pBAGS`
