@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T12:22:17Z (paper trading, never real money)
+Updated 2026-12-19T12:37:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 180 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3127 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 178 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3130 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-19T12:22:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:21Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 12:37Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:24Z Santa (MIGRATED, $89,739 mcap, $2,399 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 12:18Z SANTAMUS (MIGRATED, $259,080 mcap, $5,504 5m vol): PASS at conviction 3, PASS: bottom-buy gate failed. Theme pace 0.88x, holiday story read as dead, and no printed higher low. Santa mascots are a crowd leaving. (V1, V6)  
   CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
 - 12:15Z Achi (MIGRATED, $211,254 mcap, $2,035 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 48.3% of supply (>20%) (V17)  
@@ -94,26 +96,24 @@ Updated 2026-12-19T12:22:17Z (paper trading, never real money)
   CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
 - 11:15Z CLAV (MIGRATED, $135,454 mcap, $8,329 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 50.7% of supply (>20%) (V17)  
   CA `nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump`
-- 11:08Z Achi (MIGRATED, $249,515 mcap, $3,360 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 48.3% of supply (>20%) (V17)  
-  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 81, ran 12, dumped 68, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 80, ran 12, dumped 67, flat 1, open 0 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 32, ran 4, dumped 24, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 4, dumped 23, flat 3, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
-- flow below pace: blocked 19, ran 4, dumped 12, flat 0, open 3 (saving losses: keep it)
+- flow below pace: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump`
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
-- falling knife / no higher low: blocked 8, ran 1, dumped 4, flat 1, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 
@@ -191,11 +191,11 @@ Trencher: The live trench meta is person and discourse names plus one AI/utility
 ## Moving most in its scans, last 30 min (1h volume)
 - WHOSRIGHT: $324,159 1h vol, $188,546 mcap, +6% 1h  
   CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
-- INUTILITY: $126,795 1h vol, $86,612 mcap, +245% 1h  
-  CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
 - SANTAMUS: $66,513 1h vol, $260,979 mcap, -11% 1h  
   CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
-- Santa: $30,814 1h vol, $79,592 mcap, -26% 1h  
+- Santa: $30,333 1h vol, $89,751 mcap, -33% 1h  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- CLANKER: $29,979 1h vol, $26,802 mcap, -68% 1h  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- CAC: $20,443 1h vol, $7,714 mcap, +66% 1h  
+  CA `FxHyxjwmtGoXzc1UP1BqinncinWFMFCu23oKtMGNpump`
+- INUTILITY: $20,421 1h vol, $2,410 mcap, -90% 1h  
+  CA `BG1Vp1yAHaRxjDRxWePSaCf8CmwQNREsgupa5V7GQqRF`
