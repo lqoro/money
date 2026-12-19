@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T18:56:36Z (paper trading, never real money)
+Updated 2026-12-19T19:11:39Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3189 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 188 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3191 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-19T18:56:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:55Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 19:11Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:06Z WEWO (no setup, $22,013 mcap, $26,195 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
 - 18:51Z INSTAR (MIGRATED, $50,570 mcap, $77,036 5m vol): PASS at conviction 3, PASS: chasing spike. INSTAR is up 74% in 5 minutes on 12x its hourly pace, with no printed higher low and a 0-star repo created today behind an "AI with a wallet" pitch (V1, V6).  
   CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
 - 18:47Z Santa (DIP, $165,389 mcap, $5,692 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 29.9% of supply (>20%) (V17)  
@@ -94,8 +96,6 @@ Updated 2026-12-19T18:56:36Z (paper trading, never real money)
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 17:56Z three (MIGRATED, $952,623 mcap, $2,510 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 28.2% of supply (>20%) (V17)  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 17:54Z NR (MIGRATED, $110,932 mcap, $38,448 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 45.5% of supply (>20%) (V17)  
-  CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -119,11 +119,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
 - falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
-- near the high / chasing: blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 15, ran 3, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
+  - ran: INSTAR up to 1.55x  
+    CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
 - too new / sniping: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
@@ -131,11 +133,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- bundles over the line: blocked 13, ran 0, dumped 9, flat 1, open 3 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 0, dumped 10, flat 1, open 2 (saving losses: keep it)
 - thin 5m volume: blocked 11, ran 1, dumped 7, flat 1, open 2 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
-- other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
+- other: blocked 9, ran 3, dumped 5, flat 0, open 1 (mixed)
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
   - ran: COLOSSE up to 2.09x  
@@ -183,13 +185,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Trencher: Not quiet, but it's a fast tape. The movers are mostly fresh pump.fun launches and cheap gag coins, and most die within an hour. Four themes show up. Gaming/Roblox (RTM: age 0h, $16k 5m, 0.6 buys, +386% 1h) and anime/meme-culture references (WAVE: $177k mcap, $7k 5m, 0.77 buys, +236% 1h, 0.3h old) are the ones with buyers. Cute animals and one-word jokes are dying (Oatmeow -98%, DPAD -96%, PISTON -89%, catmas -88%, ANY -43%). Holiday is fading: Santa is about +18% 1h on 0.54 buys and $3.8k 5m at 15h old, and the crawler's -25% doesn't match the scan. The crawler's HUG and VYCKA numbers don't appear in the scan, so I'm not using them. Setups to research, not buy: RTM, only if 5m volume holds above $10k after the launch spike with buy ratio above 0.5; WAVE, only if 5m volume climbs back above $10k on a pullback that holds its buy ratio. Holder, dev, bundle and vamp-to-original checks run on each before any size. The Trump and dinner headlines are not on this tape, so they're context only.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- NR: $481,248 1h vol, $159,112 mcap, +119% 1h  
-  CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
-- UNEMPLOYED: $91,028 1h vol, $1,578 mcap, -94% 1h  
-  CA `g7LeRtS2RgHET8UgTG5KUtx7khxUDJmiAkabN2vpump`
+- WAVE: $134,399 1h vol, $1,159 mcap, -99% 1h  
+  CA `G6nkNVy5sXK1eLWdV2o59dKDnk58sFtRcbMRGmk5pump`
+- WEWO: $111,067 1h vol, $36,728 mcap, +48% 1h  
+  CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
 - INSTAR: $77,036 1h vol, $50,570 mcap, +74% 1h  
   CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
 - Santa: $76,553 1h vol, $167,143 mcap, +102% 1h  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- PIKACHU: $72,600 1h vol, $73,873 mcap, -10% 1h  
-  CA `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
+- Bella: $46,712 1h vol, $8,938 mcap, +329% 1h  
+  CA `135pedVecbZsrWmxrxUwF7n4b8QjkU1VyL9QzaQupump`
