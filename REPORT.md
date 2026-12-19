@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T07:03:52Z (paper trading, never real money)
+Updated 2026-12-19T07:18:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 176 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3074 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 58 coins being followed, 3078 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-19T07:03:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:03Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 07:17Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:11Z LIPLIGHT (FINAL_STRETCH, $13,628 mcap, $6,450 5m vol): REJECT, Top 10 hold 30.5% ex-pool (>25%) (V13)  
+  CA `9yLfpV8TyuCV9Q6HZSeJBgrHuLe6CbVZHg8jjXKkpump`
 - 06:59Z SCLAUDE (DIP, $157,559 mcap, $14,782 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.37x the hour's pace, under 0.6x)  
   CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
 - 06:58Z Santa (MIGRATED, $57,741 mcap, $15,321 5m vol): PASS at conviction 3, PASS. Santa is 82% off a $319k peak, bleeding -71% in 1h, with no catalyst and holiday theme volume at 0.89x pace. Falling knife in a 19-copy field (V1, V6, V13).  
@@ -94,12 +96,10 @@ Updated 2026-12-19T07:03:52Z (paper trading, never real money)
   CA `HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump`
 - 06:13Z SCLAUDE (MIGRATED, $78,968 mcap, $11,279 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
-- 06:12Z Santa (DIP, $153,937 mcap, $14,560 5m vol): PASS at conviction 2, PASS: the bottom-buy gate fails on theme pace (0.8x), a fading holiday story, and no catalyst. No printed higher low either. (V1, V6, V13)  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 78, ran 12, dumped 63, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 78, ran 12, dumped 64, flat 1, open 1 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
@@ -121,7 +121,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
 - falling knife (code): blocked 15, ran 0, dumped 14, flat 0, open 1 (saving losses: keep it)
-- near the high / chasing: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: CATEMAS up to 1.71x  
@@ -182,22 +182,16 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher meta read, from scan_movers (the trenches' actual volume), not the news.
-
-Meta: holiday/Santa pump.fun launches are fading fast. The fresh ones (under ~3h) spike and dump, with Monktopuna, CLAVICULAR, and MERSE down 85-99% on zero 5m buys. Holiday names (GRINCH, Robmas, Santa/Grinch variants) mostly carry 5m volume under $1k. The one live holiday exception is SCLAUDE (Santa Claude, 0.1h old, $12k 5m, 0.81 buy ratio, +217% 1h), which is too new to trust. Second theme: person/character names (CLAVICULAR, "e/tism") with sellers in control. Third: older, bigger coins with real buyers but thin 5m volume (CLANKER $85k, 0.60 buys; BAWK $159k, 0.53; Santa $153k, $16k 5m, 0.66 buys, 3h old, -51% 1h).
-
-Rising: SCLAUDE and Santa (live 5m volume and buyers). Fading: fresh pump.fun holiday launches and person-name tokens. The web's "trump/dinner/referral" narratives don't show up in volume here, so I'm not treating them as the meta.
-
-Setups to research, not buys: Santa (CA EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump) is the strongest candidate if the buy ratio holds above 0.6 and 5m volume stays above $10k. CLANKER is a second candidate if 5m clears $10k. SCLAUDE only gets a look after it has survived a few cycles; it's too fresh to size. Blocker today is 5m volume on everything except SCLAUDE. Holder, dev and bundle checks run only on whatever I actually research.
+Meta, read from scan_movers volume: holiday pump.fun names are the only theme with real buyers, but only the fresh ones. SCLAUDE (Santa Claude, 0.9h, $163k mcap, $16.5k 5m, 0.66 buy ratio, +555% 1h) and Santa ($55k mcap, $17.8k 5m, 0.64 buys, -73% 1h) are rising, while older holiday names (Robmas 30h, 2027 at 79h, Santa Clawde 16h) are fading on under $500 of 5m volume. A smaller cluster of fresh cartoon-object and face names is live: EYEKLO (0.5h, $89k, $20.9k 5m, 0.58 buys) and Lip Light (21h, $13.6k, $6.5k 5m, 0.79 buys, +732% 1h). Person and animal names with sellers in control (BAWK at 0.33 buys) and older big coins with near-zero 5m (CBUCKS, three.ws) are fading. CATEMAS shows up twice under the same ticker, a vamp warning. None of the web's Trump, dinner or referral narratives appear in these movers, so I'm not counting them as meta. Setups to research, not buys: EYEKLO (only one with 5m above $10k at a fresh age), Santa if buys hold above 0.6 through the -73% drop (falling-knife risk), and SCLAUDE only after it survives more cycles with 5m above $10k. Blocker today: only three movers clear $10k 5m. The crawler summary's Santa ($153k) and SCLAUDE (0.1h, +217%) figures don't match scan_movers, so I used the scan numbers and treat the rest as unverified. Holder, dev and bundle checks have not been run on any of these.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - SCLAUDE: $482,135 1h vol, $162,862 mcap, +555% 1h  
   CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
 - Santa: $182,025 1h vol, $55,318 mcap, -73% 1h  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- CATEMAS: $115,083 1h vol, $40,118 mcap, +1017% 1h  
+  CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
 - EYEKLO: $102,936 1h vol, $89,383 mcap, +258% 1h  
   CA `7fajjh4tgjtTKyNS2L4CSDbc7GzmBeWszVhuxGDKpump`
-- CATEMAS: $56,825 1h vol, $3,109 mcap, -89% 1h  
-  CA `6VAnSL5RbAtYuky4FZWRUg9fCY8Q4H72ySirVPj5pump`
-- CLANKER: $32,127 1h vol, $89,834 mcap, +5% 1h  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- three: $88,708 1h vol, $649,769 mcap, -18% 1h  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
