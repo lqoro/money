@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T16:40:45Z (paper trading, never real money)
+Updated 2026-12-19T16:55:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 186 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3171 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 46 coins being followed, 3175 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-19T16:40:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:40Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 16:55Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 16:19Z Santa (DIP, $137,794 mcap, $3,740 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
@@ -106,9 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
   - ran: line up to 1.8x  
     CA `brYf6eevEv15cSkXwYG4ktLC2jBjZeKHXm9b2Wepump`
-- top 10 over 25%: blocked 33, ran 3, dumped 24, flat 4, open 2 (saving losses: keep it)
-  - ran: HOS up to 1.51x  
-    CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
+- top 10 over 25%: blocked 32, ran 2, dumped 25, flat 4, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -187,13 +185,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 The tape isn't quiet, but it's mostly cute and thin. Two themes repeat across several movers: cuddly creature and mascot names (HUG/Cuddle-1 at $18.8k mcap, +676% 1h; Oatmeow at $85k, +242%; DPAD +371%; Moth) and pop-culture characters (PIKACHU at $54k with $13.8k 5m and 0.54 buys; WAVE at $261k with 0.78 buys, +389%), and both are rising. Holiday is fading (Santa at 0.46 buys, 13h old), and the one-word jokes (ANY, EDGY, HOLD, RENTR at 0.33 buys, SHRINK at -72% 1h) are too thin to trust. The crawler's TAYA numbers don't match the scan: TAYA is $1.3k mcap, zero 5m volume and -99% in 1h, so it's a collapse, not a setup, and I'm using the scan. Setups to research, not buy yet: PIKACHU, the only mover clearing $10k on 5m (verify it is the original, since pop-culture names get vamped), and the $18.8k HUG CA (the $1.9k HUG with 0.0 buys is a copy; after +676% I'd only look at a pullback where 5m buy ratio holds above 0.5). Holder, dev and bundle checks still have to run on each before any size, and the Trump headlines are not on the tape.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TAYA: $77,049 1h vol, $1,327 mcap, -99% 1h  
-  CA `CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump`
-- three: $46,127 1h vol, $853,111 mcap, -17% 1h  
+- FIX6900: $101,426 1h vol, $10,075 mcap, -77% 1h  
+  CA `7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump`
+- ANY: $90,154 1h vol, $62,266 mcap, +147% 1h  
+  CA `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`
+- three: $46,243 1h vol, $868,549 mcap, -11% 1h  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- DPAD: $38,719 1h vol, $9,099 mcap, +371% 1h  
-  CA `AsRDTtPK5UiY8y6rjFrGyoJnirLC4VHoDyyZTtbapump`
-- mao: $34,085 1h vol, $5,197 mcap, -36% 1h  
-  CA `293AHhgKS3VXMsdgk1iWY9uUWzpXvu8UEoFg3JSrpump`
-- Santa: $30,841 1h vol, $141,124 mcap, +10% 1h  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- PIKACHU: $41,321 1h vol, $44,212 mcap, -14% 1h  
+  CA `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
+- HUG: $40,987 1h vol, $20,271 mcap, -20% 1h  
+  CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
