@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T18:11:21Z (paper trading, never real money)
+Updated 2026-12-19T18:26:22Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3182 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 186 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3186 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T18:11:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:10Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 18:25Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:16Z WAVE (MIGRATED, $177,364 mcap, $7,012 5m vol): REJECT, LP only 60% burned/locked (V2, V3, V6)  
+  CA `G6nkNVy5sXK1eLWdV2o59dKDnk58sFtRcbMRGmk5pump`
+- 18:12Z CBUCKS (DIP, $3,027,378 mcap, $5,430 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 18:01Z Santa (DIP, $116,135 mcap, $3,918 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 29.2% of supply (>20%) (V17)  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 17:56Z three (MIGRATED, $952,623 mcap, $2,510 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 28.2% of supply (>20%) (V17)  
@@ -92,21 +96,17 @@ Updated 2026-12-19T18:11:21Z (paper trading, never real money)
   CA `AsRDTtPK5UiY8y6rjFrGyoJnirLC4VHoDyyZTtbapump`
 - 17:18Z catmas (FINAL_STRETCH, $20,907 mcap, $4,177 5m vol): PASS at conviction 2, PASS: catmas, 136 buys vs 894 sells on 5m (0.13 buy ratio), after a +128% hour off a $6k low. Holiday meta is fading and there is no catalyst. Farm-shaped bounce (V1, V6, V13).  
   CA `6aVcJscMcn9sPpqzSxJf52grcq9hd3bFtzsMzmUFpump`
-- 17:11Z PISTON (FINAL_STRETCH, $17,130 mcap, $16,440 5m vol): PASS at conviction 3, PASS: PISTON is up 795% in 1h, 111% on 5m and sitting 1.1% off its high at 6.6x hourly pace. That's chasing a spike, not a pullback. No higher low exists yet, and the coin is 7 minutes old (chasing spike, no higher low). (V1, V6)  
-  CA `PSTN8kdNcwjPEk7Qz39k6wzmTffzwfQ3UYR8mhM96Fm`
-- 17:08Z ANY (DIP, $37,331 mcap, $3,165 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.30x the hour's pace, under 0.6x)  
-  CA `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 70, ran 10, dumped 59, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 69, ran 10, dumped 58, flat 1, open 0 (saving losses: keep it)
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
   - ran: line up to 1.8x  
     CA `brYf6eevEv15cSkXwYG4ktLC2jBjZeKHXm9b2Wepump`
   - ran: STAR up to 1.9x  
     CA `Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump`
-- top 10 over 25%: blocked 29, ran 2, dumped 22, flat 4, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 2, dumped 22, flat 3, open 2 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
 - bundles over the line: blocked 13, ran 0, dumped 10, flat 1, open 2 (saving losses: keep it)
-- thin 5m volume: blocked 12, ran 1, dumped 8, flat 1, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 7, flat 1, open 2 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
@@ -183,13 +183,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Not quiet. Five movers clear $10k on 5m or are spiking, and they share cheap cute creatures and very fresh pump.fun launches with buy-heavy flow (HUG, VYCKA, PISTON, DPAD). The holiday theme is fading (Santa -25% 1h, catmas at 0.13 buys), and the one-word jokes are thin (ANY, FIX6900 -82% 1h, MOTH at $164 on 5m). The crawler's PIKACHU, HUG and Oatmeow numbers don't match the scan. The scan has PIKACHU at $2.2k 5m and -31% 1h, so it is not the $10k setup the crawler described, and I'm using the scan. Setups to research, not buy: HUG ($70k mcap, $12.5k 5m, 0.59 buys, +178% 1h, age 0.8h), where I'd only look at a pullback that holds buy ratio above 0.5 with the pullback low as invalidation; and VYCKA ($24k mcap, $20k 5m, 0.55 buys, flat 1h, about 12 minutes old), which is bundle or farm risk until proven otherwise. Holder, dev, bundle and vamp-to-original checks must run on each before any size. The Trump headlines are not on this tape, so they are context, not a driver.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- HUG: $239,830 1h vol, $61,739 mcap, +6% 1h  
-  CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
-- NR: $161,304 1h vol, $105,947 mcap, +324% 1h  
-  CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
-- VYCKA: $91,954 1h vol, $4,595 mcap, -65% 1h  
-  CA `6zTURyeQWuepGKh3KcsPQgJT8AfSg2fNrwE1UAaipump`
-- UNEMPLOYED: $90,837 1h vol, $1,761 mcap, -93% 1h  
+- WAVE: $221,138 1h vol, $177,364 mcap, +236% 1h  
+  CA `G6nkNVy5sXK1eLWdV2o59dKDnk58sFtRcbMRGmk5pump`
+- UNEMPLOYED: $90,858 1h vol, $1,777 mcap, -93% 1h  
   CA `g7LeRtS2RgHET8UgTG5KUtx7khxUDJmiAkabN2vpump`
-- PIKACHU: $57,681 1h vol, $72,926 mcap, +82% 1h  
-  CA `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
+- VYCKA: $45,649 1h vol, $3,282 mcap, -75% 1h  
+  CA `6zTURyeQWuepGKh3KcsPQgJT8AfSg2fNrwE1UAaipump`
+- three: $25,789 1h vol, $929,180 mcap, +14% 1h  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- Santa: $24,910 1h vol, $116,909 mcap, +18% 1h  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
