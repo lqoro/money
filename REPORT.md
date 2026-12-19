@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T08:49:38Z (paper trading, never real money)
+Updated 2026-12-19T09:04:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 178 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3093 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 58 coins being followed, 3097 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T08:49:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:49Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 09:03Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:00Z Santa (MIGRATED, $56,958 mcap, $2,888 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.4% of supply (>20%) (V17)  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- 08:58Z CLAV (MIGRATED, $169,484 mcap, $10,177 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 36.1% of supply (>20%) (V17)  
+  CA `nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump`
+- 08:51Z RATTLE (FINAL_STRETCH, $13,529 mcap, $4,231 5m vol): PASS at conviction 3, PASS: chasing spike. RATTLE is +614% on the hour, 12% off a peak printed 24 min ago, in a 24-copy "rattle" vamp field, with no catalyst. Blocker: "chasing spike." (V1, V6)  
+  CA `FFDqKkCEACkzRNHSj9TEQHzzJnbJSs2hiYuGoC3HeJtU`
 - 08:41Z CBUCKS (DIP, $2,708,232 mcap, $2,542 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 08:41Z coal (MIGRATED, $37,675 mcap, $19,662 5m vol): PASS at conviction 4, PASS: chasing spike. coal is up 23% on 5m with 4.3x its hourly pace, no higher low printed, and it's one of 22 "coal" copies with no story behind it. Watch, don't buy. (V1, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-19T08:49:38Z (paper trading, never real money)
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 08:10Z three (MIGRATED, $603,843 mcap, $4,632 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 21.6% of supply (>20%) (V17)  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 08:05Z WCR (FINAL_STRETCH, $13,798 mcap, $17,811 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `DPdwMWXyo8tn4cVEP4G5znxKjL5NqsaHiRMGajhjpump`
-- 08:04Z Santa (MIGRATED, $41,699 mcap, $3,303 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.8% of supply (>20%) (V17)  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- 07:48Z Q48 (MIGRATED, $32,000 mcap, $11,609 5m vol): PASS at conviction 3, PASS: too new, no higher low, and a 10-copy "Quindecillionaire" vamp field with a theme running at 0.41x pace. Blocker: "too new". Wait. (V1, V6)  
-  CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -121,7 +121,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
 - falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
-- near the high / chasing: blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
 - too new / sniping: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
@@ -131,7 +131,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- bundles over the line: blocked 10, ran 0, dumped 6, flat 1, open 3 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 0, dumped 6, flat 1, open 4 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 1, dumped 7, flat 1, open 0 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
@@ -179,13 +179,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 The meta in scan_movers is fresh pump.fun names with short numbered or joke titles, while the holiday names are fading: Santa is down 33% over 1h, and SANTACLAWDE and ROBMAS have under $110 of 5m volume between them. The volume is in Q48 "Quindecillionaire" (age 0h, $11.6k 5m, 0.61 buy ratio) and WCR "World Callout Record" (0.2h, $17.8k 5m, 0.55 buy ratio, +644% 1h), and older big names like three.ws, CBUCKS and ZOGE are dead on 5m volume. Only two movers clear $10k 5m, not three as the crawler summary said, so the blocker is thin flow. I'd research WCR and Q48 only, not buy: both are brand-new and spiking, with no holder, dev or bundle checks run yet, and WCR's +644% hour is where bundles hide (V1, V13). EYEKLO, SCLAUDE and Lip Light appear only in the crawler summary, not in scan_movers, so they're unverified and not setups. If WCR passes research, the plan is initials at 2x, a stop at -30% from entry, and out if 5m volume drops under $10k.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WAVE: $240,619 1h vol, $184,281 mcap, +246% 1h  
-  CA `ogfEL2SVZJpsux98m17EVdEgzXLv8mhoDdHGB7cpump`
-- Q48: $165,168 1h vol, $7,929 mcap, -68% 1h  
+- CLAV: $273,946 1h vol, $167,012 mcap, +565% 1h  
+  CA `nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump`
+- Q48: $103,950 1h vol, $6,564 mcap, -91% 1h  
   CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- EYEKLO: $117,008 1h vol, $1,363 mcap, -91% 1h  
+- EYEKLO: $96,158 1h vol, $1,363 mcap, -98% 1h  
   CA `7fajjh4tgjtTKyNS2L4CSDbc7GzmBeWszVhuxGDKpump`
 - coal: $55,612 1h vol, $41,303 mcap, +67% 1h  
   CA `CRfusAGWhYPRExJNoKMJW2abCGPFZ2kYLU9AqGYXpump`
-- XMASBALL: $45,565 1h vol, $3,291 mcap, +32% 1h  
+- XMASBALL: $46,693 1h vol, $2,742 mcap, +10% 1h  
   CA `2UYgMhvZmKCaijzsyLsuNSXTVhvZnJKKZZ2FENcfpump`
