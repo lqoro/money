@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-18T23:58:59Z (paper trading, never real money)
+Updated 2026-12-19T00:14:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3248 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 190 routine calls and 0 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 2995 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-18T23:58:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:58Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 00:13Z: 7 coins, 5 with pairs, 2 passed the market filters, 2 researched
 
 ## Coins it looked at, and why it passed
+- 00:14Z T100 (MIGRATED, $36,434 mcap, $30,563 5m vol): PASS at conviction 3, PASS: T100 is 3 minutes old, up 56% in its first 5 minutes, and sitting 9% off a peak that formed 12 minutes ago. Blockers: "chasing spike" and "too new". No printed higher low, so this is not a buy. (V1, V6)  
+  CA `D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump`
+- 00:14Z ANGELS (MIGRATED, $241,070 mcap, $37,051 5m vol): PASS at conviction 3, PASS. Too new: the 270k peak is 12 minutes old and there's no printed higher low. The site doesn't show the CA. Eight copies in the field. (blocker: too new)  
+  CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 - 23:46Z 1B (MIGRATED, $31,056 mcap, $20,933 5m vol): PASS at conviction 3, PASS — chasing spike on an 11-minute-old pumpswap migration, sellers ahead 835 to 590, no printed higher low, and the high is only 1.12x away. Blockers: "chasing spike", "too new", "flow below pace", "no higher low", "target too close" (V1, V6).  
   CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
 - 23:45Z CLANKER (MIGRATED, $203,612 mcap, $5,285 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,10 +96,6 @@ Updated 2026-12-18T23:58:59Z (paper trading, never real money)
   CA `9hPvbbQCeiYQuubqjaGUhu8QJZ8Bt9kGomaBukRvpump`
 - 23:23Z CHEPE (DIP, $40,167 mcap, $2,035 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `7NUo73wkNEGUsVBgwWHw7imz1SALjvFLS81Cvy8tpump`
-- 23:19Z TRD (MIGRATED, $134,523 mcap, $17,874 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `Dzsv2RBKoJBa67VqxjXuPjfERz8AWCb3RWQdEGsjpump`
-- 22:59Z CLANKER (MIGRATED, $254,783 mcap, $3,005 5m vol): REJECT, LP only 75% burned/locked (V2, V3, V6)  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,12 +106,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 28, ran 2, dumped 24, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 26, ran 2, dumped 22, flat 1, open 1 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- falling knife (code): blocked 15, ran 0, dumped 14, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
 - flow below pace: blocked 15, ran 3, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
@@ -127,10 +127,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - near the high / chasing: blocked 14, ran 1, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- thin 5m volume: blocked 10, ran 0, dumped 8, flat 1, open 1 (saving losses: keep it)
-- too new / sniping: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 11, ran 1, dumped 8, flat 0, open 2 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
+- thin 5m volume: blocked 10, ran 0, dumped 8, flat 1, open 1 (saving losses: keep it)
 - dev share over 1%: blocked 7, ran 0, dumped 4, flat 1, open 2 (saving losses: keep it)
 - other: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
@@ -176,16 +176,16 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The movers are mostly sub-2h pump.fun/PumpSwap launches between about $7k and $90k market cap, and the flow falls into three themes: AI/attention names (AGI, ATTENTION), self-referential phrase coins (1CLICK "All it takes is", LIT, rawr) and mascots (BAWK, CLANKER). The phrase coins and AI/attention names are rising with buyers ahead (buy ratios 0.62 to 0.69 on LIT, ATTENTION, 1CLICK), while pop-culture and older names are fading (Young Sheldon, CHEPE at 7h with 0.38 buys, tism -72%, CLANKER -58%, rawr -62%). Only BAWK clears the $10k 5m bar ($13.9k, 0.62 buys, $234k cap, 2.4h), so it's the first setup to research, with holder, dev and bundle checks and the exit set before any size. AGI ($8.3k 5m but 0.5 buys) and ATTENTION ($2.7k 5m) only qualify if 5m volume reaches $10k with buys holding above 0.6, and LIT (+610% in 1h) is a chase, not an entry. TRD, AGNTS and Gitmog aren't in scan_movers, and the crawler's SLOP figure (-72%) doesn't match the scan (-94%), so I'm not using the crawler's coin list and the Trump-dinner headlines aren't visible in these movers.
+Meta right now is AI/agent-attention names plus fresh pump.fun spikes, with old-coin bids and fading pop/mascot names. The AI cluster (ATTENTION $88k, effective optimism $14k, agnts.fun $3k, CLANKER $200k) shows buy ratios of 0.57 to 0.68, but e/opt (-42% 1h) and agnts (-47%) are already bleeding, so buyers are arriving while price fades. Fresh spikes like REVIVAL (+327% 1h, $7k cap, only $2.4k 5m) and rawr are chases, not entries, and old names with bids (JIMMY at 602h, 0.77 buys; three.ws at 234 days, 0.73 buys) have thin 5m volume and aren't a new meta. Nothing clears the $10k 5m bar with buyers above 0.6: 1B has $21k 5m but a 0.41 buy ratio, so it's selling into volume. Setups to watch are ATTENTION or e/opt, but only if 5m volume reaches $10k with buys holding above 0.6, and every watched coin still gets full holder, dev and bundle checks before any size. The movers aren't quiet, just thin on 5m. The crawler's coin list (LIT, BAWK, AGI, 1CLICK) isn't in this scan, so I'm not using it.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- AGI: $297,775 1h vol, $89,352 mcap, +84% 1h  
-  CA `Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump`
-- KING: $127,120 1h vol, $31,140 mcap, +27% 1h  
-  CA `z62BPqwcxZwMXAeEta9UTKJz14eepV3sfiJMKKqking`
+- ANGELS: $236,403 1h vol, $241,070 mcap, +391% 1h  
+  CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 - CLANKER: $82,042 1h vol, $200,320 mcap, -25% 1h  
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- KONTORA: $67,521 1h vol, $19,876 mcap, -19% 1h  
+- KONTORA: $72,606 1h vol, $20,958 mcap, -14% 1h  
   CA `4BrdhDkPha3WqRnWhCbHPc51U33ZogcMmgrAYnYKpump`
+- e/opt: $66,016 1h vol, $8,824 mcap, -63% 1h  
+  CA `8itbFG8WBaKffiYZs9oLfVKLQK61PaPCNDSk1XyFwjUz`
 - 1B: $65,905 1h vol, $32,041 mcap, +37% 1h  
   CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
