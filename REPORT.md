@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T02:46:25Z (paper trading, never real money)
+Updated 2026-12-19T03:01:39Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 177 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3029 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 66 coins being followed, 3031 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,40 +73,40 @@ Updated 2026-12-19T02:46:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:45Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 03:01Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:57Z CLAVICULAR (MIGRATED, $124,148 mcap, $74,735 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump`
+- 02:56Z Monktopuna (MIGRATED, $114,015 mcap, $20,463 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump`
+- 02:53Z ROBMAS (DIP, $32,212 mcap, $2,425 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump`
+- 02:50Z Link (FINAL_STRETCH, $14,516 mcap, $4,632 5m vol): PASS at conviction 3, PASS: split crowd. This "Link" is not the theme leader in an 8-copy vamp field, and the leader is another LINK (V1, V3).  
+  CA `5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK`
+- 02:47Z CLANKER (MIGRATED, $156,811 mcap, $2,638 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- 02:47Z Stonkuals (MIGRATED, $39,748 mcap, $3,781 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
+  CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
+- 02:47Z tip (MIGRATED, $248,352 mcap, $5,631 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
 - 02:44Z Claude (MIGRATED, $308,046 mcap, $4,572 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
   CA `ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump`
 - 02:16Z Horse (FINAL_STRETCH, $18,003 mcap, $2,462 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
   CA `B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump`
 - 02:12Z Holdmas (FINAL_STRETCH, $17,488 mcap, $5,208 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
-- 02:02Z CLANKER (MIGRATED, $169,559 mcap, $3,629 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- 02:02Z tip (MIGRATED, $278,619 mcap, $51,699 5m vol): REJECT, Dev holds 35.4% (>1%) (V13, V17)  
-  CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
-- 02:00Z ASTRABLOX (MIGRATED, $31,507 mcap, $2,691 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
-  CA `DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump`
-- 01:58Z Claude (MIGRATED, $301,927 mcap, $5,373 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
-  CA `ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump`
-- 01:56Z ROBMAS (DIP, $58,686 mcap, $423 5m vol): REJECT, 5m volume $423 is dead (<$2,000) (V1)  
-  CA `J4QucFx6SiUELVZZgdhDU5AhcJkChGLw7YecFSihpump`
-- 01:54Z SHAO (FINAL_STRETCH, $15,257 mcap, $6,865 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
-  CA `GMPxf6tfBenCCaWmGDWkuXmYVFqwgGFv19e3ka9Upump`
-- 01:45Z ANGELS (MIGRATED, $227,547 mcap, $39,285 5m vol): PASS at conviction 3, PASS — 11 tokens share the ticker, the site says "CA TBA", and the angel meta is holding, not rising, with no catalyst. Bottom buy with no printed higher low. (V1, V3, V6, V13)  
-  CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 74, ran 12, dumped 60, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 78, ran 12, dumped 59, flat 1, open 6 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 29, ran 2, dumped 24, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 30, ran 2, dumped 24, flat 2, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -122,13 +122,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - too new / sniping: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
-- dev share over 1%: blocked 8, ran 0, dumped 7, flat 1, open 0 (saving losses: keep it)
 - other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
@@ -137,6 +136,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
 - bundles over the line: blocked 7, ran 0, dumped 6, flat 1, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 0, dumped 6, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-18, claude-opus-5-5)
 No cut of the data has a positive edge after costs. Across all 158 settled coins the simple plan averaged -13.4% net. That is about -4.1% before the 9.3% round-trip cost, so the plan loses money even with zero fees. The 1.5x/-20% plan at 9.3% cost needs about 42% of coins to hit 1.5x just to break even, and only 21.5% did (95% CI roughly 15–28%). Even MIGRATED, the best setup at n=114, ran 24.6% and netted -11.7%, so the 'no edge' result is solid; any positive-looking subset would not be at these sample sizes. The question of whether the routine model's would-buys beat its passes has no answer: it logged zero would-buys. The 18 coins it looked at and declined did worse than the checklist rejects (11.1% ran, -21.7% net vs 22.9%, -12.3%). That points toward its passes being right, but n=18 can't separate that from noise, and the stop model flatters the rejects (see data issues).
@@ -177,13 +177,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 The meta is fresh pump.fun and PumpSwap launches with animal, angel and one-word joke names, and the scan shows it splitting into rising and fading. Rising: tipcoin (about 12 min old, $57k 5m, 0.90 buys, +174% 1h), Claude the Golden Retriever ($5.6k 5m, 0.66 buys, +42% 1h) and SHAO ("Justice for Shao Ling Huang", $7.2k 5m, 0.58 buys, +630% 1h, still on the curve and news-tied). Fading: person-name and AI-name coins (Clavicular -46%, Robmas -41%, CLANKER -14%, e/opt -64% with under $100 on 5m) plus RATTLE at -91%, so the crawler's "religious and trench-joke names are the dump pattern" holds for the dumps. Setups to research, not buys: tipcoin only on a 40-50% pullback with 5m volume above $10k and buys above 0.6, since 0.90 buys on a 12-minute-old coin looks like a bundle until checked; ANGELS ($205k, $16.6k 5m, 0.72 buys, -16% 1h) on the same pullback and volume bar; Claude only once its 5m clears $10k. The crawler's ANGELS figures ($218k, +344%) and its MEOW call don't match the scan, and MEOW isn't in scan_movers, so I'm using the scan numbers and MEOW is unverified and not a setup. Every name still gets holder, dev and bundle checks before any entry, and none is a buy until those pass.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- tip: $482,410 1h vol, $250,600 mcap, +205% 1h  
+  CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
+- CLAVICULAR: $310,347 1h vol, $132,696 mcap, +229% 1h  
+  CA `CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump`
+- Monktopuna: $169,919 1h vol, $99,961 mcap, +305% 1h  
+  CA `6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump`
 - Claude: $65,080 1h vol, $308,046 mcap, +3% 1h  
   CA `ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump`
-- ASTRABLOX: $45,754 1h vol, $13,926 mcap, -11% 1h  
-  CA `DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump`
-- Link: $37,326 1h vol, $6,863 mcap, +285% 1h  
-  CA `5sqpuGfXDE6ALTjVm9SiWJZMzLoY2Xtpn387yVRhLiNK`
-- RigTop: $19,262 1h vol, $5,450 mcap, -10% 1h  
-  CA `Fm9oWmpi71d8bwVyFoYcNB2cpVb2WBdq5pfUpbuppump`
-- Stonkuals: $16,577 1h vol, $27,862 mcap, +21% 1h  
-  CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
+- CLANKER: $51,917 1h vol, $158,773 mcap, -34% 1h  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
