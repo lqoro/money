@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T05:03:15Z (paper trading, never real money)
+Updated 2026-12-19T05:18:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 178 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3055 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 177 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3055 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-19T05:03:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:02Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 05:17Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:04Z CLANKER (MIGRATED, $122,401 mcap, $4,399 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 04:57Z three (MIGRATED, $503,539 mcap, $2,494 5m vol): PASS at conviction 3, PASS — three.ws is 2.4% off its $516k peak after a fast bounce, on only $2.5k of 5m flow. That's chasing, and the first resistance is the high itself (V1, V6).  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 04:41Z Santa (MIGRATED, $217,068 mcap, $23,196 5m vol): PASS at conviction 3, PASS. Santa is 19% off a $268k peak with 5m flow at 0.61x its hourly pace, and the first resistance is only 1.24x away. Blockers: flow below pace, target too close, and a holiday meta that is splitting. (V1, V5, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-19T05:03:15Z (paper trading, never real money)
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 04:19Z tip (DIP, $297,241 mcap, $6,674 5m vol): PASS at conviction 3, PASS: tip is a copycat in a 6-coin ticker field, not its leader, and the site shows "CA TBA" on a 2-hour-old domain. No catalyst, no rising story. Blocked by the bottom-buy rule. (V1, V3, V13)  
   CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
-- 04:14Z GRINCH (FINAL_STRETCH, $15,769 mcap, $15,901 5m vol): PASS at conviction 3, PASS — 10 minutes old, up 37% in the last 5m on 5.7x its hourly flow, no printed higher low, and 22 copies of the name. Chasing a spike in a crowded holiday field (V1, V6).  
-  CA `HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 77, ran 12, dumped 62, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 77, ran 12, dumped 64, flat 1, open 0 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
@@ -180,16 +180,16 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The tape is split, not quiet. Holiday names are the only group with real volume still leaning up, led by Santa ($152k mcap, $23.8k 5m, 0.58 buys, +514% 1h), but Mrs. Claus has $1.9k 5m and RIZZMAS3 is down 37% on $9.9k 5m, so the family is breaking apart. Animal names (BAWK, BGB, WIBWOB) and public-person names (Clavicular -38%, Chepe with a 0.21 buy ratio, so sellers are in control) are fading or flat, Roblox-style names (ASTRABLOX, RTM) have almost no 5m volume, and fresh pump.fun launches like OP (+81% 1h, $3.4k 5m) are too small to matter yet. Setups to research, not buys: Santa only as a probe, and only if holder, dev and bundle checks clear, since $231k of 1h volume on a $152k coin looks like churn; RIZZMAS3 only if it reclaims with 5m back above $10k; BAWK only once 5m clears $10k with buys holding above 0.6. The crawler's Link, Clavicular and tipcoin figures don't match scan_movers, so I used the scan numbers and ignored the crawler's versions.
+The trenches are fading, not quiet. Most coins on scan_movers did big volume in the last hour and almost nothing in the last 5 minutes, and the ones that launched in the last 1-3 hours are collapsing: Monktopuna, tipcoin, CLAVICULAR and MERSE are down 89-99% with zero buy ratio, and Jesus and elon show 0 five-minute volume. The four themes moving across several coins are: (1) fresh pump.fun launches that spike then dump, the dominant pattern; (2) holiday names (GRINCH, Mrs. Claus, ROBMAS, RIZZMAS3), mostly down with 5m volume between $1 and $1.8k; (3) person-name tokens (CLAVICULAR -99%, Chepe at a 0.29 buy ratio), with sellers in control; and (4) older, bigger coins with real buyers but thin volume (CLANKER $126k, 5m $4.8k, buy ratio 0.62; three.ws $504k, buy ratio 0.55). The crawler's Santa ($152k, +514%) is not on scan_movers, so I can't confirm it here and I'm not treating it as the meta. Setups to research, not buys: CLANKER, if 5m clears $10k with buys holding above 0.6 (it's at $4.8k now), and GRINCH, if 5m reclaims $10k with the 0.68 buy ratio holding. Both fail the 5m volume bar today, which is the blocker, not the holder/dev/bundle checks, which run later on any coin I research.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Santa: $458,415 1h vol, $211,917 mcap, +174% 1h  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- GRINCH: $60,322 1h vol, $10,009 mcap, -58% 1h  
+- Monktopuna: $179,758 1h vol, $10,416 mcap, -91% 1h  
+  CA `6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump`
+- Jesus: $77,229 1h vol, $24,538 mcap, +1231% 1h  
+  CA `DrN6s5cMNTQ8SQXUUWJFc8DZxuG3QD7AeXcPYZPQpump`
+- GRINCH: $64,494 1h vol, $10,462 mcap, -57% 1h  
   CA `HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump`
-- OP: $56,096 1h vol, $2,597 mcap, -44% 1h  
-  CA `EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR`
-- SC: $40,985 1h vol, $51,082 mcap, -21% 1h  
-  CA `HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump`
-- RIZZMAS3: $39,173 1h vol, $1,893 mcap, -94% 1h  
-  CA `41YhJmtHEXiWNSaX4tvno4V8TCt1XbD8yGXi67Q6pump`
+- tip: $60,445 1h vol, $1,163 mcap, -100% 1h  
+  CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
+- CLAVICULAR: $59,880 1h vol, $1,381 mcap, -99% 1h  
+  CA `CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump`
