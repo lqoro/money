@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T07:49:12Z (paper trading, never real money)
+Updated 2026-12-19T08:04:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 177 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3081 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 56 coins being followed, 3087 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-19T07:49:12Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:48Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 08:03Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 07:48Z Q48 (MIGRATED, $32,000 mcap, $11,609 5m vol): PASS at conviction 3, PASS: too new, no higher low, and a 10-copy "Quindecillionaire" vamp field with a theme running at 0.41x pace. Blocker: "too new". Wait. (V1, V6)  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
-- flow below pace: blocked 18, ran 4, dumped 12, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 18, ran 4, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -121,11 +121,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
 - falling knife (code): blocked 15, ran 0, dumped 14, flat 0, open 1 (saving losses: keep it)
-- too new / sniping: blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
+  - ran: Q48 up to 1.73x  
+    CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
 - near the high / chasing: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
@@ -181,9 +183,9 @@ Meta, read from scan_movers volume: holiday pump.fun names are the only theme wi
   CA `7fajjh4tgjtTKyNS2L4CSDbc7GzmBeWszVhuxGDKpump`
 - SCLAUDE: $137,188 1h vol, $174,924 mcap, -17% 1h  
   CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
-- CATEMAS: $78,784 1h vol, $18,262 mcap, -33% 1h  
-  CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
-- Santa: $61,763 1h vol, $59,519 mcap, -15% 1h  
+- Santa: $50,100 1h vol, $54,708 mcap, -41% 1h  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- three: $53,593 1h vol, $672,176 mcap, -12% 1h  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- BAWK: $26,348 1h vol, $249,317 mcap, +42% 1h  
+  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
+- QED: $21,314 1h vol, $9,996 mcap, +33% 1h  
+  CA `8xonavGw7EMbG1EySj3VQcxNQ86SZCTCWX3DGVe7pump`
