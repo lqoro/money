@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T01:15:25Z (paper trading, never real money)
+Updated 2026-12-19T01:30:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 185 routine calls and 0 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 3003 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 184 routine calls and 0 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 3008 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T01:15:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:14Z: 6 coins, 6 with pairs, 2 passed the market filters, 2 researched
+- 01:29Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:22Z Clavicular (MIGRATED, $39,352 mcap, $51,628 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 27.0% of supply (>20%) (V17)  
+  CA `57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC`
+- 01:20Z Horse (FINAL_STRETCH, $14,220 mcap, $1,968 5m vol): REJECT, 5m volume $1,968 is dead (<$2,000) (V1)  
+  CA `B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump`
+- 01:16Z CLANKER (MIGRATED, $187,006 mcap, $5,105 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 01:14Z RATTLE (FINAL_STRETCH, $16,975 mcap, $1,899 5m vol): REJECT, 5m volume $1,899 is dead (<$2,000) (V1)  
   CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - 01:14Z ASTRABLOX (FINAL_STRETCH, $16,953 mcap, $13,202 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-19T01:15:25Z (paper trading, never real money)
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 00:30Z AGI (DIP, $91,913 mcap, $27,612 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `Ea8EtzJabtSZMXh5GjBqggj7xwWkpWxhncLMS4tVpump`
-- 00:27Z Claude (MIGRATED, $200,804 mcap, $5,008 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
-  CA `ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump`
-- 00:25Z JIMMY (MIGRATED, $247,933 mcap, $2,352 5m vol): PASS at conviction 3, PASS: JIMMY is a 35% pullback bottom-buy with no catalyst, no printed higher low, and 17 same-ticker copies. The site doesn't even show this CA. (V1, V3, V13)  
-  CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
-- 00:24Z Horse (FINAL_STRETCH, $17,139 mcap, $3,611 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
-  CA `B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 28, ran 2, dumped 23, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 27, ran 2, dumped 22, flat 1, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -122,11 +122,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - near the high / chasing: blocked 14, ran 1, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- thin 5m volume: blocked 10, ran 0, dumped 7, flat 1, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 0, dumped 7, flat 1, open 3 (saving losses: keep it)
 - too new / sniping: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
-- brain paced: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
+- brain paced: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
   - ran: NEMO up to 2.44x  
@@ -138,7 +138,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump`
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
-- dev share over 1%: blocked 7, ran 0, dumped 5, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 0, dumped 5, flat 1, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-18, claude-opus-5-5)
 No cut of the data has a positive edge after costs. Across all 158 settled coins the simple plan averaged -13.4% net. That is about -4.1% before the 9.3% round-trip cost, so the plan loses money even with zero fees. The 1.5x/-20% plan at 9.3% cost needs about 42% of coins to hit 1.5x just to break even, and only 21.5% did (95% CI roughly 15–28%). Even MIGRATED, the best setup at n=114, ran 24.6% and netted -11.7%, so the 'no edge' result is solid; any positive-looking subset would not be at these sample sizes. The question of whether the routine model's would-buys beat its passes has no answer: it logged zero would-buys. The 18 coins it looked at and declined did worse than the checklist rejects (11.1% ran, -21.7% net vs 22.9%, -12.3%). That points toward its passes being right, but n=18 can't separate that from noise, and the stop model flatters the rejects (see data issues).
@@ -179,13 +179,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 Meta is animal and angel mascots on fresh pump.fun launches. The ones holding are ANGELS (Solana Angels, $218k cap, $10.9k 5m, 0.82 buys, +344% 1h) and MEOW (cat, $10k cap, $22.9k 5m, 0.55 buys, +353% 1h, about 6 minutes old). Horse (animal, 0.43 buys, $1k 5m) and the trench self-referential names (Crypto Tiktok, 1B, SolBlox, The Trench 100) are fading, and Jesus, T100, SolBlox and rawr dropped 50 to 98% in the hour, so the religious and trench-joke names are the dump pattern, not the meta. AI/agent names (e/opt, three.ws) are thin on 5m, and the ATTENTION, CLANKER and agnts figures in the web text don't appear in this scan, so I'm not using them. Setups to research, not buys yet: ANGELS on a 40 to 50% pullback from its high, only while 5m volume stays above $10k with buys above 0.6; MEOW only if buys climb back above 0.6 after the spike cools; e/opt only if 5m reaches $10k. Every name still needs full holder, dev and bundle checks. The crawler's REVIVAL +327% doesn't match the scan (-6.6% 1h), so I'm trusting the scan numbers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Jesus: $512,730 1h vol, $1,407 mcap, -98% 1h  
-  CA `6BE1gx1fsRkUehSkwsXs468wqgQWfRMaCprHBaA5pump`
-- ANGELS: $434,138 1h vol, $218,031 mcap, +344% 1h  
-  CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 - Claude: $322,801 1h vol, $253,580 mcap, +87% 1h  
   CA `ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump`
-- ORICA: $117,997 1h vol, $12,034 mcap, -58% 1h  
+- ORICA: $121,264 1h vol, $8,612 mcap, -70% 1h  
   CA `7zZ1j9ndKQwA2C5mJFJmvnUaDee1sm6mMepUsyxKpump`
-- T100: $71,544 1h vol, $1,276 mcap, -95% 1h  
-  CA `D8VczwViMUbFwVeHGZKJjR3LsWuXLuzmfdfZ2PkCpump`
+- Clavicular: $101,393 1h vol, $38,278 mcap, +54% 1h  
+  CA `57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC`
+- CLANKER: $79,707 1h vol, $185,005 mcap, -20% 1h  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- MEOW: $67,583 1h vol, $1,862 mcap, -17% 1h  
+  CA `8MeA29diN798jN8iL6V34kV4wCkB7hacAm2cLfxFpump`
