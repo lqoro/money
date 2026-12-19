@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T17:41:13Z (paper trading, never real money)
+Updated 2026-12-19T17:56:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3180 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 188 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3180 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T17:41:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:40Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 17:55Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:54Z NR (MIGRATED, $110,932 mcap, $38,448 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 45.5% of supply (>20%) (V17)  
+  CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
+- 17:49Z PIKACHU (MIGRATED, $75,726 mcap, $8,934 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
+  CA `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
+- 17:45Z HUG (DIP, $63,543 mcap, $3,581 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.18x the hour's pace, under 0.6x)  
+  CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
 - 17:29Z Oatmeow (DIP, $113,804 mcap, $3,168 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
   CA `H6DhsqVVrLdN6bGn6JjaanMVkuQ4A4U8UQ9kqx8Ypump`
 - 17:24Z DPAD (MIGRATED, $30,989 mcap, $5,257 5m vol): PASS at conviction 3, PASS — DPAD is a 16-minute-old migration pumping 3.75x its hourly pace after a spike, on a launchpad story with a 1-day-old domain. Blocker: chasing spike. (V1, V6, V13)  
@@ -90,29 +96,21 @@ Updated 2026-12-19T17:41:13Z (paper trading, never real money)
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 17:03Z PIKACHU (MIGRATED, $34,731 mcap, $2,156 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
   CA `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
-- 17:00Z three (MIGRATED, $827,443 mcap, $419 5m vol): REJECT, 5m volume $419 is dead (<$2,000) (V1)  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 17:00Z HUG (MIGRATED, $73,032 mcap, $12,348 5m vol): PASS at conviction 3, PASS: mid-range entry, not the theme leader, and the bottom-buy gate fails (theme pace 0.93x, no catalyst). Blocker: "mid-range" (V1, V6).  
-  CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
-- 16:19Z Santa (DIP, $137,794 mcap, $3,740 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 74, ran 11, dumped 62, flat 1, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 71, ran 11, dumped 59, flat 1, open 0 (saving losses: keep it)
   - ran: DMM up to 4.57x  
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
   - ran: line up to 1.8x  
     CA `brYf6eevEv15cSkXwYG4ktLC2jBjZeKHXm9b2Wepump`
-- top 10 over 25%: blocked 29, ran 3, dumped 22, flat 4, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 2, dumped 22, flat 4, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-  - ran: PIKACHU up to 2.15x  
-    CA `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
 - flow below pace: blocked 17, ran 5, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
@@ -120,12 +118,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 0, dumped 16, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
-- falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
 - too new / sniping: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
@@ -133,10 +131,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
+- bundles over the line: blocked 13, ran 0, dumped 10, flat 1, open 2 (saving losses: keep it)
 - thin 5m volume: blocked 12, ran 1, dumped 8, flat 1, open 2 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
-- bundles over the line: blocked 12, ran 0, dumped 10, flat 1, open 1 (saving losses: keep it)
 - other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
@@ -185,13 +183,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Not quiet. Five movers clear $10k on 5m or are spiking, and they share cheap cute creatures and very fresh pump.fun launches with buy-heavy flow (HUG, VYCKA, PISTON, DPAD). The holiday theme is fading (Santa -25% 1h, catmas at 0.13 buys), and the one-word jokes are thin (ANY, FIX6900 -82% 1h, MOTH at $164 on 5m). The crawler's PIKACHU, HUG and Oatmeow numbers don't match the scan. The scan has PIKACHU at $2.2k 5m and -31% 1h, so it is not the $10k setup the crawler described, and I'm using the scan. Setups to research, not buy: HUG ($70k mcap, $12.5k 5m, 0.59 buys, +178% 1h, age 0.8h), where I'd only look at a pullback that holds buy ratio above 0.5 with the pullback low as invalidation; and VYCKA ($24k mcap, $20k 5m, 0.55 buys, flat 1h, about 12 minutes old), which is bundle or farm risk until proven otherwise. Holder, dev, bundle and vamp-to-original checks must run on each before any size. The Trump headlines are not on this tape, so they are context, not a driver.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- VYCKA: $126,685 1h vol, $17,929 mcap, -25% 1h  
+- HUG: $239,830 1h vol, $61,739 mcap, +6% 1h  
+  CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
+- NR: $161,304 1h vol, $105,947 mcap, +324% 1h  
+  CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
+- VYCKA: $136,256 1h vol, $8,113 mcap, -66% 1h  
   CA `6zTURyeQWuepGKh3KcsPQgJT8AfSg2fNrwE1UAaipump`
-- FIX6900: $72,146 1h vol, $6,871 mcap, -85% 1h  
-  CA `7tBweW1VonPJLwRQtjU6RnwpRDXPAp8K98ihiqhkpump`
-- catmas: $32,284 1h vol, $20,907 mcap, +128% 1h  
-  CA `6aVcJscMcn9sPpqzSxJf52grcq9hd3bFtzsMzmUFpump`
-- PISTON: $29,998 1h vol, $17,130 mcap, +795% 1h  
-  CA `PSTN8kdNcwjPEk7Qz39k6wzmTffzwfQ3UYR8mhM96Fm`
-- Oatmeow: $24,155 1h vol, $116,699 mcap, -12% 1h  
-  CA `H6DhsqVVrLdN6bGn6JjaanMVkuQ4A4U8UQ9kqx8Ypump`
+- PIKACHU: $57,681 1h vol, $72,926 mcap, +82% 1h  
+  CA `JCXE5MVxvJHbw6pUFdibYEqQ6J6sp7UbkcdHx9rPpump`
+- ANY: $33,928 1h vol, $16,713 mcap, -63% 1h  
+  CA `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`
