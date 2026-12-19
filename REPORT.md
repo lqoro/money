@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T20:12:12Z (paper trading, never real money)
+Updated 2026-12-19T20:27:24Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3200 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 190 routine calls and 0 plan-limit hits in 48h
+- Watch log: 49 coins being followed, 3204 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T20:12:12Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:11Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 20:26Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:22Z INSTAR (MIGRATED, $413,615 mcap, $19,997 5m vol): PASS at conviction 3, PASS: chasing. 9.5% off a $457k peak after a ~7x 15m bounce, 5m flow at 0.45x pace, and the repo is 2 hours old. Vamp field. (V1, V6, V13)  
+  CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
+- 20:13Z pege (FINAL_STRETCH, $18,501 mcap, $50,600 5m vol): PASS at conviction 2, PASS: chasing spike, and not the leader of its own vamp field. 5m is +539% on 12x hourly pace, and PEGE leads the 10-copy pepe/doge field. (V1, V6)  
+  CA `HaxcfFDQcpD7aVtnv8bFyR8vDPXagpLtiPpXPtp7pump`
 - 20:04Z Santa (DIP, $106,275 mcap, $8,382 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 30.7% of supply (>20%) (V17)  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 20:01Z SixM (MIGRATED, $185,275 mcap, $10,949 5m vol): PASS at conviction 3, PASS: flow below pace, first resistance only 1.18x away, and SixM is one of 11 same-ticker copies with a 4.4% bundle cluster. Blocker: "flow below pace". (V1, V6, V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-19T20:12:12Z (paper trading, never real money)
   CA `HJBYhpWYxmSQHQjySRvZFDwpN98F9RQPn9tdBQmmpump`
 - 19:14Z WASTED (MIGRATED, $293,555 mcap, $2,054 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
   CA `GexThZHgaswpAQ7Fi8QrHFubjPimUNSYhJiAA7XZpump`
-- 19:06Z WEWO (no setup, $22,013 mcap, $26,195 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
-- 18:51Z INSTAR (MIGRATED, $50,570 mcap, $77,036 5m vol): PASS at conviction 3, PASS: chasing spike. INSTAR is up 74% in 5 minutes on 12x its hourly pace, with no printed higher low and a 0-star repo created today behind an "AI with a wallet" pitch (V1, V6).  
-  CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 67, ran 10, dumped 55, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 67, ran 11, dumped 55, flat 1, open 0 (saving losses: keep it)
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
   - ran: line up to 1.8x  
@@ -111,7 +111,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- flow below pace: blocked 20, ran 6, dumped 13, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 20, ran 5, dumped 13, flat 0, open 2 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -119,7 +119,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
 - falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
-- near the high / chasing: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
@@ -183,13 +183,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Tape is fast, not quiet, and most of it is dying: NR -99%, CHIPS -66% after a $42k 5m spike, Christmas coin -41% on $178 of 5m volume. Three live themes: (1) fandom and pop-culture names with buyers, led by WEWO (Westworld, $37k mcap, $29k 5m, 0.56 buy ratio, +48% 1h); (2) holiday, split, with SANTARALLY ($83k mcap, $19k 5m, 0.68 buys, +234% 1h) alive while the other Christmas-named coins fade; (3) cute and joke pump.fun launches (Swooplet, Bella) up about 260% on under $3k of 5m volume, which is below the $10k line (V6), so they're not setups. The crawler's Trump and dinner headlines aren't on this tape, so they're context only. Setups to research, not buy: WEWO, only if 5m volume holds above $10k on a pullback with buy ratio above 0.5; SANTARALLY, only if buyers stay above 0.5 after the spike, and it's on a clock since Christmas is days away. Holder, dev, bundle and vamp-to-original checks run on each before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- INSTAR: $532,006 1h vol, $412,333 mcap, +567% 1h  
+  CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
 - SixM: $203,908 1h vol, $182,083 mcap, +178% 1h  
   CA `HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump`
-- Bella: $72,903 1h vol, $3,725 mcap, +79% 1h  
-  CA `135pedVecbZsrWmxrxUwF7n4b8QjkU1VyL9QzaQupump`
-- WEWO: $65,052 1h vol, $18,630 mcap, -30% 1h  
-  CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
-- NR: $62,133 1h vol, $1,386 mcap, -99% 1h  
-  CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
-- CHIPS: $56,917 1h vol, $1,997 mcap, -94% 1h  
-  CA `EyrxoJbqA8CB9mpMFJCG7jPPo3zwTTiXBSueZa8bpump`
+- RAPEBOB: $63,016 1h vol, $8,430 mcap, +241% 1h  
+  CA `34HJfsS2QxhZrx8sXSMUkzH1wLaWH6rQ3fx7W9jLpump`
+- pege: $53,887 1h vol, $15,276 mcap, +428% 1h  
+  CA `HaxcfFDQcpD7aVtnv8bFyR8vDPXagpLtiPpXPtp7pump`
+- Santa: $44,662 1h vol, $109,102 mcap, -26% 1h  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
