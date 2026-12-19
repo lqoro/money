@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T21:42:45Z (paper trading, never real money)
+Updated 2026-12-19T21:57:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 190 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3213 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3215 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T21:42:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:42Z: 4 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 21:56Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:55Z CATILITY (MIGRATED, $72,846 mcap, $83,978 5m vol): REJECT, Top 10 hold 52.3% ex-pool (>25%) (V13)  
+  CA `BXjvZtEhdt7FXcwbheV2qZnEPNEoJiPcquX2yW5pump`
+- 21:54Z COMPUTE (FINAL_STRETCH, $19,459 mcap, $33,975 5m vol): PASS at conviction 3, PASS: a 2-minute-old pump.fun launch up 715% on the 5m at 12x its hourly pace. That's a spike, not a pullback, and the ticker has two bigger copies. Blocker: chasing spike. (V1, V6, V13)  
+  CA `EH49WUDKum9mRtDu2XXaEvs5uvgfAwtxJjH3B9HVpump`
+- 21:43Z Donut (DIP, $151,370 mcap, $4,484 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump`
 - 21:42Z Santa (DIP, $119,962 mcap, $2,221 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 31.1% of supply (>20%) (V17)  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 21:41Z SANTAPEPE (MIGRATED, $78,593 mcap, $50,574 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-19T21:42:45Z (paper trading, never real money)
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 21:14Z CBUCKS (DIP, $2,770,507 mcap, $11,193 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 21:07Z INSTAR (MIGRATED, $469,386 mcap, $22,369 5m vol): PASS at conviction 3, PASS. INSTAR is down 33% off a $701k peak with 5m flow at 0.46x its hourly pace and no printed higher low. The "AI with a wallet" repo was created today with zero stars, and 12 tokens share the ticker (V1, V6, V13).  
-  CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
-- 20:54Z ODALL (MIGRATED, $805,872 mcap, $2,417 5m vol): REJECT, Dev holds 2.7% (>1%) (V13, V17)  
-  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
-- 20:46Z Donut (DIP, $139,136 mcap, $1,432 5m vol): REJECT, 5m volume $1,432 is dead (<$2,000) (V1)  
-  CA `HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 55, ran 9, dumped 46, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 56, ran 9, dumped 46, flat 0, open 1 (saving losses: keep it)
   - ran: STAR up to 1.9x  
     CA `Dg3widtr6xLWY9zh7HALT4xb18ec9n8aGRZVBmRspump`
   - ran: BELIEF up to 2.18x  
     CA `DHXQW3xDa9PvrJnsY8oTNRBZ4LmeAoVwLAsfzWvrpump`
   - ran: BTCAT up to 1.66x  
     CA `GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump`
-- top 10 over 25%: blocked 30, ran 2, dumped 23, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 2, dumped 23, flat 3, open 3 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -118,11 +118,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 16, ran 2, dumped 12, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 17, ran 3, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
+  - ran: goldcoin up to 1.96x  
+    CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
 - too new / sniping: blocked 16, ran 3, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
@@ -187,9 +189,9 @@ Meta: the tape is fresh degen-slang and joke micro-caps (LOCKED, Hammy, ALM, RAP
   CA `CMhYo6s2An3y2KAgJ5dVNDGAuTP8fEh3prYzuV1vpump`
 - SixM: $139,057 1h vol, $189,761 mcap, +30% 1h  
   CA `HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump`
+- CATILITY: $101,934 1h vol, $80,463 mcap, +89% 1h  
+  CA `BXjvZtEhdt7FXcwbheV2qZnEPNEoJiPcquX2yW5pump`
 - goldcoin: $65,990 1h vol, $22,020 mcap, +300% 1h  
   CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
-- LOCKED: $58,223 1h vol, $4,032 mcap, +10% 1h  
+- LOCKED: $60,769 1h vol, $2,232 mcap, -39% 1h  
   CA `wN7psFgAjMUJ7iNoHVQPrBTjDzVb3eU4N7U8xARATTL`
-- Hammy: $49,453 1h vol, $40,112 mcap, +55% 1h  
-  CA `rRwu79U8NzM8HS4EZAWPZQwp8qYjBnGRxQaZnXMpump`
