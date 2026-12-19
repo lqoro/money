@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T02:01:02Z (paper trading, never real money)
+Updated 2026-12-19T02:16:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 181 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3018 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 67 coins being followed, 3021 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T02:01:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:00Z: 8 coins, 7 with pairs, 1 passed the market filters, 1 researched
+- 02:15Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:12Z Holdmas (FINAL_STRETCH, $17,488 mcap, $5,208 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
+- 02:02Z CLANKER (MIGRATED, $169,559 mcap, $3,629 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- 02:02Z tip (MIGRATED, $278,619 mcap, $51,699 5m vol): REJECT, Dev holds 35.4% (>1%) (V13, V17)  
+  CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
 - 02:00Z ASTRABLOX (MIGRATED, $31,507 mcap, $2,691 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
   CA `DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump`
 - 01:58Z Claude (MIGRATED, $301,927 mcap, $5,373 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
@@ -90,28 +96,22 @@ Updated 2026-12-19T02:01:02Z (paper trading, never real money)
   CA `57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC`
 - 01:20Z Horse (FINAL_STRETCH, $14,220 mcap, $1,968 5m vol): REJECT, 5m volume $1,968 is dead (<$2,000) (V1)  
   CA `B9PKkJ887Pv76npmQohaJu9XcEkL2ZRCDKkTsTzipump`
-- 01:16Z CLANKER (MIGRATED, $187,006 mcap, $5,105 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- 01:14Z RATTLE (FINAL_STRETCH, $16,975 mcap, $1,899 5m vol): REJECT, 5m volume $1,899 is dead (<$2,000) (V1)  
-  CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
-- 01:14Z ASTRABLOX (FINAL_STRETCH, $16,953 mcap, $13,202 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
-  CA `DQivotcjhqZUqAhfQWqXjoL6eyUFTLB5Q7KbvniPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 73, ran 11, dumped 59, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 74, ran 11, dumped 59, flat 1, open 3 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 28, ran 2, dumped 22, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 28, ran 2, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- flow below pace: blocked 16, ran 3, dumped 11, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 16, ran 4, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -122,12 +122,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - near the high / chasing: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- thin 5m volume: blocked 11, ran 1, dumped 6, flat 1, open 3 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 7, flat 1, open 2 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - too new / sniping: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
+- dev share over 1%: blocked 8, ran 0, dumped 5, flat 1, open 2 (saving losses: keep it)
 - brain paced: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: spinn up to 1.8x  
     CA `88t67PJQnzZRLCLWBSs4MBpFytHGV4kv4HbVyHU2SoSC`
@@ -140,7 +141,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump`
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
-- bundles over the line: blocked 7, ran 0, dumped 6, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-18, claude-opus-5-5)
 No cut of the data has a positive edge after costs. Across all 158 settled coins the simple plan averaged -13.4% net. That is about -4.1% before the 9.3% round-trip cost, so the plan loses money even with zero fees. The 1.5x/-20% plan at 9.3% cost needs about 42% of coins to hit 1.5x just to break even, and only 21.5% did (95% CI roughly 15–28%). Even MIGRATED, the best setup at n=114, ran 24.6% and netted -11.7%, so the 'no edge' result is solid; any positive-looking subset would not be at these sample sizes. The question of whether the routine model's would-buys beat its passes has no answer: it logged zero would-buys. The 18 coins it looked at and declined did worse than the checklist rejects (11.1% ran, -21.7% net vs 22.9%, -12.3%). That points toward its passes being right, but n=18 can't separate that from noise, and the stop model flatters the rejects (see data issues).
@@ -178,16 +178,16 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta is animal and angel mascots on fresh pump.fun launches. The ones holding are ANGELS (Solana Angels, $218k cap, $10.9k 5m, 0.82 buys, +344% 1h) and MEOW (cat, $10k cap, $22.9k 5m, 0.55 buys, +353% 1h, about 6 minutes old). Horse (animal, 0.43 buys, $1k 5m) and the trench self-referential names (Crypto Tiktok, 1B, SolBlox, The Trench 100) are fading, and Jesus, T100, SolBlox and rawr dropped 50 to 98% in the hour, so the religious and trench-joke names are the dump pattern, not the meta. AI/agent names (e/opt, three.ws) are thin on 5m, and the ATTENTION, CLANKER and agnts figures in the web text don't appear in this scan, so I'm not using them. Setups to research, not buys yet: ANGELS on a 40 to 50% pullback from its high, only while 5m volume stays above $10k with buys above 0.6; MEOW only if buys climb back above 0.6 after the spike cools; e/opt only if 5m reaches $10k. Every name still needs full holder, dev and bundle checks. The crawler's REVIVAL +327% doesn't match the scan (-6.6% 1h), so I'm trusting the scan numbers.
+The meta is fresh pump.fun and PumpSwap launches with animal, angel and one-word joke names, and the scan shows it splitting into rising and fading. Rising: tipcoin (about 12 min old, $57k 5m, 0.90 buys, +174% 1h), Claude the Golden Retriever ($5.6k 5m, 0.66 buys, +42% 1h) and SHAO ("Justice for Shao Ling Huang", $7.2k 5m, 0.58 buys, +630% 1h, still on the curve and news-tied). Fading: person-name and AI-name coins (Clavicular -46%, Robmas -41%, CLANKER -14%, e/opt -64% with under $100 on 5m) plus RATTLE at -91%, so the crawler's "religious and trench-joke names are the dump pattern" holds for the dumps. Setups to research, not buys: tipcoin only on a 40-50% pullback with 5m volume above $10k and buys above 0.6, since 0.90 buys on a 12-minute-old coin looks like a bundle until checked; ANGELS ($205k, $16.6k 5m, 0.72 buys, -16% 1h) on the same pullback and volume bar; Claude only once its 5m clears $10k. The crawler's ANGELS figures ($218k, +344%) and its MEOW call don't match the scan, and MEOW isn't in scan_movers, so I'm using the scan numbers and MEOW is unverified and not a setup. Every name still gets holder, dev and bundle checks before any entry, and none is a buy until those pass.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ANGELS: $339,893 1h vol, $204,995 mcap, -16% 1h  
-  CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
+- tip: $246,076 1h vol, $224,927 mcap, +174% 1h  
+  CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
 - Claude: $180,981 1h vol, $306,281 mcap, +42% 1h  
   CA `ErpLqEnRVLYNbyNCDsbkdyh4HHyZXH9QRKHqkdXgpump`
-- MEOW: $67,688 1h vol, $1,781 mcap, -21% 1h  
-  CA `8MeA29diN798jN8iL6V34kV4wCkB7hacAm2cLfxFpump`
-- Hex: $43,596 1h vol, $23,764 mcap, +1314% 1h  
-  CA `Fj5JPdkcYqxsa7hMLjeLs9YaG7LeEeFhYxg2rbW2XPRT`
-- SHAO: $42,966 1h vol, $15,489 mcap, +630% 1h  
-  CA `GMPxf6tfBenCCaWmGDWkuXmYVFqwgGFv19e3ka9Upump`
+- Clavicular: $176,842 1h vol, $13,329 mcap, -46% 1h  
+  CA `57fQwwBdUK8BfhqGgN563CKVqtQdyk5SUDK4od6v8eFC`
+- CLANKER: $58,099 1h vol, $170,131 mcap, -14% 1h  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- TRUCADO: $43,764 1h vol, $1,932 mcap, -34% 1h  
+  CA `HTPS55SNi8E2wbEto4QWB9Lh5t6B57a2F2k7Wn6qpump`
