@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T05:33:26Z (paper trading, never real money)
+Updated 2026-12-19T05:48:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 176 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3058 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 175 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 3064 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T05:33:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:32Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 05:47Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:43Z three (MIGRATED, $536,844 mcap, $1,027 5m vol): REJECT, 5m volume $1,027 is dead (<$2,000) (V1)  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- 05:39Z ZOGE (MIGRATED, $1,182,158 mcap, $3,015 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
+  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 - 05:32Z Demy (FINAL_STRETCH, $16,254 mcap, $9,704 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
   CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
 - 05:27Z Santa (MIGRATED, $218,852 mcap, $55,760 5m vol): PASS at conviction 4, PASS: holiday meta is fading, there's no printed higher low, and the first resistance is only 1.46x away. Blocker: "bottom-buy narrative gate." (V1, V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-19T05:33:26Z (paper trading, never real money)
   CA `HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump`
 - 04:32Z BAWK (MIGRATED, $207,658 mcap, $2,800 5m vol): PASS at conviction 2, PASS: vamp, not the leader. A bigger BAWK is in the same field, sellers hold 70% of 5m flow, and no higher low has printed. Blocker: "split crowd" (V1, V3).  
   CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
-- 04:28Z CLAVICULAR (MIGRATED, $240,576 mcap, $3,654 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump`
-- 04:27Z Monktopuna (MIGRATED, $174,126 mcap, $34,564 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,11 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 30, ran 2, dumped 22, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 4, dumped 22, flat 2, open 3 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
+  - ran: Stonkuals up to 1.53x  
+    CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
 - flow below pace: blocked 17, ran 4, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
@@ -122,12 +124,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
 - falling knife (code): blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
-- too new / sniping: blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
-- thin 5m volume: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 7, flat 0, open 2 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - falling knife / no higher low: blocked 9, ran 1, dumped 7, flat 1, open 0 (saving losses: keep it)
@@ -183,11 +185,11 @@ The trenches are fading, not quiet. Most coins on scan_movers did big volume in 
 ## Moving most in its scans, last 30 min (1h volume)
 - Santa: $315,824 1h vol, $214,300 mcap, +26% 1h  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- Monktopuna: $124,991 1h vol, $10,377 mcap, -94% 1h  
-  CA `6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump`
 - Jesus: $77,229 1h vol, $24,538 mcap, +1231% 1h  
   CA `DrN6s5cMNTQ8SQXUUWJFc8DZxuG3QD7AeXcPYZPQpump`
-- SC: $63,349 1h vol, $68,827 mcap, +62% 1h  
+- tip: $49,186 1h vol, $1,226 mcap, -100% 1h  
+  CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
+- SC: $43,620 1h vol, $56,320 mcap, -9% 1h  
   CA `HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump`
-- CLAVICULAR: $51,536 1h vol, $1,197 mcap, -100% 1h  
-  CA `CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump`
+- www: $43,599 1h vol, $19,361 mcap, +249% 1h  
+  CA `4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump`
