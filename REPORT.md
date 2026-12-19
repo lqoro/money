@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T15:09:38Z (paper trading, never real money)
+Updated 2026-12-19T15:24:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 187 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3155 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 52 coins being followed, 3161 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-19T15:09:38Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:08Z: 3 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 15:24Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:23Z Santa (DIP, $121,541 mcap, $3,064 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 15:09Z INUTILITY (DIP, $158,629 mcap, $5,015 5m vol): PASS at conviction 2, PASS — 19 copies of "inutility" share the field, the theme is at 0.8x pace, and the only catalyst is the tweet that already pumped it. Blocker: split crowd, bottom-buy gate failed (V1, V3).  
   CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
 - 15:05Z TAYA (MIGRATED, $100,789 mcap, $50,268 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 45.7% of supply (>20%) (V17)  
@@ -94,8 +96,6 @@ Updated 2026-12-19T15:09:38Z (paper trading, never real money)
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 14:23Z INUTILITY (MIGRATED, $269,683 mcap, $4,348 5m vol): PASS at conviction 3, PASS: flow below pace, and INUTILITY is a small slice of a 20-copy field. The Raydium CA has 3% of its theme's 5m volume. Blocker: "flow below pace" (V1, V6, V3).  
   CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
-- 14:19Z BAWK (DIP, $174,463 mcap, $4,083 5m vol): PASS at conviction 3, PASS: blocker "no higher low" and "no catalyst" on a mascot coin the radar calls fading. 5m flow is $4k, under the $10k bar. Not a probe. (V1, V6)  
-  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -136,7 +136,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 11, ran 1, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
-- bundles over the line: blocked 11, ran 0, dumped 8, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 0, dumped 9, flat 1, open 1 (saving losses: keep it)
 - dev share over 1%: blocked 7, ran 0, dumped 6, flat 1, open 0 (saving losses: keep it)
 - other: blocked 7, ran 3, dumped 4, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
@@ -191,7 +191,7 @@ Meta: one-word discourse and concept names on Raydium and pump.fun pairs are whe
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - INUTILITY: $85,027 1h vol, $168,133 mcap, -43% 1h  
   CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
-- WHOSRIGHT: $56,130 1h vol, $121,337 mcap, -35% 1h  
-  CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
-- MOTH: $44,037 1h vol, $13,184 mcap, +164% 1h  
-  CA `8wDq5ScyAr2gnxpEZP8iPZadVvYAK4jpnaWLuoHupump`
+- BAWK: $31,642 1h vol, $203,760 mcap, +11% 1h  
+  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
+- Santa: $25,229 1h vol, $121,773 mcap, -1% 1h  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
