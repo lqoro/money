@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T07:18:58Z (paper trading, never real money)
+Updated 2026-12-19T07:34:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 176 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3078 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 175 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3080 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T07:18:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:17Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 07:33Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 07:33Z CATEMAS (FINAL_STRETCH, $19,767 mcap, $9,525 5m vol): PASS at conviction 3, PASS. CATEMAS is a 22-copy vamp field with its theme running at 0.38x pace, 5m flow under $10k, and 14.6% in RugCheck bundles. Blocker: "split crowd" plus "flow below pace" (V1, V3, V13).  
+  CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
+- 07:25Z three (MIGRATED, $663,735 mcap, $1,996 5m vol): REJECT, 5m volume $1,996 is dead (<$2,000) (V1)  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- 07:22Z CLANKER (MIGRATED, $105,255 mcap, $4,515 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 07:11Z LIPLIGHT (FINAL_STRETCH, $13,628 mcap, $6,450 5m vol): REJECT, Top 10 hold 30.5% ex-pool (>25%) (V13)  
   CA `9yLfpV8TyuCV9Q6HZSeJBgrHuLe6CbVZHg8jjXKkpump`
 - 06:59Z SCLAUDE (DIP, $157,559 mcap, $14,782 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.37x the hour's pace, under 0.6x)  
@@ -90,12 +96,6 @@ Updated 2026-12-19T07:18:58Z (paper trading, never real money)
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 06:29Z three (MIGRATED, $777,666 mcap, $2,432 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 21.3% of supply (>20%) (V17)  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 06:27Z CATEMAS (FINAL_STRETCH, $21,354 mcap, $12,590 5m vol): PASS at conviction 2, PASS: split crowd and chasing spike. CATEMAS is one of 21 "catemas" copies, its top bundle cluster holds 11.6%, and it's up 146% in 5m nine minutes after launch (V1, V3, V6).  
-  CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
-- 06:22Z SC (MIGRATED, $73,196 mcap, $2,189 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
-  CA `HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump`
-- 06:13Z SCLAUDE (MIGRATED, $78,968 mcap, $11,279 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 31, ran 4, dumped 22, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 30, ran 4, dumped 21, flat 3, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
-- flow below pace: blocked 17, ran 4, dumped 12, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 18, ran 4, dumped 12, flat 0, open 2 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -121,17 +121,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
 - falling knife (code): blocked 15, ran 0, dumped 14, flat 0, open 1 (saving losses: keep it)
-- near the high / chasing: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-  - ran: CATEMAS up to 1.71x  
-    CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
-- too new / sniping: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 12, ran 2, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
-- thin 5m volume: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - bundles over the line: blocked 8, ran 0, dumped 6, flat 1, open 1 (saving losses: keep it)
@@ -185,13 +183,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 Meta, read from scan_movers volume: holiday pump.fun names are the only theme with real buyers, but only the fresh ones. SCLAUDE (Santa Claude, 0.9h, $163k mcap, $16.5k 5m, 0.66 buy ratio, +555% 1h) and Santa ($55k mcap, $17.8k 5m, 0.64 buys, -73% 1h) are rising, while older holiday names (Robmas 30h, 2027 at 79h, Santa Clawde 16h) are fading on under $500 of 5m volume. A smaller cluster of fresh cartoon-object and face names is live: EYEKLO (0.5h, $89k, $20.9k 5m, 0.58 buys) and Lip Light (21h, $13.6k, $6.5k 5m, 0.79 buys, +732% 1h). Person and animal names with sellers in control (BAWK at 0.33 buys) and older big coins with near-zero 5m (CBUCKS, three.ws) are fading. CATEMAS shows up twice under the same ticker, a vamp warning. None of the web's Trump, dinner or referral narratives appear in these movers, so I'm not counting them as meta. Setups to research, not buys: EYEKLO (only one with 5m above $10k at a fresh age), Santa if buys hold above 0.6 through the -73% drop (falling-knife risk), and SCLAUDE only after it survives more cycles with 5m above $10k. Blocker today: only three movers clear $10k 5m. The crawler summary's Santa ($153k) and SCLAUDE (0.1h, +217%) figures don't match scan_movers, so I used the scan numbers and treat the rest as unverified. Holder, dev and bundle checks have not been run on any of these.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SCLAUDE: $482,135 1h vol, $162,862 mcap, +555% 1h  
-  CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
-- Santa: $182,025 1h vol, $55,318 mcap, -73% 1h  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- CATEMAS: $115,083 1h vol, $40,118 mcap, +1017% 1h  
+- CATEMAS: $78,784 1h vol, $18,262 mcap, -33% 1h  
   CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
-- EYEKLO: $102,936 1h vol, $89,383 mcap, +258% 1h  
-  CA `7fajjh4tgjtTKyNS2L4CSDbc7GzmBeWszVhuxGDKpump`
-- three: $88,708 1h vol, $649,769 mcap, -18% 1h  
+- three: $53,593 1h vol, $672,176 mcap, -12% 1h  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- QED: $43,606 1h vol, $5,823 mcap, +232% 1h  
+  CA `8xonavGw7EMbG1EySj3VQcxNQ86SZCTCWX3DGVe7pump`
+- CLANKER: $40,810 1h vol, $105,255 mcap, +24% 1h  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- LIPLIGHT: $24,098 1h vol, $13,628 mcap, +732% 1h  
+  CA `9yLfpV8TyuCV9Q6HZSeJBgrHuLe6CbVZHg8jjXKkpump`
