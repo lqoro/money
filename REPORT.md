@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T14:23:45Z (paper trading, never real money)
+Updated 2026-12-19T14:38:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 184 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3148 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 185 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 3150 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T14:23:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:23Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 14:38Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:30Z CBUCKS (DIP, $3,279,686 mcap, $3,716 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 14:28Z Achi (MIGRATED, $174,019 mcap, $2,602 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 48.6% of supply (>20%) (V17)  
+  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+- 14:27Z Santa (DIP, $136,724 mcap, $9,928 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 14:23Z INUTILITY (MIGRATED, $269,683 mcap, $4,348 5m vol): PASS at conviction 3, PASS: flow below pace, and INUTILITY is a small slice of a 20-copy field. The Raydium CA has 3% of its theme's 5m volume. Blocker: "flow below pace" (V1, V6, V3).  
   CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
 - 14:19Z BAWK (DIP, $174,463 mcap, $4,083 5m vol): PASS at conviction 3, PASS: blocker "no higher low" and "no catalyst" on a mascot coin the radar calls fading. 5m flow is $4k, under the $10k bar. Not a probe. (V1, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-19T14:23:45Z (paper trading, never real money)
   CA `85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg`
 - 13:44Z CBUCKS (DIP, $2,927,539 mcap, $3,733 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 13:37Z INUTILITY (MIGRATED, $226,244 mcap, $5,598 5m vol): PASS at conviction 2, PASS: flow below pace, sellers winning 107 to 62 on 5m, no printed higher low, and it's a 21-copy vamp field with no catalyst. Blocker: flow below pace. (V1, V3, V6)  
-  CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
-- 13:34Z 𝕏troverts (DIP, $48,047 mcap, $17,810 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 49.2% of supply (>20%) (V17)  
-  CA `8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump`
-- 13:31Z Santa (DIP, $144,542 mcap, $3,538 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 32, ran 5, dumped 22, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 4, dumped 23, flat 3, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -182,16 +182,16 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The live meta is one-word concept and discourse names on fresh pump.fun and migrated pairs (WHOSRIGHT, INUTILITY, SHRINK, SIDE), not the holiday and not the Trump news. Rising: INUTILITY (Raydium, $159k mcap, $10.8k 5m, 0.64 buy ratio, +534% on the hour) and SHRINK (pump.fun, $15k mcap, $13.7k 5m, 0.66 buy ratio, +579% on the hour). Both are an hour old or less, so they are chase risk. Fading: Santa and mascot coins. SANTAMUS is still at $13.8k 5m but down 36% on the hour, Santa is at $1.9k 5m, and BAWK, donk and Grotlings have dead 5m volume. Setups to research, not buys yet: INUTILITY Raydium CA 595qbn... only after a right-token check, since the pumpswap INUTILITY at $2k and -92% is a copycat; WHOSRIGHT only on a pullback where the 5m buy ratio climbs back above 0.5 with volume holding, stop under the pullback low; SHRINK only as a probe if its 5m volume holds above $10k through its first dip. The crawler's WHOSRIGHT numbers ($189k mcap, $13.9k 5m, 0.58) do not match the scan rows ($128.5k, $7.2k, 0.48), so I used the scan rows. Holder, dev and bundle checks still run on each coin before any entry.
+Meta: one-word discourse and concept names on Raydium and pump.fun pairs are where the 5m buyers are (INUTILITY $4.4k 5m at 0.74 buy ratio, SHRINK $2.1k at 0.74, WHOSRIGHT $4.4k at 0.48). A second thread is fresh animal jokes that pumped in the last hour on thin volume (monke +634% 1h, 0.56 buys; RENTR 0.64 buys). Fading: the Santa/holiday set (SANTAMUS -99%, Santa $710 5m, Robmas -53% 1h) and the old mascots (BAWK, Grotlings) with near-dead 5m. Nothing on the scan clears the $10k 5m bar, so this is a thin, choppy tape, not a runner, and the crawler's INUTILITY and SHRINK numbers don't match the scan rows, so I used the scan. Setups to research, not buy yet: INUTILITY Raydium CA 595qbn... after a right-token check against the pumpswap copycat; WHOSRIGHT only on a pullback where the 5m buy ratio climbs back above 0.5 with volume holding, stop under the pullback low; SHRINK and monke are chase risk until 5m volume reaches about $10k. Holder, dev and bundle checks still run on each before any entry.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SHRINK: $108,317 1h vol, $11,725 mcap, -52% 1h  
-  CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
 - three: $100,566 1h vol, $1,078,368 mcap, +26% 1h  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- WHOSRIGHT: $87,611 1h vol, $153,333 mcap, +30% 1h  
-  CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
 - INUTILITY: $70,977 1h vol, $269,522 mcap, +13% 1h  
   CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
-- RENTR: $45,571 1h vol, $7,865 mcap, +22% 1h  
-  CA `Cubs37keTQZ5yPi8ojBXBg9V3reX2rvxLYYU6as7gMHN`
+- SHRINK: $67,378 1h vol, $12,768 mcap, -73% 1h  
+  CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
+- Santa: $45,259 1h vol, $137,799 mcap, +2% 1h  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- monke: $39,290 1h vol, $16,714 mcap, +634% 1h  
+  CA `2CdkX9BtZEHZWvELMhqNs1BDEZAsDUhPZar1ixLo9pVF`
