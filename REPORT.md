@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T04:32:59Z (paper trading, never real money)
+Updated 2026-12-19T04:48:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 179 routine calls and 0 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 3049 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 178 routine calls and 0 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 3052 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T04:32:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:32Z: 8 coins, 8 with pairs, 1 passed the market filters, 1 researched
+- 04:47Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:41Z Santa (MIGRATED, $217,068 mcap, $23,196 5m vol): PASS at conviction 3, PASS. Santa is 19% off a $268k peak with 5m flow at 0.61x its hourly pace, and the first resistance is only 1.24x away. Blockers: flow below pace, target too close, and a holiday meta that is splitting. (V1, V5, V6)  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- 04:34Z SC (DIP, $49,875 mcap, $3,236 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
+  CA `HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump`
 - 04:32Z BAWK (MIGRATED, $207,658 mcap, $2,800 5m vol): PASS at conviction 2, PASS: vamp, not the leader. A bigger BAWK is in the same field, sellers hold 70% of 5m flow, and no higher low has printed. Blocker: "split crowd" (V1, V3).  
   CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
 - 04:28Z CLAVICULAR (MIGRATED, $240,576 mcap, $3,654 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,26 +96,22 @@ Updated 2026-12-19T04:32:59Z (paper trading, never real money)
   CA `HetQEfqMkGmv5QxnCEysM89UJgUo6N2F5wSCFv6dpump`
 - 03:55Z Santa (MIGRATED, $148,265 mcap, $22,305 5m vol): PASS at conviction 3, PASS — too new, no printed higher low. Santa is up about 10x off its hourly low in 41 min, with no base and no bounce-and-hold yet. Blocker: "too new" / "no higher low" (V1, V6).  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- 03:46Z BAWK (MIGRATED, $219,055 mcap, $2,921 5m vol): PASS at conviction 2, PASS: BAWK flow below pace (5m $2.9k at 0.79x hourly, under the $10k bar) and no catalyst for a 30%-off bottom buy. Blocker: flow below pace. (V1, V6)  
-  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
-- 03:42Z CLAVICULAR (MIGRATED, $209,578 mcap, $4,919 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 77, ran 12, dumped 61, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 77, ran 12, dumped 62, flat 1, open 2 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 28, ran 2, dumped 22, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 2, dumped 22, flat 2, open 3 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
-- flow below pace: blocked 17, ran 4, dumped 12, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 18, ran 5, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -122,9 +122,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
 - falling knife (code): blocked 14, ran 0, dumped 13, flat 0, open 1 (saving losses: keep it)
-- too new / sniping: blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
+  - ran: Santa up to 1.6x  
+    CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
   - ran: MERSE up to 1.7x  
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
 - thin 5m volume: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
@@ -181,13 +183,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 The tape is split, not quiet. Holiday names are the only group with real volume still leaning up, led by Santa ($152k mcap, $23.8k 5m, 0.58 buys, +514% 1h), but Mrs. Claus has $1.9k 5m and RIZZMAS3 is down 37% on $9.9k 5m, so the family is breaking apart. Animal names (BAWK, BGB, WIBWOB) and public-person names (Clavicular -38%, Chepe with a 0.21 buy ratio, so sellers are in control) are fading or flat, Roblox-style names (ASTRABLOX, RTM) have almost no 5m volume, and fresh pump.fun launches like OP (+81% 1h, $3.4k 5m) are too small to matter yet. Setups to research, not buys: Santa only as a probe, and only if holder, dev and bundle checks clear, since $231k of 1h volume on a $152k coin looks like churn; RIZZMAS3 only if it reclaims with 5m back above $10k; BAWK only once 5m clears $10k with buys holding above 0.6. The crawler's Link, Clavicular and tipcoin figures don't match scan_movers, so I used the scan numbers and ignored the crawler's versions.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Santa: $458,415 1h vol, $211,917 mcap, +174% 1h  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - Monktopuna: $316,920 1h vol, $183,965 mcap, +210% 1h  
   CA `6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump`
 - tip: $92,836 1h vol, $306,835 mcap, -42% 1h  
   CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
-- OP: $54,625 1h vol, $4,774 mcap, +3% 1h  
+- OP: $56,096 1h vol, $2,597 mcap, -44% 1h  
   CA `EMz57UnspEnTmEDw3nCFcqFcBwjayvepFmx9d5NuToR`
 - CLANKER: $53,772 1h vol, $146,499 mcap, -5% 1h  
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- CLAVICULAR: $52,293 1h vol, $240,769 mcap, +4% 1h  
-  CA `CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump`
