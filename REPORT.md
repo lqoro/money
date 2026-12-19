@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T19:57:09Z (paper trading, never real money)
+Updated 2026-12-19T20:12:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 189 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3200 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 51 coins being followed, 3200 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T19:57:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:56Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 20:11Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:04Z Santa (DIP, $106,275 mcap, $8,382 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 30.7% of supply (>20%) (V17)  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- 20:01Z SixM (MIGRATED, $185,275 mcap, $10,949 5m vol): PASS at conviction 3, PASS: flow below pace, first resistance only 1.18x away, and SixM is one of 11 same-ticker copies with a 4.4% bundle cluster. Blocker: "flow below pace". (V1, V6, V13)  
+  CA `HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump`
 - 19:51Z RUCKUS (FINAL_STRETCH, $14,800 mcap, $2,849 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
 - 19:44Z three (MIGRATED, $817,677 mcap, $3,160 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 28.4% of supply (>20%) (V17)  
@@ -92,10 +96,6 @@ Updated 2026-12-19T19:57:09Z (paper trading, never real money)
   CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
 - 18:51Z INSTAR (MIGRATED, $50,570 mcap, $77,036 5m vol): PASS at conviction 3, PASS: chasing spike. INSTAR is up 74% in 5 minutes on 12x its hourly pace, with no printed higher low and a 0-star repo created today behind an "AI with a wallet" pitch (V1, V6).  
   CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
-- 18:47Z Santa (DIP, $165,389 mcap, $5,692 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 29.9% of supply (>20%) (V17)  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- 18:39Z NR (MIGRATED, $153,191 mcap, $40,847 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -111,7 +111,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- flow below pace: blocked 19, ran 6, dumped 13, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 20, ran 6, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
 - bundles over the line: blocked 13, ran 0, dumped 10, flat 1, open 2 (saving losses: keep it)
-- thin 5m volume: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 7, flat 2, open 0 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - dev share over 1%: blocked 9, ran 0, dumped 6, flat 1, open 2 (saving losses: keep it)
@@ -183,13 +183,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Tape is fast, not quiet, and most of it is dying: NR -99%, CHIPS -66% after a $42k 5m spike, Christmas coin -41% on $178 of 5m volume. Three live themes: (1) fandom and pop-culture names with buyers, led by WEWO (Westworld, $37k mcap, $29k 5m, 0.56 buy ratio, +48% 1h); (2) holiday, split, with SANTARALLY ($83k mcap, $19k 5m, 0.68 buys, +234% 1h) alive while the other Christmas-named coins fade; (3) cute and joke pump.fun launches (Swooplet, Bella) up about 260% on under $3k of 5m volume, which is below the $10k line (V6), so they're not setups. The crawler's Trump and dinner headlines aren't on this tape, so they're context only. Setups to research, not buy: WEWO, only if 5m volume holds above $10k on a pullback with buy ratio above 0.5; SANTARALLY, only if buyers stay above 0.5 after the spike, and it's on a clock since Christmas is days away. Holder, dev, bundle and vamp-to-original checks run on each before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- INSTAR: $465,516 1h vol, $132,973 mcap, +357% 1h  
-  CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
-- NR: $303,729 1h vol, $1,440 mcap, -99% 1h  
-  CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
-- WEWO: $149,667 1h vol, $26,478 mcap, +6% 1h  
-  CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
+- SixM: $203,908 1h vol, $182,083 mcap, +178% 1h  
+  CA `HHZ7Mq8rGp8jSeFHqAB7KeC2RY3hzWfjsueGsJ6rpump`
 - Bella: $72,903 1h vol, $3,725 mcap, +79% 1h  
   CA `135pedVecbZsrWmxrxUwF7n4b8QjkU1VyL9QzaQupump`
-- Swooplet: $66,106 1h vol, $8,904 mcap, +217% 1h  
-  CA `96ZSmmN5WMdvwpdEBCyW6TcrB3dh3af1G3FgP2N3pump`
+- WEWO: $65,052 1h vol, $18,630 mcap, -30% 1h  
+  CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
+- NR: $62,133 1h vol, $1,386 mcap, -99% 1h  
+  CA `J7C6VLjZEqKacNqeB2G4YJey4MqYq5ygGmqCApf1pump`
+- CHIPS: $56,917 1h vol, $1,997 mcap, -94% 1h  
+  CA `EyrxoJbqA8CB9mpMFJCG7jPPo3zwTTiXBSueZa8bpump`
