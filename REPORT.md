@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T08:34:30Z (paper trading, never real money)
+Updated 2026-12-19T08:49:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 177 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3089 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 178 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3093 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-19T08:34:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:33Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 08:49Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:41Z CBUCKS (DIP, $2,708,232 mcap, $2,542 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 08:41Z coal (MIGRATED, $37,675 mcap, $19,662 5m vol): PASS at conviction 4, PASS: chasing spike. coal is up 23% on 5m with 4.3x its hourly pace, no higher low printed, and it's one of 22 "coal" copies with no story behind it. Watch, don't buy. (V1, V6)  
+  CA `CRfusAGWhYPRExJNoKMJW2abCGPFZ2kYLU9AqGYXpump`
 - 08:33Z CLAV (MIGRATED, $77,355 mcap, $14,359 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
   CA `g89ibGpVUshzePfrq57QY8YMUF2Tfr9NiNE9vP6pump`
 - 08:26Z WAVE (MIGRATED, $176,756 mcap, $17,392 5m vol): REJECT, LP only 50% burned/locked (V2, V3, V6)  
@@ -92,28 +96,24 @@ Updated 2026-12-19T08:34:30Z (paper trading, never real money)
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 07:48Z Q48 (MIGRATED, $32,000 mcap, $11,609 5m vol): PASS at conviction 3, PASS: too new, no higher low, and a 10-copy "Quindecillionaire" vamp field with a theme running at 0.41x pace. Blocker: "too new". Wait. (V1, V6)  
   CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- 07:45Z SCLAUDE (DIP, $174,410 mcap, $5,065 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
-  CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
-- 07:42Z EYEKLO (DIP, $37,596 mcap, $12,638 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `7fajjh4tgjtTKyNS2L4CSDbc7GzmBeWszVhuxGDKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 81, ran 12, dumped 65, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 80, ran 13, dumped 65, flat 1, open 1 (saving losses: keep it)
   - ran: ANIMUS up to 1.54x  
     CA `G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump`
   - ran: DMM up to 4.57x  
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 29, ran 4, dumped 20, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 29, ran 4, dumped 20, flat 2, open 3 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
     CA `AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump`
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
-- flow below pace: blocked 17, ran 4, dumped 12, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 17, ran 4, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
   - ran: LUIGI up to 1.5x  
@@ -121,6 +121,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
 - falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
+  - ran: Candle up to 1.83x  
+    CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
 - too new / sniping: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
@@ -128,9 +131,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- near the high / chasing: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
-  - ran: Candle up to 1.83x  
-    CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
 - bundles over the line: blocked 10, ran 0, dumped 6, flat 1, open 3 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 1, dumped 7, flat 1, open 0 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
@@ -181,11 +181,11 @@ The meta in scan_movers is fresh pump.fun names with short numbered or joke titl
 ## Moving most in its scans, last 30 min (1h volume)
 - WAVE: $240,619 1h vol, $184,281 mcap, +246% 1h  
   CA `ogfEL2SVZJpsux98m17EVdEgzXLv8mhoDdHGB7cpump`
-- EYEKLO: $185,857 1h vol, $1,669 mcap, -97% 1h  
-  CA `7fajjh4tgjtTKyNS2L4CSDbc7GzmBeWszVhuxGDKpump`
-- Q48: $163,341 1h vol, $6,020 mcap, -75% 1h  
+- Q48: $165,168 1h vol, $7,929 mcap, -68% 1h  
   CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- SCLAUDE: $54,590 1h vol, $1,389 mcap, -99% 1h  
-  CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
-- CLANKER: $46,511 1h vol, $84,669 mcap, -22% 1h  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
+- EYEKLO: $117,008 1h vol, $1,363 mcap, -91% 1h  
+  CA `7fajjh4tgjtTKyNS2L4CSDbc7GzmBeWszVhuxGDKpump`
+- coal: $55,612 1h vol, $41,303 mcap, +67% 1h  
+  CA `CRfusAGWhYPRExJNoKMJW2abCGPFZ2kYLU9AqGYXpump`
+- XMASBALL: $45,565 1h vol, $3,291 mcap, +32% 1h  
+  CA `2UYgMhvZmKCaijzsyLsuNSXTVhvZnJKKZZ2FENcfpump`
