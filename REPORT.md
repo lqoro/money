@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T12:37:31Z (paper trading, never real money)
+Updated 2026-12-19T12:52:39Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 178 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3130 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 180 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3131 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T12:37:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:37Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 12:51Z: 4 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 12:51Z INUTILITY (MIGRATED, $159,163 mcap, $10,821 5m vol): PASS at conviction 3, PASS: flow below pace, too new, no higher low, split crowd. Vamp field of 22 with the same-ticker pump.fun CA still unchecked. (V1, V3, V6)  
+  CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
+- 12:48Z 𝕏troverts (MIGRATED, $104,281 mcap, $7,362 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 40.3% of supply (>20%) (V17)  
+  CA `8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump`
+- 12:44Z MEMESZN (FINAL_STRETCH, $15,479 mcap, $13,697 5m vol): PASS at conviction 2, PASS: chasing spike, too new, no narrative to ride. 8 minutes old, up 66% on 5m and 735% on the hour, with zero radar mentions and no catalyst. Blocker "chasing spike". (V1, V6)  
+  CA `F2TFj8ZDxfojLMWLopcTaNzkeWoBxLQiM2dDSR6Zpump`
 - 12:24Z Santa (MIGRATED, $89,739 mcap, $2,399 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 12:18Z SANTAMUS (MIGRATED, $259,080 mcap, $5,504 5m vol): PASS at conviction 3, PASS: bottom-buy gate failed. Theme pace 0.88x, holiday story read as dead, and no printed higher low. Santa mascots are a crowd leaving. (V1, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-19T12:37:31Z (paper trading, never real money)
   CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
 - 11:32Z SANTAMUS (MIGRATED, $263,972 mcap, $4,334 5m vol): PASS at conviction 2, PASS — flow below pace, 5m $4.3k under the $10k bar, and the Elon-tweet holiday theme is already fading. Blocker: flow below pace (V1, V6).  
   CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
-- 11:28Z Santa (DIP, $138,816 mcap, $2,669 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- 11:26Z WHOSRIGHT (MIGRATED, $225,789 mcap, $53,492 5m vol): PASS at conviction 3, PASS: chasing. Nine percent off a $249k peak after an +842% hour, 5m buys under sells, and no printed higher low. A 15-copy vamp field with a 1-day-old site that doesn't show the CA. (V1, V6, V13)  
-  CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
-- 11:15Z CLAV (MIGRATED, $135,454 mcap, $8,329 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 50.7% of supply (>20%) (V17)  
-  CA `nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 32, ran 4, dumped 23, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 31, ran 4, dumped 22, flat 3, open 2 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -120,20 +120,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 15, ran 1, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-  - ran: INUTILITY up to 1.52x  
-    CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
 - falling knife (code): blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
-- too new / sniping: blocked 12, ran 3, dumped 9, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 14, ran 3, dumped 9, flat 0, open 2 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- bundles over the line: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 1, dumped 7, flat 1, open 2 (saving losses: keep it)
   - ran: three up to 1.54x  
     CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - thin 5m volume: blocked 9, ran 1, dumped 7, flat 1, open 0 (saving losses: keep it)
@@ -189,13 +187,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 Trencher: The live trench meta is person and discourse names plus one AI/utility name, not the holiday or the news. The real money is in SOWHOSRIGHT (WHOSRIGHT, pumpswap, $189k mcap, $13.9k 5m, 0.58 buy ratio, 1.6h old), the only mover that clears the $10k bar on a migrated chart. INUTILITY has the volume ($66k 5m on a raydium pool at $87k), but it is 12 minutes old, up 245% on the hour, and shares its symbol with a pump.fun CA, so it needs a right-token check before anything. Santa/holiday (SANTAMUS, Santa) and mascots (BAWK, Horse, donk) are fading: Santa coins are red on the hour with $1.6k to $5k 5m, and Horse and BAWK are under the $2k floor or have sellers in control. Setups to research now: WHOSRIGHT only on a pullback that holds volume, stop under the pullback low; INUTILITY pump.fun CA ($10.8k mcap, $7.7k 5m, 0.65 buy ratio) as a watch until it clears the original-token check. WAVE, the $140k CLAV version, and BAEK's +444% are not in scan_movers, so I am not using them. The CLAV CA that is listed ($1.3k, -99%) is dead.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WHOSRIGHT: $324,159 1h vol, $188,546 mcap, +6% 1h  
-  CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
-- SANTAMUS: $66,513 1h vol, $260,979 mcap, -11% 1h  
-  CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
+- INUTILITY: $423,273 1h vol, $159,163 mcap, +534% 1h  
+  CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
+- 𝕏troverts: $159,452 1h vol, $103,365 mcap, +54% 1h  
+  CA `8Rm5DhbYqERce7N448E6jo5bGDcBQFK1NboPr3Zqpump`
+- MEMESZN: $40,835 1h vol, $15,427 mcap, +732% 1h  
+  CA `F2TFj8ZDxfojLMWLopcTaNzkeWoBxLQiM2dDSR6Zpump`
+- CAC: $38,765 1h vol, $1,725 mcap, -63% 1h  
+  CA `FxHyxjwmtGoXzc1UP1BqinncinWFMFCu23oKtMGNpump`
 - Santa: $30,333 1h vol, $89,751 mcap, -33% 1h  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- CAC: $20,443 1h vol, $7,714 mcap, +66% 1h  
-  CA `FxHyxjwmtGoXzc1UP1BqinncinWFMFCu23oKtMGNpump`
-- INUTILITY: $20,421 1h vol, $2,410 mcap, -90% 1h  
-  CA `BG1Vp1yAHaRxjDRxWePSaCf8CmwQNREsgupa5V7GQqRF`
