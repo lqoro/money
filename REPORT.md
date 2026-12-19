@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T11:51:37Z (paper trading, never real money)
+Updated 2026-12-19T12:06:49Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 178 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3124 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 177 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3125 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-19T11:51:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:51Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 12:05Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 12:06Z INUTILITY (MIGRATED, $86,612 mcap, $65,876 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is 6.2x the hourly pace on a +65% candle, price is about 5x off the hour low, and no higher low has printed. The first resistance (the $104.9k peak) is only 1.21x away. (V1, V6)  
+  CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
 - 11:32Z SANTAMUS (MIGRATED, $263,972 mcap, $4,334 5m vol): PASS at conviction 2, PASS — flow below pace, 5m $4.3k under the $10k bar, and the Elon-tweet holiday theme is already fading. Blocker: flow below pace (V1, V6).  
   CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
 - 11:28Z Santa (DIP, $138,816 mcap, $2,669 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-19T11:51:37Z (paper trading, never real money)
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 10:40Z WHOSRIGHT (MIGRATED, $30,206 mcap, $21,550 5m vol): PASS at conviction 3, PASS: chasing spike. 5m candle +45% and 5m volume 11.6x the hourly pace on a 5-minute-old coin, so this is a spike, not a pullback. (V1, V6)  
   CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
-- 10:37Z donk (FINAL_STRETCH, $16,880 mcap, $19,623 5m vol): PASS at conviction 2, PASS: donk is a copy, not the leader. DONK holds the ticker, and this one is up 43% in 5m at 5.2x pace, so it's chasing a spike (V1, V6).  
-  CA `HZbakqQVRdLCRjQp33uG7AULNkW74QF84BiEZFUTpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 33, ran 4, dumped 25, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 32, ran 4, dumped 24, flat 3, open 1 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -120,11 +120,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 16, ran 1, dumped 14, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 17, ran 1, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-- falling knife (code): blocked 15, ran 0, dumped 15, flat 0, open 0 (saving losses: keep it)
-- too new / sniping: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 12, ran 3, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
@@ -187,13 +187,13 @@ No cut of the data has a positive edge after costs. Across all 158 settled coins
 Meta from scan_movers, not the news: person-named and animal-mascot launches are rising and fading, and the holiday theme is dead. The movers are loud on the 1h (WAVE +566%, BAEK +444%, CLAV -66%) but thin on 5m, and only WAVE ($9.8k, 0.67 buy ratio) and CLAV ($8.6k, 0.40 buy ratio) come close to the $10k bar. Clavicular (CLAV) has two CAs in the list, and the $140k one is the only version with real flow; it is down 66% with sellers in control, a deep dip that needs buyers back before it's a DIP candidate. Tetsuo Wave (WAVE, $165k mcap, 0.6h old) is the cleanest flow but chase risk after +566%; research it only on a pullback that holds volume. Ragatha's Horse (Horse, $1.6k 5m) and BAEK ($1.2k 5m) fail the $2k floor, Honse is a vamp with a 0.03 buy ratio, SANTARALLY is -98% with zero 5m, and FINNBAGS is a Meteora pool just under the bar, so no buys here; holder, dev and bundle checks still run on any name before entry. Not used: the crawler's SANTAMUS, EQUIL, WCR and Q48 figures don't appear in scan_movers and can't be verified, and the Trump gala news isn't what's trading.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WHOSRIGHT: $376,352 1h vol, $225,999 mcap, +842% 1h  
-  CA `DVQMnYGWBA4VXFcf8Eswv5dmNvNPo39o4LF1akLLpump`
-- SANTAMUS: $70,237 1h vol, $246,812 mcap, -12% 1h  
-  CA `GX7guB3Hhmvh5YCD4DwijPh1aP1Wwwy1bwP77DuNpump`
-- CLANKER: $31,960 1h vol, $26,091 mcap, -69% 1h  
+- INUTILITY: $126,795 1h vol, $86,612 mcap, +245% 1h  
+  CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
+- CLAV: $42,395 1h vol, $1,448 mcap, -99% 1h  
+  CA `nYgUuP552jqWnM3TS6UQfUReEuKpjZJkoCZVyvMpump`
+- CLANKER: $31,020 1h vol, $26,491 mcap, -69% 1h  
   CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- WAVE: $29,475 1h vol, $1,208 mcap, -99% 1h  
-  CA `6BgFiUdaG25qtaWopx64w8HnmS5ESMgNyQ4UNeaKpump`
-- donk: $24,051 1h vol, $3,375 mcap, -76% 1h  
-  CA `HZbakqQVRdLCRjQp33uG7AULNkW74QF84BiEZFUTpump`
+- Achi: $20,927 1h vol, $231,559 mcap, +13% 1h  
+  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
+- BAWK: $18,381 1h vol, $245,039 mcap, -11% 1h  
+  CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
