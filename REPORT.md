@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T06:33:47Z (paper trading, never real money)
+Updated 2026-12-19T06:48:49Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 175 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3072 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 59 coins being followed, 3072 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-19T06:33:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:33Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 06:47Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:36Z CLANKER (MIGRATED, $89,834 mcap, $2,763 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - 06:29Z three (MIGRATED, $777,666 mcap, $2,432 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 21.3% of supply (>20%) (V17)  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 06:27Z CATEMAS (FINAL_STRETCH, $21,354 mcap, $12,590 5m vol): PASS at conviction 2, PASS: split crowd and chasing spike. CATEMAS is one of 21 "catemas" copies, its top bundle cluster holds 11.6%, and it's up 146% in 5m nine minutes after launch (V1, V3, V6).  
@@ -94,8 +96,6 @@ Updated 2026-12-19T06:33:47Z (paper trading, never real money)
   CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 - 05:32Z Demy (FINAL_STRETCH, $16,254 mcap, $9,704 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
   CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- 05:27Z Santa (MIGRATED, $218,852 mcap, $55,760 5m vol): PASS at conviction 4, PASS: holiday meta is fading, there's no printed higher low, and the first resistance is only 1.46x away. Blocker: "bottom-buy narrative gate." (V1, V6, V13)  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,16 +120,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 14, ran 1, dumped 11, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
+  - ran: CATEMAS up to 1.71x  
+    CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
 - falling knife (code): blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
 - too new / sniping: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
-- falling knife / no higher low: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 1, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 - thin 5m volume: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
@@ -189,13 +191,13 @@ Rising: SCLAUDE and Santa (live 5m volume and buyers). Fading: fresh pump.fun ho
 Setups to research, not buys: Santa (CA EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump) is the strongest candidate if the buy ratio holds above 0.6 and 5m volume stays above $10k. CLANKER is a second candidate if 5m clears $10k. SCLAUDE only gets a look after it has survived a few cycles; it's too fresh to size. Blocker today is 5m volume on everything except SCLAUDE. Holder, dev and bundle checks run only on whatever I actually research.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Santa: $200,928 1h vol, $153,432 mcap, -51% 1h  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - three: $118,499 1h vol, $797,855 mcap, +48% 1h  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- CATEMAS: $51,455 1h vol, $5,333 mcap, -80% 1h  
+- CATEMAS: $54,260 1h vol, $5,702 mcap, -79% 1h  
   CA `6VAnSL5RbAtYuky4FZWRUg9fCY8Q4H72ySirVPj5pump`
+- CLANKER: $32,127 1h vol, $89,834 mcap, +5% 1h  
+  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
 - CATEMAS: $31,534 1h vol, $21,354 mcap, +494% 1h  
   CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
-- BAWK: $26,136 1h vol, $176,866 mcap, +1% 1h  
+- BAWK: $25,268 1h vol, $184,622 mcap, +6% 1h  
   CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
