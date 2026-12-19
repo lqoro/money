@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T03:47:31Z (paper trading, never real money)
+Updated 2026-12-19T04:02:39Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 179 routine calls and 0 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 3041 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 63 coins being followed, 3045 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-19T03:47:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:46Z: 8 coins, 7 with pairs, 1 passed the market filters, 1 researched
+- 04:02Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:55Z Santa (MIGRATED, $148,265 mcap, $22,305 5m vol): PASS at conviction 3, PASS — too new, no printed higher low. Santa is up about 10x off its hourly low in 41 min, with no base and no bounce-and-hold yet. Blocker: "too new" / "no higher low" (V1, V6).  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - 03:46Z BAWK (MIGRATED, $219,055 mcap, $2,921 5m vol): PASS at conviction 2, PASS: BAWK flow below pace (5m $2.9k at 0.79x hourly, under the $10k bar) and no catalyst for a 30%-off bottom buy. Blocker: flow below pace. (V1, V6)  
   CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
 - 03:42Z CLAVICULAR (MIGRATED, $209,578 mcap, $4,919 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,8 +96,6 @@ Updated 2026-12-19T03:47:31Z (paper trading, never real money)
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 03:09Z Santa (FINAL_STRETCH, $12,632 mcap, $16,869 5m vol): PASS at conviction 3, PASS: split crowd. SANTA is the 17-copy claus/santa field's leader and this is not it, and the holiday meta is cooling (HOLDMAS -91%). Chasing too: +355% 1h, 6x off its hourly low, 16 min old. (V1, V6)  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- 03:06Z JIMMY (MIGRATED, $294,185 mcap, $2,706 5m vol): PASS at conviction 3, PASS — first resistance is 1.29x away, 5m flow is 39% buys, and the project site doesn't show the CA. Blocker: target too close. (V1, V3, V6)  
-  CA `38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
     CA `DtdhEpRovHNNQd5DoiEzm7Pefz8n5APuT2n5hLXDpump`
-- top 10 over 25%: blocked 28, ran 2, dumped 22, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 28, ran 2, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: HOLDMAS up to 1.76x  
     CA `9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump`
   - ran: HOS up to 1.51x  
@@ -122,11 +122,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
 - falling knife (code): blocked 14, ran 0, dumped 13, flat 0, open 1 (saving losses: keep it)
-- too new / sniping: blocked 12, ran 2, dumped 9, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 12, ran 1, dumped 9, flat 0, open 2 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
-  - ran: Santa up to 1.51x  
-    CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - thin 5m volume: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
@@ -183,11 +181,11 @@ The tape is not quiet, but it's split. Four themes show up across several movers
 ## Moving most in its scans, last 30 min (1h volume)
 - CLAVICULAR: $533,142 1h vol, $209,581 mcap, +187% 1h  
   CA `CujM7ZBKVp133BXG5jDhhb4ujNRxScSf5NQ2ndkypump`
+- Santa: $230,935 1h vol, $152,004 mcap, +514% 1h  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 - Monktopuna: $211,964 1h vol, $138,312 mcap, +35% 1h  
   CA `6BNJLKLvcew72Hm9VvLVq1ofaB4h5VMoTX1sp7jnpump`
 - tip: $201,087 1h vol, $411,988 mcap, +97% 1h  
   CA `uPZs5UDtooZHaLyWpHS6PYZhZTqNkKqK2eoWCrapump`
-- Stonkuals: $61,245 1h vol, $33,447 mcap, +2% 1h  
+- Stonkuals: $58,375 1h vol, $16,959 mcap, -60% 1h  
   CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
-- CLANKER: $47,333 1h vol, $183,409 mcap, +20% 1h  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
