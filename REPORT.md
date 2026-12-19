@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T16:25:40Z (paper trading, never real money)
+Updated 2026-12-19T16:40:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 185 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3169 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 186 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 3171 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-19T16:25:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:24Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 16:40Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 16:19Z Santa (DIP, $137,794 mcap, $3,740 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-19T16:25:40Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 75, ran 11, dumped 62, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 75, ran 12, dumped 62, flat 1, open 0 (saving losses: keep it)
   - ran: DMM up to 4.57x  
     CA `8e5vrAakJNDJ63WRzweV94THTz4tCTPhWcurm5c8pump`
   - ran: XMAS up to 1.54x  
@@ -184,16 +184,16 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the tape is mostly thin jokes with one real outlier. The crawler said nothing clears the $10k 5m bar, but TAYA ("taya popstar", pumpswap, $101k mcap, $50k 5m, 0.66 buy ratio, +301% 1h, under 1h old) does, so this is not quiet. Rising but thin: animal and mascot jokes (monke, CLAWTUM, RENTR) on $0.4k to $2k 5m, and one-word concept names, INUTILITY ($3.7k 5m, 0.67 buys, -43% 1h, Raydium) and SHRINK ($283 5m, 0.80 buys, too thin to trust). Fading: the Santa/holiday set (Santa 0.48 buys, SANTACLAWDE $234 5m, Robmas $20 5m despite +35% 1h) and the old BAWK mascot. The Trump headlines are not on the tape. Setups to research, not buy yet: TAYA only on a pullback where 5m buy ratio holds above 0.5 and volume stays up, stop under the pullback low, after holder, dev and bundle checks and a check that it is the original (chasing +301% is the V1 mistake; "popstar" may point at a real person, unverified). INUTILITY only if its 5m climbs back toward $10k with buyers holding, after the right-token check against the pumpswap copycat. Crawler's INUTILITY and SHRINK numbers don't match the scan, so I used the scan.
+The tape isn't quiet, but it's mostly cute and thin. Two themes repeat across several movers: cuddly creature and mascot names (HUG/Cuddle-1 at $18.8k mcap, +676% 1h; Oatmeow at $85k, +242%; DPAD +371%; Moth) and pop-culture characters (PIKACHU at $54k with $13.8k 5m and 0.54 buys; WAVE at $261k with 0.78 buys, +389%), and both are rising. Holiday is fading (Santa at 0.46 buys, 13h old), and the one-word jokes (ANY, EDGY, HOLD, RENTR at 0.33 buys, SHRINK at -72% 1h) are too thin to trust. The crawler's TAYA numbers don't match the scan: TAYA is $1.3k mcap, zero 5m volume and -99% in 1h, so it's a collapse, not a setup, and I'm using the scan. Setups to research, not buy yet: PIKACHU, the only mover clearing $10k on 5m (verify it is the original, since pop-culture names get vamped), and the $18.8k HUG CA (the $1.9k HUG with 0.0 buys is a copy; after +676% I'd only look at a pullback where 5m buy ratio holds above 0.5). Holder, dev and bundle checks still have to run on each before any size, and the Trump headlines are not on the tape.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WAVE: $249,404 1h vol, $260,863 mcap, +389% 1h  
-  CA `F613QubA4Xk4s8gj1K4dKyZP8hy6yKDZ1gMQAPCypump`
-- TAYA: $214,874 1h vol, $1,327 mcap, -99% 1h  
+- TAYA: $77,049 1h vol, $1,327 mcap, -99% 1h  
   CA `CRcLjnwkDKQ4uvjdHxhUAmkBCXuaWEpeLPpKc8xipump`
-- ANY: $57,523 1h vol, $22,251 mcap, +278% 1h  
-  CA `DQtvnhEi24v1iw1pXYuqhaZKspADT6aTVzV71GtFpump`
-- HOLD: $54,969 1h vol, $1,802 mcap, -21% 1h  
-  CA `8J1Y1HgeVf9sbF5jiAZW7GChjkH7WT5ak8oqzGMtpump`
-- HUG: $43,162 1h vol, $18,792 mcap, +676% 1h  
-  CA `FzNQeRf4prnyb6SZo8rweRRAjh21fLEZTpHpHFYpump`
+- three: $46,127 1h vol, $853,111 mcap, -17% 1h  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- DPAD: $38,719 1h vol, $9,099 mcap, +371% 1h  
+  CA `AsRDTtPK5UiY8y6rjFrGyoJnirLC4VHoDyyZTtbapump`
+- mao: $34,085 1h vol, $5,197 mcap, -36% 1h  
+  CA `293AHhgKS3VXMsdgk1iWY9uUWzpXvu8UEoFg3JSrpump`
+- Santa: $30,841 1h vol, $141,124 mcap, +10% 1h  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
