@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T06:18:47Z (paper trading, never real money)
+Updated 2026-12-19T06:33:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 175 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3066 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 58 coins being followed, 3072 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-19T06:18:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:17Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:33Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:29Z three (MIGRATED, $777,666 mcap, $2,432 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 21.3% of supply (>20%) (V17)  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- 06:27Z CATEMAS (FINAL_STRETCH, $21,354 mcap, $12,590 5m vol): PASS at conviction 2, PASS: split crowd and chasing spike. CATEMAS is one of 21 "catemas" copies, its top bundle cluster holds 11.6%, and it's up 146% in 5m nine minutes after launch (V1, V3, V6).  
+  CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
+- 06:22Z SC (MIGRATED, $73,196 mcap, $2,189 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
+  CA `HrZxXVY6hepY5JbFDauUJHQkQ2Dy2d8mZjVAP8Txpump`
 - 06:13Z SCLAUDE (MIGRATED, $78,968 mcap, $11,279 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
 - 06:12Z Santa (DIP, $153,937 mcap, $14,560 5m vol): PASS at conviction 2, PASS: the bottom-buy gate fails on theme pace (0.8x), a fading holiday story, and no catalyst. No printed higher low either. (V1, V6, V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-19T06:18:47Z (paper trading, never real money)
   CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
 - 05:27Z Santa (MIGRATED, $218,852 mcap, $55,760 5m vol): PASS at conviction 4, PASS: holiday meta is fading, there's no printed higher low, and the first resistance is only 1.46x away. Blocker: "bottom-buy narrative gate." (V1, V6, V13)  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- 05:24Z www (FINAL_STRETCH, $19,998 mcap, $41,215 5m vol): PASS at conviction 2, PASS: chasing spike, too new, and a vamp field where WWW isn't the leader. Blocker: "chasing spike." (V1, V6)  
-  CA `4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump`
-- 05:04Z CLANKER (MIGRATED, $122,401 mcap, $4,399 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- 04:57Z three (MIGRATED, $503,539 mcap, $2,494 5m vol): PASS at conviction 3, PASS — three.ws is 2.4% off its $516k peak after a fast bounce, on only $2.5k of 5m flow. That's chasing, and the first resistance is the high itself (V1, V6).  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,11 +120,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 14, ran 1, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-  - ran: three up to 1.89x  
-    CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - falling knife (code): blocked 14, ran 0, dumped 14, flat 0, open 0 (saving losses: keep it)
 - too new / sniping: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
@@ -134,11 +132,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife / no higher low: blocked 10, ran 1, dumped 7, flat 1, open 1 (saving losses: keep it)
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
-- thin 5m volume: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
-  - ran: three up to 1.89x  
-    CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- bundles over the line: blocked 8, ran 0, dumped 6, flat 1, open 1 (saving losses: keep it)
 - other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
   - ran: givooor up to 1.66x  
     CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
@@ -146,7 +143,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump`
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
-- bundles over the line: blocked 7, ran 0, dumped 6, flat 1, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-18, claude-opus-5-5)
 No cut of the data has a positive edge after costs. Across all 158 settled coins the simple plan averaged -13.4% net. That is about -4.1% before the 9.3% round-trip cost, so the plan loses money even with zero fees. The 1.5x/-20% plan at 9.3% cost needs about 42% of coins to hit 1.5x just to break even, and only 21.5% did (95% CI roughly 15–28%). Even MIGRATED, the best setup at n=114, ran 24.6% and netted -11.7%, so the 'no edge' result is solid; any positive-looking subset would not be at these sample sizes. The question of whether the routine model's would-buys beat its passes has no answer: it logged zero would-buys. The 18 coins it looked at and declined did worse than the checklist rejects (11.1% ran, -21.7% net vs 22.9%, -12.3%). That points toward its passes being right, but n=18 can't separate that from noise, and the stop model flatters the rejects (see data issues).
@@ -195,11 +191,11 @@ Setups to research, not buys: Santa (CA EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujV
 ## Moving most in its scans, last 30 min (1h volume)
 - Santa: $200,928 1h vol, $153,432 mcap, -51% 1h  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- www: $95,483 1h vol, $1,919 mcap, -65% 1h  
-  CA `4BAKLJLxNyr2EK1YBDw8T5uZWGfnP46syxnBWyKzpump`
-- CLANKER: $39,472 1h vol, $84,597 mcap, -43% 1h  
-  CA `G67iqh2mqFcJw8ARqiD1rWEd2oR4WTkh4Cqwc94qpump`
-- BAWK: $29,989 1h vol, $158,736 mcap, -16% 1h  
+- three: $118,499 1h vol, $797,855 mcap, +48% 1h  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- CATEMAS: $51,455 1h vol, $5,333 mcap, -80% 1h  
+  CA `6VAnSL5RbAtYuky4FZWRUg9fCY8Q4H72ySirVPj5pump`
+- CATEMAS: $31,534 1h vol, $21,354 mcap, +494% 1h  
+  CA `2ywiDujT45eAkAExBrAyc2iGK8Nb81mfHmgyXrzRpump`
+- BAWK: $26,136 1h vol, $176,866 mcap, +1% 1h  
   CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
-- SCLAUDE: $13,925 1h vol, $78,695 mcap, +217% 1h  
-  CA `6gJUpPPrkkWNgaTyb83rV3Bfcgfd3iGfxd2cLS4spump`
