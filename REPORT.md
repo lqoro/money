@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T06:16:57Z (paper trading, never real money)
+Updated 2026-12-20T06:32:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3075 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3081 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-20T06:16:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:15Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 06:31Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:27Z ROGENTS (FINAL_STRETCH, $15,193 mcap, $10,108 5m vol): PASS at conviction 2, PASS: chasing spike, no catalyst, top 10 at 22.6%. ROGENTS is a 13-minute-old pump.fun pump that ran +812% in an hour from its low. (V1, V6, V13)  
+  CA `28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump`
+- 06:23Z PERSONA (FINAL_STRETCH, $12,785 mcap, $7,635 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
+  CA `7MCeh21JUiStheLGrRUdsU7Z2BHbmRB1rPqRDemXKos4`
+- 06:22Z fibonacci (MIGRATED, $53,501 mcap, $8,907 5m vol): PASS at conviction 2, PASS: fibonacci is a 0.7h-old spike that's 30% up on 5m, under pace, with no higher low and 18 copies of its ticker. Chasing. (V1, V6, V13)  
+  CA `8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump`
 - 05:46Z SANTARALLY (MIGRATED, $70,456 mcap, $30,913 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump`
 - 05:45Z Claudn't (MIGRATED, $47,337 mcap, $2,804 5m vol): PASS at conviction 2, PASS: falling knife. Down 95% from a $950k peak, sitting on its hourly low with no higher low, and the story is a parody that's fading. Blocker: "dead story" plus "no higher low" (V1, V6).  
@@ -90,29 +96,21 @@ Updated 2026-12-20T06:16:57Z (paper trading, never real money)
   CA `Co5KwSRHV4PWwfnFs5z9teBaSFmrXVzKihwaPsy5pump`
 - 05:13Z Donut (DIP, $117,259 mcap, $2,369 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump`
-- 05:03Z NIKUMARU (DIP, $30,349 mcap, $2,580 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
-- 05:02Z NOSAAS (MIGRATED, $56,472 mcap, $11,447 5m vol): REJECT, Top 10 hold 28.7% ex-pool (>25%) (V13)  
-  CA `3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump`
-- 04:49Z Claudn't (MIGRATED, $88,201 mcap, $8,791 5m vol): PASS at conviction 3, PASS: 91% off a $949k high, theme pace 0.57x across 23 copies, and the site is 2 hours old with the CA still "TBA". Bottom buy with no catalyst. Farm-shaped flow. (V1, V3, V6, V13)  
-  CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 38, ran 6, dumped 28, flat 0, open 4 (saving losses: keep it)
+- RugCheck danger: blocked 37, ran 6, dumped 29, flat 0, open 2 (saving losses: keep it)
   - ran: e/opt up to 1.69x  
     CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-  - ran: Decider up to 1.75x  
-    CA `Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump`
   - ran: SAN up to 1.67x  
     CA `DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump`
-- top 10 over 25%: blocked 36, ran 3, dumped 28, flat 4, open 1 (saving losses: keep it)
+  - ran: Holdmas up to 1.94x  
+    CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
+- top 10 over 25%: blocked 36, ran 2, dumped 29, flat 4, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-  - ran: fibonacci up to 1.51x  
-    CA `8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump`
 - flow below pace: blocked 24, ran 6, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: LUIGI up to 1.5x  
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
@@ -120,6 +118,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
+- near the high / chasing: blocked 23, ran 3, dumped 18, flat 1, open 1 (saving losses: keep it)
+  - ran: Candle up to 1.83x  
+    CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
+  - ran: SHRINK up to 2.3x  
+    CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
+  - ran: goldcoin up to 1.96x  
+    CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
 - too new / sniping: blocked 22, ran 4, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
@@ -127,13 +132,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- near the high / chasing: blocked 21, ran 3, dumped 17, flat 1, open 0 (saving losses: keep it)
-  - ran: Candle up to 1.83x  
-    CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
-  - ran: SHRINK up to 2.3x  
-    CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
-  - ran: goldcoin up to 1.96x  
-    CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 12, ran 0, dumped 10, flat 2, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
@@ -146,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
-- falling knife / no higher low: blocked 8, ran 2, dumped 4, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 8, ran 2, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: BAWK up to 1.51x  
     CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
   - ran: ANGELS up to 1.65x  
@@ -191,13 +189,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Meta from scan_movers: the trenches are active but mixed, and only the dog-name cluster has fresh buyer flow. Dog names (GIGADOGE +99% 1h, 0.58 buys, $3.8k 5m; DOGEMAS at $19k, 0.5 buys; Just Wuf) are the rising pocket, but the original isn't picked yet, so run Similar Tokens first. AI-model names are fading: Claudn't is -81% and DECLAUDE is -99% with no 5m volume, so I'm not treating that theme as live. Old-meme revival (Roaring Kitty, $117k, 44h old, 0.71 buys) and fresh pump.fun names like fibonacci (+743% 1h, $31k 5m, six minutes old) are the other pockets, but both are chases until holder, dev and bundle checks clear. The crawler summary doesn't match scan_movers (it puts Sou-kun at $11.2k 5m; scan shows $31; the Trump, TRUMPMAS and Santa items aren't in the scan), so I'm using scan numbers only. Setups to research: GIGADOGE on a hold near its current 5m pace, and fibonacci only on a pullback that keeps 5m above $10k. LOLCOIN ($4.8k 5m) and Roaring Kitty ($2.4k 5m) fail the $10k bar right now, and Sou-kun is dead. Verdict: PASS on any chase at the top; nothing gets a buy until research clears.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- NOSAAS: $99,318 1h vol, $20,207 mcap, -61% 1h  
+- fibonacci: $193,033 1h vol, $61,895 mcap, +141% 1h  
+  CA `8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump`
+- NOSAAS: $54,374 1h vol, $12,585 mcap, -76% 1h  
   CA `3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump`
-- SANTARALLY: $56,637 1h vol, $70,104 mcap, +187% 1h  
-  CA `7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump`
-- WUF: $54,102 1h vol, $2,028 mcap, +1% 1h  
-  CA `FPUUYU5sdC6ynqM6JiefZe5CtZArPce2xVVM3Duepump`
-- GIGADOGE: $34,655 1h vol, $23,509 mcap, -2% 1h  
-  CA `Co5KwSRHV4PWwfnFs5z9teBaSFmrXVzKihwaPsy5pump`
-- AutoZone: $22,587 1h vol, $13,806 mcap, -40% 1h  
-  CA `A44FHtqiigvt6jJVW4oxfXhdN4Moio44WzmY7hfbpump`
+- PERSONA: $53,931 1h vol, $14,688 mcap, +755% 1h  
+  CA `7MCeh21JUiStheLGrRUdsU7Z2BHbmRB1rPqRDemXKos4`
+- LOLCOIN: $51,487 1h vol, $50,174 mcap, +17% 1h  
+  CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
+- ROGENTS: $39,863 1h vol, $15,814 mcap, +849% 1h  
+  CA `28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump`
