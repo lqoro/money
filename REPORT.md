@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-19T23:58:49Z (paper trading, never real money)
+Updated 2026-12-20T00:13:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 190 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3234 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 191 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3017 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-19T23:58:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:58Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 00:12Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:04Z CA (MIGRATED, $177,678 mcap, $4,740 5m vol): PASS at conviction 3, PASS — 5m flow at 0.52x pace, sells outnumber buys 297 to 197, and it sits 6% off a peak that printed six minutes ago. Clean holders don't fix that. Blocker: flow below pace (V1, V6).  
+  CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
 - 23:49Z SANTANA (MIGRATED, $104,967 mcap, $39,169 5m vol): PASS at conviction 3, PASS: chasing. SANTANA is 1.7% off its high, up 321% in an hour, with no printed higher low. Its own site says CA: TBA. (Chasing, V1/V6)  
   CA `EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump`
 - 23:49Z BOOBILLIONS (MIGRATED, $205,422 mcap, $46,094 5m vol): REJECT, Top 10 hold 66.7% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-19T23:58:49Z (paper trading, never real money)
   CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
 - 23:14Z Achi (DIP, $153,356 mcap, $2,583 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 48.9% of supply (>20%) (V17)  
   CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
-- 23:03Z rovers (MIGRATED, $32,368 mcap, $4,844 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
-  CA `AspeYeNtymGNq2WAL4rCM3Q1L6H7pEZJf82pQzKfpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
   - ran: e/opt up to 1.69x  
     CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-- top 10 over 25%: blocked 36, ran 4, dumped 28, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 34, ran 3, dumped 27, flat 3, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-  - ran: CA up to 1.74x  
-    CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
+  - ran: SANTABALLS up to 2.13x  
+    CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
 - flow below pace: blocked 22, ran 6, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
@@ -140,13 +140,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - dev share over 1%: blocked 9, ran 0, dumped 6, flat 0, open 3 (saving losses: keep it)
-- other: blocked 9, ran 4, dumped 5, flat 0, open 0 (mixed)
-  - ran: givooor up to 1.66x  
-    CA `3VTdbAfYc5AKo5HaDvibG1wzQ6QpgSAZUNV5vpeFpump`
+- other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
   - ran: COLOSSE up to 2.09x  
     CA `8kgzKczQzxQpCPdZus8iN8SpWbZgWCWhRAFFEnZ3pump`
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
+  - ran: WEWO up to 1.76x  
+    CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
 
 ## Daily review (2026-12-19, claude-opus-5-5)
 Nothing shows a positive after-cost edge. Every setup and every stage loses money under the simple plan: all coins -10.9% (n=185), MIGRATED -9.4% (n=138), FINAL_STRETCH -13.5% (n=35), DIP -20.0% (n=12). The losses are clearly real, not noise. With n=185 and a standard error of about 2 points, -10.9% is far from zero. The problem is mostly cost. Before costs the universe is about flat (-1.5% overall, about 0% on MIGRATED), and the estimated 9.4% round trip on a $10 buy turns that into a loss. That matches the 22 real trades, where fees and slippage ($18.83) did far more damage than price ($6.96). I can't say whether the routine model's would-buys beat its passes, because it logged zero would-buys in 24h (all 74 researched coins got PASS). Its passes also did no better than the checklist failures: 23.0% ran / -11.2% versus 25.2% / -10.6%. So right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -187,13 +187,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Not quiet. Volume is concentrated in a few fresh pumpswap launches, and two themes carry it. (1) Christmas names are the hottest group: SANTABALLS ($98k 5m, 0.81 buys, 0.1h old), Christmas Asset ($8.2k 5m, 0.70 buys) and STONKmas ($5.6k 5m, 0.85 buys) are rising, while the 20h-old Santa Claus is fading (-24% 1h, $316 5m). Christmas is six days out, so this can peak early and die (V5). (2) Person- and AI-named launches: DECLAUDE (CA EAyUeqx...) has the real flow ($16.6k 5m, 0.61 buys, +484% 1h). A second "Yann deClaude" token is already -82%, so treat it as a copy (V1). Fading: joke micro-caps (SATL -83%, COAL -55%, WAGMI -99% with $0 5m) and the old three.ws ($1.03M, $549 5m), which is flat. The crawler summary doesn't match the raw rows: it lists WAGMI at $47k 5m and rovers at $81k, but scan_movers shows $0 and $4.9k, so I'm going by the rows. Setups to research, not buy: SANTABALLS (must hold 5m above $10k with buys over 0.5; under an hour old, so the first pullback decides it), DECLAUDE original (confirm via Similar tokens before any size), and CA or STONKmas only if one breaks out of the holiday pack. Holder, dev and bundle checks run on each before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- OSTR: $796,113 1h vol, $209,432 mcap, +684% 1h  
-  CA `5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump`
-- DECLAUDE: $552,670 1h vol, $250,764 mcap, +484% 1h  
-  CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
-- STONKMAS: $230,463 1h vol, $119,625 mcap, +115% 1h  
-  CA `Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump`
 - SANTANA: $195,686 1h vol, $102,400 mcap, +311% 1h  
   CA `EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump`
-- SANTABALLS: $119,814 1h vol, $79,500 mcap, +94% 1h  
-  CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
+- CA: $110,652 1h vol, $181,797 mcap, +43% 1h  
+  CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
+- BOOBILLIONS: $90,578 1h vol, $206,689 mcap, +327% 1h  
+  CA `9ey1Gmz9391ptEEiBDLJCg5JAVjQZ1faAeYxusBwpump`
+- Tuzki: $51,567 1h vol, $8,214 mcap, -69% 1h  
+  CA `9pE3gxXLQFBNGsUgQHg655kteRewRDzUkSh8ZzNkpump`
+- Solmas: $34,703 1h vol, $17,248 mcap, +656% 1h  
+  CA `4fRsMSjHLCGqbDDSHQ8heTvvZqKe9Y9MX63omch6pump`
