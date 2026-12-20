@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T19:54:17Z (paper trading, never real money)
+Updated 2026-12-20T20:09:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3168 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 46 coins being followed, 3169 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-20T19:54:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:53Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 20:09Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 19:52Z CBUCKS (DIP, $2,894,501 mcap, $5,731 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-20T19:54:17Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 3, dumped 38, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 3, dumped 38, flat 2, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -186,16 +186,16 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet. The scan_movers list shows a rising theme of fresh joke-character launches (YESNO, QED, KISS, SATOSHI, FLATULENCE): all under about $40k market cap, mostly under 2 hours old, with 54-69% buys on real 5-minute volume. The fading side is copy-style names (two MISANTHROPIC tokens down 95%+ with near-zero 5m volume, HIGHER, MIMIC), plus RATBRAIN and b0dy bleeding with sellers in control, which looks like vamp and copycat money leaving. The crawler's Trump and gala headlines are loud, but no Trump coin is in the movers, and its coin list and numbers don't match scan_movers, so I'm ignoring its tickers and trusting only the scan. Setups to research, not buy: KISS (pumpswap, $37.6k mcap, $28.9k 5m, 61% buys, passes the migrated filter) and SATOSHI (pump.fun curve, $22k mcap, $15k 5m, 54% buys, pre-bond dump risk below the roughly $34k bond); YESNO and QED are too new and their 5m volume exceeds market cap, so bundle and holder checks come first. Holder, dev and bundle checks still have to clear on each coin before any entry, and anything that falls under $10k 5m is a pass.
+Not quiet, but it's a fast-fade meta. The rising theme is fresh pump.fun animal and mascot launches: PENGUIN (0.1h old, $6.7k mcap, $16k 5m, 61% buys, +224% 1h), FROGBOY ($30k mcap, $5k 5m, 55% buys) and DOGEMAS. The same animal theme is fading once it's old: POPCAT (16h, $131 5m) and DOGEMAS ($245 5m) have dead 5m volume. Joke and gag names are bleeding, with 5m volume in the hundreds against 1h volume in the tens of thousands: FLATULENCE, SLOP, YESNO (31% buys, sellers in control) and simulations.run. Fresh 0.1-0.2h spikes (pi at +656%, SolOS at +401%, h0ld3r) sit on young pump.fun curves with 42% buys on pi and SolOS, which reads as pre-bond dump and bundle risk, not a trend to chase. Setups to research only, with bundle, holder and dev checks still to run: RUNES (pumpswap, $203k mcap, $10.1k 5m, 65% buys, 2.5h old) is the cleanest on volume, and PENGUIN is the freshest animal play. The crawler's KISS and SATOSHI figures don't match the scan (KISS is $11.8k mcap with $810 5m, and SATOSHI isn't in the movers), so I'm ignoring them, and its Trump headlines have no Trump coin behind them in the movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FROGBOY: $139,747 1h vol, $30,268 mcap, -31% 1h  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- AUTONOMOUS: $158,800 1h vol, $11,651 mcap, -52% 1h  
+  CA `6WQwF9Yp1qHitTJf3q3qCiMhnEhd5fChyQCq7yftpump`
 - RUNES: $122,532 1h vol, $202,880 mcap, +27% 1h  
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
-- YESNO: $100,808 1h vol, $5,761 mcap, -14% 1h  
-  CA `3ccQ584ekGssfdDKocZoXCNXq3Wr48ysNH5N1Ctkpump`
 - π: $66,399 1h vol, $17,298 mcap, +656% 1h  
   CA `3fYberGZwidR31PWiMFjaBC4JoppAzscv6ASxwwapump`
-- KISS: $43,443 1h vol, $11,810 mcap, -73% 1h  
+- SolOS: $29,131 1h vol, $1,813 mcap, -11% 1h  
+  CA `CugJpxEfMAWdLDQnfGo7MxHeittHFZ9NFmieWw5SoLoS`
+- KISS: $28,701 1h vol, $10,418 mcap, -59% 1h  
   CA `BBp1AvSAw6a828LGXPNSh8ogzQR1yr8dLZTHMbBzpump`
