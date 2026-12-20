@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T08:17:59Z (paper trading, never real money)
+Updated 2026-12-20T08:33:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 41 coins being followed, 3106 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 3108 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-20T08:17:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:17Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 08:32Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:22Z Misanthropic (FINAL_STRETCH, $18,495 mcap, $8,507 5m vol): PASS at conviction 2, PASS: a 13-minute-old copy of a 25-coin field, up 714% in an hour and 40% in 5 minutes, with a 7.1% bundle cluster. That's a chasing spike in a split crowd (V1, V3, V13).  
+  CA `Bmgay3vE53dRFsr3PUwdSwTYSYMq3Aa3dmERCDAjpump`
+- 08:22Z BANTHROPIC (MIGRATED, $109,014 mcap, $28,062 5m vol): PASS at conviction 3, PASS: eight minutes old, still bleeding off its bond spike, no printed higher low, and the site says "CA: TBA". Blocker "too new". (V1, V6, V13)  
+  CA `DXXsrUR4kdBfXh2G66VrykKTr2kWLSWQ8HiCVejqpump`
 - 08:03Z DECLAUDE (MIGRATED, $88,734 mcap, $101,126 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `5LZvvDPCxCVDnXg7jMAFM9uAjNErZWcZmyRowL6bpump`
 - 07:40Z GIFTMAS (FINAL_STRETCH, $20,162 mcap, $24,907 5m vol): PASS at conviction 3, PASS: split crowd and chasing spike. GIFTMAS isn't the theme leader, and this candidate is up 75% on 5m at 7x its hourly pace (V1, V6, V13).  
@@ -92,10 +96,6 @@ Updated 2026-12-20T08:17:59Z (paper trading, never real money)
   CA `3VuvNb9pKoFRQgCwSrfmAgDAa99EySTAJEPGfHKGETCH`
 - 06:37Z LOLCOIN (DIP, $51,836 mcap, $1,479 5m vol): REJECT, 5m volume $1,479 is dead (<$2,000) (V1)  
   CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
-- 06:27Z ROGENTS (FINAL_STRETCH, $15,193 mcap, $10,108 5m vol): PASS at conviction 2, PASS: chasing spike, no catalyst, top 10 at 22.6%. ROGENTS is a 13-minute-old pump.fun pump that ran +812% in an hour from its low. (V1, V6, V13)  
-  CA `28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump`
-- 06:23Z PERSONA (FINAL_STRETCH, $12,785 mcap, $7,635 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
-  CA `7MCeh21JUiStheLGrRUdsU7Z2BHbmRB1rPqRDemXKos4`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -104,20 +104,27 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- RugCheck danger: blocked 35, ran 6, dumped 26, flat 0, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 6, dumped 25, flat 0, open 3 (saving losses: keep it)
   - ran: SAN up to 1.67x  
     CA `DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump`
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
-- near the high / chasing: blocked 26, ran 3, dumped 21, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 3, dumped 22, flat 1, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
+- too new / sniping: blocked 23, ran 4, dumped 19, flat 0, open 0 (saving losses: keep it)
+  - ran: 1B up to 1.54x  
+    CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
+  - ran: MERSE up to 1.7x  
+    CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
+  - ran: Q48 up to 1.73x  
+    CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
 - flow below pace: blocked 23, ran 6, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: LUIGI up to 1.5x  
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
@@ -125,13 +132,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
-- too new / sniping: blocked 22, ran 4, dumped 18, flat 0, open 0 (saving losses: keep it)
-  - ran: 1B up to 1.54x  
-    CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
-  - ran: MERSE up to 1.7x  
-    CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
-  - ran: Q48 up to 1.73x  
-    CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 12, ran 0, dumped 10, flat 2, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 1, dumped 5, flat 2, open 1 (saving losses: keep it)
@@ -189,13 +189,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Meta from scan_movers: holiday "-mas" names are the only pocket with real money behind them. DOGEMAS ($295k mcap, $214k 5m, 66% buys, 3.8h old), GIFTMAS ($19k mcap, $22k 5m, 60% buys) and Larpmas ($13k mcap, $25k 5m, 59% buys) carry the flow, but the two newest are 6 to 12 minutes old, which is a new-pair zone we don't trade (V1, V5). Dog names (GIGADOGE at $95 5m, 11% buys), the generic pump.fun names (fibonacci at -81% 1h, ROGENTS at $304 5m) and the holiday tail (SANTARALLY at zero 5m volume after a +298% hour) are fading, so the holiday theme is hot at the top and dying at the edges. The crawler's summary contradicts its own scan numbers (it says fibonacci $10.5k 5m and ROGENTS $10.4k 5m; the scan shows $461 and $304), so I weight the scan and treat the summary as unverified. Setups to research: DOGEMAS only on a pullback that keeps 5m volume well above $10k with buyers still over half (DIP/MIGRATED, V1, V6); GIFTMAS and Larpmas only after they clear their first hour and hold volume, since right now they are chases, and I'd pass a chase at the top. Holder, dev and bundle checks run on each coin when researched. This isn't quiet, because the movers aren't, but the whole flow sits in one theme, so it can end in an hour.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- DOGEMAS: $882,729 1h vol, $1,239 mcap, -100% 1h  
+  CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
+- BANTHROPIC: $216,273 1h vol, $111,792 mcap, +108% 1h  
+  CA `DXXsrUR4kdBfXh2G66VrykKTr2kWLSWQ8HiCVejqpump`
 - DECLAUDE: $101,716 1h vol, $83,242 mcap, +98% 1h  
   CA `5LZvvDPCxCVDnXg7jMAFM9uAjNErZWcZmyRowL6bpump`
-- Larpmas: $61,379 1h vol, $5,615 mcap, -68% 1h  
-  CA `3W2DagDUmETnsujNTtw1nXRCFkJEoSznZspMXt5Cpump`
-- ASSEMBLY: $26,679 1h vol, $8,577 mcap, -4% 1h  
-  CA `HURQTmVeQNyPwCY98XGs7LqyY4xToRzM5Lr8US51pump`
-- Vanta: $24,989 1h vol, $6,343 mcap, +269% 1h  
-  CA `35CfVPvjGSrYv4WRApTRFjSRznvpZwFCMNLuowGfpump`
-- ROGENTS: $18,191 1h vol, $16,899 mcap, -34% 1h  
-  CA `28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump`
+- GIFTMAS: $38,168 1h vol, $1,708 mcap, -93% 1h  
+  CA `Ad4GiamvTAVAzPhSfbx2wPmMZozvyNQPpipigx44pump`
+- Misanthropic: $32,156 1h vol, $17,916 mcap, +688% 1h  
+  CA `Bmgay3vE53dRFsr3PUwdSwTYSYMq3Aa3dmERCDAjpump`
