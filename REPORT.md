@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T16:53:26Z (paper trading, never real money)
+Updated 2026-12-20T17:08:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 204 routine calls and 0 plan-limit hits in 48h
-- Watch log: 28 coins being followed, 3156 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 201 routine calls and 0 plan-limit hits in 48h
+- Watch log: 28 coins being followed, 3157 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T16:53:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:52Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 17:07Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:03Z three (MIGRATED, $733,535 mcap, $1,494 5m vol): REJECT, 5m volume $1,494 is dead (<$2,000) (V1)  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 16:43Z R3D (MIGRATED, $40,104 mcap, $8,564 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D`
 - 16:34Z ANNEX (no setup, $12,103 mcap, $4,176 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -94,8 +96,6 @@ Updated 2026-12-20T16:53:26Z (paper trading, never real money)
   CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - 15:35Z KIN3TIQ (MIGRATED, $253,753 mcap, $22,144 5m vol): PASS at conviction 4, PASS: no printed higher low, and the story isn't on the radar. A 4x pump off a 2h low with sellers still outnumbering buys, from a day-old robotics-data site with no GitHub. Blocker: "no higher low". (V1, V6)  
   CA `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
-- 15:14Z three (DIP, $689,147 mcap, $3,197 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 30.2% of supply (>20%) (V17)  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
   - ran: SOLA up to 1.61x  
     CA `2Ezr2WC5yDNDoXYTztEp4a7y5H1wf1DTKERVpGGUpump`
-- RugCheck danger: blocked 34, ran 5, dumped 27, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 33, ran 5, dumped 26, flat 2, open 0 (saving losses: keep it)
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
@@ -143,7 +143,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
 - bundles over the line: blocked 11, ran 0, dumped 9, flat 1, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - dev share over 1%: blocked 7, ran 0, dumped 4, flat 3, open 0 (saving losses: keep it)
@@ -187,13 +187,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Not quiet, but thin. Only SANTAMOUSE ($32.1k 5m, 69% buys) and KIN3TIQ ($7.8k 5m) show real 5m flow in scan_movers, and the crawler's figures for KIN3TIQ ($22.1k 5m) and FAMILIAR ($21.9k 5m) don't match the scan ($7.8k and $0), so I'm using the scan numbers. Theme one is a fresh holiday play: SANTAMOUSE is 0.9h old, $83k mcap, +237% in 1h, one coin deep, so it's not a meta yet, but V5 says holiday metas arrive early, so watch for a second Santa-style coin. Theme two is a cluster of sub-$20k pump.fun launches with animal and anime-style names (tigre +71% 1h, ANNEX +533%, RUNEWORLD +424%) that are rising but print only $1.4k to $5k on 5m, under the $10k floor. Fading: Maomi (-46%), Akame (-27%) and FAMILIAR (-75%, zero 5m), while the older tokens (THREE, SOLA, SOU, STABLES) print under $4k on 5m and have no flow. Setup to research now, not buy: SANTAMOUSE, which clears the migrated filters (age under 12h, mcap over $30k, 5m over $10k), only if buys hold on a pullback and the holder, dev and bundle checks come back clean. KIN3TIQ and RUNEWORLD only if their 5m climbs back over $10k. No hack- or exploit-named coins in this set.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SANTAMOUSE: $139,369 1h vol, $82,929 mcap, +237% 1h  
-  CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - R3D: $63,582 1h vol, $40,104 mcap, +63% 1h  
   CA `CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D`
-- Maomi: $58,468 1h vol, $14,016 mcap, -46% 1h  
+- Maomi: $62,773 1h vol, $21,603 mcap, -17% 1h  
   CA `HuYNEnVQmEotTR6XFCrtZQaTTwcTLaesonekkWMapump`
-- RUNES: $52,118 1h vol, $16,080 mcap, +138% 1h  
-  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
-- tigre: $27,968 1h vol, $6,407 mcap, +71% 1h  
+- KIN3TIQ: $44,313 1h vol, $158,519 mcap, -28% 1h  
+  CA `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+- tigre: $37,024 1h vol, $7,390 mcap, +98% 1h  
   CA `FKw3bYCWhxzv6MMypxzdsvQuBT9p7QSj1xF3iqX6pump`
+- RUNES: $29,466 1h vol, $17,338 mcap, +30% 1h  
+  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
