@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T10:49:23Z (paper trading, never real money)
+Updated 2026-12-20T11:04:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 215 routine calls and 0 plan-limit hits in 48h
-- Watch log: 30 coins being followed, 3126 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
+- Watch log: 27 coins being followed, 3129 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-20T10:49:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:48Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 11:04Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:41Z Frogboy (FINAL_STRETCH, $17,097 mcap, $8,476 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
@@ -185,13 +185,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 The meta is fragmented pump.fun flow, not one story. Three themes are live: person or character names, led by Frogboy ($15.5k mcap, $10.5k 5m, 68% buys, +509% in 1h, the strongest 5m in the scan); single everyday-word names, WORK ($17.6k, $1.5k 5m, 67% buys, +280% 1h) and sub/subconscious ($6.7k, $3.5k 5m, 70% buys, +19%); and dog names, with DOGE ($16k, $3k 5m, +555% in 1h) rising while DOGEMAS dies on $76 of 5m volume. Fading: crude and joke names (BUTTHOLE, bro, COPYCAT), the holiday pair Larpmas and DOGEMAS (Christmas is here, so this is late, V5), EMPLOYED (-88%), COSBY and STEVE. The web confirms a memecoin-winter backdrop (Trump's coin down about 99%, DOGE at a 5-year low), so attention is in cheap pump.fun names, not the old majors. I'm ignoring the web's BANT, INFRABOTICS and AI-lab figures because they don't appear in this scan. Setups to research, not buy yet: Frogboy only on a pullback that holds 5m above $10k with buyers over 50%, after full holder, dev and bundle checks and a check on who the name refers to (unverified; not a political figure as far as I can tell); sub as an early watch until 5m clears $10k; WORK once 5m reaches $10k. Any entry gets a -30% stop, and nothing here is a chase at the top of a +300-500% hour.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DOGE: $70,004 1h vol, $16,053 mcap, +555% 1h  
-  CA `Hq8ZWTqWkN674zYQQqYK7nvVeZFisiKtbm8kcYrVpump`
-- COPYCAT: $50,328 1h vol, $2,261 mcap, -75% 1h  
-  CA `C7uw1HZVav2jcTURtzH7twpKCZ1jA2nkkChmCazvpump`
-- sub: $45,960 1h vol, $6,687 mcap, +19% 1h  
+- sub: $55,518 1h vol, $4,072 mcap, -27% 1h  
   CA `4uPvCTPF2pG94iyyufDQ9MQ2434D9jssrap891vJTsub`
-- BUTTHOLE: $32,527 1h vol, $1,779 mcap, -40% 1h  
-  CA `DBxYK7FBwD9rHWvhWGhwxVdh9LwV7RVEXBwG7yFWpump`
+- COPYCAT: $50,532 1h vol, $2,402 mcap, -73% 1h  
+  CA `C7uw1HZVav2jcTURtzH7twpKCZ1jA2nkkChmCazvpump`
+- WORK: $30,205 1h vol, $24,073 mcap, +229% 1h  
+  CA `95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump`
 - Frogboy: $26,199 1h vol, $15,470 mcap, +509% 1h  
   CA `96WZkcnU8YX52KTsd9Tk6zRP6tjz9gZ3Ltf72Q9epump`
+- OFFICENOUN: $12,714 1h vol, $9,607 mcap, -8% 1h  
+  CA `8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu`
