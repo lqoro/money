@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T04:46:21Z (paper trading, never real money)
+Updated 2026-12-20T05:01:29Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3058 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3064 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T04:46:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:45Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 05:01Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:49Z Claudn't (MIGRATED, $88,201 mcap, $8,791 5m vol): PASS at conviction 3, PASS: 91% off a $949k high, theme pace 0.57x across 23 copies, and the site is 2 hours old with the CA still "TBA". Bottom buy with no catalyst. Farm-shaped flow. (V1, V3, V6, V13)  
+  CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
 - 04:18Z AutoZone (no setup, $10,368 mcap, $2,902 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `A44FHtqiigvt6jJVW4oxfXhdN4Moio44WzmY7hfbpump`
 - 04:14Z LOLCOIN (DIP, $56,018 mcap, $7,573 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 25.2% of supply (>20%) (V17)  
@@ -94,12 +96,10 @@ Updated 2026-12-20T04:46:21Z (paper trading, never real money)
   CA `C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump`
 - 03:37Z TRUMPMAS (no setup, $10,932 mcap, $15,312 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `9kennfeFwioTFg22s4N1yca2hvPVuCEmoejZRRwjTRMP`
-- 03:28Z LOLCOIN (DIP, $77,154 mcap, $11,059 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 24.3% of supply (>20%) (V17)  
-  CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 40, ran 7, dumped 31, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 37, ran 7, dumped 28, flat 1, open 1 (saving losses: keep it)
   - ran: BITTY up to 2.22x  
     CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
   - ran: e/opt up to 1.69x  
@@ -111,7 +111,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- flow below pace: blocked 25, ran 7, dumped 18, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 24, ran 6, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: LUIGI up to 1.5x  
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
 - bundles over the line: blocked 13, ran 0, dumped 10, flat 1, open 2 (saving losses: keep it)
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 10, ran 1, dumped 5, flat 3, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 6, flat 3, open 0 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - other: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
@@ -144,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
-- dev share over 1%: blocked 8, ran 0, dumped 5, flat 3, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 0, dumped 4, flat 3, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-19, claude-opus-5-5)
 Nothing shows a positive after-cost edge. Every setup and every stage loses money under the simple plan: all coins -10.9% (n=185), MIGRATED -9.4% (n=138), FINAL_STRETCH -13.5% (n=35), DIP -20.0% (n=12). The losses are clearly real, not noise. With n=185 and a standard error of about 2 points, -10.9% is far from zero. The problem is mostly cost. Before costs the universe is about flat (-1.5% overall, about 0% on MIGRATED), and the estimated 9.4% round trip on a $10 buy turns that into a loss. That matches the 22 real trades, where fees and slippage ($18.83) did far more damage than price ($6.96). I can't say whether the routine model's would-buys beat its passes, because it logged zero would-buys in 24h (all 74 researched coins got PASS). Its passes also did no better than the checklist failures: 23.0% ran / -11.2% versus 25.2% / -10.6%. So right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -185,13 +185,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 The trenches are active but mostly selling: most of these movers are down 40-80% on the hour, and buyers are winning on only a few. Four themes show up across several coins. Doge-name clones: DOGEMAS appears twice, a $14k coin down 74% and a $272k coin with no 5m volume, so this is a vamp mess and the original has to be picked with Similar Tokens. Trump-name: TRUMPMAS is at $986 5m with 0.43 buys, so the dinner and Trump headlines aren't reaching the chart. Japanese-name pair: Sou-kun (0.61 buys) and NIKUMARU (0.22 buys) split between buyers and sellers. Christmas: Santa is 25h old at $137 5m, six days before the holiday, so that front-run is already over. The strongest buyer flow is LOLCOIN ("Worlds First Memecoin", $52k mcap, $6.3k 5m, 0.68 buys), but it's down 38% on the hour. Setups to research, with holder, dev and bundle checks not yet run: LOLCOIN on a reclaim above $10k 5m with buys holding; Sou-kun, which already meets the $10k 5m bar at $11.2k, on a pullback that keeps volume there; and the original DOGEMAS if its 5m climbs. The crawler's AI-model names (Claudn't, DECLAUDE) and its MOIRE +839% don't appear in scan_movers, so I'm not treating them as part of the meta. The movers are not quiet: several are doing tens of thousands in 1h volume.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- v: $69,987 1h vol, $3,364 mcap, -87% 1h  
-  CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- SOU: $63,480 1h vol, $11,094 mcap, -53% 1h  
+- Claudn't: $195,907 1h vol, $88,628 mcap, -76% 1h  
+  CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
+- SOU: $76,982 1h vol, $4,629 mcap, -81% 1h  
   CA `HkiKfCsRu9QHV5jdBHfjsUZE5Sz2wU1MVdRTDBmGpump`
-- NOSAAS: $59,832 1h vol, $10,810 mcap, +96% 1h  
-  CA `3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump`
-- DOGEMAS: $41,236 1h vol, $11,349 mcap, -52% 1h  
-  CA `DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn`
-- RUNEROUTE: $35,932 1h vol, $1,949 mcap, +15% 1h  
-  CA `EFSRqo8rRqCiHe7RiJ6q4WxrznD6TGuDETwbH9Kppump`
+- SOU: $75,703 1h vol, $6,793 mcap, -72% 1h  
+  CA `9f9vSV5U2yXmJJFuYBM46jqCKMBpcMgmmMLhkfAUpump`
+- v: $72,182 1h vol, $6,944 mcap, -73% 1h  
+  CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
+- DECLAUDE: $60,563 1h vol, $1,457 mcap, -99% 1h  
+  CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
