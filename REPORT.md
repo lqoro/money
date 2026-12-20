@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T05:46:36Z (paper trading, never real money)
+Updated 2026-12-20T06:01:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3071 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 3074 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T05:46:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:45Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 06:01Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:46Z SANTARALLY (MIGRATED, $70,456 mcap, $30,913 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump`
 - 05:45Z Claudn't (MIGRATED, $47,337 mcap, $2,804 5m vol): PASS at conviction 2, PASS: falling knife. Down 95% from a $950k peak, sitting on its hourly low with no higher low, and the story is a parody that's fading. Blocker: "dead story" plus "no higher low" (V1, V6).  
   CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
 - 05:36Z fibonacci (FINAL_STRETCH, $14,221 mcap, $31,120 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-20T05:46:36Z (paper trading, never real money)
   CA `3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump`
 - 04:49Z Claudn't (MIGRATED, $88,201 mcap, $8,791 5m vol): PASS at conviction 3, PASS: 91% off a $949k high, theme pace 0.57x across 23 copies, and the site is 2 hours old with the CA still "TBA". Bottom buy with no catalyst. Farm-shaped flow. (V1, V3, V6, V13)  
   CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
-- 04:18Z AutoZone (no setup, $10,368 mcap, $2,902 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `A44FHtqiigvt6jJVW4oxfXhdN4Moio44WzmY7hfbpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 37, ran 6, dumped 28, flat 0, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 38, ran 6, dumped 28, flat 0, open 4 (saving losses: keep it)
   - ran: e/opt up to 1.69x  
     CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
   - ran: Decider up to 1.75x  
@@ -191,13 +191,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Meta from scan_movers: the trenches are active but mixed, and only the dog-name cluster has fresh buyer flow. Dog names (GIGADOGE +99% 1h, 0.58 buys, $3.8k 5m; DOGEMAS at $19k, 0.5 buys; Just Wuf) are the rising pocket, but the original isn't picked yet, so run Similar Tokens first. AI-model names are fading: Claudn't is -81% and DECLAUDE is -99% with no 5m volume, so I'm not treating that theme as live. Old-meme revival (Roaring Kitty, $117k, 44h old, 0.71 buys) and fresh pump.fun names like fibonacci (+743% 1h, $31k 5m, six minutes old) are the other pockets, but both are chases until holder, dev and bundle checks clear. The crawler summary doesn't match scan_movers (it puts Sou-kun at $11.2k 5m; scan shows $31; the Trump, TRUMPMAS and Santa items aren't in the scan), so I'm using scan numbers only. Setups to research: GIGADOGE on a hold near its current 5m pace, and fibonacci only on a pullback that keeps 5m above $10k. LOLCOIN ($4.8k 5m) and Roaring Kitty ($2.4k 5m) fail the $10k bar right now, and Sou-kun is dead. Verdict: PASS on any chase at the top; nothing gets a buy until research clears.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SOU: $64,179 1h vol, $14,311 mcap, -60% 1h  
-  CA `9f9vSV5U2yXmJJFuYBM46jqCKMBpcMgmmMLhkfAUpump`
-- WUF: $53,745 1h vol, $2,392 mcap, +19% 1h  
+- NOSAAS: $117,900 1h vol, $27,128 mcap, -48% 1h  
+  CA `3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump`
+- SANTARALLY: $56,637 1h vol, $70,104 mcap, +187% 1h  
+  CA `7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump`
+- WUF: $54,101 1h vol, $2,027 mcap, +1% 1h  
   CA `FPUUYU5sdC6ynqM6JiefZe5CtZArPce2xVVM3Duepump`
+- SOU: $51,586 1h vol, $16,192 mcap, -42% 1h  
+  CA `9f9vSV5U2yXmJJFuYBM46jqCKMBpcMgmmMLhkfAUpump`
 - fibonacci: $31,120 1h vol, $14,221 mcap, +743% 1h  
   CA `8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump`
-- LOLCOIN: $26,385 1h vol, $43,173 mcap, -25% 1h  
-  CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
-- Claudn't: $19,640 1h vol, $47,337 mcap, -37% 1h  
-  CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
