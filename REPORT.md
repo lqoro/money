@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T07:32:39Z (paper trading, never real money)
+Updated 2026-12-20T07:47:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3098 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3102 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-20T07:32:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:31Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 07:47Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:40Z GIFTMAS (FINAL_STRETCH, $20,162 mcap, $24,907 5m vol): PASS at conviction 3, PASS: split crowd and chasing spike. GIFTMAS isn't the theme leader, and this candidate is up 75% on 5m at 7x its hourly pace (V1, V6, V13).  
+  CA `Ad4GiamvTAVAzPhSfbx2wPmMZozvyNQPpipigx44pump`
+- 07:32Z DOGEMAS (MIGRATED, $294,316 mcap, $202,934 5m vol): REJECT, RugCheck danger: Single holder ownership 43.26%  
+  CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
 - 07:20Z Larpmas (FINAL_STRETCH, $13,255 mcap, $25,713 5m vol): PASS at conviction 3, PASS: chasing spike, no printed higher low, and no story behind it. 5m flow is 5.2x its hourly pace after a +522% hour, and the last 5m candle fell 17%. Vamp field of 27. (V1, V6, V13)  
   CA `3W2DagDUmETnsujNTtw1nXRCFkJEoSznZspMXt5Cpump`
 - 07:02Z SPORE (FINAL_STRETCH, $20,989 mcap, $13,795 5m vol): PASS at conviction 2, PASS: chasing spike. SPORE is up 110% in 5m and 846% in 1h, sellers outnumber buyers (46% buys), and the theme's pace is 0.53x. Blocker: "chasing spike" (V1, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-20T07:32:39Z (paper trading, never real money)
   CA `7MCeh21JUiStheLGrRUdsU7Z2BHbmRB1rPqRDemXKos4`
 - 06:22Z fibonacci (MIGRATED, $53,501 mcap, $8,907 5m vol): PASS at conviction 2, PASS: fibonacci is a 0.7h-old spike that's 30% up on 5m, under pace, with no higher low and 18 copies of its ticker. Chasing. (V1, V6, V13)  
   CA `8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump`
-- 05:46Z SANTARALLY (MIGRATED, $70,456 mcap, $30,913 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump`
-- 05:45Z Claudn't (MIGRATED, $47,337 mcap, $2,804 5m vol): PASS at conviction 2, PASS: falling knife. Down 95% from a $950k peak, sitting on its hourly low with no higher low, and the story is a parody that's fading. Blocker: "dead story" plus "no higher low" (V1, V6).  
-  CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -104,14 +104,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- RugCheck danger: blocked 34, ran 5, dumped 27, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 5, dumped 27, flat 0, open 3 (saving losses: keep it)
   - ran: SAN up to 1.67x  
     CA `DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump`
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
-- near the high / chasing: blocked 25, ran 3, dumped 19, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 3, dumped 20, flat 1, open 2 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
@@ -186,16 +186,16 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: fresh pump.fun names with generic titles are the only pocket with real money behind it. PERSONA, ROGENTS and fibonacci are under an hour old and up 140% to 850% in the hour, and fibonacci ($10.5k 5m at $62k mcap) and ROGENTS ($10.4k 5m at $16k mcap) are the only movers clearing the $10k bar. Dog names are fading on scan numbers, not rising: GIGADOGE is -17% in 1h with $916 on 5m, and DOGEMAS has $385 and 0.27 buys, so the crawler's +99% doesn't hold, and the web's dog-coin "memecoin winter" headline agrees. The AI-name theme is dying (Claudn't -75% in 1h) and the holiday item SANTARALLY is dead (-92%, zero buy ratio). Setups to research: fibonacci only on a pullback that keeps 5m above $10k, since its 0.49 buy ratio says buyers aren't dominating yet; ROGENTS only if it holds above $10k 5m through its first hour, because a 12-minute-old 849% candle is a chase until it proves a base. PASS on any chase at the top. Holder, dev and bundle checks run on each coin when researched, and this isn't quiet, because the movers aren't.
+Meta from scan_movers: holiday "-mas" names are the only pocket with real money behind them. DOGEMAS ($295k mcap, $214k 5m, 66% buys, 3.8h old), GIFTMAS ($19k mcap, $22k 5m, 60% buys) and Larpmas ($13k mcap, $25k 5m, 59% buys) carry the flow, but the two newest are 6 to 12 minutes old, which is a new-pair zone we don't trade (V1, V5). Dog names (GIGADOGE at $95 5m, 11% buys), the generic pump.fun names (fibonacci at -81% 1h, ROGENTS at $304 5m) and the holiday tail (SANTARALLY at zero 5m volume after a +298% hour) are fading, so the holiday theme is hot at the top and dying at the edges. The crawler's summary contradicts its own scan numbers (it says fibonacci $10.5k 5m and ROGENTS $10.4k 5m; the scan shows $461 and $304), so I weight the scan and treat the summary as unverified. Setups to research: DOGEMAS only on a pullback that keeps 5m volume well above $10k with buyers still over half (DIP/MIGRATED, V1, V6); GIFTMAS and Larpmas only after they clear their first hour and hold volume, since right now they are chases, and I'd pass a chase at the top. Holder, dev and bundle checks run on each coin when researched. This isn't quiet, because the movers aren't, but the whole flow sits in one theme, so it can end in an hour.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ROGENTS: $93,639 1h vol, $19,054 mcap, -23% 1h  
-  CA `28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump`
+- DOGEMAS: $226,732 1h vol, $295,345 mcap, +9% 1h  
+  CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
+- INSTARPEPE: $162,153 1h vol, $1,235 mcap, -94% 1h  
+  CA `GsuhvbhfQc9G5kdVLbYGrTatWkdwY4AziZxvVciSpump`
 - Larpmas: $60,188 1h vol, $12,947 mcap, +508% 1h  
   CA `3W2DagDUmETnsujNTtw1nXRCFkJEoSznZspMXt5Cpump`
-- fibonacci: $30,025 1h vol, $7,831 mcap, -77% 1h  
-  CA `8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump`
-- PERSONA: $14,855 1h vol, $2,704 mcap, -68% 1h  
-  CA `7MCeh21JUiStheLGrRUdsU7Z2BHbmRB1rPqRDemXKos4`
-- NOSAAS: $11,964 1h vol, $14,436 mcap, -2% 1h  
-  CA `3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump`
+- GIFTMAS: $43,050 1h vol, $18,778 mcap, +831% 1h  
+  CA `Ad4GiamvTAVAzPhSfbx2wPmMZozvyNQPpipigx44pump`
+- ROGENTS: $35,192 1h vol, $14,613 mcap, +8% 1h  
+  CA `28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump`
