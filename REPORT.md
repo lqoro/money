@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T10:19:05Z (paper trading, never real money)
+Updated 2026-12-20T10:34:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 29 coins being followed, 3125 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 29 coins being followed, 3126 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T10:19:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:18Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 10:33Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:29Z DOGE (FINAL_STRETCH, $16,053 mcap, $2,956 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `Hq8ZWTqWkN674zYQQqYK7nvVeZFisiKtbm8kcYrVpump`
 - 09:35Z OFFICENOUN (FINAL_STRETCH, $12,448 mcap, $7,596 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu`
 - 09:34Z BANT (MIGRATED, $82,752 mcap, $38,103 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,12 +96,10 @@ Updated 2026-12-20T10:19:05Z (paper trading, never real money)
   CA `5LZvvDPCxCVDnXg7jMAFM9uAjNErZWcZmyRowL6bpump`
 - 07:40Z GIFTMAS (FINAL_STRETCH, $20,162 mcap, $24,907 5m vol): PASS at conviction 3, PASS: split crowd and chasing spike. GIFTMAS isn't the theme leader, and this candidate is up 75% on 5m at 7x its hourly pace (V1, V6, V13).  
   CA `Ad4GiamvTAVAzPhSfbx2wPmMZozvyNQPpipigx44pump`
-- 07:32Z DOGEMAS (MIGRATED, $294,316 mcap, $202,934 5m vol): REJECT, RugCheck danger: Single holder ownership 43.26%  
-  CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 37, ran 2, dumped 31, flat 4, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 38, ran 2, dumped 31, flat 4, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -185,13 +185,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Meta from scan_movers: AI-lab and AI-tool name plays are the only live flow. BANT (Banthropic, $78k mcap, $47k 5m, 59% buys, 0.1h old) and EMPLOYED ($13k mcap, $12.8k 5m, 58% buys, 0.1h old) carry most of the 5-minute money, and INFRABOTICS ($8k mcap, +377% in 1h, only $1.5k 5m) is the thin robotics version. Declaude, a copy of the same Claude-joke idea, is already down 99% on almost no volume, so the idea is being copied and dying fast. The fading set is the 0.5 to 3-hour-old pump.fun names (2INSTAR, MULLIGAN, WORK, GOLEM, all down 75 to 97% in an hour on dust 5m volume) plus lowercase joke names like bro and fibonacci with no story behind them. The web summary's coin figures (Instarball, Misanthropic, BANTHROPIC at $112k) don't match this scan, and the -mas names aren't in it, so I'm ignoring both for the call. Setups to research, not buy: BANT only on a pullback that holds 5m volume above $10k with buyers back over 50%, plus full holder, dev and bundle checks; INFRABOTICS as a curve watch until its 5m reaches $10k; CRAWLER ($8.4k mcap, $27k 5m, 62% buys, 0.1h old) checked for bundles first, since its whole hour of volume landed in five minutes. Verdict: PASS for now. Everything young here is up hundreds of percent, which is a chase, and this is a crowded meta, not a quiet one.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CRAWLER: $54,818 1h vol, $5,041 mcap, -24% 1h  
-  CA `DCFMM4SnN3ab9mUrSLiczUxj2eHRxGPVdro9SxcYpump`
-- COPYCAT: $43,032 1h vol, $5,889 mcap, -34% 1h  
+- BANT: $226,086 1h vol, $1,168 mcap, -98% 1h  
+  CA `8Wg3pAZYfqmtDLsNheQFe2bXHj6Qmdzprt7RGTQPpump`
+- DOGE: $70,004 1h vol, $16,053 mcap, +555% 1h  
+  CA `Hq8ZWTqWkN674zYQQqYK7nvVeZFisiKtbm8kcYrVpump`
+- COPYCAT: $48,261 1h vol, $3,983 mcap, -55% 1h  
   CA `C7uw1HZVav2jcTURtzH7twpKCZ1jA2nkkChmCazvpump`
-- bro: $39,529 1h vol, $1,874 mcap, -54% 1h  
-  CA `DmCyQ3jaLonXhjFgFvWE7XMWL9QGP5KYVX5iH6Jypump`
-- BUTTHOLE: $32,492 1h vol, $1,818 mcap, -38% 1h  
+- sub: $33,308 1h vol, $8,637 mcap, +54% 1h  
+  CA `4uPvCTPF2pG94iyyufDQ9MQ2434D9jssrap891vJTsub`
+- BUTTHOLE: $32,519 1h vol, $1,797 mcap, -39% 1h  
   CA `DBxYK7FBwD9rHWvhWGhwxVdh9LwV7RVEXBwG7yFWpump`
-- EMPLOYED: $27,801 1h vol, $1,705 mcap, -91% 1h  
-  CA `D7D9tFvRRGzCCmi6z4VdxPBHEnH6TKDtJJ4MaJFipump`
