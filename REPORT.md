@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T13:21:06Z (paper trading, never real money)
+Updated 2026-12-20T13:36:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
-- Watch log: 24 coins being followed, 3143 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
+- Watch log: 22 coins being followed, 3145 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-20T13:21:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:20Z: 9 coins, 8 with pairs, 1 passed the market filters, 1 researched
+- 13:35Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 13:20Z BOB (FINAL_STRETCH, $16,965 mcap, $13,526 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-20T13:21:06Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 42, ran 2, dumped 34, flat 4, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 41, ran 2, dumped 35, flat 4, open 0 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -132,7 +132,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
-- falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 12, ran 0, dumped 10, flat 2, open 0 (saving losses: keep it)
 - other: blocked 12, ran 3, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: SILAS up to 2.3x  
@@ -141,6 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
+- falling knife (code): blocked 12, ran 0, dumped 12, flat 0, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
@@ -185,13 +185,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 The meta is thin and split, not quiet: the scan's volume sits in sub-$25k pump.fun names. The web figures for Planwise, Wochi, CAT and FuckDario don't match the scan rows, so I'm using the scan. Rising: lore/mystery names, led by Cicada 3301 ($11.7k mcap, $5.4k on 5m, 64% buys, +107% 1h), and ZENITH ($23k on 5m, 53% buys), which is 44 hours old and has nearly all its hourly volume inside the last five minutes. Fading: real-person and AI-CEO jokes (FuckDario -66% 1h at $1.6k on 5m, Dariowa at $563), stock-ticker names (TSLA1000 -83% 1h), and cat/dog names (CAT at $0 on 5m, GENERATE at 0% buys). Setups to research, not buy yet: Cicada 3301 (needs 5m to climb toward the $10k bar) and ZENITH (clears the bar, but the burst pattern needs a full bundle check); Sage is six minutes old with its whole hour of volume in five minutes, so it's a launch-bundle research item, not a setup.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZENITH: $136,958 1h vol, $5,666 mcap, -76% 1h  
+- ZENITH: $76,059 1h vol, $4,414 mcap, -77% 1h  
   CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- 3301: $73,976 1h vol, $14,606 mcap, +160% 1h  
-  CA `GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1`
 - BOB: $67,938 1h vol, $16,965 mcap, +646% 1h  
   CA `BPhNC1AaVhZYPv3Qjpi3gnhQ5j8Lmb1aLCzjq7k8pump`
-- DOR: $59,492 1h vol, $2,297 mcap, -89% 1h  
+- DOR: $59,834 1h vol, $1,967 mcap, -91% 1h  
   CA `CZXRsLykTJ5SymLACEwytTJen5Pagdg9zYogXdvepump`
-- CoalInu: $48,441 1h vol, $2,884 mcap, +20% 1h  
+- CoalInu: $48,474 1h vol, $2,810 mcap, +17% 1h  
   CA `3RVvWcJHm7pwbfXgBFn8rM5ac268XEUcZc9TCReHEFTS`
+- MM: $27,048 1h vol, $2,836 mcap, +31% 1h  
+  CA `AGreaJcKE2mtcDsVC11ePDNaemkewqikrdsMitpHpump`
