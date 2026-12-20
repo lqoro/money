@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T07:02:23Z (paper trading, never real money)
+Updated 2026-12-20T07:17:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3091 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 49 coins being followed, 3094 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-20T07:02:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:01Z: 7 coins, 7 with pairs, 1 passed the market filters, 1 researched
+- 07:17Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 07:02Z SPORE (FINAL_STRETCH, $20,989 mcap, $13,795 5m vol): PASS at conviction 2, PASS: chasing spike. SPORE is up 110% in 5m and 846% in 1h, sellers outnumber buyers (46% buys), and the theme's pace is 0.53x. Blocker: "chasing spike" (V1, V6).  
@@ -104,13 +104,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- RugCheck danger: blocked 36, ran 6, dumped 28, flat 0, open 2 (saving losses: keep it)
-  - ran: e/opt up to 1.69x  
-    CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
+- RugCheck danger: blocked 35, ran 5, dumped 28, flat 0, open 2 (saving losses: keep it)
   - ran: SAN up to 1.67x  
     CA `DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump`
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
+  - ran: RUCKUS up to 1.72x  
+    CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
 - near the high / chasing: blocked 24, ran 3, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
@@ -189,13 +189,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Meta: fresh pump.fun names with generic titles are the only pocket with real money behind it. PERSONA, ROGENTS and fibonacci are under an hour old and up 140% to 850% in the hour, and fibonacci ($10.5k 5m at $62k mcap) and ROGENTS ($10.4k 5m at $16k mcap) are the only movers clearing the $10k bar. Dog names are fading on scan numbers, not rising: GIGADOGE is -17% in 1h with $916 on 5m, and DOGEMAS has $385 and 0.27 buys, so the crawler's +99% doesn't hold, and the web's dog-coin "memecoin winter" headline agrees. The AI-name theme is dying (Claudn't -75% in 1h) and the holiday item SANTARALLY is dead (-92%, zero buy ratio). Setups to research: fibonacci only on a pullback that keeps 5m above $10k, since its 0.49 buy ratio says buyers aren't dominating yet; ROGENTS only if it holds above $10k 5m through its first hour, because a 12-minute-old 849% candle is a chase until it proves a base. PASS on any chase at the top. Holder, dev and bundle checks run on each coin when researched, and this isn't quiet, because the movers aren't.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SANTARALLY: $194,829 1h vol, $1,600 mcap, -98% 1h  
-  CA `7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump`
+- fibonacci: $91,582 1h vol, $6,982 mcap, -87% 1h  
+  CA `8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump`
+- ROGENTS: $89,904 1h vol, $21,834 mcap, -11% 1h  
+  CA `28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump`
 - SPORE: $55,463 1h vol, $21,254 mcap, +858% 1h  
   CA `4AAZxBDv1cs5Eo6srhu73ZhW4kiYU5B98KLeagm4pump`
-- LOLCOIN: $49,381 1h vol, $55,318 mcap, +24% 1h  
-  CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
+- PERSONA: $53,621 1h vol, $2,715 mcap, -78% 1h  
+  CA `7MCeh21JUiStheLGrRUdsU7Z2BHbmRB1rPqRDemXKos4`
 - INSTARPEPE: $47,469 1h vol, $94,475 mcap, +292% 1h  
   CA `GsuhvbhfQc9G5kdVLbYGrTatWkdwY4AziZxvVciSpump`
-- MONEROCHAN: $27,413 1h vol, $14,348 mcap, +331% 1h  
-  CA `3VuvNb9pKoFRQgCwSrfmAgDAa99EySTAJEPGfHKGETCH`
