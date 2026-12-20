@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T07:47:44Z (paper trading, never real money)
+Updated 2026-12-20T08:02:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3102 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 3105 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-20T07:47:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:47Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 08:01Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 07:40Z GIFTMAS (FINAL_STRETCH, $20,162 mcap, $24,907 5m vol): PASS at conviction 3, PASS: split crowd and chasing spike. GIFTMAS isn't the theme leader, and this candidate is up 75% on 5m at 7x its hourly pace (V1, V6, V13).  
@@ -104,14 +104,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- RugCheck danger: blocked 35, ran 5, dumped 27, flat 0, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 6, dumped 27, flat 0, open 2 (saving losses: keep it)
   - ran: SAN up to 1.67x  
     CA `DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump`
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
-- near the high / chasing: blocked 26, ran 3, dumped 20, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 3, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
@@ -191,11 +191,11 @@ Meta from scan_movers: holiday "-mas" names are the only pocket with real money 
 ## Moving most in its scans, last 30 min (1h volume)
 - DOGEMAS: $226,732 1h vol, $295,345 mcap, +9% 1h  
   CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
-- INSTARPEPE: $162,153 1h vol, $1,235 mcap, -94% 1h  
+- INSTARPEPE: $160,571 1h vol, $1,272 mcap, -92% 1h  
   CA `GsuhvbhfQc9G5kdVLbYGrTatWkdwY4AziZxvVciSpump`
-- Larpmas: $60,188 1h vol, $12,947 mcap, +508% 1h  
-  CA `3W2DagDUmETnsujNTtw1nXRCFkJEoSznZspMXt5Cpump`
 - GIFTMAS: $43,050 1h vol, $18,778 mcap, +831% 1h  
   CA `Ad4GiamvTAVAzPhSfbx2wPmMZozvyNQPpipigx44pump`
-- ROGENTS: $35,192 1h vol, $14,613 mcap, +8% 1h  
+- ROGENTS: $27,189 1h vol, $16,003 mcap, +10% 1h  
   CA `28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump`
+- Vanta: $15,510 1h vol, $8,925 mcap, +419% 1h  
+  CA `35CfVPvjGSrYv4WRApTRFjSRznvpZwFCMNLuowGfpump`
