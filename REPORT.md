@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T19:09:03Z (paper trading, never real money)
+Updated 2026-12-20T19:24:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 204 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3165 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 203 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3167 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-20T19:09:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:08Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 19:23Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:14Z AUTONOMOUS (no setup, $28,886 mcap, $46,401 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `6WQwF9Yp1qHitTJf3q3qCiMhnEhd5fChyQCq7yftpump`
+- 19:12Z CLARUS (MIGRATED, $45,022 mcap, $4,051 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
+  CA `AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxisWKtT5U`
 - 19:06Z RUNES (MIGRATED, $132,243 mcap, $7,456 5m vol): PASS at conviction 3, PASS: RUNES is a 2x-in-an-hour pump at mid-range with no printed higher low under the entry, flow at 0.94x pace, a 26-copy ticker field, and no catalyst. Blocker: "mid-range" and "flow below pace" (V1, V6, V13).  
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 - 18:51Z YESNO (FINAL_STRETCH, $16,178 mcap, $44,183 5m vol): PASS at conviction 3, PASS: chasing spike. YESNO is 4 minutes old, up 143% on the 5m at 12x hourly pace, with no story on the radar and no printed higher low. Revisit only after a retrace (V1, V6).  
@@ -92,14 +96,10 @@ Updated 2026-12-20T19:09:03Z (paper trading, never real money)
   CA `EvNfxDKpUU7PbqaSgyTrt5gffAtwxkgpTLKZA4JJpump`
 - 18:25Z CBUCKS (DIP, $2,631,074 mcap, $8,199 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 18:20Z RUNES (MIGRATED, $112,573 mcap, $4,791 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
-  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
-- 18:17Z Flywheel (FINAL_STRETCH, $18,475 mcap, $32,508 5m vol): REJECT, Top 10 hold 42.9% ex-pool (>25%) (V13)  
-  CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 3, dumped 37, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 3, dumped 37, flat 2, open 3 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-- near the high / chasing: blocked 31, ran 4, dumped 25, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 4, dumped 24, flat 2, open 0 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
     CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
-- other: blocked 14, ran 4, dumped 9, flat 0, open 1 (saving losses: keep it)
+- other: blocked 15, ran 4, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
   - ran: WEWO up to 1.76x  
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 8, ran 0, dumped 8, flat 0, open 0 (saving losses: keep it)
 - dev share over 1%: blocked 7, ran 0, dumped 4, flat 3, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-20, claude-opus-5-5)
@@ -189,13 +189,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Not quiet. The scan_movers list shows a rising theme of fresh joke-character launches (YESNO, QED, KISS, SATOSHI, FLATULENCE): all under about $40k market cap, mostly under 2 hours old, with 54-69% buys on real 5-minute volume. The fading side is copy-style names (two MISANTHROPIC tokens down 95%+ with near-zero 5m volume, HIGHER, MIMIC), plus RATBRAIN and b0dy bleeding with sellers in control, which looks like vamp and copycat money leaving. The crawler's Trump and gala headlines are loud, but no Trump coin is in the movers, and its coin list and numbers don't match scan_movers, so I'm ignoring its tickers and trusting only the scan. Setups to research, not buy: KISS (pumpswap, $37.6k mcap, $28.9k 5m, 61% buys, passes the migrated filter) and SATOSHI (pump.fun curve, $22k mcap, $15k 5m, 54% buys, pre-bond dump risk below the roughly $34k bond); YESNO and QED are too new and their 5m volume exceeds market cap, so bundle and holder checks come first. Holder, dev and bundle checks still have to clear on each coin before any entry, and anything that falls under $10k 5m is a pass.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Flywheel: $141,243 1h vol, $2,462 mcap, -91% 1h  
-  CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
-- SLOP: $108,694 1h vol, $11,890 mcap, +49% 1h  
-  CA `H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump`
+- FROGBOY: $180,621 1h vol, $20,079 mcap, -23% 1h  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - RUNES: $95,039 1h vol, $126,326 mcap, +117% 1h  
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
-- KISS: $82,893 1h vol, $37,579 mcap, +48% 1h  
-  CA `BBp1AvSAw6a828LGXPNSh8ogzQR1yr8dLZTHMbBzpump`
-- SATOSHI: $76,127 1h vol, $22,290 mcap, +380% 1h  
-  CA `DUiF73v4VftA5XBoBeo6Ehe6kDkfoKqxavBvNtf3ETCH`
+- POPCAT: $64,145 1h vol, $18,347 mcap, +117% 1h  
+  CA `34LipbZgoAWXPqmMELeAMFpQicz2HZS932qdfb2Apump`
+- SLOP: $50,283 1h vol, $8,468 mcap, -50% 1h  
+  CA `H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump`
+- AUTONOMOUS: $50,036 1h vol, $34,149 mcap, +42% 1h  
+  CA `6WQwF9Yp1qHitTJf3q3qCiMhnEhd5fChyQCq7yftpump`
