@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T14:52:02Z (paper trading, never real money)
+Updated 2026-12-20T15:07:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 23 coins being followed, 3151 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
+- Watch log: 22 coins being followed, 3152 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-20T14:52:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:51Z: 3 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 15:06Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 14:51Z STC (FINAL_STRETCH, $18,515 mcap, $9,725 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-20T14:52:02Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 43, ran 2, dumped 36, flat 4, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 43, ran 2, dumped 37, flat 4, open 0 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- flow below pace: blocked 24, ran 6, dumped 17, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 7, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: LUIGI up to 1.5x  
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
@@ -187,11 +187,11 @@ Not quiet. The scan's volume is in sub-$25k pump.fun launches, mostly under an h
 ## Moving most in its scans, last 30 min (1h volume)
 - KIN3TIQ: $236,865 1h vol, $113,405 mcap, +364% 1h  
   CA `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
-- mèo: $145,536 1h vol, $68,405 mcap, +168% 1h  
-  CA `Ge7WkwHMM7mJZeaPXdeBWQ2wq7MmHHGNJYqAxNZZpump`
+- Akame: $77,385 1h vol, $15,426 mcap, -39% 1h  
+  CA `GizwzhTjDxMT2GgALSgKK3KPHjFasiA8Hu6ieKtPpump`
 - STC: $55,584 1h vol, $18,515 mcap, +257% 1h  
   CA `294AaYyhSpKDEmxLBWnK7zpvZMoAjS9aeRRg2VTopump`
-- MACHINA: $35,384 1h vol, $5,322 mcap, +155% 1h  
-  CA `CdEysDSpDTjyQ2MLQF5BeJSXTUhnTkAs8divoNifpump`
+- STRKPAD: $35,843 1h vol, $5,322 mcap, +24% 1h  
+  CA `A3fCTeJwa8o6b5F9yKBV7TMBUj1jSS9FcsW8VfVmpump`
 - PUMPLING: $22,770 1h vol, $1,961 mcap, -47% 1h  
   CA `EMmPPaNwRfGAGbPKQv4v6fWD7JkQrkPEyi4AinwVpump`
