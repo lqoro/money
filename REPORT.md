@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T21:10:03Z (paper trading, never real money)
+Updated 2026-12-20T21:25:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3174 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 195 routine calls and 0 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 3175 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T21:10:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:09Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 21:25Z: 9 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:24Z AUTISM (MIGRATED, $134,528 mcap, $50,119 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 45.2% of supply (>20%) (V17)  
+  CA `J3vD1shPaJcRHxLhZrypxw6ph6oc6StRHpdVnSjQpump`
 - 21:05Z FROGBOY (DIP, $266,385 mcap, $26,502 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 21:03Z MeiMei (FINAL_STRETCH, $13,771 mcap, $4,864 5m vol): PASS at conviction 3, PASS — 25 cat copies on one theme and BCAT is the leader, not this. 5m flow $4.9k is under the $10k bar and top 10 hold 16.1%. Split crowd (V1, V3, V6).  
@@ -94,8 +96,6 @@ Updated 2026-12-20T21:10:03Z (paper trading, never real money)
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 - 19:43Z π (FINAL_STRETCH, $17,674 mcap, $18,101 5m vol): PASS at conviction 2, PASS: chasing spike, 5m sells outnumber buys, and no story behind a single-coin π pump. Blocker "chasing spike" (V1, V6).  
   CA `3fYberGZwidR31PWiMFjaBC4JoppAzscv6ASxwwapump`
-- 19:34Z FROGBOY (MIGRATED, $31,076 mcap, $5,948 5m vol): PASS at conviction 2, PASS — flow below pace and the theme is dead: 5m at 0.49x the hourly pace, and the frogboy theme runs at 0.07x across 21 coins. Blocker: "flow below pace" with "no catalyst" stacked on top. (V1, V6)  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
-- RugCheck danger: blocked 34, ran 6, dumped 26, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 33, ran 6, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- too new / sniping: blocked 23, ran 4, dumped 18, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 5, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
@@ -134,21 +134,25 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
     CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
-- other: blocked 15, ran 3, dumped 11, flat 0, open 1 (saving losses: keep it)
+- other: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: WEWO up to 1.76x  
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- bundles over the line: blocked 11, ran 0, dumped 9, flat 1, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 9, ran 2, dumped 4, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 12, ran 0, dumped 9, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 2, dumped 4, flat 3, open 0 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - dev share over 1%: blocked 7, ran 0, dumped 4, flat 3, open 0 (saving losses: keep it)
-- falling knife (code): blocked 7, ran 0, dumped 6, flat 0, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 6, ran 2, dumped 3, flat 1, open 0 (mixed)
+  - ran: BAWK up to 1.51x  
+    CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
+  - ran: ANGELS up to 1.65x  
+    CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 
 ## Daily review (2026-12-20, claude-opus-5-5)
 Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (+0.9% net, n=28). With results that mostly land near +40% or -30%, the 95% band on that average is roughly ±13 points, so it could easily be zero or negative. Under the simple plan, round-trip costs average 9.5% on a $10 buy, which needs about a 42% hit rate at 1.5x just to break even. FINAL_STRETCH hit 42.9%, so it is sitting on break-even, not beating it. The routine model made zero would-buys in 24h, so its buy calls can't be judged. The 61 coins it looked at and passed on did better than the 108 that failed the checklist (37.7% vs 18.5% ran, -3.0% vs -12.2% net), but they still lost money. That gap is only about 1.6 standard errors, and it comes from one day of one market. Passing on everything was roughly right on average, though it also passed on INSTAR (16.6x).
@@ -191,11 +195,11 @@ Not quiet, but the volume is thin and the animal theme is fading as it ages. Ris
 ## Moving most in its scans, last 30 min (1h volume)
 - FROGBOY: $1,096,880 1h vol, $269,544 mcap, +169% 1h  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- AUTISM: $211,059 1h vol, $148,839 mcap, +518% 1h  
+  CA `J3vD1shPaJcRHxLhZrypxw6ph6oc6StRHpdVnSjQpump`
 - ETHCH: $91,691 1h vol, $82,379 mcap, +227% 1h  
   CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
+- RUNES: $74,266 1h vol, $183,841 mcap, +24% 1h  
+  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 - MeiMei: $70,715 1h vol, $13,219 mcap, +638% 1h  
   CA `FKAeAPwyao6DquYz3QLNYkWEfPRac7b13CwPnjC8pump`
-- FWOGBOYMEMES: $37,029 1h vol, $2,660 mcap, +30% 1h  
-  CA `2954XDrtb9LmDaSyRQe1ALHVRd1LKuAs6GNFiH2Dpump`
-- BCAT: $34,692 1h vol, $14,367 mcap, +180% 1h  
-  CA `3uycZ8qbqEu2zwFZHydhf2VuiN6KNzWkKnPmS3sEETCH`
