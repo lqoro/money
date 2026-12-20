@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T13:51:23Z (paper trading, never real money)
+Updated 2026-12-20T14:06:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
-- Watch log: 22 coins being followed, 3146 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
+- Watch log: 22 coins being followed, 3147 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T13:51:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:50Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 14:05Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:04Z KIN3TIQ (MIGRATED, $57,812 mcap, $21,966 5m vol): PASS at conviction 2, PASS — blocker "too new": 11 minutes old, still bleeding off its bond spike, no printed higher low, and the site's domain is about 2 hours old in a 15-copy vamp field (V1, V3, V6).  
+  CA `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
 - 13:43Z FuckDario (DIP, $37,457 mcap, $3,135 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump`
 - 13:20Z BOB (FINAL_STRETCH, $16,965 mcap, $13,526 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-20T13:51:23Z (paper trading, never real money)
   CA `J1cxscMCMtaPuz1ZHeGtY8XmzbBoRjJEBBHonFgFpump`
 - 11:35Z FuckDario (MIGRATED, $55,731 mcap, $10,219 5m vol): PASS at conviction 3, PASS: target too close. The $62.9k peak is only 1.13x from $55.7k, under the 1.3x floor. It's also 26 minutes old in a 21-copy field with no radar mentions (V1, V3, V6).  
   CA `4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump`
-- 11:31Z CAT (FINAL_STRETCH, $16,311 mcap, $6,837 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
-  CA `G7oNXgmZ5E9CyY86FhYNLkBJ9zMnrzz2pxpkSkYGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- too new / sniping: blocked 24, ran 4, dumped 20, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 4, dumped 20, flat 0, open 1 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
@@ -185,13 +185,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 The meta is split and young, not quiet: the scan's volume is all sub-$25k pump.fun launches. The web summary disagrees with the scan rows (Cicada 3301 is $2.3k mcap and -92% 1h in the scan, not the +107% it claims), so I'm trusting the scan. Four themes show up. Fresh absurd-name pump.fun launches under an hour old (BOB, LP, Matchmaker, Sage) are where the buyers are. Burst-and-die names (CoalInu, Dawn of Raiders, 3301, ZENITH, SIMPLEX, Unsubscribe) put most of their hourly volume in the last five minutes and are down 53% to 92% on the hour, so they're fading. Real-person/AI jokes (FuckDario: $3.1k on 5m, 65% buys, +47% 1h) are still alive but thin, and tech/tool names (GTA6 framework, three.ws) have no 5m flow. Setups to research, not buy yet: BOB ($13.5k on 5m, 60% buys, $17k mcap, 12 minutes old, the only coin clearing the $10k bar with buyers) and FuckDario as a smaller second look. LP has $33.9k of 5m volume at 51% buys but is -53% on the hour, so it's a bundle-check item, not a setup. Holder, dev and bundle checks run on each coin when I research it.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DOR: $60,008 1h vol, $1,700 mcap, -92% 1h  
+- BOB: $100,162 1h vol, $17,431 mcap, -32% 1h  
+  CA `BPhNC1AaVhZYPv3Qjpi3gnhQ5j8Lmb1aLCzjq7k8pump`
+- KIN3TIQ: $67,679 1h vol, $64,114 mcap, +162% 1h  
+  CA `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+- DOR: $60,038 1h vol, $1,735 mcap, -92% 1h  
   CA `CZXRsLykTJ5SymLACEwytTJen5Pagdg9zYogXdvepump`
-- CoalInu: $48,807 1h vol, $3,042 mcap, +27% 1h  
-  CA `3RVvWcJHm7pwbfXgBFn8rM5ac268XEUcZc9TCReHEFTS`
-- SIMPLEX: $43,199 1h vol, $1,867 mcap, -72% 1h  
-  CA `Hka8DdnpVF4gq2PqgCWhs2k7rGZbxSQifKbQWmoQpump`
-- ZENITH: $40,911 1h vol, $4,524 mcap, -81% 1h  
-  CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- LP: $33,878 1h vol, $13,441 mcap, -53% 1h  
+- LP: $44,101 1h vol, $4,553 mcap, -84% 1h  
   CA `GDf6y6bGu229SYyC5jn88LDXfaxtEYvLHmyv8F5Hpump`
+- SIMPLEX: $43,471 1h vol, $1,799 mcap, -73% 1h  
+  CA `Hka8DdnpVF4gq2PqgCWhs2k7rGZbxSQifKbQWmoQpump`
