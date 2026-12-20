@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T04:01:05Z (paper trading, never real money)
+Updated 2026-12-20T04:16:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3051 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 3054 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-20T04:01:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:00Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 04:15Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:14Z LOLCOIN (DIP, $56,018 mcap, $7,573 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 25.2% of supply (>20%) (V17)  
+  CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
+- 04:05Z DECLAUDE (DIP, $220,725 mcap, $5,696 5m vol): REJECT, LP only 75% burned/locked (V2, V3, V6)  
+  CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
+- 04:03Z Claudn't (MIGRATED, $478,440 mcap, $11,830 5m vol): PASS at conviction 3, PASS: blocker "chasing spike" plus "target too close." The 5m candle is up 37% on flow at 0.87x pace, and the first resistance is only 1.14x away at the $547k 24h peak. Claudn't is a parody meme with a 0.1-day-old site and no GitHub, and it's one of 26 copies. (V1, V6, V13)  
+  CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
 - 03:49Z Ultimate (no setup, $7,456 mcap, $3,988 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
 - 03:48Z DOGEMAS (DIP, $31,779 mcap, $11,015 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -90,16 +96,10 @@ Updated 2026-12-20T04:01:05Z (paper trading, never real money)
   CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
 - 03:27Z WAVE (MIGRATED, $1,374,532 mcap, $3,948 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump`
-- 03:19Z DECLAUDE (DIP, $204,034 mcap, $4,990 5m vol): REJECT, LP only 75% burned/locked (V2, V3, V6)  
-  CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
-- 03:17Z Claudn't (MIGRATED, $284,198 mcap, $4,946 5m vol): PASS at conviction 2, PASS: flow at 0.34x its hour pace, $4.9k on the 5m, a 23-copy Claude-parody field, and a site that doesn't show the CA. Blocker: "flow below pace." (V1, V3, V6, V13)  
-  CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
-- 03:02Z DOGEMAS (FINAL_STRETCH, $14,334 mcap, $11,186 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 42, ran 7, dumped 32, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 40, ran 7, dumped 30, flat 1, open 2 (saving losses: keep it)
   - ran: BITTY up to 2.22x  
     CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
   - ran: e/opt up to 1.69x  
@@ -111,7 +111,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- flow below pace: blocked 25, ran 6, dumped 18, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 25, ran 7, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: LUIGI up to 1.5x  
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
-- bundles over the line: blocked 13, ran 0, dumped 11, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 0, dumped 10, flat 1, open 2 (saving losses: keep it)
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 10, ran 1, dumped 5, flat 3, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
@@ -185,13 +185,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 The meta is mixed, not one story: two themes have some real volume and two are fading. Rising: Trump-name flow (TRUMPMAS, 0.1h old, $12k mcap, $14.8k 5m, 0.57 buys) and AI-model names (Claudn't, $5.9k 5m, 0.94 buys; DECLAUDE, $5.2k 5m, 0.70 buys, -40% 1h). Fading: Santa ($610 5m, 0.45 buys), LOLCAT ($314 5m, 0 buys), NIKUMARU (-53% 1h) and MOIRE (-80% 1h, 0.12 buys), so the crawler's MOIRE +839% and Claudn't +333% don't match scan_movers, which I'm treating as the truth. Setups to research, not buy: TRUMPMAS as a pre-bond watch on whether 5m volume holds above $10k (it's a new pair, so no snipe); DECLAUDE only if 5m climbs above $10k while buys stay above 0.5 off its 1h low; Claudn't only on a pullback that keeps 5m above $10k, after Similar Tokens finds the original. Holder, dev and bundle checks haven't run on any of these, so none is a buy yet. The movers are active but thin on the 5m bar, so this isn't quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Claudn't: $165,713 1h vol, $394,671 mcap, +36% 1h  
+  CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
 - DOGEMAS: $102,270 1h vol, $32,429 mcap, +21% 1h  
   CA `DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn`
+- DECLAUDE: $66,995 1h vol, $218,118 mcap, +2% 1h  
+  CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
+- LOLCOIN: $58,671 1h vol, $52,346 mcap, -38% 1h  
+  CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
 - v: $55,906 1h vol, $18,420 mcap, +78% 1h  
   CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- Ultimate: $29,857 1h vol, $35,737 mcap, +138% 1h  
-  CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
-- NIKUMARU: $28,916 1h vol, $43,159 mcap, -24% 1h  
-  CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
-- TRUMPMAS: $24,162 1h vol, $12,423 mcap, +283% 1h  
-  CA `9kennfeFwioTFg22s4N1yca2hvPVuCEmoejZRRwjTRMP`
