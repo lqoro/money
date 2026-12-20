@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T13:05:57Z (paper trading, never real money)
+Updated 2026-12-20T13:21:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 21 coins being followed, 3143 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
+- Watch log: 24 coins being followed, 3143 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-20T13:05:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:05Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 13:20Z: 9 coins, 8 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 13:20Z BOB (FINAL_STRETCH, $16,965 mcap, $13,526 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `BPhNC1AaVhZYPv3Qjpi3gnhQ5j8Lmb1aLCzjq7k8pump`
+- 13:19Z 総 (MIGRATED, $60,960 mcap, $2,829 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
+  CA `HBo4vhBfm1xhp8XVyeaDhQ2vKq79nA3TL4Tu6Uu6pump`
+- 13:06Z OFFICENOUN (no setup, $12,257 mcap, $2,231 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu`
 - 13:02Z Sage (FINAL_STRETCH, $14,357 mcap, $5,458 5m vol): PASS at conviction 2, PASS: Sage is a 26-minute-old AI-tool LARP on a 2-hour-old domain, up 45% in 5m with 5m flow under $10k and 20% top-10. Blocker: "chasing spike" and "dead story" (V1, V6, V13).  
   CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
 - 12:51Z 3301 (FINAL_STRETCH, $12,898 mcap, $2,407 5m vol): PASS at conviction 2, PASS: 5m flow at 0.4x pace, a 2-hour-old domain claiming AI with no GitHub, and a story that isn't pulling a crowd. Blocker: flow below pace. (V1, V6, V13)  
@@ -90,28 +96,22 @@ Updated 2026-12-20T13:05:57Z (paper trading, never real money)
   CA `G7oNXgmZ5E9CyY86FhYNLkBJ9zMnrzz2pxpkSkYGpump`
 - 11:07Z Dariolong (FINAL_STRETCH, $15,340 mcap, $22,138 5m vol): PASS at conviction 3, PASS: 11-minute-old pump.fun bonding-curve copy, not the leader of its 15-coin Dariolong field, and top 10 at 20.1%. Too new, split crowd (V1, V3, V6).  
   CA `CHR5wp6RzGjwVmJ47rgwrFcGt6Nu7cufmizpVPojpump`
-- 11:05Z GENERATE (FINAL_STRETCH, $19,413 mcap, $2,227 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
-  CA `4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH`
-- 10:41Z Frogboy (FINAL_STRETCH, $17,097 mcap, $8,476 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
-  CA `96WZkcnU8YX52KTsd9Tk6zRP6tjz9gZ3Ltf72Q9epump`
-- 10:29Z DOGE (FINAL_STRETCH, $16,053 mcap, $2,956 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `Hq8ZWTqWkN674zYQQqYK7nvVeZFisiKtbm8kcYrVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 40, ran 2, dumped 34, flat 4, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 2, dumped 34, flat 4, open 2 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- RugCheck danger: blocked 34, ran 5, dumped 27, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 33, ran 5, dumped 26, flat 2, open 0 (saving losses: keep it)
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-- near the high / chasing: blocked 28, ran 3, dumped 22, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 3, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- flow below pace: blocked 24, ran 6, dumped 17, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 23, ran 6, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: LUIGI up to 1.5x  
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
@@ -134,14 +134,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 12, ran 0, dumped 10, flat 2, open 0 (saving losses: keep it)
-- other: blocked 11, ran 3, dumped 8, flat 0, open 0 (saving losses: keep it)
+- other: blocked 12, ran 3, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
   - ran: WEWO up to 1.76x  
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
-- thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - dev share over 1%: blocked 8, ran 0, dumped 5, flat 3, open 0 (saving losses: keep it)
@@ -185,13 +185,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 The meta is thin and split, not quiet: the scan's volume sits in sub-$25k pump.fun names. The web figures for Planwise, Wochi, CAT and FuckDario don't match the scan rows, so I'm using the scan. Rising: lore/mystery names, led by Cicada 3301 ($11.7k mcap, $5.4k on 5m, 64% buys, +107% 1h), and ZENITH ($23k on 5m, 53% buys), which is 44 hours old and has nearly all its hourly volume inside the last five minutes. Fading: real-person and AI-CEO jokes (FuckDario -66% 1h at $1.6k on 5m, Dariowa at $563), stock-ticker names (TSLA1000 -83% 1h), and cat/dog names (CAT at $0 on 5m, GENERATE at 0% buys). Setups to research, not buy yet: Cicada 3301 (needs 5m to climb toward the $10k bar) and ZENITH (clears the bar, but the burst pattern needs a full bundle check); Sage is six minutes old with its whole hour of volume in five minutes, so it's a launch-bundle research item, not a setup.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TSLA1000: $85,015 1h vol, $6,317 mcap, -91% 1h  
-  CA `E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump`
+- ZENITH: $136,958 1h vol, $5,666 mcap, -76% 1h  
+  CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
 - 3301: $73,976 1h vol, $14,606 mcap, +160% 1h  
   CA `GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1`
-- CoalInu: $45,838 1h vol, $3,693 mcap, +54% 1h  
+- BOB: $67,938 1h vol, $16,965 mcap, +646% 1h  
+  CA `BPhNC1AaVhZYPv3Qjpi3gnhQ5j8Lmb1aLCzjq7k8pump`
+- DOR: $59,492 1h vol, $2,297 mcap, -89% 1h  
+  CA `CZXRsLykTJ5SymLACEwytTJen5Pagdg9zYogXdvepump`
+- CoalInu: $48,441 1h vol, $2,884 mcap, +20% 1h  
   CA `3RVvWcJHm7pwbfXgBFn8rM5ac268XEUcZc9TCReHEFTS`
-- PHYLLO: $45,191 1h vol, $3,759 mcap, -58% 1h  
-  CA `A6GWwELA65uxQwnEEbBTmFr4HaqHT3e8BKyM2rbnpump`
-- Sage: $36,158 1h vol, $14,357 mcap, +681% 1h  
-  CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
