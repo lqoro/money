@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T11:04:36Z (paper trading, never real money)
+Updated 2026-12-20T11:19:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 27 coins being followed, 3129 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 215 routine calls and 0 plan-limit hits in 48h
+- Watch log: 28 coins being followed, 3130 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-20T11:04:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:04Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 11:19Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:07Z Dariolong (FINAL_STRETCH, $15,340 mcap, $22,138 5m vol): PASS at conviction 3, PASS: 11-minute-old pump.fun bonding-curve copy, not the leader of its 15-coin Dariolong field, and top 10 at 20.1%. Too new, split crowd (V1, V3, V6).  
+  CA `CHR5wp6RzGjwVmJ47rgwrFcGt6Nu7cufmizpVPojpump`
+- 11:05Z GENERATE (FINAL_STRETCH, $19,413 mcap, $2,227 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
+  CA `4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH`
 - 10:41Z Frogboy (FINAL_STRETCH, $17,097 mcap, $8,476 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
   CA `96WZkcnU8YX52KTsd9Tk6zRP6tjz9gZ3Ltf72Q9epump`
 - 10:29Z DOGE (FINAL_STRETCH, $16,053 mcap, $2,956 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
@@ -92,19 +96,15 @@ Updated 2026-12-20T11:04:36Z (paper trading, never real money)
   CA `HdcZiLfzMV1wtDvFRAZFwpMdKT5sSWTnWCVwwShkpump`
 - 08:22Z Misanthropic (FINAL_STRETCH, $18,495 mcap, $8,507 5m vol): PASS at conviction 2, PASS: a 13-minute-old copy of a 25-coin field, up 714% in an hour and 40% in 5 minutes, with a 7.1% bundle cluster. That's a chasing spike in a split crowd (V1, V3, V13).  
   CA `Bmgay3vE53dRFsr3PUwdSwTYSYMq3Aa3dmERCDAjpump`
-- 08:22Z BANTHROPIC (MIGRATED, $109,014 mcap, $28,062 5m vol): PASS at conviction 3, PASS: eight minutes old, still bleeding off its bond spike, no printed higher low, and the site says "CA: TBA". Blocker "too new". (V1, V6, V13)  
-  CA `DXXsrUR4kdBfXh2G66VrykKTr2kWLSWQ8HiCVejqpump`
-- 08:03Z DECLAUDE (MIGRATED, $88,734 mcap, $101,126 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `5LZvvDPCxCVDnXg7jMAFM9uAjNErZWcZmyRowL6bpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 39, ran 2, dumped 33, flat 4, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 40, ran 2, dumped 33, flat 4, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- RugCheck danger: blocked 34, ran 5, dumped 27, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 5, dumped 27, flat 2, open 0 (saving losses: keep it)
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
-- too new / sniping: blocked 24, ran 4, dumped 20, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 4, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
@@ -185,13 +185,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 The meta is fragmented pump.fun flow, not one story. Three themes are live: person or character names, led by Frogboy ($15.5k mcap, $10.5k 5m, 68% buys, +509% in 1h, the strongest 5m in the scan); single everyday-word names, WORK ($17.6k, $1.5k 5m, 67% buys, +280% 1h) and sub/subconscious ($6.7k, $3.5k 5m, 70% buys, +19%); and dog names, with DOGE ($16k, $3k 5m, +555% in 1h) rising while DOGEMAS dies on $76 of 5m volume. Fading: crude and joke names (BUTTHOLE, bro, COPYCAT), the holiday pair Larpmas and DOGEMAS (Christmas is here, so this is late, V5), EMPLOYED (-88%), COSBY and STEVE. The web confirms a memecoin-winter backdrop (Trump's coin down about 99%, DOGE at a 5-year low), so attention is in cheap pump.fun names, not the old majors. I'm ignoring the web's BANT, INFRABOTICS and AI-lab figures because they don't appear in this scan. Setups to research, not buy yet: Frogboy only on a pullback that holds 5m above $10k with buyers over 50%, after full holder, dev and bundle checks and a check on who the name refers to (unverified; not a political figure as far as I can tell); sub as an early watch until 5m clears $10k; WORK once 5m reaches $10k. Any entry gets a -30% stop, and nothing here is a chase at the top of a +300-500% hour.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- sub: $55,518 1h vol, $4,072 mcap, -27% 1h  
+- sub: $57,272 1h vol, $4,269 mcap, -24% 1h  
   CA `4uPvCTPF2pG94iyyufDQ9MQ2434D9jssrap891vJTsub`
-- COPYCAT: $50,532 1h vol, $2,402 mcap, -73% 1h  
-  CA `C7uw1HZVav2jcTURtzH7twpKCZ1jA2nkkChmCazvpump`
-- WORK: $30,205 1h vol, $24,073 mcap, +229% 1h  
+- Dariolong: $45,853 1h vol, $15,996 mcap, +797% 1h  
+  CA `CHR5wp6RzGjwVmJ47rgwrFcGt6Nu7cufmizpVPojpump`
+- DOGE: $35,460 1h vol, $1,860 mcap, -86% 1h  
+  CA `Hq8ZWTqWkN674zYQQqYK7nvVeZFisiKtbm8kcYrVpump`
+- WORK: $29,963 1h vol, $19,691 mcap, +51% 1h  
   CA `95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump`
-- Frogboy: $26,199 1h vol, $15,470 mcap, +509% 1h  
-  CA `96WZkcnU8YX52KTsd9Tk6zRP6tjz9gZ3Ltf72Q9epump`
-- OFFICENOUN: $12,714 1h vol, $9,607 mcap, -8% 1h  
-  CA `8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu`
+- GENERATE: $23,324 1h vol, $19,413 mcap, +404% 1h  
+  CA `4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH`
