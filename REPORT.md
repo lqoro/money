@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T18:23:53Z (paper trading, never real money)
+Updated 2026-12-20T18:38:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 203 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3161 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 41 coins being followed, 3162 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-20T18:23:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:22Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 18:38Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:27Z QED (FINAL_STRETCH, $12,526 mcap, $28,496 5m vol): PASS at conviction 2, PASS — two-minute-old pump.fun coin up 152% on 12x pace, with a website that says "Preview" on every feature and no GitHub. Chasing a spike on a LARP (V1, V6, V13).  
+  CA `EvNfxDKpUU7PbqaSgyTrt5gffAtwxkgpTLKZA4JJpump`
+- 18:25Z CBUCKS (DIP, $2,631,074 mcap, $8,199 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 18:20Z RUNES (MIGRATED, $112,573 mcap, $4,791 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 - 18:17Z Flywheel (FINAL_STRETCH, $18,475 mcap, $32,508 5m vol): REJECT, Top 10 hold 42.9% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-20T18:23:53Z (paper trading, never real money)
   CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
 - 17:43Z Human (FINAL_STRETCH, $21,547 mcap, $47,514 5m vol): PASS at conviction 2, PASS: chasing spike in a 17-copy field, and this isn't the leader. HUMAN leads on volume. Site doesn't show the CA. (V1, V3, V6)  
   CA `BeesLsq9uzXACXTrzaVn3UHPmWfYkJPigKMys4fFsaLe`
-- 17:30Z MIMIC (no setup, $17,857 mcap, $17,166 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- 17:28Z R3D (MIGRATED, $54,429 mcap, $9,018 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 3, dumped 35, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 3, dumped 36, flat 2, open 3 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -113,20 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-- near the high / chasing: blocked 30, ran 4, dumped 24, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 4, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- flow below pace: blocked 21, ran 6, dumped 15, flat 0, open 0 (saving losses: keep it)
-  - ran: SI up to 1.97x  
-    CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-  - ran: ANGELS up to 1.65x  
-    CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
-  - ran: INUTILITY up to 1.56x  
-    CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
 - too new / sniping: blocked 21, ran 4, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
@@ -134,6 +127,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
+- flow below pace: blocked 20, ran 6, dumped 14, flat 0, open 0 (saving losses: keep it)
+  - ran: SI up to 1.97x  
+    CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
+  - ran: ANGELS up to 1.65x  
+    CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
+  - ran: INUTILITY up to 1.56x  
+    CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
 - other: blocked 13, ran 4, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
@@ -141,8 +141,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
-- falling knife (code): blocked 12, ran 0, dumped 12, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 11, ran 0, dumped 9, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 10, ran 0, dumped 10, flat 0, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 2, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
@@ -189,13 +189,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Not quiet. The movers show real flow in fresh pump.fun and pumpswap launches, but the crawler's coin list doesn't match scan_movers (SANTAMOUSE, KIN3TIQ and FAMILIAR aren't in the scan at all), so I'm ignoring that list and trusting only the scan. Theme one is joke-character launches under about $70k: Human For Sale ($47.5k 5m, 54% buys, +701% 1h), MIMIC ($22.8k 5m, 55% buys) and RUNEWORLD ($26k 5m, 58% buys) are rising on real volume, while tigre ($3.9k 5m) and Red Genesis ($5.1k 5m) are rising on too little. Theme two is fading: ATTN (-92%, 32% buys), Akame (-73%) and Maomi (33% buys) are bleeding with sellers in control, and DOGEMAS shows 97% buys on only $182 of 5m volume, so buy ratio alone means nothing. The Trump gala and dinner headlines are loud, but no Trump coin is in the movers and USFF's $1.36B cap prints $382 on 5m, so that's attention, not flow; three, moin and STABLES are dead. Setups to research, not buy: MIMIC and RUNEWORLD (both clear the migrated filters, mcap over $30k and 5m over $10k), and Human For Sale as a bonding-curve idea with pre-bond dump risk, which I'd only take if holder, dev and bundle checks come back clean. Pass anything that drops under $10k 5m, and revisit tigre or Red Genesis only if their 5m climbs past $10k.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MIMIC: $129,275 1h vol, $7,664 mcap, -63% 1h  
-  CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - RUNES: $114,312 1h vol, $76,031 mcap, +59% 1h  
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
-- MISANTHROPIC: $107,956 1h vol, $69,772 mcap, +70% 1h  
-  CA `FSdva1ou9MgTwqhsH2X3NwMgukb7xqiJYdRRsJM4pump`
-- SANTAMOUSE: $82,915 1h vol, $219,345 mcap, +50% 1h  
-  CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- b0dy: $55,266 1h vol, $9,810 mcap, -5% 1h  
-  CA `DCZ5gHR2JCqYytdPVnHzcoXcEtAFW8A8pLzTj8Sipump`
+- MW: $58,495 1h vol, $3,164 mcap, -44% 1h  
+  CA `BiXzMHe6icyFkmuKh8KJ3srJ3ePK7r3vTG2QJon5pump`
+- RATBRAIN: $57,355 1h vol, $4,059 mcap, -83% 1h  
+  CA `EzVKpKetvzqBvZoEMhvuu6SwRK5FrrS7czNwv6dYYo4Q`
+- ATTN: $48,770 1h vol, $1,542 mcap, -95% 1h  
+  CA `9LLNsP152JihCmw2ctkRb2sy1quBLYkA6DNgAZC2pump`
+- MIMIC: $47,359 1h vol, $4,079 mcap, -83% 1h  
+  CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
