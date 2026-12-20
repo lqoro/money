@@ -1,12 +1,12 @@
 # Trencher live report
 
-Updated 2026-12-20T15:52:45Z (paper trading, never real money)
+Updated 2026-12-20T16:08:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 204 routine calls and 0 plan-limit hits in 48h
 - Watch log: 25 coins being followed, 3154 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
@@ -73,7 +73,7 @@ Updated 2026-12-20T15:52:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:52Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 16:07Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 15:51Z SOLA (MIGRATED, $39,582 mcap, $3,223 5m vol): REJECT, Top 10 hold 31.3% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-20T15:52:45Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 43, ran 2, dumped 36, flat 4, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 2, dumped 36, flat 3, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- flow below pace: blocked 21, ran 6, dumped 15, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 20, ran 6, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: LUIGI up to 1.5x  
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
@@ -187,13 +187,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Trencher read: not quiet at the top, fading underneath. Only three movers print real 5m flow: KIN3TIQ ($22.1k 5m, Raydium, $254k mcap, 49% buys), FAMILIAR ($21.9k 5m, pump.fun, $5.7k mcap, 59% buys, about 6 minutes old), and SANTAMOUSE ($2.6k 5m, $41k mcap, 63% buys). Everything else prints under $1.1k on 5m. Themes: (1) brand-new sub-$10k pump.fun launches carrying most of the flow, rising but fragile, and FAMILIAR's 5m volume is about 4x its mcap, which reads as bots or wash until proven otherwise; (2) a Santa/holiday angle (SANTAMOUSE, "I will read the book now"), early and only one coin deep, so not a meta yet, though V5 says holiday metas arrive early, so watch for a second Santa-style coin; (3) old joke tokens fading hard (STC -92% 1h with 20% buys, Sage -90%, BOB -61%, STRKPAD -55%, OHMO 0% buys). The web's Trump-dinner and Blockworks stories show up in no mover's flow, so they are not the trench meta right now. The web summary's STRKPAD ($10k 5m, buyers rising) and STC ($9.4k 5m) figures do not match the scan ($14 and $149 on 5m, 25% and 20% buys), so I'm ignoring them. Setups to research now, not buy yet: KIN3TIQ on a pullback that holds (it has the volume but is up 154% in an hour), SANTAMOUSE only if 5m volume clears $10k with buys holding, and FAMILIAR only after holder, dev and bundle checks, since it is too new for a verdict. Current blocker for every other coin: 5m volume under $10k (V1, V6, V13). No hack- or exploit-named coins in this set.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KIN3TIQ: $121,477 1h vol, $253,753 mcap, +154% 1h  
-  CA `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
 - Maomi: $54,563 1h vol, $14,559 mcap, +158% 1h  
   CA `HuYNEnVQmEotTR6XFCrtZQaTTwcTLaesonekkWMapump`
-- Akame: $53,951 1h vol, $20,798 mcap, +20% 1h  
+- FAMILIAR: $32,539 1h vol, $1,829 mcap, -63% 1h  
+  CA `4XQWA9JNUdGWogcQhEaVmJyifbVfHSh9r9mpP6Cypump`
+- Akame: $32,397 1h vol, $14,314 mcap, -35% 1h  
   CA `GizwzhTjDxMT2GgALSgKK3KPHjFasiA8Hu6ieKtPpump`
-- STC: $29,268 1h vol, $1,931 mcap, -92% 1h  
-  CA `294AaYyhSpKDEmxLBWnK7zpvZMoAjS9aeRRg2VTopump`
 - PORTA: $28,092 1h vol, $1,798 mcap, -51% 1h  
   CA `5DMbgCJ9XdJNuHer4nnYdupyizVWxjhTfYDGvgNhpump`
+- STC: $18,358 1h vol, $1,855 mcap, -77% 1h  
+  CA `294AaYyhSpKDEmxLBWnK7zpvZMoAjS9aeRRg2VTopump`
