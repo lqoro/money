@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T03:30:44Z (paper trading, never real money)
+Updated 2026-12-20T03:45:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3044 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 70 coins being followed, 3049 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-20T03:30:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:30Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 03:45Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:39Z e/opt (MIGRATED, $98,197 mcap, $3,289 5m vol): PASS at conviction 3, PASS: bottom buy with no live narrative. Nothing on the radar names "effective optimism", so the owner's bottom-buy gate fails. The holders are clean, but that doesn't make up for a story nobody is telling. (V1, V5)  
+  CA `C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump`
+- 03:37Z TRUMPMAS (no setup, $10,932 mcap, $15,312 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `9kennfeFwioTFg22s4N1yca2hvPVuCEmoejZRRwjTRMP`
 - 03:28Z LOLCOIN (DIP, $77,154 mcap, $11,059 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 24.3% of supply (>20%) (V17)  
   CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
 - 03:27Z WAVE (MIGRATED, $1,374,532 mcap, $3,948 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-20T03:30:44Z (paper trading, never real money)
   CA `5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump`
 - 02:33Z DECLAUDE (MIGRATED, $364,751 mcap, $5,456 5m vol): REJECT, LP only 75% burned/locked (V2, V3, V6)  
   CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
-- 02:33Z NIKUMARU (MIGRATED, $62,032 mcap, $10,948 5m vol): REJECT, Top 10 hold 30.1% ex-pool (>25%) (V13)  
-  CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
-- 02:31Z Claudn't (MIGRATED, $360,726 mcap, $18,907 5m vol): PASS at conviction 2, PASS: chasing the high at 7% off with 5m flow at 0.47x pace, and the theme is dead at 0.2x. Blocker "chasing" plus "flow below pace". (MIGRATED rules)  
-  CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
-- near the high / chasing: blocked 22, ran 3, dumped 18, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 3, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
@@ -132,17 +132,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- bundles over the line: blocked 14, ran 0, dumped 10, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 0, dumped 11, flat 1, open 1 (saving losses: keep it)
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 10, ran 1, dumped 5, flat 3, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - dev share over 1%: blocked 8, ran 0, dumped 5, flat 3, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 7, ran 2, dumped 4, flat 1, open 0 (saving losses: keep it)
-  - ran: BAWK up to 1.51x  
-    CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
-  - ran: ANGELS up to 1.65x  
-    CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
+- other: blocked 8, ran 2, dumped 5, flat 0, open 1 (saving losses: keep it)
+  - ran: SILAS up to 2.3x  
+    CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
+  - ran: WEWO up to 1.76x  
+    CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
 
 ## Daily review (2026-12-19, claude-opus-5-5)
 Nothing shows a positive after-cost edge. Every setup and every stage loses money under the simple plan: all coins -10.9% (n=185), MIGRATED -9.4% (n=138), FINAL_STRETCH -13.5% (n=35), DIP -20.0% (n=12). The losses are clearly real, not noise. With n=185 and a standard error of about 2 points, -10.9% is far from zero. The problem is mostly cost. Before costs the universe is about flat (-1.5% overall, about 0% on MIGRATED), and the estimated 9.4% round trip on a $10 buy turns that into a loss. That matches the 22 real trades, where fees and slippage ($18.83) did far more damage than price ($6.96). I can't say whether the routine model's would-buys beat its passes, because it logged zero would-buys in 24h (all 74 researched coins got PASS). Its passes also did no better than the checklist failures: 23.0% ran / -11.2% versus 25.2% / -10.6%. So right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -180,7 +180,7 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher read of scan_movers: the live flow is an AI-model name cluster, Claudn't ($361k mcap, $19k 5m, 0.91 buys, +333% 1h) and DECLAUDE ($376k, $6k 5m, 0.67 buys, -13% 1h), with the older-looking DECLAUDE holding up better. Second, fresh pump.fun launches under a day old with real 5m volume: MOIRE ($16k mcap, $41k 5m, 0.55 buys, +839% 1h) and NIKUMARU ($60k, $12k 5m, 0.56 buys). Fading: persona and joke names (Lip Reader, VISEME, BOOBILLIONS at 0 5m volume, Roaring Kitty's Donut) and the Santa names (Santa Claus at $121 5m and 0.25 buys), so no Christmas meta is showing up in flow six days out. Setups to research, not buy: DECLAUDE on a hold above its recent 1h low with buys over 0.5, Claudn't only on a pullback that keeps 5m volume above $10k (check Similar Tokens for which one is the original, V1/V17), and MOIRE as a FINAL_STRETCH-style watch on pre-bond behaviour, not a snipe of a 0.1h-old pair. Caveats: the crawler's WAVE, OS, OSTR and SANTANA figures don't match scan_movers (SANTANA shows $1.5k mcap and zero 5m here), so I'm treating scan_movers as the truth, and the Trump, dinner and blockworks headlines aren't showing up in the flow at all. Holder, dev and bundle checks have not run on any of these coins yet.
+The meta is mixed, not one story: two themes have some real volume and two are fading. Rising: Trump-name flow (TRUMPMAS, 0.1h old, $12k mcap, $14.8k 5m, 0.57 buys) and AI-model names (Claudn't, $5.9k 5m, 0.94 buys; DECLAUDE, $5.2k 5m, 0.70 buys, -40% 1h). Fading: Santa ($610 5m, 0.45 buys), LOLCAT ($314 5m, 0 buys), NIKUMARU (-53% 1h) and MOIRE (-80% 1h, 0.12 buys), so the crawler's MOIRE +839% and Claudn't +333% don't match scan_movers, which I'm treating as the truth. Setups to research, not buy: TRUMPMAS as a pre-bond watch on whether 5m volume holds above $10k (it's a new pair, so no snipe); DECLAUDE only if 5m climbs above $10k while buys stay above 0.5 off its 1h low; Claudn't only on a pullback that keeps 5m above $10k, after Similar Tokens finds the original. Holder, dev and bundle checks haven't run on any of these, so none is a buy yet. The movers are active but thin on the 5m bar, so this isn't quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Claudn't: $174,776 1h vol, $277,060 mcap, -3% 1h  
@@ -191,5 +191,5 @@ Trencher read of scan_movers: the live flow is an AI-model name cluster, Claudn'
   CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
 - WAVE: $66,537 1h vol, $1,405,099 mcap, -6% 1h  
   CA `5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump`
-- NIKUMARU: $61,333 1h vol, $31,155 mcap, -53% 1h  
+- NIKUMARU: $48,880 1h vol, $27,825 mcap, -45% 1h  
   CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
