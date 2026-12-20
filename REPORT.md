@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T17:53:44Z (paper trading, never real money)
+Updated 2026-12-20T18:08:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 203 routine calls and 0 plan-limit hits in 48h
-- Watch log: 34 coins being followed, 3160 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 37 coins being followed, 3161 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-20T17:53:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:52Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 18:08Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:04Z SLOP (FINAL_STRETCH, $21,324 mcap, $35,856 5m vol): PASS at conviction 3, PASS: chasing spike. SLOP is up 227% on 5m, sitting 3.5% off a 6-minute-old peak, in a 24-copy "slop" field. Blocker: "chasing spike" (V1, V6).  
+  CA `H5RXFYMdwYTjkCkv2MgUnB7jQEuZWsSJuqofRdJBpump`
+- 18:03Z SANTAMOUSE (MIGRATED, $211,632 mcap, $1,827 5m vol): REJECT, 5m volume $1,827 is dead (<$2,000) (V1)  
+  CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+- 17:58Z MISANTHROPIC (MIGRATED, $69,772 mcap, $10,235 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `FSdva1ou9MgTwqhsH2X3NwMgukb7xqiJYdRRsJM4pump`
+- 17:54Z HIGHER (FINAL_STRETCH, $12,485 mcap, $18,040 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
 - 17:43Z Human (FINAL_STRETCH, $21,547 mcap, $47,514 5m vol): PASS at conviction 2, PASS: chasing spike in a 17-copy field, and this isn't the leader. HUMAN leads on volume. Site doesn't show the CA. (V1, V3, V6)  
   CA `BeesLsq9uzXACXTrzaVn3UHPmWfYkJPigKMys4fFsaLe`
 - 17:30Z MIMIC (no setup, $17,857 mcap, $17,166 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -88,30 +96,22 @@ Updated 2026-12-20T17:53:44Z (paper trading, never real money)
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 - 17:19Z SOLA (DIP, $44,761 mcap, $2,378 5m vol): REJECT, Top 10 hold 30.6% ex-pool (>25%) (V13)  
   CA `2Ezr2WC5yDNDoXYTztEp4a7y5H1wf1DTKERVpGGUpump`
-- 17:19Z AIDEN (MIGRATED, $43,670 mcap, $3,431 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
-  CA `9G6EdZ9Kz789YtGikT8qRGDsDmBi4Q3yPAKkWtoAiden`
-- 17:18Z SANTAMOUSE (MIGRATED, $153,969 mcap, $3,726 5m vol): PASS at conviction 2, PASS: chasing a +106% hour, 5m flow at 0.28x pace, no printed higher low. The Santa play is one coin deep. Come back on a pullback that prints a higher low with 5m at $10k+. (V1, V6)  
-  CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- 17:13Z b0dy (FINAL_STRETCH, $16,418 mcap, $33,712 5m vol): PASS at conviction 3, PASS. b0dy is a copy in a 5-coin vamp field and the leader is B0DY, not this one. Two minutes old, +82% on the 5m. Blocker: "split crowd" (V1, V3).  
-  CA `DCZ5gHR2JCqYytdPVnHzcoXcEtAFW8A8pLzTj8Sipump`
-- 17:03Z three (MIGRATED, $733,535 mcap, $1,494 5m vol): REJECT, 5m volume $1,494 is dead (<$2,000) (V1)  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 2, dumped 37, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 2, dumped 38, flat 3, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- RugCheck danger: blocked 34, ran 5, dumped 26, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 36, ran 6, dumped 27, flat 2, open 1 (saving losses: keep it)
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-- near the high / chasing: blocked 29, ran 4, dumped 23, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 4, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
 - falling knife (code): blocked 12, ran 0, dumped 12, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 11, ran 0, dumped 9, flat 1, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 1, dumped 4, flat 2, open 2 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - dev share over 1%: blocked 7, ran 0, dumped 4, flat 3, open 0 (saving losses: keep it)
@@ -185,13 +185,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Not quiet. The movers show real flow in fresh pump.fun and pumpswap launches, but the crawler's coin list doesn't match scan_movers (SANTAMOUSE, KIN3TIQ and FAMILIAR aren't in the scan at all), so I'm ignoring that list and trusting only the scan. Theme one is joke-character launches under about $70k: Human For Sale ($47.5k 5m, 54% buys, +701% 1h), MIMIC ($22.8k 5m, 55% buys) and RUNEWORLD ($26k 5m, 58% buys) are rising on real volume, while tigre ($3.9k 5m) and Red Genesis ($5.1k 5m) are rising on too little. Theme two is fading: ATTN (-92%, 32% buys), Akame (-73%) and Maomi (33% buys) are bleeding with sellers in control, and DOGEMAS shows 97% buys on only $182 of 5m volume, so buy ratio alone means nothing. The Trump gala and dinner headlines are loud, but no Trump coin is in the movers and USFF's $1.36B cap prints $382 on 5m, so that's attention, not flow; three, moin and STABLES are dead. Setups to research, not buy: MIMIC and RUNEWORLD (both clear the migrated filters, mcap over $30k and 5m over $10k), and Human For Sale as a bonding-curve idea with pre-bond dump risk, which I'd only take if holder, dev and bundle checks come back clean. Pass anything that drops under $10k 5m, and revisit tigre or Red Genesis only if their 5m climbs past $10k.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ATTN: $48,310 1h vol, $2,169 mcap, -92% 1h  
+- b0dy: $126,037 1h vol, $7,926 mcap, -12% 1h  
+  CA `DCZ5gHR2JCqYytdPVnHzcoXcEtAFW8A8pLzTj8Sipump`
+- MISANTHROPIC: $107,956 1h vol, $69,772 mcap, +70% 1h  
+  CA `FSdva1ou9MgTwqhsH2X3NwMgukb7xqiJYdRRsJM4pump`
+- SANTAMOUSE: $82,915 1h vol, $219,345 mcap, +50% 1h  
+  CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+- ATTN: $48,433 1h vol, $1,874 mcap, -93% 1h  
   CA `9LLNsP152JihCmw2ctkRb2sy1quBLYkA6DNgAZC2pump`
-- R3D: $47,602 1h vol, $56,076 mcap, +97% 1h  
-  CA `CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D`
 - Human: $47,514 1h vol, $21,547 mcap, +701% 1h  
   CA `BeesLsq9uzXACXTrzaVn3UHPmWfYkJPigKMys4fFsaLe`
-- tigre: $27,633 1h vol, $17,313 mcap, +673% 1h  
-  CA `FKw3bYCWhxzv6MMypxzdsvQuBT9p7QSj1xF3iqX6pump`
-- RUNES: $25,962 1h vol, $68,783 mcap, +44% 1h  
-  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
