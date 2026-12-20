@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T12:50:45Z",
+ "updated_at": "2026-12-20T13:05:57Z",
  "paused_new_trades": true,
  "watch_only": true,
  "brain": {
@@ -574,7 +574,7 @@
  ],
  "learned_rules": "- **The money shape rates 8, or 9 if the radar shows the story still climbing and mcap is under ~$1M.** It looks like this: a MIGRATED coin leading on 5m volume, 25\u201345% off its local high, a printed higher low above the hourly low, 5m flow at or above the hourly pace, more buys than sells, top 10 under 15%, low RugCheck bundles. Both real winners looked like this (CATBOT 4.44x, FLOATER 2.19x, both under $1M) (V1, V6, V13). Rate it what it earns so code sizes it up (owner goal).\n- **Owner floor: 7 under ~$1M mcap.** If the hard lines pass, flow is live (5m \u2265 $10k and at or above pace), a higher low is printed and the first resistance is \u22651.5x away, rate it 7 or higher. Don't dock points for things the checklist already measured.\n- **The MIGRATED buy zone is 10\u201360% off the local high** (owner rule). Within 10% of the high is a PASS, blocker \"chasing\" (42 skips: 3 ran, 36 dumped).\n- **The shallow band (10\u201325% off the high) is a breakout trade, capped at 7.** It must be the 5m volume leader, pushing into the high right now, with flow at or above pace. Otherwise PASS, blocker \"no breakout\".\n- **A spike counts as chasing anywhere in the zone.** If the last 5m candle is up more than 25% or 5m volume is more than 3x the hourly pace, wait for a retrace and a printed higher low. Blocker \"chasing spike\" (PILLSEY).\n- **On MIGRATED, flow below pace or no printed higher low is a PASS, never a probe.** A printed higher low means three things: a bounce off the hourly low, a pullback that holds above it, and price back above that bounce's high. A buy share, a fib touch or a first green candle is not one. Blockers \"flow below pace\" / \"no higher low\" (Slingoor, ANAKIN, BLUE, SI, AAPLCAT never got past 1.01x).\n- **Buy close to the structure.** Enter only within ~12% above the printed higher low, so the thesis breaks before the hard stop. Further above it is a mid-range entry: wait for a pullback or PASS, blocker \"mid-range\". Stops fill around \u221230 to \u221238%, not \u221220%, so entry distance is the real risk control.\n- **Rate on the first resistance (prior high, POC or 0.618).** At \u22651.5x away it can rate 8\u20139. At 1.3\u20131.5x the cap is 7. Under 1.3x is a PASS, blocker \"target too close\" (PAWCAT, SWAN).\n- **Above ~$1M mcap, a probe (6) is the most you take.** Only take it if the first resistance is \u22651.5x away and a breakout with flow at or above pace is printing right now. Otherwise PASS, blocker \"big cap, no room\" (1 green in 10).\n- **A migration under 1h old that is still bleeding off its bond spike waits for a base above the hourly low.** Blocker \"too new\" (50 skips: 9 ran, 41 dumped).\n- **In a vamp field, buy only the leader by 5m volume and radar mentions.** A bundle cluster inside a big same-ticker field is a PASS, blocker \"split crowd\" (V1, V3).\n- **A DIP needs all of these:** a 40\u201370% drawdown, 5m flow at least 0.7x the hourly pace (owner gate, no \"rising\" needed), the story still on the radar, and a printed higher low with entry within ~12% of it. If all pass, size by conviction (7\u20138 when clean). A DIP whose catalyst already printed (news, rebrand) is a probe (6) at most until it reclaims its pullback high. A thin tech/LARP story is a PASS, blocker \"dead story\" (HEXN x2, SIS; DIPs 0 for 5).\n- **Hard blocks:** top 10 over 25%, dev over 1%, bundles or insiders over the line, mint or freeze authority live, LP not burned, a political figure, RugCheck danger, any hack/exploit/drain story (V6, V13, V17, owner). Name the blocker in every PASS.\n- **If RugCheck didn't load, it's a probe at most (6), not a block.** That needs the dossier's top-10 and dev numbers clean, mcap under $1M and the rest in the money shape. Say bundles are unverified.\n- **Manage the trade; stops sell with no review.** If the printed higher low breaks, sell. If it hasn't reached 1.05x by minute 10 with flow under pace, exit. If it's green before initials and 5m volume drops under half the hourly pace, sell half. At the time stop, exit; the only extension is one 15-minute window while a volume surge at or above pace is printing. Re-enter a stopped-out coin only once, and only when it reclaims its prior high with flow at or above pace (re-entries 0 for 4).\n",
  "meta": {
-  "age_minutes": 3,
+  "age_minutes": 8,
   "meta_summary": "The meta is thin and split, not quiet: the scan's volume sits in sub-$25k pump.fun names. The web figures for Planwise, Wochi, CAT and FuckDario don't match the scan rows, so I'm using the scan. Rising: lore/mystery names, led by Cicada 3301 ($11.7k mcap, $5.4k on 5m, 64% buys, +107% 1h), and ZENITH ($23k on 5m, 53% buys), which is 44 hours old and has nearly all its hourly volume inside the last five minutes. Fading: real-person and AI-CEO jokes (FuckDario -66% 1h at $1.6k on 5m, Dariowa at $563), stock-ticker names (TSLA1000 -83% 1h), and cat/dog names (CAT at $0 on 5m, GENERATE at 0% buys). Setups to research, not buy yet: Cicada 3301 (needs 5m to climb toward the $10k bar) and ZENITH (clears the bar, but the burst pattern needs a full bundle check); Sage is six minutes old with its whole hour of volume in five minutes, so it's a launch-bundle research item, not a setup.",
   "top_narratives": [
    "trump",
@@ -596,32 +596,32 @@
    "analytics blockworks",
    "hosts",
    "trump hosts",
-   "dogecoin"
+   "creator"
   ],
   "trending_categories": [
    "Made in USA",
-   "Venice Ecosystem",
    "AI Applications",
-   "AI Agents",
+   "Venice Ecosystem",
+   "Bridged-Tokens",
    "Stock market-themed",
-   "Bridged-Tokens"
+   "AI Agents"
   ],
   "trending_coins": [
    "NATIX",
    "RIVER",
-   "AERO",
-   "SKYAI",
    "SOL",
+   "SKYAI",
    "BTC",
+   "AERO",
    "VET",
-   "PONS",
    "SPX",
-   "ETH",
    "LIT",
+   "PONS",
+   "ETH",
+   "VVV",
+   "XRP",
    "EGLD",
-   "MMT",
-   "STRK",
-   "VVV"
+   "STRK"
   ],
   "hot_tickers": [
    {
@@ -674,48 +674,36 @@
     "name": "Tesla 1000",
     "ca": "E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump",
     "dex": "pumpswap",
-    "mcap_usd": 8299,
-    "vol_5m": 1840,
-    "vol_1h": 116702,
-    "change_1h": -82.83,
-    "buy_ratio_5m": 0.6,
-    "age_hours": 0.7
-   },
-   {
-    "symbol": "FuckDario",
-    "name": "Fuckdarioamodei.com",
-    "ca": "4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump",
-    "dex": "pumpswap",
-    "mcap_usd": 25292,
-    "vol_5m": 1586,
-    "vol_1h": 77074,
-    "change_1h": -65.69,
-    "buy_ratio_5m": 0.65,
-    "age_hours": 1.5
+    "mcap_usd": 6317,
+    "vol_5m": 73,
+    "vol_1h": 85015,
+    "change_1h": -91.01,
+    "buy_ratio_5m": 0.23,
+    "age_hours": 1.0
    },
    {
     "symbol": "3301",
     "name": "Cicada 3301",
     "ca": "GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1",
     "dex": "pumpfun",
-    "mcap_usd": 11657,
-    "vol_5m": 5355,
-    "vol_1h": 67096,
-    "change_1h": 107,
-    "buy_ratio_5m": 0.64,
-    "age_hours": 0.8
+    "mcap_usd": 14606,
+    "vol_5m": 3040,
+    "vol_1h": 73976,
+    "change_1h": 160,
+    "buy_ratio_5m": 0.75,
+    "age_hours": 1.0
    },
    {
-    "symbol": "Billion",
-    "name": "Billion",
-    "ca": "3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump",
+    "symbol": "CoalInu",
+    "name": "CoalInu",
+    "ca": "3RVvWcJHm7pwbfXgBFn8rM5ac268XEUcZc9TCReHEFTS",
     "dex": "pumpfun",
-    "mcap_usd": 4882,
-    "vol_5m": 1811,
-    "vol_1h": 55383,
-    "change_1h": -12.31,
-    "buy_ratio_5m": 0.61,
-    "age_hours": 0.9
+    "mcap_usd": 3693,
+    "vol_5m": 4060,
+    "vol_1h": 45838,
+    "change_1h": 53.57,
+    "buy_ratio_5m": 0.47,
+    "age_hours": 0.3
    },
    {
     "symbol": "PHYLLO",
@@ -730,28 +718,52 @@
     "age_hours": 0.2
    },
    {
-    "symbol": "ZENITH",
-    "name": "Zenith the Trader ",
-    "ca": "EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump",
+    "symbol": "Sage",
+    "name": "SageAlchemy",
+    "ca": "AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump",
     "dex": "pumpfun",
-    "mcap_usd": 21623,
-    "vol_5m": 23269,
-    "vol_1h": 23364,
-    "change_1h": 268,
-    "buy_ratio_5m": 0.53,
-    "age_hours": 44.0
+    "mcap_usd": 14357,
+    "vol_5m": 5458,
+    "vol_1h": 36158,
+    "change_1h": 681,
+    "buy_ratio_5m": 0.66,
+    "age_hours": 0.4
    },
    {
-    "symbol": "CoalInu",
-    "name": "CoalInu",
-    "ca": "3RVvWcJHm7pwbfXgBFn8rM5ac268XEUcZc9TCReHEFTS",
+    "symbol": "FuckDario",
+    "name": "Fuckdarioamodei.com",
+    "ca": "4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump",
+    "dex": "pumpswap",
+    "mcap_usd": 31652,
+    "vol_5m": 327,
+    "vol_1h": 34070,
+    "change_1h": -12.53,
+    "buy_ratio_5m": 0.56,
+    "age_hours": 1.9
+   },
+   {
+    "symbol": "UNSUB",
+    "name": "Unsubscribe",
+    "ca": "EPB5QJbJUiGUjRfg5igaSRbwTGmf8AFek16xuyhBpump",
     "dex": "pumpfun",
-    "mcap_usd": 11723,
-    "vol_5m": 19523,
-    "vol_1h": 19523,
-    "change_1h": 387,
-    "buy_ratio_5m": 0.61,
-    "age_hours": 0.1
+    "mcap_usd": 2542,
+    "vol_5m": 1105,
+    "vol_1h": 18711,
+    "change_1h": -44.88,
+    "buy_ratio_5m": 0.56,
+    "age_hours": 0.2
+   },
+   {
+    "symbol": "Billion",
+    "name": "Billion",
+    "ca": "3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump",
+    "dex": "pumpfun",
+    "mcap_usd": 3348,
+    "vol_5m": 354,
+    "vol_1h": 15961,
+    "change_1h": -59.46,
+    "buy_ratio_5m": 0.75,
+    "age_hours": 1.3
    },
    {
     "symbol": "Dariowa",
@@ -766,122 +778,88 @@
     "age_hours": 1.8
    },
    {
-    "symbol": "UNSUB",
-    "name": "Unsubscribe",
-    "ca": "EPB5QJbJUiGUjRfg5igaSRbwTGmf8AFek16xuyhBpump",
+    "symbol": "DOR",
+    "name": "Dawn of Raiders",
+    "ca": "CZXRsLykTJ5SymLACEwytTJen5Pagdg9zYogXdvepump",
     "dex": "pumpfun",
-    "mcap_usd": 5417,
-    "vol_5m": 13881,
-    "vol_1h": 13881,
-    "change_1h": 17.45,
-    "buy_ratio_5m": 0.55,
+    "mcap_usd": 4890,
+    "vol_5m": 14867,
+    "vol_1h": 14867,
+    "change_1h": 6.01,
+    "buy_ratio_5m": 0.6,
     "age_hours": 0.0
-   },
-   {
-    "symbol": "Sage",
-    "name": "SageAlchemy",
-    "ca": "AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump",
-    "dex": "pumpfun",
-    "mcap_usd": 11526,
-    "vol_5m": 10957,
-    "vol_1h": 10957,
-    "change_1h": 527,
-    "buy_ratio_5m": 0.71,
-    "age_hours": 0.1
    },
    {
     "symbol": "mew",
     "name": "mew",
     "ca": "EfTC9DKzzRPbx3xjzzdTugB6zPJfSJKACL7cJsG5pump",
     "dex": "pumpfun",
-    "mcap_usd": 15321,
-    "vol_5m": 742,
-    "vol_1h": 7968,
-    "change_1h": 81.9,
-    "buy_ratio_5m": 0.63,
-    "age_hours": 53.5
+    "mcap_usd": 17322,
+    "vol_5m": 353,
+    "vol_1h": 9833,
+    "change_1h": 91.72,
+    "buy_ratio_5m": 0.4,
+    "age_hours": 53.8
    },
    {
-    "symbol": "GENERATE",
-    "name": "Generate Coins",
-    "ca": "4Lz4TCwkm1FCSStnEC91YV58UfJjAVYQwWW8WS4PETCH",
-    "dex": "pumpfun",
-    "mcap_usd": 3658,
-    "vol_5m": 32,
-    "vol_1h": 7099,
-    "change_1h": -80.35,
-    "buy_ratio_5m": 0.0,
-    "age_hours": 2.5
-   },
-   {
-    "symbol": "Wochi",
-    "name": "Wochi",
-    "ca": "36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump",
-    "dex": "pumpfun",
-    "mcap_usd": 1850,
-    "vol_5m": 11,
-    "vol_1h": 6358,
-    "change_1h": -91.02,
-    "buy_ratio_5m": 0.0,
-    "age_hours": 1.8
-   },
-   {
-    "symbol": "Planwise",
-    "name": "Planwise",
-    "ca": "FQxrBKtaXCgVCSDeebESnWTBc4BtARHjKyjFijLKpump",
-    "dex": "pumpfun",
-    "mcap_usd": 9937,
-    "vol_5m": 139,
-    "vol_1h": 5634,
-    "change_1h": -20.59,
-    "buy_ratio_5m": 0.5,
-    "age_hours": 1.8
+    "symbol": "FASTERMP",
+    "name": "GTA6 MultiPlayer FrameWork",
+    "ca": "T9P5KPHPgg27pMrSQ1Vy4GmhqmKRJhgPmYoR2U6pump",
+    "dex": "pumpswap",
+    "mcap_usd": 44826,
+    "vol_5m": 313,
+    "vol_1h": 9095,
+    "change_1h": 2.21,
+    "buy_ratio_5m": 0.67,
+    "age_hours": 41.7
    },
    {
     "symbol": "three",
     "name": "three.ws",
     "ca": "FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump",
     "dex": "pumpswap",
-    "mcap_usd": 862228,
-    "vol_5m": 398,
-    "vol_1h": 5517,
-    "change_1h": 7,
-    "buy_ratio_5m": 0.75,
-    "age_hours": 5645.7
+    "mcap_usd": 856195,
+    "vol_5m": 384,
+    "vol_1h": 5806,
+    "change_1h": 8.4,
+    "buy_ratio_5m": 0.74,
+    "age_hours": 5645.8
+   },
+   {
+    "symbol": "WORK",
+    "name": "Work",
+    "ca": "95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump",
+    "dex": "pumpswap",
+    "mcap_usd": 14276,
+    "vol_5m": 55,
+    "vol_1h": 4726,
+    "change_1h": -11.97,
+    "buy_ratio_5m": 0.43,
+    "age_hours": 3.6
+   },
+   {
+    "symbol": "OFFICENOUN",
+    "name": "Office Noun",
+    "ca": "8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu",
+    "dex": "pumpfun",
+    "mcap_usd": 8148,
+    "vol_5m": 461,
+    "vol_1h": 4421,
+    "change_1h": -20.91,
+    "buy_ratio_5m": 0.65,
+    "age_hours": 902.1
    }
   ]
  },
  "goal": null,
  "last_scan": {
-  "at": 1797771014.077624,
-  "tokens": 5,
-  "pairs": 4,
+  "at": 1797771940.8969831,
+  "tokens": 4,
+  "pairs": 3,
   "passed_market_filters": 0,
   "researched": 0
  },
  "recent_looks": [
-  {
-   "ts": "2026-12-20T08:22:04Z",
-   "symbol": "BANTHROPIC",
-   "ca": "DXXsrUR4kdBfXh2G66VrykKTr2kWLSWQ8HiCVejqpump",
-   "setup": "MIGRATED",
-   "mcap_usd": 109014,
-   "vol_5m": 28062,
-   "outcome": "PASS",
-   "conviction": 3,
-   "reason": "PASS: eight minutes old, still bleeding off its bond spike, no printed higher low, and the site says \"CA: TBA\". Blocker \"too new\". (V1, V6, V13)"
-  },
-  {
-   "ts": "2026-12-20T08:22:22Z",
-   "symbol": "Misanthropic",
-   "ca": "Bmgay3vE53dRFsr3PUwdSwTYSYMq3Aa3dmERCDAjpump",
-   "setup": "FINAL_STRETCH",
-   "mcap_usd": 18495,
-   "vol_5m": 8507,
-   "outcome": "PASS",
-   "conviction": 2,
-   "reason": "PASS: a 13-minute-old copy of a 25-coin field, up 714% in an hour and 40% in 5 minutes, with a 7.1% bundle cluster. That's a chasing spike in a split crowd (V1, V3, V13)."
-  },
   {
    "ts": "2026-12-20T08:37:08Z",
    "symbol": "instarball",
@@ -1024,6 +1002,28 @@
    "outcome": "PASS",
    "conviction": 2,
    "reason": "PASS: chasing spike. ZENITH is up 281% on 5m after a 4x hour off a $5.6e-6 low, sitting 88% up the bond with no narrative behind it. That's a vamp-field leader with no radar mention, not a setup (V1, V6, V13)."
+  },
+  {
+   "ts": "2026-12-20T12:51:36Z",
+   "symbol": "3301",
+   "ca": "GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1",
+   "setup": "FINAL_STRETCH",
+   "mcap_usd": 12898,
+   "vol_5m": 2407,
+   "outcome": "PASS",
+   "conviction": 2,
+   "reason": "PASS: 5m flow at 0.4x pace, a 2-hour-old domain claiming AI with no GitHub, and a story that isn't pulling a crowd. Blocker: flow below pace. (V1, V6, V13)"
+  },
+  {
+   "ts": "2026-12-20T13:02:37Z",
+   "symbol": "Sage",
+   "ca": "AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump",
+   "setup": "FINAL_STRETCH",
+   "mcap_usd": 14357,
+   "vol_5m": 5458,
+   "outcome": "PASS",
+   "conviction": 2,
+   "reason": "PASS: Sage is a 26-minute-old AI-tool LARP on a 2-hour-old domain, up 45% in 5m with 5m flow under $10k and 20% top-10. Blocker: \"chasing spike\" and \"dead story\" (V1, V6, V13)."
   }
  ],
  "skip_review": {
@@ -1116,11 +1116,11 @@
    ]
   },
   "near the high / chasing": {
-   "blocked": 27,
+   "blocked": 28,
    "ran": 3,
    "dumped": 22,
    "flat": 1,
-   "pending": 1,
+   "pending": 2,
    "ran_examples": [
     {
      "symbol": "SHRINK",
@@ -1210,11 +1210,11 @@
    ]
   },
   "flow below pace": {
-   "blocked": 23,
+   "blocked": 24,
    "ran": 6,
    "dumped": 17,
    "flat": 0,
-   "pending": 0,
+   "pending": 1,
    "ran_examples": [
     {
      "symbol": "LUIGI",
@@ -1589,9 +1589,9 @@
  ],
  "watch": {
   "on": true,
-  "live": 22,
-  "settled": 3140,
-  "brain_reads": 1367,
+  "live": 21,
+  "settled": 3143,
+  "brain_reads": 1368,
   "would_buys": 0,
   "days": [
    "2026-12-06",
@@ -1614,81 +1614,6 @@
   "sample_min": 2.0
  },
  "daily_reviews": [
-  {
-   "day": "2026-12-16",
-   "model": "claude-opus-5-5",
-   "digest": {
-    "settled": 198,
-    "all": {
-     "n": 198,
-     "ran_pct": 26.3,
-     "dumped_pct": 68.7,
-     "median_peak_x": 1.3,
-     "hit_2x_pct": 21.7,
-     "avg_net_pct": -10.0,
-     "avg_cost_pct": 9.3
-    },
-    "by_stage": {
-     "checklist_failed": {
-      "n": 132,
-      "ran_pct": 26.5,
-      "dumped_pct": 66.7,
-      "median_peak_x": 1.3,
-      "hit_2x_pct": 22.7,
-      "avg_net_pct": -9.7,
-      "avg_cost_pct": 9.2
-     },
-     "brain_passed": {
-      "n": 66,
-      "ran_pct": 25.8,
-      "dumped_pct": 72.7,
-      "median_peak_x": 1.38,
-      "hit_2x_pct": 19.7,
-      "avg_net_pct": -10.6,
-      "avg_cost_pct": 9.3
-     },
-     "would_buy": {
-      "n": 0
-     },
-     "not_researched": {
-      "n": 0
-     }
-    }
-   },
-   "summary": "Nothing has a positive after-cost edge. All 198 settled coins averaged -10.0% net on the simple plan. Estimated round-trip cost averaged 9.3%, so the pre-cost result was about -0.7%. In other words, there is no edge even before fees, and costs only make it worse. Every setup was negative: MIGRATED -9.3% (n=145), DIP -9.3% (n=22), FINAL_STRETCH -13.6% (n=31). Roughly, the overall mean has a 95% interval of about -14% to -6%, so I'm fairly confident the population as a whole loses. The subsets of 22\u201331 are too small to read anything into, and duplicate contract addresses mean the real sample is smaller than it looks. The routine model made zero would-buys in 24h (214 brain calls in 48h), so we can't compare its picks with anything. The 66 coins it researched and passed on did the same as the 132 that failed the checklist: 25.8% vs 26.5% ran, -10.6% vs -9.7% net. Right now neither the checklist nor the brain separates winners from losers on this metric.",
-   "findings": [
-    "Overall (n=198): 26.3% hit 1.5x, 68.7% hit -20%, median peak 1.3x, avg net -10.0%, avg cost 9.3%. With a +50%/-20% exit and 9.3% cost, break-even needs roughly a 42% hit rate. We're at 26%, so the gap is structural, not noise.",
-    "Costs are the main problem. At a $10 clip, 9.3% round trip is bigger than the entire pre-cost result. This matches the 22 live paper trades, where $18.83 of the $25.79 loss was fees and slippage.",
-    "Setup makes no meaningful difference: MIGRATED 26.9% ran / -9.3% (n=145), DIP 27.3% / -9.3% (n=22), FINAL_STRETCH 22.6% / -13.6% (n=31, 77.4% dumped, the worst). FINAL_STRETCH is weakest, but with n=31 that's suggestive at best.",
-    "Brain value-add looks like zero. brain_passed (n=66) ran 25.8%, dumped 72.7%, net -10.6%. checklist_failed (n=132) ran 26.5%, dumped 66.7%, net -9.7%. The brain-reviewed group had a slightly higher median peak (1.38x vs 1.30x) but more dumps. The brain did PASS on the two biggest runners (Achi FINAL_STRETCH 76.8x, BitBalls 9.7x). That's two anecdotes, not a pattern.",
-    "Coins that run tend to keep running: 21.7% hit 2x vs 26.3% hit 1.5x, so about 82% of coins that reached 1.5x also reached 2x (the ordering against the stop isn't confirmed). The fixed 1.5x exit may leave money on the table. Even in the most optimistic case a 2x target is about +6% before costs, which works out to about -3% after.",
-    "The checklist blocks are mostly doing their job. Coins blocked in 48h ran less often than the ~26% baseline: top10>25% 6/52 (11.5%), too new 2/23 (8.7%), thin 5m volume 1/11 (9%), RugCheck danger 2/19 (10.5%), falling knife (code) 2/17 (11.8%), dev>1% 1/9 (11%), near the high 5/28 (18%), flow below pace 5/28 (18%), no higher low 2/13 (15%).",
-    "The one block that underperformed: bundles over the line, 4/12 ran (33%), above baseline. n=12 is far too small to loosen a hard line on, and none of those four went past 1.58x.",
-    "The top runners are all brand-new coins (Achi 4 min old at 12k mcap, Up 3.5 min at 20k, BitBalls 10 min). Meanwhile the 'too new' block shows 2/23 ran. That's what survivorship looks like: the fattest tails come from the youngest coins, but the typical young coin dumps. Under the simple plan a 76x is worth the same +50% as a 1.5x."
-   ],
-   "rule_ideas": [
-    "Cost gate: only count coins whose estimated round-trip cost is \u22644% (avg_cost_pct per coin, i.e. pool liquidity). Re-run the net for that subset. If no subset has cost low enough to make the ~0% pre-cost result positive, nothing else here matters.",
-    "Exit variant, same entries: sell half at 1.5x and trail the rest with a 30% trailing stop from peak, vs. a flat 2x target with a -20% stop. Order target and stop by actual sample sequence. Compare net after costs. Pick the exit before you pick a filter, to avoid overfitting two things at once.",
-    "setup==MIGRATED AND 70k \u2264 mcap \u2264 11M AND age \u2265 0.5h AND 5m volume \u2265 10k AND checklist pass. This is the V6 recon band. Compare its ran% and net against all MIGRATED (n=145 baseline, -9.3%).",
-    "Flow filter: buy ratio \u2265 0.6 AND flow ratio (5m vol / hourly pace) \u2265 1.0 at log time, vs. the complement. Volume holding up is the thesis. Test whether it separates outcomes at all.",
-    "DIP band split: drawdown 40\u201355% vs 55\u201375% from recent high, each also requiring 5m volume \u2265 50% of hourly pace. n=22 per day means you need the full week before reading this.",
-    "FINAL_STRETCH: exclude mcap < 25k OR age < 0.25h. Test whether the 77% dump rate comes from mislabeled new pairs.",
-    "Keep all hard-line blocks (top10>25%, dev>1%, RugCheck danger, too new, thin volume) unless a full week shows the blocked group's net after costs beating the baseline by more than 2 standard errors. Bundles at 4/12 doesn't qualify.",
-    "Brain test: in watch mode, log the brain's hypothetical verdict and conviction even with buying off. Then compare conviction \u22657 vs \u22644 net. If it can't rank, demote it to a veto-only role and cut the calls."
-   ],
-   "data_issues": [
-    "Timeline mismatch: the pause began Nov 3 and the review was due around Nov 10, but today is Dec 16. Either watch-only has run 5+ weeks past plan or this prompt is stale. Confirm which, and make sure the full-week test was actually run.",
-    "would_buy n=0 and not_researched n=0. The brain's selection skill can't be measured. Watch mode should log the brain's would-be BUY/conviction, not just PASS. The 'brain_passed' label is also ambiguous: it reads like 'passed the brain' but means the brain said PASS.",
-    "Duplicate contract addresses inflate n and correlate samples. Achi (7vyEg5\u2026) and BitBalls (9yABYQ\u2026) each appear twice under different setups. Dedupe to one entry per CA per 6h window before computing any rates.",
-    "The vamp filter misses clusters. HAMX/HamX shows up under three different CAs (HWAZ8n\u2026, Qs37PW\u2026, 8A16Cb\u2026) across 'flow below pace', 'too new', 'falling knife' and 'bundles', yet only 2 coins were blocked as vamp/copycat in 48h.",
-    "Stop gap modeling is unclear. Many coins went to worst_x 0.00\u20130.02 (Anthropig, SI, HamX, LEECH). If the simulator fills those stops at exactly -20%, the simple plan's losses are understated. Fill at the first sample price below the stop instead.",
-    "The two tables disagree. Coins blocked by skip reasons ran about 14% overall (33/236, 48h), but checklist_failed ran 26.5% (24h). The windows differ, skip reasons overlap (HAMX, ISO, CLANKER and Poppy each count under two reasons), and the definition of ran/dumped in the skips table isn't stated (e.g. SI with best 1.45x is counted dumped). Publish one definition and count each coin once.",
-    "'brain paced' logged 1 block in 48h while routine_brain_usage reports candidates_skipped_no_brain=0. One of the two counters is wrong.",
-    "FINAL_STRETCH contains coins at 12k\u201320k mcap and 3\u20134 minutes old (Achi, Up). That's new-pair territory, which Trencher's own rules exclude. Check how setups are classified.",
-    "The 6h follow window truncates outcomes. Achi peaked at minute 299 and BitBalls at 346. max_x for slow runners is cut off, and top_runners' max_x isn't what any exit plan would capture.",
-    "The cost estimate assumes a $10 buy. Check it against the 22 real paper trades' fills, and log the estimated cost at a few sizes. That shows whether costs are fixed (larger size helps) or pool-slippage-driven (it doesn't)."
-   ]
-  },
   {
    "day": "2026-12-18",
    "model": "claude-opus-5-5",
@@ -1840,6 +1765,88 @@
     "56 coins are still being followed. Settled stats can skew toward coins that resolved fast. Report both cohorts once everything settles.",
     "Some CAs aren't pump.fun (suffixes like ETCH, bypg, 3Z9K, mAwx). The checklist assumes mint and freeze are revoked by default; check them explicitly on non-pump launchpads.",
     "Timeline: the owner paused on Nov 3 for a week of watch-only, with testing planned around Nov 10, but today is Dec 19. Either the brief is stale or the Nov 10 review never happened. Confirm which data window counts as 'the full week' before testing any rule."
+   ]
+  },
+  {
+   "day": "2026-12-20",
+   "model": "claude-opus-5-5",
+   "digest": {
+    "settled": 169,
+    "all": {
+     "n": 169,
+     "ran_pct": 25.4,
+     "dumped_pct": 62.1,
+     "median_peak_x": 1.26,
+     "hit_2x_pct": 16.6,
+     "avg_net_pct": -8.9,
+     "avg_cost_pct": 9.5
+    },
+    "by_stage": {
+     "checklist_failed": {
+      "n": 108,
+      "ran_pct": 18.5,
+      "dumped_pct": 63.0,
+      "median_peak_x": 1.2,
+      "hit_2x_pct": 14.8,
+      "avg_net_pct": -12.2,
+      "avg_cost_pct": 9.4
+     },
+     "brain_passed": {
+      "n": 61,
+      "ran_pct": 37.7,
+      "dumped_pct": 60.7,
+      "median_peak_x": 1.53,
+      "hit_2x_pct": 19.7,
+      "avg_net_pct": -3.0,
+      "avg_cost_pct": 9.5
+     },
+     "would_buy": {
+      "n": 0
+     },
+     "not_researched": {
+      "n": 0
+     }
+    }
+   },
+   "summary": "Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (+0.9% net, n=28). With results that mostly land near +40% or -30%, the 95% band on that average is roughly \u00b113 points, so it could easily be zero or negative. Under the simple plan, round-trip costs average 9.5% on a $10 buy, which needs about a 42% hit rate at 1.5x just to break even. FINAL_STRETCH hit 42.9%, so it is sitting on break-even, not beating it. The routine model made zero would-buys in 24h, so its buy calls can't be judged. The 61 coins it looked at and passed on did better than the 108 that failed the checklist (37.7% vs 18.5% ran, -3.0% vs -12.2% net), but they still lost money. That gap is only about 1.6 standard errors, and it comes from one day of one market. Passing on everything was roughly right on average, though it also passed on INSTAR (16.6x).",
+   "findings": [
+    "All 169 settled coins: 25.4% ran, 62.1% dumped, median peak 1.26x, net -8.9% after an average 9.5% cost. Before costs the plan is about flat (+0.6%), so costs account for the whole loss. That matches the live record: $18.83 of the $25.79 loss was fees and slippage.",
+    "FINAL_STRETCH (n=28): 42.9% ran, 25.0% hit 2x, median peak 1.53x, net +0.9%. It's the only setup above zero, but it's within noise and right at the break-even hit rate for this exit (~42%).",
+    "MIGRATED (n=111): 25.2% ran, 14.4% hit 2x, net -8.4%. This is two-thirds of the sample and it looks just like the overall average: no edge as currently filtered.",
+    "DIP (n=30): only 10.0% ran, 73.3% dumped, net -19.6%. It's the worst setup by a wide margin, and the costs (9.4%) don't explain it: it loses about 10% even before costs.",
+    "Coins the brain saw and passed (n=61): 37.7% ran, net -3.0%. Checklist failures (n=108): 18.5% ran, net -12.2%. The checklist plus brain stage does sort coins, but not into profit. Would-buys: n=0.",
+    "The biggest runners mostly came from coins we rejected. INSTAR (16.6x, then 6.3x on a second log entry) was a brain PASS. HUG (6.3x), fibonacci (5.6x) and WAVE (5.2x) failed the checklist. The 1.5x take-profit caps every one of these at +50%, so the test can't show the runner-riding the guide describes (initials at 2x, ride the rest).",
+    "Skip filters that have zero runners among their blocked coins in 48h: falling knife (code) 0/13 ran, 13 dumped; bundles over the line 0/12; dev share over 1% 0/8; crowd leaving 0/3. Together that's 0 of 36 (with some overlap). These filters are earning their keep.",
+    "top 10 over 25%: 2/40 ran (5%), 34 dumped, and both runners topped out under 1.7x. It's a hard line anyway, and the data backs it.",
+    "RugCheck danger: 5/34 ran (15%). Near the high / chasing: 3/27 (11%). Too new: 4/25 (16%). All three are below the 25% base rate, so they're blocking worse-than-average coins.",
+    "flow below pace: 6/24 ran (25%), the same as the base rate, but 17/24 (71%) dumped, which is above the 62% base. On ran% alone it adds no information. It needs a net-% comparison before anyone loosens it.",
+    "'other' bucket: 3/11 ran, including Ultimate at 5.39x. It's too vague to act on until the reasons are labeled properly.",
+    "Brain usage: 213 calls in 48h, 0 plan-limit hits, 0 candidates skipped for lack of a brain call. Pacing is not a constraint right now, so there's no reason to change the cap."
+   ],
+   "rule_ideas": [
+    "R1 Final stretch, clean: setup==FINAL_STRETCH AND checklist passed AND brain stage reached. Report net % with a bootstrap 95% interval on the full week's data, deduplicated by contract address. Only treat it as real if the interval's lower bound is above 0 with n\u226580.",
+    "R2 Retire DIP as built: setup==DIP. Test whether ANY subset (for example drawdown 40\u201355% AND 5m volume \u2265 1h pace/12 AND buy ratio >0.55) gets net above -5%. If nothing does, drop the setup for the week's replay.",
+    "R3 Exit variant on the same coins: sell 50% at 2.0x and trail the rest at -30% from peak, versus the current all-out at 1.5x. Compare net % per coin. FINAL_STRETCH hit 2x 25% of the time, and the current exit throws away the tail (INSTAR, HUG, fibonacci).",
+    "R4 Cost gate: est_round_trip_cost_pct \u2264 5% (or rerun the replay at $25 and $50 sizes). Check whether low-cost pools perform differently. At 9.5% cost no plausible win rate survives, so size and cost is the first thing to fix, not entry selection.",
+    "R5 Confirmation entry: enter only if price at log time + 5 min \u2265 logged price AND 5m buy ratio >0.5. Otherwise skip. Measure net against immediate entry on the same coins. 62% of coins dump, so a cheap delay filter may cut losers.",
+    "R6 MIGRATED split by market cap and age: mcap 30k\u201370k vs 70k\u201311M (the V6 range), and age \u22641h vs 1\u201312h. Report n, ran %, net % per cell. MIGRATED as a whole is -8.4%, and if any edge exists it's probably in one cell.",
+    "R7 Brain conviction threshold: among coins that reached the brain, bucket by logged conviction (1\u20134, 5\u20136, 7+) and see whether higher conviction maps to better net. If it does, the routine model's line is set too high, since it currently produces 0 would-buys.",
+    "R8 Flow-below-pace check: replay with that filter off and compare net % for the coins it would let back in, versus the base rate. Its ran % matches the base rate, but its dump rate is higher.",
+    "R9 Keep as-is with no further testing needed: falling knife (code), bundles over the line, dev >1%, top10 >25% (0\u20135% runners among blocked coins). The hard lines don't move."
+   ],
+   "data_issues": [
+    "Stage label 'brain_passed' is ambiguous. The top_runners entries show brain='PASS', so it means the brain declined the coin, not that the coin passed review. Rename it to brain_declined, and log conviction for every brain call so would-buy thresholds can be tested.",
+    "would_buy n=0 for the whole 24h. Either the routine model is too strict in watch-only mode or the would-buy flag isn't being written. Check which, because the week's main question depends on it.",
+    "Duplicate coins: INSTAR is logged twice (50.6k and 133k market cap) and counts as two samples. Deduplicate by contract address (first sighting) before computing rates, or you're double-counting correlated outcomes.",
+    "Skip reasons are counted more than once. EARTH, Ah-Dai, SLUSH, ANGELS and PEERSWAP each appear in two buckets. Log a primary reason plus secondary flags, and report unique coins.",
+    "The skips use a 48h window while the main stats use 24h. Align them, or label the windows clearly.",
+    "Stop fill modeling: how does the replay price a gap through -20%? It should be the next sampled price (PQCA went to 0.02x), not -20%. Also report the price sampling interval, since a coarse interval flatters both the stop and the take-profit.",
+    "Survivorship: 22 coins are still being followed. Confirm that coins whose pools vanish or whose price feed dies settle as -100% and aren't dropped.",
+    "The report shows only mean net %. Add median net %, a bootstrap interval, and the share of net coming from the top 3 coins, because means on outcomes like these are fragile.",
+    "There's no breakdown by market cap, age, 5m volume, flow ratio or buy ratio, so none of the rule ideas can be checked against this summary. Add those cuts.",
+    "The 'ran' and 'dumped' thresholds aren't defined in the output (ran looks like a peak of 1.5x or more). State them. 12.5% of coins fall into neither bucket, and that should be explained.",
+    "Cost is nearly identical across setups (9.4\u20139.6%), which is suspicious for bonding-curve versus PumpSwap pools of very different sizes. Check that cost is really computed per pool and show its parts (fixed priority fee or tip versus slippage).",
+    "Vamp pairs in the data (FIBONACCI vs fibonacci, two WALTER contract addresses): log which address the vamp check identified as the original, so vamp detection can be graded."
    ]
   }
  ],
