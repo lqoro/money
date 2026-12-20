@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T17:23:36Z (paper trading, never real money)
+Updated 2026-12-20T17:38:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 203 routine calls and 0 plan-limit hits in 48h
-- Watch log: 31 coins being followed, 3158 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 33 coins being followed, 3160 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-20T17:23:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:23Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 17:37Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:30Z MIMIC (no setup, $17,857 mcap, $17,166 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
+- 17:28Z R3D (MIGRATED, $54,429 mcap, $9,018 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
+  CA `CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D`
+- 17:25Z tigre (FINAL_STRETCH, $17,313 mcap, $3,896 5m vol): REJECT, Top 10 hold 29.8% ex-pool (>25%) (V13)  
+  CA `FKw3bYCWhxzv6MMypxzdsvQuBT9p7QSj1xF3iqX6pump`
+- 17:24Z RUNES (MIGRATED, $69,531 mcap, $25,837 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 - 17:19Z SOLA (DIP, $44,761 mcap, $2,378 5m vol): REJECT, Top 10 hold 30.6% ex-pool (>25%) (V13)  
   CA `2Ezr2WC5yDNDoXYTztEp4a7y5H1wf1DTKERVpGGUpump`
 - 17:19Z AIDEN (MIGRATED, $43,670 mcap, $3,431 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
@@ -88,18 +96,10 @@ Updated 2026-12-20T17:23:36Z (paper trading, never real money)
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 16:43Z R3D (MIGRATED, $40,104 mcap, $8,564 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D`
-- 16:34Z ANNEX (no setup, $12,103 mcap, $4,176 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `GoqGcy2A6eJU8epwYGfJffVEBX2DbzfEoUpCKPdZpump`
-- 16:33Z SANTAMOUSE (MIGRATED, $81,752 mcap, $30,867 5m vol): PASS at conviction 4, PASS: no printed higher low yet. The spike peaked 18 minutes ago, the coin is under an hour old, and the Santa story is one coin deep. Blockers: "no higher low", "too new", bottom-buy narrative rule (V1, V6).  
-  CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- 16:30Z 総 (MIGRATED, $74,848 mcap, $1,398 5m vol): REJECT, 5m volume $1,398 is dead (<$2,000) (V1)  
-  CA `HBo4vhBfm1xhp8XVyeaDhQ2vKq79nA3TL4Tu6Uu6pump`
-- 16:21Z KIN3TIQ (MIGRATED, $193,465 mcap, $6,409 5m vol): PASS at conviction 3, PASS: KIN3TIQ flow is below pace (5m $6.4k, under the $10k gate), it's dumping -27% on 5m, and no higher low is printed. Its website is 0.2 days old with no GitHub behind the "vision/robot" tech. Farm-shaped reward loop until proven otherwise (V1, V3, V6, V13).  
-  CA `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 42, ran 2, dumped 36, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 2, dumped 37, flat 3, open 2 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -132,14 +132,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
-- falling knife (code): blocked 12, ran 0, dumped 12, flat 0, open 0 (saving losses: keep it)
-- other: blocked 12, ran 3, dumped 9, flat 0, open 0 (saving losses: keep it)
+- other: blocked 13, ran 4, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
   - ran: WEWO up to 1.76x  
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
+- falling knife (code): blocked 12, ran 0, dumped 12, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 11, ran 0, dumped 9, flat 1, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
@@ -187,11 +187,11 @@ Not quiet, but thin. Only SANTAMOUSE ($32.1k 5m, 69% buys) and KIN3TIQ ($7.8k 5m
 ## Moving most in its scans, last 30 min (1h volume)
 - SANTAMOUSE: $161,846 1h vol, $155,806 mcap, +108% 1h  
   CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- KIN3TIQ: $44,313 1h vol, $158,519 mcap, -28% 1h  
-  CA `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
-- tigre: $40,546 1h vol, $12,040 mcap, +222% 1h  
-  CA `FKw3bYCWhxzv6MMypxzdsvQuBT9p7QSj1xF3iqX6pump`
+- R3D: $47,602 1h vol, $56,076 mcap, +97% 1h  
+  CA `CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D`
 - b0dy: $36,277 1h vol, $15,950 mcap, +77% 1h  
   CA `DCZ5gHR2JCqYytdPVnHzcoXcEtAFW8A8pLzTj8Sipump`
-- RUNES: $28,252 1h vol, $33,462 mcap, +157% 1h  
+- tigre: $27,633 1h vol, $17,313 mcap, +673% 1h  
+  CA `FKw3bYCWhxzv6MMypxzdsvQuBT9p7QSj1xF3iqX6pump`
+- RUNES: $25,962 1h vol, $68,783 mcap, +44% 1h  
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
