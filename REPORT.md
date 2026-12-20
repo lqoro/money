@@ -1,6 +1,6 @@
 # Trencher live report
 
-Updated 2026-12-20T12:05:24Z (paper trading, never real money)
+Updated 2026-12-20T12:20:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
@@ -73,7 +73,7 @@ Updated 2026-12-20T12:05:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:04Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 12:20Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 12:00Z C (no setup, $9,870 mcap, $5,491 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -99,7 +99,7 @@ Updated 2026-12-20T12:05:24Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 2, dumped 34, flat 4, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 41, ran 2, dumped 35, flat 4, open 0 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 12, ran 0, dumped 10, flat 2, open 0 (saving losses: keep it)
-- other: blocked 11, ran 3, dumped 7, flat 0, open 1 (saving losses: keep it)
+- other: blocked 11, ran 3, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
   - ran: WEWO up to 1.76x  
@@ -183,13 +183,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Trencher: The meta is thin and split. The volume that's left is in fresh pump.fun names under about $25k market cap, and three themes show up in the scan. Fresh one-word and character names are pumping hardest: Planwise (+485% 1h, 76% buys, but only $713 on 5m), Wochi (+707% 1h, $1.6k 5m), and CAT (+324% 1h, $6.8k 5m, 63% buys). Dog and holiday names are fading: DOGE ($37 on 5m) and DOGEMAS ($8 on 5m) are dead, and Christmas is five days out, so that's late. AI and real-person names are the third cluster: FuckDario is the only mover clearing $10k on 5m ($11k, $63k mcap, 58% buys, +158% 1h), while INFRABOTICS ($951 on 5m) is thin. WORK ($408 on 5m, -41% 1h) and sub are fading or too thin, and COSBY is dead. The web's Frogboy and BANT figures don't appear in this scan, so I'm not using them. Setups to research, not buy yet: FuckDario (check who the name refers to, since it names a real AI CEO, and run full holder, dev and bundle checks; stop -30%) and CAT (FINAL_STRETCH, buy only if 5m holds near $10k with buyers above 50%; stop -30%). Neither is a chase at the top of its hour.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Dariolong: $52,766 1h vol, $2,397 mcap, -84% 1h  
-  CA `CHR5wp6RzGjwVmJ47rgwrFcGt6Nu7cufmizpVPojpump`
-- Dariowa: $47,664 1h vol, $9,503 mcap, +99% 1h  
-  CA `EFuoP3ECPwToG37wv2GV7kSPcQbwVHuygGcEbyVWpump`
-- Billion: $39,785 1h vol, $5,811 mcap, +4% 1h  
-  CA `3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump`
-- TSLA1000: $39,716 1h vol, $34,617 mcap, +911% 1h  
+- FuckDario: $140,542 1h vol, $29,884 mcap, -30% 1h  
+  CA `4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump`
+- TSLA1000: $106,524 1h vol, $13,690 mcap, -72% 1h  
   CA `E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump`
-- 3301: $20,067 1h vol, $8,582 mcap, +52% 1h  
-  CA `GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1`
+- Billion: $46,206 1h vol, $7,159 mcap, +29% 1h  
+  CA `3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump`
+- Dariowa: $44,382 1h vol, $8,571 mcap, +36% 1h  
+  CA `EFuoP3ECPwToG37wv2GV7kSPcQbwVHuygGcEbyVWpump`
+- CAT: $43,777 1h vol, $3,250 mcap, -16% 1h  
+  CA `G7oNXgmZ5E9CyY86FhYNLkBJ9zMnrzz2pxpkSkYGpump`
