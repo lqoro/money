@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T07:17:36Z (paper trading, never real money)
+Updated 2026-12-20T07:32:39Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3094 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 3098 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T07:17:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:17Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 07:31Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:20Z Larpmas (FINAL_STRETCH, $13,255 mcap, $25,713 5m vol): PASS at conviction 3, PASS: chasing spike, no printed higher low, and no story behind it. 5m flow is 5.2x its hourly pace after a +522% hour, and the last 5m candle fell 17%. Vamp field of 27. (V1, V6, V13)  
+  CA `3W2DagDUmETnsujNTtw1nXRCFkJEoSznZspMXt5Cpump`
 - 07:02Z SPORE (FINAL_STRETCH, $20,989 mcap, $13,795 5m vol): PASS at conviction 2, PASS: chasing spike. SPORE is up 110% in 5m and 846% in 1h, sellers outnumber buyers (46% buys), and the theme's pace is 0.53x. Blocker: "chasing spike" (V1, V6).  
   CA `4AAZxBDv1cs5Eo6srhu73ZhW4kiYU5B98KLeagm4pump`
 - 06:58Z INSTARPEPE (MIGRATED, $97,480 mcap, $31,521 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,8 +96,6 @@ Updated 2026-12-20T07:17:36Z (paper trading, never real money)
   CA `7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump`
 - 05:45Z Claudn't (MIGRATED, $47,337 mcap, $2,804 5m vol): PASS at conviction 2, PASS: falling knife. Down 95% from a $950k peak, sitting on its hourly low with no higher low, and the story is a parody that's fading. Blocker: "dead story" plus "no higher low" (V1, V6).  
   CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
-- 05:36Z fibonacci (FINAL_STRETCH, $14,221 mcap, $31,120 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -104,14 +104,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- RugCheck danger: blocked 35, ran 5, dumped 28, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 5, dumped 27, flat 0, open 2 (saving losses: keep it)
   - ran: SAN up to 1.67x  
     CA `DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump`
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
-- near the high / chasing: blocked 24, ran 3, dumped 19, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 3, dumped 19, flat 1, open 2 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
@@ -189,13 +189,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Meta: fresh pump.fun names with generic titles are the only pocket with real money behind it. PERSONA, ROGENTS and fibonacci are under an hour old and up 140% to 850% in the hour, and fibonacci ($10.5k 5m at $62k mcap) and ROGENTS ($10.4k 5m at $16k mcap) are the only movers clearing the $10k bar. Dog names are fading on scan numbers, not rising: GIGADOGE is -17% in 1h with $916 on 5m, and DOGEMAS has $385 and 0.27 buys, so the crawler's +99% doesn't hold, and the web's dog-coin "memecoin winter" headline agrees. The AI-name theme is dying (Claudn't -75% in 1h) and the holiday item SANTARALLY is dead (-92%, zero buy ratio). Setups to research: fibonacci only on a pullback that keeps 5m above $10k, since its 0.49 buy ratio says buyers aren't dominating yet; ROGENTS only if it holds above $10k 5m through its first hour, because a 12-minute-old 849% candle is a chase until it proves a base. PASS on any chase at the top. Holder, dev and bundle checks run on each coin when researched, and this isn't quiet, because the movers aren't.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- fibonacci: $91,582 1h vol, $6,982 mcap, -87% 1h  
-  CA `8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump`
-- ROGENTS: $89,904 1h vol, $21,834 mcap, -11% 1h  
+- ROGENTS: $93,639 1h vol, $19,054 mcap, -23% 1h  
   CA `28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump`
-- SPORE: $55,463 1h vol, $21,254 mcap, +858% 1h  
-  CA `4AAZxBDv1cs5Eo6srhu73ZhW4kiYU5B98KLeagm4pump`
-- PERSONA: $53,621 1h vol, $2,715 mcap, -78% 1h  
+- Larpmas: $60,188 1h vol, $12,947 mcap, +508% 1h  
+  CA `3W2DagDUmETnsujNTtw1nXRCFkJEoSznZspMXt5Cpump`
+- fibonacci: $30,025 1h vol, $7,831 mcap, -77% 1h  
+  CA `8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump`
+- PERSONA: $14,855 1h vol, $2,704 mcap, -68% 1h  
   CA `7MCeh21JUiStheLGrRUdsU7Z2BHbmRB1rPqRDemXKos4`
-- INSTARPEPE: $47,469 1h vol, $94,475 mcap, +292% 1h  
-  CA `GsuhvbhfQc9G5kdVLbYGrTatWkdwY4AziZxvVciSpump`
+- NOSAAS: $11,964 1h vol, $14,436 mcap, -2% 1h  
+  CA `3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump`
