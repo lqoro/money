@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T00:13:55Z (paper trading, never real money)
+Updated 2026-12-20T00:28:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 191 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3017 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 192 routine calls and 0 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 3019 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-20T00:13:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:12Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 00:28Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:26Z COIL (MIGRATED, $54,460 mcap, $16,865 5m vol): PASS at conviction 2, PASS: chasing spike, no printed higher low, and the first resistance is only 1.17x away. Seven copies of "coil" and a 0.3-day-old site that still says "CA Coming soon" (V1, V3, V6).  
+  CA `BuBCt27MhC4LjF5Xdzp3juvfu6Qa3tVAxpSz8vEYCoiL`
+- 00:25Z WAVE (MIGRATED, $317,299 mcap, $5,449 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump`
+- 00:21Z OSTR (DIP, $170,521 mcap, $8,008 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
+  CA `5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump`
+- 00:18Z SANTABALLS (MIGRATED, $235,822 mcap, $36,058 5m vol): PASS at conviction 5, PASS: target too close. First resistance (the $270k peak) is only 1.14x from $236k, and the entry is 39% above the printed higher low at $158k. Clean holders, but the geometry fails (V6, V1).  
+  CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
+- 00:16Z Santa (DIP, $105,469 mcap, $2,008 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 31.7% of supply (>20%) (V17)  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- 00:16Z DECLAUDE (DIP, $208,884 mcap, $4,813 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
+  CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
 - 00:04Z CA (MIGRATED, $177,678 mcap, $4,740 5m vol): PASS at conviction 3, PASS — 5m flow at 0.52x pace, sells outnumber buys 297 to 197, and it sits 6% off a peak that printed six minutes ago. Clean holders don't fix that. Blocker: flow below pace (V1, V6).  
   CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
 - 23:49Z SANTANA (MIGRATED, $104,967 mcap, $39,169 5m vol): PASS at conviction 3, PASS: chasing. SANTANA is 1.7% off its high, up 321% in an hour, with no printed higher low. Its own site says CA: TBA. (Chasing, V1/V6)  
@@ -84,35 +96,21 @@ Updated 2026-12-20T00:13:55Z (paper trading, never real money)
   CA `9ey1Gmz9391ptEEiBDLJCg5JAVjQZ1faAeYxusBwpump`
 - 23:45Z Solmas (FINAL_STRETCH, $17,248 mcap, $23,730 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `4fRsMSjHLCGqbDDSHQ8heTvvZqKe9Y9MX63omch6pump`
-- 23:35Z OSTR (MIGRATED, $209,432 mcap, $22,891 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.6% of supply (>20%) (V17)  
-  CA `5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump`
-- 23:33Z SANTABALLS (MIGRATED, $80,452 mcap, $96,514 5m vol): REJECT, Top 10 hold 29.6% ex-pool (>25%) (V13)  
-  CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
-- 23:31Z STONKMAS (MIGRATED, $117,121 mcap, $5,437 5m vol): PASS at conviction 2, PASS: 5m flow at 0.28x its hourly pace, the coin is under an hour old and still bleeding off a spike, and the holiday theme is cold at 0.23x. Blocker: "flow below pace." Not a probe. (V1, V6)  
-  CA `Fv22hpWNMbekMgVEWD8xT7JVhssoBkcjVjhvtc2Ppump`
-- 23:30Z DECLAUDE (DIP, $242,246 mcap, $16,106 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.35x the hour's pace, under 0.6x)  
-  CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
-- 23:19Z CA (MIGRATED, $125,792 mcap, $8,077 5m vol): PASS at conviction 2, PASS: flow below pace. 5m volume is $8k at 0.33x the hourly pace, in a 20-copy Christmas field, and the project's site shows "Contract address: Solana TBA" with a domain about 5 hours old. Not a probe. (V1, V6, V13)  
-  CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
-- 23:14Z Achi (DIP, $153,356 mcap, $2,583 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 48.9% of supply (>20%) (V17)  
-  CA `7vyEg5W8vQhk9fnu6TzXvTfmSncfdiWKjVWFxB4Fpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 54, ran 8, dumped 45, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 53, ran 8, dumped 43, flat 0, open 2 (saving losses: keep it)
   - ran: BTCAT up to 1.66x  
     CA `GTWpAYZSJjAsUAk5t67UZ3m7oRULXPL9PZ3sVXEXpump`
   - ran: BITTY up to 2.22x  
     CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
   - ran: e/opt up to 1.69x  
     CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
-- top 10 over 25%: blocked 34, ran 3, dumped 27, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 33, ran 2, dumped 27, flat 4, open 0 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-  - ran: SANTABALLS up to 2.13x  
-    CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
 - flow below pace: blocked 22, ran 6, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: Ollie up to 1.51x  
     CA `Az8u8yBpY2mgch5DH4sQd1RFgTRg6eabKwtDPK5Vpump`
@@ -120,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-- near the high / chasing: blocked 19, ran 3, dumped 14, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 3, dumped 14, flat 1, open 2 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
@@ -134,9 +132,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- falling knife (code): blocked 16, ran 0, dumped 15, flat 0, open 1 (saving losses: keep it)
-- bundles over the line: blocked 14, ran 0, dumped 10, flat 1, open 3 (saving losses: keep it)
-- thin 5m volume: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 0, dumped 14, flat 0, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 0, dumped 9, flat 1, open 3 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - dev share over 1%: blocked 9, ran 0, dumped 6, flat 0, open 3 (saving losses: keep it)
@@ -187,13 +185,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Not quiet. Volume is concentrated in a few fresh pumpswap launches, and two themes carry it. (1) Christmas names are the hottest group: SANTABALLS ($98k 5m, 0.81 buys, 0.1h old), Christmas Asset ($8.2k 5m, 0.70 buys) and STONKmas ($5.6k 5m, 0.85 buys) are rising, while the 20h-old Santa Claus is fading (-24% 1h, $316 5m). Christmas is six days out, so this can peak early and die (V5). (2) Person- and AI-named launches: DECLAUDE (CA EAyUeqx...) has the real flow ($16.6k 5m, 0.61 buys, +484% 1h). A second "Yann deClaude" token is already -82%, so treat it as a copy (V1). Fading: joke micro-caps (SATL -83%, COAL -55%, WAGMI -99% with $0 5m) and the old three.ws ($1.03M, $549 5m), which is flat. The crawler summary doesn't match the raw rows: it lists WAGMI at $47k 5m and rovers at $81k, but scan_movers shows $0 and $4.9k, so I'm going by the rows. Setups to research, not buy: SANTABALLS (must hold 5m above $10k with buys over 0.5; under an hour old, so the first pullback decides it), DECLAUDE original (confirm via Similar tokens before any size), and CA or STONKmas only if one breaks out of the holiday pack. Holder, dev and bundle checks run on each before any size.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SANTANA: $195,686 1h vol, $102,400 mcap, +311% 1h  
-  CA `EyA6CRknJtAASQnP4U3Kst2KoxQpSzcYfvzygGYopump`
+- SANTABALLS: $405,039 1h vol, $229,664 mcap, +460% 1h  
+  CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
+- WAVE: $247,164 1h vol, $315,150 mcap, +491% 1h  
+  CA `5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump`
+- OSTR: $196,427 1h vol, $164,332 mcap, -18% 1h  
+  CA `5kgQQTnQpfTKL1u4dEquQqTosUDMz7wqpKGrjmKWpump`
+- DECLAUDE: $132,765 1h vol, $208,884 mcap, -41% 1h  
+  CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
 - CA: $110,652 1h vol, $181,797 mcap, +43% 1h  
   CA `As3pZGRuqy9fKWksA821ika95m3zWG56aHvmydBepump`
-- BOOBILLIONS: $90,578 1h vol, $206,689 mcap, +327% 1h  
-  CA `9ey1Gmz9391ptEEiBDLJCg5JAVjQZ1faAeYxusBwpump`
-- Tuzki: $51,567 1h vol, $8,214 mcap, -69% 1h  
-  CA `9pE3gxXLQFBNGsUgQHg655kteRewRDzUkSh8ZzNkpump`
-- Solmas: $34,703 1h vol, $17,248 mcap, +656% 1h  
-  CA `4fRsMSjHLCGqbDDSHQ8heTvvZqKe9Y9MX63omch6pump`
