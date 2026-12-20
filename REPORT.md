@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T09:48:51Z (paper trading, never real money)
+Updated 2026-12-20T10:04:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 215 routine calls and 0 plan-limit hits in 48h
-- Watch log: 34 coins being followed, 3120 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
+- Watch log: 32 coins being followed, 3122 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-20T09:48:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:48Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 10:03Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 09:35Z OFFICENOUN (FINAL_STRETCH, $12,448 mcap, $7,596 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -104,7 +104,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- RugCheck danger: blocked 35, ran 5, dumped 28, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 5, dumped 27, flat 1, open 1 (saving losses: keep it)
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
@@ -187,11 +187,11 @@ Meta from scan_movers: AI-lab and AI-tool name plays are the only live flow. BAN
 ## Moving most in its scans, last 30 min (1h volume)
 - BANT: $150,434 1h vol, $77,769 mcap, +85% 1h  
   CA `8Wg3pAZYfqmtDLsNheQFe2bXHj6Qmdzprt7RGTQPpump`
-- 2INSTAR: $97,855 1h vol, $1,152 mcap, -99% 1h  
-  CA `94TQETpvpNXNst4wZoVnfFRQuvq9i33GPvuv7fwZpump`
-- DECLAUDE: $41,352 1h vol, $1,300 mcap, -99% 1h  
-  CA `5LZvvDPCxCVDnXg7jMAFM9uAjNErZWcZmyRowL6bpump`
-- INFRABOTICS: $34,034 1h vol, $7,425 mcap, -17% 1h  
-  CA `638ohJEq1A5DhwHKZCyyNHh5YKXTpzKAhSNCdP99pump`
-- WORK: $32,751 1h vol, $6,067 mcap, -75% 1h  
+- CRAWLER: $54,818 1h vol, $5,041 mcap, -24% 1h  
+  CA `DCFMM4SnN3ab9mUrSLiczUxj2eHRxGPVdro9SxcYpump`
+- bro: $46,678 1h vol, $1,885 mcap, -50% 1h  
+  CA `DmCyQ3jaLonXhjFgFvWE7XMWL9QGP5KYVX5iH6Jypump`
+- WORK: $32,441 1h vol, $5,274 mcap, -75% 1h  
   CA `95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump`
+- EMPLOYED: $27,463 1h vol, $2,386 mcap, -88% 1h  
+  CA `D7D9tFvRRGzCCmi6z4VdxPBHEnH6TKDtJJ4MaJFipump`
