@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T22:55:41Z (paper trading, never real money)
+Updated 2026-12-20T23:10:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 195 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3184 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3185 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-20T22:55:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:54Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 23:09Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:08Z Wanwan (MIGRATED, $40,335 mcap, $4,101 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `Fm83TBahN7AxUftNQDKegf7kHG7v42TWPJXsuBo6pump`
+- 22:58Z brrrrrr (FINAL_STRETCH, $14,948 mcap, $27,178 5m vol): PASS at conviction 2, PASS: chasing spike, and it's not the leader of an 11-copy brrrrrr field. Name's on fire, but a +111% 5m candle with no higher low is a top, not a bottom. (V1, V6)  
+  CA `7jxFeDLDTZT2eeeDmPQEFYk6dSMYVjfKJXgVWX7epump`
 - 22:51Z GOOSE (MIGRATED, $100,184 mcap, $27,030 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 20.5% of supply (>20%) (V17)  
   CA `8ysmkti5zQbEQrFxgXHYXeVNXP83uG7Azbg4BLGtpump`
 - 22:47Z MOUSE (MIGRATED, $109,721 mcap, $2,365 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-20T22:55:41Z (paper trading, never real money)
   CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
 - 22:18Z RUNES (DIP, $154,109 mcap, $4,910 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
-- 22:01Z CBUCKS (DIP, $2,817,951 mcap, $3,063 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 21:52Z canvas (FINAL_STRETCH, $16,157 mcap, $29,301 5m vol): PASS at conviction 3, PASS: canvas is the copy, not the leader. It's a 6-minute-old pump.fun curve coin up 26% on 5m at 5.7x pace, with 3 same-ticker vamps and no radar story. Blockers: split crowd, chasing spike. (V1, V3, V6)  
-  CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-- near the high / chasing: blocked 28, ran 5, dumped 22, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 29, ran 5, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
@@ -141,8 +141,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- bundles over the line: blocked 13, ran 0, dumped 10, flat 2, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 9, ran 2, dumped 3, flat 3, open 1 (mixed)
+- bundles over the line: blocked 13, ran 1, dumped 10, flat 2, open 0 (saving losses: keep it)
+  - ran: GOOSE up to 1.82x  
+    CA `8ysmkti5zQbEQrFxgXHYXeVNXP83uG7Azbg4BLGtpump`
+- thin 5m volume: blocked 9, ran 2, dumped 4, flat 3, open 0 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
   - ran: SANTAMOUSE up to 1.56x  
@@ -190,16 +192,16 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but the volume is narrow and fading with age. The clearest theme is frogs and pepe-family animals: Hoppy (0.4h, $43.6k mcap, $16.7k 5m, 56% buys), Frogboy Memes (3.4h, $173k, $8.7k 5m, 1h -49%), FWOGBOY, and PEPE (1h -70%, 5m $200) are all moving, but most are cooling. A second theme is fresh AI/creator-tool names: opencanvas (0.1h, $14k mcap, $28k 5m, 56% buys) has 5m volume at twice its market cap, which looks like wash or bot flow (V3, V13), so it's a red flag, not a signal. Joke and gag names (Cthulhu, XiaoPang, BITCOIN, Robinc) show 1h volume but dead 5m with sellers in control, and cat (MeiMei, -82% 1h, $2k 5m) is fading. The crawler's Trump headlines have no Trump coin in the movers, so they're news, not a tradeable meta. Setups to research: Hoppy as a MIGRATED probe, conviction 5, only after holder, dev and bundle checks pass, with the stop where the frog thesis breaks and initials at 2x. ETHCH (Raydium, 0.9h, $130k, 5m $11.3k, 1h +415%) is a chase risk and needs research before anything else; the crawler's RUNES and CA figures don't match the scan, so I'm using the scan numbers.
+Not quiet, but the volume is narrow and mostly cooling: the movers cluster around animal mascots and frog-family names, and most 1h spikes are fading on the 5-minute. Rising: GOOSE (The Goose, $102k mcap, $27.7k 5m, +310% 1h, 59% buys, 0.4h old) and Hoppy ($102k, $11.5k 5m, +100% 1h, 60% buys) carry the live flow. Fading or dead: Frogboy Memes ($7.8k 5m, -21% 1h), PEPE ($893 5m, -39% 1h), Life Pets (16% buys), and the gag-name launches ATOMS (12% buys), Gut and Nasdanq (zero 5m); opencanvas, the AI/creator-tool name, is down 69% on 1h. The crawler's Trump headlines have no Trump coin in the movers, so that's news, not a tradeable meta. Setups to research: Hoppy as a MIGRATED probe at conviction 5, with the stop where the frog thesis breaks, initials at 2x, and only after holder, dev and bundle checks pass; GOOSE only on a dip that keeps 5m volume, not a chase at +310%; ETHCH (Raydium, $17k 5m, -25% 1h) needs research before anything else. The crawler's figures for Hoppy, opencanvas and ETHCH (including its +415% 1h) don't match the scan, so I used scan numbers throughout.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ETHCH: $187,123 1h vol, $101,695 mcap, -25% 1h  
-  CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
-- Wanwan: $156,154 1h vol, $28,165 mcap, +2% 1h  
+- Wanwan: $173,048 1h vol, $40,262 mcap, +46% 1h  
   CA `Fm83TBahN7AxUftNQDKegf7kHG7v42TWPJXsuBo6pump`
 - GOOSE: $133,790 1h vol, $101,943 mcap, +310% 1h  
   CA `8ysmkti5zQbEQrFxgXHYXeVNXP83uG7Azbg4BLGtpump`
-- FROGBOY: $127,817 1h vol, $151,620 mcap, -21% 1h  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- Hoppy: $122,424 1h vol, $102,201 mcap, +100% 1h  
-  CA `DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump`
+- MOUSE: $117,334 1h vol, $109,721 mcap, +826% 1h  
+  CA `ERNjroUijM8GBfJThTzxX9Fqhe9j62EuHJXhZRiGpz3i`
+- RUNES: $52,589 1h vol, $97,084 mcap, -39% 1h  
+  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
+- SKYPAD: $52,187 1h vol, $1,899 mcap, -92% 1h  
+  CA `sky6p8FdqkAP1MxMaUfdXxoNwKUXUtBQXeP7JtZLD8U`
