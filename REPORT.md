@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T21:55:31Z (paper trading, never real money)
+Updated 2026-12-20T22:10:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3179 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 50 coins being followed, 3179 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T21:55:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:54Z: 7 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 22:10Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:01Z CBUCKS (DIP, $2,817,951 mcap, $3,063 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 21:52Z canvas (FINAL_STRETCH, $16,157 mcap, $29,301 5m vol): PASS at conviction 3, PASS: canvas is the copy, not the leader. It's a 6-minute-old pump.fun curve coin up 26% on 5m at 5.7x pace, with 3 same-ticker vamps and no radar story. Blockers: split crowd, chasing spike. (V1, V3, V6)  
   CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
 - 21:51Z FROGBOY (MIGRATED, $173,559 mcap, $8,536 5m vol): PASS at conviction 2, PASS: flow below pace, no higher low, theme dead (frogboy at 0.04x). Dead coin in a dead field. (V1, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-20T21:55:31Z (paper trading, never real money)
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 21:03Z MeiMei (FINAL_STRETCH, $13,771 mcap, $4,864 5m vol): PASS at conviction 3, PASS — 25 cat copies on one theme and BCAT is the leader, not this. 5m flow $4.9k is under the $10k bar and top 10 hold 16.1%. Split crowd (V1, V3, V6).  
   CA `FKAeAPwyao6DquYz3QLNYkWEfPRac7b13CwPnjC8pump`
-- 20:57Z ETHCH (MIGRATED, $82,330 mcap, $39,239 5m vol): PASS at conviction 3, PASS: too new, chasing a spike, no catalyst, and the 'peak' data is garbage. Seven-copy vamp field. (V1, V3, V6)  
-  CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 3, dumped 38, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 3, dumped 37, flat 2, open 2 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-- near the high / chasing: blocked 29, ran 4, dumped 23, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 29, ran 5, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- bundles over the line: blocked 12, ran 0, dumped 9, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 12, ran 0, dumped 10, flat 2, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 2, dumped 4, flat 3, open 0 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
@@ -190,9 +190,11 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but the volume is thin and the animal theme is fading as it ages. Rising: fresh cat and frog pump.fun launches (MeiMei 0.5h old, $10.6k mcap, $3.5k 5m, 65% buys; BCAT 0.1h, $14.4k mcap, $18.9k 5m; FWOGBOYMEMES 0.3h, $9.4k mcap, $3.6k 5m). They are still on the curve and too young to touch. Fading: joke and gag names with 1h volume but dead 5m (SLOP $1 5m, SAVE $2 5m, FLATULENCE $990 5m, YESNO with sellers in control) and older dog coins (DOGEMAS, 17.6h, $240 5m). Setups today: PASS on all of them. RUNES (RUNEWORLD, pumpswap, $224k mcap, $4.0k 5m, 3.2h old) is the one to watch, but its 5m is under the $10k bar; the crawler's $10.1k figure doesn't match the scan, so I'm using the scan. BCAT's 5m volume is larger than its market cap, which looks like wash or bot flow (V3, V13), so it's a red flag, not a signal. The Trump headlines have no Trump coin in the movers, so they're news, not a meta I can trade.
+Not quiet, but the volume is narrow and fading with age. The clearest theme is frogs and pepe-family animals: Hoppy (0.4h, $43.6k mcap, $16.7k 5m, 56% buys), Frogboy Memes (3.4h, $173k, $8.7k 5m, 1h -49%), FWOGBOY, and PEPE (1h -70%, 5m $200) are all moving, but most are cooling. A second theme is fresh AI/creator-tool names: opencanvas (0.1h, $14k mcap, $28k 5m, 56% buys) has 5m volume at twice its market cap, which looks like wash or bot flow (V3, V13), so it's a red flag, not a signal. Joke and gag names (Cthulhu, XiaoPang, BITCOIN, Robinc) show 1h volume but dead 5m with sellers in control, and cat (MeiMei, -82% 1h, $2k 5m) is fading. The crawler's Trump headlines have no Trump coin in the movers, so they're news, not a tradeable meta. Setups to research: Hoppy as a MIGRATED probe, conviction 5, only after holder, dev and bundle checks pass, with the stop where the frog thesis breaks and initials at 2x. ETHCH (Raydium, 0.9h, $130k, 5m $11.3k, 1h +415%) is a chase risk and needs research before anything else; the crawler's RUNES and CA figures don't match the scan, so I'm using the scan numbers.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- AUTISM: $819,592 1h vol, $1,343 mcap, -97% 1h  
+  CA `J3vD1shPaJcRHxLhZrypxw6ph6oc6StRHpdVnSjQpump`
 - ETHCH: $357,560 1h vol, $129,888 mcap, +415% 1h  
   CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
 - FROGBOY: $279,583 1h vol, $172,589 mcap, -49% 1h  
@@ -201,5 +203,3 @@ Not quiet, but the volume is thin and the animal theme is fading as it ages. Ris
   CA `DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump`
 - canvas: $63,516 1h vol, $14,230 mcap, +57% 1h  
   CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- RUNES: $52,506 1h vol, $177,944 mcap, -21% 1h  
-  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
