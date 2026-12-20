@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T22:25:39Z (paper trading, never real money)
+Updated 2026-12-20T22:40:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 195 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3180 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 197 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3183 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-20T22:25:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:24Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 22:40Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:37Z FROGBOY (MIGRATED, $151,858 mcap, $8,114 5m vol): PASS at conviction 3, PASS. FROGBOY is 76% off its $635k peak with 5m flow at 0.73x pace and no printed higher low. The frog theme is cooling, and no catalyst. (V1, V6)  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- 22:32Z Hatchroom (MIGRATED, $43,604 mcap, $2,054 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
+  CA `F4qNi7GcPvzkccyYkCajqdE94A82npNhqequtqsQpump`
+- 22:31Z InkLaunch (MIGRATED, $31,516 mcap, $5,015 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
+  CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
+- 22:28Z Hoppy (MIGRATED, $94,788 mcap, $9,767 5m vol): REJECT, Dev holds 3.8% (>1%) (V13, V17)  
+  CA `DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump`
+- 22:28Z ETHCH (MIGRATED, $99,042 mcap, $16,713 5m vol): PASS at conviction 3, PASS: a dry-run bridge pitch with a 12-hour-old site that doesn't show this CA, in a 10-copy field. Thin LARP story, and the drawdown data is broken. (V1, V13)  
+  CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
 - 22:18Z RUNES (DIP, $154,109 mcap, $4,910 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 - 22:01Z CBUCKS (DIP, $2,817,951 mcap, $3,063 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
@@ -86,20 +96,10 @@ Updated 2026-12-20T22:25:39Z (paper trading, never real money)
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 21:46Z Hatchroom (MIGRATED, $31,597 mcap, $2,365 5m vol): REJECT, Top 10 hold 30.5% ex-pool (>25%) (V13)  
   CA `F4qNi7GcPvzkccyYkCajqdE94A82npNhqequtqsQpump`
-- 21:43Z Hoppy (MIGRATED, $34,715 mcap, $14,608 5m vol): REJECT, Dev holds 4.0% (>1%) (V13, V17)  
-  CA `DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump`
-- 21:43Z ETHCH (MIGRATED, $129,888 mcap, $11,320 5m vol): PASS at conviction 3, PASS: flow at 0.38x its hourly pace, 16 same-ticker copies, and the dossier's peak and drawdown numbers are corrupt. Blocker "flow below pace" (V1, V6).  
-  CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
-- 21:33Z RUNES (MIGRATED, $178,436 mcap, $5,240 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
-  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
-- 21:24Z AUTISM (MIGRATED, $134,528 mcap, $50,119 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 45.2% of supply (>20%) (V17)  
-  CA `J3vD1shPaJcRHxLhZrypxw6ph6oc6StRHpdVnSjQpump`
-- 21:05Z FROGBOY (DIP, $266,385 mcap, $26,502 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 3, dumped 36, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 4, dumped 36, flat 2, open 2 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- flow below pace: blocked 17, ran 5, dumped 11, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 16, ran 5, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
   - ran: INUTILITY up to 1.56x  
@@ -142,14 +142,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - bundles over the line: blocked 12, ran 0, dumped 10, flat 2, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 8, ran 2, dumped 3, flat 3, open 0 (mixed)
+- thin 5m volume: blocked 9, ran 2, dumped 3, flat 3, open 1 (mixed)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- dev share over 1%: blocked 7, ran 1, dumped 3, flat 3, open 0 (saving losses: keep it)
-  - ran: Hoppy up to 1.54x  
-    CA `DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump`
+- dev share over 1%: blocked 7, ran 0, dumped 3, flat 3, open 1 (saving losses: keep it)
 - falling knife / no higher low: blocked 5, ran 2, dumped 3, flat 0, open 0 (mixed)
   - ran: BAWK up to 1.51x  
     CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
@@ -195,13 +193,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Not quiet, but the volume is narrow and fading with age. The clearest theme is frogs and pepe-family animals: Hoppy (0.4h, $43.6k mcap, $16.7k 5m, 56% buys), Frogboy Memes (3.4h, $173k, $8.7k 5m, 1h -49%), FWOGBOY, and PEPE (1h -70%, 5m $200) are all moving, but most are cooling. A second theme is fresh AI/creator-tool names: opencanvas (0.1h, $14k mcap, $28k 5m, 56% buys) has 5m volume at twice its market cap, which looks like wash or bot flow (V3, V13), so it's a red flag, not a signal. Joke and gag names (Cthulhu, XiaoPang, BITCOIN, Robinc) show 1h volume but dead 5m with sellers in control, and cat (MeiMei, -82% 1h, $2k 5m) is fading. The crawler's Trump headlines have no Trump coin in the movers, so they're news, not a tradeable meta. Setups to research: Hoppy as a MIGRATED probe, conviction 5, only after holder, dev and bundle checks pass, with the stop where the frog thesis breaks and initials at 2x. ETHCH (Raydium, 0.9h, $130k, 5m $11.3k, 1h +415%) is a chase risk and needs research before anything else; the crawler's RUNES and CA figures don't match the scan, so I'm using the scan numbers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- AUTISM: $698,766 1h vol, $1,323 mcap, -98% 1h  
+- AUTISM: $205,195 1h vol, $1,374 mcap, -99% 1h  
   CA `J3vD1shPaJcRHxLhZrypxw6ph6oc6StRHpdVnSjQpump`
-- NASDANQ: $53,783 1h vol, $1,908 mcap, -24% 1h  
-  CA `6tMwkjSxPmc3a1p47fLf4Nio3uj3qhjPibeXVPsbpump`
-- CTHULHU: $52,532 1h vol, $3,422 mcap, -26% 1h  
-  CA `2JBA2VKbfMDddMSZy5de9MTmvgvUGZMMU2iS8L8EETCH`
-- PEPE: $42,968 1h vol, $8,791 mcap, -49% 1h  
-  CA `vXdEWWgJKdRqhCqSoL58DaAwZ28zYfnYFKWFbEtCETH`
-- RUNES: $41,886 1h vol, $149,121 mcap, -29% 1h  
-  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
+- ETHCH: $187,123 1h vol, $101,695 mcap, -25% 1h  
+  CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
+- Wanwan: $140,516 1h vol, $22,367 mcap, -19% 1h  
+  CA `Fm83TBahN7AxUftNQDKegf7kHG7v42TWPJXsuBo6pump`
+- FROGBOY: $127,817 1h vol, $151,620 mcap, -21% 1h  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- Hoppy: $122,424 1h vol, $102,201 mcap, +100% 1h  
+  CA `DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump`
