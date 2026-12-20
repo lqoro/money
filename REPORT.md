@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T04:31:17Z (paper trading, never real money)
+Updated 2026-12-20T04:46:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3056 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 68 coins being followed, 3058 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-20T04:31:17Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:31Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 04:45Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 04:18Z AutoZone (no setup, $10,368 mcap, $2,902 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -99,7 +99,7 @@ Updated 2026-12-20T04:31:17Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 40, ran 7, dumped 30, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 40, ran 7, dumped 31, flat 1, open 1 (saving losses: keep it)
   - ran: BITTY up to 2.22x  
     CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
   - ran: e/opt up to 1.69x  
@@ -182,16 +182,16 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is mixed, not one story: two themes have some real volume and two are fading. Rising: Trump-name flow (TRUMPMAS, 0.1h old, $12k mcap, $14.8k 5m, 0.57 buys) and AI-model names (Claudn't, $5.9k 5m, 0.94 buys; DECLAUDE, $5.2k 5m, 0.70 buys, -40% 1h). Fading: Santa ($610 5m, 0.45 buys), LOLCAT ($314 5m, 0 buys), NIKUMARU (-53% 1h) and MOIRE (-80% 1h, 0.12 buys), so the crawler's MOIRE +839% and Claudn't +333% don't match scan_movers, which I'm treating as the truth. Setups to research, not buy: TRUMPMAS as a pre-bond watch on whether 5m volume holds above $10k (it's a new pair, so no snipe); DECLAUDE only if 5m climbs above $10k while buys stay above 0.5 off its 1h low; Claudn't only on a pullback that keeps 5m above $10k, after Similar Tokens finds the original. Holder, dev and bundle checks haven't run on any of these, so none is a buy yet. The movers are active but thin on the 5m bar, so this isn't quiet.
+The trenches are active but mostly selling: most of these movers are down 40-80% on the hour, and buyers are winning on only a few. Four themes show up across several coins. Doge-name clones: DOGEMAS appears twice, a $14k coin down 74% and a $272k coin with no 5m volume, so this is a vamp mess and the original has to be picked with Similar Tokens. Trump-name: TRUMPMAS is at $986 5m with 0.43 buys, so the dinner and Trump headlines aren't reaching the chart. Japanese-name pair: Sou-kun (0.61 buys) and NIKUMARU (0.22 buys) split between buyers and sellers. Christmas: Santa is 25h old at $137 5m, six days before the holiday, so that front-run is already over. The strongest buyer flow is LOLCOIN ("Worlds First Memecoin", $52k mcap, $6.3k 5m, 0.68 buys), but it's down 38% on the hour. Setups to research, with holder, dev and bundle checks not yet run: LOLCOIN on a reclaim above $10k 5m with buys holding; Sou-kun, which already meets the $10k 5m bar at $11.2k, on a pullback that keeps volume there; and the original DOGEMAS if its 5m climbs. The crawler's AI-model names (Claudn't, DECLAUDE) and its MOIRE +839% don't appear in scan_movers, so I'm not treating them as part of the meta. The movers are not quiet: several are doing tens of thousands in 1h volume.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Claudn't: $165,713 1h vol, $394,671 mcap, +36% 1h  
-  CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
-- DECLAUDE: $66,995 1h vol, $218,118 mcap, +2% 1h  
-  CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
-- LOLCOIN: $58,671 1h vol, $52,346 mcap, -38% 1h  
-  CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
-- TRUMPMAS: $54,642 1h vol, $7,291 mcap, +125% 1h  
-  CA `9kennfeFwioTFg22s4N1yca2hvPVuCEmoejZRRwjTRMP`
-- NOSAAS: $44,607 1h vol, $8,657 mcap, +57% 1h  
+- v: $69,987 1h vol, $3,364 mcap, -87% 1h  
+  CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
+- SOU: $63,480 1h vol, $11,094 mcap, -53% 1h  
+  CA `HkiKfCsRu9QHV5jdBHfjsUZE5Sz2wU1MVdRTDBmGpump`
+- NOSAAS: $59,832 1h vol, $10,810 mcap, +96% 1h  
   CA `3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump`
+- DOGEMAS: $41,236 1h vol, $11,349 mcap, -52% 1h  
+  CA `DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn`
+- RUNEROUTE: $35,932 1h vol, $1,949 mcap, +15% 1h  
+  CA `EFSRqo8rRqCiHe7RiJ6q4WxrznD6TGuDETwbH9Kppump`
