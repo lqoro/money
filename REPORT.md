@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T10:34:15Z (paper trading, never real money)
+Updated 2026-12-20T10:49:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 29 coins being followed, 3126 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 215 routine calls and 0 plan-limit hits in 48h
+- Watch log: 30 coins being followed, 3126 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T10:34:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:33Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 10:48Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:41Z Frogboy (FINAL_STRETCH, $17,097 mcap, $8,476 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
+  CA `96WZkcnU8YX52KTsd9Tk6zRP6tjz9gZ3Ltf72Q9epump`
 - 10:29Z DOGE (FINAL_STRETCH, $16,053 mcap, $2,956 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `Hq8ZWTqWkN674zYQQqYK7nvVeZFisiKtbm8kcYrVpump`
 - 09:35Z OFFICENOUN (FINAL_STRETCH, $12,448 mcap, $7,596 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,12 +96,10 @@ Updated 2026-12-20T10:34:15Z (paper trading, never real money)
   CA `DXXsrUR4kdBfXh2G66VrykKTr2kWLSWQ8HiCVejqpump`
 - 08:03Z DECLAUDE (MIGRATED, $88,734 mcap, $101,126 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `5LZvvDPCxCVDnXg7jMAFM9uAjNErZWcZmyRowL6bpump`
-- 07:40Z GIFTMAS (FINAL_STRETCH, $20,162 mcap, $24,907 5m vol): PASS at conviction 3, PASS: split crowd and chasing spike. GIFTMAS isn't the theme leader, and this candidate is up 75% on 5m at 7x its hourly pace (V1, V6, V13).  
-  CA `Ad4GiamvTAVAzPhSfbx2wPmMZozvyNQPpipigx44pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 38, ran 2, dumped 31, flat 4, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 39, ran 2, dumped 33, flat 4, open 0 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -182,16 +182,16 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta from scan_movers: AI-lab and AI-tool name plays are the only live flow. BANT (Banthropic, $78k mcap, $47k 5m, 59% buys, 0.1h old) and EMPLOYED ($13k mcap, $12.8k 5m, 58% buys, 0.1h old) carry most of the 5-minute money, and INFRABOTICS ($8k mcap, +377% in 1h, only $1.5k 5m) is the thin robotics version. Declaude, a copy of the same Claude-joke idea, is already down 99% on almost no volume, so the idea is being copied and dying fast. The fading set is the 0.5 to 3-hour-old pump.fun names (2INSTAR, MULLIGAN, WORK, GOLEM, all down 75 to 97% in an hour on dust 5m volume) plus lowercase joke names like bro and fibonacci with no story behind them. The web summary's coin figures (Instarball, Misanthropic, BANTHROPIC at $112k) don't match this scan, and the -mas names aren't in it, so I'm ignoring both for the call. Setups to research, not buy: BANT only on a pullback that holds 5m volume above $10k with buyers back over 50%, plus full holder, dev and bundle checks; INFRABOTICS as a curve watch until its 5m reaches $10k; CRAWLER ($8.4k mcap, $27k 5m, 62% buys, 0.1h old) checked for bundles first, since its whole hour of volume landed in five minutes. Verdict: PASS for now. Everything young here is up hundreds of percent, which is a chase, and this is a crowded meta, not a quiet one.
+The meta is fragmented pump.fun flow, not one story. Three themes are live: person or character names, led by Frogboy ($15.5k mcap, $10.5k 5m, 68% buys, +509% in 1h, the strongest 5m in the scan); single everyday-word names, WORK ($17.6k, $1.5k 5m, 67% buys, +280% 1h) and sub/subconscious ($6.7k, $3.5k 5m, 70% buys, +19%); and dog names, with DOGE ($16k, $3k 5m, +555% in 1h) rising while DOGEMAS dies on $76 of 5m volume. Fading: crude and joke names (BUTTHOLE, bro, COPYCAT), the holiday pair Larpmas and DOGEMAS (Christmas is here, so this is late, V5), EMPLOYED (-88%), COSBY and STEVE. The web confirms a memecoin-winter backdrop (Trump's coin down about 99%, DOGE at a 5-year low), so attention is in cheap pump.fun names, not the old majors. I'm ignoring the web's BANT, INFRABOTICS and AI-lab figures because they don't appear in this scan. Setups to research, not buy yet: Frogboy only on a pullback that holds 5m above $10k with buyers over 50%, after full holder, dev and bundle checks and a check on who the name refers to (unverified; not a political figure as far as I can tell); sub as an early watch until 5m clears $10k; WORK once 5m reaches $10k. Any entry gets a -30% stop, and nothing here is a chase at the top of a +300-500% hour.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BANT: $226,086 1h vol, $1,168 mcap, -98% 1h  
-  CA `8Wg3pAZYfqmtDLsNheQFe2bXHj6Qmdzprt7RGTQPpump`
 - DOGE: $70,004 1h vol, $16,053 mcap, +555% 1h  
   CA `Hq8ZWTqWkN674zYQQqYK7nvVeZFisiKtbm8kcYrVpump`
-- COPYCAT: $48,261 1h vol, $3,983 mcap, -55% 1h  
+- COPYCAT: $50,328 1h vol, $2,261 mcap, -75% 1h  
   CA `C7uw1HZVav2jcTURtzH7twpKCZ1jA2nkkChmCazvpump`
-- sub: $33,308 1h vol, $8,637 mcap, +54% 1h  
+- sub: $45,960 1h vol, $6,687 mcap, +19% 1h  
   CA `4uPvCTPF2pG94iyyufDQ9MQ2434D9jssrap891vJTsub`
-- BUTTHOLE: $32,519 1h vol, $1,797 mcap, -39% 1h  
+- BUTTHOLE: $32,527 1h vol, $1,779 mcap, -40% 1h  
   CA `DBxYK7FBwD9rHWvhWGhwxVdh9LwV7RVEXBwG7yFWpump`
+- Frogboy: $26,199 1h vol, $15,470 mcap, +509% 1h  
+  CA `96WZkcnU8YX52KTsd9Tk6zRP6tjz9gZ3Ltf72Q9epump`
