@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T17:08:27Z (paper trading, never real money)
+Updated 2026-12-20T17:23:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 201 routine calls and 0 plan-limit hits in 48h
-- Watch log: 28 coins being followed, 3157 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 203 routine calls and 0 plan-limit hits in 48h
+- Watch log: 31 coins being followed, 3158 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-20T17:08:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:07Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 17:23Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:19Z SOLA (DIP, $44,761 mcap, $2,378 5m vol): REJECT, Top 10 hold 30.6% ex-pool (>25%) (V13)  
+  CA `2Ezr2WC5yDNDoXYTztEp4a7y5H1wf1DTKERVpGGUpump`
+- 17:19Z AIDEN (MIGRATED, $43,670 mcap, $3,431 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
+  CA `9G6EdZ9Kz789YtGikT8qRGDsDmBi4Q3yPAKkWtoAiden`
+- 17:18Z SANTAMOUSE (MIGRATED, $153,969 mcap, $3,726 5m vol): PASS at conviction 2, PASS: chasing a +106% hour, 5m flow at 0.28x pace, no printed higher low. The Santa play is one coin deep. Come back on a pullback that prints a higher low with 5m at $10k+. (V1, V6)  
+  CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+- 17:13Z b0dy (FINAL_STRETCH, $16,418 mcap, $33,712 5m vol): PASS at conviction 3, PASS. b0dy is a copy in a 5-coin vamp field and the leader is B0DY, not this one. Two minutes old, +82% on the 5m. Blocker: "split crowd" (V1, V3).  
+  CA `DCZ5gHR2JCqYytdPVnHzcoXcEtAFW8A8pLzTj8Sipump`
 - 17:03Z three (MIGRATED, $733,535 mcap, $1,494 5m vol): REJECT, 5m volume $1,494 is dead (<$2,000) (V1)  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 16:43Z R3D (MIGRATED, $40,104 mcap, $8,564 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
@@ -88,25 +96,15 @@ Updated 2026-12-20T17:08:27Z (paper trading, never real money)
   CA `HBo4vhBfm1xhp8XVyeaDhQ2vKq79nA3TL4Tu6Uu6pump`
 - 16:21Z KIN3TIQ (MIGRATED, $193,465 mcap, $6,409 5m vol): PASS at conviction 3, PASS: KIN3TIQ flow is below pace (5m $6.4k, under the $10k gate), it's dumping -27% on 5m, and no higher low is printed. Its website is 0.2 days old with no GitHub behind the "vision/robot" tech. Farm-shaped reward loop until proven otherwise (V1, V3, V6, V13).  
   CA `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
-- 15:51Z SOLA (MIGRATED, $39,582 mcap, $3,223 5m vol): REJECT, Top 10 hold 31.3% ex-pool (>25%) (V13)  
-  CA `2Ezr2WC5yDNDoXYTztEp4a7y5H1wf1DTKERVpGGUpump`
-- 15:51Z Maomi (FINAL_STRETCH, $14,559 mcap, $54,563 5m vol): PASS at conviction 2, PASS: chasing spike. Maomi is a 3-minute-old pump.fun copy, up 158% on 5m with $54.6k of flow on a $14.6k mcap, 12x its hourly pace, no catalyst and no radar mention. Wait for a retrace and a printed higher low, or leave it. (V1, V6, V13)  
-  CA `HuYNEnVQmEotTR6XFCrtZQaTTwcTLaesonekkWMapump`
-- 15:47Z SANTAMOUSE (MIGRATED, $37,563 mcap, $2,268 5m vol): PASS at conviction 2, PASS: 11 minutes old, bleeding off its spike, no catalyst, and no printed higher low. Blocker "too new". (V1, V6)  
-  CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- 15:35Z KIN3TIQ (MIGRATED, $253,753 mcap, $22,144 5m vol): PASS at conviction 4, PASS: no printed higher low, and the story isn't on the radar. A 4x pump off a 2h low with sellers still outnumbering buys, from a day-old robotics-data site with no GitHub. Blocker: "no higher low". (V1, V6)  
-  CA `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 42, ran 3, dumped 36, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 2, dumped 36, flat 3, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-  - ran: SOLA up to 1.61x  
-    CA `2Ezr2WC5yDNDoXYTztEp4a7y5H1wf1DTKERVpGGUpump`
-- RugCheck danger: blocked 33, ran 5, dumped 26, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 5, dumped 26, flat 2, open 1 (saving losses: keep it)
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
@@ -120,14 +118,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- too new / sniping: blocked 22, ran 5, dumped 17, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 4, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- flow below pace: blocked 21, ran 6, dumped 14, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 22, ran 6, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: LUIGI up to 1.5x  
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
@@ -135,7 +133,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 - falling knife (code): blocked 12, ran 0, dumped 12, flat 0, open 0 (saving losses: keep it)
-- other: blocked 12, ran 3, dumped 8, flat 0, open 1 (saving losses: keep it)
+- other: blocked 12, ran 3, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
   - ran: WEWO up to 1.76x  
@@ -187,13 +185,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Not quiet, but thin. Only SANTAMOUSE ($32.1k 5m, 69% buys) and KIN3TIQ ($7.8k 5m) show real 5m flow in scan_movers, and the crawler's figures for KIN3TIQ ($22.1k 5m) and FAMILIAR ($21.9k 5m) don't match the scan ($7.8k and $0), so I'm using the scan numbers. Theme one is a fresh holiday play: SANTAMOUSE is 0.9h old, $83k mcap, +237% in 1h, one coin deep, so it's not a meta yet, but V5 says holiday metas arrive early, so watch for a second Santa-style coin. Theme two is a cluster of sub-$20k pump.fun launches with animal and anime-style names (tigre +71% 1h, ANNEX +533%, RUNEWORLD +424%) that are rising but print only $1.4k to $5k on 5m, under the $10k floor. Fading: Maomi (-46%), Akame (-27%) and FAMILIAR (-75%, zero 5m), while the older tokens (THREE, SOLA, SOU, STABLES) print under $4k on 5m and have no flow. Setup to research now, not buy: SANTAMOUSE, which clears the migrated filters (age under 12h, mcap over $30k, 5m over $10k), only if buys hold on a pullback and the holder, dev and bundle checks come back clean. KIN3TIQ and RUNEWORLD only if their 5m climbs back over $10k. No hack- or exploit-named coins in this set.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- R3D: $63,582 1h vol, $40,104 mcap, +63% 1h  
-  CA `CNizo6kSPGojsZhMbP5rVkPCRvwRW3ZEzFhzWtUuR3D`
-- Maomi: $62,773 1h vol, $21,603 mcap, -17% 1h  
-  CA `HuYNEnVQmEotTR6XFCrtZQaTTwcTLaesonekkWMapump`
+- SANTAMOUSE: $161,846 1h vol, $155,806 mcap, +108% 1h  
+  CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - KIN3TIQ: $44,313 1h vol, $158,519 mcap, -28% 1h  
   CA `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
-- tigre: $37,024 1h vol, $7,390 mcap, +98% 1h  
+- tigre: $40,546 1h vol, $12,040 mcap, +222% 1h  
   CA `FKw3bYCWhxzv6MMypxzdsvQuBT9p7QSj1xF3iqX6pump`
-- RUNES: $29,466 1h vol, $17,338 mcap, +30% 1h  
+- b0dy: $36,277 1h vol, $15,950 mcap, +77% 1h  
+  CA `DCZ5gHR2JCqYytdPVnHzcoXcEtAFW8A8pLzTj8Sipump`
+- RUNES: $28,252 1h vol, $33,462 mcap, +157% 1h  
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
