@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T20:39:35Z (paper trading, never real money)
+Updated 2026-12-20T20:54:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 197 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3172 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3174 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T20:39:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:39Z: 8 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 20:53Z: 7 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:41Z BCAT (FINAL_STRETCH, $14,367 mcap, $18,888 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `3uycZ8qbqEu2zwFZHydhf2VuiN6KNzWkKnPmS3sEETCH`
 - 20:37Z RUNES (MIGRATED, $225,867 mcap, $9,753 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 - 20:19Z FROGBOY (MIGRATED, $159,933 mcap, $20,424 5m vol): PASS at conviction 3, PASS. FROGBOY is at its peak after a +614% hour and a +35% last 5m candle, with 5m flow at 0.81x pace and no printed higher low. That's a spike I'd be buying into. Blocker: "chasing spike" (V1, V6).  
@@ -94,8 +96,6 @@ Updated 2026-12-20T20:39:35Z (paper trading, never real money)
   CA `AJjZtSLsqVTPdVVBWnjLvEjiPxSYgNEUf3bxisWKtT5U`
 - 19:06Z RUNES (MIGRATED, $132,243 mcap, $7,456 5m vol): PASS at conviction 3, PASS: RUNES is a 2x-in-an-hour pump at mid-range with no printed higher low under the entry, flow at 0.94x pace, a 26-copy ticker field, and no catalyst. Blocker: "mid-range" and "flow below pace" (V1, V6, V13).  
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
-- 18:51Z YESNO (FINAL_STRETCH, $16,178 mcap, $44,183 5m vol): PASS at conviction 3, PASS: chasing spike. YESNO is 4 minutes old, up 143% on the 5m at 12x hourly pace, with no story on the radar and no printed higher low. Revisit only after a retrace (V1, V6).  
-  CA `3ccQ584ekGssfdDKocZoXCNXq3Wr48ysNH5N1Ctkpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -134,13 +134,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
     CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
-- other: blocked 15, ran 4, dumped 11, flat 0, open 0 (saving losses: keep it)
-  - ran: SILAS up to 2.3x  
-    CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
+- other: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: WEWO up to 1.76x  
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
+  - ran: MIMIC up to 1.85x  
+    CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - bundles over the line: blocked 11, ran 0, dumped 9, flat 1, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 2, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
@@ -193,13 +193,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Not quiet, but it's a fast-fade meta. The rising theme is fresh pump.fun animal and mascot launches: PENGUIN (0.1h old, $6.7k mcap, $16k 5m, 61% buys, +224% 1h), FROGBOY ($30k mcap, $5k 5m, 55% buys) and DOGEMAS. The same animal theme is fading once it's old: POPCAT (16h, $131 5m) and DOGEMAS ($245 5m) have dead 5m volume. Joke and gag names are bleeding, with 5m volume in the hundreds against 1h volume in the tens of thousands: FLATULENCE, SLOP, YESNO (31% buys, sellers in control) and simulations.run. Fresh 0.1-0.2h spikes (pi at +656%, SolOS at +401%, h0ld3r) sit on young pump.fun curves with 42% buys on pi and SolOS, which reads as pre-bond dump and bundle risk, not a trend to chase. Setups to research only, with bundle, holder and dev checks still to run: RUNES (pumpswap, $203k mcap, $10.1k 5m, 65% buys, 2.5h old) is the cleanest on volume, and PENGUIN is the freshest animal play. The crawler's KISS and SATOSHI figures don't match the scan (KISS is $11.8k mcap with $810 5m, and SATOSHI isn't in the movers), so I'm ignoring them, and its Trump headlines have no Trump coin behind them in the movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FROGBOY: $302,542 1h vol, $156,002 mcap, +597% 1h  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - RUNES: $116,308 1h vol, $223,806 mcap, +15% 1h  
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
-- AUTONOMOUS: $40,791 1h vol, $9,034 mcap, -60% 1h  
-  CA `6WQwF9Yp1qHitTJf3q3qCiMhnEhd5fChyQCq7yftpump`
-- MeiMei: $39,250 1h vol, $8,487 mcap, +374% 1h  
+- MeiMei: $58,124 1h vol, $10,644 mcap, +495% 1h  
   CA `FKAeAPwyao6DquYz3QLNYkWEfPRac7b13CwPnjC8pump`
-- π: $31,337 1h vol, $2,031 mcap, -90% 1h  
-  CA `3fYberGZwidR31PWiMFjaBC4JoppAzscv6ASxwwapump`
+- BCAT: $34,692 1h vol, $14,367 mcap, +180% 1h  
+  CA `3uycZ8qbqEu2zwFZHydhf2VuiN6KNzWkKnPmS3sEETCH`
+- FWOGBOYMEMES: $30,099 1h vol, $9,419 mcap, +359% 1h  
+  CA `2954XDrtb9LmDaSyRQe1ALHVRd1LKuAs6GNFiH2Dpump`
+- SAVE: $26,874 1h vol, $5,657 mcap, +218% 1h  
+  CA `9pTEEH1PHceixB6NYW3Eo5evjtw1Yzm9UowNYGEjpump`
