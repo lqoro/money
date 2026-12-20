@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T12:20:26Z (paper trading, never real money)
+Updated 2026-12-20T12:35:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
-- Watch log: 25 coins being followed, 3136 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 23 coins being followed, 3139 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T12:20:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:20Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 12:34Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:25Z ZENITH (FINAL_STRETCH, $21,623 mcap, $23,269 5m vol): PASS at conviction 2, PASS: chasing spike. ZENITH is up 281% on 5m after a 4x hour off a $5.6e-6 low, sitting 88% up the bond with no narrative behind it. That's a vamp-field leader with no radar mention, not a setup (V1, V6, V13).  
+  CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
 - 12:00Z C (no setup, $9,870 mcap, $5,491 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `J1cxscMCMtaPuz1ZHeGtY8XmzbBoRjJEBBHonFgFpump`
 - 11:35Z FuckDario (MIGRATED, $55,731 mcap, $10,219 5m vol): PASS at conviction 3, PASS: target too close. The $62.9k peak is only 1.13x from $55.7k, under the 1.3x floor. It's also 26 minutes old in a 21-copy field with no radar mentions (V1, V3, V6).  
@@ -94,8 +96,6 @@ Updated 2026-12-20T12:20:26Z (paper trading, never real money)
   CA `8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu`
 - 09:34Z BANT (MIGRATED, $82,752 mcap, $38,103 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `8Wg3pAZYfqmtDLsNheQFe2bXHj6Qmdzprt7RGTQPpump`
-- 08:52Z 2INSTAR (MIGRATED, $150,715 mcap, $74,821 5m vol): PASS at conviction 3, PASS: chasing spike, seven minutes old, no printed higher low, and a website that doesn't show this CA. Blockers: "chasing spike", "too new", "no higher low". (V1, V6)  
-  CA `94TQETpvpNXNst4wZoVnfFRQuvq9i33GPvuv7fwZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -111,18 +111,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-- too new / sniping: blocked 26, ran 4, dumped 22, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 2, dumped 22, flat 1, open 2 (saving losses: keep it)
+  - ran: SHRINK up to 2.3x  
+    CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
+  - ran: goldcoin up to 1.96x  
+    CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
+- too new / sniping: blocked 25, ran 4, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
   - ran: MERSE up to 1.7x  
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- near the high / chasing: blocked 26, ran 2, dumped 22, flat 1, open 1 (saving losses: keep it)
-  - ran: SHRINK up to 2.3x  
-    CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
-  - ran: goldcoin up to 1.96x  
-    CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
 - flow below pace: blocked 23, ran 6, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: LUIGI up to 1.5x  
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
@@ -183,13 +183,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Trencher: The meta is thin and split. The volume that's left is in fresh pump.fun names under about $25k market cap, and three themes show up in the scan. Fresh one-word and character names are pumping hardest: Planwise (+485% 1h, 76% buys, but only $713 on 5m), Wochi (+707% 1h, $1.6k 5m), and CAT (+324% 1h, $6.8k 5m, 63% buys). Dog and holiday names are fading: DOGE ($37 on 5m) and DOGEMAS ($8 on 5m) are dead, and Christmas is five days out, so that's late. AI and real-person names are the third cluster: FuckDario is the only mover clearing $10k on 5m ($11k, $63k mcap, 58% buys, +158% 1h), while INFRABOTICS ($951 on 5m) is thin. WORK ($408 on 5m, -41% 1h) and sub are fading or too thin, and COSBY is dead. The web's Frogboy and BANT figures don't appear in this scan, so I'm not using them. Setups to research, not buy yet: FuckDario (check who the name refers to, since it names a real AI CEO, and run full holder, dev and bundle checks; stop -30%) and CAT (FINAL_STRETCH, buy only if 5m holds near $10k with buyers above 50%; stop -30%). Neither is a chase at the top of its hour.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FuckDario: $140,542 1h vol, $29,884 mcap, -30% 1h  
-  CA `4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump`
-- TSLA1000: $106,524 1h vol, $13,690 mcap, -72% 1h  
+- TSLA1000: $111,563 1h vol, $10,892 mcap, -77% 1h  
   CA `E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump`
-- Billion: $46,206 1h vol, $7,159 mcap, +29% 1h  
+- FuckDario: $102,093 1h vol, $26,520 mcap, -46% 1h  
+  CA `4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump`
+- Billion: $52,322 1h vol, $8,480 mcap, +52% 1h  
   CA `3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump`
-- Dariowa: $44,382 1h vol, $8,571 mcap, +36% 1h  
+- 3301: $51,997 1h vol, $11,338 mcap, +101% 1h  
+  CA `GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1`
+- Dariowa: $28,043 1h vol, $10,296 mcap, +13% 1h  
   CA `EFuoP3ECPwToG37wv2GV7kSPcQbwVHuygGcEbyVWpump`
-- CAT: $43,777 1h vol, $3,250 mcap, -16% 1h  
-  CA `G7oNXgmZ5E9CyY86FhYNLkBJ9zMnrzz2pxpkSkYGpump`
