@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T15:22:19Z (paper trading, never real money)
+Updated 2026-12-20T15:37:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
-- Watch log: 23 coins being followed, 3152 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
+- Watch log: 22 coins being followed, 3154 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T15:22:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:21Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 15:37Z: 7 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:35Z KIN3TIQ (MIGRATED, $253,753 mcap, $22,144 5m vol): PASS at conviction 4, PASS: no printed higher low, and the story isn't on the radar. A 4x pump off a 2h low with sellers still outnumbering buys, from a day-old robotics-data site with no GitHub. Blocker: "no higher low". (V1, V6)  
+  CA `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
 - 15:14Z three (DIP, $689,147 mcap, $3,197 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 30.2% of supply (>20%) (V17)  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 14:51Z STC (FINAL_STRETCH, $18,515 mcap, $9,725 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-20T15:22:19Z (paper trading, never real money)
   CA `4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump`
 - 13:20Z BOB (FINAL_STRETCH, $16,965 mcap, $13,526 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `BPhNC1AaVhZYPv3Qjpi3gnhQ5j8Lmb1aLCzjq7k8pump`
-- 13:19Z 総 (MIGRATED, $60,960 mcap, $2,829 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
-  CA `HBo4vhBfm1xhp8XVyeaDhQ2vKq79nA3TL4Tu6Uu6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 43, ran 2, dumped 37, flat 4, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 2, dumped 36, flat 4, open 0 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -125,14 +125,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- flow below pace: blocked 22, ran 7, dumped 15, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 21, ran 6, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: LUIGI up to 1.5x  
     CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
   - ran: SI up to 1.97x  
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
-- bundles over the line: blocked 12, ran 0, dumped 10, flat 1, open 1 (saving losses: keep it)
 - other: blocked 12, ran 3, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
@@ -141,10 +140,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
 - falling knife (code): blocked 12, ran 0, dumped 12, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 11, ran 0, dumped 9, flat 1, open 1 (saving losses: keep it)
 - dev share over 1%: blocked 7, ran 0, dumped 4, flat 3, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 6, ran 1, dumped 3, flat 2, open 0 (saving losses: keep it)
-  - ran: RATTLE up to 1.62x  
-    CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
+- falling knife / no higher low: blocked 7, ran 2, dumped 3, flat 1, open 1 (mixed)
+  - ran: BAWK up to 1.51x  
+    CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
+  - ran: ANGELS up to 1.65x  
+    CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 
 ## Daily review (2026-12-20, claude-opus-5-5)
 Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (+0.9% net, n=28). With results that mostly land near +40% or -30%, the 95% band on that average is roughly ±13 points, so it could easily be zero or negative. Under the simple plan, round-trip costs average 9.5% on a $10 buy, which needs about a 42% hit rate at 1.5x just to break even. FINAL_STRETCH hit 42.9%, so it is sitting on break-even, not beating it. The routine model made zero would-buys in 24h, so its buy calls can't be judged. The 61 coins it looked at and passed on did better than the 108 that failed the checklist (37.7% vs 18.5% ran, -3.0% vs -12.2% net), but they still lost money. That gap is only about 1.6 standard errors, and it comes from one day of one market. Passing on everything was roughly right on average, though it also passed on INSTAR (16.6x).
@@ -185,13 +187,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Not quiet. The scan's volume is in sub-$25k pump.fun launches, mostly under an hour old, and buyers are there. Burst launches (STRKPAD, STC, MACHINA, OHMO) are up 88-153% on the hour with 55-65% buys on 5m, but most of each hour's volume landed in the last few minutes, so they're rising and fragile. The cat joke mèo ("trot cat", $68k mcap, $145k 1h) has the biggest hourly flow in the scan, but its 5m buy ratio fell to 43%, so it's fading at the margin. Old and real-person/AI jokes (BOB, LP, PUMPLING, FuckDario, DOGEMAS, SOU) are down on the hour on hundreds of dollars of 5m flow, and the web's Trump-dinner and Blockworks stories show up in no coin's flow, so I'm not trading them. The web overstates BOB ($13.5k 5m vs $315 in the scan) and FuckDario ($3.1k vs $310), so I'm using scan numbers. Look at STRKPAD first, the only coin clearing the $10k 5m bar with buyers; STC ($9.4k 5m, 55% buys) is the near-miss to recheck. Holder, dev and bundle checks run when I research each one, so this is a look, not a buy.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Akame: $99,637 1h vol, $13,869 mcap, -46% 1h  
+- KIN3TIQ: $121,477 1h vol, $253,753 mcap, +154% 1h  
+  CA `9r9r5KD6ZzsN3adKoX29eaDv3hKypaTJxnPpQL6qPHpY`
+- Akame: $96,714 1h vol, $19,517 mcap, -26% 1h  
   CA `GizwzhTjDxMT2GgALSgKK3KPHjFasiA8Hu6ieKtPpump`
-- mèo: $49,011 1h vol, $1,247 mcap, -98% 1h  
-  CA `Ge7WkwHMM7mJZeaPXdeBWQ2wq7MmHHGNJYqAxNZZpump`
-- STRKPAD: $38,517 1h vol, $1,922 mcap, -55% 1h  
+- STRKPAD: $38,690 1h vol, $1,930 mcap, -55% 1h  
   CA `A3fCTeJwa8o6b5F9yKBV7TMBUj1jSS9FcsW8VfVmpump`
-- OHMO: $13,335 1h vol, $5,187 mcap, +91% 1h  
-  CA `EGbNTge5qsx8DLZRWGixURkh4aKc5mGmXpfLnxcspump`
-- Sage: $12,552 1h vol, $2,343 mcap, -91% 1h  
-  CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
+- STC: $29,055 1h vol, $2,428 mcap, -90% 1h  
+  CA `294AaYyhSpKDEmxLBWnK7zpvZMoAjS9aeRRg2VTopump`
+- PORTA: $21,413 1h vol, $6,782 mcap, +83% 1h  
+  CA `5DMbgCJ9XdJNuHer4nnYdupyizVWxjhTfYDGvgNhpump`
