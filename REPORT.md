@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T05:01:29Z (paper trading, never real money)
+Updated 2026-12-20T05:16:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3064 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3066 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-20T05:01:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:01Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 05:15Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:13Z Donut (DIP, $117,259 mcap, $2,369 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
+  CA `HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump`
+- 05:03Z NIKUMARU (DIP, $30,349 mcap, $2,580 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
+- 05:02Z NOSAAS (MIGRATED, $56,472 mcap, $11,447 5m vol): REJECT, Top 10 hold 28.7% ex-pool (>25%) (V13)  
+  CA `3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump`
 - 04:49Z Claudn't (MIGRATED, $88,201 mcap, $8,791 5m vol): PASS at conviction 3, PASS: 91% off a $949k high, theme pace 0.57x across 23 copies, and the site is 2 hours old with the CA still "TBA". Bottom buy with no catalyst. Farm-shaped flow. (V1, V3, V6, V13)  
   CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
 - 04:18Z AutoZone (no setup, $10,368 mcap, $2,902 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -90,23 +96,17 @@ Updated 2026-12-20T05:01:29Z (paper trading, never real money)
   CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
 - 03:48Z DOGEMAS (DIP, $31,779 mcap, $11,015 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn`
-- 03:46Z v (FINAL_STRETCH, $18,358 mcap, $55,274 5m vol): PASS at conviction 2, PASS: five minutes old, up 77% on 5m at 12x its hourly pace, no printed higher low. That's chasing a spike on a day-old site (V1, V6).  
-  CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- 03:39Z e/opt (MIGRATED, $98,197 mcap, $3,289 5m vol): PASS at conviction 3, PASS: bottom buy with no live narrative. Nothing on the radar names "effective optimism", so the owner's bottom-buy gate fails. The holders are clean, but that doesn't make up for a story nobody is telling. (V1, V5)  
-  CA `C4KLpyAgKL65VQB4TgsLoE1nSt8pRBb4cMRdkEe1pump`
-- 03:37Z TRUMPMAS (no setup, $10,932 mcap, $15,312 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `9kennfeFwioTFg22s4N1yca2hvPVuCEmoejZRRwjTRMP`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 37, ran 7, dumped 28, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 38, ran 7, dumped 28, flat 0, open 3 (saving losses: keep it)
   - ran: BITTY up to 2.22x  
     CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
   - ran: e/opt up to 1.69x  
     CA `2FW6N66hr2LkN6ZFcb1Vw3DivZwwt6ooDGuD7KkJpump`
   - ran: Decider up to 1.75x  
     CA `Ap6AzKqaUjxF1wUAfTpj7b6ypGbZ3zAHoz7Ye3JApump`
-- top 10 over 25%: blocked 33, ran 2, dumped 27, flat 4, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 33, ran 2, dumped 26, flat 4, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -134,9 +134,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
 - bundles over the line: blocked 13, ran 0, dumped 10, flat 1, open 2 (saving losses: keep it)
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 10, ran 1, dumped 6, flat 3, open 0 (saving losses: keep it)
-  - ran: RATTLE up to 1.62x  
-    CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - other: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
@@ -144,6 +141,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
+- thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
+  - ran: RATTLE up to 1.62x  
+    CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - dev share over 1%: blocked 7, ran 0, dumped 4, flat 3, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-19, claude-opus-5-5)
@@ -187,11 +187,11 @@ The trenches are active but mostly selling: most of these movers are down 40-80%
 ## Moving most in its scans, last 30 min (1h volume)
 - Claudn't: $195,907 1h vol, $88,628 mcap, -76% 1h  
   CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
-- SOU: $76,982 1h vol, $4,629 mcap, -81% 1h  
-  CA `HkiKfCsRu9QHV5jdBHfjsUZE5Sz2wU1MVdRTDBmGpump`
-- SOU: $75,703 1h vol, $6,793 mcap, -72% 1h  
+- SOU: $96,856 1h vol, $22,935 mcap, -4% 1h  
   CA `9f9vSV5U2yXmJJFuYBM46jqCKMBpcMgmmMLhkfAUpump`
-- v: $72,182 1h vol, $6,944 mcap, -73% 1h  
-  CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- DECLAUDE: $60,563 1h vol, $1,457 mcap, -99% 1h  
+- SOU: $79,610 1h vol, $3,343 mcap, -86% 1h  
+  CA `HkiKfCsRu9QHV5jdBHfjsUZE5Sz2wU1MVdRTDBmGpump`
+- NOSAAS: $60,243 1h vol, $54,454 mcap, +111% 1h  
+  CA `3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump`
+- DECLAUDE: $49,466 1h vol, $1,456 mcap, -99% 1h  
   CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
