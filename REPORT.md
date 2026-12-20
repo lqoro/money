@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T11:35:16Z (paper trading, never real money)
+Updated 2026-12-20T11:50:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 215 routine calls and 0 plan-limit hits in 48h
-- Watch log: 27 coins being followed, 3133 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 24 coins being followed, 3136 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-20T11:35:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:34Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 11:50Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 11:35Z FuckDario (MIGRATED, $55,731 mcap, $10,219 5m vol): PASS at conviction 3, PASS: target too close. The $62.9k peak is only 1.13x from $55.7k, under the 1.3x floor. It's also 26 minutes old in a 21-copy field with no radar mentions (V1, V3, V6).  
@@ -99,7 +99,7 @@ Updated 2026-12-20T11:35:16Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 2, dumped 33, flat 4, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 41, ran 2, dumped 34, flat 4, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -182,16 +182,16 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is fragmented pump.fun flow, not one story. Three themes are live: person or character names, led by Frogboy ($15.5k mcap, $10.5k 5m, 68% buys, +509% in 1h, the strongest 5m in the scan); single everyday-word names, WORK ($17.6k, $1.5k 5m, 67% buys, +280% 1h) and sub/subconscious ($6.7k, $3.5k 5m, 70% buys, +19%); and dog names, with DOGE ($16k, $3k 5m, +555% in 1h) rising while DOGEMAS dies on $76 of 5m volume. Fading: crude and joke names (BUTTHOLE, bro, COPYCAT), the holiday pair Larpmas and DOGEMAS (Christmas is here, so this is late, V5), EMPLOYED (-88%), COSBY and STEVE. The web confirms a memecoin-winter backdrop (Trump's coin down about 99%, DOGE at a 5-year low), so attention is in cheap pump.fun names, not the old majors. I'm ignoring the web's BANT, INFRABOTICS and AI-lab figures because they don't appear in this scan. Setups to research, not buy yet: Frogboy only on a pullback that holds 5m above $10k with buyers over 50%, after full holder, dev and bundle checks and a check on who the name refers to (unverified; not a political figure as far as I can tell); sub as an early watch until 5m clears $10k; WORK once 5m reaches $10k. Any entry gets a -30% stop, and nothing here is a chase at the top of a +300-500% hour.
+Trencher: The meta is thin and split. The volume that's left is in fresh pump.fun names under about $25k market cap, and three themes show up in the scan. Fresh one-word and character names are pumping hardest: Planwise (+485% 1h, 76% buys, but only $713 on 5m), Wochi (+707% 1h, $1.6k 5m), and CAT (+324% 1h, $6.8k 5m, 63% buys). Dog and holiday names are fading: DOGE ($37 on 5m) and DOGEMAS ($8 on 5m) are dead, and Christmas is five days out, so that's late. AI and real-person names are the third cluster: FuckDario is the only mover clearing $10k on 5m ($11k, $63k mcap, 58% buys, +158% 1h), while INFRABOTICS ($951 on 5m) is thin. WORK ($408 on 5m, -41% 1h) and sub are fading or too thin, and COSBY is dead. The web's Frogboy and BANT figures don't appear in this scan, so I'm not using them. Setups to research, not buy yet: FuckDario (check who the name refers to, since it names a real AI CEO, and run full holder, dev and bundle checks; stop -30%) and CAT (FINAL_STRETCH, buy only if 5m holds near $10k with buyers above 50%; stop -30%). Neither is a chase at the top of its hour.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - FuckDario: $98,910 1h vol, $62,942 mcap, +158% 1h  
   CA `4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump`
-- Dariolong: $45,853 1h vol, $15,996 mcap, +797% 1h  
-  CA `CHR5wp6RzGjwVmJ47rgwrFcGt6Nu7cufmizpVPojpump`
-- sub: $42,409 1h vol, $3,696 mcap, -49% 1h  
-  CA `4uPvCTPF2pG94iyyufDQ9MQ2434D9jssrap891vJTsub`
-- WORK: $28,258 1h vol, $18,907 mcap, +40% 1h  
-  CA `95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump`
 - CAT: $27,765 1h vol, $16,311 mcap, +324% 1h  
   CA `G7oNXgmZ5E9CyY86FhYNLkBJ9zMnrzz2pxpkSkYGpump`
+- WORK: $24,511 1h vol, $16,331 mcap, -41% 1h  
+  CA `95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump`
+- Wochi: $22,828 1h vol, $20,083 mcap, +707% 1h  
+  CA `36R11WgPSJFWmGi6XqvB6YcWShyAasNgDSYced8Epump`
+- Planwise: $16,343 1h vol, $12,468 mcap, +451% 1h  
+  CA `FQxrBKtaXCgVCSDeebESnWTBc4BtARHjKyjFijLKpump`
