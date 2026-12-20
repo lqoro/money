@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T08:33:15Z (paper trading, never real money)
+Updated 2026-12-20T08:48:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
-- Watch log: 41 coins being followed, 3108 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
+- Watch log: 39 coins being followed, 3112 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-20T08:33:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:32Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 08:47Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:45Z WORK (no setup, $11,685 mcap, $11,214 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `95mreM9HL2rZnsbLBhMoC54bzAi4tctsAwuFQ386pump`
+- 08:37Z instarball (MIGRATED, $218,528 mcap, $75,767 5m vol): REJECT, Dev holds 28.3% (>1%) (V13, V17)  
+  CA `HdcZiLfzMV1wtDvFRAZFwpMdKT5sSWTnWCVwwShkpump`
 - 08:22Z Misanthropic (FINAL_STRETCH, $18,495 mcap, $8,507 5m vol): PASS at conviction 2, PASS: a 13-minute-old copy of a 25-coin field, up 714% in an hour and 40% in 5 minutes, with a 7.1% bundle cluster. That's a chasing spike in a split crowd (V1, V3, V13).  
   CA `Bmgay3vE53dRFsr3PUwdSwTYSYMq3Aa3dmERCDAjpump`
 - 08:22Z BANTHROPIC (MIGRATED, $109,014 mcap, $28,062 5m vol): PASS at conviction 3, PASS: eight minutes old, still bleeding off its bond spike, no printed higher low, and the site says "CA: TBA". Blocker "too new". (V1, V6, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-20T08:33:15Z (paper trading, never real money)
   CA `4AAZxBDv1cs5Eo6srhu73ZhW4kiYU5B98KLeagm4pump`
 - 06:58Z INSTARPEPE (MIGRATED, $97,480 mcap, $31,521 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `GsuhvbhfQc9G5kdVLbYGrTatWkdwY4AziZxvVciSpump`
-- 06:50Z MONEROCHAN (FINAL_STRETCH, $14,452 mcap, $5,742 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
-  CA `3VuvNb9pKoFRQgCwSrfmAgDAa99EySTAJEPGfHKGETCH`
-- 06:37Z LOLCOIN (DIP, $51,836 mcap, $1,479 5m vol): REJECT, 5m volume $1,479 is dead (<$2,000) (V1)  
-  CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -104,7 +104,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- RugCheck danger: blocked 34, ran 6, dumped 25, flat 0, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 6, dumped 25, flat 1, open 2 (saving losses: keep it)
   - ran: SAN up to 1.67x  
     CA `DV1H5E3b4sR3QHVAMr42UBmnxqErtJoytEyEYaYSpump`
   - ran: Holdmas up to 1.94x  
@@ -134,21 +134,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 12, ran 0, dumped 10, flat 2, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 9, ran 1, dumped 5, flat 2, open 1 (saving losses: keep it)
-  - ran: RATTLE up to 1.62x  
-    CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
-- other: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
+- other: blocked 10, ran 3, dumped 6, flat 0, open 1 (saving losses: keep it)
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
   - ran: WEWO up to 1.76x  
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
-- falling knife / no higher low: blocked 8, ran 2, dumped 5, flat 1, open 0 (saving losses: keep it)
-  - ran: BAWK up to 1.51x  
-    CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
-  - ran: ANGELS up to 1.65x  
-    CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
+- thin 5m volume: blocked 9, ran 1, dumped 5, flat 2, open 1 (saving losses: keep it)
+  - ran: RATTLE up to 1.62x  
+    CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
+- dev share over 1%: blocked 8, ran 0, dumped 5, flat 3, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-19, claude-opus-5-5)
 Nothing shows a positive after-cost edge. Every setup and every stage loses money under the simple plan: all coins -10.9% (n=185), MIGRATED -9.4% (n=138), FINAL_STRETCH -13.5% (n=35), DIP -20.0% (n=12). The losses are clearly real, not noise. With n=185 and a standard error of about 2 points, -10.9% is far from zero. The problem is mostly cost. Before costs the universe is about flat (-1.5% overall, about 0% on MIGRATED), and the estimated 9.4% round trip on a $10 buy turns that into a loss. That matches the 22 real trades, where fees and slippage ($18.83) did far more damage than price ($6.96). I can't say whether the routine model's would-buys beat its passes, because it logged zero would-buys in 24h (all 74 researched coins got PASS). Its passes also did no better than the checklist failures: 23.0% ran / -11.2% versus 25.2% / -10.6%. So right now neither the checklist nor the brain separates winners from losers on this metric.
@@ -186,16 +182,16 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta from scan_movers: holiday "-mas" names are the only pocket with real money behind them. DOGEMAS ($295k mcap, $214k 5m, 66% buys, 3.8h old), GIFTMAS ($19k mcap, $22k 5m, 60% buys) and Larpmas ($13k mcap, $25k 5m, 59% buys) carry the flow, but the two newest are 6 to 12 minutes old, which is a new-pair zone we don't trade (V1, V5). Dog names (GIGADOGE at $95 5m, 11% buys), the generic pump.fun names (fibonacci at -81% 1h, ROGENTS at $304 5m) and the holiday tail (SANTARALLY at zero 5m volume after a +298% hour) are fading, so the holiday theme is hot at the top and dying at the edges. The crawler's summary contradicts its own scan numbers (it says fibonacci $10.5k 5m and ROGENTS $10.4k 5m; the scan shows $461 and $304), so I weight the scan and treat the summary as unverified. Setups to research: DOGEMAS only on a pullback that keeps 5m volume well above $10k with buyers still over half (DIP/MIGRATED, V1, V6); GIFTMAS and Larpmas only after they clear their first hour and hold volume, since right now they are chases, and I'd pass a chase at the top. Holder, dev and bundle checks run on each coin when researched. This isn't quiet, because the movers aren't, but the whole flow sits in one theme, so it can end in an hour.
+Meta: the holiday "-mas" wave is over. The crawler's summary is wrong about it, and I weight the scan: DOGEMAS is at $1.2k mcap and -99.6% over the hour, GIFTMAS is -93% with zero buys, and Larpmas is -66%. The live flow sits in two small themes that the web does not confirm. The first is AI-lab parody names, BANTHROPIC ($112k mcap, $30k 5m, 86% buys, about 6 min old) and Misanthropic ($18k mcap, $8.7k 5m, +688% in an hour), which are rising. The second is AI/robotics infra, INFRABOTICS ($9.5k mcap, $15k 5m, +470% in an hour, 67% buys, about 6 min old), also rising. Instarball ($201k mcap, $82k 5m, 94% buys, 12 min old) has the biggest flow with no theme I can see, and 94% buys in five minutes smells like bundles. Fading: the dog names, generic pump.fun names, and most of the tail under $500 5m. Setups to research, not buy: BANTHROPIC or instarball only on a DIP (V1, V6) that holds 5m volume above $10k with buyers back over 50%, plus the full holder, dev and bundle checks; Misanthropic and INFRABOTICS are watches on the bonding curve, and only worth a look if they climb toward bond on organic 5m flow above $10k with clean top-50 behavior (V1). Verdict: PASS for now. Everything here is minutes old and up hundreds of percent, which is a chase. The movers are not quiet, so this is not a quiet call, just a crowded one.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - DOGEMAS: $882,729 1h vol, $1,239 mcap, -100% 1h  
   CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
+- instarball: $241,382 1h vol, $200,724 mcap, +143% 1h  
+  CA `HdcZiLfzMV1wtDvFRAZFwpMdKT5sSWTnWCVwwShkpump`
 - BANTHROPIC: $216,273 1h vol, $111,792 mcap, +108% 1h  
   CA `DXXsrUR4kdBfXh2G66VrykKTr2kWLSWQ8HiCVejqpump`
-- DECLAUDE: $101,716 1h vol, $83,242 mcap, +98% 1h  
-  CA `5LZvvDPCxCVDnXg7jMAFM9uAjNErZWcZmyRowL6bpump`
-- GIFTMAS: $38,168 1h vol, $1,708 mcap, -93% 1h  
-  CA `Ad4GiamvTAVAzPhSfbx2wPmMZozvyNQPpipigx44pump`
 - Misanthropic: $32,156 1h vol, $17,916 mcap, +688% 1h  
   CA `Bmgay3vE53dRFsr3PUwdSwTYSYMq3Aa3dmERCDAjpump`
+- ASSEMBLY: $31,155 1h vol, $1,709 mcap, -81% 1h  
+  CA `HURQTmVeQNyPwCY98XGs7LqyY4xToRzM5Lr8US51pump`
