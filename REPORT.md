@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T02:45:29Z (paper trading, never real money)
+Updated 2026-12-20T03:00:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 3037 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 72 coins being followed, 3040 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-20T02:45:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:44Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 03:00Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 02:43Z LOLCOIN (MIGRATED, $102,160 mcap, $21,191 5m vol): PASS, PASS — brain unavailable, not trading blind.  
@@ -99,7 +99,7 @@ Updated 2026-12-20T02:45:29Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- RugCheck danger: blocked 44, ran 7, dumped 35, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 44, ran 7, dumped 35, flat 1, open 1 (saving losses: keep it)
   - ran: BITTY up to 2.22x  
     CA `46BuLg1b9Awrc3UGBxgM7uJJLXe72uRhRL37SPHApump`
   - ran: e/opt up to 1.69x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
-- near the high / chasing: blocked 22, ran 3, dumped 17, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 3, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
   - ran: SHRINK up to 2.3x  
@@ -134,10 +134,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
 - bundles over the line: blocked 13, ran 0, dumped 9, flat 2, open 2 (saving losses: keep it)
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 10, ran 1, dumped 5, flat 2, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 5, flat 3, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
-- dev share over 1%: blocked 9, ran 0, dumped 6, flat 2, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 9, ran 0, dumped 6, flat 3, open 0 (saving losses: keep it)
 - falling knife / no higher low: blocked 7, ran 2, dumped 4, flat 1, open 0 (saving losses: keep it)
   - ran: BAWK up to 1.51x  
     CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
@@ -187,9 +187,9 @@ Trencher read of scan_movers: the live flow is an AI-model name cluster, Claudn'
   CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
 - LOLCOIN: $348,322 1h vol, $83,638 mcap, +84% 1h  
   CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
-- Imagine: $159,168 1h vol, $8,684 mcap, -84% 1h  
-  CA `7e2mR8Y6V2h1JY7711BbjAQ2ccgUxY1M8Stn4ygKpump`
 - WAVE: $94,625 1h vol, $1,248,149 mcap, +3% 1h  
   CA `5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump`
 - DECLAUDE: $80,133 1h vol, $375,899 mcap, -13% 1h  
   CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
+- NIKUMARU: $54,183 1h vol, $59,708 mcap, +155% 1h  
+  CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
