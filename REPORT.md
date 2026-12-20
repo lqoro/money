@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T12:35:40Z (paper trading, never real money)
+Updated 2026-12-20T12:50:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
-- Watch log: 23 coins being followed, 3139 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
+- Watch log: 22 coins being followed, 3140 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-20T12:35:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:34Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 12:50Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 12:25Z ZENITH (FINAL_STRETCH, $21,623 mcap, $23,269 5m vol): PASS at conviction 2, PASS: chasing spike. ZENITH is up 281% on 5m after a 4x hour off a $5.6e-6 low, sitting 88% up the bond with no narrative behind it. That's a vamp-field leader with no radar mention, not a setup (V1, V6, V13).  
@@ -99,7 +99,7 @@ Updated 2026-12-20T12:35:40Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 2, dumped 35, flat 4, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 40, ran 2, dumped 34, flat 4, open 0 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -111,11 +111,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-- near the high / chasing: blocked 27, ran 2, dumped 22, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 3, dumped 22, flat 1, open 1 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
+  - ran: ZENITH up to 1.56x  
+    CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
 - too new / sniping: blocked 25, ran 4, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
@@ -180,16 +182,16 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The meta is thin and split. The volume that's left is in fresh pump.fun names under about $25k market cap, and three themes show up in the scan. Fresh one-word and character names are pumping hardest: Planwise (+485% 1h, 76% buys, but only $713 on 5m), Wochi (+707% 1h, $1.6k 5m), and CAT (+324% 1h, $6.8k 5m, 63% buys). Dog and holiday names are fading: DOGE ($37 on 5m) and DOGEMAS ($8 on 5m) are dead, and Christmas is five days out, so that's late. AI and real-person names are the third cluster: FuckDario is the only mover clearing $10k on 5m ($11k, $63k mcap, 58% buys, +158% 1h), while INFRABOTICS ($951 on 5m) is thin. WORK ($408 on 5m, -41% 1h) and sub are fading or too thin, and COSBY is dead. The web's Frogboy and BANT figures don't appear in this scan, so I'm not using them. Setups to research, not buy yet: FuckDario (check who the name refers to, since it names a real AI CEO, and run full holder, dev and bundle checks; stop -30%) and CAT (FINAL_STRETCH, buy only if 5m holds near $10k with buyers above 50%; stop -30%). Neither is a chase at the top of its hour.
+The meta is thin and split, not quiet: the scan's volume sits in sub-$25k pump.fun names. The web figures for Planwise, Wochi, CAT and FuckDario don't match the scan rows, so I'm using the scan. Rising: lore/mystery names, led by Cicada 3301 ($11.7k mcap, $5.4k on 5m, 64% buys, +107% 1h), and ZENITH ($23k on 5m, 53% buys), which is 44 hours old and has nearly all its hourly volume inside the last five minutes. Fading: real-person and AI-CEO jokes (FuckDario -66% 1h at $1.6k on 5m, Dariowa at $563), stock-ticker names (TSLA1000 -83% 1h), and cat/dog names (CAT at $0 on 5m, GENERATE at 0% buys). Setups to research, not buy yet: Cicada 3301 (needs 5m to climb toward the $10k bar) and ZENITH (clears the bar, but the burst pattern needs a full bundle check); Sage is six minutes old with its whole hour of volume in five minutes, so it's a launch-bundle research item, not a setup.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TSLA1000: $111,563 1h vol, $10,892 mcap, -77% 1h  
+- TSLA1000: $116,702 1h vol, $8,299 mcap, -83% 1h  
   CA `E5RXTVEnMx7rezm1YgFo6ZoGacbMfGHRFXLu8PBspump`
-- FuckDario: $102,093 1h vol, $26,520 mcap, -46% 1h  
+- FuckDario: $77,074 1h vol, $25,292 mcap, -66% 1h  
   CA `4eJtsex8gPGAnZGEPTsNicidwakmaGMeJPfoYHEopump`
-- Billion: $52,322 1h vol, $8,480 mcap, +52% 1h  
-  CA `3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump`
-- 3301: $51,997 1h vol, $11,338 mcap, +101% 1h  
+- 3301: $67,096 1h vol, $11,657 mcap, +107% 1h  
   CA `GbXQrgXqt7HApdJGAm18RGWWjjDzYmXQ7vxkRMpF33o1`
-- Dariowa: $28,043 1h vol, $10,296 mcap, +13% 1h  
-  CA `EFuoP3ECPwToG37wv2GV7kSPcQbwVHuygGcEbyVWpump`
+- Billion: $55,383 1h vol, $4,882 mcap, -12% 1h  
+  CA `3XvuQZNXk6g34sobZqDQkWgjpNi2q6ZQEaqsXfMKpump`
+- PHYLLO: $45,191 1h vol, $3,759 mcap, -58% 1h  
+  CA `A6GWwELA65uxQwnEEbBTmFr4HaqHT3e8BKyM2rbnpump`
