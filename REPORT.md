@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T06:32:10Z (paper trading, never real money)
+Updated 2026-12-20T06:47:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3081 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3087 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T06:32:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:31Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 06:46Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:37Z LOLCOIN (DIP, $51,836 mcap, $1,479 5m vol): REJECT, 5m volume $1,479 is dead (<$2,000) (V1)  
+  CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
 - 06:27Z ROGENTS (FINAL_STRETCH, $15,193 mcap, $10,108 5m vol): PASS at conviction 2, PASS: chasing spike, no catalyst, top 10 at 22.6%. ROGENTS is a 13-minute-old pump.fun pump that ran +812% in an hour from its low. (V1, V6, V13)  
   CA `28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump`
 - 06:23Z PERSONA (FINAL_STRETCH, $12,785 mcap, $7,635 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-20T06:32:10Z (paper trading, never real money)
   CA `A44FHtqiigvt6jJVW4oxfXhdN4Moio44WzmY7hfbpump`
 - 05:22Z GIGADOGE (MIGRATED, $47,179 mcap, $3,791 5m vol): REJECT, Top 10 hold 37.2% ex-pool (>25%) (V13)  
   CA `Co5KwSRHV4PWwfnFs5z9teBaSFmrXVzKihwaPsy5pump`
-- 05:13Z Donut (DIP, $117,259 mcap, $2,369 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `HaYVwAmXZbzBNSGTttk5M7kfx8wfA2mXPX1egXXrpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -111,13 +111,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
-- flow below pace: blocked 24, ran 6, dumped 18, flat 0, open 0 (saving losses: keep it)
-  - ran: LUIGI up to 1.5x  
-    CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
-  - ran: SI up to 1.97x  
-    CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
-  - ran: ANGELS up to 1.65x  
-    CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 - near the high / chasing: blocked 23, ran 3, dumped 18, flat 1, open 1 (saving losses: keep it)
   - ran: Candle up to 1.83x  
     CA `7eWkaEgc73wnBCdZY8KGeYTgHJD8xJP4jU2hoJNUpump`
@@ -125,6 +118,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
+- flow below pace: blocked 23, ran 6, dumped 17, flat 0, open 0 (saving losses: keep it)
+  - ran: LUIGI up to 1.5x  
+    CA `3qQ6vda3rgrTaBVMnZQLdgjbo1bowgzD6gsWY6Copump`
+  - ran: SI up to 1.97x  
+    CA `6RmDL8XbpvLvG8sraFDD4ugnRNPVkbyUtW5QNN5ipump`
+  - ran: ANGELS up to 1.65x  
+    CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 - too new / sniping: blocked 22, ran 4, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: 1B up to 1.54x  
     CA `4cpRQyQ9fLPKMNdceSR4o8it8ixGpySuDZLd1LnHpump`
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 12, ran 0, dumped 10, flat 2, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 1, dumped 5, flat 2, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
 - other: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
@@ -186,16 +186,16 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta from scan_movers: the trenches are active but mixed, and only the dog-name cluster has fresh buyer flow. Dog names (GIGADOGE +99% 1h, 0.58 buys, $3.8k 5m; DOGEMAS at $19k, 0.5 buys; Just Wuf) are the rising pocket, but the original isn't picked yet, so run Similar Tokens first. AI-model names are fading: Claudn't is -81% and DECLAUDE is -99% with no 5m volume, so I'm not treating that theme as live. Old-meme revival (Roaring Kitty, $117k, 44h old, 0.71 buys) and fresh pump.fun names like fibonacci (+743% 1h, $31k 5m, six minutes old) are the other pockets, but both are chases until holder, dev and bundle checks clear. The crawler summary doesn't match scan_movers (it puts Sou-kun at $11.2k 5m; scan shows $31; the Trump, TRUMPMAS and Santa items aren't in the scan), so I'm using scan numbers only. Setups to research: GIGADOGE on a hold near its current 5m pace, and fibonacci only on a pullback that keeps 5m above $10k. LOLCOIN ($4.8k 5m) and Roaring Kitty ($2.4k 5m) fail the $10k bar right now, and Sou-kun is dead. Verdict: PASS on any chase at the top; nothing gets a buy until research clears.
+Meta: fresh pump.fun names with generic titles are the only pocket with real money behind it. PERSONA, ROGENTS and fibonacci are under an hour old and up 140% to 850% in the hour, and fibonacci ($10.5k 5m at $62k mcap) and ROGENTS ($10.4k 5m at $16k mcap) are the only movers clearing the $10k bar. Dog names are fading on scan numbers, not rising: GIGADOGE is -17% in 1h with $916 on 5m, and DOGEMAS has $385 and 0.27 buys, so the crawler's +99% doesn't hold, and the web's dog-coin "memecoin winter" headline agrees. The AI-name theme is dying (Claudn't -75% in 1h) and the holiday item SANTARALLY is dead (-92%, zero buy ratio). Setups to research: fibonacci only on a pullback that keeps 5m above $10k, since its 0.49 buy ratio says buyers aren't dominating yet; ROGENTS only if it holds above $10k 5m through its first hour, because a 12-minute-old 849% candle is a chase until it proves a base. PASS on any chase at the top. Holder, dev and bundle checks run on each coin when researched, and this isn't quiet, because the movers aren't.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SANTARALLY: $366,765 1h vol, $1,563 mcap, -94% 1h  
+  CA `7CoHYmreUpTLEL4Sif2AU72gk21UMeSGQnaYaxRUpump`
 - fibonacci: $193,033 1h vol, $61,895 mcap, +141% 1h  
   CA `8fLtG6bFVb8bdEENJQHyBKfMGsrbciEabXnwLeBDpump`
-- NOSAAS: $54,374 1h vol, $12,585 mcap, -76% 1h  
-  CA `3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump`
 - PERSONA: $53,931 1h vol, $14,688 mcap, +755% 1h  
   CA `7MCeh21JUiStheLGrRUdsU7Z2BHbmRB1rPqRDemXKos4`
-- LOLCOIN: $51,487 1h vol, $50,174 mcap, +17% 1h  
+- LOLCOIN: $49,381 1h vol, $55,318 mcap, +24% 1h  
   CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
 - ROGENTS: $39,863 1h vol, $15,814 mcap, +849% 1h  
   CA `28xJwZCXzZQ8fproXggPimqeuEZj6w3LUN1Sv1vDpump`
