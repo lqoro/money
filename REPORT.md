@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T20:24:30Z (paper trading, never real money)
+Updated 2026-12-20T20:39:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3171 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 197 routine calls and 0 plan-limit hits in 48h
+- Watch log: 45 coins being followed, 3172 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T20:24:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:23Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 20:39Z: 8 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:37Z RUNES (MIGRATED, $225,867 mcap, $9,753 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
+  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 - 20:19Z FROGBOY (MIGRATED, $159,933 mcap, $20,424 5m vol): PASS at conviction 3, PASS. FROGBOY is at its peak after a +614% hour and a +35% last 5m candle, with 5m flow at 0.81x pace and no printed higher low. That's a spike I'd be buying into. Blocker: "chasing spike" (V1, V6).  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 19:52Z CBUCKS (DIP, $2,894,501 mcap, $5,731 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
@@ -94,26 +96,24 @@ Updated 2026-12-20T20:24:30Z (paper trading, never real money)
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 - 18:51Z YESNO (FINAL_STRETCH, $16,178 mcap, $44,183 5m vol): PASS at conviction 3, PASS: chasing spike. YESNO is 4 minutes old, up 143% on the 5m at 12x hourly pace, with no story on the radar and no printed higher low. Revisit only after a retrace (V1, V6).  
   CA `3ccQ584ekGssfdDKocZoXCNXq3Wr48ysNH5N1Ctkpump`
-- 18:48Z FLATULENCE (FINAL_STRETCH, $13,212 mcap, $3,600 5m vol): PASS at conviction 3, PASS: crowded 16-copy joke field, 5m flow $3.6k under the $10k bar, no catalyst, top 10 at 23.7%. Bottom buy with no story behind it. (V1, V6, V13)  
-  CA `A7WiAdnRVpDjLRSZXx4g49SudpzveYNew6worCxppump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 3, dumped 38, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 3, dumped 38, flat 2, open 2 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
-- RugCheck danger: blocked 36, ran 6, dumped 28, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 6, dumped 27, flat 2, open 0 (saving losses: keep it)
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-- near the high / chasing: blocked 30, ran 4, dumped 24, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 4, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- flow below pace: blocked 19, ran 5, dumped 12, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 18, ran 6, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
   - ran: INUTILITY up to 1.56x  
@@ -148,7 +148,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - dev share over 1%: blocked 7, ran 0, dumped 4, flat 3, open 0 (saving losses: keep it)
-- falling knife (code): blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 6, ran 2, dumped 3, flat 1, open 0 (mixed)
+  - ran: BAWK up to 1.51x  
+    CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
+  - ran: ANGELS up to 1.65x  
+    CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 
 ## Daily review (2026-12-20, claude-opus-5-5)
 Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (+0.9% net, n=28). With results that mostly land near +40% or -30%, the 95% band on that average is roughly ±13 points, so it could easily be zero or negative. Under the simple plan, round-trip costs average 9.5% on a $10 buy, which needs about a 42% hit rate at 1.5x just to break even. FINAL_STRETCH hit 42.9%, so it is sitting on break-even, not beating it. The routine model made zero would-buys in 24h, so its buy calls can't be judged. The 61 coins it looked at and passed on did better than the 108 that failed the checklist (37.7% vs 18.5% ran, -3.0% vs -12.2% net), but they still lost money. That gap is only about 1.6 standard errors, and it comes from one day of one market. Passing on everything was roughly right on average, though it also passed on INSTAR (16.6x).
@@ -191,11 +195,11 @@ Not quiet, but it's a fast-fade meta. The rising theme is fresh pump.fun animal 
 ## Moving most in its scans, last 30 min (1h volume)
 - FROGBOY: $302,542 1h vol, $156,002 mcap, +597% 1h  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- AUTONOMOUS: $69,924 1h vol, $13,993 mcap, +135% 1h  
+- RUNES: $116,308 1h vol, $223,806 mcap, +15% 1h  
+  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
+- AUTONOMOUS: $40,791 1h vol, $9,034 mcap, -60% 1h  
   CA `6WQwF9Yp1qHitTJf3q3qCiMhnEhd5fChyQCq7yftpump`
-- SolOS: $29,150 1h vol, $1,829 mcap, -10% 1h  
-  CA `CugJpxEfMAWdLDQnfGo7MxHeittHFZ9NFmieWw5SoLoS`
-- h0ld3r: $27,712 1h vol, $1,853 mcap, -67% 1h  
-  CA `Cg3uihJEDxoWBejaTfP9PDVJxShq9CDHqo51VcRmpump`
-- SLOP: $25,705 1h vol, $1,802 mcap, +3% 1h  
-  CA `9eiXpuW3pmUW581RpqYf2UnNGmpf3CqqZVtQoYn9pump`
+- MeiMei: $39,250 1h vol, $8,487 mcap, +374% 1h  
+  CA `FKAeAPwyao6DquYz3QLNYkWEfPRac7b13CwPnjC8pump`
+- π: $31,337 1h vol, $2,031 mcap, -90% 1h  
+  CA `3fYberGZwidR31PWiMFjaBC4JoppAzscv6ASxwwapump`
