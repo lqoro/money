@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T09:03:32Z (paper trading, never real money)
+Updated 2026-12-20T09:18:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3112 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 39 coins being followed, 3113 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-20T09:03:32Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:03Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 09:17Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 08:52Z 2INSTAR (MIGRATED, $150,715 mcap, $74,821 5m vol): PASS at conviction 3, PASS: chasing spike, seven minutes old, no printed higher low, and a website that doesn't show this CA. Blockers: "chasing spike", "too new", "no higher low". (V1, V6)  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
 - falling knife (code): blocked 13, ran 0, dumped 13, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 12, ran 0, dumped 10, flat 2, open 0 (saving losses: keep it)
-- other: blocked 10, ran 3, dumped 6, flat 0, open 1 (saving losses: keep it)
+- other: blocked 10, ran 3, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
   - ran: WEWO up to 1.76x  
@@ -185,13 +185,13 @@ Nothing shows a positive after-cost edge. Every setup and every stage loses mone
 Meta: the holiday "-mas" wave is over. The crawler's summary is wrong about it, and I weight the scan: DOGEMAS is at $1.2k mcap and -99.6% over the hour, GIFTMAS is -93% with zero buys, and Larpmas is -66%. The live flow sits in two small themes that the web does not confirm. The first is AI-lab parody names, BANTHROPIC ($112k mcap, $30k 5m, 86% buys, about 6 min old) and Misanthropic ($18k mcap, $8.7k 5m, +688% in an hour), which are rising. The second is AI/robotics infra, INFRABOTICS ($9.5k mcap, $15k 5m, +470% in an hour, 67% buys, about 6 min old), also rising. Instarball ($201k mcap, $82k 5m, 94% buys, 12 min old) has the biggest flow with no theme I can see, and 94% buys in five minutes smells like bundles. Fading: the dog names, generic pump.fun names, and most of the tail under $500 5m. Setups to research, not buy: BANTHROPIC or instarball only on a DIP (V1, V6) that holds 5m volume above $10k with buyers back over 50%, plus the full holder, dev and bundle checks; Misanthropic and INFRABOTICS are watches on the bonding curve, and only worth a look if they climb toward bond on organic 5m flow above $10k with clean top-50 behavior (V1). Verdict: PASS for now. Everything here is minutes old and up hundreds of percent, which is a chase. The movers are not quiet, so this is not a quiet call, just a crowded one.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DECLAUDE: $443,740 1h vol, $1,360 mcap, -98% 1h  
+- DECLAUDE: $195,179 1h vol, $1,341 mcap, -98% 1h  
   CA `5LZvvDPCxCVDnXg7jMAFM9uAjNErZWcZmyRowL6bpump`
-- instarball: $241,382 1h vol, $200,724 mcap, +143% 1h  
-  CA `HdcZiLfzMV1wtDvFRAZFwpMdKT5sSWTnWCVwwShkpump`
 - 2INSTAR: $138,042 1h vol, $175,307 mcap, +347% 1h  
   CA `94TQETpvpNXNst4wZoVnfFRQuvq9i33GPvuv7fwZpump`
-- INFRABOTICS: $40,802 1h vol, $8,230 mcap, +393% 1h  
+- BANTHROPIC: $59,056 1h vol, $1,292 mcap, -99% 1h  
+  CA `DXXsrUR4kdBfXh2G66VrykKTr2kWLSWQ8HiCVejqpump`
+- INFRABOTICS: $45,405 1h vol, $10,846 mcap, +549% 1h  
   CA `638ohJEq1A5DhwHKZCyyNHh5YKXTpzKAhSNCdP99pump`
-- ASSEMBLY: $31,155 1h vol, $1,709 mcap, -81% 1h  
-  CA `HURQTmVeQNyPwCY98XGs7LqyY4xToRzM5Lr8US51pump`
+- MULLIGAN: $33,966 1h vol, $5,265 mcap, -78% 1h  
+  CA `ELG4Q7ED2AFdSqxZmTX2yVJNcuziGiUUVb5jk9vspump`
