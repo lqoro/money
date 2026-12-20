@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T04:16:14Z (paper trading, never real money)
+Updated 2026-12-20T04:31:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3054 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 70 coins being followed, 3056 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-20T04:16:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:15Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 04:31Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:18Z AutoZone (no setup, $10,368 mcap, $2,902 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `A44FHtqiigvt6jJVW4oxfXhdN4Moio44WzmY7hfbpump`
 - 04:14Z LOLCOIN (DIP, $56,018 mcap, $7,573 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 25.2% of supply (>20%) (V17)  
   CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
 - 04:05Z DECLAUDE (DIP, $220,725 mcap, $5,696 5m vol): REJECT, LP only 75% burned/locked (V2, V3, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-20T04:16:14Z (paper trading, never real money)
   CA `9kennfeFwioTFg22s4N1yca2hvPVuCEmoejZRRwjTRMP`
 - 03:28Z LOLCOIN (DIP, $77,154 mcap, $11,059 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 24.3% of supply (>20%) (V17)  
   CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
-- 03:27Z WAVE (MIGRATED, $1,374,532 mcap, $3,948 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `5V9ATsr78UaZzGxyhvifduHAUuxTmfG3mMLB7ghwpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 10, ran 1, dumped 5, flat 3, open 1 (saving losses: keep it)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
-- other: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
+- other: blocked 10, ran 4, dumped 6, flat 0, open 0 (mixed)
   - ran: SILAS up to 2.3x  
     CA `8zCwscwWUcPCjFDFBEgbyeYRptuEsCf5HbWEpYkkpump`
   - ran: WEWO up to 1.76x  
@@ -187,11 +187,11 @@ The meta is mixed, not one story: two themes have some real volume and two are f
 ## Moving most in its scans, last 30 min (1h volume)
 - Claudn't: $165,713 1h vol, $394,671 mcap, +36% 1h  
   CA `GF3XUJD3cCBjBW48mC9m6sNfYGjBHDaPFG9Ae6yWpump`
-- DOGEMAS: $102,270 1h vol, $32,429 mcap, +21% 1h  
-  CA `DoGeMaSGhwNXEEz1DZzY9V7dm5EQs5dfyb1iPzRjxdGn`
 - DECLAUDE: $66,995 1h vol, $218,118 mcap, +2% 1h  
   CA `EAyUeqxTvXLizwAvLt6k65aQv72KvGf8mLYDjVHppump`
 - LOLCOIN: $58,671 1h vol, $52,346 mcap, -38% 1h  
   CA `6feQWtVcnx96As3P5Ry2vv5r7TFVbN7vuBbBfHHWETCH`
-- v: $55,906 1h vol, $18,420 mcap, +78% 1h  
-  CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
+- TRUMPMAS: $54,642 1h vol, $7,291 mcap, +125% 1h  
+  CA `9kennfeFwioTFg22s4N1yca2hvPVuCEmoejZRRwjTRMP`
+- NOSAAS: $44,607 1h vol, $8,657 mcap, +57% 1h  
+  CA `3rFBrPBDwpxtQHsqsvtQCegRWNrpcHPo5RzJWNY9pump`
