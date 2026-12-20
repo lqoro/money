@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T23:10:55Z (paper trading, never real money)
+Updated 2026-12-20T23:25:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3185 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3190 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-20T23:10:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:09Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 23:25Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:23Z SANTAMUSK (DIP, $85,628 mcap, $87,664 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `EaPNvXVSjokpHQf5htLvutzDJAjU1zhakRU7kcwSpump`
+- 23:22Z FROGBOY (MIGRATED, $139,579 mcap, $2,078 5m vol): PASS at conviction 2, PASS — down 78% off a $635k peak, 5m flow at 0.45x its hourly pace, and the frogboy theme sits at 0.81x with no catalyst. That's a falling knife, not a dip (V1, V6).  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- 23:21Z Cheese (MIGRATED, $35,859 mcap, $2,581 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
+  CA `5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump`
+- 23:14Z RUNES (DIP, $122,977 mcap, $2,032 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.46x the hour's pace, under 0.6x)  
+  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
+- 23:14Z Hoppy (DIP, $63,701 mcap, $4,918 5m vol): REJECT, Dev holds 3.9% (>1%) (V13, V17)  
+  CA `DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump`
+- 23:13Z ETHCH (MIGRATED, $60,548 mcap, $3,586 5m vol): PASS at conviction 2, PASS. ETHCH is not the leader of its 8-copy "ethch" field, 5m flow is at 0.35x pace, and the site is a dry-run launcher registered 0.6 days ago. Blockers: vamp field, flow below pace, dead story. (V1, V3, V6)  
+  CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
 - 23:08Z Wanwan (MIGRATED, $40,335 mcap, $4,101 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `Fm83TBahN7AxUftNQDKegf7kHG7v42TWPJXsuBo6pump`
 - 22:58Z brrrrrr (FINAL_STRETCH, $14,948 mcap, $27,178 5m vol): PASS at conviction 2, PASS: chasing spike, and it's not the leader of an 11-copy brrrrrr field. Name's on fire, but a +111% 5m candle with no higher low is a top, not a bottom. (V1, V6)  
@@ -84,29 +96,17 @@ Updated 2026-12-20T23:10:55Z (paper trading, never real money)
   CA `8ysmkti5zQbEQrFxgXHYXeVNXP83uG7Azbg4BLGtpump`
 - 22:47Z MOUSE (MIGRATED, $109,721 mcap, $2,365 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
   CA `ERNjroUijM8GBfJThTzxX9Fqhe9j62EuHJXhZRiGpz3i`
-- 22:37Z FROGBOY (MIGRATED, $151,858 mcap, $8,114 5m vol): PASS at conviction 3, PASS. FROGBOY is 76% off its $635k peak with 5m flow at 0.73x pace and no printed higher low. The frog theme is cooling, and no catalyst. (V1, V6)  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- 22:32Z Hatchroom (MIGRATED, $43,604 mcap, $2,054 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
-  CA `F4qNi7GcPvzkccyYkCajqdE94A82npNhqequtqsQpump`
-- 22:31Z InkLaunch (MIGRATED, $31,516 mcap, $5,015 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
-  CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
-- 22:28Z Hoppy (MIGRATED, $94,788 mcap, $9,767 5m vol): REJECT, Dev holds 3.8% (>1%) (V13, V17)  
-  CA `DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump`
-- 22:28Z ETHCH (MIGRATED, $99,042 mcap, $16,713 5m vol): PASS at conviction 3, PASS: a dry-run bridge pitch with a 12-hour-old site that doesn't show this CA, in a 10-copy field. Thin LARP story, and the drawdown data is broken. (V1, V13)  
-  CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
-- 22:18Z RUNES (DIP, $154,109 mcap, $4,910 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 4, dumped 36, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 4, dumped 35, flat 2, open 4 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
-- RugCheck danger: blocked 33, ran 6, dumped 25, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 33, ran 6, dumped 24, flat 2, open 1 (saving losses: keep it)
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
-- flow below pace: blocked 16, ran 5, dumped 10, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 17, ran 5, dumped 10, flat 0, open 2 (saving losses: keep it)
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
   - ran: INUTILITY up to 1.56x  
@@ -144,17 +144,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 13, ran 1, dumped 10, flat 2, open 0 (saving losses: keep it)
   - ran: GOOSE up to 1.82x  
     CA `8ysmkti5zQbEQrFxgXHYXeVNXP83uG7Azbg4BLGtpump`
-- thin 5m volume: blocked 9, ran 2, dumped 4, flat 3, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 2, dumped 3, flat 3, open 0 (mixed)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- dev share over 1%: blocked 7, ran 0, dumped 3, flat 3, open 1 (saving losses: keep it)
-- falling knife / no higher low: blocked 5, ran 2, dumped 3, flat 0, open 0 (mixed)
-  - ran: BAWK up to 1.51x  
-    CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
-  - ran: ANGELS up to 1.65x  
-    CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
+- dev share over 1%: blocked 7, ran 0, dumped 4, flat 3, open 0 (saving losses: keep it)
+- falling knife (code): blocked 6, ran 0, dumped 5, flat 0, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-20, claude-opus-5-5)
 Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (+0.9% net, n=28). With results that mostly land near +40% or -30%, the 95% band on that average is roughly ±13 points, so it could easily be zero or negative. Under the simple plan, round-trip costs average 9.5% on a $10 buy, which needs about a 42% hit rate at 1.5x just to break even. FINAL_STRETCH hit 42.9%, so it is sitting on break-even, not beating it. The routine model made zero would-buys in 24h, so its buy calls can't be judged. The 61 coins it looked at and passed on did better than the 108 that failed the checklist (37.7% vs 18.5% ran, -3.0% vs -12.2% net), but they still lost money. That gap is only about 1.6 standard errors, and it comes from one day of one market. Passing on everything was roughly right on average, though it also passed on INSTAR (16.6x).
@@ -197,11 +193,11 @@ Not quiet, but the volume is narrow and mostly cooling: the movers cluster aroun
 ## Moving most in its scans, last 30 min (1h volume)
 - Wanwan: $173,048 1h vol, $40,262 mcap, +46% 1h  
   CA `Fm83TBahN7AxUftNQDKegf7kHG7v42TWPJXsuBo6pump`
-- GOOSE: $133,790 1h vol, $101,943 mcap, +310% 1h  
-  CA `8ysmkti5zQbEQrFxgXHYXeVNXP83uG7Azbg4BLGtpump`
-- MOUSE: $117,334 1h vol, $109,721 mcap, +826% 1h  
-  CA `ERNjroUijM8GBfJThTzxX9Fqhe9j62EuHJXhZRiGpz3i`
-- RUNES: $52,589 1h vol, $97,084 mcap, -39% 1h  
-  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
-- SKYPAD: $52,187 1h vol, $1,899 mcap, -92% 1h  
-  CA `sky6p8FdqkAP1MxMaUfdXxoNwKUXUtBQXeP7JtZLD8U`
+- ETHCH: $122,921 1h vol, $61,422 mcap, -70% 1h  
+  CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
+- Hoppy: $98,444 1h vol, $66,602 mcap, +27% 1h  
+  CA `DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump`
+- SANTAMUSK: $88,769 1h vol, $69,771 mcap, +18% 1h  
+  CA `EaPNvXVSjokpHQf5htLvutzDJAjU1zhakRU7kcwSpump`
+- FROGBOY: $55,305 1h vol, $139,814 mcap, -10% 1h  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
