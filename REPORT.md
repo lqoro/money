@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T22:23:43Z (paper trading, never real money)
+Updated 2026-12-21T22:38:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 84 coins being followed, 3208 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 0 plan-limit hits in 48h
+- Watch log: 87 coins being followed, 3208 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-21T22:23:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:22Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 22:38Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:34Z SOLLC (FINAL_STRETCH, $18,356 mcap, $4,084 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `5DGb741ZswU4yYHYw6DU68Mu82qksgxgu4UbdcbSoLLC`
+- 22:25Z testicle (MIGRATED, $548,340 mcap, $3,749 5m vol): PASS at conviction 3, PASS: no higher low, sellers 68 to 20 on the 5m, and 5m volume under $10k. Blocker "flow below pace" plus "no higher low". (V1, V6)  
+  CA `4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump`
+- 22:25Z CC (MIGRATED, $579,191 mcap, $4,642 5m vol): PASS at conviction 3, PASS: blocker "flow below pace" plus a bottom buy on a dead theme. CC is 5m $4.6k at 0.43x its hour pace, the chad/cheese theme runs at 0.34x, and no printed higher low. Passing. (V1, V6, V13)  
+  CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
 - 22:15Z BITTY (MIGRATED, $69,738 mcap, $121,614 5m vol): PASS at conviction 3, PASS — 3 minutes old, up 67% on 5m at 12x pace, and $122k of volume on a $70k cap with a 52% buy share is churn. It's one of 21 copies with no printed higher low and no catalyst (V1, V6, V13).  
   CA `Gpgv51UfipeHC2oeU8DKbiDbkXGi1PvdH1jsqygCETCH`
 - 22:07Z Pipenv (FINAL_STRETCH, $15,363 mcap, $2,247 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-21T22:23:43Z (paper trading, never real money)
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 22:01Z LAMPOS (DIP, $122,251 mcap, $7,818 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
   CA `B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump`
-- 22:00Z YOKAI (DIP, $343,344 mcap, $24,282 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
-  CA `9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump`
-- 21:58Z MISANTHROPIC (MIGRATED, $86,224 mcap, $6,147 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- 21:49Z SOLCPAD (FINAL_STRETCH, $11,884 mcap, $2,257 5m vol): PASS at conviction 2, PASS: 5m flow $2.3k at 0.4x pace, no catalyst, and the project site is 2.4 hours old and doesn't show this CA. Clean holder table doesn't save a dead story (V1, V6, V13).  
-  CA `BFns8ai1wxohWY37UpaAeogu5XM1uMw7CYJkMJJ7MLH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 5, dumped 40, flat 1, open 6 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 5, dumped 43, flat 1, open 4 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 37, ran 7, dumped 26, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 37, ran 8, dumped 26, flat 2, open 1 (saving losses: keep it)
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
   - ran: NIKUMARU up to 1.5x  
@@ -120,14 +120,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 23, ran 3, dumped 19, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 23, ran 2, dumped 19, flat 0, open 2 (saving losses: keep it)
   - ran: SANTABALLS up to 1.64x  
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-  - ran: CC up to 1.64x  
-    CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
-- too new / sniping: blocked 19, ran 2, dumped 16, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
@@ -182,16 +180,16 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher, reading scan_movers, not the crawler summary. Three clusters show up in the movers. (1) "Classic" OG-name copies: PUMPC has three contracts (one $1k and dead, one $148k at 79% buys, one $17k with $22k of 5m volume, which is churn bigger than its cap), and PEPEC ($106k, 81% buys, six minutes old) rides the same naming. (2) Anthropic/Claude riffs: MISANTHROPIC ($215k cap, $110k 5m, 64% buys, 22h old) has the most organic-looking volume, while BANTHROPIC ($1.66M cap, $4k 5m) and AMNESIA (dead 5m) are fading. (3) Sub-hour spike launches: LAMPOS (+545% 1h), SOLCPAD (+617%), RON and CC (+480% on only $5.4k 5m) are fragile and could reverse fast. The crawler's Cheesemas, Degen Santa and PUMPILLIONS figures don't appear in the scan, and its "no Anthropic coins" claim is wrong because the scan has three, so I'm treating the Christmas cluster as unverified. Setups to research, not buys yet: MISANTHROPIC on a pullback that holds with 5m volume still above $10k, after confirming it's the original riff; PUMPC, with the right-token check across its three CAs before anything else; PEPEC only after holder and bundle checks, since 81% buys six minutes old looks bundle-shaped. Six coins clear the $10k 5m bar, so this is not a quiet market. No hack, exploit or drain names in the movers. Paper only, nothing here is financial advice.
+Meta, from scan_movers: three clusters. (1) OG-name copies (PUMPC, PEPEC, CATEMAS) are dead, with caps of $1k to $18k and down 75% to 99% on the hour; the $18k PUMPC CA is the only one with real 5m volume ($2.3k), and it's falling. (2) Anthropic/Claude riffs are fading: MISANTHROPIC is down 66% on the hour with $4.7k 5m, and BANTHROPIC is at $1.45M with $2.4k 5m. (3) Mascot and character jokes under about 8 hours old are the live cluster (LAMPOS, LOOM, CC, BITTY, Felt, RECORD, YOKAI), but only YOKAI ($24k 5m, $343k cap, 49% buys) and BITTY ($130k 5m on a $68k cap at age zero, which looks like churn) clear the $10k bar. Setups to research, not buys: YOKAI as a MIGRATED candidate, after confirming The Asian Bull is the original and waiting for a pullback that holds above $10k 5m; LAMPOS only if it reclaims with 5m back over $10k after its +722% hour; MISANTHROPIC only if 5m volume returns above $10k. The crawler's figures don't match scan_movers (PUMPC $148k, PEPEC $106k, RON and SOLCPAD absent), so I'm trusting the scan. The market is active on the hour and thin on five minutes. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MISANTHROPIC: $673,548 1h vol, $86,847 mcap, -66% 1h  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- YOKAI: $291,266 1h vol, $343,344 mcap, +37% 1h  
-  CA `9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump`
-- LAMPOS: $154,484 1h vol, $125,998 mcap, +722% 1h  
-  CA `B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump`
-- LOOM: $137,745 1h vol, $62,309 mcap, +50% 1h  
-  CA `9pdsfcNCq2SxGXSam43kxW7DT16VTfenEejdFUetpump`
+- NANOSAT: $223,309 1h vol, $19,142 mcap, -23% 1h  
+  CA `FCzY6mAoxPcyXh5e92KBDVRoBzWoQGvoxpWj3tTgpump`
+- WIFC: $191,539 1h vol, $1,100 mcap, -98% 1h  
+  CA `7qkDnrEDuKy5pY3Q2AynwLnAsvWjTfEErqz1CNS8pump`
+- CC: $130,613 1h vol, $579,091 mcap, +24% 1h  
+  CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
 - BITTY: $129,565 1h vol, $68,104 mcap, +63% 1h  
   CA `Gpgv51UfipeHC2oeU8DKbiDbkXGi1PvdH1jsqygCETCH`
+- BTC: $90,895 1h vol, $32,720 mcap, -13% 1h  
+  CA `4Pu2eN9Tqx93rs9sMrnKU9nWSkFBuF7aZuG4sYsypump`
