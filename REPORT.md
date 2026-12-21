@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T03:27:54Z (paper trading, never real money)
+Updated 2026-12-21T03:43:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3043 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 71 coins being followed, 3045 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-21T03:27:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:27Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 03:42Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:42Z Hermes (FINAL_STRETCH, $14,550 mcap, $29,778 5m vol): PASS at conviction 2, PASS — too new, chasing a spike, vamp field, no narrative. (V1, V6, V13)  
+  CA `8A9MwaqSXjDxgntsSn6hQz3r3s33Hxu5oLuVNLjJpump`
+- 03:33Z chinamaxxing (FINAL_STRETCH, $17,132 mcap, $29,413 5m vol): PASS at conviction 3, PASS: chasing spike. Up 35% on the 5m, 7.3x its hourly pace, 663% on the hour, and the price is still 20% off a peak that printed 18 minutes ago. No printed higher low. Wait for the retrace (V1, V6).  
+  CA `5nM1iz7gKmXHTcMpzwcwQM5oPpj1ACxbGKietBkPTZgn`
+- 03:32Z PROBE (MIGRATED, $43,809 mcap, $1,896 5m vol): REJECT, 5m volume $1,896 is dead (<$2,000) (V1)  
+  CA `6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump`
+- 03:31Z SCLAUDE (MIGRATED, $194,227 mcap, $7,923 5m vol): PASS at conviction 3, PASS — DIP gate fails: the theme is trading at 0.74x its hourly pace, there's no named catalyst, no printed higher low, and the site doesn't show this CA. Christmas vamp field, 16 copies. (V1, V3, V13)  
+  CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
+- 03:30Z Swan (MIGRATED, $31,684 mcap, $27,206 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `AKbtu4RFj7wYHEN6oGC1DTBEdCasbcpJzZSF7pW3pump`
 - 03:14Z RUNES (DIP, $101,537 mcap, $3,647 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 - 02:52Z christmas (FINAL_STRETCH, $12,807 mcap, $6,981 5m vol): PASS at conviction 4, PASS: vamp field, and this is not the leader. 26 Christmas copies, 11 bigger tokens on the same ticker, and the leader is someone else. 5m flow is $6,981, under the $10k bar. (V1, V3)  
@@ -86,16 +96,6 @@ Updated 2026-12-21T03:27:54Z (paper trading, never real money)
   CA `6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump`
 - 02:45Z SCLAUDE (DIP, $335,431 mcap, $6,568 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
   CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
-- 02:29Z RUNES (DIP, $136,475 mcap, $2,158 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
-  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
-- 02:13Z SOLC (MIGRATED, $44,018 mcap, $6,584 5m vol): PASS at conviction 3, PASS: bottom-buy rule fails on theme pace (0.18x), no catalyst, and entry sits about 80% above the printed low. Copy-field coin, not a dip I'll buy. (V1, V3, V6)  
-  CA `9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
-- 02:09Z SORA (no setup, $11,745 mcap, $7,754 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `EsK76ju2ZoZMQ9yN1KgsKWgf6HF4cDG9ezXpq9SLQ42Q`
-- 02:09Z Dariowa (DIP, $236,030 mcap, $7,542 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
-  CA `Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump`
-- 02:08Z BEACH (MIGRATED, $47,089 mcap, $9,140 5m vol): PASS at conviction 3, PASS: "too new" and "flow below pace". Solana Beach is the leader of a 23-copy name field, 0.75x pace on 5m, and its peak is under an hour old. No higher low has printed above the hourly low, and the theme is at 0.11x pace. (V1, V3, V6)  
-  CA `Abb2VR5SxvMUCjNE7eCeP6sJ2koCew8v54LYxfFqpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,28 +106,26 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
-- RugCheck danger: blocked 34, ran 6, dumped 26, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 6, dumped 25, flat 2, open 1 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
-- near the high / chasing: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 5, dumped 25, flat 1, open 0 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- too new / sniping: blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
-  - ran: MERSE up to 1.7x  
-    CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
+- too new / sniping: blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- flow below pace: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 20, ran 4, dumped 14, flat 0, open 2 (saving losses: keep it)
   - ran: INUTILITY up to 1.56x  
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
@@ -142,10 +140,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - bundles over the line: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
-- falling knife (code): blocked 9, ran 0, dumped 8, flat 0, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 6, ran 1, dumped 3, flat 2, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 7, ran 1, dumped 3, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+- falling knife (code): blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
 - dev share over 1%: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
 
 ## Daily review (2026-12-20, claude-opus-5-5)
@@ -187,13 +185,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 The meta on the scan is Christmas, and it's thin. Holiday names are the only cluster with several coins getting buyers: "merry christmas" ($12.8k mcap, $7.0k 5m, 62% buys, +322% 1h, 0.3h old) and SCLAUDE ($331k mcap, $5.3k 5m, 73% buys, -14% 1h). Xmas Pepe (XEXE) has zero 5m volume and is down 59% in the hour, so that one is done. The second theme is animal and character mascots with cooling prints (LITT +915% 1h on $1.1k 5m, FROGBOY $115k on $3.6k 5m), while most 1h pumps are fading (PROBE -61%, Electrician -59%, SORA -45%, ETCHED -86%, MMGA -94%). Nothing on the scan clears the $10k 5m bar, and Christmas is five days out, so traders may already be late to it (V5). Research only, no buys: "merry christmas" if its 5m volume rises, since its 5m pace is above its hourly pace, and SCLAUDE only on a dip that holds volume, since its 5m pace is about 27% of its hourly pace and cooling. Solana Beach (BEACH, $2k 5m) is a PASS for now: under the bar and the vamp check isn't done. The crawler's SCLAUDE ($572k, $63k 5m) and BEACH figures don't match this scan, so I used the scan numbers. Not quiet, but thin.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Electrician: $60,521 1h vol, $28,341 mcap, +18% 1h  
-  CA `DNPqXFJhWqQQ3LUXBky338xxxfXEmx7dh8RWo6Eepump`
-- XRAY: $46,973 1h vol, $3,109 mcap, -87% 1h  
+- SCLAUDE: $110,925 1h vol, $197,393 mcap, -32% 1h  
+  CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
+- PROBE: $63,345 1h vol, $44,394 mcap, -31% 1h  
+  CA `6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump`
+- christmas: $56,648 1h vol, $11,615 mcap, +78% 1h  
+  CA `8cELd9gbPSTP2QGCuSngV24XhcbGmRE41i8pRVcvpump`
+- Hermes: $53,900 1h vol, $14,550 mcap, +291% 1h  
+  CA `8A9MwaqSXjDxgntsSn6hQz3r3s33Hxu5oLuVNLjJpump`
+- XRAY: $47,901 1h vol, $1,766 mcap, -93% 1h  
   CA `Bsi11pDDES1xz9Qg1kYbrUkPtfuZpsz1Tmk7Q8TTpump`
-- SORA: $43,851 1h vol, $8,587 mcap, -27% 1h  
-  CA `EsK76ju2ZoZMQ9yN1KgsKWgf6HF4cDG9ezXpq9SLQ42Q`
-- MMGA: $29,271 1h vol, $1,760 mcap, -93% 1h  
-  CA `5WFEZQHoqYTC3kLnBR4ikaCX1HEuAJThgDxUzTispump`
-- LITT: $24,147 1h vol, $8,834 mcap, -17% 1h  
-  CA `6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump`
