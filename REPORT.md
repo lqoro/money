@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T19:06:20Z (paper trading, never real money)
+Updated 2026-12-21T19:21:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 221 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3176 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 225 routine calls and 0 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 3176 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-21T19:06:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:06Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 19:20Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:20Z SORAMI (FINAL_STRETCH, $19,652 mcap, $4,584 5m vol): PASS at conviction 3, PASS: FINAL_STRETCH at 84% bond, sellers ahead 206 to 121 on 5m, after a 3.5x spike already 9% off its peak. Ticker shared by 4 coins and not on the radar's meta. (V1, V13)  
+  CA `v5MH52uQyNucWw5XATBfBJ3MEbFRcpDHa3eJHZnpump`
+- 19:15Z Roost (MIGRATED, $35,064 mcap, $15,839 5m vol): PASS at conviction 3, PASS: Roost is a 14-minute-old copy riding a 10-coin "roost" field, and ROOST is the leader. Target too close and not the leader. (V1, V6, V13)  
+  CA `8fhuhwKZPo5wVy1gQXcU4dHD5RtPqw1meND5P7Zppump`
+- 19:09Z PUMPILLIONS (MIGRATED, $111,294 mcap, $49,115 5m vol): PASS at conviction 3, PASS: target too close. First resistance (the $131.9k peak) is only 1.19x away, the 5m flow is a 3.7x spike, and no higher low has printed on a 10-minute-old migration. The site also says "CA TBA". (V1, V6)  
+  CA `6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump`
 - 19:03Z SANTACHEESE (MIGRATED, $170,802 mcap, $7,386 5m vol): PASS at conviction 3, PASS: flow at 0.28x hourly pace, first resistance only 1.13x away, no printed higher low, and six copies splitting the Santa crowd. Let it show a higher low first. (V1, V6, V13)  
   CA `B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump`
 - 18:59Z BANTHROPIC (DIP, $1,624,195 mcap, $3,109 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
@@ -90,12 +96,6 @@ Updated 2026-12-21T19:06:20Z (paper trading, never real money)
   CA `D5d2braW2PsKTYtn39PUWqXje9gq8m8BPYisJPUUpump`
 - 18:50Z BUBU (MIGRATED, $174,928 mcap, $1,905 5m vol): REJECT, 5m volume $1,905 is dead (<$2,000) (V1)  
   CA `8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc`
-- 18:48Z perc (MIGRATED, $49,083 mcap, $2,597 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
-  CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
-- 18:43Z SI (FINAL_STRETCH, $15,653 mcap, $8,357 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
-  CA `fZcxYpjYVStXE84XzZeAr7Hh8mi7Q9ehLbWN9xgpump`
-- 18:43Z CATMAS (MIGRATED, $189,449 mcap, $42,256 5m vol): REJECT, Top 10 hold 57.8% ex-pool (>25%) (V13)  
-  CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- near the high / chasing: blocked 31, ran 6, dumped 23, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 6, dumped 23, flat 1, open 2 (saving losses: keep it)
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
-- RugCheck danger: blocked 30, ran 7, dumped 18, flat 2, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 30, ran 7, dumped 19, flat 2, open 2 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
@@ -132,9 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- other: blocked 13, ran 3, dumped 10, flat 0, open 0 (saving losses: keep it)
-  - ran: WEWO up to 1.76x  
-    CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
+- other: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
@@ -145,7 +143,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- dev share over 1%: blocked 6, ran 0, dumped 2, flat 3, open 1 (too few played out to judge)
+- dev share over 1%: blocked 5, ran 0, dumped 2, flat 2, open 1 (too few played out to judge)
 - falling knife (code): blocked 5, ran 0, dumped 4, flat 0, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-21, claude-opus-5-5)
@@ -184,15 +182,15 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is a Santa/Christmas cluster: SANTACHEESE ($124k cap, $52k 5m, 78% buys, 0.2h old) and SPEPE (Santa Pepe, $158k cap, $22k 5m, 77% buys) lead, with Shiba's Christmas trailing at $829 5m. Christmas is four days out, and holiday metas tend to peak before the day (V5), so this is rising but the late entry is risky. Anthropic riffs are fading: BANTHROPIC ($1.4M cap, $3.9k 5m, 42% buys) and MISANTHROPIC ($386k, $4k 5m, 64% buys) are about 19h old. Fresh pump.fun animal and character micro-launches (Yin, RATCOL, Jacob the Donkey, all under $15k cap and under 1h old) have buyers but are new-pair gambling, so I'm not chasing them. Setups to research now: SPEPE as a DIP candidate (down 44% in 1h but still $22k 5m and 77% buys, so attention holds), and SANTACHEESE only on a pullback that holds with volume. Bears is fading (-37% 1h, 48% buys), so pass. Library and BUBU are out: the crawler's numbers don't match the scan (Library is $322 5m, not $15.2k; BUBU is $3k 5m, not $5.3k), so its meta_summary is discarded. Only three movers clear the $10k 5m bar, so this isn't quiet.
+Meta is a Santa/Christmas cluster and it's rising: SANTACHEESE (0.9h old, $164k cap, $8.2k 5m, +220% 1h, 66% buys), SANTA (11h, $10.7k cap) and SPEPE (15h, $139k cap, -54% 1h) all ride it, and Christmas is four days out, so this is late-ish (V5 says holiday metas front-run early). The Anthropic riffs are fading (MISANTHROPIC -41% 1h, BANTHROPIC at 34% buys), while sub-1h launches carry the real volume: PUMPILLIONS ($51.8k 5m on a $114k cap, 85% buys, which is about 45% of cap traded in five minutes, a bot or bundle flag until checked), "invest in your mental health" ($7k 5m) and Roost ($14.4k 5m). Only PUMPILLIONS, MISANTHROPIC and Roost clear the $10k 5m bar, so this is not quiet. Setups to research, not buy yet: SANTACHEESE on a pullback that holds with volume back above $10k 5m; PUMPILLIONS only if its holder and bundle checks come back clean; SPEPE as a dip only once its 5m volume climbs back over $10k, since $3.5k is thin. The crawler's meta_summary numbers for SANTACHEESE and SPEPE don't match the scan, so I used the scan.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - SANTACHEESE: $314,737 1h vol, $164,366 mcap, +220% 1h  
   CA `B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump`
+- PUMPILLIONS: $161,289 1h vol, $114,150 mcap, +134% 1h  
+  CA `6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump`
 - mental: $144,205 1h vol, $112,294 mcap, +114% 1h  
   CA `gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump`
-- CATMAS: $100,452 1h vol, $178,377 mcap, +197% 1h  
-  CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
 - SPEPE: $100,093 1h vol, $139,122 mcap, -54% 1h  
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
 - MISANTHROPIC: $83,593 1h vol, $255,706 mcap, -41% 1h  
