@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T01:27:02Z (paper trading, never real money)
+Updated 2026-12-21T01:42:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3032 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 63 coins being followed, 3033 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T01:27:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:26Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 01:41Z: 8 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:39Z FROGBOY (MIGRATED, $146,478 mcap, $1,889 5m vol): REJECT, 5m volume $1,889 is dead (<$2,000) (V1)  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 01:24Z Dariowa (DIP, $249,569 mcap, $9,740 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme running at 0.77x pace across 20 copies, and the site doesn't show the CA. Blocker: "dip theme not rising" (V1, V6).  
   CA `Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump`
 - 01:24Z Cheese (MIGRATED, $374,452 mcap, $13,315 5m vol): PASS at conviction 2, PASS: flow below pace, target too close, mid-range entry. Cheese is the vamp leader of a 15-copy cheese field, but the 5m is at 0.46x its hourly pace and the first resistance is only 1.22x away. (V1, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-21T01:27:02Z (paper trading, never real money)
   CA `GXD7JcqKMyy87ec1owTekM16wik4eXrPKAUZRYn8pump`
 - 00:55Z ETHCH (MIGRATED, $60,997 mcap, $3,453 5m vol): PASS at conviction 2, PASS: dry-run launch site, no story, no printed higher low, sellers matching buyers on a shared-ticker field. Blocker: "dead story" (V1, V13).  
   CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
-- 00:53Z FROGBOY (MIGRATED, $146,864 mcap, $4,399 5m vol): PASS at conviction 3, PASS: flow below pace, 77% off the high with no catalyst, theme fading. Blocker: "flow below pace" (V1, V6).  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
-- RugCheck danger: blocked 37, ran 6, dumped 27, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 37, ran 7, dumped 27, flat 2, open 1 (saving losses: keep it)
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-- near the high / chasing: blocked 32, ran 5, dumped 24, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 5, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- flow below pace: blocked 19, ran 4, dumped 11, flat 0, open 4 (saving losses: keep it)
+- flow below pace: blocked 19, ran 5, dumped 12, flat 0, open 2 (saving losses: keep it)
   - ran: INUTILITY up to 1.56x  
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
@@ -142,8 +142,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - bundles over the line: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
-- falling knife (code): blocked 9, ran 0, dumped 5, flat 0, open 4 (saving losses: keep it)
-- thin 5m volume: blocked 7, ran 1, dumped 3, flat 2, open 1 (saving losses: keep it)
+- falling knife (code): blocked 9, ran 2, dumped 5, flat 0, open 2 (saving losses: keep it)
+  - ran: SCLAUDE up to 1.68x  
+    CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
+  - ran: Dariowa up to 1.53x  
+    CA `Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump`
+- thin 5m volume: blocked 8, ran 1, dumped 3, flat 2, open 2 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - dev share over 1%: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
