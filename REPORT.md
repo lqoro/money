@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T07:44:59Z (paper trading, never real money)
+Updated 2026-12-21T08:00:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3096 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3098 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-21T07:44:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:44Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 07:59Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 07:59Z UPDOG (FINAL_STRETCH, $23,182 mcap, $20,647 5m vol): PASS at conviction 2, PASS. Pumping into a sell wall: 5m buys 33%, +128% in 5m, 25 copies of "updog" (V1, V3, V6).  
+  CA `3jt6BMddznotWpUpeZR5mCwRZxgE7sEAYioDPZbtpump`
+- 07:54Z SO (FINAL_STRETCH, $13,523 mcap, $6,997 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 28.0% of supply (>20%) (V17)  
+  CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
+- 07:48Z compute (FINAL_STRETCH, $18,933 mcap, $15,115 5m vol): PASS at conviction 3, PASS. Not the leader of its own vamp field, chasing a +30% 5m spike, and the site was registered today. Blockers: "split crowd" and "chasing spike" (V1, V3, V6).  
+  CA `9eWDELehmEKvDE75yS1ytJEKzfVXZeJ9TH54bMD7pump`
 - 07:34Z FROGBOY (DIP, $204,510 mcap, $2,785 5m vol): PASS at conviction 3, PASS — DIP with no catalyst and a narrative that isn't rising. Entry is mid-range, 35% above the hourly low, and top 10 is 20.9% with a 4.4% bundle. Blockers: "no catalyst", "dead story", "mid-range". (V1, V6, V13)  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 07:28Z MISANTHROPIC (MIGRATED, $882,966 mcap, $3,844 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-21T07:44:59Z (paper trading, never real money)
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 06:42Z MISANTHROPIC (MIGRATED, $919,770 mcap, $8,593 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- 06:37Z ETHCH (MIGRATED, $34,772 mcap, $2,299 5m vol): PASS at conviction 2, PASS: no printed higher low, flow under pace, thin cross-chain story with a dry-run site. Blocker: "no higher low" plus "flow below pace". (V1, V6, V13)  
-  CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
-- 06:32Z Grem (FINAL_STRETCH, $14,734 mcap, $9,715 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
-- 06:31Z CBUCKS (MIGRATED, $2,217,652 mcap, $5,764 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- near the high / chasing: blocked 34, ran 6, dumped 26, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 35, ran 7, dumped 27, flat 1, open 0 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
@@ -120,9 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
-- too new / sniping: blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
-  - ran: Q48 up to 1.73x  
-    CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
+- too new / sniping: blocked 21, ran 1, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
 - flow below pace: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
@@ -132,14 +130,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
   - ran: SANTABALLS up to 1.64x  
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
-- other: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
+- other: blocked 15, ran 3, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: WEWO up to 1.76x  
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- bundles over the line: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 12, ran 0, dumped 9, flat 2, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
@@ -185,13 +183,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Trencher: The meta is thin and mostly fading. Of 15 movers only four clear $2k on 5m volume (MISANTHROPIC $10.2k, SLAB $8.3k, FROGBOY $2.4k, ETHCH $2.3k), and most of the 1h green is spikes with sellers already leaving. Three themes repeat: sub-2h joke-name pump.fun/PumpSwap launches (Quant, SLAB, PRETRAIN, BETKOIN, neuron, Melty) that spike and then bleed 26-78%; animal/cat coins (CCAT 22% buys, Pickles 20%, ANIMA) with sellers in control; and person/story memes (FROGBOY, Hermes) where the headline is carrying the price. The Trump, gala and Pepe news isn't in the movers, and the crawler's Christmas animals (Reindeer, Grinch) aren't in the scan, so both stay unverified. Research only, not buys: MISANTHROPIC is the only mover that fits MIGRATED (7.2h, $979k mcap, $10.2k 5m, 71% buys), but its 1h volume is about 60% of mcap, so wash and bundle checks come first, and as a riff on an AI brand it needs a LARP/vamp check; SLAB (age 0, $17.6k mcap, $8.3k 5m, 64% buys) is a watch, since it sits under the $30k migrated floor. Hermes and PRETRAIN fail the $2k 5m dead rule and Quant has zero 5m, so they pass. The crawler's BETKOIN ($34k, $38k 5m) and neuron figures don't match the scan (BETKOIN $8.8k, $83 5m; neuron $17k, $592 5m), so I used the scan numbers. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SPEPE: $531,924 1h vol, $357,800 mcap, +9% 1h  
-  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- MISANTHROPIC: $164,799 1h vol, $880,146 mcap, +6% 1h  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- Quant: $69,924 1h vol, $24,169 mcap, +1119% 1h  
-  CA `BzK8x5y33E9JpUL5wU7MrpiejFLBwYgbaouMLoobpump`
-- Grem: $62,472 1h vol, $4,219 mcap, -82% 1h  
+- SO: $63,007 1h vol, $13,523 mcap, +437% 1h  
+  CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
+- compute: $48,850 1h vol, $17,942 mcap, +915% 1h  
+  CA `9eWDELehmEKvDE75yS1ytJEKzfVXZeJ9TH54bMD7pump`
+- Grem: $45,016 1h vol, $4,087 mcap, -86% 1h  
   CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
+- VIBE: $36,967 1h vol, $1,646 mcap, -94% 1h  
+  CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
 - FROGBOY: $31,673 1h vol, $204,545 mcap, +22% 1h  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
