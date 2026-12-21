@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T14:18:11Z (paper trading, never real money)
+Updated 2026-12-21T14:33:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3149 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
+- Watch log: 38 coins being followed, 3150 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-21T14:18:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:17Z: 2 coins, 1 with pairs, 1 passed the market filters, 1 researched
+- 14:32Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:24Z SPEPE (DIP, $615,468 mcap, $3,328 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- 14:22Z MISANTHROPIC (MIGRATED, $422,674 mcap, $3,244 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
+- 14:22Z AUTON (MIGRATED, $39,163 mcap, $7,773 5m vol): PASS at conviction 3, PASS — AUTON is the runner-up in a 17-copy field, not the leader, and it's up 56% on the 5m with no printed higher low. Chasing a spike in a vamp crowd (V1, V3, V6).  
+  CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
 - 14:17Z POPCAT (DIP, $48,824 mcap, $2,493 5m vol): PASS at conviction 2, PASS: fading cat story, and this is probably a copy of the POPCAT ticker, not the original. Blockers: "dead story" and "not the original" (V1, V3).  
   CA `66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH`
 - 14:16Z BANTHROPIC (DIP, $1,466,996 mcap, $4,553 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.55x the hour's pace, under 0.6x)  
@@ -90,22 +96,23 @@ Updated 2026-12-21T14:18:11Z (paper trading, never real money)
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 13:30Z BANTHROPIC (MIGRATED, $1,943,892 mcap, $24,127 5m vol): PASS at conviction 3, PASS. The printed higher low at about $0.00206 broke, price is now under the hourly low, and the coin is one of 19 copies with a site that says "Account Suspended" and never shows this CA (no catalyst). (no higher low / bottom-buy gate)  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 13:28Z FROGBOY (MIGRATED, $163,005 mcap, $4,746 5m vol): PASS at conviction 2, PASS: 74% off the high is past the 70% DIP ceiling, sells beat buys on 5m (44%), and it sits in a 13-copy "frogboy" field with a 5% bundle cluster. Blockers: "split crowd" and "dead story" (V1, V3, V6).  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- 13:21Z Goonman (MIGRATED, $34,017 mcap, $14,080 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
-  CA `6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump`
-- 12:53Z SPEPE (DIP, $600,624 mcap, $8,261 5m vol): PASS at conviction 2, PASS: no printed higher low, the pepe story is fading, and the site shows "CA: TBA" on a 10-hour-old domain. Blocker "no higher low" (V1, V6).  
-  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 43, ran 5, dumped 35, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 43, ran 6, dumped 35, flat 1, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
+- near the high / chasing: blocked 30, ran 5, dumped 22, flat 1, open 2 (saving losses: keep it)
+  - ran: goldcoin up to 1.96x  
+    CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
+  - ran: ZENITH up to 1.56x  
+    CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
+  - ran: Sage up to 1.77x  
+    CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
 - RugCheck danger: blocked 29, ran 7, dumped 19, flat 2, open 1 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
@@ -113,13 +120,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
-- near the high / chasing: blocked 29, ran 5, dumped 22, flat 1, open 1 (saving losses: keep it)
-  - ran: goldcoin up to 1.96x  
-    CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
-  - ran: ZENITH up to 1.56x  
-    CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-  - ran: Sage up to 1.77x  
-    CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
 - too new / sniping: blocked 21, ran 2, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
@@ -145,8 +145,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+- falling knife (code): blocked 6, ran 0, dumped 4, flat 0, open 2 (saving losses: keep it)
 - dev share over 1%: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
-- falling knife (code): blocked 5, ran 0, dumped 4, flat 0, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-21, claude-opus-5-5)
 Nothing has a positive after-cost edge. Every setup and every stage lost money under the simple plan. The best bucket was coins the brain reviewed and passed (n=66, -9.0% net), and right behind it was MIGRATED (n=88, -9.9%). Costs average 9.3% per round trip on a $10 buy, so the simple plan needs about 42% of coins to reach 1.5x before -20% just to break even. The best bucket managed 28.8% (95% CI roughly 18–40%) on one day of one meta. That shortfall is clear even with this few samples. The one hopeful sign is in the tails, and that is too thin and too duplicated to trust yet. I can't answer whether the routine model's would-buys beat the coins it passed on, because it made zero would-buy calls in 24h. All 66 coins it reviewed were PASS. Coins that passed the checklist did beat coins that failed it (ran 28.8% vs 18.2%, net -9.0% vs -15.0%), so the filter separates something, but the survivors still lose after costs.
@@ -189,11 +189,11 @@ Not quiet, but thin. The scan movers carry $15k to $126k of 1h volume, yet most 
 ## Moving most in its scans, last 30 min (1h volume)
 - Goonman: $126,349 1h vol, $39,748 mcap, +135% 1h  
   CA `6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump`
+- SPEPE: $111,538 1h vol, $636,500 mcap, +0% 1h  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
 - BANTHROPIC: $98,866 1h vol, $1,458,672 mcap, -38% 1h  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- Pochi: $58,435 1h vol, $14,436 mcap, -76% 1h  
-  CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-- AUTON: $50,157 1h vol, $20,581 mcap, -13% 1h  
+- AUTON: $61,843 1h vol, $47,635 mcap, +101% 1h  
   CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
-- POPCAT: $29,810 1h vol, $48,346 mcap, +39% 1h  
-  CA `66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH`
+- MISANTHROPIC: $51,450 1h vol, $428,437 mcap, +1% 1h  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
