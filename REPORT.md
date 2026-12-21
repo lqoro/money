@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T22:08:45Z (paper trading, never real money)
+Updated 2026-12-21T22:23:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 230 routine calls and 0 plan-limit hits in 48h
-- Watch log: 84 coins being followed, 3207 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 84 coins being followed, 3208 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T22:08:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:07Z: 10 coins, 10 with pairs, 3 passed the market filters, 3 researched
+- 22:22Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:15Z BITTY (MIGRATED, $69,738 mcap, $121,614 5m vol): PASS at conviction 3, PASS — 3 minutes old, up 67% on 5m at 12x pace, and $122k of volume on a $70k cap with a 52% buy share is churn. It's one of 21 copies with no printed higher low and no catalyst (V1, V6, V13).  
+  CA `Gpgv51UfipeHC2oeU8DKbiDbkXGi1PvdH1jsqygCETCH`
 - 22:07Z Pipenv (FINAL_STRETCH, $15,363 mcap, $2,247 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
   CA `AxB3wkY8JXUThQYvyT94sAjXY7e7LiTfkXmoZrTZpump`
 - 22:07Z Felt (MIGRATED, $33,921 mcap, $5,421 5m vol): REJECT, Top 10 hold 36.5% ex-pool (>25%) (V13)  
@@ -94,38 +96,38 @@ Updated 2026-12-21T22:08:45Z (paper trading, never real money)
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 21:49Z SOLCPAD (FINAL_STRETCH, $11,884 mcap, $2,257 5m vol): PASS at conviction 2, PASS: 5m flow $2.3k at 0.4x pace, no catalyst, and the project site is 2.4 hours old and doesn't show this CA. Clean holder table doesn't save a dead story (V1, V6, V13).  
   CA `BFns8ai1wxohWY37UpaAeogu5XM1uMw7CYJkMJJ7MLH`
-- 21:48Z WIFC (MIGRATED, $90,702 mcap, $37,648 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
-  CA `7qkDnrEDuKy5pY3Q2AynwLnAsvWjTfEErqz1CNS8pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 5, dumped 39, flat 1, open 7 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 5, dumped 40, flat 1, open 6 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 37, ran 7, dumped 25, flat 2, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 37, ran 7, dumped 26, flat 2, open 2 (saving losses: keep it)
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
   - ran: DOGEMAS up to 1.51x  
     CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
-- near the high / chasing: blocked 28, ran 5, dumped 21, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 5, dumped 22, flat 1, open 0 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 23, ran 2, dumped 18, flat 0, open 3 (saving losses: keep it)
+- flow below pace: blocked 23, ran 3, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: SANTABALLS up to 1.64x  
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- too new / sniping: blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
+  - ran: CC up to 1.64x  
+    CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
+- too new / sniping: blocked 19, ran 2, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
@@ -141,7 +143,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 6, ran 0, dumped 5, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
 - dev share over 1%: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-21, claude-opus-5-5)
@@ -185,11 +187,11 @@ Trencher, reading scan_movers, not the crawler summary. Three clusters show up i
 ## Moving most in its scans, last 30 min (1h volume)
 - MISANTHROPIC: $673,548 1h vol, $86,847 mcap, -66% 1h  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- PEPEC: $294,416 1h vol, $1,140 mcap, -98% 1h  
-  CA `2z4xS54SusXQ6rC1uQoXeWMFEivKG93DC6oBUH9fpump`
 - YOKAI: $291,266 1h vol, $343,344 mcap, +37% 1h  
   CA `9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump`
-- PUMPC: $219,734 1h vol, $1,069 mcap, -99% 1h  
-  CA `EwtwBZDRwEVgXw9cYGPZDj4sEY1Sfi5ZCAQhovTWpump`
 - LAMPOS: $154,484 1h vol, $125,998 mcap, +722% 1h  
   CA `B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump`
+- LOOM: $137,745 1h vol, $62,309 mcap, +50% 1h  
+  CA `9pdsfcNCq2SxGXSam43kxW7DT16VTfenEejdFUetpump`
+- BITTY: $129,565 1h vol, $68,104 mcap, +63% 1h  
+  CA `Gpgv51UfipeHC2oeU8DKbiDbkXGi1PvdH1jsqygCETCH`
