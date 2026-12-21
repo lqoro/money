@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T23:09:05Z (paper trading, never real money)
+Updated 2026-12-21T23:24:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
-- Watch log: 90 coins being followed, 3216 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 93 coins being followed, 3216 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-21T23:09:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:08Z: 8 coins, 8 with pairs, 2 passed the market filters, 2 researched
+- 23:23Z: 8 coins, 7 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 23:23Z GLAB (DIP, $96,156 mcap, $3,775 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.11x the hour's pace, under 0.6x)  
+  CA `ETqr8344WGCjYUXn4Zcu9GwsLJCPgjj4tRywuqU3mfun`
+- 23:14Z MANEKIc (MIGRATED, $66,210 mcap, $5,712 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
+  CA `8VZdks1jEbWuPs6rUWwd43Rq1TmZ2YVHu8Du8X5ZzSSA`
+- 23:11Z CC (DIP, $510,627 mcap, $4,679 5m vol): PASS at conviction 3, PASS — DIP blocked on flow below pace (0.69x vs the 0.7x gate), no printed higher low, no catalyst, and a 0.2-day-old site on a 4-copy vamp field (V1, V3, V6).  
+  CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
 - 23:08Z MEMEC (FINAL_STRETCH, $19,149 mcap, $3,528 5m vol): PASS at conviction 2, PASS: "classic" copy in a 25-coin vamp field, not the leader, 5m flow $3.5k with 74% sellers. Copy-name family is dying on the radar. (V1, V3, V6)  
   CA `GvdGX1CAWwiyes6cjrb9XP6Q8hM6hTbkAaiCs67QgSqi`
 - 23:08Z GODWHEEL (FINAL_STRETCH, $16,313 mcap, $24,935 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
@@ -90,30 +96,24 @@ Updated 2026-12-21T23:09:05Z (paper trading, never real money)
   CA `9pdsfcNCq2SxGXSam43kxW7DT16VTfenEejdFUetpump`
 - 22:47Z BANTHROPIC (DIP, $1,363,474 mcap, $3,530 5m vol): PASS at conviction 2, PASS — Anthropic riff on a fading theme, 5m flow $3.5k, and its own site shows a suspended-account page with the CA as "TBA". Blocker: "no catalyst" on a bottom buy. (V1, V13)  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 22:47Z LAMPOS (DIP, $71,424 mcap, $5,131 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
-  CA `B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump`
-- 22:45Z YOKAI (DIP, $267,977 mcap, $9,447 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
-  CA `9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump`
-- 22:43Z MISANTHROPIC (MIGRATED, $195,051 mcap, $101,778 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 5, dumped 42, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 6, dumped 42, flat 1, open 2 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 37, ran 6, dumped 28, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 38, ran 6, dumped 28, flat 2, open 2 (saving losses: keep it)
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
   - ran: DOGEMAS up to 1.51x  
     CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
-- near the high / chasing: blocked 30, ran 5, dumped 23, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
@@ -135,14 +135,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- bundles over the line: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- dev share over 1%: blocked 7, ran 0, dumped 6, flat 0, open 1 (saving losses: keep it)
-- falling knife (code): blocked 6, ran 0, dumped 5, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 7, ran 0, dumped 5, flat 0, open 2 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-21, claude-opus-5-5)
 Nothing has a positive after-cost edge. Every setup and every stage lost money under the simple plan. The best bucket was coins the brain reviewed and passed (n=66, -9.0% net), and right behind it was MIGRATED (n=88, -9.9%). Costs average 9.3% per round trip on a $10 buy, so the simple plan needs about 42% of coins to reach 1.5x before -20% just to break even. The best bucket managed 28.8% (95% CI roughly 18–40%) on one day of one meta. That shortfall is clear even with this few samples. The one hopeful sign is in the tails, and that is too thin and too duplicated to trust yet. I can't answer whether the routine model's would-buys beat the coins it passed on, because it made zero would-buy calls in 24h. All 66 coins it reviewed were PASS. Coins that passed the checklist did beat coins that failed it (ran 28.8% vs 18.2%, net -9.0% vs -15.0%), so the filter separates something, but the survivors still lose after costs.
@@ -183,13 +183,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 Meta, from scan_movers: three clusters. (1) OG-name copies (PUMPC, PEPEC, CATEMAS) are dead, with caps of $1k to $18k and down 75% to 99% on the hour; the $18k PUMPC CA is the only one with real 5m volume ($2.3k), and it's falling. (2) Anthropic/Claude riffs are fading: MISANTHROPIC is down 66% on the hour with $4.7k 5m, and BANTHROPIC is at $1.45M with $2.4k 5m. (3) Mascot and character jokes under about 8 hours old are the live cluster (LAMPOS, LOOM, CC, BITTY, Felt, RECORD, YOKAI), but only YOKAI ($24k 5m, $343k cap, 49% buys) and BITTY ($130k 5m on a $68k cap at age zero, which looks like churn) clear the $10k bar. Setups to research, not buys: YOKAI as a MIGRATED candidate, after confirming The Asian Bull is the original and waiting for a pullback that holds above $10k 5m; LAMPOS only if it reclaims with 5m back over $10k after its +722% hour; MISANTHROPIC only if 5m volume returns above $10k. The crawler's figures don't match scan_movers (PUMPC $148k, PEPEC $106k, RON and SOLCPAD absent), so I'm trusting the scan. The market is active on the hour and thin on five minutes. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MISANTHROPIC: $263,344 1h vol, $192,240 mcap, +110% 1h  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- BITTY: $262,705 1h vol, $9,521 mcap, -77% 1h  
-  CA `Gpgv51UfipeHC2oeU8DKbiDbkXGi1PvdH1jsqygCETCH`
-- StonksC: $192,933 1h vol, $145,197 mcap, +180% 1h  
-  CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
+- GLAB: $396,921 1h vol, $92,863 mcap, +301% 1h  
+  CA `ETqr8344WGCjYUXn4Zcu9GwsLJCPgjj4tRywuqU3mfun`
 - BTCC: $189,317 1h vol, $119,689 mcap, +130% 1h  
   CA `5pjp7EybNhBPw9Mr97oGcCPmRKmqhHvi3ShDQ2ijpump`
 - MEMEC: $172,886 1h vol, $115,131 mcap, +120% 1h  
   CA `6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump`
+- LOOM: $115,997 1h vol, $35,209 mcap, -15% 1h  
+  CA `9pdsfcNCq2SxGXSam43kxW7DT16VTfenEejdFUetpump`
+- MANEKIc: $96,296 1h vol, $69,469 mcap, +152% 1h  
+  CA `8VZdks1jEbWuPs6rUWwd43Rq1TmZ2YVHu8Du8X5ZzSSA`
