@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T12:01:57Z (paper trading, never real money)
+Updated 2026-12-21T12:16:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 3131 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
+- Watch log: 36 coins being followed, 3133 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-21T12:01:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:00Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 12:16Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 11:02Z COLONY (FINAL_STRETCH, $13,298 mcap, $8,685 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
@@ -182,16 +182,16 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is split between fresh pump.fun launches and fading animal and Pepe riffs. The live cluster is The Colony: two same-name pump.fun launches 12 to 18 minutes old at $13k to $15k mcap, with 5m volume of $8.7k and $13.8k, buyers at 56% to 63%, and up 500% to 765% in an hour. The duplicate name makes it a right-token and vamp check first, and it's too new to snipe. AI-lab name riffs are cooling: BANTHROPIC is $2.3M with 64% buys but only $5.2k of 5m volume and flat over the hour. The crawler's +197% figure and MISANTHROPIC don't appear in the scan, so I'm treating them as unverified. Pepe, Doge and frog coins are fading: Santa Pepe is $985k on zero 5m volume, ZOGE is at $4 of 5m volume, and most sub-$10k launches are dead. PASS for now, conviction under 5. The Colony is research-only, and the blocker is that its 5m volume is near the $10k bar and its name is duplicated. Research only, not financial advice.
+Meta from scan_movers: two live clusters, one fading. Rising: fresh cat and critter launches on real 1h volume, with COLONY (pumpswap, $35k, 1.1h old, $118k 1h vol, +52%), POPCAT "Bitcoin Cat" ($83k, +163%) and ORBITAS (still on the curve, $8.5k, 1h old, $38k 1h vol, +349%). Also live: AI-lab name riffs, with MISANTHROPIC ($1.3M, $737k 1h vol, +73%) doing the flow while BANTHROPIC ($2.0M, -10%) goes flat. Fading: Pepe, frog and doge (SPEPE $1M at +17% with no 5m volume, FROGBOY -22%, NETCOIN -80%). The Trump dinner and TRUMP-down stories are news only; $TRUMP is in headlines but no mover trades it. Setups to research now: COLONY as a MIGRATED candidate (the crawler flagged a duplicate name, but the scan shows one COLONY); MISANTHROPIC for its flow, though a $1.3M name riff is vamp-prone; ORBITAS only if its 5m volume clears $10k. Blocker: the scan reports 5m volume as 0 and buy ratios as null on nearly every mover, so the crawler's 5m figures (COLONY $8.7k/$13.8k, BANTHROPIC $5.2k) and its +197% MISANTHROPIC claim are unconfirmed. Organic-flow checks have to happen in the terminal before any entry. Conviction under 5 on all of these; research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MISANTHROPIC: $633,508 1h vol, $1,586,088 mcap, +129% 1h  
+- MISANTHROPIC: $737,345 1h vol, $1,299,585 mcap, +73% 1h  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- COLONY: $116,471 1h vol, $37,072 mcap, +64% 1h  
+- COLONY: $118,127 1h vol, $35,387 mcap, +53% 1h  
   CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
-- POPCAT: $66,960 1h vol, $58,472 mcap, +43% 1h  
-  CA `66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH`
-- SPEPE: $56,060 1h vol, $979,819 mcap, -7% 1h  
+- SPEPE: $69,057 1h vol, $1,037,782 mcap, +17% 1h  
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- BANTHROPIC: $49,554 1h vol, $2,090,976 mcap, -8% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- POPCAT: $61,684 1h vol, $83,439 mcap, +163% 1h  
+  CA `66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH`
+- MIRIN: $57,731 1h vol, $66,156 mcap, -59% 1h  
+  CA `cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump`
