@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T05:13:35Z (paper trading, never real money)
+Updated 2026-12-21T05:28:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 3060 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 3066 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-21T05:13:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:12Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 05:28Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:26Z $SLAB (FINAL_STRETCH, $12,956 mcap, $2,211 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
+  CA `38d94hSbvpnytSZnehnZmyNyYZ9kGAvqcn5mgLpLpump`
+- 05:13Z CCAT (DIP, $44,908 mcap, $2,212 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
+  CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
 - 05:08Z One (FINAL_STRETCH, $19,862 mcap, $11,941 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `9h979yQrNNaVWsSfvxEvgCRMLmTDo1BKcpgSjJ7kpump`
 - 05:06Z FROGBOY (MIGRATED, $102,229 mcap, $2,857 5m vol): PASS at conviction 2, PASS — 84% off its $635k peak, past the 70% deep line, on a frogboy theme the radar calls cooling, with $2.9k of 5m flow. Blocker: "dead story" and no bottom-buy catalyst (V1, V6, V13).  
@@ -92,14 +96,10 @@ Updated 2026-12-21T05:13:35Z (paper trading, never real money)
   CA `6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump`
 - 04:16Z SCLAUDE (MIGRATED, $139,723 mcap, $5,124 5m vol): PASS at conviction 2, PASS. Santa Claude is 79.5% off a $680k peak, the Christmas theme is only at 0.75x pace, and the site has no contract address. Blocker: "no catalyst / theme below pace." (V1, V6, V13)  
   CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
-- 03:58Z Inked (FINAL_STRETCH, $13,211 mcap, $2,261 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
-  CA `295MQCjcBqjF9PjBa7tb8JQxRFWz5h2eiarKRjnKpump`
-- 03:52Z ANIMA (MIGRATED, $54,670 mcap, $20,718 5m vol): PASS at conviction 3, PASS: too new, chasing a spike, no higher low, and the site was registered 2 hours ago. Vamp field. (V1, V3, V6, V13)  
-  CA `37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 43, ran 4, dumped 35, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 43, ran 4, dumped 34, flat 3, open 2 (saving losses: keep it)
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
   - ran: Flywheel up to 1.57x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- too new / sniping: blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 21, ran 2, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
   - ran: v up to 1.68x  
@@ -193,11 +193,11 @@ Crawler figures for chinamaxxing and Hermes don't match the scan, so I used the 
 ## Moving most in its scans, last 30 min (1h volume)
 - One: $89,925 1h vol, $19,838 mcap, +617% 1h  
   CA `9h979yQrNNaVWsSfvxEvgCRMLmTDo1BKcpgSjJ7kpump`
-- bork: $69,888 1h vol, $30,703 mcap, +22% 1h  
-  CA `rJk4CABLdUEPtKvEYGZ7b7bnhg1vR61z3qaiBu4pump`
-- ANIMA: $34,354 1h vol, $14,371 mcap, -57% 1h  
+- CCAT: $41,758 1h vol, $47,606 mcap, +9% 1h  
+  CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
+- ANIMA: $27,113 1h vol, $21,363 mcap, -24% 1h  
   CA `37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF`
-- bro: $26,222 1h vol, $2,243 mcap, -23% 1h  
+- bro: $26,555 1h vol, $1,801 mcap, -38% 1h  
   CA `bropHosbQM54C8dMQxkTWxrHAkHR4FwSaQMUhwwLdKK`
 - PROBE: $24,447 1h vol, $24,326 mcap, -50% 1h  
   CA `6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump`
