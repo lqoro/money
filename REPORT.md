@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T16:19:31Z (paper trading, never real money)
+Updated 2026-12-21T16:34:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3161 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
+- Watch log: 45 coins being followed, 3163 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-21T16:19:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:18Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 16:33Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 16:09Z Library (MIGRATED, $40,905 mcap, $29,076 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-21T16:19:31Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 5, dumped 36, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 6, dumped 36, flat 1, open 2 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-- flow below pace: blocked 18, ran 3, dumped 14, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 18, ran 3, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: INSTAR up to 1.55x  
     CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
   - ran: SANTABALLS up to 1.64x  
@@ -145,7 +145,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 7, ran 0, dumped 4, flat 0, open 3 (saving losses: keep it)
+- falling knife (code): blocked 7, ran 0, dumped 5, flat 0, open 2 (saving losses: keep it)
 - dev share over 1%: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
 
 ## Daily review (2026-12-21, claude-opus-5-5)
@@ -187,13 +187,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 The meta in the trenches right now is fresh pump.fun launches under about 1.5 hours old, named after people or brands, and that's where the 5-minute volume is landing: CTOLY (Classic Toly, $84k 5m, 65% buys, $174k cap), APE (ApeCoin, $21.8k 5m, $12k cap), QBIT ($30k 5m) and SNARE (70% buys, $2.1k 5m, $8.7k cap). Anthropic-name riffs are fading: BANTHROPIC is down 23% on the hour with $8.6k 5m and MISANTHROPIC is 16 hours old, while TrenchGPT shows zero buys and is down 90% on the hour, so that story is spent. Holiday riffs are rising but thin: Shiba's Christmas has $208 of 5m volume and Santa Pepe is flat at a $545k cap, so Christmas, four days out, has no real volume yet. Setups to research now, none buyable yet: CTOLY is up about 390% on the hour, so it's a chase unless it pulls back and holds above $10k 5m; APE is probably a vamp of the real ApeCoin, so confirm the right token first; QBIT and SNARE are minutes-to-an-hour old, so they need a 5m check before anything. I'm skipping Library (Anna's Archive rebuild) as a setup because its name ties to a data-scrape story, and I'm treating scan_movers as primary: the crawler's claim that no mover clears $10k is wrong (CTOLY, APE, QBIT and Library all do), and its Auton ($7.9k 5m) doesn't match the scan's $184.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CTOLY: $733,237 1h vol, $174,080 mcap, +392% 1h  
-  CA `BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump`
-- QBIT: $112,244 1h vol, $73,064 mcap, +64% 1h  
-  CA `Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump`
-- Sol: $66,040 1h vol, $2,959 mcap, +52% 1h  
-  CA `F6FzeR5muUPuA3EX7iddqvo12cLGPFVwFeysgYBupump`
-- MISANTHROPIC: $56,761 1h vol, $318,053 mcap, +4% 1h  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- SPEPE: $49,181 1h vol, $544,632 mcap, -5% 1h  
-  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- BANTHROPIC: $62,170 1h vol, $1,215,507 mcap, -24% 1h  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- LOOM: $46,222 1h vol, $8,669 mcap, +110% 1h  
+  CA `86wYbbGyGLW3xnJwnd52jnUGjHz4ip3wJXPR4cCipump`
+- marmot: $29,647 1h vol, $7,021 mcap, +221% 1h  
+  CA `3FKYuieYnY8vg78HYmT5KRPn7gJt3bZTWhcQCpYupump`
+- Library: $29,230 1h vol, $39,093 mcap, +68% 1h  
+  CA `2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump`
+- SNARE: $28,985 1h vol, $8,766 mcap, +385% 1h  
+  CA `SNAREaDeVWEF91jmwFnXSeALZNxW3vYqmsjFnR9QjAs`
