@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T18:36:10Z (paper trading, never real money)
+Updated 2026-12-21T18:51:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 220 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3169 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 59 coins being followed, 3174 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-21T18:36:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:35Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 18:50Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 18:50Z BUBU (MIGRATED, $174,928 mcap, $1,905 5m vol): REJECT, 5m volume $1,905 is dead (<$2,000) (V1)  
+  CA `8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc`
+- 18:48Z perc (MIGRATED, $49,083 mcap, $2,597 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
+  CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
+- 18:43Z SI (FINAL_STRETCH, $15,653 mcap, $8,357 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
+  CA `fZcxYpjYVStXE84XzZeAr7Hh8mi7Q9ehLbWN9xgpump`
+- 18:43Z CATMAS (MIGRATED, $189,449 mcap, $42,256 5m vol): REJECT, Top 10 hold 57.8% ex-pool (>25%) (V13)  
+  CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
 - 18:22Z Yin (FINAL_STRETCH, $15,012 mcap, $2,063 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
   CA `Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump`
 - 18:17Z SANTACHEESE (MIGRATED, $118,729 mcap, $48,816 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -88,18 +96,10 @@ Updated 2026-12-21T18:36:10Z (paper trading, never real money)
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
 - 18:10Z MISANTHROPIC (MIGRATED, $388,327 mcap, $3,885 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- 18:08Z ArtemisIV (FINAL_STRETCH, $14,082 mcap, $2,367 5m vol): REJECT, Top 10 hold 28.7% ex-pool (>25%) (V13)  
-  CA `6CrLyQMzHXfkGJhUsURCNP5jvsovFHYCZZVhWtaApump`
-- 17:54Z BUBU (DIP, $162,575 mcap, $2,962 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
-  CA `8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc`
-- 17:46Z FROGBOY (MIGRATED, $90,756 mcap, $2,128 5m vol): PASS at conviction 3, PASS: bottom buy on a dead-looking frogboy theme at 0.28x pace, no catalyst, 86% off the high. Bundles at 19% and a 4-coin same-ticker field. Not a probe. (owner bottom-buy rule, V1, V6, V13)  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- 17:30Z Bears (MIGRATED, $108,423 mcap, $14,058 5m vol): PASS at conviction 3, PASS: flow below pace, no higher low, 21-copy vamp field, top 10 at 17.1%. Blocker: flow below pace. (V1, V6, V3)  
-  CA `ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 5, dumped 36, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 5, dumped 38, flat 2, open 2 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
-- RugCheck danger: blocked 29, ran 7, dumped 18, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 30, ran 7, dumped 18, flat 2, open 3 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
@@ -139,10 +139,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- bundles over the line: blocked 10, ran 1, dumped 7, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
-- thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - dev share over 1%: blocked 6, ran 0, dumped 2, flat 3, open 1 (too few played out to judge)
@@ -187,13 +187,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 The meta is a Santa/Christmas cluster: SANTACHEESE ($124k cap, $52k 5m, 78% buys, 0.2h old) and SPEPE (Santa Pepe, $158k cap, $22k 5m, 77% buys) lead, with Shiba's Christmas trailing at $829 5m. Christmas is four days out, and holiday metas tend to peak before the day (V5), so this is rising but the late entry is risky. Anthropic riffs are fading: BANTHROPIC ($1.4M cap, $3.9k 5m, 42% buys) and MISANTHROPIC ($386k, $4k 5m, 64% buys) are about 19h old. Fresh pump.fun animal and character micro-launches (Yin, RATCOL, Jacob the Donkey, all under $15k cap and under 1h old) have buyers but are new-pair gambling, so I'm not chasing them. Setups to research now: SPEPE as a DIP candidate (down 44% in 1h but still $22k 5m and 77% buys, so attention holds), and SANTACHEESE only on a pullback that holds with volume. Bears is fading (-37% 1h, 48% buys), so pass. Library and BUBU are out: the crawler's numbers don't match the scan (Library is $322 5m, not $15.2k; BUBU is $3k 5m, not $5.3k), so its meta_summary is discarded. Only three movers clear the $10k 5m bar, so this isn't quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Bears: $177,467 1h vol, $72,990 mcap, -37% 1h  
-  CA `ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump`
-- SANTACHEESE: $148,521 1h vol, $123,612 mcap, +140% 1h  
-  CA `B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump`
-- BANTHROPIC: $138,904 1h vol, $1,446,339 mcap, +14% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- bart: $87,339 1h vol, $2,294 mcap, -90% 1h  
-  CA `ASJmRxJ7aGzxPHqiUCLWVR8CUTPwTrV8ukXza4Dkpump`
-- SPEPE: $79,559 1h vol, $158,419 mcap, -44% 1h  
-  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- CATMAS: $100,452 1h vol, $178,377 mcap, +197% 1h  
+  CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
+- Yin: $77,389 1h vol, $18,447 mcap, +214% 1h  
+  CA `Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump`
+- SI: $49,828 1h vol, $15,653 mcap, +369% 1h  
+  CA `fZcxYpjYVStXE84XzZeAr7Hh8mi7Q9ehLbWN9xgpump`
+- SORAMI: $43,521 1h vol, $7,564 mcap, +356% 1h  
+  CA `v5MH52uQyNucWw5XATBfBJ3MEbFRcpDHa3eJHZnpump`
+- Jacob: $37,422 1h vol, $4,075 mcap, +87% 1h  
+  CA `or2PZVueFmHLwfNZ7AHk41TxxMpq7vzF9ptmcBtpump`
