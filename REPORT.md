@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T15:18:56Z (paper trading, never real money)
+Updated 2026-12-21T15:34:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3154 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 44 coins being followed, 3155 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-21T15:18:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:18Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 15:33Z: 2 coins, 1 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 15:33Z Sol (FINAL_STRETCH, $15,248 mcap, $11,019 5m vol): PASS at conviction 2, PASS — chasing a +99% 5m spike on an 11-minute-old pump.fun token named after the word "sol", in an 18-copy field, with no story behind it. Blocker: "chasing spike". (V1, V6)  
+  CA `F6FzeR5muUPuA3EX7iddqvo12cLGPFVwFeysgYBupump`
+- 15:20Z FROGBOY (MIGRATED, $126,106 mcap, $1,978 5m vol): REJECT, 5m volume $1,978 is dead (<$2,000) (V1)  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 15:16Z CTOLY (MIGRATED, $84,701 mcap, $45,972 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump`
 - 15:10Z SPEPE (DIP, $666,944 mcap, $3,020 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
@@ -92,10 +96,6 @@ Updated 2026-12-21T15:18:56Z (paper trading, never real money)
   CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 - 14:35Z FROGBOY (MIGRATED, $111,967 mcap, $5,934 5m vol): PASS at conviction 3, PASS: 82% off a $635k high is past the MIGRATED zone and the DIP band, and it's one of 13 frogboy copies with a 4.95% bundle cluster. Blocker: "split crowd" plus "chasing the bottom with no catalyst." (V1, V3, V6)  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- 14:34Z SOLCHY (FINAL_STRETCH, $11,980 mcap, $30,039 5m vol): PASS at conviction 3, PASS — 3-minute-old pump.fun spike (+391% on 5m) in a 6-copy "SOLCHY" field, site doesn't show this CA, domain 2h old, no catalyst. Chasing and too new. (too new / chasing spike)  
-  CA `GER9skML5d5ajcPFRSEZPNRczBgLsgCQoowgjKPDpump`
-- 14:24Z SPEPE (DIP, $615,468 mcap, $3,328 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
-  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 31, ran 7, dumped 20, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 8, dumped 21, flat 2, open 0 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
-- near the high / chasing: blocked 30, ran 6, dumped 22, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 6, dumped 22, flat 1, open 2 (saving losses: keep it)
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
-- thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - falling knife (code): blocked 7, ran 0, dumped 4, flat 0, open 3 (saving losses: keep it)
@@ -189,10 +189,10 @@ Thin, not quiet: the movers carry $12k to $116k of 1h volume, but only a few cle
 ## Moving most in its scans, last 30 min (1h volume)
 - CTOLY: $140,943 1h vol, $97,159 mcap, +303% 1h  
   CA `BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump`
-- AUTON: $121,031 1h vol, $10,813 mcap, -65% 1h  
+- AUTON: $100,348 1h vol, $7,655 mcap, -73% 1h  
   CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
-- Goonman: $93,531 1h vol, $33,186 mcap, +15% 1h  
-  CA `6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump`
+- SOLCHY: $75,490 1h vol, $2,188 mcap, -10% 1h  
+  CA `GER9skML5d5ajcPFRSEZPNRczBgLsgCQoowgjKPDpump`
 - SPEPE: $73,428 1h vol, $638,217 mcap, +2% 1h  
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
 - MISANTHROPIC: $59,553 1h vol, $303,923 mcap, -29% 1h  
