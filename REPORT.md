@@ -1,12 +1,12 @@
 # Trencher live report
 
-Updated 2026-12-21T12:16:59Z (paper trading, never real money)
+Updated 2026-12-21T12:32:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
 - Watch log: 36 coins being followed, 3133 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
@@ -73,7 +73,7 @@ Updated 2026-12-21T12:16:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:16Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 12:31Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 11:02Z COLONY (FINAL_STRETCH, $13,298 mcap, $8,685 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
@@ -185,13 +185,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Meta from scan_movers: two live clusters, one fading. Rising: fresh cat and critter launches on real 1h volume, with COLONY (pumpswap, $35k, 1.1h old, $118k 1h vol, +52%), POPCAT "Bitcoin Cat" ($83k, +163%) and ORBITAS (still on the curve, $8.5k, 1h old, $38k 1h vol, +349%). Also live: AI-lab name riffs, with MISANTHROPIC ($1.3M, $737k 1h vol, +73%) doing the flow while BANTHROPIC ($2.0M, -10%) goes flat. Fading: Pepe, frog and doge (SPEPE $1M at +17% with no 5m volume, FROGBOY -22%, NETCOIN -80%). The Trump dinner and TRUMP-down stories are news only; $TRUMP is in headlines but no mover trades it. Setups to research now: COLONY as a MIGRATED candidate (the crawler flagged a duplicate name, but the scan shows one COLONY); MISANTHROPIC for its flow, though a $1.3M name riff is vamp-prone; ORBITAS only if its 5m volume clears $10k. Blocker: the scan reports 5m volume as 0 and buy ratios as null on nearly every mover, so the crawler's 5m figures (COLONY $8.7k/$13.8k, BANTHROPIC $5.2k) and its +197% MISANTHROPIC claim are unconfirmed. Organic-flow checks have to happen in the terminal before any entry. Conviction under 5 on all of these; research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MISANTHROPIC: $737,345 1h vol, $1,299,585 mcap, +73% 1h  
+- MISANTHROPIC: $315,717 1h vol, $940,712 mcap, -38% 1h  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- COLONY: $118,127 1h vol, $35,387 mcap, +53% 1h  
-  CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
-- SPEPE: $69,057 1h vol, $1,037,782 mcap, +17% 1h  
-  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- POPCAT: $61,684 1h vol, $83,439 mcap, +163% 1h  
+- POPCAT: $81,400 1h vol, $112,516 mcap, +152% 1h  
   CA `66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH`
-- MIRIN: $57,731 1h vol, $66,156 mcap, -59% 1h  
+- MIRIN: $73,323 1h vol, $76,918 mcap, -54% 1h  
   CA `cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump`
+- SPEPE: $67,670 1h vol, $839,128 mcap, -0% 1h  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- COLONY: $39,889 1h vol, $35,114 mcap, +24% 1h  
+  CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
