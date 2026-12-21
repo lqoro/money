@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T08:00:07Z (paper trading, never real money)
+Updated 2026-12-21T08:15:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3098 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3105 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-21T08:00:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:59Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 08:14Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:13Z MISANTHROPIC (DIP, $669,215 mcap, $4,901 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
+- 08:07Z SPEPE (MIGRATED, $730,722 mcap, $5,173 5m vol): PASS at conviction 2, PASS: flow below pace, not the theme leader, no printed higher low. The pepe/santa theme is fading at 0.17x its hourly pace, and the original is not SCLAUDE. (V1, V6)  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- 08:03Z SCLAUDE (MIGRATED, $86,455 mcap, $6,319 5m vol): PASS at conviction 3, PASS. Santa Claude is down 87% off a $680k peak, the Christmas theme is fading, and 5m flow is under pace. Blocker: no catalyst for a bottom buy (V1, V6, V13).  
+  CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
 - 07:59Z UPDOG (FINAL_STRETCH, $23,182 mcap, $20,647 5m vol): PASS at conviction 2, PASS. Pumping into a sell wall: 5m buys 33%, +128% in 5m, 25 copies of "updog" (V1, V3, V6).  
   CA `3jt6BMddznotWpUpeZR5mCwRZxgE7sEAYioDPZbtpump`
 - 07:54Z SO (FINAL_STRETCH, $13,523 mcap, $6,997 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 28.0% of supply (>20%) (V17)  
@@ -90,12 +96,6 @@ Updated 2026-12-21T08:00:07Z (paper trading, never real money)
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
 - 07:17Z SCLAUDE (MIGRATED, $138,424 mcap, $7,619 5m vol): PASS at conviction 3, PASS: 80% off the high, no printed higher low, and the narrative can't back a bottom buy. Blocker: "chasing spike" plus "outside zone". Let it show a structure first. (V1, V6)  
   CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
-- 07:10Z VIBE (FINAL_STRETCH, $15,593 mcap, $22,773 5m vol): PASS at conviction 2, PASS: chasing spike. Up 644% in 5m, 5% off a 4-minute-old peak, sellers 578 to buyers 354, and a vamp field of 21 copies. The launchpad site doesn't even show this CA. (V1, V6, V13)  
-  CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
-- 06:48Z FROGBOY (MIGRATED, $181,904 mcap, $2,771 5m vol): PASS at conviction 3, PASS — frogboy crowd is fading, 5m flow at 0.86x pace, and the coin is 71% off its high with no catalyst. Bottom buy blocked on the narrative rule. (V1, V6)  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- 06:42Z MISANTHROPIC (MIGRATED, $919,770 mcap, $8,593 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- near the high / chasing: blocked 35, ran 7, dumped 27, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 33, ran 6, dumped 26, flat 1, open 0 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- RugCheck danger: blocked 33, ran 7, dumped 23, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 32, ran 7, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
@@ -123,14 +123,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - too new / sniping: blocked 21, ran 1, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- flow below pace: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 20, ran 4, dumped 14, flat 0, open 2 (saving losses: keep it)
   - ran: INUTILITY up to 1.56x  
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
     CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
   - ran: SANTABALLS up to 1.64x  
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
-- other: blocked 15, ran 3, dumped 11, flat 0, open 1 (saving losses: keep it)
+- other: blocked 15, ran 3, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: WEWO up to 1.76x  
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
   - ran: Ultimate up to 5.39x  
@@ -180,16 +180,16 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The meta is thin and mostly fading. Of 15 movers only four clear $2k on 5m volume (MISANTHROPIC $10.2k, SLAB $8.3k, FROGBOY $2.4k, ETHCH $2.3k), and most of the 1h green is spikes with sellers already leaving. Three themes repeat: sub-2h joke-name pump.fun/PumpSwap launches (Quant, SLAB, PRETRAIN, BETKOIN, neuron, Melty) that spike and then bleed 26-78%; animal/cat coins (CCAT 22% buys, Pickles 20%, ANIMA) with sellers in control; and person/story memes (FROGBOY, Hermes) where the headline is carrying the price. The Trump, gala and Pepe news isn't in the movers, and the crawler's Christmas animals (Reindeer, Grinch) aren't in the scan, so both stay unverified. Research only, not buys: MISANTHROPIC is the only mover that fits MIGRATED (7.2h, $979k mcap, $10.2k 5m, 71% buys), but its 1h volume is about 60% of mcap, so wash and bundle checks come first, and as a riff on an AI brand it needs a LARP/vamp check; SLAB (age 0, $17.6k mcap, $8.3k 5m, 64% buys) is a watch, since it sits under the $30k migrated floor. Hermes and PRETRAIN fail the $2k 5m dead rule and Quant has zero 5m, so they pass. The crawler's BETKOIN ($34k, $38k 5m) and neuron figures don't match the scan (BETKOIN $8.8k, $83 5m; neuron $17k, $592 5m), so I used the scan numbers. Not financial advice.
+The movers show a holiday theme and fresh pump.fun launches with real buyers. Joke-name AI coins, cat coins and person/story memes are fading, with sellers in control or almost no 5m volume. Santa Pepe ($739k mcap, 62% buys, 5m volume $5.3k against about $756k over 1h) and Santa Claude ($89k, 77% buys, 5m $6.5k) are the clearest holiday pair. Christmas is four days out, so the holiday meta has already started early (V5), and late entries are the risk. Compute Stranger ($18k mcap, $13.2k 5m, 59% buys, 0.4h old) is the cleanest candidate on the list for a Final Stretch-style look once it passes the full checklist (V1, V13); SCLAUDE only becomes a MIGRATED candidate if its 5m volume clears $10k. UPDOG has $20k 5m but only 32% buys, so it's a pass. MISANTHROPIC, FROGBOY and the Christmas animals from the crawler are not in this scan, so they stay unverified, and the Trump/gala news isn't moving the trenches. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SPEPE: $755,636 1h vol, $739,015 mcap, +125% 1h  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- SCLAUDE: $85,351 1h vol, $88,892 mcap, +29% 1h  
+  CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
+- MISANTHROPIC: $64,766 1h vol, $674,359 mcap, -27% 1h  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - SO: $63,007 1h vol, $13,523 mcap, +437% 1h  
   CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 - compute: $48,850 1h vol, $17,942 mcap, +915% 1h  
   CA `9eWDELehmEKvDE75yS1ytJEKzfVXZeJ9TH54bMD7pump`
-- Grem: $45,016 1h vol, $4,087 mcap, -86% 1h  
-  CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
-- VIBE: $36,967 1h vol, $1,646 mcap, -94% 1h  
-  CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
-- FROGBOY: $31,673 1h vol, $204,545 mcap, +22% 1h  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
