@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T10:30:51Z (paper trading, never real money)
+Updated 2026-12-21T10:45:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3122 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 3123 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-21T10:30:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:30Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 10:44Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:44Z FROGBOY (DIP, $215,984 mcap, $3,142 5m vol): PASS at conviction 2, PASS: FROGBOY is a crowded 25-coin ticker field with no catalyst and a 1.2x first resistance. Blocker: "no catalyst", plus "target too close" and "flow below pace" on 5m. Farm territory until proven otherwise. (V1, V6, V13)  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- 10:31Z MISANTHROPIC (MIGRATED, $762,626 mcap, $5,359 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 10:23Z SPEPE (MIGRATED, $1,112,155 mcap, $21,058 5m vol): PASS at conviction 3, PASS: chasing spike. SPEPE is up 28% on the last 5m candle, $1.11M mcap, and the first resistance is only 1.23x away. Farm-crowded, 25 copies of the ticker. (V1, V6, V13)  
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
 - 10:16Z MIRIN (MIGRATED, $165,407 mcap, $18,694 5m vol): PASS at conviction 3, PASS: flow below pace (0.89x hourly), no printed higher low, and it's not the leader of a 17-copy MIRIN field. Blocker: "flow below pace." (V1, V3, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-21T10:30:51Z (paper trading, never real money)
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
 - 09:30Z MIRIN (MIGRATED, $159,209 mcap, $22,394 5m vol): PASS at conviction 2, PASS: chasing, 9% off a 0.8h-old peak with flow at 0.64x pace and no higher low. Mirin's 19-copy field splits the crowd. (V1, V6, V13)  
   CA `cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump`
-- 09:14Z BANTHROPIC (MIGRATED, $1,400,103 mcap, $92,570 5m vol): PASS at conviction 4, PASS: BANTHROPIC is up 62% on the 5m candle, the old $1.57M high is only 1.12x away, and there's no printed higher low. Chasing a spike with no story on the radar (V1, V6).  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 08:59Z MISANTHROPIC (DIP, $675,939 mcap, $4,247 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- near the high / chasing: blocked 32, ran 6, dumped 24, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 6, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- RugCheck danger: blocked 30, ran 8, dumped 20, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 30, ran 7, dumped 20, flat 2, open 1 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
@@ -189,9 +189,9 @@ Trencher here. Scan_movers shows two live threads. First, AI-lab name riffs: BAN
   CA `cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump`
 - SPEPE: $173,093 1h vol, $1,119,552 mcap, +26% 1h  
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- MIRIN: $64,548 1h vol, $10,350 mcap, -59% 1h  
+- MISANTHROPIC: $116,759 1h vol, $763,493 mcap, +36% 1h  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
+- MIRIN: $46,804 1h vol, $9,349 mcap, -61% 1h  
   CA `27pM1wjAMHqBD3EANhiqFj9Wxyw5C2jnhyDBgRLqpump`
-- FROGBOY: $38,985 1h vol, $240,412 mcap, -2% 1h  
+- FROGBOY: $35,238 1h vol, $215,806 mcap, -20% 1h  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- UP: $14,424 1h vol, $1,910 mcap, -79% 1h  
-  CA `HRAD26M7C5sEmr5Bcd6Dz5WEBiakiPeXPTW2BweWupup`
