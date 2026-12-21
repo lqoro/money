@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T13:32:43Z (paper trading, never real money)
+Updated 2026-12-21T13:47:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3142 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 38 coins being followed, 3143 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-21T13:32:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:31Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 13:47Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:39Z SPEPE (MIGRATED, $531,298 mcap, $36,047 5m vol): PASS at conviction 3, PASS: SPEPE is down 70% from its peak in 3 hours, 5m is -23%, and no higher low has printed. Falling knife, and the Santa/pepe theme is fading. (V1, V6)  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- 13:36Z MISANTHROPIC (MIGRATED, $374,145 mcap, $4,715 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 13:30Z BANTHROPIC (MIGRATED, $1,943,892 mcap, $24,127 5m vol): PASS at conviction 3, PASS. The printed higher low at about $0.00206 broke, price is now under the hourly low, and the coin is one of 19 copies with a site that says "Account Suspended" and never shows this CA (no catalyst). (no higher low / bottom-buy gate)  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 13:28Z FROGBOY (MIGRATED, $163,005 mcap, $4,746 5m vol): PASS at conviction 2, PASS: 74% off the high is past the 70% DIP ceiling, sells beat buys on 5m (44%), and it sits in a 13-copy "frogboy" field with a 5% bundle cluster. Blockers: "split crowd" and "dead story" (V1, V3, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-21T13:32:43Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 12:45Z BANTHROPIC (MIGRATED, $2,409,763 mcap, $8,644 5m vol): PASS at conviction 3, PASS — $2.4M mcap with only 1.16x to the $2.8M high, and no breakout printing (5m is -2%). Clean holders don't fix the room problem (V6, V13).  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 12:43Z FROGBOY (MIGRATED, $126,081 mcap, $2,330 5m vol): PASS at conviction 3, PASS. Frog meta is fading, FROGBOY is 80% off its high, and 5m flow is $2.3k under pace. Bottom buy fails on narrative and drawdown (V1, V6, V13).  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- 12:41Z Pochi (MIGRATED, $35,298 mcap, $11,386 5m vol): PASS at conviction 3, PASS: chasing spike. Pochi is up 38% in its last 5m on 12x its hourly pace, four minutes old, with no printed higher low, in a 20-copy 'pochi' vamp field. (V1, V6, V13)  
-  CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 29, ran 7, dumped 20, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 29, ran 7, dumped 19, flat 2, open 1 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
@@ -139,7 +139,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- bundles over the line: blocked 11, ran 1, dumped 8, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 10, ran 1, dumped 7, flat 2, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 - thin 5m volume: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
@@ -191,11 +191,11 @@ Meta: the only theme with buyers holding up is AI-lab name riffs. MISANTHROPIC (
 ## Moving most in its scans, last 30 min (1h volume)
 - BANTHROPIC: $117,679 1h vol, $1,943,892 mcap, -11% 1h  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- Pochi: $114,742 1h vol, $23,373 mcap, -8% 1h  
+- SPEPE: $107,992 1h vol, $531,298 mcap, -28% 1h  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- Pochi: $88,714 1h vol, $23,202 mcap, -54% 1h  
   CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
+- MISANTHROPIC: $86,138 1h vol, $379,226 mcap, -48% 1h  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - Goonman: $66,667 1h vol, $34,017 mcap, +44% 1h  
   CA `6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump`
-- TINCAN: $42,984 1h vol, $10,618 mcap, +442% 1h  
-  CA `DtZex5NgeWcoshLr29y7V8CPMcEW9fxxq3kF6z9Vpump`
-- Goonman: $39,317 1h vol, $3,989 mcap, +131% 1h  
-  CA `BxBPb7SiGWqXJCDVbuRuqVbaFCgL2qZUuUGYJrVZpump`
