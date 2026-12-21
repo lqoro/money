@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T15:03:54Z (paper trading, never real money)
+Updated 2026-12-21T15:18:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 41 coins being followed, 3153 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 43 coins being followed, 3154 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-21T15:03:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:03Z: 4 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 15:18Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:16Z CTOLY (MIGRATED, $84,701 mcap, $45,972 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump`
+- 15:10Z SPEPE (DIP, $666,944 mcap, $3,020 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- 15:08Z MISANTHROPIC (MIGRATED, $313,788 mcap, $4,420 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 15:03Z TGPT (FINAL_STRETCH, $13,479 mcap, $5,955 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `2jSbhyDY6igTQgYv4bjJKjkcmmUBFDtpyW1vCWi7pump`
 - 15:02Z BANTHROPIC (MIGRATED, $1,731,236 mcap, $4,288 5m vol): PASS at conviction 3, PASS: 5m flow is at 0.9x the hourly pace on a $1.73M coin, and the bounce high isn't reclaimed. The crowd is 21 deep and the site doesn't show the CA. Blocker: flow below pace. (V1, V6, V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-21T15:03:54Z (paper trading, never real money)
   CA `GER9skML5d5ajcPFRSEZPNRczBgLsgCQoowgjKPDpump`
 - 14:24Z SPEPE (DIP, $615,468 mcap, $3,328 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- 14:22Z MISANTHROPIC (MIGRATED, $422,674 mcap, $3,244 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- 14:22Z AUTON (MIGRATED, $39,163 mcap, $7,773 5m vol): PASS at conviction 3, PASS — AUTON is the runner-up in a 17-copy field, not the leader, and it's up 56% on the 5m with no printed higher low. Chasing a spike in a vamp crowd (V1, V3, V6).  
-  CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
-- 14:17Z POPCAT (DIP, $48,824 mcap, $2,493 5m vol): PASS at conviction 2, PASS: fading cat story, and this is probably a copy of the POPCAT ticker, not the original. Blockers: "dead story" and "not the original" (V1, V3).  
-  CA `66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 30, ran 7, dumped 19, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 7, dumped 20, flat 2, open 2 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
@@ -125,13 +125,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-- flow below pace: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
-  - ran: INUTILITY up to 1.56x  
-    CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
+- flow below pace: blocked 18, ran 3, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: INSTAR up to 1.55x  
     CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
   - ran: SANTABALLS up to 1.64x  
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
+  - ran: SANTAMOUSE up to 1.56x  
+    CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - other: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: WEWO up to 1.76x  
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
@@ -139,7 +139,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- bundles over the line: blocked 10, ran 1, dumped 7, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 - thin 5m volume: blocked 7, ran 1, dumped 5, flat 1, open 0 (saving losses: keep it)
@@ -184,16 +184,16 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but thin. The scan movers carry $15k to $126k of 1h volume, yet most show under $2k on the 5-minute. Four themes: (1) fresh pump.fun name riffs on people and handles (Ganadi, Goonman, Pochi, Auton), the only group with buyers; Ganadi is 63% buys and +83% 1h on a $47k cap. (2) Cat/animal launches are fading: POPCAT is -35% 1h on $1.9k 5m. (3) Sub-$5k pump.fun curve launches (Flywheel, Dexter, Sublet) show 1h volume but zero or near-zero 5m, which looks like churn. (4) $10k to $20k pumpswap coins (ORBITAS, COLONY, PIAF) are bleeding -30% to -45% on under $1k 5m. Setup to research: Ganadi, but it's a PASS at conviction 4 because 5m volume is $2.1k, under the $10k bar; re-check if 5m clears $10k with buys holding above 60%. Goonman is the +135% 1h runner, but its 5m buy ratio is 49%, so it's a fade candidate, not a buy. MISANTHROPIC and BANTHROPIC from the crawler don't appear in scan_movers, so I'm treating those numbers as unverified. The Trump dinner and TRUMP-down stories are news, not flow.
+Thin, not quiet: the movers carry $12k to $116k of 1h volume, but only a few clear $5k on the 5-minute and none clear the $10k bar. Two themes are rising: Anthropic-name riffs (BANTHROPIC, 77% buys on $4.6k 5m at a $1.7M cap; TrenchGPT, +84% 1h at about 12 minutes old on $5.9k 5m, 54% buys) and holiday riffs (Shiba's Christmas, +551% 1h on $1.2k 5m; Santa Pepe, a $638k cap that is flat on the hour). Cat and people-name pump.fun launches are fading or churning: Puppet, Alloy and Preorder show zero or near-zero 5m against big 1h volume, and Misanthropic is -29% 1h. Setups to watch, none buyable yet: BANTHROPIC and TrenchGPT are PASS at conviction 4 on the 5m bar, and I'd re-check if 5m clears $10k with buys holding above 60%; Auton ($7.9k 5m, 52% buys, $24k cap) is the closest to the bar. The crawler's Ganadi and Goonman numbers don't match scan_movers (Goonman shows 67% buys, not 49%), and Ganadi isn't in the movers at all, so I'm treating those as unverified.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- CTOLY: $140,943 1h vol, $97,159 mcap, +303% 1h  
+  CA `BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump`
+- AUTON: $121,031 1h vol, $10,813 mcap, -65% 1h  
+  CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
 - Goonman: $93,531 1h vol, $33,186 mcap, +15% 1h  
   CA `6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump`
-- BANTHROPIC: $57,768 1h vol, $1,696,990 mcap, +6% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- TGPT: $48,380 1h vol, $15,361 mcap, +84% 1h  
-  CA `2jSbhyDY6igTQgYv4bjJKjkcmmUBFDtpyW1vCWi7pump`
-- PUPPET: $33,070 1h vol, $2,543 mcap, +24% 1h  
-  CA `5mP7EqohreYTbYvgfTh5faaHYounxDFf4xBMaQZZpump`
-- SOLCHY: $32,018 1h vol, $11,877 mcap, +387% 1h  
-  CA `GER9skML5d5ajcPFRSEZPNRczBgLsgCQoowgjKPDpump`
+- SPEPE: $73,428 1h vol, $638,217 mcap, +2% 1h  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- MISANTHROPIC: $59,553 1h vol, $303,923 mcap, -29% 1h  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
