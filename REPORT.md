@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T17:50:28Z (paper trading, never real money)
+Updated 2026-12-21T18:05:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3169 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 53 coins being followed, 3169 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T17:50:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:49Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 18:05Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:54Z BUBU (DIP, $162,575 mcap, $2,962 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
+  CA `8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc`
 - 17:46Z FROGBOY (MIGRATED, $90,756 mcap, $2,128 5m vol): PASS at conviction 3, PASS: bottom buy on a dead-looking frogboy theme at 0.28x pace, no catalyst, 86% off the high. Bundles at 19% and a 4-coin same-ticker field. Not a probe. (owner bottom-buy rule, V1, V6, V13)  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 17:30Z Bears (MIGRATED, $108,423 mcap, $14,058 5m vol): PASS at conviction 3, PASS: flow below pace, no higher low, 21-copy vamp field, top 10 at 17.1%. Blocker: flow below pace. (V1, V6, V3)  
@@ -94,8 +96,6 @@ Updated 2026-12-21T17:50:28Z (paper trading, never real money)
   CA `2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump`
 - 16:45Z Bears (FINAL_STRETCH, $15,105 mcap, $11,696 5m vol): PASS at conviction 3, PASS: the 5m candle is up 197% and the coin is up 316% on the hour, so this is a chase. It's a 7-copy "Bears" vamp field with no story on the radar, and top 10 holds 24%. (V1, V6, V13)  
   CA `ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump`
-- 16:44Z BANTHROPIC (DIP, $1,258,134 mcap, $7,169 5m vol): PASS at conviction 3, PASS: bottom buy on a fading Anthropic-riff story with no catalyst, 22 same-ticker copies, and a site that doesn't show this CA. Blocker: "dead story" (V1, V13).  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-- flow below pace: blocked 19, ran 3, dumped 14, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 19, ran 3, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: INSTAR up to 1.55x  
     CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
   - ran: SANTABALLS up to 1.64x  
@@ -187,13 +187,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 The trenches are mostly quiet: 10 of the 15 scan_movers did under $400 in 5 minutes, and most of their 1-hour volume is old. The few with live flow are Library (Anna's Archive rebuild, $15.2k 5m, 53% buys, $35k cap), BUBU (Meteora, $5.3k 5m, 54% buys, $199k cap, 30 minutes old) and FROGBOY (Frogboy Memes, $4.3k 5m, 57% buys, $109k cap, 22 hours old), with SNARE a thin fourth at $1.1k. The only shared pattern I can see is fresh name-style pump.fun launches and one archive/data story, and that story is weak. I'm discarding the crawler's meta_summary because the scan contradicts it: CTOLY is at $1.3k and down 99% on the hour, not $84k 5m, and APE and QBIT don't show the volume it claims. Anthropic riffs and Christmas tokens don't appear in the movers, so I can't confirm either theme. Setups to research, none buyable: Library is the only mover clearing the $10k 5m bar, but the scrape-story tie cuts conviction, so it's a pass (conviction 4) until the CA, vamp status and holders check out. BUBU only if it pulls back and holds above $5k 5m. FROGBOY only if 5m volume climbs back toward $10k on a dip. Holder, dev and bundle checks run when I research each coin.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Bears: $506,641 1h vol, $114,007 mcap, +387% 1h  
-  CA `ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump`
-- BANTHROPIC: $103,927 1h vol, $1,554,160 mcap, +35% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- MISANTHROPIC: $85,115 1h vol, $302,704 mcap, -18% 1h  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- SPEPE: $84,866 1h vol, $297,852 mcap, -39% 1h  
-  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- Library: $69,875 1h vol, $27,932 mcap, -54% 1h  
+- bart: $83,378 1h vol, $7,202 mcap, -70% 1h  
+  CA `ASJmRxJ7aGzxPHqiUCLWVR8CUTPwTrV8ukXza4Dkpump`
+- BUBU: $46,391 1h vol, $162,575 mcap, -5% 1h  
+  CA `8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc`
+- Library: $36,985 1h vol, $25,500 mcap, -29% 1h  
   CA `2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump`
+- FROGBOY: $27,557 1h vol, $92,923 mcap, -28% 1h  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- RATCOL: $14,370 1h vol, $6,759 mcap, +290% 1h  
+  CA `F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump`
