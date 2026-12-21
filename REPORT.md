@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T05:28:40Z (paper trading, never real money)
+Updated 2026-12-21T05:43:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3066 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 59 coins being followed, 3070 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T05:28:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:28Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 05:42Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:35Z CBUCKS (DIP, $2,426,655 mcap, $5,120 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 05:26Z $SLAB (FINAL_STRETCH, $12,956 mcap, $2,211 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
   CA `38d94hSbvpnytSZnehnZmyNyYZ9kGAvqcn5mgLpLpump`
 - 05:13Z CCAT (DIP, $44,908 mcap, $2,212 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
@@ -94,19 +96,17 @@ Updated 2026-12-21T05:28:40Z (paper trading, never real money)
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 - 04:17Z PROBE (DIP, $48,936 mcap, $2,568 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
   CA `6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump`
-- 04:16Z SCLAUDE (MIGRATED, $139,723 mcap, $5,124 5m vol): PASS at conviction 2, PASS. Santa Claude is 79.5% off a $680k peak, the Christmas theme is only at 0.75x pace, and the site has no contract address. Blocker: "no catalyst / theme below pace." (V1, V6, V13)  
-  CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 43, ran 4, dumped 34, flat 3, open 2 (saving losses: keep it)
-  - ran: Demy up to 1.69x  
-    CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
+- top 10 over 25%: blocked 41, ran 3, dumped 34, flat 1, open 3 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
-- RugCheck danger: blocked 35, ran 6, dumped 26, flat 2, open 1 (saving losses: keep it)
+  - ran: OPENFACE up to 2.95x  
+    CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
+- RugCheck danger: blocked 35, ran 7, dumped 26, flat 2, open 0 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
@@ -191,13 +191,13 @@ Setups to research, not buy yet: GS (genuine stupidity, pump.fun, $2.7k mcap, $2
 Crawler figures for chinamaxxing and Hermes don't match the scan, so I used the scan numbers. Nothing here is a buy. Every coin still needs mint/freeze, LP, dev, top 10, bundle and X checks before any conviction. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- One: $89,925 1h vol, $19,838 mcap, +617% 1h  
-  CA `9h979yQrNNaVWsSfvxEvgCRMLmTDo1BKcpgSjJ7kpump`
+- bork: $56,087 1h vol, $5,591 mcap, -44% 1h  
+  CA `rJk4CABLdUEPtKvEYGZ7b7bnhg1vR61z3qaiBu4pump`
 - CCAT: $41,758 1h vol, $47,606 mcap, +9% 1h  
   CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
-- ANIMA: $27,113 1h vol, $21,363 mcap, -24% 1h  
-  CA `37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF`
+- neuron: $38,367 1h vol, $17,282 mcap, -29% 1h  
+  CA `HZ3aCE11m5MW78ScoWaNo96uhg3d29EkJkSsw4oMpump`
 - bro: $26,555 1h vol, $1,801 mcap, -38% 1h  
   CA `bropHosbQM54C8dMQxkTWxrHAkHR4FwSaQMUhwwLdKK`
-- PROBE: $24,447 1h vol, $24,326 mcap, -50% 1h  
-  CA `6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump`
+- Grinch: $18,013 1h vol, $18,638 mcap, -21% 1h  
+  CA `3yLqTgyjs6Hn2R4wrAZ3u4WW5hYVpEsDdzqU2tRxpump`
