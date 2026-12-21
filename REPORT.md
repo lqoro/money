@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T11:46:48Z (paper trading, never real money)
+Updated 2026-12-21T12:01:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3129 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 38 coins being followed, 3131 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-21T11:46:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:46Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 12:00Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 11:02Z COLONY (FINAL_STRETCH, $13,298 mcap, $8,685 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
-- flow below pace: blocked 22, ran 4, dumped 14, flat 0, open 4 (saving losses: keep it)
+- flow below pace: blocked 22, ran 4, dumped 15, flat 0, open 3 (saving losses: keep it)
   - ran: INUTILITY up to 1.56x  
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
@@ -185,13 +185,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 The meta is split between fresh pump.fun launches and fading animal and Pepe riffs. The live cluster is The Colony: two same-name pump.fun launches 12 to 18 minutes old at $13k to $15k mcap, with 5m volume of $8.7k and $13.8k, buyers at 56% to 63%, and up 500% to 765% in an hour. The duplicate name makes it a right-token and vamp check first, and it's too new to snipe. AI-lab name riffs are cooling: BANTHROPIC is $2.3M with 64% buys but only $5.2k of 5m volume and flat over the hour. The crawler's +197% figure and MISANTHROPIC don't appear in the scan, so I'm treating them as unverified. Pepe, Doge and frog coins are fading: Santa Pepe is $985k on zero 5m volume, ZOGE is at $4 of 5m volume, and most sub-$10k launches are dead. PASS for now, conviction under 5. The Colony is research-only, and the blocker is that its 5m volume is near the $10k bar and its name is duplicated. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MISANTHROPIC: $348,408 1h vol, $1,436,068 mcap, +98% 1h  
+- MISANTHROPIC: $633,508 1h vol, $1,586,088 mcap, +129% 1h  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- SPEPE: $72,754 1h vol, $945,210 mcap, -11% 1h  
-  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- POPCAT: $52,386 1h vol, $19,292 mcap, -62% 1h  
+- COLONY: $116,471 1h vol, $37,072 mcap, +64% 1h  
+  CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
+- POPCAT: $66,960 1h vol, $58,472 mcap, +43% 1h  
   CA `66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH`
-- BANTHROPIC: $51,325 1h vol, $1,930,260 mcap, -19% 1h  
+- SPEPE: $56,060 1h vol, $979,819 mcap, -7% 1h  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- BANTHROPIC: $49,554 1h vol, $2,090,976 mcap, -8% 1h  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- NETCOIN: $36,177 1h vol, $4,900 mcap, -89% 1h  
-  CA `HPhBF5U3jn5DEeH7KG5dN7DprecGBjfrvSV5VrcPETCH`
