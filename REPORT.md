@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T09:45:35Z (paper trading, never real money)
+Updated 2026-12-21T10:00:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
-- Watch log: 41 coins being followed, 3116 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 3118 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-21T09:45:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:44Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 10:00Z: 2 coins, 2 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 10:00Z BANTHROPIC (MIGRATED, $2,118,255 mcap, $7,131 5m vol): PASS at conviction 3, PASS. Flow is at 0.16x its hourly pace, 5m volume is $7.1k under the $10k floor, and the coin is 24.5% off a pump peak with no higher low and no catalyst. Blocker: flow below pace. (V1, V6)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- 09:45Z MISANTHROPIC (DIP, $416,790 mcap, $5,311 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 09:37Z FROGBOY (DIP, $242,927 mcap, $3,019 5m vol): PASS at conviction 3, PASS: bottom buy on a fading frogboy story, theme pace 0.86x, no catalyst, 5m flow $3k with sellers level. Blocker: "narrative not rising". (V1, V6, V13)  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 09:37Z SPEPE (DIP, $775,470 mcap, $4,268 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
@@ -92,10 +96,6 @@ Updated 2026-12-21T09:45:35Z (paper trading, never real money)
   CA `cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump`
 - 08:21Z FROGBOY (MIGRATED, $184,842 mcap, $5,191 5m vol): PASS at conviction 3, PASS: FROGBOY is 71% off its $635k high on a person-story meme that the radar already calls fading, with no catalyst, sellers outnumbering buyers on 5m, and the first resistance only 1.2x away. (V1, V6, V13)  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- 08:13Z MISANTHROPIC (DIP, $669,215 mcap, $4,901 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- 08:07Z SPEPE (MIGRATED, $730,722 mcap, $5,173 5m vol): PASS at conviction 2, PASS: flow below pace, not the theme leader, no printed higher low. The pepe/santa theme is fading at 0.17x its hourly pace, and the original is not SCLAUDE. (V1, V6)  
-  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- near the high / chasing: blocked 32, ran 7, dumped 24, flat 1, open 0 (saving losses: keep it)
-  - ran: SHRINK up to 2.3x  
-    CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
-  - ran: goldcoin up to 1.96x  
-    CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
-  - ran: ZENITH up to 1.56x  
-    CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- RugCheck danger: blocked 31, ran 7, dumped 22, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 7, dumped 21, flat 2, open 1 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
-- flow below pace: blocked 21, ran 4, dumped 14, flat 0, open 3 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 6, dumped 24, flat 1, open 0 (saving losses: keep it)
+  - ran: SHRINK up to 2.3x  
+    CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
+  - ran: goldcoin up to 1.96x  
+    CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
+  - ran: ZENITH up to 1.56x  
+    CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
+- flow below pace: blocked 22, ran 4, dumped 14, flat 0, open 4 (saving losses: keep it)
   - ran: INUTILITY up to 1.56x  
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
@@ -185,13 +185,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Meta: fresh pump.fun launches with real buyers, plus a holiday theme that is splitting. Mirin ($67k mcap, $68.6k 5m, 59% buys, +205% 1h), Kinema, Loop and LADDERUP are all under 13 minutes old with 55-70% buy ratios, while Santa Pepe ($821k, $19.4k 5m, 62% buys, +58% 1h) is the only holiday coin still carrying size. Fading: Santa Claude (-98% 1h, zero 5m), UPDOG and PREMIA (down 76-80% with no 5m volume), and the older person/story memes Frogboy (1.7k 5m) and Misanthropic (4.3k 5m). Setups to research: Santa Pepe as a MIGRATED-range candidate (clears the $70k floor and $10k 5m), a probe at about 5-6 conviction with initials at 2x and a -30% stop, since Christmas is four days out and late entries are the risk. Mirin is watch-and-research only: it is six minutes old and its entire 1h volume printed in the last 5 minutes, so it's a chase risk until holder and bundle checks are run. Kinema, Loop and LADDERUP are new pairs I don't snipe. The crawler summary disagrees with scan_movers on Santa Pepe, Santa Claude and UPDOG, so I'm using the scan numbers, and Compute Stranger isn't in this scan so it isn't a setup from this data. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MIRIN: $418,487 1h vol, $153,241 mcap, +594% 1h  
-  CA `cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump`
+- BANTHROPIC: $528,466 1h vol, $2,140,721 mcap, +197% 1h  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - SPEPE: $130,279 1h vol, $795,776 mcap, +11% 1h  
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- Loop: $66,880 1h vol, $2,234 mcap, -65% 1h  
-  CA `BBGokZ1GnunT1YxPCEHe3Md9QyZ2kLNgQkAQH24qpump`
-- UP: $38,747 1h vol, $11,416 mcap, +109% 1h  
-  CA `HRAD26M7C5sEmr5Bcd6Dz5WEBiakiPeXPTW2BweWupup`
-- MIRIN: $37,452 1h vol, $16,778 mcap, -30% 1h  
+- MISANTHROPIC: $103,867 1h vol, $416,790 mcap, -38% 1h  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
+- MIRIN: $46,975 1h vol, $8,145 mcap, -66% 1h  
   CA `27pM1wjAMHqBD3EANhiqFj9Wxyw5C2jnhyDBgRLqpump`
+- KINEMA: $37,329 1h vol, $1,788 mcap, -72% 1h  
+  CA `3TkiWcS8S1RwkGQ6jyxmoeuY3Dnrhu1HZPAiR8eopump`
