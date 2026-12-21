@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T14:03:10Z (paper trading, never real money)
+Updated 2026-12-21T14:18:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3146 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
+- Watch log: 36 coins being followed, 3149 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-21T14:03:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:02Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 14:17Z: 2 coins, 1 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 14:17Z POPCAT (DIP, $48,824 mcap, $2,493 5m vol): PASS at conviction 2, PASS: fading cat story, and this is probably a copy of the POPCAT ticker, not the original. Blockers: "dead story" and "not the original" (V1, V3).  
+  CA `66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH`
+- 14:16Z BANTHROPIC (DIP, $1,466,996 mcap, $4,553 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.55x the hour's pace, under 0.6x)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- 14:07Z Goonman (MIGRATED, $41,073 mcap, $5,579 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
+  CA `6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump`
 - 14:00Z 가나디 (MIGRATED, $49,589 mcap, $1,970 5m vol): REJECT, 5m volume $1,970 is dead (<$2,000) (V1)  
   CA `4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump`
 - 13:39Z SPEPE (MIGRATED, $531,298 mcap, $36,047 5m vol): PASS at conviction 3, PASS: SPEPE is down 70% from its peak in 3 hours, 5m is -23%, and no higher low has printed. Falling knife, and the Santa/pepe theme is fading. (V1, V6)  
@@ -90,16 +96,10 @@ Updated 2026-12-21T14:03:10Z (paper trading, never real money)
   CA `6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump`
 - 12:53Z SPEPE (DIP, $600,624 mcap, $8,261 5m vol): PASS at conviction 2, PASS: no printed higher low, the pepe story is fading, and the site shows "CA: TBA" on a 10-hour-old domain. Blocker "no higher low" (V1, V6).  
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- 12:51Z MISANTHROPIC (MIGRATED, $528,955 mcap, $15,847 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- 12:50Z POPCAT (DIP, $43,857 mcap, $4,241 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.53x the hour's pace, under 0.6x)  
-  CA `66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH`
-- 12:45Z CBUCKS (DIP, $2,454,689 mcap, $3,181 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 5, dumped 36, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 43, ran 5, dumped 35, flat 1, open 2 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-- flow below pace: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: INUTILITY up to 1.56x  
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
@@ -146,9 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - dev share over 1%: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
-- falling knife / no higher low: blocked 5, ran 1, dumped 2, flat 0, open 2 (saving losses: keep it)
-  - ran: BAWK up to 1.51x  
-    CA `8J1rJYZN5S3zhFqm19mMY3pB7gW3CjJ3CM6VxczGpump`
+- falling knife (code): blocked 5, ran 0, dumped 4, flat 0, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-21, claude-opus-5-5)
 Nothing has a positive after-cost edge. Every setup and every stage lost money under the simple plan. The best bucket was coins the brain reviewed and passed (n=66, -9.0% net), and right behind it was MIGRATED (n=88, -9.9%). Costs average 9.3% per round trip on a $10 buy, so the simple plan needs about 42% of coins to reach 1.5x before -20% just to break even. The best bucket managed 28.8% (95% CI roughly 18–40%) on one day of one meta. That shortfall is clear even with this few samples. The one hopeful sign is in the tails, and that is too thin and too duplicated to trust yet. I can't answer whether the routine model's would-buys beat the coins it passed on, because it made zero would-buy calls in 24h. All 66 coins it reviewed were PASS. Coins that passed the checklist did beat coins that failed it (ran 28.8% vs 18.2%, net -9.0% vs -15.0%), so the filter separates something, but the survivors still lose after costs.
@@ -186,16 +184,16 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the only theme with buyers holding up is AI-lab name riffs. MISANTHROPIC ($466k, $19k 5m volume, 68% buys, -50% 1h) and BANTHROPIC ($2.4M, $8.8k 5m, 58% buys, +20% 1h) are the live pair, and a name riff like this is vamp-prone. The cat/critter launches are fading: POPCAT is -57% and Pingu -89% after big 1h volume, with thin 5m flow. Pepe/frog is fading (SPEPE -22%), and most sub-$10k pump.fun curve launches (AOP, PATCH, Pingu) show zero or near-zero 5m volume, so that launch style is dead for now. Setup to research: MISANTHROPIC is the only mover that clears the MIGRATED recon bar ($70k+ mcap, $10k+ 5m), but it is 13.4h old and the crawler's +197% claim is wrong, so conviction is 4 and this is a PASS until its 5m flow and holders check out in the terminal. The crawler's numbers don't match scan_movers (POPCAT, COLONY, ORBITAS and MISANTHROPIC all differ), so I'm trusting the scan and treating the crawler's mcaps and % moves as unverified; the Trump dinner and TRUMP-down stories are news, not flow. This is not quiet, since the movers have real 1h volume; it is just fading fast.
+Not quiet, but thin. The scan movers carry $15k to $126k of 1h volume, yet most show under $2k on the 5-minute. Four themes: (1) fresh pump.fun name riffs on people and handles (Ganadi, Goonman, Pochi, Auton), the only group with buyers; Ganadi is 63% buys and +83% 1h on a $47k cap. (2) Cat/animal launches are fading: POPCAT is -35% 1h on $1.9k 5m. (3) Sub-$5k pump.fun curve launches (Flywheel, Dexter, Sublet) show 1h volume but zero or near-zero 5m, which looks like churn. (4) $10k to $20k pumpswap coins (ORBITAS, COLONY, PIAF) are bleeding -30% to -45% on under $1k 5m. Setup to research: Ganadi, but it's a PASS at conviction 4 because 5m volume is $2.1k, under the $10k bar; re-check if 5m clears $10k with buys holding above 60%. Goonman is the +135% 1h runner, but its 5m buy ratio is 49%, so it's a fade candidate, not a buy. MISANTHROPIC and BANTHROPIC from the crawler don't appear in scan_movers, so I'm treating those numbers as unverified. The Trump dinner and TRUMP-down stories are news, not flow.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SPEPE: $107,992 1h vol, $531,298 mcap, -28% 1h  
-  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- MISANTHROPIC: $86,138 1h vol, $379,226 mcap, -48% 1h  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- Pochi: $70,039 1h vol, $15,519 mcap, -67% 1h  
+- Goonman: $126,349 1h vol, $39,748 mcap, +135% 1h  
+  CA `6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump`
+- BANTHROPIC: $98,866 1h vol, $1,458,672 mcap, -38% 1h  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- Pochi: $58,435 1h vol, $14,436 mcap, -76% 1h  
   CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-- AUTON: $41,872 1h vol, $20,178 mcap, -15% 1h  
+- AUTON: $50,157 1h vol, $20,581 mcap, -13% 1h  
   CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
-- POPCAT: $36,729 1h vol, $34,854 mcap, -34% 1h  
+- POPCAT: $29,810 1h vol, $48,346 mcap, +39% 1h  
   CA `66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH`
