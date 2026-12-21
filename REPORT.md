@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T18:05:43Z (paper trading, never real money)
+Updated 2026-12-21T18:20:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3169 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 222 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3169 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-21T18:05:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:05Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 18:20Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:17Z SANTACHEESE (MIGRATED, $118,729 mcap, $48,816 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump`
+- 18:16Z Bears (DIP, $71,239 mcap, $16,910 5m vol): PASS at conviction 3, PASS: The Fated Bears is a DIP with a dead story. Theme pace is 0.64x, no catalyst, no structure printed. Blocker "dead story" (V1, V6).  
+  CA `ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump`
+- 18:14Z BANTHROPIC (DIP, $1,461,132 mcap, $3,813 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- 18:13Z SPEPE (MIGRATED, $182,599 mcap, $20,835 5m vol): PASS at conviction 3, PASS: SPEPE is 90% off its $1.8M high, down 38% in the last 5 minutes, with no printed higher low and a website that doesn't show the CA. Falling knife, not a bottom (V1, V6, V13).  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- 18:10Z MISANTHROPIC (MIGRATED, $388,327 mcap, $3,885 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
+- 18:08Z ArtemisIV (FINAL_STRETCH, $14,082 mcap, $2,367 5m vol): REJECT, Top 10 hold 28.7% ex-pool (>25%) (V13)  
+  CA `6CrLyQMzHXfkGJhUsURCNP5jvsovFHYCZZVhWtaApump`
 - 17:54Z BUBU (DIP, $162,575 mcap, $2,962 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
   CA `8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc`
 - 17:46Z FROGBOY (MIGRATED, $90,756 mcap, $2,128 5m vol): PASS at conviction 3, PASS: bottom buy on a dead-looking frogboy theme at 0.28x pace, no catalyst, 86% off the high. Bundles at 19% and a 4-coin same-ticker field. Not a probe. (owner bottom-buy rule, V1, V6, V13)  
@@ -84,22 +96,10 @@ Updated 2026-12-21T18:05:43Z (paper trading, never real money)
   CA `ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump`
 - 17:29Z BANTHROPIC (MIGRATED, $1,702,248 mcap, $50,244 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is up 23.7% off a +47% hour at 6.3x hourly pace, and price sits about 34% above the printed higher low at 0.001274, far past my 12% entry band. Website shows "CA: TBA", not this CA. Blockers: "chasing spike", "mid-range". (V1, V6, V13)  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 17:27Z SPEPE (MIGRATED, $297,852 mcap, $13,452 5m vol): PASS at conviction 3, PASS: 83% off the $1.8M high, no printed higher low, and the team's site shows "CA: TBA" on a 14-hour-old domain. Blocker: "too deep, no higher low" (V1, V3, V6).  
-  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- 17:24Z MISANTHROPIC (MIGRATED, $310,073 mcap, $3,677 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- 17:00Z FROGBOY (MIGRATED, $101,508 mcap, $3,964 5m vol): PASS at conviction 3, PASS — 84% off a $635k peak with no printed higher low, and it's one of 12 "frogboy" copies with a 5.7% bundle cluster in the crowd. Split crowd, not a bottom (V1, V3, V6).  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- 16:58Z BUBU (MIGRATED, $200,274 mcap, $4,255 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
-  CA `8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc`
-- 16:55Z Library (DIP, $36,063 mcap, $15,289 5m vol): PASS at conviction 3, PASS: Library, blocker "no catalyst" and "no higher low". The leader of a 20-copy Anna's Archive field is still falling -34% on 5m with no bounce printed, and I can't find the story it's riding. (V1, V3, V6)  
-  CA `2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump`
-- 16:45Z Bears (FINAL_STRETCH, $15,105 mcap, $11,696 5m vol): PASS at conviction 3, PASS: the 5m candle is up 197% and the coin is up 316% on the hour, so this is a chase. It's a 7-copy "Bears" vamp field with no story on the radar, and top 10 holds 24%. (V1, V6, V13)  
-  CA `ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 43, ran 5, dumped 36, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 5, dumped 36, flat 1, open 2 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
-- RugCheck danger: blocked 29, ran 7, dumped 19, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 29, ran 7, dumped 18, flat 2, open 2 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-- flow below pace: blocked 19, ran 3, dumped 16, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 18, ran 3, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: INSTAR up to 1.55x  
     CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
   - ran: SANTABALLS up to 1.64x  
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - dev share over 1%: blocked 6, ran 0, dumped 2, flat 3, open 1 (too few played out to judge)
-- falling knife (code): blocked 4, ran 0, dumped 4, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 5, ran 0, dumped 4, flat 0, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-21, claude-opus-5-5)
 Nothing has a positive after-cost edge. Every setup and every stage lost money under the simple plan. The best bucket was coins the brain reviewed and passed (n=66, -9.0% net), and right behind it was MIGRATED (n=88, -9.9%). Costs average 9.3% per round trip on a $10 buy, so the simple plan needs about 42% of coins to reach 1.5x before -20% just to break even. The best bucket managed 28.8% (95% CI roughly 18–40%) on one day of one meta. That shortfall is clear even with this few samples. The one hopeful sign is in the tails, and that is too thin and too duplicated to trust yet. I can't answer whether the routine model's would-buys beat the coins it passed on, because it made zero would-buy calls in 24h. All 66 coins it reviewed were PASS. Coins that passed the checklist did beat coins that failed it (ran 28.8% vs 18.2%, net -9.0% vs -15.0%), so the filter separates something, but the survivors still lose after costs.
@@ -184,16 +184,16 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are mostly quiet: 10 of the 15 scan_movers did under $400 in 5 minutes, and most of their 1-hour volume is old. The few with live flow are Library (Anna's Archive rebuild, $15.2k 5m, 53% buys, $35k cap), BUBU (Meteora, $5.3k 5m, 54% buys, $199k cap, 30 minutes old) and FROGBOY (Frogboy Memes, $4.3k 5m, 57% buys, $109k cap, 22 hours old), with SNARE a thin fourth at $1.1k. The only shared pattern I can see is fresh name-style pump.fun launches and one archive/data story, and that story is weak. I'm discarding the crawler's meta_summary because the scan contradicts it: CTOLY is at $1.3k and down 99% on the hour, not $84k 5m, and APE and QBIT don't show the volume it claims. Anthropic riffs and Christmas tokens don't appear in the movers, so I can't confirm either theme. Setups to research, none buyable: Library is the only mover clearing the $10k 5m bar, but the scrape-story tie cuts conviction, so it's a pass (conviction 4) until the CA, vamp status and holders check out. BUBU only if it pulls back and holds above $5k 5m. FROGBOY only if 5m volume climbs back toward $10k on a dip. Holder, dev and bundle checks run when I research each coin.
+The meta is a Santa/Christmas cluster: SANTACHEESE ($124k cap, $52k 5m, 78% buys, 0.2h old) and SPEPE (Santa Pepe, $158k cap, $22k 5m, 77% buys) lead, with Shiba's Christmas trailing at $829 5m. Christmas is four days out, and holiday metas tend to peak before the day (V5), so this is rising but the late entry is risky. Anthropic riffs are fading: BANTHROPIC ($1.4M cap, $3.9k 5m, 42% buys) and MISANTHROPIC ($386k, $4k 5m, 64% buys) are about 19h old. Fresh pump.fun animal and character micro-launches (Yin, RATCOL, Jacob the Donkey, all under $15k cap and under 1h old) have buyers but are new-pair gambling, so I'm not chasing them. Setups to research now: SPEPE as a DIP candidate (down 44% in 1h but still $22k 5m and 77% buys, so attention holds), and SANTACHEESE only on a pullback that holds with volume. Bears is fading (-37% 1h, 48% buys), so pass. Library and BUBU are out: the crawler's numbers don't match the scan (Library is $322 5m, not $15.2k; BUBU is $3k 5m, not $5.3k), so its meta_summary is discarded. Only three movers clear the $10k 5m bar, so this isn't quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- bart: $83,378 1h vol, $7,202 mcap, -70% 1h  
+- Bears: $177,467 1h vol, $72,990 mcap, -37% 1h  
+  CA `ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump`
+- SANTACHEESE: $148,521 1h vol, $123,612 mcap, +140% 1h  
+  CA `B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump`
+- BANTHROPIC: $138,904 1h vol, $1,446,339 mcap, +14% 1h  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- Yin: $87,591 1h vol, $10,916 mcap, +550% 1h  
+  CA `Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump`
+- bart: $86,417 1h vol, $4,677 mcap, -81% 1h  
   CA `ASJmRxJ7aGzxPHqiUCLWVR8CUTPwTrV8ukXza4Dkpump`
-- BUBU: $46,391 1h vol, $162,575 mcap, -5% 1h  
-  CA `8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc`
-- Library: $36,985 1h vol, $25,500 mcap, -29% 1h  
-  CA `2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump`
-- FROGBOY: $27,557 1h vol, $92,923 mcap, -28% 1h  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- RATCOL: $14,370 1h vol, $6,759 mcap, +290% 1h  
-  CA `F9Vf9dVjicYLocwzeANz9f3S5yXtZ8Hw8TnT5kjQpump`
