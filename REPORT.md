@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T03:43:07Z (paper trading, never real money)
+Updated 2026-12-21T03:58:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3045 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 3049 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T03:43:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:42Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 03:57Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:52Z ANIMA (MIGRATED, $54,670 mcap, $20,718 5m vol): PASS at conviction 3, PASS: too new, chasing a spike, no higher low, and the site was registered 2 hours ago. Vamp field. (V1, V3, V6, V13)  
+  CA `37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF`
 - 03:42Z Hermes (FINAL_STRETCH, $14,550 mcap, $29,778 5m vol): PASS at conviction 2, PASS — too new, chasing a spike, vamp field, no narrative. (V1, V6, V13)  
   CA `8A9MwaqSXjDxgntsSn6hQz3r3s33Hxu5oLuVNLjJpump`
 - 03:33Z chinamaxxing (FINAL_STRETCH, $17,132 mcap, $29,413 5m vol): PASS at conviction 3, PASS: chasing spike. Up 35% on the 5m, 7.3x its hourly pace, 663% on the hour, and the price is still 20% off a peak that printed 18 minutes ago. No printed higher low. Wait for the retrace (V1, V6).  
@@ -94,12 +96,10 @@ Updated 2026-12-21T03:43:07Z (paper trading, never real money)
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 02:46Z PROBE (DIP, $64,713 mcap, $5,179 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.27x the hour's pace, under 0.6x)  
   CA `6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump`
-- 02:45Z SCLAUDE (DIP, $335,431 mcap, $6,568 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
-  CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 5, dumped 32, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 41, ran 5, dumped 32, flat 3, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -120,12 +120,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- too new / sniping: blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 2, dumped 20, flat 0, open 1 (saving losses: keep it)
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- flow below pace: blocked 20, ran 4, dumped 14, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: INUTILITY up to 1.56x  
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
@@ -187,11 +187,11 @@ The meta on the scan is Christmas, and it's thin. Holiday names are the only clu
 ## Moving most in its scans, last 30 min (1h volume)
 - SCLAUDE: $110,925 1h vol, $197,393 mcap, -32% 1h  
   CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
+- ANIMA: $65,843 1h vol, $57,633 mcap, +146% 1h  
+  CA `37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF`
 - PROBE: $63,345 1h vol, $44,394 mcap, -31% 1h  
   CA `6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump`
-- christmas: $56,648 1h vol, $11,615 mcap, +78% 1h  
-  CA `8cELd9gbPSTP2QGCuSngV24XhcbGmRE41i8pRVcvpump`
 - Hermes: $53,900 1h vol, $14,550 mcap, +291% 1h  
   CA `8A9MwaqSXjDxgntsSn6hQz3r3s33Hxu5oLuVNLjJpump`
-- XRAY: $47,901 1h vol, $1,766 mcap, -93% 1h  
+- XRAY: $48,123 1h vol, $2,114 mcap, -91% 1h  
   CA `Bsi11pDDES1xz9Qg1kYbrUkPtfuZpsz1Tmk7Q8TTpump`
