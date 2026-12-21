@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T01:11:55Z (paper trading, never real money)
+Updated 2026-12-21T01:27:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 203 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3030 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3032 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-21T01:11:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:11Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 01:26Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:24Z Dariowa (DIP, $249,569 mcap, $9,740 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme running at 0.77x pace across 20 copies, and the site doesn't show the CA. Blocker: "dip theme not rising" (V1, V6).  
+  CA `Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump`
+- 01:24Z Cheese (MIGRATED, $374,452 mcap, $13,315 5m vol): PASS at conviction 2, PASS: flow below pace, target too close, mid-range entry. Cheese is the vamp leader of a 15-copy cheese field, but the 5m is at 0.46x its hourly pace and the first resistance is only 1.22x away. (V1, V6)  
+  CA `5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump`
+- 01:20Z XEXE (MIGRATED, $105,504 mcap, $52,737 5m vol): PASS at conviction 3, PASS: 4% off the high, 5m up 25% at 4.25x hourly pace, 10 minutes old and no higher low printed. That's chasing a bond spike (V1, V6).  
+  CA `Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump`
+- 01:16Z SOLC (MIGRATED, $56,792 mcap, $20,511 5m vol): PASS at conviction 2, PASS — chasing spike, and SOLC is one copy in a 13-coin "classic" field it doesn't lead. A +93% 5m candle on a 1-hour-old copy is a farm setup, not a dip. (V1, V3, V6)  
+  CA `9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
+- 01:13Z SCLAUDE (DIP, $241,378 mcap, $7,969 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.38x the hour's pace, under 0.6x)  
+  CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
+- 01:12Z OPENFACE (FINAL_STRETCH, $12,415 mcap, $13,856 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
+  CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
 - 01:07Z MISANTHROPIC (DIP, $476,575 mcap, $4,752 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.42x the hour's pace, under 0.6x)  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 01:02Z Monchy (MIGRATED, $33,704 mcap, $2,185 5m vol): PASS at conviction 2, PASS. Monchy is a copy. The field leader is a different, bigger Monchy, flow is at 0.24x pace, and the coin is under 1h old. (V1, V3)  
@@ -84,29 +96,17 @@ Updated 2026-12-21T01:11:55Z (paper trading, never real money)
   CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
 - 00:53Z FROGBOY (MIGRATED, $146,864 mcap, $4,399 5m vol): PASS at conviction 3, PASS: flow below pace, 77% off the high with no catalyst, theme fading. Blocker: "flow below pace" (V1, V6).  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- 00:52Z Bullmas (FINAL_STRETCH, $16,849 mcap, $12,047 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `HjdYCN1NYDuBUEox9XkBqQYLc9kMdiyYM9uqfyeHpump`
-- 00:51Z RUNES (DIP, $80,431 mcap, $2,435 5m vol): PASS at conviction 2, PASS: RUNEWORLD is a 2.3-day-old site, a copycat in a 26-ticker field, with no catalyst and a 27% 5m spike. Blocker: no catalyst / chasing spike (V1, V6, V13).  
-  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
-- 00:45Z BUTTHOLE (MIGRATED, $243,398 mcap, $17,519 5m vol): REJECT, LP only 58% burned/locked (V2, V3, V6)  
-  CA `5TS8b4q7WrTJMUPLZFSGXz4MnAVY5PxHYWFYDsu8pump`
-- 00:44Z ETCHED (FINAL_STRETCH, $13,748 mcap, $4,057 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
-- 00:37Z Dariowa (DIP, $248,778 mcap, $13,694 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.28x the hour's pace, under 0.6x)  
-  CA `Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump`
-- 00:37Z Cheese (MIGRATED, $126,643 mcap, $29,434 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
-  CA `5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 43, ran 5, dumped 34, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 42, ran 5, dumped 34, flat 2, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
-- RugCheck danger: blocked 37, ran 6, dumped 26, flat 2, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 37, ran 6, dumped 27, flat 2, open 2 (saving losses: keep it)
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- too new / sniping: blocked 20, ran 3, dumped 17, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 21, ran 3, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: MERSE up to 1.7x  
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- flow below pace: blocked 18, ran 5, dumped 11, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 19, ran 4, dumped 11, flat 0, open 4 (saving losses: keep it)
   - ran: INUTILITY up to 1.56x  
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
@@ -141,13 +141,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- bundles over the line: blocked 12, ran 0, dumped 10, flat 2, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 9, ran 2, dumped 3, flat 3, open 1 (mixed)
-  - ran: RATTLE up to 1.62x  
-    CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
+- bundles over the line: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 9, ran 0, dumped 5, flat 0, open 4 (saving losses: keep it)
+- thin 5m volume: blocked 7, ran 1, dumped 3, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 8, ran 0, dumped 5, flat 0, open 3 (saving losses: keep it)
 - dev share over 1%: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
 
 ## Daily review (2026-12-20, claude-opus-5-5)
@@ -189,13 +187,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Not quiet. Three themes show up across several scan_movers. (1) Fresh pump.fun animal and character launches, all under about a day old, with big 1h runs and heavy buying: Dariowa +268% (98% buys), Butthole +355%, Doom Cat +245%, Etchpad +507%. (2) Christmas: Bullmas is rising (16k mcap, 13k 5m, 61% buys, 0.2h old) while Santa Mouse is fading (-20% 1h, $149 5m). With Christmas five days out, this window is closing (V5). (3) Frog and gag names are fading: Fwogboy -51% on $22 5m, Frogboy 4.6k 5m at 47% buys. Pumpai, GOOSE and LayerQ are dumping with no buyers. The crawler's SCLAUDE, MISANTHROPIC and GOOSE-at-$188k figures are not in the scan, and the scan has GOOSE at $1.4k and -99% 1h, so I'm ignoring the crawler's numbers. Setups to research, not buy: Cheese (147k, $32k 5m, 55% buys, +412% 1h) on a dip only; Bullmas as a small Christmas probe at conviction 4-5 with the stop at the thesis break; Dariowa at 98% buys on a sub-day coin smells like bundling, so pass unless the holder and bundle checks come back clean (V6, V13). Holder, dev and bundle checks run per coin at research time.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BUTTHOLE: $200,192 1h vol, $238,575 mcap, +355% 1h  
-  CA `5TS8b4q7WrTJMUPLZFSGXz4MnAVY5PxHYWFYDsu8pump`
-- MISANTHROPIC: $132,959 1h vol, $480,741 mcap, -23% 1h  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- Monchy: $109,625 1h vol, $33,917 mcap, -25% 1h  
-  CA `GXD7JcqKMyy87ec1owTekM16wik4eXrPKAUZRYn8pump`
-- ROBO: $95,971 1h vol, $103,213 mcap, +158% 1h  
-  CA `9aSX8tBNHQguGzKkDCdhKrG87bdZuUTqARELFFRkpump`
-- PUMPMAS: $91,892 1h vol, $2,612 mcap, -98% 1h  
-  CA `5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump`
+- Cheese: $346,148 1h vol, $376,438 mcap, +475% 1h  
+  CA `5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump`
+- SCLAUDE: $249,369 1h vol, $225,405 mcap, -34% 1h  
+  CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
+- SOLC: $172,942 1h vol, $53,490 mcap, +112% 1h  
+  CA `9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
+- Dariowa: $152,172 1h vol, $242,223 mcap, -18% 1h  
+  CA `Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump`
+- XEXE: $151,153 1h vol, $90,064 mcap, +91% 1h  
+  CA `Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump`
