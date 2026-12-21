@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T18:51:16Z (paper trading, never real money)
+Updated 2026-12-21T19:06:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 220 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3174 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 221 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3176 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-21T18:51:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:50Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 19:06Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:03Z SANTACHEESE (MIGRATED, $170,802 mcap, $7,386 5m vol): PASS at conviction 3, PASS: flow at 0.28x hourly pace, first resistance only 1.13x away, no printed higher low, and six copies splitting the Santa crowd. Let it show a higher low first. (V1, V6, V13)  
+  CA `B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump`
+- 18:59Z BANTHROPIC (DIP, $1,624,195 mcap, $3,109 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- 18:59Z SPEPE (MIGRATED, $134,346 mcap, $3,210 5m vol): PASS at conviction 3, PASS — 92% off the $1.8M high, 5m flow at 0.39x pace, and the project site doesn't show this CA. A bounce in a fading coin, not a bottom. (V1, V6, V13)  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- 18:56Z MISANTHROPIC (MIGRATED, $245,150 mcap, $17,880 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
+- 18:55Z mental (MIGRATED, $120,162 mcap, $6,320 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump`
+- 18:51Z EMBERVANE (DIP, $38,093 mcap, $2,913 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `D5d2braW2PsKTYtn39PUWqXje9gq8m8BPYisJPUUpump`
 - 18:50Z BUBU (MIGRATED, $174,928 mcap, $1,905 5m vol): REJECT, 5m volume $1,905 is dead (<$2,000) (V1)  
   CA `8b2hUCx9AtdBxxfWjMqmZU9CDPg5YkXuACm4QVRGhMBc`
 - 18:48Z perc (MIGRATED, $49,083 mcap, $2,597 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
@@ -84,22 +96,10 @@ Updated 2026-12-21T18:51:16Z (paper trading, never real money)
   CA `fZcxYpjYVStXE84XzZeAr7Hh8mi7Q9ehLbWN9xgpump`
 - 18:43Z CATMAS (MIGRATED, $189,449 mcap, $42,256 5m vol): REJECT, Top 10 hold 57.8% ex-pool (>25%) (V13)  
   CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
-- 18:22Z Yin (FINAL_STRETCH, $15,012 mcap, $2,063 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
-  CA `Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump`
-- 18:17Z SANTACHEESE (MIGRATED, $118,729 mcap, $48,816 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump`
-- 18:16Z Bears (DIP, $71,239 mcap, $16,910 5m vol): PASS at conviction 3, PASS: The Fated Bears is a DIP with a dead story. Theme pace is 0.64x, no catalyst, no structure printed. Blocker "dead story" (V1, V6).  
-  CA `ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump`
-- 18:14Z BANTHROPIC (DIP, $1,461,132 mcap, $3,813 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 18:13Z SPEPE (MIGRATED, $182,599 mcap, $20,835 5m vol): PASS at conviction 3, PASS: SPEPE is 90% off its $1.8M high, down 38% in the last 5 minutes, with no printed higher low and a website that doesn't show the CA. Falling knife, not a bottom (V1, V6, V13).  
-  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- 18:10Z MISANTHROPIC (MIGRATED, $388,327 mcap, $3,885 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 5, dumped 38, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 5, dumped 40, flat 2, open 2 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-- flow below pace: blocked 17, ran 3, dumped 14, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 19, ran 3, dumped 14, flat 0, open 2 (saving losses: keep it)
   - ran: INSTAR up to 1.55x  
     CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
   - ran: SANTABALLS up to 1.64x  
@@ -187,13 +187,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 The meta is a Santa/Christmas cluster: SANTACHEESE ($124k cap, $52k 5m, 78% buys, 0.2h old) and SPEPE (Santa Pepe, $158k cap, $22k 5m, 77% buys) lead, with Shiba's Christmas trailing at $829 5m. Christmas is four days out, and holiday metas tend to peak before the day (V5), so this is rising but the late entry is risky. Anthropic riffs are fading: BANTHROPIC ($1.4M cap, $3.9k 5m, 42% buys) and MISANTHROPIC ($386k, $4k 5m, 64% buys) are about 19h old. Fresh pump.fun animal and character micro-launches (Yin, RATCOL, Jacob the Donkey, all under $15k cap and under 1h old) have buyers but are new-pair gambling, so I'm not chasing them. Setups to research now: SPEPE as a DIP candidate (down 44% in 1h but still $22k 5m and 77% buys, so attention holds), and SANTACHEESE only on a pullback that holds with volume. Bears is fading (-37% 1h, 48% buys), so pass. Library and BUBU are out: the crawler's numbers don't match the scan (Library is $322 5m, not $15.2k; BUBU is $3k 5m, not $5.3k), so its meta_summary is discarded. Only three movers clear the $10k 5m bar, so this isn't quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SANTACHEESE: $314,737 1h vol, $164,366 mcap, +220% 1h  
+  CA `B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump`
+- mental: $144,205 1h vol, $112,294 mcap, +114% 1h  
+  CA `gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump`
 - CATMAS: $100,452 1h vol, $178,377 mcap, +197% 1h  
   CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
-- Yin: $77,389 1h vol, $18,447 mcap, +214% 1h  
-  CA `Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump`
-- SI: $49,828 1h vol, $15,653 mcap, +369% 1h  
-  CA `fZcxYpjYVStXE84XzZeAr7Hh8mi7Q9ehLbWN9xgpump`
-- SORAMI: $43,521 1h vol, $7,564 mcap, +356% 1h  
-  CA `v5MH52uQyNucWw5XATBfBJ3MEbFRcpDHa3eJHZnpump`
-- Jacob: $37,422 1h vol, $4,075 mcap, +87% 1h  
-  CA `or2PZVueFmHLwfNZ7AHk41TxxMpq7vzF9ptmcBtpump`
+- SPEPE: $100,093 1h vol, $139,122 mcap, -54% 1h  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- MISANTHROPIC: $83,593 1h vol, $255,706 mcap, -41% 1h  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
