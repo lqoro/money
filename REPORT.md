@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T09:00:20Z (paper trading, never real money)
+Updated 2026-12-21T09:15:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3110 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3110 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T09:00:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:59Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 09:14Z: 9 coins, 9 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 09:14Z BANTHROPIC (MIGRATED, $1,400,103 mcap, $92,570 5m vol): PASS at conviction 4, PASS: BANTHROPIC is up 62% on the 5m candle, the old $1.57M high is only 1.12x away, and there's no printed higher low. Chasing a spike with no story on the radar (V1, V6).  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 08:59Z MISANTHROPIC (DIP, $675,939 mcap, $4,247 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 08:51Z SPEPE (MIGRATED, $825,129 mcap, $10,472 5m vol): PASS at conviction 3, PASS: flow at 0.48x the hour's pace, no printed higher low, and the pepe/santa theme is running at 0.41x its hourly pace. Three blockers, so no probe (V1, V6).  
@@ -94,8 +96,6 @@ Updated 2026-12-21T09:00:20Z (paper trading, never real money)
   CA `3jt6BMddznotWpUpeZR5mCwRZxgE7sEAYioDPZbtpump`
 - 07:54Z SO (FINAL_STRETCH, $13,523 mcap, $6,997 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 28.0% of supply (>20%) (V17)  
   CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
-- 07:48Z compute (FINAL_STRETCH, $18,933 mcap, $15,115 5m vol): PASS at conviction 3, PASS. Not the leader of its own vamp field, chasing a +30% 5m spike, and the site was registered today. Blockers: "split crowd" and "chasing spike" (V1, V3, V6).  
-  CA `9eWDELehmEKvDE75yS1ytJEKzfVXZeJ9TH54bMD7pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,6 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
+- near the high / chasing: blocked 32, ran 6, dumped 24, flat 1, open 1 (saving losses: keep it)
+  - ran: SHRINK up to 2.3x  
+    CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
+  - ran: goldcoin up to 1.96x  
+    CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
+  - ran: ZENITH up to 1.56x  
+    CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
 - RugCheck danger: blocked 31, ran 7, dumped 21, flat 2, open 1 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
@@ -113,13 +120,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
-- near the high / chasing: blocked 31, ran 6, dumped 24, flat 1, open 0 (saving losses: keep it)
-  - ran: SHRINK up to 2.3x  
-    CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
-  - ran: goldcoin up to 1.96x  
-    CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
-  - ran: ZENITH up to 1.56x  
-    CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
 - too new / sniping: blocked 22, ran 1, dumped 20, flat 0, open 1 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
   - ran: SANTABALLS up to 1.64x  
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
-- other: blocked 15, ran 3, dumped 12, flat 0, open 0 (saving losses: keep it)
+- other: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: WEWO up to 1.76x  
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
   - ran: Ultimate up to 5.39x  
@@ -184,16 +184,16 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The movers show a holiday theme and fresh pump.fun launches with real buyers. Joke-name AI coins, cat coins and person/story memes are fading, with sellers in control or almost no 5m volume. Santa Pepe ($739k mcap, 62% buys, 5m volume $5.3k against about $756k over 1h) and Santa Claude ($89k, 77% buys, 5m $6.5k) are the clearest holiday pair. Christmas is four days out, so the holiday meta has already started early (V5), and late entries are the risk. Compute Stranger ($18k mcap, $13.2k 5m, 59% buys, 0.4h old) is the cleanest candidate on the list for a Final Stretch-style look once it passes the full checklist (V1, V13); SCLAUDE only becomes a MIGRATED candidate if its 5m volume clears $10k. UPDOG has $20k 5m but only 32% buys, so it's a pass. MISANTHROPIC, FROGBOY and the Christmas animals from the crawler are not in this scan, so they stay unverified, and the Trump/gala news isn't moving the trenches. Research only, not financial advice.
+Meta: fresh pump.fun launches with real buyers, plus a holiday theme that is splitting. Mirin ($67k mcap, $68.6k 5m, 59% buys, +205% 1h), Kinema, Loop and LADDERUP are all under 13 minutes old with 55-70% buy ratios, while Santa Pepe ($821k, $19.4k 5m, 62% buys, +58% 1h) is the only holiday coin still carrying size. Fading: Santa Claude (-98% 1h, zero 5m), UPDOG and PREMIA (down 76-80% with no 5m volume), and the older person/story memes Frogboy (1.7k 5m) and Misanthropic (4.3k 5m). Setups to research: Santa Pepe as a MIGRATED-range candidate (clears the $70k floor and $10k 5m), a probe at about 5-6 conviction with initials at 2x and a -30% stop, since Christmas is four days out and late entries are the risk. Mirin is watch-and-research only: it is six minutes old and its entire 1h volume printed in the last 5 minutes, so it's a chase risk until holder and bundle checks are run. Kinema, Loop and LADDERUP are new pairs I don't snipe. The crawler summary disagrees with scan_movers on Santa Pepe, Santa Claude and UPDOG, so I'm using the scan numbers, and Compute Stranger isn't in this scan so it isn't a setup from this data. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- BANTHROPIC: $902,163 1h vol, $1,400,806 mcap, +413% 1h  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - SPEPE: $273,694 1h vol, $821,253 mcap, +58% 1h  
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- MIRIN: $68,560 1h vol, $67,353 mcap, +205% 1h  
-  CA `cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump`
-- EIM1: $60,029 1h vol, $13,789 mcap, -43% 1h  
+- Loop: $64,873 1h vol, $3,918 mcap, -39% 1h  
+  CA `BBGokZ1GnunT1YxPCEHe3Md9QyZ2kLNgQkAQH24qpump`
+- EIM1: $62,853 1h vol, $6,054 mcap, -75% 1h  
   CA `Hp56YGabYso9dFNNbUM8sxBTc6kzt1GkJE7FvjPWpump`
-- UPDOG: $54,481 1h vol, $4,004 mcap, -51% 1h  
-  CA `3jt6BMddznotWpUpeZR5mCwRZxgE7sEAYioDPZbtpump`
-- SO: $49,460 1h vol, $9,559 mcap, -64% 1h  
-  CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
+- MISANTHROPIC: $44,133 1h vol, $682,504 mcap, -9% 1h  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
