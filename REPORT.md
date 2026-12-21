@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T02:12:24Z (paper trading, never real money)
+Updated 2026-12-21T02:27:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3036 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 3037 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T02:12:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:11Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 02:26Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:13Z SOLC (MIGRATED, $44,018 mcap, $6,584 5m vol): PASS at conviction 3, PASS: bottom-buy rule fails on theme pace (0.18x), no catalyst, and entry sits about 80% above the printed low. Copy-field coin, not a dip I'll buy. (V1, V3, V6)  
+  CA `9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
 - 02:09Z SORA (no setup, $11,745 mcap, $7,754 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `EsK76ju2ZoZMQ9yN1KgsKWgf6HF4cDG9ezXpq9SLQ42Q`
 - 02:09Z Dariowa (DIP, $236,030 mcap, $7,542 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
@@ -94,8 +96,6 @@ Updated 2026-12-21T02:12:24Z (paper trading, never real money)
   CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
 - 01:39Z FROGBOY (MIGRATED, $146,478 mcap, $1,889 5m vol): REJECT, 5m volume $1,889 is dead (<$2,000) (V1)  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- 01:24Z Dariowa (DIP, $249,569 mcap, $9,740 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, theme running at 0.77x pace across 20 copies, and the site doesn't show the CA. Blocker: "dip theme not rising" (V1, V6).  
-  CA `Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
-- RugCheck danger: blocked 36, ran 7, dumped 27, flat 2, open 0 (saving losses: keep it)
-  - ran: Holdmas up to 1.94x  
-    CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
+- RugCheck danger: blocked 35, ran 6, dumped 27, flat 2, open 0 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-- near the high / chasing: blocked 33, ran 6, dumped 26, flat 1, open 0 (saving losses: keep it)
+  - ran: NIKUMARU up to 1.5x  
+    CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
+- near the high / chasing: blocked 32, ran 6, dumped 25, flat 1, open 0 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
@@ -145,7 +145,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 7, ran 1, dumped 3, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 7, ran 0, dumped 5, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 7, ran 0, dumped 6, flat 0, open 1 (saving losses: keep it)
 - dev share over 1%: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
 
 ## Daily review (2026-12-20, claude-opus-5-5)
