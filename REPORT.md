@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T20:22:04Z (paper trading, never real money)
+Updated 2026-12-21T20:37:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3185 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 225 routine calls and 0 plan-limit hits in 48h
+- Watch log: 72 coins being followed, 3190 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-21T20:22:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:21Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 20:37Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:31Z BANTHROPIC (MIGRATED, $2,033,395 mcap, $12,068 5m vol): PASS at conviction 3, PASS: mid-range entry, target too close, and no catalyst for a bottom buy. BANTHROPIC is 38% above its printed higher low and only 1.38x to its own peak. (V1, V6)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- 20:30Z PUMPC (MIGRATED, $93,550 mcap, $89,663 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `G4phVYCj88BXCjSekc7gN9MyKshAFeu2WxkBHatgpmpc`
+- 20:27Z MISANTHROPIC (MIGRATED, $118,146 mcap, $2,779 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
+- 20:26Z mental (MIGRATED, $137,419 mcap, $2,314 5m vol): PASS at conviction 2, PASS: chasing a +32% 5m spike 10% off the high, 5m flow at 0.51x pace, no printed higher low, and the site doesn't show the CA. (V1, V3, V6)  
+  CA `gWfPHaVTAJP7ztN6gvzWWfZ5JvefsXnGuoYTr2Npump`
+- 20:24Z MAS (MIGRATED, $147,735 mcap, $28,794 5m vol): REJECT, Top 10 hold 42.5% ex-pool (>25%) (V13)  
+  CA `ABi4B4ieLudLB4QG1sF468P4EwApm6dhhunXeo8jpump`
+- 20:22Z igloo (FINAL_STRETCH, $18,368 mcap, $3,861 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
+  CA `7MRT2uAA9KmsmXLrnmWTTXfnn6GuG5EfL2zGfxeEUdjV`
 - 20:20Z PUMPC (MIGRATED, $123,674 mcap, $24,758 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
   CA `Ciy5Y1DWDg5Xh8wEUkzzd6fzKih37Eye5LHvLGAepump`
 - 20:06Z DEGENSANTA (MIGRATED, $62,572 mcap, $42,631 5m vol): REJECT, Top 10 hold 38.7% ex-pool (>25%) (V13)  
@@ -84,36 +96,24 @@ Updated 2026-12-21T20:22:04Z (paper trading, never real money)
   CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
 - 20:04Z BOARD (FINAL_STRETCH, $16,913 mcap, $8,403 5m vol): REJECT, Dev holds 2.3% (>1%) (V13, V17)  
   CA `4XJ8GABHZyjaBBZZat5cEKRH17jB85V8UtGJAwu7pump`
-- 19:56Z Cheesemas (MIGRATED, $214,365 mcap, $26,233 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump`
-- 19:54Z PUMPILLIONS (DIP, $97,336 mcap, $14,481 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.56x the hour's pace, under 0.6x)  
-  CA `6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump`
-- 19:47Z testicle (MIGRATED, $375,405 mcap, $2,144 5m vol): PASS at conviction 2, PASS: 15 buys vs 90 sells in 5m, $2.1k of 5m volume, and no printed higher low. Blockers: flow below pace, no higher low, chasing (V1, V6).  
-  CA `4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump`
-- 19:46Z BANTHROPIC (DIP, $1,461,666 mcap, $4,555 5m vol): PASS at conviction 3, PASS — DIP on a fading Anthropic riff, mcap $1.46M, 5m sellers 585 to 256, no catalyst, and the site still says "CA: TBA". Blocker: "dead story" (V1, V6, V13).  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 19:45Z YOBRO (FINAL_STRETCH, $18,067 mcap, $5,512 5m vol): REJECT, Dev holds 4.0% (>1%) (V13, V17)  
-  CA `4DZXzvtWiSEeBSEWBzmp1v7DR6vZhVCJd8Y8d6rcpump`
-- 19:44Z SPEPE (MIGRATED, $137,238 mcap, $3,444 5m vol): PASS at conviction 3, PASS. Down 92% off a $1.8M peak, 5m flow at 0.69x pace, CA not on its own site. Falling knife with a Christmas meta that's already crowded (V1, V5, V6).  
-  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 6, dumped 39, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 6, dumped 41, flat 2, open 2 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 31, ran 6, dumped 20, flat 2, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 32, ran 6, dumped 20, flat 2, open 4 (saving losses: keep it)
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
   - ran: DOGEMAS up to 1.51x  
     CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
-- near the high / chasing: blocked 31, ran 7, dumped 23, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 6, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- too new / sniping: blocked 21, ran 2, dumped 19, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
@@ -144,9 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - dev share over 1%: blocked 6, ran 0, dumped 4, flat 1, open 1 (saving losses: keep it)
-- falling knife (code): blocked 6, ran 1, dumped 5, flat 0, open 0 (saving losses: keep it)
-  - ran: BANTHROPIC up to 1.58x  
-    CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- falling knife (code): blocked 5, ran 0, dumped 5, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-21, claude-opus-5-5)
 Nothing has a positive after-cost edge. Every setup and every stage lost money under the simple plan. The best bucket was coins the brain reviewed and passed (n=66, -9.0% net), and right behind it was MIGRATED (n=88, -9.9%). Costs average 9.3% per round trip on a $10 buy, so the simple plan needs about 42% of coins to reach 1.5x before -20% just to break even. The best bucket managed 28.8% (95% CI roughly 18–40%) on one day of one meta. That shortfall is clear even with this few samples. The one hopeful sign is in the tails, and that is too thin and too duplicated to trust yet. I can't answer whether the routine model's would-buys beat the coins it passed on, because it made zero would-buy calls in 24h. All 66 coins it reviewed were PASS. Coins that passed the checklist did beat coins that failed it (ran 28.8% vs 18.2%, net -9.0% vs -15.0%), so the filter separates something, but the survivors still lose after costs.
@@ -187,13 +185,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 Meta: the Christmas cheese/Santa cluster is the main thing getting volume and buyers. Chad Cheese (CC, $216k cap, $94k 5m, 67% buys), Cheesemas ($248k cap, $25k 5m, 92% buys) and Degen Santa ($61k cap, $46k 5m but only 34% buys, so sellers are already hitting it) all ride it. Christmas is four days out and the 1h moves are already +111% to +265%, so this is rising but late. The second theme is "PUMP" naming: PUMPILLIONS ($102k cap, $15k 5m, 88% buys) and Pump Classic (PUMPC, $126k cap, $26k 5m, 76% buys), and PUMPC has at least three contract addresses, one a $1k dead copy and one at $11k cap with $59k 5m, which is a wash or bundle flag, so the right-token check comes first. Fading: sub-1h launches already down 90%+ (CATMAS, Roost, PVE falling), AGENTBAY -65%, and FROGBOY at 26h bleeding. The crawler's Anthropic-riff and Roost $14.4k numbers don't match the scan (no Anthropic coins in the scan, Roost at $29 5m), so I used the scan and the Anthropic fade is unverified. Setups to research, not buy yet: a CC pullback that holds with 5m volume back above $10k; Cheesemas on a pullback once the cheese copies are sorted and the original is confirmed; PUMPILLIONS only after holder and bundle checks, since 88% buys on a $100k cap is a bundle flag until proven otherwise. Not quiet: six coins clear the $10k 5m bar. No hack, exploit or drain names in the movers.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CC: $404,806 1h vol, $215,617 mcap, +172% 1h  
-  CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
-- PUMPILLIONS: $313,318 1h vol, $101,943 mcap, +109% 1h  
-  CA `6B8eS1szDdLdYdadkq6fpbNgyJ64dhzAZrErkAujpump`
-- Cheesemas: $207,664 1h vol, $247,767 mcap, +265% 1h  
-  CA `FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump`
+- PUMPC: $198,219 1h vol, $101,600 mcap, +311% 1h  
+  CA `G4phVYCj88BXCjSekc7gN9MyKshAFeu2WxkBHatgpmpc`
 - PUMPC: $190,029 1h vol, $125,924 mcap, +149% 1h  
   CA `Ciy5Y1DWDg5Xh8wEUkzzd6fzKih37Eye5LHvLGAepump`
-- PUMPC: $131,472 1h vol, $1,147 mcap, -99% 1h  
+- MAS: $127,051 1h vol, $154,718 mcap, +172% 1h  
+  CA `ABi4B4ieLudLB4QG1sF468P4EwApm6dhhunXeo8jpump`
+- BANTHROPIC: $115,901 1h vol, $2,015,099 mcap, +26% 1h  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- PUMPC: $89,442 1h vol, $1,101 mcap, -99% 1h  
   CA `DjpztkH1iwZzDyV6XV43evLY8qNmVjmACWpr8kJkpump`
