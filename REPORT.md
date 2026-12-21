@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T23:24:07Z (paper trading, never real money)
+Updated 2026-12-21T23:39:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
-- Watch log: 93 coins being followed, 3216 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 95 coins being followed, 3220 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-21T23:24:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:23Z: 8 coins, 7 with pairs, 1 passed the market filters, 1 researched
+- 23:38Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:35Z OBLIT (MIGRATED, $223,308 mcap, $47,830 5m vol): PASS at conviction 3, PASS: not the leader of a 19-copy OBLIT field, 5m flow at 0.88x pace, no printed higher low on a 24% spike fade, no catalyst. (V1, V3, V6)  
+  CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
+- 23:32Z BANTHROPIC (DIP, $1,400,010 mcap, $2,134 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- 23:31Z SOLLC (no setup, $29,843 mcap, $2,295 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `5DGb741ZswU4yYHYw6DU68Mu82qksgxgu4UbdcbSoLLC`
+- 23:29Z CLANKER (MIGRATED, $210,591 mcap, $98,123 5m vol): REJECT, Top 10 hold 39.6% ex-pool (>25%) (V13)  
+  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
+- 23:27Z StonksC (DIP, $86,196 mcap, $12,551 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
+  CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
+- 23:27Z FUC (FINAL_STRETCH, $15,174 mcap, $17,956 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
 - 23:23Z GLAB (DIP, $96,156 mcap, $3,775 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.11x the hour's pace, under 0.6x)  
   CA `ETqr8344WGCjYUXn4Zcu9GwsLJCPgjj4tRywuqU3mfun`
 - 23:14Z MANEKIc (MIGRATED, $66,210 mcap, $5,712 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
@@ -84,18 +96,6 @@ Updated 2026-12-21T23:24:07Z (paper trading, never real money)
   CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
 - 23:08Z MEMEC (FINAL_STRETCH, $19,149 mcap, $3,528 5m vol): PASS at conviction 2, PASS: "classic" copy in a 25-coin vamp field, not the leader, 5m flow $3.5k with 74% sellers. Copy-name family is dying on the radar. (V1, V3, V6)  
   CA `GvdGX1CAWwiyes6cjrb9XP6Q8hM6hTbkAaiCs67QgSqi`
-- 23:08Z GODWHEEL (FINAL_STRETCH, $16,313 mcap, $24,935 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
-  CA `13Ae1nfBh5HxohiwzcVrqy42RKqr4zpEXEieNwUCpump`
-- 23:05Z MEMEC (MIGRATED, $127,922 mcap, $71,149 5m vol): PASS at conviction 3, PASS: chasing spike at the top, no higher low, and the "Classic" name family is dying on the radar. Blocker: chasing spike. (V1, V6)  
-  CA `6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump`
-- 23:04Z Pipenv (MIGRATED, $49,024 mcap, $9,220 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `AxB3wkY8JXUThQYvyT94sAjXY7e7LiTfkXmoZrTZpump`
-- 22:54Z BTCC (MIGRATED, $124,432 mcap, $48,103 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `5pjp7EybNhBPw9Mr97oGcCPmRKmqhHvi3ShDQ2ijpump`
-- 22:53Z LOOM (DIP, $35,896 mcap, $2,070 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
-  CA `9pdsfcNCq2SxGXSam43kxW7DT16VTfenEejdFUetpump`
-- 22:47Z BANTHROPIC (DIP, $1,363,474 mcap, $3,530 5m vol): PASS at conviction 2, PASS — Anthropic riff on a fading theme, 5m flow $3.5k, and its own site shows a suspended-account page with the CA as "TBA". Blocker: "no catalyst" on a bottom buy. (V1, V13)  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 38, ran 6, dumped 28, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 39, ran 6, dumped 30, flat 2, open 1 (saving losses: keep it)
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
   - ran: DOGEMAS up to 1.51x  
     CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
-- near the high / chasing: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 29, ran 5, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 23, ran 2, dumped 19, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 23, ran 2, dumped 18, flat 0, open 3 (saving losses: keep it)
   - ran: SANTABALLS up to 1.64x  
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
   - ran: SANTAMOUSE up to 1.56x  
@@ -130,18 +130,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-- other: blocked 13, ran 2, dumped 11, flat 0, open 0 (saving losses: keep it)
+- other: blocked 14, ran 2, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
+- falling knife (code): blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+  - ran: StonksC up to 1.53x  
+    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - bundles over the line: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 7, ran 0, dumped 5, flat 0, open 2 (saving losses: keep it)
 - dev share over 1%: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-21, claude-opus-5-5)
@@ -180,16 +182,16 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, from scan_movers: three clusters. (1) OG-name copies (PUMPC, PEPEC, CATEMAS) are dead, with caps of $1k to $18k and down 75% to 99% on the hour; the $18k PUMPC CA is the only one with real 5m volume ($2.3k), and it's falling. (2) Anthropic/Claude riffs are fading: MISANTHROPIC is down 66% on the hour with $4.7k 5m, and BANTHROPIC is at $1.45M with $2.4k 5m. (3) Mascot and character jokes under about 8 hours old are the live cluster (LAMPOS, LOOM, CC, BITTY, Felt, RECORD, YOKAI), but only YOKAI ($24k 5m, $343k cap, 49% buys) and BITTY ($130k 5m on a $68k cap at age zero, which looks like churn) clear the $10k bar. Setups to research, not buys: YOKAI as a MIGRATED candidate, after confirming The Asian Bull is the original and waiting for a pullback that holds above $10k 5m; LAMPOS only if it reclaims with 5m back over $10k after its +722% hour; MISANTHROPIC only if 5m volume returns above $10k. The crawler's figures don't match scan_movers (PUMPC $148k, PEPEC $106k, RON and SOLCPAD absent), so I'm trusting the scan. The market is active on the hour and thin on five minutes. Paper only, not financial advice.
+The live meta is "Classic" OG-name riffs plus single-word absurd-character jokes. This is not quiet: MEMEC (Meme Classic, PumpSwap, $115k cap, $39k 5m, 63% buys) and MANEKI Classic ($69k, +152% on the hour) lead the Classic cluster, while Memecoin Classic ($19k, 26% buys) shows the copies splitting into winners and sellers. The second theme is absurd single-name jokes: GODWHEEL (The God of Flywheels, $15k cap, $23k 5m, 60% buys, +740% on the hour) and Pipenv ($45k, $9.9k 5m, 53% buys, a dev-tool name riff). Mascot and animal jokes are fading: BITTY is down 39% on 23% buys with $277 5m, FELT has 17% buys, Chad Cheese is down 25%, and tiger has buyers at $9.8k but only $1.7k 5m. Web headlines on memecoin winter and the Trump dinner suggest news-driven attention is thin, so flow is concentrating in a few copies. Setups to research, not buys: MEMEC as a MIGRATED candidate only if it is confirmed as the original Classic and 5m holds above $10k on a pullback; GODWHEEL as an early pump.fun idea, where I'd want a pullback that keeps volume after the +740% hour rather than a chase; and Pipenv if its 5m clears $10k. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- OBLIT: $634,635 1h vol, $208,610 mcap, +594% 1h  
+  CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
+- MISANTHROPIC: $602,524 1h vol, $28,951 mcap, -67% 1h  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - GLAB: $396,921 1h vol, $92,863 mcap, +301% 1h  
   CA `ETqr8344WGCjYUXn4Zcu9GwsLJCPgjj4tRywuqU3mfun`
-- BTCC: $189,317 1h vol, $119,689 mcap, +130% 1h  
-  CA `5pjp7EybNhBPw9Mr97oGcCPmRKmqhHvi3ShDQ2ijpump`
-- MEMEC: $172,886 1h vol, $115,131 mcap, +120% 1h  
-  CA `6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump`
-- LOOM: $115,997 1h vol, $35,209 mcap, -15% 1h  
-  CA `9pdsfcNCq2SxGXSam43kxW7DT16VTfenEejdFUetpump`
-- MANEKIc: $96,296 1h vol, $69,469 mcap, +152% 1h  
-  CA `8VZdks1jEbWuPs6rUWwd43Rq1TmZ2YVHu8Du8X5ZzSSA`
+- CLANKER: $336,908 1h vol, $210,688 mcap, +218% 1h  
+  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
+- StonksC: $324,126 1h vol, $82,446 mcap, -17% 1h  
+  CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
