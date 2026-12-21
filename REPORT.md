@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T13:47:55Z (paper trading, never real money)
+Updated 2026-12-21T14:03:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 3143 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
+- Watch log: 36 coins being followed, 3146 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T13:47:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:47Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 14:02Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:00Z 가나디 (MIGRATED, $49,589 mcap, $1,970 5m vol): REJECT, 5m volume $1,970 is dead (<$2,000) (V1)  
+  CA `4cvzoThg5LQiXxvzXATFXeUUkXiB5YeG73JYvQr4pump`
 - 13:39Z SPEPE (MIGRATED, $531,298 mcap, $36,047 5m vol): PASS at conviction 3, PASS: SPEPE is down 70% from its peak in 3 hours, 5m is -23%, and no higher low has printed. Falling knife, and the Santa/pepe theme is fading. (V1, V6)  
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
 - 13:36Z MISANTHROPIC (MIGRATED, $374,145 mcap, $4,715 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-21T13:47:55Z (paper trading, never real money)
   CA `66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH`
 - 12:45Z CBUCKS (DIP, $2,454,689 mcap, $3,181 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 12:45Z BANTHROPIC (MIGRATED, $2,409,763 mcap, $8,644 5m vol): PASS at conviction 3, PASS — $2.4M mcap with only 1.16x to the $2.8M high, and no breakout printing (5m is -2%). Clean holders don't fix the room problem (V6, V13).  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 10, ran 1, dumped 7, flat 2, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
-- thin 5m volume: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - dev share over 1%: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 Meta: the only theme with buyers holding up is AI-lab name riffs. MISANTHROPIC ($466k, $19k 5m volume, 68% buys, -50% 1h) and BANTHROPIC ($2.4M, $8.8k 5m, 58% buys, +20% 1h) are the live pair, and a name riff like this is vamp-prone. The cat/critter launches are fading: POPCAT is -57% and Pingu -89% after big 1h volume, with thin 5m flow. Pepe/frog is fading (SPEPE -22%), and most sub-$10k pump.fun curve launches (AOP, PATCH, Pingu) show zero or near-zero 5m volume, so that launch style is dead for now. Setup to research: MISANTHROPIC is the only mover that clears the MIGRATED recon bar ($70k+ mcap, $10k+ 5m), but it is 13.4h old and the crawler's +197% claim is wrong, so conviction is 4 and this is a PASS until its 5m flow and holders check out in the terminal. The crawler's numbers don't match scan_movers (POPCAT, COLONY, ORBITAS and MISANTHROPIC all differ), so I'm trusting the scan and treating the crawler's mcaps and % moves as unverified; the Trump dinner and TRUMP-down stories are news, not flow. This is not quiet, since the movers have real 1h volume; it is just fading fast.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BANTHROPIC: $117,679 1h vol, $1,943,892 mcap, -11% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - SPEPE: $107,992 1h vol, $531,298 mcap, -28% 1h  
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- Pochi: $88,714 1h vol, $23,202 mcap, -54% 1h  
-  CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
 - MISANTHROPIC: $86,138 1h vol, $379,226 mcap, -48% 1h  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- Goonman: $66,667 1h vol, $34,017 mcap, +44% 1h  
-  CA `6wwCquzWceEQjn1T2xdLhchf2UzyVWJ697Z3Hyszpump`
+- Pochi: $70,039 1h vol, $15,519 mcap, -67% 1h  
+  CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
+- AUTON: $41,872 1h vol, $20,178 mcap, -15% 1h  
+  CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
+- POPCAT: $36,729 1h vol, $34,854 mcap, -34% 1h  
+  CA `66FbTR47DkibuZWeNmhJ5VRvwAv3asTGihjEx1JFETCH`
