@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T06:44:16Z (paper trading, never real money)
+Updated 2026-12-21T06:59:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3081 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3087 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T06:44:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:43Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 06:58Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:48Z FROGBOY (MIGRATED, $181,904 mcap, $2,771 5m vol): PASS at conviction 3, PASS — frogboy crowd is fading, 5m flow at 0.86x pace, and the coin is 71% off its high with no catalyst. Bottom buy blocked on the narrative rule. (V1, V6)  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 06:42Z MISANTHROPIC (MIGRATED, $919,770 mcap, $8,593 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 06:37Z ETHCH (MIGRATED, $34,772 mcap, $2,299 5m vol): PASS at conviction 2, PASS: no printed higher low, flow under pace, thin cross-chain story with a dry-run site. Blocker: "no higher low" plus "flow below pace". (V1, V6, V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-21T06:44:16Z (paper trading, never real money)
   CA `iFHG2KY1CxqmmsjYww7poGz5RLVXYmLVFXiASU2pump`
 - 05:35Z CBUCKS (DIP, $2,426,655 mcap, $5,120 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 05:26Z $SLAB (FINAL_STRETCH, $12,956 mcap, $2,211 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
-  CA `38d94hSbvpnytSZnehnZmyNyYZ9kGAvqcn5mgLpLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 3, dumped 38, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 4, dumped 38, flat 1, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -140,11 +140,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - bundles over the line: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
 - dev share over 1%: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
+- falling knife (code): blocked 5, ran 0, dumped 5, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-20, claude-opus-5-5)
 Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (+0.9% net, n=28). With results that mostly land near +40% or -30%, the 95% band on that average is roughly ±13 points, so it could easily be zero or negative. Under the simple plan, round-trip costs average 9.5% on a $10 buy, which needs about a 42% hit rate at 1.5x just to break even. FINAL_STRETCH hit 42.9%, so it is sitting on break-even, not beating it. The routine model made zero would-buys in 24h, so its buy calls can't be judged. The 61 coins it looked at and passed on did better than the 108 that failed the checklist (37.7% vs 18.5% ran, -3.0% vs -12.2% net), but they still lost money. That gap is only about 1.6 standard errors, and it comes from one day of one market. Passing on everything was roughly right on average, though it also passed on INSTAR (16.6x).
@@ -187,11 +187,11 @@ The movers are not quiet, and the flow is in sub-hour pump.fun and PumpSwap laun
 ## Moving most in its scans, last 30 min (1h volume)
 - MISANTHROPIC: $590,655 1h vol, $978,792 mcap, +74% 1h  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- BETKOIN: $122,766 1h vol, $9,578 mcap, -78% 1h  
-  CA `iFHG2KY1CxqmmsjYww7poGz5RLVXYmLVFXiASU2pump`
-- Grinch: $52,359 1h vol, $1,741 mcap, -93% 1h  
-  CA `3yLqTgyjs6Hn2R4wrAZ3u4WW5hYVpEsDdzqU2tRxpump`
 - Grem: $49,765 1h vol, $18,171 mcap, +523% 1h  
   CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
-- Melty: $38,746 1h vol, $6,036 mcap, +233% 1h  
-  CA `8Wyw35YpDXAPBJAENhgjxMAa2SuZKBdeqfuJoWAYpump`
+- BETKOIN: $46,343 1h vol, $8,781 mcap, -78% 1h  
+  CA `iFHG2KY1CxqmmsjYww7poGz5RLVXYmLVFXiASU2pump`
+- neuron: $42,391 1h vol, $15,153 mcap, -62% 1h  
+  CA `HZ3aCE11m5MW78ScoWaNo96uhg3d29EkJkSsw4oMpump`
+- PRETRAIN: $39,151 1h vol, $6,851 mcap, +23% 1h  
+  CA `C5XduBG4dansdzKC6Hg31obuGdvooDZNa4wD8tntoooo`
