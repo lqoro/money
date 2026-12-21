@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T05:58:54Z (paper trading, never real money)
+Updated 2026-12-21T06:14:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3071 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3074 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-21T05:58:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:58Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:13Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:02Z Pickles (FINAL_STRETCH, $22,296 mcap, $2,135 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
+  CA `FhAJNv5AUjFoZp65qZij6RqZUGagxX7kq88opUeepump`
+- 06:02Z FROGBOY (MIGRATED, $142,373 mcap, $2,675 5m vol): PASS at conviction 2, PASS: 78% off the $635k peak, past the 70% dip ceiling, and the frogboy story is cooling with no catalyst. Sellers are 61% of 5m trades. A bounce, not a base. (V1, V6)  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- 05:59Z neuron (MIGRATED, $32,756 mcap, $12,130 5m vol): REJECT, Top 10 hold 29.3% ex-pool (>25%) (V13)  
+  CA `HZ3aCE11m5MW78ScoWaNo96uhg3d29EkJkSsw4oMpump`
 - 05:52Z BETKOIN (MIGRATED, $34,205 mcap, $38,067 5m vol): PASS at conviction 2, PASS: blocker "too new". BETKOIN is about 3.5 minutes old, already 31% off a $50k peak, with no printed higher low and a 12x hourly-pace spike. Not a bottom buy either. (V1, V6)  
   CA `iFHG2KY1CxqmmsjYww7poGz5RLVXYmLVFXiASU2pump`
 - 05:35Z CBUCKS (DIP, $2,426,655 mcap, $5,120 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
@@ -90,16 +96,10 @@ Updated 2026-12-21T05:58:54Z (paper trading, never real money)
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 04:48Z bork (MIGRATED, $32,860 mcap, $10,430 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
   CA `rJk4CABLdUEPtKvEYGZ7b7bnhg1vR61z3qaiBu4pump`
-- 04:30Z $SLAB (FINAL_STRETCH, $14,675 mcap, $2,166 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
-  CA `38d94hSbvpnytSZnehnZmyNyYZ9kGAvqcn5mgLpLpump`
-- 04:28Z CCAT (MIGRATED, $89,630 mcap, $6,971 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
-  CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
-- 04:20Z RUNES (DIP, $117,695 mcap, $2,160 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
-  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 3, dumped 35, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 43, ran 3, dumped 36, flat 1, open 3 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- too new / sniping: blocked 22, ran 2, dumped 19, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
   - ran: v up to 1.68x  
@@ -182,22 +182,16 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher, meta read from scan_movers (untrusted data, not verified on-chain).
-
-The movers are not quiet, but the flow is in fresh pump.fun launches, not holiday names. Four themes show up across several coins: (1) joke and character launches under about an hour old (chinamaxxing and Justice for Hermes per the crawler; bork computer and GS "genuine stupidity" on the scan); (2) animal and mascot names (ANIMA, ProbeBot, Pickles); (3) Christmas tokens, which are fading (SCLAUDE -58% 1h with zero 5m volume, Santa-named coins dead on 5m); (4) the Frogboy / Trump-adjacent crowd, which is cooling (Frogboy -14% 1h on about $1.5k 5m; Trump headlines are news, not flow). Rising: fresh jokes and characters. Fading: Christmas, Frogboy, and anything that is -50% or worse on the hour (The Black Swan, ANIMA, SCLAUDE).
-
-Setups to research, not buy yet: GS (genuine stupidity, pump.fun, $2.7k mcap, $21k 5m, 49% buys, +64% 1h, age 6 minutes) is the loudest flow but a 6-minute-old pump.fun coin, so it is a probe candidate only if holder, dev and bundle checks come back clean. Justice for Hermes (about $4.9k mcap on the scan, $399 5m) does not clear the $10k 5m bar on the scan numbers, so it is a pass unless flow shows up. bork computer (pumpswap, $30.7k mcap, $10.7k 5m, 49% buys, +22% 1h) meets the 5m bar on a DEX pool but is 0.4 hours old, so it is a research item only. ANIMA (raydium, $12.1k mcap, $3.2k 5m, 56% buys) is down 71% on the hour; if it reclaims, that is a dip to watch with the stop below the dip low, not a buy now. Pickles (pump.fun, $18k mcap, $1.2k 5m, 67% buys, +67% 1h) is a candidate for research but its 5m volume is thin.
-
-Crawler figures for chinamaxxing and Hermes don't match the scan, so I used the scan numbers. Nothing here is a buy. Every coin still needs mint/freeze, LP, dev, top 10, bundle and X checks before any conviction. Not financial advice.
+The movers are not quiet, and the flow is in sub-hour pump.fun and PumpSwap launches, not old names. Two themes carry real 5m buying: animal and cat characters (The Retarded Cat/MeiMei, Classic Cat, Pickles, bork) and Christmas characters four days out (Reindeercoin, Grinch), with joke names like neuron and BETKOIN in the mix. Rising: REINDEER (pump.fun, 0.1h old, $10k mcap, $11.8k 5m, 54% buys, +242% 1h) and BETKOIN (PumpSwap, $34k mcap, $38k 5m, 56% buys, but -23% 1h). Fading: Grinch (-90% 1h, $46 5m), One (-92%, zero buys), bork (-68%), and the Frogboy crowd (+37% 1h on only $2.9k 5m, so the headline is doing the work, not the flow). Research only, nothing is a buy: REINDEER, neuron (right on the $10k bar, 49% buys, flat), and BETKOIN (its scan shows 5m volume equal to 1h volume, which needs checking), with mint/freeze, LP, dev, top 10, bundle and X checks all still to run. The crawler's GS, Justice for Hermes, chinamaxxing and ANIMA figures don't match the scan, so I used the scan numbers and treat the crawler's figures as unverified. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- neuron: $62,641 1h vol, $29,447 mcap, +20% 1h  
+- neuron: $87,771 1h vol, $30,368 mcap, +24% 1h  
   CA `HZ3aCE11m5MW78ScoWaNo96uhg3d29EkJkSsw4oMpump`
-- Grinch: $51,647 1h vol, $3,360 mcap, -86% 1h  
+- Grinch: $52,294 1h vol, $1,989 mcap, -92% 1h  
   CA `3yLqTgyjs6Hn2R4wrAZ3u4WW5hYVpEsDdzqU2tRxpump`
 - BETKOIN: $38,067 1h vol, $34,205 mcap, -23% 1h  
   CA `iFHG2KY1CxqmmsjYww7poGz5RLVXYmLVFXiASU2pump`
-- FROGBOY: $29,000 1h vol, $124,037 mcap, +4% 1h  
+- REINDEER: $37,053 1h vol, $1,798 mcap, -39% 1h  
+  CA `93YkvFe1dnmLCVJGZwkc65ErqF3rFfapaBoAWJE4pump`
+- FROGBOY: $31,378 1h vol, $146,861 mcap, +38% 1h  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- MeiMei: $18,017 1h vol, $10,131 mcap, +492% 1h  
-  CA `CZJeWzdu5N4d1kkbZEwKEWWsHLoWzSMa5GNCEjj6pump`
