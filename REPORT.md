@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T09:15:23Z (paper trading, never real money)
+Updated 2026-12-21T09:30:29Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3110 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3111 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T09:15:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:14Z: 9 coins, 9 with pairs, 1 passed the market filters, 1 researched
+- 09:29Z: 8 coins, 8 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 09:30Z MIRIN (MIGRATED, $159,209 mcap, $22,394 5m vol): PASS at conviction 2, PASS: chasing, 9% off a 0.8h-old peak with flow at 0.64x pace and no higher low. Mirin's 19-copy field splits the crowd. (V1, V6, V13)  
+  CA `cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump`
 - 09:14Z BANTHROPIC (MIGRATED, $1,400,103 mcap, $92,570 5m vol): PASS at conviction 4, PASS: BANTHROPIC is up 62% on the 5m candle, the old $1.57M high is only 1.12x away, and there's no printed higher low. Chasing a spike with no story on the radar (V1, V6).  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 08:59Z MISANTHROPIC (DIP, $675,939 mcap, $4,247 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-21T09:15:23Z (paper trading, never real money)
   CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
 - 07:59Z UPDOG (FINAL_STRETCH, $23,182 mcap, $20,647 5m vol): PASS at conviction 2, PASS. Pumping into a sell wall: 5m buys 33%, +128% in 5m, 25 copies of "updog" (V1, V3, V6).  
   CA `3jt6BMddznotWpUpeZR5mCwRZxgE7sEAYioDPZbtpump`
-- 07:54Z SO (FINAL_STRETCH, $13,523 mcap, $6,997 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 28.0% of supply (>20%) (V17)  
-  CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 43, ran 4, dumped 37, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 41, ran 4, dumped 35, flat 1, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -120,16 +120,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
-- too new / sniping: blocked 22, ran 1, dumped 20, flat 0, open 1 (saving losses: keep it)
-  - ran: v up to 1.68x  
-    CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- flow below pace: blocked 20, ran 4, dumped 14, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 21, ran 4, dumped 14, flat 0, open 3 (saving losses: keep it)
   - ran: INUTILITY up to 1.56x  
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
     CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
   - ran: SANTABALLS up to 1.64x  
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
+- too new / sniping: blocked 21, ran 1, dumped 20, flat 0, open 0 (saving losses: keep it)
+  - ran: v up to 1.68x  
+    CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
 - other: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: WEWO up to 1.76x  
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
@@ -189,11 +189,11 @@ Meta: fresh pump.fun launches with real buyers, plus a holiday theme that is spl
 ## Moving most in its scans, last 30 min (1h volume)
 - BANTHROPIC: $902,163 1h vol, $1,400,806 mcap, +413% 1h  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- SPEPE: $273,694 1h vol, $821,253 mcap, +58% 1h  
-  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- Loop: $64,873 1h vol, $3,918 mcap, -39% 1h  
+- MIRIN: $418,487 1h vol, $153,241 mcap, +594% 1h  
+  CA `cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump`
+- Loop: $66,268 1h vol, $3,533 mcap, -45% 1h  
   CA `BBGokZ1GnunT1YxPCEHe3Md9QyZ2kLNgQkAQH24qpump`
-- EIM1: $62,853 1h vol, $6,054 mcap, -75% 1h  
-  CA `Hp56YGabYso9dFNNbUM8sxBTc6kzt1GkJE7FvjPWpump`
-- MISANTHROPIC: $44,133 1h vol, $682,504 mcap, -9% 1h  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
+- KINEMA: $37,310 1h vol, $1,824 mcap, -72% 1h  
+  CA `3TkiWcS8S1RwkGQ6jyxmoeuY3Dnrhu1HZPAiR8eopump`
+- UP: $33,910 1h vol, $8,387 mcap, +53% 1h  
+  CA `HRAD26M7C5sEmr5Bcd6Dz5WEBiakiPeXPTW2BweWupup`
