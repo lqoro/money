@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T23:39:26Z (paper trading, never real money)
+Updated 2026-12-21T23:54:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
-- Watch log: 95 coins being followed, 3220 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 0 plan-limit hits in 48h
+- Watch log: 97 coins being followed, 3221 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-21T23:39:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:38Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 23:53Z: 8 coins, 7 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 23:54Z testicle (MIGRATED, $541,341 mcap, $2,206 5m vol): PASS at conviction 2, PASS: testicle, 17 copies of the ticker, dossier's own site shows a different CA, and the story isn't on the radar. Bottom buy with no catalyst is a dead-story pass (V1, V3, V13).  
+  CA `4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump`
+- 23:50Z MEMEC (MIGRATED, $129,710 mcap, $7,317 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and it's a copy in a 25-coin Classic field where FUC leads. Blocker: "flow below pace" (V1, V6, V13).  
+  CA `6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump`
+- 23:45Z LANA (MIGRATED, $49,091 mcap, $19,939 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
+  CA `AKVZgv2ydt4Bv2rZC99chooU5ANXdsJuQSVkFTSMWTaG`
 - 23:35Z OBLIT (MIGRATED, $223,308 mcap, $47,830 5m vol): PASS at conviction 3, PASS: not the leader of a 19-copy OBLIT field, 5m flow at 0.88x pace, no printed higher low on a 24% spike fade, no catalyst. (V1, V3, V6)  
   CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
 - 23:32Z BANTHROPIC (DIP, $1,400,010 mcap, $2,134 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
@@ -90,41 +96,37 @@ Updated 2026-12-21T23:39:26Z (paper trading, never real money)
   CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
 - 23:23Z GLAB (DIP, $96,156 mcap, $3,775 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.11x the hour's pace, under 0.6x)  
   CA `ETqr8344WGCjYUXn4Zcu9GwsLJCPgjj4tRywuqU3mfun`
-- 23:14Z MANEKIc (MIGRATED, $66,210 mcap, $5,712 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
-  CA `8VZdks1jEbWuPs6rUWwd43Rq1TmZ2YVHu8Du8X5ZzSSA`
-- 23:11Z CC (DIP, $510,627 mcap, $4,679 5m vol): PASS at conviction 3, PASS — DIP blocked on flow below pace (0.69x vs the 0.7x gate), no printed higher low, no catalyst, and a 0.2-day-old site on a 4-copy vamp field (V1, V3, V6).  
-  CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
-- 23:08Z MEMEC (FINAL_STRETCH, $19,149 mcap, $3,528 5m vol): PASS at conviction 2, PASS: "classic" copy in a 25-coin vamp field, not the leader, 5m flow $3.5k with 74% sellers. Copy-name family is dying on the radar. (V1, V3, V6)  
-  CA `GvdGX1CAWwiyes6cjrb9XP6Q8hM6hTbkAaiCs67QgSqi`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 6, dumped 42, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 6, dumped 43, flat 1, open 2 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 39, ran 6, dumped 30, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 38, ran 7, dumped 29, flat 2, open 0 (saving losses: keep it)
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
   - ran: DOGEMAS up to 1.51x  
     CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
-- near the high / chasing: blocked 29, ran 5, dumped 23, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 28, ran 5, dumped 22, flat 1, open 0 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 23, ran 2, dumped 18, flat 0, open 3 (saving losses: keep it)
+- flow below pace: blocked 24, ran 3, dumped 19, flat 0, open 2 (saving losses: keep it)
   - ran: SANTABALLS up to 1.64x  
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+  - ran: CC up to 1.59x  
+    CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
 - too new / sniping: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
@@ -135,15 +137,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
+- thin 5m volume: blocked 9, ran 1, dumped 6, flat 1, open 1 (saving losses: keep it)
+  - ran: SANTAMOUSE up to 1.56x  
+    CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - falling knife (code): blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - bundles over the line: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
-- thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
-  - ran: SANTAMOUSE up to 1.56x  
-    CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - dev share over 1%: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-21, claude-opus-5-5)
@@ -187,11 +189,11 @@ The live meta is "Classic" OG-name riffs plus single-word absurd-character jokes
 ## Moving most in its scans, last 30 min (1h volume)
 - OBLIT: $634,635 1h vol, $208,610 mcap, +594% 1h  
   CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-- MISANTHROPIC: $602,524 1h vol, $28,951 mcap, -67% 1h  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- GLAB: $396,921 1h vol, $92,863 mcap, +301% 1h  
-  CA `ETqr8344WGCjYUXn4Zcu9GwsLJCPgjj4tRywuqU3mfun`
 - CLANKER: $336,908 1h vol, $210,688 mcap, +218% 1h  
   CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
 - StonksC: $324,126 1h vol, $82,446 mcap, -17% 1h  
   CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
+- MEMEC: $233,360 1h vol, $124,550 mcap, +138% 1h  
+  CA `6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump`
+- BTCC: $175,620 1h vol, $1,340 mcap, -99% 1h  
+  CA `5pjp7EybNhBPw9Mr97oGcCPmRKmqhHvi3ShDQ2ijpump`
