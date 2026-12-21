@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T18:20:56Z (paper trading, never real money)
+Updated 2026-12-21T18:36:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 222 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3169 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 220 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 3169 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T18:20:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:20Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 18:35Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:22Z Yin (FINAL_STRETCH, $15,012 mcap, $2,063 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
+  CA `Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump`
 - 18:17Z SANTACHEESE (MIGRATED, $118,729 mcap, $48,816 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump`
 - 18:16Z Bears (DIP, $71,239 mcap, $16,910 5m vol): PASS at conviction 3, PASS: The Fated Bears is a DIP with a dead story. Theme pace is 0.64x, no catalyst, no structure printed. Blocker "dead story" (V1, V6).  
@@ -94,12 +96,10 @@ Updated 2026-12-21T18:20:56Z (paper trading, never real money)
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 17:30Z Bears (MIGRATED, $108,423 mcap, $14,058 5m vol): PASS at conviction 3, PASS: flow below pace, no higher low, 21-copy vamp field, top 10 at 17.1%. Blocker: flow below pace. (V1, V6, V3)  
   CA `ERebgQUsVT8VX9mih6Xw9WRpyJaQb9g9FksPpnSJpump`
-- 17:29Z BANTHROPIC (MIGRATED, $1,702,248 mcap, $50,244 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is up 23.7% off a +47% hour at 6.3x hourly pace, and price sits about 34% above the printed higher low at 0.001274, far past my 12% entry band. Website shows "CA: TBA", not this CA. Blockers: "chasing spike", "mid-range". (V1, V6, V13)  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 5, dumped 36, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 5, dumped 36, flat 1, open 3 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-- flow below pace: blocked 18, ran 3, dumped 15, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 17, ran 3, dumped 14, flat 0, open 0 (saving losses: keep it)
   - ran: INSTAR up to 1.55x  
     CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
   - ran: SANTABALLS up to 1.64x  
@@ -193,7 +193,7 @@ The meta is a Santa/Christmas cluster: SANTACHEESE ($124k cap, $52k 5m, 78% buys
   CA `B8zPJ6C5J1zMhf3HYAw6zyE5j8FqdmdGLtkzApDGpump`
 - BANTHROPIC: $138,904 1h vol, $1,446,339 mcap, +14% 1h  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- Yin: $87,591 1h vol, $10,916 mcap, +550% 1h  
-  CA `Bc54gP5Q7689XAn2oESTcdRUGwk89agm8reJnR6jpump`
-- bart: $86,417 1h vol, $4,677 mcap, -81% 1h  
+- bart: $87,339 1h vol, $2,294 mcap, -90% 1h  
   CA `ASJmRxJ7aGzxPHqiUCLWVR8CUTPwTrV8ukXza4Dkpump`
+- SPEPE: $79,559 1h vol, $158,419 mcap, -44% 1h  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
