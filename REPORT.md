@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T07:29:48Z (paper trading, never real money)
+Updated 2026-12-21T07:44:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3095 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 3096 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T07:29:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:29Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 07:44Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:34Z FROGBOY (DIP, $204,510 mcap, $2,785 5m vol): PASS at conviction 3, PASS — DIP with no catalyst and a narrative that isn't rising. Entry is mid-range, 35% above the hourly low, and top 10 is 20.9% with a 4.4% bundle. Blockers: "no catalyst", "dead story", "mid-range". (V1, V6, V13)  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 07:28Z MISANTHROPIC (MIGRATED, $882,966 mcap, $3,844 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 07:21Z SPEPE (MIGRATED, $354,288 mcap, $321,428 5m vol): PASS at conviction 3, PASS: 3.6% off the high on a 7.4x hourly 5m spike, with no printed higher low. Chasing, and the top 10 hold 21%. Wait for a retrace (V1, V6).  
@@ -94,8 +96,6 @@ Updated 2026-12-21T07:29:48Z (paper trading, never real money)
   CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
 - 06:31Z CBUCKS (MIGRATED, $2,217,652 mcap, $5,764 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 06:02Z Pickles (FINAL_STRETCH, $22,296 mcap, $2,135 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
-  CA `FhAJNv5AUjFoZp65qZij6RqZUGagxX7kq88opUeepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,26 +106,26 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 34, ran 7, dumped 24, flat 2, open 1 (saving losses: keep it)
-  - ran: RUCKUS up to 1.72x  
-    CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
-  - ran: 2he up to 1.59x  
-    CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-  - ran: NIKUMARU up to 1.5x  
-    CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
-- near the high / chasing: blocked 34, ran 6, dumped 25, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 34, ran 6, dumped 26, flat 1, open 1 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
+- RugCheck danger: blocked 33, ran 7, dumped 23, flat 2, open 1 (saving losses: keep it)
+  - ran: RUCKUS up to 1.72x  
+    CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
+  - ran: 2he up to 1.59x  
+    CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
+  - ran: NIKUMARU up to 1.5x  
+    CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
 - too new / sniping: blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- flow below pace: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: INUTILITY up to 1.56x  
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - bundles over the line: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - dev share over 1%: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
@@ -189,9 +189,9 @@ Trencher: The meta is thin and mostly fading. Of 15 movers only four clear $2k o
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
 - MISANTHROPIC: $164,799 1h vol, $880,146 mcap, +6% 1h  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- Grem: $75,310 1h vol, $4,565 mcap, -81% 1h  
-  CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
 - Quant: $69,924 1h vol, $24,169 mcap, +1119% 1h  
   CA `BzK8x5y33E9JpUL5wU7MrpiejFLBwYgbaouMLoobpump`
-- VIBE: $22,773 1h vol, $15,593 mcap, +644% 1h  
-  CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
+- Grem: $62,472 1h vol, $4,219 mcap, -82% 1h  
+  CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
+- FROGBOY: $31,673 1h vol, $204,545 mcap, +22% 1h  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
