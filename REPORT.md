@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T08:15:12Z (paper trading, never real money)
+Updated 2026-12-21T08:30:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3105 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 45 coins being followed, 3105 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T08:15:12Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:14Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 08:29Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:21Z FROGBOY (MIGRATED, $184,842 mcap, $5,191 5m vol): PASS at conviction 3, PASS: FROGBOY is 71% off its $635k high on a person-story meme that the radar already calls fading, with no catalyst, sellers outnumbering buyers on 5m, and the first resistance only 1.2x away. (V1, V6, V13)  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 08:13Z MISANTHROPIC (DIP, $669,215 mcap, $4,901 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 08:07Z SPEPE (MIGRATED, $730,722 mcap, $5,173 5m vol): PASS at conviction 2, PASS: flow below pace, not the theme leader, no printed higher low. The pepe/santa theme is fading at 0.17x its hourly pace, and the original is not SCLAUDE. (V1, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-21T08:15:12Z (paper trading, never real money)
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 07:21Z SPEPE (MIGRATED, $354,288 mcap, $321,428 5m vol): PASS at conviction 3, PASS: 3.6% off the high on a 7.4x hourly 5m spike, with no printed higher low. Chasing, and the top 10 hold 21%. Wait for a retrace (V1, V6).  
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- 07:17Z SCLAUDE (MIGRATED, $138,424 mcap, $7,619 5m vol): PASS at conviction 3, PASS: 80% off the high, no printed higher low, and the narrative can't back a bottom buy. Blocker: "chasing spike" plus "outside zone". Let it show a structure first. (V1, V6)  
-  CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- RugCheck danger: blocked 32, ran 7, dumped 22, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 7, dumped 21, flat 2, open 1 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
@@ -123,7 +123,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - too new / sniping: blocked 21, ran 1, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- flow below pace: blocked 20, ran 4, dumped 14, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 20, ran 5, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: INUTILITY up to 1.56x  
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
@@ -137,12 +137,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- bundles over the line: blocked 12, ran 0, dumped 9, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 12, ran 1, dumped 9, flat 2, open 0 (saving losses: keep it)
+  - ran: SO up to 1.6x  
+    CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 - thin 5m volume: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - dev share over 1%: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
-- falling knife (code): blocked 5, ran 0, dumped 5, flat 0, open 0 (saving losses: keep it)
+- crowd leaving / fading volume: blocked 5, ran 1, dumped 3, flat 0, open 1 (saving losses: keep it)
+  - ran: SOLC up to 3.97x  
+    CA `9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
 
 ## Daily review (2026-12-20, claude-opus-5-5)
 Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (+0.9% net, n=28). With results that mostly land near +40% or -30%, the 95% band on that average is roughly ±13 points, so it could easily be zero or negative. Under the simple plan, round-trip costs average 9.5% on a $10 buy, which needs about a 42% hit rate at 1.5x just to break even. FINAL_STRETCH hit 42.9%, so it is sitting on break-even, not beating it. The routine model made zero would-buys in 24h, so its buy calls can't be judged. The 61 coins it looked at and passed on did better than the 108 that failed the checklist (37.7% vs 18.5% ran, -3.0% vs -12.2% net), but they still lost money. That gap is only about 1.6 standard errors, and it comes from one day of one market. Passing on everything was roughly right on average, though it also passed on INSTAR (16.6x).
@@ -189,7 +193,7 @@ The movers show a holiday theme and fresh pump.fun launches with real buyers. Jo
   CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
 - MISANTHROPIC: $64,766 1h vol, $674,359 mcap, -27% 1h  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- SO: $63,007 1h vol, $13,523 mcap, +437% 1h  
-  CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
-- compute: $48,850 1h vol, $17,942 mcap, +915% 1h  
-  CA `9eWDELehmEKvDE75yS1ytJEKzfVXZeJ9TH54bMD7pump`
+- EIM1: $46,967 1h vol, $11,035 mcap, -54% 1h  
+  CA `Hp56YGabYso9dFNNbUM8sxBTc6kzt1GkJE7FvjPWpump`
+- FROGBOY: $46,961 1h vol, $182,562 mcap, +7% 1h  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
