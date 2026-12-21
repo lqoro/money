@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T09:30:29Z (paper trading, never real money)
+Updated 2026-12-21T09:45:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3111 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 3116 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-21T09:30:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:29Z: 8 coins, 8 with pairs, 1 passed the market filters, 1 researched
+- 09:44Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:37Z FROGBOY (DIP, $242,927 mcap, $3,019 5m vol): PASS at conviction 3, PASS: bottom buy on a fading frogboy story, theme pace 0.86x, no catalyst, 5m flow $3k with sellers level. Blocker: "narrative not rising". (V1, V6, V13)  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- 09:37Z SPEPE (DIP, $775,470 mcap, $4,268 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
 - 09:30Z MIRIN (MIGRATED, $159,209 mcap, $22,394 5m vol): PASS at conviction 2, PASS: chasing, 9% off a 0.8h-old peak with flow at 0.64x pace and no higher low. Mirin's 19-copy field splits the crowd. (V1, V6, V13)  
   CA `cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump`
 - 09:14Z BANTHROPIC (MIGRATED, $1,400,103 mcap, $92,570 5m vol): PASS at conviction 4, PASS: BANTHROPIC is up 62% on the 5m candle, the old $1.57M high is only 1.12x away, and there's no printed higher low. Chasing a spike with no story on the radar (V1, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-21T09:30:29Z (paper trading, never real money)
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 08:07Z SPEPE (MIGRATED, $730,722 mcap, $5,173 5m vol): PASS at conviction 2, PASS: flow below pace, not the theme leader, no printed higher low. The pepe/santa theme is fading at 0.17x its hourly pace, and the original is not SCLAUDE. (V1, V6)  
   CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
-- 08:03Z SCLAUDE (MIGRATED, $86,455 mcap, $6,319 5m vol): PASS at conviction 3, PASS. Santa Claude is down 87% off a $680k peak, the Christmas theme is fading, and 5m flow is under pace. Blocker: no catalyst for a bottom buy (V1, V6, V13).  
-  CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
-- 07:59Z UPDOG (FINAL_STRETCH, $23,182 mcap, $20,647 5m vol): PASS at conviction 2, PASS. Pumping into a sell wall: 5m buys 33%, +128% in 5m, 25 copies of "updog" (V1, V3, V6).  
-  CA `3jt6BMddznotWpUpeZR5mCwRZxgE7sEAYioDPZbtpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- near the high / chasing: blocked 32, ran 6, dumped 24, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 7, dumped 24, flat 1, open 0 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- RugCheck danger: blocked 31, ran 7, dumped 21, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 7, dumped 22, flat 2, open 0 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
@@ -143,10 +143,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+- falling knife (code): blocked 6, ran 0, dumped 5, flat 0, open 1 (saving losses: keep it)
 - dev share over 1%: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
-- crowd leaving / fading volume: blocked 5, ran 1, dumped 3, flat 0, open 1 (saving losses: keep it)
-  - ran: SOLC up to 3.97x  
-    CA `9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
 
 ## Daily review (2026-12-20, claude-opus-5-5)
 Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (+0.9% net, n=28). With results that mostly land near +40% or -30%, the 95% band on that average is roughly ±13 points, so it could easily be zero or negative. Under the simple plan, round-trip costs average 9.5% on a $10 buy, which needs about a 42% hit rate at 1.5x just to break even. FINAL_STRETCH hit 42.9%, so it is sitting on break-even, not beating it. The routine model made zero would-buys in 24h, so its buy calls can't be judged. The 61 coins it looked at and passed on did better than the 108 that failed the checklist (37.7% vs 18.5% ran, -3.0% vs -12.2% net), but they still lost money. That gap is only about 1.6 standard errors, and it comes from one day of one market. Passing on everything was roughly right on average, though it also passed on INSTAR (16.6x).
@@ -187,13 +185,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Meta: fresh pump.fun launches with real buyers, plus a holiday theme that is splitting. Mirin ($67k mcap, $68.6k 5m, 59% buys, +205% 1h), Kinema, Loop and LADDERUP are all under 13 minutes old with 55-70% buy ratios, while Santa Pepe ($821k, $19.4k 5m, 62% buys, +58% 1h) is the only holiday coin still carrying size. Fading: Santa Claude (-98% 1h, zero 5m), UPDOG and PREMIA (down 76-80% with no 5m volume), and the older person/story memes Frogboy (1.7k 5m) and Misanthropic (4.3k 5m). Setups to research: Santa Pepe as a MIGRATED-range candidate (clears the $70k floor and $10k 5m), a probe at about 5-6 conviction with initials at 2x and a -30% stop, since Christmas is four days out and late entries are the risk. Mirin is watch-and-research only: it is six minutes old and its entire 1h volume printed in the last 5 minutes, so it's a chase risk until holder and bundle checks are run. Kinema, Loop and LADDERUP are new pairs I don't snipe. The crawler summary disagrees with scan_movers on Santa Pepe, Santa Claude and UPDOG, so I'm using the scan numbers, and Compute Stranger isn't in this scan so it isn't a setup from this data. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BANTHROPIC: $902,163 1h vol, $1,400,806 mcap, +413% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - MIRIN: $418,487 1h vol, $153,241 mcap, +594% 1h  
   CA `cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump`
-- Loop: $66,268 1h vol, $3,533 mcap, -45% 1h  
+- SPEPE: $130,279 1h vol, $795,776 mcap, +11% 1h  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- Loop: $66,880 1h vol, $2,234 mcap, -65% 1h  
   CA `BBGokZ1GnunT1YxPCEHe3Md9QyZ2kLNgQkAQH24qpump`
-- KINEMA: $37,310 1h vol, $1,824 mcap, -72% 1h  
-  CA `3TkiWcS8S1RwkGQ6jyxmoeuY3Dnrhu1HZPAiR8eopump`
-- UP: $33,910 1h vol, $8,387 mcap, +53% 1h  
+- UP: $38,747 1h vol, $11,416 mcap, +109% 1h  
   CA `HRAD26M7C5sEmr5Bcd6Dz5WEBiakiPeXPTW2BweWupup`
+- MIRIN: $37,452 1h vol, $16,778 mcap, -30% 1h  
+  CA `27pM1wjAMHqBD3EANhiqFj9Wxyw5C2jnhyDBgRLqpump`
