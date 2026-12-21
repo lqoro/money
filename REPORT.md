@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-20T23:56:06Z (paper trading, never real money)
+Updated 2026-12-21T00:11:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3194 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 199 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3019 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-20T23:56:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:55Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 00:10Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:09Z ETHCH (MIGRATED, $59,127 mcap, $2,523 5m vol): PASS at conviction 2, PASS: a dry-run launch product with no buzz, no catalyst and a dead theme. Blocker: "dead story." (V1, V13)  
+  CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
+- 00:07Z FROGBOY (MIGRATED, $142,219 mcap, $4,179 5m vol): PASS at conviction 3, PASS — 5m flow at 0.62x its hourly pace, theme at 0.72x and fading, 78% off a $635k high with no catalyst. Blocker: flow below pace and no bottom-buy qualifier (V1, V6).  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- 00:03Z Pumpai (MIGRATED, $46,518 mcap, $51,969 5m vol): PASS at conviction 2, PASS: chasing a 5-minute-old spike, 9% off a peak it made six minutes ago, with a 1.8-day-old "school project" AI desktop claim and no printed higher low. Blocker: "chasing spike". (V1, V6, V13)  
+  CA `PeAJJR6uBUZCgKbY3yT9ri9MMEMFe39ggGEvscepump`
 - 23:52Z Dariowa (MIGRATED, $204,398 mcap, $131,394 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump`
 - 23:42Z SCLAUDE (MIGRATED, $150,575 mcap, $40,057 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -90,30 +96,24 @@ Updated 2026-12-20T23:56:06Z (paper trading, never real money)
   CA `EaPNvXVSjokpHQf5htLvutzDJAjU1zhakRU7kcwSpump`
 - 23:22Z FROGBOY (MIGRATED, $139,579 mcap, $2,078 5m vol): PASS at conviction 2, PASS — down 78% off a $635k peak, 5m flow at 0.45x its hourly pace, and the frogboy theme sits at 0.81x with no catalyst. That's a falling knife, not a dip (V1, V6).  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
-- 23:21Z Cheese (MIGRATED, $35,859 mcap, $2,581 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
-  CA `5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump`
-- 23:14Z RUNES (DIP, $122,977 mcap, $2,032 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.46x the hour's pace, under 0.6x)  
-  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
-- 23:14Z Hoppy (DIP, $63,701 mcap, $4,918 5m vol): REJECT, Dev holds 3.9% (>1%) (V13, V17)  
-  CA `DeSpDvi6sZBgS1mtrZBFVohxcGWN5dT14zaa2cuhpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 4, dumped 35, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 5, dumped 35, flat 2, open 2 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
-- RugCheck danger: blocked 35, ran 6, dumped 25, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 7, dumped 25, flat 2, open 1 (saving losses: keep it)
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-- near the high / chasing: blocked 29, ran 5, dumped 23, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- flow below pace: blocked 17, ran 5, dumped 12, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 16, ran 5, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
   - ran: INUTILITY up to 1.56x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - bundles over the line: blocked 13, ran 0, dumped 11, flat 2, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 8, ran 2, dumped 3, flat 3, open 0 (mixed)
+- thin 5m volume: blocked 9, ran 2, dumped 3, flat 3, open 1 (mixed)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
   - ran: SANTAMOUSE up to 1.56x  
@@ -186,16 +186,16 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but the volume is narrow and mostly cooling: the movers cluster around animal mascots and frog-family names, and most 1h spikes are fading on the 5-minute. Rising: GOOSE (The Goose, $102k mcap, $27.7k 5m, +310% 1h, 59% buys, 0.4h old) and Hoppy ($102k, $11.5k 5m, +100% 1h, 60% buys) carry the live flow. Fading or dead: Frogboy Memes ($7.8k 5m, -21% 1h), PEPE ($893 5m, -39% 1h), Life Pets (16% buys), and the gag-name launches ATOMS (12% buys), Gut and Nasdanq (zero 5m); opencanvas, the AI/creator-tool name, is down 69% on 1h. The crawler's Trump headlines have no Trump coin in the movers, so that's news, not a tradeable meta. Setups to research: Hoppy as a MIGRATED probe at conviction 5, with the stop where the frog thesis breaks, initials at 2x, and only after holder, dev and bundle checks pass; GOOSE only on a dip that keeps 5m volume, not a chase at +310%; ETHCH (Raydium, $17k 5m, -25% 1h) needs research before anything else. The crawler's figures for Hoppy, opencanvas and ETHCH (including its +415% 1h) don't match the scan, so I used scan numbers throughout.
+Not quiet, but the live flow sits in three themes. Santa/Christmas riffs are the loudest: SCLAUDE (Santa Claude, $161k mcap, $37k 5m, 75% buys, 12 min old) is live, while SANTADOGE ($6 5m, 0% buys) and Santa Mouse and DOGEMAS (-42% and -44% 1h, under $4k 5m) are fading, and with Christmas five days out this window is closing fast (V5: metas come early and die). AI-lab name riffs are hot but risky: MISANTHROPIC ($481k, $159k 5m, +611% 1h, 62% buys, 6 min old) is the flow, while the copycat BANTHROPIC has $2 of 5m volume, the vamp pattern (V1). Animal mascots carry the rest: GOOSE ($188k, $24k 5m, +234% 1h, 60% buys) is live, and Dariowa ($193k, $137k 5m, 91% buys, 12 min old) is running on a theme I can't name yet. Frog and gag-name launches are fading (Fwogboy Memes -14% 1h with $356 5m, ATOMS 25% buys, opencanvas -14% 1h), the crawler's Trump headlines have no Trump coin in the movers so that's news, not meta, and I dropped the crawler's Hoppy and ETHCH figures because they aren't in the scan. Setups to research, not buys: SCLAUDE as a small Christmas probe at conviction 5 with a stop at the thesis break; GOOSE only on a dip that keeps 5m volume, not a chase; MISANTHROPIC only after holder and bundle checks clear, since a 6-minute-old coin at +611% is mostly chase risk, and I'd hold it at conviction 4 until then. Holder, dev and bundle checks are run per coin at research time, not here.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GOOSE: $975,961 1h vol, $187,823 mcap, +234% 1h  
-  CA `8ysmkti5zQbEQrFxgXHYXeVNXP83uG7Azbg4BLGtpump`
-- MISANTHROPIC: $430,944 1h vol, $481,283 mcap, +611% 1h  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - Dariowa: $393,588 1h vol, $192,576 mcap, +184% 1h  
   CA `Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump`
 - SCLAUDE: $294,131 1h vol, $160,661 mcap, +137% 1h  
   CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
-- MOUSE: $130,571 1h vol, $65,554 mcap, -42% 1h  
-  CA `ERNjroUijM8GBfJThTzxX9Fqhe9j62EuHJXhZRiGpz3i`
+- SANTAMUSK: $96,906 1h vol, $1,166 mcap, -98% 1h  
+  CA `EaPNvXVSjokpHQf5htLvutzDJAjU1zhakRU7kcwSpump`
+- FROGBOY: $80,529 1h vol, $142,554 mcap, -16% 1h  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- LAYQ: $58,486 1h vol, $1,477 mcap, -94% 1h  
+  CA `4FjSfawhiU7sxPPXMPW7usu5dKVubS1u9XfMLat6pump`
