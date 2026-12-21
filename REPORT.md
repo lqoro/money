@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T22:53:57Z (paper trading, never real money)
+Updated 2026-12-21T23:09:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 0 plan-limit hits in 48h
-- Watch log: 88 coins being followed, 3213 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
+- Watch log: 90 coins being followed, 3216 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-21T22:53:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:53Z: 9 coins, 9 with pairs, 1 passed the market filters, 1 researched
+- 23:08Z: 8 coins, 8 with pairs, 2 passed the market filters, 2 researched
 
 ## Coins it looked at, and why it passed
+- 23:08Z MEMEC (FINAL_STRETCH, $19,149 mcap, $3,528 5m vol): PASS at conviction 2, PASS: "classic" copy in a 25-coin vamp field, not the leader, 5m flow $3.5k with 74% sellers. Copy-name family is dying on the radar. (V1, V3, V6)  
+  CA `GvdGX1CAWwiyes6cjrb9XP6Q8hM6hTbkAaiCs67QgSqi`
+- 23:08Z GODWHEEL (FINAL_STRETCH, $16,313 mcap, $24,935 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `13Ae1nfBh5HxohiwzcVrqy42RKqr4zpEXEieNwUCpump`
+- 23:05Z MEMEC (MIGRATED, $127,922 mcap, $71,149 5m vol): PASS at conviction 3, PASS: chasing spike at the top, no higher low, and the "Classic" name family is dying on the radar. Blocker: chasing spike. (V1, V6)  
+  CA `6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump`
+- 23:04Z Pipenv (MIGRATED, $49,024 mcap, $9,220 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `AxB3wkY8JXUThQYvyT94sAjXY7e7LiTfkXmoZrTZpump`
+- 22:54Z BTCC (MIGRATED, $124,432 mcap, $48,103 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `5pjp7EybNhBPw9Mr97oGcCPmRKmqhHvi3ShDQ2ijpump`
 - 22:53Z LOOM (DIP, $35,896 mcap, $2,070 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
   CA `9pdsfcNCq2SxGXSam43kxW7DT16VTfenEejdFUetpump`
 - 22:47Z BANTHROPIC (DIP, $1,363,474 mcap, $3,530 5m vol): PASS at conviction 2, PASS — Anthropic riff on a fading theme, 5m flow $3.5k, and its own site shows a suspended-account page with the CA as "TBA". Blocker: "no catalyst" on a bottom buy. (V1, V13)  
@@ -86,34 +96,24 @@ Updated 2026-12-21T22:53:57Z (paper trading, never real money)
   CA `9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump`
 - 22:43Z MISANTHROPIC (MIGRATED, $195,051 mcap, $101,778 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- 22:41Z StonksC (MIGRATED, $133,593 mcap, $49,396 5m vol): PASS at conviction 4, PASS: chasing spike. 5m is up 58% on 3.1x hourly pace with no printed higher low, and it's a copy of a "classic" name cluster the radar calls dead. (V1, V6)  
-  CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-- 22:34Z SOLLC (FINAL_STRETCH, $18,356 mcap, $4,084 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `5DGb741ZswU4yYHYw6DU68Mu82qksgxgu4UbdcbSoLLC`
-- 22:25Z testicle (MIGRATED, $548,340 mcap, $3,749 5m vol): PASS at conviction 3, PASS: no higher low, sellers 68 to 20 on the 5m, and 5m volume under $10k. Blocker "flow below pace" plus "no higher low". (V1, V6)  
-  CA `4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump`
-- 22:25Z CC (MIGRATED, $579,191 mcap, $4,642 5m vol): PASS at conviction 3, PASS: blocker "flow below pace" plus a bottom buy on a dead theme. CC is 5m $4.6k at 0.43x its hour pace, the chad/cheese theme runs at 0.34x, and no printed higher low. Passing. (V1, V6, V13)  
-  CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
-- 22:15Z BITTY (MIGRATED, $69,738 mcap, $121,614 5m vol): PASS at conviction 3, PASS — 3 minutes old, up 67% on 5m at 12x pace, and $122k of volume on a $70k cap with a 52% buy share is churn. It's one of 21 copies with no printed higher low and no catalyst (V1, V6, V13).  
-  CA `Gpgv51UfipeHC2oeU8DKbiDbkXGi1PvdH1jsqygCETCH`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 5, dumped 42, flat 1, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 5, dumped 42, flat 1, open 3 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 37, ran 7, dumped 25, flat 2, open 3 (saving losses: keep it)
-  - ran: 2he up to 1.59x  
-    CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
+- RugCheck danger: blocked 37, ran 6, dumped 28, flat 2, open 1 (saving losses: keep it)
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
   - ran: DOGEMAS up to 1.51x  
     CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
-- near the high / chasing: blocked 29, ran 5, dumped 22, flat 1, open 1 (saving losses: keep it)
+  - ran: HIGHER up to 1.51x  
+    CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
+- near the high / chasing: blocked 30, ran 5, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- too new / sniping: blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
@@ -141,8 +141,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+- dev share over 1%: blocked 7, ran 0, dumped 6, flat 0, open 1 (saving losses: keep it)
 - falling knife (code): blocked 6, ran 0, dumped 5, flat 0, open 1 (saving losses: keep it)
-- dev share over 1%: blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-21, claude-opus-5-5)
 Nothing has a positive after-cost edge. Every setup and every stage lost money under the simple plan. The best bucket was coins the brain reviewed and passed (n=66, -9.0% net), and right behind it was MIGRATED (n=88, -9.9%). Costs average 9.3% per round trip on a $10 buy, so the simple plan needs about 42% of coins to reach 1.5x before -20% just to break even. The best bucket managed 28.8% (95% CI roughly 18–40%) on one day of one meta. That shortfall is clear even with this few samples. The one hopeful sign is in the tails, and that is too thin and too duplicated to trust yet. I can't answer whether the routine model's would-buys beat the coins it passed on, because it made zero would-buy calls in 24h. All 66 coins it reviewed were PASS. Coins that passed the checklist did beat coins that failed it (ran 28.8% vs 18.2%, net -9.0% vs -15.0%), so the filter separates something, but the survivors still lose after costs.
@@ -185,11 +185,11 @@ Meta, from scan_movers: three clusters. (1) OG-name copies (PUMPC, PEPEC, CATEMA
 ## Moving most in its scans, last 30 min (1h volume)
 - MISANTHROPIC: $263,344 1h vol, $192,240 mcap, +110% 1h  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- NANOSAT: $229,349 1h vol, $14,181 mcap, -43% 1h  
-  CA `FCzY6mAoxPcyXh5e92KBDVRoBzWoQGvoxpWj3tTgpump`
+- BITTY: $262,705 1h vol, $9,521 mcap, -77% 1h  
+  CA `Gpgv51UfipeHC2oeU8DKbiDbkXGi1PvdH1jsqygCETCH`
 - StonksC: $192,933 1h vol, $145,197 mcap, +180% 1h  
   CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-- YOKAI: $162,685 1h vol, $277,800 mcap, -51% 1h  
-  CA `9MX6LvQ3QSc7e7k1jNGg7xVzmhjoqTWTVVVndUNjpump`
-- CC: $130,613 1h vol, $579,091 mcap, +24% 1h  
-  CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
+- BTCC: $189,317 1h vol, $119,689 mcap, +130% 1h  
+  CA `5pjp7EybNhBPw9Mr97oGcCPmRKmqhHvi3ShDQ2ijpump`
+- MEMEC: $172,886 1h vol, $115,131 mcap, +120% 1h  
+  CA `6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump`
