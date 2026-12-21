@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T06:14:05Z (paper trading, never real money)
+Updated 2026-12-21T06:29:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3074 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3078 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-21T06:14:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:13Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 06:28Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:02Z Pickles (FINAL_STRETCH, $22,296 mcap, $2,135 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-21T06:14:05Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 43, ran 3, dumped 36, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 43, ran 3, dumped 37, flat 1, open 2 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -187,11 +187,11 @@ The movers are not quiet, and the flow is in sub-hour pump.fun and PumpSwap laun
 ## Moving most in its scans, last 30 min (1h volume)
 - neuron: $87,771 1h vol, $30,368 mcap, +24% 1h  
   CA `HZ3aCE11m5MW78ScoWaNo96uhg3d29EkJkSsw4oMpump`
-- Grinch: $52,294 1h vol, $1,989 mcap, -92% 1h  
+- Grinch: $52,325 1h vol, $1,823 mcap, -92% 1h  
   CA `3yLqTgyjs6Hn2R4wrAZ3u4WW5hYVpEsDdzqU2tRxpump`
-- BETKOIN: $38,067 1h vol, $34,205 mcap, -23% 1h  
-  CA `iFHG2KY1CxqmmsjYww7poGz5RLVXYmLVFXiASU2pump`
-- REINDEER: $37,053 1h vol, $1,798 mcap, -39% 1h  
+- REINDEER: $37,106 1h vol, $1,789 mcap, -39% 1h  
   CA `93YkvFe1dnmLCVJGZwkc65ErqF3rFfapaBoAWJE4pump`
 - FROGBOY: $31,378 1h vol, $146,861 mcap, +38% 1h  
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- MeiMei: $27,703 1h vol, $1,744 mcap, +2% 1h  
+  CA `CZJeWzdu5N4d1kkbZEwKEWWsHLoWzSMa5GNCEjj6pump`
