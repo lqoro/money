@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T21:08:11Z (paper trading, never real money)
+Updated 2026-12-21T21:23:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 3194 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 77 coins being followed, 3198 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-21T21:08:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:07Z: 8 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 21:22Z: 4 coins, 2 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 21:22Z CBUCKS (MIGRATED, $2,174,446 mcap, $3,908 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 21:21Z PUMPC (MIGRATED, $137,265 mcap, $21,693 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
+  CA `EwtwBZDRwEVgXw9cYGPZDj4sEY1Sfi5ZCAQhovTWpump`
+- 21:16Z BANTHROPIC (DIP, $1,656,815 mcap, $4,262 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- 21:16Z LAMPOS (MIGRATED, $97,907 mcap, $24,429 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
+  CA `B5oAjYPNThvwAt1igYfpRt2ojTGBgUvfKEX777fQpump`
+- 21:15Z PEPEC (MIGRATED, $101,530 mcap, $77,068 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `2z4xS54SusXQ6rC1uQoXeWMFEivKG93DC6oBUH9fpump`
+- 21:12Z MISANTHROPIC (MIGRATED, $195,941 mcap, $98,235 5m vol): REJECT, LP only 51% burned/locked (V2, V3, V6)  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 21:03Z SOLCPAD (FINAL_STRETCH, $12,136 mcap, $5,018 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
   CA `BFns8ai1wxohWY37UpaAeogu5XM1uMw7CYJkMJJ7MLH`
 - 20:54Z CC (MIGRATED, $459,156 mcap, $5,360 5m vol): PASS at conviction 3, PASS: flow below pace. 5m volume is $5.4k at 0.09x the hour's pace, and CC has no printed higher low after a spike that fell about 70%. Blockers: flow below pace, no higher low, too new, theme pace 0.09x. (V1, V6, V13)  
@@ -84,29 +96,17 @@ Updated 2026-12-21T21:08:11Z (paper trading, never real money)
   CA `FZL3AouZkYyf8NpaiCSx8YzxXvVEzCv6KD8zkUXPpump`
 - 20:43Z BTCC (MIGRATED, $120,717 mcap, $38,048 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `HEcxX8qg8bYmjD1W9ViRxuo1U39mtffGXL4xygCdpump`
-- 20:42Z testicle (MIGRATED, $486,084 mcap, $3,681 5m vol): PASS at conviction 2, PASS — sellers are hitting it at the high: 18 buys vs 134 sells in 5m, 5m volume $3.7k, and it sits 3% off its peak. Chasing with no flow, in a 16-copy field. (V1, V6, V13)  
-  CA `4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump`
-- 20:42Z Cheesemas (MIGRATED, $310,868 mcap, $7,987 5m vol): PASS at conviction 2, PASS: chasing a spike, 5m flow at 0.33x pace, and the site shows "CA: TBA". Blockers: "chasing", "chasing spike", "flow below pace". Farm-shaped cheese copy (V1, V6, V13).  
-  CA `FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump`
-- 20:39Z RECORD (MIGRATED, $42,826 mcap, $17,969 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
-  CA `AXtHErAN5QxPNVvvSDad39evw89h26NeaG11Lmt3pump`
-- 20:31Z BANTHROPIC (MIGRATED, $2,033,395 mcap, $12,068 5m vol): PASS at conviction 3, PASS: mid-range entry, target too close, and no catalyst for a bottom buy. BANTHROPIC is 38% above its printed higher low and only 1.38x to its own peak. (V1, V6)  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 20:30Z PUMPC (MIGRATED, $93,550 mcap, $89,663 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `G4phVYCj88BXCjSekc7gN9MyKshAFeu2WxkBHatgpmpc`
-- 20:27Z MISANTHROPIC (MIGRATED, $118,146 mcap, $2,779 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 5, dumped 42, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 5, dumped 41, flat 1, open 4 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 33, ran 9, dumped 22, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 36, ran 8, dumped 22, flat 2, open 4 (saving losses: keep it)
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
   - ran: NIKUMARU up to 1.5x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: testicle up to 1.7x  
     CA `4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump`
-- too new / sniping: blocked 20, ran 2, dumped 17, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 20, ran 2, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
@@ -143,7 +143,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 5, ran 0, dumped 5, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 6, ran 0, dumped 5, flat 0, open 1 (saving losses: keep it)
 - dev share over 1%: blocked 5, ran 0, dumped 5, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-21, claude-opus-5-5)
@@ -187,11 +187,11 @@ Meta: the Christmas cheese/Santa cluster is the main thing getting volume and bu
 ## Moving most in its scans, last 30 min (1h volume)
 - CC: $692,902 1h vol, $459,730 mcap, +480% 1h  
   CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
-- Cheesemas: $284,692 1h vol, $305,505 mcap, +62% 1h  
-  CA `FBd45nfNeVd5nS2FAns6jrZRcKuCj1dgrCcTQx6Cpump`
-- PUMPC: $232,972 1h vol, $1,092 mcap, -99% 1h  
-  CA `Ciy5Y1DWDg5Xh8wEUkzzd6fzKih37Eye5LHvLGAepump`
-- CATEMAS: $171,448 1h vol, $106,578 mcap, +124% 1h  
-  CA `FZL3AouZkYyf8NpaiCSx8YzxXvVEzCv6KD8zkUXPpump`
-- RECORD: $158,812 1h vol, $42,100 mcap, +76% 1h  
-  CA `AXtHErAN5QxPNVvvSDad39evw89h26NeaG11Lmt3pump`
+- MISANTHROPIC: $661,599 1h vol, $214,632 mcap, +65% 1h  
+  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
+- PUMPC: $588,704 1h vol, $17,182 mcap, -31% 1h  
+  CA `G4phVYCj88BXCjSekc7gN9MyKshAFeu2WxkBHatgpmpc`
+- MAS: $227,201 1h vol, $1,088 mcap, -99% 1h  
+  CA `ABi4B4ieLudLB4QG1sF468P4EwApm6dhhunXeo8jpump`
+- PUMPC: $205,601 1h vol, $147,893 mcap, +193% 1h  
+  CA `EwtwBZDRwEVgXw9cYGPZDj4sEY1Sfi5ZCAQhovTWpump`
