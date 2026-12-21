@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T05:43:53Z (paper trading, never real money)
+Updated 2026-12-21T05:58:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3070 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3071 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T05:43:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:42Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 05:58Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:52Z BETKOIN (MIGRATED, $34,205 mcap, $38,067 5m vol): PASS at conviction 2, PASS: blocker "too new". BETKOIN is about 3.5 minutes old, already 31% off a $50k peak, with no printed higher low and a 12x hourly-pace spike. Not a bottom buy either. (V1, V6)  
+  CA `iFHG2KY1CxqmmsjYww7poGz5RLVXYmLVFXiASU2pump`
 - 05:35Z CBUCKS (DIP, $2,426,655 mcap, $5,120 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 05:26Z $SLAB (FINAL_STRETCH, $12,956 mcap, $2,211 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
@@ -94,19 +96,17 @@ Updated 2026-12-21T05:43:53Z (paper trading, never real money)
   CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
 - 04:20Z RUNES (DIP, $117,695 mcap, $2,160 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
   CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
-- 04:17Z PROBE (DIP, $48,936 mcap, $2,568 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 3, dumped 34, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 41, ran 3, dumped 35, flat 1, open 2 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 35, ran 7, dumped 26, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 7, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- too new / sniping: blocked 21, ran 2, dumped 19, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 2, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
   - ran: v up to 1.68x  
@@ -191,13 +191,13 @@ Setups to research, not buy yet: GS (genuine stupidity, pump.fun, $2.7k mcap, $2
 Crawler figures for chinamaxxing and Hermes don't match the scan, so I used the scan numbers. Nothing here is a buy. Every coin still needs mint/freeze, LP, dev, top 10, bundle and X checks before any conviction. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- bork: $56,087 1h vol, $5,591 mcap, -44% 1h  
-  CA `rJk4CABLdUEPtKvEYGZ7b7bnhg1vR61z3qaiBu4pump`
-- CCAT: $41,758 1h vol, $47,606 mcap, +9% 1h  
-  CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
-- neuron: $38,367 1h vol, $17,282 mcap, -29% 1h  
+- neuron: $62,641 1h vol, $29,447 mcap, +20% 1h  
   CA `HZ3aCE11m5MW78ScoWaNo96uhg3d29EkJkSsw4oMpump`
-- bro: $26,555 1h vol, $1,801 mcap, -38% 1h  
-  CA `bropHosbQM54C8dMQxkTWxrHAkHR4FwSaQMUhwwLdKK`
-- Grinch: $18,013 1h vol, $18,638 mcap, -21% 1h  
+- Grinch: $51,647 1h vol, $3,360 mcap, -86% 1h  
   CA `3yLqTgyjs6Hn2R4wrAZ3u4WW5hYVpEsDdzqU2tRxpump`
+- BETKOIN: $38,067 1h vol, $34,205 mcap, -23% 1h  
+  CA `iFHG2KY1CxqmmsjYww7poGz5RLVXYmLVFXiASU2pump`
+- FROGBOY: $29,000 1h vol, $124,037 mcap, +4% 1h  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- MeiMei: $18,017 1h vol, $10,131 mcap, +492% 1h  
+  CA `CZJeWzdu5N4d1kkbZEwKEWWsHLoWzSMa5GNCEjj6pump`
