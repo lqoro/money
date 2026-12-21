@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T16:04:21Z (paper trading, never real money)
+Updated 2026-12-21T16:19:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3159 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 3161 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T16:04:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:03Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 16:18Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:09Z Library (MIGRATED, $40,905 mcap, $29,076 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
+  CA `2D1DwmLATHnRbXVUxEvREtFZcz6y39MsguaxkV7Fpump`
 - 16:02Z CTOLY (MIGRATED, $176,914 mcap, $82,247 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump`
 - 16:00Z APE (FINAL_STRETCH, $11,887 mcap, $21,765 5m vol): PASS at conviction 3, PASS: six-minute-old ape copy, up 60% on one 5m candle at 6x hourly pace, zero radar mentions, sharing its ticker with three bigger tokens. Chasing a spike in a vamp field (V1, V3, V6).  
@@ -94,19 +96,17 @@ Updated 2026-12-21T16:04:21Z (paper trading, never real money)
   CA `3FhbkkAP7BWmxniSTuNmaknQcsRS4rShhuywrqjupump`
 - 15:33Z Sol (FINAL_STRETCH, $15,248 mcap, $11,019 5m vol): PASS at conviction 2, PASS — chasing a +99% 5m spike on an 11-minute-old pump.fun token named after the word "sol", in an 18-copy field, with no story behind it. Blocker: "chasing spike". (V1, V6)  
   CA `F6FzeR5muUPuA3EX7iddqvo12cLGPFVwFeysgYBupump`
-- 15:20Z FROGBOY (MIGRATED, $126,106 mcap, $1,978 5m vol): REJECT, 5m volume $1,978 is dead (<$2,000) (V1)  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 44, ran 5, dumped 35, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 5, dumped 36, flat 1, open 3 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- near the high / chasing: blocked 32, ran 6, dumped 23, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 32, ran 6, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
-- too new / sniping: blocked 22, ran 2, dumped 19, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
@@ -139,7 +139,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- bundles over the line: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 10, ran 1, dumped 7, flat 2, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 - thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
@@ -184,15 +184,15 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Thin, not quiet: the movers carry $12k to $116k of 1h volume, but only a few clear $5k on the 5-minute and none clear the $10k bar. Two themes are rising: Anthropic-name riffs (BANTHROPIC, 77% buys on $4.6k 5m at a $1.7M cap; TrenchGPT, +84% 1h at about 12 minutes old on $5.9k 5m, 54% buys) and holiday riffs (Shiba's Christmas, +551% 1h on $1.2k 5m; Santa Pepe, a $638k cap that is flat on the hour). Cat and people-name pump.fun launches are fading or churning: Puppet, Alloy and Preorder show zero or near-zero 5m against big 1h volume, and Misanthropic is -29% 1h. Setups to watch, none buyable yet: BANTHROPIC and TrenchGPT are PASS at conviction 4 on the 5m bar, and I'd re-check if 5m clears $10k with buys holding above 60%; Auton ($7.9k 5m, 52% buys, $24k cap) is the closest to the bar. The crawler's Ganadi and Goonman numbers don't match scan_movers (Goonman shows 67% buys, not 49%), and Ganadi isn't in the movers at all, so I'm treating those as unverified.
+The meta in the trenches right now is fresh pump.fun launches under about 1.5 hours old, named after people or brands, and that's where the 5-minute volume is landing: CTOLY (Classic Toly, $84k 5m, 65% buys, $174k cap), APE (ApeCoin, $21.8k 5m, $12k cap), QBIT ($30k 5m) and SNARE (70% buys, $2.1k 5m, $8.7k cap). Anthropic-name riffs are fading: BANTHROPIC is down 23% on the hour with $8.6k 5m and MISANTHROPIC is 16 hours old, while TrenchGPT shows zero buys and is down 90% on the hour, so that story is spent. Holiday riffs are rising but thin: Shiba's Christmas has $208 of 5m volume and Santa Pepe is flat at a $545k cap, so Christmas, four days out, has no real volume yet. Setups to research now, none buyable yet: CTOLY is up about 390% on the hour, so it's a chase unless it pulls back and holds above $10k 5m; APE is probably a vamp of the real ApeCoin, so confirm the right token first; QBIT and SNARE are minutes-to-an-hour old, so they need a 5m check before anything. I'm skipping Library (Anna's Archive rebuild) as a setup because its name ties to a data-scrape story, and I'm treating scan_movers as primary: the crawler's claim that no mover clears $10k is wrong (CTOLY, APE, QBIT and Library all do), and its Auton ($7.9k 5m) doesn't match the scan's $184.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - CTOLY: $733,237 1h vol, $174,080 mcap, +392% 1h  
   CA `BvnFCzJ9w99Kbopsax2YGNSeqGJyWXaptkouQBQ1pump`
 - QBIT: $112,244 1h vol, $73,064 mcap, +64% 1h  
   CA `Eu44uSXA3FFqFgZubefbHUP9qqesEz2cY4tiTZ5Qpump`
-- BANTHROPIC: $71,128 1h vol, $1,463,963 mcap, -23% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- Sol: $66,040 1h vol, $2,959 mcap, +52% 1h  
+  CA `F6FzeR5muUPuA3EX7iddqvo12cLGPFVwFeysgYBupump`
 - MISANTHROPIC: $56,761 1h vol, $318,053 mcap, +4% 1h  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - SPEPE: $49,181 1h vol, $544,632 mcap, -5% 1h  
