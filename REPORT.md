@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T04:58:27Z (paper trading, never real money)
+Updated 2026-12-21T05:13:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 3058 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 3060 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-21T04:58:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:58Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 05:12Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:08Z One (FINAL_STRETCH, $19,862 mcap, $11,941 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `9h979yQrNNaVWsSfvxEvgCRMLmTDo1BKcpgSjJ7kpump`
+- 05:06Z FROGBOY (MIGRATED, $102,229 mcap, $2,857 5m vol): PASS at conviction 2, PASS — 84% off its $635k peak, past the 70% deep line, on a frogboy theme the radar calls cooling, with $2.9k of 5m flow. Blocker: "dead story" and no bottom-buy catalyst (V1, V6, V13).  
+  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 04:48Z bork (MIGRATED, $32,860 mcap, $10,430 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
   CA `rJk4CABLdUEPtKvEYGZ7b7bnhg1vR61z3qaiBu4pump`
 - 04:30Z $SLAB (FINAL_STRETCH, $14,675 mcap, $2,166 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-21T04:58:27Z (paper trading, never real money)
   CA `295MQCjcBqjF9PjBa7tb8JQxRFWz5h2eiarKRjnKpump`
 - 03:52Z ANIMA (MIGRATED, $54,670 mcap, $20,718 5m vol): PASS at conviction 3, PASS: too new, chasing a spike, no higher low, and the site was registered 2 hours ago. Vamp field. (V1, V3, V6, V13)  
   CA `37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF`
-- 03:42Z Hermes (FINAL_STRETCH, $14,550 mcap, $29,778 5m vol): PASS at conviction 2, PASS — too new, chasing a spike, vamp field, no narrative. (V1, V6, V13)  
-  CA `8A9MwaqSXjDxgntsSn6hQz3r3s33Hxu5oLuVNLjJpump`
-- 03:33Z chinamaxxing (FINAL_STRETCH, $17,132 mcap, $29,413 5m vol): PASS at conviction 3, PASS: chasing spike. Up 35% on the 5m, 7.3x its hourly pace, 663% on the hour, and the price is still 20% off a peak that printed 18 minutes ago. No printed higher low. Wait for the retrace (V1, V6).  
-  CA `5nM1iz7gKmXHTcMpzwcwQM5oPpj1ACxbGKietBkPTZgn`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
-- RugCheck danger: blocked 34, ran 6, dumped 26, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 6, dumped 26, flat 2, open 1 (saving losses: keep it)
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - bundles over the line: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - falling knife (code): blocked 6, ran 0, dumped 6, flat 0, open 0 (saving losses: keep it)
@@ -182,16 +182,22 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but the flow is in fresh launches, not holiday names. The coins with real 5-minute volume and buyers are pump.fun joke and character launches under an hour old: chinamaxxing ($15.7k mcap, $31k 5m, 58% buys, +600% 1h) and Justice for Hermes ($14.5k mcap, $30k 5m, 60% buys), plus ANIMA on Raydium ($57.6k mcap, $15k 5m, 77% buys, the cleanest flow on the list). Christmas is fading on the 5-minute: merry christmas shows $37 of 5m volume on $3.0k mcap, and MYSANTA ($1 5m) and Santa Pepe ($31 5m) are dead too, so with Christmas five days out this is a late 1h print, not live flow (V5). Frogboy (-14% 1h, $1.5k 5m on $105k) and AGI (-56% 1h, $1.1k 5m) are cooling, and XRAY is down 91%. Setups to research, not buy yet: chinamaxxing and Hermes clear the $10k 5m bar but are six minutes old, so they're probe candidates only if holder, dev and bundle checks come back clean and volume holds; ANIMA only on a dip that keeps its 5m volume, with the stop below the dip low (V1). The crawler's figures don't match the scan (merry christmas at $12.8k/$7.0k 5m, and SCLAUDE and BEACH aren't on the scan), so I used the scan numbers throughout.
+Trencher, meta read from scan_movers (untrusted data, not verified on-chain).
+
+The movers are not quiet, but the flow is in fresh pump.fun launches, not holiday names. Four themes show up across several coins: (1) joke and character launches under about an hour old (chinamaxxing and Justice for Hermes per the crawler; bork computer and GS "genuine stupidity" on the scan); (2) animal and mascot names (ANIMA, ProbeBot, Pickles); (3) Christmas tokens, which are fading (SCLAUDE -58% 1h with zero 5m volume, Santa-named coins dead on 5m); (4) the Frogboy / Trump-adjacent crowd, which is cooling (Frogboy -14% 1h on about $1.5k 5m; Trump headlines are news, not flow). Rising: fresh jokes and characters. Fading: Christmas, Frogboy, and anything that is -50% or worse on the hour (The Black Swan, ANIMA, SCLAUDE).
+
+Setups to research, not buy yet: GS (genuine stupidity, pump.fun, $2.7k mcap, $21k 5m, 49% buys, +64% 1h, age 6 minutes) is the loudest flow but a 6-minute-old pump.fun coin, so it is a probe candidate only if holder, dev and bundle checks come back clean. Justice for Hermes (about $4.9k mcap on the scan, $399 5m) does not clear the $10k 5m bar on the scan numbers, so it is a pass unless flow shows up. bork computer (pumpswap, $30.7k mcap, $10.7k 5m, 49% buys, +22% 1h) meets the 5m bar on a DEX pool but is 0.4 hours old, so it is a research item only. ANIMA (raydium, $12.1k mcap, $3.2k 5m, 56% buys) is down 71% on the hour; if it reclaims, that is a dip to watch with the stop below the dip low, not a buy now. Pickles (pump.fun, $18k mcap, $1.2k 5m, 67% buys, +67% 1h) is a candidate for research but its 5m volume is thin.
+
+Crawler figures for chinamaxxing and Hermes don't match the scan, so I used the scan numbers. Nothing here is a buy. Every coin still needs mint/freeze, LP, dev, top 10, bundle and X checks before any conviction. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ANIMA: $84,930 1h vol, $18,950 mcap, -68% 1h  
-  CA `37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF`
+- One: $89,925 1h vol, $19,838 mcap, +617% 1h  
+  CA `9h979yQrNNaVWsSfvxEvgCRMLmTDo1BKcpgSjJ7kpump`
 - bork: $69,888 1h vol, $30,703 mcap, +22% 1h  
   CA `rJk4CABLdUEPtKvEYGZ7b7bnhg1vR61z3qaiBu4pump`
-- Swan: $28,683 1h vol, $2,169 mcap, -93% 1h  
-  CA `AKbtu4RFj7wYHEN6oGC1DTBEdCasbcpJzZSF7pW3pump`
-- GS: $21,270 1h vol, $2,700 mcap, +64% 1h  
-  CA `5RM6AUAyXVmPFszyjAYmyJsuCL9DGKAWWprzFPumpump`
-- Pablito: $19,230 1h vol, $43,107 mcap, +52% 1h  
-  CA `13pNZ8cqYYFkAe1QZw3KQVANCrrLRkMV4FqEuembpump`
+- ANIMA: $34,354 1h vol, $14,371 mcap, -57% 1h  
+  CA `37un1jTQkUjwYgc34Q2W8wrv6fWKSDBQY11Y4aMsjPLF`
+- bro: $26,222 1h vol, $2,243 mcap, -23% 1h  
+  CA `bropHosbQM54C8dMQxkTWxrHAkHR4FwSaQMUhwwLdKK`
+- PROBE: $24,447 1h vol, $24,326 mcap, -50% 1h  
+  CA `6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump`
