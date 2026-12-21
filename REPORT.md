@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T11:01:06Z (paper trading, never real money)
+Updated 2026-12-21T11:16:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3124 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
+- Watch log: 42 coins being followed, 3127 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-21T11:01:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:00Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 11:15Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:02Z COLONY (FINAL_STRETCH, $13,298 mcap, $8,685 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
+  CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
+- 11:02Z MIRIN (MIGRATED, $169,829 mcap, $6,114 5m vol): PASS at conviction 2, PASS: flow below pace, not the theme leader in a 14-copy Mirin field, and no printed higher low. Blocker: "flow below pace" (V1, V6, V3).  
+  CA `cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump`
 - 10:54Z NETCOIN (MIGRATED, $43,092 mcap, $3,550 5m vol): REJECT, Top 10 hold 30.6% ex-pool (>25%) (V13)  
   CA `HPhBF5U3jn5DEeH7KG5dN7DprecGBjfrvSV5VrcPETCH`
 - 10:48Z COLONY (FINAL_STRETCH, $17,336 mcap, $13,340 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-21T11:01:06Z (paper trading, never real money)
   CA `cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump`
 - 10:09Z NETCOIN (FINAL_STRETCH, $17,559 mcap, $7,021 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is +136% at 8.4x the hour's pace after a roughly 3.6x run in 15 minutes, on a netcoin copy in a 6-coin vamp field with a dead website and no story. Blocker: "chasing spike" (V1, V6, V13).  
   CA `HPhBF5U3jn5DEeH7KG5dN7DprecGBjfrvSV5VrcPETCH`
-- 10:00Z BANTHROPIC (MIGRATED, $2,118,255 mcap, $7,131 5m vol): PASS at conviction 3, PASS. Flow is at 0.16x its hourly pace, 5m volume is $7.1k under the $10k floor, and the coin is 24.5% off a pump peak with no higher low and no catalyst. Blocker: flow below pace. (V1, V6)  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 09:45Z MISANTHROPIC (DIP, $416,790 mcap, $5,311 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 42, ran 4, dumped 35, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 43, ran 5, dumped 35, flat 1, open 2 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -182,16 +182,16 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher here. Scan_movers shows two live threads. First, AI-lab name riffs: BANTHROPIC is rising ($2.14M mcap, +197% 1h, 80% buys, 10.7h old) while MISANTHROPIC is fading (-38% 1h, $417k mcap). Second, a fresh pump.fun launch graveyard: LADDERUP, MCAP, KINEMA, Loop, UPDOG, neuron and SO are under about $20k with zero or near-zero 5m volume and down 50-75% in an hour, so that style is fading. Old coins are also waking up in spurts, with NETCOIN (325h old, +397% 1h, 68% buys) on a $19k base, but it is under the $70k floor. The crawler's holiday and Trump-news themes, and its Santa Pepe and Mirin numbers, are not in the scan, so I'm treating them as unconfirmed; Santa Pepe is not a setup from this data. No setup passes right now: BANTHROPIC has the size but only $7.5k of 5m volume (below the $10k bar) and is already up 197%, so it's a chase. I'd watch it and only research it if 5m volume clears $10k while buyers hold above about 60% after the run. Conviction below 5, so PASS for now. Research only, not financial advice.
+The meta is split between fresh pump.fun launches and fading animal and Pepe riffs. The live cluster is The Colony: two same-name pump.fun launches 12 to 18 minutes old at $13k to $15k mcap, with 5m volume of $8.7k and $13.8k, buyers at 56% to 63%, and up 500% to 765% in an hour. The duplicate name makes it a right-token and vamp check first, and it's too new to snipe. AI-lab name riffs are cooling: BANTHROPIC is $2.3M with 64% buys but only $5.2k of 5m volume and flat over the hour. The crawler's +197% figure and MISANTHROPIC don't appear in the scan, so I'm treating them as unverified. Pepe, Doge and frog coins are fading: Santa Pepe is $985k on zero 5m volume, ZOGE is at $4 of 5m volume, and most sub-$10k launches are dead. PASS for now, conviction under 5. The Colony is research-only, and the blocker is that its 5m volume is near the $10k bar and its name is duplicated. Research only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MISANTHROPIC: $116,759 1h vol, $763,493 mcap, +36% 1h  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
+- SPEPE: $216,720 1h vol, $984,664 mcap, +12% 1h  
+  CA `2Qy95bnh9fSfLLpdA7bF9yjL2LWoMYzJWz8LSbiLpump`
+- MIRIN: $139,096 1h vol, $169,944 mcap, -19% 1h  
+  CA `cZ7ARPpd7snNJYURci5MjL1GTadjAKXHANpybFfpump`
 - BANTHROPIC: $86,674 1h vol, $2,283,868 mcap, -1% 1h  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- FROGBOY: $35,238 1h vol, $215,806 mcap, -20% 1h  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- COLONY: $38,763 1h vol, $13,298 mcap, +503% 1h  
+  CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
 - COLONY: $34,215 1h vol, $15,440 mcap, +765% 1h  
   CA `EgMoKynNfBEHgqqeeZBpgKh3C3K4hb7rdfpR9tsApump`
-- NETCOIN: $23,596 1h vol, $42,870 mcap, +0% 1h  
-  CA `HPhBF5U3jn5DEeH7KG5dN7DprecGBjfrvSV5VrcPETCH`
