@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T02:27:33Z (paper trading, never real money)
+Updated 2026-12-21T02:42:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3037 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 67 coins being followed, 3039 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-21T02:27:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:26Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 02:42Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:29Z RUNES (DIP, $136,475 mcap, $2,158 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
+  CA `Bc7KjEZYsECE3hRap6srVfdHEDneQtQn1bxQewEUETCH`
 - 02:13Z SOLC (MIGRATED, $44,018 mcap, $6,584 5m vol): PASS at conviction 3, PASS: bottom-buy rule fails on theme pace (0.18x), no catalyst, and entry sits about 80% above the printed low. Copy-field coin, not a dip I'll buy. (V1, V3, V6)  
   CA `9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
 - 02:09Z SORA (no setup, $11,745 mcap, $7,754 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -94,12 +96,10 @@ Updated 2026-12-21T02:27:33Z (paper trading, never real money)
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 01:51Z ETHCH (MIGRATED, $39,558 mcap, $2,149 5m vol): PASS at conviction 3, PASS — no story, 6 bigger copies of the ticker, the site says it's in dry run and doesn't show this CA, and 5m flow is $2.1k. Blocker: no narrative. (V1, V3, V13)  
   CA `J3pn2shiyV5hAgHqTTdLGR93LwgAhg9o1VWT54PKUETH`
-- 01:39Z FROGBOY (MIGRATED, $146,478 mcap, $1,889 5m vol): REJECT, 5m volume $1,889 is dead (<$2,000) (V1)  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 40, ran 5, dumped 32, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 41, ran 5, dumped 32, flat 2, open 2 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -113,28 +113,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
-- near the high / chasing: blocked 32, ran 6, dumped 25, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 5, dumped 25, flat 1, open 0 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
     CA `8MWLRQLobnBeY95fW6yaBsgoiAZad57aDWCcQUHTpump`
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
-- too new / sniping: blocked 23, ran 3, dumped 17, flat 0, open 3 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 3, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: MERSE up to 1.7x  
     CA `4cHgcC9GaPKP2Q7jDYizUXJngZxk9mmmKgy8zCbxpump`
   - ran: Q48 up to 1.73x  
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- flow below pace: blocked 19, ran 4, dumped 13, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: INUTILITY up to 1.56x  
     CA `595qbnYgrnwHDSrCN9FbX2u8LQD8BKEaAgeEQfnTUUx8`
   - ran: INSTAR up to 1.55x  
     CA `9pxxZhzPLxn8ANm5oYd5zeMMBnW6K6uLWqHTTwGCpump`
   - ran: SANTABALLS up to 1.64x  
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
-- other: blocked 14, ran 3, dumped 10, flat 0, open 1 (saving losses: keep it)
+- other: blocked 14, ran 3, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: WEWO up to 1.76x  
     CA `2TFz3WsTiQaaHfh2Pnj2VVoBRid1tkRDVJCZfPdKpump`
   - ran: Ultimate up to 5.39x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - bundles over the line: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 7, ran 1, dumped 3, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - falling knife (code): blocked 7, ran 0, dumped 6, flat 0, open 1 (saving losses: keep it)
@@ -187,13 +187,13 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 Not quiet, but thin. Only one coin on the scan clears the $10k 5-minute bar, and most of the hour's volume has already left (OPENFACE $97k over 1h but $380 over 5m; BUTTHOLE $83k over 1h but $0 over 5m). Two themes are rising. Christmas is led by Santa Claude (SCLAUDE: $572k mcap, $63k 5m, 71% buys, +27% 1h, 2.5h old), and "Solana Beach" name copies are showing up (BEACH: $27k mcap, $3.2k 5m, 63% buys; a second SOLANA at -67% 1h), which looks like a vamp pattern to check against the original (V1, V3). Toilet and gag names are fading (Butthole, clog, and the "United Shit Dollar" coin with zero 5m volume), along with animal and character tokens (OpenFace -61%, Monchy -28%) and frog (FROGBOY -15% 1h on $2k 5m). The web confirms a weak tape, not a new story: memecoin-winter headlines, DOGE at a 5-year low, TRUMP below $1. I'm ignoring the crawler's Dariowa, Bullmas, Cheese and GOOSE numbers because they aren't in this scan. Setups to research, not buy: SCLAUDE only on a dip that holds 5m volume near $10k or more (V1, V6), with holder and bundle checks at research time, and I'd exit the thesis if 5m volume falls to half its hourly pace. BEACH is a PASS for now on 5m volume under $10k, and any Christmas probe needs a name that clears the same bar.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PROBE: $427,869 1h vol, $119,842 mcap, +171% 1h  
-  CA `6SQsiiAzdRw2psHMBX4Xq1asXXuYi1mwG4YZYGAhpump`
-- SCLAUDE: $302,719 1h vol, $572,308 mcap, +27% 1h  
-  CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
-- XEXE: $235,466 1h vol, $110,192 mcap, +134% 1h  
-  CA `Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump`
-- Dariowa: $181,687 1h vol, $252,348 mcap, +11% 1h  
-  CA `Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump`
-- BEACH: $145,548 1h vol, $46,367 mcap, +88% 1h  
-  CA `Abb2VR5SxvMUCjNE7eCeP6sJ2koCew8v54LYxfFqpump`
+- SOLC: $52,795 1h vol, $48,179 mcap, +85% 1h  
+  CA `9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
+- Pablito: $29,576 1h vol, $36,955 mcap, -10% 1h  
+  CA `13pNZ8cqYYFkAe1QZw3KQVANCrrLRkMV4FqEuembpump`
+- MMGA: $28,480 1h vol, $2,978 mcap, -89% 1h  
+  CA `5WFEZQHoqYTC3kLnBR4ikaCX1HEuAJThgDxUzTispump`
+- Electrician: $26,298 1h vol, $4,729 mcap, -80% 1h  
+  CA `DNPqXFJhWqQQ3LUXBky338xxxfXEmx7dh8RWo6Eepump`
+- BUTTHOLE: $25,292 1h vol, $101,296 mcap, +95% 1h  
+  CA `GG65sMdRttH3faiTnUFM1FFgkRhZ2jS4zuRrsB8Npump`
