@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T02:57:39Z (paper trading, never real money)
+Updated 2026-12-21T03:12:39Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3039 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 3042 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-21T02:57:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:56Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 03:11Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 02:52Z christmas (FINAL_STRETCH, $12,807 mcap, $6,981 5m vol): PASS at conviction 4, PASS: vamp field, and this is not the leader. 26 Christmas copies, 11 bigger tokens on the same ticker, and the leader is someone else. 5m flow is $6,981, under the $10k bar. (V1, V3)  
@@ -99,7 +99,7 @@ Updated 2026-12-21T02:57:39Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 41, ran 5, dumped 32, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 41, ran 5, dumped 33, flat 2, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - bundles over the line: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
-- falling knife (code): blocked 9, ran 0, dumped 6, flat 0, open 3 (saving losses: keep it)
+- falling knife (code): blocked 9, ran 0, dumped 7, flat 0, open 2 (saving losses: keep it)
 - thin 5m volume: blocked 6, ran 1, dumped 3, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
@@ -184,7 +184,7 @@ Nothing has a proven after-cost edge yet. Only FINAL_STRETCH came out positive (
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but thin. Only one coin on the scan clears the $10k 5-minute bar, and most of the hour's volume has already left (OPENFACE $97k over 1h but $380 over 5m; BUTTHOLE $83k over 1h but $0 over 5m). Two themes are rising. Christmas is led by Santa Claude (SCLAUDE: $572k mcap, $63k 5m, 71% buys, +27% 1h, 2.5h old), and "Solana Beach" name copies are showing up (BEACH: $27k mcap, $3.2k 5m, 63% buys; a second SOLANA at -67% 1h), which looks like a vamp pattern to check against the original (V1, V3). Toilet and gag names are fading (Butthole, clog, and the "United Shit Dollar" coin with zero 5m volume), along with animal and character tokens (OpenFace -61%, Monchy -28%) and frog (FROGBOY -15% 1h on $2k 5m). The web confirms a weak tape, not a new story: memecoin-winter headlines, DOGE at a 5-year low, TRUMP below $1. I'm ignoring the crawler's Dariowa, Bullmas, Cheese and GOOSE numbers because they aren't in this scan. Setups to research, not buy: SCLAUDE only on a dip that holds 5m volume near $10k or more (V1, V6), with holder and bundle checks at research time, and I'd exit the thesis if 5m volume falls to half its hourly pace. BEACH is a PASS for now on 5m volume under $10k, and any Christmas probe needs a name that clears the same bar.
+The meta on the scan is Christmas, and it's thin. Holiday names are the only cluster with several coins getting buyers: "merry christmas" ($12.8k mcap, $7.0k 5m, 62% buys, +322% 1h, 0.3h old) and SCLAUDE ($331k mcap, $5.3k 5m, 73% buys, -14% 1h). Xmas Pepe (XEXE) has zero 5m volume and is down 59% in the hour, so that one is done. The second theme is animal and character mascots with cooling prints (LITT +915% 1h on $1.1k 5m, FROGBOY $115k on $3.6k 5m), while most 1h pumps are fading (PROBE -61%, Electrician -59%, SORA -45%, ETCHED -86%, MMGA -94%). Nothing on the scan clears the $10k 5m bar, and Christmas is five days out, so traders may already be late to it (V5). Research only, no buys: "merry christmas" if its 5m volume rises, since its 5m pace is above its hourly pace, and SCLAUDE only on a dip that holds volume, since its 5m pace is about 27% of its hourly pace and cooling. Solana Beach (BEACH, $2k 5m) is a PASS for now: under the bar and the vamp check isn't done. The crawler's SCLAUDE ($572k, $63k 5m) and BEACH figures don't match this scan, so I used the scan numbers. Not quiet, but thin.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - PROBE: $217,671 1h vol, $61,681 mcap, -61% 1h  
@@ -193,7 +193,7 @@ Not quiet, but thin. Only one coin on the scan clears the $10k 5-minute bar, and
   CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
 - christmas: $58,551 1h vol, $12,807 mcap, +322% 1h  
   CA `8cELd9gbPSTP2QGCuSngV24XhcbGmRE41i8pRVcvpump`
-- XEXE: $57,338 1h vol, $70,160 mcap, -59% 1h  
-  CA `Ht94XUQdWKsFvTeWfCtZmGeUuzNJ1i8BmjTbDpj1pump`
-- LITT: $51,523 1h vol, $19,031 mcap, +915% 1h  
-  CA `6uhpRe8UnSPxEBPu1N5ryPeztcPjNxRMS7pAvoW9pump`
+- SORA: $56,299 1h vol, $10,326 mcap, -58% 1h  
+  CA `EsK76ju2ZoZMQ9yN1KgsKWgf6HF4cDG9ezXpq9SLQ42Q`
+- Electrician: $39,941 1h vol, $12,998 mcap, -46% 1h  
+  CA `DNPqXFJhWqQQ3LUXBky338xxxfXEmx7dh8RWo6Eepump`
