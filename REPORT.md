@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-21T00:26:20Z (paper trading, never real money)
+Updated 2026-12-21T00:41:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3023 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 200 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 3024 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-21T00:26:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:25Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 00:41Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:37Z Dariowa (DIP, $248,778 mcap, $13,694 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.28x the hour's pace, under 0.6x)  
+  CA `Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump`
+- 00:37Z Cheese (MIGRATED, $126,643 mcap, $29,434 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
+  CA `5kMez1eEsZ8FVTaukwrn2vyuGLEXGBCpfK5SRkqPpump`
+- 00:30Z SOLC (MIGRATED, $37,378 mcap, $32,833 5m vol): PASS at conviction 3, PASS: chasing spike, target too close, and a vamp copy that just launched. The dossier has no buzz, so there's nothing to hold it up (V1, V6, V13).  
+  CA `9Dhqtqn6CbMobNBcEZVDD6MUNJjsxdx4RNrtKWAUSoLC`
+- 00:28Z SCLAUDE (MIGRATED, $284,823 mcap, $9,818 5m vol): PASS at conviction 3, PASS — 5m flow at 0.21x hourly pace, a bottom buy on a fading Christmas theme, and the site doesn't show the CA. Blocker: flow below pace (V1, V6).  
+  CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
 - 00:21Z MISANTHROPIC (MIGRATED, $680,835 mcap, $6,427 5m vol): REJECT, LP only 76% burned/locked (V2, V3, V6)  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 - 00:16Z Monchy (MIGRATED, $34,765 mcap, $28,451 5m vol): PASS at conviction 2, PASS: too new, falling, and not the leader of its own ticker field. Blocker "too new" plus "split crowd" (V1, V3, V6).  
@@ -88,32 +96,24 @@ Updated 2026-12-21T00:26:20Z (paper trading, never real money)
   CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
 - 00:03Z Pumpai (MIGRATED, $46,518 mcap, $51,969 5m vol): PASS at conviction 2, PASS: chasing a 5-minute-old spike, 9% off a peak it made six minutes ago, with a 1.8-day-old "school project" AI desktop claim and no printed higher low. Blocker: "chasing spike". (V1, V6, V13)  
   CA `PeAJJR6uBUZCgKbY3yT9ri9MMEMFe39ggGEvscepump`
-- 23:52Z Dariowa (MIGRATED, $204,398 mcap, $131,394 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump`
-- 23:42Z SCLAUDE (MIGRATED, $150,575 mcap, $40,057 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
-- 23:37Z GOOSE (MIGRATED, $204,491 mcap, $22,607 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `8ysmkti5zQbEQrFxgXHYXeVNXP83uG7Azbg4BLGtpump`
-- 23:36Z MISANTHROPIC (MIGRATED, $491,948 mcap, $146,421 5m vol): REJECT, Top 10 hold 29.9% ex-pool (>25%) (V13)  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 43, ran 4, dumped 35, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 43, ran 5, dumped 34, flat 3, open 1 (saving losses: keep it)
   - ran: Stonkuals up to 1.53x  
     CA `31xDYosnrGU9dnXTiNVzo66EMvAobkeVhztXsFsoJGHM`
   - ran: Demy up to 1.69x  
     CA `2ypT9oPiBSYydfgXry1CjRYF2xy2ydQDCTTGYmwZpump`
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
-- RugCheck danger: blocked 36, ran 7, dumped 25, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 6, dumped 25, flat 2, open 2 (saving losses: keep it)
   - ran: Holdmas up to 1.94x  
     CA `2RWBihWuRHwtDvxygDGkKwRc8n6CF2AeMK4kKBW8pump`
   - ran: RUCKUS up to 1.72x  
     CA `9uNx3spzxySEvdqaBcVjuB46weTAruskQUKVkxyXpump`
   - ran: 2he up to 1.59x  
     CA `HsQifVrJe9Ce67yPUGr7veBYLoi8mxRSt28LoveAnime`
-- near the high / chasing: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 31, ran 5, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: SHRINK up to 2.3x  
     CA `5ic6BDbu4eQXJ1UdkNbMbHqPTX1t2asa8QDkPX2Dpump`
   - ran: goldcoin up to 1.96x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3BsakLoKJq8sNyXL3rtETH38apYusuN3jG9pd9KTpump`
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
-- flow below pace: blocked 17, ran 5, dumped 10, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 18, ran 5, dumped 10, flat 0, open 3 (saving losses: keep it)
   - ran: ANGELS up to 1.65x  
     CA `DoxqufJmcBrdXMkNPKTjdAxtcnBaogJjm4qr6Ay7pump`
   - ran: INUTILITY up to 1.56x  
@@ -141,13 +141,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- bundles over the line: blocked 13, ran 0, dumped 11, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 12, ran 0, dumped 10, flat 2, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 2, dumped 3, flat 3, open 1 (mixed)
   - ran: RATTLE up to 1.62x  
     CA `AGaMrsHMrdAJ6ZdFLQirUtFidMzAL8qufVfaDqnTpump`
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 7, ran 0, dumped 6, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 8, ran 0, dumped 6, flat 0, open 2 (saving losses: keep it)
 - dev share over 1%: blocked 5, ran 0, dumped 2, flat 3, open 0 (too few played out to judge)
 
 ## Daily review (2026-12-20, claude-opus-5-5)
@@ -191,11 +191,11 @@ Not quiet, but the live flow sits in three themes. Santa/Christmas riffs are the
 ## Moving most in its scans, last 30 min (1h volume)
 - MISANTHROPIC: $1,225,881 1h vol, $680,834 mcap, +905% 1h  
   CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
-- GOOSE: $425,640 1h vol, $1,337 mcap, -99% 1h  
-  CA `8ysmkti5zQbEQrFxgXHYXeVNXP83uG7Azbg4BLGtpump`
+- Dariowa: $590,808 1h vol, $249,278 mcap, +268% 1h  
+  CA `Gw9xJG3sUqYY91bLxv1HubPHQKiEGDd1oqoYiqPDpump`
+- SCLAUDE: $573,604 1h vol, $280,009 mcap, +313% 1h  
+  CA `7mYmWMVN53AyMfCVTf73W1GKFPyRzVmP7fd6xnxzpump`
 - PUMPMAS: $208,896 1h vol, $129,493 mcap, +142% 1h  
   CA `5wPonZgFnxwxHHvkfzjfrbMS4T1uM5jMCerDk3aqpump`
-- SANTAMUSK: $96,906 1h vol, $1,166 mcap, -98% 1h  
-  CA `EaPNvXVSjokpHQf5htLvutzDJAjU1zhakRU7kcwSpump`
-- FROGBOY: $80,529 1h vol, $142,554 mcap, -16% 1h  
-  CA `6mfa9HkjJAKo3nBWhyffauGRXw5G1ayAVfyerL96pump`
+- GOOSE: $143,279 1h vol, $1,418 mcap, -99% 1h  
+  CA `8ysmkti5zQbEQrFxgXHYXeVNXP83uG7Azbg4BLGtpump`
