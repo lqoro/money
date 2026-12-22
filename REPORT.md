@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T07:13:20Z (paper trading, never real money)
+Updated 2026-12-22T07:28:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3056 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3058 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-22T07:13:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:12Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 07:27Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:18Z BANTHROPIC (DIP, $1,091,875 mcap, $1,624 5m vol): REJECT, 5m volume $1,624 is dead (<$2,000) (V1)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 07:08Z m/ext (FINAL_STRETCH, $12,065 mcap, $12,838 5m vol): PASS at conviction 3, PASS: chasing spike, too new. A 100% 5m candle at 5.6x pace, 8 minutes old, no higher low printed. Let it prove a base first (V1, V6).  
   CA `9waXzGsun9kfJHHnUsohx2kwFUKNrB8syBj8aBjMpump`
 - 07:01Z FIESTA (MIGRATED, $90,059 mcap, $4,029 5m vol): PASS at conviction 2, PASS: chasing. FIESTA is up 305% in an hour and only 9% off its 1h peak, 5m flow is 0.22x its hourly pace at $4k, and no higher low has printed. Blocker: "chasing" (V1, V6).  
@@ -94,8 +96,6 @@ Updated 2026-12-22T07:13:20Z (paper trading, never real money)
   CA `9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS`
 - 06:12Z Loom (MIGRATED, $31,468 mcap, $9,225 5m vol): PASS at conviction 3, PASS: "Loom" is a 21-copy vamp field and this CA is not its leader (about 9% of the theme's 5m volume). It is also up 71% on the 5m with flow below pace and no printed higher low. Blockers: split crowd, chasing spike, flow below pace (V1, V3, V6).  
   CA `31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT`
-- 06:05Z TRIMMY (FINAL_STRETCH, $13,883 mcap, $9,989 5m vol): PASS at conviction 3, PASS: no story on the radar, no X or website, top 10 at 23.3%, and a 6-copy vamp field. Farm until proven otherwise (V6, V13).  
-  CA `7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,31 +113,31 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
-- near the high / chasing: blocked 24, ran 5, dumped 18, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 2, dumped 19, flat 2, open 1 (saving losses: keep it)
+  - ran: SANTAMOUSE up to 1.56x  
+    CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+  - ran: OBLIT up to 1.52x  
+    CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
+- near the high / chasing: blocked 23, ran 5, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 24, ran 2, dumped 18, flat 2, open 2 (saving losses: keep it)
-  - ran: SANTAMOUSE up to 1.56x  
-    CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-  - ran: OBLIT up to 1.52x  
-    CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-- too new / sniping: blocked 18, ran 1, dumped 16, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 1, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
 - other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - dev share over 1%: blocked 11, ran 0, dumped 10, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 1, dumped 5, flat 2, open 1 (saving losses: keep it)
+  - ran: SANTAMOUSE up to 1.56x  
+    CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - falling knife (code): blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-- thin 5m volume: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
-  - ran: SANTAMOUSE up to 1.56x  
-    CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
@@ -183,11 +183,11 @@ The movers are running on cheap pump.fun joke tickers with food, animal and pop-
 ## Moving most in its scans, last 30 min (1h volume)
 - FIESTA: $224,800 1h vol, $90,015 mcap, +304% 1h  
   CA `9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS`
-- oli: $52,791 1h vol, $55,658 mcap, +141% 1h  
-  CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
-- PQANET: $44,432 1h vol, $2,323 mcap, +28% 1h  
+- PQANET: $44,680 1h vol, $2,750 mcap, +52% 1h  
   CA `9sZJYfqbSqdEMNNuDqifZK3JCdLwAGjLtqfttqmpump`
-- METC: $41,205 1h vol, $1,378 mcap, -94% 1h  
-  CA `NiqcFxWbvm7Ss8WLPxXza4pugCZeCQqve9UWbAdpump`
 - Loom: $39,912 1h vol, $47,228 mcap, +158% 1h  
   CA `31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT`
+- WIF: $27,929 1h vol, $14,111 mcap, +196% 1h  
+  CA `FnzZqs4QXuEtF3WJeo7rnjZKk68qY5ayee9GYGHtNBfQ`
+- m/ext: $27,464 1h vol, $12,065 mcap, +330% 1h  
+  CA `9waXzGsun9kfJHHnUsohx2kwFUKNrB8syBj8aBjMpump`
