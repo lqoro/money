@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T14:48:18Z (paper trading, never real money)
+Updated 2026-12-22T15:03:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 255 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3116 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 253 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3117 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-22T14:48:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:46Z: 8 coins, 8 with pairs, 3 passed the market filters, 3 researched
+- 15:02Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 14:48Z RFIVE (no setup, $11,469 mcap, $1,625 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -99,7 +99,7 @@ Updated 2026-12-22T14:48:18Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 6, dumped 42, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 6, dumped 41, flat 2, open 0 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -113,12 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
-- flow below pace: blocked 26, ran 2, dumped 18, flat 2, open 4 (saving losses: keep it)
+- flow below pace: blocked 26, ran 3, dumped 18, flat 2, open 3 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-- near the high / chasing: blocked 24, ran 4, dumped 17, flat 0, open 3 (saving losses: keep it)
+  - ran: Grinch up to 1.57x  
+    CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
+- near the high / chasing: blocked 24, ran 4, dumped 18, flat 0, open 2 (saving losses: keep it)
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
   - ran: VIBE up to 1.53x  
@@ -133,9 +135,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - other: blocked 13, ran 1, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- falling knife (code): blocked 13, ran 1, dumped 10, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
+  - ran: Grinch up to 1.63x  
+    CA `Dbmn3X1QzYGbcC9q6TvYtaLwGCW4Pn3RhJX6eDsVpump`
 - dev share over 1%: blocked 12, ran 0, dumped 9, flat 1, open 2 (saving losses: keep it)
 - thin 5m volume: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
@@ -183,13 +187,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Meta, from the rows that actually carry volume: pump.fun animal and critter names (Grinch the polar bear, Don Purrlo, Breed, Oatmeal, Kestrel) plus pump-self-referential "classic" names (Classics, Pump Classic, Greenlit), with a smaller AI-parody cluster (Banthropic, Council of High Intelligence, Loom Protocol) that looks like LARP territory and needs the GitHub check. Rising: Grinch at $718k with $48.9k 5m and 54% buys; Banthropic at $1.4M with $93k 5m and 78% buys, 39 hours old, so attention is holding rather than spiking; Kestrel +592% 1h at $164k cap but only $2.8k 5m, too thin for me. Fading: GREEN (0 buys in 5m, -70% 1h), Popcat/Oatmeal (-36%), Breed (-92%, $67 5m), Loom (zero 5m volume). Setups to research, not buy: Grinch at $718k on a pullback that holds its 5m volume, checking that the $36k Grinch ticker is a vamp and not the original; and Banthropic on a dip only if 5m buys stay above 60%, after checking the name isn't a trademark or impersonation play. Data caveat: the web summary's figures (fomo $451k, Breed +852%, Grinch $95k) don't match scan_movers, and its claim that most movers sit under $2k 5m is wrong: six of sixteen do. This board is active, not quiet. The holiday call is not visible in the movers (SANTADOGE and Rizzmas are near zero), so treat it as unverified. No hack- or exploit-named coins appear in the list.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Grinch: $981,091 1h vol, $718,352 mcap, +343% 1h  
-  CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-- BANTHROPIC: $335,778 1h vol, $1,400,098 mcap, +256% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - Grinch: $246,882 1h vol, $36,046 mcap, +49% 1h  
   CA `Dbmn3X1QzYGbcC9q6TvYtaLwGCW4Pn3RhJX6eDsVpump`
-- PURRLO: $87,578 1h vol, $114,412 mcap, +59% 1h  
-  CA `eJYXFmo74VD7icP9zepGnVuk8r3NchGt19GEq9kpump`
 - Trilly: $78,636 1h vol, $121,545 mcap, +406% 1h  
   CA `DAUu3ykk1yS821dwd8oqeykyVPNhkh5Po2e4pUoopump`
+- SPILLY: $74,165 1h vol, $1,566,492 mcap, +17% 1h  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
+- RYOSHI : $39,707 1h vol, $248,411 mcap, +39% 1h  
+  CA `DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump`
+- KESTREL: $32,063 1h vol, $164,228 mcap, +592% 1h  
+  CA `G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump`
