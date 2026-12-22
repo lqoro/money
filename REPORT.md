@@ -1,12 +1,12 @@
 # Trencher live report
 
-Updated 2026-12-22T00:24:27Z (paper trading, never real money)
+Updated 2026-12-22T00:39:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 0 plan-limit hits in 48h
 - Watch log: 97 coins being followed, 2950 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
@@ -73,7 +73,7 @@ Updated 2026-12-22T00:24:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:24Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 00:38Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 00:21Z OBLIT (DIP, $93,035 mcap, $33,312 5m vol): PASS at conviction 3, PASS: OBLIT is a saw-tooth dip in an 18-copy field, its theme is at 0.1x pace, and the last 5m candle is up 42%. Blocker: no catalyst, theme flow dead. (V1, V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-22T00:24:27Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 6, dumped 44, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 6, dumped 43, flat 1, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
-- near the high / chasing: blocked 28, ran 5, dumped 22, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 5, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- too new / sniping: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
@@ -182,7 +182,7 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The live meta is "Classic" OG-name riffs plus single-word absurd-character jokes. This is not quiet: MEMEC (Meme Classic, PumpSwap, $115k cap, $39k 5m, 63% buys) and MANEKI Classic ($69k, +152% on the hour) lead the Classic cluster, while Memecoin Classic ($19k, 26% buys) shows the copies splitting into winners and sellers. The second theme is absurd single-name jokes: GODWHEEL (The God of Flywheels, $15k cap, $23k 5m, 60% buys, +740% on the hour) and Pipenv ($45k, $9.9k 5m, 53% buys, a dev-tool name riff). Mascot and animal jokes are fading: BITTY is down 39% on 23% buys with $277 5m, FELT has 17% buys, Chad Cheese is down 25%, and tiger has buyers at $9.8k but only $1.7k 5m. Web headlines on memecoin winter and the Trump dinner suggest news-driven attention is thin, so flow is concentrating in a few copies. Setups to research, not buys: MEMEC as a MIGRATED candidate only if it is confirmed as the original Classic and 5m holds above $10k on a pullback; GODWHEEL as an early pump.fun idea, where I'd want a pullback that keeps volume after the +740% hour rather than a chase; and Pipenv if its 5m clears $10k. Paper only, not financial advice.
+Not quiet. The movers have real volume, but the flow sits in a few young copies, not one clean story. Rising: the Pilly name riff, with two live Pilly tokens (5b5p… at $86k cap, $58.8k 5m, 56% buys; 5cny… at $61k, $47.6k 5m, +258% on the hour but only 50% buys), and Solana-name riffs (SOLP at $36k cap, $40k 5m, 57% buys, +53% on the hour). Fading: the AI-lab name riffs (MISANTHROPIC at -94% with $2 on 5m; BANTHROPIC down to $2.5k 5m on a $1.6M cap) and the sub-hour pump.fun launches (Fifo, after, connectome, BUILD) where 1h volume is large but 5m is near zero; CLANKER printed +884% but its 5m fell to $4.2k. The web's "Classic" cluster (MEMEC, MANEKI) isn't in the scanner list; FUC is the only Classic in the movers and its $1.2k 5m is below our floor. Setups to research, not buys: the Pilly pair first, using Similar Tokens to find the original (5b5p has the better buy skew); SOLP only if 5m holds above $10k on a pullback; OBLIT only as a DIP candidate if its peak was above ~$70k and 5m volume holds through the -51% hour. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - CLANKER: $859,461 1h vol, $650,958 mcap, +884% 1h  
@@ -191,7 +191,7 @@ The live meta is "Classic" OG-name riffs plus single-word absurd-character jokes
   CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
 - Pilly: $421,179 1h vol, $86,443 mcap, +95% 1h  
   CA `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump`
-- CC: $185,032 1h vol, $812,389 mcap, +65% 1h  
-  CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
-- SOLP: $97,728 1h vol, $36,343 mcap, +53% 1h  
-  CA `4yUobDdoNAH5gUhN3ZVAh6wdmcJcg44aLwJqscospump`
+- LANA: $103,701 1h vol, $16,575 mcap, -32% 1h  
+  CA `AKVZgv2ydt4Bv2rZC99chooU5ANXdsJuQSVkFTSMWTaG`
+- BANTHROPIC: $84,626 1h vol, $1,609,695 mcap, +23% 1h  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
