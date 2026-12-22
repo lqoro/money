@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T23:40:21Z (paper trading, never real money)
+Updated 2026-12-22T23:55:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 277 routine calls and 0 plan-limit hits in 48h
-- Watch log: 90 coins being followed, 3208 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 280 routine calls and 0 plan-limit hits in 48h
+- Watch log: 93 coins being followed, 3210 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-22T23:40:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:39Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 23:55Z: 6 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 23:55Z dih (MIGRATED, $76,689 mcap, $287 5m vol): REJECT, 5m volume $287 is dead (<$2,000) (V1)  
+  CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+- 23:53Z ZSHIB (DIP, $195,266 mcap, $3,664 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.26x the hour's pace, under 0.6x)  
+  CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
+- 23:46Z disastra (MIGRATED, $41,219 mcap, $50,700 5m vol): PASS at conviction 3, PASS — chasing spike. 5m candle up 87% on 9.7x hourly pace, token 7 minutes old, no printed higher low, and the site is 1.8 days old and doesn't show this CA (V1, V3, V6).  
+  CA `wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump`
+- 23:42Z webdroid (FINAL_STRETCH, $13,379 mcap, $25,058 5m vol): PASS at conviction 2, PASS: webdroid is a 5-minute-old pump.fun pair with a same-day domain, no story and a +302% spike. Too new, chasing, no catalyst (V1, V13).  
+  CA `GxtCiXhVE7avLC6CA5c1Y5oSCNNuWjALcP8vmofgpump`
+- 23:40Z PILLMAS (MIGRATED, $151,126 mcap, $4,689 5m vol): PASS at conviction 3, PASS — 5m flow at 0.96x pace and not pushing the high, and the first resistance is only 1.16x away. Blockers: no breakout, target too close, crowded 4-copy ticker. (V1, V6)  
+  CA `GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump`
 - 23:36Z CLANKER (MIGRATED, $81,362 mcap, $3,136 5m vol): REJECT, LP only 47% burned/locked (V2, V3, V6)  
   CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
 - 23:32Z KISHU (MIGRATED, $196,392 mcap, $29,063 5m vol): PASS at conviction 3, PASS: flow at 0.7x pace, no printed higher low, not the vamp-field leader, top 10 at 19.7%. A copy in a 22-coin Inu field. (V1, V3, V6)  
@@ -86,20 +96,10 @@ Updated 2026-12-22T23:40:21Z (paper trading, never real money)
   CA `37wAQdPiotA5AnBxMRHeG2JxWXPRz8KYz9Y5E52Ypump`
 - 23:25Z QPM (MIGRATED, $137,158 mcap, $4,961 5m vol): PASS at conviction 3, PASS: 5m flow is 0.21x its hourly pace on a 0.9h-old migration still bleeding off its bond spike, and the project site says "CA TBA." Dead flow, not a setup (V1, V6, V13).  
   CA `8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump`
-- 23:20Z FRAUDE (MIGRATED, $176,497 mcap, $105,227 5m vol): PASS at conviction 3, PASS — chasing spike (5m +25.8%, 5.2x hourly pace), no printed higher low, a 2.6-day-old site that doesn't show this CA, and no outside buzz on a 7-copy ticker. Blockers: "chasing spike", "no higher low", "too new". (V1, V3, V6, V13)  
-  CA `E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump`
-- 23:12Z botbook (MIGRATED, $49,011 mcap, $2,798 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
-  CA `CpqHszEMZ28YwqNeeiDw8TRi9s1uMfYFmj1KvAqbpump`
-- 23:12Z ROBO (MIGRATED, $278,017 mcap, $17,125 5m vol): REJECT, LP only 48% burned/locked (V2, V3, V6)  
-  CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
-- 23:08Z ZSHIB (MIGRATED, $176,178 mcap, $34,445 5m vol): PASS at conviction 3, PASS — chasing spike: +54% on the 5m at 1.27x under the high, sell-heavy flow (47% buys), 13-copy animal-Inu field with no catalyst. Blockers: "chasing spike", "target too close", bottom-buy rule unmet. (V1, V6, V13)  
-  CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
-- 22:55Z PILLMAS (MIGRATED, $121,272 mcap, $4,844 5m vol): PASS at conviction 3, PASS. Flow is at 0.35x pace, the Christmas-pun crowd is split four ways, and the project's own site doesn't show this CA. Blocker: flow below pace. (V1, V6, V13)  
-  CA `GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 41, flat 0, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 8, dumped 42, flat 0, open 2 (saving losses: keep it)
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
   - ran: Grem up to 1.61x  
@@ -113,11 +113,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
   - ran: perc up to 2.03x  
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
-- flow below pace: blocked 35, ran 2, dumped 30, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 35, ran 2, dumped 31, flat 1, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
+- too new / sniping: blocked 22, ran 2, dumped 17, flat 0, open 3 (saving losses: keep it)
+  - ran: Pochi up to 1.81x  
+    CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
+  - ran: WNFT up to 1.99x  
+    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
 - near the high / chasing: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: VIBE up to 1.53x  
     CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
@@ -125,12 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
-- too new / sniping: blocked 20, ran 2, dumped 17, flat 0, open 1 (saving losses: keep it)
-  - ran: Pochi up to 1.81x  
-    CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-  - ran: WNFT up to 1.99x  
-    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- falling knife (code): blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
@@ -138,7 +138,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- thin 5m volume: blocked 9, ran 0, dumped 7, flat 2, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 0, dumped 7, flat 2, open 1 (saving losses: keep it)
 - other: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 8, ran 1, dumped 5, flat 0, open 2 (saving losses: keep it)
   - ran: SO up to 1.6x  
@@ -187,9 +187,9 @@ Not quiet. Two themes are rising and one is fading. Rising: quantum names. QPM (
   CA `DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW`
 - QPM: $287,938 1h vol, $142,095 mcap, +180% 1h  
   CA `8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump`
-- FRAUDE: $254,059 1h vol, $215,147 mcap, +289% 1h  
-  CA `E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump`
-- ZINU: $171,922 1h vol, $27,256 mcap, +8% 1h  
+- ZSHIB: $167,458 1h vol, $193,956 mcap, +45% 1h  
+  CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
+- dih: $158,217 1h vol, $79,337 mcap, +217% 1h  
+  CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+- ZINU: $150,326 1h vol, $18,320 mcap, -31% 1h  
   CA `3zH8zYYakfdYh7muotDEjkUVY2bBT21f2aLu4YoSPHCE`
-- ROBO: $112,600 1h vol, $275,815 mcap, +52% 1h  
-  CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
