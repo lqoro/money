@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T11:15:07Z (paper trading, never real money)
+Updated 2026-12-22T11:30:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 241 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3093 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 242 routine calls and 0 plan-limit hits in 48h
+- Watch log: 38 coins being followed, 3094 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-22T11:15:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:14Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 11:30Z: 9 coins, 9 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:23Z Light (DIP, $107,108 mcap, $1,858 5m vol): REJECT, 5m volume $1,858 is dead (<$2,000) (V1)  
+  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
+- 11:22Z BUNK (MIGRATED, $46,505 mcap, $38,961 5m vol): PASS at conviction 2, PASS: blocker "too new" plus "split crowd". BUNK is 8 minutes old, one of 17 same-name copies, and its project is a shortwave-radio LARP with a 546-day-dead repo. (V1, V3, V6)  
+  CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
 - 10:58Z SANTADOGE (DIP, $183,461 mcap, $9,308 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
   CA `EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump`
 - 10:57Z SPILLY (DIP, $729,789 mcap, $22,894 5m vol): REJECT, LP only 0% burned/locked (V2, V3, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-22T11:15:07Z (paper trading, never real money)
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - 10:06Z RTM (FINAL_STRETCH, $11,738 mcap, $7,612 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
-- 09:58Z PILLY (MIGRATED, $66,665 mcap, $12,847 5m vol): PASS at conviction 3, PASS — up 70% in the last 5m, 30 minutes old, and its prior high is only 1.17x away. That's chasing a spike in a 16-copy vamp field (V1, V6).  
-  CA `83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump`
-- 09:56Z Light (DIP, $152,303 mcap, $5,715 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 22.7% of supply (>20%) (V17)  
-  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -125,20 +125,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- too new / sniping: blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 17, ran 1, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
 - other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- falling knife (code): blocked 11, ran 1, dumped 9, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - dev share over 1%: blocked 10, ran 0, dumped 9, flat 1, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- bundles over the line: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 
@@ -181,13 +181,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 Meta from scan_movers: the Christmas/Santa cluster is the only theme with several coins and real flow. SANTADOGE ($355k, +59% 1h, $9.9k 5m, 60% buys), SPILLY ($1.25M, $8.1k 5m, 67% buys, only +4% 1h) and XMAS (pump.fun, $6.7k cap, $2.4k 5m, +162% 1h) all sit in it. The animal-mascot theme is fading on scan numbers: FROGBOY is -42% on $306 5m, GEORGE has $205 5m, and FIESTA has 24% buys, so the web's "animal play is hot" line doesn't hold here. The only other live name is the fresh Korean-language "솔라나" ($21k, $5.8k 5m, 59% buys, 0h old), while Anime Jesus, Odall and Taeyangi are dead or bleeding. Christmas is three days out and holiday metas fade fast (V5), so I'd research SPILLY on a pullback as the cleanest holiday name (just under the $10k 5m bar), SANTADOGE only if 5m volume holds above $10k on a dip (35h old, so not a MIGRATED-tab name), and 솔라나 as a flow test. The web's IPSUM +818% and SPILLY +138% don't match the scan (IPSUM -2%, SPILLY +4%), so I'm using scan figures. Holder, dev and bundle checks are pending on all of these, so nothing is verified and nothing is a buy yet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SPILLY: $438,767 1h vol, $729,789 mcap, -42% 1h  
-  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- SANTADOGE: $311,190 1h vol, $184,088 mcap, -28% 1h  
-  CA `EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump`
-- RTM: $114,406 1h vol, $1,508 mcap, -94% 1h  
+- PILLY: $121,839 1h vol, $15,088 mcap, -76% 1h  
+  CA `83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump`
+- RTM: $97,306 1h vol, $1,478 mcap, -96% 1h  
   CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
-- 솔라나: $96,185 1h vol, $39,863 mcap, +66% 1h  
-  CA `3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump`
-- Light: $33,450 1h vol, $109,840 mcap, -16% 1h  
+- BUNK: $73,246 1h vol, $46,505 mcap, +103% 1h  
+  CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
+- APEGENT: $40,162 1h vol, $11,152 mcap, -17% 1h  
+  CA `AwUmVHvDcXcGrY23Y9fNBiQkC5KrckUngAeDYbgxLimJ`
+- Light: $28,863 1h vol, $107,284 mcap, -9% 1h  
   CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
