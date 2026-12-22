@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T04:57:10Z (paper trading, never real money)
+Updated 2026-12-22T05:12:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3023 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 3028 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-22T04:57:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:56Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 05:11Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:09Z SOLCASH (MIGRATED, $504,784 mcap, $67,066 5m vol): REJECT, RugCheck danger: Single holder ownership 45.17%  
+  CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
+- 05:07Z SOLT (FINAL_STRETCH, $16,666 mcap, $6,406 5m vol): PASS at conviction 3, PASS: parabolic 30-minute run (+30% on the 5m, about 3.5x off the 15m low) on $6.4k 5m volume with no story and no socials. That's a chase, not a setup (V1, V6).  
+  CA `CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump`
+- 05:06Z Loom (MIGRATED, $89,740 mcap, $24,347 5m vol): PASS at conviction 3, PASS: Loom is a copy in a 24-coin "loom" field, not the leader, and it has no printed higher low after a 262% hour. Blockers: split crowd, no higher low, chasing spike (V1, V3, V6).  
+  CA `31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT`
 - 04:51Z BANTHROPIC (DIP, $1,726,456 mcap, $3,433 5m vol): PASS at conviction 2, PASS. Target too close, flow below pace, and the story is fading. The ticker has 25 copies and the site shows no CA. (V1, V6, V13)  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 04:42Z J*B (MIGRATED, $50,924 mcap, $16,767 5m vol): PASS at conviction 2, PASS. Falling knife, 80% off a $254k high with no printed higher low, flow at 0.7x pace, and a 20-copy vamp field with a new site and no catalyst. Blocker: "dead story" plus "no higher low". (V1, V6, V13)  
@@ -90,30 +96,24 @@ Updated 2026-12-22T04:57:10Z (paper trading, never real money)
   CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
 - 04:20Z Greg (FINAL_STRETCH, $12,575 mcap, $15,081 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
   CA `3K3LMuVrgZEsu3cXerbP42nzCmAsAQgowYqatYHXpump`
-- 04:18Z そうくん (MIGRATED, $30,954 mcap, $10,018 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
-  CA `Evvap7jJmS6Hjhjdg9NQDPF8eZ6d8cHCgWHAiA3rpump`
-- 04:05Z BANTHROPIC (DIP, $1,745,307 mcap, $3,255 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.54x the hour's pace, under 0.6x)  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 03:56Z J*B (MIGRATED, $187,358 mcap, $14,627 5m vol): PASS at conviction 3, PASS — flow at 0.49x hourly pace, no printed higher low, no catalyst for a bottom buy, and a 0.1-day-old "job board" site with AI claims and no GitHub. Blocker: flow below pace (V1, V6, V13).  
-  CA `9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 5, dumped 47, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 5, dumped 46, flat 2, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 40, ran 8, dumped 29, flat 1, open 2 (saving losses: keep it)
-  - ran: NIKUMARU up to 1.5x  
-    CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
+- RugCheck danger: blocked 39, ran 7, dumped 29, flat 1, open 2 (saving losses: keep it)
   - ran: DOGEMAS up to 1.51x  
     CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
-- near the high / chasing: blocked 24, ran 5, dumped 18, flat 1, open 0 (saving losses: keep it)
+  - ran: ETCHED up to 2.01x  
+    CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
+- near the high / chasing: blocked 26, ran 5, dumped 18, flat 1, open 2 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
@@ -181,13 +181,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 The movers aren't quiet. The meta is fresh pump.fun joke riffs with real buyers, not the Santa or Pilly stuff from the web summary, which doesn't appear on this list. Three coins under an hour old carry the flow: fyh ("fuck you higher", $19.8k cap, $34k 5m, 59% buys, +973% in 1h), Greg ($12.9k cap, $14k 5m, 66% buys) and Sou-Kun ($30.7k cap, $10.4k 5m, 66% buys). A second theme is Solana self-reference: SOLCASH has $100k 5m but only 51% buys, so it reads as churn to check, while the PUMP-named riffs are dead. BANTHROPIC ($3.3k 5m on a $1.7M cap) is fading, and Jesus, testicle, Ligma and Posty are dead or dumping. Research, not buy yet: Sou-Kun and Greg first (buyer share and 5m volume need to hold at $10k+ with the cap still under bond), then fyh, the hottest but already up 973% in an hour, so any entry needs a tight stop and clean holder and bundle checks. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SOLCASH: $1,085,908 1h vol, $512,976 mcap, +20% 1h  
+  CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
 - J*B: $288,623 1h vol, $50,152 mcap, -73% 1h  
   CA `9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
-- stan: $55,482 1h vol, $59,970 mcap, -10% 1h  
-  CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
-- PUMPFOLIO: $53,126 1h vol, $1,772 mcap, +9% 1h  
-  CA `7ThpuSGX32NiXaWfPqTA7Tjjx6SC5qA7cft2TNHupump`
-- BANTHROPIC: $49,821 1h vol, $1,739,685 mcap, -18% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- HHH: $43,747 1h vol, $6,406 mcap, +191% 1h  
-  CA `8FqAJPVu7w8LinVrv6ePjviQjqiwrJEoncJtDLkWpump`
+- Loom: $153,805 1h vol, $90,638 mcap, +266% 1h  
+  CA `31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT`
+- そうくん: $59,329 1h vol, $6,175 mcap, -75% 1h  
+  CA `Evvap7jJmS6Hjhjdg9NQDPF8eZ6d8cHCgWHAiA3rpump`
+- fyh: $54,652 1h vol, $3,875 mcap, -84% 1h  
+  CA `mUcRq6ChhtuKRb7Qi8GKGQuuvgfn2HMuP5EdP5Jpump`
