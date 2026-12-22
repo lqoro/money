@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T10:45:01Z (paper trading, never real money)
+Updated 2026-12-22T11:00:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 242 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3089 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 40 coins being followed, 3090 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-22T10:45:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:43Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 10:59Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:58Z SANTADOGE (DIP, $183,461 mcap, $9,308 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
+  CA `EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump`
+- 10:57Z SPILLY (DIP, $729,789 mcap, $22,894 5m vol): REJECT, LP only 0% burned/locked (V2, V3, V6)  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
+- 10:51Z 솔라나 (MIGRATED, $40,107 mcap, $19,955 5m vol): REJECT, LP only 0% burned/locked (V2, V3, V6)  
+  CA `3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump`
+- 10:50Z 솔인생 (FINAL_STRETCH, $17,397 mcap, $17,732 5m vol): PASS at conviction 3, PASS — eight minutes old, up 210% on the 5m, copy 1 of 11 on the same name, zero mentions and no holder data. Chasing a spike with a crowd of clones. Blocker: chasing spike (V1, V6, V13).  
+  CA `95MXiD6Z7yWbsjdH7oXNATe7ahUNoKGDvyiXVwSxpump`
 - 10:42Z PILLY (DIP, $66,257 mcap, $7,741 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
   CA `83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump`
 - 10:13Z SANTADOGE (MIGRATED, $366,493 mcap, $9,203 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
@@ -88,25 +96,17 @@ Updated 2026-12-22T10:45:01Z (paper trading, never real money)
   CA `83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump`
 - 09:56Z Light (DIP, $152,303 mcap, $5,715 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 22.7% of supply (>20%) (V17)  
   CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
-- 09:27Z SPILLY (MIGRATED, $1,224,758 mcap, $5,967 5m vol): PASS at conviction 3, PASS: flow below pace. SPILLY's 5m volume is $5,967, 0.16x its hourly pace, and it sits $1.22M above the $1M line with a spike off a $640 low. Blocker: "flow below pace" (V1, V6).  
-  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- 09:18Z IPSUM (FINAL_STRETCH, $15,576 mcap, $8,478 5m vol): REJECT, Top 10 hold 30.5% ex-pool (>25%) (V13)  
-  CA `AZZVoZqbXYpAmg767Px6FuBDXHs3fGQnumHLntkCpump`
-- 09:10Z Light (DIP, $153,249 mcap, $4,506 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
-  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
-- 08:49Z BANTHROPIC (MIGRATED, $798,510 mcap, $8,111 5m vol): PASS at conviction 2, PASS. The site says "CA: TBA," the story has zero buzz, and 25 tokens share the name. Blocker: "dead story" with no catalyst. (V1, V3, V13)  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 5, dumped 45, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 5, dumped 44, flat 2, open 0 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 34, ran 8, dumped 26, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 36, ran 8, dumped 26, flat 0, open 2 (saving losses: keep it)
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
   - ran: ETCHED up to 2.01x  
@@ -125,16 +125,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- too new / sniping: blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 17, ran 1, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
 - other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- dev share over 1%: blocked 10, ran 0, dumped 9, flat 1, open 0 (saving losses: keep it)
-- falling knife (code): blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 11, ran 1, dumped 8, flat 0, open 2 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
+- dev share over 1%: blocked 10, ran 0, dumped 9, flat 1, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
@@ -181,13 +181,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 Meta from scan_movers: the Christmas/Santa cluster is the only theme with several coins and real flow. SANTADOGE ($355k, +59% 1h, $9.9k 5m, 60% buys), SPILLY ($1.25M, $8.1k 5m, 67% buys, only +4% 1h) and XMAS (pump.fun, $6.7k cap, $2.4k 5m, +162% 1h) all sit in it. The animal-mascot theme is fading on scan numbers: FROGBOY is -42% on $306 5m, GEORGE has $205 5m, and FIESTA has 24% buys, so the web's "animal play is hot" line doesn't hold here. The only other live name is the fresh Korean-language "솔라나" ($21k, $5.8k 5m, 59% buys, 0h old), while Anime Jesus, Odall and Taeyangi are dead or bleeding. Christmas is three days out and holiday metas fade fast (V5), so I'd research SPILLY on a pullback as the cleanest holiday name (just under the $10k 5m bar), SANTADOGE only if 5m volume holds above $10k on a dip (35h old, so not a MIGRATED-tab name), and 솔라나 as a flow test. The web's IPSUM +818% and SPILLY +138% don't match the scan (IPSUM -2%, SPILLY +4%), so I'm using scan figures. Holder, dev and bundle checks are pending on all of these, so nothing is verified and nothing is a buy yet.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SPILLY: $438,767 1h vol, $729,789 mcap, -42% 1h  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
+- SANTADOGE: $311,190 1h vol, $184,088 mcap, -28% 1h  
+  CA `EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump`
 - PILLY: $279,342 1h vol, $68,027 mcap, +42% 1h  
   CA `83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump`
-- 솔라나: $57,147 1h vol, $14,456 mcap, -40% 1h  
+- RTM: $112,760 1h vol, $4,426 mcap, -81% 1h  
+  CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
+- 솔라나: $96,185 1h vol, $39,863 mcap, +66% 1h  
   CA `3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump`
-- Light: $46,770 1h vol, $109,526 mcap, -17% 1h  
-  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
-- FIESTA: $11,502 1h vol, $29,247 mcap, +60% 1h  
-  CA `9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS`
-- frogboy: $11,127 1h vol, $13,777 mcap, -46% 1h  
-  CA `578Q3r5MDHEJNWvCi1TpVuJPGFeBj9razSTQHT45pump`
