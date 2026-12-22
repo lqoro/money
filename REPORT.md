@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T12:30:44Z (paper trading, never real money)
+Updated 2026-12-22T12:45:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 243 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3102 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 244 routine calls and 0 plan-limit hits in 48h
+- Watch log: 40 coins being followed, 3104 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-22T12:30:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:29Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 12:44Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:43Z Rizzmas (MIGRATED, $326,621 mcap, $715 5m vol): REJECT, 5m volume $715 is dead (<$2,000) (V1)  
+  CA `85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg`
+- 12:37Z SSI (MIGRATED, $39,301 mcap, $2,189 5m vol): REJECT, Dev holds 2.9% (>1%) (V13, V17)  
+  CA `Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ`
 - 12:29Z SPILLY (DIP, $1,213,801 mcap, $8,219 5m vol): PASS at conviction 4, PASS. Clean holders, but no printed higher low and the Christmas meta is fading on the scan, so a bottom buy is blocked (V1, V6).  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - 12:26Z SANTADOGE (MIGRATED, $128,484 mcap, $6,277 5m vol): PASS at conviction 3, PASS: the official site doesn't show this CA, it's 71% off its high, and it's a spike with no higher low. Blocker "wrong token?" plus "chasing spike". Wait for the Dec 24 CA reveal. (V3, V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-22T12:30:44Z (paper trading, never real money)
   CA `GGrVnEDDV6nCw52yX3q9GHo7uWGNjeb2XXiTfxVUpump`
 - 11:52Z SSI (MIGRATED, $46,784 mcap, $21,508 5m vol): REJECT, Dev holds 2.9% (>1%) (V13, V17)  
   CA `Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ`
-- 11:43Z SPILLY (MIGRATED, $1,494,671 mcap, $12,877 5m vol): PASS at conviction 3, PASS. SPILLY is a Christmas coin bought at $1.49M after a 38% drop, the Christmas theme is fading, and the flow is below the theme's pace. Blocker: "bottom buy, theme pace under 1x" (V1, V6).  
-  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- 11:32Z SSI (FINAL_STRETCH, $20,100 mcap, $8,155 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
-  CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 5, dumped 42, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 5, dumped 43, flat 2, open 2 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-- near the high / chasing: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 4, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
@@ -128,15 +128,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - too new / sniping: blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-- other: blocked 13, ran 1, dumped 11, flat 0, open 1 (saving losses: keep it)
+- other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- dev share over 1%: blocked 10, ran 1, dumped 8, flat 1, open 0 (saving losses: keep it)
-  - ran: SSI up to 1.74x  
-    CA `Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ`
-- thin 5m volume: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 6, flat 2, open 2 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+- dev share over 1%: blocked 10, ran 0, dumped 8, flat 1, open 1 (saving losses: keep it)
 - falling knife (code): blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
@@ -180,16 +178,16 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher on the scan_movers board (no buys, research only): three themes are moving. Dog/pet mascots lead on flow, with SSI (Super Specialized Inu, pump.fun, $20k cap, $8.2k 5m, 66% buys, +405% 1h, ~18 min old) the strongest name, but a second SSI just listed on Raydium at $25k, so confirm the right token first (V3). Korean-language Solana puns are noisy: 솔인생 is +213% 1h on $930 5m, and 솔라나 has $183k 1h volume on a $13k cap, which looks like a farm until proven otherwise (V13). Animal mascots are mixed, with Light (cat) -9% and FROGBOY -23% on $25 5m, and the AI/LLM name PILLY (-85%) and Anime Jesus are fading. Christmas is fading on the scan: XMAS is flat on $363 5m, and the web summary's SANTADOGE/SPILLY/XMAS figures don't match scan_movers, so I'm ignoring them. Setups to research, not buy: SSI on the pump.fun contract only after holder and bundle checks, and BUNK (Bunkercoin, $46k cap, $39k 5m, 6 min old) only on a pullback if 5m volume holds above $10k; nothing is verified yet, so nothing is bought.
+Trencher, scan_movers read (research only, nothing bought). The biggest cluster by count is the holiday meta (Santa/Christmas names: SANTADOGE, SPILLY, WISHMAS, XMAS), and it carries most of the real flow, but Christmas is three days out and the scan shows thin 5m volume, so it's late and getting later. Dog mascots are the other live theme: SSI exists twice, a Raydium copy at $39k with +65% 1h on $2.2k 5m and 65% buys, and a pump.fun-suffix PumpSwap copy at $4k that is -91% with 20% buys, so the right-token check comes first (V3). Fading: Korean Solana puns (솔라나 -24% 1h on $399 5m, 솔라나인생 -8% on $176), the AI/LLM name PILLY (-16% on $240 5m), SPAWN (-66% 1h, 30% buys), and FROGBOY (+65% 1h but 14% buys on $131 5m, a bounce on thin flow). Setups to research, not buy: SANTADOGE ($134k cap, $6.6k 5m, 73% buys, +91% 1h) only if 5m volume holds above $10k on a pullback, SSI on the Raydium pair only on a pullback with 5m holding, and SPILLY ($1.2M cap, $8.2k 5m, -17% 1h) only if 5m reclaims $10k; holder, dev and bundle checks run on each at research time. Unverified: the web summary's figures (SSI $20k/+405%, 솔라나 +213%/$183k, BUNK, the SANTADOGE/SPILLY numbers) don't match scan_movers, so I ignored them. The board is thin: most movers have 5m volume under $2k, which is dead by the hard line, so this is a quiet board with a few live names, not a hot one.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BUNK: $440,148 1h vol, $192,385 mcap, +740% 1h  
-  CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
-- SSI: $124,705 1h vol, $5,096 mcap, -88% 1h  
+- SSI: $177,332 1h vol, $39,301 mcap, +65% 1h  
+  CA `Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ`
+- SSI: $125,239 1h vol, $4,002 mcap, -91% 1h  
   CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
 - SPILLY: $108,812 1h vol, $1,213,801 mcap, -17% 1h  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- Light: $80,988 1h vol, $52,913 mcap, -54% 1h  
-  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
-- fomo: $53,564 1h vol, $277,348 mcap, +823% 1h  
-  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
+- SPAWN: $32,417 1h vol, $1,796 mcap, -77% 1h  
+  CA `DHHjQN9gFrQF9Zw2gzVSXjCFUJXHGRj891Tc5pPZpump`
+- SANTADOGE: $17,028 1h vol, $133,729 mcap, +91% 1h  
+  CA `EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump`
