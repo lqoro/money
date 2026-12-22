@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T09:44:30Z (paper trading, never real money)
+Updated 2026-12-22T09:59:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3077 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 0 plan-limit hits in 48h
+- Watch log: 41 coins being followed, 3081 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-22T09:44:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:43Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 09:58Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:58Z PILLY (MIGRATED, $66,665 mcap, $12,847 5m vol): PASS at conviction 3, PASS — up 70% in the last 5m, 30 minutes old, and its prior high is only 1.17x away. That's chasing a spike in a 16-copy vamp field (V1, V6).  
+  CA `83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump`
+- 09:56Z Light (DIP, $152,303 mcap, $5,715 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 22.7% of supply (>20%) (V17)  
+  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
 - 09:27Z SPILLY (MIGRATED, $1,224,758 mcap, $5,967 5m vol): PASS at conviction 3, PASS: flow below pace. SPILLY's 5m volume is $5,967, 0.16x its hourly pace, and it sits $1.22M above the $1M line with a spike off a $640 low. Blocker: "flow below pace" (V1, V6).  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - 09:18Z IPSUM (FINAL_STRETCH, $15,576 mcap, $8,478 5m vol): REJECT, Top 10 hold 30.5% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-22T09:44:30Z (paper trading, never real money)
   CA `6NwXUixdYBwqFTE8Atn3mQSrJE16fZUvrdzxe1FXpump`
 - 08:13Z oli (DIP, $56,754 mcap, $2,438 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.38x the hour's pace, under 0.6x)  
   CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
-- 08:04Z BANTHROPIC (MIGRATED, $908,261 mcap, $5,145 5m vol): PASS at conviction 3, PASS: 72% off the high with no printed higher low, the project site says "CA: TBA" and the story is fading. Blockers: "no higher low", "no catalyst", "fading narrative", "split crowd" (V1, V3, V13).  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 07:41Z jesus (MIGRATED, $74,571 mcap, $4,907 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
-  CA `c5FpNBRc5sXeg9Sfnh1qGGW61dRjkS1AM4WTwgTpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -125,20 +125,20 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- too new / sniping: blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 17, ran 1, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
 - other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - dev share over 1%: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
-- falling knife (code): blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
-  - ran: StonksC up to 1.53x  
-    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- bundles over the line: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
+- falling knife (code): blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
+  - ran: StonksC up to 1.53x  
+    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
+- bundles over the line: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 
@@ -181,13 +181,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 Trencher, meta read from scan_movers. The live theme is Santa/Christmas: SPILLY (Santa Pilly, $1.21M cap, 6.2h old, +138% 1h, 71% buys, $6.2k 5m) is the cleanest holiday mover, but Christmas is three days out and holiday metas usually fade fast (V5), so the window is closing. The animal-mascot play the web summary calls hot is fading on the scan figures, which I'm using over the web numbers: Light is -15% 1h at $158k cap with $3.1k 5m, and MACAQUE is -92% 1h with $48 on 5m. Character names are mixed: Goku's +101% 1h is stale with zero 5m volume, Anime Jesus is +30% on 42% buys, and Fiesta Dog and WORKERS are down. IPSUM (pump.fun, 0.9h old, $15.6k cap, +818% 1h, $8.5k 5m, 58% buys) is the freshest runner, but it's chasing a spike. Four movers have over $1k 5m, so the trenches are active, but nothing clears the $10k 5m bar. Setups to research, not buy: SPILLY on a pullback (the only one near the MIGRATED profile by age and cap, but short on 5m volume), and IPSUM only if it holds after the first run. Holder, dev and bundle checks are pending on both, so nothing is verified.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SPILLY: $439,880 1h vol, $1,210,675 mcap, +138% 1h  
-  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- IPSUM: $58,399 1h vol, $15,576 mcap, +818% 1h  
-  CA `AZZVoZqbXYpAmg767Px6FuBDXHs3fGQnumHLntkCpump`
-- oli: $19,328 1h vol, $38,522 mcap, -8% 1h  
-  CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
-- frogboy: $15,860 1h vol, $25,071 mcap, +7% 1h  
+- PILLY: $119,166 1h vol, $64,706 mcap, +38% 1h  
+  CA `83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump`
+- Light: $64,312 1h vol, $151,832 mcap, -5% 1h  
+  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
+- frogboy: $23,386 1h vol, $20,686 mcap, -12% 1h  
   CA `578Q3r5MDHEJNWvCi1TpVuJPGFeBj9razSTQHT45pump`
-- jesus: $12,021 1h vol, $60,530 mcap, +23% 1h  
+- oli: $15,804 1h vol, $40,218 mcap, -15% 1h  
+  CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
+- jesus: $11,046 1h vol, $61,462 mcap, +29% 1h  
   CA `c5FpNBRc5sXeg9Sfnh1qGGW61dRjkS1AM4WTwgTpump`
