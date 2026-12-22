@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T08:44:11Z (paper trading, never real money)
+Updated 2026-12-22T08:59:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3072 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 45 coins being followed, 3072 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-22T08:44:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:43Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 08:58Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:49Z BANTHROPIC (MIGRATED, $798,510 mcap, $8,111 5m vol): PASS at conviction 2, PASS. The site says "CA: TBA," the story has zero buzz, and 25 tokens share the name. Blocker: "dead story" with no catalyst. (V1, V3, V13)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 08:42Z SPILLY (MIGRATED, $938,655 mcap, $5,143 5m vol): PASS at conviction 2, PASS: SPILLY flow is at 0.09x its hourly pace, no higher low has printed, and the peak is only 1.2x away. A Christmas coin with $5k on the 5m is a crowd that already left (V1, V6).  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - 08:25Z Light (MIGRATED, $254,419 mcap, $15,955 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
@@ -94,8 +96,6 @@ Updated 2026-12-22T08:44:11Z (paper trading, never real money)
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 07:08Z m/ext (FINAL_STRETCH, $12,065 mcap, $12,838 5m vol): PASS at conviction 3, PASS: chasing spike, too new. A 100% 5m candle at 5.6x pace, 8 minutes old, no higher low printed. Let it prove a base first (V1, V6).  
   CA `9waXzGsun9kfJHHnUsohx2kwFUKNrB8syBj8aBjMpump`
-- 07:01Z FIESTA (MIGRATED, $90,059 mcap, $4,029 5m vol): PASS at conviction 2, PASS: chasing. FIESTA is up 305% in an hour and only 9% off its 1h peak, 5m flow is 0.22x its hourly pace at $4k, and no higher low has printed. Blocker: "chasing" (V1, V6).  
-  CA `9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,32 +113,34 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
-- flow below pace: blocked 25, ran 2, dumped 20, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 3, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-- near the high / chasing: blocked 21, ran 5, dumped 16, flat 0, open 0 (saving losses: keep it)
+  - ran: SPILLY up to 1.74x  
+    CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
+- near the high / chasing: blocked 20, ran 5, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- too new / sniping: blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-- other: blocked 14, ran 1, dumped 13, flat 0, open 0 (saving losses: keep it)
+- other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - dev share over 1%: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
-- falling knife (code): blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
-  - ran: StonksC up to 1.53x  
-    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- bundles over the line: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
+- falling knife (code): blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
+  - ran: StonksC up to 1.53x  
+    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
+- bundles over the line: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 
@@ -183,11 +185,11 @@ The meta is animal mascots with real flow: Light (The Chosen Cat, $261k cap, $12
 ## Moving most in its scans, last 30 min (1h volume)
 - SPILLY: $721,005 1h vol, $938,655 mcap, +178% 1h  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- Light: $273,360 1h vol, $260,731 mcap, +111% 1h  
-  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
-- oli: $76,349 1h vol, $56,713 mcap, +7% 1h  
+- BANTHROPIC: $103,708 1h vol, $769,957 mcap, -34% 1h  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- oli: $53,073 1h vol, $42,790 mcap, -40% 1h  
   CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
-- MACAQUE: $42,638 1h vol, $3,800 mcap, -84% 1h  
+- MACAQUE: $43,984 1h vol, $2,121 mcap, -91% 1h  
   CA `3CudVPVb417zsU1CTD55p7Kn1AL7eghAJRAikPnLpump`
-- WORKERS: $20,171 1h vol, $11,983 mcap, +397% 1h  
-  CA `6NwXUixdYBwqFTE8Atn3mQSrJE16fZUvrdzxe1FXpump`
+- Taeyangi: $19,018 1h vol, $6,971 mcap, +119% 1h  
+  CA `6gejXTYLxEWt3BMTeAhnJifGC8ioyDZyqMaAMyVnpump`
