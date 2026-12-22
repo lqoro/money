@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T01:54:58Z (paper trading, never real money)
+Updated 2026-12-22T02:10:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 0 plan-limit hits in 48h
-- Watch log: 94 coins being followed, 2971 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 0 plan-limit hits in 48h
+- Watch log: 91 coins being followed, 2976 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-22T01:54:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:54Z: 7 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 02:09Z: 9 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:01Z SANTAPILL (MIGRATED, $86,698 mcap, $60,487 5m vol): PASS at conviction 4, PASS — chasing spike: 5m volume is 4.7x the hour's pace, 15 minutes old, and no higher low has printed. Wait for a retrace (V1, V6).  
+  CA `GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump`
+- 01:58Z BLOXFORGE (FINAL_STRETCH, $15,592 mcap, $2,627 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
+  CA `Huv9WKj7QjCtwHnbWV1Lw5xRpWw8n5qB7uxE3Pspump`
 - 01:49Z BANTHROPIC (DIP, $1,549,494 mcap, $3,147 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.52x the hour's pace, under 0.6x)  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 01:49Z SI (FINAL_STRETCH, $14,281 mcap, $31,340 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,10 +96,6 @@ Updated 2026-12-22T01:54:58Z (paper trading, never real money)
   CA `5cnyxAuwFdtkJzmMwukoxmBMYasAe8W8Ub8namkupump`
 - 01:23Z RATTLED (FINAL_STRETCH, $16,235 mcap, $15,376 5m vol): PASS at conviction 3, PASS — nine minutes old, 4 copies of "rattled pad", zero buzz, top 10 at 24.3%, and no catalyst for a bottom buy. Blocker: no narrative. (V1, V6, V13)  
   CA `8T3THtrGULm3kJRqMa4c7sfUpBKnfqMUw3w9o2k4drat`
-- 01:20Z testicle (MIGRATED, $524,959 mcap, $1,947 5m vol): REJECT, 5m volume $1,947 is dead (<$2,000) (V1)  
-  CA `4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump`
-- 01:08Z PSTR (FINAL_STRETCH, $15,817 mcap, $33,369 5m vol): PASS at conviction 2, PASS: PSTR is a 3-minute-old, $15.8k pump.fun "fee-sink" with a 0.2-day-old site that is still a simulation with zero connected coins. The 148% 5m spike is chasing (V1, V6).  
-  CA `CGwFCNxZ8Kzmm7FnZf9k3dFsYCDGRK7sP6NkKWWrpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 40, ran 7, dumped 30, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 40, ran 7, dumped 31, flat 2, open 0 (saving losses: keep it)
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
   - ran: DOGEMAS up to 1.51x  
@@ -120,10 +120,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 22, ran 1, dumped 18, flat 0, open 3 (saving losses: keep it)
+- flow below pace: blocked 21, ran 2, dumped 17, flat 0, open 2 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- too new / sniping: blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
+  - ran: OBLIT up to 1.52x  
+    CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
+- too new / sniping: blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
@@ -133,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- dev share over 1%: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 10, ran 0, dumped 10, flat 0, open 0 (saving losses: keep it)
 - falling knife (code): blocked 9, ran 1, dumped 6, flat 0, open 2 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
@@ -185,11 +187,11 @@ Not quiet. The movers carry real 5-minute volume with 57-66% buy ratios on sever
 ## Moving most in its scans, last 30 min (1h volume)
 - Pilly: $1,274,418 1h vol, $523,083 mcap, -26% 1h  
   CA `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump`
-- Pilly: $101,699 1h vol, $41,026 mcap, -27% 1h  
-  CA `5cnyxAuwFdtkJzmMwukoxmBMYasAe8W8Ub8namkupump`
+- SANTAPILL: $154,237 1h vol, $89,891 mcap, +84% 1h  
+  CA `GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump`
+- RATTLED: $93,851 1h vol, $5,925 mcap, +233% 1h  
+  CA `8T3THtrGULm3kJRqMa4c7sfUpBKnfqMUw3w9o2k4drat`
 - BANTHROPIC: $72,296 1h vol, $1,542,586 mcap, -20% 1h  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- fomo: $65,922 1h vol, $68,167 mcap, +30% 1h  
-  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
 - PSTR: $63,373 1h vol, $1,954 mcap, -69% 1h  
   CA `CGwFCNxZ8Kzmm7FnZf9k3dFsYCDGRK7sP6NkKWWrpump`
