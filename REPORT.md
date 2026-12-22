@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T12:45:51Z (paper trading, never real money)
+Updated 2026-12-22T13:01:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 244 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3104 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 245 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3105 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-22T12:45:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:44Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 12:59Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 13:00Z WNFT (FINAL_STRETCH, $12,062 mcap, $21,938 5m vol): PASS at conviction 2, PASS: wNFT is a 9-minute-old pump.fun copy in a 17-coin "wnft" field, up 116% on its last 5m candle with no catalyst and no printed higher low. Blockers: chasing spike, too new, no catalyst (V1, V6, V13).  
+  CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
+- 12:57Z GENESIS (MIGRATED, $57,436 mcap, $3,617 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
+  CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
+- 12:57Z fomo (MIGRATED, $348,680 mcap, $4,626 5m vol): PASS at conviction 3, PASS. fomo is the leader of a 19-copy same-ticker field, but 5m flow is 0.66x pace on $4.6k, and it spiked 14x in about an hour off a flat base. Blocker: flow below pace. (V1, V6, V13)  
+  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
+- 12:52Z BUNK (MIGRATED, $75,830 mcap, $28,560 5m vol): REJECT, Top 10 hold 31.8% ex-pool (>25%) (V13)  
+  CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
+- 12:47Z Grinch (MIGRATED, $131,530 mcap, $33,039 5m vol): PASS at conviction 3, PASS: no printed higher low on a 41-minute-old migration that ran about 9x off its hourly low and is still bleeding off the spike, and the Grinch holiday theme is late with zero CA calls. Blockers: "no higher low", "too new" (V1, V6).  
+  CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
 - 12:43Z Rizzmas (MIGRATED, $326,621 mcap, $715 5m vol): REJECT, 5m volume $715 is dead (<$2,000) (V1)  
   CA `85cQsFgbi8mBZxiPppbpPXuV7j1hA8tBwhjF4gKW6mHg`
 - 12:37Z SSI (MIGRATED, $39,301 mcap, $2,189 5m vol): REJECT, Dev holds 2.9% (>1%) (V13, V17)  
@@ -86,20 +96,10 @@ Updated 2026-12-22T12:45:51Z (paper trading, never real money)
   CA `EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump`
 - 12:11Z GENESIS (MIGRATED, $40,627 mcap, $2,586 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
   CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
-- 12:11Z fomo (MIGRATED, $274,026 mcap, $4,636 5m vol): REJECT, Top 10 hold 31.6% ex-pool (>25%) (V13)  
-  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
-- 12:09Z Light (MIGRATED, $52,178 mcap, $1,789 5m vol): REJECT, 5m volume $1,789 is dead (<$2,000) (V1)  
-  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
-- 12:06Z BUNK (MIGRATED, $191,601 mcap, $18,386 5m vol): REJECT, Top 10 hold 30.7% ex-pool (>25%) (V13)  
-  CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
-- 12:03Z LLMBAY (no setup, $25,113 mcap, $11,952 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `GGrVnEDDV6nCw52yX3q9GHo7uWGNjeb2XXiTfxVUpump`
-- 11:52Z SSI (MIGRATED, $46,784 mcap, $21,508 5m vol): REJECT, Dev holds 2.9% (>1%) (V13, V17)  
-  CA `Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 5, dumped 43, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 5, dumped 42, flat 2, open 3 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
-- flow below pace: blocked 23, ran 2, dumped 19, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 23, ran 2, dumped 18, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
@@ -125,13 +125,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
   - ran: VIBE up to 1.53x  
     CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
-- too new / sniping: blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 1, dumped 15, flat 0, open 2 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
 - other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- thin 5m volume: blocked 11, ran 1, dumped 6, flat 2, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - dev share over 1%: blocked 10, ran 0, dumped 8, flat 1, open 1 (saving losses: keep it)
@@ -181,13 +181,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 Trencher, scan_movers read (research only, nothing bought). The biggest cluster by count is the holiday meta (Santa/Christmas names: SANTADOGE, SPILLY, WISHMAS, XMAS), and it carries most of the real flow, but Christmas is three days out and the scan shows thin 5m volume, so it's late and getting later. Dog mascots are the other live theme: SSI exists twice, a Raydium copy at $39k with +65% 1h on $2.2k 5m and 65% buys, and a pump.fun-suffix PumpSwap copy at $4k that is -91% with 20% buys, so the right-token check comes first (V3). Fading: Korean Solana puns (솔라나 -24% 1h on $399 5m, 솔라나인생 -8% on $176), the AI/LLM name PILLY (-16% on $240 5m), SPAWN (-66% 1h, 30% buys), and FROGBOY (+65% 1h but 14% buys on $131 5m, a bounce on thin flow). Setups to research, not buy: SANTADOGE ($134k cap, $6.6k 5m, 73% buys, +91% 1h) only if 5m volume holds above $10k on a pullback, SSI on the Raydium pair only on a pullback with 5m holding, and SPILLY ($1.2M cap, $8.2k 5m, -17% 1h) only if 5m reclaims $10k; holder, dev and bundle checks run on each at research time. Unverified: the web summary's figures (SSI $20k/+405%, 솔라나 +213%/$183k, BUNK, the SANTADOGE/SPILLY numbers) don't match scan_movers, so I ignored them. The board is thin: most movers have 5m volume under $2k, which is dead by the hard line, so this is a quiet board with a few live names, not a hot one.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- BUNK: $339,611 1h vol, $71,560 mcap, -55% 1h  
+  CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
+- Grinch: $272,965 1h vol, $127,970 mcap, +444% 1h  
+  CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
 - SSI: $177,332 1h vol, $39,301 mcap, +65% 1h  
   CA `Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ`
-- SSI: $125,239 1h vol, $4,002 mcap, -91% 1h  
-  CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
-- SPILLY: $108,812 1h vol, $1,213,801 mcap, -17% 1h  
-  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- SPAWN: $32,417 1h vol, $1,796 mcap, -77% 1h  
-  CA `DHHjQN9gFrQF9Zw2gzVSXjCFUJXHGRj891Tc5pPZpump`
-- SANTADOGE: $17,028 1h vol, $133,729 mcap, +91% 1h  
-  CA `EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump`
+- LLMBAY: $165,701 1h vol, $6,906 mcap, -72% 1h  
+  CA `GGrVnEDDV6nCw52yX3q9GHo7uWGNjeb2XXiTfxVUpump`
+- fomo: $84,410 1h vol, $350,042 mcap, +114% 1h  
+  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
