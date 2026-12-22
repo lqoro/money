@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T05:12:27Z (paper trading, never real money)
+Updated 2026-12-22T05:27:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 3028 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3030 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-22T05:12:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:11Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 05:26Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:23Z stan (DIP, $49,292 mcap, $4,216 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
+  CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
 - 05:09Z SOLCASH (MIGRATED, $504,784 mcap, $67,066 5m vol): REJECT, RugCheck danger: Single holder ownership 45.17%  
   CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
 - 05:07Z SOLT (FINAL_STRETCH, $16,666 mcap, $6,406 5m vol): PASS at conviction 3, PASS: parabolic 30-minute run (+30% on the 5m, about 3.5x off the 15m low) on $6.4k 5m volume with no story and no socials. That's a chase, not a setup (V1, V6).  
@@ -94,33 +96,31 @@ Updated 2026-12-22T05:12:27Z (paper trading, never real money)
   CA `mUcRq6ChhtuKRb7Qi8GKGQuuvgfn2HMuP5EdP5Jpump`
 - 04:23Z SOLCASH (MIGRATED, $512,021 mcap, $94,493 5m vol): REJECT, RugCheck danger: Single holder ownership 45.17%  
   CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
-- 04:20Z Greg (FINAL_STRETCH, $12,575 mcap, $15,081 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
-  CA `3K3LMuVrgZEsu3cXerbP42nzCmAsAQgowYqatYHXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 5, dumped 46, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 5, dumped 45, flat 2, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 39, ran 7, dumped 29, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 38, ran 7, dumped 29, flat 0, open 2 (saving losses: keep it)
   - ran: DOGEMAS up to 1.51x  
     CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
-- near the high / chasing: blocked 26, ran 5, dumped 18, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 6, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 23, ran 2, dumped 18, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 23, ran 2, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
@@ -135,12 +135,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+- falling knife (code): blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
+  - ran: StonksC up to 1.53x  
+    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
-- falling knife (code): blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
-  - ran: StonksC up to 1.53x  
-    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 
 ## Daily review (2026-12-21, claude-opus-5-5)
 Nothing has a positive after-cost edge. Every setup and every stage lost money under the simple plan. The best bucket was coins the brain reviewed and passed (n=66, -9.0% net), and right behind it was MIGRATED (n=88, -9.9%). Costs average 9.3% per round trip on a $10 buy, so the simple plan needs about 42% of coins to reach 1.5x before -20% just to break even. The best bucket managed 28.8% (95% CI roughly 18–40%) on one day of one meta. That shortfall is clear even with this few samples. The one hopeful sign is in the tails, and that is too thin and too duplicated to trust yet. I can't answer whether the routine model's would-buys beat the coins it passed on, because it made zero would-buy calls in 24h. All 66 coins it reviewed were PASS. Coins that passed the checklist did beat coins that failed it (ran 28.8% vs 18.2%, net -9.0% vs -15.0%), so the filter separates something, but the survivors still lose after costs.
@@ -183,11 +183,11 @@ The movers aren't quiet. The meta is fresh pump.fun joke riffs with real buyers,
 ## Moving most in its scans, last 30 min (1h volume)
 - SOLCASH: $1,085,908 1h vol, $512,976 mcap, +20% 1h  
   CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
-- J*B: $288,623 1h vol, $50,152 mcap, -73% 1h  
-  CA `9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
 - Loom: $153,805 1h vol, $90,638 mcap, +266% 1h  
   CA `31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT`
-- そうくん: $59,329 1h vol, $6,175 mcap, -75% 1h  
-  CA `Evvap7jJmS6Hjhjdg9NQDPF8eZ6d8cHCgWHAiA3rpump`
-- fyh: $54,652 1h vol, $3,875 mcap, -84% 1h  
+- stan: $88,727 1h vol, $49,292 mcap, -5% 1h  
+  CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
+- fyh: $55,113 1h vol, $4,083 mcap, -83% 1h  
   CA `mUcRq6ChhtuKRb7Qi8GKGQuuvgfn2HMuP5EdP5Jpump`
+- HHH: $46,115 1h vol, $2,117 mcap, -4% 1h  
+  CA `8FqAJPVu7w8LinVrv6ePjviQjqiwrJEoncJtDLkWpump`
