@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T10:14:50Z (paper trading, never real money)
+Updated 2026-12-22T10:29:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 241 routine calls and 0 plan-limit hits in 48h
-- Watch log: 43 coins being followed, 3082 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 39 coins being followed, 3086 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-22T10:14:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:14Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 10:29Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:13Z SANTADOGE (MIGRATED, $366,493 mcap, $9,203 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
@@ -99,14 +99,14 @@ Updated 2026-12-22T10:14:50Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 5, dumped 46, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 5, dumped 45, flat 2, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 34, ran 7, dumped 26, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 8, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
   - ran: ETCHED up to 2.01x  
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-- bundles over the line: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 
@@ -187,9 +187,9 @@ Trencher, meta read from scan_movers. The live theme is Santa/Christmas: SPILLY 
   CA `EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump`
 - SPILLY: $126,698 1h vol, $1,247,042 mcap, +4% 1h  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- PILLY: $119,166 1h vol, $64,706 mcap, +38% 1h  
-  CA `83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump`
-- Light: $64,312 1h vol, $151,832 mcap, -5% 1h  
-  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
 - RTM: $34,086 1h vol, $12,270 mcap, +532% 1h  
   CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
+- frogboy: $28,140 1h vol, $14,249 mcap, -39% 1h  
+  CA `578Q3r5MDHEJNWvCi1TpVuJPGFeBj9razSTQHT45pump`
+- IPSUM: $16,052 1h vol, $8,282 mcap, -26% 1h  
+  CA `AZZVoZqbXYpAmg767Px6FuBDXHs3fGQnumHLntkCpump`
