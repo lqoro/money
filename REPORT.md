@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T05:27:34Z (paper trading, never real money)
+Updated 2026-12-22T05:42:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3030 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 3036 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-22T05:27:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:26Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 05:42Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:38Z J*B (MIGRATED, $43,876 mcap, $2,111 5m vol): PASS at conviction 2, PASS: flow at 0.32x hourly pace, 83% off a $255k peak, no printed higher low, theme at 0.72x pace. Dead bounce (V1, V6).  
+  CA `9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
+- 05:37Z BANTHROPIC (DIP, $1,009,096 mcap, $2,894 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.58x the hour's pace, under 0.6x)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 05:23Z stan (DIP, $49,292 mcap, $4,216 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
   CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
 - 05:09Z SOLCASH (MIGRATED, $504,784 mcap, $67,066 5m vol): REJECT, RugCheck danger: Single holder ownership 45.17%  
@@ -92,21 +96,17 @@ Updated 2026-12-22T05:27:34Z (paper trading, never real money)
   CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
 - 04:29Z ODALL (MIGRATED, $617,942 mcap, $2,581 5m vol): REJECT, Dev holds 2.8% (>1%) (V13, V17)  
   CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
-- 04:23Z fyh (FINAL_STRETCH, $16,493 mcap, $34,446 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
-  CA `mUcRq6ChhtuKRb7Qi8GKGQuuvgfn2HMuP5EdP5Jpump`
-- 04:23Z SOLCASH (MIGRATED, $512,021 mcap, $94,493 5m vol): REJECT, RugCheck danger: Single holder ownership 45.17%  
-  CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 5, dumped 45, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 5, dumped 44, flat 2, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 38, ran 7, dumped 29, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 38, ran 8, dumped 29, flat 0, open 1 (saving losses: keep it)
   - ran: DOGEMAS up to 1.51x  
     CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
   - ran: HIGHER up to 1.51x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 23, ran 2, dumped 19, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 22, ran 2, dumped 17, flat 1, open 2 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
@@ -132,15 +132,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - dev share over 1%: blocked 11, ran 0, dumped 9, flat 0, open 2 (saving losses: keep it)
-- thin 5m volume: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
-  - ran: SANTAMOUSE up to 1.56x  
-    CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 9, ran 1, dumped 6, flat 0, open 2 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
+- thin 5m volume: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
+  - ran: SANTAMOUSE up to 1.56x  
+    CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 
 ## Daily review (2026-12-21, claude-opus-5-5)
 Nothing has a positive after-cost edge. Every setup and every stage lost money under the simple plan. The best bucket was coins the brain reviewed and passed (n=66, -9.0% net), and right behind it was MIGRATED (n=88, -9.9%). Costs average 9.3% per round trip on a $10 buy, so the simple plan needs about 42% of coins to reach 1.5x before -20% just to break even. The best bucket managed 28.8% (95% CI roughly 18–40%) on one day of one meta. That shortfall is clear even with this few samples. The one hopeful sign is in the tails, and that is too thin and too duplicated to trust yet. I can't answer whether the routine model's would-buys beat the coins it passed on, because it made zero would-buy calls in 24h. All 66 coins it reviewed were PASS. Coins that passed the checklist did beat coins that failed it (ran 28.8% vs 18.2%, net -9.0% vs -15.0%), so the filter separates something, but the survivors still lose after costs.
@@ -178,16 +178,16 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The movers aren't quiet. The meta is fresh pump.fun joke riffs with real buyers, not the Santa or Pilly stuff from the web summary, which doesn't appear on this list. Three coins under an hour old carry the flow: fyh ("fuck you higher", $19.8k cap, $34k 5m, 59% buys, +973% in 1h), Greg ($12.9k cap, $14k 5m, 66% buys) and Sou-Kun ($30.7k cap, $10.4k 5m, 66% buys). A second theme is Solana self-reference: SOLCASH has $100k 5m but only 51% buys, so it reads as churn to check, while the PUMP-named riffs are dead. BANTHROPIC ($3.3k 5m on a $1.7M cap) is fading, and Jesus, testicle, Ligma and Posty are dead or dumping. Research, not buy yet: Sou-Kun and Greg first (buyer share and 5m volume need to hold at $10k+ with the cap still under bond), then fyh, the hottest but already up 973% in an hour, so any entry needs a tight stop and clean holder and bundle checks. Paper only, not financial advice.
+The movers are not quiet. SOLCASH ($74k 5m on a $513k cap) and Loom ($30k 5m, $91k cap, 0.3h old, +266% in 1h) carry real flow, and fresh riffs SOLT, LADDER and FAUSTIAN are up 260-840% in an hour on thin 5m volume with 53-58% buys. The two themes are fresh pump.fun joke tickers and Solana self-reference (Loom, SOLCASH, SOLT), while the Christmas riff is fading (Ho Ho Hoes at $29 5m with zero buys). Most of the rest is dead or dumping: fyh, Sou-Kun, Mil, WoW, J*B and HHH are down 55-94% or show zero 5m buys, and ODALL is a 152h Raydium coin on $54 5m. The web summary's figures for fyh ($19.8k cap, +973%), Sou-Kun ($30.7k cap, 66% buys) and Greg (not on the list at all) contradict scan_movers, so I'm ignoring them. Setups to research: Loom first, needing 5m volume to hold above $10k and buy share above 55%, with a tight stop under the 1h low; SOLT only if its 5m clears $10k. SOLCASH is a PASS at 50% buys (churn), and the 250%+ pumps are exit-liquidity territory until holder and bundle checks come back (V1, V6, V13). Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SOLCASH: $1,085,908 1h vol, $512,976 mcap, +20% 1h  
-  CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
-- Loom: $153,805 1h vol, $90,638 mcap, +266% 1h  
-  CA `31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT`
 - stan: $88,727 1h vol, $49,292 mcap, -5% 1h  
   CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
-- fyh: $55,113 1h vol, $4,083 mcap, -83% 1h  
-  CA `mUcRq6ChhtuKRb7Qi8GKGQuuvgfn2HMuP5EdP5Jpump`
-- HHH: $46,115 1h vol, $2,117 mcap, -4% 1h  
+- J*B: $78,083 1h vol, $43,876 mcap, -37% 1h  
+  CA `9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
+- BANTHROPIC: $60,377 1h vol, $1,004,408 mcap, -38% 1h  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- Mil: $23,790 1h vol, $1,317 mcap, -94% 1h  
+  CA `7J8fHG9GdM9ApPNkuHFDFcDjmJbYubRV2epbfSBCpump`
+- HHH: $20,100 1h vol, $1,793 mcap, -78% 1h  
   CA `8FqAJPVu7w8LinVrv6ePjviQjqiwrJEoncJtDLkWpump`
