@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T09:29:26Z (paper trading, never real money)
+Updated 2026-12-22T09:44:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3076 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 43 coins being followed, 3077 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-22T09:29:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:29Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 09:43Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 09:27Z SPILLY (MIGRATED, $1,224,758 mcap, $5,967 5m vol): PASS at conviction 3, PASS: flow below pace. SPILLY's 5m volume is $5,967, 0.16x its hourly pace, and it sits $1.22M above the $1M line with a spike off a $640 low. Blocker: "flow below pace" (V1, V6).  
@@ -99,14 +99,14 @@ Updated 2026-12-22T09:29:26Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 5, dumped 45, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 5, dumped 46, flat 2, open 0 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 34, ran 7, dumped 27, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 33, ran 7, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
   - ran: ETCHED up to 2.01x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - dev share over 1%: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
-- falling knife (code): blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
@@ -178,16 +178,16 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is animal mascots with real flow: Light (The Chosen Cat, $261k cap, $12.5k 5m, 58% buys), MACAQUE ($20k cap, $14k 5m, 61% buys) and the monkey and frog tickers are one play. Character names are fading: Goku is -94% with 0% 5m buys, Anime Jesus is -50% 1h, and FIESTA Dog is -36% 1h. WORKERS (+397% 1h, 61% buys, 0.4h old) is the fresh name to watch. The web summary's numbers don't match scan_movers (Goku is not +381%, m/ext shows $0 on 5m), so I'm using the scan figures. Setups to research, not buy yet: Light is the only one that fits the MIGRATED profile (3.6h old, over $30k cap, over $10k 5m), but it's up 111% in an hour, so I want a pullback first. MACAQUE clears the volume bar but is minutes old, so it's research-only until it ages, and oli has buyers and a $57k cap but only $2.4k 5m. Holder, dev and bundle checks are pending on all of them, so nothing here is verified. Four movers have over $1k 5m, so the trenches are active, not quiet.
+Trencher, meta read from scan_movers. The live theme is Santa/Christmas: SPILLY (Santa Pilly, $1.21M cap, 6.2h old, +138% 1h, 71% buys, $6.2k 5m) is the cleanest holiday mover, but Christmas is three days out and holiday metas usually fade fast (V5), so the window is closing. The animal-mascot play the web summary calls hot is fading on the scan figures, which I'm using over the web numbers: Light is -15% 1h at $158k cap with $3.1k 5m, and MACAQUE is -92% 1h with $48 on 5m. Character names are mixed: Goku's +101% 1h is stale with zero 5m volume, Anime Jesus is +30% on 42% buys, and Fiesta Dog and WORKERS are down. IPSUM (pump.fun, 0.9h old, $15.6k cap, +818% 1h, $8.5k 5m, 58% buys) is the freshest runner, but it's chasing a spike. Four movers have over $1k 5m, so the trenches are active, but nothing clears the $10k 5m bar. Setups to research, not buy: SPILLY on a pullback (the only one near the MIGRATED profile by age and cap, but short on 5m volume), and IPSUM only if it holds after the first run. Holder, dev and bundle checks are pending on both, so nothing is verified.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - SPILLY: $439,880 1h vol, $1,210,675 mcap, +138% 1h  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- Light: $122,517 1h vol, $157,935 mcap, -15% 1h  
-  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
 - IPSUM: $58,399 1h vol, $15,576 mcap, +818% 1h  
   CA `AZZVoZqbXYpAmg767Px6FuBDXHs3fGQnumHLntkCpump`
-- MACAQUE: $45,561 1h vol, $1,935 mcap, -92% 1h  
-  CA `3CudVPVb417zsU1CTD55p7Kn1AL7eghAJRAikPnLpump`
-- oli: $38,351 1h vol, $43,887 mcap, +10% 1h  
+- oli: $19,328 1h vol, $38,522 mcap, -8% 1h  
   CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
+- frogboy: $15,860 1h vol, $25,071 mcap, +7% 1h  
+  CA `578Q3r5MDHEJNWvCi1TpVuJPGFeBj9razSTQHT45pump`
+- jesus: $12,021 1h vol, $60,530 mcap, +23% 1h  
+  CA `c5FpNBRc5sXeg9Sfnh1qGGW61dRjkS1AM4WTwgTpump`
