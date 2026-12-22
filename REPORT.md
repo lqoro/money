@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T21:24:04Z (paper trading, never real money)
+Updated 2026-12-22T21:39:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
-- Watch log: 86 coins being followed, 3178 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
+- Watch log: 86 coins being followed, 3182 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-22T21:24:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:23Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 21:38Z: 7 coins, 7 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 21:38Z TRENCHMAS (MIGRATED, $210,900 mcap, $19,058 5m vol): PASS at conviction 3, PASS — TRENCHMAS flow is at 0.55x its hourly pace, the theme is at 0.74x, and it's one of 11 same-ticker copies. The site doesn't show the CA. Blocker: "flow below pace." (MIGRATED rule, dip owner gate)  
+  CA `CPdJQAfpkkwsfubnWjvGHAXhrqfBYMqSyzQimA9ppump`
+- 21:35Z SYRUP (DIP, $93,915 mcap, $3,409 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.17x the hour's pace, under 0.6x)  
+  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
+- 21:28Z SOL2 (MIGRATED, $313,530 mcap, $54,747 5m vol): REJECT, Top 10 hold 39.6% ex-pool (>25%) (V13)  
+  CA `779FRQj4tHYm6FX1SZ7iAzAgGWwzsgjdYcTmxDQ5pump`
+- 21:26Z ROBO (MIGRATED, $334,512 mcap, $269,809 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `CBgKscB9a4JeyeJmzBzpDgioBPBYo9HMzdP7YU2vpump`
 - 21:22Z Grumpy (DIP, $160,075 mcap, $10,011 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
   CA `6cgw9gkCXVmbh81sxdijQw9XgNdJqrAC28b7grcipump`
 - 21:22Z zANT (MIGRATED, $60,499 mcap, $24,018 5m vol): REJECT, Top 10 hold 41.5% ex-pool (>25%) (V13)  
@@ -88,37 +96,29 @@ Updated 2026-12-22T21:24:04Z (paper trading, never real money)
   CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
 - 21:19Z NOTE (MIGRATED, $383,546 mcap, $44,138 5m vol): PASS at conviction 2, PASS: NOTE flow is at 0.51x its hourly pace with no printed higher low, inside a 24-copy Notecoin vamp field after a +817% hour. Blockers: "flow below pace" and "no higher low" (V1, V3, V6).  
   CA `24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu`
-- 21:18Z zANT (DIP, $143,189 mcap, $37,386 5m vol): PASS at conviction 3, PASS: this zANT (6beEY...) is not the leader of a 23-copy vamp field. The leader is the $29.6k Raydium copy (C7pN...) with $63k of 5m flow. Flow is 0.65x pace, and the project site lists a different CA (V1, V3, V13).  
-  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
-- 21:11Z LUG (FINAL_STRETCH, $16,644 mcap, $29,612 5m vol): REJECT, Top 10 hold 28.3% ex-pool (>25%) (V13)  
-  CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- 20:57Z BTCC (MIGRATED, $326,544 mcap, $28,283 5m vol): PASS at conviction 3, PASS: 5m flow at 0.85x hourly pace, under an hour old and still coming off its launch spike, in a 25-copy Bitcoin-name vamp field. Clean holders don't fix that. (V1, V3, V6)  
-  CA `3xAsNqB8rqa5DLL2RM56nyk7zXoxgzWunPc8JgGgpump`
-- 20:53Z Zetch (no setup, $26,551 mcap, $34,851 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `A5Maz7in6b23icxV5BRz2wiF3yZtgNyUQG2kVhVVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 41, flat 1, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 6, dumped 41, flat 1, open 4 (saving losses: keep it)
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
   - ran: Grem up to 1.61x  
     CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
-- RugCheck danger: blocked 40, ran 9, dumped 29, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 41, ran 9, dumped 30, flat 0, open 2 (saving losses: keep it)
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
   - ran: perc up to 2.03x  
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
-- flow below pace: blocked 31, ran 2, dumped 26, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 32, ran 2, dumped 28, flat 1, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-- near the high / chasing: blocked 20, ran 5, dumped 14, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 5, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
   - ran: VIBE up to 1.53x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- falling knife (code): blocked 15, ran 2, dumped 12, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 2, dumped 13, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
@@ -189,7 +189,7 @@ The trenches are active at the top and dead underneath. Three themes show up acr
   CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
 - Grumpy: $418,845 1h vol, $132,158 mcap, -28% 1h  
   CA `6cgw9gkCXVmbh81sxdijQw9XgNdJqrAC28b7grcipump`
-- botbook: $417,839 1h vol, $1,297 mcap, -98% 1h  
+- TRENCHMAS: $415,124 1h vol, $210,900 mcap, +260% 1h  
+  CA `CPdJQAfpkkwsfubnWjvGHAXhrqfBYMqSyzQimA9ppump`
+- botbook: $324,803 1h vol, $1,292 mcap, -98% 1h  
   CA `e1mM9uB2TRLzbtaBgPwA5TFjDLnNABsKg3infXnpump`
-- BTCC: $402,531 1h vol, $320,126 mcap, +456% 1h  
-  CA `3xAsNqB8rqa5DLL2RM56nyk7zXoxgzWunPc8JgGgpump`
