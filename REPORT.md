@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T12:00:28Z (paper trading, never real money)
+Updated 2026-12-22T12:15:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 242 routine calls and 0 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 3097 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 40 coins being followed, 3100 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-22T12:00:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:59Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 12:15Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:11Z GENESIS (MIGRATED, $40,627 mcap, $2,586 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
+  CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
+- 12:11Z fomo (MIGRATED, $274,026 mcap, $4,636 5m vol): REJECT, Top 10 hold 31.6% ex-pool (>25%) (V13)  
+  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
+- 12:09Z Light (MIGRATED, $52,178 mcap, $1,789 5m vol): REJECT, 5m volume $1,789 is dead (<$2,000) (V1)  
+  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
+- 12:06Z BUNK (MIGRATED, $191,601 mcap, $18,386 5m vol): REJECT, Top 10 hold 30.7% ex-pool (>25%) (V13)  
+  CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
+- 12:03Z LLMBAY (no setup, $25,113 mcap, $11,952 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `GGrVnEDDV6nCw52yX3q9GHo7uWGNjeb2XXiTfxVUpump`
 - 11:52Z SSI (MIGRATED, $46,784 mcap, $21,508 5m vol): REJECT, Dev holds 2.9% (>1%) (V13, V17)  
   CA `Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ`
 - 11:43Z SPILLY (MIGRATED, $1,494,671 mcap, $12,877 5m vol): PASS at conviction 3, PASS. SPILLY is a Christmas coin bought at $1.49M after a 38% drop, the Christmas theme is fading, and the flow is below the theme's pace. Blocker: "bottom buy, theme pace under 1x" (V1, V6).  
@@ -86,20 +96,10 @@ Updated 2026-12-22T12:00:28Z (paper trading, never real money)
   CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
 - 11:22Z BUNK (MIGRATED, $46,505 mcap, $38,961 5m vol): PASS at conviction 2, PASS: blocker "too new" plus "split crowd". BUNK is 8 minutes old, one of 17 same-name copies, and its project is a shortwave-radio LARP with a 546-day-dead repo. (V1, V3, V6)  
   CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
-- 10:58Z SANTADOGE (DIP, $183,461 mcap, $9,308 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
-  CA `EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump`
-- 10:57Z SPILLY (DIP, $729,789 mcap, $22,894 5m vol): REJECT, LP only 0% burned/locked (V2, V3, V6)  
-  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- 10:51Z 솔라나 (MIGRATED, $40,107 mcap, $19,955 5m vol): REJECT, LP only 0% burned/locked (V2, V3, V6)  
-  CA `3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump`
-- 10:50Z 솔인생 (FINAL_STRETCH, $17,397 mcap, $17,732 5m vol): PASS at conviction 3, PASS — eight minutes old, up 210% on the 5m, copy 1 of 11 on the same name, zero mentions and no holder data. Chasing a spike with a crowd of clones. Blocker: chasing spike (V1, V6, V13).  
-  CA `95MXiD6Z7yWbsjdH7oXNATe7ahUNoKGDvyiXVwSxpump`
-- 10:42Z PILLY (DIP, $66,257 mcap, $7,741 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
-  CA `83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 5, dumped 42, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 5, dumped 42, flat 2, open 3 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -125,19 +125,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- too new / sniping: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-  - ran: BUNK up to 1.75x  
-    CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
-- other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
+- other: blocked 13, ran 1, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- dev share over 1%: blocked 11, ran 0, dumped 9, flat 1, open 1 (saving losses: keep it)
 - falling knife (code): blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-- thin 5m volume: blocked 10, ran 1, dumped 7, flat 2, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 10, ran 1, dumped 8, flat 1, open 0 (saving losses: keep it)
+  - ran: SSI up to 1.74x  
+    CA `Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ`
+- thin 5m volume: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
@@ -183,13 +183,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 Trencher on the scan_movers board (no buys, research only): three themes are moving. Dog/pet mascots lead on flow, with SSI (Super Specialized Inu, pump.fun, $20k cap, $8.2k 5m, 66% buys, +405% 1h, ~18 min old) the strongest name, but a second SSI just listed on Raydium at $25k, so confirm the right token first (V3). Korean-language Solana puns are noisy: 솔인생 is +213% 1h on $930 5m, and 솔라나 has $183k 1h volume on a $13k cap, which looks like a farm until proven otherwise (V13). Animal mascots are mixed, with Light (cat) -9% and FROGBOY -23% on $25 5m, and the AI/LLM name PILLY (-85%) and Anime Jesus are fading. Christmas is fading on the scan: XMAS is flat on $363 5m, and the web summary's SANTADOGE/SPILLY/XMAS figures don't match scan_movers, so I'm ignoring them. Setups to research, not buy: SSI on the pump.fun contract only after holder and bundle checks, and BUNK (Bunkercoin, $46k cap, $39k 5m, 6 min old) only on a pullback if 5m volume holds above $10k; nothing is verified yet, so nothing is bought.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SPILLY: $132,059 1h vol, $1,494,671 mcap, +43% 1h  
-  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- 솔라나: $96,978 1h vol, $7,626 mcap, -87% 1h  
-  CA `3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump`
+- BUNK: $440,148 1h vol, $192,385 mcap, +740% 1h  
+  CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
+- Light: $80,988 1h vol, $52,913 mcap, -54% 1h  
+  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
 - SSI: $70,468 1h vol, $51,272 mcap, +115% 1h  
   CA `Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ`
-- SSI: $58,513 1h vol, $20,100 mcap, +405% 1h  
-  CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
-- APEGENT: $47,855 1h vol, $7,599 mcap, -44% 1h  
-  CA `AwUmVHvDcXcGrY23Y9fNBiQkC5KrckUngAeDYbgxLimJ`
+- fomo: $53,564 1h vol, $277,348 mcap, +823% 1h  
+  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
+- 솔라나: $42,741 1h vol, $7,947 mcap, -73% 1h  
+  CA `3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump`
