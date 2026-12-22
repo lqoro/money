@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T04:42:03Z (paper trading, never real money)
+Updated 2026-12-22T04:57:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 0 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3016 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 0 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 3023 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-22T04:42:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:41Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 04:56Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:51Z BANTHROPIC (DIP, $1,726,456 mcap, $3,433 5m vol): PASS at conviction 2, PASS. Target too close, flow below pace, and the story is fading. The ticker has 25 copies and the site shows no CA. (V1, V6, V13)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- 04:42Z J*B (MIGRATED, $50,924 mcap, $16,767 5m vol): PASS at conviction 2, PASS. Falling knife, 80% off a $254k high with no printed higher low, flow at 0.7x pace, and a 20-copy vamp field with a new site and no catalyst. Blocker: "dead story" plus "no higher low". (V1, V6, V13)  
+  CA `9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
 - 04:37Z stan (DIP, $60,207 mcap, $16,831 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
   CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
 - 04:29Z ODALL (MIGRATED, $617,942 mcap, $2,581 5m vol): REJECT, Dev holds 2.8% (>1%) (V13, V17)  
@@ -92,10 +96,6 @@ Updated 2026-12-22T04:42:03Z (paper trading, never real money)
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 03:56Z J*B (MIGRATED, $187,358 mcap, $14,627 5m vol): PASS at conviction 3, PASS — flow at 0.49x hourly pace, no printed higher low, no catalyst for a bottom buy, and a 0.1-day-old "job board" site with AI claims and no GitHub. Blocker: flow below pace (V1, V6, V13).  
   CA `9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
-- 03:52Z stan (DIP, $71,118 mcap, $3,747 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.54x the hour's pace, under 0.6x)  
-  CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
-- 03:49Z InferX (FINAL_STRETCH, $17,944 mcap, $43,094 5m vol): PASS at conviction 2, PASS: InferX is a 4-minute-old pump.fun spike at +966% on 5m, 12x hourly pace, with a 52% buy share and an AI-credits LARP site on a 2.6-day domain that doesn't show this CA. Blocker: "chasing spike" (and "too new"). (V1, V6, V3)  
-  CA `4UcGieZuAxdsYGMATu3kGmq6tBxFcfgRiq2fhQSLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 23, ran 2, dumped 19, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 23, ran 2, dumped 18, flat 1, open 2 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
@@ -135,12 +135,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
-  - ran: StonksC up to 1.53x  
-    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
+- falling knife (code): blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
+  - ran: StonksC up to 1.53x  
+    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 
 ## Daily review (2026-12-21, claude-opus-5-5)
 Nothing has a positive after-cost edge. Every setup and every stage lost money under the simple plan. The best bucket was coins the brain reviewed and passed (n=66, -9.0% net), and right behind it was MIGRATED (n=88, -9.9%). Costs average 9.3% per round trip on a $10 buy, so the simple plan needs about 42% of coins to reach 1.5x before -20% just to break even. The best bucket managed 28.8% (95% CI roughly 18–40%) on one day of one meta. That shortfall is clear even with this few samples. The one hopeful sign is in the tails, and that is too thin and too duplicated to trust yet. I can't answer whether the routine model's would-buys beat the coins it passed on, because it made zero would-buy calls in 24h. All 66 coins it reviewed were PASS. Coins that passed the checklist did beat coins that failed it (ran 28.8% vs 18.2%, net -9.0% vs -15.0%), so the filter separates something, but the survivors still lose after costs.
@@ -181,13 +181,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 The movers aren't quiet. The meta is fresh pump.fun joke riffs with real buyers, not the Santa or Pilly stuff from the web summary, which doesn't appear on this list. Three coins under an hour old carry the flow: fyh ("fuck you higher", $19.8k cap, $34k 5m, 59% buys, +973% in 1h), Greg ($12.9k cap, $14k 5m, 66% buys) and Sou-Kun ($30.7k cap, $10.4k 5m, 66% buys). A second theme is Solana self-reference: SOLCASH has $100k 5m but only 51% buys, so it reads as churn to check, while the PUMP-named riffs are dead. BANTHROPIC ($3.3k 5m on a $1.7M cap) is fading, and Jesus, testicle, Ligma and Posty are dead or dumping. Research, not buy yet: Sou-Kun and Greg first (buyer share and 5m volume need to hold at $10k+ with the cap still under bond), then fyh, the hottest but already up 973% in an hour, so any entry needs a tight stop and clean holder and bundle checks. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SOLCASH: $569,189 1h vol, $505,058 mcap, +286% 1h  
-  CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
+- J*B: $288,623 1h vol, $50,152 mcap, -73% 1h  
+  CA `9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
 - stan: $55,482 1h vol, $59,970 mcap, -10% 1h  
   CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
 - PUMPFOLIO: $53,126 1h vol, $1,772 mcap, +9% 1h  
   CA `7ThpuSGX32NiXaWfPqTA7Tjjx6SC5qA7cft2TNHupump`
-- fyh: $50,966 1h vol, $19,759 mcap, +973% 1h  
-  CA `mUcRq6ChhtuKRb7Qi8GKGQuuvgfn2HMuP5EdP5Jpump`
-- Ligma: $33,231 1h vol, $14,239 mcap, -46% 1h  
-  CA `5CTF7xd88DUjr3CTeUUjYSFTsM9zzCK6JD3B4Rdspump`
+- BANTHROPIC: $49,821 1h vol, $1,739,685 mcap, -18% 1h  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- HHH: $43,747 1h vol, $6,406 mcap, +191% 1h  
+  CA `8FqAJPVu7w8LinVrv6ePjviQjqiwrJEoncJtDLkWpump`
