@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T03:41:18Z (paper trading, never real money)
+Updated 2026-12-22T03:56:29Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 0 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3000 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 76 coins being followed, 3004 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-22T03:41:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:40Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 03:55Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:52Z stan (DIP, $71,118 mcap, $3,747 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.54x the hour's pace, under 0.6x)  
+  CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
+- 03:49Z InferX (FINAL_STRETCH, $17,944 mcap, $43,094 5m vol): PASS at conviction 2, PASS: InferX is a 4-minute-old pump.fun spike at +966% on 5m, 12x hourly pace, with a 52% buy share and an AI-credits LARP site on a 2.6-day domain that doesn't show this CA. Blocker: "chasing spike" (and "too new"). (V1, V6, V3)  
+  CA `4UcGieZuAxdsYGMATu3kGmq6tBxFcfgRiq2fhQSLpump`
+- 03:47Z fomo (DIP, $41,076 mcap, $3,693 5m vol): REJECT, Dev holds 2.3% (>1%) (V13, V17)  
+  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
 - 03:37Z SOLCASH (MIGRATED, $265,426 mcap, $28,897 5m vol): REJECT, RugCheck danger: Single holder ownership 45.22%  
   CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
 - 03:20Z BANTHROPIC (MIGRATED, $1,992,660 mcap, $4,483 5m vol): PASS at conviction 3, PASS — BANTHROPIC flow is at 0.13x its hourly pace, and the story is a parody with no catalyst and a contract address the site doesn't show. Blocker: flow below pace. (V1, V6, V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-22T03:41:18Z (paper trading, never real money)
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 02:32Z Pilly (DIP, $600,359 mcap, $43,119 5m vol): PASS at conviction 4, PASS: the Pilly family is fading on the radar, there's no catalyst, and 19 copies share the name. Blocker: "dead story." Top 10 at 19.3% (V6, V13).  
   CA `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump`
-- 02:23Z CC (MIGRATED, $215,011 mcap, $21,399 5m vol): PASS at conviction 3, PASS: blocker "chasing spike". CC is +53% on the 5m and 81% off its $1.15M high, outside both the migrated zone and the dip cap, with no radar presence and an unreconciled price feed (V1, V6, V13).  
-  CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
-- 02:21Z stan (MIGRATED, $46,590 mcap, $28,546 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
-  CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
-- 02:18Z PumpYear (FINAL_STRETCH, $12,782 mcap, $7,141 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 41, ran 8, dumped 30, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 40, ran 8, dumped 29, flat 1, open 2 (saving losses: keep it)
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
   - ran: DOGEMAS up to 1.51x  
@@ -125,27 +125,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-- too new / sniping: blocked 18, ran 3, dumped 15, flat 0, open 0 (saving losses: keep it)
-  - ran: v up to 1.68x  
-    CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
+- too new / sniping: blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: J*B up to 1.9x  
     CA `9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
-- other: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
-  - ran: Ultimate up to 5.39x  
-    CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
+- other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- dev share over 1%: blocked 10, ran 0, dumped 10, flat 0, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-  - ran: stan up to 1.75x  
-    CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
@@ -189,13 +183,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 Not quiet, but the flow is concentrated in a few places. Santa/Christmas is the biggest theme on the list: SPILLY at $371k cap with $15k 5m and 66% buys, SANTA SWEENY at $219k with zero 5m (already leaving), and SHIBMAS at $712 5m. With Christmas four days out, this meta is late by V5's timing rule, so treat it as fading unless SPILLY keeps its flow. Fresh pump.fun-launch riffs carry the most real money: J*B at $125k with $41k 5m and +176% in the hour, but only 51% buys, which reads as two-sided churn to check. stan ($54k, $3.5k 5m, 50% buys) is below the $10k 5m bar, and the Pilly mascot family is fading (Pilly $203 5m, PRINTER -90% in the hour, CANDLES at $2 5m). Setups to research, not buy: SPILLY (migrated-range, $15k 5m, 66% buys) and J*B, only if buys hold clearly above 50% and 5m stays near $10k. The web summary's numbers do not match the scan (SANTAPILL at $90k, stan at 58% buys, CC not on the scan list), so I used scan figures only; holder, dev and bundle checks still have to run on each before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BANTHROPIC: $403,696 1h vol, $2,027,882 mcap, +64% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- CANDLES: $59,392 1h vol, $1,990 mcap, -63% 1h  
-  CA `67fSUJzr6HZw9fYZYJBUSzYZbXYj3agjG4NG94Tpump`
-- Cascade: $54,062 1h vol, $2,059 mcap, -14% 1h  
+- stan: $82,174 1h vol, $71,118 mcap, +24% 1h  
+  CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
+- Cascade: $54,092 1h vol, $2,015 mcap, -15% 1h  
   CA `C99kscuL2Zj7cWpjkyo1txtKAGEWkMVJUmEJi1Nbpump`
 - SOLCASH: $44,827 1h vol, $245,081 mcap, +47% 1h  
   CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
-- PumpYear: $36,524 1h vol, $1,842 mcap, -92% 1h  
-  CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
+- InferX: $43,094 1h vol, $17,944 mcap, +966% 1h  
+  CA `4UcGieZuAxdsYGMATu3kGmq6tBxFcfgRiq2fhQSLpump`
+- POSTY: $41,305 1h vol, $10,627 mcap, -55% 1h  
+  CA `2Mi82XwREuPGai2duH5T8rxUr3yxfxoBHpXoRVTppump`
