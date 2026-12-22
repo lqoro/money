@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T00:54:36Z (paper trading, never real money)
+Updated 2026-12-22T01:09:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 0 plan-limit hits in 48h
-- Watch log: 96 coins being followed, 2955 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
+- Watch log: 96 coins being followed, 2960 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-22T00:54:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:53Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 01:09Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:08Z PSTR (FINAL_STRETCH, $15,817 mcap, $33,369 5m vol): PASS at conviction 2, PASS: PSTR is a 3-minute-old, $15.8k pump.fun "fee-sink" with a 0.2-day-old site that is still a simulation with zero connected coins. The 148% 5m spike is chasing (V1, V6).  
+  CA `CGwFCNxZ8Kzmm7FnZf9k3dFsYCDGRK7sP6NkKWWrpump`
+- 01:06Z OBLIT (MIGRATED, $83,292 mcap, $11,310 5m vol): PASS at conviction 3, PASS: OBLIT is a dip that's too deep, too quiet, and has no catalyst. Blocker "dead story" with flow below pace. Wait for the theme to come back. (V1, V6)  
+  CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
+- 01:03Z BANTHROPIC (MIGRATED, $1,778,900 mcap, $5,289 5m vol): PASS at conviction 2, PASS: BANTHROPIC is a 24-copy AI-lab name riff, 5m flow at 0.83x hourly pace, and the bottom-buy narrative gate fails. Blockers: "chasing", "flow below pace", "no catalyst". (V1, V6, V13)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- 01:01Z Pilly (MIGRATED, $779,533 mcap, $148,380 5m vol): PASS at conviction 3, PASS: Pilly 5b5p is one of 28 same-ticker copies, flow is at 0.78x the hourly pace, and no higher low has printed since the peak. Blockers: split crowd, flow below pace, no higher low, no catalyst found (V1, V3, V6).  
+  CA `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump`
+- 01:00Z CLANKER (MIGRATED, $646,920 mcap, $3,367 5m vol): PASS at conviction 3, PASS: CLANKER flow below pace (5m at 0.64x its hourly average, theme at 0.58x), and the vamp field is fading. Blocker: "flow below pace". (V1, V6)  
+  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
 - 00:47Z Pilly (MIGRATED, $66,684 mcap, $14,981 5m vol): PASS at conviction 3, PASS — not the leader of its Pilly field (5b5p runs about 4x our 5m), 79% off the peak with no printed higher low, and 5m flow at 0.25x the hourly pace. Vamp crowd, no catalyst. (V1, V3, V6)  
   CA `5cnyxAuwFdtkJzmMwukoxmBMYasAe8W8Ub8namkupump`
 - 00:46Z after (FINAL_STRETCH, $19,035 mcap, $11,636 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
@@ -86,20 +96,10 @@ Updated 2026-12-22T00:54:36Z (paper trading, never real money)
   CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
 - 00:21Z OBLIT (DIP, $93,035 mcap, $33,312 5m vol): PASS at conviction 3, PASS: OBLIT is a saw-tooth dip in an 18-copy field, its theme is at 0.1x pace, and the last 5m candle is up 42%. Blocker: no catalyst, theme flow dead. (V1, V13)  
   CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-- 00:17Z BANTHROPIC (DIP, $1,639,312 mcap, $2,238 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 00:16Z Pilly (no setup, $27,288 mcap, $22,826 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `HjMHHEiewoRJSj7VPBJzD8RuHPq64Q4XyT4Nf26BG1ba`
-- 00:16Z Pilly (MIGRATED, $89,826 mcap, $53,858 5m vol): PASS at conviction 3, PASS: "no higher low" and "split crowd". Pilly is one of 24 same-name copies and not the 5m leader, with no printed reclaim and no catalyst. (V1, V3, V6)  
-  CA `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump`
-- 00:15Z CLANKER (MIGRATED, $663,299 mcap, $3,870 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and the coin's own site doesn't show its CA. The clanker theme's 5m is 0.06x its hourly pace, so the crowd has left. (V1, V6, V13)  
-  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
-- 00:01Z Pilly (MIGRATED, $49,150 mcap, $50,590 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
-  CA `5cnyxAuwFdtkJzmMwukoxmBMYasAe8W8Ub8namkupump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 5, dumped 43, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 5, dumped 44, flat 1, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -113,16 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
-- near the high / chasing: blocked 27, ran 5, dumped 21, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 5, dumped 20, flat 1, open 0 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 25, ran 2, dumped 19, flat 0, open 4 (saving losses: keep it)
-  - ran: SANTABALLS up to 1.64x  
-    CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
+- flow below pace: blocked 25, ran 1, dumped 20, flat 0, open 4 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - too new / sniping: blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
@@ -185,13 +183,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 Not quiet. The movers have real volume, but the flow sits in a few young copies, not one clean story. Rising: the Pilly name riff, with two live Pilly tokens (5b5p… at $86k cap, $58.8k 5m, 56% buys; 5cny… at $61k, $47.6k 5m, +258% on the hour but only 50% buys), and Solana-name riffs (SOLP at $36k cap, $40k 5m, 57% buys, +53% on the hour). Fading: the AI-lab name riffs (MISANTHROPIC at -94% with $2 on 5m; BANTHROPIC down to $2.5k 5m on a $1.6M cap) and the sub-hour pump.fun launches (Fifo, after, connectome, BUILD) where 1h volume is large but 5m is near zero; CLANKER printed +884% but its 5m fell to $4.2k. The web's "Classic" cluster (MEMEC, MANEKI) isn't in the scanner list; FUC is the only Classic in the movers and its $1.2k 5m is below our floor. Setups to research, not buys: the Pilly pair first, using Similar Tokens to find the original (5b5p has the better buy skew); SOLP only if 5m holds above $10k on a pullback; OBLIT only as a DIP candidate if its peak was above ~$70k and 5m volume holds through the -51% hour. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Pilly: $2,290,825 1h vol, $790,525 mcap, +1511% 1h  
+  CA `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump`
 - Pilly: $712,339 1h vol, $65,593 mcap, +285% 1h  
   CA `5cnyxAuwFdtkJzmMwukoxmBMYasAe8W8Ub8namkupump`
+- Pilly: $242,396 1h vol, $18,661 mcap, -23% 1h  
+  CA `HjMHHEiewoRJSj7VPBJzD8RuHPq64Q4XyT4Nf26BG1ba`
+- OBLIT: $211,190 1h vol, $87,354 mcap, -49% 1h  
+  CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
 - CC: $145,858 1h vol, $653,141 mcap, -7% 1h  
   CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
-- SOLP: $126,266 1h vol, $1,500 mcap, -94% 1h  
-  CA `4yUobDdoNAH5gUhN3ZVAh6wdmcJcg44aLwJqscospump`
-- AgentCommons: $45,868 1h vol, $3,076 mcap, +39% 1h  
-  CA `CpSYTM7JKS3DbwxdeRWJiEW5oTTBkQCoJN1xKzFMpump`
-- Pilly: $44,826 1h vol, $6,602 mcap, -80% 1h  
-  CA `AcwSjJSVbCHaVfVxxkmBNFseE7dcg7jWQzxU7d3wpump`
