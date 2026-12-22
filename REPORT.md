@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T01:09:40Z (paper trading, never real money)
+Updated 2026-12-22T01:24:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
-- Watch log: 96 coins being followed, 2960 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 0 plan-limit hits in 48h
+- Watch log: 95 coins being followed, 2963 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-22T01:09:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:09Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 01:23Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:23Z RATTLED (FINAL_STRETCH, $16,235 mcap, $15,376 5m vol): PASS at conviction 3, PASS — nine minutes old, 4 copies of "rattled pad", zero buzz, top 10 at 24.3%, and no catalyst for a bottom buy. Blocker: no narrative. (V1, V6, V13)  
+  CA `8T3THtrGULm3kJRqMa4c7sfUpBKnfqMUw3w9o2k4drat`
+- 01:20Z testicle (MIGRATED, $524,959 mcap, $1,947 5m vol): REJECT, 5m volume $1,947 is dead (<$2,000) (V1)  
+  CA `4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump`
 - 01:08Z PSTR (FINAL_STRETCH, $15,817 mcap, $33,369 5m vol): PASS at conviction 2, PASS: PSTR is a 3-minute-old, $15.8k pump.fun "fee-sink" with a 0.2-day-old site that is still a simulation with zero connected coins. The 148% 5m spike is chasing (V1, V6).  
   CA `CGwFCNxZ8Kzmm7FnZf9k3dFsYCDGRK7sP6NkKWWrpump`
 - 01:06Z OBLIT (MIGRATED, $83,292 mcap, $11,310 5m vol): PASS at conviction 3, PASS: OBLIT is a dip that's too deep, too quiet, and has no catalyst. Blocker "dead story" with flow below pace. Wait for the theme to come back. (V1, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-22T01:09:40Z (paper trading, never real money)
   CA `AfterL9UDAJLxsZf343zSQnQsL9B4Ld9reMdqwHDHwvR`
 - 00:41Z Pilly (FINAL_STRETCH, $13,641 mcap, $2,236 5m vol): REJECT, Top 10 hold 29.6% ex-pool (>25%) (V13)  
   CA `HEY9ZzGKYXoHmG4bgh3zuJNVqKT939FKNYN2VrMqsu2H`
-- 00:41Z CC (DIP, $643,397 mcap, $2,549 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
-  CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
-- 00:21Z OBLIT (DIP, $93,035 mcap, $33,312 5m vol): PASS at conviction 3, PASS: OBLIT is a saw-tooth dip in an 18-copy field, its theme is at 0.1x pace, and the last 5m candle is up 42%. Blocker: no catalyst, theme flow dead. (V1, V13)  
-  CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,10 +120,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 25, ran 1, dumped 20, flat 0, open 4 (saving losses: keep it)
+- flow below pace: blocked 24, ran 1, dumped 19, flat 0, open 4 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- too new / sniping: blocked 16, ran 2, dumped 14, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: v up to 1.68x  
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
@@ -133,13 +133,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- thin 5m volume: blocked 9, ran 1, dumped 6, flat 1, open 1 (saving losses: keep it)
-  - ran: SANTAMOUSE up to 1.56x  
-    CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - falling knife (code): blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-- dev share over 1%: blocked 8, ran 0, dumped 7, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
+  - ran: SANTAMOUSE up to 1.56x  
+    CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+- dev share over 1%: blocked 8, ran 0, dumped 8, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
@@ -185,11 +185,11 @@ Not quiet. The movers have real volume, but the flow sits in a few young copies,
 ## Moving most in its scans, last 30 min (1h volume)
 - Pilly: $2,290,825 1h vol, $790,525 mcap, +1511% 1h  
   CA `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump`
-- Pilly: $712,339 1h vol, $65,593 mcap, +285% 1h  
-  CA `5cnyxAuwFdtkJzmMwukoxmBMYasAe8W8Ub8namkupump`
-- Pilly: $242,396 1h vol, $18,661 mcap, -23% 1h  
-  CA `HjMHHEiewoRJSj7VPBJzD8RuHPq64Q4XyT4Nf26BG1ba`
 - OBLIT: $211,190 1h vol, $87,354 mcap, -49% 1h  
   CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-- CC: $145,858 1h vol, $653,141 mcap, -7% 1h  
-  CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
+- Pilly: $204,153 1h vol, $18,179 mcap, +14% 1h  
+  CA `HjMHHEiewoRJSj7VPBJzD8RuHPq64Q4XyT4Nf26BG1ba`
+- BANTHROPIC: $77,100 1h vol, $1,785,179 mcap, +8% 1h  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- CLANKER: $62,728 1h vol, $648,294 mcap, +45% 1h  
+  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
