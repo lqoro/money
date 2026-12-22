@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T02:40:24Z (paper trading, never real money)
+Updated 2026-12-22T02:55:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 0 plan-limit hits in 48h
-- Watch log: 88 coins being followed, 2984 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 0 plan-limit hits in 48h
+- Watch log: 83 coins being followed, 2989 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-22T02:40:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:39Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 02:54Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 02:34Z BANTHROPIC (MIGRATED, $2,320,441 mcap, $96,089 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is up 54% at 6x pace, the first resistance is only 1.2x away, and the coin is $2.3M. Wait for a retrace and a printed higher low. (V1, V6)  
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 41, ran 7, dumped 31, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 40, ran 7, dumped 31, flat 1, open 1 (saving losses: keep it)
   - ran: NIKUMARU up to 1.5x  
     CA `3DhMm1CVK2tfd5MGAi8nB8Ssec6hswXcfEVyzvf1pump`
   - ran: DOGEMAS up to 1.51x  
     CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
-- near the high / chasing: blocked 25, ran 5, dumped 18, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 6, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
@@ -139,7 +139,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
+  - ran: BANTHROPIC up to 1.82x  
+    CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
@@ -189,9 +191,9 @@ Not quiet. The movers carry real 5m flow, and several run 55-83% buys. Four them
   CA `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump`
 - BANTHROPIC: $201,010 1h vol, $2,287,163 mcap, +40% 1h  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- CC: $128,948 1h vol, $215,011 mcap, -55% 1h  
-  CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
-- PRINTER: $110,299 1h vol, $12,925 mcap, -44% 1h  
+- SANTAPILL: $167,652 1h vol, $68,831 mcap, -31% 1h  
+  CA `GUtW8xWkcDwh4bS8GM6chs6UsPhhFMWDtPkGfmdUpump`
+- PRINTER: $123,366 1h vol, $4,646 mcap, -80% 1h  
   CA `2fTWjWvpNTK5L81VLFcPEh9oZkyZFT5dtrciomBbpump`
-- stan: $85,196 1h vol, $45,820 mcap, +55% 1h  
-  CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
+- CANDLES: $31,319 1h vol, $6,449 mcap, +20% 1h  
+  CA `67fSUJzr6HZw9fYZYJBUSzYZbXYj3agjG4NG94Tpump`
