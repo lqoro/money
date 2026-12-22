@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T11:00:05Z (paper trading, never real money)
+Updated 2026-12-22T11:15:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 242 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3090 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 241 routine calls and 0 plan-limit hits in 48h
+- Watch log: 37 coins being followed, 3093 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-22T11:00:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:59Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 11:14Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:58Z SANTADOGE (DIP, $183,461 mcap, $9,308 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
@@ -99,21 +99,21 @@ Updated 2026-12-22T11:00:05Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 5, dumped 44, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 5, dumped 43, flat 2, open 0 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 36, ran 8, dumped 26, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 36, ran 8, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
-- flow below pace: blocked 24, ran 2, dumped 19, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 2, dumped 20, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
@@ -125,13 +125,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- too new / sniping: blocked 17, ran 1, dumped 15, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
 - other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- falling knife (code): blocked 11, ran 1, dumped 8, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 11, ran 1, dumped 9, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - dev share over 1%: blocked 10, ran 0, dumped 9, flat 1, open 0 (saving losses: keep it)
@@ -185,9 +185,9 @@ Meta from scan_movers: the Christmas/Santa cluster is the only theme with severa
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - SANTADOGE: $311,190 1h vol, $184,088 mcap, -28% 1h  
   CA `EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump`
-- PILLY: $279,342 1h vol, $68,027 mcap, +42% 1h  
-  CA `83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump`
-- RTM: $112,760 1h vol, $4,426 mcap, -81% 1h  
+- RTM: $114,406 1h vol, $1,508 mcap, -94% 1h  
   CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
 - 솔라나: $96,185 1h vol, $39,863 mcap, +66% 1h  
   CA `3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump`
+- Light: $33,450 1h vol, $109,840 mcap, -16% 1h  
+  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
