@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T14:32:43Z (paper trading, never real money)
+Updated 2026-12-22T14:48:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 252 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3115 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 255 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3116 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-22T14:32:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:32Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 14:46Z: 8 coins, 8 with pairs, 3 passed the market filters, 3 researched
 
 ## Coins it looked at, and why it passed
+- 14:48Z RFIVE (no setup, $11,469 mcap, $1,625 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `7bEb8AZ2rxuBhf73jMXPvAQz39jk4WzLb3HDnizJpump`
+- 14:48Z SPILLY (MIGRATED, $1,556,528 mcap, $10,794 5m vol): PASS at conviction 3, PASS: mid-range entry, 31% above the printed higher low, on a $1.56M coin with a saw-tooth chart and no verified catalyst (V1, V13).  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
+- 14:46Z Trilly (MIGRATED, $122,152 mcap, $12,494 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 20.9% of supply (>20%) (V17)  
+  CA `DAUu3ykk1yS821dwd8oqeykyVPNhkh5Po2e4pUoopump`
+- 14:40Z Grinch (DIP, $36,046 mcap, $10,122 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
+  CA `Dbmn3X1QzYGbcC9q6TvYtaLwGCW4Pn3RhJX6eDsVpump`
+- 14:39Z RYOSHI  (DIP, $248,411 mcap, $7,452 5m vol): REJECT, Dev holds 3.6% (>1%) (V13, V17)  
+  CA `DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump`
+- 14:34Z KESTREL (MIGRATED, $165,860 mcap, $6,865 5m vol): PASS at conviction 3, PASS: no printed higher low, 32-minute-old pump up 6x off its hourly low, and the story is a generic AI-agent platform with no GitHub. Blockers: "no higher low", "too new", "dead story" (V1, V6).  
+  CA `G64dLMoT5A5htswsZAKezvdJT8xUATjs7FvkJuLxpump`
 - 14:32Z BANTHROPIC (DIP, $1,476,601 mcap, $84,153 5m vol): PASS at conviction 3, PASS: chasing spike, no catalyst, and the site doesn't show the CA. Banthropic's own page says "CA: TBA" on a 2-day-old domain (V3, V13).  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 14:30Z PUMPC (FINAL_STRETCH, $17,829 mcap, $6,472 5m vol): PASS at conviction 3, PASS: a 42% dip on a 27-copy vamp field, sell-heavy 5m flow, and no story on the radar. Farm-shaped until proven otherwise (V3, V13).  
@@ -84,18 +96,6 @@ Updated 2026-12-22T14:32:43Z (paper trading, never real money)
   CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
 - 14:21Z Classics (FINAL_STRETCH, $15,511 mcap, $44,558 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is up 57% at 12x hourly pace on a 4-minute-old pump.fun copy, with no printed higher low and no outside story. (V1, V6)  
   CA `A5fxZCnZ6zxNLcyts8naZUpe6CYKL7vtdVPkejEupump`
-- 14:18Z PURRLO (MIGRATED, $121,238 mcap, $4,586 5m vol): PASS at conviction 2, PASS — 7% off a peak printed six minutes ago, 5m flow at 0.63x pace, and no story behind it. Blockers: chasing, flow below pace, no narrative. (V1, V6)  
-  CA `eJYXFmo74VD7icP9zepGnVuk8r3NchGt19GEq9kpump`
-- 14:18Z Grinch (MIGRATED, $686,126 mcap, $45,114 5m vol): PASS at conviction 3, PASS: 5m flow at 0.55x the hourly pace and no printed higher low near price. Grinch is 9x above its 1h low, in a 23-copy field with a 4.76% bundle cluster. (V1, V3, V6)  
-  CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-- 14:04Z 1SHARE (FINAL_STRETCH, $15,187 mcap, $2,534 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
-  CA `FxC1SNVEnvtioj9YHoaaMSdkbTW7A56VUrdPrhTfpump`
-- 14:00Z SPILLY (DIP, $1,143,136 mcap, $3,690 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.41x the hour's pace, under 0.6x)  
-  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- 13:54Z SSI (MIGRATED, $49,115 mcap, $2,526 5m vol): REJECT, Dev holds 2.9% (>1%) (V13, V17)  
-  CA `Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ`
-- 13:42Z fomo (MIGRATED, $440,163 mcap, $5,587 5m vol): PASS at conviction 3, PASS — 7% off a 15x spike high, 5m flow at $5.6k under the $10k bar, and the site shows no CA in a 23-copy field. Chasing (V1, V6, V13).  
-  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -125,22 +125,22 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
-- too new / sniping: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- other: blocked 12, ran 1, dumped 11, flat 0, open 0 (saving losses: keep it)
+- other: blocked 13, ran 1, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- falling knife (code): blocked 12, ran 1, dumped 10, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 1, dumped 10, flat 0, open 2 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-- dev share over 1%: blocked 11, ran 0, dumped 9, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 12, ran 0, dumped 9, flat 1, open 2 (saving losses: keep it)
 - thin 5m volume: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- bundles over the line: blocked 6, ran 1, dumped 3, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 1, dumped 3, flat 2, open 1 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 
@@ -180,16 +180,16 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: fresh pump.fun animal and food-joke names are where the scan's buyers are (Grinch the polar bear, Pingu, Popcat/Oatmeal, fomo, Breed, GREEN), mostly launched within the last 0 to 3 hours. Rising: Grinch ($10.2k 5m, 59% buys, $95k cap, -25% 1h) and fomo ($451k cap, 86% buys, but only $5.9k 5m). Breed is +852% in six minutes on a six-minute-old launch, which is a chase, not a setup. Fading: the holiday cluster from the web summary isn't in scan_movers beyond SANTADOGE ($0 5m) and Rizzmas ($538 5m), so the Christmas call is unverified and late; SSI (-37%, $1.4k 5m) and Pingu (17% buys) are dying. Setups to research, not buy: Grinch on a pullback that holds $10k 5m, and fomo only if its 5m crosses $10k with buys holding above 60%; holder, dev and bundle checks run on each before anything. Honest read: most movers sit under $2k 5m, which is dead by the hard line, so this is a quiet board with two live names, not a hot one.
+Meta, from the rows that actually carry volume: pump.fun animal and critter names (Grinch the polar bear, Don Purrlo, Breed, Oatmeal, Kestrel) plus pump-self-referential "classic" names (Classics, Pump Classic, Greenlit), with a smaller AI-parody cluster (Banthropic, Council of High Intelligence, Loom Protocol) that looks like LARP territory and needs the GitHub check. Rising: Grinch at $718k with $48.9k 5m and 54% buys; Banthropic at $1.4M with $93k 5m and 78% buys, 39 hours old, so attention is holding rather than spiking; Kestrel +592% 1h at $164k cap but only $2.8k 5m, too thin for me. Fading: GREEN (0 buys in 5m, -70% 1h), Popcat/Oatmeal (-36%), Breed (-92%, $67 5m), Loom (zero 5m volume). Setups to research, not buy: Grinch at $718k on a pullback that holds its 5m volume, checking that the $36k Grinch ticker is a vamp and not the original; and Banthropic on a dip only if 5m buys stay above 60%, after checking the name isn't a trademark or impersonation play. Data caveat: the web summary's figures (fomo $451k, Breed +852%, Grinch $95k) don't match scan_movers, and its claim that most movers sit under $2k 5m is wrong: six of sixteen do. This board is active, not quiet. The holiday call is not visible in the movers (SANTADOGE and Rizzmas are near zero), so treat it as unverified. No hack- or exploit-named coins appear in the list.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Grinch: $981,091 1h vol, $718,352 mcap, +343% 1h  
   CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
 - BANTHROPIC: $335,778 1h vol, $1,400,098 mcap, +256% 1h  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- Grinch: $246,882 1h vol, $36,046 mcap, +49% 1h  
+  CA `Dbmn3X1QzYGbcC9q6TvYtaLwGCW4Pn3RhJX6eDsVpump`
 - PURRLO: $87,578 1h vol, $114,412 mcap, +59% 1h  
   CA `eJYXFmo74VD7icP9zepGnVuk8r3NchGt19GEq9kpump`
-- BREED: $76,451 1h vol, $1,865 mcap, -92% 1h  
-  CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
-- fomo: $55,746 1h vol, $375,067 mcap, -5% 1h  
-  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
+- Trilly: $78,636 1h vol, $121,545 mcap, +406% 1h  
+  CA `DAUu3ykk1yS821dwd8oqeykyVPNhkh5Po2e4pUoopump`
