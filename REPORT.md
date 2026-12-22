@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T04:26:49Z (paper trading, never real money)
+Updated 2026-12-22T04:42:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3015 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 72 coins being followed, 3016 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-22T04:26:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:25Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 04:41Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:37Z stan (DIP, $60,207 mcap, $16,831 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
+  CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
+- 04:29Z ODALL (MIGRATED, $617,942 mcap, $2,581 5m vol): REJECT, Dev holds 2.8% (>1%) (V13, V17)  
+  CA `BEQpYhrErmd7DkJ6mpQM3bqiqFk6bAinVDQvwZqVYBqR`
 - 04:23Z fyh (FINAL_STRETCH, $16,493 mcap, $34,446 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
   CA `mUcRq6ChhtuKRb7Qi8GKGQuuvgfn2HMuP5EdP5Jpump`
 - 04:23Z SOLCASH (MIGRATED, $512,021 mcap, $94,493 5m vol): REJECT, RugCheck danger: Single holder ownership 45.17%  
@@ -92,14 +96,10 @@ Updated 2026-12-22T04:26:49Z (paper trading, never real money)
   CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
 - 03:49Z InferX (FINAL_STRETCH, $17,944 mcap, $43,094 5m vol): PASS at conviction 2, PASS: InferX is a 4-minute-old pump.fun spike at +966% on 5m, 12x hourly pace, with a 52% buy share and an AI-credits LARP site on a 2.6-day domain that doesn't show this CA. Blocker: "chasing spike" (and "too new"). (V1, V6, V3)  
   CA `4UcGieZuAxdsYGMATu3kGmq6tBxFcfgRiq2fhQSLpump`
-- 03:47Z fomo (DIP, $41,076 mcap, $3,693 5m vol): REJECT, Dev holds 2.3% (>1%) (V13, V17)  
-  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
-- 03:37Z SOLCASH (MIGRATED, $265,426 mcap, $28,897 5m vol): REJECT, RugCheck danger: Single holder ownership 45.22%  
-  CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 5, dumped 46, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 5, dumped 47, flat 2, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 23, ran 2, dumped 18, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 23, ran 2, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
@@ -131,13 +131,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- dev share over 1%: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
-- falling knife (code): blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
-  - ran: StonksC up to 1.53x  
-    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
+- dev share over 1%: blocked 11, ran 0, dumped 9, flat 0, open 2 (saving losses: keep it)
 - thin 5m volume: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+- falling knife (code): blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
+  - ran: StonksC up to 1.53x  
+    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
@@ -178,16 +178,16 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but the flow is concentrated in a few places. Santa/Christmas is the biggest theme on the list: SPILLY at $371k cap with $15k 5m and 66% buys, SANTA SWEENY at $219k with zero 5m (already leaving), and SHIBMAS at $712 5m. With Christmas four days out, this meta is late by V5's timing rule, so treat it as fading unless SPILLY keeps its flow. Fresh pump.fun-launch riffs carry the most real money: J*B at $125k with $41k 5m and +176% in the hour, but only 51% buys, which reads as two-sided churn to check. stan ($54k, $3.5k 5m, 50% buys) is below the $10k 5m bar, and the Pilly mascot family is fading (Pilly $203 5m, PRINTER -90% in the hour, CANDLES at $2 5m). Setups to research, not buy: SPILLY (migrated-range, $15k 5m, 66% buys) and J*B, only if buys hold clearly above 50% and 5m stays near $10k. The web summary's numbers do not match the scan (SANTAPILL at $90k, stan at 58% buys, CC not on the scan list), so I used scan figures only; holder, dev and bundle checks still have to run on each before any entry. Paper only, not financial advice.
+The movers aren't quiet. The meta is fresh pump.fun joke riffs with real buyers, not the Santa or Pilly stuff from the web summary, which doesn't appear on this list. Three coins under an hour old carry the flow: fyh ("fuck you higher", $19.8k cap, $34k 5m, 59% buys, +973% in 1h), Greg ($12.9k cap, $14k 5m, 66% buys) and Sou-Kun ($30.7k cap, $10.4k 5m, 66% buys). A second theme is Solana self-reference: SOLCASH has $100k 5m but only 51% buys, so it reads as churn to check, while the PUMP-named riffs are dead. BANTHROPIC ($3.3k 5m on a $1.7M cap) is fading, and Jesus, testicle, Ligma and Posty are dead or dumping. Research, not buy yet: Sou-Kun and Greg first (buyer share and 5m volume need to hold at $10k+ with the cap still under bond), then fyh, the hottest but already up 973% in an hour, so any entry needs a tight stop and clean holder and bundle checks. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - SOLCASH: $569,189 1h vol, $505,058 mcap, +286% 1h  
   CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
-- J*B: $353,599 1h vol, $189,227 mcap, +168% 1h  
-  CA `9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
-- BANTHROPIC: $72,150 1h vol, $1,729,741 mcap, -17% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- PUMPFOLIO: $52,957 1h vol, $1,929 mcap, +19% 1h  
+- stan: $55,482 1h vol, $59,970 mcap, -10% 1h  
+  CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
+- PUMPFOLIO: $53,126 1h vol, $1,772 mcap, +9% 1h  
   CA `7ThpuSGX32NiXaWfPqTA7Tjjx6SC5qA7cft2TNHupump`
 - fyh: $50,966 1h vol, $19,759 mcap, +973% 1h  
   CA `mUcRq6ChhtuKRb7Qi8GKGQuuvgfn2HMuP5EdP5Jpump`
+- Ligma: $33,231 1h vol, $14,239 mcap, -46% 1h  
+  CA `5CTF7xd88DUjr3CTeUUjYSFTsM9zzCK6JD3B4Rdspump`
