@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T20:08:23Z (paper trading, never real money)
+Updated 2026-12-22T20:23:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
-- Watch log: 81 coins being followed, 3160 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 83 coins being followed, 3163 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-22T20:08:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:07Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 20:23Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:16Z botbook (MIGRATED, $75,869 mcap, $53,520 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 78.9% of supply (>20%) (V17)  
+  CA `e1mM9uB2TRLzbtaBgPwA5TFjDLnNABsKg3infXnpump`
+- 20:12Z INFERA (FINAL_STRETCH, $15,520 mcap, $3,211 5m vol): PASS at conviction 2, PASS — 5m flow is $3.2k (under the $10k bar), the 15m candles are collapsing, and the AI-launchpad story is a one-day-old domain with no GitHub and zero mentions. Dead story, not a probe. (V1, V3, V6, V13)  
+  CA `ANupKgxVs8GcWGucm2S8Azj6Kx5iBVtUsbFg6Z1pump`
+- 20:11Z Grumpy (MIGRATED, $99,120 mcap, $34,345 5m vol): REJECT, Top 10 hold 41.9% ex-pool (>25%) (V13)  
+  CA `2yne4GCea3EeLb1cGaCog75hJFsSA2xkobt3ZUuRpump`
+- 20:11Z Assthropic (MIGRATED, $175,658 mcap, $41,329 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `27nLfGABFMut3wPXQqJoBcqRRvaP2jqzorWfuZxzpump`
+- 20:11Z BTCC (MIGRATED, $163,546 mcap, $66,981 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3xAsNqB8rqa5DLL2RM56nyk7zXoxgzWunPc8JgGgpump`
 - 20:04Z SYRUP (DIP, $41,318 mcap, $32,651 5m vol): REJECT, Dev holds 9.9% (>1%) (V13, V17)  
   CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
 - 20:00Z CBUCKS (DIP, $2,559,780 mcap, $2,008 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
@@ -86,27 +96,17 @@ Updated 2026-12-22T20:08:23Z (paper trading, never real money)
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 19:49Z Slopcoin (MIGRATED, $41,125 mcap, $2,281 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
   CA `9WksNycWkFrqzQYuXmbnFPpT6jMpuiFWEp49wWMQh3Az`
-- 19:48Z CLANKER (MIGRATED, $954,945 mcap, $12,017 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
-  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
-- 19:46Z SWEENY (DIP, $643,970 mcap, $7,514 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.47x the hour's pace, under 0.6x)  
-  CA `GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump`
-- 19:45Z CACHE (MIGRATED, $106,664 mcap, $143,418 5m vol): REJECT, Dev holds 2.2% (>1%) (V13, V17)  
-  CA `8xQ4ZwGLdcwjdaZx2AMWY9mPBzA9NDXfJZLmsGLfpump`
-- 19:32Z BTCC (MIGRATED, $139,514 mcap, $70,442 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `H5HtJxikFexiRqyHnaJVKyKxAYXLPsh2BidAT8Wnpump`
-- 19:22Z Qavvi (DIP, $86,486 mcap, $3,722 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.22x the hour's pace, under 0.6x)  
-  CA `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 5, dumped 40, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 5, dumped 41, flat 1, open 2 (saving losses: keep it)
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
   - ran: Grem up to 1.61x  
     CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
-- RugCheck danger: blocked 38, ran 9, dumped 29, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 40, ran 10, dumped 29, flat 0, open 1 (saving losses: keep it)
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
@@ -138,11 +138,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 14, ran 1, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- other: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 8, ran 0, dumped 6, flat 2, open 0 (saving losses: keep it)
-- bundles over the line: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 9, ran 1, dumped 6, flat 1, open 1 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
+- other: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 0, dumped 6, flat 2, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-22, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net, and every setup and stage lands between -13% and -15%. That is a firm negative: with these bracket outcomes the standard error on 208 coins is about 2 points, and even before the 9.3% cost the gross is about -5%. So costs are not the only problem. The coins themselves lose under a 1.5x/-20% plan. There is no would-buy result to judge, because the routine model logged zero would-buys. It passed on all 90 coins that cleared the checklist, and those 90 did no better than the 118 the checklist failed (-14.4% vs -14.6%; 12.2% vs 18.6% reached 2x, which is within noise at n=90/118). The top-runner list has the same coins showing clashing outcomes elsewhere in the logs, so treat the big multiples as unverified until the price data is checked.
@@ -183,13 +183,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 The board is alive at the top, not underneath. The flow is in pump.fun/PumpSwap launches under a few hours old, and the long tail is mostly dead (about a third of the scan is under $2k on 5m). Two themes are rising: "Classic" naming, where BTCC (Bitcoin Classic: $140k cap, $70k 5m, 83% buys, +144% 1h, 12 min old) is the one live coin, and absurd joke names, where EATCOIN ($22k cap, $18.6k 5m, 56% buys, minutes old) and XSEED (+414% 1h on thin $1.6k 5m) show the pattern. AI/"Claude"-style names look like they're fading: BANTHROPIC is -42% 1h on $617k despite 82% buys, c/c is dead, and CLANKER is flat. Santa is fading too; SWEENY still has $4.9k 5m but is 17 hours old and only +10% 1h. The summary's PUMPC figures ($142k cap, $73k 5m) don't match the scan (about $1k cap, $0 5m, -98% 1h), so I'm trusting the scan and treating PUMPC as dead. Setups to research, not buy: CACHE (cache.markets) ran +184% in its first six minutes on $162k 5m, but buys are only 56%, so I'd want a pullback that holds above $10k 5m with buys above 60% before anything; BTCC is the same test and already up too far to chase; EATCOIN on a pullback that holds $10k 5m. Holder, dev and bundle checks are unrun on all of them and matter most on minute-old launches, so those come before any size decision.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- botbook: $689,360 1h vol, $10,331 mcap, -59% 1h  
+- botbook: $400,565 1h vol, $5,328 mcap, -91% 1h  
   CA `J9VqxuY877Tem53xKYWpBB3k5UyFe9eFPXLiuTFxpump`
+- BTCC: $283,911 1h vol, $1,202 mcap, -98% 1h  
+  CA `H5HtJxikFexiRqyHnaJVKyKxAYXLPsh2BidAT8Wnpump`
+- Assthropic: $245,517 1h vol, $178,136 mcap, +243% 1h  
+  CA `27nLfGABFMut3wPXQqJoBcqRRvaP2jqzorWfuZxzpump`
 - SYRUP: $238,442 1h vol, $42,370 mcap, +67% 1h  
   CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
-- SWEENY: $193,014 1h vol, $641,578 mcap, +11% 1h  
-  CA `GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump`
-- MONA: $185,548 1h vol, $42,769 mcap, +73% 1h  
-  CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
-- PQC: $183,820 1h vol, $19,886 mcap, -19% 1h  
-  CA `HW9nGmaNSjz1RD3Sbi5NKDmRJKUS48t85jsxVFMLbtcf`
+- BTCC: $205,405 1h vol, $163,632 mcap, +184% 1h  
+  CA `3xAsNqB8rqa5DLL2RM56nyk7zXoxgzWunPc8JgGgpump`
