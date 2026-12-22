@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T16:50:29Z (paper trading, never real money)
+Updated 2026-12-22T17:05:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 264 routine calls and 0 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3126 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 69 coins being followed, 3130 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-22T16:50:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:49Z: 4 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 17:05Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:02Z SPILLY (MIGRATED, $246,949 mcap, $9,163 5m vol): PASS at conviction 3, PASS: down 91.5% off a $2.9M peak with 5m flow at 0.64x pace and the pilly theme at 0.35x pace. Nothing here is a bottom we can name a catalyst for. (V1, V6)  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - 16:50Z BANTHROPIC (DIP, $1,121,815 mcap, $5,635 5m vol): PASS at conviction 3, PASS: BANTHROPIC is a -66% DIP on a ban-joke story with no live narrative, no catalyst, 5m flow under $10k, and a site that says "CA: TBA". Blockers: dead story, no catalyst, CA not on own site. (V1, V13)  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 16:45Z fomo (DIP, $189,296 mcap, $4,669 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, no printed higher low, 23-copy ticker field, 1.8-day-old domain. Blocker: narrative/catalyst. (V1, V3, V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-22T16:50:29Z (paper trading, never real money)
   CA `9sYjVwpBof5PVxwDrRo4GEuNWs22bRDxTAqo4GbRpump`
 - 16:17Z SPILLY (DIP, $1,094,550 mcap, $4,645 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- 16:17Z Trilly (DIP, $98,805 mcap, $35,086 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `DAUu3ykk1yS821dwd8oqeykyVPNhkh5Po2e4pUoopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 6, dumped 43, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 6, dumped 44, flat 2, open 0 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
-- flow below pace: blocked 28, ran 3, dumped 19, flat 2, open 4 (saving losses: keep it)
+- flow below pace: blocked 29, ran 3, dumped 20, flat 2, open 4 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
@@ -132,13 +132,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- falling knife (code): blocked 13, ran 1, dumped 11, flat 0, open 1 (saving losses: keep it)
-  - ran: StonksC up to 1.53x  
-    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - other: blocked 12, ran 1, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- dev share over 1%: blocked 11, ran 0, dumped 9, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 12, ran 1, dumped 10, flat 0, open 1 (saving losses: keep it)
+  - ran: StonksC up to 1.53x  
+    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
+- dev share over 1%: blocked 11, ran 0, dumped 10, flat 1, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 10, ran 1, dumped 5, flat 1, open 3 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
@@ -189,9 +189,9 @@ Meta from scan_movers, not the news: the trenches are trading Santa/holiday name
   CA `GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump`
 - SGRINCH: $368,881 1h vol, $126,591 mcap, +144% 1h  
   CA `49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump`
-- TOP10: $173,426 1h vol, $133,456 mcap, +170% 1h  
-  CA `9sYjVwpBof5PVxwDrRo4GEuNWs22bRDxTAqo4GbRpump`
+- SPILLY: $166,898 1h vol, $290,264 mcap, -66% 1h  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
+- Trilly: $166,582 1h vol, $1,382 mcap, -98% 1h  
+  CA `DAUu3ykk1yS821dwd8oqeykyVPNhkh5Po2e4pUoopump`
 - L2E: $127,520 1h vol, $37,029 mcap, -71% 1h  
   CA `D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E`
-- BANTHROPIC: $59,477 1h vol, $1,121,815 mcap, -1% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
