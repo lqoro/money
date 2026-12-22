@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T18:06:53Z (paper trading, never real money)
+Updated 2026-12-22T18:22:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 265 routine calls and 0 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 3136 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 269 routine calls and 0 plan-limit hits in 48h
+- Watch log: 78 coins being followed, 3140 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,52 +73,52 @@ Updated 2026-12-22T18:06:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:05Z: 4 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 18:21Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:21Z BANTHROPIC (DIP, $1,037,721 mcap, $3,107 5m vol): PASS at conviction 3, PASS. Bottom buy with no live story: theme flow at 0.83x pace, zero buzz, no catalyst, and the site doesn't show the CA. Blocker "dead story". (V1, V6, V13)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- 18:20Z aeyong (FINAL_STRETCH, $12,107 mcap, $4,541 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
+  CA `HVXT8ptHKieKtDzfTZZGJ4QLjPZvMFwR3sj77Hznpump`
+- 18:20Z MUNARA (MIGRATED, $39,286 mcap, $55,648 5m vol): PASS at conviction 3, PASS — MUNARA is a 4-minute-old migration that just spiked 40% and printed 12x its hourly 5m pace, with no higher low yet and a day-old LARP-style agent story. Blocker: chasing spike. (V1, V6, V13)  
+  CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
+- 18:17Z CLANKER (MIGRATED, $908,470 mcap, $28,422 5m vol): REJECT, LP only 88% burned/locked (V2, V3, V6)  
+  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
+- 18:16Z fomo (DIP, $183,743 mcap, $5,978 5m vol): PASS at conviction 2, PASS: no catalyst, the team's own site shows "CA TBA", and the entry sits 57% above the printed higher low. Blockers: "dead story", "mid-range entry". (V1, V3, V13)  
+  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
+- 18:15Z SWEENY (DIP, $519,835 mcap, $8,812 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
+  CA `GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump`
+- 18:11Z GRINCH (DIP, $64,122 mcap, $3,100 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 21.1% of supply (>20%) (V17)  
+  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
+- 18:08Z USERZERO (MIGRATED, $118,520 mcap, $9,432 5m vol): PASS at conviction 2, PASS — flow below pace (5m at 0.42x the hourly average, under $10k), no printed higher low, and no catalyst for a bottom buy. Blocker: flow below pace. (V1, V6)  
+  CA `5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump`
 - 17:51Z Qavvi (MIGRATED, $43,197 mcap, $39,557 5m vol): PASS at conviction 3, PASS: Qavvi is one minute old, up 88% on 5m, with no printed higher low and a LARP-shaped site. Chasing a spike (V1, V6).  
   CA `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`
 - 17:40Z KIN (MIGRATED, $33,788 mcap, $2,135 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
   CA `EYtgo8sT6jXmMjJYMQvBmcA45zJ9KjT97h66f5r5pump`
-- 17:34Z BANTHROPIC (DIP, $1,026,777 mcap, $2,784 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 17:31Z AI (MIGRATED, $52,864 mcap, $18,611 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 100.00%  
-  CA `2pudBzDPamjabJXd2sKmjZdPSDDtHQcPHNgFJjbRpump`
-- 17:31Z fomo (MIGRATED, $147,494 mcap, $3,708 5m vol): PASS at conviction 3, PASS: flow at 0.74x pace, no printed higher low, 72% off the high, and no story behind a 24-copy ticker cluster. Blocker: "flow below pace" (V1, V6, V13).  
-  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
-- 17:31Z SWEENY (MIGRATED, $583,897 mcap, $14,605 5m vol): PASS at conviction 3, PASS: flow below pace (5m 0.57x hourly, theme 0.62x), first resistance only 1.26x away, and the site doesn't show the CA. Clean holders, but nothing live to ride. (V1, V3, V6)  
-  CA `GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump`
-- 17:29Z SGRINCH (MIGRATED, $145,754 mcap, $7,726 5m vol): PASS at conviction 3, PASS — flow below pace (5m $7.7k at 0.65x hourly, under the $10k bar), and the Grinch field is 22 copies deep with the team's own site still saying "CA: TBA" on a 2-hour-old domain. (V1, V3, V13)  
-  CA `49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump`
-- 17:27Z PS2 (MIGRATED, $31,650 mcap, $9,475 5m vol): REJECT, Top 10 hold 28.7% ex-pool (>25%) (V13)  
-  CA `GBrU4f9iydPyQ4R6MhoTH9pwaSqSUyG2VeD1p9e3pump`
-- 17:22Z USERZERO (MIGRATED, $133,374 mcap, $25,489 5m vol): PASS at conviction 3, PASS — 0.5h-old migration, 15.5% off a 3-minute-old peak, 5m down 3.3% with no breakout, and a 16-copy "userzero" field with top 10 at 23.7%. Blocker: no breakout. (V1, V6, V13)  
-  CA `5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump`
-- 17:14Z GRINCH (MIGRATED, $46,049 mcap, $4,469 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 6, dumped 41, flat 2, open 1 (saving losses: keep it)
-  - ran: Flywheel up to 1.57x  
-    CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
+- top 10 over 25%: blocked 49, ran 5, dumped 40, flat 2, open 2 (saving losses: keep it)
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 35, ran 9, dumped 25, flat 0, open 1 (saving losses: keep it)
+  - ran: Grem up to 1.61x  
+    CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
+- RugCheck danger: blocked 35, ran 8, dumped 25, flat 0, open 2 (saving losses: keep it)
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
   - ran: perc up to 2.03x  
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
-- flow below pace: blocked 29, ran 2, dumped 22, flat 2, open 3 (saving losses: keep it)
+- flow below pace: blocked 29, ran 2, dumped 22, flat 1, open 4 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-- near the high / chasing: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 4, dumped 15, flat 0, open 2 (saving losses: keep it)
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
   - ran: VIBE up to 1.53x  
@@ -132,13 +132,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: Qavvi up to 1.77x  
     CA `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`
-- falling knife (code): blocked 12, ran 1, dumped 10, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 1, dumped 10, flat 0, open 2 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - dev share over 1%: blocked 11, ran 0, dumped 10, flat 1, open 0 (saving losses: keep it)
 - other: blocked 11, ran 0, dumped 11, flat 0, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 0, dumped 6, flat 1, open 2 (saving losses: keep it)
-- bundles over the line: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 
@@ -181,13 +181,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 The board's clearest cluster is Santa/holiday names (SWEENY, SGRINCH, Santa Pilly). The freshest volume is a generic-name launch hype: AI (Artist Inu) and USERZERO, with 5m volume and 54-61% buys. The holiday theme is mixed. SWEENY is the mature leader at $580k with $13k 5m and 96% buys. SGRINCH is off its top (-21% 1h, $8k 5m), and Santa Pilly is dead at $1.4k, so this reads as a fading tail, not a wave. Setups to research, not buy: SWEENY on a DIP that holds 5m above $10k with buys over 60%, and AI ($53k cap, $18.6k 5m, 61% buys, 0.5h old) on a pullback that keeps 5m above $10k. USERZERO is +450% in an hour on 54% buys, which is a chase, so I'd leave it alone. Seven of fifteen movers sit under $2k 5m, so the board is hot on top and dead underneath. The summary's TOP10 and GRINCH figures aren't in the movers list, so I'm not using them, and its SWEENY numbers ($514k, $14k 5m) differ from the scan, so I trust the scan. Holder, dev and bundle checks are still pending on every coin.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SPILLY: $183,002 1h vol, $1,620 mcap, -99% 1h  
+- USERZERO: $270,718 1h vol, $127,834 mcap, +65% 1h  
+  CA `5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump`
+- SWEENY: $232,604 1h vol, $500,657 mcap, +19% 1h  
+  CA `GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump`
+- SGRINCH: $105,011 1h vol, $1,218 mcap, -99% 1h  
+  CA `49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump`
+- SPILLY: $94,826 1h vol, $1,662 mcap, -99% 1h  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- aeyong: $80,232 1h vol, $3,211 mcap, -40% 1h  
+- aeyong: $81,097 1h vol, $1,999 mcap, -63% 1h  
   CA `CJ9CNJqif313HWreXHAomuB4uASrcYEYuZsQCY98pump`
-- aeyong: $52,103 1h vol, $7,289 mcap, +159% 1h  
-  CA `HVXT8ptHKieKtDzfTZZGJ4QLjPZvMFwR3sj77Hznpump`
-- GRINCH: $40,288 1h vol, $62,485 mcap, +18% 1h  
-  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
-- Qavvi: $39,557 1h vol, $43,197 mcap, +88% 1h  
-  CA `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`
