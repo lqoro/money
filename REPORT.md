@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T18:52:52Z (paper trading, never real money)
+Updated 2026-12-22T19:08:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 0 plan-limit hits in 48h
-- Watch log: 76 coins being followed, 3146 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
+- Watch log: 77 coins being followed, 3150 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-22T18:52:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:52Z: 8 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 19:07Z: 10 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:07Z BANTHROPIC (MIGRATED, $893,373 mcap, $3,615 5m vol): PASS at conviction 2, PASS: BANTHROPIC is a 72.5% drawdown with no catalyst, a 2.5-day-old parody site and a 25-copy ticker field. Blocker: "no catalyst" on a bottom buy (V1, V13).  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- 19:06Z MUNARA (DIP, $38,126 mcap, $3,294 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.17x the hour's pace, under 0.6x)  
+  CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
+- 19:03Z CLANKER (DIP, $890,296 mcap, $3,057 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.05x the hour's pace, under 0.6x)  
+  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
+- 19:01Z SWEENY (MIGRATED, $660,009 mcap, $5,509 5m vol): PASS at conviction 3, PASS: flow below pace (5m $5.5k at 0.73x hourly, under the $10k bar) on a fading holiday theme. The site shows CA "TBA", not this contract, on a 1.2-day-old domain. Pumped holiday name, not a pullback. (V1, V3, V6)  
+  CA `GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump`
+- 18:53Z USERZERO (MIGRATED, $125,990 mcap, $4,733 5m vol): PASS at conviction 2, PASS: flow at 0.43x pace, sellers outnumber buyers, and it's a dead copy in an 18-coin vamp field. Blocker: flow below pace. (V1, V6, V13)  
+  CA `5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump`
 - 18:42Z PUMPC (MIGRATED, $146,039 mcap, $74,624 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `DvLU8gxn5rcJYMPikG5VwzTBqd5WdW4UKtkffGqcpump`
 - 18:37Z Qavvi (DIP, $66,779 mcap, $32,443 5m vol): PASS at conviction 3, PASS: 47 minutes old, 64% off a spike that's still bleeding, and the story is a post-quantum site with no GitHub and 23 copies of its name. Too new, dead story, split crowd (V1, V3, V6).  
@@ -86,45 +96,28 @@ Updated 2026-12-22T18:52:52Z (paper trading, never real money)
   CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
 - 18:21Z BANTHROPIC (DIP, $1,037,721 mcap, $3,107 5m vol): PASS at conviction 3, PASS. Bottom buy with no live story: theme flow at 0.83x pace, zero buzz, no catalyst, and the site doesn't show the CA. Blocker "dead story". (V1, V6, V13)  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 18:20Z aeyong (FINAL_STRETCH, $12,107 mcap, $4,541 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
-  CA `HVXT8ptHKieKtDzfTZZGJ4QLjPZvMFwR3sj77Hznpump`
-- 18:20Z MUNARA (MIGRATED, $39,286 mcap, $55,648 5m vol): PASS at conviction 3, PASS — MUNARA is a 4-minute-old migration that just spiked 40% and printed 12x its hourly 5m pace, with no higher low yet and a day-old LARP-style agent story. Blocker: chasing spike. (V1, V6, V13)  
-  CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-- 18:17Z CLANKER (MIGRATED, $908,470 mcap, $28,422 5m vol): REJECT, LP only 88% burned/locked (V2, V3, V6)  
-  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
-- 18:16Z fomo (DIP, $183,743 mcap, $5,978 5m vol): PASS at conviction 2, PASS: no catalyst, the team's own site shows "CA TBA", and the entry sits 57% above the printed higher low. Blockers: "dead story", "mid-range entry". (V1, V3, V13)  
-  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
-- 18:15Z SWEENY (DIP, $519,835 mcap, $8,812 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
-  CA `GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 5, dumped 38, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 5, dumped 39, flat 2, open 1 (saving losses: keep it)
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
   - ran: Grem up to 1.61x  
     CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
-- RugCheck danger: blocked 36, ran 8, dumped 26, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 36, ran 8, dumped 27, flat 0, open 1 (saving losses: keep it)
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
   - ran: perc up to 2.03x  
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
-- flow below pace: blocked 29, ran 2, dumped 24, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 29, ran 2, dumped 23, flat 1, open 3 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-- near the high / chasing: blocked 20, ran 5, dumped 15, flat 0, open 0 (saving losses: keep it)
-  - ran: canvas up to 2.04x  
-    CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-  - ran: VIBE up to 1.53x  
-    CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
-  - ran: AUTON up to 1.95x  
-    CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
 - too new / sniping: blocked 19, ran 3, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
@@ -132,12 +125,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: Qavvi up to 1.56x  
     CA `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`
-- falling knife (code): blocked 13, ran 1, dumped 10, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
+  - ran: canvas up to 2.04x  
+    CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
+  - ran: VIBE up to 1.53x  
+    CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
+  - ran: AUTON up to 1.95x  
+    CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
+- falling knife (code): blocked 15, ran 1, dumped 10, flat 0, open 4 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - dev share over 1%: blocked 12, ran 0, dumped 10, flat 1, open 1 (saving losses: keep it)
 - other: blocked 10, ran 0, dumped 10, flat 0, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 9, ran 0, dumped 6, flat 1, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 0, dumped 6, flat 2, open 1 (saving losses: keep it)
 - bundles over the line: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
@@ -181,13 +181,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 The board is hot on top and dead underneath: 9 of 15 movers are under $2k on 5m, so the live meta is a few fresh pump.fun/PumpSwap names. Two themes are rising. The first is "Classic"/pump-era naming, with PUMPC (Pump Classic, $142k cap, $73k 5m, 86% buys, 0.1h old) and METC (Meteora Classic, +285% 1h) both launched within the hour. The second is absurd jokes, with FARTCAKE ($62k cap, $42k 5m, 67% buys, 0.3h old) and Ball Drop ($12k cap, $10k 5m, 61% buys, 0.2h old) carrying real flow. Santa/holiday is fading (SGRINCH -99% 1h, $0 5m), and the generic-name AI play is fading too (-65% 1h, $311 5m, despite 94% buys on a tiny tape). Setups to research, not buy: FARTCAKE on a pullback that holds 5m above $10k with buys above 60% (V1, V6), and PUMPC on the same test, since it's already +149% and chasing it is a bad entry. Qavvi has the volume but only 55% buys, so it's a pass until that improves. Holder, dev and bundle checks are still pending on every coin, and the web's "79% of pump.fun tokens stop trading after launch day" (V13) argues for fast exits, not for waiting.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Qavvi: $479,934 1h vol, $69,335 mcap, +202% 1h  
-  CA `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`
+- CLANKER: $778,363 1h vol, $896,325 mcap, +28% 1h  
+  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
+- MUNARA: $233,359 1h vol, $34,351 mcap, +22% 1h  
+  CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
+- USERZERO: $132,276 1h vol, $123,310 mcap, -13% 1h  
+  CA `5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump`
 - PUMPC: $119,963 1h vol, $142,123 mcap, +149% 1h  
   CA `DvLU8gxn5rcJYMPikG5VwzTBqd5WdW4UKtkffGqcpump`
-- FARTCAKE: $106,733 1h vol, $61,553 mcap, +160% 1h  
-  CA `7JpT8xTsLwiAJKBPhuwa1k3uUCkFk9kAp6FBz8bLpump`
-- SGRINCH: $87,393 1h vol, $1,217 mcap, -99% 1h  
-  CA `49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump`
-- Doomscrolling: $35,713 1h vol, $20,673 mcap, +126% 1h  
-  CA `64PENK27Zj1R8HzZKCbyRSd7UG7teB4THaUvmdzpump`
+- SWEENY: $90,409 1h vol, $650,570 mcap, +2% 1h  
+  CA `GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump`
