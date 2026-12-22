@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T07:58:40Z (paper trading, never real money)
+Updated 2026-12-22T08:13:49Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3065 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
+- Watch log: 45 coins being followed, 3067 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-22T07:58:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:58Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 08:12Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:04Z BANTHROPIC (MIGRATED, $908,261 mcap, $5,145 5m vol): PASS at conviction 3, PASS: 72% off the high with no printed higher low, the project site says "CA: TBA" and the story is fading. Blockers: "no higher low", "no catalyst", "fading narrative", "split crowd" (V1, V3, V13).  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 07:41Z jesus (MIGRATED, $74,571 mcap, $4,907 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
   CA `c5FpNBRc5sXeg9Sfnh1qGGW61dRjkS1AM4WTwgTpump`
 - 07:28Z oli (MIGRATED, $74,907 mcap, $4,400 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
@@ -94,31 +96,29 @@ Updated 2026-12-22T07:58:40Z (paper trading, never real money)
   CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
 - 06:33Z BANTHROPIC (DIP, $1,030,338 mcap, $2,020 5m vol): PASS at conviction 3, PASS: DIP with no catalyst, theme flow at 0.74x pace, 5m flow at 0.64x under the 0.7x gate, and the project's site says "X CA: TBA" on a 2-day-old domain. Blocker: bottom buy with no catalyst. (V1, V6, V13)  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 06:29Z Tide (FINAL_STRETCH, $14,283 mcap, $6,630 5m vol): PASS at conviction 3, PASS — Tide is up 72% on the 5m after a +510% hour, sitting in a 9-copy "tide" vamp field with no X, no site and no catalyst. Chasing a spike in a crowd (V1, V6, V13).  
-  CA `46pVDLnzU3AjwEEiq4rRHnuLpKGutcrjM4WzxjNypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 43, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 45, flat 2, open 0 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 36, ran 7, dumped 28, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 7, dumped 27, flat 0, open 1 (saving losses: keep it)
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
-- flow below pace: blocked 24, ran 2, dumped 19, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 2, dumped 20, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-- near the high / chasing: blocked 22, ran 6, dumped 16, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 6, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
@@ -132,10 +132,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - dev share over 1%: blocked 11, ran 0, dumped 10, flat 0, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 9, ran 1, dumped 5, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
@@ -181,13 +181,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 Meta: fresh pump.fun joke and pop-culture tickers are where new volume lands, led by GOKU (~12 min old, $11.5k cap, +381% 1h, 57% buys) and m/ext (Maximum Extropy, ~6 min old, $12.8k 5m, 68% buys), with migrated oli ($205k 1h, +222%, 52% buys) also in the flow. Rising: fresh names with real 1h volume and buy share above 50%. Fading: the AI-lab parody BANTHROPIC ($1.06M cap, $2.1k 5m, 32h old) and the older names (ZOGE, CBUCKS, WoW, Tide, Ligma, CHEESUS), all at $0 to $400 on 5m. The web summary's food/animal setups don't hold on scan_movers: CHEESUS is at $3 on 5m with 0% buys, FOODCOIN and FIESTA aren't on the list, and Tide's +489% reads -90% here, so I'm using the scan figures and not treating CHEESUS as a setup. No setup clears the $10k 5m bar yet: oli is the one to research (it's at $4.8k); m/ext clears it but is minutes old and we don't snipe new pairs, so it's research-only until it ages; GOKU stays on the list at $3.4k. The trenches are thin, not quiet, since five movers have over $1k of 5m volume, and holder, dev and bundle checks are still pending on all of them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- oli: $205,416 1h vol, $74,307 mcap, +222% 1h  
-  CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
-- FIESTA: $69,919 1h vol, $34,123 mcap, -61% 1h  
+- FIESTA: $42,160 1h vol, $33,051 mcap, -16% 1h  
   CA `9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS`
-- m/ext: $50,509 1h vol, $1,938 mcap, -31% 1h  
+- BANTHROPIC: $34,506 1h vol, $918,609 mcap, -17% 1h  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- m/ext: $32,620 1h vol, $1,788 mcap, -77% 1h  
   CA `9waXzGsun9kfJHHnUsohx2kwFUKNrB8syBj8aBjMpump`
-- jesus: $40,212 1h vol, $72,780 mcap, -14% 1h  
-  CA `c5FpNBRc5sXeg9Sfnh1qGGW61dRjkS1AM4WTwgTpump`
-- WIF: $36,039 1h vol, $3,260 mcap, -52% 1h  
-  CA `FnzZqs4QXuEtF3WJeo7rnjZKk68qY5ayee9GYGHtNBfQ`
+- frogboy: $21,808 1h vol, $15,417 mcap, +86% 1h  
+  CA `578Q3r5MDHEJNWvCi1TpVuJPGFeBj9razSTQHT45pump`
+- TRIMMY: $16,562 1h vol, $10,080 mcap, -45% 1h  
+  CA `7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump`
