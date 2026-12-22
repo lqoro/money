@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T09:14:20Z (paper trading, never real money)
+Updated 2026-12-22T09:29:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3074 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3076 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-22T09:14:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:13Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 09:29Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:27Z SPILLY (MIGRATED, $1,224,758 mcap, $5,967 5m vol): PASS at conviction 3, PASS: flow below pace. SPILLY's 5m volume is $5,967, 0.16x its hourly pace, and it sits $1.22M above the $1M line with a spike off a $640 low. Blocker: "flow below pace" (V1, V6).  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
+- 09:18Z IPSUM (FINAL_STRETCH, $15,576 mcap, $8,478 5m vol): REJECT, Top 10 hold 30.5% ex-pool (>25%) (V13)  
+  CA `AZZVoZqbXYpAmg767Px6FuBDXHs3fGQnumHLntkCpump`
 - 09:10Z Light (DIP, $153,249 mcap, $4,506 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
   CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
 - 08:49Z BANTHROPIC (MIGRATED, $798,510 mcap, $8,111 5m vol): PASS at conviction 2, PASS. The site says "CA: TBA," the story has zero buzz, and 25 tokens share the name. Blocker: "dead story" with no catalyst. (V1, V3, V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-22T09:14:20Z (paper trading, never real money)
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 07:41Z jesus (MIGRATED, $74,571 mcap, $4,907 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
   CA `c5FpNBRc5sXeg9Sfnh1qGGW61dRjkS1AM4WTwgTpump`
-- 07:28Z oli (MIGRATED, $74,907 mcap, $4,400 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
-- 07:18Z BANTHROPIC (DIP, $1,091,875 mcap, $1,624 5m vol): REJECT, 5m volume $1,624 is dead (<$2,000) (V1)  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 5, dumped 45, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 5, dumped 45, flat 2, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -113,13 +113,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
-- flow below pace: blocked 24, ran 3, dumped 19, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 24, ran 2, dumped 19, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-  - ran: SPILLY up to 1.74x  
-    CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - near the high / chasing: blocked 20, ran 5, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
@@ -183,13 +181,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 The meta is animal mascots with real flow: Light (The Chosen Cat, $261k cap, $12.5k 5m, 58% buys), MACAQUE ($20k cap, $14k 5m, 61% buys) and the monkey and frog tickers are one play. Character names are fading: Goku is -94% with 0% 5m buys, Anime Jesus is -50% 1h, and FIESTA Dog is -36% 1h. WORKERS (+397% 1h, 61% buys, 0.4h old) is the fresh name to watch. The web summary's numbers don't match scan_movers (Goku is not +381%, m/ext shows $0 on 5m), so I'm using the scan figures. Setups to research, not buy yet: Light is the only one that fits the MIGRATED profile (3.6h old, over $30k cap, over $10k 5m), but it's up 111% in an hour, so I want a pullback first. MACAQUE clears the volume bar but is minutes old, so it's research-only until it ages, and oli has buyers and a $57k cap but only $2.4k 5m. Holder, dev and bundle checks are pending on all of them, so nothing here is verified. Four movers have over $1k 5m, so the trenches are active, not quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SPILLY: $439,880 1h vol, $1,210,675 mcap, +138% 1h  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - Light: $122,517 1h vol, $157,935 mcap, -15% 1h  
   CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
-- BANTHROPIC: $103,708 1h vol, $769,957 mcap, -34% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- oli: $45,788 1h vol, $40,423 mcap, -33% 1h  
-  CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
-- MACAQUE: $44,511 1h vol, $1,628 mcap, -93% 1h  
+- IPSUM: $58,399 1h vol, $15,576 mcap, +818% 1h  
+  CA `AZZVoZqbXYpAmg767Px6FuBDXHs3fGQnumHLntkCpump`
+- MACAQUE: $45,561 1h vol, $1,935 mcap, -92% 1h  
   CA `3CudVPVb417zsU1CTD55p7Kn1AL7eghAJRAikPnLpump`
-- WORKERS: $27,687 1h vol, $2,836 mcap, -60% 1h  
-  CA `6NwXUixdYBwqFTE8Atn3mQSrJE16fZUvrdzxe1FXpump`
+- oli: $38,351 1h vol, $43,887 mcap, +10% 1h  
+  CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
