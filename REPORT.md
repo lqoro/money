@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T00:09:19Z (paper trading, never real money)
+Updated 2026-12-22T00:24:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 0 plan-limit hits in 48h
-- Watch log: 99 coins being followed, 3222 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
+- Watch log: 97 coins being followed, 2950 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-22T00:09:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:08Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 00:24Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:21Z OBLIT (DIP, $93,035 mcap, $33,312 5m vol): PASS at conviction 3, PASS: OBLIT is a saw-tooth dip in an 18-copy field, its theme is at 0.1x pace, and the last 5m candle is up 42%. Blocker: no catalyst, theme flow dead. (V1, V13)  
+  CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
+- 00:17Z BANTHROPIC (DIP, $1,639,312 mcap, $2,238 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- 00:16Z Pilly (no setup, $27,288 mcap, $22,826 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `HjMHHEiewoRJSj7VPBJzD8RuHPq64Q4XyT4Nf26BG1ba`
+- 00:16Z Pilly (MIGRATED, $89,826 mcap, $53,858 5m vol): PASS at conviction 3, PASS: "no higher low" and "split crowd". Pilly is one of 24 same-name copies and not the 5m leader, with no printed reclaim and no catalyst. (V1, V3, V6)  
+  CA `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump`
+- 00:15Z CLANKER (MIGRATED, $663,299 mcap, $3,870 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and the coin's own site doesn't show its CA. The clanker theme's 5m is 0.06x its hourly pace, so the crowd has left. (V1, V6, V13)  
+  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
 - 00:01Z Pilly (MIGRATED, $49,150 mcap, $50,590 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
   CA `5cnyxAuwFdtkJzmMwukoxmBMYasAe8W8Ub8namkupump`
 - 23:59Z SOLP (MIGRATED, $35,288 mcap, $39,398 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -86,20 +96,10 @@ Updated 2026-12-22T00:09:19Z (paper trading, never real money)
   CA `4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump`
 - 23:50Z MEMEC (MIGRATED, $129,710 mcap, $7,317 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and it's a copy in a 25-coin Classic field where FUC leads. Blocker: "flow below pace" (V1, V6, V13).  
   CA `6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump`
-- 23:45Z LANA (MIGRATED, $49,091 mcap, $19,939 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
-  CA `AKVZgv2ydt4Bv2rZC99chooU5ANXdsJuQSVkFTSMWTaG`
-- 23:35Z OBLIT (MIGRATED, $223,308 mcap, $47,830 5m vol): PASS at conviction 3, PASS: not the leader of a 19-copy OBLIT field, 5m flow at 0.88x pace, no printed higher low on a 24% spike fade, no catalyst. (V1, V3, V6)  
-  CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-- 23:32Z BANTHROPIC (DIP, $1,400,010 mcap, $2,134 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 23:31Z SOLLC (no setup, $29,843 mcap, $2,295 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `5DGb741ZswU4yYHYw6DU68Mu82qksgxgu4UbdcbSoLLC`
-- 23:29Z CLANKER (MIGRATED, $210,591 mcap, $98,123 5m vol): REJECT, Top 10 hold 39.6% ex-pool (>25%) (V13)  
-  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 44, flat 1, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 6, dumped 44, flat 1, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 23, ran 2, dumped 19, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 24, ran 2, dumped 18, flat 0, open 4 (saving losses: keep it)
   - ran: SANTABALLS up to 1.64x  
     CA `GwNxtDhjTk8Mzz2mjGccKKf2V2GvC3YVJHRFpiWCpump`
   - ran: SANTAMOUSE up to 1.56x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4kUbi5kcYwtFbjRpnZk1KgiygpLy86ejktUaFWZ9pump`
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-- other: blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
+- other: blocked 15, ran 2, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: Ultimate up to 5.39x  
     CA `9x3Tp6iHm9R7qkcjqb6t1QcVfNJPM1KxYYVLaK3hpump`
   - ran: MIMIC up to 1.85x  
@@ -138,13 +138,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 9, ran 1, dumped 6, flat 1, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-- bundles over the line: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
+- bundles over the line: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
-- dev share over 1%: blocked 7, ran 0, dumped 7, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-21, claude-opus-5-5)
 Nothing has a positive after-cost edge. Every setup and every stage lost money under the simple plan. The best bucket was coins the brain reviewed and passed (n=66, -9.0% net), and right behind it was MIGRATED (n=88, -9.9%). Costs average 9.3% per round trip on a $10 buy, so the simple plan needs about 42% of coins to reach 1.5x before -20% just to break even. The best bucket managed 28.8% (95% CI roughly 18–40%) on one day of one meta. That shortfall is clear even with this few samples. The one hopeful sign is in the tails, and that is too thin and too duplicated to trust yet. I can't answer whether the routine model's would-buys beat the coins it passed on, because it made zero would-buy calls in 24h. All 66 coins it reviewed were PASS. Coins that passed the checklist did beat coins that failed it (ran 28.8% vs 18.2%, net -9.0% vs -15.0%), so the filter separates something, but the survivors still lose after costs.
@@ -185,13 +185,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 The live meta is "Classic" OG-name riffs plus single-word absurd-character jokes. This is not quiet: MEMEC (Meme Classic, PumpSwap, $115k cap, $39k 5m, 63% buys) and MANEKI Classic ($69k, +152% on the hour) lead the Classic cluster, while Memecoin Classic ($19k, 26% buys) shows the copies splitting into winners and sellers. The second theme is absurd single-name jokes: GODWHEEL (The God of Flywheels, $15k cap, $23k 5m, 60% buys, +740% on the hour) and Pipenv ($45k, $9.9k 5m, 53% buys, a dev-tool name riff). Mascot and animal jokes are fading: BITTY is down 39% on 23% buys with $277 5m, FELT has 17% buys, Chad Cheese is down 25%, and tiger has buyers at $9.8k but only $1.7k 5m. Web headlines on memecoin winter and the Trump dinner suggest news-driven attention is thin, so flow is concentrating in a few copies. Setups to research, not buys: MEMEC as a MIGRATED candidate only if it is confirmed as the original Classic and 5m holds above $10k on a pullback; GODWHEEL as an early pump.fun idea, where I'd want a pullback that keeps volume after the +740% hour rather than a chase; and Pipenv if its 5m clears $10k. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MEMEC: $233,360 1h vol, $124,550 mcap, +138% 1h  
-  CA `6AjnXvt2GVSTkv22PixGBf9omKPt6AjaxGX6LwQppump`
+- CLANKER: $859,461 1h vol, $650,958 mcap, +884% 1h  
+  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
+- OBLIT: $606,368 1h vol, $92,567 mcap, -51% 1h  
+  CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
+- Pilly: $421,179 1h vol, $86,443 mcap, +95% 1h  
+  CA `5b5prUum7FHfEhbsAkv2Y5SLxNu8xsg9p6PNhJ2kpump`
 - CC: $185,032 1h vol, $812,389 mcap, +65% 1h  
   CA `9BZAnpKoFDupGcKTXL8ktgrgzbCV66ox5RfVV9kkpump`
 - SOLP: $97,728 1h vol, $36,343 mcap, +53% 1h  
   CA `4yUobDdoNAH5gUhN3ZVAh6wdmcJcg44aLwJqscospump`
-- BTCC: $79,791 1h vol, $1,319 mcap, -99% 1h  
-  CA `5pjp7EybNhBPw9Mr97oGcCPmRKmqhHvi3ShDQ2ijpump`
-- MISANTHROPIC: $78,630 1h vol, $3,166 mcap, -96% 1h  
-  CA `BRCgfoHZxkqcayiL9BBCmPZp7sGCYRWJMBg5xKehpump`
