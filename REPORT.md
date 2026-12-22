@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T19:08:01Z (paper trading, never real money)
+Updated 2026-12-22T19:23:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3150 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 269 routine calls and 0 plan-limit hits in 48h
+- Watch log: 80 coins being followed, 3152 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-22T19:08:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:07Z: 10 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 19:22Z: 6 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 19:22Z Qavvi (DIP, $86,486 mcap, $3,722 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.22x the hour's pace, under 0.6x)  
+  CA `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`
+- 19:20Z Fartmas (FINAL_STRETCH, $13,628 mcap, $5,663 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
+- 19:18Z FARTCAKE (MIGRATED, $73,749 mcap, $5,706 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `7JpT8xTsLwiAJKBPhuwa1k3uUCkFk9kAp6FBz8bLpump`
+- 19:11Z SADCAT (MIGRATED, $151,828 mcap, $3,453 5m vol): REJECT, Top 10 hold 35.0% ex-pool (>25%) (V13)  
+  CA `4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump`
+- 19:10Z Rato (FINAL_STRETCH, $14,287 mcap, $6,075 5m vol): PASS at conviction 2, PASS: chasing spike on a same-ticker vamp with no story. 5m +37%, 1h +760%, and it's not the leader of its ticker field. (V1, V6)  
+  CA `HLUCS9aoq2LxaHn14aetXZwhTitcafAm9rUdVdYvpump`
 - 19:07Z BANTHROPIC (MIGRATED, $893,373 mcap, $3,615 5m vol): PASS at conviction 2, PASS: BANTHROPIC is a 72.5% drawdown with no catalyst, a 2.5-day-old parody site and a 25-copy ticker field. Blocker: "no catalyst" on a bottom buy (V1, V13).  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 19:06Z MUNARA (DIP, $38,126 mcap, $3,294 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.17x the hour's pace, under 0.6x)  
@@ -86,27 +96,17 @@ Updated 2026-12-22T19:08:01Z (paper trading, never real money)
   CA `GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump`
 - 18:53Z USERZERO (MIGRATED, $125,990 mcap, $4,733 5m vol): PASS at conviction 2, PASS: flow at 0.43x pace, sellers outnumber buyers, and it's a dead copy in an 18-coin vamp field. Blocker: flow below pace. (V1, V6, V13)  
   CA `5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump`
-- 18:42Z PUMPC (MIGRATED, $146,039 mcap, $74,624 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `DvLU8gxn5rcJYMPikG5VwzTBqd5WdW4UKtkffGqcpump`
-- 18:37Z Qavvi (DIP, $66,779 mcap, $32,443 5m vol): PASS at conviction 3, PASS: 47 minutes old, 64% off a spike that's still bleeding, and the story is a post-quantum site with no GitHub and 23 copies of its name. Too new, dead story, split crowd (V1, V3, V6).  
-  CA `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`
-- 18:32Z FARTCAKE (MIGRATED, $59,761 mcap, $52,745 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 86.1% of supply (>20%) (V17)  
-  CA `7JpT8xTsLwiAJKBPhuwa1k3uUCkFk9kAp6FBz8bLpump`
-- 18:31Z Ball (FINAL_STRETCH, $14,416 mcap, $9,395 5m vol): REJECT, Dev holds 1.5% (>1%) (V13, V17)  
-  CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- 18:21Z BANTHROPIC (DIP, $1,037,721 mcap, $3,107 5m vol): PASS at conviction 3, PASS. Bottom buy with no live story: theme flow at 0.83x pace, zero buzz, no catalyst, and the site doesn't show the CA. Blocker "dead story". (V1, V6, V13)  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 5, dumped 39, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 5, dumped 38, flat 2, open 2 (saving losses: keep it)
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
   - ran: Grem up to 1.61x  
     CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
-- RugCheck danger: blocked 36, ran 8, dumped 27, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 37, ran 8, dumped 27, flat 0, open 2 (saving losses: keep it)
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
@@ -118,26 +118,26 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-- too new / sniping: blocked 19, ran 3, dumped 16, flat 0, open 0 (saving losses: keep it)
-  - ran: Pochi up to 1.81x  
-    CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-  - ran: WNFT up to 1.99x  
-    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-  - ran: Qavvi up to 1.56x  
-    CA `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`
-- near the high / chasing: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
   - ran: VIBE up to 1.53x  
     CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
-- falling knife (code): blocked 15, ran 1, dumped 10, flat 0, open 4 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
+  - ran: Pochi up to 1.81x  
+    CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
+  - ran: WNFT up to 1.99x  
+    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
+- falling knife (code): blocked 16, ran 2, dumped 10, flat 0, open 4 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
+  - ran: MUNARA up to 1.94x  
+    CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
 - dev share over 1%: blocked 12, ran 0, dumped 10, flat 1, open 1 (saving losses: keep it)
-- other: blocked 10, ran 0, dumped 10, flat 0, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 0, dumped 6, flat 2, open 1 (saving losses: keep it)
+- other: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 8, ran 1, dumped 5, flat 1, open 1 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
@@ -183,11 +183,11 @@ The board is hot on top and dead underneath: 9 of 15 movers are under $2k on 5m,
 ## Moving most in its scans, last 30 min (1h volume)
 - CLANKER: $778,363 1h vol, $896,325 mcap, +28% 1h  
   CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
+- FARTCAKE: $244,297 1h vol, $75,129 mcap, +138% 1h  
+  CA `7JpT8xTsLwiAJKBPhuwa1k3uUCkFk9kAp6FBz8bLpump`
 - MUNARA: $233,359 1h vol, $34,351 mcap, +22% 1h  
   CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
+- Qavvi: $199,157 1h vol, $86,486 mcap, -31% 1h  
+  CA `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`
 - USERZERO: $132,276 1h vol, $123,310 mcap, -13% 1h  
   CA `5zqj7o6umSxDA5DK9UZGed66W63hgtwMEVGNM8Ykpump`
-- PUMPC: $119,963 1h vol, $142,123 mcap, +149% 1h  
-  CA `DvLU8gxn5rcJYMPikG5VwzTBqd5WdW4UKtkffGqcpump`
-- SWEENY: $90,409 1h vol, $650,570 mcap, +2% 1h  
-  CA `GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump`
