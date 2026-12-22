@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T08:29:01Z (paper trading, never real money)
+Updated 2026-12-22T08:44:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3070 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3072 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-22T08:29:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:28Z: 9 coins, 9 with pairs, 0 passed the market filters, 0 researched
+- 08:43Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:42Z SPILLY (MIGRATED, $938,655 mcap, $5,143 5m vol): PASS at conviction 2, PASS: SPILLY flow is at 0.09x its hourly pace, no higher low has printed, and the peak is only 1.2x away. A Christmas coin with $5k on the 5m is a crowd that already left (V1, V6).  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - 08:25Z Light (MIGRATED, $254,419 mcap, $15,955 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
   CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
 - 08:18Z WORKERS (no setup, $9,932 mcap, $2,735 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -94,8 +96,6 @@ Updated 2026-12-22T08:29:01Z (paper trading, never real money)
   CA `9waXzGsun9kfJHHnUsohx2kwFUKNrB8syBj8aBjMpump`
 - 07:01Z FIESTA (MIGRATED, $90,059 mcap, $4,029 5m vol): PASS at conviction 2, PASS: chasing. FIESTA is up 305% in an hour and only 9% off its 1h peak, 5m flow is 0.22x its hourly pace at $4k, and no higher low has printed. Blocker: "chasing" (V1, V6).  
   CA `9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS`
-- 07:01Z WIF (FINAL_STRETCH, $14,111 mcap, $27,929 5m vol): PASS at conviction 3, PASS: blocker "split crowd." This is a 15-copy "elon hat wif" vamp field, and this CA isn't the leader (this_is_leader: false). It's also up 196% in 5 minutes, which is chasing a spike. (V1, V3, V6)  
-  CA `FnzZqs4QXuEtF3WJeo7rnjZKk68qY5ayee9GYGHtNBfQ`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 35, ran 7, dumped 27, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 7, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
-- flow below pace: blocked 24, ran 2, dumped 20, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 25, ran 2, dumped 20, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
@@ -128,10 +128,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - too new / sniping: blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-- other: blocked 14, ran 1, dumped 12, flat 0, open 1 (saving losses: keep it)
+- other: blocked 14, ran 1, dumped 13, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- dev share over 1%: blocked 11, ran 0, dumped 10, flat 0, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
 - falling knife (code): blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
@@ -178,16 +178,16 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: fresh pump.fun joke and pop-culture tickers are where new volume lands, led by GOKU (~12 min old, $11.5k cap, +381% 1h, 57% buys) and m/ext (Maximum Extropy, ~6 min old, $12.8k 5m, 68% buys), with migrated oli ($205k 1h, +222%, 52% buys) also in the flow. Rising: fresh names with real 1h volume and buy share above 50%. Fading: the AI-lab parody BANTHROPIC ($1.06M cap, $2.1k 5m, 32h old) and the older names (ZOGE, CBUCKS, WoW, Tide, Ligma, CHEESUS), all at $0 to $400 on 5m. The web summary's food/animal setups don't hold on scan_movers: CHEESUS is at $3 on 5m with 0% buys, FOODCOIN and FIESTA aren't on the list, and Tide's +489% reads -90% here, so I'm using the scan figures and not treating CHEESUS as a setup. No setup clears the $10k 5m bar yet: oli is the one to research (it's at $4.8k); m/ext clears it but is minutes old and we don't snipe new pairs, so it's research-only until it ages; GOKU stays on the list at $3.4k. The trenches are thin, not quiet, since five movers have over $1k of 5m volume, and holder, dev and bundle checks are still pending on all of them.
+The meta is animal mascots with real flow: Light (The Chosen Cat, $261k cap, $12.5k 5m, 58% buys), MACAQUE ($20k cap, $14k 5m, 61% buys) and the monkey and frog tickers are one play. Character names are fading: Goku is -94% with 0% 5m buys, Anime Jesus is -50% 1h, and FIESTA Dog is -36% 1h. WORKERS (+397% 1h, 61% buys, 0.4h old) is the fresh name to watch. The web summary's numbers don't match scan_movers (Goku is not +381%, m/ext shows $0 on 5m), so I'm using the scan figures. Setups to research, not buy yet: Light is the only one that fits the MIGRATED profile (3.6h old, over $30k cap, over $10k 5m), but it's up 111% in an hour, so I want a pullback first. MACAQUE clears the volume bar but is minutes old, so it's research-only until it ages, and oli has buyers and a $57k cap but only $2.4k 5m. Holder, dev and bundle checks are pending on all of them, so nothing here is verified. Four movers have over $1k 5m, so the trenches are active, not quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SPILLY: $721,005 1h vol, $938,655 mcap, +178% 1h  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - Light: $273,360 1h vol, $260,731 mcap, +111% 1h  
   CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
 - oli: $76,349 1h vol, $56,713 mcap, +7% 1h  
   CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
-- BANTHROPIC: $34,506 1h vol, $918,609 mcap, -17% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- jesus: $25,930 1h vol, $48,389 mcap, -50% 1h  
-  CA `c5FpNBRc5sXeg9Sfnh1qGGW61dRjkS1AM4WTwgTpump`
+- MACAQUE: $42,638 1h vol, $3,800 mcap, -84% 1h  
+  CA `3CudVPVb417zsU1CTD55p7Kn1AL7eghAJRAikPnLpump`
 - WORKERS: $20,171 1h vol, $11,983 mcap, +397% 1h  
   CA `6NwXUixdYBwqFTE8Atn3mQSrJE16fZUvrdzxe1FXpump`
