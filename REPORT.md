@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T09:59:42Z (paper trading, never real money)
+Updated 2026-12-22T10:14:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 0 plan-limit hits in 48h
-- Watch log: 41 coins being followed, 3081 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 241 routine calls and 0 plan-limit hits in 48h
+- Watch log: 43 coins being followed, 3082 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-22T09:59:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:58Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 10:14Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:13Z SANTADOGE (MIGRATED, $366,493 mcap, $9,203 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
+  CA `EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump`
+- 10:13Z SPILLY (MIGRATED, $1,232,026 mcap, $7,440 5m vol): PASS at conviction 3, PASS. Flow below pace, theme below pace, and the first target is too close. Santa theme is cooling into Christmas. (V1, V6)  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
+- 10:06Z RTM (FINAL_STRETCH, $11,738 mcap, $7,612 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
 - 09:58Z PILLY (MIGRATED, $66,665 mcap, $12,847 5m vol): PASS at conviction 3, PASS — up 70% in the last 5m, 30 minutes old, and its prior high is only 1.17x away. That's chasing a spike in a 16-copy vamp field (V1, V6).  
   CA `83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump`
 - 09:56Z Light (DIP, $152,303 mcap, $5,715 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 22.7% of supply (>20%) (V17)  
@@ -90,23 +96,17 @@ Updated 2026-12-22T09:59:42Z (paper trading, never real money)
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 08:42Z SPILLY (MIGRATED, $938,655 mcap, $5,143 5m vol): PASS at conviction 2, PASS: SPILLY flow is at 0.09x its hourly pace, no higher low has printed, and the peak is only 1.2x away. A Christmas coin with $5k on the 5m is a crowd that already left (V1, V6).  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- 08:25Z Light (MIGRATED, $254,419 mcap, $15,955 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 22.5% of supply (>20%) (V17)  
-  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
-- 08:18Z WORKERS (no setup, $9,932 mcap, $2,735 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `6NwXUixdYBwqFTE8Atn3mQSrJE16fZUvrdzxe1FXpump`
-- 08:13Z oli (DIP, $56,754 mcap, $2,438 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.38x the hour's pace, under 0.6x)  
-  CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 5, dumped 46, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 5, dumped 46, flat 2, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 33, ran 7, dumped 26, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 7, dumped 26, flat 0, open 1 (saving losses: keep it)
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
   - ran: ETCHED up to 2.01x  
@@ -125,9 +125,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- too new / sniping: blocked 17, ran 1, dumped 15, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
+  - ran: PILLY up to 2.37x  
+    CA `83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump`
 - other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
@@ -181,13 +183,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 Trencher, meta read from scan_movers. The live theme is Santa/Christmas: SPILLY (Santa Pilly, $1.21M cap, 6.2h old, +138% 1h, 71% buys, $6.2k 5m) is the cleanest holiday mover, but Christmas is three days out and holiday metas usually fade fast (V5), so the window is closing. The animal-mascot play the web summary calls hot is fading on the scan figures, which I'm using over the web numbers: Light is -15% 1h at $158k cap with $3.1k 5m, and MACAQUE is -92% 1h with $48 on 5m. Character names are mixed: Goku's +101% 1h is stale with zero 5m volume, Anime Jesus is +30% on 42% buys, and Fiesta Dog and WORKERS are down. IPSUM (pump.fun, 0.9h old, $15.6k cap, +818% 1h, $8.5k 5m, 58% buys) is the freshest runner, but it's chasing a spike. Four movers have over $1k 5m, so the trenches are active, but nothing clears the $10k 5m bar. Setups to research, not buy: SPILLY on a pullback (the only one near the MIGRATED profile by age and cap, but short on 5m volume), and IPSUM only if it holds after the first run. Holder, dev and bundle checks are pending on both, so nothing is verified.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SANTADOGE: $409,472 1h vol, $355,339 mcap, +59% 1h  
+  CA `EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump`
+- SPILLY: $126,698 1h vol, $1,247,042 mcap, +4% 1h  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - PILLY: $119,166 1h vol, $64,706 mcap, +38% 1h  
   CA `83DJ7MgtxmKs9D7Vo4ZxVe7D8vzYKcPEF48jRFSGpump`
 - Light: $64,312 1h vol, $151,832 mcap, -5% 1h  
   CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
-- frogboy: $23,386 1h vol, $20,686 mcap, -12% 1h  
-  CA `578Q3r5MDHEJNWvCi1TpVuJPGFeBj9razSTQHT45pump`
-- oli: $15,804 1h vol, $40,218 mcap, -15% 1h  
-  CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
-- jesus: $11,046 1h vol, $61,462 mcap, +29% 1h  
-  CA `c5FpNBRc5sXeg9Sfnh1qGGW61dRjkS1AM4WTwgTpump`
+- RTM: $34,086 1h vol, $12,270 mcap, +532% 1h  
+  CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
