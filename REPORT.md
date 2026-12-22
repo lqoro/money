@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T14:02:00Z (paper trading, never real money)
+Updated 2026-12-22T14:17:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 248 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3111 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 246 routine calls and 0 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 3113 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-22T14:02:00Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:00Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 14:16Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:04Z 1SHARE (FINAL_STRETCH, $15,187 mcap, $2,534 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
+  CA `FxC1SNVEnvtioj9YHoaaMSdkbTW7A56VUrdPrhTfpump`
 - 14:00Z SPILLY (DIP, $1,143,136 mcap, $3,690 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.41x the hour's pace, under 0.6x)  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - 13:54Z SSI (MIGRATED, $49,115 mcap, $2,526 5m vol): REJECT, Dev holds 2.9% (>1%) (V13, V17)  
@@ -94,19 +96,17 @@ Updated 2026-12-22T14:02:00Z (paper trading, never real money)
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - 13:15Z Loom (FINAL_STRETCH, $13,866 mcap, $27,870 5m vol): PASS at conviction 3, PASS: Loom is a 3-minute-old pump.fun copy, up 753% on 5m, in a 22-copy "loom protocol" field with no catalyst. Blocker: chasing spike. (V1, V6, V13)  
   CA `3UVQUx6YojfzJ1ncSwZfYaWeUunKPdx96zyPtYVppump`
-- 13:05Z PHANTA (FINAL_STRETCH, $11,921 mcap, $2,737 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
-  CA `4HJG6DTdnnTBY34D13qkDuDUiFzq8yqhHuyqsMgEpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 6, dumped 41, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 6, dumped 41, flat 2, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 36, ran 9, dumped 27, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 9, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
   - ran: ETCHED up to 2.01x  
@@ -185,13 +185,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Meta: fresh pump.fun animal and food-joke names are where the scan's buyers are (Grinch the polar bear, Pingu, Popcat/Oatmeal, fomo, Breed, GREEN), mostly launched within the last 0 to 3 hours. Rising: Grinch ($10.2k 5m, 59% buys, $95k cap, -25% 1h) and fomo ($451k cap, 86% buys, but only $5.9k 5m). Breed is +852% in six minutes on a six-minute-old launch, which is a chase, not a setup. Fading: the holiday cluster from the web summary isn't in scan_movers beyond SANTADOGE ($0 5m) and Rizzmas ($538 5m), so the Christmas call is unverified and late; SSI (-37%, $1.4k 5m) and Pingu (17% buys) are dying. Setups to research, not buy: Grinch on a pullback that holds $10k 5m, and fomo only if its 5m crosses $10k with buys holding above 60%; holder, dev and bundle checks run on each before anything. Honest read: most movers sit under $2k 5m, which is dead by the hard line, so this is a quiet board with two live names, not a hot one.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Grinch: $297,324 1h vol, $95,565 mcap, -25% 1h  
-  CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-- BUNK: $134,122 1h vol, $114,792 mcap, -2% 1h  
-  CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
 - SPILLY: $108,145 1h vol, $1,179,399 mcap, -13% 1h  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- Loom: $95,842 1h vol, $2,152 mcap, +32% 1h  
+- Loom: $96,146 1h vol, $1,970 mcap, +21% 1h  
   CA `3UVQUx6YojfzJ1ncSwZfYaWeUunKPdx96zyPtYVppump`
-- WNFT: $83,680 1h vol, $3,408 mcap, -85% 1h  
-  CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
+- Tesera: $76,614 1h vol, $1,348 mcap, -95% 1h  
+  CA `J9Ro2TVQT9Q6yWBMVRkmKPNaAKy99uQmCuFtLZoJpump`
+- 1SHARE: $55,357 1h vol, $16,028 mcap, +498% 1h  
+  CA `FxC1SNVEnvtioj9YHoaaMSdkbTW7A56VUrdPrhTfpump`
+- GENESIS: $35,784 1h vol, $44,440 mcap, +14% 1h  
+  CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
