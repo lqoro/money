@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T05:57:45Z (paper trading, never real money)
+Updated 2026-12-22T06:12:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 234 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3039 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 236 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3042 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-22T05:57:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:56Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 06:12Z: 8 coins, 8 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 06:12Z Loom (MIGRATED, $31,468 mcap, $9,225 5m vol): PASS at conviction 3, PASS: "Loom" is a 21-copy vamp field and this CA is not its leader (about 9% of the theme's 5m volume). It is also up 71% on the 5m with flow below pace and no printed higher low. Blockers: split crowd, chasing spike, flow below pace (V1, V3, V6).  
+  CA `31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT`
+- 06:05Z TRIMMY (FINAL_STRETCH, $13,883 mcap, $9,989 5m vol): PASS at conviction 3, PASS: no story on the radar, no X or website, top 10 at 23.3%, and a 6-copy vamp field. Farm until proven otherwise (V6, V13).  
+  CA `7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump`
+- 06:03Z GOAT (FINAL_STRETCH, $20,353 mcap, $15,992 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `7QgmcRM41gT9STiH8GHCq487zGQsbPvCmoQYNmHPpump`
 - 05:52Z SOLT (MIGRATED, $56,862 mcap, $1,824 5m vol): REJECT, 5m volume $1,824 is dead (<$2,000) (V1)  
   CA `CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump`
 - 05:38Z J*B (MIGRATED, $43,876 mcap, $2,111 5m vol): PASS at conviction 2, PASS: flow at 0.32x hourly pace, 83% off a $255k peak, no printed higher low, theme at 0.72x pace. Dead bounce (V1, V6).  
@@ -90,12 +96,6 @@ Updated 2026-12-22T05:57:45Z (paper trading, never real money)
   CA `CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump`
 - 05:06Z Loom (MIGRATED, $89,740 mcap, $24,347 5m vol): PASS at conviction 3, PASS: Loom is a copy in a 24-coin "loom" field, not the leader, and it has no printed higher low after a 262% hour. Blockers: split crowd, no higher low, chasing spike (V1, V3, V6).  
   CA `31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT`
-- 04:51Z BANTHROPIC (DIP, $1,726,456 mcap, $3,433 5m vol): PASS at conviction 2, PASS. Target too close, flow below pace, and the story is fading. The ticker has 25 copies and the site shows no CA. (V1, V6, V13)  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 04:42Z J*B (MIGRATED, $50,924 mcap, $16,767 5m vol): PASS at conviction 2, PASS. Falling knife, 80% off a $254k high with no printed higher low, flow at 0.7x pace, and a 20-copy vamp field with a new site and no catalyst. Blocker: "dead story" plus "no higher low". (V1, V6, V13)  
-  CA `9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
-- 04:37Z stan (DIP, $60,207 mcap, $16,831 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
-  CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 37, ran 8, dumped 28, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 38, ran 8, dumped 28, flat 0, open 2 (saving losses: keep it)
   - ran: DOGEMAS up to 1.51x  
     CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
-- near the high / chasing: blocked 25, ran 5, dumped 19, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 5, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 22, ran 2, dumped 17, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 23, ran 2, dumped 18, flat 1, open 2 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
@@ -131,11 +131,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- dev share over 1%: blocked 11, ran 0, dumped 9, flat 0, open 2 (saving losses: keep it)
+- dev share over 1%: blocked 11, ran 0, dumped 10, flat 0, open 1 (saving losses: keep it)
 - falling knife (code): blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-- thin 5m volume: blocked 8, ran 1, dumped 4, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
@@ -181,13 +181,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 The movers are not quiet. SOLCASH ($74k 5m on a $513k cap) and Loom ($30k 5m, $91k cap, 0.3h old, +266% in 1h) carry real flow, and fresh riffs SOLT, LADDER and FAUSTIAN are up 260-840% in an hour on thin 5m volume with 53-58% buys. The two themes are fresh pump.fun joke tickers and Solana self-reference (Loom, SOLCASH, SOLT), while the Christmas riff is fading (Ho Ho Hoes at $29 5m with zero buys). Most of the rest is dead or dumping: fyh, Sou-Kun, Mil, WoW, J*B and HHH are down 55-94% or show zero 5m buys, and ODALL is a 152h Raydium coin on $54 5m. The web summary's figures for fyh ($19.8k cap, +973%), Sou-Kun ($30.7k cap, 66% buys) and Greg (not on the list at all) contradict scan_movers, so I'm ignoring them. Setups to research: Loom first, needing 5m volume to hold above $10k and buy share above 55%, with a tight stop under the 1h low; SOLT only if its 5m clears $10k. SOLCASH is a PASS at 50% buys (churn), and the 250%+ pumps are exit-liquidity territory until holder and bundle checks come back (V1, V6, V13). Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SOLCASH: $663,965 1h vol, $6,503 mcap, -99% 1h  
+- SOLCASH: $500,742 1h vol, $5,440 mcap, -99% 1h  
   CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
-- Loom: $253,338 1h vol, $21,346 mcap, -36% 1h  
+- Loom: $138,074 1h vol, $31,468 mcap, -56% 1h  
   CA `31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT`
 - SOLT: $82,374 1h vol, $58,759 mcap, +143% 1h  
   CA `CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump`
-- J*B: $78,083 1h vol, $43,876 mcap, -37% 1h  
-  CA `9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
-- BANTHROPIC: $60,377 1h vol, $1,004,408 mcap, -38% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- GOAT: $54,786 1h vol, $20,353 mcap, +958% 1h  
+  CA `7QgmcRM41gT9STiH8GHCq487zGQsbPvCmoQYNmHPpump`
+- TRIMMY: $53,654 1h vol, $13,690 mcap, +287% 1h  
+  CA `7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump`
