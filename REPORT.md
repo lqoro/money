@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T19:53:19Z (paper trading, never real money)
+Updated 2026-12-22T20:08:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 0 plan-limit hits in 48h
-- Watch log: 81 coins being followed, 3157 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
+- Watch log: 81 coins being followed, 3160 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-22T19:53:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:52Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 20:07Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:04Z SYRUP (DIP, $41,318 mcap, $32,651 5m vol): REJECT, Dev holds 9.9% (>1%) (V13, V17)  
+  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
+- 20:00Z CBUCKS (DIP, $2,559,780 mcap, $2,008 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 19:58Z MONA (DIP, $45,330 mcap, $80,795 5m vol): PASS at conviction 2, PASS — chasing spike, no printed higher low, and no catalyst for a bottom buy. 21 copies of the ticker, no radar presence. Farm-shaped spike until it proves otherwise. (V1, V6, V13)  
+  CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
 - 19:51Z BANTHROPIC (MIGRATED, $614,513 mcap, $7,710 5m vol): PASS at conviction 3, PASS: falling knife, 81% off a $3.25M peak, no catalyst, no printed higher low, site says CA TBA. Blocker: no catalyst / no higher low. (V1, V3, V6)  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 19:49Z Slopcoin (MIGRATED, $41,125 mcap, $2,281 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-22T19:53:19Z (paper trading, never real money)
   CA `H5HtJxikFexiRqyHnaJVKyKxAYXLPsh2BidAT8Wnpump`
 - 19:22Z Qavvi (DIP, $86,486 mcap, $3,722 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.22x the hour's pace, under 0.6x)  
   CA `F1GWmp725bKSEuMkc2sqiMyrzR3WqdbsGsmYoR1mpump`
-- 19:20Z Fartmas (FINAL_STRETCH, $13,628 mcap, $5,663 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
-- 19:18Z FARTCAKE (MIGRATED, $73,749 mcap, $5,706 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `7JpT8xTsLwiAJKBPhuwa1k3uUCkFk9kAp6FBz8bLpump`
-- 19:11Z SADCAT (MIGRATED, $151,828 mcap, $3,453 5m vol): REJECT, Top 10 hold 35.0% ex-pool (>25%) (V13)  
-  CA `4YQ4sjcFKdBDX6oJrfUkgDeeDuR4n8mCexSFfRyzpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 5, dumped 38, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 5, dumped 40, flat 1, open 2 (saving losses: keep it)
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
   - ran: Grem up to 1.61x  
     CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
-- RugCheck danger: blocked 38, ran 9, dumped 28, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 38, ran 9, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-- near the high / chasing: blocked 18, ran 4, dumped 14, flat 0, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 19, ran 4, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
   - ran: VIBE up to 1.53x  
@@ -130,12 +130,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- falling knife (code): blocked 15, ran 2, dumped 11, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-- dev share over 1%: blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 14, ran 1, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
 - other: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
@@ -180,16 +180,16 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The board is hot on top and dead underneath: 9 of 15 movers are under $2k on 5m, so the live meta is a few fresh pump.fun/PumpSwap names. Two themes are rising. The first is "Classic"/pump-era naming, with PUMPC (Pump Classic, $142k cap, $73k 5m, 86% buys, 0.1h old) and METC (Meteora Classic, +285% 1h) both launched within the hour. The second is absurd jokes, with FARTCAKE ($62k cap, $42k 5m, 67% buys, 0.3h old) and Ball Drop ($12k cap, $10k 5m, 61% buys, 0.2h old) carrying real flow. Santa/holiday is fading (SGRINCH -99% 1h, $0 5m), and the generic-name AI play is fading too (-65% 1h, $311 5m, despite 94% buys on a tiny tape). Setups to research, not buy: FARTCAKE on a pullback that holds 5m above $10k with buys above 60% (V1, V6), and PUMPC on the same test, since it's already +149% and chasing it is a bad entry. Qavvi has the volume but only 55% buys, so it's a pass until that improves. Holder, dev and bundle checks are still pending on every coin, and the web's "79% of pump.fun tokens stop trading after launch day" (V13) argues for fast exits, not for waiting.
+The board is alive at the top, not underneath. The flow is in pump.fun/PumpSwap launches under a few hours old, and the long tail is mostly dead (about a third of the scan is under $2k on 5m). Two themes are rising: "Classic" naming, where BTCC (Bitcoin Classic: $140k cap, $70k 5m, 83% buys, +144% 1h, 12 min old) is the one live coin, and absurd joke names, where EATCOIN ($22k cap, $18.6k 5m, 56% buys, minutes old) and XSEED (+414% 1h on thin $1.6k 5m) show the pattern. AI/"Claude"-style names look like they're fading: BANTHROPIC is -42% 1h on $617k despite 82% buys, c/c is dead, and CLANKER is flat. Santa is fading too; SWEENY still has $4.9k 5m but is 17 hours old and only +10% 1h. The summary's PUMPC figures ($142k cap, $73k 5m) don't match the scan (about $1k cap, $0 5m, -98% 1h), so I'm trusting the scan and treating PUMPC as dead. Setups to research, not buy: CACHE (cache.markets) ran +184% in its first six minutes on $162k 5m, but buys are only 56%, so I'd want a pullback that holds above $10k 5m with buys above 60% before anything; BTCC is the same test and already up too far to chase; EATCOIN on a pullback that holds $10k 5m. Holder, dev and bundle checks are unrun on all of them and matter most on minute-old launches, so those come before any size decision.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- botbook: $679,742 1h vol, $16,128 mcap, -35% 1h  
+- botbook: $689,360 1h vol, $10,331 mcap, -59% 1h  
   CA `J9VqxuY877Tem53xKYWpBB3k5UyFe9eFPXLiuTFxpump`
+- SYRUP: $238,442 1h vol, $42,370 mcap, +67% 1h  
+  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
 - SWEENY: $193,014 1h vol, $641,578 mcap, +11% 1h  
   CA `GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump`
-- CACHE: $161,656 1h vol, $74,144 mcap, +184% 1h  
-  CA `8xQ4ZwGLdcwjdaZx2AMWY9mPBzA9NDXfJZLmsGLfpump`
-- BTCC: $153,782 1h vol, $139,514 mcap, +144% 1h  
-  CA `H5HtJxikFexiRqyHnaJVKyKxAYXLPsh2BidAT8Wnpump`
-- CLANKER: $130,246 1h vol, $947,429 mcap, +4% 1h  
-  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
+- MONA: $185,548 1h vol, $42,769 mcap, +73% 1h  
+  CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
+- PQC: $183,820 1h vol, $19,886 mcap, -19% 1h  
+  CA `HW9nGmaNSjz1RD3Sbi5NKDmRJKUS48t85jsxVFMLbtcf`
