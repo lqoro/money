@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T13:46:46Z (paper trading, never real money)
+Updated 2026-12-22T14:02:00Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 249 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3111 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 248 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3111 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-22T13:46:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:46Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 14:00Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 14:00Z SPILLY (DIP, $1,143,136 mcap, $3,690 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.41x the hour's pace, under 0.6x)  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
+- 13:54Z SSI (MIGRATED, $49,115 mcap, $2,526 5m vol): REJECT, Dev holds 2.9% (>1%) (V13, V17)  
+  CA `Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ`
 - 13:42Z fomo (MIGRATED, $440,163 mcap, $5,587 5m vol): PASS at conviction 3, PASS — 7% off a 15x spike high, 5m flow at $5.6k under the $10k bar, and the site shows no CA in a 23-copy field. Chasing (V1, V6, V13).  
   CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
 - 13:39Z BREED (FINAL_STRETCH, $13,504 mcap, $28,871 5m vol): PASS at conviction 2, PASS: five-minute-old pump.fun copy in a six-copy "breed" field, up 684% on a spike, with no X, no narrative and top 10 at 19.3%. Chasing a launch spike (V1, V3, V6).  
@@ -92,14 +96,10 @@ Updated 2026-12-22T13:46:46Z (paper trading, never real money)
   CA `3UVQUx6YojfzJ1ncSwZfYaWeUunKPdx96zyPtYVppump`
 - 13:05Z PHANTA (FINAL_STRETCH, $11,921 mcap, $2,737 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
   CA `4HJG6DTdnnTBY34D13qkDuDUiFzq8yqhHuyqsMgEpump`
-- 13:00Z WNFT (FINAL_STRETCH, $12,062 mcap, $21,938 5m vol): PASS at conviction 2, PASS: wNFT is a 9-minute-old pump.fun copy in a 17-coin "wnft" field, up 116% on its last 5m candle with no catalyst and no printed higher low. Blockers: chasing spike, too new, no catalyst (V1, V6, V13).  
-  CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- 12:57Z GENESIS (MIGRATED, $57,436 mcap, $3,617 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
-  CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 6, dumped 40, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 6, dumped 41, flat 2, open 0 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-- near the high / chasing: blocked 22, ran 3, dumped 17, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 4, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
   - ran: VIBE up to 1.53x  
@@ -130,16 +130,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
+- falling knife (code): blocked 13, ran 2, dumped 10, flat 0, open 1 (saving losses: keep it)
+  - ran: StonksC up to 1.53x  
+    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
+  - ran: Grinch up to 2.47x  
+    CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
 - other: blocked 12, ran 1, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- falling knife (code): blocked 12, ran 1, dumped 9, flat 0, open 2 (saving losses: keep it)
-  - ran: StonksC up to 1.53x  
-    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - thin 5m volume: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- dev share over 1%: blocked 11, ran 0, dumped 9, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 11, ran 0, dumped 8, flat 1, open 2 (saving losses: keep it)
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
@@ -187,9 +189,9 @@ Meta: fresh pump.fun animal and food-joke names are where the scan's buyers are 
   CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
 - BUNK: $134,122 1h vol, $114,792 mcap, -2% 1h  
   CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
-- WNFT: $82,180 1h vol, $6,944 mcap, -70% 1h  
+- SPILLY: $108,145 1h vol, $1,179,399 mcap, -13% 1h  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
+- Loom: $95,842 1h vol, $2,152 mcap, +32% 1h  
+  CA `3UVQUx6YojfzJ1ncSwZfYaWeUunKPdx96zyPtYVppump`
+- WNFT: $83,680 1h vol, $3,408 mcap, -85% 1h  
   CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- fomo: $68,557 1h vol, $450,947 mcap, +2% 1h  
-  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
-- Tesera: $65,363 1h vol, $23,401 mcap, -6% 1h  
-  CA `J9Ro2TVQT9Q6yWBMVRkmKPNaAKy99uQmCuFtLZoJpump`
