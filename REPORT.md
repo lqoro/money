@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T08:59:16Z (paper trading, never real money)
+Updated 2026-12-22T09:14:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3072 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 44 coins being followed, 3074 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-22T08:59:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:58Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 09:13Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:10Z Light (DIP, $153,249 mcap, $4,506 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
+  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
 - 08:49Z BANTHROPIC (MIGRATED, $798,510 mcap, $8,111 5m vol): PASS at conviction 2, PASS. The site says "CA: TBA," the story has zero buzz, and 25 tokens share the name. Blocker: "dead story" with no catalyst. (V1, V3, V13)  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 08:42Z SPILLY (MIGRATED, $938,655 mcap, $5,143 5m vol): PASS at conviction 2, PASS: SPILLY flow is at 0.09x its hourly pace, no higher low has printed, and the peak is only 1.2x away. A Christmas coin with $5k on the 5m is a crowd that already left (V1, V6).  
@@ -94,8 +96,6 @@ Updated 2026-12-22T08:59:16Z (paper trading, never real money)
   CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
 - 07:18Z BANTHROPIC (DIP, $1,091,875 mcap, $1,624 5m vol): REJECT, 5m volume $1,624 is dead (<$2,000) (V1)  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 07:08Z m/ext (FINAL_STRETCH, $12,065 mcap, $12,838 5m vol): PASS at conviction 3, PASS: chasing spike, too new. A 100% 5m candle at 5.6x pace, 8 minutes old, no higher low printed. Let it prove a base first (V1, V6).  
-  CA `9waXzGsun9kfJHHnUsohx2kwFUKNrB8syBj8aBjMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -134,13 +134,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
 - dev share over 1%: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
+  - ran: StonksC up to 1.53x  
+    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - thin 5m volume: blocked 9, ran 1, dumped 6, flat 2, open 0 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- falling knife (code): blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
-  - ran: StonksC up to 1.53x  
-    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-- bundles over the line: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 
@@ -183,13 +183,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 The meta is animal mascots with real flow: Light (The Chosen Cat, $261k cap, $12.5k 5m, 58% buys), MACAQUE ($20k cap, $14k 5m, 61% buys) and the monkey and frog tickers are one play. Character names are fading: Goku is -94% with 0% 5m buys, Anime Jesus is -50% 1h, and FIESTA Dog is -36% 1h. WORKERS (+397% 1h, 61% buys, 0.4h old) is the fresh name to watch. The web summary's numbers don't match scan_movers (Goku is not +381%, m/ext shows $0 on 5m), so I'm using the scan figures. Setups to research, not buy yet: Light is the only one that fits the MIGRATED profile (3.6h old, over $30k cap, over $10k 5m), but it's up 111% in an hour, so I want a pullback first. MACAQUE clears the volume bar but is minutes old, so it's research-only until it ages, and oli has buyers and a $57k cap but only $2.4k 5m. Holder, dev and bundle checks are pending on all of them, so nothing here is verified. Four movers have over $1k 5m, so the trenches are active, not quiet.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SPILLY: $721,005 1h vol, $938,655 mcap, +178% 1h  
-  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
+- Light: $122,517 1h vol, $157,935 mcap, -15% 1h  
+  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
 - BANTHROPIC: $103,708 1h vol, $769,957 mcap, -34% 1h  
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- oli: $53,073 1h vol, $42,790 mcap, -40% 1h  
+- oli: $45,788 1h vol, $40,423 mcap, -33% 1h  
   CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
-- MACAQUE: $43,984 1h vol, $2,121 mcap, -91% 1h  
+- MACAQUE: $44,511 1h vol, $1,628 mcap, -93% 1h  
   CA `3CudVPVb417zsU1CTD55p7Kn1AL7eghAJRAikPnLpump`
-- Taeyangi: $19,018 1h vol, $6,971 mcap, +119% 1h  
-  CA `6gejXTYLxEWt3BMTeAhnJifGC8ioyDZyqMaAMyVnpump`
+- WORKERS: $27,687 1h vol, $2,836 mcap, -60% 1h  
+  CA `6NwXUixdYBwqFTE8Atn3mQSrJE16fZUvrdzxe1FXpump`
