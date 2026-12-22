@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T16:19:19Z (paper trading, never real money)
+Updated 2026-12-22T16:34:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 259 routine calls and 0 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 3125 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 258 routine calls and 0 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 3125 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-22T16:19:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:18Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 16:33Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:31Z RYOSHI  (DIP, $173,580 mcap, $1,961 5m vol): REJECT, 5m volume $1,961 is dead (<$2,000) (V1)  
+  CA `DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump`
+- 16:29Z GRINCH (DIP, $83,163 mcap, $4,221 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
+  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
+- 16:26Z TOP10 (MIGRATED, $143,973 mcap, $27,215 5m vol): PASS at conviction 3, PASS — blocker "chasing spike" plus "too new": up 43% in 5m, 14 minutes old, no printed higher low, and the site doesn't show this CA. Comp hype, not a base. (V1, V3, V6)  
+  CA `9sYjVwpBof5PVxwDrRo4GEuNWs22bRDxTAqo4GbRpump`
 - 16:17Z SPILLY (DIP, $1,094,550 mcap, $4,645 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - 16:17Z Trilly (DIP, $98,805 mcap, $35,086 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -90,16 +96,10 @@ Updated 2026-12-22T16:19:19Z (paper trading, never real money)
   CA `49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump`
 - 15:52Z L2E (DIP, $103,193 mcap, $9,428 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
   CA `D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E`
-- 15:48Z Grinch (DIP, $43,219 mcap, $5,043 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `Dbmn3X1QzYGbcC9q6TvYtaLwGCW4Pn3RhJX6eDsVpump`
-- 15:31Z SPILLY (DIP, $1,469,254 mcap, $16,126 5m vol): PASS at conviction 3, PASS: flow is at 0.61x its hourly pace on a $1.47M coin 49.6% off a $2.9M peak, and no catalyst turned up for a bottom buy. Blocker: "flow below pace" (V1, V6).  
-  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- 15:31Z Trilly (MIGRATED, $282,813 mcap, $119,573 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `DAUu3ykk1yS821dwd8oqeykyVPNhkh5Po2e4pUoopump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 43, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 43, flat 2, open 1 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
-- flow below pace: blocked 26, ran 3, dumped 19, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 25, ran 3, dumped 19, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
@@ -127,22 +127,22 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
-- too new / sniping: blocked 19, ran 2, dumped 16, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 20, ran 2, dumped 18, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- falling knife (code): blocked 14, ran 1, dumped 11, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 1, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-- other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
+- other: blocked 12, ran 1, dumped 11, flat 0, open 0 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- dev share over 1%: blocked 12, ran 0, dumped 10, flat 1, open 1 (saving losses: keep it)
-- thin 5m volume: blocked 9, ran 1, dumped 6, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 11, ran 0, dumped 9, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 1, dumped 5, flat 1, open 2 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- bundles over the line: blocked 6, ran 1, dumped 3, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 
@@ -187,11 +187,11 @@ Meta on scan_movers: fresh pump.fun launches with real 5-minute flow and buyers 
 ## Moving most in its scans, last 30 min (1h volume)
 - Trilly: $536,943 1h vol, $98,805 mcap, -26% 1h  
   CA `DAUu3ykk1yS821dwd8oqeykyVPNhkh5Po2e4pUoopump`
-- L2E: $316,842 1h vol, $91,448 mcap, +287% 1h  
-  CA `D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E`
 - SPILLY: $286,760 1h vol, $1,114,933 mcap, -48% 1h  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- SGRINCH: $193,991 1h vol, $120,103 mcap, +132% 1h  
-  CA `49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump`
-- MRBEAST: $127,065 1h vol, $1,633 mcap, -93% 1h  
+- TOP10: $173,426 1h vol, $133,456 mcap, +170% 1h  
+  CA `9sYjVwpBof5PVxwDrRo4GEuNWs22bRDxTAqo4GbRpump`
+- MRBEAST: $93,829 1h vol, $1,523 mcap, -92% 1h  
   CA `3MNBmS7AoQRddFGKGbLf61UNK726Cf2H6BAS5n7Apump`
+- GRINCH: $54,614 1h vol, $89,519 mcap, +107% 1h  
+  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
