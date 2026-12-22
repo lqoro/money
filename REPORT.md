@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T07:43:32Z (paper trading, never real money)
+Updated 2026-12-22T07:58:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3062 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 46 coins being followed, 3065 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-22T07:43:32Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:42Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 07:58Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 07:41Z jesus (MIGRATED, $74,571 mcap, $4,907 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-22T07:43:32Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 5, dumped 43, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 43, flat 2, open 2 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-- near the high / chasing: blocked 22, ran 5, dumped 16, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 6, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
@@ -138,7 +138,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-- bundles over the line: blocked 7, ran 1, dumped 4, flat 1, open 1 (saving losses: keep it)
+- bundles over the line: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 
@@ -183,11 +183,11 @@ Meta: fresh pump.fun joke and pop-culture tickers are where new volume lands, le
 ## Moving most in its scans, last 30 min (1h volume)
 - oli: $205,416 1h vol, $74,307 mcap, +222% 1h  
   CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
+- FIESTA: $69,919 1h vol, $34,123 mcap, -61% 1h  
+  CA `9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS`
+- m/ext: $50,509 1h vol, $1,938 mcap, -31% 1h  
+  CA `9waXzGsun9kfJHHnUsohx2kwFUKNrB8syBj8aBjMpump`
 - jesus: $40,212 1h vol, $72,780 mcap, -14% 1h  
   CA `c5FpNBRc5sXeg9Sfnh1qGGW61dRjkS1AM4WTwgTpump`
-- frogboy: $34,796 1h vol, $13,773 mcap, +138% 1h  
-  CA `578Q3r5MDHEJNWvCi1TpVuJPGFeBj9razSTQHT45pump`
-- BANTHROPIC: $27,155 1h vol, $1,064,599 mcap, +6% 1h  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- TRIMMY: $25,207 1h vol, $14,319 mcap, -41% 1h  
-  CA `7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump`
+- WIF: $36,039 1h vol, $3,260 mcap, -52% 1h  
+  CA `FnzZqs4QXuEtF3WJeo7rnjZKk68qY5ayee9GYGHtNBfQ`
