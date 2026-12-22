@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T23:10:00Z (paper trading, never real money)
+Updated 2026-12-22T23:25:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 275 routine calls and 0 plan-limit hits in 48h
-- Watch log: 90 coins being followed, 3200 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
+- Watch log: 91 coins being followed, 3202 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-22T23:10:00Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:09Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 23:24Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:20Z FRAUDE (MIGRATED, $176,497 mcap, $105,227 5m vol): PASS at conviction 3, PASS — chasing spike (5m +25.8%, 5.2x hourly pace), no printed higher low, a 2.6-day-old site that doesn't show this CA, and no outside buzz on a 7-copy ticker. Blockers: "chasing spike", "no higher low", "too new". (V1, V3, V6, V13)  
+  CA `E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump`
+- 23:12Z botbook (MIGRATED, $49,011 mcap, $2,798 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
+  CA `CpqHszEMZ28YwqNeeiDw8TRi9s1uMfYFmj1KvAqbpump`
+- 23:12Z ROBO (MIGRATED, $278,017 mcap, $17,125 5m vol): REJECT, LP only 48% burned/locked (V2, V3, V6)  
+  CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
 - 23:08Z ZSHIB (MIGRATED, $176,178 mcap, $34,445 5m vol): PASS at conviction 3, PASS — chasing spike: +54% on the 5m at 1.27x under the high, sell-heavy flow (47% buys), 13-copy animal-Inu field with no catalyst. Blockers: "chasing spike", "target too close", bottom-buy rule unmet. (V1, V6, V13)  
   CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
 - 22:55Z PILLMAS (MIGRATED, $121,272 mcap, $4,844 5m vol): PASS at conviction 3, PASS. Flow is at 0.35x pace, the Christmas-pun crowd is split four ways, and the project's own site doesn't show this CA. Blocker: flow below pace. (V1, V6, V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-22T23:10:00Z (paper trading, never real money)
   CA `8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump`
 - 22:33Z three (DIP, $667,586 mcap, $5,450 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 30.9% of supply (>20%) (V17)  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 22:27Z ROBO (MIGRATED, $179,928 mcap, $2,511 5m vol): REJECT, LP only 48% burned/locked (V2, V3, V6)  
-  CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
-- 22:20Z SYRUP (DIP, $133,466 mcap, $4,695 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.35x the hour's pace, under 0.6x)  
-  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
-- 22:20Z CBUCKS (DIP, $2,849,614 mcap, $10,308 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 7, dumped 40, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 7, dumped 40, flat 0, open 4 (saving losses: keep it)
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
   - ran: Grem up to 1.61x  
     CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
   - ran: COLONY up to 1.79x  
     CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
-- RugCheck danger: blocked 42, ran 9, dumped 31, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 41, ran 10, dumped 30, flat 0, open 1 (saving losses: keep it)
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
-- too new / sniping: blocked 20, ran 3, dumped 16, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 21, ran 3, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
@@ -185,13 +185,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Not quiet. Two themes are rising and one is fading. Rising: quantum names. QPM (Quantum Proof Money, 128k cap, 83k 5m, 86% buys, +152% 1h, 12 min old) and KISHU (Post Quantum Inu, 52k cap, 55k 5m, 62% buys, 30 min old) are both trading hard, and CoinGecko's Quantum-Resistant category confirms the theme. Rising, weaker: animal Inus. ZINU (Anonymous Inu, 47k cap, 30k 5m, 68% buys, +86% 1h, 6 min old) has the cleanest volume in the group, and ZSHIB's +377% 1h is a spike on 826 of 5m volume, so it's out. Fading: Christmas puns. CAT and TROLLMAS have dead 5m volume, TROLLMAS is -83% 1h, PILLMAS is -4% on 4k of 5m, and Dec 22 is late for a Christmas meta that ran in November (V5). The Solana and Zcash copycats (SOL2, ZBANK) are dead. Setups to research, not buy yet: QPM, KISHU and ZINU. All three are young, so run holder, dev and bundle checks before any size, and check whether KISHU and ZINU are vamps of each other (V1). The DOGE "memecoin winter" headline cuts against the animal theme. The cat and Claude names in the web summary aren't on the scan, so I'm not counting them. No hack-named coins in this set.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KISHU: $590,759 1h vol, $51,674 mcap, +95% 1h  
-  CA `DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW`
+- FRAUDE: $254,059 1h vol, $215,147 mcap, +289% 1h  
+  CA `E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump`
 - ZSHIB: $241,355 1h vol, $195,079 mcap, +76% 1h  
   CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
 - PILLMAS: $160,307 1h vol, $122,028 mcap, -4% 1h  
   CA `GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump`
-- QPM: $159,065 1h vol, $128,024 mcap, +152% 1h  
-  CA `8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump`
-- botbook: $110,863 1h vol, $50,150 mcap, +128% 1h  
+- ROBO: $112,600 1h vol, $275,815 mcap, +52% 1h  
+  CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
+- botbook: $77,059 1h vol, $48,140 mcap, -2% 1h  
   CA `CpqHszEMZ28YwqNeeiDw8TRi9s1uMfYFmj1KvAqbpump`
