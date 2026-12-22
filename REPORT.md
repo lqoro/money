@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T06:28:09Z (paper trading, never real money)
+Updated 2026-12-22T06:43:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3047 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 237 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3047 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-22T06:28:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:27Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:42Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:33Z BANTHROPIC (DIP, $1,030,338 mcap, $2,020 5m vol): PASS at conviction 3, PASS: DIP with no catalyst, theme flow at 0.74x pace, 5m flow at 0.64x under the 0.7x gate, and the project's site says "X CA: TBA" on a 2-day-old domain. Blocker: bottom buy with no catalyst. (V1, V6, V13)  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
+- 06:29Z Tide (FINAL_STRETCH, $14,283 mcap, $6,630 5m vol): PASS at conviction 3, PASS — Tide is up 72% on the 5m after a +510% hour, sitting in a 9-copy "tide" vamp field with no X, no site and no catalyst. Chasing a spike in a crowd (V1, V6, V13).  
+  CA `46pVDLnzU3AjwEEiq4rRHnuLpKGutcrjM4WzxjNypump`
 - 06:15Z FIESTA (MIGRATED, $91,830 mcap, $17,202 5m vol): PASS at conviction 3, PASS: chasing spike, 7% off the high after +50% in 5m. Crowd of 26 same-ticker coins. Blocker "chasing spike" (V1, V6).  
   CA `9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS`
 - 06:12Z Loom (MIGRATED, $31,468 mcap, $9,225 5m vol): PASS at conviction 3, PASS: "Loom" is a 21-copy vamp field and this CA is not its leader (about 9% of the theme's 5m volume). It is also up 71% on the 5m with flow below pace and no printed higher low. Blockers: split crowd, chasing spike, flow below pace (V1, V3, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-22T06:28:09Z (paper trading, never real money)
   CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
 - 05:23Z stan (DIP, $49,292 mcap, $4,216 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
   CA `2bmzJWpUjxER84EFn1cCy56ZvUhjhvNVmppJnVZPpump`
-- 05:09Z SOLCASH (MIGRATED, $504,784 mcap, $67,066 5m vol): REJECT, RugCheck danger: Single holder ownership 45.17%  
-  CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
-- 05:07Z SOLT (FINAL_STRETCH, $16,666 mcap, $6,406 5m vol): PASS at conviction 3, PASS: parabolic 30-minute run (+30% on the 5m, about 3.5x off the 15m low) on $6.4k 5m volume with no story and no socials. That's a chase, not a setup (V1, V6).  
-  CA `CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
-- near the high / chasing: blocked 23, ran 5, dumped 17, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 5, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 23, ran 2, dumped 18, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 2, dumped 18, flat 2, open 2 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
@@ -178,16 +178,16 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The movers are not quiet. SOLCASH ($74k 5m on a $513k cap) and Loom ($30k 5m, $91k cap, 0.3h old, +266% in 1h) carry real flow, and fresh riffs SOLT, LADDER and FAUSTIAN are up 260-840% in an hour on thin 5m volume with 53-58% buys. The two themes are fresh pump.fun joke tickers and Solana self-reference (Loom, SOLCASH, SOLT), while the Christmas riff is fading (Ho Ho Hoes at $29 5m with zero buys). Most of the rest is dead or dumping: fyh, Sou-Kun, Mil, WoW, J*B and HHH are down 55-94% or show zero 5m buys, and ODALL is a 152h Raydium coin on $54 5m. The web summary's figures for fyh ($19.8k cap, +973%), Sou-Kun ($30.7k cap, 66% buys) and Greg (not on the list at all) contradict scan_movers, so I'm ignoring them. Setups to research: Loom first, needing 5m volume to hold above $10k and buy share above 55%, with a tight stop under the 1h low; SOLT only if its 5m clears $10k. SOLCASH is a PASS at 50% buys (churn), and the 250%+ pumps are exit-liquidity territory until holder and bundle checks come back (V1, V6, V13). Paper only, not financial advice.
+The movers are running on cheap pump.fun joke tickers with food, animal and pop-culture names, mostly under 4 hours old with caps of $3k to $90k. CHEESUS ($11.5k cap, $15.9k 5m, 67% buys), FOODCOIN ($3k cap, $9.1k 5m) and FIESTA Dog (Meteora, $89k cap, $18.7k 5m, 61% buys) carry the flow, while Tide (+489% in 1h on 49% buys) looks like exit liquidity (V1, V6). Solana self-reference is fading: SOLCASH is down 99% on $123 of 5m volume, and Loom dropped 56% in an hour but still does $9.2k of 5m at 62% buys. The older names (Jesus, WoW, ZOGE, ODALL, J*B) are dead or dumping. Setups to research: CHEESUS first (best buy share and flow relative to cap, stop under its 1h low), Loom only if its 5m holds above $10k, and FIESTA only on a pullback, not a chase after +217%. Holder, dev and bundle checks are still pending on every coin. The web summary's SOLT, SOLCASH and fyh figures don't match scan_movers, so I'm ignoring them.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SOLCASH: $235,674 1h vol, $5,471 mcap, -99% 1h  
-  CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
 - FIESTA: $150,227 1h vol, $89,098 mcap, +217% 1h  
   CA `9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS`
-- Loom: $138,074 1h vol, $31,468 mcap, -56% 1h  
-  CA `31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT`
-- GOAT: $54,786 1h vol, $20,353 mcap, +958% 1h  
-  CA `7QgmcRM41gT9STiH8GHCq487zGQsbPvCmoQYNmHPpump`
-- TRIMMY: $53,654 1h vol, $13,690 mcap, +287% 1h  
-  CA `7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump`
+- SOLCASH: $94,096 1h vol, $5,389 mcap, -99% 1h  
+  CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
+- SOLT: $57,601 1h vol, $13,859 mcap, -71% 1h  
+  CA `CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump`
+- METC: $40,906 1h vol, $1,862 mcap, -92% 1h  
+  CA `NiqcFxWbvm7Ss8WLPxXza4pugCZeCQqve9UWbAdpump`
+- BANTHROPIC: $38,115 1h vol, $999,676 mcap, -2% 1h  
+  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
