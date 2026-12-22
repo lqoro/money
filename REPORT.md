@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T13:16:39Z (paper trading, never real money)
+Updated 2026-12-22T13:31:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 246 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3108 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 42 coins being followed, 3110 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-22T13:16:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:14Z: 3 coins, 3 with pairs, 2 passed the market filters, 2 researched
+- 13:31Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 13:16Z SPILLY (DIP, $1,260,653 mcap, $3,928 5m vol): PASS at conviction 3, PASS: DIP flow is below pace (0.61x vs the 0.7x gate), the holiday theme is at 0.49x with no outside catalyst, and the site is 10 hours old. (V1, V3, V6)  
@@ -99,7 +99,7 @@ Updated 2026-12-22T13:16:39Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 5, dumped 42, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 7, dumped 41, flat 2, open 2 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
-- too new / sniping: blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
@@ -136,7 +136,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 11, ran 1, dumped 7, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
-- dev share over 1%: blocked 10, ran 0, dumped 8, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 10, ran 0, dumped 9, flat 1, open 0 (saving losses: keep it)
 - falling knife (code): blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
@@ -183,13 +183,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Trencher, scan_movers read (research only, nothing bought). The biggest cluster by count is the holiday meta (Santa/Christmas names: SANTADOGE, SPILLY, WISHMAS, XMAS), and it carries most of the real flow, but Christmas is three days out and the scan shows thin 5m volume, so it's late and getting later. Dog mascots are the other live theme: SSI exists twice, a Raydium copy at $39k with +65% 1h on $2.2k 5m and 65% buys, and a pump.fun-suffix PumpSwap copy at $4k that is -91% with 20% buys, so the right-token check comes first (V3). Fading: Korean Solana puns (솔라나 -24% 1h on $399 5m, 솔라나인생 -8% on $176), the AI/LLM name PILLY (-16% on $240 5m), SPAWN (-66% 1h, 30% buys), and FROGBOY (+65% 1h but 14% buys on $131 5m, a bounce on thin flow). Setups to research, not buy: SANTADOGE ($134k cap, $6.6k 5m, 73% buys, +91% 1h) only if 5m volume holds above $10k on a pullback, SSI on the Raydium pair only on a pullback with 5m holding, and SPILLY ($1.2M cap, $8.2k 5m, -17% 1h) only if 5m reclaims $10k; holder, dev and bundle checks run on each at research time. Unverified: the web summary's figures (SSI $20k/+405%, 솔라나 +213%/$183k, BUNK, the SANTADOGE/SPILLY numbers) don't match scan_movers, so I ignored them. The board is thin: most movers have 5m volume under $2k, which is dead by the hard line, so this is a quiet board with a few live names, not a hot one.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BUNK: $339,611 1h vol, $71,560 mcap, -55% 1h  
-  CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
-- Grinch: $272,965 1h vol, $127,970 mcap, +444% 1h  
-  CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-- LLMBAY: $99,038 1h vol, $4,422 mcap, -84% 1h  
-  CA `GGrVnEDDV6nCw52yX3q9GHo7uWGNjeb2XXiTfxVUpump`
-- fomo: $84,410 1h vol, $350,042 mcap, +114% 1h  
-  CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
 - SPILLY: $80,215 1h vol, $1,265,595 mcap, -15% 1h  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
+- Popcat: $71,430 1h vol, $26,318 mcap, +4% 1h  
+  CA `3Uy5Cjyp687zxnt3uYi1uBPRJeteU1scDQTWksJkpump`
+- Tesera: $62,155 1h vol, $28,628 mcap, +15% 1h  
+  CA `J9Ro2TVQT9Q6yWBMVRkmKPNaAKy99uQmCuFtLZoJpump`
+- SANTADOGE: $51,601 1h vol, $1,128 mcap, -99% 1h  
+  CA `EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump`
+- CHIPS: $41,369 1h vol, $2,336 mcap, +37% 1h  
+  CA `3LzU35fT7f1kQ8GH8e9uLsa21SCSVohznz2KrTGcpump`
