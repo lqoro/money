@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T21:09:01Z (paper trading, never real money)
+Updated 2026-12-22T21:24:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
-- Watch log: 82 coins being followed, 3174 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
+- Watch log: 86 coins being followed, 3178 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,47 +73,47 @@ Updated 2026-12-22T21:09:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:08Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 21:23Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:22Z Grumpy (DIP, $160,075 mcap, $10,011 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
+  CA `6cgw9gkCXVmbh81sxdijQw9XgNdJqrAC28b7grcipump`
+- 21:22Z zANT (MIGRATED, $60,499 mcap, $24,018 5m vol): REJECT, Top 10 hold 41.5% ex-pool (>25%) (V13)  
+  CA `s46BBVokktdnsXfEpNQcCJ4S4UGeZG5xtuEJTAzcash`
+- 21:21Z ZBANK (FINAL_STRETCH, $17,888 mcap, $48,885 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3gm5dRBN4QDj8BH24SZuGj8aU6Gh9V5s8FC1w2qwpump`
+- 21:19Z CLANKER (MIGRATED, $93,283 mcap, $3,284 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
+  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
+- 21:19Z Jesus (DIP, $201,666 mcap, $7,008 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 51.3% of supply (>20%) (V17)  
+  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
+- 21:19Z NOTE (MIGRATED, $383,546 mcap, $44,138 5m vol): PASS at conviction 2, PASS: NOTE flow is at 0.51x its hourly pace with no printed higher low, inside a 24-copy Notecoin vamp field after a +817% hour. Blockers: "flow below pace" and "no higher low" (V1, V3, V6).  
+  CA `24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu`
+- 21:18Z zANT (DIP, $143,189 mcap, $37,386 5m vol): PASS at conviction 3, PASS: this zANT (6beEY...) is not the leader of a 23-copy vamp field. The leader is the $29.6k Raydium copy (C7pN...) with $63k of 5m flow. Flow is 0.65x pace, and the project site lists a different CA (V1, V3, V13).  
+  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
+- 21:11Z LUG (FINAL_STRETCH, $16,644 mcap, $29,612 5m vol): REJECT, Top 10 hold 28.3% ex-pool (>25%) (V13)  
+  CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
 - 20:57Z BTCC (MIGRATED, $326,544 mcap, $28,283 5m vol): PASS at conviction 3, PASS: 5m flow at 0.85x hourly pace, under an hour old and still coming off its launch spike, in a 25-copy Bitcoin-name vamp field. Clean holders don't fix that. (V1, V3, V6)  
   CA `3xAsNqB8rqa5DLL2RM56nyk7zXoxgzWunPc8JgGgpump`
 - 20:53Z Zetch (no setup, $26,551 mcap, $34,851 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `A5Maz7in6b23icxV5BRz2wiF3yZtgNyUQG2kVhVVpump`
-- 20:52Z TRENCHMAS (MIGRATED, $137,083 mcap, $19,020 5m vol): REJECT, Top 10 hold 32.6% ex-pool (>25%) (V13)  
-  CA `CPdJQAfpkkwsfubnWjvGHAXhrqfBYMqSyzQimA9ppump`
-- 20:49Z SYRUP (MIGRATED, $130,671 mcap, $21,248 5m vol): REJECT, Top 10 hold 33.1% ex-pool (>25%) (V13)  
-  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
-- 20:42Z MONA (MIGRATED, $56,230 mcap, $15,649 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
-- 20:37Z BANTHROPIC (MIGRATED, $654,487 mcap, $6,603 5m vol): PASS at conviction 3, PASS: 80% off a $3.25M peak, no printed higher low, 5m flow $6.6k under the $10k bar, and the AI-name meta is fading. Blocker: "no higher low" (plus "narrative fading" on the bottom-buy gate). Not a dip, not a pullback. (V1, V6)  
-  CA `A18VntAwxRJnEoa4mgwoBxFrLcnBmL3WHZcpB5Zspump`
-- 20:37Z Grumpy (MIGRATED, $165,144 mcap, $58,716 5m vol): PASS at conviction 3, PASS: chasing a +25.5% five-minute spike, no printed higher low, and the first resistance is only 1.25x away. Blocker: "chasing spike" (V1, V6).  
-  CA `6cgw9gkCXVmbh81sxdijQw9XgNdJqrAC28b7grcipump`
-- 20:33Z CLANKER (MIGRATED, $85,753 mcap, $2,481 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
-  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
-- 20:31Z SWEENY (DIP, $591,744 mcap, $4,630 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
-  CA `GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump`
-- 20:25Z Gryphain (FINAL_STRETCH, $12,555 mcap, $2,215 5m vol): PASS at conviction 2, PASS — chasing a +28% 5m spike at 1.7% off the high, 5m flow under pace and under $10k, and a five-hour-old "agent" site with no code behind it. Blocker: chasing spike. Farm-shaped until proven otherwise (V1, V6, V13).  
-  CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 6, dumped 41, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 41, flat 1, open 4 (saving losses: keep it)
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
   - ran: Grem up to 1.61x  
     CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
-- RugCheck danger: blocked 39, ran 9, dumped 29, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 40, ran 9, dumped 29, flat 0, open 2 (saving losses: keep it)
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
   - ran: perc up to 2.03x  
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
-- flow below pace: blocked 29, ran 2, dumped 25, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 31, ran 2, dumped 26, flat 1, open 2 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- falling knife (code): blocked 14, ran 2, dumped 12, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 12, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
@@ -138,11 +138,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- bundles over the line: blocked 9, ran 1, dumped 7, flat 1, open 0 (saving losses: keep it)
-  - ran: SO up to 1.6x  
-    CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 - other: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 8, ran 0, dumped 6, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
+  - ran: SO up to 1.6x  
+    CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
 
 ## Daily review (2026-12-22, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net, and every setup and stage lands between -13% and -15%. That is a firm negative: with these bracket outcomes the standard error on 208 coins is about 2 points, and even before the 9.3% cost the gross is about -5%. So costs are not the only problem. The coins themselves lose under a 1.5x/-20% plan. There is no would-buy result to judge, because the routine model logged zero would-buys. It passed on all 90 coins that cleared the checklist, and those 90 did no better than the 118 the checklist failed (-14.4% vs -14.6%; 12.2% vs 18.6% reached 2x, which is within noise at n=90/118). The top-runner list has the same coins showing clashing outcomes elsewhere in the logs, so treat the big multiples as unverified until the price data is checked.
@@ -183,13 +183,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 The trenches are active at the top and dead underneath. Three themes show up across the scan. First, cat launches under about 25 minutes old: Grumpy (The Last Polar Cat, $185k cap, $60k 5m, 90% buys) and Post-Quantum Cat (a quantum-resistant joke, but dead, with $16 on 5m). Second, fresh pump.fun joke and spike coins with buy-heavy flow: TRENCHMAS ($159k cap, $21.8k 5m, 91% buys), Zetch (+360% 1h, $34.8k 5m, 62% buys) and Gryphain (+634% 1h, but only $2.2k 5m). Third, the fading side: AI and "Claude"-style names (CLANKER -91% 1h at 21h old, BANTHROPIC -23% 1h at $646k), Santa (SWEENY, flat at 17h old), and the thin long tail (EATCOIN, HEAVY, botbook at $0 5m). Setups to research, not buy: Grumpy on a pullback that holds above $10k 5m with buys over 60%, TRENCHMAS and Zetch on the same test, and each one gets holder, dev and bundle checks before any size. The web-only names (BTCC, CACHE) are not on the scan, so I can't confirm them from this data and I'm not treating them as setups. Not quiet: the movers are active, and the absence of holder or bundle checks is a reason to research, not to call it dead.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- botbook: $559,729 1h vol, $1,256 mcap, -95% 1h  
+- NOTE: $1,035,414 1h vol, $370,744 mcap, +938% 1h  
+  CA `24vweWG3BBY1Bn8EyVRF34q9vKdaHP5eSuvFV18dyixu`
+- zANT: $695,514 1h vol, $153,475 mcap, +531% 1h  
+  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
+- Grumpy: $418,845 1h vol, $132,158 mcap, -28% 1h  
+  CA `6cgw9gkCXVmbh81sxdijQw9XgNdJqrAC28b7grcipump`
+- botbook: $417,839 1h vol, $1,297 mcap, -98% 1h  
   CA `e1mM9uB2TRLzbtaBgPwA5TFjDLnNABsKg3infXnpump`
-- SYRUP: $464,749 1h vol, $129,068 mcap, +409% 1h  
-  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
 - BTCC: $402,531 1h vol, $320,126 mcap, +456% 1h  
   CA `3xAsNqB8rqa5DLL2RM56nyk7zXoxgzWunPc8JgGgpump`
-- MONA: $247,599 1h vol, $52,123 mcap, +266% 1h  
-  CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
-- TRENCHMAS: $185,345 1h vol, $159,074 mcap, +171% 1h  
-  CA `CPdJQAfpkkwsfubnWjvGHAXhrqfBYMqSyzQimA9ppump`
