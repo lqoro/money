@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T06:58:19Z (paper trading, never real money)
+Updated 2026-12-22T07:13:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3051 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3056 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-22T06:58:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:58Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 07:12Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:08Z m/ext (FINAL_STRETCH, $12,065 mcap, $12,838 5m vol): PASS at conviction 3, PASS: chasing spike, too new. A 100% 5m candle at 5.6x pace, 8 minutes old, no higher low printed. Let it prove a base first (V1, V6).  
+  CA `9waXzGsun9kfJHHnUsohx2kwFUKNrB8syBj8aBjMpump`
+- 07:01Z FIESTA (MIGRATED, $90,059 mcap, $4,029 5m vol): PASS at conviction 2, PASS: chasing. FIESTA is up 305% in an hour and only 9% off its 1h peak, 5m flow is 0.22x its hourly pace at $4k, and no higher low has printed. Blocker: "chasing" (V1, V6).  
+  CA `9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS`
+- 07:01Z WIF (FINAL_STRETCH, $14,111 mcap, $27,929 5m vol): PASS at conviction 3, PASS: blocker "split crowd." This is a 15-copy "elon hat wif" vamp field, and this CA isn't the leader (this_is_leader: false). It's also up 196% in 5 minutes, which is chasing a spike. (V1, V3, V6)  
+  CA `FnzZqs4QXuEtF3WJeo7rnjZKk68qY5ayee9GYGHtNBfQ`
 - 06:58Z Loom (DIP, $47,228 mcap, $5,839 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
   CA `31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT`
 - 06:43Z oli (MIGRATED, $55,683 mcap, $21,793 5m vol): PASS at conviction 2, PASS: chasing. oli is 8% off a peak set 10 minutes ago, its last 5m candle is up 101%, and flow is 5x hourly pace. It's one of 16 copies of the same name with no story behind it. Let it print a base first. (V1, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-22T06:58:19Z (paper trading, never real money)
   CA `31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT`
 - 06:05Z TRIMMY (FINAL_STRETCH, $13,883 mcap, $9,989 5m vol): PASS at conviction 3, PASS: no story on the radar, no X or website, top 10 at 23.3%, and a 6-copy vamp field. Farm until proven otherwise (V6, V13).  
   CA `7yQ9X5YRur49ZB6Hq4iPxdGt1qXqRdnwrReRj93Bpump`
-- 06:03Z GOAT (FINAL_STRETCH, $20,353 mcap, $15,992 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `7QgmcRM41gT9STiH8GHCq487zGQsbPvCmoQYNmHPpump`
-- 05:52Z SOLT (MIGRATED, $56,862 mcap, $1,824 5m vol): REJECT, 5m volume $1,824 is dead (<$2,000) (V1)  
-  CA `CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump`
-- 05:38Z J*B (MIGRATED, $43,876 mcap, $2,111 5m vol): PASS at conviction 2, PASS: flow at 0.32x hourly pace, 83% off a $255k peak, no printed higher low, theme at 0.72x pace. Dead bounce (V1, V6).  
-  CA `9692Tcj1wgpH7uz1V4djBLHRQXb31BfbkWjdt8X4pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,26 +106,26 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 38, ran 8, dumped 29, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 37, ran 8, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: DOGEMAS up to 1.51x  
     CA `6FtgofvgAMYyAJvNn6M5R5rVqnnffHBhcsfCX2Sopump`
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
-- near the high / chasing: blocked 25, ran 5, dumped 18, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 5, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: ZENITH up to 1.56x  
     CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
-- flow below pace: blocked 23, ran 2, dumped 18, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 2, dumped 18, flat 2, open 2 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-- too new / sniping: blocked 17, ran 1, dumped 16, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 1, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
 - other: blocked 13, ran 1, dumped 12, flat 0, open 0 (saving losses: keep it)
@@ -181,13 +181,13 @@ Nothing has a positive after-cost edge. Every setup and every stage lost money u
 The movers are running on cheap pump.fun joke tickers with food, animal and pop-culture names, mostly under 4 hours old with caps of $3k to $90k. CHEESUS ($11.5k cap, $15.9k 5m, 67% buys), FOODCOIN ($3k cap, $9.1k 5m) and FIESTA Dog (Meteora, $89k cap, $18.7k 5m, 61% buys) carry the flow, while Tide (+489% in 1h on 49% buys) looks like exit liquidity (V1, V6). Solana self-reference is fading: SOLCASH is down 99% on $123 of 5m volume, and Loom dropped 56% in an hour but still does $9.2k of 5m at 62% buys. The older names (Jesus, WoW, ZOGE, ODALL, J*B) are dead or dumping. Setups to research: CHEESUS first (best buy share and flow relative to cap, stop under its 1h low), Loom only if its 5m holds above $10k, and FIESTA only on a pullback, not a chase after +217%. Holder, dev and bundle checks are still pending on every coin. The web summary's SOLT, SOLCASH and fyh figures don't match scan_movers, so I'm ignoring them.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- FIESTA: $224,800 1h vol, $90,015 mcap, +304% 1h  
+  CA `9FfrEi3qVHNPMHmwHfLbuyvyYTFUMK7HVv2yiAYgBAGS`
 - oli: $52,791 1h vol, $55,658 mcap, +141% 1h  
   CA `2JF48jfuJB7aqkFUcH5dZpDjrrCdD29fVVVong7Lpump`
-- GOAT: $45,331 1h vol, $1,939 mcap, -92% 1h  
-  CA `7QgmcRM41gT9STiH8GHCq487zGQsbPvCmoQYNmHPpump`
-- SOLT: $45,180 1h vol, $22,490 mcap, -57% 1h  
-  CA `CTXQdyjaa7FKPMn31Lacdbk41qxZ73Nc3z2Pz8Gtpump`
-- PQANET: $43,576 1h vol, $3,308 mcap, +83% 1h  
+- PQANET: $44,432 1h vol, $2,323 mcap, +28% 1h  
   CA `9sZJYfqbSqdEMNNuDqifZK3JCdLwAGjLtqfttqmpump`
-- METC: $41,185 1h vol, $1,428 mcap, -94% 1h  
+- METC: $41,205 1h vol, $1,378 mcap, -94% 1h  
   CA `NiqcFxWbvm7Ss8WLPxXza4pugCZeCQqve9UWbAdpump`
+- Loom: $39,912 1h vol, $47,228 mcap, +158% 1h  
+  CA `31LSEUcdVZ7VY6hcoUv5U7YJkqXBf6fVBM1ixcbqsfFT`
