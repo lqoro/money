@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T12:15:33Z (paper trading, never real money)
+Updated 2026-12-22T12:30:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 242 routine calls and 0 plan-limit hits in 48h
-- Watch log: 40 coins being followed, 3100 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 243 routine calls and 0 plan-limit hits in 48h
+- Watch log: 40 coins being followed, 3102 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-22T12:15:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:15Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 12:29Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:29Z SPILLY (DIP, $1,213,801 mcap, $8,219 5m vol): PASS at conviction 4, PASS. Clean holders, but no printed higher low and the Christmas meta is fading on the scan, so a bottom buy is blocked (V1, V6).  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
+- 12:26Z SANTADOGE (MIGRATED, $128,484 mcap, $6,277 5m vol): PASS at conviction 3, PASS: the official site doesn't show this CA, it's 71% off its high, and it's a spike with no higher low. Blocker "wrong token?" plus "chasing spike". Wait for the Dec 24 CA reveal. (V3, V13)  
+  CA `EZw3SQjyjeSTbeSQUoPf5cYSrMyBhffbU5ih9sfppump`
 - 12:11Z GENESIS (MIGRATED, $40,627 mcap, $2,586 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
   CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
 - 12:11Z fomo (MIGRATED, $274,026 mcap, $4,636 5m vol): REJECT, Top 10 hold 31.6% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-22T12:15:33Z (paper trading, never real money)
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - 11:32Z SSI (FINAL_STRETCH, $20,100 mcap, $8,155 5m vol): REJECT, RugCheck danger: Low Liquidity $0.00  
   CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
-- 11:23Z Light (DIP, $107,108 mcap, $1,858 5m vol): REJECT, 5m volume $1,858 is dead (<$2,000) (V1)  
-  CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
-- 11:22Z BUNK (MIGRATED, $46,505 mcap, $38,961 5m vol): PASS at conviction 2, PASS: blocker "too new" plus "split crowd". BUNK is 8 minutes old, one of 17 same-name copies, and its project is a shortwave-radio LARP with a 546-day-dead repo. (V1, V3, V6)  
-  CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -118,28 +118,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
-- near the high / chasing: blocked 20, ran 5, dumped 15, flat 0, open 0 (saving losses: keep it)
-  - ran: ZENITH up to 1.56x  
-    CA `EmDa8Z6BSGAQfBpJxcJ4EeMjioXsaTE6xm6KnQFCpump`
+- near the high / chasing: blocked 20, ran 4, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: Sage up to 1.77x  
     CA `AKd6SohQNhrcmiuw46zdz98qooQYUSDs1aqJT6jypump`
   - ran: canvas up to 2.04x  
     CA `BJiG1kbUbvhmJ1vnkNouG4HPAbpjiyYKxQBbfzJipump`
+  - ran: VIBE up to 1.53x  
+    CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
 - too new / sniping: blocked 16, ran 1, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
 - other: blocked 13, ran 1, dumped 11, flat 0, open 1 (saving losses: keep it)
   - ran: MIMIC up to 1.85x  
     CA `FWjF4NC9E4ekUoPXWAR1jJ7HcEcwhExGDTgC1ytdpump`
-- falling knife (code): blocked 11, ran 1, dumped 10, flat 0, open 0 (saving losses: keep it)
-  - ran: StonksC up to 1.53x  
-    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - dev share over 1%: blocked 10, ran 1, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: SSI up to 1.74x  
     CA `Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ`
 - thin 5m volume: blocked 10, ran 1, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: SANTAMOUSE up to 1.56x  
     CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+- falling knife (code): blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
+  - ran: StonksC up to 1.53x  
+    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - bundles over the line: blocked 7, ran 1, dumped 4, flat 2, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
@@ -185,11 +185,11 @@ Trencher on the scan_movers board (no buys, research only): three themes are mov
 ## Moving most in its scans, last 30 min (1h volume)
 - BUNK: $440,148 1h vol, $192,385 mcap, +740% 1h  
   CA `E4Lf9JNFuDi4kXwsQHvjbBpwWETWw3PAHuEwmU1Jpump`
+- SSI: $124,705 1h vol, $5,096 mcap, -88% 1h  
+  CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
+- SPILLY: $108,812 1h vol, $1,213,801 mcap, -17% 1h  
+  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - Light: $80,988 1h vol, $52,913 mcap, -54% 1h  
   CA `C1qyL1Q6eDgiABxk2GVXHCzdHWbZqjXZZnQkqpCVpump`
-- SSI: $70,468 1h vol, $51,272 mcap, +115% 1h  
-  CA `Cq8X5QziKbvfqQ3da1sFJMv63CSFdzfqqUo9cRNcb4JZ`
 - fomo: $53,564 1h vol, $277,348 mcap, +823% 1h  
   CA `7MxvAbWGHEsqrP1uUCLydTkGaAjeRyVAZxNdyRS5pump`
-- 솔라나: $42,741 1h vol, $7,947 mcap, -73% 1h  
-  CA `3L7qLV2tHBQ67JRdUCGg9gyzjbqV4S8DnBYtNuQApump`
