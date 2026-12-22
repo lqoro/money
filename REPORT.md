@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-22T17:05:42Z (paper trading, never real money)
+Updated 2026-12-22T17:20:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 264 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3130 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 262 routine calls and 0 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 3130 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-22T17:05:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:05Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 17:20Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:14Z GRINCH (MIGRATED, $46,049 mcap, $4,469 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
+- 17:06Z BLOCKS (FINAL_STRETCH, $13,281 mcap, $4,227 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
+  CA `6kVrop5wSFYxjvjY1c4HXS8D3onPi3PDEQ9x51JzXBqj`
 - 17:02Z SPILLY (MIGRATED, $246,949 mcap, $9,163 5m vol): PASS at conviction 3, PASS: down 91.5% off a $2.9M peak with 5m flow at 0.64x pace and the pilly theme at 0.35x pace. Nothing here is a bottom we can name a catalyst for. (V1, V6)  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 - 16:50Z BANTHROPIC (DIP, $1,121,815 mcap, $5,635 5m vol): PASS at conviction 3, PASS: BANTHROPIC is a -66% DIP on a ban-joke story with no live narrative, no catalyst, 5m flow under $10k, and a site that says "CA: TBA". Blockers: dead story, no catalyst, CA not on own site. (V1, V13)  
@@ -92,30 +96,24 @@ Updated 2026-12-22T17:05:42Z (paper trading, never real money)
   CA `DKTPwb7sq8nWsNzet8MwBbqW8sbgTmbr7WwEsJF3pump`
 - 16:29Z GRINCH (DIP, $83,163 mcap, $4,221 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
   CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
-- 16:26Z TOP10 (MIGRATED, $143,973 mcap, $27,215 5m vol): PASS at conviction 3, PASS — blocker "chasing spike" plus "too new": up 43% in 5m, 14 minutes old, no printed higher low, and the site doesn't show this CA. Comp hype, not a base. (V1, V3, V6)  
-  CA `9sYjVwpBof5PVxwDrRo4GEuNWs22bRDxTAqo4GbRpump`
-- 16:17Z SPILLY (DIP, $1,094,550 mcap, $4,645 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
-  CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 6, dumped 44, flat 2, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 6, dumped 43, flat 2, open 0 (saving losses: keep it)
   - ran: Flywheel up to 1.57x  
     CA `8QDZr3GrfCaw1QRdvpqRhYo8aM2B33TsvvF6Xjovpump`
   - ran: InkLaunch up to 1.74x  
     CA `r2Z2VGeERXqCkx8XfSVsyZs6mYPWKujUNLa3STgXink`
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
-- RugCheck danger: blocked 35, ran 9, dumped 26, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 9, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: HIGHER up to 1.51x  
     CA `6ELmjVHh2n8LWSXqwpBmX4GWP7wr1DducT4uHihigher`
   - ran: ETCHED up to 2.01x  
     CA `DHNZ7NKQbrW1gxpiaxBYWovJA1uZjp6pyFWeAaSEpump`
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
-- flow below pace: blocked 29, ran 3, dumped 20, flat 2, open 4 (saving losses: keep it)
-  - ran: SANTAMOUSE up to 1.56x  
-    CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+- flow below pace: blocked 28, ran 2, dumped 20, flat 2, open 4 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -127,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
-- too new / sniping: blocked 20, ran 2, dumped 18, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
@@ -139,9 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
 - dev share over 1%: blocked 11, ran 0, dumped 10, flat 1, open 0 (saving losses: keep it)
-- thin 5m volume: blocked 10, ran 1, dumped 5, flat 1, open 3 (saving losses: keep it)
-  - ran: SANTAMOUSE up to 1.56x  
-    CA `F64mz8r4YeykNwdVzMU8uLQJkHrDPjLNJnxi13W9JQxr`
+- thin 5m volume: blocked 9, ran 0, dumped 6, flat 1, open 2 (saving losses: keep it)
 - bundles over the line: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
@@ -185,13 +181,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Meta from scan_movers, not the news: the trenches are trading Santa/holiday names, a Grinch name cluster, and a trencher-self-referential joke, all on fresh pump.fun launches with 60-97% buy ratios. Santa is rising: SANTA SWEENY (SWEENY, $514k cap, $14k 5m, 97% buys, +142% 1h, 13.9h old) and Santa Grinch (SGRINCH, $127k cap, $9.6k 5m, 73% buys, 0.9h old). Grinch is the riskiest theme: three coins share the name, and Between Breaths (GRINCH, $90k cap, $4.8k 5m, 61% buys) is a ticker piggyback, so the right-token check decides it; The Last Polar Bear (-70% 1h, $716 5m) is fading. Top 10 Trenchers (TOP10, $133k cap, $28k 5m, 83% buys, 0.2h old) is rising with the most 5m volume on the board. Setups to research, not buy: TOP10 on a pullback that holds 5m above $10k with buys above 60%, and SWEENY on a dip that keeps 5m above $10k; holder, dev and bundle checks run on each before any entry. This is not a quiet board: seven of fifteen movers sit under $2k 5m, so it's a hot top over a dead tail. No hack- or exploit-named coins appear in the list.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SWEENY: $611,112 1h vol, $513,858 mcap, +142% 1h  
-  CA `GPQDTzYRoAWVCwEQKGc6MGVjUY2s1g1xASE1LvoEpump`
-- SGRINCH: $368,881 1h vol, $126,591 mcap, +144% 1h  
-  CA `49sSnc4B2HmctxLyo4jtZApEgXiwYYAeDwXYjhK4pump`
+- TOP10: $209,499 1h vol, $1,116 mcap, -98% 1h  
+  CA `9sYjVwpBof5PVxwDrRo4GEuNWs22bRDxTAqo4GbRpump`
 - SPILLY: $166,898 1h vol, $290,264 mcap, -66% 1h  
   CA `47qrS2LT6Xf5EhXxxCTphJzudjp3fYzMkCAut4UApump`
-- Trilly: $166,582 1h vol, $1,382 mcap, -98% 1h  
+- Trilly: $122,568 1h vol, $1,367 mcap, -99% 1h  
   CA `DAUu3ykk1yS821dwd8oqeykyVPNhkh5Po2e4pUoopump`
-- L2E: $127,520 1h vol, $37,029 mcap, -71% 1h  
-  CA `D41ACMWr9pf8hi41VDQCadp8JgeCycu2BktjzNV94L2E`
+- GRINCH: $95,999 1h vol, $46,761 mcap, -11% 1h  
+  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
+- aeyong: $48,055 1h vol, $9,311 mcap, +73% 1h  
+  CA `CJ9CNJqif313HWreXHAomuB4uASrcYEYuZsQCY98pump`
