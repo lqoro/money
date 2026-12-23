@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T09:01:54Z (paper trading, never real money)
+Updated 2026-12-23T09:16:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3121 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 60 coins being followed, 3123 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-23T09:01:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:01Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 09:15Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:12Z PRECIOUS (MIGRATED, $1,847,705 mcap, $8,047 5m vol): PASS at conviction 3, PASS: chasing a spike at $1.85M. Price is up about 95% off the hourly low, no higher low has printed, and the first resistance (the $2.01M high) is only 1.09x away. Blocker: "chasing" (V1, V6).  
+  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
+- 09:08Z CBUCKS (DIP, $3,203,384 mcap, $2,494 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
+- 09:08Z BTCC (MIGRATED, $261,104 mcap, $84,525 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
 - 08:56Z qGLOW (FINAL_STRETCH, $15,967 mcap, $30,220 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
   CA `DYNwm3BCiYjDzouoK78CRKaNL74KEZAzJYaZ7T46of5q`
 - 08:44Z zChat (FINAL_STRETCH, $14,415 mcap, $5,313 5m vol): PASS at conviction 3, PASS: chasing spike. zChat is up 66% in 5m, sits 4% off a 13-minute-old peak, and 5m volume is $5.3k. (chasing / too new)  
@@ -90,37 +96,31 @@ Updated 2026-12-23T09:01:54Z (paper trading, never real money)
   CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
 - 08:15Z Treeman (FINAL_STRETCH, $18,661 mcap, $17,664 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump`
-- 08:14Z LMEOW (DIP, $60,504 mcap, $5,998 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
-  CA `4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND`
-- 08:14Z XORN (FINAL_STRETCH, $14,225 mcap, $4,960 5m vol): PASS at conviction 2, PASS: 5m volume is $4,960, under the $10k bar. It's one of three same-name copies, and the website is 5 hours old, sells a privacy product, and doesn't show this CA (V1, V3, V6).  
-  CA `HMYwWzsu6GmFEXR3ztBZGFrtYqPwG6csFHDZs48kpump`
-- 08:05Z Blood (FINAL_STRETCH, $14,556 mcap, $6,210 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
-  CA `XY3gpyL7J3a3DZ6twaZW2BrVDfG9bkv2eppFdi4pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 7, dumped 40, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 7, dumped 40, flat 1, open 3 (saving losses: keep it)
   - ran: COLONY up to 1.79x  
     CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
-- RugCheck danger: blocked 40, ran 8, dumped 30, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 41, ran 9, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: perc up to 2.03x  
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
   - ran: FUC up to 1.92x  
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
-- flow below pace: blocked 32, ran 5, dumped 25, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 31, ran 5, dumped 25, flat 1, open 0 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- near the high / chasing: blocked 23, ran 4, dumped 18, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 4, dumped 18, flat 0, open 2 (saving losses: keep it)
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- other: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
+- other: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-22, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net, and every setup and stage lands between -13% and -15%. That is a firm negative: with these bracket outcomes the standard error on 208 coins is about 2 points, and even before the 9.3% cost the gross is about -5%. So costs are not the only problem. The coins themselves lose under a 1.5x/-20% plan. There is no would-buy result to judge, because the routine model logged zero would-buys. It passed on all 90 coins that cleared the checklist, and those 90 did no better than the 118 the checklist failed (-14.4% vs -14.6%; 12.2% vs 18.6% reached 2x, which is within noise at n=90/118). The top-runner list has the same coins showing clashing outcomes elsewhere in the logs, so treat the big multiples as unverified until the price data is checked.
@@ -184,16 +184,16 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but thin. scan_movers is moving on fresh pump.fun absurd-name launches (XORN/Velxorn, 30 min old, +378% 1h, 61% buys, $4.5k 5m; JIN, 55% buys, $2.5k 5m, but -29% 1h) and on a Santa/dog cluster (Wifmas, Shibmas, ZSHIB) that has buyers at 56-67% but only $300-600 of 5m volume, so it's fading attention, not a run. No coin clears the $10k 5m bar (top are PRECIOUS $7.3k, Blood $6.3k, DOUGH $5.4k), so every current read is a PASS with blocker "5m volume under $10k." Research-only: XORN as a probe-sized idea if its 5m volume clears $10k with holder, dev and bundle checks clean; Blood (1,090h old, +787% 1h, $14.8k mcap) as a revival/CTO candidate to check holders; PRECIOUS ($1.19M, 82% buys, flat 1h) as the strongest buyer ratio but no momentum. JIN needs a political-figure check before anything (V13). LMEOW (27% buys, -10%) and CHUDPE are fading. The crawler's Korean Pepe, zSDOGE, Aura Final Boss and SYRUP claims don't match scan_movers, so I'm ignoring them. Paper only, not financial advice.
+Not quiet, but narrow. Only BTCC ($68k 5m, 75% buys, $246k mcap, 5.6h old) clears the $10k 5m bar, so it's the one setup to research now as a MIGRATED-style candidate, after mint/freeze, LP, holder and bundle checks, with the stop below the hour's pump low and initials at 2x. The loudest theme is fresh pump.fun "tech-sounding" launches under an hour old (zChat, qGLOW, Zetched, XORN) with 60-68% buys and +400-800% 1h, but only Zetched ($31.6k 5m at a $19.5k cap) has real flow, so these are new-pair gambles: research only, and any AI/tech claim needs a real product behind it (V1). The Santa/dog cluster (Wifmas, Shibmas) still has 62-70% buys but only $0.5-1.3k 5m two days before Christmas, so it's fading, not running (V5). Fading hard: Nakima (-88%), Treeman (+1313% 1h but zero 5m), Blood (-69%, 45-day-old revival on $202 5m, CTO-watch only), LMEOW and DOOM. Trump and politics dominate the headlines, but no Trump-named coin is moving in scan_movers, so I'm not trading the news; the crawler's Korean Pepe, PRECIOUS and XORN figures don't match this scan, so I ignored them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Nakima: $64,660 1h vol, $2,865 mcap, -88% 1h  
+- BTCC: $271,914 1h vol, $245,745 mcap, +100% 1h  
+  CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
+- Nakima: $65,651 1h vol, $5,288 mcap, -78% 1h  
   CA `2wUNc8KQc7x2JhPwz7hdcuZ6atXKmgsmJeG2WnJypump`
-- DOUGH: $57,610 1h vol, $79,058 mcap, -17% 1h  
-  CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
-- Treeman: $40,038 1h vol, $24,271 mcap, +1313% 1h  
-  CA `E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump`
-- XORN: $39,027 1h vol, $9,584 mcap, +33% 1h  
-  CA `HMYwWzsu6GmFEXR3ztBZGFrtYqPwG6csFHDZs48kpump`
+- PRECIOUS: $60,054 1h vol, $1,847,705 mcap, +10% 1h  
+  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
 - qGLOW: $37,326 1h vol, $15,904 mcap, +447% 1h  
   CA `DYNwm3BCiYjDzouoK78CRKaNL74KEZAzJYaZ7T46of5q`
+- XORN: $29,600 1h vol, $11,159 mcap, -4% 1h  
+  CA `HMYwWzsu6GmFEXR3ztBZGFrtYqPwG6csFHDZs48kpump`
