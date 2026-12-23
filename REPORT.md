@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T20:38:11Z (paper trading, never real money)
+Updated 2026-12-23T20:53:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
-- Watch log: 90 coins being followed, 3208 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
+- Watch log: 92 coins being followed, 3212 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-23T20:38:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:37Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 20:52Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:48Z ARC8 (MIGRATED, $47,108 mcap, $15,064 5m vol): REJECT, Dev holds 11.5% (>1%) (V13, V17)  
+  CA `Fqk1HUjchkWv3xUNZZLj8yoLS8KkN4LHWhFUoywZpump`
+- 20:40Z AGI (MIGRATED, $32,323 mcap, $6,337 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
+  CA `4Ak8cuu1xw6gbukgX75dTMuovsVkyW9onCRpBJPwUY8U`
+- 20:40Z T2E (FINAL_STRETCH, $13,128 mcap, $20,965 5m vol): REJECT, Top 10 hold 29.2% ex-pool (>25%) (V13)  
+  CA `GhupDPcWSYhkSdAqv4NVDxSSN2ypAyGZdumKYqsHpump`
+- 20:40Z Ollie (DIP, $80,934 mcap, $16,492 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.33x the hour's pace, under 0.6x)  
+  CA `2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump`
+- 20:40Z PUMPAGOTCHI (MIGRATED, $38,040 mcap, $4,974 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
+  CA `41rKE7NUpj1Zjwhmox2c5VLQ52skgztmM6Z4ZSuCpump`
+- 20:40Z Ladder (MIGRATED, $50,853 mcap, $7,904 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and the bottom-buy gate fails on a theme at 0.22x pace. A copy field with a self-described "rehearsal" site (V1, V3, V13).  
+  CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
 - 20:35Z Monkey (MIGRATED, $79,836 mcap, $7,855 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 79.8% of supply (>20%) (V17)  
   CA `7ytLAaDwAuGcH3qebhX6TNmFvUUF25kYYfH9EYkVpump`
 - 20:35Z ELONIUS (MIGRATED, $79,863 mcap, $12,424 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
@@ -84,29 +96,17 @@ Updated 2026-12-23T20:38:11Z (paper trading, never real money)
   CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
 - 20:33Z GRINCH (DIP, $196,215 mcap, $3,536 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 23.7% of supply (>20%) (V17)  
   CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
-- 20:31Z Assthropic (MIGRATED, $140,970 mcap, $64,274 5m vol): PASS at conviction 2, PASS: bottom buy with no catalyst, no printed higher low, and the site doesn't show the CA. Blocker "no catalyst". (V1, V3, V13)  
-  CA `6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump`
-- 20:28Z VIOLET (FINAL_STRETCH, $15,093 mcap, $15,590 5m vol): REJECT, Top 10 hold 27.2% ex-pool (>25%) (V13)  
-  CA `3vSAGAfEiS76X4qoAAiMpiw6xzug5TK3Bacc7zULpump`
-- 20:27Z Elephantidae (MIGRATED, $70,669 mcap, $44,200 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 80.8% of supply (>20%) (V17)  
-  CA `E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump`
-- 20:22Z boids (DIP, $45,187 mcap, $2,836 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.24x the hour's pace, under 0.6x)  
-  CA `8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump`
-- 20:20Z KM (DIP, $87,114 mcap, $5,185 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
-  CA `5d9CSrF6G3yaEy6rV6VDKaqeCMfq8RUw26mAeRbppump`
-- 20:17Z VIBED (FINAL_STRETCH, $17,706 mcap, $19,306 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
-  CA `EpBz95MxEbonJdZom256qMS78qzBnnvxZWre25D9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 7, dumped 45, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 7, dumped 45, flat 2, open 3 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 42, ran 9, dumped 29, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 41, ran 10, dumped 28, flat 2, open 1 (saving losses: keep it)
   - ran: FUC up to 1.92x  
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
@@ -127,19 +127,22 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- near the high / chasing: blocked 25, ran 4, dumped 20, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 25, ran 2, dumped 23, flat 0, open 0 (saving losses: keep it)
+  - ran: StonksC up to 1.53x  
+    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
+  - ran: MUNARA up to 1.94x  
+    CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
+- near the high / chasing: blocked 24, ran 3, dumped 20, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 24, ran 2, dumped 21, flat 0, open 1 (saving losses: keep it)
-  - ran: StonksC up to 1.53x  
-    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-  - ran: MUNARA up to 1.94x  
-    CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-- falling knife / no higher low: blocked 14, ran 2, dumped 8, flat 1, open 3 (saving losses: keep it)
+- dev share over 1%: blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
+  - ran: Ball up to 1.67x  
+    CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
+- falling knife / no higher low: blocked 13, ran 2, dumped 8, flat 1, open 2 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
@@ -147,12 +150,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 12, ran 1, dumped 9, flat 2, open 0 (saving losses: keep it)
   - ran: $PASS up to 1.5x  
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
-- bundles over the line: blocked 12, ran 1, dumped 5, flat 2, open 4 (saving losses: keep it)
+- bundles over the line: blocked 12, ran 2, dumped 5, flat 2, open 3 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
-- dev share over 1%: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
-  - ran: Ball up to 1.67x  
-    CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
+  - ran: Elephantidae up to 2.1x  
+    CA `E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump`
 
 ## Daily review (2026-12-23, claude-opus-5-5)
 Nothing has a positive edge after costs yet. Across 230 settled coins the simple 1.5x/-20% plan made about +0.5% before costs and -8.7% after them, so the average 9.2% round-trip cost on a $10 buy eats everything. FINAL_STRETCH is the only setup close to break-even: +7.5% before costs, -2.1% after, n=28. To clear costs the plan needs about 42% of coins to hit 1.5x before -20%. FINAL_STRETCH got 39%, and with 28 coins the 95% range is roughly 21–58%, so this is noise until the full week (deduped by contract) says otherwise. The routine model made 0 would-buys out of 105 coins it reviewed, so its buy calls can't be compared with its passes. The coins it passed did a bit better than the checklist rejects (32.4% vs 24.0% ran, -6.4% vs -10.6% net), but that gap isn't significant (z≈1.4), and passing all of them was the right call at these costs.
@@ -193,13 +195,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 The meta right now is fresh pump.fun launches under about two hours old, not one story. Ollie ($106k cap, $50k 5m, +321% 1h), Model 7 ($82k cap, $58k 5m, +227%) and VIBED ($14k cap, $28k 5m, +550%) are taking real 5-minute flow, and Ladder and PUMPAGOTCHI show the same launch pattern. The second theme is persona clones: KEKIUS and KM both trade as "Kekius Maximus", but KEKIUS has dropped from $542k of 1h volume to $5.8k on 5m and is -67% on the hour, so it is fading, and KM is a copy until Similar Tokens says otherwise. Animal and dog names are dying (DREAM -93% 1h with $15 on 5m, GRINCH and BABYELON nearly dead), and 20267 at 120h is dead. Research, not buys: Ollie and Model 7 as migrated coins that fit the 12h / $30k / $10k 5m rule, and VIBED as an early bonding-curve launch that only works if it holds above the $10k 5m bar. The crawler's KEKIUS, DREAM and KM figures don't match the scan, so I used the scan numbers; holder, dev and bundle checks run on each before anything, and these coins are 0.3 to 1.7 hours old, so bundle risk is high. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KM: $325,179 1h vol, $89,050 mcap, +51% 1h  
-  CA `5d9CSrF6G3yaEy6rV6VDKaqeCMfq8RUw26mAeRbppump`
+- Ollie: $604,497 1h vol, $78,928 mcap, -40% 1h  
+  CA `2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump`
 - Assthropic: $247,047 1h vol, $145,125 mcap, +135% 1h  
   CA `6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump`
+- Ladder: $246,050 1h vol, $51,013 mcap, +85% 1h  
+  CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
 - boids: $143,166 1h vol, $43,695 mcap, -37% 1h  
   CA `8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump`
-- MLDSA44: $133,955 1h vol, $6,677 mcap, -74% 1h  
+- MLDSA44: $136,757 1h vol, $1,723 mcap, -93% 1h  
   CA `9QnLDoEHLfLGhYnwFGzTzgfAXTFBDyhewM6bieMipump`
-- ELONIUS: $127,705 1h vol, $86,867 mcap, +97% 1h  
-  CA `BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump`
