@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T23:39:37Z (paper trading, never real money)
+Updated 2026-12-23T23:54:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 93 coins being followed, 3254 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 280 routine calls and 0 plan-limit hits in 48h
+- Watch log: 88 coins being followed, 3259 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-23T23:39:37Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:38Z: 13 coins, 12 with pairs, 1 passed the market filters, 1 researched
+- 23:54Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 23:38Z XMAS (DIP, $125,207 mcap, $8,869 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
@@ -99,7 +99,7 @@ Updated 2026-12-23T23:39:37Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 6, dumped 44, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 43, flat 3, open 2 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
   - ran: RTM up to 2.64x  
     CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
-- flow below pace: blocked 31, ran 5, dumped 25, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -193,13 +193,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Meta, from the scan itself: the cohort is young (0.1 to 1.8h) and the flow sits in three places: quantum/Bitcoin riffs (QBTC, $236k cap, $49.7k 5m, 68% buys, the best flow on the list; QCHAIN is the same theme and dead at $14 5m), launch/product names (BuyBack $36k 5m at 53% buys, rAgency $51k 5m at 52%, bobbles $14.4k 5m at 69%), and a tech-future name (SINGULARITY, $251k cap, $13.8k 5m, 66% buys). Santa Claude (SC, $130k cap, $9.4k 5m, 72% buys) is the holiday play, but with Christmas two days out it's a late meta and has to earn its way in (V9). Rising with real flow: QBTC, SINGULARITY, BuyBack, bobbles; fading: YUMORI, SOLANA, MANNY, UNZIP, Farmooor, and Kekius (a +325% hour on $376 5m is not flow), with 20267 at 123h old and going quiet. The crawler's animal, Elephantidae, ROADMAP and ELONIUS picture doesn't appear in this scan at all, so I'm not using it and the crawler's QBTC figures (+116%, 12 min old) don't match the scan's (+488%, 1h old). Setups to research, not buys: QBTC first (full holder, dev and bundle checks, probe at most at conviction 5 to 6 with a stop where the thesis breaks), then SINGULARITY, with BuyBack and bobbles on the same checklist; nothing here is a buy until those checks pass. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SINGULARITY: $701,557 1h vol, $251,108 mcap, +1079% 1h  
-  CA `92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh`
 - XMAS: $512,091 1h vol, $125,060 mcap, +136% 1h  
   CA `8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
-- YUMORI: $253,469 1h vol, $2,368 mcap, -89% 1h  
-  CA `KoBpfB6Ptf2y4ryRig3iaCr5RCfpvYBoriH9xpypump`
 - GIVEMAS: $205,503 1h vol, $139,092 mcap, +166% 1h  
   CA `3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump`
-- SC: $180,574 1h vol, $129,846 mcap, +144% 1h  
-  CA `5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump`
+- BTCKEK: $175,597 1h vol, $177,715 mcap, +153% 1h  
+  CA `DN4mWRswgypfbLaZaypvn9q8D15emjaqAvZCn2KKpump`
+- PLEDGY: $152,380 1h vol, $146,600 mcap, -16% 1h  
+  CA `E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ`
+- rAgency: $124,733 1h vol, $41,076 mcap, +72% 1h  
+  CA `6EPwAh9r9KqfThzurjHwgeZS5QmFKb3XhuqrzVbvpump`
