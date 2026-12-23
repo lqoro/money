@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T14:19:33Z (paper trading, never real money)
+Updated 2026-12-23T14:34:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
-- Watch log: 33 coins being followed, 3174 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
+- Watch log: 32 coins being followed, 3176 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-23T14:19:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:18Z: 7 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 14:34Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:27Z PUMPC (MIGRATED, $48,024 mcap, $6,836 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT`
 - 14:18Z Commons (DIP, $39,039 mcap, $24,595 5m vol): REJECT, Top 10 hold 31.6% ex-pool (>25%) (V13)  
   CA `3VPHBqx6UBSpeVzNgVtUe6opgNoRZT4A78xtSaBopump`
 - 14:08Z BWORLD (MIGRATED, $32,794 mcap, $3,344 5m vol): PASS at conviction 2, PASS: bottom buy with a dead theme. Battleworld's 5m is 0.56x its theme's hourly pace, and the story is an AI-agent 3D site with no GitHub. Farm-shaped, not a dip. (V1, V6, V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-23T14:19:33Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 12:21Z ROKKO (MIGRATED, $137,077 mcap, $7,391 5m vol): PASS at conviction 3, PASS. ROKKO flow is at 0.52x its hourly pace, and the arena/rokko theme is a 4-copy field at the same pace. Blocker: flow below pace. Copybara meme, no catalyst. (V1, V6, V13)  
   CA `6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump`
-- 12:13Z ZSHIB (MIGRATED, $254,194 mcap, $2,052 5m vol): PASS at conviction 3, PASS: no printed higher low. ZSHIB just broke below its last-hour low ($0.0002556) at $0.0002541, 5m flow is $2k, and no catalyst is in sight. Blockers: "no higher low", "thin 5m", "no catalyst for a bottom buy" (V1, V6).  
-  CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 6, dumped 42, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 42, flat 2, open 3 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- near the high / chasing: blocked 23, ran 4, dumped 17, flat 1, open 1 (saving losses: keep it)
-  - ran: AUTON up to 1.95x  
-    CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
+- near the high / chasing: blocked 22, ran 3, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
-- too new / sniping: blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
+  - ran: ZOLC up to 2.13x  
+    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
+- too new / sniping: blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: PEPINA up to 2.77x  
@@ -189,13 +189,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 The trenches are quiet: 9 of 16 movers have under $1k on 5-minute volume, and none clears the $10k bar. Four themes show up across several coins. Animal mascots are the one with real momentum: Quantum Cat (QCAT) is +422% over 1h on $8.3k 5m with 62% buys at an $18.8k cap on pump.fun, and the Anonymous Ant and Shiba series on Raydium have buyers (zANT 78%, ZSHIB 67%) but 5m volume has dried to $61 and $175, so that part is fading. Person and folklore names are the other rising theme: Parker is +346% over 1h on $7.7k 5m at an $83k cap on PumpSwap, and El Silbón has thin flow. Edgy jokes (CNC, FOMOC) are fading, with FOMOC at 0 buys. Setups to research: QCAT under FINAL_STRETCH only if its 5m clears $10k, with initials at 2x, a stop around -30%, and an exit if 5m volume falls to half its hourly pace; Parker under MIGRATED only if its 5m clears $10k, and its +346% run is a reason to wait, not chase. The crawler summary conflicts with the scan (zANT $6.6k vs $61 5m, ZSHIB $1.3k vs $175, and ZOGE, ROKKO, BTCC and Life Before AI are not in the scan), so I used scan numbers only; no Trump-named coin is in the movers, so the Trump headlines are not part of this meta. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Parker: $125,697 1h vol, $83,462 mcap, +346% 1h  
-  CA `HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4`
 - Commons: $116,862 1h vol, $41,170 mcap, +67% 1h  
   CA `3VPHBqx6UBSpeVzNgVtUe6opgNoRZT4A78xtSaBopump`
-- FOMOC: $53,569 1h vol, $1,964 mcap, -12% 1h  
-  CA `GYiixv9ASPXpF6ZMH17MC28Zqf9kZ8rsdNZziHNHpump`
-- ZADI: $40,785 1h vol, $23,453 mcap, -3% 1h  
+- ZADI: $47,276 1h vol, $15,209 mcap, -37% 1h  
   CA `FoR9tApvG1jBRLtnHbWsFaGebd46QRgHs6BUgtHXAaxA`
-- CNC: $30,522 1h vol, $18,218 mcap, -26% 1h  
+- ZSOL: $44,422 1h vol, $28,134 mcap, +17% 1h  
+  CA `7AfYZmna8J2CoMWd56ZDiNWZU9V8Q12zePBTbq4YZSoL`
+- QCAT: $43,517 1h vol, $11,526 mcap, +10% 1h  
+  CA `FqevpLv14RRbRQrfnwjmkoAgbjQiscRwEvUimooQavvi`
+- CNC: $19,795 1h vol, $21,192 mcap, -10% 1h  
   CA `6yREgUfy9ctdgTEevw26es94uLZoFHvrbz5fLPabpump`
