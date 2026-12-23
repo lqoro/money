@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T22:54:13Z (paper trading, never real money)
+Updated 2026-12-23T23:09:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
-- Watch log: 94 coins being followed, 3242 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 279 routine calls and 0 plan-limit hits in 48h
+- Watch log: 91 coins being followed, 3247 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-23T22:54:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:53Z: 1 coins, 1 with pairs, 1 passed the market filters, 1 researched
+- 23:08Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:02Z QBTC (MIGRATED, $238,844 mcap, $48,636 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump`
+- 23:01Z 20267 (DIP, $350,418 mcap, $2,675 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.3% of supply (>20%) (V17)  
+  CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
 - 22:53Z XMAS (MIGRATED, $125,927 mcap, $165,086 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
 - 22:45Z OFFICENOUN (DIP, $75,835 mcap, $2,223 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,21 +96,17 @@ Updated 2026-12-23T22:54:13Z (paper trading, never real money)
   CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
 - 22:18Z ROADMAP (FINAL_STRETCH, $17,601 mcap, $4,543 5m vol): PASS at conviction 3, PASS: ROADMAP is one of five "roadmap" copies, its site says "Not launched yet" and doesn't show this CA, and 5m flow is $4.5k at 0.37x the theme's pace. Blocker: "no catalyst / theme fading" (V1, V6, V13).  
   CA `3crHoNH1rAG8LemA2rUVTrCw2SZERrHctzeJGagMpump`
-- 22:17Z QBTC (MIGRATED, $86,038 mcap, $11,336 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump`
-- 22:16Z 20267 (DIP, $279,014 mcap, $11,387 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.3% of supply (>20%) (V17)  
-  CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 6, dumped 44, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 7, dumped 44, flat 3, open 2 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 39, ran 11, dumped 23, flat 2, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 37, ran 10, dumped 23, flat 2, open 2 (saving losses: keep it)
   - ran: FUC up to 1.92x  
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 13, ran 1, dumped 7, flat 2, open 3 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
-- dev share over 1%: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
 - falling knife / no higher low: blocked 11, ran 2, dumped 8, flat 1, open 0 (saving losses: keep it)
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Trencher read, paper only, not financial advice. The movers are busy but mostly bleeding: the whole cohort launched 0.2 to 1.8h ago, and 9 of 17 are down more than 50% on the hour. Four themes repeat. Animal and dog names (Elephantidae, Monkey, LILA, MRBEAST) are down 55 to 92% on the hour, though Elephantidae and Monkey still carry the most 5m volume ($43.6k and $13.1k), so they're fading, not dead. The Maximus/-ius persona is fading: ELONIUS is flat at a $329k cap with $3.6k 5m, and TRUMPIUS is dead at $1.5k with 0% buys, so the crawler's "rising" figures for both don't match the scan and I dropped them. Pump.fun pitch/roadmap names (ROADMAP +692%, BOOST +39%) are rising on the bonding curve but under the $10k 5m bar. A news-name cluster is the only rising group with real flow: QBTC ("quantum proof bitcoin", +116%, 76% buys, $10.5k 5m, tied to the crawler's post-quantum narrative) and Assthropic (AI parody, +74%, 85% buys, but $7.5k 5m). Research order, not buys: QBTC is the only fresh one over the bar and up, but it's 12 minutes old, so it needs full holder, dev and bundle checks, and I expect bundle flags. Elephantidae is a dip candidate only if its peak shows a 50 to 70% pullback and its 65% 5m buys hold; I need the peak before I call it. Monkey gets the same test at a smaller size. Assthropic and ROADMAP wait until they clear $10k 5m. Ollie, Model 7, NOCLAUDE and VIBED aren't in the scan as movers, so they aren't setups.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SINGULARITY: $462,465 1h vol, $469,723 mcap, +2105% 1h  
-  CA `92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh`
 - PLEDGY: $455,474 1h vol, $176,569 mcap, +618% 1h  
   CA `E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ`
-- SOLANA: $339,587 1h vol, $16,607 mcap, -32% 1h  
+- QBTC: $444,632 1h vol, $236,074 mcap, +488% 1h  
+  CA `FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump`
+- SOLANA: $248,138 1h vol, $4,050 mcap, -92% 1h  
   CA `DVHrTWJRURXC8Qc5PTHrTdEgfdzntDjx5z66JUytpump`
-- UNZIP: $270,131 1h vol, $23,096 mcap, -51% 1h  
-  CA `3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump`
 - XMAS: $196,684 1h vol, $125,927 mcap, +138% 1h  
   CA `8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
+- UNZIP: $98,614 1h vol, $19,154 mcap, -67% 1h  
+  CA `3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump`
