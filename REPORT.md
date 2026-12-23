@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T22:39:04Z (paper trading, never real money)
+Updated 2026-12-23T22:54:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 94 coins being followed, 3238 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
+- Watch log: 94 coins being followed, 3242 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-23T22:39:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:38Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 22:53Z: 1 coins, 1 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 22:53Z XMAS (MIGRATED, $125,927 mcap, $165,086 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
+  CA `8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
+- 22:45Z OFFICENOUN (DIP, $75,835 mcap, $2,223 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu`
+- 22:44Z PLEDGY (MIGRATED, $211,487 mcap, $10,293 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
+  CA `E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ`
+- 22:40Z YUMORI (MIGRATED, $47,022 mcap, $92,666 5m vol): PASS at conviction 2, PASS: YUMORI is 2.5 minutes past its migration with a +123% 5m candle and no printed higher low. Blockers: too new, chasing spike, no higher low. Wait for the base. (V1, V6)  
+  CA `KoBpfB6Ptf2y4ryRig3iaCr5RCfpvYBoriH9xpypump`
 - 22:33Z Farmooor (FINAL_STRETCH, $14,172 mcap, $13,033 5m vol): PASS at conviction 2, PASS — 14-minute-old pump.fun copy of a 3-coin "Farmer" name field, up 74% on 5m at 3.6x hourly pace, with no story (0 mentions) and its only X link pointing at a WhiteHouse post. Blocker: chasing spike, plus too new. (V1, V6, V13)  
   CA `G6F2YNENxJtPiL5fZC4WHKr4mj4fQGCSJpvcBoKPpump`
 - 22:29Z SINGULARITY (MIGRATED, $393,653 mcap, $221,770 5m vol): REJECT, RugCheck danger: Symbol Mismatch Token: "SINGULARITY", File: "SINGULARIT"  
@@ -88,25 +96,17 @@ Updated 2026-12-23T22:39:04Z (paper trading, never real money)
   CA `FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump`
 - 22:16Z 20267 (DIP, $279,014 mcap, $11,387 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.3% of supply (>20%) (V17)  
   CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
-- 22:14Z GRINCH (DIP, $207,177 mcap, $3,071 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 23.8% of supply (>20%) (V17)  
-  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
-- 22:13Z ZSHIB (DIP, $180,234 mcap, $2,463 5m vol): PASS at conviction 3, PASS: dog/shiba story is fading on the radar, no catalyst, and the 5m is $2.5k against a $10k bar. Bottom buy with no story. (DIP, V1, V6)  
-  CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
-- 22:11Z BOOST (FINAL_STRETCH, $14,283 mcap, $11,851 5m vol): PASS at conviction 2, PASS — split crowd: 11 "boost" copies, theme pace 0.33x, 5% bundle cluster, and a +120% 5m spike to chase. Vamp field, not a leader. (V1, V3)  
-  CA `FtXpRBZfQZysucWhP9mMaLmxyQMce7pxifArEiyqpump`
-- 22:06Z ELONIUS (MIGRATED, $330,614 mcap, $3,586 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
-  CA `BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 6, dumped 44, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 44, flat 3, open 3 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 40, ran 11, dumped 25, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 39, ran 11, dumped 23, flat 2, open 3 (saving losses: keep it)
   - ran: FUC up to 1.92x  
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- too new / sniping: blocked 27, ran 4, dumped 22, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 28, ran 4, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- falling knife (code): blocked 25, ran 2, dumped 23, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 2, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
@@ -197,11 +197,11 @@ Trencher read, paper only, not financial advice. The movers are busy but mostly 
 ## Moving most in its scans, last 30 min (1h volume)
 - SINGULARITY: $462,465 1h vol, $469,723 mcap, +2105% 1h  
   CA `92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh`
-- SOLANA: $333,505 1h vol, $12,464 mcap, -49% 1h  
+- PLEDGY: $455,474 1h vol, $176,569 mcap, +618% 1h  
+  CA `E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ`
+- SOLANA: $339,587 1h vol, $16,607 mcap, -32% 1h  
   CA `DVHrTWJRURXC8Qc5PTHrTdEgfdzntDjx5z66JUytpump`
-- UNZIP: $324,885 1h vol, $19,602 mcap, -19% 1h  
+- UNZIP: $270,131 1h vol, $23,096 mcap, -51% 1h  
   CA `3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump`
-- MRBEAST: $118,399 1h vol, $5,586 mcap, -91% 1h  
-  CA `FGDs6n2bUhsMibSsbCGv32WK7tK9VsDyu5WrXzbZpump`
-- QBTC: $105,986 1h vol, $86,721 mcap, +116% 1h  
-  CA `FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump`
+- XMAS: $196,684 1h vol, $125,927 mcap, +138% 1h  
+  CA `8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
