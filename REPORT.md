@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T01:42:30Z (paper trading, never real money)
+Updated 2026-12-23T01:57:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 275 routine calls and 0 plan-limit hits in 48h
-- Watch log: 94 coins being followed, 3015 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
+- Watch log: 92 coins being followed, 3021 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-23T01:42:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:41Z: 8 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 01:56Z: 8 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:55Z Blizzard (MIGRATED, $118,421 mcap, $2,764 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
+  CA `H5XqmkxGAgMBVB2CQHn3u65RvqYexpBZz8QQLm6pump`
+- 01:53Z ZAT (MIGRATED, $61,070 mcap, $2,060 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
+  CA `FyEFjpG9qWW4Nhc2hvycRnFuVt3RgtL4AzHJYboWS2oF`
+- 01:52Z SYRUP (MIGRATED, $225,211 mcap, $2,889 5m vol): REJECT, Top 10 hold 36.2% ex-pool (>25%) (V13)  
+  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
+- 01:44Z YELPE (MIGRATED, $40,825 mcap, $14,184 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
+  CA `9i552EbSW4LVx19MMzGYNBNdwpkmV5NiyjACKzcApump`
 - 01:38Z santahat (DIP, $49,274 mcap, $5,845 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
   CA `5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump`
 - 01:37Z ZOLC (MIGRATED, $223,218 mcap, $27,475 5m vol): PASS at conviction 3, PASS: flow below pace (0.6x hourly), theme at 0.53x its pace, and the project site shows "CA TBA" on a domain under a day old. Blockers: flow below pace, no catalyst. (V1, V3, V6)  
@@ -88,25 +96,17 @@ Updated 2026-12-23T01:42:30Z (paper trading, never real money)
   CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
 - 01:11Z ATTIO (FINAL_STRETCH, $16,446 mcap, $33,999 5m vol): PASS at conviction 2, PASS. Four-minute-old pump.fun coin with no socials, no narrative, and sellers ahead of buyers after an 855% spike. Blocker: no narrative, chasing spike.  
   CA `4zC194quSZcZWvZaifjngHYGPHa1fSkLk5DAB1ekpump`
-- 01:07Z ZAT (MIGRATED, $61,738 mcap, $4,326 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
-  CA `FyEFjpG9qWW4Nhc2hvycRnFuVt3RgtL4AzHJYboWS2oF`
-- 01:06Z SYRUP (MIGRATED, $201,129 mcap, $5,721 5m vol): REJECT, Top 10 hold 38.3% ex-pool (>25%) (V13)  
-  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
-- 01:01Z dih (MIGRATED, $41,684 mcap, $2,748 5m vol): PASS at conviction 2, PASS: dog in hood (dih). Dead theme at 0.02x pace, 5m flow at 0.37x pace on $2.7k, and no catalyst. Blocker: flow below pace / dead story. (V1, V6)  
-  CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- 00:55Z three (DIP, $579,890 mcap, $4,792 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 31.0% of supply (>20%) (V17)  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 6, dumped 43, flat 1, open 5 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 42, flat 1, open 7 (saving losses: keep it)
   - ran: Grem up to 1.61x  
     CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
   - ran: COLONY up to 1.79x  
     CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
-- RugCheck danger: blocked 39, ran 9, dumped 29, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 40, ran 9, dumped 30, flat 0, open 1 (saving losses: keep it)
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
   - ran: perc up to 2.03x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- falling knife (code): blocked 18, ran 2, dumped 14, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
@@ -189,9 +189,9 @@ Not quiet. The scan's volume leaders are minutes-old pump.fun-to-PumpSwap launch
   CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
 - santahat: $123,469 1h vol, $46,450 mcap, +65% 1h  
   CA `5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump`
-- QTC: $71,947 1h vol, $2,800 mcap, -93% 1h  
-  CA `DYyD2wTxg79BKvPBiAxvHnbnZCTyE4eEmZEF1dpqXodS`
-- disastra: $55,299 1h vol, $35,194 mcap, -37% 1h  
-  CA `wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump`
-- FRAUDE: $54,218 1h vol, $1,161 mcap, -99% 1h  
-  CA `E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump`
+- SYRUP: $105,472 1h vol, $231,943 mcap, +49% 1h  
+  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
+- YELPE: $94,757 1h vol, $37,869 mcap, -29% 1h  
+  CA `9i552EbSW4LVx19MMzGYNBNdwpkmV5NiyjACKzcApump`
+- dih: $85,001 1h vol, $55,795 mcap, +119% 1h  
+  CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
