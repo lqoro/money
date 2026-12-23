@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T09:16:59Z (paper trading, never real money)
+Updated 2026-12-23T09:32:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3123 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3126 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-23T09:16:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:15Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 09:31Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:28Z Zetched (FINAL_STRETCH, $13,620 mcap, $2,429 5m vol): PASS at conviction 2, PASS: Zetched is 11 copies of one name, its theme runs at 0.01x pace, and the only story is a Zcash rune site with no catalyst. Blocker: flow below pace / split crowd. (V1, V3, V6)  
+  CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
+- 09:27Z PEPINA (FINAL_STRETCH, $12,076 mcap, $16,066 5m vol): PASS at conviction 2, PASS: split crowd. 16 PEPINA copies, and the leader carries a 14% bundle cluster inside that field. Too new, no catalyst, website down. (V1, V3)  
+  CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
 - 09:12Z PRECIOUS (MIGRATED, $1,847,705 mcap, $8,047 5m vol): PASS at conviction 3, PASS: chasing a spike at $1.85M. Price is up about 95% off the hourly low, no higher low has printed, and the first resistance (the $2.01M high) is only 1.09x away. Blocker: "chasing" (V1, V6).  
   CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
 - 09:08Z CBUCKS (DIP, $3,203,384 mcap, $2,494 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-23T09:16:59Z (paper trading, never real money)
   CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
 - 08:31Z 202⁶₇ (FINAL_STRETCH, $17,268 mcap, $24,352 5m vol): PASS at conviction 2, PASS: chasing spike, no printed higher low, no story behind a 3-copy "202" field. Lottery ticket, not a setup. (blocker: chasing spike)  
   CA `813bt17bRMZNHy388eezBmmNdvnCgJYTbog49WE8pump`
-- 08:27Z PRECIOUS (MIGRATED, $1,339,926 mcap, $3,045 5m vol): PASS at conviction 2, PASS: 5m flow is 0.18x its hourly pace on a $1.34M coin, and the theme is at 0.51x with no catalyst. Attention is leaving, not arriving (V1, V6). Blocker: flow below pace.  
-  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
-- 08:15Z Treeman (FINAL_STRETCH, $18,661 mcap, $17,664 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 7, dumped 40, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 7, dumped 41, flat 1, open 2 (saving losses: keep it)
   - ran: COLONY up to 1.79x  
     CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
   - ran: GENESIS up to 1.71x  
@@ -113,21 +113,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
-- flow below pace: blocked 31, ran 5, dumped 25, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 31, ran 5, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- near the high / chasing: blocked 24, ran 4, dumped 18, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 4, dumped 17, flat 0, open 2 (saving losses: keep it)
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
-- too new / sniping: blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 20, ran 2, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
@@ -189,11 +189,11 @@ Not quiet, but narrow. Only BTCC ($68k 5m, 75% buys, $246k mcap, 5.6h old) clear
 ## Moving most in its scans, last 30 min (1h volume)
 - BTCC: $271,914 1h vol, $245,745 mcap, +100% 1h  
   CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
-- Nakima: $65,651 1h vol, $5,288 mcap, -78% 1h  
-  CA `2wUNc8KQc7x2JhPwz7hdcuZ6atXKmgsmJeG2WnJypump`
+- Zetched: $90,882 1h vol, $12,303 mcap, +271% 1h  
+  CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
 - PRECIOUS: $60,054 1h vol, $1,847,705 mcap, +10% 1h  
   CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
-- qGLOW: $37,326 1h vol, $15,904 mcap, +447% 1h  
-  CA `DYNwm3BCiYjDzouoK78CRKaNL74KEZAzJYaZ7T46of5q`
-- XORN: $29,600 1h vol, $11,159 mcap, -4% 1h  
-  CA `HMYwWzsu6GmFEXR3ztBZGFrtYqPwG6csFHDZs48kpump`
+- PEPINA: $53,537 1h vol, $12,076 mcap, +314% 1h  
+  CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
+- Nakima: $50,923 1h vol, $5,006 mcap, -87% 1h  
+  CA `2wUNc8KQc7x2JhPwz7hdcuZ6atXKmgsmJeG2WnJypump`
