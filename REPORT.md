@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T01:27:25Z (paper trading, never real money)
+Updated 2026-12-23T01:42:30Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
-- Watch log: 91 coins being followed, 3014 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 275 routine calls and 0 plan-limit hits in 48h
+- Watch log: 94 coins being followed, 3015 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-23T01:27:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:26Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 01:41Z: 8 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:38Z santahat (DIP, $49,274 mcap, $5,845 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
+  CA `5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump`
+- 01:37Z ZOLC (MIGRATED, $223,218 mcap, $27,475 5m vol): PASS at conviction 3, PASS: flow below pace (0.6x hourly), theme at 0.53x its pace, and the project site shows "CA TBA" on a domain under a day old. Blockers: flow below pace, no catalyst. (V1, V3, V6)  
+  CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
+- 01:31Z KNOTPAD (MIGRATED, $54,582 mcap, $3,812 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `2KMKKTqXuaM2tQktwvBDiR2CFkAp8PatNVP6qhiBknot`
+- 01:28Z disastra (MIGRATED, $35,353 mcap, $10,382 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
+  CA `wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump`
 - 01:25Z ZSHIB (DIP, $176,078 mcap, $2,722 5m vol): PASS at conviction 3, PASS — DIP with no catalyst and no printed higher low. The dead-story blocker applies. ZSHIB leads its theme, but the theme is fading and it's one of 19 copies. (V1, V6, V13)  
   CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
 - 01:11Z ATTIO (FINAL_STRETCH, $16,446 mcap, $33,999 5m vol): PASS at conviction 2, PASS. Four-minute-old pump.fun coin with no socials, no narrative, and sellers ahead of buyers after an 855% spike. Blocker: no narrative, chasing spike.  
@@ -88,32 +96,24 @@ Updated 2026-12-23T01:27:25Z (paper trading, never real money)
   CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
 - 00:55Z three (DIP, $579,890 mcap, $4,792 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 31.0% of supply (>20%) (V17)  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 00:53Z santahat (MIGRATED, $38,696 mcap, $12,375 5m vol): REJECT, Dev holds 1.0% (>1%) (V13, V17)  
-  CA `5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump`
-- 00:52Z ZOLC (MIGRATED, $225,940 mcap, $117,356 5m vol): PASS at conviction 2, PASS: chasing spike, 5m +51% at 3.96x hourly pace, 10% off a 13-minute-old peak, no printed higher low, and the site doesn't show this CA. Copycat lane. (V1, V6, V13)  
-  CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- 00:46Z Wifmas (MIGRATED, $37,777 mcap, $2,528 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump`
-- 00:41Z botbook (MIGRATED, $33,417 mcap, $2,118 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `CpqHszEMZ28YwqNeeiDw8TRi9s1uMfYFmj1KvAqbpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 6, dumped 44, flat 1, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 6, dumped 43, flat 1, open 5 (saving losses: keep it)
   - ran: Grem up to 1.61x  
     CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
   - ran: COLONY up to 1.79x  
     CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
-- RugCheck danger: blocked 38, ran 9, dumped 29, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 39, ran 9, dumped 29, flat 0, open 1 (saving losses: keep it)
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
   - ran: perc up to 2.03x  
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
   - ran: FUC up to 1.92x  
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
-- flow below pace: blocked 31, ran 3, dumped 27, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 32, ran 3, dumped 27, flat 1, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -132,16 +132,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- falling knife (code): blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 2, dumped 14, flat 0, open 2 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-- dev share over 1%: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-  - ran: santahat up to 1.82x  
-    CA `5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump`
 - thin 5m volume: blocked 9, ran 0, dumped 7, flat 2, open 0 (saving losses: keep it)
 - other: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 8, ran 1, dumped 5, flat 0, open 2 (saving losses: keep it)
@@ -187,13 +185,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Not quiet. The scan's volume leaders are minutes-old pump.fun-to-PumpSwap launches (ZOLC at $120k 5m, disastra, santahat, sCAT) with 53-81% buys, and that's where the live flow is. Four themes: fresh launches pumping hard on the 1h (rising, and churny); Christmas, live on santahat (53% buys, $12.9k 5m, +45%), which contradicts the crawler's "fading" read, so I'm trusting the scan; dog/animal names split, with dih (-62% 1h) and ZSHIB (-28%) already bleeding; and privacy/Zcash, mixed, with ZAT alive at $5.6k 5m and QTC down 95%. Fading or dead: Fapcoin ($1.8M cap on $560 5m), FRAUDE, LEAVEN, QTC. Setups to research, not buy: ZOLC on a dip only (passes the $10k 5m bar, but +227% 1h is a chase), and santahat (passes the bar, Christmas fits the calendar, but 53% buys is thin). disastra ($8.4k 5m) and dih ($1.9k 5m) fail the volume bar on the scan, and KISHU and most crawler-only names aren't on the scan at all, so they don't count. Holder, dev and bundle checks are owed on each before any size. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QTC: $116,050 1h vol, $3,233 mcap, -88% 1h  
+- ZOLC: $550,380 1h vol, $254,349 mcap, +275% 1h  
+  CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
+- santahat: $123,469 1h vol, $46,450 mcap, +65% 1h  
+  CA `5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump`
+- QTC: $71,947 1h vol, $2,800 mcap, -93% 1h  
   CA `DYyD2wTxg79BKvPBiAxvHnbnZCTyE4eEmZEF1dpqXodS`
-- dih: $84,472 1h vol, $41,345 mcap, -44% 1h  
-  CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- disastra: $74,694 1h vol, $28,312 mcap, -15% 1h  
+- disastra: $55,299 1h vol, $35,194 mcap, -37% 1h  
   CA `wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump`
-- ZAT: $57,881 1h vol, $59,110 mcap, +805% 1h  
-  CA `FyEFjpG9qWW4Nhc2hvycRnFuVt3RgtL4AzHJYboWS2oF`
 - FRAUDE: $54,218 1h vol, $1,161 mcap, -99% 1h  
   CA `E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump`
