@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T10:32:36Z (paper trading, never real money)
+Updated 2026-12-23T10:48:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 280 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3134 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 53 coins being followed, 3137 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-23T10:32:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:31Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 10:47Z: 10 coins, 9 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 10:47Z zANT (MIGRATED, $86,739 mcap, $2,274 5m vol): PASS at conviction 2, PASS: zANT is a 79.5% drawdown with no catalyst and a theme at 0.92x pace, and the 5m flow is sell-leaning (V1, V6, V13).  
+  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
+- 10:39Z BTCC (DIP, $228,103 mcap, $10,580 5m vol): PASS at conviction 3, PASS: BTCC is a joke coin with 20 same-ticker copies, a 1.6-day-old site that doesn't show the CA, and 5m flow at 0.68x pace on a 0.7x theme. No catalyst, no bottom-buy case (V1, V3, V13).  
+  CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
 - 10:14Z Zetched (MIGRATED, $44,852 mcap, $13,193 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
   CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
 - 09:53Z BTCC (MIGRATED, $371,372 mcap, $11,608 5m vol): PASS at conviction 2, PASS: 5m flow is 0.3x the hourly pace and it's one of 20 same-ticker copies. Blocker: flow below pace. (V1, V6, V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-23T10:32:36Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 09:08Z BTCC (MIGRATED, $261,104 mcap, $84,525 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
-- 08:56Z qGLOW (FINAL_STRETCH, $15,967 mcap, $30,220 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `DYNwm3BCiYjDzouoK78CRKaNL74KEZAzJYaZ7T46of5q`
-- 08:44Z zChat (FINAL_STRETCH, $14,415 mcap, $5,313 5m vol): PASS at conviction 3, PASS: chasing spike. zChat is up 66% in 5m, sits 4% off a 13-minute-old peak, and 5m volume is $5.3k. (chasing / too new)  
-  CA `BC1oSfHJK96DbHscT1hhV5de4J91jZMFpZx9RzrPpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 41, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 7, dumped 42, flat 1, open 2 (saving losses: keep it)
   - ran: COLONY up to 1.79x  
     CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
   - ran: GENESIS up to 1.71x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
-- flow below pace: blocked 31, ran 5, dumped 25, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Trencher read: the meta is narrow and mostly fading, with two live pockets. Fresh pump.fun tech/sci-fi-named launches are the loudest theme, but only zLaunch (6 min old, $26.7k 5m on a $16.6k cap, 61% buys, +905% 1h) has real flow. QuantumGlow (-74%) and Velxorn (about $1k 5m) are thin, so these are new-pair gambles (V1). Research zLaunch only, with its holder, dev and bundle checks run before anything else. The one setup that clears the $10k 5m bar is BTCC (Bitcoin Classic, $369k cap, $11.9k 5m, 59% buys, +208% 1h, 6.3h old), a migrated-style candidate to research now. Stop goes under the recent pump low, with initials at 2x. The Christmas dogs (Wifmas, Shibmas) show 73-82% buys on under $1k 5m, so they are fading. The old revivals (CBUCKS, Fapcoin) are dead. The crawler's BTCC figures ($68k 5m) don't match the scan, so I used the scan numbers. No Trump coin is moving, so I'm not trading the headlines. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Zetched: $55,230 1h vol, $44,931 mcap, -5% 1h  
-  CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
-- PEPINA: $48,490 1h vol, $5,576 mcap, -79% 1h  
+- BTCC: $187,681 1h vol, $233,892 mcap, -29% 1h  
+  CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
+- SNOWCASH: $36,307 1h vol, $2,397 mcap, -90% 1h  
+  CA `6y2874QbJDsaM63UJzy97TmNZxTqHMUEE9ntVnNFpump`
+- PEPINA: $29,230 1h vol, $5,743 mcap, -84% 1h  
   CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
-- ZSHIB: $15,166 1h vol, $245,896 mcap, +7% 1h  
+- zLaunch: $19,499 1h vol, $1,931 mcap, -93% 1h  
+  CA `5MzT9LfgDsWGGVcvoZi12GbwvDyggh2hG1zbnDVwpump`
+- ZSHIB: $16,439 1h vol, $252,901 mcap, +6% 1h  
   CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
-- zANT: $10,921 1h vol, $79,365 mcap, +1% 1h  
-  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
-- FEES: $10,299 1h vol, $28,923 mcap, +163% 1h  
-  CA `4hfji3xhRapYF85qups7seuFC6kXRJuJPVwbrpYjAGdA`
