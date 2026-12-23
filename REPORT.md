@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T05:59:45Z (paper trading, never real money)
+Updated 2026-12-23T06:14:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 279 routine calls and 0 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 3086 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 64 coins being followed, 3089 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-23T05:59:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:58Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 06:13Z: 7 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:11Z PRECIOUS (MIGRATED, $1,074,669 mcap, $5,531 5m vol): PASS at conviction 2, PASS: chasing. PRECIOUS is 2% off its $1.10M high, on $5.5k 5m flow at 0.62x pace, right after a run from about $0.00081. Holders are clean, but the entry is at the top. (V1, V6)  
+  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
+- 06:04Z Wifmas (MIGRATED, $78,732 mcap, $7,680 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
+  CA `BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump`
 - 05:51Z SYRUP (MIGRATED, $125,631 mcap, $2,561 5m vol): REJECT, Top 10 hold 35.1% ex-pool (>25%) (V13)  
   CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
 - 05:49Z VLAT (no setup, $11,206 mcap, $24,573 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -92,14 +96,10 @@ Updated 2026-12-23T05:59:45Z (paper trading, never real money)
   CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
 - 05:21Z REFUTE (MIGRATED, $47,007 mcap, $4,714 5m vol): REJECT, Dev holds 1.2% (>1%) (V13, V17)  
   CA `DA7V75AWpjKqNqwNJLsxncx7U7asDfWhAhrriQiYpump`
-- 05:20Z FOOD (MIGRATED, $48,701 mcap, $28,185 5m vol): PASS at conviction 3, PASS: chasing spike, 7.6% off the high, no higher low, and one of 25 same-name copies. Charity wrapper on a 0-day domain that doesn't show this CA. (V1, V3, V6, V13)  
-  CA `EaQF4c6qWzUZQMPUA9bzhFzzsMkfWazLkqXvJ8mpump`
-- 05:13Z ZEPE (MIGRATED, $79,818 mcap, $19,254 5m vol): PASS at conviction 2, PASS: ZEPE is down 83% from a $467k peak an hour ago, with no catalyst, a fading pepe theme, and a website that still says CA TBA. Falling knife in a 28-copy field (V1, V3, V13).  
-  CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 7, dumped 39, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 6, dumped 38, flat 2, open 3 (saving losses: keep it)
   - ran: Grem up to 1.61x  
     CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
   - ran: COLONY up to 1.79x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
-- flow below pace: blocked 31, ran 4, dumped 26, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 32, ran 4, dumped 26, flat 1, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- other: blocked 10, ran 0, dumped 8, flat 0, open 2 (saving losses: keep it)
+- other: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
 - falling knife / no higher low: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
@@ -182,16 +182,16 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is young and launch-driven: nearly every live mover is under an hour old, most already trade on PumpSwap, and the ones with real flow sit between $60k and $220k mcap. Santa/Christmas is the lead theme, but so far it is one coin: zSDOGE (+309% 1h, $19.7k 5m, 78% buys) is the only Santa name with real flow, while Wifmas ($212 5m) and Shibmas ($1k 5m) are thin, and Christmas is three days out, so this theme has a deadline. The Z-prefix "Anonymous" family splits: zSDOGE and fresh ZOLC (Zolana Classic, 6 min old, $79k 5m, 81% buys) are hot, while zANT is flat on $807 5m; animal, dog and pepe names are fading (Goonman -13%, BORO -31%, 1SOLC -32% on 18% buys, SOLIS -51%), and GCAT and DOUGH are running at under 60% of their hourly 5m pace. Setups to research, not chase: ZOLC is the only one accelerating, but most of its 1h volume landed in the last 5m, so bundle and holder checks come first; zSDOGE's 5m is already under half its hourly pace, so it is a pullback-and-hold watch at conviction 5 at most, invalidated under a 50% 5m buy ratio or 5m volume halving; SYRUP (9h old, $135k mcap, $11k 5m, 72% buys) is the older migrated name worth a look. The crawler's ZEPE and ZECC figures are not in scan_movers, so the Zcash theme is unconfirmed from the movers. Paper only, not financial advice.
+Not quiet. The movers show three live themes plus one fading family. (1) Santa/Christmas: Wifmas is the only Santa name with real flow ($7.7k 5m, 65% buys, +37% 1h, $80k mcap); Shibmas is thin ($881 5m, -50% 1h). Christmas is two days out, so this theme has a deadline. (2) Fresh pump.fun launches: Loong and VLAT are minutes old at $10-12k mcap with $22-27k 5m and about 60% buys, the strongest raw flow in the set and pure bundle risk until checked. (3) Animal and Z-prefix names are fading: GCAT is -57% 1h despite $4k 5m, zANT -38% 1h, zSHIB 29% buys, LMEOW on $146 5m, ZEPE dead at $1 5m, FOOD -89%. The crawler summary does not match scan_movers: SYRUP shows $124k mcap and $2.6k 5m here (not $11k), and zSDOGE and ZOLC are not in the movers at all, so I treat those calls as unverified and use the scan numbers. Setups to research, not chase: Wifmas first, at conviction 5 with a probe-sized position only if holder and bundle checks clear, invalidated if 5m buys fall under 50% or 5m volume halves. Loong and VLAT are bundle-check-first watches, not buys until the chart start is clean. SYRUP is a 10h-old reference, not a setup. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZEPE: $193,632 1h vol, $1,260 mcap, -99% 1h  
+- FOOD: $166,511 1h vol, $2,654 mcap, -89% 1h  
+  CA `EaQF4c6qWzUZQMPUA9bzhFzzsMkfWazLkqXvJ8mpump`
+- ZEPE: $138,357 1h vol, $1,235 mcap, -98% 1h  
   CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
-- zSDOGE: $163,433 1h vol, $178,688 mcap, -52% 1h  
-  CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- GCAT: $152,364 1h vol, $43,721 mcap, -57% 1h  
-  CA `8U4XNuWgReMshBmEME4QmSdPh5h8scgMv5CwBjqopump`
-- DOUGH: $42,818 1h vol, $11,787 mcap, -58% 1h  
-  CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
-- SYRUP: $42,675 1h vol, $123,796 mcap, -29% 1h  
-  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
+- PRECIOUS: $107,199 1h vol, $1,054,580 mcap, +36% 1h  
+  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
+- REFUTE: $55,190 1h vol, $33,388 mcap, -45% 1h  
+  CA `DA7V75AWpjKqNqwNJLsxncx7U7asDfWhAhrriQiYpump`
+- Loong: $45,611 1h vol, $6,922 mcap, +309% 1h  
+  CA `7WhkPS3Ag27JFh36h2pmN56f4ESqqhBRujmqwJCQpump`
