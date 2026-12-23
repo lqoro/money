@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T08:16:26Z (paper trading, never real money)
+Updated 2026-12-23T08:31:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3115 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
+- Watch log: 58 coins being followed, 3118 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-23T08:16:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:16Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 08:30Z: 7 coins, 6 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 08:31Z 202⁶₇ (FINAL_STRETCH, $17,268 mcap, $24,352 5m vol): PASS at conviction 2, PASS: chasing spike, no printed higher low, no story behind a 3-copy "202" field. Lottery ticket, not a setup. (blocker: chasing spike)  
+  CA `813bt17bRMZNHy388eezBmmNdvnCgJYTbog49WE8pump`
+- 08:27Z PRECIOUS (MIGRATED, $1,339,926 mcap, $3,045 5m vol): PASS at conviction 2, PASS: 5m flow is 0.18x its hourly pace on a $1.34M coin, and the theme is at 0.51x with no catalyst. Attention is leaving, not arriving (V1, V6). Blocker: flow below pace.  
+  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
 - 08:15Z Treeman (FINAL_STRETCH, $18,661 mcap, $17,664 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump`
 - 08:14Z LMEOW (DIP, $60,504 mcap, $5,998 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
@@ -92,14 +96,10 @@ Updated 2026-12-23T08:16:26Z (paper trading, never real money)
   CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
 - 07:24Z DOOM (DIP, $42,014 mcap, $11,398 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
   CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
-- 07:15Z ⏹️ (FINAL_STRETCH, $17,260 mcap, $18,592 5m vol): PASS at conviction 2, PASS — chasing spike: +770% in 1h, 5m flow 12x the hourly pace, 3 minutes old, and one of 20 copies of a "stop" ticker field with no socials. Blocker: "chasing spike" (V1, V6, V13).  
-  CA `8hbvcSYM53EZTuXJnVCtqvKJejW2aWEKsjoUSowfpump`
-- 07:14Z JIN (FINAL_STRETCH, $13,135 mcap, $1,959 5m vol): REJECT, 5m volume $1,959 is dead (<$2,000) (V1)  
-  CA `Dtp9VXZRZURZpB88Vs386z6uCBMfPVY78nRXGzPWpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 6, dumped 40, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 7, dumped 40, flat 2, open 1 (saving losses: keep it)
   - ran: COLONY up to 1.79x  
     CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
   - ran: GENESIS up to 1.71x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
-- flow below pace: blocked 31, ran 5, dumped 25, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- near the high / chasing: blocked 21, ran 4, dumped 16, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 4, dumped 16, flat 0, open 2 (saving losses: keep it)
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
@@ -137,10 +137,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-- dev share over 1%: blocked 14, ran 1, dumped 11, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- thin 5m volume: blocked 11, ran 0, dumped 7, flat 2, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 0, dumped 8, flat 2, open 1 (saving losses: keep it)
 - falling knife / no higher low: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
@@ -187,13 +187,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Not quiet, but thin. scan_movers is moving on fresh pump.fun absurd-name launches (XORN/Velxorn, 30 min old, +378% 1h, 61% buys, $4.5k 5m; JIN, 55% buys, $2.5k 5m, but -29% 1h) and on a Santa/dog cluster (Wifmas, Shibmas, ZSHIB) that has buyers at 56-67% but only $300-600 of 5m volume, so it's fading attention, not a run. No coin clears the $10k 5m bar (top are PRECIOUS $7.3k, Blood $6.3k, DOUGH $5.4k), so every current read is a PASS with blocker "5m volume under $10k." Research-only: XORN as a probe-sized idea if its 5m volume clears $10k with holder, dev and bundle checks clean; Blood (1,090h old, +787% 1h, $14.8k mcap) as a revival/CTO candidate to check holders; PRECIOUS ($1.19M, 82% buys, flat 1h) as the strongest buyer ratio but no momentum. JIN needs a political-figure check before anything (V13). LMEOW (27% buys, -10%) and CHUDPE are fading. The crawler's Korean Pepe, zSDOGE, Aura Final Boss and SYRUP claims don't match scan_movers, so I'm ignoring them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DOUGH: $96,340 1h vol, $62,956 mcap, +29% 1h  
-  CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
-- DOOM: $76,319 1h vol, $46,050 mcap, -19% 1h  
-  CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
-- ⏹️: $71,504 1h vol, $1,907 mcap, -4% 1h  
-  CA `8hbvcSYM53EZTuXJnVCtqvKJejW2aWEKsjoUSowfpump`
+- PRECIOUS: $200,499 1h vol, $1,339,926 mcap, +26% 1h  
+  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
+- Nakima: $56,568 1h vol, $6,726 mcap, -73% 1h  
+  CA `2wUNc8KQc7x2JhPwz7hdcuZ6atXKmgsmJeG2WnJypump`
 - XORN: $46,801 1h vol, $14,225 mcap, +709% 1h  
   CA `HMYwWzsu6GmFEXR3ztBZGFrtYqPwG6csFHDZs48kpump`
+- DOOM: $46,735 1h vol, $36,655 mcap, +1% 1h  
+  CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
 - Blood: $46,244 1h vol, $14,847 mcap, +787% 1h  
   CA `XY3gpyL7J3a3DZ6twaZW2BrVDfG9bkv2eppFdi4pump`
