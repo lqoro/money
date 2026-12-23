@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T18:21:58Z (paper trading, never real money)
+Updated 2026-12-23T18:37:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3199 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 69 coins being followed, 3199 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-23T18:21:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:20Z: 9 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 18:36Z: 3 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:30Z GRINCH (DIP, $188,805 mcap, $12,400 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
+  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
+- 18:28Z KEKIUS (MIGRATED, $119,485 mcap, $19,069 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
 - 18:19Z Parker (MIGRATED, $31,222 mcap, $12,164 5m vol): PASS at conviction 3, PASS: 83% off the high, outside the MIGRATED zone and past the dip ceiling. No catalyst, and the site doesn't show this CA. Farm-shaped field. (blocker: "too deep")  
   CA `HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4`
 - 18:18Z NOCLAUDE (MIGRATED, $268,839 mcap, $4,989 5m vol): PASS at conviction 3, PASS: the site says "CA: TBA", so nothing ties this CA to the project. Sells outrun buys (49%), no higher low has printed, and there's no catalyst. Blocker: "no higher low" plus "no catalyst" (V1, V3, V6).  
@@ -92,21 +96,17 @@ Updated 2026-12-23T18:21:58Z (paper trading, never real money)
   CA `HoYZYZFAvEZrGoKKJKSiCNTBAJu1uYGzBMMdVwd4ZPAD`
 - 17:50Z Pumpmas (FINAL_STRETCH, $17,260 mcap, $3,546 5m vol): PASS at conviction 3, PASS: sellers are 85% of 5m trades (buy ratio 0.15), no printed higher low, and it's a 21-copy Christmas vamp field with a 2-day window. Blocker: "no higher low" plus "flow below pace" on buy side. Falling knife, not a dip. (V1, V6, V13)  
   CA `HWjeNZfpthHHHfRJm1XpuvfW73C2QdoS3ZHVDAEipump`
-- 17:50Z CLAVIS (FINAL_STRETCH, $13,120 mcap, $11,585 5m vol): PASS at conviction 3, PASS. Six-minute-old pump.fun vamp leader on a dev tool with a 7-hour-old domain and repo, top 10 at 24.8%, no meta behind it. Blocker: too new / no narrative. (V1, V3, V6, V13)  
-  CA `Af5awS91GUgpnhaGxm9p6V79cotsWtyLYsn3dquDpump`
-- 17:44Z GRINCH (DIP, $293,950 mcap, $2,416 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
-  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 6, dumped 46, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 44, flat 2, open 4 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 44, ran 9, dumped 32, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 45, ran 10, dumped 32, flat 2, open 1 (saving losses: keep it)
   - ran: perc up to 2.03x  
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
   - ran: FUC up to 1.92x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- too new / sniping: blocked 25, ran 4, dumped 20, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 4, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: PEPINA up to 2.77x  
@@ -193,11 +193,11 @@ Meta right now: fresh pump.fun launches with identity and "let me in" names are 
 ## Moving most in its scans, last 30 min (1h volume)
 - humanso: $1,459,428 1h vol, $179,845 mcap, +660% 1h  
   CA `7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump`
+- KEKIUS: $117,696 1h vol, $119,485 mcap, +197% 1h  
+  CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
 - NETCHY: $103,464 1h vol, $92,961 mcap, -39% 1h  
   CA `2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv`
-- NOCLAUDE: $42,847 1h vol, $263,699 mcap, -9% 1h  
-  CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
-- Witch: $37,679 1h vol, $1,197 mcap, -98% 1h  
-  CA `CcuiXwjv1Lm8wDwmwCZaUa3dJRHSGtV1QveasboFpump`
-- TOM: $35,027 1h vol, $7,422 mcap, -68% 1h  
+- GRINCH: $79,700 1h vol, $180,878 mcap, -47% 1h  
+  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
+- TOM: $71,820 1h vol, $18,368 mcap, -22% 1h  
   CA `CEP3wT3ymK7nyWu7bVCSph2CL8Ezk2NRpGNf3M5Hpump`
