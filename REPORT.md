@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T07:16:03Z (paper trading, never real money)
+Updated 2026-12-23T07:31:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3104 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
+- Watch log: 61 coins being followed, 3106 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-23T07:16:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:15Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 07:30Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:24Z DOOM (DIP, $42,014 mcap, $11,398 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
+  CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
 - 07:15Z ⏹️ (FINAL_STRETCH, $17,260 mcap, $18,592 5m vol): PASS at conviction 2, PASS — chasing spike: +770% in 1h, 5m flow 12x the hourly pace, 3 minutes old, and one of 20 copies of a "stop" ticker field with no socials. Blocker: "chasing spike" (V1, V6, V13).  
   CA `8hbvcSYM53EZTuXJnVCtqvKJejW2aWEKsjoUSowfpump`
 - 07:14Z JIN (FINAL_STRETCH, $13,135 mcap, $1,959 5m vol): REJECT, 5m volume $1,959 is dead (<$2,000) (V1)  
@@ -94,8 +96,6 @@ Updated 2026-12-23T07:16:03Z (paper trading, never real money)
   CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
 - 06:39Z DOOM (MIGRATED, $47,018 mcap, $22,373 5m vol): PASS at conviction 2, PASS: 28-copy "Aura Boss" field, DOOM isn't the leader, and it's up 29% in 5m at 3.7x pace. Blockers: split crowd, chasing spike, too new (V1, V3, V6).  
   CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
-- 06:30Z NOAH (FINAL_STRETCH, $17,921 mcap, $5,287 5m vol): PASS at conviction 3, PASS: NOAH is a 17-minute-old copy in a 12-coin Nvidia/bull field, not its leader, with $5.3k 5m flow and a $29k peak. Split crowd (V1, V3).  
-  CA `3fZ7wgRmqmgZUS34JPKp4zWubtT7xYxJw3HBmb2kpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,18 +127,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
-- too new / sniping: blocked 19, ran 3, dumped 15, flat 0, open 1 (saving losses: keep it)
-  - ran: Pochi up to 1.81x  
-    CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-  - ran: WNFT up to 1.99x  
-    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-  - ran: DOOM up to 1.91x  
-    CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
-- falling knife (code): blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 19, ran 3, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
+  - ran: DOUGH up to 1.63x  
+    CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
+- too new / sniping: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
+  - ran: Pochi up to 1.81x  
+    CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
+  - ran: WNFT up to 1.99x  
+    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
 - dev share over 1%: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Not quiet. Three themes show up across several scan_movers coins. (1) Korea/Pepe names are the strongest risers: Korean Pepe (~$7.7k mcap, $8.0k 5m, 57% buys, +292% 1h) and Justice for Jin Hua Yu ($7.5k, $2.6k 5m, +236%) are rising, while Sou-Kun (35% buys) is weak. (2) Fresh pump.fun absurd-name launches carry the most raw flow: Aura Final Boss (DOOM, ~12 min old, $47k, $23k 5m, 59% buys, +99% 1h) and DOUGH ($38k, 2.9h, $2.3k 5m, +81% 1h) are hot and fast, so chase risk is high. (3) Santa/Christmas, with a Dec 25 deadline, is mixed: zSDOGE ($221k, $9.8k 5m, 41% buys) carries the flow, and Wifmas ($70k, $1.3k 5m, 46% buys) does not match the crawler's $7.7k/65% figures, so I'm not giving it conviction 5. Animal and Z-prefix names are fading (GCAT -74% 1h, zANT -42%, FOOD -95%, BILLION -81%). Setups to research, not buy yet: DOOM only on a pullback with 5m buys holding above 50%, probe size, invalidated if 5m volume halves (V1, V6). Korean Pepe is a conviction 5 watch because its 5m volume is under the $10k bar; verify whether Jin Hua Yu is a political figure before anything else (V13). The crawler's SYRUP numbers ($124k, $2.6k 5m) and its claim that zSDOGE is absent from the movers are both wrong per scan_movers, so I'm ignoring them. Holder, dev and bundle checks still run on each coin before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FOOD: $142,668 1h vol, $2,279 mcap, -95% 1h  
-  CA `9WoLGfvFZAov4rShMahHDRQm4Y1ebEVqjM1nPtJapump`
+- DOOM: $342,939 1h vol, $45,000 mcap, +89% 1h  
+  CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
 - DOUGH: $107,589 1h vol, $38,527 mcap, +81% 1h  
   CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
-- PRECIOUS: $98,382 1h vol, $1,180,221 mcap, +21% 1h  
-  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
 - zSDOGE: $82,604 1h vol, $221,456 mcap, +24% 1h  
   CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- BILLION: $64,583 1h vol, $4,624 mcap, -81% 1h  
-  CA `7KuMxxbYurUSqP14SuSn37LJhDTgFs5yRJVFxXpwpump`
+- JIN: $56,337 1h vol, $13,454 mcap, +506% 1h  
+  CA `Dtp9VXZRZURZpB88Vs386z6uCBMfPVY78nRXGzPWpump`
+- 페페: $52,289 1h vol, $5,499 mcap, +179% 1h  
+  CA `3SwYyMFwziR5Pd6koPrpqDCvDxZhyzfEk5bstwP9pump`
