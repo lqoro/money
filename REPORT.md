@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T14:04:18Z (paper trading, never real money)
+Updated 2026-12-23T14:19:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3170 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 33 coins being followed, 3174 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-23T14:04:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:03Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 14:18Z: 7 coins, 6 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 14:18Z Commons (DIP, $39,039 mcap, $24,595 5m vol): REJECT, Top 10 hold 31.6% ex-pool (>25%) (V13)  
+  CA `3VPHBqx6UBSpeVzNgVtUe6opgNoRZT4A78xtSaBopump`
+- 14:08Z BWORLD (MIGRATED, $32,794 mcap, $3,344 5m vol): PASS at conviction 2, PASS: bottom buy with a dead theme. Battleworld's 5m is 0.56x its theme's hourly pace, and the story is an AI-agent 3D site with no GitHub. Farm-shaped, not a dip. (V1, V6, V13)  
+  CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
 - 13:59Z Parker (MIGRATED, $85,499 mcap, $7,386 5m vol): PASS at conviction 3, PASS — Parker sits 4.7% off its $89.7k high with 5m flow at 0.71x pace and $7.4k on the 5m, and the entry is 36% above its higher low. Chasing, mid-range, flow under pace. (V1, V6)  
   CA `HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4`
 - 13:47Z QCAT (FINAL_STRETCH, $18,367 mcap, $8,056 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
@@ -92,28 +96,24 @@ Updated 2026-12-23T14:04:18Z (paper trading, never real money)
   CA `6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump`
 - 12:13Z ZSHIB (MIGRATED, $254,194 mcap, $2,052 5m vol): PASS at conviction 3, PASS: no printed higher low. ZSHIB just broke below its last-hour low ($0.0002556) at $0.0002541, 5m flow is $2k, and no catalyst is in sight. Blockers: "no higher low", "thin 5m", "no catalyst for a bottom buy" (V1, V6).  
   CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
-- 11:57Z Life (FINAL_STRETCH, $19,939 mcap, $19,513 5m vol): PASS at conviction 3, PASS — Life Before AI is 10x in an hour, sitting 5% off a spike high in a 19-copy vamp field with 3 bigger same-ticker tokens. Blockers: chasing spike, split crowd, too new. (V1, V3, V6)  
-  CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- 11:45Z BWORLD (MIGRATED, $33,400 mcap, $3,921 5m vol): PASS at conviction 3, PASS — BWORLD is a dip with flow at 0.27x its hourly pace, no printed higher low, and a theme at 0.54x pace with no catalyst. Blocked by the bottom-buy gate. (V1, V6)  
-  CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 6, dumped 42, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 6, dumped 42, flat 2, open 2 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 40, ran 8, dumped 30, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 40, ran 8, dumped 30, flat 2, open 0 (saving losses: keep it)
   - ran: perc up to 2.03x  
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
   - ran: FUC up to 1.92x  
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
-- flow below pace: blocked 33, ran 5, dumped 25, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 33, ran 6, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- falling knife / no higher low: blocked 12, ran 2, dumped 8, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 11, ran 2, dumped 7, flat 1, open 1 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
@@ -186,16 +186,16 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is thin and split. The only scan mover clearing the $10k 5m bar is Parker ($10.6k 5m, 57% buys, +61% 1h, $40k cap, 30 min old), a plain person-name launch on pumpswap, so name-style launches are the one rising theme. The Anonymous animal series on Raydium has real buyers but thin flow under the bar: zANT at $6.6k 5m with 70% buys, ZSHIB at $1.3k with 47% buys, and ZOGE at a $1.08M cap with $4 of 5m volume, so it's a watch until zANT's 5m clears $10k. Fading: ROKKO (-99% 1h), BTCC (0 buys, -27%), Life Before AI (scan shows $17 5m, 0% buys, -56% 1h; the crawler's $19.5k conflicts, so I'm using the scan), and Shari (-79% 1h despite $6.5k 5m). Trump and dinner headlines are loud, but no Trump-named coin is in the movers, so I'm not anchoring on them. Setups to research now: Parker under MIGRATED rules, with holder, dev and bundle checks, initials at 2x, a stop around -30%, and an exit if 5m volume falls to half its hourly pace; zANT only if its 5m clears $10k. Paper only, not financial advice.
+The trenches are quiet: 9 of 16 movers have under $1k on 5-minute volume, and none clears the $10k bar. Four themes show up across several coins. Animal mascots are the one with real momentum: Quantum Cat (QCAT) is +422% over 1h on $8.3k 5m with 62% buys at an $18.8k cap on pump.fun, and the Anonymous Ant and Shiba series on Raydium have buyers (zANT 78%, ZSHIB 67%) but 5m volume has dried to $61 and $175, so that part is fading. Person and folklore names are the other rising theme: Parker is +346% over 1h on $7.7k 5m at an $83k cap on PumpSwap, and El Silbón has thin flow. Edgy jokes (CNC, FOMOC) are fading, with FOMOC at 0 buys. Setups to research: QCAT under FINAL_STRETCH only if its 5m clears $10k, with initials at 2x, a stop around -30%, and an exit if 5m volume falls to half its hourly pace; Parker under MIGRATED only if its 5m clears $10k, and its +346% run is a reason to wait, not chase. The crawler summary conflicts with the scan (zANT $6.6k vs $61 5m, ZSHIB $1.3k vs $175, and ZOGE, ROKKO, BTCC and Life Before AI are not in the scan), so I used scan numbers only; no Trump-named coin is in the movers, so the Trump headlines are not part of this meta. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Parker: $125,697 1h vol, $83,462 mcap, +346% 1h  
   CA `HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4`
-- QCAT: $49,367 1h vol, $18,802 mcap, +422% 1h  
-  CA `FqevpLv14RRbRQrfnwjmkoAgbjQiscRwEvUimooQavvi`
-- ZADI: $36,108 1h vol, $15,012 mcap, -38% 1h  
+- Commons: $116,862 1h vol, $41,170 mcap, +67% 1h  
+  CA `3VPHBqx6UBSpeVzNgVtUe6opgNoRZT4A78xtSaBopump`
+- FOMOC: $53,569 1h vol, $1,964 mcap, -12% 1h  
+  CA `GYiixv9ASPXpF6ZMH17MC28Zqf9kZ8rsdNZziHNHpump`
+- ZADI: $40,785 1h vol, $23,453 mcap, -3% 1h  
   CA `FoR9tApvG1jBRLtnHbWsFaGebd46QRgHs6BUgtHXAaxA`
-- CNC: $28,998 1h vol, $21,809 mcap, -11% 1h  
+- CNC: $30,522 1h vol, $18,218 mcap, -26% 1h  
   CA `6yREgUfy9ctdgTEevw26es94uLZoFHvrbz5fLPabpump`
-- Shari : $23,775 1h vol, $3,976 mcap, -70% 1h  
-  CA `4Ab3kSQNpTHEcT4TtVxphqPPq4ZnbQ2qEEKzkTKRpump`
