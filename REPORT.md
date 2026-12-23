@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T12:49:01Z (paper trading, never real money)
+Updated 2026-12-23T13:04:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3159 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
+- Watch log: 40 coins being followed, 3161 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-23T12:49:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:48Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 13:03Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 12:41Z BWORLD (MIGRATED, $34,097 mcap, $6,527 5m vol): PASS at conviction 2, PASS: BWORLD is a fading, sub-$70k copy in a thin theme with 5m flow under $10k and no printed higher low. Blocker: "dead story" plus "theme pace 0.46x". (V1, V6, V13)  
@@ -150,18 +150,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
 - other: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
 
-## Daily review (2026-12-22, claude-opus-5-5)
-Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net, and every setup and stage lands between -13% and -15%. That is a firm negative: with these bracket outcomes the standard error on 208 coins is about 2 points, and even before the 9.3% cost the gross is about -5%. So costs are not the only problem. The coins themselves lose under a 1.5x/-20% plan. There is no would-buy result to judge, because the routine model logged zero would-buys. It passed on all 90 coins that cleared the checklist, and those 90 did no better than the 118 the checklist failed (-14.4% vs -14.6%; 12.2% vs 18.6% reached 2x, which is within noise at n=90/118). The top-runner list has the same coins showing clashing outcomes elsewhere in the logs, so treat the big multiples as unverified until the price data is checked.
-- finding: Overall (n=208): 19.7% reached 1.5x, 74.5% hit -20%, median peak 1.27x, 15.9% touched 2x, avg net -14.5% after a 9.3% avg round-trip cost. The gross is about -5.2%, which matches 19.7%×50 − 74.5%×20.
-- finding: Break-even math for the simple plan: you need about 28.6% of coins to reach 1.5x before -20% just to break even before costs, and about 42% after the 9.3% cost. We see 19.7%. No bucket in this report comes close.
-- finding: By setup, all overlap and all lose: MIGRATED n=145, 18.6% ran, -14.9%. DIP n=27, 22.2% ran, -13.2%. FINAL_STRETCH n=36, 22.2% ran (22.2% touched 2x), -14.0%. A rough 95% band at n≈30 is ±9 points, so the 1–2 point gaps mean nothing.
-- finding: By stage: checklist_failed n=118 (19.5% ran, median peak 1.34x, 18.6% touched 2x, -14.6%) vs brain_passed n=90 (20.0% ran, median peak 1.21x, 12.2% touched 2x, -14.4%). The coins the brain looked at and passed on were no better than the ones the checklist threw out, and slightly worse on peaks. It is a coin flip on whether the checklist adds anything over random selection inside the market filter.
-- finding: would_buy n=0. The routine model's buy selection cannot be judged at all for this period.
-- idea to test: Exit grid, not entry: rerun every settled coin with take-profit {1.3, 1.5, 2.0, sell initials at 2x then trail 30%} × stop {-20, -30, -40, hard floor -60}, ordered by the path. Report net after per-coin cost. This is the cheapest test and the most likely place to find movement, given median peak 1.27x and 74.5% stopped.
-- idea to test: Cost cap: est_round_trip_cost_pct ≤ 5 (i.e. deeper pools) vs > 5. If the 9.3% average is skewed by thin pools, this shows whether a liquid subset has a gross edge worth chasing.
-- idea to test: Young migrated: setup=MIGRATED AND age_hours ≤ 1 AND mcap 50k–250k AND checklist passed, vs other MIGRATED. Prompted by Pilly and CC, so expect it to fall back toward the base rate.
-- idea to test: Final stretch with real flow: setup=FINAL_STRETCH AND 5m volume ≥ $10k AND buy_ratio ≥ 0.55 AND flow_ratio (5m vs 1h pace) ≥ 1.0, vs the rest of FINAL_STRETCH (V1).
-- idea to test: DIP depth: setup=DIP AND drawdown 40–55% AND flow_ratio ≥ 1 vs drawdown 55–75%. This tests the house 70% rule against the guide's 40–50% normal correction.
+## Daily review (2026-12-23, claude-opus-5-5)
+Nothing has a positive edge after costs yet. Across 230 settled coins the simple 1.5x/-20% plan made about +0.5% before costs and -8.7% after them, so the average 9.2% round-trip cost on a $10 buy eats everything. FINAL_STRETCH is the only setup close to break-even: +7.5% before costs, -2.1% after, n=28. To clear costs the plan needs about 42% of coins to hit 1.5x before -20%. FINAL_STRETCH got 39%, and with 28 coins the 95% range is roughly 21–58%, so this is noise until the full week (deduped by contract) says otherwise. The routine model made 0 would-buys out of 105 coins it reviewed, so its buy calls can't be compared with its passes. The coins it passed did a bit better than the checklist rejects (32.4% vs 24.0% ran, -6.4% vs -10.6% net), but that gap isn't significant (z≈1.4), and passing all of them was the right call at these costs.
+- finding: Costs decide this. All 230: 27.8% ran, 67.8% dumped, avg net -8.7%, avg cost 9.2%, so about +0.5% before costs. The plan's math (0.278×50 − 0.678×20 ≈ +0.3%) confirms there's no gross edge across the whole set, so no picking rule can survive a 9% round trip unless it lifts the 1.5x-hit rate above about 42%.
+- finding: FINAL_STRETCH, n=28: 39.3% ran, 60.7% dumped, median peak 1.44x, net -2.1% (+7.5% before costs, cost 9.6%). Best setup, but the sample is tiny and still below break-even.
+- finding: MIGRATED, n=171: 28.7% ran, net -8.8%, about +0.4% before costs. This is the bulk of the flow and shows nothing.
+- finding: DIP, n=31: 12.9% ran, 9.7% hit 2x, median peak 1.14x, net -14.1%, about -5% even before costs. It's the only setup that loses before fees. Dips as currently defined look like falling knives, not attention that's still there.
+- finding: By stage: checklist_failed n=125 (24.0% ran, 23.2% hit 2x, net -10.6%) vs brain-reviewed-and-passed n=105 (32.4% ran, 16.2% hit 2x, net -6.4%). The checklist sorts coins a little. The fat tails (2x+) sit in the rejected group, which hints that tail-runners carry structural red flags. Not significant either way.
+- idea to test: Cost gate first: only count coins where the estimated round-trip cost for the planned size is ≤5% (equivalently, pool liquidity above a set level). Check whether the gross edge holds in deeper pools, since cost is the single biggest drag (9.2% average).
+- idea to test: FINAL_STRETCH core: setup=FINAL_STRETCH AND checklist passed AND 5m volume ≥ $10k AND buy ratio ≥ 0.55 AND flow ratio (5m vs 1h pace) ≥ 1.0. Count each contract once and require >42% of coins hitting 1.5x before -20%, or net > 0 at real cost, before trusting it.
+- idea to test: Suspend DIP unless drawdown from the recent high is 40–55% AND flow ratio ≥ 1.0 AND buy ratio ≥ 0.55 AND peak mcap ≥ $70k. Compare against the current DIP baseline (-14.1% net, -5% before costs); if the filtered group is still negative before costs, drop DIP entirely.
+- idea to test: MIGRATED split by age and mcap: age ≤1h vs 1–12h, crossed with mcap $30–70k vs $70k–11M (V1 vs V6 ranges). The runners lean young, but so do the 'too new' blocks (3/22 ran), so test both buckets and don't assume.
+- idea to test: Exit-plan variants on the same entries using the full 6h price path: (a) 1.5x/-20% (current), (b) sell initials at 2x, trailing stop on the rest, -30% hard stop, (c) -20% stop plus a 45-min time stop. Score by net $ per trade after costs, not by win rate.
 
 ## Rules it changed from results and skips
 - 11-02 23:38Z tightened: DIP gate: flow at least 0.7x the hourly pace plus a printed higher low (DIPs 0 for 5 (-$6.70), every one bought before the higher low held (HEXN x2, SIS, Something, Leverhedge). The code line is now aligned to the owner's 0.7x.)
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Meta is split into two thin pockets, not one story. First, sci-fi and future-tech names (Life Before AI, Battleworld, Velxorn, QuantumGlow): Life Before AI is the only mover clearing the $10k 5m bar ($19.5k, 61% buys, 18 min old, +792% 1h), while Battleworld has $174k 1h but only $4.3k 5m, so it is fading. Second, the z-prefixed "Anonymous" animal series on Raydium: ZSHIB ($255k cap, 68% buys) and zANT are real flow, but their 5m (about $2.1k and $0.6k) is under the bar. Fading: holiday jokes (Snowcash at $2 5m, 0% buys), tiny-cap copies, and the BTCC contract at $1.2k, down 99%. Trump and dinner headlines are loud, but no Trump-named coin is in the movers, so I'm not anchoring on them. Setups to research now: Life Before AI (pump.fun, near the bond zone; write the exit first, expect a pre-bond dump, and sell if it stalls near 30–40k), and ZSHIB only once its 5m clears $10k. Battleworld is out for now: the crawler's $22.5k 5m conflicts with the scan's $4.3k, and I'm using the scan. Holder, dev and bundle checks still run on each coin before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ROKKO: $171,630 1h vol, $141,895 mcap, +21% 1h  
-  CA `6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump`
-- Life: $61,823 1h vol, $2,222 mcap, -91% 1h  
-  CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
+- Shari : $47,335 1h vol, $18,479 mcap, -33% 1h  
+  CA `4Ab3kSQNpTHEcT4TtVxphqPPq4ZnbQ2qEEKzkTKRpump`
 - BWORLD: $43,399 1h vol, $33,503 mcap, -17% 1h  
   CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
-- VANTA: $22,885 1h vol, $15,675 mcap, +823% 1h  
+- Life: $39,528 1h vol, $2,465 mcap, -90% 1h  
+  CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
+- VANTA: $16,780 1h vol, $14,913 mcap, +58% 1h  
   CA `5jPE64BGcpGPQ3h2nzFTcg5pX3jbb8ujSEGJ4kpXpump`
-- Zetched: $7,759 1h vol, $8,133 mcap, -55% 1h  
-  CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
+- ZSHIB: $8,408 1h vol, $238,978 mcap, -16% 1h  
+  CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
