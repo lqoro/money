@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T21:53:40Z (paper trading, never real money)
+Updated 2026-12-23T22:08:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 280 routine calls and 0 plan-limit hits in 48h
-- Watch log: 95 coins being followed, 3223 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
+- Watch log: 96 coins being followed, 3227 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-23T21:53:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:53Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 22:08Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:06Z ELONIUS (MIGRATED, $330,614 mcap, $3,586 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
+  CA `BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump`
+- 22:06Z Monkey (MIGRATED, $80,215 mcap, $15,968 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `7ytLAaDwAuGcH3qebhX6TNmFvUUF25kYYfH9EYkVpump`
+- 22:05Z NOCLAUDE (MIGRATED, $273,726 mcap, $2,771 5m vol): PASS at conviction 3, PASS: flow below pace on a MIGRATED coin, and the story is fading. The website still says "CA: TBA". Farm-shaped theme, not a bottom buy. (V1, V6, V13)  
+  CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
+- 22:01Z Assthropic (DIP, $112,122 mcap, $7,334 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, a 2-hour-old site that doesn't show this CA, and a parody in a field of 5 same-ticker coins. Blocker: dead story (V1, V3, V13).  
+  CA `6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump`
+- 21:58Z Elephantidae (DIP, $86,401 mcap, $42,686 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump`
 - 21:48Z UNZIP (MIGRATED, $69,934 mcap, $40,410 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
   CA `3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump`
 - 21:46Z JENTRI (FINAL_STRETCH, $19,715 mcap, $4,163 5m vol): REJECT, Dev holds 30.8% (>1%) (V13, V17)  
@@ -86,27 +96,17 @@ Updated 2026-12-23T21:53:40Z (paper trading, never real money)
   CA `7xpXxUbvnxXhWCtRLuJUgS4r5Hr3gkGj7VkNzwwUpump`
 - 21:26Z Ladder (MIGRATED, $71,771 mcap, $7,280 5m vol): PASS at conviction 2, PASS: copycat, not the LADDER leader. First resistance is only 1.27x away, and 5m flow is under $10k. Blockers: "split crowd", "target too close", "no catalyst". (V1, V3, V6)  
   CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
-- 21:25Z VIOLET (MIGRATED, $36,135 mcap, $9,476 5m vol): PASS at conviction 2, PASS: flow below pace (0.45x), not the vamp leader, and a 5.4% bundle cluster in a 12-copy field. Farm-shaped. (V1, V3, V6)  
-  CA `3vSAGAfEiS76X4qoAAiMpiw6xzug5TK3Bacc7zULpump`
-- 21:21Z ELONIUS (MIGRATED, $354,924 mcap, $9,112 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
-  CA `BEALaZLetsf2z2ug4vg3D11udy8ey8PPrRMP2taepump`
-- 21:21Z Monkey (DIP, $135,691 mcap, $28,010 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `7ytLAaDwAuGcH3qebhX6TNmFvUUF25kYYfH9EYkVpump`
-- 21:20Z NOCLAUDE (DIP, $209,773 mcap, $4,032 5m vol): PASS at conviction 3, PASS — target too close (first resistance ~1.18x), not the field leader, and the team's site says CA: TBA on a 3.4-day-old domain. A bounce, not a structure. (V3, V6, V13)  
-  CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
-- 21:18Z GRINCH (DIP, $290,505 mcap, $8,358 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 23.8% of supply (>20%) (V17)  
-  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 6, dumped 44, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 44, flat 3, open 1 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 39, ran 10, dumped 25, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 38, ran 10, dumped 24, flat 2, open 2 (saving losses: keep it)
   - ran: FUC up to 1.92x  
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
@@ -127,38 +127,34 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- falling knife (code): blocked 26, ran 3, dumped 23, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 25, ran 2, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-  - ran: Assthropic up to 1.61x  
-    CA `6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump`
-- near the high / chasing: blocked 24, ran 3, dumped 20, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 3, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- thin 5m volume: blocked 13, ran 1, dumped 9, flat 1, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: $PASS up to 1.5x  
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
-- dev share over 1%: blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
+  - ran: Ladder up to 1.6x  
+    CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+- dev share over 1%: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- bundles over the line: blocked 12, ran 2, dumped 5, flat 2, open 3 (saving losses: keep it)
+- bundles over the line: blocked 12, ran 1, dumped 5, flat 2, open 4 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
-  - ran: Elephantidae up to 1.54x  
-    CA `E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump`
-- falling knife / no higher low: blocked 12, ran 3, dumped 7, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 11, ran 2, dumped 7, flat 1, open 1 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-  - ran: Assthropic up to 1.61x  
-    CA `6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump`
 
 ## Daily review (2026-12-23, claude-opus-5-5)
 Nothing has a positive edge after costs yet. Across 230 settled coins the simple 1.5x/-20% plan made about +0.5% before costs and -8.7% after them, so the average 9.2% round-trip cost on a $10 buy eats everything. FINAL_STRETCH is the only setup close to break-even: +7.5% before costs, -2.1% after, n=28. To clear costs the plan needs about 42% of coins to hit 1.5x before -20%. FINAL_STRETCH got 39%, and with 28 coins the 95% range is roughly 21–58%, so this is noise until the full week (deduped by contract) says otherwise. The routine model made 0 would-buys out of 105 coins it reviewed, so its buy calls can't be compared with its passes. The coins it passed did a bit better than the checklist rejects (32.4% vs 24.0% ran, -6.4% vs -10.6% net), but that gap isn't significant (z≈1.4), and passing all of them was the right call at these costs.
@@ -199,13 +195,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 The trenches are trading fresh pump.fun-style launches (about 0.1 to 1.3h old) in a "Maximus / -ius" persona theme, with an AI-lab parody beside it. Rising: ELONIUS (+465% 1h, $9.5k 5m, 74% buys), TRUMPIUS ($81k 5m, 75% buys, 6 min old) and Monkey ($31k 5m, 64% buys). AI-parody Assthropic has 84% buys but only $4.2k 5m, and NOCLAUDE is already -17% on the hour. Fading: animal and dog names, older coins (Ollie at 140h and -78%, GRINCH, boids, Outpost), and KM (-99%, $1.1k cap), so the Kekius persona is dead. The crawler's Ollie, Model 7 and VIBED figures don't match the scan (Ollie is 140h old here, VIBED is a $2k cap), so I used the scan. Setups to research now, not buy yet: Monkey first, since it is the only one with clean-looking 5m flow over the $10k bar on a migrated pool, fitting the MIGRATED rule; then ELONIUS. TRUMPIUS is research-only: 6 minutes old with $81k 5m against a $193k cap is a farm or bundle pattern until proven otherwise, and I need to confirm no politician posted its CA. Elephantidae and Assthropic are under the $10k 5m bar and wait. Holder, dev and bundle checks run on each before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- VIOLET: $250,464 1h vol, $36,116 mcap, +34% 1h  
-  CA `3vSAGAfEiS76X4qoAAiMpiw6xzug5TK3Bacc7zULpump`
-- READ: $241,313 1h vol, $106,736 mcap, +112% 1h  
-  CA `7xpXxUbvnxXhWCtRLuJUgS4r5Hr3gkGj7VkNzwwUpump`
+- Elephantidae: $527,128 1h vol, $78,975 mcap, -60% 1h  
+  CA `E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump`
+- Monkey: $410,972 1h vol, $79,900 mcap, -55% 1h  
+  CA `7ytLAaDwAuGcH3qebhX6TNmFvUUF25kYYfH9EYkVpump`
+- TRUMPIUS: $323,948 1h vol, $1,652 mcap, -97% 1h  
+  CA `Bb66XoabQz3CgGwdiBY5wazMx9HWwu5YVqqTL6PQpump`
 - MRBEAST: $194,424 1h vol, $52,418 mcap, +122% 1h  
   CA `FGDs6n2bUhsMibSsbCGv32WK7tK9VsDyu5WrXzbZpump`
-- Ollie: $104,372 1h vol, $32,577 mcap, -61% 1h  
-  CA `2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump`
 - UNZIP: $96,931 1h vol, $84,662 mcap, +249% 1h  
   CA `3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump`
