@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T17:51:42Z (paper trading, never real money)
+Updated 2026-12-23T18:06:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3196 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 63 coins being followed, 3197 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-23T17:51:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:50Z: 11 coins, 9 with pairs, 0 passed the market filters, 0 researched
+- 18:06Z: 9 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:58Z ZPAD (MIGRATED, $72,516 mcap, $2,061 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
+  CA `HoYZYZFAvEZrGoKKJKSiCNTBAJu1uYGzBMMdVwd4ZPAD`
 - 17:50Z Pumpmas (FINAL_STRETCH, $17,260 mcap, $3,546 5m vol): PASS at conviction 3, PASS: sellers are 85% of 5m trades (buy ratio 0.15), no printed higher low, and it's a 21-copy Christmas vamp field with a 2-day window. Blocker: "no higher low" plus "flow below pace" on buy side. Falling knife, not a dip. (V1, V6, V13)  
   CA `HWjeNZfpthHHHfRJm1XpuvfW73C2QdoS3ZHVDAEipump`
 - 17:50Z CLAVIS (FINAL_STRETCH, $13,120 mcap, $11,585 5m vol): PASS at conviction 3, PASS. Six-minute-old pump.fun vamp leader on a dev tool with a 7-hour-old domain and repo, top 10 at 24.8%, no meta behind it. Blocker: too new / no narrative. (V1, V3, V6, V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-23T17:51:42Z (paper trading, never real money)
   CA `2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv`
 - 17:24Z Parker (DIP, $60,427 mcap, $2,250 5m vol): PASS at conviction 2, PASS. Parker is a 22-copy vamp field with no catalyst, no higher low, and $2.2k on the 5m. Blocker: no catalyst / dead story (V1, V6).  
   CA `HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4`
-- 17:12Z NOCLAUDE (MIGRATED, $273,253 mcap, $5,807 5m vol): PASS at conviction 2, PASS: flow at half pace, the story is a copy-meta with no live catalyst, and the site doesn't show this CA. Blockers: "flow below pace", "chasing" not an issue, "target too close". (V1, V3, V6)  
-  CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 6, dumped 45, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 6, dumped 45, flat 2, open 5 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
-- flow below pace: blocked 35, ran 5, dumped 24, flat 2, open 4 (saving losses: keep it)
+- flow below pace: blocked 35, ran 5, dumped 25, flat 2, open 3 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-- near the high / chasing: blocked 23, ran 3, dumped 18, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 3, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
@@ -189,13 +189,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Not quiet. Three themes are moving across several movers. (1) A Zcash/Zolana cluster: ZMAS (Zcashmas) at $98k cap with $84k 5m and 76% buys, ZOLC at $71k with +22% 1h and 93% buys but only $4.3k 5m, while ZECC is -94% in 1h with 20% buys, so the copies are already splitting. (2) A Christmas side: SANTARALLY at +121% 1h on $2.9k 5m and 65% buys, with ZMAS's name doubling as holiday, and the window closes after the 25th. (3) A "Classic" naming family (ZOLC, ZECC, 67C, SOLLC) that smells like vamps: 67C is +170% 1h on $98k 5m, SOLLC is -99% with no volume. Animal and joke names are fading: DINO and UP have near-zero 5m volume and AOG is $160 on 5m, while Witch (+108% 1h, 49% buys) and NOCLAUDE ($273k cap, $5.9k 5m, 13h old) are moving but thin. Setups to research, not buys yet: ZMAS and 67C are the only movers passing the MIGRATED volume bar right now (5m at or above $10k, age under 12h), so they go first, but they are minutes old and the Classic family means finding the original with Similar Tokens before anything else; if a clean original holds on a pullback, initials at 2x and a stop around -30%. ZOLC and SANTARALLY are watch until 5m clears $10k. Holder, dev and bundle checks have not run on any of them yet, and the crawler's ZOLC ($156k) and Qzol figures don't match the scan, so I'm using scan_movers numbers only. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- humanso: $781,396 1h vol, $272,946 mcap, +1054% 1h  
-  CA `7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump`
-- NETCHY: $276,001 1h vol, $143,713 mcap, +497% 1h  
-  CA `2dSSA3yXmQ2s6nWCMGVa9X2PPrbsWonLkB7MiqxFrLBv`
 - ZMAS: $216,363 1h vol, $92,979 mcap, +74% 1h  
   CA `AV1eAwuWAaParKoJ2Z7HxWsH9vbStdezSyjdnjpmpump`
-- ZOLC: $179,634 1h vol, $92,369 mcap, +10% 1h  
-  CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
-- ZECC: $149,224 1h vol, $1,187 mcap, -99% 1h  
+- 67C: $116,421 1h vol, $1,136 mcap, -99% 1h  
+  CA `9DEMrjfw8BQRCg8PRP5wBuXf1qJPkWXfc8sxvGknpump`
+- SANTARALLY: $77,004 1h vol, $1,243 mcap, -99% 1h  
+  CA `CziP3ZbhdEpqDzD3WrzrQiMG3bsT8B11kHboxz3jpump`
+- NOCLAUDE: $57,142 1h vol, $273,561 mcap, +4% 1h  
+  CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
+- ZECC: $53,630 1h vol, $1,187 mcap, -99% 1h  
   CA `6aSfg3AFCaDtomVsovxgt4WdQ8TxnBRMfwTgLcWvpump`
