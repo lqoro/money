@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T11:48:26Z (paper trading, never real money)
+Updated 2026-12-23T12:03:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3149 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 3151 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-23T11:48:26Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:48Z: 9 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 12:02Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:57Z Life (FINAL_STRETCH, $19,939 mcap, $19,513 5m vol): PASS at conviction 3, PASS — Life Before AI is 10x in an hour, sitting 5% off a spike high in a 19-copy vamp field with 3 bigger same-ticker tokens. Blockers: chasing spike, split crowd, too new. (V1, V3, V6)  
+  CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
 - 11:45Z BWORLD (MIGRATED, $33,400 mcap, $3,921 5m vol): PASS at conviction 3, PASS — BWORLD is a dip with flow at 0.27x its hourly pace, no printed higher low, and a theme at 0.54x pace with no catalyst. Blocked by the bottom-buy gate. (V1, V6)  
   CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
 - 11:34Z ROKKO (MIGRATED, $121,369 mcap, $7,767 5m vol): PASS at conviction 3, PASS — 5m flow is $7.7k at 0.79x the hourly pace, under the $10k bar, and the coin is 46 min old, up about 197% in the hour, with no higher low printed. Chasing a spike with no catalyst. (V1, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-23T11:48:26Z (paper trading, never real money)
   CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
 - 10:14Z Zetched (MIGRATED, $44,852 mcap, $13,193 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
   CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
-- 09:53Z BTCC (MIGRATED, $371,372 mcap, $11,608 5m vol): PASS at conviction 2, PASS: 5m flow is 0.3x the hourly pace and it's one of 20 same-ticker copies. Blocker: flow below pace. (V1, V6, V13)  
-  CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 6, dumped 41, flat 1, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 6, dumped 41, flat 2, open 1 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
-- flow below pace: blocked 32, ran 5, dumped 24, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
-- too new / sniping: blocked 22, ran 3, dumped 18, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 3, dumped 18, flat 0, open 2 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
@@ -193,9 +193,9 @@ The meta is thin and split across a few pockets. Real flow sits in fresh pumpswa
   CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
 - ROKKO: $119,603 1h vol, $130,795 mcap, +220% 1h  
   CA `6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump`
-- BTCC: $84,543 1h vol, $150,791 mcap, -35% 1h  
-  CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
-- Zetched: $31,239 1h vol, $18,065 mcap, -31% 1h  
+- Life: $54,294 1h vol, $19,939 mcap, +792% 1h  
+  CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
+- Zetched: $17,934 1h vol, $13,312 mcap, -52% 1h  
   CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
-- zANT: $11,345 1h vol, $58,572 mcap, -35% 1h  
-  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
+- PLAY: $16,552 1h vol, $24,167 mcap, +329% 1h  
+  CA `5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC`
