@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T08:46:50Z (paper trading, never real money)
+Updated 2026-12-23T09:01:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3120 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3121 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-23T08:46:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:46Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 09:01Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:56Z qGLOW (FINAL_STRETCH, $15,967 mcap, $30,220 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `DYNwm3BCiYjDzouoK78CRKaNL74KEZAzJYaZ7T46of5q`
 - 08:44Z zChat (FINAL_STRETCH, $14,415 mcap, $5,313 5m vol): PASS at conviction 3, PASS: chasing spike. zChat is up 66% in 5m, sits 4% off a 13-minute-old peak, and 5m volume is $5.3k. (chasing / too new)  
   CA `BC1oSfHJK96DbHscT1hhV5de4J91jZMFpZx9RzrPpump`
 - 08:43Z Zetched (FINAL_STRETCH, $19,485 mcap, $31,636 5m vol): PASS at conviction 3, PASS: chasing spike, not the leader of a 6-copy "zetched" field, and top 10 at 21.5%. Let it show a retrace and a leader. (V1, V6)  
@@ -94,12 +96,10 @@ Updated 2026-12-23T08:46:50Z (paper trading, never real money)
   CA `HMYwWzsu6GmFEXR3ztBZGFrtYqPwG6csFHDZs48kpump`
 - 08:05Z Blood (FINAL_STRETCH, $14,556 mcap, $6,210 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
   CA `XY3gpyL7J3a3DZ6twaZW2BrVDfG9bkv2eppFdi4pump`
-- 07:49Z DOUGH (DIP, $63,529 mcap, $5,052 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 7, dumped 39, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 7, dumped 40, flat 2, open 2 (saving losses: keep it)
   - ran: COLONY up to 1.79x  
     CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
   - ran: GENESIS up to 1.71x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- near the high / chasing: blocked 23, ran 4, dumped 17, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 4, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
-- too new / sniping: blocked 19, ran 2, dumped 16, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
@@ -187,13 +187,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Not quiet, but thin. scan_movers is moving on fresh pump.fun absurd-name launches (XORN/Velxorn, 30 min old, +378% 1h, 61% buys, $4.5k 5m; JIN, 55% buys, $2.5k 5m, but -29% 1h) and on a Santa/dog cluster (Wifmas, Shibmas, ZSHIB) that has buyers at 56-67% but only $300-600 of 5m volume, so it's fading attention, not a run. No coin clears the $10k 5m bar (top are PRECIOUS $7.3k, Blood $6.3k, DOUGH $5.4k), so every current read is a PASS with blocker "5m volume under $10k." Research-only: XORN as a probe-sized idea if its 5m volume clears $10k with holder, dev and bundle checks clean; Blood (1,090h old, +787% 1h, $14.8k mcap) as a revival/CTO candidate to check holders; PRECIOUS ($1.19M, 82% buys, flat 1h) as the strongest buyer ratio but no momentum. JIN needs a political-figure check before anything (V13). LMEOW (27% buys, -10%) and CHUDPE are fading. The crawler's Korean Pepe, zSDOGE, Aura Final Boss and SYRUP claims don't match scan_movers, so I'm ignoring them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PRECIOUS: $200,499 1h vol, $1,339,926 mcap, +26% 1h  
-  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
-- Nakima: $61,866 1h vol, $4,213 mcap, -83% 1h  
+- Nakima: $64,660 1h vol, $2,865 mcap, -88% 1h  
   CA `2wUNc8KQc7x2JhPwz7hdcuZ6atXKmgsmJeG2WnJypump`
 - DOUGH: $57,610 1h vol, $79,058 mcap, -17% 1h  
   CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
-- 202⁶₇: $43,661 1h vol, $18,896 mcap, +791% 1h  
-  CA `813bt17bRMZNHy388eezBmmNdvnCgJYTbog49WE8pump`
-- zChat: $33,050 1h vol, $14,922 mcap, +785% 1h  
-  CA `BC1oSfHJK96DbHscT1hhV5de4J91jZMFpZx9RzrPpump`
+- Treeman: $40,038 1h vol, $24,271 mcap, +1313% 1h  
+  CA `E5CrvrKDBLDREPVbPsLNgykkATSMVza4iyYQxM9Jpump`
+- XORN: $39,027 1h vol, $9,584 mcap, +33% 1h  
+  CA `HMYwWzsu6GmFEXR3ztBZGFrtYqPwG6csFHDZs48kpump`
+- qGLOW: $37,326 1h vol, $15,904 mcap, +447% 1h  
+  CA `DYNwm3BCiYjDzouoK78CRKaNL74KEZAzJYaZ7T46of5q`
