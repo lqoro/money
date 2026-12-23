@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T01:12:14Z (paper trading, never real money)
+Updated 2026-12-23T01:27:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 277 routine calls and 0 plan-limit hits in 48h
-- Watch log: 94 coins being followed, 3010 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
+- Watch log: 91 coins being followed, 3014 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-23T01:12:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:10Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 01:26Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:25Z ZSHIB (DIP, $176,078 mcap, $2,722 5m vol): PASS at conviction 3, PASS — DIP with no catalyst and no printed higher low. The dead-story blocker applies. ZSHIB leads its theme, but the theme is fading and it's one of 19 copies. (V1, V6, V13)  
+  CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
 - 01:11Z ATTIO (FINAL_STRETCH, $16,446 mcap, $33,999 5m vol): PASS at conviction 2, PASS. Four-minute-old pump.fun coin with no socials, no narrative, and sellers ahead of buyers after an 855% spike. Blocker: no narrative, chasing spike.  
   CA `4zC194quSZcZWvZaifjngHYGPHa1fSkLk5DAB1ekpump`
 - 01:07Z ZAT (MIGRATED, $61,738 mcap, $4,326 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
@@ -94,18 +96,16 @@ Updated 2026-12-23T01:12:14Z (paper trading, never real money)
   CA `BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump`
 - 00:41Z botbook (MIGRATED, $33,417 mcap, $2,118 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `CpqHszEMZ28YwqNeeiDw8TRi9s1uMfYFmj1KvAqbpump`
-- 00:39Z ZSHIB (DIP, $183,365 mcap, $2,978 5m vol): PASS at conviction 3, PASS: a bottom buy on a dead Zcash-copycat story, with sellers still in control and no catalyst. Blocker "dead story" and "no higher low." (DIP rule, V1, V6)  
-  CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 7, dumped 43, flat 0, open 6 (saving losses: keep it)
-  - ran: OPENFACE up to 2.95x  
-    CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
+- top 10 over 25%: blocked 55, ran 6, dumped 44, flat 1, open 4 (saving losses: keep it)
   - ran: Grem up to 1.61x  
     CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
   - ran: COLONY up to 1.79x  
     CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
+  - ran: GENESIS up to 1.71x  
+    CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
 - RugCheck danger: blocked 38, ran 9, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
@@ -113,19 +113,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
   - ran: FUC up to 1.92x  
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
-- flow below pace: blocked 33, ran 2, dumped 29, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 31, ran 3, dumped 27, flat 1, open 0 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-- near the high / chasing: blocked 23, ran 4, dumped 16, flat 0, open 3 (saving losses: keep it)
+  - ran: dih up to 2.2x  
+    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+- near the high / chasing: blocked 23, ran 4, dumped 17, flat 0, open 2 (saving losses: keep it)
   - ran: VIBE up to 1.53x  
     CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
-- too new / sniping: blocked 20, ran 2, dumped 18, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
@@ -135,9 +137,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-- dev share over 1%: blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
+  - ran: santahat up to 1.82x  
+    CA `5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump`
 - thin 5m volume: blocked 9, ran 0, dumped 7, flat 2, open 0 (saving losses: keep it)
 - other: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
 - bundles over the line: blocked 8, ran 1, dumped 5, flat 0, open 2 (saving losses: keep it)
@@ -183,13 +187,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Not quiet. The scan's volume leaders are minutes-old pump.fun-to-PumpSwap launches (ZOLC at $120k 5m, disastra, santahat, sCAT) with 53-81% buys, and that's where the live flow is. Four themes: fresh launches pumping hard on the 1h (rising, and churny); Christmas, live on santahat (53% buys, $12.9k 5m, +45%), which contradicts the crawler's "fading" read, so I'm trusting the scan; dog/animal names split, with dih (-62% 1h) and ZSHIB (-28%) already bleeding; and privacy/Zcash, mixed, with ZAT alive at $5.6k 5m and QTC down 95%. Fading or dead: Fapcoin ($1.8M cap on $560 5m), FRAUDE, LEAVEN, QTC. Setups to research, not buy: ZOLC on a dip only (passes the $10k 5m bar, but +227% 1h is a chase), and santahat (passes the bar, Christmas fits the calendar, but 53% buys is thin). disastra ($8.4k 5m) and dih ($1.9k 5m) fail the volume bar on the scan, and KISHU and most crawler-only names aren't on the scan at all, so they don't count. Holder, dev and bundle checks are owed on each before any size. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZOLC: $358,072 1h vol, $222,151 mcap, +227% 1h  
-  CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
+- QTC: $116,050 1h vol, $3,233 mcap, -88% 1h  
+  CA `DYyD2wTxg79BKvPBiAxvHnbnZCTyE4eEmZEF1dpqXodS`
 - dih: $84,472 1h vol, $41,345 mcap, -44% 1h  
   CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- FRAUDE: $77,973 1h vol, $1,161 mcap, -99% 1h  
-  CA `E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump`
-- santahat: $67,724 1h vol, $40,788 mcap, +45% 1h  
-  CA `5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump`
+- disastra: $74,694 1h vol, $28,312 mcap, -15% 1h  
+  CA `wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump`
 - ZAT: $57,881 1h vol, $59,110 mcap, +805% 1h  
   CA `FyEFjpG9qWW4Nhc2hvycRnFuVt3RgtL4AzHJYboWS2oF`
+- FRAUDE: $54,218 1h vol, $1,161 mcap, -99% 1h  
+  CA `E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump`
