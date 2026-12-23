@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T07:46:20Z (paper trading, never real money)
+Updated 2026-12-23T08:01:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3110 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3114 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-23T07:46:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:45Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 08:01Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:49Z DOUGH (DIP, $63,529 mcap, $5,052 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
 - 07:41Z PRECIOUS (MIGRATED, $1,190,641 mcap, $7,802 5m vol): PASS at conviction 3, PASS — $1.19M mcap, first resistance only 1.16x away at the $1.38M high, 5m flow $7.8k under the $10k bar, zero buzz. Target too close, big cap with no room (V1, V6).  
   CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
 - 07:36Z zANT (MIGRATED, $76,308 mcap, $3,122 5m vol): PASS at conviction 2, PASS — split crowd: a 24-copy zANT field with a 5.7% bundle cluster inside it, 5m flow at $3.1k (under the $10k bar), and an 82% drawdown with a fading story and no catalyst (V1, V3, V6).  
@@ -94,19 +96,17 @@ Updated 2026-12-23T07:46:20Z (paper trading, never real money)
   CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
 - 06:57Z LMEOW (MIGRATED, $93,957 mcap, $1,525 5m vol): REJECT, 5m volume $1,525 is dead (<$2,000) (V1)  
   CA `4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND`
-- 06:56Z PRECIOUS (MIGRATED, $1,195,045 mcap, $11,693 5m vol): PASS at conviction 3, PASS. Clean holders, but sellers are in control and the first resistance is only 1.15x away at $1.2M. Blockers: "no breakout", "target too close", "big cap, no room" (V1, V6).  
-  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 6, dumped 38, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 6, dumped 39, flat 2, open 2 (saving losses: keep it)
   - ran: COLONY up to 1.79x  
     CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
-- RugCheck danger: blocked 39, ran 8, dumped 30, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 39, ran 8, dumped 30, flat 1, open 0 (saving losses: keep it)
   - ran: perc up to 2.03x  
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
   - ran: FUC up to 1.92x  
@@ -120,35 +120,33 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- near the high / chasing: blocked 22, ran 4, dumped 17, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 4, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
-- falling knife (code): blocked 19, ran 3, dumped 15, flat 0, open 1 (saving losses: keep it)
-  - ran: StonksC up to 1.53x  
-    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
-  - ran: MUNARA up to 1.94x  
-    CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-  - ran: DOUGH up to 1.63x  
-    CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
 - too new / sniping: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
+- falling knife (code): blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
+  - ran: StonksC up to 1.53x  
+    CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
+  - ran: MUNARA up to 1.94x  
+    CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
 - dev share over 1%: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- other: blocked 11, ran 0, dumped 10, flat 0, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 10, ran 0, dumped 7, flat 2, open 1 (saving losses: keep it)
 - falling knife / no higher low: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
+- other: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
 
 ## Daily review (2026-12-22, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net, and every setup and stage lands between -13% and -15%. That is a firm negative: with these bracket outcomes the standard error on 208 coins is about 2 points, and even before the 9.3% cost the gross is about -5%. So costs are not the only problem. The coins themselves lose under a 1.5x/-20% plan. There is no would-buy result to judge, because the routine model logged zero would-buys. It passed on all 90 coins that cleared the checklist, and those 90 did no better than the 118 the checklist failed (-14.4% vs -14.6%; 12.2% vs 18.6% reached 2x, which is within noise at n=90/118). The top-runner list has the same coins showing clashing outcomes elsewhere in the logs, so treat the big multiples as unverified until the price data is checked.
@@ -189,13 +187,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Not quiet. Three themes show up across several scan_movers coins. (1) Korea/Pepe names are the strongest risers: Korean Pepe (~$7.7k mcap, $8.0k 5m, 57% buys, +292% 1h) and Justice for Jin Hua Yu ($7.5k, $2.6k 5m, +236%) are rising, while Sou-Kun (35% buys) is weak. (2) Fresh pump.fun absurd-name launches carry the most raw flow: Aura Final Boss (DOOM, ~12 min old, $47k, $23k 5m, 59% buys, +99% 1h) and DOUGH ($38k, 2.9h, $2.3k 5m, +81% 1h) are hot and fast, so chase risk is high. (3) Santa/Christmas, with a Dec 25 deadline, is mixed: zSDOGE ($221k, $9.8k 5m, 41% buys) carries the flow, and Wifmas ($70k, $1.3k 5m, 46% buys) does not match the crawler's $7.7k/65% figures, so I'm not giving it conviction 5. Animal and Z-prefix names are fading (GCAT -74% 1h, zANT -42%, FOOD -95%, BILLION -81%). Setups to research, not buy yet: DOOM only on a pullback with 5m buys holding above 50%, probe size, invalidated if 5m volume halves (V1, V6). Korean Pepe is a conviction 5 watch because its 5m volume is under the $10k bar; verify whether Jin Hua Yu is a political figure before anything else (V13). The crawler's SYRUP numbers ($124k, $2.6k 5m) and its claim that zSDOGE is absent from the movers are both wrong per scan_movers, so I'm ignoring them. Holder, dev and bundle checks still run on each coin before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DOOM: $342,939 1h vol, $45,000 mcap, +89% 1h  
-  CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
+- DOUGH: $96,340 1h vol, $62,956 mcap, +29% 1h  
+  CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
 - PRECIOUS: $90,216 1h vol, $1,190,352 mcap, -2% 1h  
   CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
-- FOOD: $21,416 1h vol, $1,902 mcap, -83% 1h  
-  CA `9WoLGfvFZAov4rShMahHDRQm4Y1ebEVqjM1nPtJapump`
-- CHUDPE: $18,612 1h vol, $1,714 mcap, -41% 1h  
-  CA `A1Lh1pBbTpTJNBGHxFG4vSdHxwAPjdY5Pmce5Bgxpump`
-- zANT: $17,782 1h vol, $76,308 mcap, +31% 1h  
-  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
+- ⏹️: $71,482 1h vol, $1,890 mcap, -5% 1h  
+  CA `8hbvcSYM53EZTuXJnVCtqvKJejW2aWEKsjoUSowfpump`
+- JIN: $30,645 1h vol, $6,664 mcap, -29% 1h  
+  CA `Dtp9VXZRZURZpB88Vs386z6uCBMfPVY78nRXGzPWpump`
+- XORN: $26,078 1h vol, $6,707 mcap, +282% 1h  
+  CA `HMYwWzsu6GmFEXR3ztBZGFrtYqPwG6csFHDZs48kpump`
