@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T19:52:56Z (paper trading, never real money)
+Updated 2026-12-23T20:07:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
-- Watch log: 79 coins being followed, 3204 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
+- Watch log: 83 coins being followed, 3205 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-23T19:52:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:51Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 20:06Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:03Z Harvo (DIP, $36,904 mcap, $17,373 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
+  CA `4axr3zpW9fAcELMQrGhoTpigqQNZMgAsxkLivQT8pump`
+- 19:59Z KEKIUS (MIGRATED, $95,520 mcap, $6,376 5m vol): REJECT, LP only 49% burned/locked (V2, V3, V6)  
+  CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
+- 19:55Z Ollie (MIGRATED, $100,917 mcap, $58,867 5m vol): PASS at conviction 3, PASS: this is not the leader of a 24-copy "ollie" field. OLLIE is doing the volume, and the hourly low sits at $19k against a $101k price, so there's no printed higher low. Blocker: split crowd. (V1, V3)  
+  CA `2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump`
+- 19:54Z Ladder (FINAL_STRETCH, $14,179 mcap, $19,354 5m vol): PASS at conviction 3, PASS: chasing spike. 5m is +59% at 7x pace on a 7-minute-old pump.fun copy in a 13-copy field, and the project's own site calls itself a rehearsal. Wait for a retrace and a printed higher low (V1, V6, V13).  
+  CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+- 19:53Z 7 (MIGRATED, $80,046 mcap, $52,811 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 66.6% of supply (>20%) (V17)  
+  CA `9mkb1kKvhGsWpSYYYwjDvmdQxf2yjg88WyVmFQFTpump`
 - 19:49Z NOCLAUDE (DIP, $242,318 mcap, $3,762 5m vol): PASS at conviction 3, PASS: flow below pace. 5m is 0.65x the hourly pace (DIP gate 0.7x), the theme is at 0.72x with no catalyst, and the site says CA: TBA. Twelve copies of one joke (V1, V13).  
   CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
 - 19:40Z PUMBA (MIGRATED, $56,178 mcap, $2,663 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
@@ -86,34 +96,24 @@ Updated 2026-12-23T19:52:56Z (paper trading, never real money)
   CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
 - 19:36Z boids (DIP, $42,037 mcap, $21,444 5m vol): REJECT, Dev holds 3.1% (>1%) (V13, V17)  
   CA `8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump`
-- 19:34Z KM (MIGRATED, $152,468 mcap, $88,578 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `5d9CSrF6G3yaEy6rV6VDKaqeCMfq8RUw26mAeRbppump`
-- 19:32Z 20267 (DIP, $316,916 mcap, $3,653 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.3% of supply (>20%) (V17)  
-  CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
-- 19:14Z DREAM (MIGRATED, $78,861 mcap, $70,646 5m vol): PASS at conviction 3, PASS — 20 copies of "the American Dream" and DREAM isn't the leader. 9 minutes old, no printed higher low, 5m flow 50/50. Vamp field, split crowd (V1, V3).  
-  CA `GLqByiGLWL5LvYwFjYR792M6NjkBAnBEm5JQE1iLpump`
-- 19:13Z KEKIUS (DIP, $237,249 mcap, $101,540 5m vol): REJECT, LP only 63% burned/locked (V2, V3, V6)  
-  CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- 19:03Z NOCLAUDE (DIP, $218,827 mcap, $10,591 5m vol): PASS at conviction 3, PASS — the project's own site says "CA: TBA" and doesn't show this contract, there's no printed higher low, and the news it rides is five days old. Bottom-buy rule not met. (V3, V13, V1)  
-  CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 6, dumped 44, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 45, flat 2, open 3 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 44, ran 9, dumped 33, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 44, ran 9, dumped 32, flat 2, open 1 (saving losses: keep it)
   - ran: FUC up to 1.92x  
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
   - ran: SOLCASH up to 1.52x  
     CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
-- flow below pace: blocked 31, ran 5, dumped 22, flat 2, open 2 (saving losses: keep it)
+- flow below pace: blocked 31, ran 5, dumped 23, flat 2, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -127,30 +127,32 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- near the high / chasing: blocked 24, ran 3, dumped 20, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 4, dumped 20, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 23, ran 2, dumped 21, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-- dev share over 1%: blocked 14, ran 1, dumped 11, flat 1, open 1 (saving losses: keep it)
-  - ran: Ball up to 1.67x  
-    CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- thin 5m volume: blocked 12, ran 1, dumped 9, flat 2, open 0 (saving losses: keep it)
-  - ran: $PASS up to 1.5x  
-    CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
-- falling knife / no higher low: blocked 12, ran 2, dumped 8, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 13, ran 2, dumped 8, flat 1, open 2 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- bundles over the line: blocked 9, ran 1, dumped 4, flat 2, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 12, ran 1, dumped 9, flat 2, open 0 (saving losses: keep it)
+  - ran: $PASS up to 1.5x  
+    CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
+- dev share over 1%: blocked 12, ran 2, dumped 9, flat 1, open 0 (saving losses: keep it)
+  - ran: Ball up to 1.67x  
+    CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
+  - ran: boids up to 1.61x  
+    CA `8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump`
+- bundles over the line: blocked 10, ran 1, dumped 5, flat 2, open 2 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
 
@@ -193,13 +195,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Meta right now is famous-person personas plus sub-hour pump.fun launches, not one story. KEKIUS ($237k cap, $101k 5m, 78% buys, +490% 1h, 0.9h old) leads the persona theme. DREAM (0.1h old, $70k 5m), Harvo (0.3h old, +148%, $28k 5m) and ORIGIO (0.4h old, +331%) show fresh-launch flow. BLUM (0.1h old, $14.5k 5m on a $2k cap) looks bot-driven, so I'm not counting it as organic. Fading: animal and dog names (TOM at $304 5m, -78%; GRINCH dead on 5m) and copycats riding a name (KM, a ticker copy of KEKIUS, at $61 5m, -62%, which is a vamp). humanso ($16k 5m, 58% buys) is cooling at -36% 1h, not the +660% the crawler reported. Setups to research, not buys yet: KEKIUS first (over $10k 5m, under 12h, confirm it is the original via Similar Tokens, then holders, dev and bundles), then DREAM and Harvo as fresh-launch flow. Crawler figures for KM ($30.9k 5m), Parker ($12k 5m) and TOM ($35k 5m) don't match the scan, so I'm ignoring them; Parker at $1.3k 5m doesn't qualify. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- KEKIUS: $541,882 1h vol, $93,593 mcap, -67% 1h  
+  CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
+- DREAM: $475,779 1h vol, $1,993 mcap, -92% 1h  
+  CA `GLqByiGLWL5LvYwFjYR792M6NjkBAnBEm5JQE1iLpump`
+- Ollie: $449,754 1h vol, $105,996 mcap, +321% 1h  
+  CA `2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump`
 - boids: $261,652 1h vol, $50,394 mcap, +57% 1h  
   CA `8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump`
-- Harvo: $186,776 1h vol, $16,366 mcap, -54% 1h  
-  CA `4axr3zpW9fAcELMQrGhoTpigqQNZMgAsxkLivQT8pump`
-- KM: $157,849 1h vol, $152,224 mcap, +158% 1h  
-  CA `5d9CSrF6G3yaEy6rV6VDKaqeCMfq8RUw26mAeRbppump`
-- PUMBA: $101,407 1h vol, $56,656 mcap, +79% 1h  
-  CA `FoZeKd2fxzGtT8o8bgAyLqXou9J1pbdncd1Zgayvpump`
-- ORIGIO: $85,218 1h vol, $13,439 mcap, +692% 1h  
-  CA `3eUaeJcUx7uZaStgyRNvdJqB8DvN8AusBVdTdUjmpump`
+- 7: $120,100 1h vol, $81,607 mcap, +227% 1h  
+  CA `9mkb1kKvhGsWpSYYYwjDvmdQxf2yjg88WyVmFQFTpump`
