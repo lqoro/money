@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T03:43:19Z (paper trading, never real money)
+Updated 2026-12-23T03:58:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3051 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 74 coins being followed, 3055 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-23T03:43:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:42Z: 8 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 03:57Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:55Z zANT (DIP, $214,882 mcap, $3,737 5m vol): PASS at conviction 2, PASS: zANT is a DIP with no catalyst, and its AI-name theme is fading at 0.85x pace across 23 copies. Blocker: "dead story" (V1, V6).  
+  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
 - 03:42Z ZEPE (MIGRATED, $196,435 mcap, $128,791 5m vol): PASS at conviction 3, PASS: too new and chasing a spike. Nine minutes off the bond, 5m volume at 5.1x pace, +195% on the hour, and no printed higher low yet. Come back if it bases above the hourly low. (V1, V6)  
   CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
 - 03:30Z SOLG (DIP, $149,887 mcap, $18,391 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
@@ -94,12 +96,10 @@ Updated 2026-12-23T03:43:19Z (paper trading, never real money)
   CA `HoJRTPVJT5piBm6zUBsJdtVR2eApcLqa5JRYQ1dVpump`
 - 02:45Z SOLG (DIP, $56,148 mcap, $7,451 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.31x the hour's pace, under 0.6x)  
   CA `GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump`
-- 02:38Z SYRUP (MIGRATED, $335,432 mcap, $7,775 5m vol): REJECT, Top 10 hold 34.5% ex-pool (>25%) (V13)  
-  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 42, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 42, flat 2, open 2 (saving losses: keep it)
   - ran: Grem up to 1.61x  
     CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
   - ran: COLONY up to 1.79x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
   - ran: FUC up to 1.92x  
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
-- flow below pace: blocked 31, ran 4, dumped 26, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 32, ran 4, dumped 26, flat 1, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -127,16 +127,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
-- too new / sniping: blocked 19, ran 2, dumped 16, flat 0, open 1 (saving losses: keep it)
-  - ran: Pochi up to 1.81x  
-    CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-  - ran: WNFT up to 1.99x  
-    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- falling knife (code): blocked 19, ran 2, dumped 15, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 19, ran 3, dumped 15, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
+  - ran: SOLG up to 1.67x  
+    CA `GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump`
+- too new / sniping: blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
+  - ran: Pochi up to 1.81x  
+    CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
+  - ran: WNFT up to 1.99x  
+    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
 - dev share over 1%: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
@@ -189,9 +191,9 @@ Not quiet, but thinner than the crawler says. On the scan itself, ZECC ($12.4k 5
   CA `GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump`
 - ZEPE: $305,678 1h vol, $223,686 mcap, +235% 1h  
   CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
-- SYRUP: $147,274 1h vol, $198,012 mcap, -46% 1h  
-  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
-- ZECC: $132,636 1h vol, $1,176 mcap, -99% 1h  
+- ZECC: $103,906 1h vol, $1,176 mcap, -99% 1h  
   CA `HoJRTPVJT5piBm6zUBsJdtVR2eApcLqa5JRYQ1dVpump`
-- ZECLANA: $52,263 1h vol, $5,220 mcap, -79% 1h  
+- zANT: $50,916 1h vol, $215,993 mcap, +69% 1h  
+  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
+- ZECLANA: $49,881 1h vol, $4,781 mcap, -81% 1h  
   CA `N7GkjSAT9NmLUXZgNt65goYWDaTodZ6pwPTEMLKpump`
