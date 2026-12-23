@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T23:09:18Z (paper trading, never real money)
+Updated 2026-12-23T23:24:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 279 routine calls and 0 plan-limit hits in 48h
-- Watch log: 91 coins being followed, 3247 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
+- Watch log: 92 coins being followed, 3250 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-23T23:09:18Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:08Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 23:23Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:20Z SC (MIGRATED, $127,472 mcap, $11,023 5m vol): PASS at conviction 3, PASS. Chasing 16-minute-old SC at 4.6% off its $133.7k high, with 5m flow at 0.73x pace, no higher low, and a 10-copy vamp field. The CA isn't on its own site either. (V1, V3, V6)  
+  CA `5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump`
+- 23:19Z bobbles (FINAL_STRETCH, $12,938 mcap, $14,364 5m vol): PASS at conviction 2, PASS: bobbles is a $12.9k pump.fun coin with a $20.8k peak, bundles at 6.9% in one cluster, 22% top 10, and a 0.4-day-old site that doesn't show its CA. Blockers: "no narrative", "bundle over line", "top 10 over 15%". Not a dip, not a migrated base. (V3, V6, V13)  
+  CA `6AoNtiCx5AfaifcYSfLubCrNBeA6FBt2kQbM7hkVpump`
+- 23:18Z BuyBack (MIGRATED, $49,585 mcap, $34,361 5m vol): PASS at conviction 3, PASS: chasing spike, split crowd, too new. BuyBack is 13 min old, up 55% on the 5m at 3.4x hourly pace, and not the theme leader. Wait. (V1, V3, V6)  
+  CA `97MfaqMUWF6f2eajryrwrQKrPY4beZfUTTazX29Upump`
+- 23:15Z SINGULARITY (DIP, $252,316 mcap, $13,763 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.24x the hour's pace, under 0.6x)  
+  CA `92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh`
 - 23:02Z QBTC (MIGRATED, $238,844 mcap, $48,636 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
   CA `FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump`
 - 23:01Z 20267 (DIP, $350,418 mcap, $2,675 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.3% of supply (>20%) (V17)  
@@ -88,46 +96,38 @@ Updated 2026-12-23T23:09:18Z (paper trading, never real money)
   CA `E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ`
 - 22:40Z YUMORI (MIGRATED, $47,022 mcap, $92,666 5m vol): PASS at conviction 2, PASS: YUMORI is 2.5 minutes past its migration with a +123% 5m candle and no printed higher low. Blockers: too new, chasing spike, no higher low. Wait for the base. (V1, V6)  
   CA `KoBpfB6Ptf2y4ryRig3iaCr5RCfpvYBoriH9xpypump`
-- 22:33Z Farmooor (FINAL_STRETCH, $14,172 mcap, $13,033 5m vol): PASS at conviction 2, PASS — 14-minute-old pump.fun copy of a 3-coin "Farmer" name field, up 74% on 5m at 3.6x hourly pace, with no story (0 mentions) and its only X link pointing at a WhiteHouse post. Blocker: chasing spike, plus too new. (V1, V6, V13)  
-  CA `G6F2YNENxJtPiL5fZC4WHKr4mj4fQGCSJpvcBoKPpump`
-- 22:29Z SINGULARITY (MIGRATED, $393,653 mcap, $221,770 5m vol): REJECT, RugCheck danger: Symbol Mismatch Token: "SINGULARITY", File: "SINGULARIT"  
-  CA `92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh`
-- 22:22Z JYNX (FINAL_STRETCH, $12,299 mcap, $2,167 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 28.4% of supply (>20%) (V17)  
-  CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- 22:18Z ROADMAP (FINAL_STRETCH, $17,601 mcap, $4,543 5m vol): PASS at conviction 3, PASS: ROADMAP is one of five "roadmap" copies, its site says "Not launched yet" and doesn't show this CA, and 5m flow is $4.5k at 0.37x the theme's pace. Blocker: "no catalyst / theme fading" (V1, V6, V13).  
-  CA `3crHoNH1rAG8LemA2rUVTrCw2SZERrHctzeJGagMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 7, dumped 44, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 7, dumped 45, flat 3, open 1 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 37, ran 10, dumped 23, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 10, dumped 21, flat 2, open 2 (saving losses: keep it)
   - ran: FUC up to 1.92x  
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
   - ran: SOLCASH up to 1.52x  
     CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
-- flow below pace: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 31, ran 5, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- too new / sniping: blocked 28, ran 4, dumped 24, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 4, dumped 24, flat 0, open 1 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- falling knife (code): blocked 24, ran 2, dumped 22, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 2, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Trencher read, paper only, not financial advice. The movers are busy but mostly bleeding: the whole cohort launched 0.2 to 1.8h ago, and 9 of 17 are down more than 50% on the hour. Four themes repeat. Animal and dog names (Elephantidae, Monkey, LILA, MRBEAST) are down 55 to 92% on the hour, though Elephantidae and Monkey still carry the most 5m volume ($43.6k and $13.1k), so they're fading, not dead. The Maximus/-ius persona is fading: ELONIUS is flat at a $329k cap with $3.6k 5m, and TRUMPIUS is dead at $1.5k with 0% buys, so the crawler's "rising" figures for both don't match the scan and I dropped them. Pump.fun pitch/roadmap names (ROADMAP +692%, BOOST +39%) are rising on the bonding curve but under the $10k 5m bar. A news-name cluster is the only rising group with real flow: QBTC ("quantum proof bitcoin", +116%, 76% buys, $10.5k 5m, tied to the crawler's post-quantum narrative) and Assthropic (AI parody, +74%, 85% buys, but $7.5k 5m). Research order, not buys: QBTC is the only fresh one over the bar and up, but it's 12 minutes old, so it needs full holder, dev and bundle checks, and I expect bundle flags. Elephantidae is a dip candidate only if its peak shows a 50 to 70% pullback and its 65% 5m buys hold; I need the peak before I call it. Monkey gets the same test at a smaller size. Assthropic and ROADMAP wait until they clear $10k 5m. Ollie, Model 7, NOCLAUDE and VIBED aren't in the scan as movers, so they aren't setups.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PLEDGY: $455,474 1h vol, $176,569 mcap, +618% 1h  
-  CA `E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ`
+- SINGULARITY: $701,557 1h vol, $251,108 mcap, +1079% 1h  
+  CA `92qcsw2SDMN46NSgojZgNQTh6aySkwWUjZzu6NDkTwYh`
 - QBTC: $444,632 1h vol, $236,074 mcap, +488% 1h  
   CA `FNgFwfkiJ53UNgoMrQWvPnKP3cjHUbpuKVDCh7V1pump`
-- SOLANA: $248,138 1h vol, $4,050 mcap, -92% 1h  
-  CA `DVHrTWJRURXC8Qc5PTHrTdEgfdzntDjx5z66JUytpump`
-- XMAS: $196,684 1h vol, $125,927 mcap, +138% 1h  
-  CA `8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
-- UNZIP: $98,614 1h vol, $19,154 mcap, -67% 1h  
-  CA `3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump`
+- SC: $180,574 1h vol, $129,846 mcap, +144% 1h  
+  CA `5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump`
+- BuyBack: $123,349 1h vol, $44,945 mcap, +77% 1h  
+  CA `97MfaqMUWF6f2eajryrwrQKrPY4beZfUTTazX29Upump`
+- Farmooor: $85,320 1h vol, $2,946 mcap, +32% 1h  
+  CA `G6F2YNENxJtPiL5fZC4WHKr4mj4fQGCSJpvcBoKPpump`
