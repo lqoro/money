@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T00:10:29Z (paper trading, never real money)
+Updated 2026-12-23T00:25:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 277 routine calls and 0 plan-limit hits in 48h
-- Watch log: 94 coins being followed, 2993 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 278 routine calls and 0 plan-limit hits in 48h
+- Watch log: 92 coins being followed, 3000 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-23T00:10:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:09Z: 9 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 00:25Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:22Z CLANKER (MIGRATED, $83,569 mcap, $2,736 5m vol): REJECT, LP only 47% burned/locked (V2, V3, V6)  
+  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
+- 00:21Z ATTUNE (FINAL_STRETCH, $19,024 mcap, $7,634 5m vol): PASS at conviction 3, PASS: chasing a 10x hour spike, 13% off the high, with no printed higher low, in a 14-copy field of its own name. Blocker: chasing spike (V1, V6).  
+  CA `HvbpimyhHKA46izYVZ1f1wHivTsbqW8S5shiWod9pump`
+- 00:18Z KISHU (MIGRATED, $31,615 mcap, $14,600 5m vol): PASS at conviction 2, PASS: KISHU is down 80% in an hour with no printed higher low, in a 23-copy quantum field pacing 0.38x. Falling knife (V1, V6).  
+  CA `DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW`
+- 00:11Z ZINU (DIP, $35,464 mcap, $2,304 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.53x the hour's pace, under 0.6x)  
+  CA `3zH8zYYakfdYh7muotDEjkUVY2bBT21f2aLu4YoSPHCE`
+- 00:11Z QPM (MIGRATED, $199,987 mcap, $5,040 5m vol): PASS at conviction 3, PASS: QPM is at its high, not a pullback. Flow is under pace, the site doesn't show this CA, and six tickers share the name. Blockers: "chasing", "flow below pace", "theme pace". (V1, V3, V6, V13)  
+  CA `8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump`
 - 00:05Z FRAUDE (DIP, $153,470 mcap, $12,641 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
   CA `E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump`
 - 23:57Z FORUM (FINAL_STRETCH, $16,939 mcap, $5,233 5m vol): REJECT, Top 10 hold 37.5% ex-pool (>25%) (V13)  
@@ -86,16 +96,6 @@ Updated 2026-12-23T00:10:29Z (paper trading, never real money)
   CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
 - 23:46Z disastra (MIGRATED, $41,219 mcap, $50,700 5m vol): PASS at conviction 3, PASS — chasing spike. 5m candle up 87% on 9.7x hourly pace, token 7 minutes old, no printed higher low, and the site is 1.8 days old and doesn't show this CA (V1, V3, V6).  
   CA `wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump`
-- 23:42Z webdroid (FINAL_STRETCH, $13,379 mcap, $25,058 5m vol): PASS at conviction 2, PASS: webdroid is a 5-minute-old pump.fun pair with a same-day domain, no story and a +302% spike. Too new, chasing, no catalyst (V1, V13).  
-  CA `GxtCiXhVE7avLC6CA5c1Y5oSCNNuWjALcP8vmofgpump`
-- 23:40Z PILLMAS (MIGRATED, $151,126 mcap, $4,689 5m vol): PASS at conviction 3, PASS — 5m flow at 0.96x pace and not pushing the high, and the first resistance is only 1.16x away. Blockers: no breakout, target too close, crowded 4-copy ticker. (V1, V6)  
-  CA `GZ5nxj37MmMob2NBaSEMH23qekij3K3LTET7Nma9pump`
-- 23:36Z CLANKER (MIGRATED, $81,362 mcap, $3,136 5m vol): REJECT, LP only 47% burned/locked (V2, V3, V6)  
-  CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
-- 23:32Z KISHU (MIGRATED, $196,392 mcap, $29,063 5m vol): PASS at conviction 3, PASS: flow at 0.7x pace, no printed higher low, not the vamp-field leader, top 10 at 19.7%. A copy in a 22-coin Inu field. (V1, V3, V6)  
-  CA `DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW`
-- 23:27Z SYRUP (DIP, $82,877 mcap, $7,250 5m vol): REJECT, Top 10 hold 36.2% ex-pool (>25%) (V13)  
-  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,24 +113,24 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
   - ran: perc up to 2.03x  
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
-- flow below pace: blocked 35, ran 2, dumped 31, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 33, ran 2, dumped 29, flat 1, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-- too new / sniping: blocked 22, ran 2, dumped 19, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 21, ran 2, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- near the high / chasing: blocked 19, ran 4, dumped 14, flat 0, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 4, dumped 14, flat 0, open 2 (saving losses: keep it)
   - ran: VIBE up to 1.53x  
     CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
-- falling knife (code): blocked 16, ran 2, dumped 12, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 2, dumped 12, flat 0, open 3 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
@@ -185,11 +185,11 @@ Not quiet. The movers show four things: a wave of sub-30-minute pump.fun launche
 ## Moving most in its scans, last 30 min (1h volume)
 - FRAUDE: $480,032 1h vol, $155,250 mcap, +180% 1h  
   CA `E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump`
-- ZSHIB: $167,458 1h vol, $193,956 mcap, +45% 1h  
-  CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
-- dih: $158,217 1h vol, $79,337 mcap, +217% 1h  
-  CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- ZINU: $94,298 1h vol, $28,053 mcap, -41% 1h  
+- KISHU: $164,621 1h vol, $31,615 mcap, -80% 1h  
+  CA `DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW`
+- QPM: $114,481 1h vol, $199,987 mcap, +74% 1h  
+  CA `8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump`
+- QTC: $61,956 1h vol, $4,321 mcap, -83% 1h  
+  CA `Bojm636PprEXB5TCTLTMX15XsWnng1kwNH7Y9jBbaeuu`
+- ZINU: $52,630 1h vol, $35,464 mcap, -22% 1h  
   CA `3zH8zYYakfdYh7muotDEjkUVY2bBT21f2aLu4YoSPHCE`
-- disastra: $63,705 1h vol, $39,523 mcap, +53% 1h  
-  CA `wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump`
