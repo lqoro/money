@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T00:25:42Z (paper trading, never real money)
+Updated 2026-12-23T00:40:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 278 routine calls and 0 plan-limit hits in 48h
-- Watch log: 92 coins being followed, 3000 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 92 coins being followed, 3003 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-23T00:25:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:25Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 00:40Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:39Z ZSHIB (DIP, $183,365 mcap, $2,978 5m vol): PASS at conviction 3, PASS: a bottom buy on a dead Zcash-copycat story, with sellers still in control and no catalyst. Blocker "dead story" and "no higher low." (DIP rule, V1, V6)  
+  CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
+- 00:31Z disastra (MIGRATED, $52,941 mcap, $8,265 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump`
+- 00:28Z QTC (MIGRATED, $49,903 mcap, $22,960 5m vol): PASS at conviction 2, PASS: QTC is a 16-minute-old copy in a 12-coin quantum field, up 117% on 5m with sellers ahead of buyers. Chasing a spike, no structure. (V1, V6, V3)  
+  CA `DYyD2wTxg79BKvPBiAxvHnbnZCTyE4eEmZEF1dpqXodS`
 - 00:22Z CLANKER (MIGRATED, $83,569 mcap, $2,736 5m vol): REJECT, LP only 47% burned/locked (V2, V3, V6)  
   CA `BvGMfvBGvrRp27FGy8fRKZSom8gVXx5zT3c6v6Dwpump`
 - 00:21Z ATTUNE (FINAL_STRETCH, $19,024 mcap, $7,634 5m vol): PASS at conviction 3, PASS: chasing a 10x hour spike, 13% off the high, with no printed higher low, in a 14-copy field of its own name. Blocker: chasing spike (V1, V6).  
@@ -90,16 +96,10 @@ Updated 2026-12-23T00:25:42Z (paper trading, never real money)
   CA `E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump`
 - 23:57Z FORUM (FINAL_STRETCH, $16,939 mcap, $5,233 5m vol): REJECT, Top 10 hold 37.5% ex-pool (>25%) (V13)  
   CA `5zwvT7rX36oPBqoXocZ2UgM3mXqdjXReQEDfjFN7pump`
-- 23:55Z dih (MIGRATED, $76,689 mcap, $287 5m vol): REJECT, 5m volume $287 is dead (<$2,000) (V1)  
-  CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- 23:53Z ZSHIB (DIP, $195,266 mcap, $3,664 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.26x the hour's pace, under 0.6x)  
-  CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
-- 23:46Z disastra (MIGRATED, $41,219 mcap, $50,700 5m vol): PASS at conviction 3, PASS — chasing spike. 5m candle up 87% on 9.7x hourly pace, token 7 minutes old, no printed higher low, and the site is 1.8 days old and doesn't show this CA (V1, V3, V6).  
-  CA `wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 8, dumped 42, flat 0, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 8, dumped 44, flat 0, open 2 (saving losses: keep it)
   - ran: OPENFACE up to 2.95x  
     CA `Er9NvZiLxsS2AHp15esdGd6s7Mbf2Tut9sBWm4AEpump`
   - ran: Grem up to 1.61x  
@@ -118,19 +118,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-- too new / sniping: blocked 21, ran 2, dumped 18, flat 0, open 1 (saving losses: keep it)
-  - ran: Pochi up to 1.81x  
-    CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-  - ran: WNFT up to 1.99x  
-    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- near the high / chasing: blocked 20, ran 4, dumped 14, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 4, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: VIBE up to 1.53x  
     CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
-- falling knife (code): blocked 17, ran 2, dumped 12, flat 0, open 3 (saving losses: keep it)
+- too new / sniping: blocked 20, ran 2, dumped 18, flat 0, open 0 (saving losses: keep it)
+  - ran: Pochi up to 1.81x  
+    CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
+  - ran: WNFT up to 1.99x  
+    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
+- falling knife (code): blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
@@ -183,13 +183,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Not quiet. The movers show four things: a wave of sub-30-minute pump.fun launches with 58-64% buys (webdroid, ATTUNE, FORUM, disastra), dog/Inu names split between live (dih, KISHU) and spent (ZINU dead at -31% 1h, ZSHIB a 45% spike on $3.7k of 5m volume), Christmas fading except PILLMAS (74% buys but only $5k of 5m), and Zcash copycats dead (qZEC, ZECPAD). The web's quantum story shows up on scan only as KISHU ($193k cap, $29.8k 5m, but 49% buys and flat 1h). QPM isn't on the scan at all, and the web summary's KISHU and ZINU numbers don't match scan_movers, so I'm trusting the scan. Setups to research, not buy: KISHU (passes the migrated-type volume and age bars, but the 49% buy ratio is the worry) and dih ($79k cap, $14.4k 5m, 64% buys, but +217% 1h means only a dip is interesting). Disastra, with $52k of 5m volume on a $40k cap six minutes old, is churn until proven otherwise, and the fresh launches are new pairs I don't snipe. Holder, dev and bundle checks are still owed on each before any size. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FRAUDE: $480,032 1h vol, $155,250 mcap, +180% 1h  
-  CA `E6WJSpFbM3vpE8RxGZuHEeuQqkEPTdd9xNiRwVKupump`
+- dih: $207,605 1h vol, $23,390 mcap, -63% 1h  
+  CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+- disastra: $185,305 1h vol, $57,629 mcap, +124% 1h  
+  CA `wK2cKsPdcZPsWeTpY1U4pjJMPrKCQ7EJPu8P5gmpump`
 - KISHU: $164,621 1h vol, $31,615 mcap, -80% 1h  
   CA `DiDtW4qmsxgGpsKRniBhCwa5z7zTrNbKojzpTH9yNgeW`
 - QPM: $114,481 1h vol, $199,987 mcap, +74% 1h  
   CA `8BxhQz9WkXVTuKTiAhaEHNHrVJ125nspPMu1MPhPpump`
-- QTC: $61,956 1h vol, $4,321 mcap, -83% 1h  
-  CA `Bojm636PprEXB5TCTLTMX15XsWnng1kwNH7Y9jBbaeuu`
-- ZINU: $52,630 1h vol, $35,464 mcap, -22% 1h  
-  CA `3zH8zYYakfdYh7muotDEjkUVY2bBT21f2aLu4YoSPHCE`
+- QTC: $92,933 1h vol, $58,722 mcap, +139% 1h  
+  CA `DYyD2wTxg79BKvPBiAxvHnbnZCTyE4eEmZEF1dpqXodS`
