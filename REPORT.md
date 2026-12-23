@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T08:31:45Z (paper trading, never real money)
+Updated 2026-12-23T08:46:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3118 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3120 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-23T08:31:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:30Z: 7 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 08:46Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:44Z zChat (FINAL_STRETCH, $14,415 mcap, $5,313 5m vol): PASS at conviction 3, PASS: chasing spike. zChat is up 66% in 5m, sits 4% off a 13-minute-old peak, and 5m volume is $5.3k. (chasing / too new)  
+  CA `BC1oSfHJK96DbHscT1hhV5de4J91jZMFpZx9RzrPpump`
+- 08:43Z Zetched (FINAL_STRETCH, $19,485 mcap, $31,636 5m vol): PASS at conviction 3, PASS: chasing spike, not the leader of a 6-copy "zetched" field, and top 10 at 21.5%. Let it show a retrace and a leader. (V1, V6)  
+  CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
+- 08:35Z DOUGH (MIGRATED, $76,256 mcap, $3,601 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
+  CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
 - 08:31Z 202⁶₇ (FINAL_STRETCH, $17,268 mcap, $24,352 5m vol): PASS at conviction 2, PASS: chasing spike, no printed higher low, no story behind a 3-copy "202" field. Lottery ticket, not a setup. (blocker: chasing spike)  
   CA `813bt17bRMZNHy388eezBmmNdvnCgJYTbog49WE8pump`
 - 08:27Z PRECIOUS (MIGRATED, $1,339,926 mcap, $3,045 5m vol): PASS at conviction 2, PASS: 5m flow is 0.18x its hourly pace on a $1.34M coin, and the theme is at 0.51x with no catalyst. Attention is leaving, not arriving (V1, V6). Blocker: flow below pace.  
@@ -90,16 +96,10 @@ Updated 2026-12-23T08:31:45Z (paper trading, never real money)
   CA `XY3gpyL7J3a3DZ6twaZW2BrVDfG9bkv2eppFdi4pump`
 - 07:49Z DOUGH (DIP, $63,529 mcap, $5,052 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
   CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
-- 07:41Z PRECIOUS (MIGRATED, $1,190,641 mcap, $7,802 5m vol): PASS at conviction 3, PASS — $1.19M mcap, first resistance only 1.16x away at the $1.38M high, 5m flow $7.8k under the $10k bar, zero buzz. Target too close, big cap with no room (V1, V6).  
-  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
-- 07:36Z zANT (MIGRATED, $76,308 mcap, $3,122 5m vol): PASS at conviction 2, PASS — split crowd: a 24-copy zANT field with a 5.7% bundle cluster inside it, 5m flow at $3.1k (under the $10k bar), and an 82% drawdown with a fading story and no catalyst (V1, V3, V6).  
-  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
-- 07:24Z DOOM (DIP, $42,014 mcap, $11,398 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
-  CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 7, dumped 40, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 7, dumped 39, flat 2, open 2 (saving losses: keep it)
   - ran: COLONY up to 1.79x  
     CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
   - ran: GENESIS up to 1.71x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- near the high / chasing: blocked 22, ran 4, dumped 16, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 4, dumped 17, flat 0, open 2 (saving losses: keep it)
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
-- too new / sniping: blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 19, ran 2, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
@@ -140,7 +140,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- thin 5m volume: blocked 11, ran 0, dumped 8, flat 2, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
 - falling knife / no higher low: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
@@ -189,11 +189,11 @@ Not quiet, but thin. scan_movers is moving on fresh pump.fun absurd-name launche
 ## Moving most in its scans, last 30 min (1h volume)
 - PRECIOUS: $200,499 1h vol, $1,339,926 mcap, +26% 1h  
   CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
-- Nakima: $56,568 1h vol, $6,726 mcap, -73% 1h  
+- Nakima: $61,866 1h vol, $4,213 mcap, -83% 1h  
   CA `2wUNc8KQc7x2JhPwz7hdcuZ6atXKmgsmJeG2WnJypump`
-- XORN: $46,801 1h vol, $14,225 mcap, +709% 1h  
-  CA `HMYwWzsu6GmFEXR3ztBZGFrtYqPwG6csFHDZs48kpump`
-- DOOM: $46,735 1h vol, $36,655 mcap, +1% 1h  
-  CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
-- Blood: $46,244 1h vol, $14,847 mcap, +787% 1h  
-  CA `XY3gpyL7J3a3DZ6twaZW2BrVDfG9bkv2eppFdi4pump`
+- DOUGH: $57,610 1h vol, $79,058 mcap, -17% 1h  
+  CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
+- 202⁶₇: $43,661 1h vol, $18,896 mcap, +791% 1h  
+  CA `813bt17bRMZNHy388eezBmmNdvnCgJYTbog49WE8pump`
+- zChat: $33,050 1h vol, $14,922 mcap, +785% 1h  
+  CA `BC1oSfHJK96DbHscT1hhV5de4J91jZMFpZx9RzrPpump`
