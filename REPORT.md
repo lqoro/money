@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T02:27:47Z (paper trading, never real money)
+Updated 2026-12-23T02:43:03Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
-- Watch log: 89 coins being followed, 3029 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 86 coins being followed, 3033 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-23T02:27:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:27Z: 9 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 02:42Z: 9 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:38Z SYRUP (MIGRATED, $335,432 mcap, $7,775 5m vol): REJECT, Top 10 hold 34.5% ex-pool (>25%) (V13)  
+  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
 - 02:24Z santahat (DIP, $63,101 mcap, $4,275 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
   CA `5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump`
 - 02:21Z ZSHIB (DIP, $175,721 mcap, $3,173 5m vol): PASS at conviction 3, PASS: no printed higher low, 5m flow at $3.2k is under the $10k bar, and no catalyst. Blockers: "no higher low", "thin 5m volume", "no catalyst" (bottom-buy rule). Farm-adjacent shiba copy field. (V1, V6, V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-23T02:27:47Z (paper trading, never real money)
   CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
 - 01:44Z YELPE (MIGRATED, $40,825 mcap, $14,184 5m vol): REJECT, Top 10 hold 26.8% ex-pool (>25%) (V13)  
   CA `9i552EbSW4LVx19MMzGYNBNdwpkmV5NiyjACKzcApump`
-- 01:38Z santahat (DIP, $49,274 mcap, $5,845 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.57x the hour's pace, under 0.6x)  
-  CA `5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 7, dumped 45, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 45, flat 2, open 3 (saving losses: keep it)
   - ran: Grem up to 1.61x  
     CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
   - ran: COLONY up to 1.79x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: SOLG up to 1.54x  
     CA `GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump`
-- falling knife (code): blocked 17, ran 2, dumped 13, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
@@ -187,13 +187,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Not quiet. The scan's volume is in minutes-old pump.fun-to-PumpSwap launches with 60-90% buys, and it clusters into three themes. Zcash/privacy is strongest: ZECC ($44k 5m, 73% buys, +238% 1h) and ZOLC ($27k 5m, 91% buys, +275% 1h), with ZAT alive at $2k 5m, and the web's ZEC trending confirms it. Christmas (santahat) fits the calendar, but at $6k 5m and 58% buys it fails the $10k bar on this scan, whatever the crawler says. Cat and dog names are split: spinning cat is +187% 1h on 74% buys, YELPE has $15k 5m but is -28% 1h, and dih is thin at $1.9k 5m. Fading: ZOEL (-94%), PumpMas (-69%) and QTC (-87%). Setups to research, not buy: ZECC is the cleanest volume-and-buyers fit but about six minutes old, so a small probe at most after holder, dev and bundle checks; ZOLC only on a pullback, since +275% in an hour is a chase; SOLG (+875% 1h) is a pure chase, not a setup. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZOLC: $333,552 1h vol, $1,282 mcap, -99% 1h  
+- ZOLC: $292,736 1h vol, $1,245 mcap, -99% 1h  
   CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- ZECC: $266,047 1h vol, $198,183 mcap, +238% 1h  
-  CA `HoJRTPVJT5piBm6zUBsJdtVR2eApcLqa5JRYQ1dVpump`
 - zANT: $194,748 1h vol, $147,755 mcap, +154% 1h  
   CA `GTb3AATcMYLAfipwJewez7TrMmVeYf333rv2Fhwfpump`
+- SYRUP: $174,210 1h vol, $337,213 mcap, +23% 1h  
+  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
 - santahat: $104,910 1h vol, $63,101 mcap, +1% 1h  
   CA `5vdz3Mp9i9ruapUoPmz4Nq7gmHQny4PAZexSZjppump`
-- LEMMA: $54,917 1h vol, $1,993 mcap, -46% 1h  
-  CA `86aw9n2H8AfxCuAu3jFpTyZxBCRWsvgYtXXbAoyqLEMM`
+- ZECVIRUS: $55,973 1h vol, $2,631 mcap, +15% 1h  
+  CA `7DnUFa9ckcWHqUo4vWs7gtwCUj8qwuPUynT3ZsQSpump`
