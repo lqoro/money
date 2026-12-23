@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T21:38:39Z (paper trading, never real money)
+Updated 2026-12-23T21:53:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
-- Watch log: 95 coins being followed, 3220 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 280 routine calls and 0 plan-limit hits in 48h
+- Watch log: 95 coins being followed, 3223 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-23T21:38:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:38Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 21:53Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:48Z UNZIP (MIGRATED, $69,934 mcap, $40,410 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
+  CA `3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump`
+- 21:46Z JENTRI (FINAL_STRETCH, $19,715 mcap, $4,163 5m vol): REJECT, Dev holds 30.8% (>1%) (V13, V17)  
+  CA `76c99VyjDUFdYyGHjZF3qb4LJ7BWWAw8awvQGzq5pump`
+- 21:41Z MRBEAST (MIGRATED, $59,344 mcap, $52,480 5m vol): PASS at conviction 2, PASS — 12 minutes old, 37% off a spike, 3.3x hourly pace, and one linked cluster holds 16.3% of supply. Blocker: no catalyst for a bottom buy. Farm-shaped. (V1, V3, V13)  
+  CA `FGDs6n2bUhsMibSsbCGv32WK7tK9VsDyu5WrXzbZpump`
 - 21:33Z READ (MIGRATED, $102,358 mcap, $9,218 5m vol): PASS at conviction 3, PASS: flow at 0.46x pace, 5m volume $9.2k under the $10k bar, and 28 copies of READ split the crowd. Violent spike-dump-spike, no clean higher low. Blocker: flow below pace (V1, V6, V13).  
   CA `7xpXxUbvnxXhWCtRLuJUgS4r5Hr3gkGj7VkNzwwUpump`
 - 21:26Z Ladder (MIGRATED, $71,771 mcap, $7,280 5m vol): PASS at conviction 2, PASS: copycat, not the LADDER leader. First resistance is only 1.27x away, and 5m flow is under $10k. Blockers: "split crowd", "target too close", "no catalyst". (V1, V3, V6)  
@@ -90,36 +96,37 @@ Updated 2026-12-23T21:38:39Z (paper trading, never real money)
   CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
 - 21:18Z GRINCH (DIP, $290,505 mcap, $8,358 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 23.8% of supply (>20%) (V17)  
   CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
-- 21:18Z TRUMPIUS (MIGRATED, $192,564 mcap, $81,247 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `Bb66XoabQz3CgGwdiBY5wazMx9HWwu5YVqqTL6PQpump`
-- 21:15Z Assthropic (DIP, $115,290 mcap, $4,235 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.14x the hour's pace, under 0.6x)  
-  CA `6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump`
-- 21:13Z Elephantidae (MIGRATED, $158,582 mcap, $6,355 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 6, dumped 45, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 6, dumped 44, flat 3, open 2 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 40, ran 10, dumped 26, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 39, ran 10, dumped 25, flat 2, open 2 (saving losses: keep it)
   - ran: FUC up to 1.92x  
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
   - ran: SOLCASH up to 1.52x  
     CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
-- flow below pace: blocked 30, ran 5, dumped 22, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 30, ran 5, dumped 23, flat 1, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+- too new / sniping: blocked 27, ran 4, dumped 23, flat 0, open 0 (saving losses: keep it)
+  - ran: WNFT up to 1.99x  
+    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
+  - ran: PEPINA up to 2.77x  
+    CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
+  - ran: Life up to 1.61x  
+    CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
 - falling knife (code): blocked 26, ran 3, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
@@ -127,13 +134,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
   - ran: Assthropic up to 1.61x  
     CA `6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump`
-- too new / sniping: blocked 26, ran 4, dumped 22, flat 0, open 0 (saving losses: keep it)
-  - ran: WNFT up to 1.99x  
-    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-  - ran: PEPINA up to 2.77x  
-    CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
-  - ran: Life up to 1.61x  
-    CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
 - near the high / chasing: blocked 24, ran 3, dumped 20, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
@@ -144,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 13, ran 1, dumped 9, flat 1, open 2 (saving losses: keep it)
   - ran: $PASS up to 1.5x  
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
-- dev share over 1%: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 13, ran 1, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
 - bundles over the line: blocked 12, ran 2, dumped 5, flat 2, open 3 (saving losses: keep it)
@@ -199,13 +199,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 The trenches are trading fresh pump.fun-style launches (about 0.1 to 1.3h old) in a "Maximus / -ius" persona theme, with an AI-lab parody beside it. Rising: ELONIUS (+465% 1h, $9.5k 5m, 74% buys), TRUMPIUS ($81k 5m, 75% buys, 6 min old) and Monkey ($31k 5m, 64% buys). AI-parody Assthropic has 84% buys but only $4.2k 5m, and NOCLAUDE is already -17% on the hour. Fading: animal and dog names, older coins (Ollie at 140h and -78%, GRINCH, boids, Outpost), and KM (-99%, $1.1k cap), so the Kekius persona is dead. The crawler's Ollie, Model 7 and VIBED figures don't match the scan (Ollie is 140h old here, VIBED is a $2k cap), so I used the scan. Setups to research now, not buy yet: Monkey first, since it is the only one with clean-looking 5m flow over the $10k bar on a migrated pool, fitting the MIGRATED rule; then ELONIUS. TRUMPIUS is research-only: 6 minutes old with $81k 5m against a $193k cap is a farm or bundle pattern until proven otherwise, and I need to confirm no politician posted its CA. Elephantidae and Assthropic are under the $10k 5m bar and wait. Holder, dev and bundle checks run on each before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Elephantidae: $627,737 1h vol, $154,765 mcap, +447% 1h  
-  CA `E9tNYh1TNPiuParN4h56T38LAkdE5xSxiAaDQYmkpump`
-- Monkey: $535,382 1h vol, $136,160 mcap, +334% 1h  
-  CA `7ytLAaDwAuGcH3qebhX6TNmFvUUF25kYYfH9EYkVpump`
-- Assthropic: $359,145 1h vol, $115,290 mcap, +86% 1h  
-  CA `6EEd5FL8Ajhia88cSdcUqWLQzKPCMdubV9c8kDNepump`
 - VIOLET: $250,464 1h vol, $36,116 mcap, +34% 1h  
   CA `3vSAGAfEiS76X4qoAAiMpiw6xzug5TK3Bacc7zULpump`
 - READ: $241,313 1h vol, $106,736 mcap, +112% 1h  
   CA `7xpXxUbvnxXhWCtRLuJUgS4r5Hr3gkGj7VkNzwwUpump`
+- MRBEAST: $194,424 1h vol, $52,418 mcap, +122% 1h  
+  CA `FGDs6n2bUhsMibSsbCGv32WK7tK9VsDyu5WrXzbZpump`
+- Ollie: $104,372 1h vol, $32,577 mcap, -61% 1h  
+  CA `2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump`
+- UNZIP: $96,931 1h vol, $84,662 mcap, +249% 1h  
+  CA `3NA5LpiR1GVsDtSh2NZHTZhW2iNR41BXsJJ3f4NTpump`
