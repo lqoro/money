@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T04:43:56Z (paper trading, never real money)
+Updated 2026-12-23T04:59:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 275 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3067 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 276 routine calls and 0 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 3071 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-23T04:43:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:43Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 04:58Z: 8 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:57Z GCAT (MIGRATED, $124,538 mcap, $10,769 5m vol): PASS at conviction 3, PASS: GCAT is 6% off its high, 5m flow is under the hourly pace, and the site doesn't show this CA. Blocker: "chasing" with a crowded field (V1, V6, V13).  
+  CA `8U4XNuWgReMshBmEME4QmSdPh5h8scgMv5CwBjqopump`
+- 04:51Z DOUGH (MIGRATED, $61,270 mcap, $7,440 5m vol): REJECT, Dev holds 1.6% (>1%) (V13, V17)  
+  CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
+- 04:48Z zSDOGE (DIP, $252,764 mcap, $17,727 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.43x the hour's pace, under 0.6x)  
+  CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
 - 04:39Z ZOLC (MIGRATED, $161,871 mcap, $95,695 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `GfVYMJMtHXx9xoFoov7RapdnNGW9sx6iCfX4gix7pump`
 - 04:36Z EVERETT (FINAL_STRETCH, $14,126 mcap, $6,970 5m vol): PASS at conviction 3, PASS: 14-minute-old bonding-curve copy in a 4-coin same-name field, no story on the radar, top 10 at 22%. Blocker: "too new" plus "split crowd". (V1, V6, V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-23T04:43:56Z (paper trading, never real money)
   CA `8U4XNuWgReMshBmEME4QmSdPh5h8scgMv5CwBjqopump`
 - 04:09Z SYRUP (DIP, $158,248 mcap, $3,682 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.27x the hour's pace, under 0.6x)  
   CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
-- 04:03Z zSDOGE (MIGRATED, $133,882 mcap, $211,089 5m vol): PASS at conviction 3, PASS: zSDOGE is up 155% in 5 minutes at 12x its hourly pace, with no higher low and no X presence. That's a chase on a fading Santa copy (V1, V6).  
-  CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- 03:55Z zANT (DIP, $214,882 mcap, $3,737 5m vol): PASS at conviction 2, PASS: zANT is a DIP with no catalyst, and its AI-name theme is fading at 0.85x pace across 23 copies. Blocker: "dead story" (V1, V6).  
-  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
-- 03:42Z ZEPE (MIGRATED, $196,435 mcap, $128,791 5m vol): PASS at conviction 3, PASS: too new and chasing a spike. Nine minutes off the bond, 5m volume at 5.1x pace, +195% on the hour, and no printed higher low yet. Come back if it bases above the hourly low. (V1, V6)  
-  CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 42, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 7, dumped 41, flat 2, open 1 (saving losses: keep it)
   - ran: Grem up to 1.61x  
     CA `6RLLf386kpDSMNdNhDVwktqjjAVknh4m7xQ7hhBGpump`
   - ran: COLONY up to 1.79x  
     CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
-- RugCheck danger: blocked 41, ran 9, dumped 30, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 41, ran 9, dumped 31, flat 0, open 1 (saving losses: keep it)
   - ran: CCAT up to 1.6x  
     CA `5NXzbLD9bU61gjW7DLCsFcMWATRd93W4LS3vAUH17f7u`
   - ran: perc up to 2.03x  
@@ -120,31 +120,33 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- near the high / chasing: blocked 24, ran 6, dumped 16, flat 0, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 5, dumped 16, flat 0, open 3 (saving losses: keep it)
   - ran: VIBE up to 1.53x  
     CA `7zfznA1pK9PgfnTKVwLWcDHepUCJxstzGuEWHkCtpump`
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
-- too new / sniping: blocked 19, ran 2, dumped 15, flat 0, open 2 (saving losses: keep it)
-  - ran: Pochi up to 1.81x  
-    CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-  - ran: WNFT up to 1.99x  
-    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-- falling knife (code): blocked 19, ran 2, dumped 14, flat 0, open 3 (saving losses: keep it)
+- falling knife (code): blocked 20, ran 2, dumped 16, flat 0, open 2 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-- dev share over 1%: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 19, ran 3, dumped 16, flat 0, open 0 (saving losses: keep it)
+  - ran: Pochi up to 1.81x  
+    CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
+  - ran: WNFT up to 1.99x  
+    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
+  - ran: REFUTE up to 2.45x  
+    CA `DA7V75AWpjKqNqwNJLsxncx7U7asDfWhAhrriQiYpump`
+- dev share over 1%: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- falling knife / no higher low: blocked 9, ran 0, dumped 8, flat 0, open 1 (saving losses: keep it)
 - thin 5m volume: blocked 8, ran 0, dumped 6, flat 2, open 0 (saving losses: keep it)
 - bundles over the line: blocked 8, ran 1, dumped 5, flat 2, open 0 (saving losses: keep it)
   - ran: SO up to 1.6x  
     CA `BHLERutKH1b6LGKBF6C6hMCWpR85miWuD5AoL3rQpump`
+- other: blocked 8, ran 0, dumped 8, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-22, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net, and every setup and stage lands between -13% and -15%. That is a firm negative: with these bracket outcomes the standard error on 208 coins is about 2 points, and even before the 9.3% cost the gross is about -5%. So costs are not the only problem. The coins themselves lose under a 1.5x/-20% plan. There is no would-buy result to judge, because the routine model logged zero would-buys. It passed on all 90 coins that cleared the checklist, and those 90 did no better than the 118 the checklist failed (-14.4% vs -14.6%; 12.2% vs 18.6% reached 2x, which is within noise at n=90/118). The top-runner list has the same coins showing clashing outcomes elsewhere in the logs, so treat the big multiples as unverified until the price data is checked.
@@ -185,13 +187,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Not quiet. Two movers have real flow: ZEPE (Zcash Pepe, $224k mcap, $86k 5m, 91% buys, +235% 1h, about 12 min old) and zSDOGE (Anonymous Santa Doge, $140k mcap, $219k 5m, 68% buys, about 6 min old). Three themes show up. (1) Zcash/privacy names: ZEPE is the live one, while ZECC spiked to $75k 1h volume and is now -99% with zero 5m volume, and ZECLANA is -31%. That is the usual copycat-cluster fade (V1, V6), and the web's ZEC trending supports the theme, not the copies. (2) Santa spin-offs: zSDOGE is hot, but Wifmas (+7% on $899 5m) and SHIBMAS (-31%) are not, so it is one coin, not yet a cluster. (3) Animal/pepe/shib names are fading: ZSHIB -18%, Pnut -59%, Goonman -31%, and zANT is flat on $2.5k 5m. Setups to research, not chase: ZEPE and zSDOGE are both new-pair age, so no buy at current prices (V1). If either pulls back and holds volume, it is a conviction-5 probe at most, after holder, dev and bundle checks and a check that it is the original and not a vamp. Invalidation: 5m buy ratio under 50% or 5m volume halving. I ignored the crawler's ZECC ($12.4k 5m), SOLG, ZOLC and BORO figures because they don't match scan_movers. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZEPE: $548,605 1h vol, $219,375 mcap, +229% 1h  
-  CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
-- SOLG: $445,500 1h vol, $386,900 mcap, +23% 1h  
-  CA `GBrutL3SuQDybAhd8qgJjw3csKuYnkUh81hmENVcpump`
+- zSDOGE: $500,482 1h vol, $214,616 mcap, +309% 1h  
+  CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
+- GCAT: $270,281 1h vol, $116,966 mcap, +376% 1h  
+  CA `8U4XNuWgReMshBmEME4QmSdPh5h8scgMv5CwBjqopump`
+- DOUGH: $210,893 1h vol, $60,449 mcap, +150% 1h  
+  CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
 - ZOLC: $101,176 1h vol, $181,966 mcap, +211% 1h  
   CA `GfVYMJMtHXx9xoFoov7RapdnNGW9sx6iCfX4gix7pump`
-- REFUTE: $56,126 1h vol, $18,675 mcap, +1017% 1h  
-  CA `DA7V75AWpjKqNqwNJLsxncx7U7asDfWhAhrriQiYpump`
-- SHIBMAS: $47,481 1h vol, $28,360 mcap, +21% 1h  
-  CA `FqyXQECeRqQA6oSo5YBk24dWUXBycEqDToYqhTzepump`
+- SYRUP: $60,159 1h vol, $162,167 mcap, +20% 1h  
+  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
