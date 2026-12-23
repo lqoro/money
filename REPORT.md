@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T15:20:02Z (paper trading, never real money)
+Updated 2026-12-23T15:35:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
-- Watch log: 32 coins being followed, 3183 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
+- Watch log: 35 coins being followed, 3185 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-23T15:20:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:19Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 15:34Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:33Z 67MAS (MIGRATED, $83,990 mcap, $7,184 5m vol): PASS at conviction 2, PASS — 67MAS is 5% off a 9-minute-old peak, flow at 0.7x pace, no higher low, 12-copy holiday field. Blockers: chasing, too new, flow below pace, no higher low, split crowd (V1, V3, V6).  
+  CA `FrjPFgbjpgJihUWxQAQMgLQk9kEZA4YKDJwqJsaVpump`
+- 15:31Z Parker (DIP, $70,006 mcap, $4,103 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
+  CA `HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4`
+- 15:27Z Pumpscroller (MIGRATED, $67,895 mcap, $59,873 5m vol): PASS at conviction 3, PASS — 5m flow is 3.5x the hourly pace, which is a spike, and a 28-copy name with no catalyst behind it. Blocker: chasing spike. (V1, V6, V13)  
+  CA `A1LcKsSxCCPhLwgiHt9zWisJLAxnTFCF2h6UPePDpump`
+- 15:25Z Shoggoth (DIP, $72,994 mcap, $51,252 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
+- 15:21Z CBUCKS (DIP, $3,209,525 mcap, $6,109 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 15:17Z GRINCH (MIGRATED, $360,696 mcap, $5,200 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 23.1% of supply (>20%) (V17)  
   CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
 - 15:12Z PUMPC (DIP, $86,615 mcap, $18,398 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.53x the hour's pace, under 0.6x)  
@@ -86,20 +96,10 @@ Updated 2026-12-23T15:20:02Z (paper trading, never real money)
   CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
 - 14:46Z ICEFROG (DIP, $83,739 mcap, $26,178 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
   CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
-- 14:46Z Parker (DIP, $67,520 mcap, $27,852 5m vol): PASS at conviction 3, PASS: Parker is down 44% in the last 5 minutes with no printed higher low, and I found no catalyst for a bottom buy. Falling knife (V1, V6).  
-  CA `HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4`
-- 14:39Z Shoggoth (MIGRATED, $85,458 mcap, $47,541 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 96.7% of supply (>20%) (V17)  
-  CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
-- 14:27Z PUMPC (MIGRATED, $48,024 mcap, $6,836 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
-  CA `CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT`
-- 14:18Z Commons (DIP, $39,039 mcap, $24,595 5m vol): REJECT, Top 10 hold 31.6% ex-pool (>25%) (V13)  
-  CA `3VPHBqx6UBSpeVzNgVtUe6opgNoRZT4A78xtSaBopump`
-- 14:08Z BWORLD (MIGRATED, $32,794 mcap, $3,344 5m vol): PASS at conviction 2, PASS: bottom buy with a dead theme. Battleworld's 5m is 0.56x its theme's hourly pace, and the story is an AI-agent 3D site with no GitHub. Farm-shaped, not a dip. (V1, V6, V13)  
-  CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 43, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 6, dumped 44, flat 2, open 1 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -120,21 +120,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- too new / sniping: blocked 23, ran 4, dumped 19, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 24, ran 4, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- near the high / chasing: blocked 22, ran 3, dumped 18, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 3, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 20, ran 2, dumped 17, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 21, ran 2, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
@@ -189,13 +189,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Not quiet, just thin. Two of 15 movers clear the $10k 5m bar (PUMPC $19.4k at an $86k cap, Zclassic $19.0k at $36k), and 9 are under $1k, so the crawler's "none clears $10k" is wrong. The rising theme is Z-prefixed Zcash-riding names (Zclassic at 58% buys, ZSOL at 53%) on the ZEC attention in the trending list, while the older zANT and ZSHIB have faded to about $1.9k and $720 on 5m; that link is my inference from the name and trending data, not confirmed. The second theme is PUMP-brand riding: PUMPC is +257% in 1h on Raydium at 0.8h age, so it's a vamp question before it's a trade. GRINCH (65% buys, $5.2k 5m, $361k cap) is a small Christmas secondary, while the animal and joke names the crawler flagged are fading in the scan (QCAT $216 5m at 25% buys, CBUCKS at $0, Commons and TIMEGPT down 85-94%). Setups to research: Zclassic under MIGRATED, since it meets the cap, age and $10k bar, but its 1h volume equals its 5m, so the whole hour traded in five minutes; check for a vamp of the original and enter only on a pullback with 5m holding, with initials at 2x and a stop around -30%. PUMPC only if it is confirmed as the original PUMP-name token and pulls back without losing volume. Qora ($5k 5m, 57% buys, pump.fun) is a watch, not a buy, since it's under the bar. Holder, dev and bundle checks are not run yet on any of these. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- Shoggoth: $575,653 1h vol, $78,878 mcap, +225% 1h  
+  CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
 - PUMPC: $413,982 1h vol, $86,125 mcap, +257% 1h  
   CA `CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT`
+- Pumpscroller: $205,545 1h vol, $68,948 mcap, +54% 1h  
+  CA `A1LcKsSxCCPhLwgiHt9zWisJLAxnTFCF2h6UPePDpump`
 - GRINCH: $179,949 1h vol, $360,696 mcap, +134% 1h  
   CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
-- Commons: $75,037 1h vol, $3,415 mcap, -94% 1h  
-  CA `3VPHBqx6UBSpeVzNgVtUe6opgNoRZT4A78xtSaBopump`
-- ZSOL: $62,307 1h vol, $25,140 mcap, -38% 1h  
-  CA `7AfYZmna8J2CoMWd56ZDiNWZU9V8Q12zePBTbq4YZSoL`
-- TIMEGPT: $50,556 1h vol, $3,493 mcap, -86% 1h  
-  CA `5UNVtAhudJmgubijHY6SXbkUzmym9ebTbVAwYhtpump`
+- Parker: $124,653 1h vol, $67,696 mcap, -48% 1h  
+  CA `HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4`
