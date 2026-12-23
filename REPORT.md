@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T16:20:46Z (paper trading, never real money)
+Updated 2026-12-23T16:35:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3188 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 3188 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-23T16:20:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:19Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 16:35Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:32Z UP (FINAL_STRETCH, $17,791 mcap, $25,554 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `DBKEyt3BpXbJ5fU1sMTPsewk9ijD3FxiQs61hsZyupup`
+- 16:26Z NOCLAUDE (MIGRATED, $358,707 mcap, $9,930 5m vol): PASS at conviction 2, PASS: 5m flow at 0.47x pace and $9.9k under the $10k bar, first resistance only 1.21x away, and the CA isn't on its own site. Crowded Claude field, no breakout. (V1, V6, V13)  
+  CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
+- 16:24Z CHIPS (MIGRATED, $74,846 mcap, $14,623 5m vol): PASS at conviction 3, PASS — no printed higher low, 5m down 27%, and the "chips" theme is at 0.23x its hourly pace across 17 coins. Bottom-buy owner rule fails with no catalyst. Vamp field of 5 same-ticker coins (V1, V3).  
+  CA `CmyodEwonNn6siTmLQ72dmRrSa9ekyLKF3ZfMaK8pVjE`
+- 16:22Z Witch (MIGRATED, $57,718 mcap, $20,588 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 77.7% of supply (>20%) (V17)  
+  CA `CcuiXwjv1Lm8wDwmwCZaUa3dJRHSGtV1QveasboFpump`
 - 16:17Z Parker (DIP, $58,346 mcap, $2,796 5m vol): PASS at conviction 3, PASS — DIP on a 22-copy "parker" field with no catalyst, no narrative on the radar, $2.8k 5m and sellers ahead of buyers. Dead story, not a bottom. (V1, V6, V13)  
   CA `HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4`
 - 16:14Z JPW (FINAL_STRETCH, $14,954 mcap, $6,611 5m vol): PASS at conviction 3, PASS: JPW has no story, four copies share the ticker, and the site is 1.2 days old. Blocker: "dead story". (V1, V3, V13)  
@@ -88,18 +96,10 @@ Updated 2026-12-23T16:20:46Z (paper trading, never real money)
   CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
 - 16:11Z Pumpscroller (DIP, $52,927 mcap, $14,268 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.50x the hour's pace, under 0.6x)  
   CA `A1LcKsSxCCPhLwgiHt9zWisJLAxnTFCF2h6UPePDpump`
-- 16:08Z Qzol (MIGRATED, $173,611 mcap, $86,979 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `5EQAUz6hjMFze3Yq5hFA52yMFaxAGc9nam2RyiKopump`
-- 16:05Z Pillino (FINAL_STRETCH, $12,961 mcap, $5,570 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `BdddDUoKioHkktoHMYByUkBv62ogs62Mrb7RAh7ipump`
-- 16:05Z ZOLC (MIGRATED, $140,128 mcap, $92,833 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
-- 16:03Z DOOM (FINAL_STRETCH, $13,282 mcap, $2,294 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
-  CA `G2AR4UWzqTyMHJoczSNzxiUnYmX6ow7sbNCojTGNpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 6, dumped 44, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 45, flat 2, open 1 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
-- flow below pace: blocked 32, ran 5, dumped 25, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 34, ran 5, dumped 25, flat 2, open 2 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -127,12 +127,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- falling knife (code): blocked 22, ran 2, dumped 19, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-- near the high / chasing: blocked 21, ran 3, dumped 16, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 3, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- thin 5m volume: blocked 12, ran 0, dumped 8, flat 2, open 2 (saving losses: keep it)
+- thin 5m volume: blocked 12, ran 0, dumped 9, flat 2, open 1 (saving losses: keep it)
 - falling knife / no higher low: blocked 11, ran 2, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
@@ -189,13 +189,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Not quiet. The live theme is a Z-prefixed Zolana/Zcash cluster, PUMP-brand names are fading, and a Christmas side-meta is running on a clock. Qzol ($227k cap, $90k 5m, 93% buys, 12 min old) and ZOLC ($156k cap, $96k 5m, 87% buys, 6 min old) carry the volume, with SOLLC ($165k, $13k 5m) and ZSOL ($25k, $296 5m, fading) as lesser copies. The ZEC link is the crawler's inference, not confirmed. The crawler's PUMPC and Zclassic numbers don't match the scan (PUMPC is -91% in 1h at a $10k cap, not +257%), so I'm trusting scan_movers. Animal and joke names are dying: Shoggoth is $1.3k with zero 5m volume, CBUCKS shows $1 of 5m volume, and Zclassic's 5m has fallen to $1.8k. SANTARALLY ($77k, +87% 1h, $5.8k 5m, 65% buys) and GRINCH (58% buys, $452k, 28h old, symbol doesn't match its name) are the holiday side, and Christmas ends after the 25th. Setups to research, with holder, dev and bundle checks not yet run: ZOLC or Qzol under MIGRATED only after Similar Tokens identifies the original and 5m volume holds on a pullback, with initials at 2x and a stop around -30%. Pumpscroller ($51k, $15k 5m, 65% buys, 1.1h) is a MIGRATED candidate. SANTARALLY is a watch until its 5m clears $10k. Trump and news headlines are not showing up in the trenches. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Shoggoth: $364,841 1h vol, $1,261 mcap, -99% 1h  
-  CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
 - Pumpscroller: $337,253 1h vol, $51,040 mcap, +2% 1h  
   CA `A1LcKsSxCCPhLwgiHt9zWisJLAxnTFCF2h6UPePDpump`
 - Qzol: $323,512 1h vol, $227,449 mcap, +227% 1h  
   CA `5EQAUz6hjMFze3Yq5hFA52yMFaxAGc9nam2RyiKopump`
-- 67MAS: $253,143 1h vol, $1,200 mcap, -97% 1h  
-  CA `FrjPFgbjpgJihUWxQAQMgLQk9kEZA4YKDJwqJsaVpump`
+- Shoggoth: $249,809 1h vol, $1,261 mcap, -99% 1h  
+  CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
+- NOCLAUDE: $248,301 1h vol, $361,105 mcap, +149% 1h  
+  CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
 - SOLLC: $202,623 1h vol, $165,002 mcap, +220% 1h  
   CA `F9LTX7zc9V1Hek9hqEYrMq6BgbQ7PDLVGst2vt1Ppump`
