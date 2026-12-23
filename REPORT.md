@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T10:48:04Z (paper trading, never real money)
+Updated 2026-12-23T11:03:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 280 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3137 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 51 coins being followed, 3140 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-23T10:48:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:47Z: 10 coins, 9 with pairs, 1 passed the market filters, 1 researched
+- 11:02Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:00Z BWORLD (MIGRATED, $40,118 mcap, $22,500 5m vol): PASS at conviction 2, PASS: BWORLD is about 12 minutes old, has no printed higher low, and is a 16-copy vamp field with an AI-world story and no GitHub. Blocker "too new" (V1, V6).  
+  CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
 - 10:47Z zANT (MIGRATED, $86,739 mcap, $2,274 5m vol): PASS at conviction 2, PASS: zANT is a 79.5% drawdown with no catalyst and a theme at 0.92x pace, and the 5m flow is sell-leaning (V1, V6, V13).  
   CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
 - 10:39Z BTCC (DIP, $228,103 mcap, $10,580 5m vol): PASS at conviction 3, PASS: BTCC is a joke coin with 20 same-ticker copies, a 1.6-day-old site that doesn't show the CA, and 5m flow at 0.68x pace on a 0.7x theme. No catalyst, no bottom-buy case (V1, V3, V13).  
@@ -94,18 +96,16 @@ Updated 2026-12-23T10:48:04Z (paper trading, never real money)
   CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
 - 09:08Z CBUCKS (DIP, $3,203,384 mcap, $2,494 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 09:08Z BTCC (MIGRATED, $261,104 mcap, $84,525 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 42, flat 1, open 2 (saving losses: keep it)
-  - ran: COLONY up to 1.79x  
-    CA `8CkvUyhuGPnJj8pdMMhDEc7UkEbajSjLUTytvWMhpump`
+- top 10 over 25%: blocked 49, ran 6, dumped 40, flat 1, open 2 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
+  - ran: LUG up to 1.51x  
+    CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
 - RugCheck danger: blocked 40, ran 8, dumped 30, flat 1, open 1 (saving losses: keep it)
   - ran: perc up to 2.03x  
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
-- too new / sniping: blocked 21, ran 3, dumped 18, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 3, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
@@ -191,11 +191,11 @@ Trencher read: the meta is narrow and mostly fading, with two live pockets. Fres
 ## Moving most in its scans, last 30 min (1h volume)
 - BTCC: $187,681 1h vol, $233,892 mcap, -29% 1h  
   CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
-- SNOWCASH: $36,307 1h vol, $2,397 mcap, -90% 1h  
+- BWORLD: $67,528 1h vol, $40,118 mcap, +59% 1h  
+  CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
+- Zetched: $64,747 1h vol, $25,114 mcap, -40% 1h  
+  CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
+- SNOWCASH: $36,775 1h vol, $2,557 mcap, -90% 1h  
   CA `6y2874QbJDsaM63UJzy97TmNZxTqHMUEE9ntVnNFpump`
-- PEPINA: $29,230 1h vol, $5,743 mcap, -84% 1h  
-  CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
-- zLaunch: $19,499 1h vol, $1,931 mcap, -93% 1h  
-  CA `5MzT9LfgDsWGGVcvoZi12GbwvDyggh2hG1zbnDVwpump`
-- ZSHIB: $16,439 1h vol, $252,901 mcap, +6% 1h  
+- ZSHIB: $17,230 1h vol, $267,495 mcap, +12% 1h  
   CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
