@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T11:33:12Z (paper trading, never real money)
+Updated 2026-12-23T11:48:26Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3145 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 3149 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-23T11:33:12Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:32Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 11:48Z: 9 coins, 8 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:45Z BWORLD (MIGRATED, $33,400 mcap, $3,921 5m vol): PASS at conviction 3, PASS — BWORLD is a dip with flow at 0.27x its hourly pace, no printed higher low, and a theme at 0.54x pace with no catalyst. Blocked by the bottom-buy gate. (V1, V6)  
+  CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
+- 11:34Z ROKKO (MIGRATED, $121,369 mcap, $7,767 5m vol): PASS at conviction 3, PASS — 5m flow is $7.7k at 0.79x the hourly pace, under the $10k bar, and the coin is 46 min old, up about 197% in the hour, with no higher low printed. Chasing a spike with no catalyst. (V1, V6)  
+  CA `6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump`
 - 11:28Z MERS (FINAL_STRETCH, $13,382 mcap, $2,150 5m vol): REJECT, Top 10 hold 36.0% ex-pool (>25%) (V13)  
   CA `GF53Mtpq49crsbB2jFBwomEZuxqkJW1LLtHUCL6fpump`
 - 11:24Z BTCC (DIP, $150,791 mcap, $3,383 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.48x the hour's pace, under 0.6x)  
@@ -92,14 +96,10 @@ Updated 2026-12-23T11:33:12Z (paper trading, never real money)
   CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
 - 09:53Z BTCC (MIGRATED, $371,372 mcap, $11,608 5m vol): PASS at conviction 2, PASS: 5m flow is 0.3x the hourly pace and it's one of 20 same-ticker copies. Blocker: flow below pace. (V1, V6, V13)  
   CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
-- 09:47Z zLaunch (FINAL_STRETCH, $17,167 mcap, $26,067 5m vol): PASS at conviction 2, PASS: chasing spike, 4 minutes old with no printed higher low, and a 7-hour-old launchpad site with no story behind it. Blocker "chasing spike" (V1, V6).  
-  CA `5MzT9LfgDsWGGVcvoZi12GbwvDyggh2hG1zbnDVwpump`
-- 09:28Z Zetched (FINAL_STRETCH, $13,620 mcap, $2,429 5m vol): PASS at conviction 2, PASS: Zetched is 11 copies of one name, its theme runs at 0.01x pace, and the only story is a Zcash rune site with no catalyst. Blocker: flow below pace / split crowd. (V1, V3, V6)  
-  CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 6, dumped 40, flat 1, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 6, dumped 41, flat 1, open 2 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
-- flow below pace: blocked 31, ran 5, dumped 24, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 24, flat 2, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -127,14 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
-- too new / sniping: blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 3, dumped 18, flat 0, open 1 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
-- falling knife (code): blocked 19, ran 2, dumped 16, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
@@ -143,7 +143,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
 - thin 5m volume: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 2, dumped 7, flat 1, open 0 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 The meta is thin and split across a few pockets. Real flow sits in fresh pumpswap names with burst volume (BWORLD, Zetched), a z-prefixed "Anonymous animal" series on Raydium (ZSHIB at 81% buys, zANT), and fading sci-fi pump.fun names (Velxorn, QuantumGlow) plus holiday jokes (DICKMAS, Snowcash) with 5-minute volume in the tens of dollars, so those are fading and new-pair gambles (V1). The only mover that clears the $10k 5-minute bar is BWORLD (Battleworld, $40k cap, $22.5k 5m, 55% buys, 12 minutes old), so it's the setup to research now, with a stop under the pre-pump low once I pull the chart and initials at 2x (V1, V6). ZSHIB and zANT are the mid-cap watch list, but their 5m is about $2.2k, under the bar, so they need volume before they earn a look. The crawler's BTCC figures ($369k cap, $11.9k 5m) don't match the scan ($34k cap, $551 5m), so I'm using the scan and BTCC is out. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- BWORLD: $173,742 1h vol, $31,345 mcap, +25% 1h  
+  CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
+- ROKKO: $119,603 1h vol, $130,795 mcap, +220% 1h  
+  CA `6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump`
 - BTCC: $84,543 1h vol, $150,791 mcap, -35% 1h  
   CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
-- Zetched: $38,292 1h vol, $19,861 mcap, -44% 1h  
+- Zetched: $31,239 1h vol, $18,065 mcap, -31% 1h  
   CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
-- ZSHIB: $23,602 1h vol, $291,406 mcap, +39% 1h  
-  CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
-- SNOWCASH: $16,825 1h vol, $2,036 mcap, -86% 1h  
-  CA `6y2874QbJDsaM63UJzy97TmNZxTqHMUEE9ntVnNFpump`
-- MERS: $7,107 1h vol, $12,281 mcap, +53% 1h  
-  CA `GF53Mtpq49crsbB2jFBwomEZuxqkJW1LLtHUCL6fpump`
+- zANT: $11,345 1h vol, $58,572 mcap, -35% 1h  
+  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
