@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T06:45:45Z (paper trading, never real money)
+Updated 2026-12-23T07:00:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3096 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 61 coins being followed, 3100 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-23T06:45:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:45Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 07:00Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:57Z LMEOW (MIGRATED, $93,957 mcap, $1,525 5m vol): REJECT, 5m volume $1,525 is dead (<$2,000) (V1)  
+  CA `4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND`
+- 06:56Z PRECIOUS (MIGRATED, $1,195,045 mcap, $11,693 5m vol): PASS at conviction 3, PASS. Clean holders, but sellers are in control and the first resistance is only 1.15x away at $1.2M. Blockers: "no breakout", "target too close", "big cap, no room" (V1, V6).  
+  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
 - 06:41Z zANT (MIGRATED, $57,893 mcap, $2,893 5m vol): PASS at conviction 2, PASS. zANT is an 86%-down copy in a vamp field, not the leader (zSDOGE is), with no printed higher low and a fading animal/Z meta. Blockers: "no higher low", "dead story", "split crowd". (V1, V3, V6)  
   CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
 - 06:39Z DOOM (MIGRATED, $47,018 mcap, $22,373 5m vol): PASS at conviction 2, PASS: 28-copy "Aura Boss" field, DOOM isn't the leader, and it's up 29% in 5m at 3.7x pace. Blockers: split crowd, chasing spike, too new (V1, V3, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-23T06:45:45Z (paper trading, never real money)
   CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
 - 06:04Z Wifmas (MIGRATED, $78,732 mcap, $7,680 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
   CA `BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump`
-- 05:51Z SYRUP (MIGRATED, $125,631 mcap, $2,561 5m vol): REJECT, Top 10 hold 35.1% ex-pool (>25%) (V13)  
-  CA `R5cJa46bYHMYrX1uCapJoHths1Y5Pd1uDtxbYZSyrUp`
-- 05:49Z VLAT (no setup, $11,206 mcap, $24,573 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `57F7mENpbS6QNCCdt6Vdm698ea4Lr3Xy3yXdBqLspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
-- flow below pace: blocked 33, ran 5, dumped 25, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -127,11 +127,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
-- too new / sniping: blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 18, ran 3, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
+  - ran: DOOM up to 1.91x  
+    CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
 - falling knife (code): blocked 17, ran 2, dumped 15, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
@@ -140,11 +142,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- other: blocked 11, ran 0, dumped 10, flat 0, open 1 (saving losses: keep it)
+- other: blocked 10, ran 0, dumped 10, flat 0, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 0, dumped 6, flat 2, open 1 (saving losses: keep it)
 - falling knife / no higher low: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
-- thin 5m volume: blocked 8, ran 0, dumped 6, flat 2, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-22, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net, and every setup and stage lands between -13% and -15%. That is a firm negative: with these bracket outcomes the standard error on 208 coins is about 2 points, and even before the 9.3% cost the gross is about -5%. So costs are not the only problem. The coins themselves lose under a 1.5x/-20% plan. There is no would-buy result to judge, because the routine model logged zero would-buys. It passed on all 90 coins that cleared the checklist, and those 90 did no better than the 118 the checklist failed (-14.4% vs -14.6%; 12.2% vs 18.6% reached 2x, which is within noise at n=90/118). The top-runner list has the same coins showing clashing outcomes elsewhere in the logs, so treat the big multiples as unverified until the price data is checked.
@@ -185,13 +187,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Not quiet. The movers show three live themes plus one fading family. (1) Santa/Christmas: Wifmas is the only Santa name with real flow ($7.7k 5m, 65% buys, +37% 1h, $80k mcap); Shibmas is thin ($881 5m, -50% 1h). Christmas is two days out, so this theme has a deadline. (2) Fresh pump.fun launches: Loong and VLAT are minutes old at $10-12k mcap with $22-27k 5m and about 60% buys, the strongest raw flow in the set and pure bundle risk until checked. (3) Animal and Z-prefix names are fading: GCAT is -57% 1h despite $4k 5m, zANT -38% 1h, zSHIB 29% buys, LMEOW on $146 5m, ZEPE dead at $1 5m, FOOD -89%. The crawler summary does not match scan_movers: SYRUP shows $124k mcap and $2.6k 5m here (not $11k), and zSDOGE and ZOLC are not in the movers at all, so I treat those calls as unverified and use the scan numbers. Setups to research, not chase: Wifmas first, at conviction 5 with a probe-sized position only if holder and bundle checks clear, invalidated if 5m buys fall under 50% or 5m volume halves. Loong and VLAT are bundle-check-first watches, not buys until the chart start is clean. SYRUP is a 10h-old reference, not a setup. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FOOD: $136,928 1h vol, $41,937 mcap, +78% 1h  
-  CA `9WoLGfvFZAov4rShMahHDRQm4Y1ebEVqjM1nPtJapump`
-- ZEPE: $92,672 1h vol, $1,232 mcap, -98% 1h  
-  CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
-- zSDOGE: $78,916 1h vol, $131,266 mcap, -25% 1h  
-  CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
+- PRECIOUS: $98,382 1h vol, $1,180,221 mcap, +21% 1h  
+  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
 - DOOM: $73,670 1h vol, $47,480 mcap, +99% 1h  
   CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
-- NOAH: $64,396 1h vol, $19,496 mcap, +385% 1h  
-  CA `3fZ7wgRmqmgZUS34JPKp4zWubtT7xYxJw3HBmb2kpump`
+- BILLION: $63,276 1h vol, $5,543 mcap, -78% 1h  
+  CA `7KuMxxbYurUSqP14SuSn37LJhDTgFs5yRJVFxXpwpump`
+- Loong: $53,122 1h vol, $1,722 mcap, +2% 1h  
+  CA `7WhkPS3Ag27JFh36h2pmN56f4ESqqhBRujmqwJCQpump`
+- JIN: $46,216 1h vol, $7,424 mcap, +234% 1h  
+  CA `Dtp9VXZRZURZpB88Vs386z6uCBMfPVY78nRXGzPWpump`
