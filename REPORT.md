@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T12:18:40Z (paper trading, never real money)
+Updated 2026-12-23T12:33:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 285 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3153 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
+- Watch log: 42 coins being followed, 3157 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-23T12:18:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:18Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 12:33Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:21Z ROKKO (MIGRATED, $137,077 mcap, $7,391 5m vol): PASS at conviction 3, PASS. ROKKO flow is at 0.52x its hourly pace, and the arena/rokko theme is a 4-copy field at the same pace. Blocker: flow below pace. Copybara meme, no catalyst. (V1, V6, V13)  
+  CA `6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump`
 - 12:13Z ZSHIB (MIGRATED, $254,194 mcap, $2,052 5m vol): PASS at conviction 3, PASS: no printed higher low. ZSHIB just broke below its last-hour low ($0.0002556) at $0.0002541, 5m flow is $2k, and no catalyst is in sight. Blockers: "no higher low", "thin 5m", "no catalyst for a bottom buy" (V1, V6).  
   CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
 - 11:57Z Life (FINAL_STRETCH, $19,939 mcap, $19,513 5m vol): PASS at conviction 3, PASS — Life Before AI is 10x in an hour, sitting 5% off a spike high in a 19-copy vamp field with 3 bigger same-ticker tokens. Blockers: chasing spike, split crowd, too new. (V1, V3, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-23T12:18:40Z (paper trading, never real money)
   CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
 - 10:47Z zANT (MIGRATED, $86,739 mcap, $2,274 5m vol): PASS at conviction 2, PASS: zANT is a 79.5% drawdown with no catalyst and a theme at 0.92x pace, and the 5m flow is sell-leaning (V1, V6, V13).  
   CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
-- 10:39Z BTCC (DIP, $228,103 mcap, $10,580 5m vol): PASS at conviction 3, PASS: BTCC is a joke coin with 20 same-ticker copies, a 1.6-day-old site that doesn't show the CA, and 5m flow at 0.68x pace on a 0.7x theme. No catalyst, no bottom-buy case (V1, V3, V13).  
-  CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
-- flow below pace: blocked 32, ran 5, dumped 25, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 33, ran 5, dumped 25, flat 2, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
@@ -189,13 +189,13 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 Meta is split into two thin pockets, not one story. First, sci-fi and future-tech names (Life Before AI, Battleworld, Velxorn, QuantumGlow): Life Before AI is the only mover clearing the $10k 5m bar ($19.5k, 61% buys, 18 min old, +792% 1h), while Battleworld has $174k 1h but only $4.3k 5m, so it is fading. Second, the z-prefixed "Anonymous" animal series on Raydium: ZSHIB ($255k cap, 68% buys) and zANT are real flow, but their 5m (about $2.1k and $0.6k) is under the bar. Fading: holiday jokes (Snowcash at $2 5m, 0% buys), tiny-cap copies, and the BTCC contract at $1.2k, down 99%. Trump and dinner headlines are loud, but no Trump-named coin is in the movers, so I'm not anchoring on them. Setups to research now: Life Before AI (pump.fun, near the bond zone; write the exit first, expect a pre-bond dump, and sell if it stalls near 30–40k), and ZSHIB only once its 5m clears $10k. Battleworld is out for now: the crawler's $22.5k 5m conflicts with the scan's $4.3k, and I'm using the scan. Holder, dev and bundle checks still run on each coin before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Life: $54,294 1h vol, $19,939 mcap, +792% 1h  
-  CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- BTCC: $26,521 1h vol, $1,241 mcap, -99% 1h  
-  CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
-- VANTA: $16,194 1h vol, $8,877 mcap, +422% 1h  
+- ROKKO: $171,630 1h vol, $141,895 mcap, +21% 1h  
+  CA `6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump`
+- BWORLD: $44,710 1h vol, $27,822 mcap, -45% 1h  
+  CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
+- VANTA: $17,270 1h vol, $9,641 mcap, +467% 1h  
   CA `5jPE64BGcpGPQ3h2nzFTcg5pX3jbb8ujSEGJ4kpXpump`
-- Zetched: $13,364 1h vol, $12,484 mcap, -55% 1h  
+- zANT: $12,841 1h vol, $62,144 mcap, -19% 1h  
+  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
+- Zetched: $11,517 1h vol, $10,920 mcap, -58% 1h  
   CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
-- PLAY: $12,377 1h vol, $24,167 mcap, +243% 1h  
-  CA `5UPrufCVfQRnBzpsUxzBmG9iCWLRmhM9VU1UHKJdhdqC`
