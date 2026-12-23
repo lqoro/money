@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T20:07:58Z (paper trading, never real money)
+Updated 2026-12-23T20:23:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
-- Watch log: 83 coins being followed, 3205 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
+- Watch log: 84 coins being followed, 3207 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-23T20:07:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:06Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 20:22Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 20:22Z boids (DIP, $45,187 mcap, $2,836 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.24x the hour's pace, under 0.6x)  
+  CA `8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump`
+- 20:20Z KM (DIP, $87,114 mcap, $5,185 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
+  CA `5d9CSrF6G3yaEy6rV6VDKaqeCMfq8RUw26mAeRbppump`
+- 20:17Z VIBED (FINAL_STRETCH, $17,706 mcap, $19,306 5m vol): REJECT, Top 10 hold 27.3% ex-pool (>25%) (V13)  
+  CA `EpBz95MxEbonJdZom256qMS78qzBnnvxZWre25D9pump`
 - 20:03Z Harvo (DIP, $36,904 mcap, $17,373 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
   CA `4axr3zpW9fAcELMQrGhoTpigqQNZMgAsxkLivQT8pump`
 - 19:59Z KEKIUS (MIGRATED, $95,520 mcap, $6,376 5m vol): REJECT, LP only 49% burned/locked (V2, V3, V6)  
@@ -90,12 +96,6 @@ Updated 2026-12-23T20:07:58Z (paper trading, never real money)
   CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
 - 19:40Z PUMBA (MIGRATED, $56,178 mcap, $2,663 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
   CA `FoZeKd2fxzGtT8o8bgAyLqXou9J1pbdncd1Zgayvpump`
-- 19:40Z ORIGIO (FINAL_STRETCH, $12,697 mcap, $3,006 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
-  CA `3eUaeJcUx7uZaStgyRNvdJqB8DvN8AusBVdTdUjmpump`
-- 19:37Z GRINCH (DIP, $163,688 mcap, $2,718 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 23.7% of supply (>20%) (V17)  
-  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
-- 19:36Z boids (DIP, $42,037 mcap, $21,444 5m vol): REJECT, Dev holds 3.1% (>1%) (V13, V17)  
-  CA `8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 44, ran 9, dumped 32, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 42, ran 9, dumped 30, flat 2, open 1 (saving losses: keep it)
   - ran: FUC up to 1.92x  
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 22, ran 2, dumped 20, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 2, dumped 20, flat 0, open 2 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
@@ -147,11 +147,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - thin 5m volume: blocked 12, ran 1, dumped 9, flat 2, open 0 (saving losses: keep it)
   - ran: $PASS up to 1.5x  
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
-- dev share over 1%: blocked 12, ran 2, dumped 9, flat 1, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-  - ran: boids up to 1.61x  
-    CA `8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump`
 - bundles over the line: blocked 10, ran 1, dumped 5, flat 2, open 2 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
@@ -197,11 +195,11 @@ Meta right now is famous-person personas plus sub-hour pump.fun launches, not on
 ## Moving most in its scans, last 30 min (1h volume)
 - KEKIUS: $541,882 1h vol, $93,593 mcap, -67% 1h  
   CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- DREAM: $475,779 1h vol, $1,993 mcap, -92% 1h  
-  CA `GLqByiGLWL5LvYwFjYR792M6NjkBAnBEm5JQE1iLpump`
 - Ollie: $449,754 1h vol, $105,996 mcap, +321% 1h  
   CA `2FJMuXQnmRZYmQeEc11n63wEqYozPRMMmLPdPAtqpump`
-- boids: $261,652 1h vol, $50,394 mcap, +57% 1h  
+- KM: $325,179 1h vol, $89,050 mcap, +51% 1h  
+  CA `5d9CSrF6G3yaEy6rV6VDKaqeCMfq8RUw26mAeRbppump`
+- boids: $143,166 1h vol, $43,695 mcap, -37% 1h  
   CA `8sQjjLypLu3QxThrztoxKcm49khcVj36ZXFXHWVCpump`
 - 7: $120,100 1h vol, $81,607 mcap, +227% 1h  
   CA `9mkb1kKvhGsWpSYYYwjDvmdQxf2yjg88WyVmFQFTpump`
