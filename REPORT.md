@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T11:03:05Z (paper trading, never real money)
+Updated 2026-12-23T11:18:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 280 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3140 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 3142 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-23T11:03:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:02Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 11:17Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:06Z ZSHIB (MIGRATED, $290,276 mcap, $2,206 5m vol): PASS at conviction 2, PASS. Blocker "no breakout" plus "split crowd". ZSHIB is 18.7% off its high, not the leader of a 15-coin ticker field, and 5m volume is $2.2k. (V1, V3, V6)  
+  CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
 - 11:00Z BWORLD (MIGRATED, $40,118 mcap, $22,500 5m vol): PASS at conviction 2, PASS: BWORLD is about 12 minutes old, has no printed higher low, and is a 16-copy vamp field with an AI-world story and no GitHub. Blocker "too new" (V1, V6).  
   CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
 - 10:47Z zANT (MIGRATED, $86,739 mcap, $2,274 5m vol): PASS at conviction 2, PASS: zANT is a 79.5% drawdown with no catalyst and a theme at 0.92x pace, and the 5m flow is sell-leaning (V1, V6, V13).  
@@ -94,8 +96,6 @@ Updated 2026-12-23T11:03:05Z (paper trading, never real money)
   CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
 - 09:12Z PRECIOUS (MIGRATED, $1,847,705 mcap, $8,047 5m vol): PASS at conviction 3, PASS: chasing a spike at $1.85M. Price is up about 95% off the hourly low, no higher low has printed, and the first resistance (the $2.01M high) is only 1.09x away. Blocker: "chasing" (V1, V6).  
   CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
-- 09:08Z CBUCKS (DIP, $3,203,384 mcap, $2,494 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,21 +113,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
-- flow below pace: blocked 32, ran 5, dumped 24, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- near the high / chasing: blocked 23, ran 4, dumped 17, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 5, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
-- too new / sniping: blocked 22, ran 3, dumped 18, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: Pochi up to 1.81x  
     CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
   - ran: WNFT up to 1.99x  
@@ -186,16 +186,16 @@ Nothing has a positive after-cost edge. All 208 settled coins average -14.5% net
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher read: the meta is narrow and mostly fading, with two live pockets. Fresh pump.fun tech/sci-fi-named launches are the loudest theme, but only zLaunch (6 min old, $26.7k 5m on a $16.6k cap, 61% buys, +905% 1h) has real flow. QuantumGlow (-74%) and Velxorn (about $1k 5m) are thin, so these are new-pair gambles (V1). Research zLaunch only, with its holder, dev and bundle checks run before anything else. The one setup that clears the $10k 5m bar is BTCC (Bitcoin Classic, $369k cap, $11.9k 5m, 59% buys, +208% 1h, 6.3h old), a migrated-style candidate to research now. Stop goes under the recent pump low, with initials at 2x. The Christmas dogs (Wifmas, Shibmas) show 73-82% buys on under $1k 5m, so they are fading. The old revivals (CBUCKS, Fapcoin) are dead. The crawler's BTCC figures ($68k 5m) don't match the scan, so I used the scan numbers. No Trump coin is moving, so I'm not trading the headlines. Paper only, not financial advice.
+The meta is thin and split across a few pockets. Real flow sits in fresh pumpswap names with burst volume (BWORLD, Zetched), a z-prefixed "Anonymous animal" series on Raydium (ZSHIB at 81% buys, zANT), and fading sci-fi pump.fun names (Velxorn, QuantumGlow) plus holiday jokes (DICKMAS, Snowcash) with 5-minute volume in the tens of dollars, so those are fading and new-pair gambles (V1). The only mover that clears the $10k 5-minute bar is BWORLD (Battleworld, $40k cap, $22.5k 5m, 55% buys, 12 minutes old), so it's the setup to research now, with a stop under the pre-pump low once I pull the chart and initials at 2x (V1, V6). ZSHIB and zANT are the mid-cap watch list, but their 5m is about $2.2k, under the bar, so they need volume before they earn a look. The crawler's BTCC figures ($369k cap, $11.9k 5m) don't match the scan ($34k cap, $551 5m), so I'm using the scan and BTCC is out. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BTCC: $187,681 1h vol, $233,892 mcap, -29% 1h  
-  CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
 - BWORLD: $67,528 1h vol, $40,118 mcap, +59% 1h  
   CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
-- Zetched: $64,747 1h vol, $25,114 mcap, -40% 1h  
+- Zetched: $51,343 1h vol, $28,824 mcap, -41% 1h  
   CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
-- SNOWCASH: $36,775 1h vol, $2,557 mcap, -90% 1h  
+- SNOWCASH: $37,587 1h vol, $2,002 mcap, -92% 1h  
   CA `6y2874QbJDsaM63UJzy97TmNZxTqHMUEE9ntVnNFpump`
-- ZSHIB: $17,230 1h vol, $267,495 mcap, +12% 1h  
+- ZSHIB: $23,602 1h vol, $291,406 mcap, +39% 1h  
   CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
+- XORN: $6,580 1h vol, $13,467 mcap, +15% 1h  
+  CA `HMYwWzsu6GmFEXR3ztBZGFrtYqPwG6csFHDZs48kpump`
