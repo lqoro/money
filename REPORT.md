@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T13:19:14Z (paper trading, never real money)
+Updated 2026-12-23T13:34:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3166 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
+- Watch log: 36 coins being followed, 3167 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-23T13:19:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:18Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 13:33Z: 13 coins, 12 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:23Z FOMOC (FINAL_STRETCH, $13,498 mcap, $30,977 5m vol): PASS at conviction 2, PASS: blocker "chasing spike". FOMOC is +504% on 5m at 12x its hourly pace, 2.5 minutes old, and its site says "CA soon". (V1, V7, V13)  
+  CA `GYiixv9ASPXpF6ZMH17MC28Zqf9kZ8rsdNZziHNHpump`
 - 13:14Z Parker (MIGRATED, $42,604 mcap, $12,194 5m vol): PASS at conviction 2, PASS: 6.8% off a 33-minute-old peak, 5m up 81% at 3x hourly pace, no printed higher low. Chasing the spike. (V1, V6)  
   CA `HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4`
 - 12:41Z BWORLD (MIGRATED, $34,097 mcap, $6,527 5m vol): PASS at conviction 2, PASS: BWORLD is a fading, sub-$70k copy in a thin theme with 5m flow under $10k and no printed higher low. Blocker: "dead story" plus "theme pace 0.46x". (V1, V6, V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-23T13:19:14Z (paper trading, never real money)
   CA `6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump`
 - 11:28Z MERS (FINAL_STRETCH, $13,382 mcap, $2,150 5m vol): REJECT, Top 10 hold 36.0% ex-pool (>25%) (V13)  
   CA `GF53Mtpq49crsbB2jFBwomEZuxqkJW1LLtHUCL6fpump`
-- 11:24Z BTCC (DIP, $150,791 mcap, $3,383 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.48x the hour's pace, under 0.6x)  
-  CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
-- too new / sniping: blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 3, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: PEPINA up to 2.77x  
@@ -189,13 +189,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 The meta is thin and split. The only scan mover clearing the $10k 5m bar is Parker ($10.6k 5m, 57% buys, +61% 1h, $40k cap, 30 min old), a plain person-name launch on pumpswap, so name-style launches are the one rising theme. The Anonymous animal series on Raydium has real buyers but thin flow under the bar: zANT at $6.6k 5m with 70% buys, ZSHIB at $1.3k with 47% buys, and ZOGE at a $1.08M cap with $4 of 5m volume, so it's a watch until zANT's 5m clears $10k. Fading: ROKKO (-99% 1h), BTCC (0 buys, -27%), Life Before AI (scan shows $17 5m, 0% buys, -56% 1h; the crawler's $19.5k conflicts, so I'm using the scan), and Shari (-79% 1h despite $6.5k 5m). Trump and dinner headlines are loud, but no Trump-named coin is in the movers, so I'm not anchoring on them. Setups to research now: Parker under MIGRATED rules, with holder, dev and bundle checks, initials at 2x, a stop around -30%, and an exit if 5m volume falls to half its hourly pace; zANT only if its 5m clears $10k. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Shari : $74,777 1h vol, $6,865 mcap, -75% 1h  
+- Shari : $76,593 1h vol, $7,612 mcap, -72% 1h  
   CA `4Ab3kSQNpTHEcT4TtVxphqPPq4ZnbQ2qEEKzkTKRpump`
 - Parker: $49,286 1h vol, $40,419 mcap, +62% 1h  
   CA `HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4`
-- ROKKO: $38,879 1h vol, $1,301 mcap, -99% 1h  
+- FOMOC: $30,977 1h vol, $13,498 mcap, +504% 1h  
+  CA `GYiixv9ASPXpF6ZMH17MC28Zqf9kZ8rsdNZziHNHpump`
+- BWORLD: $27,085 1h vol, $19,971 mcap, -29% 1h  
+  CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
+- ROKKO: $20,059 1h vol, $1,301 mcap, -99% 1h  
   CA `6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump`
-- VANTA: $15,891 1h vol, $15,359 mcap, +78% 1h  
-  CA `5jPE64BGcpGPQ3h2nzFTcg5pX3jbb8ujSEGJ4kpXpump`
-- zANT: $15,618 1h vol, $40,053 mcap, -35% 1h  
-  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
