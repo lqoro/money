@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T07:31:10Z (paper trading, never real money)
+Updated 2026-12-23T07:46:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 283 routine calls and 0 plan-limit hits in 48h
-- Watch log: 61 coins being followed, 3106 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3110 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-23T07:31:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:30Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 07:45Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:41Z PRECIOUS (MIGRATED, $1,190,641 mcap, $7,802 5m vol): PASS at conviction 3, PASS — $1.19M mcap, first resistance only 1.16x away at the $1.38M high, 5m flow $7.8k under the $10k bar, zero buzz. Target too close, big cap with no room (V1, V6).  
+  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
+- 07:36Z zANT (MIGRATED, $76,308 mcap, $3,122 5m vol): PASS at conviction 2, PASS — split crowd: a 24-copy zANT field with a 5.7% bundle cluster inside it, 5m flow at $3.1k (under the $10k bar), and an 82% drawdown with a fading story and no catalyst (V1, V3, V6).  
+  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
 - 07:24Z DOOM (DIP, $42,014 mcap, $11,398 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
   CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
 - 07:15Z ⏹️ (FINAL_STRETCH, $17,260 mcap, $18,592 5m vol): PASS at conviction 2, PASS — chasing spike: +770% in 1h, 5m flow 12x the hourly pace, 3 minutes old, and one of 20 copies of a "stop" ticker field with no socials. Blocker: "chasing spike" (V1, V6, V13).  
@@ -92,10 +96,6 @@ Updated 2026-12-23T07:31:10Z (paper trading, never real money)
   CA `4AHTwzXaRzud9toTh4m7pAwEFdbkY2WfJMT6Db58LGND`
 - 06:56Z PRECIOUS (MIGRATED, $1,195,045 mcap, $11,693 5m vol): PASS at conviction 3, PASS. Clean holders, but sellers are in control and the first resistance is only 1.15x away at $1.2M. Blockers: "no breakout", "target too close", "big cap, no room" (V1, V6).  
   CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
-- 06:41Z zANT (MIGRATED, $57,893 mcap, $2,893 5m vol): PASS at conviction 2, PASS. zANT is an 86%-down copy in a vamp field, not the leader (zSDOGE is), with no printed higher low and a fading animal/Z meta. Blockers: "no higher low", "dead story", "split crowd". (V1, V3, V6)  
-  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
-- 06:39Z DOOM (MIGRATED, $47,018 mcap, $22,373 5m vol): PASS at conviction 2, PASS: 28-copy "Aura Boss" field, DOOM isn't the leader, and it's up 29% in 5m at 3.7x pace. Blockers: split crowd, chasing spike, too new (V1, V3, V6).  
-  CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -142,8 +142,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 13, ran 1, dumped 11, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- thin 5m volume: blocked 10, ran 0, dumped 6, flat 2, open 2 (saving losses: keep it)
-- other: blocked 10, ran 0, dumped 10, flat 0, open 0 (saving losses: keep it)
+- other: blocked 11, ran 0, dumped 10, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 0, dumped 7, flat 2, open 1 (saving losses: keep it)
 - falling knife / no higher low: blocked 10, ran 2, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
@@ -191,11 +191,11 @@ Not quiet. Three themes show up across several scan_movers coins. (1) Korea/Pepe
 ## Moving most in its scans, last 30 min (1h volume)
 - DOOM: $342,939 1h vol, $45,000 mcap, +89% 1h  
   CA `297WoQz7uoVVdLzmLhpV63ik5uqz8cmeUBgHUQWFpump`
-- DOUGH: $107,589 1h vol, $38,527 mcap, +81% 1h  
-  CA `H9yaab4xL3FEm2ftiG3vBt7LLE8KpRtUU9ZX5LxauFKZ`
-- zSDOGE: $82,604 1h vol, $221,456 mcap, +24% 1h  
-  CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- JIN: $56,337 1h vol, $13,454 mcap, +506% 1h  
-  CA `Dtp9VXZRZURZpB88Vs386z6uCBMfPVY78nRXGzPWpump`
-- 페페: $52,289 1h vol, $5,499 mcap, +179% 1h  
-  CA `3SwYyMFwziR5Pd6koPrpqDCvDxZhyzfEk5bstwP9pump`
+- PRECIOUS: $90,216 1h vol, $1,190,352 mcap, -2% 1h  
+  CA `svd6AfM6VTQdQWvF81YXBGy1cSNYunPwdpxdUA9pump`
+- FOOD: $21,416 1h vol, $1,902 mcap, -83% 1h  
+  CA `9WoLGfvFZAov4rShMahHDRQm4Y1ebEVqjM1nPtJapump`
+- CHUDPE: $18,612 1h vol, $1,714 mcap, -41% 1h  
+  CA `A1Lh1pBbTpTJNBGHxFG4vSdHxwAPjdY5Pmce5Bgxpump`
+- zANT: $17,782 1h vol, $76,308 mcap, +31% 1h  
+  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
