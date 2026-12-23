@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T12:33:50Z (paper trading, never real money)
+Updated 2026-12-23T12:49:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 286 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3157 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 284 routine calls and 0 plan-limit hits in 48h
+- Watch log: 42 coins being followed, 3159 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-23T12:33:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:33Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 12:48Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:41Z BWORLD (MIGRATED, $34,097 mcap, $6,527 5m vol): PASS at conviction 2, PASS: BWORLD is a fading, sub-$70k copy in a thin theme with 5m flow under $10k and no printed higher low. Blocker: "dead story" plus "theme pace 0.46x". (V1, V6, V13)  
+  CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
+- 12:40Z CBUCKS (DIP, $2,943,296 mcap, $3,820 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 12:21Z ROKKO (MIGRATED, $137,077 mcap, $7,391 5m vol): PASS at conviction 3, PASS. ROKKO flow is at 0.52x its hourly pace, and the arena/rokko theme is a 4-copy field at the same pace. Blocker: flow below pace. Copybara meme, no catalyst. (V1, V6, V13)  
   CA `6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump`
 - 12:13Z ZSHIB (MIGRATED, $254,194 mcap, $2,052 5m vol): PASS at conviction 3, PASS: no printed higher low. ZSHIB just broke below its last-hour low ($0.0002556) at $0.0002541, 5m flow is $2k, and no catalyst is in sight. Blockers: "no higher low", "thin 5m", "no catalyst for a bottom buy" (V1, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-23T12:33:50Z (paper trading, never real money)
   CA `7U1x6vRB67XJvXefLygFpURJHQph3L1MDRttHaXpump`
 - 11:06Z ZSHIB (MIGRATED, $290,276 mcap, $2,206 5m vol): PASS at conviction 2, PASS. Blocker "no breakout" plus "split crowd". ZSHIB is 18.7% off its high, not the leader of a 15-coin ticker field, and 5m volume is $2.2k. (V1, V3, V6)  
   CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
-- 11:00Z BWORLD (MIGRATED, $40,118 mcap, $22,500 5m vol): PASS at conviction 2, PASS: BWORLD is about 12 minutes old, has no printed higher low, and is a 16-copy vamp field with an AI-world story and no GitHub. Blocker "too new" (V1, V6).  
-  CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
-- 10:47Z zANT (MIGRATED, $86,739 mcap, $2,274 5m vol): PASS at conviction 2, PASS: zANT is a 79.5% drawdown with no catalyst and a theme at 0.92x pace, and the 5m flow is sell-leaning (V1, V6, V13).  
-  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,20 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
-- flow below pace: blocked 33, ran 5, dumped 25, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- too new / sniping: blocked 23, ran 4, dumped 18, flat 0, open 1 (saving losses: keep it)
-  - ran: Pochi up to 1.81x  
-    CA `5V79wChtK6v789e9RjR3fVn87kuVdf5tExjJ1WwGpump`
-  - ran: WNFT up to 1.99x  
-    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-  - ran: PEPINA up to 2.77x  
-    CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
 - near the high / chasing: blocked 23, ran 4, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: AUTON up to 1.95x  
     CA `6suWE1RP6pAGy7p2B2UrHrc31jfcQXCTTsZ5tCgXp6Bn`
@@ -134,6 +127,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
+- too new / sniping: blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
+  - ran: WNFT up to 1.99x  
+    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
+  - ran: PEPINA up to 2.77x  
+    CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
+  - ran: Life up to 1.61x  
+    CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
 - falling knife (code): blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
@@ -142,12 +142,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 14, ran 1, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- thin 5m volume: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
-- falling knife / no higher low: blocked 11, ran 2, dumped 7, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 12, ran 2, dumped 7, flat 1, open 2 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
+- thin 5m volume: blocked 11, ran 0, dumped 9, flat 2, open 0 (saving losses: keep it)
 - other: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-22, claude-opus-5-5)
@@ -191,11 +191,11 @@ Meta is split into two thin pockets, not one story. First, sci-fi and future-tec
 ## Moving most in its scans, last 30 min (1h volume)
 - ROKKO: $171,630 1h vol, $141,895 mcap, +21% 1h  
   CA `6t91Xmy37L163y6VDopRyR8x4jVFKBNpghmUZfWpump`
-- BWORLD: $44,710 1h vol, $27,822 mcap, -45% 1h  
+- Life: $61,823 1h vol, $2,222 mcap, -91% 1h  
+  CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
+- BWORLD: $43,399 1h vol, $33,503 mcap, -17% 1h  
   CA `9mhzB2RPgUgnZRYZYdE4EcmDk527yB5pKvZLfDsXpump`
-- VANTA: $17,270 1h vol, $9,641 mcap, +467% 1h  
+- VANTA: $22,885 1h vol, $15,675 mcap, +823% 1h  
   CA `5jPE64BGcpGPQ3h2nzFTcg5pX3jbb8ujSEGJ4kpXpump`
-- zANT: $12,841 1h vol, $62,144 mcap, -19% 1h  
-  CA `6beEYCVeDAYhyPJYDt6rXz7KUEfhsTyUh5aAxUmaP4Bv`
-- Zetched: $11,517 1h vol, $10,920 mcap, -58% 1h  
+- Zetched: $7,759 1h vol, $8,133 mcap, -55% 1h  
   CA `4dZiccXcNN3NJ9kCMb9vdccntHQYDPibGYCowXvKpump`
