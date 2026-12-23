@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T18:52:11Z (paper trading, never real money)
+Updated 2026-12-23T19:07:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 287 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3201 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 73 coins being followed, 3201 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-23T18:52:11Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:51Z: 6 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 19:06Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:03Z NOCLAUDE (DIP, $218,827 mcap, $10,591 5m vol): PASS at conviction 3, PASS — the project's own site says "CA: TBA" and doesn't show this contract, there's no printed higher low, and the news it rides is five days old. Bottom-buy rule not met. (V3, V13, V1)  
+  CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
+- 19:00Z humanso (DIP, $179,407 mcap, $14,561 5m vol): PASS at conviction 3, PASS: DIP with no catalyst, no printed higher low, theme pace 0.97x, and the site lists a second CA on a 2-hour-old domain. Blocker: no catalyst (V1, V6, V13).  
+  CA `7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump`
+- 18:56Z Harvo (MIGRATED, $61,488 mcap, $27,082 5m vol): REJECT, Dev holds 6.9% (>1%) (V13, V17)  
+  CA `4axr3zpW9fAcELMQrGhoTpigqQNZMgAsxkLivQT8pump`
 - 18:50Z JESUS (DIP, $111,577 mcap, $167,832 5m vol): PASS at conviction 3, PASS: chasing spike, no printed higher low, no catalyst, and the site shows "CONTRACT // LIVE TBA" on a 0-day-old domain. Wait for a base. (V1, V3, V6)  
   CA `71o2bQRc6uf74h4p2o9TB9NQSwWcLub991kcQTt7pump`
 - 18:44Z PUMBA (MIGRATED, $36,018 mcap, $24,789 5m vol): REJECT, Dev holds 5.0% (>1%) (V13, V17)  
@@ -90,12 +96,6 @@ Updated 2026-12-23T18:52:11Z (paper trading, never real money)
   CA `HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4`
 - 18:18Z NOCLAUDE (MIGRATED, $268,839 mcap, $4,989 5m vol): PASS at conviction 3, PASS: the site says "CA: TBA", so nothing ties this CA to the project. Sells outrun buys (49%), no higher low has printed, and there's no catalyst. Blocker: "no higher low" plus "no catalyst" (V1, V3, V6).  
   CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
-- 18:14Z humanso (DIP, $187,043 mcap, $14,574 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.12x the hour's pace, under 0.6x)  
-  CA `7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump`
-- 18:12Z KM (MIGRATED, $44,120 mcap, $30,217 5m vol): PASS at conviction 3, PASS. KM is about 2 minutes old, sits at its own high, runs 12x its hourly pace with 46% buys, and is a 22-copy vamp field whose website shows a different CA. Chasing a spike (V1, V3, V6).  
-  CA `24bkuEAwYSRTTetHw1sYP4zpxby3UjjzoZ2JWUympump`
-- 18:11Z $PASS (FINAL_STRETCH, $12,870 mcap, $3,489 5m vol): PASS at conviction 3, PASS: "Let me in" is a $13k pump.fun coin with no story, no catalyst and no X, and it fails the bottom-buy rule. Blocker: "dead story." (V1, V6, V13)  
-  CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 44, ran 9, dumped 32, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 44, ran 10, dumped 32, flat 2, open 0 (saving losses: keep it)
   - ran: FUC up to 1.92x  
     CA `8th2zQafLRm6nF3GDBVN8xpJnL1q69uj4hhLyf9Lpump`
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
   - ran: SOLCASH up to 1.52x  
     CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
-- flow below pace: blocked 34, ran 5, dumped 26, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 24, flat 2, open 1 (saving losses: keep it)
   - ran: OBLIT up to 1.52x  
     CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-- near the high / chasing: blocked 25, ran 3, dumped 20, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 3, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
@@ -134,18 +134,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- falling knife (code): blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 23, ran 2, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-  - ran: humanso up to 1.56x  
-    CA `7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump`
-- dev share over 1%: blocked 14, ran 1, dumped 11, flat 1, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 15, ran 1, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
 - thin 5m volume: blocked 12, ran 0, dumped 9, flat 2, open 1 (saving losses: keep it)
-- falling knife / no higher low: blocked 11, ran 2, dumped 8, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 12, ran 2, dumped 7, flat 1, open 2 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
@@ -193,11 +191,11 @@ Meta right now: fresh pump.fun launches with identity and "let me in" names are 
 ## Moving most in its scans, last 30 min (1h volume)
 - Santa67: $254,008 1h vol, $157,806 mcap, +197% 1h  
   CA `4yvcHJjXLaswtqhQsh1vySwKfpecA5MakGwMLMqapump`
+- humanso: $228,627 1h vol, $173,255 mcap, -36% 1h  
+  CA `7bRLMFnPFr6knHUbq9PhUMrXGtbf2nap97h1GUeQpump`
 - JESUS: $219,204 1h vol, $115,667 mcap, +116% 1h  
   CA `71o2bQRc6uf74h4p2o9TB9NQSwWcLub991kcQTt7pump`
-- TOM: $148,403 1h vol, $11,085 mcap, -53% 1h  
+- KM: $159,326 1h vol, $5,753 mcap, -87% 1h  
+  CA `24bkuEAwYSRTTetHw1sYP4zpxby3UjjzoZ2JWUympump`
+- TOM: $154,905 1h vol, $4,239 mcap, -82% 1h  
   CA `CEP3wT3ymK7nyWu7bVCSph2CL8Ezk2NRpGNf3M5Hpump`
-- KEKIUS: $117,696 1h vol, $119,485 mcap, +197% 1h  
-  CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- GRINCH: $79,700 1h vol, $180,878 mcap, -47% 1h  
-  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
