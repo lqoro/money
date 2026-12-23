@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-23T15:35:15Z (paper trading, never real money)
+Updated 2026-12-23T15:50:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3185 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 37 coins being followed, 3186 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-23T15:35:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:34Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 15:49Z: 9 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:45Z ZSHIB (MIGRATED, $223,228 mcap, $2,184 5m vol): PASS at conviction 3, PASS: $2.2k 5m in a 5-copy Zcash-name theme, no printed higher low, no catalyst, and it's past the 12h MIGRATED window. Blocker: "flow below bar" plus "no higher low". Bottom-buy rule not met. (V1, V6, V13)  
+  CA `2uVrGFAKNZZrytXra3X5dN22CM15tBFpCucZnr2f1krv`
+- 15:41Z NOCLAUDE (MIGRATED, $230,471 mcap, $19,472 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
+- 15:40Z DOOMSCROLLER (DIP, $61,322 mcap, $9,786 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.37x the hour's pace, under 0.6x)  
+  CA `4rkayVpTi9ozEmjwGZhsS8xJEQtCJNAW5VjTgYRqpump`
 - 15:33Z 67MAS (MIGRATED, $83,990 mcap, $7,184 5m vol): PASS at conviction 2, PASS — 67MAS is 5% off a 9-minute-old peak, flow at 0.7x pace, no higher low, 12-copy holiday field. Blockers: chasing, too new, flow below pace, no higher low, split crowd (V1, V3, V6).  
   CA `FrjPFgbjpgJihUWxQAQMgLQk9kEZA4YKDJwqJsaVpump`
 - 15:31Z Parker (DIP, $70,006 mcap, $4,103 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.40x the hour's pace, under 0.6x)  
@@ -90,12 +96,6 @@ Updated 2026-12-23T15:35:15Z (paper trading, never real money)
   CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
 - 15:12Z PUMPC (DIP, $86,615 mcap, $18,398 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.53x the hour's pace, under 0.6x)  
   CA `CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT`
-- 15:01Z Qora (FINAL_STRETCH, $15,118 mcap, $5,031 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
-  CA `F41SzQ7e5cF2bidUfGKQpP19VWbWSnNf8ATKASg1pump`
-- 14:51Z Zclassic (MIGRATED, $36,482 mcap, $18,968 5m vol): PASS at conviction 3, PASS: too new and spiking. +52% on 5m, no printed higher low, theme flow under pace, and the site was registered about 2 hours ago and doesn't show this CA (V1, V3, V6).  
-  CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- 14:46Z ICEFROG (DIP, $83,739 mcap, $26,178 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
-  CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 40, ran 8, dumped 30, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 40, ran 8, dumped 29, flat 2, open 1 (saving losses: keep it)
   - ran: perc up to 2.03x  
     CA `GymTazm3UBy1nCUdSotzeAzY1m7cYwyiopANVNnRpump`
   - ran: FUC up to 1.92x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 21, ran 2, dumped 18, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 22, ran 2, dumped 19, flat 0, open 1 (saving losses: keep it)
   - ran: StonksC up to 1.53x  
     CA `4gPWqezqdqyoQpUJ51iPoxw34dSXKDN46ZEcaohKpump`
   - ran: MUNARA up to 1.94x  
@@ -191,11 +191,11 @@ Not quiet, just thin. Two of 15 movers clear the $10k 5m bar (PUMPC $19.4k at an
 ## Moving most in its scans, last 30 min (1h volume)
 - Shoggoth: $575,653 1h vol, $78,878 mcap, +225% 1h  
   CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
-- PUMPC: $413,982 1h vol, $86,125 mcap, +257% 1h  
-  CA `CyUCqup5nzXtQzV2i5SKa5ah7213WgUB3UFau2gEdudT`
+- DOOMSCROLLER: $317,870 1h vol, $59,716 mcap, +35% 1h  
+  CA `4rkayVpTi9ozEmjwGZhsS8xJEQtCJNAW5VjTgYRqpump`
+- NOCLAUDE: $253,883 1h vol, $214,863 mcap, +108% 1h  
+  CA `DiQ2Lom6L6X1yGzGU8FhrYYcq63NmqduW2hNtzQmpump`
 - Pumpscroller: $205,545 1h vol, $68,948 mcap, +54% 1h  
   CA `A1LcKsSxCCPhLwgiHt9zWisJLAxnTFCF2h6UPePDpump`
-- GRINCH: $179,949 1h vol, $360,696 mcap, +134% 1h  
-  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
 - Parker: $124,653 1h vol, $67,696 mcap, -48% 1h  
   CA `HKNk6jczhr4DqX3V1iY5H5JgTa3CK2vPn2mDPANn4TM4`
