@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T15:19:12Z (paper trading, never real money)
+Updated 2026-12-24T15:34:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 259 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3213 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 256 routine calls and 0 plan-limit hits in 48h
+- Watch log: 42 coins being followed, 3216 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-24T15:19:12Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:18Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 15:33Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:30Z TREE (MIGRATED, $77,525 mcap, $28,537 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 79.4% of supply (>20%) (V17)  
+  CA `2fekbZWapKsjf987LyXm1RC8BwveMAhc82CQP66mpump`
 - 15:18Z PUDGE (MIGRATED, $45,350 mcap, $3,804 5m vol): REJECT, Dev holds 2.1% (>1%) (V13, V17)  
   CA `UmYZqApA41N84sjuBN8nFE2YXvfrPbuC2Qv353Bpump`
 - 15:18Z RUDOLPH (MIGRATED, $43,450 mcap, $12,928 5m vol): PASS at conviction 3, PASS — Christmas reindeer leader, but 5m flow is at 0.7x pace on a coin that just spiked +25% in 5 minutes, the theme runs at 0.43x pace, and I found no catalyst. Blockers: flow below pace, chasing spike, theme pace. (V1, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-24T15:19:12Z (paper trading, never real money)
   CA `FFyZPD1ZHQ3r2DxAG3Y1QiGQ3exPBrYfENNX5H5apump`
 - 14:15Z Honke (MIGRATED, $80,168 mcap, $25,198 5m vol): PASS at conviction 3, PASS: Honke is down 70% from its $270k peak and still falling (5m -32%, 1h -45%), with no printed higher low and no catalyst. Blockers: "no higher low" and "no catalyst" on a bottom buy. (V1, V6)  
   CA `3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump`
-- 14:00Z ZOGE (MIGRATED, $1,166,344 mcap, $2,391 5m vol): PASS at conviction 3, PASS — ZOGE is 5% off its 24h high after a 13% 5m candle at 10x hourly pace, the first resistance is 1.05x away, and it's above $1M. Blockers: "chasing spike", "target too close", "big cap, no room". Wait for a retrace and a printed higher low. (V1, V6)  
-  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
-- flow below pace: blocked 32, ran 5, dumped 25, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- too new / sniping: blocked 32, ran 4, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 31, ran 4, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
@@ -141,16 +141,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
+- bundles over the line: blocked 15, ran 2, dumped 9, flat 3, open 1 (saving losses: keep it)
+  - ran: Shoggoth up to 2.14x  
+    CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
+  - ran: JYNX up to 1.6x  
+    CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
 - falling knife / no higher low: blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- bundles over the line: blocked 14, ran 2, dumped 9, flat 3, open 0 (saving losses: keep it)
-  - ran: Shoggoth up to 2.14x  
-    CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
-  - ran: JYNX up to 1.6x  
-    CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
 - thin 5m volume: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: $PASS up to 1.5x  
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
@@ -201,11 +201,11 @@ Not quiet: the movers have real 5-minute money, but it's split across a few smal
 ## Moving most in its scans, last 30 min (1h volume)
 - RUDOLPH: $222,417 1h vol, $43,450 mcap, -0% 1h  
   CA `Degm7iLq1yHKR437f3XgVKC9FBc45dPi5yMx7JC3pump`
-- RUDOLPH: $161,658 1h vol, $1,263 mcap, -95% 1h  
+- RUDOLPH: $120,672 1h vol, $1,238 mcap, -97% 1h  
   CA `L2ZCp4hVcsrXdiBfL8JfVsxHfZB5xzmjPPneyqspump`
-- ELF: $70,698 1h vol, $1,960 mcap, -93% 1h  
+- TREE: $112,048 1h vol, $79,894 mcap, +214% 1h  
+  CA `2fekbZWapKsjf987LyXm1RC8BwveMAhc82CQP66mpump`
+- ELF: $71,779 1h vol, $1,906 mcap, -93% 1h  
   CA `CyjUT48pMxgo5Eo59erKv8g8iCJajjsfc5aXhLFzpump`
-- USEFUL: $60,043 1h vol, $1,859 mcap, -19% 1h  
+- USEFUL: $60,096 1h vol, $1,811 mcap, -21% 1h  
   CA `6pDTZj8F86fq4QjHLvNN8MFC7zqc2TsJpJNVPFRppump`
-- PUDGE: $59,389 1h vol, $45,258 mcap, +56% 1h  
-  CA `UmYZqApA41N84sjuBN8nFE2YXvfrPbuC2Qv353Bpump`
