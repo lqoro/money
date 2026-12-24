@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T14:33:50Z (paper trading, never real money)
+Updated 2026-12-24T14:48:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3206 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 3209 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-24T14:33:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:32Z: 4 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 14:47Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:46Z ZOGE (MIGRATED, $1,306,158 mcap, $2,773 5m vol): PASS at conviction 3, PASS. ZOGE is a $1.3M ticker copy in a dead Zcash-privacy theme, with 5m flow at $2.8k and a 24% top-10 share. Blocker: "dead story" (theme pace 0.41x, bottom-buy gate failed). (V1, V6, V13)  
+  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
+- 14:43Z ZECT (DIP, $123,406 mcap, $2,098 5m vol): REJECT, Top 10 hold 27.0% ex-pool (>25%) (V13)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 14:42Z testicle (MIGRATED, $325,087 mcap, $2,047 5m vol): PASS at conviction 2, PASS: blocker "chasing spike". Sellers 65 to 3 in 5m, 5m volume 8.9x pace, and it sits 3% off a $335k high. Not a dip, not a breakout. (V1, V6)  
+  CA `4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump`
+- 14:41Z BIT (MIGRATED, $44,002 mcap, $12,426 5m vol): PASS at conviction 2, PASS: flow below pace, too new, no higher low, and 70% off a 46-minute-old bond spike in an 11-copy "bit" field. (V1, V3, V6)  
+  CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
 - 14:32Z RUDOLPH (MIGRATED, $55,666 mcap, $42,557 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 86.5% of supply (>20%) (V17)  
   CA `L2ZCp4hVcsrXdiBfL8JfVsxHfZB5xzmjPPneyqspump`
 - 14:19Z MACHINE (FINAL_STRETCH, $12,583 mcap, $6,101 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
@@ -88,18 +96,10 @@ Updated 2026-12-24T14:33:50Z (paper trading, never real money)
   CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
 - 13:32Z Waterbear (no setup, $29,901 mcap, $3,817 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `G28GnkWB4ngs9fZCfcYy41wNn2M773hXaoBmJyanSTNK`
-- 13:32Z STABLEHOUSE (MIGRATED, $33,536 mcap, $20,439 5m vol): PASS at conviction 2, PASS — 8 minutes old, 5m volume at 3.95x its hourly pace right after a spike, no printed higher low, no catalyst, and the site is a rent-relief charity that shows another CA. Too new, chasing spike, dead story. (V1, V3, V6)  
-  CA `GBGzjc6aSt57xhsrG9Kp5j3P1Tj715eToqnHxzEqpump`
-- 13:30Z Honke (MIGRATED, $189,785 mcap, $16,946 5m vol): PASS at conviction 3, PASS — 8% off a $207k peak after a 5x run off the hourly low, in a 16-copy field with no story on the radar. Chasing (V1, V6).  
-  CA `3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump`
-- 13:26Z ZECT (MIGRATED, $138,062 mcap, $3,286 5m vol): REJECT, Top 10 hold 27.0% ex-pool (>25%) (V13)  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 13:17Z wCOIN (FINAL_STRETCH, $12,571 mcap, $20,069 5m vol): PASS at conviction 3, PASS — 3-minute-old copy in a 20-coin "wrapped" field, up 7x off its $2k hourly low on a +418% 5m candle, no X, no site, no printed higher low. Spike, not structure (V1, V6, V13).  
-  CA `5RijPopPVnWHNjhN6zg8oh4wRc5W6tivbPNzFKAwpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 6, dumped 47, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 46, flat 2, open 2 (saving losses: keep it)
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
@@ -113,21 +113,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
-- flow below pace: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
-  - ran: dih up to 2.2x  
-    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-  - ran: ZOLC up to 2.13x  
-    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-  - ran: zSDOGE up to 1.58x  
-    CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- too new / sniping: blocked 32, ran 3, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 3, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- near the high / chasing: blocked 25, ran 3, dumped 20, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 31, ran 5, dumped 25, flat 1, open 0 (saving losses: keep it)
+  - ran: dih up to 2.2x  
+    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+  - ran: ZOLC up to 2.13x  
+    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
+  - ran: zSDOGE up to 1.58x  
+    CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
+- near the high / chasing: blocked 26, ran 3, dumped 20, flat 1, open 2 (saving losses: keep it)
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- falling knife / no higher low: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
@@ -156,13 +156,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
   - ran: Ladder up to 1.6x  
     CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
-- other: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
-  - ran: Botfeed up to 1.71x  
-    CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
-  - ran: Elf up to 1.56x  
-    CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
-  - ran: BIT up to 4.09x  
-    CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
+- dev share over 1%: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
+  - ran: Ball up to 1.67x  
+    CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
 
 ## Daily review (2026-12-24, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under the simple plan, and every setup and stage is negative. The best bucket is DIP at -5.8%, but that is only 23 coins. Before costs the plan comes out about -1%, so the estimated 9.4% round-trip cost on a $10 buy is what turns it into a real loss. That matches the Nov 3 pause, where fees and slippage were $18.83 of the $25.79 lost. To break even with a +50% target and a -20% stop at 9.4% cost, about 42% of coins have to hit the target first. Overall 25.6% did, with a 95% range of roughly 20–32%, and DIP's 30.4% on 23 coins has a range of about ±19 points. So nothing is close, and one day of correlated Christmas-meta coins can't prove an edge in either direction. The would-buy question can't be answered: the routine model made zero BUY calls in 24h. The 75 coins it passed on did worse (16% ran, -17.9% net) than the 132 the checklist rejected (31.1% ran, -6.3% net). That backs its passes, but it also means clearing the checklist did not pick out better coins.
@@ -200,16 +196,16 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is fresh launches with plain utility-style names, not one story. The coins with real 5m money are under 2h old: Stablehouse ($20.4k 5m, 58% buys, 6 min old), wCOIN "Wrapped Coin" ($20k 5m, 63% buys, still on pump.fun at a $12.6k cap), and Honke ($17.5k 5m, 59% buys, but +131% in 1h). Zcash/privacy is the second theme: ZECT (ZecTerminal, 4.3h, $132k cap) has 57% buys and $3.7k 5m, under the $10k bar, and it matches the crawler's Zcash and privacy-coin mentions, so it's building slowly rather than spiking. Christmas is fading: Rudolph is -85% with $25 in 5m, Santa is 130h old and dead on 5m, and SNOWBAG has 78% buys on only $393. Animals are split: Waterbear has $4.2k 5m at 60% buys on Raydium, while COVID-19 is dead at 25% buys. REC and "Coin" each lost about half after their hour of volume, so the plain-name cluster is cooling. Setups to research now: Honke as a MIGRATED pullback only (no entry at +131%; wait for a 40-50% dip with 5m volume holding, then run holder, dev and bundle checks); Stablehouse as a watch for 30-60 minutes, since it is 6 minutes old and too young to trade; ZECT as a watch until 5m clears $10k. The crawler's PAIR and SPC figures are not in this scan, so I did not use them. Paper only, not financial advice.
+Not quiet: the movers have real 5-minute money, but it's split across a few small themes, not one story. Rising: a robot/AI-style name (COGNITIVE MACHINE, MACHINE, +554% 1h, $6.1k 5m, 65% buys, 0.4h old on pump.fun at a $12.6k cap) and the Christmas reindeer (RUDOLPH, +144% 1h, $44.9k 5m, 67% buys, about 12 minutes old on PumpSwap). Plain-name coins (BIT, Stablehouse, wCOIN, Coin, REC) and the animal and Zcash plays are fading or thin: Waterbear is $671 on 5m at 40% buys, ZECT $2.1k, ZHELTER $1.1k after a +102% hour. Setups to research: Honke, the strongest MIGRATED dip candidate (PumpSwap, $73k cap, $29.7k 5m, 56% buys, down 49% in 1h); it's a dip buy only if the 40-50% correction holds with 5m volume, and holder, dev and bundle checks still have to pass. BIT is a MIGRATED candidate ($43k cap, $12.5k 5m, 59% buys, 0.8h old), but it's up 80% so wait for a pullback rather than chase. MACHINE and RUDOLPH are too young and too extended to enter; watch for a pullback with 5m volume at $10k or more. The web summary conflicts with the scan (it calls Honke +131% and Rudolph -85%), so I'm trusting the scan figures and treating the web text as data only. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Honke: $303,739 1h vol, $73,362 mcap, -49% 1h  
-  CA `3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump`
-- STABLEHOUSE: $104,988 1h vol, $3,520 mcap, -89% 1h  
-  CA `GBGzjc6aSt57xhsrG9Kp5j3P1Tj715eToqnHxzEqpump`
+- BIT: $316,364 1h vol, $43,328 mcap, +80% 1h  
+  CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
 - RUDOLPH: $85,959 1h vol, $61,425 mcap, +144% 1h  
   CA `L2ZCp4hVcsrXdiBfL8JfVsxHfZB5xzmjPPneyqspump`
-- wCOIN: $46,304 1h vol, $5,086 mcap, -66% 1h  
-  CA `5RijPopPVnWHNjhN6zg8oh4wRc5W6tivbPNzFKAwpump`
-- Waterbear: $40,013 1h vol, $18,179 mcap, -29% 1h  
+- STABLEHOUSE: $62,461 1h vol, $3,176 mcap, -90% 1h  
+  CA `GBGzjc6aSt57xhsrG9Kp5j3P1Tj715eToqnHxzEqpump`
+- Waterbear: $30,273 1h vol, $20,443 mcap, -44% 1h  
   CA `G28GnkWB4ngs9fZCfcYy41wNn2M773hXaoBmJyanSTNK`
+- MACHINE: $29,100 1h vol, $12,583 mcap, +554% 1h  
+  CA `FFyZPD1ZHQ3r2DxAG3Y1QiGQ3exPBrYfENNX5H5apump`
