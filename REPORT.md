@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T02:56:41Z (paper trading, never real money)
+Updated 2026-12-24T03:11:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 277 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3091 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 276 routine calls and 0 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 3092 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-24T02:56:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:56Z: 8 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 03:11Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:09Z JUNE (MIGRATED, $153,365 mcap, $181,105 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
 - 02:54Z 20267 (DIP, $303,312 mcap, $2,411 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.6% of supply (>20%) (V17)  
   CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
 - 02:54Z Christmas (FINAL_STRETCH, $14,656 mcap, $14,204 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,8 +96,6 @@ Updated 2026-12-24T02:56:41Z (paper trading, never real money)
   CA `2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump`
 - 01:56Z friend (FINAL_STRETCH, $13,035 mcap, $7,369 5m vol): PASS at conviction 2, PASS: "friend" is a copy in a 7-coin ticker field, sitting on a 346% hour with no higher low, and its website is a real app that doesn't show this CA. Blocker: split crowd / chasing spike (V1, V3, V6).  
   CA `5wWXh7J4yvTkTeUcbd52ZY4797eaxebzodbsscidpump`
-- 01:55Z CLANKER (MIGRATED, $69,802 mcap, $4,453 5m vol): PASS at conviction 3, PASS. Flow below pace, 5m at 0.2x the hour, in a vamp field with no printed higher low. Blocker: "flow below pace" (V1, V6).  
-  CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 34, ran 9, dumped 22, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 9, dumped 22, flat 2, open 2 (saving losses: keep it)
   - ran: SOLCASH up to 1.52x  
     CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
   - ran: RTM up to 2.64x  
     CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
   - ran: SSI up to 2.27x  
     CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
-- flow below pace: blocked 32, ran 5, dumped 25, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
   - ran: Ladder up to 1.6x  
     CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
-- bundles over the line: blocked 13, ran 2, dumped 7, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 2, dumped 8, flat 2, open 1 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
@@ -197,11 +197,11 @@ Trencher: The movers show three themes. First, fresh pump.fun and PumpSwap launc
 ## Moving most in its scans, last 30 min (1h volume)
 - ZOLC: $608,259 1h vol, $395,918 mcap, +384% 1h  
   CA `E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump`
+- JUNE: $191,140 1h vol, $155,675 mcap, +165% 1h  
+  CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
 - Christmas: $79,110 1h vol, $12,448 mcap, +349% 1h  
   CA `CwT57sizGcjQAB47X4MPaytqwLA8bzuaMBVqGrTKpump`
-- CLANKER: $41,423 1h vol, $71,421 mcap, -8% 1h  
+- CONNOR: $43,211 1h vol, $3,841 mcap, -11% 1h  
+  CA `ETyBp8X1PBLhaia76UKAgobvDRY6MuBoqPdsatjbpump`
+- CLANKER: $35,601 1h vol, $80,743 mcap, +6% 1h  
   CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
-- pENGINE: $32,101 1h vol, $15,300 mcap, +110% 1h  
-  CA `9GkAnhVPSVuW67G7if6yCftTGHvoRmdu2fmiR2wwpump`
-- RUDOLPH: $27,779 1h vol, $21,848 mcap, +168% 1h  
-  CA `9DHDa352gxsKVkEXLRspWJnSjX3dQE2DLqVcZfcTA8wQ`
