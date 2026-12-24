@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T22:07:53Z (paper trading, never real money)
+Updated 2026-12-24T22:22:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 249 routine calls and 0 plan-limit hits in 48h
-- Watch log: 80 coins being followed, 3262 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 248 routine calls and 0 plan-limit hits in 48h
+- Watch log: 79 coins being followed, 3264 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-24T22:07:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:06Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 22:22Z: 7 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:14Z wINU (MIGRATED, $136,857 mcap, $12,530 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
+  CA `7tW9WiH46yhgoUC17NsfUuwaJasdz54jzqp4Fuaypump`
 - 22:06Z eˣball (MIGRATED, $41,656 mcap, $2,252 5m vol): PASS at conviction 2, PASS: flow below pace. 5m is $2.3k at 0.17x the hour's pace, the ball theme runs at 0.18x across 29 copies, and it's 74% off a $160k peak with no printed higher low. Farm-shaped site on a 2-hour-old domain. (V1, V6, V13)  
   CA `HC2HtqKg3YUNgUMLHDEm3tRxP4H222x6rfdBtG2vpump`
 - 22:02Z ONLYPUMP (MIGRATED, $491,102 mcap, $36,507 5m vol): PASS at conviction 2, PASS. Chasing a +25% five-minute spike at 0.68x hourly flow, the first resistance is only 1.27x away, and the site says "CA coming soon." Three blockers, any one enough. (V1, V6, V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-24T22:07:53Z (paper trading, never real money)
   CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
 - 21:43Z ZECT (DIP, $215,687 mcap, $3,522 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 21:42Z Staking (FINAL_STRETCH, $17,452 mcap, $5,689 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
-  CA `8uP8Ya5y3N1SU3vaAvpCqcUz7iH1kb2JRD5trPkcpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
     CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
-- flow below pace: blocked 30, ran 5, dumped 23, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
@@ -203,7 +203,7 @@ Meta from the scan_movers tape, not the news. Christmas/Santa carries the most v
   CA `6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump`
 - SA: $180,245 1h vol, $109,916 mcap, +158% 1h  
   CA `7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump`
+- wINU: $167,285 1h vol, $136,857 mcap, +149% 1h  
+  CA `7tW9WiH46yhgoUC17NsfUuwaJasdz54jzqp4Fuaypump`
 - eˣball: $156,458 1h vol, $42,176 mcap, -67% 1h  
   CA `HC2HtqKg3YUNgUMLHDEm3tRxP4H222x6rfdBtG2vpump`
-- SANTANET: $154,917 1h vol, $126,380 mcap, +157% 1h  
-  CA `9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump`
