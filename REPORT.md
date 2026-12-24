@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T15:34:25Z (paper trading, never real money)
+Updated 2026-12-24T15:49:29Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 256 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3216 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 44 coins being followed, 3217 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-24T15:34:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:33Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:48Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:43Z SantaHat (MIGRATED, $57,978 mcap, $38,012 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 81.3% of supply (>20%) (V17)  
+  CA `CkySovZjNFSWNK12mx7o57vKotV21S7kmPr71HEgpump`
+- 15:39Z ZECT (MIGRATED, $136,681 mcap, $2,701 5m vol): REJECT, Top 10 hold 27.0% ex-pool (>25%) (V13)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 15:38Z KEKIUS (MIGRATED, $124,688 mcap, $1,444 5m vol): REJECT, 5m volume $1,444 is dead (<$2,000) (V1)  
+  CA `2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump`
 - 15:30Z TREE (MIGRATED, $77,525 mcap, $28,537 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 79.4% of supply (>20%) (V17)  
   CA `2fekbZWapKsjf987LyXm1RC8BwveMAhc82CQP66mpump`
 - 15:18Z PUDGE (MIGRATED, $45,350 mcap, $3,804 5m vol): REJECT, Dev holds 2.1% (>1%) (V13, V17)  
@@ -90,16 +96,10 @@ Updated 2026-12-24T15:34:25Z (paper trading, never real money)
   CA `4TyZGqRLG3VcHTGMcLBoPUmqYitMVojXinAmkL8xpump`
 - 14:41Z BIT (MIGRATED, $44,002 mcap, $12,426 5m vol): PASS at conviction 2, PASS: flow below pace, too new, no higher low, and 70% off a 46-minute-old bond spike in an 11-copy "bit" field. (V1, V3, V6)  
   CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
-- 14:32Z RUDOLPH (MIGRATED, $55,666 mcap, $42,557 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 86.5% of supply (>20%) (V17)  
-  CA `L2ZCp4hVcsrXdiBfL8JfVsxHfZB5xzmjPPneyqspump`
-- 14:19Z MACHINE (FINAL_STRETCH, $12,583 mcap, $6,101 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
-  CA `FFyZPD1ZHQ3r2DxAG3Y1QiGQ3exPBrYfENNX5H5apump`
-- 14:15Z Honke (MIGRATED, $80,168 mcap, $25,198 5m vol): PASS at conviction 3, PASS: Honke is down 70% from its $270k peak and still falling (5m -32%, 1h -45%), with no printed higher low and no catalyst. Blockers: "no higher low" and "no catalyst" on a bottom buy. (V1, V6)  
-  CA `3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 7, dumped 46, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 6, dumped 45, flat 2, open 2 (saving losses: keep it)
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
@@ -141,7 +141,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- bundles over the line: blocked 15, ran 2, dumped 9, flat 3, open 1 (saving losses: keep it)
+- bundles over the line: blocked 16, ran 2, dumped 10, flat 3, open 1 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
@@ -151,11 +151,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- thin 5m volume: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
+- thin 5m volume: blocked 10, ran 3, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: $PASS up to 1.5x  
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
   - ran: Ladder up to 1.6x  
     CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+  - ran: KEKIUS up to 3.05x  
+    CA `2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump`
 - dev share over 1%: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
@@ -196,16 +198,16 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet: the movers have real 5-minute money, but it's split across a few small themes, not one story. Rising: a robot/AI-style name (COGNITIVE MACHINE, MACHINE, +554% 1h, $6.1k 5m, 65% buys, 0.4h old on pump.fun at a $12.6k cap) and the Christmas reindeer (RUDOLPH, +144% 1h, $44.9k 5m, 67% buys, about 12 minutes old on PumpSwap). Plain-name coins (BIT, Stablehouse, wCOIN, Coin, REC) and the animal and Zcash plays are fading or thin: Waterbear is $671 on 5m at 40% buys, ZECT $2.1k, ZHELTER $1.1k after a +102% hour. Setups to research: Honke, the strongest MIGRATED dip candidate (PumpSwap, $73k cap, $29.7k 5m, 56% buys, down 49% in 1h); it's a dip buy only if the 40-50% correction holds with 5m volume, and holder, dev and bundle checks still have to pass. BIT is a MIGRATED candidate ($43k cap, $12.5k 5m, 59% buys, 0.8h old), but it's up 80% so wait for a pullback rather than chase. MACHINE and RUDOLPH are too young and too extended to enter; watch for a pullback with 5m volume at $10k or more. The web summary conflicts with the scan (it calls Honke +131% and Rudolph -85%), so I'm trusting the scan figures and treating the web text as data only. Paper only, not financial advice.
+Not quiet. The loudest theme is Christmas: SantaHat ($57k cap, $41.6k 5m, 66% buys), TREE ($80k, +214% 1h, $14.8k 5m, 65% buys) and RUDOLPH on PumpSwap ($43k, $12.9k 5m, 64% buys, flat over the hour) all have real money and buyers on Christmas Eve. That makes it a holiday meta with a hard deadline: holiday metas get front-run early (V5, V9), so I'm treating 26 Dec as my time stop. Fading: the Zcash cluster (ZECT at $136k with only $2.7k 5m, flat hour), the robot and persona names (MACHINE -59% on 1h, KEKIUS thin at $2k 5m on a $136k cap), and the animal and plain-name coins (ELF, USEFUL, blizzy are dead or near it). Setups to research: SantaHat and the PumpSwap RUDOLPH if they hold about $10k 5m on a pullback. The second RUDOLPH (CA L2ZC...) at $1.2k with zero 5m and -98% looks like a vamp, so check the original via similar tokens before anything else. TREE is extended after +214%, so wait for a pullback. None of these are buys yet: holder, dev and bundle checks still have to run. Honke and BIT come only from the web text and aren't in the scan, so I'm not treating them as setups. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- RUDOLPH: $222,417 1h vol, $43,450 mcap, -0% 1h  
-  CA `Degm7iLq1yHKR437f3XgVKC9FBc45dPi5yMx7JC3pump`
-- RUDOLPH: $120,672 1h vol, $1,238 mcap, -97% 1h  
-  CA `L2ZCp4hVcsrXdiBfL8JfVsxHfZB5xzmjPPneyqspump`
 - TREE: $112,048 1h vol, $79,894 mcap, +214% 1h  
   CA `2fekbZWapKsjf987LyXm1RC8BwveMAhc82CQP66mpump`
-- ELF: $71,779 1h vol, $1,906 mcap, -93% 1h  
+- SantaHat: $93,010 1h vol, $57,052 mcap, +122% 1h  
+  CA `CkySovZjNFSWNK12mx7o57vKotV21S7kmPr71HEgpump`
+- ELF: $71,783 1h vol, $1,882 mcap, -93% 1h  
   CA `CyjUT48pMxgo5Eo59erKv8g8iCJajjsfc5aXhLFzpump`
-- USEFUL: $60,096 1h vol, $1,811 mcap, -21% 1h  
-  CA `6pDTZj8F86fq4QjHLvNN8MFC7zqc2TsJpJNVPFRppump`
+- ZECT: $48,632 1h vol, $135,841 mcap, -1% 1h  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- S0NDER: $25,890 1h vol, $11,237 mcap, -55% 1h  
+  CA `EkVTSXHRuBF8aF7RKYauaVEqapbYeAjQ1cRoTUf6NB6E`
