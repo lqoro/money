@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T22:22:56Z (paper trading, never real money)
+Updated 2026-12-24T22:37:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 248 routine calls and 0 plan-limit hits in 48h
-- Watch log: 79 coins being followed, 3264 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 250 routine calls and 0 plan-limit hits in 48h
+- Watch log: 79 coins being followed, 3268 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-24T22:22:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:22Z: 7 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 22:37Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 22:36Z SANTANET (DIP, $103,333 mcap, $20,944 5m vol): PASS at conviction 4, PASS: DIP with flow at 0.67x pace (under the 0.7 gate), no printed higher low, and the theme at 0.71x pace under the 1x bottom-buy gate. Holders are clean, but the holiday ends tomorrow. (V1, V5, V6)  
+  CA `9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump`
+- 22:35Z CI (FINAL_STRETCH, $14,478 mcap, $2,757 5m vol): PASS at conviction 3, PASS. Christmas Inu is a 25-copy holiday vamp field, flow is at 0.27x pace, and wINU leads the theme. Blockers: flow below pace, not the vamp leader, top 10 at 23.7%. Farm-shaped. (V1, V3, V6)  
+  CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
+- 22:28Z ZECT (DIP, $208,763 mcap, $2,410 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 22:23Z Desk (MIGRATED, $89,251 mcap, $29,780 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
+  CA `3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump`
 - 22:14Z wINU (MIGRATED, $136,857 mcap, $12,530 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
   CA `7tW9WiH46yhgoUC17NsfUuwaJasdz54jzqp4Fuaypump`
 - 22:06Z eˣball (MIGRATED, $41,656 mcap, $2,252 5m vol): PASS at conviction 2, PASS: flow below pace. 5m is $2.3k at 0.17x the hour's pace, the ball theme runs at 0.18x across 29 copies, and it's 74% off a $160k peak with no printed higher low. Farm-shaped site on a 2-hour-old domain. (V1, V6, V13)  
@@ -88,46 +96,38 @@ Updated 2026-12-24T22:22:56Z (paper trading, never real money)
   CA `rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13`
 - 21:56Z PENG (FINAL_STRETCH, $16,710 mcap, $33,610 5m vol): PASS at conviction 2, PASS: 12-minute-old pump.fun curve token up 892% on 5m, 17.6% off its peak, with no story behind it. Blocker "chasing spike" plus "too new". Not a bottom buy. (V1, V6)  
   CA `5cDP6YnBqUtycvveZxJ3Qd2vrGPXo81xEnLzox6ppump`
-- 21:53Z SA (MIGRATED, $109,889 mcap, $13,484 5m vol): REJECT, LP only 54% burned/locked (V2, V3, V6)  
-  CA `7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump`
-- 21:51Z SANTANET (MIGRATED, $113,314 mcap, $63,677 5m vol): PASS at conviction 4, PASS: chasing spike. SANTANET is the clean santa-theme leader, but its last 5m candle is up 32.6% on 5x hourly pace, and it has no printed higher low on a 12-minute-old migration. Wait for the retrace. (Owner rule, V1, V6)  
-  CA `9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump`
-- 21:49Z CI (FINAL_STRETCH, $19,716 mcap, $19,924 5m vol): PASS at conviction 2, PASS. Same-ticker CI pumpswap at $79k is the bigger coin, this one is 13 minutes old and spiking, and the holiday meta ends tomorrow. Blocker: split crowd and chasing spike (V1, V3, V5).  
-  CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- 21:43Z ZECT (DIP, $215,687 mcap, $3,522 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 4, dumped 41, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 5, dumped 42, flat 2, open 3 (saving losses: keep it)
   - ran: botbook up to 1.65x  
     CA `CpqHszEMZ28YwqNeeiDw8TRi9s1uMfYFmj1KvAqbpump`
   - ran: Wifmas up to 1.55x  
     CA `BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump`
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
-- too new / sniping: blocked 36, ran 5, dumped 31, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 5, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- RugCheck danger: blocked 31, ran 8, dumped 21, flat 2, open 0 (saving losses: keep it)
-  - ran: ROBO up to 2.04x  
-    CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
-  - ran: ICEFROG up to 1.81x  
-    CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
-  - ran: ZOLC up to 1.53x  
-    CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
-- flow below pace: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 24, flat 1, open 2 (saving losses: keep it)
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- near the high / chasing: blocked 28, ran 4, dumped 18, flat 3, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 30, ran 7, dumped 21, flat 2, open 0 (saving losses: keep it)
+  - ran: ICEFROG up to 1.81x  
+    CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
+  - ran: ZOLC up to 1.53x  
+    CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
+  - ran: KEKIUS up to 1.64x  
+    CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
+- near the high / chasing: blocked 27, ran 3, dumped 19, flat 3, open 2 (saving losses: keep it)
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
   - ran: KEKIUS up to 2.38x  
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- bundles over the line: blocked 15, ran 2, dumped 8, flat 2, open 3 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 2, dumped 8, flat 1, open 3 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 Meta from the scan_movers tape, not the news. Christmas/Santa carries the most volume: SANTANET (Santa Skynet, $126k cap, $46k 5m, 80% buys, +157% 1h, 12 min old) and Christmas Inu, which has two CAs (pump.fun at $19.7k and PumpSwap at $79k, both about $20k 5m, 60-82% buys). Frosty the Snowman is fading (-38% 1h, $162 5m). Second is absurdist math jokes: log(x)ball is rising ($12.7k cap, $20k 5m, 67% buys, +459% 1h, brand new), while S&P500 has zero 5m volume. Third is a Skynet/AI-robot cluster that is splitting: SANTANET rides the name, but T800 ($23 5m, 0% buys) and Ultron ($1.6k 5m on a $124k cap, -38%) are dying. Privacy/Zcash shows in the crawler's trending data, but the only tape name, ZECT, is down to $3.8k 5m, so I am not calling it a live theme. Holiday is the biggest theme, but Christmas is tomorrow, so late buyers become exit liquidity (V1, V5). Setups to research, not buys: SANTANET on a dip that holds volume; log(x)ball only on a dip with volume held, since it is a $12.7k new pair and not a chase; and Christmas Inu, only after checking which of the two CAs is the original (V3). Desk ($49.8k 5m equal to its 1h, 48% buys) looks like churn, so skip it until holders are checked. The crawler's meta_summary names (WICK, BRAWL, bot, etc.) are not on this tape, so I ignored them as unverified. No holder, dev or bundle checks have run on any of these, so none is a verdict yet. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SI: $734,084 1h vol, $939,735 mcap, +1466% 1h  
-  CA `Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump`
-- ONLYPUMP: $648,574 1h vol, $476,736 mcap, +565% 1h  
-  CA `6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump`
-- SA: $180,245 1h vol, $109,916 mcap, +158% 1h  
-  CA `7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump`
+- SANTANET: $374,055 1h vol, $103,268 mcap, +110% 1h  
+  CA `9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump`
+- Desk: $224,112 1h vol, $90,347 mcap, +271% 1h  
+  CA `3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump`
 - wINU: $167,285 1h vol, $136,857 mcap, +149% 1h  
   CA `7tW9WiH46yhgoUC17NsfUuwaJasdz54jzqp4Fuaypump`
-- eˣball: $156,458 1h vol, $42,176 mcap, -67% 1h  
-  CA `HC2HtqKg3YUNgUMLHDEm3tRxP4H222x6rfdBtG2vpump`
+- CI: $120,682 1h vol, $14,853 mcap, +453% 1h  
+  CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
+- CI: $88,829 1h vol, $37,281 mcap, -26% 1h  
+  CA `BxmCZUKHmYPAmGRg4wMtD1eFKdb2eMaeqNavcrp9pump`
