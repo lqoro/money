@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T00:09:50Z (paper trading, never real money)
+Updated 2026-12-24T00:25:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
-- Watch log: 90 coins being followed, 3260 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 89 coins being followed, 3053 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-24T00:09:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:08Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 00:24Z: 5 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 00:24Z XMAS (MIGRATED, $318,499 mcap, $48,200 5m vol): PASS at conviction 3, PASS: XMAS is 2.7x above its printed higher low, the 5m is down 23.5%, and the site is 0.1 days old and says "CA TBA." Blocker: mid-range. (V1, V3, V6, V13)  
+  CA `8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
+- 00:23Z GRINCH (DIP, $213,147 mcap, $2,316 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `6n6cTtJYF2o3PfhQhZ1gwLJvvq3NgLVWkZNphupypump`
+- 00:20Z GIVEMAS (MIGRATED, $115,291 mcap, $13,737 5m vol): PASS at conviction 3, PASS: flow below pace, no printed higher low, and a frog-gift meme with no catalyst in a 9-copy field. Not a bottom buy. (V1, V6)  
+  CA `3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump`
+- 00:15Z 20267 (FINAL_STRETCH, $16,335 mcap, $2,380 5m vol): REJECT, Top 10 hold 28.5% ex-pool (>25%) (V13)  
+  CA `7D7JNGiGyRsLS2UcZiaH6b3E5WbqYMsT74NBketEpump`
+- 00:10Z AHRI (FINAL_STRETCH, $13,465 mcap, $9,788 5m vol): PASS at conviction 2, PASS — 5m volume $9.8k is under the $10k bar, the last 5m candle is down 29%, there's no X, no site and no story on the radar, and five copies are splitting the crowd. Falling knife in a vamp field (V1, V6, V13).  
+  CA `4WFtyo8pjK5FsvZvSy6UsR48xtWSFh9b7SkB5tPApump`
 - 00:05Z SC (MIGRATED, $132,205 mcap, $3,089 5m vol): PASS at conviction 2, PASS: flow below pace, at the high with no higher low, and the CA isn't on the site. Blocker: "flow below pace". Holiday copycat, late meta. (V1, V6, V9)  
   CA `5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump`
 - 23:59Z MEOWQ (FINAL_STRETCH, $20,207 mcap, $52,077 5m vol): PASS at conviction 3, PASS: chasing spike. MEOWQ is up 1077% on the 5m, 12x its hourly pace, and the AI-colony site points at another contract. Blocker: "chasing spike." (V1, V6)  
@@ -86,20 +96,10 @@ Updated 2026-12-24T00:09:50Z (paper trading, never real money)
   CA `8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
 - 23:34Z GIVEMAS (MIGRATED, $136,374 mcap, $161,390 5m vol): PASS at conviction 3, PASS: 5m volume at 9.6x the hourly pace, 10% off a $152k peak, no printed higher low, and the project site doesn't show this CA. Four copies share the ticker. Wait for the retrace. (V1, V6, V13)  
   CA `3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump`
-- 23:30Z PLEDGY (MIGRATED, $146,600 mcap, $2,347 5m vol): REJECT, Top 10 hold 28.3% ex-pool (>25%) (V13)  
-  CA `E4wBTD7sWMYS1NihTuFkpJsEb9rKW5BswfhvystVhjKQ`
-- 23:30Z rAgency (MIGRATED, $41,921 mcap, $25,531 5m vol): PASS at conviction 2, PASS: rAgency, MIGRATED, 14 min old, +54% on the 5m, and not the leader of its own ticker field. Blockers: chasing spike, too new, split crowd. Vamp (V1, V3, V6).  
-  CA `6EPwAh9r9KqfThzurjHwgeZS5QmFKb3XhuqrzVbvpump`
-- 23:28Z BTCKEK (MIGRATED, $163,570 mcap, $149,769 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `DN4mWRswgypfbLaZaypvn9q8D15emjaqAvZCn2KKpump`
-- 23:20Z SC (MIGRATED, $127,472 mcap, $11,023 5m vol): PASS at conviction 3, PASS. Chasing 16-minute-old SC at 4.6% off its $133.7k high, with 5m flow at 0.73x pace, no higher low, and a 10-copy vamp field. The CA isn't on its own site either. (V1, V3, V6)  
-  CA `5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump`
-- 23:19Z bobbles (FINAL_STRETCH, $12,938 mcap, $14,364 5m vol): PASS at conviction 2, PASS: bobbles is a $12.9k pump.fun coin with a $20.8k peak, bundles at 6.9% in one cluster, 22% top 10, and a 0.4-day-old site that doesn't show its CA. Blockers: "no narrative", "bundle over line", "top 10 over 15%". Not a dip, not a migrated base. (V3, V6, V13)  
-  CA `6AoNtiCx5AfaifcYSfLubCrNBeA6FBt2kQbM7hkVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 6, dumped 43, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 6, dumped 43, flat 3, open 3 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -113,13 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
   - ran: RTM up to 2.64x  
     CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
-- flow below pace: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
-  - ran: OBLIT up to 1.52x  
-    CA `6tnF34oy1V414TLG5ESR7k1JpfVVgtUe2BgCVFh2rKgR`
+- flow below pace: blocked 30, ran 4, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+  - ran: ZOLC up to 2.13x  
+    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
 - too new / sniping: blocked 30, ran 4, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 24, ran 1, dumped 21, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 23, ran 1, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
 - thin 5m volume: blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
@@ -147,14 +147,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- dev share over 1%: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
-  - ran: Ball up to 1.67x  
-    CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- falling knife / no higher low: blocked 12, ran 2, dumped 9, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 13, ran 2, dumped 8, flat 1, open 2 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
+- dev share over 1%: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
+  - ran: Ball up to 1.67x  
+    CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
 
 ## Daily review (2026-12-23, claude-opus-5-5)
 Nothing has a positive edge after costs yet. Across 230 settled coins the simple 1.5x/-20% plan made about +0.5% before costs and -8.7% after them, so the average 9.2% round-trip cost on a $10 buy eats everything. FINAL_STRETCH is the only setup close to break-even: +7.5% before costs, -2.1% after, n=28. To clear costs the plan needs about 42% of coins to hit 1.5x before -20%. FINAL_STRETCH got 39%, and with 28 coins the 95% range is roughly 21–58%, so this is noise until the full week (deduped by contract) says otherwise. The routine model made 0 would-buys out of 105 coins it reviewed, so its buy calls can't be compared with its passes. The coins it passed did a bit better than the checklist rejects (32.4% vs 24.0% ran, -6.4% vs -10.6% net), but that gap isn't significant (z≈1.4), and passing all of them was the right call at these costs.
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Meta, from the scan itself: the cohort is young (0.1 to 1.8h) and the flow sits in three places: quantum/Bitcoin riffs (QBTC, $236k cap, $49.7k 5m, 68% buys, the best flow on the list; QCHAIN is the same theme and dead at $14 5m), launch/product names (BuyBack $36k 5m at 53% buys, rAgency $51k 5m at 52%, bobbles $14.4k 5m at 69%), and a tech-future name (SINGULARITY, $251k cap, $13.8k 5m, 66% buys). Santa Claude (SC, $130k cap, $9.4k 5m, 72% buys) is the holiday play, but with Christmas two days out it's a late meta and has to earn its way in (V9). Rising with real flow: QBTC, SINGULARITY, BuyBack, bobbles; fading: YUMORI, SOLANA, MANNY, UNZIP, Farmooor, and Kekius (a +325% hour on $376 5m is not flow), with 20267 at 123h old and going quiet. The crawler's animal, Elephantidae, ROADMAP and ELONIUS picture doesn't appear in this scan at all, so I'm not using it and the crawler's QBTC figures (+116%, 12 min old) don't match the scan's (+488%, 1h old). Setups to research, not buys: QBTC first (full holder, dev and bundle checks, probe at most at conviction 5 to 6 with a stop where the thesis breaks), then SINGULARITY, with BuyBack and bobbles on the same checklist; nothing here is a buy until those checks pass. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- GIVEMAS: $320,706 1h vol, $116,471 mcap, +123% 1h  
+  CA `3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump`
+- XMAS: $299,124 1h vol, $319,475 mcap, +117% 1h  
+  CA `8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
+- BTCKEK: $236,885 1h vol, $7,180 mcap, -90% 1h  
+  CA `DN4mWRswgypfbLaZaypvn9q8D15emjaqAvZCn2KKpump`
 - SC: $229,784 1h vol, $133,391 mcap, +6% 1h  
   CA `5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump`
-- BuyBack: $170,599 1h vol, $2,000 mcap, -92% 1h  
-  CA `97MfaqMUWF6f2eajryrwrQKrPY4beZfUTTazX29Upump`
-- fug: $78,970 1h vol, $1,419 mcap, -94% 1h  
-  CA `G95tVtDYpuaNJtxT7PqT2Lcp36jHFzS68twGUJjnpump`
-- Elijah: $70,424 1h vol, $1,903 mcap, -58% 1h  
-  CA `H4RiX1QqAutg7ioZDtcXPvKm93QKxKsa2awBh3gKpump`
-- Lamiscope: $60,168 1h vol, $7,977 mcap, +353% 1h  
-  CA `LamiGPr7V1p6FMZo6jUygEtPGA7cz4LqLTVrc7cBwgY`
+- rAgency: $170,969 1h vol, $2,248 mcap, -91% 1h  
+  CA `6EPwAh9r9KqfThzurjHwgeZS5QmFKb3XhuqrzVbvpump`
