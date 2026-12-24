@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T07:43:56Z (paper trading, never real money)
+Updated 2026-12-24T07:59:07Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3153 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 45 coins being followed, 3157 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T07:43:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:43Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 07:58Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 07:58Z KEKIUS (MIGRATED, $76,473 mcap, $2,351 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump`
+- 07:52Z SA (DIP, $44,087 mcap, $3,091 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
+  CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
 - 07:38Z curveball (FINAL_STRETCH, $15,796 mcap, $38,611 5m vol): PASS at conviction 3, PASS: curveball is five minutes old, up 51% on 12x pace, with no story and the first resistance only 1.16x away. Too new to trade (V1, V6).  
   CA `8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump`
 - 07:22Z KEKIUS (DIP, $46,254 mcap, $2,464 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
@@ -92,10 +96,6 @@ Updated 2026-12-24T07:43:56Z (paper trading, never real money)
   CA `B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book`
 - 06:37Z KEKIUS (MIGRATED, $78,191 mcap, $7,074 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
-- 06:36Z QSOLC (DIP, $343,549 mcap, $25,633 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
-  CA `ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump`
-- 06:30Z KolMas (MIGRATED, $1,029,977 mcap, $105,830 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 35, ran 9, dumped 24, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 36, ran 9, dumped 24, flat 2, open 1 (saving losses: keep it)
   - ran: RTM up to 2.64x  
     CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
   - ran: SSI up to 2.27x  
     CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
   - ran: Fartmas up to 1.54x  
     CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
-- too new / sniping: blocked 33, ran 4, dumped 28, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: PEPINA up to 2.77x  
@@ -127,9 +127,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 25, ran 1, dumped 22, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 26, ran 2, dumped 22, flat 0, open 2 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
+  - ran: KolMas up to 1.87x  
+    CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
 - near the high / chasing: blocked 25, ran 3, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
@@ -195,13 +197,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Trencher: The meta in the trenches is pump.fun in-jokes and holiday bags, not the news. Volume sits in holiday names (Christmas Coin, Holdmas, Santa), self-referential pump/KOL/bag names (PUMPBOOK, KolMas), and persona/character names (KEKIUS, BEARS, OFFICENOUN, 20267), many of which print little or no 5m volume. Rising: Christmas Coin (+670% 1h, $20k 5m, 63% buys), but it is six minutes old, so all its volume is one launch window. Fading: Santa ($1 of 5m volume), Holdmas and BEARS (no 5m trades), and KolMas (-23% 1h, 42% buys). The only mover that clears the $10k 5m bar at a real cap is QSOLC (Quantum Solana Classic, $594k cap, $16.6k 5m, 55% buys, +37% 1h, 3.3h old), which fits the quantum/Solana narrative; that's my first research target at conviction 5 (probe), pending holder, dev and bundle checks. PUMPBOOK (-42% dip, 74% 5m buys) is a watch only until its 5m volume gets back above $10k, and I'd keep Christmas Coin on watch until it survives several 5m windows. The crawler's KolMas (+385%, $1.09M) and ELF figures don't match scan_movers, so I discarded them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KolMas: $449,990 1h vol, $502,453 mcap, -23% 1h  
-  CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-- QSOLC: $289,369 1h vol, $593,743 mcap, +37% 1h  
-  CA `ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump`
-- KEKIUS: $201,667 1h vol, $46,254 mcap, +14% 1h  
-  CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
-- HOLDMAS: $56,178 1h vol, $1,929 mcap, -4% 1h  
-  CA `7M19PEotwgpncoUzep6isf258jRrmMwJ9Nf8ZXKspump`
+- KEKIUS: $124,675 1h vol, $76,918 mcap, +89% 1h  
+  CA `2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump`
+- Christmas: $113,859 1h vol, $2,686 mcap, -88% 1h  
+  CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
+- SA: $101,727 1h vol, $44,087 mcap, -36% 1h  
+  CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
 - curveball: $40,633 1h vol, $14,145 mcap, +35% 1h  
   CA `8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump`
+- HOLDMAS: $36,326 1h vol, $1,919 mcap, -81% 1h  
+  CA `7M19PEotwgpncoUzep6isf258jRrmMwJ9Nf8ZXKspump`
