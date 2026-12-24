@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T06:28:25Z (paper trading, never real money)
+Updated 2026-12-24T06:43:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3142 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3144 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-24T06:28:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:27Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 06:42Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 06:42Z SELFWARE (MIGRATED, $31,739 mcap, $3,177 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
+  CA `6hDfyQZeNYWU2cKEum9DgtUvDWA9tTt6k2MrKxiMpump`
+- 06:38Z PUMPBOOK (FINAL_STRETCH, $14,843 mcap, $1,760 5m vol): REJECT, 5m volume $1,760 is dead (<$2,000) (V1)  
+  CA `B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book`
+- 06:37Z KEKIUS (MIGRATED, $78,191 mcap, $7,074 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
+- 06:36Z QSOLC (DIP, $343,549 mcap, $25,633 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
+  CA `ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump`
+- 06:30Z KolMas (MIGRATED, $1,029,977 mcap, $105,830 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
 - 06:18Z 20267 (DIP, $302,025 mcap, $2,033 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.6% of supply (>20%) (V17)  
   CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
 - 06:08Z ELF (FINAL_STRETCH, $20,265 mcap, $7,107 5m vol): PASS at conviction 3, PASS: near the high, $7.1k 5m, 24-copy vamp field at 0.06x pace. Crowd's gone, not arriving. (V1, V6, V13)  
@@ -86,27 +96,17 @@ Updated 2026-12-24T06:28:25Z (paper trading, never real money)
   CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
 - 05:26Z Santa (MIGRATED, $73,158 mcap, $3,634 5m vol): REJECT, Top 10 hold 31.4% ex-pool (>25%) (V13)  
   CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
-- 05:25Z JUNE (MIGRATED, $1,601,981 mcap, $12,044 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
-  CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
-- 05:18Z Botfeed (no setup, $22,881 mcap, $3,271 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
-- 05:02Z JESUS (MIGRATED, $286,313 mcap, $14,537 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and the site doesn't show the CA. Name the blocker: flow below pace. (V1, V6, V3)  
-  CA `G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump`
-- 04:59Z KolMas (DIP, $291,378 mcap, $11,314 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.46x the hour's pace, under 0.6x)  
-  CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-- 04:44Z KEKIUS (MIGRATED, $226,464 mcap, $79,471 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `9x3x5NuVUZaMdswytUeGfe7uiGpmR6uEA3QCJPNFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 6, dumped 45, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 6, dumped 45, flat 3, open 1 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 36, ran 9, dumped 23, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 37, ran 9, dumped 23, flat 2, open 3 (saving losses: keep it)
   - ran: RTM up to 2.64x  
     CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
   - ran: SSI up to 2.27x  
@@ -127,31 +127,31 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- near the high / chasing: blocked 27, ran 3, dumped 23, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 3, dumped 22, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 24, ran 1, dumped 23, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 1, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-- bundles over the line: blocked 14, ran 2, dumped 9, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 2, dumped 8, flat 2, open 2 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
+- thin 5m volume: blocked 13, ran 2, dumped 9, flat 1, open 1 (saving losses: keep it)
+  - ran: $PASS up to 1.5x  
+    CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
+  - ran: Ladder up to 1.6x  
+    CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
 - falling knife / no higher low: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- thin 5m volume: blocked 12, ran 2, dumped 9, flat 1, open 0 (saving losses: keep it)
-  - ran: $PASS up to 1.5x  
-    CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
-  - ran: Ladder up to 1.6x  
-    CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
 - dev share over 1%: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
@@ -192,16 +192,16 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: holiday is the only theme with life in scan_movers, and it's a split. Santa Claus (122h old, $73k cap, +205% 1h, $3.7k 5m, 57% buys) and Tick (0.3h old, $4.7k cap, $4.6k 5m, 57% buys) are the holiday names still drawing buyers, with Botfeed (+123% 1h, $4.1k 5m, 53% buys) in the same flow. The chain-branded "Classic/Genesis" names (BTCC -99%, SOLGOS -73%) and character jokes (KEKIUS -97%, thitcho -94%, COINMAS -95%, TODOZZY -83%) are fading hard, with 5m volume in the tens to hundreds of dollars after six-figure hours. JUNE ($1.59M cap, $12k 5m, 46% buys, +60% 1h) is the only mover that clears the $10k 5m bar, but under half its 5m trades are buys, so it's a fade-or-dip question, not an entry. Setups to research, paper only and not financial advice: JUNE, Santa Claus and Tick, with holder, dev and bundle checks on each before any entry; Santa and Tick are still under the $10k 5m bar. The crawler's TWITCHMAS, LEAR, JESUS and QSOLC names don't appear in scan_movers, so I ignored them, and the Trump and Blockworks news isn't what's trading.
+Meta: the trenches are trading pump.fun self-referential and bag-joke names, not the news. KolMas (KOL-themed, $1.09M cap, $116k 5m, 68% buys, +385% 1h) is the only mover with real flow, and ELF "The Bagworker" (+942% 1h, $20k cap, $7.1k 5m, 66% buys) and PUMPBOOK (+485% 1h, $10.4k cap, $3.4k 5m) run the same idea on younger, smaller tickers. The holiday names are fading: SANTA is -18% on $76 of 5m volume and RIZZMAS3 printed zero 5m volume, and the character jokes are dying too (JESUS -99%, thitcho -79%). Setups to research, paper only and not financial advice: KolMas on a pullback that holds volume and buy ratio (probe, conviction 5, exit below the pullback low; check who is calling it, since KOL-named coins can be exit-liquidity farms per V7/V9). ELF and PUMPBOOK are blocked for now by 5m volume under $10k and age under one hour, so no entry until they clear that bar and pass holder, dev and bundle checks. Heads-up: the crawler summary's JUNE, Tick, Botfeed and Santa figures don't match scan_movers (Santa is -18% at $56k, Botfeed is -62%, and JUNE and Tick aren't in the data), so I'm discarding those numbers as stale.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SANTA: $67,399 1h vol, $1,752 mcap, -93% 1h  
+- QSOLC: $629,194 1h vol, $357,930 mcap, +30% 1h  
+  CA `ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump`
+- KolMas: $591,749 1h vol, $1,092,218 mcap, +385% 1h  
+  CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
+- KEKIUS: $106,282 1h vol, $87,353 mcap, +115% 1h  
+  CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
+- SANTA: $67,589 1h vol, $1,900 mcap, -93% 1h  
   CA `Er59UnL2ih1UzkCUPhuSAB4m1zfonbZ38b5MCBHcpump`
-- JESUS: $66,104 1h vol, $1,293 mcap, -99% 1h  
-  CA `G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump`
-- PUMPBOOK: $52,712 1h vol, $10,386 mcap, +485% 1h  
+- PUMPBOOK: $57,456 1h vol, $18,150 mcap, +923% 1h  
   CA `B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book`
-- RIZZMAS3: $44,932 1h vol, $1,910 mcap, -5% 1h  
-  CA `4vHpcQkio3BYhugh3WUTJyareeNgvAHqj3Mi8Pg5pump`
-- Botfeed: $44,765 1h vol, $16,715 mcap, -62% 1h  
-  CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
