@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T07:28:47Z (paper trading, never real money)
+Updated 2026-12-24T07:43:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 266 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3152 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 0 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 3153 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-24T07:28:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:28Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 07:43Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:38Z curveball (FINAL_STRETCH, $15,796 mcap, $38,611 5m vol): PASS at conviction 3, PASS: curveball is five minutes old, up 51% on 12x pace, with no story and the first resistance only 1.16x away. Too new to trade (V1, V6).  
+  CA `8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump`
 - 07:22Z KEKIUS (DIP, $46,254 mcap, $2,464 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
   CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
 - 07:22Z QSOLC (MIGRATED, $566,817 mcap, $14,607 5m vol): PASS, PASS — brain unavailable, not trading blind.  
@@ -94,12 +96,10 @@ Updated 2026-12-24T07:28:47Z (paper trading, never real money)
   CA `ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump`
 - 06:30Z KolMas (MIGRATED, $1,029,977 mcap, $105,830 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-- 06:18Z 20267 (DIP, $302,025 mcap, $2,033 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.6% of supply (>20%) (V17)  
-  CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 7, dumped 44, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 7, dumped 44, flat 3, open 0 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -113,6 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
   - ran: Fartmas up to 1.54x  
     CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
+- too new / sniping: blocked 33, ran 4, dumped 28, flat 0, open 1 (saving losses: keep it)
+  - ran: WNFT up to 1.99x  
+    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
+  - ran: PEPINA up to 2.77x  
+    CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
+  - ran: Life up to 1.61x  
+    CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
 - flow below pace: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
@@ -120,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- too new / sniping: blocked 32, ran 4, dumped 28, flat 0, open 0 (saving losses: keep it)
-  - ran: WNFT up to 1.99x  
-    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-  - ran: PEPINA up to 2.77x  
-    CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
-  - ran: Life up to 1.61x  
-    CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
 - falling knife (code): blocked 25, ran 1, dumped 22, flat 0, open 2 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
@@ -192,7 +192,7 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: the trenches are trading pump.fun self-referential and bag-joke names, not the news. KolMas (KOL-themed, $1.09M cap, $116k 5m, 68% buys, +385% 1h) is the only mover with real flow, and ELF "The Bagworker" (+942% 1h, $20k cap, $7.1k 5m, 66% buys) and PUMPBOOK (+485% 1h, $10.4k cap, $3.4k 5m) run the same idea on younger, smaller tickers. The holiday names are fading: SANTA is -18% on $76 of 5m volume and RIZZMAS3 printed zero 5m volume, and the character jokes are dying too (JESUS -99%, thitcho -79%). Setups to research, paper only and not financial advice: KolMas on a pullback that holds volume and buy ratio (probe, conviction 5, exit below the pullback low; check who is calling it, since KOL-named coins can be exit-liquidity farms per V7/V9). ELF and PUMPBOOK are blocked for now by 5m volume under $10k and age under one hour, so no entry until they clear that bar and pass holder, dev and bundle checks. Heads-up: the crawler summary's JUNE, Tick, Botfeed and Santa figures don't match scan_movers (Santa is -18% at $56k, Botfeed is -62%, and JUNE and Tick aren't in the data), so I'm discarding those numbers as stale.
+Trencher: The meta in the trenches is pump.fun in-jokes and holiday bags, not the news. Volume sits in holiday names (Christmas Coin, Holdmas, Santa), self-referential pump/KOL/bag names (PUMPBOOK, KolMas), and persona/character names (KEKIUS, BEARS, OFFICENOUN, 20267), many of which print little or no 5m volume. Rising: Christmas Coin (+670% 1h, $20k 5m, 63% buys), but it is six minutes old, so all its volume is one launch window. Fading: Santa ($1 of 5m volume), Holdmas and BEARS (no 5m trades), and KolMas (-23% 1h, 42% buys). The only mover that clears the $10k 5m bar at a real cap is QSOLC (Quantum Solana Classic, $594k cap, $16.6k 5m, 55% buys, +37% 1h, 3.3h old), which fits the quantum/Solana narrative; that's my first research target at conviction 5 (probe), pending holder, dev and bundle checks. PUMPBOOK (-42% dip, 74% 5m buys) is a watch only until its 5m volume gets back above $10k, and I'd keep Christmas Coin on watch until it survives several 5m windows. The crawler's KolMas (+385%, $1.09M) and ELF figures don't match scan_movers, so I discarded them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - KolMas: $449,990 1h vol, $502,453 mcap, -23% 1h  
@@ -201,7 +201,7 @@ Meta: the trenches are trading pump.fun self-referential and bag-joke names, not
   CA `ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump`
 - KEKIUS: $201,667 1h vol, $46,254 mcap, +14% 1h  
   CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
-- HOLDMAS: $56,177 1h vol, $1,934 mcap, -4% 1h  
+- HOLDMAS: $56,178 1h vol, $1,929 mcap, -4% 1h  
   CA `7M19PEotwgpncoUzep6isf258jRrmMwJ9Nf8ZXKspump`
-- UNAGE: $29,059 1h vol, $9,521 mcap, +405% 1h  
-  CA `HfjUHd2Upwse5hEX6Ue4gUhczqTZND2wycdeDCVpump`
+- curveball: $40,633 1h vol, $14,145 mcap, +35% 1h  
+  CA `8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump`
