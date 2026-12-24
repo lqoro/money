@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T19:20:56Z (paper trading, never real money)
+Updated 2026-12-24T19:36:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 245 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3242 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 247 routine calls and 0 plan-limit hits in 48h
+- Watch log: 62 coins being followed, 3246 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-24T19:20:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:19Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 19:35Z: 8 coins, 6 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 19:35Z SA (MIGRATED, $144,192 mcap, $13,043 5m vol): REJECT, LP only 62% burned/locked (V2, V3, V6)  
+  CA `ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump`
+- 19:31Z ZPAY (FINAL_STRETCH, $13,186 mcap, $3,304 5m vol): PASS at conviction 3, PASS: ZPAY is a 0-day-old AI-agent LARP, 0 GitHub stars, a 0-day-old domain, one 4.85% bundle cluster, and $3.3k 5m flow at 0.94x pace. Nobody is calling it. Blocker: "dead story" plus thin flow (V1, V3, V6, V13).  
+  CA `GhWqmrdy2ZMGEXaN1hv7RMn4FjNGpSwAi5MhT4sCpump`
+- 19:29Z APEWIRE (MIGRATED, $87,786 mcap, $64,655 5m vol): PASS at conviction 2, PASS: 11 minutes old, up 30% on the 5m, and 17 copies of the same name. Chasing a vamp field with no higher low (V1, V6).  
+  CA `4Ry24RzachBnmC1U3qh4Z5pEmkfqrDRo9STT6WKapump`
+- 19:27Z ZECT (MIGRATED, $437,619 mcap, $5,836 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - 19:17Z KEKMODE (MIGRATED, $89,616 mcap, $16,396 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `8E5ffdtBsPtKWm9ehpCWcZZwSJcfT5LSXrJ8CSePpump`
 - 19:13Z KEKIUS (DIP, $127,780 mcap, $3,734 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 78.0% of supply (>20%) (V17)  
@@ -88,14 +96,6 @@ Updated 2026-12-24T19:20:56Z (paper trading, never real money)
   CA `7yHvbLxa4NMpifPty4MKmJH78nkuTnKdUry9PfponvSu`
 - 19:07Z XMASS (MIGRATED, $94,725 mcap, $11,916 5m vol): PASS at conviction 4, PASS: flow below pace (0.58x hourly), and CI is the leader of this 18-copy Christmas field. Not my coin. (V1, V6, V3)  
   CA `8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump`
-- 18:52Z ALLOWS (FINAL_STRETCH, $13,850 mcap, $4,303 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
-  CA `F4mYn2Jroa8HaAefnsLN7MWaJ1uygbcicudmmkoWpump`
-- 18:51Z RUDOLPH (MIGRATED, $169,467 mcap, $13,991 5m vol): PASS at conviction 3, PASS: flow below pace (0.45x hourly) on an 18% pullback that isn't breaking out, and the site still says "CA TBA" on a 2-hour-old domain. Christmas money is in CI and XMASS, not this copy. (V1, V6, V13)  
-  CA `HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump`
-- 18:50Z SA (MIGRATED, $91,199 mcap, $14,828 5m vol): REJECT, LP only 62% burned/locked (V2, V3, V6)  
-  CA `ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump`
-- 18:45Z CI (MIGRATED, $217,006 mcap, $31,088 5m vol): REJECT, Top 10 hold 48.3% ex-pool (>25%) (V13)  
-  CA `Fv2UZHRtb8wR8BSe6ntvjDbpD5D4MFestB53s5Repump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,21 +106,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
   - ran: SOL2 up to 2.15x  
     CA `779FRQj4tHYm6FX1SZ7iAzAgGWwzsgjdYcTmxDQ5pump`
-- RugCheck danger: blocked 33, ran 7, dumped 21, flat 2, open 3 (saving losses: keep it)
-  - ran: ROBO up to 2.04x  
-    CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
-  - ran: ICEFROG up to 1.81x  
-    CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
-  - ran: ZOLC up to 1.53x  
-    CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
-- too new / sniping: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 5, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- flow below pace: blocked 29, ran 5, dumped 20, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 32, ran 7, dumped 20, flat 2, open 3 (saving losses: keep it)
+  - ran: ROBO up to 2.04x  
+    CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
+  - ran: ICEFROG up to 1.81x  
+    CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
+  - ran: ZOLC up to 1.53x  
+    CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
+- flow below pace: blocked 30, ran 5, dumped 21, flat 1, open 3 (saving losses: keep it)
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
-- falling knife (code): blocked 22, ran 2, dumped 19, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 21, ran 2, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- bundles over the line: blocked 16, ran 2, dumped 9, flat 2, open 3 (saving losses: keep it)
+- bundles over the line: blocked 16, ran 2, dumped 11, flat 2, open 1 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 Not quiet, but the tape is holiday-heavy on Christmas Eve, so this meta has a clock on it. Christmas names carry the most real flow: CI (Christmas Inu) at $224k cap with $33k 5m and 87% buys, and XMASS at $111k with $40k 5m and 67% buys, both under an hour old. CI is already +389% in 1h, so it's only a setup on a pullback that holds volume. AI-company naming is the other live theme: ANTC ("Anthropic Classic") at $222k with $17k 5m and 98% buys, 0.9h old. It borrows a real company's name, so verify it's the right token, and treat it as a low-conviction probe at most, on a pullback. Religious names (JESUS 1225, Jesus Christ, Santa Jesus) are mixed, with Santa Jesus down 94% in 1h, and plain fast-launch names (RIFFLE, ALLOWS, VAPOR, SWARM, Cater) are fading, with buy ratios of 40% or less or dumping. Research CI and XMASS first, then ANTC; holder, dev and bundle checks run on each before any entry. I used scan numbers over the crawler's, since its JESUS and ANTC figures don't match the tape. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- RUDOLPH: $375,102 1h vol, $171,457 mcap, +266% 1h  
-  CA `HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump`
+- CI: $323,645 1h vol, $1,166 mcap, -98% 1h  
+  CA `Fv2UZHRtb8wR8BSe6ntvjDbpD5D4MFestB53s5Repump`
 - XMASS: $246,233 1h vol, $94,725 mcap, +71% 1h  
   CA `8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump`
+- SA: $206,942 1h vol, $135,169 mcap, +104% 1h  
+  CA `ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump`
 - KEKMODE: $149,909 1h vol, $106,364 mcap, +170% 1h  
   CA `8E5ffdtBsPtKWm9ehpCWcZZwSJcfT5LSXrJ8CSePpump`
-- SA: $146,029 1h vol, $91,199 mcap, +103% 1h  
-  CA `ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump`
 - Ultron: $138,609 1h vol, $182,329 mcap, +13% 1h  
   CA `rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13`
