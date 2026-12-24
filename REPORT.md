@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T03:57:25Z (paper trading, never real money)
+Updated 2026-12-24T04:12:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 276 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3105 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 277 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3110 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-24T03:57:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:56Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 04:11Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:05Z TWITCHMAS (FINAL_STRETCH, $12,255 mcap, $25,179 5m vol): PASS at conviction 2, PASS: chasing spike. TWITCHMAS is up 515% in 5m at 12x its hourly pace, 2.4 min old, no X, and it shares its ticker with two bigger tokens. Wait for a retrace and a printed higher low (V1, V6).  
+  CA `6CkoQJ7BQgs7yhoZ44Q1ALWyvveoUPTLX1gMDBQnpump`
 - 03:54Z JUNE (MIGRATED, $844,702 mcap, $23,913 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
   CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
 - 03:51Z ECHO (MIGRATED, $43,030 mcap, $48,701 5m vol): PASS at conviction 2, PASS: ECHO is one of 16 "echo" copies, up 43% on the 5m with 50/50 flow and no higher low. Blockers: split crowd, chasing spike, too new, no higher low (V1, V3, V6).  
@@ -94,8 +96,6 @@ Updated 2026-12-24T03:57:25Z (paper trading, never real money)
   CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
 - 02:54Z 20267 (DIP, $303,312 mcap, $2,411 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.6% of supply (>20%) (V17)  
   CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
-- 02:54Z Christmas (FINAL_STRETCH, $14,656 mcap, $14,204 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `CwT57sizGcjQAB47X4MPaytqwLA8bzuaMBVqGrTKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,6 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
   - ran: SSI up to 2.27x  
     CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
+- too new / sniping: blocked 33, ran 4, dumped 27, flat 0, open 2 (saving losses: keep it)
+  - ran: WNFT up to 1.99x  
+    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
+  - ran: PEPINA up to 2.77x  
+    CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
+  - ran: Life up to 1.61x  
+    CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
 - flow below pace: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
@@ -120,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- too new / sniping: blocked 32, ran 4, dumped 27, flat 0, open 1 (saving losses: keep it)
-  - ran: WNFT up to 1.99x  
-    CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
-  - ran: PEPINA up to 2.77x  
-    CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
-  - ran: Life up to 1.61x  
-    CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
 - near the high / chasing: blocked 27, ran 3, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
@@ -197,11 +197,11 @@ Trencher: The live movers are almost all sub-hour pump.fun and PumpSwap launches
 ## Moving most in its scans, last 30 min (1h volume)
 - JUNE: $817,449 1h vol, $853,458 mcap, +1352% 1h  
   CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
-- thitcho: $128,515 1h vol, $103,354 mcap, +321% 1h  
-  CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
-- LEAR: $127,710 1h vol, $107,712 mcap, +159% 1h  
-  CA `8SvRb9mdVjy9RyHmR8MJshzzMsWDNzamY6RWSbCKpump`
-- Botfeed: $109,662 1h vol, $14,478 mcap, -38% 1h  
+- LDOGE: $216,927 1h vol, $1,206 mcap, -98% 1h  
+  CA `8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump`
+- Botfeed: $118,910 1h vol, $14,827 mcap, -36% 1h  
   CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
-- Christmas: $102,222 1h vol, $50,061 mcap, +105% 1h  
-  CA `CwT57sizGcjQAB47X4MPaytqwLA8bzuaMBVqGrTKpump`
+- ECHO: $83,786 1h vol, $39,843 mcap, +22% 1h  
+  CA `6onVeT29XvQQjsyv9XAAYv8C2MZho2T6BqA8W6SzEcho`
+- BRUH: $48,993 1h vol, $4,588 mcap, +136% 1h  
+  CA `HdN2DCGJkmTxM9Joeg35HpQTEbPgKUDfNeupnWiGBAGS`
