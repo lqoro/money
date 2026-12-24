@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T02:10:55Z (paper trading, never real money)
+Updated 2026-12-24T02:26:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 278 routine calls and 0 plan-limit hits in 48h
-- Watch log: 84 coins being followed, 3075 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 82 coins being followed, 3078 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-24T02:10:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:10Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 02:25Z: 10 coins, 10 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:15Z CONNOR (FINAL_STRETCH, $17,185 mcap, $27,154 5m vol): PASS at conviction 2, PASS: four minutes old, up 299% on 5m, and not the leader of a 12-coin John Connor field. Chasing a spike in a vamp crowd with no catalyst (V1, V3, V6).  
+  CA `ETyBp8X1PBLhaia76UKAgobvDRY6MuBoqPdsatjbpump`
 - 02:06Z ZOLC (MIGRATED, $226,738 mcap, $375,246 5m vol): REJECT, Dev holds 1.6% (>1%) (V13, V17)  
   CA `E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump`
 - 02:05Z BUNO (FINAL_STRETCH, $16,502 mcap, $3,581 5m vol): REJECT, Top 10 hold 33.0% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-24T02:10:55Z (paper trading, never real money)
   CA `AVG9ki1G8PuEPXCerLUAfLoikxEH2k1vu2zAyVKjpump`
 - 01:11Z BRO (MIGRATED, $144,797 mcap, $43,875 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump`
-- 01:09Z CLANKER (MIGRATED, $46,628 mcap, $7,416 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
-  CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 34, ran 10, dumped 20, flat 2, open 2 (saving losses: keep it)
-  - ran: PumpYear up to 2.01x  
-    CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
+- RugCheck danger: blocked 33, ran 9, dumped 20, flat 2, open 2 (saving losses: keep it)
   - ran: SOLCASH up to 1.52x  
     CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
   - ran: RTM up to 2.64x  
     CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
+  - ran: SSI up to 2.27x  
+    CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
 - flow below pace: blocked 31, ran 4, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- too new / sniping: blocked 29, ran 4, dumped 25, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 30, ran 4, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: PEPINA up to 2.77x  
@@ -197,11 +197,11 @@ Meta, from scan_movers first: the trenches are running fresh animal and degen-jo
 ## Moving most in its scans, last 30 min (1h volume)
 - ZOLC: $427,242 1h vol, $172,981 mcap, +111% 1h  
   CA `E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump`
-- CLANKER: $286,732 1h vol, $69,802 mcap, +271% 1h  
-  CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
 - BRO: $223,101 1h vol, $137,796 mcap, +1% 1h  
   CA `2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump`
-- ELLIGATOR: $144,399 1h vol, $7,302 mcap, -83% 1h  
-  CA `2oDo36eCTkvgseumFvaxhJJyLzMxbw49bhhNTxNsETCH`
-- Mameshiba: $98,743 1h vol, $9,156 mcap, -63% 1h  
+- Mameshiba: $75,280 1h vol, $5,107 mcap, -67% 1h  
   CA `BgERAUnLDqm96sJtpiHdYULSeLrszSpYunLGpjrXpump`
+- SPHINCS+: $58,154 1h vol, $10,804 mcap, +126% 1h  
+  CA `9CRkwDJRhhDzh1fhfzJWL3zghPXFzMDDRTH2Tv5spump`
+- COMPED: $52,596 1h vol, $1,935 mcap, -16% 1h  
+  CA `ATa99z5zZxivkzsng6CwpiD9Rct6mhgdfEJEqqZ3pump`
