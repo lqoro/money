@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T08:29:21Z (paper trading, never real money)
+Updated 2026-12-24T08:44:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3160 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3161 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-24T08:29:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:28Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 08:44Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:41Z EVE (MIGRATED, $33,692 mcap, $46,565 5m vol): PASS at conviction 2, PASS: a 5-minute-old pump.fun-style copy in a 12-copy "eve" field, with one linked bundle cluster holding 13.7% and a +29% spike candle. Blockers: too new, split crowd, chasing spike, target too close. (V1, V3, V6)  
+  CA `EVEjohr6dETgEss7FMrmvWqCZAD7W3QwBbrf1u9yWdZy`
+- 08:38Z SA (DIP, $92,496 mcap, $15,231 5m vol): PASS at conviction 2, PASS: Super Ant is a -47% fade 24 minutes off a spike, with no printed higher low, no catalyst, and a generic "ant" story split six ways. Blocker: no catalyst. (V1, V6, V13)  
+  CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
+- 08:33Z curveball (DIP, $35,818 mcap, $3,067 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
+  CA `8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump`
+- 08:31Z GOAT (MIGRATED, $93,121 mcap, $100,440 5m vol): REJECT, Top 10 hold 27.9% ex-pool (>25%) (V13)  
+  CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
 - 08:19Z OFFICENOUN (DIP, $116,226 mcap, $3,197 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu`
 - 08:08Z KEKIUS (MIGRATED, $87,661 mcap, $14,075 5m vol): PASS at conviction 4, PASS: chasing spike, target too close. The 5m candle is up 116% on 3.8x hourly pace, and the first resistance (the $100.7k peak) is only 1.15x away. Wait for a retrace and a printed higher low. (V1, V6)  
@@ -88,18 +96,10 @@ Updated 2026-12-24T08:29:21Z (paper trading, never real money)
   CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
 - 07:38Z curveball (FINAL_STRETCH, $15,796 mcap, $38,611 5m vol): PASS at conviction 3, PASS: curveball is five minutes old, up 51% on 12x pace, with no story and the first resistance only 1.16x away. Too new to trade (V1, V6).  
   CA `8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump`
-- 07:22Z KEKIUS (DIP, $46,254 mcap, $2,464 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
-  CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
-- 07:22Z QSOLC (MIGRATED, $566,817 mcap, $14,607 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump`
-- 07:16Z KolMas (DIP, $514,497 mcap, $5,105 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.13x the hour's pace, under 0.6x)  
-  CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-- 07:07Z Christmas (FINAL_STRETCH, $15,464 mcap, $20,412 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
-  CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 7, dumped 44, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 7, dumped 44, flat 3, open 2 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
   - ran: Fartmas up to 1.54x  
     CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
-- too new / sniping: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 4, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: PEPINA up to 2.77x  
@@ -127,30 +127,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- near the high / chasing: blocked 26, ran 3, dumped 21, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 4, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 2, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-  - ran: SA up to 1.64x  
-    CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
+- falling knife / no higher low: blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
+  - ran: ZEPE up to 1.64x  
+    CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
+  - ran: zSDOGE up to 1.58x  
+    CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
 - bundles over the line: blocked 13, ran 2, dumped 8, flat 2, open 1 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- falling knife / no higher low: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
-  - ran: ZEPE up to 1.64x  
-    CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
-  - ran: zSDOGE up to 1.58x  
-    CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
 - thin 5m volume: blocked 12, ran 2, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: $PASS up to 1.5x  
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
@@ -196,16 +194,16 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The meta in the trenches is pump.fun in-jokes and holiday bags, not the news. Volume sits in holiday names (Christmas Coin, Holdmas, Santa), self-referential pump/KOL/bag names (PUMPBOOK, KolMas), and persona/character names (KEKIUS, BEARS, OFFICENOUN, 20267), many of which print little or no 5m volume. Rising: Christmas Coin (+670% 1h, $20k 5m, 63% buys), but it is six minutes old, so all its volume is one launch window. Fading: Santa ($1 of 5m volume), Holdmas and BEARS (no 5m trades), and KolMas (-23% 1h, 42% buys). The only mover that clears the $10k 5m bar at a real cap is QSOLC (Quantum Solana Classic, $594k cap, $16.6k 5m, 55% buys, +37% 1h, 3.3h old), which fits the quantum/Solana narrative; that's my first research target at conviction 5 (probe), pending holder, dev and bundle checks. PUMPBOOK (-42% dip, 74% 5m buys) is a watch only until its 5m volume gets back above $10k, and I'd keep Christmas Coin on watch until it survives several 5m windows. The crawler's KolMas (+385%, $1.09M) and ELF figures don't match scan_movers, so I discarded them. Paper only, not financial advice.
+The trenches are running on three things: animal and creature names (GOAT +212% 1h, Super Ant +282% 1h), persona names (KEKIUS at 72% buys and $14k 5m, EVE, OFFICENOUN) and fresh pump.fun-style launches. The holiday theme is fading: Christmas Coin has $43 of 5m volume and is down 63% in 1h, Santa has $292, and Christmas has $541. Rising with real 5m money are GOAT ($87k cap, $48k 5m, 57% buys) and KEKIUS ($88k cap, $14k 5m, 72% buys). Fading are OG (-35% 1h, $822 5m), BILL, UNAGE and SELFWARE. The setup I'd research first is KEKIUS, which fits the MIGRATED read (pumpswap, 1.7h old, above $10k 5m, buyers leading), at conviction 5 as a probe pending holder, dev and bundle checks. GOAT is watch-only: at 6 minutes old and up 212% in an hour it's a chase, so I'd wait for a 5m pullback that holds volume. EVE is a 0h-old launch I won't snipe. The crawler summary's figures (Christmas Coin +670%, QSOLC, PUMPBOOK, KolMas) don't match scan_movers, so I dropped them and used only this scan; the Trump and Decrypt headlines are news, not trench flow, and nothing here is web-verified. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- curveball: $186,706 1h vol, $29,200 mcap, +16% 1h  
+- curveball: $193,142 1h vol, $34,770 mcap, +39% 1h  
   CA `8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump`
-- KEKIUS: $124,675 1h vol, $76,918 mcap, +89% 1h  
+- GOAT: $175,386 1h vol, $86,973 mcap, +212% 1h  
+  CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
+- KEKIUS: $168,976 1h vol, $1,167 mcap, -98% 1h  
   CA `2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump`
-- Christmas: $66,841 1h vol, $1,916 mcap, -95% 1h  
-  CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
-- KEKIUS: $44,535 1h vol, $87,661 mcap, +57% 1h  
-  CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
-- PUMPBOOK: $32,338 1h vol, $37,485 mcap, +407% 1h  
-  CA `B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book`
+- SA: $87,832 1h vol, $93,541 mcap, +282% 1h  
+  CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
+- EVE: $47,565 1h vol, $33,343 mcap, +28% 1h  
+  CA `EVEjohr6dETgEss7FMrmvWqCZAD7W3QwBbrf1u9yWdZy`
