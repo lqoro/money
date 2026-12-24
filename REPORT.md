@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T09:14:47Z (paper trading, never real money)
+Updated 2026-12-24T09:29:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 269 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3166 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 46 coins being followed, 3168 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-24T09:14:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:13Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 09:29Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:23Z SA (MIGRATED, $42,825 mcap, $4,882 5m vol): PASS at conviction 2, PASS: Super Ant is 75% off its $174k peak with 5m flow at 0.61x pace, no printed higher low, and it isn't the leader of its 7-copy ant field. Falling knife (V1, V6, V13).  
+  CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
+- 09:17Z ZECT (MIGRATED, $99,169 mcap, $27,738 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 09:16Z GOAT (DIP, $55,117 mcap, $7,555 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.31x the hour's pace, under 0.6x)  
+  CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
 - 09:05Z bruh (FINAL_STRETCH, $15,014 mcap, $25,664 5m vol): PASS at conviction 2, PASS — 15 coins share the ticker "bruh", one bundle cluster holds 4.8%, and the dossier says it isn't the theme's volume leader. Split crowd, no story behind it (V1, V3, V13).  
   CA `bruhr4F8NNjXR8ehMqcSc5zgYFhHjTB9E6coi8A2JiC`
 - 08:50Z KIN (FINAL_STRETCH, $19,422 mcap, $30,662 5m vol): PASS at conviction 2, PASS: chasing a +380% five-minute spike in an 8-copy Bloodkin field, with no catalyst and a 7-minute-old pre-migration launch. Blocker: chasing spike / split crowd (V1, V3, V6).  
@@ -90,16 +96,10 @@ Updated 2026-12-24T09:14:47Z (paper trading, never real money)
   CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
 - 08:19Z OFFICENOUN (DIP, $116,226 mcap, $3,197 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu`
-- 08:08Z KEKIUS (MIGRATED, $87,661 mcap, $14,075 5m vol): PASS at conviction 4, PASS: chasing spike, target too close. The 5m candle is up 116% on 3.8x hourly pace, and the first resistance (the $100.7k peak) is only 1.15x away. Wait for a retrace and a printed higher low. (V1, V6)  
-  CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
-- 08:06Z PUMPBOOK (MIGRATED, $36,878 mcap, $6,790 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
-  CA `B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book`
-- 07:58Z KEKIUS (MIGRATED, $76,473 mcap, $2,351 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 7, dumped 46, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 7, dumped 44, flat 3, open 1 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -113,6 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
   - ran: Fartmas up to 1.54x  
     CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
+- flow below pace: blocked 33, ran 5, dumped 26, flat 1, open 1 (saving losses: keep it)
+  - ran: Grinch up to 1.57x  
+    CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
+  - ran: dih up to 2.2x  
+    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+  - ran: ZOLC up to 2.13x  
+    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
 - too new / sniping: blocked 33, ran 4, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
@@ -120,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- flow below pace: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
-  - ran: Grinch up to 1.57x  
-    CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-  - ran: dih up to 2.2x  
-    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-  - ran: ZOLC up to 2.13x  
-    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
 - near the high / chasing: blocked 27, ran 4, dumped 22, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
@@ -134,21 +134,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 24, ran 2, dumped 22, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 25, ran 2, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-- falling knife / no higher low: blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
-  - ran: ZEPE up to 1.64x  
-    CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
-  - ran: zSDOGE up to 1.58x  
-    CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
 - bundles over the line: blocked 13, ran 2, dumped 8, flat 3, open 0 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
+- falling knife / no higher low: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
+  - ran: ZEPE up to 1.64x  
+    CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
+  - ran: zSDOGE up to 1.58x  
+    CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
 - thin 5m volume: blocked 12, ran 2, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: $PASS up to 1.5x  
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 The trenches are running on three things: animal and creature names (GOAT +212% 1h, Super Ant +282% 1h), persona names (KEKIUS at 72% buys and $14k 5m, EVE, OFFICENOUN) and fresh pump.fun-style launches. The holiday theme is fading: Christmas Coin has $43 of 5m volume and is down 63% in 1h, Santa has $292, and Christmas has $541. Rising with real 5m money are GOAT ($87k cap, $48k 5m, 57% buys) and KEKIUS ($88k cap, $14k 5m, 72% buys). Fading are OG (-35% 1h, $822 5m), BILL, UNAGE and SELFWARE. The setup I'd research first is KEKIUS, which fits the MIGRATED read (pumpswap, 1.7h old, above $10k 5m, buyers leading), at conviction 5 as a probe pending holder, dev and bundle checks. GOAT is watch-only: at 6 minutes old and up 212% in an hour it's a chase, so I'd wait for a 5m pullback that holds volume. EVE is a 0h-old launch I won't snipe. The crawler summary's figures (Christmas Coin +670%, QSOLC, PUMPBOOK, KolMas) don't match scan_movers, so I dropped them and used only this scan; the Trump and Decrypt headlines are news, not trench flow, and nothing here is web-verified. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KEKIUS: $821,418 1h vol, $1,409 mcap, -95% 1h  
+- KEKIUS: $492,049 1h vol, $1,505 mcap, -99% 1h  
   CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
-- NICHOLAS: $51,205 1h vol, $10,542 mcap, +272% 1h  
-  CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
-- KIN: $40,106 1h vol, $19,422 mcap, +1008% 1h  
-  CA `47SWa8BPQBtokRuQNNy3innErT3PVmCYBG8Xuy1vpump`
-- bruh: $29,678 1h vol, $15,014 mcap, +405% 1h  
-  CA `bruhr4F8NNjXR8ehMqcSc5zgYFhHjTB9E6coi8A2JiC`
-- OG: $20,170 1h vol, $3,829 mcap, -79% 1h  
-  CA `qtVgR1TMqB8co6XQES7oGM188Br7yJVeFDdeqb7xFsL`
+- GOAT: $294,335 1h vol, $55,117 mcap, +98% 1h  
+  CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
+- ZECT: $108,603 1h vol, $91,399 mcap, +93% 1h  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- SA: $96,491 1h vol, $42,145 mcap, -58% 1h  
+  CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
+- EVE: $88,618 1h vol, $2,647 mcap, -90% 1h  
+  CA `EVEjohr6dETgEss7FMrmvWqCZAD7W3QwBbrf1u9yWdZy`
