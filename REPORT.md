@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T19:36:08Z (paper trading, never real money)
+Updated 2026-12-24T19:51:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 247 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3246 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 248 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3246 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T19:36:08Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:35Z: 8 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 19:50Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:38Z ALLOWS (no setup, $11,370 mcap, $2,364 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `F4mYn2Jroa8HaAefnsLN7MWaJ1uygbcicudmmkoWpump`
+- 19:37Z RUDOLPH (MIGRATED, $209,513 mcap, $8,920 5m vol): PASS at conviction 3, PASS: flow below pace (0.53x hourly), first resistance only 1.24x away, and the deer/Santa theme has 25 copies with a bigger same-ticker token. Farm-shaped field, not a clean leader (V1, V3, V6).  
+  CA `HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump`
 - 19:35Z SA (MIGRATED, $144,192 mcap, $13,043 5m vol): REJECT, LP only 62% burned/locked (V2, V3, V6)  
   CA `ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump`
 - 19:31Z ZPAY (FINAL_STRETCH, $13,186 mcap, $3,304 5m vol): PASS at conviction 3, PASS: ZPAY is a 0-day-old AI-agent LARP, 0 GitHub stars, a 0-day-old domain, one 4.85% bundle cluster, and $3.3k 5m flow at 0.94x pace. Nobody is calling it. Blocker: "dead story" plus thin flow (V1, V3, V6, V13).  
@@ -92,14 +96,10 @@ Updated 2026-12-24T19:36:08Z (paper trading, never real money)
   CA `5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump`
 - 19:12Z Ultron (MIGRATED, $171,313 mcap, $6,134 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
   CA `rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13`
-- 19:11Z SEALX (MIGRATED, $51,768 mcap, $19,693 5m vol): PASS at conviction 3, PASS: 11-minute-old copy of a generic word, up 76% on 5m, 6.6% off a spike high, with sells outnumbering buys and no printed higher low. Chasing and too new (V1, V6).  
-  CA `7yHvbLxa4NMpifPty4MKmJH78nkuTnKdUry9PfponvSu`
-- 19:07Z XMASS (MIGRATED, $94,725 mcap, $11,916 5m vol): PASS at conviction 4, PASS: flow below pace (0.58x hourly), and CI is the leader of this 18-copy Christmas field. Not my coin. (V1, V6, V3)  
-  CA `8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 6, dumped 43, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 6, dumped 41, flat 2, open 3 (saving losses: keep it)
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- RugCheck danger: blocked 32, ran 7, dumped 20, flat 2, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 32, ran 7, dumped 21, flat 2, open 2 (saving losses: keep it)
   - ran: ROBO up to 2.04x  
     CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
   - ran: ICEFROG up to 1.81x  
@@ -151,12 +151,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- dev share over 1%: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
 - thin 5m volume: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: $PASS up to 1.5x  
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
   - ran: Ladder up to 1.6x  
     CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+- other: blocked 8, ran 2, dumped 5, flat 0, open 1 (saving losses: keep it)
+  - ran: Botfeed up to 1.71x  
+    CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
+  - ran: Elf up to 1.56x  
+    CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
 
 ## Daily review (2026-12-24, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under the simple plan, and every setup and stage is negative. The best bucket is DIP at -5.8%, but that is only 23 coins. Before costs the plan comes out about -1%, so the estimated 9.4% round-trip cost on a $10 buy is what turns it into a real loss. That matches the Nov 3 pause, where fees and slippage were $18.83 of the $25.79 lost. To break even with a +50% target and a -20% stop at 9.4% cost, about 42% of coins have to hit the target first. Overall 25.6% did, with a 95% range of roughly 20–32%, and DIP's 30.4% on 23 coins has a range of about ±19 points. So nothing is close, and one day of correlated Christmas-meta coins can't prove an edge in either direction. The would-buy question can't be answered: the routine model made zero BUY calls in 24h. The 75 coins it passed on did worse (16% ran, -17.9% net) than the 132 the checklist rejected (31.1% ran, -6.3% net). That backs its passes, but it also means clearing the checklist did not pick out better coins.
@@ -194,16 +198,16 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet, but the tape is holiday-heavy on Christmas Eve, so this meta has a clock on it. Christmas names carry the most real flow: CI (Christmas Inu) at $224k cap with $33k 5m and 87% buys, and XMASS at $111k with $40k 5m and 67% buys, both under an hour old. CI is already +389% in 1h, so it's only a setup on a pullback that holds volume. AI-company naming is the other live theme: ANTC ("Anthropic Classic") at $222k with $17k 5m and 98% buys, 0.9h old. It borrows a real company's name, so verify it's the right token, and treat it as a low-conviction probe at most, on a pullback. Religious names (JESUS 1225, Jesus Christ, Santa Jesus) are mixed, with Santa Jesus down 94% in 1h, and plain fast-launch names (RIFFLE, ALLOWS, VAPOR, SWARM, Cater) are fading, with buy ratios of 40% or less or dumping. Research CI and XMASS first, then ANTC; holder, dev and bundle checks run on each before any entry. I used scan numbers over the crawler's, since its JESUS and ANTC figures don't match the tape. Paper only, not financial advice.
+The meta is holiday characters and animal names, but the freshest Christmas tokens already crashed. CI (Christmas Inu) and Santa Jesus are both at about $1.2k cap, down 98%+ in 1h, with zero 5m volume, so they're dead, not setups. The live flow is in animal and creature names: SA "Super Ant" ($135k, 63% buys, $14k 5m), RUDOLPH "Santa Deer" ($210k, 81% buys, $9k 5m, the cleanest Christmas-adjacent flow left), and APEWIRE ($85k, 56% buys, $46k 5m after +244% in 1h), plus small fast pump.fun launches with 53-58% buys (WICK, ZPAY, ALLOWS, $11-13k caps). Cater, WELP and GRINCH (+839% in 1h on Meteora, 36% buys) are fading or spiking into sellers. Setups to research: RUDOLPH first, then SA only on a pullback that holds 5m volume, and APEWIRE only on a dip with volume still there; holder, dev and bundle checks on each before any entry, with a stop where the thesis breaks. The crawler's XMASS and ANTC don't appear on the scan tape and its CI figures ($224k, +389%) contradict the scan, so I'm treating them as unverified and not as setups. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CI: $323,645 1h vol, $1,166 mcap, -98% 1h  
+- CI: $309,351 1h vol, $1,166 mcap, -99% 1h  
   CA `Fv2UZHRtb8wR8BSe6ntvjDbpD5D4MFestB53s5Repump`
-- XMASS: $246,233 1h vol, $94,725 mcap, +71% 1h  
-  CA `8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump`
 - SA: $206,942 1h vol, $135,169 mcap, +104% 1h  
   CA `ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump`
-- KEKMODE: $149,909 1h vol, $106,364 mcap, +170% 1h  
-  CA `8E5ffdtBsPtKWm9ehpCWcZZwSJcfT5LSXrJ8CSePpump`
-- Ultron: $138,609 1h vol, $182,329 mcap, +13% 1h  
-  CA `rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13`
+- RUDOLPH: $202,864 1h vol, $209,846 mcap, +28% 1h  
+  CA `HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump`
+- ZECT: $125,039 1h vol, $434,339 mcap, +17% 1h  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- APEWIRE: $119,136 1h vol, $84,606 mcap, +244% 1h  
+  CA `4Ry24RzachBnmC1U3qh4Z5pEmkfqrDRo9STT6WKapump`
