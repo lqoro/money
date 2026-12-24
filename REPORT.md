@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T05:58:01Z (paper trading, never real money)
+Updated 2026-12-24T06:13:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3134 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3138 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-24T05:58:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:56Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 06:12Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:08Z ELF (FINAL_STRETCH, $20,265 mcap, $7,107 5m vol): PASS at conviction 3, PASS: near the high, $7.1k 5m, 24-copy vamp field at 0.06x pace. Crowd's gone, not arriving. (V1, V6, V13)  
+  CA `FTSvZyGh6JEEJbpCEpdKnfJFgSyWE2chJGjTwHUdpump`
 - 05:50Z QSOLC (MIGRATED, $276,855 mcap, $13,805 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
   CA `ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump`
 - 05:45Z KolMas (DIP, $187,523 mcap, $16,454 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -94,25 +96,30 @@ Updated 2026-12-24T05:58:01Z (paper trading, never real money)
   CA `9x3x5NuVUZaMdswytUeGfe7uiGpmR6uEA3QCJPNFpump`
 - 04:39Z JUNE (MIGRATED, $1,121,092 mcap, $5,399 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
   CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
-- 04:25Z OFFICENOUN (DIP, $73,950 mcap, $2,913 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 6, dumped 44, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 45, flat 3, open 0 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 37, ran 9, dumped 24, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 36, ran 9, dumped 23, flat 2, open 2 (saving losses: keep it)
   - ran: RTM up to 2.64x  
     CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
   - ran: SSI up to 2.27x  
     CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
   - ran: Fartmas up to 1.54x  
     CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
+- flow below pace: blocked 33, ran 5, dumped 26, flat 1, open 1 (saving losses: keep it)
+  - ran: Grinch up to 1.57x  
+    CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
+  - ran: dih up to 2.2x  
+    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+  - ran: ZOLC up to 2.13x  
+    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
 - too new / sniping: blocked 33, ran 4, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
@@ -120,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- flow below pace: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
-  - ran: Grinch up to 1.57x  
-    CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-  - ran: dih up to 2.2x  
-    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-  - ran: ZOLC up to 2.13x  
-    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
 - near the high / chasing: blocked 27, ran 3, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
@@ -197,11 +197,11 @@ Meta: holiday is the only theme with life in scan_movers, and it's a split. Sant
 ## Moving most in its scans, last 30 min (1h volume)
 - KolMas: $323,394 1h vol, $187,523 mcap, -41% 1h  
   CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-- JESUS: $177,605 1h vol, $1,210 mcap, -100% 1h  
+- JESUS: $96,025 1h vol, $1,316 mcap, -99% 1h  
   CA `G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump`
-- thitcho: $86,533 1h vol, $6,559 mcap, -96% 1h  
-  CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
-- BTCC: $67,450 1h vol, $1,205 mcap, -99% 1h  
-  CA `Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump`
-- TODOZZY: $64,658 1h vol, $7,175 mcap, -70% 1h  
+- SANTA: $66,352 1h vol, $3,784 mcap, -85% 1h  
+  CA `Er59UnL2ih1UzkCUPhuSAB4m1zfonbZ38b5MCBHcpump`
+- TODOZZY: $65,740 1h vol, $6,979 mcap, -71% 1h  
   CA `2PNMik21dre1Z7VMu7WFzbNzFrNwm1XFPecr1cv8pump`
+- Botfeed: $65,512 1h vol, $18,585 mcap, +5% 1h  
+  CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
