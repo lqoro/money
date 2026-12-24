@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T00:25:09Z (paper trading, never real money)
+Updated 2026-12-24T00:40:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
-- Watch log: 89 coins being followed, 3053 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 89 coins being followed, 3055 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T00:25:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:24Z: 5 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 00:39Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:27Z bankrupt (MIGRATED, $38,525 mcap, $12,054 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
+  CA `AbBkpmV3W7LdADZuAb5wMAps4kp2jNJJSzW4t1eZpump`
+- 00:26Z BRO (MIGRATED, $86,274 mcap, $33,018 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump`
 - 00:24Z XMAS (MIGRATED, $318,499 mcap, $48,200 5m vol): PASS at conviction 3, PASS: XMAS is 2.7x above its printed higher low, the 5m is down 23.5%, and the site is 0.1 days old and says "CA TBA." Blocker: mid-range. (V1, V3, V6, V13)  
   CA `8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
 - 00:23Z GRINCH (DIP, $213,147 mcap, $2,316 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
@@ -92,28 +96,24 @@ Updated 2026-12-24T00:25:09Z (paper trading, never real money)
   CA `58hKaBMEbAzNRFuH8uMDavqYJLGc1nfobJG4uE8epump`
 - 23:57Z 20267 (DIP, $334,482 mcap, $2,284 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.6% of supply (>20%) (V17)  
   CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
-- 23:38Z XMAS (DIP, $125,207 mcap, $8,869 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
-  CA `8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
-- 23:34Z GIVEMAS (MIGRATED, $136,374 mcap, $161,390 5m vol): PASS at conviction 3, PASS: 5m volume at 9.6x the hourly pace, 10% off a $152k peak, no printed higher low, and the project site doesn't show this CA. Four copies share the ticker. Wait for the retrace. (V1, V6, V13)  
-  CA `3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 6, dumped 43, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 45, flat 4, open 1 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 34, ran 9, dumped 21, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 9, dumped 21, flat 2, open 3 (saving losses: keep it)
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
   - ran: SOLCASH up to 1.52x  
     CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
   - ran: RTM up to 2.64x  
     CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
-- flow below pace: blocked 30, ran 4, dumped 24, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 30, ran 4, dumped 25, flat 1, open 0 (saving losses: keep it)
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
@@ -142,7 +142,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
   - ran: Ladder up to 1.6x  
     CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
-- bundles over the line: blocked 13, ran 2, dumped 7, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 2, dumped 7, flat 3, open 1 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
@@ -192,16 +192,16 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, from the scan itself: the cohort is young (0.1 to 1.8h) and the flow sits in three places: quantum/Bitcoin riffs (QBTC, $236k cap, $49.7k 5m, 68% buys, the best flow on the list; QCHAIN is the same theme and dead at $14 5m), launch/product names (BuyBack $36k 5m at 53% buys, rAgency $51k 5m at 52%, bobbles $14.4k 5m at 69%), and a tech-future name (SINGULARITY, $251k cap, $13.8k 5m, 66% buys). Santa Claude (SC, $130k cap, $9.4k 5m, 72% buys) is the holiday play, but with Christmas two days out it's a late meta and has to earn its way in (V9). Rising with real flow: QBTC, SINGULARITY, BuyBack, bobbles; fading: YUMORI, SOLANA, MANNY, UNZIP, Farmooor, and Kekius (a +325% hour on $376 5m is not flow), with 20267 at 123h old and going quiet. The crawler's animal, Elephantidae, ROADMAP and ELONIUS picture doesn't appear in this scan at all, so I'm not using it and the crawler's QBTC figures (+116%, 12 min old) don't match the scan's (+488%, 1h old). Setups to research, not buys: QBTC first (full holder, dev and bundle checks, probe at most at conviction 5 to 6 with a stop where the thesis breaks), then SINGULARITY, with BuyBack and bobbles on the same checklist; nothing here is a buy until those checks pass. Paper only, not financial advice.
+The meta right now is holiday-flavored and late: GIVEMAS, XMAS and Santa Claude (SC) are all Christmas names at $116k to $319k cap, with XMAS doing the most real flow ($27.6k 5m, 65% buys) while SC has 68% buys but only $3.2k 5m, so it's fading into the holiday. The second theme is cat and character names: MEOWQ (0.1h old, $18k cap, $53k 5m, 59% buys) and AHRI ($12.7k cap, $8.7k 5m, 55% buys, +640% in an hour) are where the fresh money is, and BRO ($75k cap, $24.8k 5m, 54% buys) rides a degen-joke style with bankrupt.exe close behind. Fading or dead: BTCKEK, fug, rAgency, bobbles, FOMOC and ZBALL all show near-zero 5m volume or 80-96% hour drops. The crawler's QBTC, SINGULARITY and BuyBack story does not appear in this scan at all, so I'm discarding it rather than anchoring on it. Setups to research, not buys: XMAS first (holiday is late, so it has to earn its way in), then BRO, then MEOWQ only as a probe at conviction 5 or less given its age; holder, dev and bundle checks must pass on each before anything gets bought. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - GIVEMAS: $320,706 1h vol, $116,471 mcap, +123% 1h  
   CA `3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump`
 - XMAS: $299,124 1h vol, $319,475 mcap, +117% 1h  
   CA `8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
-- BTCKEK: $236,885 1h vol, $7,180 mcap, -90% 1h  
-  CA `DN4mWRswgypfbLaZaypvn9q8D15emjaqAvZCn2KKpump`
-- SC: $229,784 1h vol, $133,391 mcap, +6% 1h  
-  CA `5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump`
-- rAgency: $170,969 1h vol, $2,248 mcap, -91% 1h  
-  CA `6EPwAh9r9KqfThzurjHwgeZS5QmFKb3XhuqrzVbvpump`
+- BRO: $199,447 1h vol, $74,834 mcap, +211% 1h  
+  CA `2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump`
+- bankrupt: $93,484 1h vol, $37,888 mcap, +47% 1h  
+  CA `AbBkpmV3W7LdADZuAb5wMAps4kp2jNJJSzW4t1eZpump`
+- AHRI: $72,856 1h vol, $12,680 mcap, +640% 1h  
+  CA `4WFtyo8pjK5FsvZvSy6UsR48xtWSFh9b7SkB5tPApump`
