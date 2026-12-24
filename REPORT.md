@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T16:49:47Z (paper trading, never real money)
+Updated 2026-12-24T17:04:56Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 250 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3222 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 249 routine calls and 0 plan-limit hits in 48h
+- Watch log: 45 coins being followed, 3225 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T16:49:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:49Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 17:03Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:00Z KEKIUS (MIGRATED, $218,678 mcap, $16,891 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 83.11%  
+  CA `FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo`
+- 16:55Z JESUS (MIGRATED, $37,316 mcap, $3,876 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 27.2% of supply (>20%) (V17)  
+  CA `5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump`
 - 16:30Z VTC (no setup, $12,628 mcap, $2,166 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `6vwVz5KAsyj4Ce5veKbzQ6Y5gEgULZb2VV7TNNPRETCH`
 - 16:29Z SantaHat (MIGRATED, $84,743 mcap, $8,033 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -92,10 +96,6 @@ Updated 2026-12-24T16:49:47Z (paper trading, never real money)
   CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 - 15:43Z SantaHat (MIGRATED, $57,978 mcap, $38,012 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 81.3% of supply (>20%) (V17)  
   CA `CkySovZjNFSWNK12mx7o57vKotV21S7kmPr71HEgpump`
-- 15:39Z ZECT (MIGRATED, $136,681 mcap, $2,701 5m vol): REJECT, Top 10 hold 27.0% ex-pool (>25%) (V13)  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 15:38Z KEKIUS (MIGRATED, $124,688 mcap, $1,444 5m vol): REJECT, 5m volume $1,444 is dead (<$2,000) (V1)  
-  CA `2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
   - ran: SOL2 up to 2.15x  
     CA `779FRQj4tHYm6FX1SZ7iAzAgGWwzsgjdYcTmxDQ5pump`
-- RugCheck danger: blocked 35, ran 9, dumped 24, flat 2, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 36, ran 9, dumped 24, flat 2, open 1 (saving losses: keep it)
   - ran: Fartmas up to 1.54x  
     CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
   - ran: ROBO up to 2.04x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- flow below pace: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 29, ran 5, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
@@ -141,26 +141,28 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- falling knife / no higher low: blocked 16, ran 2, dumped 12, flat 1, open 1 (saving losses: keep it)
-  - ran: ZEPE up to 1.64x  
-    CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
-  - ran: zSDOGE up to 1.58x  
-    CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- bundles over the line: blocked 15, ran 3, dumped 9, flat 3, open 0 (saving losses: keep it)
+- bundles over the line: blocked 16, ran 3, dumped 9, flat 3, open 1 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
   - ran: SantaHat up to 1.69x  
     CA `CkySovZjNFSWNK12mx7o57vKotV21S7kmPr71HEgpump`
+- falling knife / no higher low: blocked 16, ran 2, dumped 12, flat 1, open 1 (saving losses: keep it)
+  - ran: ZEPE up to 1.64x  
+    CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
+  - ran: zSDOGE up to 1.58x  
+    CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
 - dev share over 1%: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- other: blocked 8, ran 2, dumped 5, flat 0, open 1 (saving losses: keep it)
+- other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
   - ran: Botfeed up to 1.71x  
     CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
   - ran: Elf up to 1.56x  
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
+  - ran: VTC up to 2.02x  
+    CA `6vwVz5KAsyj4Ce5veKbzQ6Y5gEgULZb2VV7TNNPRETCH`
 
 ## Daily review (2026-12-24, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under the simple plan, and every setup and stage is negative. The best bucket is DIP at -5.8%, but that is only 23 coins. Before costs the plan comes out about -1%, so the estimated 9.4% round-trip cost on a $10 buy is what turns it into a real loss. That matches the Nov 3 pause, where fees and slippage were $18.83 of the $25.79 lost. To break even with a +50% target and a -20% stop at 9.4% cost, about 42% of coins have to hit the target first. Overall 25.6% did, with a 95% range of roughly 20–32%, and DIP's 30.4% on 23 coins has a range of about ±19 points. So nothing is close, and one day of correlated Christmas-meta coins can't prove an edge in either direction. The would-buy question can't be answered: the routine model made zero BUY calls in 24h. The 75 coins it passed on did worse (16% ran, -17.9% net) than the 132 the checklist rejected (31.1% ran, -6.3% net). That backs its passes, but it also means clearing the checklist did not pick out better coins.
@@ -201,13 +203,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 Not quiet. The scanner's tape is led by persona names, not Christmas: KEKIUS has $16.2k 5m and $1.1M over 1h on an $862k cap with 61% buys, and it's the only mover with real size. Christmas is second and thin in the scan: SantaHat is $6k 5m on an $83k cap (50% buys), FROSTY $1k 5m, and RUDOLPH $145 5m and flat, so I'm using these scanner numbers over the crawler's $41.6k and $12.9k claims, which don't match. Other live themes are a Zcash name (ZECT, $4k 5m on $198k), name-only and fast-launch plain names (VTC +282% on $3k 5m at 18 minutes old, JESUS 1225 at $6.5k 5m) and fading robot/animal/dog coins (MACHINE -55%, PUDGE -96% on $2 5m, RAIL +1491% with zero 5m, ZOGE dead-ish). Holiday memes run early (V5), so Christmas is late and any holiday coin is a late entry. Research setups: KEKIUS only on a pullback that holds above roughly $10k 5m (it's extended, so the stop is tight), JESUS 1225 for a launch check, and SantaHat only if its 5m climbs past $10k; RUDOLPH is not a setup at $145 5m. Holder, dev and bundle checks still run on each before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KEKIUS: $1,106,764 1h vol, $862,209 mcap, +828% 1h  
-  CA `2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump`
-- SantaHat: $449,996 1h vol, $83,069 mcap, +223% 1h  
-  CA `CkySovZjNFSWNK12mx7o57vKotV21S7kmPr71HEgpump`
-- Niche: $37,122 1h vol, $2,697 mcap, +48% 1h  
+- XMASMOON: $352,135 1h vol, $1,288 mcap, -97% 1h  
+  CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
+- KEKIUS: $83,769 1h vol, $218,678 mcap, +597% 1h  
+  CA `FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo`
+- Breastmas: $47,788 1h vol, $9,741 mcap, +154% 1h  
+  CA `25YvoqZBwCrHc93mac7RjRJW8NJ8W23PGCFaHiGTpump`
+- Niche: $37,133 1h vol, $2,721 mcap, +49% 1h  
   CA `BempRejQAcQPzpn9KwNAsEaVuaBMg2YjU64aHKyWpump`
-- ZECT: $34,204 1h vol, $198,494 mcap, +24% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- VTC: $29,779 1h vol, $14,302 mcap, +282% 1h  
-  CA `6vwVz5KAsyj4Ce5veKbzQ6Y5gEgULZb2VV7TNNPRETCH`
+- RAIL: $24,883 1h vol, $27,206 mcap, +1491% 1h  
+  CA `BHpznM3keSTmC7KvQCRxYGhVMqV7NXcBfriMWouuARNx`
