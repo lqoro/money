@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T05:12:41Z (paper trading, never real money)
+Updated 2026-12-24T05:27:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3125 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 57 coins being followed, 3129 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-24T05:12:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:11Z: 7 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 05:26Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 05:26Z Santa (MIGRATED, $73,158 mcap, $3,634 5m vol): REJECT, Top 10 hold 31.4% ex-pool (>25%) (V13)  
+  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
+- 05:25Z JUNE (MIGRATED, $1,601,981 mcap, $12,044 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
+  CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
+- 05:18Z Botfeed (no setup, $22,881 mcap, $3,271 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
 - 05:02Z JESUS (MIGRATED, $286,313 mcap, $14,537 5m vol): PASS at conviction 2, PASS: flow below pace, no printed higher low, and the site doesn't show the CA. Name the blocker: flow below pace. (V1, V6, V3)  
   CA `G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump`
 - 04:59Z KolMas (DIP, $291,378 mcap, $11,314 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.46x the hour's pace, under 0.6x)  
@@ -90,16 +96,10 @@ Updated 2026-12-24T05:12:41Z (paper trading, never real money)
   CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
 - 04:24Z BTCC (MIGRATED, $110,890 mcap, $77,830 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump`
-- 04:16Z JESUS (MIGRATED, $164,134 mcap, $35,014 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump`
-- 04:15Z LEAR (DIP, $285,409 mcap, $7,748 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.14x the hour's pace, under 0.6x)  
-  CA `8SvRb9mdVjy9RyHmR8MJshzzMsWDNzamY6RWSbCKpump`
-- 04:13Z KolMas (MIGRATED, $107,294 mcap, $4,774 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 77.8% of supply (>20%) (V17)  
-  CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 6, dumped 44, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 44, flat 3, open 1 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -197,11 +197,11 @@ The meta in scan_movers is a holiday-into-"classic chain" split, plus a smaller 
 ## Moving most in its scans, last 30 min (1h volume)
 - JESUS: $450,440 1h vol, $274,248 mcap, +307% 1h  
   CA `G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump`
-- BTCC: $391,288 1h vol, $1,343 mcap, -97% 1h  
-  CA `Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump`
 - KolMas: $294,052 1h vol, $291,378 mcap, +318% 1h  
   CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-- thitcho: $259,228 1h vol, $13,346 mcap, -78% 1h  
+- BTCC: $288,704 1h vol, $1,217 mcap, -99% 1h  
+  CA `Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump`
+- thitcho: $213,519 1h vol, $5,915 mcap, -90% 1h  
   CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
-- KEKIUS: $156,461 1h vol, $221,611 mcap, +432% 1h  
-  CA `9x3x5NuVUZaMdswytUeGfe7uiGpmR6uEA3QCJPNFpump`
+- JUNE: $120,740 1h vol, $1,585,978 mcap, +60% 1h  
+  CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
