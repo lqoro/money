@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T14:48:53Z (paper trading, never real money)
+Updated 2026-12-24T15:04:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3209 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 45 coins being followed, 3210 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-24T14:48:53Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:47Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 15:03Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 14:46Z ZOGE (MIGRATED, $1,306,158 mcap, $2,773 5m vol): PASS at conviction 3, PASS. ZOGE is a $1.3M ticker copy in a dead Zcash-privacy theme, with 5m flow at $2.8k and a 24% top-10 share. Blocker: "dead story" (theme pace 0.41x, bottom-buy gate failed). (V1, V6, V13)  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
-- too new / sniping: blocked 32, ran 3, dumped 28, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 4, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- bundles over the line: blocked 14, ran 2, dumped 8, flat 3, open 1 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 2, dumped 9, flat 3, open 0 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
@@ -201,11 +201,11 @@ Not quiet: the movers have real 5-minute money, but it's split across a few smal
 ## Moving most in its scans, last 30 min (1h volume)
 - BIT: $316,364 1h vol, $43,328 mcap, +80% 1h  
   CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
-- RUDOLPH: $85,959 1h vol, $61,425 mcap, +144% 1h  
-  CA `L2ZCp4hVcsrXdiBfL8JfVsxHfZB5xzmjPPneyqspump`
-- STABLEHOUSE: $62,461 1h vol, $3,176 mcap, -90% 1h  
-  CA `GBGzjc6aSt57xhsrG9Kp5j3P1Tj715eToqnHxzEqpump`
-- Waterbear: $30,273 1h vol, $20,443 mcap, -44% 1h  
-  CA `G28GnkWB4ngs9fZCfcYy41wNn2M773hXaoBmJyanSTNK`
-- MACHINE: $29,100 1h vol, $12,583 mcap, +554% 1h  
-  CA `FFyZPD1ZHQ3r2DxAG3Y1QiGQ3exPBrYfENNX5H5apump`
+- RUDOLPH: $232,970 1h vol, $19,586 mcap, -23% 1h  
+  CA `Degm7iLq1yHKR437f3XgVKC9FBc45dPi5yMx7JC3pump`
+- USEFUL: $55,927 1h vol, $10,547 mcap, +359% 1h  
+  CA `6pDTZj8F86fq4QjHLvNN8MFC7zqc2TsJpJNVPFRppump`
+- ELF: $46,195 1h vol, $16,620 mcap, -38% 1h  
+  CA `CyjUT48pMxgo5Eo59erKv8g8iCJajjsfc5aXhLFzpump`
+- ZECT: $23,241 1h vol, $123,406 mcap, +6% 1h  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
