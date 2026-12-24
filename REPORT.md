@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T08:14:23Z (paper trading, never real money)
+Updated 2026-12-24T08:29:21Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3159 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 45 coins being followed, 3160 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-24T08:14:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:13Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 08:28Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:19Z OFFICENOUN (DIP, $116,226 mcap, $3,197 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu`
 - 08:08Z KEKIUS (MIGRATED, $87,661 mcap, $14,075 5m vol): PASS at conviction 4, PASS: chasing spike, target too close. The 5m candle is up 116% on 3.8x hourly pace, and the first resistance (the $100.7k peak) is only 1.15x away. Wait for a retrace and a printed higher low. (V1, V6)  
   CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
 - 08:06Z PUMPBOOK (MIGRATED, $36,878 mcap, $6,790 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-24T08:14:23Z (paper trading, never real money)
   CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
 - 07:07Z Christmas (FINAL_STRETCH, $15,464 mcap, $20,412 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
   CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
-- 06:42Z SELFWARE (MIGRATED, $31,739 mcap, $3,177 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
-  CA `6hDfyQZeNYWU2cKEum9DgtUvDWA9tTt6k2MrKxiMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -134,11 +134,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 24, ran 2, dumped 21, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
+  - ran: SA up to 1.64x  
+    CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
 - bundles over the line: blocked 13, ran 2, dumped 8, flat 2, open 1 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
@@ -197,12 +199,12 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Trencher: The meta in the trenches is pump.fun in-jokes and holiday bags, not the news. Volume sits in holiday names (Christmas Coin, Holdmas, Santa), self-referential pump/KOL/bag names (PUMPBOOK, KolMas), and persona/character names (KEKIUS, BEARS, OFFICENOUN, 20267), many of which print little or no 5m volume. Rising: Christmas Coin (+670% 1h, $20k 5m, 63% buys), but it is six minutes old, so all its volume is one launch window. Fading: Santa ($1 of 5m volume), Holdmas and BEARS (no 5m trades), and KolMas (-23% 1h, 42% buys). The only mover that clears the $10k 5m bar at a real cap is QSOLC (Quantum Solana Classic, $594k cap, $16.6k 5m, 55% buys, +37% 1h, 3.3h old), which fits the quantum/Solana narrative; that's my first research target at conviction 5 (probe), pending holder, dev and bundle checks. PUMPBOOK (-42% dip, 74% 5m buys) is a watch only until its 5m volume gets back above $10k, and I'd keep Christmas Coin on watch until it survives several 5m windows. The crawler's KolMas (+385%, $1.09M) and ELF figures don't match scan_movers, so I discarded them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- curveball: $186,706 1h vol, $29,200 mcap, +16% 1h  
+  CA `8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump`
 - KEKIUS: $124,675 1h vol, $76,918 mcap, +89% 1h  
   CA `2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump`
-- Christmas: $114,137 1h vol, $1,949 mcap, -91% 1h  
+- Christmas: $66,841 1h vol, $1,916 mcap, -95% 1h  
   CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
-- SA: $101,727 1h vol, $44,087 mcap, -36% 1h  
-  CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
 - KEKIUS: $44,535 1h vol, $87,661 mcap, +57% 1h  
   CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
 - PUMPBOOK: $32,338 1h vol, $37,485 mcap, +407% 1h  
