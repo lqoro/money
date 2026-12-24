@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T09:44:54Z (paper trading, never real money)
+Updated 2026-12-24T10:00:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3170 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 3172 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T09:44:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:44Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 09:58Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 09:58Z PAIR (FINAL_STRETCH, $18,460 mcap, $21,123 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
+  CA `efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump`
+- 09:46Z SPC (MIGRATED, $124,318 mcap, $25,484 5m vol): REJECT, Top 10 hold 30.2% ex-pool (>25%) (V13)  
+  CA `6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH`
 - 09:31Z NICHOLAS (FINAL_STRETCH, $13,337 mcap, $2,586 5m vol): PASS at conviction 2, PASS — 5m flow at 0.51x its hourly pace and the Christmas theme at 0.05x, with two bigger same-ticker coins splitting the crowd. A holiday coin on a fading holiday. (V1, V6)  
   CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
 - 09:30Z frank (FINAL_STRETCH, $15,799 mcap, $3,058 5m vol): PASS at conviction 3, PASS: chasing a +44% 5m spike at 5.5x hourly pace on a 0.1-day-old AI-claim meme with 25 copies of the ticker and top 10 at 22%. Wait for the retrace and a higher low (V1, V6, V13).  
@@ -92,14 +96,10 @@ Updated 2026-12-24T09:44:54Z (paper trading, never real money)
   CA `47SWa8BPQBtokRuQNNy3innErT3PVmCYBG8Xuy1vpump`
 - 08:41Z EVE (MIGRATED, $33,692 mcap, $46,565 5m vol): PASS at conviction 2, PASS: a 5-minute-old pump.fun-style copy in a 12-copy "eve" field, with one linked bundle cluster holding 13.7% and a +29% spike candle. Blockers: too new, split crowd, chasing spike, target too close. (V1, V3, V6)  
   CA `EVEjohr6dETgEss7FMrmvWqCZAD7W3QwBbrf1u9yWdZy`
-- 08:38Z SA (DIP, $92,496 mcap, $15,231 5m vol): PASS at conviction 2, PASS: Super Ant is a -47% fade 24 minutes off a spike, with no printed higher low, no catalyst, and a generic "ant" story split six ways. Blocker: no catalyst. (V1, V6, V13)  
-  CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
-- 08:33Z curveball (DIP, $35,818 mcap, $3,067 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.19x the hour's pace, under 0.6x)  
-  CA `8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 8, dumped 44, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 8, dumped 44, flat 3, open 2 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -134,11 +134,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 25, ran 2, dumped 22, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 25, ran 3, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
+  - ran: GOAT up to 1.63x  
+    CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
 - bundles over the line: blocked 13, ran 2, dumped 8, flat 3, open 0 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
@@ -197,13 +199,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Meta right now is animal and mascot names plus pumpswap and pump.fun launches under about 3 hours old. Holiday is mixed: Christmas Miracle Lamb is up 370% in 1h on only $2.6k 5m, but the crawler's holiday coins are dead. The news (Trump, Decrypt, Blockworks) isn't showing up in trench flow. Rising with real money: GOAT ($55k cap, $7.6k 5m, 59% buys, 0.9h old, +98% 1h), ZECT ($91k cap, $33k 5m, 54% buys, 0.2h old, +93% 1h, tied to the ZEC chatter) and Frank the Polar Bear ($16k cap, $3k 5m, 74% buys). Fading: Super Ant -58%, Bloodkin -55%, OG -58% and EVE -86% with 14% buys. The crawler's KEKIUS setup doesn't match scan_movers (-99% 1h, zero 5m volume, $1.4k cap), so I dropped it; it also had GOAT at 6 minutes old, but the scan says 0.9h. Setups to research: ZECT as a MIGRATED probe at conviction 5, entering only on a 5m pullback that holds volume, with the stop below that pullback low; GOAT on watch for the same kind of pullback; Frank and the Lamb are under the $10k 5m bar, so watch only. Holder, dev and bundle checks still run on each before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GOAT: $294,335 1h vol, $55,117 mcap, +98% 1h  
-  CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- KEKIUS: $241,539 1h vol, $1,451 mcap, -99% 1h  
-  CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
-- ZECT: $108,603 1h vol, $91,399 mcap, +93% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- SA: $96,491 1h vol, $42,145 mcap, -58% 1h  
-  CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
-- EVE: $75,574 1h vol, $2,568 mcap, -86% 1h  
-  CA `EVEjohr6dETgEss7FMrmvWqCZAD7W3QwBbrf1u9yWdZy`
+- bruh: $64,128 1h vol, $3,405 mcap, +14% 1h  
+  CA `bruhr4F8NNjXR8ehMqcSc5zgYFhHjTB9E6coi8A2JiC`
+- NICHOLAS: $61,282 1h vol, $13,337 mcap, +370% 1h  
+  CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
+- SPC: $52,659 1h vol, $132,859 mcap, +174% 1h  
+  CA `6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH`
+- KIN: $43,163 1h vol, $5,702 mcap, -78% 1h  
+  CA `47SWa8BPQBtokRuQNNy3innErT3PVmCYBG8Xuy1vpump`
+- PAIR: $30,024 1h vol, $18,460 mcap, +268% 1h  
+  CA `efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump`
