@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T21:37:44Z (paper trading, never real money)
+Updated 2026-12-24T21:52:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 246 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3258 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 247 routine calls and 0 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 3261 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-24T21:37:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:36Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 21:51Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:51Z SANTANET (MIGRATED, $113,314 mcap, $63,677 5m vol): PASS at conviction 4, PASS: chasing spike. SANTANET is the clean santa-theme leader, but its last 5m candle is up 32.6% on 5x hourly pace, and it has no printed higher low on a 12-minute-old migration. Wait for the retrace. (Owner rule, V1, V6)  
+  CA `9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump`
+- 21:49Z CI (FINAL_STRETCH, $19,716 mcap, $19,924 5m vol): PASS at conviction 2, PASS. Same-ticker CI pumpswap at $79k is the bigger coin, this one is 13 minutes old and spiking, and the holiday meta ends tomorrow. Blocker: split crowd and chasing spike (V1, V3, V5).  
+  CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
+- 21:43Z ZECT (DIP, $215,687 mcap, $3,522 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 21:42Z Staking (FINAL_STRETCH, $17,452 mcap, $5,689 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
+  CA `8uP8Ya5y3N1SU3vaAvpCqcUz7iH1kb2JRD5trPkcpump`
+- 21:38Z Desk (FINAL_STRETCH, $21,104 mcap, $47,416 5m vol): PASS at conviction 2, PASS: Desk spiked +950% in 5m at 12x hourly pace, sellers outnumber buyers 878 to 786, and the site is a 1-day-old "trade memecoins with our capital" page. That's chasing a spike in a 4-copy field with no printed higher low (V1, V6, V13).  
+  CA `3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump`
 - 21:32Z CI (MIGRATED, $75,130 mcap, $18,882 5m vol): REJECT, Top 10 hold 30.2% ex-pool (>25%) (V13)  
   CA `BxmCZUKHmYPAmGRg4wMtD1eFKdb2eMaeqNavcrp9pump`
 - 21:31Z log(x)ball (no setup, $11,452 mcap, $18,769 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -86,27 +96,17 @@ Updated 2026-12-24T21:37:44Z (paper trading, never real money)
   CA `HC2HtqKg3YUNgUMLHDEm3tRxP4H222x6rfdBtG2vpump`
 - 21:16Z Christmas (FINAL_STRETCH, $12,701 mcap, $29,611 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `Asuep4T5Y27K1kKRuv6HHUs5dLh6zde6sBmXH1gtpump`
-- 21:15Z ONLYPUMP (MIGRATED, $206,586 mcap, $63,376 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump`
-- 21:15Z SI (MIGRATED, $158,022 mcap, $83,995 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump`
-- 20:57Z ZECT (DIP, $230,558 mcap, $3,537 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.42x the hour's pace, under 0.6x)  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 20:53Z Ultron (MIGRATED, $184,617 mcap, $2,089 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
-  CA `rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13`
-- 20:50Z JESUS (DIP, $63,549 mcap, $4,200 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 27.2% of supply (>20%) (V17)  
-  CA `5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 5, dumped 42, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 5, dumped 43, flat 2, open 3 (saving losses: keep it)
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
   - ran: botbook up to 1.65x  
     CA `CpqHszEMZ28YwqNeeiDw8TRi9s1uMfYFmj1KvAqbpump`
   - ran: Wifmas up to 1.55x  
     CA `BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump`
-- too new / sniping: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 5, dumped 29, flat 0, open 1 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
     CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
-- flow below pace: blocked 31, ran 5, dumped 24, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 29, ran 5, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- near the high / chasing: blocked 25, ran 3, dumped 19, flat 3, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 4, dumped 19, flat 3, open 1 (saving losses: keep it)
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
   - ran: KEKIUS up to 2.38x  
@@ -156,13 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
   - ran: Ladder up to 1.6x  
     CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
-- other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
-  - ran: Botfeed up to 1.71x  
-    CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
-  - ran: Elf up to 1.56x  
-    CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
-  - ran: log(x)ball up to 3.01x  
-    CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
+- dev share over 1%: blocked 8, ran 0, dumped 8, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-24, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under the simple plan, and every setup and stage is negative. The best bucket is DIP at -5.8%, but that is only 23 coins. Before costs the plan comes out about -1%, so the estimated 9.4% round-trip cost on a $10 buy is what turns it into a real loss. That matches the Nov 3 pause, where fees and slippage were $18.83 of the $25.79 lost. To break even with a +50% target and a -20% stop at 9.4% cost, about 42% of coins have to hit the target first. Overall 25.6% did, with a 95% range of roughly 20–32%, and DIP's 30.4% on 23 coins has a range of about ±19 points. So nothing is close, and one day of correlated Christmas-meta coins can't prove an edge in either direction. The would-buy question can't be answered: the routine model made zero BUY calls in 24h. The 75 coins it passed on did worse (16% ran, -17.9% net) than the 132 the checklist rejected (31.1% ran, -6.3% net). That backs its passes, but it also means clearing the checklist did not pick out better coins.
@@ -203,13 +197,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 Meta from the tape, not the news: the live flow is fresh pump.fun launches under an hour old, with 5-minute volume of $11-16k and 55-60% buys on WICK ($34k cap, $16k 5m, 60% buys) and exponential ball ($33k cap, $11k 5m, 55% buys), plus BRAWL (Outbrawl, $4.5k cap, $13.7k 5m, 53% buys, +161% in 1h) at six minutes old. The second theme is AI/robot names: "bot" ($37.5k, $16.8k 5m, 59% buys, +256% in 1h) is live, while Ultron is fading ($1.3k 5m on a $256k cap). Holiday and kek names are fading: GRINCH is -92% with $11 of 5m volume, Frosty and Chris have near-zero 5m, KEKMODE is -99% with no 5m volume, and KEKIUS is down to $591 of 5m; JESUS 1225 ($4.6k 5m, 51% buys) is the only holiday name still drawing flow. Setups to research: WICK and "bot" first, since they are the fresh launches with $10k+ 5m; ALLOWS and exponential ball are at $13-33k, where V1 says most new pairs die, so they need a dip with volume held, not a chase. Caveats: 5m volume close to market cap (WICK, ALLOWS) can be bot churn, and the crawler's RUDOLPH, SA, APEWIRE and CI picture does not appear on this tape, so I am not using it as a setup. Web confirmation was not run in this pass, so these themes are tape-only and unverified; holder, dev and bundle checks still have to run on each coin before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- eˣball: $328,360 1h vol, $81,098 mcap, +203% 1h  
-  CA `HC2HtqKg3YUNgUMLHDEm3tRxP4H222x6rfdBtG2vpump`
-- ONLYPUMP: $206,087 1h vol, $200,199 mcap, +179% 1h  
-  CA `6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump`
-- SI: $189,880 1h vol, $160,756 mcap, +168% 1h  
-  CA `Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump`
-- APEWIRE: $110,717 1h vol, $42,038 mcap, -38% 1h  
-  CA `4Ry24RzachBnmC1U3qh4Z5pEmkfqrDRo9STT6WKapump`
+- SANTANET: $154,917 1h vol, $126,380 mcap, +157% 1h  
+  CA `9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump`
+- Staking: $91,507 1h vol, $16,727 mcap, +832% 1h  
+  CA `8uP8Ya5y3N1SU3vaAvpCqcUz7iH1kb2JRD5trPkcpump`
+- CI: $73,087 1h vol, $19,716 mcap, +635% 1h  
+  CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
 - CI: $68,928 1h vol, $79,266 mcap, +101% 1h  
   CA `BxmCZUKHmYPAmGRg4wMtD1eFKdb2eMaeqNavcrp9pump`
+- Fuck: $68,831 1h vol, $1,865 mcap, -12% 1h  
+  CA `2mXwck4uPE7zYSSJ9D92x5zxt7S9EKeYpRVw4nbM5xBn`
