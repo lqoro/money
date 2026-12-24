@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T06:58:36Z (paper trading, never real money)
+Updated 2026-12-24T07:13:43Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3146 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 265 routine calls and 0 plan-limit hits in 48h
+- Watch log: 45 coins being followed, 3151 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-24T06:58:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:57Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 07:13Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:07Z Christmas (FINAL_STRETCH, $15,464 mcap, $20,412 5m vol): REJECT, Top 10 hold 27.5% ex-pool (>25%) (V13)  
+  CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
 - 06:42Z SELFWARE (MIGRATED, $31,739 mcap, $3,177 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
   CA `6hDfyQZeNYWU2cKEum9DgtUvDWA9tTt6k2MrKxiMpump`
 - 06:38Z PUMPBOOK (FINAL_STRETCH, $14,843 mcap, $1,760 5m vol): REJECT, 5m volume $1,760 is dead (<$2,000) (V1)  
@@ -94,12 +96,10 @@ Updated 2026-12-24T06:58:36Z (paper trading, never real money)
   CA `ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump`
 - 05:45Z KolMas (DIP, $187,523 mcap, $16,454 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-- 05:26Z Santa (MIGRATED, $73,158 mcap, $3,634 5m vol): REJECT, Top 10 hold 31.4% ex-pool (>25%) (V13)  
-  CA `EKfyQFrUNsqnfjcVtrjxUkyNWKCmr9zo46H2VujVpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 6, dumped 44, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 6, dumped 44, flat 3, open 2 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -113,21 +113,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
   - ran: Fartmas up to 1.54x  
     CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
-- flow below pace: blocked 33, ran 5, dumped 27, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- too new / sniping: blocked 33, ran 4, dumped 28, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 4, dumped 27, flat 0, open 1 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- near the high / chasing: blocked 26, ran 3, dumped 22, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 3, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
@@ -154,7 +154,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- dev share over 1%: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
 
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Meta: the trenches are trading pump.fun self-referential and bag-joke names, not the news. KolMas (KOL-themed, $1.09M cap, $116k 5m, 68% buys, +385% 1h) is the only mover with real flow, and ELF "The Bagworker" (+942% 1h, $20k cap, $7.1k 5m, 66% buys) and PUMPBOOK (+485% 1h, $10.4k cap, $3.4k 5m) run the same idea on younger, smaller tickers. The holiday names are fading: SANTA is -18% on $76 of 5m volume and RIZZMAS3 printed zero 5m volume, and the character jokes are dying too (JESUS -99%, thitcho -79%). Setups to research, paper only and not financial advice: KolMas on a pullback that holds volume and buy ratio (probe, conviction 5, exit below the pullback low; check who is calling it, since KOL-named coins can be exit-liquidity farms per V7/V9). ELF and PUMPBOOK are blocked for now by 5m volume under $10k and age under one hour, so no entry until they clear that bar and pass holder, dev and bundle checks. Heads-up: the crawler summary's JUNE, Tick, Botfeed and Santa figures don't match scan_movers (Santa is -18% at $56k, Botfeed is -62%, and JUNE and Tick aren't in the data), so I'm discarding those numbers as stale.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- QSOLC: $629,194 1h vol, $357,930 mcap, +30% 1h  
-  CA `ToMBSVhfkq7xnkJRN4TfvHPBziq45AXizTwjxBcpump`
-- KolMas: $591,749 1h vol, $1,092,218 mcap, +385% 1h  
-  CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-- KEKIUS: $106,282 1h vol, $87,353 mcap, +115% 1h  
-  CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
-- PUMPBOOK: $57,456 1h vol, $18,150 mcap, +923% 1h  
-  CA `B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book`
-- ELF: $43,465 1h vol, $2,262 mcap, -91% 1h  
+- HOLDMAS: $47,877 1h vol, $6,800 mcap, +238% 1h  
+  CA `7M19PEotwgpncoUzep6isf258jRrmMwJ9Nf8ZXKspump`
+- BILL: $43,773 1h vol, $22,647 mcap, -8% 1h  
+  CA `Gy2iyXYE8PfNLAF2T5kciwtbJf7MAndjEGnTyLPUpump`
+- ELF: $43,535 1h vol, $2,160 mcap, -91% 1h  
   CA `FTSvZyGh6JEEJbpCEpdKnfJFgSyWE2chJGjTwHUdpump`
+- UNAGE: $26,078 1h vol, $9,534 mcap, +405% 1h  
+  CA `HfjUHd2Upwse5hEX6Ue4gUhczqTZND2wycdeDCVpump`
+- BEARS: $22,781 1h vol, $1,822 mcap, -38% 1h  
+  CA `8sFrMAYa1e9sjY7LcTgpPT2yjqRe9593MXCcpMLHpump`
