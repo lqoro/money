@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T00:40:13Z (paper trading, never real money)
+Updated 2026-12-24T00:55:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 281 routine calls and 0 plan-limit hits in 48h
-- Watch log: 89 coins being followed, 3055 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 282 routine calls and 0 plan-limit hits in 48h
+- Watch log: 88 coins being followed, 3058 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T00:40:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:39Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 00:54Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:54Z LCATS (DIP, $62,194 mcap, $109,385 5m vol): PASS at conviction 3, PASS: LCATS is minutes old, sellers still outnumber buyers and there is no printed higher low. Bottom buy with no catalyst. Blockers: "too new", "no higher low", "flow below pace" on buy share, "no catalyst". (V1, V6)  
+  CA `3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH`
+- 00:51Z SC (MIGRATED, $115,294 mcap, $5,110 5m vol): PASS at conviction 3, PASS: Santa Claude is a late holiday coin at 0.89x theme pace, with no printed higher low, and its own site still says "CA TBA." Blocker: flow below pace / no higher low. (V1, V3, V6)  
+  CA `5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump`
 - 00:27Z bankrupt (MIGRATED, $38,525 mcap, $12,054 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
   CA `AbBkpmV3W7LdADZuAb5wMAps4kp2jNJJSzW4t1eZpump`
 - 00:26Z BRO (MIGRATED, $86,274 mcap, $33,018 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,41 +96,37 @@ Updated 2026-12-24T00:40:13Z (paper trading, never real money)
   CA `4WFtyo8pjK5FsvZvSy6UsR48xtWSFh9b7SkB5tPApump`
 - 00:05Z SC (MIGRATED, $132,205 mcap, $3,089 5m vol): PASS at conviction 2, PASS: flow below pace, at the high with no higher low, and the CA isn't on the site. Blocker: "flow below pace". Holiday copycat, late meta. (V1, V6, V9)  
   CA `5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump`
-- 23:59Z MEOWQ (FINAL_STRETCH, $20,207 mcap, $52,077 5m vol): PASS at conviction 3, PASS: chasing spike. MEOWQ is up 1077% on the 5m, 12x its hourly pace, and the AI-colony site points at another contract. Blocker: "chasing spike." (V1, V6)  
-  CA `58hKaBMEbAzNRFuH8uMDavqYJLGc1nfobJG4uE8epump`
-- 23:57Z 20267 (DIP, $334,482 mcap, $2,284 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.6% of supply (>20%) (V17)  
-  CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 6, dumped 45, flat 4, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 6, dumped 44, flat 4, open 1 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 35, ran 9, dumped 21, flat 2, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 10, dumped 21, flat 2, open 2 (saving losses: keep it)
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
   - ran: SOLCASH up to 1.52x  
     CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
   - ran: RTM up to 2.64x  
     CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
-- flow below pace: blocked 30, ran 4, dumped 25, flat 1, open 0 (saving losses: keep it)
-  - ran: Grinch up to 1.57x  
-    CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-  - ran: dih up to 2.2x  
-    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-  - ran: ZOLC up to 2.13x  
-    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- too new / sniping: blocked 30, ran 4, dumped 26, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 31, ran 4, dumped 26, flat 0, open 1 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
+- flow below pace: blocked 30, ran 4, dumped 24, flat 1, open 1 (saving losses: keep it)
+  - ran: Grinch up to 1.57x  
+    CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
+  - ran: dih up to 2.2x  
+    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+  - ran: ZOLC up to 2.13x  
+    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
 - near the high / chasing: blocked 25, ran 3, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
@@ -147,12 +147,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- falling knife / no higher low: blocked 13, ran 2, dumped 8, flat 1, open 2 (saving losses: keep it)
+- falling knife / no higher low: blocked 13, ran 2, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- dev share over 1%: blocked 12, ran 1, dumped 10, flat 1, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 11, ran 1, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
 
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 The meta right now is holiday-flavored and late: GIVEMAS, XMAS and Santa Claude (SC) are all Christmas names at $116k to $319k cap, with XMAS doing the most real flow ($27.6k 5m, 65% buys) while SC has 68% buys but only $3.2k 5m, so it's fading into the holiday. The second theme is cat and character names: MEOWQ (0.1h old, $18k cap, $53k 5m, 59% buys) and AHRI ($12.7k cap, $8.7k 5m, 55% buys, +640% in an hour) are where the fresh money is, and BRO ($75k cap, $24.8k 5m, 54% buys) rides a degen-joke style with bankrupt.exe close behind. Fading or dead: BTCKEK, fug, rAgency, bobbles, FOMOC and ZBALL all show near-zero 5m volume or 80-96% hour drops. The crawler's QBTC, SINGULARITY and BuyBack story does not appear in this scan at all, so I'm discarding it rather than anchoring on it. Setups to research, not buys: XMAS first (holiday is late, so it has to earn its way in), then BRO, then MEOWQ only as a probe at conviction 5 or less given its age; holder, dev and bundle checks must pass on each before anything gets bought. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GIVEMAS: $320,706 1h vol, $116,471 mcap, +123% 1h  
-  CA `3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump`
-- XMAS: $299,124 1h vol, $319,475 mcap, +117% 1h  
-  CA `8bKtTZQ7pMfT86u74wHhVVVhmGqrGxTB26oV8nFDpump`
 - BRO: $199,447 1h vol, $74,834 mcap, +211% 1h  
   CA `2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump`
+- LCATS: $109,385 1h vol, $62,194 mcap, +10% 1h  
+  CA `3kjWhPXo57hWx1wA3QfhyZEWpEPuNdU9X4APAsEvETCH`
+- AHRI: $96,103 1h vol, $1,939 mcap, +13% 1h  
+  CA `4WFtyo8pjK5FsvZvSy6UsR48xtWSFh9b7SkB5tPApump`
+- MEOWQ: $93,510 1h vol, $2,492 mcap, +45% 1h  
+  CA `58hKaBMEbAzNRFuH8uMDavqYJLGc1nfobJG4uE8epump`
 - bankrupt: $93,484 1h vol, $37,888 mcap, +47% 1h  
   CA `AbBkpmV3W7LdADZuAb5wMAps4kp2jNJJSzW4t1eZpump`
-- AHRI: $72,856 1h vol, $12,680 mcap, +640% 1h  
-  CA `4WFtyo8pjK5FsvZvSy6UsR48xtWSFh9b7SkB5tPApump`
