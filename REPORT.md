@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T07:59:07Z (paper trading, never real money)
+Updated 2026-12-24T08:14:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3157 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 45 coins being followed, 3159 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T07:59:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:58Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 08:13Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:08Z KEKIUS (MIGRATED, $87,661 mcap, $14,075 5m vol): PASS at conviction 4, PASS: chasing spike, target too close. The 5m candle is up 116% on 3.8x hourly pace, and the first resistance (the $100.7k peak) is only 1.15x away. Wait for a retrace and a printed higher low. (V1, V6)  
+  CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
+- 08:06Z PUMPBOOK (MIGRATED, $36,878 mcap, $6,790 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
+  CA `B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book`
 - 07:58Z KEKIUS (MIGRATED, $76,473 mcap, $2,351 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump`
 - 07:52Z SA (DIP, $44,087 mcap, $3,091 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
@@ -92,21 +96,17 @@ Updated 2026-12-24T07:59:07Z (paper trading, never real money)
   CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
 - 06:42Z SELFWARE (MIGRATED, $31,739 mcap, $3,177 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
   CA `6hDfyQZeNYWU2cKEum9DgtUvDWA9tTt6k2MrKxiMpump`
-- 06:38Z PUMPBOOK (FINAL_STRETCH, $14,843 mcap, $1,760 5m vol): REJECT, 5m volume $1,760 is dead (<$2,000) (V1)  
-  CA `B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book`
-- 06:37Z KEKIUS (MIGRATED, $78,191 mcap, $7,074 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 7, dumped 44, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 55, ran 7, dumped 44, flat 3, open 1 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 36, ran 9, dumped 24, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 36, ran 9, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: RTM up to 2.64x  
     CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
   - ran: SSI up to 2.27x  
@@ -127,23 +127,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 26, ran 2, dumped 22, flat 0, open 2 (saving losses: keep it)
-  - ran: MUNARA up to 1.94x  
-    CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-  - ran: KolMas up to 1.87x  
-    CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-- near the high / chasing: blocked 25, ran 3, dumped 21, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 26, ran 3, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- thin 5m volume: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
-  - ran: $PASS up to 1.5x  
-    CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
-  - ran: Ladder up to 1.6x  
-    CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+- falling knife (code): blocked 24, ran 2, dumped 21, flat 0, open 1 (saving losses: keep it)
+  - ran: MUNARA up to 1.94x  
+    CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
+  - ran: KolMas up to 1.87x  
+    CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
 - bundles over the line: blocked 13, ran 2, dumped 8, flat 2, open 1 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
@@ -154,6 +149,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
+- thin 5m volume: blocked 12, ran 2, dumped 9, flat 1, open 0 (saving losses: keep it)
+  - ran: $PASS up to 1.5x  
+    CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
+  - ran: Ladder up to 1.6x  
+    CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
 - dev share over 1%: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
@@ -199,11 +199,11 @@ Trencher: The meta in the trenches is pump.fun in-jokes and holiday bags, not th
 ## Moving most in its scans, last 30 min (1h volume)
 - KEKIUS: $124,675 1h vol, $76,918 mcap, +89% 1h  
   CA `2uW9KHyon84bmpiWttDHA9FT6Ykzmsh8V5JPALpSpump`
-- Christmas: $113,859 1h vol, $2,686 mcap, -88% 1h  
+- Christmas: $114,137 1h vol, $1,949 mcap, -91% 1h  
   CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
 - SA: $101,727 1h vol, $44,087 mcap, -36% 1h  
   CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
-- curveball: $40,633 1h vol, $14,145 mcap, +35% 1h  
-  CA `8SzsT917wK2AYYCNnymhAWTEu2UC4Cvrm9zohajipump`
-- HOLDMAS: $36,326 1h vol, $1,919 mcap, -81% 1h  
-  CA `7M19PEotwgpncoUzep6isf258jRrmMwJ9Nf8ZXKspump`
+- KEKIUS: $44,535 1h vol, $87,661 mcap, +57% 1h  
+  CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
+- PUMPBOOK: $32,338 1h vol, $37,485 mcap, +407% 1h  
+  CA `B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book`
