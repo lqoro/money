@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T10:00:01Z (paper trading, never real money)
+Updated 2026-12-24T10:15:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 270 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3172 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 269 routine calls and 0 plan-limit hits in 48h
+- Watch log: 47 coins being followed, 3173 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T10:00:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:58Z: 5 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 10:14Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:03Z ZECT (DIP, $76,725 mcap, $9,269 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 10:02Z GOAT (DIP, $84,938 mcap, $3,019 5m vol): REJECT, Top 10 hold 28.0% ex-pool (>25%) (V13)  
+  CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
 - 09:58Z PAIR (FINAL_STRETCH, $18,460 mcap, $21,123 5m vol): REJECT, Top 10 hold 25.3% ex-pool (>25%) (V13)  
   CA `efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump`
 - 09:46Z SPC (MIGRATED, $124,318 mcap, $25,484 5m vol): REJECT, Top 10 hold 30.2% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-24T10:00:01Z (paper trading, never real money)
   CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
 - 09:05Z bruh (FINAL_STRETCH, $15,014 mcap, $25,664 5m vol): PASS at conviction 2, PASS — 15 coins share the ticker "bruh", one bundle cluster holds 4.8%, and the dossier says it isn't the theme's volume leader. Split crowd, no story behind it (V1, V3, V13).  
   CA `bruhr4F8NNjXR8ehMqcSc5zgYFhHjTB9E6coi8A2JiC`
-- 08:50Z KIN (FINAL_STRETCH, $19,422 mcap, $30,662 5m vol): PASS at conviction 2, PASS: chasing a +380% five-minute spike in an 8-copy Bloodkin field, with no catalyst and a 7-minute-old pre-migration launch. Blocker: chasing spike / split crowd (V1, V3, V6).  
-  CA `47SWa8BPQBtokRuQNNy3innErT3PVmCYBG8Xuy1vpump`
-- 08:41Z EVE (MIGRATED, $33,692 mcap, $46,565 5m vol): PASS at conviction 2, PASS: a 5-minute-old pump.fun-style copy in a 12-copy "eve" field, with one linked bundle cluster holding 13.7% and a +29% spike candle. Blockers: too new, split crowd, chasing spike, target too close. (V1, V3, V6)  
-  CA `EVEjohr6dETgEss7FMrmvWqCZAD7W3QwBbrf1u9yWdZy`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 36, ran 9, dumped 25, flat 2, open 0 (saving losses: keep it)
-  - ran: RTM up to 2.64x  
-    CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
+- RugCheck danger: blocked 35, ran 8, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: SSI up to 2.27x  
     CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
   - ran: Fartmas up to 1.54x  
     CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
-- flow below pace: blocked 34, ran 6, dumped 26, flat 1, open 1 (saving losses: keep it)
+  - ran: ROBO up to 2.04x  
+    CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
+- flow below pace: blocked 34, ran 6, dumped 27, flat 1, open 0 (saving losses: keep it)
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
@@ -134,13 +134,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 25, ran 3, dumped 22, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 25, ran 2, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-  - ran: GOAT up to 1.63x  
-    CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
 - bundles over the line: blocked 13, ran 2, dumped 8, flat 3, open 0 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
@@ -199,13 +197,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Meta right now is animal and mascot names plus pumpswap and pump.fun launches under about 3 hours old. Holiday is mixed: Christmas Miracle Lamb is up 370% in 1h on only $2.6k 5m, but the crawler's holiday coins are dead. The news (Trump, Decrypt, Blockworks) isn't showing up in trench flow. Rising with real money: GOAT ($55k cap, $7.6k 5m, 59% buys, 0.9h old, +98% 1h), ZECT ($91k cap, $33k 5m, 54% buys, 0.2h old, +93% 1h, tied to the ZEC chatter) and Frank the Polar Bear ($16k cap, $3k 5m, 74% buys). Fading: Super Ant -58%, Bloodkin -55%, OG -58% and EVE -86% with 14% buys. The crawler's KEKIUS setup doesn't match scan_movers (-99% 1h, zero 5m volume, $1.4k cap), so I dropped it; it also had GOAT at 6 minutes old, but the scan says 0.9h. Setups to research: ZECT as a MIGRATED probe at conviction 5, entering only on a 5m pullback that holds volume, with the stop below that pullback low; GOAT on watch for the same kind of pullback; Frank and the Lamb are under the $10k 5m bar, so watch only. Holder, dev and bundle checks still run on each before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- bruh: $64,128 1h vol, $3,405 mcap, +14% 1h  
-  CA `bruhr4F8NNjXR8ehMqcSc5zgYFhHjTB9E6coi8A2JiC`
-- NICHOLAS: $61,282 1h vol, $13,337 mcap, +370% 1h  
-  CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
+- ZECT: $381,491 1h vol, $72,259 mcap, +53% 1h  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- GOAT: $59,234 1h vol, $85,330 mcap, +10% 1h  
+  CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
 - SPC: $52,659 1h vol, $132,859 mcap, +174% 1h  
   CA `6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH`
-- KIN: $43,163 1h vol, $5,702 mcap, -78% 1h  
+- KIN: $44,700 1h vol, $8,809 mcap, -65% 1h  
   CA `47SWa8BPQBtokRuQNNy3innErT3PVmCYBG8Xuy1vpump`
-- PAIR: $30,024 1h vol, $18,460 mcap, +268% 1h  
-  CA `efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump`
+- SA: $33,438 1h vol, $28,654 mcap, -31% 1h  
+  CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
