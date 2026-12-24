@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T16:34:40Z (paper trading, never real money)
+Updated 2026-12-24T16:49:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 255 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3220 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 250 routine calls and 0 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 3222 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-24T16:34:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:33Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 16:49Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 16:30Z VTC (no setup, $12,628 mcap, $2,166 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -106,20 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
   - ran: SOL2 up to 2.15x  
     CA `779FRQj4tHYm6FX1SZ7iAzAgGWwzsgjdYcTmxDQ5pump`
-- RugCheck danger: blocked 35, ran 8, dumped 24, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 9, dumped 24, flat 2, open 0 (saving losses: keep it)
   - ran: Fartmas up to 1.54x  
     CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
   - ran: ROBO up to 2.04x  
     CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
-- flow below pace: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
-  - ran: dih up to 2.2x  
-    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-  - ran: ZOLC up to 2.13x  
-    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-  - ran: zSDOGE up to 1.58x  
-    CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
 - too new / sniping: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
@@ -127,6 +120,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
+- flow below pace: blocked 30, ran 5, dumped 24, flat 1, open 0 (saving losses: keep it)
+  - ran: dih up to 2.2x  
+    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+  - ran: ZOLC up to 2.13x  
+    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
+  - ran: zSDOGE up to 1.58x  
+    CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
 - near the high / chasing: blocked 26, ran 3, dumped 20, flat 1, open 2 (saving losses: keep it)
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
-- falling knife (code): blocked 23, ran 3, dumped 20, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 22, ran 3, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
   - ran: KolMas up to 1.87x  
@@ -146,11 +146,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- bundles over the line: blocked 15, ran 2, dumped 9, flat 3, open 1 (saving losses: keep it)
+- bundles over the line: blocked 15, ran 3, dumped 9, flat 3, open 0 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
+  - ran: SantaHat up to 1.69x  
+    CA `CkySovZjNFSWNK12mx7o57vKotV21S7kmPr71HEgpump`
 - dev share over 1%: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
@@ -196,16 +198,16 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Not quiet. The loudest theme is Christmas: SantaHat ($57k cap, $41.6k 5m, 66% buys), TREE ($80k, +214% 1h, $14.8k 5m, 65% buys) and RUDOLPH on PumpSwap ($43k, $12.9k 5m, 64% buys, flat over the hour) all have real money and buyers on Christmas Eve. That makes it a holiday meta with a hard deadline: holiday metas get front-run early (V5, V9), so I'm treating 26 Dec as my time stop. Fading: the Zcash cluster (ZECT at $136k with only $2.7k 5m, flat hour), the robot and persona names (MACHINE -59% on 1h, KEKIUS thin at $2k 5m on a $136k cap), and the animal and plain-name coins (ELF, USEFUL, blizzy are dead or near it). Setups to research: SantaHat and the PumpSwap RUDOLPH if they hold about $10k 5m on a pullback. The second RUDOLPH (CA L2ZC...) at $1.2k with zero 5m and -98% looks like a vamp, so check the original via similar tokens before anything else. TREE is extended after +214%, so wait for a pullback. None of these are buys yet: holder, dev and bundle checks still have to run. Honke and BIT come only from the web text and aren't in the scan, so I'm not treating them as setups. Paper only, not financial advice.
+Not quiet. The scanner's tape is led by persona names, not Christmas: KEKIUS has $16.2k 5m and $1.1M over 1h on an $862k cap with 61% buys, and it's the only mover with real size. Christmas is second and thin in the scan: SantaHat is $6k 5m on an $83k cap (50% buys), FROSTY $1k 5m, and RUDOLPH $145 5m and flat, so I'm using these scanner numbers over the crawler's $41.6k and $12.9k claims, which don't match. Other live themes are a Zcash name (ZECT, $4k 5m on $198k), name-only and fast-launch plain names (VTC +282% on $3k 5m at 18 minutes old, JESUS 1225 at $6.5k 5m) and fading robot/animal/dog coins (MACHINE -55%, PUDGE -96% on $2 5m, RAIL +1491% with zero 5m, ZOGE dead-ish). Holiday memes run early (V5), so Christmas is late and any holiday coin is a late entry. Research setups: KEKIUS only on a pullback that holds above roughly $10k 5m (it's extended, so the stop is tight), JESUS 1225 for a launch check, and SantaHat only if its 5m climbs past $10k; RUDOLPH is not a setup at $145 5m. Holder, dev and bundle checks still run on each before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - KEKIUS: $1,106,764 1h vol, $862,209 mcap, +828% 1h  
   CA `2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump`
 - SantaHat: $449,996 1h vol, $83,069 mcap, +223% 1h  
   CA `CkySovZjNFSWNK12mx7o57vKotV21S7kmPr71HEgpump`
-- XMASMOON: $159,797 1h vol, $117,057 mcap, +159% 1h  
-  CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- TREE: $81,383 1h vol, $1,220 mcap, -98% 1h  
-  CA `2fekbZWapKsjf987LyXm1RC8BwveMAhc82CQP66mpump`
-- Niche: $36,186 1h vol, $3,010 mcap, +65% 1h  
+- Niche: $37,122 1h vol, $2,697 mcap, +48% 1h  
   CA `BempRejQAcQPzpn9KwNAsEaVuaBMg2YjU64aHKyWpump`
+- ZECT: $34,204 1h vol, $198,494 mcap, +24% 1h  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- VTC: $29,779 1h vol, $14,302 mcap, +282% 1h  
+  CA `6vwVz5KAsyj4Ce5veKbzQ6Y5gEgULZb2VV7TNNPRETCH`
