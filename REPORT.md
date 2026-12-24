@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T01:25:46Z (paper trading, never real money)
+Updated 2026-12-24T01:40:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 277 routine calls and 0 plan-limit hits in 48h
-- Watch log: 89 coins being followed, 3063 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 276 routine calls and 0 plan-limit hits in 48h
+- Watch log: 86 coins being followed, 3067 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-24T01:25:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:25Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 01:39Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:30Z QRTX (FINAL_STRETCH, $17,858 mcap, $12,003 5m vol): PASS at conviction 2, PASS: tech/AI LARP with no GitHub, a +923% hour on a 5-copy vamp field, and a 5m candle up 32%. Blocker "dead story" plus "chasing spike". (V1, V6, V13)  
+  CA `AEq7H6BXZDuWJ87RxREk4AKz9wxyDG4y2sfaXUcQpump`
 - 01:19Z Mameshiba (FINAL_STRETCH, $12,591 mcap, $28,102 5m vol): REJECT, Top 10 hold 27.7% ex-pool (>25%) (V13)  
   CA `AVG9ki1G8PuEPXCerLUAfLoikxEH2k1vu2zAyVKjpump`
 - 01:11Z BRO (MIGRATED, $144,797 mcap, $43,875 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,32 +96,23 @@ Updated 2026-12-24T01:25:46Z (paper trading, never real money)
   CA `5kxNGwybJRJzE5C588d7b5YjvgqLbjeJbzJ8VYaHpump`
 - 00:27Z bankrupt (MIGRATED, $38,525 mcap, $12,054 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
   CA `AbBkpmV3W7LdADZuAb5wMAps4kp2jNJJSzW4t1eZpump`
-- 00:26Z BRO (MIGRATED, $86,274 mcap, $33,018 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 7, dumped 44, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 7, dumped 45, flat 3, open 2 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 35, ran 9, dumped 22, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 10, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: PumpYear up to 2.01x  
     CA `6WdhWsTfJpcjTUfWhwxbSKiY8Jg2RyVFHaVwacjvpump`
   - ran: SOLCASH up to 1.52x  
     CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
   - ran: RTM up to 2.64x  
     CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
-- flow below pace: blocked 30, ran 4, dumped 24, flat 1, open 1 (saving losses: keep it)
-  - ran: Grinch up to 1.57x  
-    CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-  - ran: dih up to 2.2x  
-    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-  - ran: ZOLC up to 2.13x  
-    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
 - too new / sniping: blocked 30, ran 4, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
@@ -127,7 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- near the high / chasing: blocked 25, ran 3, dumped 21, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 29, ran 4, dumped 24, flat 1, open 0 (saving losses: keep it)
+  - ran: Grinch up to 1.57x  
+    CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
+  - ran: dih up to 2.2x  
+    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+  - ran: ZOLC up to 2.13x  
+    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
+- near the high / chasing: blocked 26, ran 3, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - falling knife (code): blocked 23, ran 1, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
-- thin 5m volume: blocked 14, ran 2, dumped 10, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 14, ran 2, dumped 10, flat 2, open 0 (saving losses: keep it)
   - ran: $PASS up to 1.5x  
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
   - ran: Ladder up to 1.6x  
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- bundles over the line: blocked 12, ran 2, dumped 7, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 12, ran 2, dumped 7, flat 3, open 0 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
@@ -192,16 +192,16 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta right now is holiday-flavored and late: GIVEMAS, XMAS and Santa Claude (SC) are all Christmas names at $116k to $319k cap, with XMAS doing the most real flow ($27.6k 5m, 65% buys) while SC has 68% buys but only $3.2k 5m, so it's fading into the holiday. The second theme is cat and character names: MEOWQ (0.1h old, $18k cap, $53k 5m, 59% buys) and AHRI ($12.7k cap, $8.7k 5m, 55% buys, +640% in an hour) are where the fresh money is, and BRO ($75k cap, $24.8k 5m, 54% buys) rides a degen-joke style with bankrupt.exe close behind. Fading or dead: BTCKEK, fug, rAgency, bobbles, FOMOC and ZBALL all show near-zero 5m volume or 80-96% hour drops. The crawler's QBTC, SINGULARITY and BuyBack story does not appear in this scan at all, so I'm discarding it rather than anchoring on it. Setups to research, not buys: XMAS first (holiday is late, so it has to earn its way in), then BRO, then MEOWQ only as a probe at conviction 5 or less given its age; holder, dev and bundle checks must pass on each before anything gets bought. Paper only, not financial advice.
+Meta, from scan_movers first: the trenches are running fresh animal and degen-joke launches. Mameshiba (0.1h old, $12.6k cap, $28k 5m, 55% buys, +572% in 1h) and BRO (1.4h old, $148k cap, $48k 5m, 52% buys, +640% in 1h) carry the real flow, and bankrupt.exe sits in the same degen-joke style with thin volume. Christmas is fading: GIVEMAS, RUDOLPH and GRINCH all spiked on the hour and are now down or running on thin 5m volume, and the holiday is nearly over. Dead or fading: ROLL, ELLIGATOR, 20267, BURNBALL, AHRI and OFFICENOUN, all with 5m volume near zero or hour drops of 25 to 93%. Setups to research, not buys: Mameshiba first, since its 5m volume is more than twice its market cap, which is a farm flag until holders and bundles clear it, and BRO second, since it has already run 6x in an hour and needs a clean holder check before any entry. Crawler stories (the trending news and the holiday summary) didn't show up as movers, so I'm not anchoring on them. Holder, dev and bundle checks are still required on each before any paper entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - BRO: $405,187 1h vol, $148,374 mcap, +640% 1h  
   CA `2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump`
-- RUDOLPH: $143,309 1h vol, $25,590 mcap, -46% 1h  
-  CA `9DHDa352gxsKVkEXLRspWJnSjX3dQE2DLqVcZfcTA8wQ`
-- ELLIGATOR: $139,364 1h vol, $7,489 mcap, -83% 1h  
+- ELLIGATOR: $140,311 1h vol, $5,679 mcap, -87% 1h  
   CA `2oDo36eCTkvgseumFvaxhJJyLzMxbw49bhhNTxNsETCH`
-- GIVEMAS: $105,666 1h vol, $151,667 mcap, +72% 1h  
-  CA `3YRykYVdUnM8JyES1EWLEtG69CBjMYi8U9KqoRK9pump`
-- MEOWQ: $91,078 1h vol, $2,388 mcap, -70% 1h  
-  CA `58hKaBMEbAzNRFuH8uMDavqYJLGc1nfobJG4uE8epump`
+- RUDOLPH: $70,063 1h vol, $11,139 mcap, -68% 1h  
+  CA `9DHDa352gxsKVkEXLRspWJnSjX3dQE2DLqVcZfcTA8wQ`
+- RUNERY: $60,077 1h vol, $6,156 mcap, +260% 1h  
+  CA `5ax5qwZbhNnsfvR2HgaULJWssXjxUddfQitWy1tDpump`
+- ROLL: $49,675 1h vol, $1,849 mcap, -92% 1h  
+  CA `7zC7z9F7GcBpZ8DaVvDLCrKKFQHsssPtpwvJysuhpump`
