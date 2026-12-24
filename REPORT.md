@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T10:15:10Z (paper trading, never real money)
+Updated 2026-12-24T10:30:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 269 routine calls and 0 plan-limit hits in 48h
-- Watch log: 47 coins being followed, 3173 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 41 coins being followed, 3179 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-24T10:15:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:14Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 10:30Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:03Z ZECT (DIP, $76,725 mcap, $9,269 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 25, ran 2, dumped 22, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 25, ran 2, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
   - ran: KolMas up to 1.87x  
@@ -201,9 +201,9 @@ Meta right now is animal and mascot names plus pumpswap and pump.fun launches un
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - GOAT: $59,234 1h vol, $85,330 mcap, +10% 1h  
   CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- SPC: $52,659 1h vol, $132,859 mcap, +174% 1h  
-  CA `6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH`
-- KIN: $44,700 1h vol, $8,809 mcap, -65% 1h  
-  CA `47SWa8BPQBtokRuQNNy3innErT3PVmCYBG8Xuy1vpump`
-- SA: $33,438 1h vol, $28,654 mcap, -31% 1h  
+- NICHOLAS: $50,270 1h vol, $22,584 mcap, -5% 1h  
+  CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
+- SA: $24,602 1h vol, $30,180 mcap, -29% 1h  
   CA `JB73qUVGVZ8EFbEnvAMp5ypfBDSPxrBFR4jRob7BJGqC`
+- RSI: $17,975 1h vol, $17,024 mcap, -26% 1h  
+  CA `6ar4nHRTmCRgoixBSuWgwK2oKAqpDP75WGx1HCtPVQ2p`
