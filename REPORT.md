@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T11:00:39Z (paper trading, never real money)
+Updated 2026-12-24T11:15:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3181 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 43 coins being followed, 3183 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-24T11:00:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:00Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 11:14Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:08Z CBUCKS (DIP, $3,588,675 mcap, $3,095 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
+  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 10:58Z MR (FINAL_STRETCH, $19,279 mcap, $11,292 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `FwpG4GjaG4obRW83rDHFpahEYSdu63M5KgNQpksvpump`
 - 10:53Z SPC (DIP, $71,697 mcap, $10,075 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-24T11:00:39Z (paper trading, never real money)
   CA `efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump`
 - 09:46Z SPC (MIGRATED, $124,318 mcap, $25,484 5m vol): REJECT, Top 10 hold 30.2% ex-pool (>25%) (V13)  
   CA `6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH`
-- 09:31Z NICHOLAS (FINAL_STRETCH, $13,337 mcap, $2,586 5m vol): PASS at conviction 2, PASS — 5m flow at 0.51x its hourly pace and the Christmas theme at 0.05x, with two bigger same-ticker coins splitting the crowd. A holiday coin on a fading holiday. (V1, V6)  
-  CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 7, dumped 44, flat 3, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 8, dumped 45, flat 2, open 3 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -134,11 +134,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 24, ran 2, dumped 21, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 3, dumped 21, flat 0, open 0 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
+  - ran: PAIR up to 2.25x  
+    CA `efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump`
 - bundles over the line: blocked 13, ran 2, dumped 8, flat 3, open 0 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
@@ -197,8 +199,6 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Meta: thin and fragmenting. Four themes show up across the movers: holiday names (Christmas Miracle Lamb, Santa Claus), animal and mascot names (Super Ant, Recursive Super Inu, Bloodkin), cartoon and joke names (bruh, BILL TO A BILL, Unage, curveball), and launches under about 16 hours old on pump.fun or pumpswap. Rising on buy pressure: bruh (+72% 1h, 80% buys, $5.3k cap) and Bloodkin (+31% 1h, 70% buys); Unage has 83% buys but only $138 of 5m volume. Fading: Super Ant -63%, curveball -66%, and Santa Claus and Eve with zero 5m buys, so the holiday theme is cooling even on Christmas Eve. The crawler's +370% on the Lamb doesn't match scan_movers (-12% 1h), so I trust the scan. Setups: none pass today. The highest 5m volume on the whole list is $1.9k (SPC), under the ~$2k dead line, so no entries. bruh is the one to watch if its 5m volume clears $2k with buys holding. ZECT, GOAT and Frank from the crawler aren't in scan_movers, so I can't confirm them here. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PAIR: $481,386 1h vol, $99,051 mcap, +312% 1h  
-  CA `efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump`
 - ZECT: $82,685 1h vol, $81,822 mcap, +51% 1h  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - SPC: $68,629 1h vol, $71,021 mcap, -45% 1h  
@@ -207,3 +207,5 @@ Meta: thin and fragmenting. Four themes show up across the movers: holiday names
   CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
 - MR: $49,316 1h vol, $19,279 mcap, +843% 1h  
   CA `FwpG4GjaG4obRW83rDHFpahEYSdu63M5KgNQpksvpump`
+- SNOWBAG: $47,946 1h vol, $10,239 mcap, +468% 1h  
+  CA `6gvHQ8GariBzaazMPcC15UFuBVycQGo2GY4nuo1dfhJU`
