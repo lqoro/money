@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T21:22:36Z (paper trading, never real money)
+Updated 2026-12-24T21:37:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 246 routine calls and 0 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3257 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 73 coins being followed, 3258 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T21:22:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:22Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 21:36Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:32Z CI (MIGRATED, $75,130 mcap, $18,882 5m vol): REJECT, Top 10 hold 30.2% ex-pool (>25%) (V13)  
+  CA `BxmCZUKHmYPAmGRg4wMtD1eFKdb2eMaeqNavcrp9pump`
+- 21:31Z log(x)ball (no setup, $11,452 mcap, $18,769 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
 - 21:21Z APEWIRE (DIP, $42,486 mcap, $14,722 5m vol): PASS at conviction 3, PASS: APEWIRE is a 70% DIP with no live story, a 5-day-old site with no CA, and theme flow at 0.67x pace. Blocker: "dead story" under the bottom-buy rule (V1, V13).  
   CA `4Ry24RzachBnmC1U3qh4Z5pEmkfqrDRo9STT6WKapump`
 - 21:20Z eˣball (DIP, $84,244 mcap, $19,726 5m vol): PASS, PASS — brain unavailable, not trading blind.  
@@ -92,20 +96,16 @@ Updated 2026-12-24T21:22:36Z (paper trading, never real money)
   CA `rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13`
 - 20:50Z JESUS (DIP, $63,549 mcap, $4,200 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 27.2% of supply (>20%) (V17)  
   CA `5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump`
-- 20:36Z bot (MIGRATED, $37,661 mcap, $16,725 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
-  CA `HNMpZFAxbU7syxgJQ3x8wby4WSxN5WfFhHEjCu7gvDpE`
-- 20:34Z eˣball (MIGRATED, $33,044 mcap, $10,965 5m vol): PASS at conviction 3, PASS: vamp field, not the leader, and it's a spike 13 minutes old. Blocker "split crowd". (V1, V3)  
-  CA `HC2HtqKg3YUNgUMLHDEm3tRxP4H222x6rfdBtG2vpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 6, dumped 42, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 5, dumped 42, flat 2, open 2 (saving losses: keep it)
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-  - ran: SOL2 up to 2.15x  
-    CA `779FRQj4tHYm6FX1SZ7iAzAgGWwzsgjdYcTmxDQ5pump`
   - ran: botbook up to 1.65x  
     CA `CpqHszEMZ28YwqNeeiDw8TRi9s1uMfYFmj1KvAqbpump`
+  - ran: Wifmas up to 1.55x  
+    CA `BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump`
 - too new / sniping: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- RugCheck danger: blocked 33, ran 7, dumped 21, flat 2, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 32, ran 9, dumped 21, flat 2, open 0 (saving losses: keep it)
   - ran: ROBO up to 2.04x  
     CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
   - ran: ICEFROG up to 1.81x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- near the high / chasing: blocked 25, ran 3, dumped 18, flat 3, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 3, dumped 19, flat 3, open 0 (saving losses: keep it)
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
   - ran: KEKIUS up to 2.38x  
@@ -156,7 +156,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
   - ran: Ladder up to 1.6x  
     CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
-- dev share over 1%: blocked 8, ran 0, dumped 8, flat 0, open 0 (saving losses: keep it)
+- other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
+  - ran: Botfeed up to 1.71x  
+    CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
+  - ran: Elf up to 1.56x  
+    CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
+  - ran: log(x)ball up to 3.01x  
+    CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
 
 ## Daily review (2026-12-24, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under the simple plan, and every setup and stage is negative. The best bucket is DIP at -5.8%, but that is only 23 coins. Before costs the plan comes out about -1%, so the estimated 9.4% round-trip cost on a $10 buy is what turns it into a real loss. That matches the Nov 3 pause, where fees and slippage were $18.83 of the $25.79 lost. To break even with a +50% target and a -20% stop at 9.4% cost, about 42% of coins have to hit the target first. Overall 25.6% did, with a 95% range of roughly 20–32%, and DIP's 30.4% on 23 coins has a range of about ±19 points. So nothing is close, and one day of correlated Christmas-meta coins can't prove an edge in either direction. The would-buy question can't be answered: the routine model made zero BUY calls in 24h. The 75 coins it passed on did worse (16% ran, -17.9% net) than the 132 the checklist rejected (31.1% ran, -6.3% net). That backs its passes, but it also means clearing the checklist did not pick out better coins.
@@ -205,5 +211,5 @@ Meta from the tape, not the news: the live flow is fresh pump.fun launches under
   CA `Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump`
 - APEWIRE: $110,717 1h vol, $42,038 mcap, -38% 1h  
   CA `4Ry24RzachBnmC1U3qh4Z5pEmkfqrDRo9STT6WKapump`
-- ZECT: $99,977 1h vol, $233,670 mcap, -42% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- CI: $68,928 1h vol, $79,266 mcap, +101% 1h  
+  CA `BxmCZUKHmYPAmGRg4wMtD1eFKdb2eMaeqNavcrp9pump`
