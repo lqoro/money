@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T14:18:41Z (paper trading, never real money)
+Updated 2026-12-24T14:33:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 264 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3204 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 260 routine calls and 0 plan-limit hits in 48h
+- Watch log: 45 coins being followed, 3206 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T14:18:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:18Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 14:32Z: 4 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 14:32Z RUDOLPH (MIGRATED, $55,666 mcap, $42,557 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 86.5% of supply (>20%) (V17)  
+  CA `L2ZCp4hVcsrXdiBfL8JfVsxHfZB5xzmjPPneyqspump`
+- 14:19Z MACHINE (FINAL_STRETCH, $12,583 mcap, $6,101 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
+  CA `FFyZPD1ZHQ3r2DxAG3Y1QiGQ3exPBrYfENNX5H5apump`
 - 14:15Z Honke (MIGRATED, $80,168 mcap, $25,198 5m vol): PASS at conviction 3, PASS: Honke is down 70% from its $270k peak and still falling (5m -32%, 1h -45%), with no printed higher low and no catalyst. Blockers: "no higher low" and "no catalyst" on a bottom buy. (V1, V6)  
   CA `3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump`
 - 14:00Z ZOGE (MIGRATED, $1,166,344 mcap, $2,391 5m vol): PASS at conviction 3, PASS — ZOGE is 5% off its 24h high after a 13% 5m candle at 10x hourly pace, the first resistance is 1.05x away, and it's above $1M. Blockers: "chasing spike", "target too close", "big cap, no room". Wait for a retrace and a printed higher low. (V1, V6)  
@@ -92,14 +96,10 @@ Updated 2026-12-24T14:18:41Z (paper trading, never real money)
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - 13:17Z wCOIN (FINAL_STRETCH, $12,571 mcap, $20,069 5m vol): PASS at conviction 3, PASS — 3-minute-old copy in a 20-coin "wrapped" field, up 7x off its $2k hourly low on a +418% 5m candle, no X, no site, no printed higher low. Spike, not structure (V1, V6, V13).  
   CA `5RijPopPVnWHNjhN6zg8oh4wRc5W6tivbPNzFKAwpump`
-- 13:07Z CBUCKS (DIP, $4,044,536 mcap, $4,655 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
-- 13:01Z PAIR (MIGRATED, $88,736 mcap, $25,018 5m vol): PASS at conviction 3, PASS — PAIR is down 74% from a $338k peak, dropped 30% on the 5m, has no printed higher low, and is one of 15 copies in a vamp field. Blockers: "no higher low", "falling knife", "split crowd", "bottom buy: narrative not rising". (V1, V6, V13)  
-  CA `efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 55, ran 6, dumped 46, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 6, dumped 47, flat 2, open 1 (saving losses: keep it)
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
-- flow below pace: blocked 33, ran 5, dumped 27, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- near the high / chasing: blocked 26, ran 3, dumped 21, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 3, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
@@ -141,12 +141,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- falling knife / no higher low: blocked 16, ran 2, dumped 12, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- bundles over the line: blocked 13, ran 2, dumped 8, flat 3, open 0 (saving losses: keep it)
+- bundles over the line: blocked 14, ran 2, dumped 8, flat 3, open 1 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
@@ -205,11 +205,11 @@ The meta is fresh launches with plain utility-style names, not one story. The co
 ## Moving most in its scans, last 30 min (1h volume)
 - Honke: $303,739 1h vol, $73,362 mcap, -49% 1h  
   CA `3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump`
-- STABLEHOUSE: $151,040 1h vol, $4,949 mcap, -80% 1h  
+- STABLEHOUSE: $104,988 1h vol, $3,520 mcap, -89% 1h  
   CA `GBGzjc6aSt57xhsrG9Kp5j3P1Tj715eToqnHxzEqpump`
-- wCOIN: $90,861 1h vol, $4,381 mcap, +81% 1h  
+- RUDOLPH: $85,959 1h vol, $61,425 mcap, +144% 1h  
+  CA `L2ZCp4hVcsrXdiBfL8JfVsxHfZB5xzmjPPneyqspump`
+- wCOIN: $46,304 1h vol, $5,086 mcap, -66% 1h  
   CA `5RijPopPVnWHNjhN6zg8oh4wRc5W6tivbPNzFKAwpump`
-- Coin: $64,355 1h vol, $6,106 mcap, -75% 1h  
-  CA `8Mj78rHoJvoWF8Z97Ug1BwKqunZq6ySvxn6LgsEGpump`
-- REC: $47,148 1h vol, $12,381 mcap, +396% 1h  
-  CA `2BEoKML4qyhZun4fKHmsvgeBmk3kLkqzwqscMabLpump`
+- Waterbear: $40,013 1h vol, $18,179 mcap, -29% 1h  
+  CA `G28GnkWB4ngs9fZCfcYy41wNn2M773hXaoBmJyanSTNK`
