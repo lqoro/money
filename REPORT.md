@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T22:53:04Z (paper trading, never real money)
+Updated 2026-12-24T23:08:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 252 routine calls and 0 plan-limit hits in 48h
-- Watch log: 85 coins being followed, 3268 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 250 routine calls and 0 plan-limit hits in 48h
+- Watch log: 86 coins being followed, 3270 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-24T22:53:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:52Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 23:07Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 23:02Z PENG (MIGRATED, $30,201 mcap, $26,779 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `5cDP6YnBqUtycvveZxJ3Qd2vrGPXo81xEnLzox6ppump`
+- 23:00Z KEKIUS (MIGRATED, $228,513 mcap, $5,134 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 80.01%  
+  CA `FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo`
+- 22:59Z wINU (MIGRATED, $53,554 mcap, $13,545 5m vol): PASS at conviction 2, PASS: falling knife. 76% off a $224k peak, 5m down 41%, no higher low, and the "inu" theme is at 0.31x its hourly pace. Blocker "falling knife / no higher low" (V1, V6).  
+  CA `7tW9WiH46yhgoUC17NsfUuwaJasdz54jzqp4Fuaypump`
 - 22:50Z ELONMAS (MIGRATED, $116,477 mcap, $31,407 5m vol): PASS at conviction 3, PASS — no printed higher low, 13 minutes old and still bleeding off its spike, and the site says "CA · TBA". Christmas-eve late money. (V1, V3, V13)  
   CA `ADZeMvLJsgRA7ftSRq9nMidcL2QtFMvX2L4ciJ6Dpump`
 - 22:48Z ONLYPUMP (MIGRATED, $171,543 mcap, $33,461 5m vol): PASS at conviction 2, PASS: bottom buy with no catalyst, a 76% drawdown still bleeding, and the CA isn't on the project's own site. Blocker: "no catalyst / narrative not alive" (V1, V6, V13).  
@@ -90,23 +96,17 @@ Updated 2026-12-24T22:53:04Z (paper trading, never real money)
   CA `7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump`
 - 22:36Z SANTANET (DIP, $103,333 mcap, $20,944 5m vol): PASS at conviction 4, PASS: DIP with flow at 0.67x pace (under the 0.7 gate), no printed higher low, and the theme at 0.71x pace under the 1x bottom-buy gate. Holders are clean, but the holiday ends tomorrow. (V1, V5, V6)  
   CA `9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump`
-- 22:35Z CI (FINAL_STRETCH, $14,478 mcap, $2,757 5m vol): PASS at conviction 3, PASS. Christmas Inu is a 25-copy holiday vamp field, flow is at 0.27x pace, and wINU leads the theme. Blockers: flow below pace, not the vamp leader, top 10 at 23.7%. Farm-shaped. (V1, V3, V6)  
-  CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- 22:28Z ZECT (DIP, $208,763 mcap, $2,410 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 22:23Z Desk (MIGRATED, $89,251 mcap, $29,780 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
-  CA `3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 5, dumped 42, flat 2, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 5, dumped 43, flat 2, open 2 (saving losses: keep it)
   - ran: botbook up to 1.65x  
     CA `CpqHszEMZ28YwqNeeiDw8TRi9s1uMfYFmj1KvAqbpump`
   - ran: Wifmas up to 1.55x  
     CA `BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump`
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
-- too new / sniping: blocked 36, ran 5, dumped 30, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 5, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- RugCheck danger: blocked 30, ran 6, dumped 21, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 6, dumped 21, flat 2, open 2 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
     CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
   - ran: KEKIUS up to 1.64x  
     CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- near the high / chasing: blocked 25, ran 3, dumped 19, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 25, ran 3, dumped 20, flat 2, open 0 (saving losses: keep it)
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
   - ran: KEKIUS up to 2.38x  
@@ -146,7 +146,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- bundles over the line: blocked 14, ran 2, dumped 8, flat 1, open 3 (saving losses: keep it)
+- bundles over the line: blocked 13, ran 2, dumped 8, flat 1, open 2 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
@@ -200,16 +200,16 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta from the scan_movers tape, not the news. Christmas/Santa carries the most volume: SANTANET (Santa Skynet, $126k cap, $46k 5m, 80% buys, +157% 1h, 12 min old) and Christmas Inu, which has two CAs (pump.fun at $19.7k and PumpSwap at $79k, both about $20k 5m, 60-82% buys). Frosty the Snowman is fading (-38% 1h, $162 5m). Second is absurdist math jokes: log(x)ball is rising ($12.7k cap, $20k 5m, 67% buys, +459% 1h, brand new), while S&P500 has zero 5m volume. Third is a Skynet/AI-robot cluster that is splitting: SANTANET rides the name, but T800 ($23 5m, 0% buys) and Ultron ($1.6k 5m on a $124k cap, -38%) are dying. Privacy/Zcash shows in the crawler's trending data, but the only tape name, ZECT, is down to $3.8k 5m, so I am not calling it a live theme. Holiday is the biggest theme, but Christmas is tomorrow, so late buyers become exit liquidity (V1, V5). Setups to research, not buys: SANTANET on a dip that holds volume; log(x)ball only on a dip with volume held, since it is a $12.7k new pair and not a chase; and Christmas Inu, only after checking which of the two CAs is the original (V3). Desk ($49.8k 5m equal to its 1h, 48% buys) looks like churn, so skip it until holders are checked. The crawler's meta_summary names (WICK, BRAWL, bot, etc.) are not on this tape, so I ignored them as unverified. No holder, dev or bundle checks have run on any of these, so none is a verdict yet. Paper only, not financial advice.
+Meta on the scan_movers tape is Christmas/Santa. It's the only theme with volume and buyers across several coins: SANTANET ($103k cap, $21k 5m, 86% buys, +110% 1h, under 1h old), ELONMAS ($140k cap, $36k 5m, 87% buys, 0.2h old), and Ponzmas on pump.fun ($11.9k cap, $9k 5m, 57% buys). It's splitting: Santa Inu is down to $2.5k 5m on an $830k cap, LIL PUMPMAS has zero buys, and Christmas Inu's PumpSwap CA is at $2 5m, so the pump.fun CA ($14.9k cap, $2.7k 5m) is the one still trading. The crawler's meta_summary figures for SANTANET and Christmas Inu don't match the tape, so I'm using the tape numbers. The Skynet/AI-robot cluster is fading (Ultron -37% at $2.5k 5m, DARWIN at zero 5m), with SANTANET the only name still riding it, and OnlyPump (-66% 1h after $35k 5m) and Jelly Accounts ($127k 5m churn on a $23k cap at 52% buys, looks like a farm) are noise. Christmas is tomorrow, so late holiday buyers become exit liquidity (V1, V5). Setups to research, not buys: SANTANET on a dip that holds 5m volume, ELONMAS only if it holds after its first pullback, and Ponzmas if its bonding volume persists; no holder, dev or bundle checks have run on any of them, so none is a verdict yet. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - ONLYPUMP: $423,307 1h vol, $180,839 mcap, -66% 1h  
   CA `6h1bF7yqYSrFVGLgGCFkazEx6HwNKNE8zZc71jvTpump`
-- SANTANET: $374,055 1h vol, $103,268 mcap, +110% 1h  
-  CA `9e3XDs34tz43PtEzFcUgScgGWb5YpCky4XfYNWr4pump`
 - SI: $265,216 1h vol, $829,681 mcap, +30% 1h  
   CA `Fr6CqWt4HqAdCgEf3eR1Q7MAq3dzeua3Gr7PTCtppump`
-- Desk: $224,112 1h vol, $90,347 mcap, +271% 1h  
-  CA `3CtVQmRgYuQzuRi2KuM8fNRnDC9cEsJeoyr6iUs4pump`
+- wINU: $242,870 1h vol, $45,473 mcap, -61% 1h  
+  CA `7tW9WiH46yhgoUC17NsfUuwaJasdz54jzqp4Fuaypump`
 - ELONMAS: $213,121 1h vol, $140,187 mcap, +130% 1h  
   CA `ADZeMvLJsgRA7ftSRq9nMidcL2QtFMvX2L4ciJ6Dpump`
+- SA: $195,709 1h vol, $340,097 mcap, +249% 1h  
+  CA `7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump`
