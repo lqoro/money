@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T11:46:30Z (paper trading, never real money)
+Updated 2026-12-24T12:01:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 267 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3186 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 46 coins being followed, 3188 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T11:46:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:46Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 12:00Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:58Z Honke (FINAL_STRETCH, $21,883 mcap, $7,218 5m vol): REJECT, Top 10 hold 30.0% ex-pool (>25%) (V13)  
+  CA `3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump`
+- 11:50Z GIANTH (no setup, $11,011 mcap, $8,427 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `FirAcpq5HqCY9YQd4PnrWwi3TH4qHZHjC2HfoWV7pump`
 - 11:40Z PQSOL (MIGRATED, $67,740 mcap, $5,576 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump`
 - 11:34Z ZECT (DIP, $104,361 mcap, $3,663 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.41x the hour's pace, under 0.6x)  
@@ -92,14 +96,10 @@ Updated 2026-12-24T11:46:30Z (paper trading, never real money)
   CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 - 10:58Z MR (FINAL_STRETCH, $19,279 mcap, $11,292 5m vol): REJECT, Top 10 hold 26.2% ex-pool (>25%) (V13)  
   CA `FwpG4GjaG4obRW83rDHFpahEYSdu63M5KgNQpksvpump`
-- 10:53Z SPC (DIP, $71,697 mcap, $10,075 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
-  CA `6mfUBPukxABGkmxDazXKKpZR9226fw4etVLvyd91ETCH`
-- 10:48Z ZECT (DIP, $79,282 mcap, $4,349 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 7, dumped 45, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 59, ran 7, dumped 46, flat 2, open 4 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
@@ -197,13 +197,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Meta is thin and split. The only theme with both volume and buyers is fresh pump.fun/pumpswap launches under about 3h old pumping 100%+ in 1h (Elf +249%, PQSOL +166%, SNOWBAG +129%, PAIR +118%, ZECT +115%), with a Zcash-linked cluster around ZECT. The holiday names are mixed: Elf and the Lamb are fresh, but Santa at 128h is dead. Animal/mascot names are fading (Recursive Super Inu -63%, Super Ant and Bloodkin at $42 to $359 of 5m volume). The crawler summary conflicts with scan_movers on bruh, Unage, Bloodkin, Super Ant and the "highest 5m volume is SPC at $1.9k" claim. I'm using scan_movers: bruh is -33% with zero 5m volume, and the top 5m volume is Everpair (PAIR) at $11.9k, not SPC. That makes PAIR (CA efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump, $204k cap, 1.5h old, 53% buys) the one setup to research now. It clears the $10k bar, but its 5m volume is only about 38% of its 1h pace, so flow is fading. Holder, dev and bundle checks still have to run before any entry. If they come back clean and 5m volume holds above $10k with buys holding, I'd take a probe at conviction 5 to 6 with a -30% stop and initials at 2x. If not, PASS, and the blocker is volume fade. Paper only, not financial advice."
 
 ## Moving most in its scans, last 30 min (1h volume)
-- PAIR: $369,259 1h vol, $203,956 mcap, +118% 1h  
-  CA `efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump`
 - ZECT: $109,118 1h vol, $103,046 mcap, +115% 1h  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - GOAT: $85,641 1h vol, $175,779 mcap, +76% 1h  
   CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- SNOWBAG: $51,731 1h vol, $9,179 mcap, +129% 1h  
-  CA `6gvHQ8GariBzaazMPcC15UFuBVycQGo2GY4nuo1dfhJU`
-- BEARINCH: $49,126 1h vol, $8,856 mcap, +274% 1h  
+- BEARINCH: $59,176 1h vol, $7,207 mcap, +204% 1h  
   CA `CXUGJRBasxRFiVu6oe3F5ybfgTE3PCsd7NAFmy5xbear`
+- MR: $26,956 1h vol, $2,700 mcap, -84% 1h  
+  CA `FwpG4GjaG4obRW83rDHFpahEYSdu63M5KgNQpksvpump`
+- SNOWBAG: $18,989 1h vol, $8,734 mcap, -4% 1h  
+  CA `6gvHQ8GariBzaazMPcC15UFuBVycQGo2GY4nuo1dfhJU`
