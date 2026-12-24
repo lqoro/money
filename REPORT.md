@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T15:04:06Z (paper trading, never real money)
+Updated 2026-12-24T15:19:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 261 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3210 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 259 routine calls and 0 plan-limit hits in 48h
+- Watch log: 44 coins being followed, 3213 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T15:04:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:03Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:18Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:18Z PUDGE (MIGRATED, $45,350 mcap, $3,804 5m vol): REJECT, Dev holds 2.1% (>1%) (V13, V17)  
+  CA `UmYZqApA41N84sjuBN8nFE2YXvfrPbuC2Qv353Bpump`
+- 15:18Z RUDOLPH (MIGRATED, $43,450 mcap, $12,928 5m vol): PASS at conviction 3, PASS — Christmas reindeer leader, but 5m flow is at 0.7x pace on a coin that just spiked +25% in 5 minutes, the theme runs at 0.43x pace, and I found no catalyst. Blockers: flow below pace, chasing spike, theme pace. (V1, V6)  
+  CA `Degm7iLq1yHKR437f3XgVKC9FBc45dPi5yMx7JC3pump`
 - 14:46Z ZOGE (MIGRATED, $1,306,158 mcap, $2,773 5m vol): PASS at conviction 3, PASS. ZOGE is a $1.3M ticker copy in a dead Zcash-privacy theme, with 5m flow at $2.8k and a 24% top-10 share. Blocker: "dead story" (theme pace 0.41x, bottom-buy gate failed). (V1, V6, V13)  
   CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 - 14:43Z ZECT (DIP, $123,406 mcap, $2,098 5m vol): REJECT, Top 10 hold 27.0% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-24T15:04:06Z (paper trading, never real money)
   CA `3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump`
 - 14:00Z ZOGE (MIGRATED, $1,166,344 mcap, $2,391 5m vol): PASS at conviction 3, PASS — ZOGE is 5% off its 24h high after a 13% 5m candle at 10x hourly pace, the first resistance is 1.05x away, and it's above $1M. Blockers: "chasing spike", "target too close", "big cap, no room". Wait for a retrace and a printed higher low. (V1, V6)  
   CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
-- 13:54Z BIT (no setup, $26,400 mcap, $1,476 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
-- 13:32Z Waterbear (no setup, $29,901 mcap, $3,817 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `G28GnkWB4ngs9fZCfcYy41wNn2M773hXaoBmJyanSTNK`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 56, ran 6, dumped 46, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 56, ran 7, dumped 46, flat 2, open 1 (saving losses: keep it)
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
@@ -113,6 +113,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
+- flow below pace: blocked 32, ran 5, dumped 25, flat 1, open 1 (saving losses: keep it)
+  - ran: dih up to 2.2x  
+    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+  - ran: ZOLC up to 2.13x  
+    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
+  - ran: zSDOGE up to 1.58x  
+    CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
 - too new / sniping: blocked 32, ran 4, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
@@ -120,13 +127,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- flow below pace: blocked 31, ran 5, dumped 25, flat 1, open 0 (saving losses: keep it)
-  - ran: dih up to 2.2x  
-    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-  - ran: ZOLC up to 2.13x  
-    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-  - ran: zSDOGE up to 1.58x  
-    CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
 - near the high / chasing: blocked 26, ran 3, dumped 20, flat 1, open 2 (saving losses: keep it)
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
@@ -156,7 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
   - ran: Ladder up to 1.6x  
     CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
-- dev share over 1%: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
 
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 Not quiet: the movers have real 5-minute money, but it's split across a few small themes, not one story. Rising: a robot/AI-style name (COGNITIVE MACHINE, MACHINE, +554% 1h, $6.1k 5m, 65% buys, 0.4h old on pump.fun at a $12.6k cap) and the Christmas reindeer (RUDOLPH, +144% 1h, $44.9k 5m, 67% buys, about 12 minutes old on PumpSwap). Plain-name coins (BIT, Stablehouse, wCOIN, Coin, REC) and the animal and Zcash plays are fading or thin: Waterbear is $671 on 5m at 40% buys, ZECT $2.1k, ZHELTER $1.1k after a +102% hour. Setups to research: Honke, the strongest MIGRATED dip candidate (PumpSwap, $73k cap, $29.7k 5m, 56% buys, down 49% in 1h); it's a dip buy only if the 40-50% correction holds with 5m volume, and holder, dev and bundle checks still have to pass. BIT is a MIGRATED candidate ($43k cap, $12.5k 5m, 59% buys, 0.8h old), but it's up 80% so wait for a pullback rather than chase. MACHINE and RUDOLPH are too young and too extended to enter; watch for a pullback with 5m volume at $10k or more. The web summary conflicts with the scan (it calls Honke +131% and Rudolph -85%), so I'm trusting the scan figures and treating the web text as data only. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- BIT: $316,364 1h vol, $43,328 mcap, +80% 1h  
-  CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
-- RUDOLPH: $232,970 1h vol, $19,586 mcap, -23% 1h  
+- RUDOLPH: $222,417 1h vol, $43,450 mcap, -0% 1h  
   CA `Degm7iLq1yHKR437f3XgVKC9FBc45dPi5yMx7JC3pump`
-- USEFUL: $55,927 1h vol, $10,547 mcap, +359% 1h  
-  CA `6pDTZj8F86fq4QjHLvNN8MFC7zqc2TsJpJNVPFRppump`
-- ELF: $46,195 1h vol, $16,620 mcap, -38% 1h  
+- RUDOLPH: $161,658 1h vol, $1,263 mcap, -95% 1h  
+  CA `L2ZCp4hVcsrXdiBfL8JfVsxHfZB5xzmjPPneyqspump`
+- ELF: $70,698 1h vol, $1,960 mcap, -93% 1h  
   CA `CyjUT48pMxgo5Eo59erKv8g8iCJajjsfc5aXhLFzpump`
-- ZECT: $23,241 1h vol, $123,406 mcap, +6% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- USEFUL: $60,043 1h vol, $1,859 mcap, -19% 1h  
+  CA `6pDTZj8F86fq4QjHLvNN8MFC7zqc2TsJpJNVPFRppump`
+- PUDGE: $59,389 1h vol, $45,258 mcap, +56% 1h  
+  CA `UmYZqApA41N84sjuBN8nFE2YXvfrPbuC2Qv353Bpump`
