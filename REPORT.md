@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T17:20:03Z (paper trading, never real money)
+Updated 2026-12-24T17:35:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 250 routine calls and 0 plan-limit hits in 48h
-- Watch log: 48 coins being followed, 3226 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 247 routine calls and 0 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 3230 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T17:20:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:19Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 17:34Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:27Z Ultron (MIGRATED, $47,034 mcap, $17,269 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
+  CA `rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13`
+- 17:21Z Jesus (MIGRATED, $58,263 mcap, $26,315 5m vol): PASS at conviction 3, PASS: chasing a spike. 5% off a $61k high, +39% on the 5m at 3.9x pace, 11 minutes old, not the theme leader, and the CA isn't on its own site. (V1, V3, V6)  
+  CA `4xKmU2vwRQuK5t3BhUgwzezpyX51JE3Lgg6BiarTpump`
 - 17:16Z VTC (FINAL_STRETCH, $13,129 mcap, $6,835 5m vol): PASS at conviction 3, PASS: Virtual Coin is a dead 2002 Reddit gem with no story, a 52% bond with sellers in charge, and a peak under $70k it never proved. Blocker: "no catalyst, dead story." (V1, V6, V13)  
   CA `6vwVz5KAsyj4Ce5veKbzQ6Y5gEgULZb2VV7TNNPRETCH`
 - 17:15Z SantaHat (MIGRATED, $302,178 mcap, $65,589 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -92,35 +96,31 @@ Updated 2026-12-24T17:20:03Z (paper trading, never real money)
   CA `6vwVz5KAsyj4Ce5veKbzQ6Y5gEgULZb2VV7TNNPRETCH`
 - 16:29Z SantaHat (MIGRATED, $84,743 mcap, $8,033 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `CkySovZjNFSWNK12mx7o57vKotV21S7kmPr71HEgpump`
-- 16:25Z ZECT (MIGRATED, $198,494 mcap, $4,741 5m vol): REJECT, Top 10 hold 27.0% ex-pool (>25%) (V13)  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 16:24Z KEKIUS (MIGRATED, $865,064 mcap, $23,064 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
-  CA `2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 6, dumped 44, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 43, flat 3, open 2 (saving losses: keep it)
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
   - ran: SOL2 up to 2.15x  
     CA `779FRQj4tHYm6FX1SZ7iAzAgGWwzsgjdYcTmxDQ5pump`
-- RugCheck danger: blocked 36, ran 8, dumped 24, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 8, dumped 23, flat 2, open 2 (saving losses: keep it)
   - ran: Fartmas up to 1.54x  
     CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
   - ran: ROBO up to 2.04x  
     CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
-- too new / sniping: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- flow below pace: blocked 29, ran 5, dumped 23, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 27, ran 5, dumped 21, flat 1, open 0 (saving losses: keep it)
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
@@ -141,14 +141,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- bundles over the line: blocked 16, ran 3, dumped 9, flat 3, open 1 (saving losses: keep it)
+- bundles over the line: blocked 16, ran 3, dumped 10, flat 3, open 0 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
   - ran: JESUS up to 1.83x  
     CA `5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump`
-- falling knife / no higher low: blocked 16, ran 2, dumped 12, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
@@ -156,7 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: Ball up to 1.67x  
     CA `3U3iUYmSwStDGDEMDmyE8K7BDzNqFCeujJmnFQobpump`
-- thin 5m volume: blocked 9, ran 2, dumped 6, flat 0, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: $PASS up to 1.5x  
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
   - ran: Ladder up to 1.6x  
@@ -205,9 +205,9 @@ Not quiet. The scanner's tape is led by persona names, not Christmas: KEKIUS has
   CA `2FimStHzEEKVLBs9Z5iH8sthENYadHQMNJhzzkASpump`
 - SantaHat: $805,638 1h vol, $302,178 mcap, +215% 1h  
   CA `CkySovZjNFSWNK12mx7o57vKotV21S7kmPr71HEgpump`
-- XMASMOON: $126,131 1h vol, $1,213 mcap, -99% 1h  
-  CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- KEKIUS: $83,769 1h vol, $218,678 mcap, +597% 1h  
-  CA `FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo`
-- Ultron: $73,276 1h vol, $17,412 mcap, -29% 1h  
+- Ultron: $103,271 1h vol, $43,701 mcap, +79% 1h  
   CA `rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13`
+- Jesus: $81,672 1h vol, $60,404 mcap, +136% 1h  
+  CA `4xKmU2vwRQuK5t3BhUgwzezpyX51JE3Lgg6BiarTpump`
+- XMASMOON: $65,367 1h vol, $1,211 mcap, -99% 1h  
+  CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
