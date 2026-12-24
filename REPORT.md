@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T20:22:07Z (paper trading, never real money)
+Updated 2026-12-24T20:37:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 247 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3250 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 248 routine calls and 0 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 3251 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-24T20:22:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:21Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 20:36Z: 7 coins, 6 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 20:36Z bot (MIGRATED, $37,661 mcap, $16,725 5m vol): REJECT, Top 10 hold 25.5% ex-pool (>25%) (V13)  
+  CA `HNMpZFAxbU7syxgJQ3x8wby4WSxN5WfFhHEjCu7gvDpE`
+- 20:34Z eˣball (MIGRATED, $33,044 mcap, $10,965 5m vol): PASS at conviction 3, PASS: vamp field, not the leader, and it's a spike 13 minutes old. Blocker "split crowd". (V1, V3)  
+  CA `HC2HtqKg3YUNgUMLHDEm3tRxP4H222x6rfdBtG2vpump`
+- 20:33Z ALLOWS (FINAL_STRETCH, $13,599 mcap, $12,075 5m vol): PASS at conviction 2, PASS. Saw-tooth chart, LARP tech, 5-day-old domain, no catalyst, top 10 at 24.8%. Blockers: "chasing spike", "dead story", "no higher low". (V3, V13, V1)  
+  CA `F4mYn2Jroa8HaAefnsLN7MWaJ1uygbcicudmmkoWpump`
+- 20:22Z WICK (MIGRATED, $36,829 mcap, $15,809 5m vol): PASS at conviction 3, PASS: 11-minute-old copy in a 13-coin WICK vamp field, and its first resistance is only 1.2x away. Blockers: "too new", "split crowd", "target too close" (V1, V3, V6).  
+  CA `HtZH721jtGUkLtH8KPZt6ZSi8sMPLZupZwyE2zD7pump`
 - 20:15Z APEWIRE (MIGRATED, $92,132 mcap, $18,935 5m vol): PASS at conviction 3, PASS: APEWIRE is under an hour old, its 5m flow is at 0.63x pace, and no higher low has printed. Its site is a 5-day-old "agents" page with no GitHub. Blocked on "too new", "flow below pace", "no higher low" and "no catalyst". (V1, V6, V3)  
   CA `4Ry24RzachBnmC1U3qh4Z5pEmkfqrDRo9STT6WKapump`
 - 20:12Z ZECT (MIGRATED, $388,034 mcap, $14,207 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
@@ -88,32 +96,24 @@ Updated 2026-12-24T20:22:07Z (paper trading, never real money)
   CA `rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13`
 - 19:53Z GRINCH (MIGRATED, $35,341 mcap, $3,381 5m vol): REJECT, LP only 72% burned/locked (V2, V3, V6)  
   CA `5y1YJJyc2R4SRAik1i7xtestkLnUKwVWKVM49jqcvaw6`
-- 19:53Z XMASS (MIGRATED, $144,237 mcap, $3,542 5m vol): PASS at conviction 2, PASS: chasing a +33% five-minute spike 3.7% off the high, on 5m flow at 0.46x pace, in a Christmas theme at 0.41x its hourly pace. The holiday tokens already dumped (V1, V6).  
-  CA `8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump`
-- 19:38Z ALLOWS (no setup, $11,370 mcap, $2,364 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `F4mYn2Jroa8HaAefnsLN7MWaJ1uygbcicudmmkoWpump`
-- 19:37Z RUDOLPH (MIGRATED, $209,513 mcap, $8,920 5m vol): PASS at conviction 3, PASS: flow below pace (0.53x hourly), first resistance only 1.24x away, and the deer/Santa theme has 25 copies with a bigger same-ticker token. Farm-shaped field, not a clean leader (V1, V3, V6).  
-  CA `HVXePzwPAz24N8WmhrisQa2L4SrCh1BAF6m3YEUWpump`
-- 19:35Z SA (MIGRATED, $144,192 mcap, $13,043 5m vol): REJECT, LP only 62% burned/locked (V2, V3, V6)  
-  CA `ETFrbEfEPmLiBVPNRDbRXYzDaLQrpqxDogkazWzspump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 8, dumped 41, flat 2, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 8, dumped 41, flat 2, open 2 (saving losses: keep it)
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
   - ran: SOL2 up to 2.15x  
     CA `779FRQj4tHYm6FX1SZ7iAzAgGWwzsgjdYcTmxDQ5pump`
-- too new / sniping: blocked 34, ran 5, dumped 28, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 36, ran 5, dumped 30, flat 0, open 1 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- RugCheck danger: blocked 32, ran 7, dumped 22, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 7, dumped 22, flat 2, open 0 (saving losses: keep it)
   - ran: ROBO up to 2.04x  
     CA `12cM3EE5NFfJie8kQvwAv1NokXq5PqW3HBccFPjKpump`
   - ran: ICEFROG up to 1.81x  
@@ -127,13 +127,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
-- near the high / chasing: blocked 26, ran 4, dumped 19, flat 2, open 1 (saving losses: keep it)
-  - ran: Gryphain up to 1.63x  
-    CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
+- near the high / chasing: blocked 26, ran 3, dumped 19, flat 2, open 2 (saving losses: keep it)
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
+  - ran: RIFFLE up to 2.23x  
+    CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
 - falling knife (code): blocked 21, ran 2, dumped 19, flat 0, open 0 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
@@ -156,11 +156,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
   - ran: Ladder up to 1.6x  
     CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
-- other: blocked 8, ran 2, dumped 6, flat 0, open 0 (saving losses: keep it)
-  - ran: Botfeed up to 1.71x  
-    CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
-  - ran: Elf up to 1.56x  
-    CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
+- dev share over 1%: blocked 8, ran 0, dumped 8, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-24, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under the simple plan, and every setup and stage is negative. The best bucket is DIP at -5.8%, but that is only 23 coins. Before costs the plan comes out about -1%, so the estimated 9.4% round-trip cost on a $10 buy is what turns it into a real loss. That matches the Nov 3 pause, where fees and slippage were $18.83 of the $25.79 lost. To break even with a +50% target and a -20% stop at 9.4% cost, about 42% of coins have to hit the target first. Overall 25.6% did, with a 95% range of roughly 20–32%, and DIP's 30.4% on 23 coins has a range of about ±19 points. So nothing is close, and one day of correlated Christmas-meta coins can't prove an edge in either direction. The would-buy question can't be answered: the routine model made zero BUY calls in 24h. The 75 coins it passed on did worse (16% ran, -17.9% net) than the 132 the checklist rejected (31.1% ran, -6.3% net). That backs its passes, but it also means clearing the checklist did not pick out better coins.
@@ -203,11 +199,11 @@ The meta is holiday characters and animal names, but the freshest Christmas toke
 ## Moving most in its scans, last 30 min (1h volume)
 - APEWIRE: $361,039 1h vol, $92,115 mcap, +274% 1h  
   CA `4Ry24RzachBnmC1U3qh4Z5pEmkfqrDRo9STT6WKapump`
-- KEKMODE: $200,183 1h vol, $1,164 mcap, -99% 1h  
+- KEKMODE: $85,183 1h vol, $1,175 mcap, -99% 1h  
   CA `8E5ffdtBsPtKWm9ehpCWcZZwSJcfT5LSXrJ8CSePpump`
-- XMASS: $92,433 1h vol, $140,263 mcap, +150% 1h  
-  CA `8bYVQevfX1PvZb1QvWEyrFmW9XZoc9joK24faHzvpump`
-- Ultron: $82,873 1h vol, $289,508 mcap, +49% 1h  
-  CA `rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13`
 - ZECT: $66,726 1h vol, $382,905 mcap, -16% 1h  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- eˣball: $54,923 1h vol, $33,044 mcap, +23% 1h  
+  CA `HC2HtqKg3YUNgUMLHDEm3tRxP4H222x6rfdBtG2vpump`
+- WICK: $47,158 1h vol, $34,222 mcap, +39% 1h  
+  CA `HtZH721jtGUkLtH8KPZt6ZSi8sMPLZupZwyE2zD7pump`
