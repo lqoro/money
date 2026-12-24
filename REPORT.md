@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T12:17:31Z (paper trading, never real money)
+Updated 2026-12-24T12:32:44Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 268 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3189 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 266 routine calls and 0 plan-limit hits in 48h
+- Watch log: 46 coins being followed, 3191 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T12:17:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:16Z: 3 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 12:31Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:20Z ZECT (DIP, $109,091 mcap, $2,321 5m vol): REJECT, Top 10 hold 26.9% ex-pool (>25%) (V13)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 12:19Z GOAT (DIP, $102,206 mcap, $2,873 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.43x the hour's pace, under 0.6x)  
+  CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
 - 12:17Z PAIR (DIP, $199,565 mcap, $18,475 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump`
 - 11:58Z Honke (FINAL_STRETCH, $21,883 mcap, $7,218 5m vol): REJECT, Top 10 hold 30.0% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-24T12:17:31Z (paper trading, never real money)
   CA `5SDYdKvwLPk3ghcVqjr94S9otATHTYa9KcdmexonXLdg`
 - 11:31Z PAIR (MIGRATED, $205,102 mcap, $14,248 5m vol): PASS at conviction 3, PASS: PAIR 5m flow is at 0.46x its hourly pace and no higher low has printed. A +122% 1h spike sitting 22% off a $264k peak is a hope, not a setup. (V1, V6)  
   CA `efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump`
-- 11:21Z Elf (no setup, $11,870 mcap, $9,100 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
-- 11:08Z CBUCKS (DIP, $3,588,675 mcap, $3,095 5m vol): REJECT, Top 10 hold 26.0% ex-pool (>25%) (V13)  
-  CA `DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 58, ran 7, dumped 47, flat 2, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 58, ran 7, dumped 46, flat 2, open 3 (saving losses: keep it)
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
@@ -127,14 +127,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
-- near the high / chasing: blocked 28, ran 4, dumped 23, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 27, ran 4, dumped 22, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
   - ran: Gryphain up to 1.63x  
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 24, ran 2, dumped 21, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 25, ran 2, dumped 21, flat 0, open 2 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
   - ran: KolMas up to 1.87x  
@@ -199,11 +199,11 @@ Meta is thin and split. The only theme with both volume and buyers is fresh pump
 ## Moving most in its scans, last 30 min (1h volume)
 - PAIR: $229,456 1h vol, $212,672 mcap, +28% 1h  
   CA `efqTwkdmewkW26CbrvMXuxBZSKcum2bjeiHHtvrpump`
-- BEARINCH: $61,423 1h vol, $2,286 mcap, -3% 1h  
+- GOAT: $80,237 1h vol, $103,935 mcap, -53% 1h  
+  CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
+- BEARINCH: $61,433 1h vol, $2,080 mcap, -12% 1h  
   CA `CXUGJRBasxRFiVu6oe3F5ybfgTE3PCsd7NAFmy5xbear`
-- Elf: $52,278 1h vol, $1,743 mcap, -93% 1h  
-  CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
-- Rudolph: $33,814 1h vol, $12,206 mcap, +331% 1h  
+- Rudolph: $52,672 1h vol, $8,355 mcap, +195% 1h  
   CA `EAvZTKBVkKssN3ev3nDnzeq8CxyrenaDrB7vHctgpump`
-- Honke: $18,510 1h vol, $21,883 mcap, +858% 1h  
-  CA `3hW85qbGH2b6niVUiMe67ffqQTBux45WuBEq8N6apump`
+- Elf: $52,372 1h vol, $1,793 mcap, -93% 1h  
+  CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
