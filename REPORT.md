@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T03:11:44Z (paper trading, never real money)
+Updated 2026-12-24T03:26:59Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 276 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3092 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 277 routine calls and 0 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 3101 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-24T03:11:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:11Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 03:26Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:20Z GOLEM (FINAL_STRETCH, $14,751 mcap, $3,191 5m vol): PASS at conviction 3, PASS. Pump.fun LARP-style AI launchpad, 20 minutes old, site doesn't show its CA, 5m flow under the $10k bar. Blockers: "too new", "dead story", "thin 5m volume". (V1, V3, V6)  
+  CA `5hxMwh5Q7dqCQnABMa5rhx37WnGjjotEX4hYfBX9pump`
+- 03:14Z LDOGE (MIGRATED, $104,099 mcap, $103,675 5m vol): PASS at conviction 2, PASS: chasing spike, six minutes old, no higher low, the site doesn't show this CA. Blockers: "chasing spike" and "too new" (V1, V6).  
+  CA `8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump`
 - 03:09Z JUNE (MIGRATED, $153,365 mcap, $181,105 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
 - 02:54Z 20267 (DIP, $303,312 mcap, $2,411 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.6% of supply (>20%) (V17)  
@@ -92,21 +96,17 @@ Updated 2026-12-24T03:11:44Z (paper trading, never real money)
   CA `E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump`
 - 02:05Z BUNO (FINAL_STRETCH, $16,502 mcap, $3,581 5m vol): REJECT, Top 10 hold 33.0% ex-pool (>25%) (V13)  
   CA `mamZzmVrpyXdS9nzpaCUv4F4VDAkmixFW8Fu7z6pump`
-- 01:57Z BRO (MIGRATED, $142,745 mcap, $8,613 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `2ZdKQhiUjA3oT1d1C8WmsENdfor7k4faPtf2T3SFpump`
-- 01:56Z friend (FINAL_STRETCH, $13,035 mcap, $7,369 5m vol): PASS at conviction 2, PASS: "friend" is a copy in a 7-coin ticker field, sitting on a 346% hour with no higher low, and its website is a real app that doesn't show this CA. Blocker: split crowd / chasing spike (V1, V3, V6).  
-  CA `5wWXh7J4yvTkTeUcbd52ZY4797eaxebzodbsscidpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 6, dumped 46, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 57, ran 6, dumped 48, flat 3, open 0 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 35, ran 9, dumped 22, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 11, dumped 22, flat 2, open 0 (saving losses: keep it)
   - ran: SOLCASH up to 1.52x  
     CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
   - ran: RTM up to 2.64x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- too new / sniping: blocked 30, ran 4, dumped 26, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 32, ran 4, dumped 26, flat 0, open 2 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: PEPINA up to 2.77x  
@@ -134,7 +134,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 23, ran 1, dumped 21, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 23, ran 1, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
 - thin 5m volume: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Trencher: The movers show three themes. First, fresh pump.fun and PumpSwap launches under about 2h old carry the volume: CONNOR (+287% in 1h, $28k 5m on a $17k cap) and ZOLC (Zolana classic, $388k 5m on a $173k cap, 90% buys). Second, crypto-nerd and post-quantum jargon: SPHINCS+ (+126% in 1h, $2.9k 5m, 58% buys) and ELLIGATORSWIFT, a cryptography term, fit the post-quantum narrative in the crawler list, but ELLIGATORSWIFT is dead now (about $1 of 5m volume). Third, animal and degen-joke names are mostly fading: both Mameshiba CAs in scan_movers are down 67% and 88% in an hour, and the name is split across two tokens, so it looks like a vamp situation. Christmas is fading in the data (RUDOLPH +46% on $1.1k 5m, GRINCH on $96 5m), though it is still two days before Dec 25, not over. The crawler summary's Mameshiba and BRO figures do not match scan_movers, so I'm ignoring them. Setups to research only: CONNOR and ZOLC, where 5m volume is 1.7x to 2.3x market cap with 59–90% buys, which is a farm pattern until holders and bundles clear it; SPHINCS+ is the cleanest narrative fit but its 5m is under the $10k floor, so it is a pass until flow comes in. Holder, dev and bundle checks are required on each before any paper entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZOLC: $608,259 1h vol, $395,918 mcap, +384% 1h  
-  CA `E8DNKm4BHMMJPmnMigYKB5m93oEBrKU4hBhD9Zafpump`
 - JUNE: $191,140 1h vol, $155,675 mcap, +165% 1h  
   CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
-- Christmas: $79,110 1h vol, $12,448 mcap, +349% 1h  
-  CA `CwT57sizGcjQAB47X4MPaytqwLA8bzuaMBVqGrTKpump`
-- CONNOR: $43,211 1h vol, $3,841 mcap, -11% 1h  
-  CA `ETyBp8X1PBLhaia76UKAgobvDRY6MuBoqPdsatjbpump`
+- LDOGE: $139,393 1h vol, $107,148 mcap, +141% 1h  
+  CA `8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump`
 - CLANKER: $35,601 1h vol, $80,743 mcap, +6% 1h  
   CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
+- T800: $30,305 1h vol, $2,648 mcap, -9% 1h  
+  CA `JE6wRZbjTM5BYDZ35PHpFtyaGHSALLZEc6xMSX7Lpump`
+- GOLEM: $27,892 1h vol, $14,826 mcap, +781% 1h  
+  CA `5hxMwh5Q7dqCQnABMa5rhx37WnGjjotEX4hYfBX9pump`
