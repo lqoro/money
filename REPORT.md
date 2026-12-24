@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T04:12:23Z (paper trading, never real money)
+Updated 2026-12-24T04:27:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 277 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3110 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 62 coins being followed, 3117 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-24T04:12:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:11Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 04:27Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:25Z OFFICENOUN (DIP, $73,950 mcap, $2,913 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `8eR2JE36nE1J4DDYJugm5yCE4nxEtkfkoS5eCmcg8UKu`
+- 04:25Z thitcho (DIP, $95,970 mcap, $24,098 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
+- 04:24Z BTCC (MIGRATED, $110,890 mcap, $77,830 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump`
+- 04:16Z JESUS (MIGRATED, $164,134 mcap, $35,014 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump`
+- 04:15Z LEAR (DIP, $285,409 mcap, $7,748 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.14x the hour's pace, under 0.6x)  
+  CA `8SvRb9mdVjy9RyHmR8MJshzzMsWDNzamY6RWSbCKpump`
+- 04:13Z KolMas (MIGRATED, $107,294 mcap, $4,774 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 77.8% of supply (>20%) (V17)  
+  CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
 - 04:05Z TWITCHMAS (FINAL_STRETCH, $12,255 mcap, $25,179 5m vol): PASS at conviction 2, PASS: chasing spike. TWITCHMAS is up 515% in 5m at 12x its hourly pace, 2.4 min old, no X, and it shares its ticker with two bigger tokens. Wait for a retrace and a printed higher low (V1, V6).  
   CA `6CkoQJ7BQgs7yhoZ44Q1ALWyvveoUPTLX1gMDBQnpump`
 - 03:54Z JUNE (MIGRATED, $844,702 mcap, $23,913 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
@@ -84,36 +96,24 @@ Updated 2026-12-24T04:12:23Z (paper trading, never real money)
   CA `6onVeT29XvQQjsyv9XAAYv8C2MZho2T6BqA8W6SzEcho`
 - 03:40Z Christmas (MIGRATED, $48,497 mcap, $18,022 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `CwT57sizGcjQAB47X4MPaytqwLA8bzuaMBVqGrTKpump`
-- 03:30Z LEAR (MIGRATED, $108,350 mcap, $16,631 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `8SvRb9mdVjy9RyHmR8MJshzzMsWDNzamY6RWSbCKpump`
-- 03:28Z thitcho (MIGRATED, $104,554 mcap, $10,263 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
-- 03:20Z GOLEM (FINAL_STRETCH, $14,751 mcap, $3,191 5m vol): PASS at conviction 3, PASS. Pump.fun LARP-style AI launchpad, 20 minutes old, site doesn't show its CA, 5m flow under the $10k bar. Blockers: "too new", "dead story", "thin 5m volume". (V1, V3, V6)  
-  CA `5hxMwh5Q7dqCQnABMa5rhx37WnGjjotEX4hYfBX9pump`
-- 03:14Z LDOGE (MIGRATED, $104,099 mcap, $103,675 5m vol): PASS at conviction 2, PASS: chasing spike, six minutes old, no higher low, the site doesn't show this CA. Blockers: "chasing spike" and "too new" (V1, V6).  
-  CA `8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump`
-- 03:09Z JUNE (MIGRATED, $153,365 mcap, $181,105 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
-- 02:54Z 20267 (DIP, $303,312 mcap, $2,411 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.6% of supply (>20%) (V17)  
-  CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 57, ran 6, dumped 48, flat 3, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 54, ran 6, dumped 45, flat 3, open 0 (saving losses: keep it)
   - ran: GENESIS up to 1.71x  
     CA `BANFfoQ4ByZx4gg6UxDECq4TU6QEFkgVtMYQZ2sPboot`
   - ran: MONA up to 1.58x  
     CA `2RvAgfPhjdj5UB4ogGpJjae5HWRs5gDV2XaDdmmDpump`
   - ran: LUG up to 1.51x  
     CA `2k8vHoj9Es3mGPbQPGo6PScupuLQ5B8mPQoLxxbApump`
-- RugCheck danger: blocked 36, ran 10, dumped 22, flat 2, open 2 (saving losses: keep it)
-  - ran: SOLCASH up to 1.52x  
-    CA `7Ss8wpsgMk9963sgtdRsSUfV4KorpNsR4g3rxkbnpump`
+- RugCheck danger: blocked 36, ran 9, dumped 22, flat 2, open 3 (saving losses: keep it)
   - ran: RTM up to 2.64x  
     CA `78uJReTMLsY41kmn3iAsdQHy8An7WnvqWtZLjyMppump`
   - ran: SSI up to 2.27x  
     CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
-- too new / sniping: blocked 33, ran 4, dumped 27, flat 0, open 2 (saving losses: keep it)
+  - ran: Fartmas up to 1.54x  
+    CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
+- too new / sniping: blocked 33, ran 4, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
   - ran: PEPINA up to 2.77x  
@@ -134,19 +134,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Gryphainr6joFxhFcTY2xzT3kXsa7TXifY7z5JtV114W`
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
-- falling knife (code): blocked 23, ran 1, dumped 22, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 24, ran 1, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: MUNARA up to 1.94x  
     CA `6TgoFJeHY1ATAh1ZJPa5AGYBnJqJj22Vecra9g6hpump`
+- bundles over the line: blocked 14, ran 3, dumped 8, flat 2, open 1 (saving losses: keep it)
+  - ran: Shoggoth up to 2.14x  
+    CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
+  - ran: JYNX up to 1.6x  
+    CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
+  - ran: KolMas up to 2.16x  
+    CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
 - thin 5m volume: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: $PASS up to 1.5x  
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
   - ran: Ladder up to 1.6x  
     CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
-- bundles over the line: blocked 13, ran 2, dumped 8, flat 2, open 1 (saving losses: keep it)
-  - ran: Shoggoth up to 2.14x  
-    CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
-  - ran: JYNX up to 1.6x  
-    CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
 - falling knife / no higher low: blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
@@ -195,13 +197,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Trencher: The live movers are almost all sub-hour pump.fun and PumpSwap launches, with market caps from about $2k to $160k. The loudest theme is a Lear/Doge animal-joke cluster: LDOGE ("Lear Doge") and LEAR ("Singing Lear") both sit near $107k cap, are about 6 minutes old, have 70-77% buys and 1h volume well above cap. That split-name pattern looks like a vamp fight until one token clears. JUNE ($156k cap, $184k 5m, 73% buys, about 6 minutes old) has the most flow with no narrative I can read from the data, and GOLEM ($14.8k cap, $3.2k 5m, 61% buys, +781% in 1h) is a small fresh launch. The crawler's CONNOR, ZOLC, SPHINCS+ and Mameshiba figures do not appear in scan_movers, so I am ignoring them. Christmas and post-quantum are news chatter, not what is trading: RUDOLPH is at 26% buys, GRINCH is down 19% on a 38-hour-old token, and ELLIGATORSWIFT is at $191 of 5m volume. Setups to research only: JUNE and LDOGE, with holder, dev and bundle checks before any paper entry. Both show 5m volume at or above cap, so farm risk is high. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- JUNE: $817,449 1h vol, $853,458 mcap, +1352% 1h  
-  CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
-- LDOGE: $216,927 1h vol, $1,206 mcap, -98% 1h  
-  CA `8j4Fkgm3agm5HjkssaaQK97AXHTxE2ayzvWP4Berpump`
-- Botfeed: $118,910 1h vol, $14,827 mcap, -36% 1h  
-  CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
-- ECHO: $83,786 1h vol, $39,843 mcap, +22% 1h  
-  CA `6onVeT29XvQQjsyv9XAAYv8C2MZho2T6BqA8W6SzEcho`
-- BRUH: $48,993 1h vol, $4,588 mcap, +136% 1h  
-  CA `HdN2DCGJkmTxM9Joeg35HpQTEbPgKUDfNeupnWiGBAGS`
+- LEAR: $679,761 1h vol, $298,632 mcap, +618% 1h  
+  CA `8SvRb9mdVjy9RyHmR8MJshzzMsWDNzamY6RWSbCKpump`
+- JESUS: $270,914 1h vol, $190,878 mcap, +183% 1h  
+  CA `G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump`
+- thitcho: $253,186 1h vol, $103,392 mcap, -4% 1h  
+  CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
+- Christmas: $176,176 1h vol, $4,796 mcap, -89% 1h  
+  CA `CwT57sizGcjQAB47X4MPaytqwLA8bzuaMBVqGrTKpump`
+- BTCC: $153,610 1h vol, $109,198 mcap, +182% 1h  
+  CA `Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump`
