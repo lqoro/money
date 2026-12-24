@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T06:13:15Z (paper trading, never real money)
+Updated 2026-12-24T06:28:25Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 272 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3138 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 271 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3142 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-24T06:13:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:12Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:27Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:18Z 20267 (DIP, $302,025 mcap, $2,033 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 22.6% of supply (>20%) (V17)  
+  CA `H3GCCB2XyjsHAYELxtoYuJEqxXqDQvXUEDtwdFT3pump`
 - 06:08Z ELF (FINAL_STRETCH, $20,265 mcap, $7,107 5m vol): PASS at conviction 3, PASS: near the high, $7.1k 5m, 24-copy vamp field at 0.06x pace. Crowd's gone, not arriving. (V1, V6, V13)  
   CA `FTSvZyGh6JEEJbpCEpdKnfJFgSyWE2chJGjTwHUdpump`
 - 05:50Z QSOLC (MIGRATED, $276,855 mcap, $13,805 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
@@ -94,8 +96,6 @@ Updated 2026-12-24T06:13:15Z (paper trading, never real money)
   CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
 - 04:44Z KEKIUS (MIGRATED, $226,464 mcap, $79,471 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `9x3x5NuVUZaMdswytUeGfe7uiGpmR6uEA3QCJPNFpump`
-- 04:39Z JUNE (MIGRATED, $1,121,092 mcap, $5,399 5m vol): REJECT, Dev holds 1.1% (>1%) (V13, V17)  
-  CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
   - ran: Fartmas up to 1.54x  
     CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
-- flow below pace: blocked 33, ran 5, dumped 26, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 33, ran 5, dumped 27, flat 1, open 0 (saving losses: keep it)
   - ran: Grinch up to 1.57x  
     CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
   - ran: dih up to 2.2x  
@@ -195,13 +195,13 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 Meta: holiday is the only theme with life in scan_movers, and it's a split. Santa Claus (122h old, $73k cap, +205% 1h, $3.7k 5m, 57% buys) and Tick (0.3h old, $4.7k cap, $4.6k 5m, 57% buys) are the holiday names still drawing buyers, with Botfeed (+123% 1h, $4.1k 5m, 53% buys) in the same flow. The chain-branded "Classic/Genesis" names (BTCC -99%, SOLGOS -73%) and character jokes (KEKIUS -97%, thitcho -94%, COINMAS -95%, TODOZZY -83%) are fading hard, with 5m volume in the tens to hundreds of dollars after six-figure hours. JUNE ($1.59M cap, $12k 5m, 46% buys, +60% 1h) is the only mover that clears the $10k 5m bar, but under half its 5m trades are buys, so it's a fade-or-dip question, not an entry. Setups to research, paper only and not financial advice: JUNE, Santa Claus and Tick, with holder, dev and bundle checks on each before any entry; Santa and Tick are still under the $10k 5m bar. The crawler's TWITCHMAS, LEAR, JESUS and QSOLC names don't appear in scan_movers, so I ignored them, and the Trump and Blockworks news isn't what's trading.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KolMas: $323,394 1h vol, $187,523 mcap, -41% 1h  
-  CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-- JESUS: $96,025 1h vol, $1,316 mcap, -99% 1h  
-  CA `G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump`
-- SANTA: $66,352 1h vol, $3,784 mcap, -85% 1h  
+- SANTA: $67,399 1h vol, $1,752 mcap, -93% 1h  
   CA `Er59UnL2ih1UzkCUPhuSAB4m1zfonbZ38b5MCBHcpump`
-- TODOZZY: $65,740 1h vol, $6,979 mcap, -71% 1h  
-  CA `2PNMik21dre1Z7VMu7WFzbNzFrNwm1XFPecr1cv8pump`
-- Botfeed: $65,512 1h vol, $18,585 mcap, +5% 1h  
+- JESUS: $66,104 1h vol, $1,293 mcap, -99% 1h  
+  CA `G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump`
+- PUMPBOOK: $52,712 1h vol, $10,386 mcap, +485% 1h  
+  CA `B5hLR9k5tc9jZwf7yqFD7XuAqqrQ7LRNTPxDsXk6book`
+- RIZZMAS3: $44,932 1h vol, $1,910 mcap, -5% 1h  
+  CA `4vHpcQkio3BYhugh3WUTJyareeNgvAHqj3Mi8Pg5pump`
+- Botfeed: $44,765 1h vol, $16,715 mcap, -62% 1h  
   CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
