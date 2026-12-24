@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-24T05:27:44Z (paper trading, never real money)
+Updated 2026-12-24T05:42:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 274 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3129 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 273 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3134 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-24T05:27:44Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:26Z: 3 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 05:42Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 05:26Z Santa (MIGRATED, $73,158 mcap, $3,634 5m vol): REJECT, Top 10 hold 31.4% ex-pool (>25%) (V13)  
@@ -113,13 +113,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `DFoGvUJAFX2mLo1Af2E4yGH3UkPMtGQ3qjWMBFAxpump`
   - ran: Fartmas up to 1.54x  
     CA `BFa5vaBZVYFAmozv4bCBVZUX3GMXahTNG3aaQT79pump`
-- flow below pace: blocked 33, ran 5, dumped 27, flat 1, open 0 (saving losses: keep it)
-  - ran: Grinch up to 1.57x  
-    CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
-  - ran: dih up to 2.2x  
-    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
-  - ran: ZOLC up to 2.13x  
-    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
 - too new / sniping: blocked 33, ran 4, dumped 28, flat 0, open 1 (saving losses: keep it)
   - ran: WNFT up to 1.99x  
     CA `3keZZF8saAmZGijh18n45kzTxk8BhhsoG2dV3wn6wNFT`
@@ -127,6 +120,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
+- flow below pace: blocked 32, ran 5, dumped 26, flat 1, open 0 (saving losses: keep it)
+  - ran: Grinch up to 1.57x  
+    CA `FmfvfVzs34gWQgCQ2w4qdP8ZBX9JvS3fPFJawJJJ6Ler`
+  - ran: dih up to 2.2x  
+    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+  - ran: ZOLC up to 2.13x  
+    CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
 - near the high / chasing: blocked 27, ran 3, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: BREED up to 1.61x  
     CA `CMc7YYT1hLreuSAbkZtLNHp6M5bunXsZxiZ5vM6qpump`
@@ -192,16 +192,16 @@ Nothing has a positive edge after costs yet. Across 230 settled coins the simple
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta in scan_movers is a holiday-into-"classic chain" split, plus a smaller pocket of character jokes. The crawler's news stories (Trump, Blockworks, exchange rates) and its LDOGE/JUNE/GOLEM names are not what is trading in these movers, so I'm ignoring them. Holiday is the clearest theme: TWITCHMAS (0h old, $17k cap, $28k 5m, 64% buys, +765% 1h) is taking over from the original Christmas, which is down 89% at $4.8k, the usual fading-original pattern. Chain-branded "classic/genesis" names are the second cluster: BTCC (Bitcoin Classic, $109k cap, $80k 5m, 83% buys) and SOLGOS, with QSOLC riding post-quantum chatter, though its 100% buy ratio sits on $1 of 5m volume and means nothing. Fading: Christmas, creb (0% buys), CASEFILE, Botfeed and OFFICENOUN (19% buys on a 72h-old token). Setups to research only, with holder, dev and bundle checks before any paper entry: TWITCHMAS, BTCC and LEAR (Singing Lear, $299k, +618% 1h, under an hour old); JESUS (95% buys in its first 12 minutes) reads like a bundle until proven otherwise. Paper only, not financial advice.
+Meta: holiday is the only theme with life in scan_movers, and it's a split. Santa Claus (122h old, $73k cap, +205% 1h, $3.7k 5m, 57% buys) and Tick (0.3h old, $4.7k cap, $4.6k 5m, 57% buys) are the holiday names still drawing buyers, with Botfeed (+123% 1h, $4.1k 5m, 53% buys) in the same flow. The chain-branded "Classic/Genesis" names (BTCC -99%, SOLGOS -73%) and character jokes (KEKIUS -97%, thitcho -94%, COINMAS -95%, TODOZZY -83%) are fading hard, with 5m volume in the tens to hundreds of dollars after six-figure hours. JUNE ($1.59M cap, $12k 5m, 46% buys, +60% 1h) is the only mover that clears the $10k 5m bar, but under half its 5m trades are buys, so it's a fade-or-dip question, not an entry. Setups to research, paper only and not financial advice: JUNE, Santa Claus and Tick, with holder, dev and bundle checks on each before any entry; Santa and Tick are still under the $10k 5m bar. The crawler's TWITCHMAS, LEAR, JESUS and QSOLC names don't appear in scan_movers, so I ignored them, and the Trump and Blockworks news isn't what's trading.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- JESUS: $450,440 1h vol, $274,248 mcap, +307% 1h  
-  CA `G5Lr3RVpS7AHodLJcwaxmYp69Ravf6j4dLggvkrppump`
-- KolMas: $294,052 1h vol, $291,378 mcap, +318% 1h  
-  CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-- BTCC: $288,704 1h vol, $1,217 mcap, -99% 1h  
-  CA `Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump`
-- thitcho: $213,519 1h vol, $5,915 mcap, -90% 1h  
+- thitcho: $130,576 1h vol, $13,562 mcap, -94% 1h  
   CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
 - JUNE: $120,740 1h vol, $1,585,978 mcap, +60% 1h  
   CA `4zNvaRvz75H8GvNEzKJ1vBoAgBJd7zvC4gqpNdxjpump`
+- BTCC: $106,650 1h vol, $1,209 mcap, -99% 1h  
+  CA `Gs3rGBbjcwGHbhqxddYXRGVWL64so18cqCnJRiMspump`
+- KEKIUS: $68,019 1h vol, $1,134 mcap, -99% 1h  
+  CA `9x3x5NuVUZaMdswytUeGfe7uiGpmR6uEA3QCJPNFpump`
+- TODOZZY: $60,359 1h vol, $4,073 mcap, -83% 1h  
+  CA `2PNMik21dre1Z7VMu7WFzbNzFrNwm1XFPecr1cv8pump`
