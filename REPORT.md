@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T10:14:46Z (paper trading, never real money)
+Updated 2026-12-25T10:29:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 213 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3166 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 58 coins being followed, 3168 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-25T10:14:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:14Z: 6 coins, 6 with pairs, 1 passed the market filters, 1 researched
+- 10:28Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 10:24Z RACCT (MIGRATED, $130,579 mcap, $4,862 5m vol): REJECT, Top 10 hold 28.6% ex-pool (>25%) (V13)  
+  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
+- 10:22Z Imagine (DIP, $1,260,799 mcap, $2,535 5m vol): REJECT, Dev holds 1.9% (>1%) (V13, V17)  
+  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
+- 10:21Z HELP (no setup, $12,405 mcap, $26,576 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `69y6JDMRVqbQRrZfjDh21nX8cFWZm2ziWkb7guL5HELP`
 - 10:14Z STAMP (MIGRATED, $72,821 mcap, $28,988 5m vol): PASS at conviction 3, PASS: too new, no higher low, and no catalyst for a bottom buy. Migrated 22 min ago and down 38.6% from a $118k peak in that time. The only story is the Help Somebody charity campaign, which the radar calls fading. (V1, V3, V6)  
   CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
 - 10:13Z Christmas (FINAL_STRETCH, $20,152 mcap, $5,488 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -90,30 +96,24 @@ Updated 2026-12-25T10:14:46Z (paper trading, never real money)
   CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
 - 09:57Z KEKMAS (MIGRATED, $221,554 mcap, $3,020 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
-- 09:52Z Jesus (DIP, $180,492 mcap, $2,941 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 52.2% of supply (>20%) (V17)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- 09:51Z HELP (MIGRATED, $2,925,165 mcap, $12,261 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
-  CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
-- 09:46Z DSI (MIGRATED, $337,549 mcap, $6,925 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 38, flat 2, open 5 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 7, dumped 39, flat 2, open 4 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: ZECT up to 1.61x  
     CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
-- RugCheck danger: blocked 35, ran 7, dumped 22, flat 0, open 6 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 7, dumped 23, flat 0, open 5 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
     CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
   - ran: KEKIUS up to 1.64x  
     CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- too new / sniping: blocked 33, ran 4, dumped 26, flat 0, open 3 (saving losses: keep it)
+- too new / sniping: blocked 33, ran 5, dumped 26, flat 0, open 2 (saving losses: keep it)
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
     CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
-- dev share over 1%: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: STAMPED up to 1.57x  
     CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
 - thin 5m volume: blocked 7, ran 2, dumped 4, flat 0, open 1 (saving losses: keep it)
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 Trencher read: scan_movers shows two live themes and one fading. Christmas/holiday is rising in fresh coins: Christmas ($13.7k 5m, 6 min old, 48% buys, $9.4k cap), Merry Kekmas ($2.4k 5m, 69% buys) and Who Shot Santa ($422 5m). Most of that volume is thin, and today is Christmas Day, so the seasonal meta is probably late (V5 says metas front-run their holiday). AI/robot names are the only theme with real size: Ultron ($56.9k 5m, 70% buys, $202k cap, 3.6h old, +569% 1h) and Digital Super Inu ($7.9k 5m, 69% buys, +74% 1h, below the $10k bar). Help/charity names are fading: HELP SOMEBODY is $13.1k 5m at 51% buys on a $2.9M cap, and The Helping Bull is $2.5k. The crawler summary (Santa Jesus, $62.8k HELP, Ultron -73%) does not match scan_movers, so I'm ignoring it. Setups to research, not buy yet: Ultron, only on a pullback that holds 5m volume with a stop written before entry, since it is vertical and the only coin clearing $10k with strong buys; Christmas only after its first dump and reclaim, because it is six minutes old and holder, dev and bundle checks haven't run. Holder, dev and bundle checks are not run on any of these, so nothing is cleared. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- HELP: $613,211 1h vol, $2,927,915 mcap, +23% 1h  
-  CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
 - STAMP: $264,624 1h vol, $70,755 mcap, +174% 1h  
   CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
-- ULTRON: $249,454 1h vol, $202,286 mcap, +569% 1h  
-  CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
-- KEKMAS: $140,128 1h vol, $218,062 mcap, +15% 1h  
-  CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
-- DSI: $116,533 1h vol, $338,429 mcap, +74% 1h  
-  CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
+- RACCT: $98,109 1h vol, $128,846 mcap, +15% 1h  
+  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
+- Mootoo: $52,078 1h vol, $13,579 mcap, +551% 1h  
+  CA `3mYoVJJgNHvETeRK5bNvCqJPDFJViEyzLsp28uJepump`
+- Christmas: $51,077 1h vol, $20,152 mcap, +788% 1h  
+  CA `CLeEmbm6tqS9G34ukNk4fHoCY5fidDoWsDXBWcUUpump`
+- TRANSPARENCY: $42,485 1h vol, $17,804 mcap, +404% 1h  
+  CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
