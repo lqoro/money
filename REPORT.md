@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T14:02:42Z (paper trading, never real money)
+Updated 2026-12-25T14:17:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3195 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 204 routine calls and 0 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 3198 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T14:02:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:02Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 14:17Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:12Z KEKIUS (DIP, $96,961 mcap, $3,208 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 78.0% of supply (>20%) (V17)  
+  CA `FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo`
+- 14:12Z RACCT (MIGRATED, $135,283 mcap, $3,603 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
+  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
 - 13:57Z Niche (FINAL_STRETCH, $21,060 mcap, $6,872 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `ED7z3aqN8SyqvJJ6B4fHjqKVFZZHhm4GUkNNairhpump`
 - 13:53Z HIVE (MIGRATED, $53,788 mcap, $2,274 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-25T14:02:42Z (paper trading, never real money)
   CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
 - 13:17Z PIE (MIGRATED, $554,277 mcap, $3,093 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
-- 13:10Z Imagine (DIP, $961,458 mcap, $792 5m vol): REJECT, 5m volume $792 is dead (<$2,000) (V1)  
-  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
-- 13:08Z HIVE (MIGRATED, $43,422 mcap, $12,656 5m vol): PASS at conviction 3, PASS — flow at 0.82x pace, 43 minutes old, entry would sit far above any printed higher low, and a 4.5% bundle inside a 14-copy hive field. Blockers: flow below pace, too new, mid-range, no bottom-buy catalyst (V1, V3, V6).  
-  CA `x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -132,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- bundles over the line: blocked 20, ran 2, dumped 16, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
@@ -192,16 +192,16 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are thin and split across several small themes, not one. Rising: fresh pump.fun names with buy-heavy flow, HIVE (Hivemind, 0.7h old, $46k cap, +75% 1h, 55% buys, $12.9k 5m) and FKFS (Fat Kid Fatter Stacks, +72% 1h, 74% buys, $10.2k 5m), plus ZBOND (+71%, 64% buys, $6.2k 5m, under the bar). Help/charity names are mixed: HELP SOMEBODY has $10.8k 5m and 72% buys on a $2.7M cap but is down 12% 1h, while THE HELPING BULL runs on $394 5m and JESUS is quiet, and the holiday KEKMAS (+47%) is fading now that Christmas is today. Fading: jellyball -74%, Example -89%, TRANSPARENCY -59%, Mootoo -45% at 12% buys, and ZECT (the privacy/ZEC name) at -11% on $3k 5m, so ZEC is not carrying volume in this scan. Setups to research now: HIVE as a small probe only if its 5m holds above $10k with the stop written first; FKFS on a pullback that keeps its 5m volume; HELP SOMEBODY as a watch only if its 5m stays above $10k. The crawler's summary numbers (ZECT $36.5k 5m, zbond +1075%, the "Example" +405%, STAMP $13.9k) don't match scan_movers, so I used scan_movers only; holder, dev and bundle checks still run on each before any entry. Paper only, not financial advice.
+Trencher: The tape is thin. The best 5-minute volume in scan_movers is Niche at $6.9k, and nothing clears the $10k bar, so this is a quiet market, not a meta. The rising pocket is small, fresh pump.fun names with buy-heavy flow: Niche (64% buys, +1055% 1h on a $21k cap) and HIVE (50% buys, +114% 1h on $2.3k 5m). A help/charity theme (HELP SOMEBODY, THE HELPING BULL, So Did Jesus) has buyers but little volume. Fading: KEKMAS, the Christmas name (-21% 1h), ZECT on the ZEC/privacy theme (-32% 1h, 45% buys), and the older Raydium and Meteora names with almost no 5m volume. Trump news is not showing up in the trenches. The crawler's HIVE and FKFS numbers don't match scan_movers (FKFS is -99% with $54 5m and 0% buys), so I ignored them. Setups to research: Niche only as a probe if its 5m holds above $10k after dev, holder and bundle checks, with the stop written first, since a +1000% hour is exit liquidity until proven otherwise. HIVE and HELP SOMEBODY are watch-only until 5m clears $10k. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - ZECT: $114,155 1h vol, $316,768 mcap, -32% 1h  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - HIVE: $111,585 1h vol, $52,602 mcap, +114% 1h  
   CA `x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z`
-- DSI: $97,424 1h vol, $362,385 mcap, -4% 1h  
-  CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
-- HELP: $95,782 1h vol, $2,788,100 mcap, -4% 1h  
-  CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
-- FKFS: $85,386 1h vol, $1,486 mcap, -99% 1h  
+- FKFS: $63,767 1h vol, $1,398 mcap, -99% 1h  
   CA `CFDzXqtLz8dPQFUjhcsC2sXuFVHkv3hSjBuMaKBpump`
+- KEKMAS: $48,538 1h vol, $158,924 mcap, -21% 1h  
+  CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
+- Niche: $39,586 1h vol, $21,060 mcap, +1055% 1h  
+  CA `ED7z3aqN8SyqvJJ6B4fHjqKVFZZHhm4GUkNNairhpump`
