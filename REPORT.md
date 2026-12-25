@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T07:57:52Z (paper trading, never real money)
+Updated 2026-12-25T08:12:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 51 coins being followed, 3143 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 51 coins being followed, 3145 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T07:57:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:57Z: 8 coins, 8 with pairs, 1 passed the market filters, 1 researched
+- 08:12Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:05Z ULTRON (MIGRATED, $110,500 mcap, $6,229 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
+- 07:58Z 2099 (DIP, $181,223 mcap, $9,445 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 57.3% of supply (>20%) (V17)  
+  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
 - 07:57Z ZECT (MIGRATED, $363,415 mcap, $3,380 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - 07:51Z JESUS (MIGRATED, $286,402 mcap, $133,429 5m vol): REJECT, Top 10 hold 44.9% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-25T07:57:52Z (paper trading, never real money)
   CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 - 07:09Z nousball (FINAL_STRETCH, $19,540 mcap, $32,757 5m vol): PASS at conviction 2, PASS — up 237% in 5 minutes at 12x its hourly pace, in a 14-copy "engine" vamp field with no X, no site, and nothing on the radar. Chasing a spike (V1, V6, V13).  
   CA `Dcj44K4KsQbZs8Sh7AksTGJ1sjUpL6XeyUiNphZjpump`
-- 06:54Z SANT (MIGRATED, $276,701 mcap, $95,186 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump`
-- 06:52Z Fronke (FINAL_STRETCH, $24,490 mcap, $24,336 5m vol): REJECT, Top 10 hold 29.5% ex-pool (>25%) (V13)  
-  CA `3m5ZkPj9sgo273AucNLTFbygJtbvyK3Vf9i7SvjTpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 4, dumped 42, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 4, dumped 41, flat 2, open 4 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- bundles over the line: blocked 17, ran 2, dumped 11, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 18, ran 2, dumped 11, flat 2, open 3 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
@@ -192,16 +192,16 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are running two live themes, Christmas and sci-fi/robot names, while the Jesus and joke launches are dead. Santa Ant (pumpswap, $280k cap, $94k 5m, 96% buys, 2.4h old) has the cleanest flow in the set and is the strongest Christmas name, with Exponential XMass ($15k cap, +114% 1h, 63% buys) as the small rider. Ultron on pumpswap ($80k cap, $16k 5m, 67% buys, +90% 1h) is the live robot name. The crawler's "-28% fading" read matches the raydium copy ($105 5m), not the real one, so confirm which contract you're looking at. Rising: Christmas and robot names. Fading or dead: JESUS 1225 ($389 5m), So Did Jesus ($101 5m), Solana 3000, Kekius, stairwell, FUGGLER and 2027 coin. Setups, paper only: SANT on a pullback with a written stop, conviction 5, probe size, because Christmas is today and new holiday launches are late (V1, V6). Fronke ($24k, +946% in about 6 minutes, still on the pump.fun curve) is PASS until it cools, since a pre-bond dump and a parabolic chart are the blockers (V1). Ultron stays on watch until it is about an hour old and holds $10k on 5m. Not financial advice.
+The live meta is Christmas. Santa-named coins carry the volume: SANTAGATE ($24k 5m, 58% buys), Santa Jesus ($23k 5m, 68% buys) and Santa Ant ($14k 5m, 99% buys, $433k cap) are the only coins in the scan clearing the $10k 5m bar. The crawler's summary doesn't match scan_movers (it has SANT at $280k and JESUS as dead at $389 5m), so I'm going with the scan numbers. The second theme is future-year names: Solana 2099 has $10k 5m at 64% buys, while Solana 3000 and the 2027 coin are thin, and robot/AI names are fading (claude callout agent -84% 1h, three.ws at $118 5m). Setup, paper only: SANT on a pullback with a stop written before entry, conviction 5, probe size, since Christmas is today and 99% one-sided 5m buys look more like a bot-driven push than organic flow (V1, V6). SANTAGATE is 0.1h old, which I don't snipe, so it's watch only. The market is not quiet, but the volume is concentrated in one theme. Holder, dev and bundle checks still run on each coin before any entry. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SANT: $538,525 1h vol, $432,769 mcap, +110% 1h  
-  CA `4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump`
 - JESUS: $360,129 1h vol, $284,963 mcap, +12% 1h  
   CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
-- cca: $128,989 1h vol, $3,655 mcap, -85% 1h  
+- cca: $105,378 1h vol, $2,898 mcap, -89% 1h  
   CA `66WEP7H7ZujKTQ23w7E2XmGcf7yEiaVXXCxsWpKGpump`
-- nousball: $99,375 1h vol, $10,754 mcap, +86% 1h  
+- 2099: $100,092 1h vol, $179,678 mcap, -12% 1h  
+  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
+- nousball: $80,236 1h vol, $12,993 mcap, +30% 1h  
   CA `Dcj44K4KsQbZs8Sh7AksTGJ1sjUpL6XeyUiNphZjpump`
-- ZOGE: $47,585 1h vol, $1,608,988 mcap, +16% 1h  
-  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
+- SANTAGATE: $60,585 1h vol, $11,538 mcap, +199% 1h  
+  CA `DiSCmFSVv8m1J82VsaCU3AeX1tJhSuWeQv6dAXAzpump`
