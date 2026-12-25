@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T09:13:30Z (paper trading, never real money)
+Updated 2026-12-25T09:29:08Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 215 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3159 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 214 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 3159 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-25T09:13:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:12Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 09:28Z: 2 coins, 2 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 09:28Z STAMP (FINAL_STRETCH, $20,266 mcap, $37,511 5m vol): PASS at conviction 2, PASS. Chasing spike: +47.5% on 5m at 11.7x hourly pace, six minutes old, no higher low. Top 10 at 23.9%. (V1, V6, V13)  
+  CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
 - 09:12Z ULTRON (MIGRATED, $100,500 mcap, $13,677 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
 - 09:11Z SANT (DIP, $371,906 mcap, $5,306 5m vol): PASS at conviction 2, PASS: Christmas dip with clean holders, but the theme is at 0.66x pace, there's no catalyst, and the site doesn't show this CA. Blocker: theme pace. Fading holiday story (V1, V13).  
@@ -94,8 +96,6 @@ Updated 2026-12-25T09:13:30Z (paper trading, never real money)
   CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
 - 08:25Z SANT (MIGRATED, $573,391 mcap, $6,692 5m vol): PASS at conviction 2, PASS — 5m flow at 0.44x its hourly pace, 10% off the high in a 29-copy Christmas field, and the site shows CA "TBA" on a 0.6-day-old domain. Blocker: flow below pace. (V6, V13)  
   CA `4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump`
-- 08:25Z KEKMAS (MIGRATED, $80,109 mcap, $10,581 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,13 +106,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- too new / sniping: blocked 34, ran 5, dumped 27, flat 0, open 2 (saving losses: keep it)
-  - ran: PEPINA up to 2.77x  
-    CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
+- too new / sniping: blocked 34, ran 4, dumped 27, flat 0, open 3 (saving losses: keep it)
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
+  - ran: BIT up to 1.6x  
+    CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
 - RugCheck danger: blocked 33, ran 6, dumped 23, flat 1, open 3 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
@@ -203,5 +203,5 @@ Trencher read: the scan_movers volume is concentrated in three coins that clear 
   CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
 - SANT: $91,072 1h vol, $356,242 mcap, -40% 1h  
   CA `4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump`
-- 2099: $84,359 1h vol, $190,661 mcap, -1% 1h  
-  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
+- ULTRON: $76,871 1h vol, $102,021 mcap, +2% 1h  
+  CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
