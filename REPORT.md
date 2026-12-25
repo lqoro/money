@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T12:15:30Z (paper trading, never real money)
+Updated 2026-12-25T12:30:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3179 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
+- Watch log: 68 coins being followed, 3182 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-25T12:15:30Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:14Z: 3 coins, 2 with pairs, 1 passed the market filters, 1 researched
+- 12:30Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:25Z Imagine (DIP, $898,015 mcap, $2,987 5m vol): REJECT, Dev holds 1.9% (>1%) (V13, V17)  
+  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
 - 12:14Z KEKMAS (MIGRATED, $163,084 mcap, $2,654 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
 - 12:13Z jellyball (FINAL_STRETCH, $20,584 mcap, $50,683 5m vol): PASS at conviction 3, PASS: a 5-minute-old pump.fun copy that spiked +89% on 12x hourly pace, with 18 copies in the field and a fading charity theme. Chasing a spike, and no structure to buy. (V1, V6, V13)  
@@ -94,26 +96,24 @@ Updated 2026-12-25T12:15:30Z (paper trading, never real money)
   CA `FHLAVVeBwSVr2wsagFnfQTmVmE4XTEkMsK5YVMnn2GA5`
 - 11:45Z STAMP (MIGRATED, $52,722 mcap, $8,041 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 29.4% of supply (>20%) (V17)  
   CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
-- 11:39Z Imagine (DIP, $934,993 mcap, $3,385 5m vol): REJECT, Dev holds 1.9% (>1%) (V13, V17)  
-  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 39, flat 3, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 40, flat 3, open 3 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 35, ran 8, dumped 24, flat 0, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 8, dumped 25, flat 0, open 2 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
     CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
   - ran: KEKIUS up to 1.64x  
     CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- too new / sniping: blocked 30, ran 3, dumped 25, flat 1, open 1 (saving losses: keep it)
+- too new / sniping: blocked 30, ran 3, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
   - ran: BIT up to 1.6x  
@@ -127,11 +127,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- near the high / chasing: blocked 22, ran 2, dumped 17, flat 1, open 2 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 3, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
+  - ran: ZBOND up to 2.05x  
+    CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
 - bundles over the line: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
@@ -199,11 +201,11 @@ Trencher: The trenches right now are a few small metas, not one. The biggest rea
 ## Moving most in its scans, last 30 min (1h volume)
 - HELP: $195,473 1h vol, $2,732,168 mcap, +5% 1h  
   CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
-- STAMP: $195,307 1h vol, $51,877 mcap, -51% 1h  
-  CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
 - ZECT: $110,982 1h vol, $506,771 mcap, +15% 1h  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- RACCT: $101,255 1h vol, $161,131 mcap, +16% 1h  
-  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
 - DSI: $96,170 1h vol, $452,012 mcap, -14% 1h  
   CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
+- jellyball: $50,683 1h vol, $20,584 mcap, +89% 1h  
+  CA `E29Nt88AEkPTv3gjTB9JkcSii2HBNv1jL3T86HsRpump`
+- KEKMAS: $38,234 1h vol, $161,882 mcap, -11% 1h  
+  CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
