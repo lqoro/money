@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T13:02:15Z (paper trading, never real money)
+Updated 2026-12-25T13:17:20Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3186 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 69 coins being followed, 3190 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T13:02:15Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:01Z: 9 coins, 8 with pairs, 2 passed the market filters, 2 researched
+- 13:16Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:10Z Imagine (DIP, $961,458 mcap, $792 5m vol): REJECT, 5m volume $792 is dead (<$2,000) (V1)  
+  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
+- 13:08Z HIVE (MIGRATED, $43,422 mcap, $12,656 5m vol): PASS at conviction 3, PASS — flow at 0.82x pace, 43 minutes old, entry would sit far above any printed higher low, and a 4.5% bundle inside a 14-copy hive field. Blockers: flow below pace, too new, mid-range, no bottom-buy catalyst (V1, V3, V6).  
+  CA `x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z`
 - 13:02Z ZECT (MIGRATED, $435,915 mcap, $2,854 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - 13:01Z KEKMAS (MIGRATED, $315,986 mcap, $3,229 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,10 +96,6 @@ Updated 2026-12-25T13:02:15Z (paper trading, never real money)
   CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
 - 12:25Z Imagine (DIP, $898,015 mcap, $2,987 5m vol): REJECT, Dev holds 1.9% (>1%) (V13, V17)  
   CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
-- 12:14Z KEKMAS (MIGRATED, $163,084 mcap, $2,654 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
-- 12:13Z jellyball (FINAL_STRETCH, $20,584 mcap, $50,683 5m vol): PASS at conviction 3, PASS: a 5-minute-old pump.fun copy that spiked +89% on 12x hourly pace, with 18 copies in the field and a fading charity theme. Chasing a spike, and no structure to buy. (V1, V6, V13)  
-  CA `E29Nt88AEkPTv3gjTB9JkcSii2HBNv1jL3T86HsRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
   - ran: KEKIUS up to 1.64x  
     CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- too new / sniping: blocked 30, ran 3, dumped 25, flat 2, open 0 (saving losses: keep it)
+- too new / sniping: blocked 31, ran 3, dumped 25, flat 2, open 1 (saving losses: keep it)
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
   - ran: BIT up to 1.6x  
@@ -150,13 +150,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: STAMPED up to 1.57x  
     CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
-- other: blocked 8, ran 3, dumped 5, flat 0, open 0 (mixed)
-  - ran: Botfeed up to 1.71x  
-    CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
-  - ran: Elf up to 1.56x  
-    CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
-  - ran: log(x)ball up to 3.01x  
-    CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
+- thin 5m volume: blocked 8, ran 2, dumped 4, flat 0, open 2 (saving losses: keep it)
+  - ran: $PASS up to 1.5x  
+    CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
+  - ran: Ladder up to 1.6x  
+    CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
 
 ## Daily review (2026-12-25, claude-opus-5-5)
 Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on the simple plan. The best setup, MIGRATED, netted -6.2% (n=136). Before costs the whole sample made about +2.2% (net -7.1 plus 9.3 cost), and with roughly ±5pp of noise at this n that gross number can't be told apart from zero. The net loss, though, is clearly real: about -7 ±2.4pp standard error, and the coins are correlated (same day, same Christmas meta, repeated tickers), so the true uncertainty is bigger. The question about the routine model can't be answered: it made 0 would-buys in 24h. The coins it researched and passed on did no better than the coins the checklist rejected (-9.8% vs -5.9%, n=62 vs 132), and that gap is within noise. The ~9.3% round-trip cost on a $10 buy is the main problem, not coin selection. Stay paused.
@@ -194,16 +192,16 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The trenches right now are a few small metas, not one. The biggest real volume is ZecTerminal (ZECT): $36.5k 5m, 53% buys, $507k cap, 27h old, riding the privacy/ZEC theme that also shows in the crawler's trending coins. Fresh pump.fun launches are running hard on 1h percentages: zbond is +1075% at a $20.8k cap with $8.9k 5m and 62% buys, and a token named "Example" is +405% at $15.5k with $7.5k 5m, but its placeholder name makes it look like test data. Both sit just under the $10k 5m bar, so they're watch-only. The charity/holiday cluster is fading: THE HELPING BULL is down 46% on $1.1k 5m, and JESUS 1225 is down 19% with 20% buys on $129 5m. The holiday names the crawler lists aren't in scan_movers, so I can't confirm them, and the crawler's numbers for STAMP ($13.9k 5m, +134%) don't match the scan, which shows $8.4k 5m and -51% 1h. Setups to research: ZECT on a pullback that holds its 5m volume, with the stop written before entry; zbond only if its 5m clears $10k; STAMP as a pullback watch only. Holder, dev and bundle checks run on each before any entry. Paper only, not financial advice.
+The trenches are thin and split across several small themes, not one. Rising: fresh pump.fun names with buy-heavy flow, HIVE (Hivemind, 0.7h old, $46k cap, +75% 1h, 55% buys, $12.9k 5m) and FKFS (Fat Kid Fatter Stacks, +72% 1h, 74% buys, $10.2k 5m), plus ZBOND (+71%, 64% buys, $6.2k 5m, under the bar). Help/charity names are mixed: HELP SOMEBODY has $10.8k 5m and 72% buys on a $2.7M cap but is down 12% 1h, while THE HELPING BULL runs on $394 5m and JESUS is quiet, and the holiday KEKMAS (+47%) is fading now that Christmas is today. Fading: jellyball -74%, Example -89%, TRANSPARENCY -59%, Mootoo -45% at 12% buys, and ZECT (the privacy/ZEC name) at -11% on $3k 5m, so ZEC is not carrying volume in this scan. Setups to research now: HIVE as a small probe only if its 5m holds above $10k with the stop written first; FKFS on a pullback that keeps its 5m volume; HELP SOMEBODY as a watch only if its 5m stays above $10k. The crawler's summary numbers (ZECT $36.5k 5m, zbond +1075%, the "Example" +405%, STAMP $13.9k) don't match scan_movers, so I used scan_movers only; holder, dev and bundle checks still run on each before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- HIVE: $147,057 1h vol, $23,630 mcap, -10% 1h  
+- HIVE: $185,737 1h vol, $45,752 mcap, +75% 1h  
   CA `x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z`
 - HELP: $139,340 1h vol, $2,738,471 mcap, -12% 1h  
   CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
-- jellyball: $104,425 1h vol, $2,808 mcap, -74% 1h  
-  CA `E29Nt88AEkPTv3gjTB9JkcSii2HBNv1jL3T86HsRpump`
 - DSI: $92,635 1h vol, $376,251 mcap, -13% 1h  
   CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
-- ZBOND: $85,772 1h vol, $42,730 mcap, +71% 1h  
-  CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
+- jellyball: $71,185 1h vol, $2,800 mcap, -82% 1h  
+  CA `E29Nt88AEkPTv3gjTB9JkcSii2HBNv1jL3T86HsRpump`
+- ZECT: $67,634 1h vol, $438,577 mcap, -11% 1h  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
