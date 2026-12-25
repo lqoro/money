@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T17:34:06Z (paper trading, never real money)
+Updated 2026-12-25T17:49:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3238 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 201 routine calls and 0 plan-limit hits in 48h
+- Watch log: 66 coins being followed, 3241 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-25T17:34:06Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:33Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 17:48Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:43Z ZECT (DIP, $350,808 mcap, $4,898 5m vol): PASS at conviction 4, PASS — 16-copy ZECT field with a 10-network bundle cluster (10.75%) and five bigger same-ticker tokens. Split crowd (V1, V3). Site doesn't show this CA and the domain is 1.7 days old (V3).  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 17:38Z Imagine (DIP, $937,004 mcap, $2,217 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
+  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
+- 17:38Z Fuku (MIGRATED, $66,908 mcap, $2,652 5m vol): PASS at conviction 2, PASS: 5m flow is $2.7k with sells at 2:1, the coin is 71% off its high, and there is no catalyst for a bottom buy. Farm-shaped chart. (V1, V6, V13)  
+  CA `297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump`
+- 17:37Z OFFICIAL™ (FINAL_STRETCH, $20,751 mcap, $46,477 5m vol): PASS at conviction 2, PASS: chasing spike in a 6-minute-old generic-name vamp field with no X, no radar mention and no printed higher low. Blocker: "chasing spike" (V1, V6, V13).  
+  CA `7LaMBinKVe3Zb98cdaHoL1vhNNwF5KJgMzQXoFfiCiaL`
+- 17:36Z TAPP (MIGRATED, $367,839 mcap, $89,087 5m vol): PASS at conviction 3, PASS — 0.9h old, +32% on the 5m candle, first resistance ($412k) only 1.12x away, no printed higher low, and the website domain is 0.1 days old. That's a pump, not a base (V1, V6).  
+  CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
 - 17:26Z CATMAS (MIGRATED, $408,585 mcap, $4,995 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.7% of supply (>20%) (V17)  
   CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
 - 17:16Z Pumpmas (MIGRATED, $127,553 mcap, $21,067 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 96.4% of supply (>20%) (V17)  
@@ -86,40 +96,28 @@ Updated 2026-12-25T17:34:06Z (paper trading, never real money)
   CA `29BTtASdxwvodDsF8hticPtpk6GvkQ2MpHC2BUk2pump`
 - 16:56Z ZECT (DIP, $397,228 mcap, $2,638 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.55x the hour's pace, under 0.6x)  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 16:51Z REPL (MIGRATED, $139,854 mcap, $6,527 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
-  CA `EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL`
-- 16:50Z TAPP (MIGRATED, $59,884 mcap, $34,211 5m vol): PASS at conviction 2, PASS: TAPP is 11 minutes old, up 65% on the 5m and 3.7x its hourly pace, with no printed higher low and 15 copies of its name splitting the crowd. Chasing a spike on a fresh migration (V1, V6, V13).  
-  CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
-- 16:42Z Fuku (MIGRATED, $59,032 mcap, $2,061 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
-  CA `297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump`
-- 16:41Z CATMAS (DIP, $181,627 mcap, $11,024 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.5% of supply (>20%) (V17)  
-  CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
-- 16:30Z Pumpmas (DIP, $52,599 mcap, $7,232 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
-  CA `9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 39, flat 4, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 7, dumped 38, flat 4, open 3 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 30, ran 8, dumped 21, flat 0, open 1 (saving losses: keep it)
-  - ran: ICEFROG up to 1.81x  
-    CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
-  - ran: ZOLC up to 1.53x  
-    CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
-  - ran: KEKIUS up to 1.64x  
-    CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- too new / sniping: blocked 30, ran 3, dumped 25, flat 2, open 0 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 2, dumped 25, flat 2, open 0 (saving losses: keep it)
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-  - ran: TAPP up to 1.95x  
-    CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
+- RugCheck danger: blocked 28, ran 6, dumped 21, flat 0, open 1 (saving losses: keep it)
+  - ran: KEKIUS up to 1.64x  
+    CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
+  - ran: TRUMPIUS up to 1.53x  
+    CA `Bb66XoabQz3CgGwdiBY5wazMx9HWwu5YVqqTL6PQpump`
+  - ran: thitcho up to 2.37x  
+    CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
 - flow below pace: blocked 27, ran 3, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
@@ -130,7 +128,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 21, ran 1, dumped 15, flat 2, open 3 (saving losses: keep it)
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- near the high / chasing: blocked 18, ran 2, dumped 15, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 2, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
@@ -140,12 +138,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- falling knife / no higher low: blocked 13, ran 2, dumped 9, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 14, ran 3, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
     CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
-- dev share over 1%: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
+  - ran: TAPP up to 1.69x  
+    CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
+- dev share over 1%: blocked 10, ran 1, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: STAMPED up to 1.57x  
     CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
 - other: blocked 9, ran 4, dumped 5, flat 0, open 0 (mixed)
@@ -195,13 +195,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 The trenches are awake but narrow. The real flow is in utility-app names (TAPP at $37k 5m with 54% buys, Jellypad at $8k 5m with 60% buys on pump.fun, ZecTerminal at $58k over the hour) and a privacy/Zcash theme (ZECT, Replicators on Raydium at $5.9k 5m, 61% buys). Christmas is fading on schedule (Miracle down 53% with a 22% buy ratio), and the Jelly family is bleeding (JellyPay down 27% on $656 5m). Setups to research now, no entries yet: TAPP is the only mover that clears the $10k 5m rule on paper (12 minutes old, $64k cap, pumpswap), so it needs holder, dev and bundle checks plus a written stop before any size; Jellypad goes on watch until 5m holds above $10k; FUKU fails the 5m rule at $2.1k, so it's a pass until flow comes back. CATMAS and Pumpmas from the crawler don't appear in scan_movers, so I'm not counting them, and CATMAS at +22,682% on the hour is a chase I'd pass. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Pumpmas: $144,582 1h vol, $122,700 mcap, +96% 1h  
-  CA `9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump`
+- TAPP: $747,424 1h vol, $372,849 mcap, +1319% 1h  
+  CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
+- OFFICIAL™: $83,220 1h vol, $20,751 mcap, +263% 1h  
+  CA `7LaMBinKVe3Zb98cdaHoL1vhNNwF5KJgMzQXoFfiCiaL`
 - CATMAS: $75,731 1h vol, $418,898 mcap, +70% 1h  
   CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
-- 2027: $49,238 1h vol, $3,372 mcap, +64% 1h  
-  CA `D4Tg3xfsjr7CjqStmefT3wZaif9d9956JHVCu7Zzpump`
-- FUKU: $44,478 1h vol, $32,752 mcap, +178% 1h  
-  CA `FYtmzgvspFbjPYXcgZWcX8wnh75jUt9i6zaMK3Gwpump`
-- Jellypad: $34,186 1h vol, $16,783 mcap, +352% 1h  
-  CA `29BTtASdxwvodDsF8hticPtpk6GvkQ2MpHC2BUk2pump`
+- MAINNET: $66,377 1h vol, $4,184 mcap, -83% 1h  
+  CA `3Y5tT9D8FyRyTfDprkE5EgwjFYitpPunuAgpWZ3Zpump`
+- ZECT: $30,904 1h vol, $341,168 mcap, -20% 1h  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
