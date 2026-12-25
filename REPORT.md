@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T01:24:20Z (paper trading, never real money)
+Updated 2026-12-25T01:39:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 242 routine calls and 0 plan-limit hits in 48h
-- Watch log: 81 coins being followed, 3057 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 240 routine calls and 0 plan-limit hits in 48h
+- Watch log: 78 coins being followed, 3063 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-25T01:24:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:23Z: 9 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 01:38Z: 7 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:33Z JellyJelly (MIGRATED, $53,138 mcap, $2,834 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 24.9% of supply (>20%) (V17)  
+  CA `99KrSByj1ZFcNiLZ1kEUm3qB7AUYMU36eEBdpiMkVTTR`
+- 01:31Z PS5 (MIGRATED, $48,594 mcap, $35,084 5m vol): REJECT, Top 10 hold 30.6% ex-pool (>25%) (V13)  
+  CA `7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump`
+- 01:26Z SANTAKEK (MIGRATED, $78,068 mcap, $7,164 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
 - 01:12Z SANTAPEPE (MIGRATED, $97,081 mcap, $8,690 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `EWsLZWKAXgf8QdHMMNdP4gTauRs5fCoJHcnrTYdApump`
 - 01:07Z ZECT (MIGRATED, $317,844 mcap, $3,384 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
@@ -90,30 +96,24 @@ Updated 2026-12-25T01:24:20Z (paper trading, never real money)
   CA `DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump`
 - 00:41Z KEKIUS (MIGRATED, $220,277 mcap, $2,627 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 80.08%  
   CA `FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo`
-- 00:41Z ANTIOCH (FINAL_STRETCH, $16,646 mcap, $6,798 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
-  CA `GbbXyHJv6hY17bQLFaocRWWJh3QaKkjBR2hZgbJApump`
-- 00:35Z Jesus (DIP, $164,844 mcap, $3,720 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 52.1% of supply (>20%) (V17)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- 00:31Z QUARMA (FINAL_STRETCH, $13,892 mcap, $48,006 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
-  CA `5Fw11Bo3zUB3Vn3yTVd4fR6E8UMn8D9aqT5PKVUmpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 4, dumped 44, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 4, dumped 43, flat 3, open 3 (saving losses: keep it)
   - ran: Wifmas up to 1.55x  
     CA `BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump`
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
-- too new / sniping: blocked 35, ran 5, dumped 29, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 5, dumped 30, flat 0, open 0 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- RugCheck danger: blocked 32, ran 6, dumped 22, flat 2, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 32, ran 7, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
@@ -137,12 +137,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- bundles over the line: blocked 16, ran 2, dumped 10, flat 1, open 3 (saving losses: keep it)
+- bundles over the line: blocked 16, ran 2, dumped 11, flat 1, open 2 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- falling knife / no higher low: blocked 16, ran 3, dumped 10, flat 2, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 16, ran 4, dumped 10, flat 2, open 0 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
@@ -197,11 +197,11 @@ Trencher, meta read at 2026-12-24. Two themes carry real tape volume. Christmas 
 ## Moving most in its scans, last 30 min (1h volume)
 - SANTAPEPE: $506,787 1h vol, $98,315 mcap, +70% 1h  
   CA `EWsLZWKAXgf8QdHMMNdP4gTauRs5fCoJHcnrTYdApump`
-- Alma: $136,572 1h vol, $1,265 mcap, -95% 1h  
-  CA `Fo3XNoSr66emqbrqy8SEbNJT14uT6v1y9S6QdW5jpump`
-- JellyJelly: $80,790 1h vol, $52,547 mcap, +35% 1h  
-  CA `99KrSByj1ZFcNiLZ1kEUm3qB7AUYMU36eEBdpiMkVTTR`
-- wobbles: $68,600 1h vol, $10,365 mcap, -58% 1h  
+- JellyJelly: $117,070 1h vol, $81,398 mcap, -47% 1h  
+  CA `DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump`
+- SANTAKEK: $97,793 1h vol, $74,910 mcap, +86% 1h  
+  CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
+- wobbles: $71,491 1h vol, $15,558 mcap, -38% 1h  
   CA `FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump`
-- QUARMA: $67,429 1h vol, $1,775 mcap, -0% 1h  
-  CA `5Fw11Bo3zUB3Vn3yTVd4fR6E8UMn8D9aqT5PKVUmpump`
+- JellyJelly: $70,041 1h vol, $50,020 mcap, -14% 1h  
+  CA `99KrSByj1ZFcNiLZ1kEUm3qB7AUYMU36eEBdpiMkVTTR`
