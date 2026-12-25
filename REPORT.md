@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T21:35:51Z (paper trading, never real money)
+Updated 2026-12-25T21:51:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3281 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 197 routine calls and 0 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 3285 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-25T21:35:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:35Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 21:50Z: 6 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 21:50Z three (MIGRATED, $731,146 mcap, $226 5m vol): REJECT, 5m volume $226 is dead (<$2,000) (V1)  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- 21:49Z PIE (MIGRATED, $1,020,348 mcap, $2,137 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
+- 21:47Z Imagine (DIP, $797,667 mcap, $8,748 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
+  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
+- 21:46Z ZPAID (no setup, $12,468 mcap, $8,977 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `5jmqSP5SUfNwGa3yNQ8H8w5zpKdA3TysjNTGJW9pump`
+- 21:43Z MEMEMAS (MIGRATED, $153,252 mcap, $4,552 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump`
 - 21:24Z DOGEHELP (DIP, $188,083 mcap, $11,925 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
   CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
 - 21:22Z ZECT (MIGRATED, $204,710 mcap, $1,960 5m vol): REJECT, 5m volume $1,960 is dead (<$2,000) (V1)  
@@ -86,34 +96,24 @@ Updated 2026-12-25T21:35:51Z (paper trading, never real money)
   CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
 - 21:14Z JELLYINU (DIP, $87,301 mcap, $5,739 5m vol): PASS at conviction 3, PASS: DIP with 5m flow at 0.63x pace (gate is 0.7x), the jelly theme at 0.55x, and the Jelly names dead on the radar. Blocker: flow below pace / dead story (V1, V6).  
   CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
-- 21:14Z Daughter (MIGRATED, $38,336 mcap, $43,499 5m vol): PASS at conviction 3, PASS — chasing spike (+97% on 5m, 6.9x hourly pace), 14-copy vamp field, 7 minutes old with no printed higher low. Wait for a retrace. (V1, V3, V6)  
-  CA `2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump`
-- 21:13Z ZQASH (DIP, $35,563 mcap, $2,207 5m vol): PASS at conviction 3, PASS: Zcash theme is fading, nothing is catalyzing it, and the flow is under pace on a 58% dip. Farm-shaped until proven otherwise (V1, V6, V13).  
-  CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
-- 21:04Z PIE (MIGRATED, $786,427 mcap, $1,482 5m vol): REJECT, 5m volume $1,482 is dead (<$2,000) (V1)  
-  CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
-- 20:58Z MEMEMAS (MIGRATED, $175,290 mcap, $5,682 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump`
-- 20:43Z PULLEY (FINAL_STRETCH, $18,062 mcap, $19,764 5m vol): PASS at conviction 2, PASS — 12-minute-old pump.fun coin up 57% in 5m at 5.2x its hourly pace, top 10 hold 24%, and the story isn't on my radar. That's a spike, not a setup (V1, V6, V13).  
-  CA `DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 7, dumped 36, flat 5, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 8, dumped 35, flat 5, open 1 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 29, ran 5, dumped 22, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 29, ran 6, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: thitcho up to 2.37x  
     CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
   - ran: PQSOL up to 1.59x  
     CA `H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump`
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
-- too new / sniping: blocked 28, ran 2, dumped 24, flat 2, open 0 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 2, dumped 23, flat 2, open 0 (saving losses: keep it)
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- bundles over the line: blocked 22, ran 1, dumped 19, flat 2, open 0 (saving losses: keep it)
+- bundles over the line: blocked 21, ran 1, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
 - near the high / chasing: blocked 21, ran 2, dumped 18, flat 1, open 0 (saving losses: keep it)
@@ -133,26 +133,26 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- falling knife (code): blocked 17, ran 3, dumped 10, flat 1, open 3 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 3, dumped 12, flat 1, open 1 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
   - ran: JELLYINU up to 1.63x  
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
-- falling knife / no higher low: blocked 10, ran 2, dumped 6, flat 1, open 1 (saving losses: keep it)
-  - ran: RIFFLE up to 2.23x  
-    CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-  - ran: STACK up to 1.79x  
-    CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
-- other: blocked 10, ran 5, dumped 5, flat 0, open 0 (mixed)
+- other: blocked 11, ran 5, dumped 5, flat 0, open 1 (mixed)
   - ran: Botfeed up to 1.71x  
     CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
   - ran: Elf up to 1.56x  
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
-- dev share over 1%: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 2, dumped 7, flat 1, open 0 (saving losses: keep it)
+  - ran: RIFFLE up to 2.23x  
+    CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
+  - ran: STACK up to 1.79x  
+    CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
+- dev share over 1%: blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
   - ran: STAMPED up to 1.57x  
     CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
 
@@ -195,13 +195,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Not quiet. The board is mostly fresh pump.fun launches, and the top 5-minute volume is Daughter ($45.8k 5m, 53% buys, $38.8k cap, about 6 minutes old) and Salary ("This will make ur monthly salary", $26k 5m, 46% buys, $9.7k cap, +223% 1h). Four themes show up across several coins. (1) Money and utility product names (Salary, QuCard Neobank, Jelly Card, Starknet Terminal, TEX Screener, ZecTerminal) are rising in the 1h column but mostly thin on 5m, so they're spikes, not yet flow. (2) Jelly is the one with real buyers: JELLYINU at $87k, $5.7k 5m, 80% buys, -15% 1h, which is buyers stepping in on a dip. (3) Christmas is fading: MEMEMAS is at $177k with only $5k 5m and 49% buys, much weaker than the crawler claimed. (4) Zcash is fading: ZECT is 36h old with $589 5m, and ZQASH is $2k 5m. COT (-92% 1h, 25% buys) is a dump and a pass. Setups to research, not enter: Daughter, as a MIGRATED-style candidate (pumpswap, cap over $30k, 5m over $10k, 53% buys), to examine for a dip with volume holding; and JELLYINU, as a dip-with-buyers candidate, once holder, dev and bundle checks run. Salary only becomes interesting if its 5m stays above $10k with organic buys, and at 46% buys it isn't there yet. The crawler's summary doesn't match scan_movers for STARKT, TEX, ZQASH and MEMEMAS (for example it says MEMEMAS has 69% buys and $22k 5m), so I'm trusting the scan numbers. Its Jelly, Zcash and Christmas figures stay unverified. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZECARD: $534,532 1h vol, $183,856 mcap, +236% 1h  
-  CA `BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump`
 - DOGEHELP: $501,711 1h vol, $189,981 mcap, +247% 1h  
   CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
-- wobbles: $244,097 1h vol, $329,940 mcap, +132% 1h  
-  CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
-- PULLEY: $175,185 1h vol, $3,606 mcap, -86% 1h  
+- PULLEY: $133,469 1h vol, $2,029 mcap, -92% 1h  
   CA `DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump`
-- JELLYINU: $108,533 1h vol, $87,301 mcap, -15% 1h  
-  CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
+- MEMEMAS: $70,204 1h vol, $152,099 mcap, +1% 1h  
+  CA `5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump`
+- PIE: $31,680 1h vol, $1,045,107 mcap, +37% 1h  
+  CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
+- QuCard: $29,526 1h vol, $2,025 mcap, -67% 1h  
+  CA `8jcK8H4bMP9PLiQiFS77MjHVb4mQjCLERnR2bDMHpump`
