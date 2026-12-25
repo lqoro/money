@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T20:35:25Z (paper trading, never real money)
+Updated 2026-12-25T20:50:31Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 199 routine calls and 0 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3271 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 72 coins being followed, 3273 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T20:35:25Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:34Z: 6 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 20:49Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:43Z PULLEY (FINAL_STRETCH, $18,062 mcap, $19,764 5m vol): PASS at conviction 2, PASS — 12-minute-old pump.fun coin up 57% in 5m at 5.2x its hourly pace, top 10 hold 24%, and the story isn't on my radar. That's a spike, not a setup (V1, V6, V13).  
+  CA `DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump`
+- 20:39Z DOGEHELP (MIGRATED, $129,412 mcap, $140,443 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
 - 20:34Z ZECARD (MIGRATED, $153,141 mcap, $6,283 5m vol): REJECT, Top 10 hold 36.5% ex-pool (>25%) (V13)  
   CA `BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump`
 - 20:32Z wobbles (MIGRATED, $304,629 mcap, $19,616 5m vol): PASS at conviction 3, PASS — no printed higher low, the site is 0.1 days old and doesn't show this CA, and the 15m chart is a sawtooth from $0.000113 to $0.000392. Blocker: no higher low. Farm-shaped (V1, V3, V13).  
@@ -92,28 +96,24 @@ Updated 2026-12-25T20:35:25Z (paper trading, never real money)
   CA `29BqDgBaGMWhANEK6u7gmqsoMVZSmeF8bKKsZkSDpump`
 - 20:13Z MEMEMAS (MIGRATED, $149,905 mcap, $31,055 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump`
-- 20:11Z GOAT (MIGRATED, $279,506 mcap, $19,190 5m vol): PASS at conviction 3, PASS: chasing spike. Up 112% in 5m, 2.6% off a fresh high, 5m flow at 0.53x pace with sells outnumbering buys, and no printed higher low. Blocker: "chasing spike" (V1, V6).  
-  CA `tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump`
-- 20:02Z TEX (FINAL_STRETCH, $17,547 mcap, $11,518 5m vol): PASS at conviction 3, PASS: TEX Screener is a 2.7-day-old pump.fun coin with no story, 21% top-10, and a +893% hour that is a spike, not a base. Farm-shaped. (V1, V6, V13)  
-  CA `5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 37, flat 6, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 7, dumped 36, flat 6, open 1 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 30, ran 6, dumped 23, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 7, dumped 23, flat 0, open 1 (saving losses: keep it)
   - ran: TRUMPIUS up to 1.53x  
     CA `Bb66XoabQz3CgGwdiBY5wazMx9HWwu5YVqqTL6PQpump`
   - ran: thitcho up to 2.37x  
     CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
   - ran: PQSOL up to 1.59x  
     CA `H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump`
-- too new / sniping: blocked 27, ran 2, dumped 22, flat 2, open 1 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 2, dumped 23, flat 2, open 0 (saving losses: keep it)
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
@@ -138,9 +138,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- dev share over 1%: blocked 11, ran 1, dumped 8, flat 0, open 2 (saving losses: keep it)
-  - ran: STAMPED up to 1.57x  
-    CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
 - falling knife / no higher low: blocked 10, ran 2, dumped 6, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
@@ -153,6 +150,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
+- dev share over 1%: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
+  - ran: STAMPED up to 1.57x  
+    CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
 
 ## Daily review (2026-12-25, claude-opus-5-5)
 Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on the simple plan. The best setup, MIGRATED, netted -6.2% (n=136). Before costs the whole sample made about +2.2% (net -7.1 plus 9.3 cost), and with roughly ±5pp of noise at this n that gross number can't be told apart from zero. The net loss, though, is clearly real: about -7 ±2.4pp standard error, and the coins are correlated (same day, same Christmas meta, repeated tickers), so the true uncertainty is bigger. The question about the routine model can't be answered: it made 0 would-buys in 24h. The coins it researched and passed on did no better than the coins the checklist rejected (-9.8% vs -5.9%, n=62 vs 132), and that gap is within noise. The ~9.3% round-trip cost on a $10 buy is the main problem, not coin selection. Stay paused.
@@ -193,13 +193,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Trencher: The movers are not quiet. Four themes show up across several coins. The loudest is tech and trading-tool names: STARKT (Starknet Terminal, 0.3h old, +129% 1h, $23k 5m, 61% buys), TEX (TEX Screener, 0.3h old, +807% 1h, $11k 5m, but only a $16k cap on pump.fun), GOAT (Greatest Of All Tech, $30k 5m, 51% buys) and TAP (Tap Perps, $4k 5m, below the volume bar). Holiday wordplay is still alive but on borrowed time: MEMEMAS (0.9h old, $151k cap, $22k 5m, 69% buys, +253% 1h) is the strongest buyer-heavy coin on the board, and today is Christmas itself, so expect that theme to fade once the day ends. The Zcash cluster is fading on the chart (ZQASH -53% on $2.4k 5m, ZECT -18% on $1.8k 5m), and the Jelly and cat names are dead or close (JELLYC $7 5m, Fred 0% buys, JELLYROLL $351 5m); those are passes on the 5m rule and the dump pattern, not on holder checks. Research only, no entries: MEMEMAS and STARKT are MIGRATED-style candidates (age under 12h, cap over $30k, 5m over $10k) to examine for a dip with volume holding, with full holder, dev and bundle checks before any size; wobbles ($204k cap, 78% buys, $9.4k 5m) is a watch if its 5m volume clears $10k. The crawler's Jelly, ZEC and Christmas figures (JELLYBALL, JELLYPAID, Pumpmas, SHIBMAS) do not appear in scan_movers, so they stay unverified. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- MEMEMAS: $550,391 1h vol, $151,413 mcap, +253% 1h  
-  CA `5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump`
-- GOAT: $447,120 1h vol, $252,091 mcap, +44% 1h  
-  CA `tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump`
-- STARKT: $347,665 1h vol, $7,656 mcap, -79% 1h  
+- STARKT: $287,265 1h vol, $16,188 mcap, -58% 1h  
   CA `AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump`
 - JELLYINU: $260,960 1h vol, $74,321 mcap, +34% 1h  
   CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
+- DOGEHELP: $218,690 1h vol, $138,403 mcap, +153% 1h  
+  CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
+- JCARD: $173,609 1h vol, $19,159 mcap, -22% 1h  
+  CA `94Xt5ED9qFMkUTVNSFTZ6jLehW7sSn4uFwbBiJRopump`
 - ZQASH: $173,295 1h vol, $35,579 mcap, -58% 1h  
   CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
