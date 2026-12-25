@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T19:50:03Z (paper trading, never real money)
+Updated 2026-12-25T20:05:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 199 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3265 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 3267 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-25T19:50:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:49Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 20:04Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:02Z TEX (FINAL_STRETCH, $17,547 mcap, $11,518 5m vol): PASS at conviction 3, PASS: TEX Screener is a 2.7-day-old pump.fun coin with no story, 21% top-10, and a +893% hour that is a spike, not a base. Farm-shaped. (V1, V6, V13)  
+  CA `5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX`
 - 19:47Z wobbles (DIP, $198,670 mcap, $9,092 5m vol): PASS at conviction 2, PASS: wobbles is a falling knife, not a DIP. 5m flow is 0.6x pace, the theme is 0.61x pace, and there's no catalyst or printed higher low. Blocker "flow below pace" + "no catalyst" (V1, V6).  
   CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
 - 19:46Z STARKT (MIGRATED, $54,803 mcap, $22,281 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,25 +96,23 @@ Updated 2026-12-25T19:50:03Z (paper trading, never real money)
   CA `tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump`
 - 19:24Z ZECT (DIP, $243,472 mcap, $4,973 5m vol): PASS at conviction 3, PASS — 1.8-day-old site that doesn't show this CA, top 10 at 21.9%, $5k on the 5m, and no catalyst I can name for a bottom buy. Tech wrapper on a Zcash story. (V3, V6, V13)  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 19:23Z JELLYC (MIGRATED, $176,163 mcap, $84,118 5m vol): REJECT, Top 10 hold 32.8% ex-pool (>25%) (V13)  
-  CA `2dtnL9nBc3N2GK8JngUVtgdVi7B4Jufb38kxsF87pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 38, flat 5, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 7, dumped 37, flat 5, open 2 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 32, ran 7, dumped 23, flat 0, open 2 (saving losses: keep it)
-  - ran: KEKIUS up to 1.64x  
-    CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
+- RugCheck danger: blocked 31, ran 7, dumped 23, flat 0, open 1 (saving losses: keep it)
   - ran: TRUMPIUS up to 1.53x  
     CA `Bb66XoabQz3CgGwdiBY5wazMx9HWwu5YVqqTL6PQpump`
   - ran: thitcho up to 2.37x  
     CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
+  - ran: PQSOL up to 1.59x  
+    CA `H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump`
 - too new / sniping: blocked 27, ran 3, dumped 22, flat 2, open 0 (saving losses: keep it)
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- bundles over the line: blocked 23, ran 1, dumped 18, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 22, ran 1, dumped 18, flat 2, open 1 (saving losses: keep it)
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
 - near the high / chasing: blocked 21, ran 2, dumped 18, flat 1, open 0 (saving losses: keep it)
@@ -135,12 +135,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- falling knife (code): blocked 16, ran 2, dumped 13, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- falling knife / no higher low: blocked 11, ran 2, dumped 8, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 2, dumped 7, flat 1, open 0 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
@@ -148,7 +148,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: STAMPED up to 1.57x  
     CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
-- other: blocked 9, ran 4, dumped 5, flat 0, open 0 (mixed)
+- other: blocked 10, ran 4, dumped 5, flat 0, open 1 (mixed)
   - ran: Botfeed up to 1.71x  
     CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
   - ran: Elf up to 1.56x  
@@ -195,13 +195,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Trencher: The trenches are a Zcash spillover, a short-lived Jelly split, and a fading holiday cat theme, with a graveyard of 0.5 to 1 hour old launches that dumped 60 to 90%. Zcash is the one moving across several names: ZQASH is up 295% in an hour on $13k of 5m volume with 59% buys, while ZCASHCAT is flat on $382 of 5m volume, and the headlines and tickers (ZEC, ZECT) back the story. The Jelly family is split: JELLYBALL is live (+97% 1h, $19k 5m, 61% buys, $85k cap, 12 minutes old), but JELLYPAID shows -87% and zero 5m buys in the scan, which contradicts the crawler summary's +533%, so I'm treating the summary's holiday and Jelly figures as unverified. Christmas is fading: CATMAS is down 26% with $7k 5m, and Pumpmas, SHIBMAS and the Pumpmas numbers don't appear in scan_movers at all. Research-only, no entries: ZQASH (Zcash original vs vamp, dev and bundle checks, FINAL_STRETCH) and JELLYBALL (wait for a dip with volume holding, DIP rules) and TAPP (migrated, $70k 5m, but flat 51% buys means no conviction yet). Pass CATMAS, wobbles, TAP, and the dead launches on the 5m rule and the dump pattern. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- GOAT: $588,983 1h vol, $225,159 mcap, +2265% 1h  
-  CA `tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump`
-- JELLYC: $236,585 1h vol, $179,467 mcap, +166% 1h  
-  CA `2dtnL9nBc3N2GK8JngUVtgdVi7B4Jufb38kxsF87pump`
-- JELLYBALL: $219,195 1h vol, $1,323 mcap, -98% 1h  
-  CA `28n5GwEYRU9rykYeWuZHV2S876jWakCAZWw5a8KNpump`
+- ZQASH: $216,754 1h vol, $24,438 mcap, -46% 1h  
+  CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
 - wobbles: $181,205 1h vol, $203,840 mcap, +57% 1h  
   CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
 - CATMAS: $145,517 1h vol, $100,552 mcap, -65% 1h  
   CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
+- STARKT: $108,819 1h vol, $56,494 mcap, +129% 1h  
+  CA `AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump`
+- JELLYINU: $82,316 1h vol, $118,871 mcap, +114% 1h  
+  CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
