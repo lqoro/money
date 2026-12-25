@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T15:03:07Z (paper trading, never real money)
+Updated 2026-12-25T15:18:22Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 204 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3204 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 3208 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-25T15:03:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:02Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 15:17Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:15Z ZTRADE (FINAL_STRETCH, $16,872 mcap, $9,309 5m vol): PASS at conviction 3, PASS: no catalyst, a 30-minute-old pump.fun copy of a five-way ticker, and 5m flow under the $10k bar. Blocker: bottom-buy rule (narrative not rising, no catalyst). (V1, V6, V13)  
+  CA `EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump`
+- 15:11Z Fuku (MIGRATED, $170,444 mcap, $54,485 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
+  CA `297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump`
+- 15:04Z ZECT (DIP, $347,696 mcap, $6,848 5m vol): PASS at conviction 2, PASS: ZECT is a 15-copy vamp field, and it isn't the flow leader. The zect field does 27.7k on 5m and ZECT does 6.8k. Blocker: split crowd. (V1, V3)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - 14:48Z ZEC-MAS (MIGRATED, $66,061 mcap, $25,142 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 90.3% of supply (>20%) (V17)  
   CA `AbjVzjWDPUFUNfBDeJvRSgRtd4icV7n3MhRVC46pump`
 - 14:39Z HIVE (MIGRATED, $48,787 mcap, $4,285 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
@@ -90,16 +96,10 @@ Updated 2026-12-25T15:03:07Z (paper trading, never real money)
   CA `FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo`
 - 14:12Z RACCT (MIGRATED, $135,283 mcap, $3,603 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
   CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
-- 13:57Z Niche (FINAL_STRETCH, $21,060 mcap, $6,872 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
-  CA `ED7z3aqN8SyqvJJ6B4fHjqKVFZZHhm4GUkNNairhpump`
-- 13:53Z HIVE (MIGRATED, $53,788 mcap, $2,274 5m vol): REJECT, Top 10 hold 25.9% ex-pool (>25%) (V13)  
-  CA `x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z`
-- 13:47Z KEKMAS (DIP, $160,035 mcap, $1,956 5m vol): REJECT, 5m volume $1,956 is dead (<$2,000) (V1)  
-  CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 7, dumped 38, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 7, dumped 38, flat 3, open 4 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
@@ -135,7 +135,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- falling knife (code): blocked 20, ran 2, dumped 16, flat 0, open 2 (saving losses: keep it)
+- falling knife (code): blocked 19, ran 2, dumped 15, flat 0, open 2 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
@@ -190,16 +190,16 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The tape is thin. The best 5-minute volume in scan_movers is Niche at $6.9k, and nothing clears the $10k bar, so this is a quiet market, not a meta. The rising pocket is small, fresh pump.fun names with buy-heavy flow: Niche (64% buys, +1055% 1h on a $21k cap) and HIVE (50% buys, +114% 1h on $2.3k 5m). A help/charity theme (HELP SOMEBODY, THE HELPING BULL, So Did Jesus) has buyers but little volume. Fading: KEKMAS, the Christmas name (-21% 1h), ZECT on the ZEC/privacy theme (-32% 1h, 45% buys), and the older Raydium and Meteora names with almost no 5m volume. Trump news is not showing up in the trenches. The crawler's HIVE and FKFS numbers don't match scan_movers (FKFS is -99% with $54 5m and 0% buys), so I ignored them. Setups to research: Niche only as a probe if its 5m holds above $10k after dev, holder and bundle checks, with the stop written first, since a +1000% hour is exit liquidity until proven otherwise. HIVE and HELP SOMEBODY are watch-only until 5m clears $10k. Paper only, not financial advice.
+Trencher: The tape is not quiet. scan_movers shows ZEC-mas at $28k 5m volume (65% buys, $61k cap, 0.3h old) and JELLYHANDLE at $19k 5m (62% buys, +381% 1h, $8k cap, 0.1h old). The crawler's "nothing clears $10k" line is wrong, and its Niche, HIVE and FKFS numbers don't appear in this data, so I'm ignoring them. Two themes show up across several coins: Zcash plus Christmas (ZEC-mas, ZECT, with ZECT's 45% buys and fading 1h tape) and a Jelly name cluster (JELLYHANDLE, Jelly Stamps, plus JELLY tickers in the hot list). Christmas is today, and V5 says late holiday copies rarely run, so expect the holiday theme to fade on the 26th. Faith/help names (So Did Jesus, JESUS 1225, THE HELPING BULL, Solana Gospel) have buyers but almost no 5m volume, so they're fading and I'd skip them. Setups to research now: ZEC-mas, only as a probe if 5m volume holds above $10k and holder, dev and bundle checks come back clean, with the stop written before entry; JELLYHANDLE I won't touch in its first hour, because it's a six-minute-old pump.fun pair and sniping new pairs is outside my process. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- JELLYPAY: $291,458 1h vol, $24,959 mcap, +6% 1h  
+  CA `FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump`
+- Fuku: $133,443 1h vol, $131,444 mcap, +414% 1h  
+  CA `297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump`
 - ZEC-MAS: $100,551 1h vol, $60,731 mcap, +137% 1h  
   CA `AbjVzjWDPUFUNfBDeJvRSgRtd4icV7n3MhRVC46pump`
-- Gift: $60,694 1h vol, $10,163 mcap, +253% 1h  
+- Gift: $72,042 1h vol, $4,602 mcap, +60% 1h  
   CA `5KMk5ABiXHxR5fL4DEoebr8UzWb9XHaFfkZzXCXcpump`
-- HIVE: $49,811 1h vol, $49,888 mcap, +25% 1h  
-  CA `x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z`
-- REPL: $48,593 1h vol, $56,615 mcap, +134% 1h  
-  CA `EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL`
-- ZECT: $31,978 1h vol, $313,930 mcap, +2% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- ZTRADE: $51,594 1h vol, $16,628 mcap, +853% 1h  
+  CA `EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump`
