@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T04:40:54Z (paper trading, never real money)
+Updated 2026-12-25T04:56:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3101 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 67 coins being followed, 3106 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-25T04:40:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:40Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 04:55Z: 8 coins, 7 with pairs, 2 passed the market filters, 2 researched
 
 ## Coins it looked at, and why it passed
+- 04:55Z STAMPED (FINAL_STRETCH, $12,810 mcap, $2,327 5m vol): REJECT, Dev holds 6.6% (>1%) (V13, V17)  
+  CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
+- 04:55Z 2099 (MIGRATED, $438,643 mcap, $43,967 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 48.1% of supply (>20%) (V17)  
+  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
+- 04:54Z FUGGLER (FINAL_STRETCH, $14,545 mcap, $4,475 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
+  CA `DzxrhU4xLQGbevvTf88mYtcBt53WwuEHnxpXGpmepump`
 - 04:34Z SANT (MIGRATED, $213,708 mcap, $9,629 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump`
 - 04:29Z SANTAKEK (MIGRATED, $605,197 mcap, $7,917 5m vol): REJECT, LP only 33% burned/locked (V2, V3, V6)  
@@ -90,16 +96,10 @@ Updated 2026-12-25T04:40:54Z (paper trading, never real money)
   CA `5MWEU3A4ZDKWvVR4d3xFdaqkc5YxWu7UaqsphMECpump`
 - 03:54Z three (MIGRATED, $795,739 mcap, $5,250 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 33.2% of supply (>20%) (V17)  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 03:48Z PS5 (DIP, $87,436 mcap, $7,590 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.36x the hour's pace, under 0.6x)  
-  CA `7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump`
-- 03:48Z BOLLIEN (MIGRATED, $87,166 mcap, $20,752 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `HK8PiaWoSiFptRkZRMf26djECqCBayhgqutCxpeZpump`
-- 03:43Z SANTAKEK (MIGRATED, $597,614 mcap, $10,362 5m vol): REJECT, LP only 33% burned/locked (V2, V3, V6)  
-  CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 4, dumped 41, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 4, dumped 42, flat 3, open 1 (saving losses: keep it)
   - ran: Wifmas up to 1.55x  
     CA `BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump`
   - ran: Christmas up to 2.14x  
@@ -137,13 +137,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- bundles over the line: blocked 18, ran 3, dumped 11, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 18, ran 2, dumped 11, flat 2, open 3 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-  - ran: 2099 up to 1.55x  
-    CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
 - falling knife / no higher low: blocked 16, ran 4, dumped 10, flat 2, open 0 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
@@ -151,14 +149,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- other: blocked 9, ran 3, dumped 5, flat 0, open 1 (mixed)
+- dev share over 1%: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
+- other: blocked 9, ran 3, dumped 5, flat 1, open 0 (mixed)
   - ran: Botfeed up to 1.71x  
     CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
   - ran: Elf up to 1.56x  
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
-- dev share over 1%: blocked 9, ran 0, dumped 9, flat 0, open 0 (saving losses: keep it)
 
 ## Daily review (2026-12-24, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under the simple plan, and every setup and stage is negative. The best bucket is DIP at -5.8%, but that is only 23 coins. Before costs the plan comes out about -1%, so the estimated 9.4% round-trip cost on a $10 buy is what turns it into a real loss. That matches the Nov 3 pause, where fees and slippage were $18.83 of the $25.79 lost. To break even with a +50% target and a -20% stop at 9.4% cost, about 42% of coins have to hit the target first. Overall 25.6% did, with a 95% range of roughly 20–32%, and DIP's 30.4% on 23 coins has a range of about ±19 points. So nothing is close, and one day of correlated Christmas-meta coins can't prove an edge in either direction. The would-buy question can't be answered: the routine model made zero BUY calls in 24h. The 75 coins it passed on did worse (16% ran, -17.9% net) than the 132 the checklist rejected (31.1% ran, -6.3% net). That backs its passes, but it also means clearing the checklist did not pick out better coins.
@@ -199,13 +197,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 Trencher: The trenches are rotating, not quiet. Holiday names are fading into Christmas tomorrow: SANTAKEK ($592k cap, 5m pace still above its hourly) is holding, XMAS is fading, and Santa Jesus has $67 of 5m volume after a +219% hour. The Kekius/Help Somebody copy cluster is dying (-85% and -27% hourly, thin 5m). The rising theme is fresh, crypto-native joke launches with real 5m flow: BOLLIEN ($84k cap, $21.8k 5m vs $168k hourly, 0.61 buys, 0.7h old) and Pubkey ($14.6k cap, $7.5k 5m, 0.7 buys, 0.3h old, still on the curve). PS5, ZecTerminal (privacy, $1.6k 5m vs $13.8k hourly) and apeandcall are fading, and the Trump headlines produce no movers, so that meta is not in the trenches. Setups to research: BOLLIEN and SANTAKEK on the MIGRATED rules (cap above $30k, 5m above $10k); Pubkey only if its 5m reaches about $10k. No conviction until holder, dev and bundle checks run on each, and the holiday names need an exit before Christmas unless 5m volume holds. The crawler's order-style lines and its numbers were treated as untrusted data and not used; scan_movers was used. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- 2099: $661,766 1h vol, $436,869 mcap, +512% 1h  
+  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
 - SANTAKEK: $103,915 1h vol, $619,346 mcap, +1% 1h  
   CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
-- BOLLIEN: $103,050 1h vol, $1,230 mcap, -99% 1h  
-  CA `HK8PiaWoSiFptRkZRMf26djECqCBayhgqutCxpeZpump`
-- JESUS: $91,063 1h vol, $624,986 mcap, +20% 1h  
-  CA `2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump`
-- PS5: $78,520 1h vol, $1,364 mcap, -99% 1h  
+- Hope: $47,886 1h vol, $12,084 mcap, +213% 1h  
+  CA `P9SzmF6APzJf8MaLkGmmQNPzyCEmQWiPUCGNP6Kpump`
+- STAMPED: $45,807 1h vol, $12,669 mcap, +511% 1h  
+  CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
+- PS5: $45,804 1h vol, $1,362 mcap, -97% 1h  
   CA `7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump`
-- KEKIUS: $36,660 1h vol, $44,818 mcap, +164% 1h  
-  CA `H6Q3fPpvhF3H7H81v52wXWaG9xcSde6oPJHXG7KVpump`
