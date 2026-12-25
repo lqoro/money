@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T22:21:23Z (paper trading, never real money)
+Updated 2026-12-25T22:36:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
-- Watch log: 73 coins being followed, 3292 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 195 routine calls and 0 plan-limit hits in 48h
+- Watch log: 74 coins being followed, 3293 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T22:21:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:20Z: 10 coins, 7 with pairs, 1 passed the market filters, 1 researched
+- 22:36Z: 6 coins, 3 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 22:36Z three (MIGRATED, $836,760 mcap, $2,002 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 34.0% of supply (>20%) (V17)  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
+- 22:30Z Orchard (FINAL_STRETCH, $14,232 mcap, $25,297 5m vol): PASS at conviction 2, PASS — five-minute candle is up 566% on a 50/50 buy split, a spike with no story behind it. Too new, chasing (V1, V6).  
+  CA `5ZZJzQjWPmh4cGhwqK8xSHNrvnZEneVfhq7jQfCGpump`
 - 22:20Z FLOOD (FINAL_STRETCH, $14,164 mcap, $41,110 5m vol): PASS at conviction 2, PASS: four minutes old, a 14-copy "flood" vamp field, a domain registered today, and no story behind it. Bottom-buy rule blocks it. Farm until proven otherwise (V3, V6, V13).  
   CA `ARaeXd51EoWHFFwyhG5vHr7jRVg77smdWYgDX4ZbmFLD`
 - 22:10Z DOGEHELP (DIP, $158,078 mcap, $9,635 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,10 +96,6 @@ Updated 2026-12-25T22:21:23Z (paper trading, never real money)
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 21:49Z PIE (MIGRATED, $1,020,348 mcap, $2,137 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
-- 21:47Z Imagine (DIP, $797,667 mcap, $8,748 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
-  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
-- 21:46Z ZPAID (no setup, $12,468 mcap, $8,977 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `5jmqSP5SUfNwGa3yNQ8H8w5zpKdA3TysjNTGJW9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump`
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
-- too new / sniping: blocked 29, ran 3, dumped 23, flat 2, open 1 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 4, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
@@ -132,9 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- bundles over the line: blocked 19, ran 1, dumped 17, flat 1, open 0 (saving losses: keep it)
-  - ran: JYNX up to 1.6x  
-    CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
+- bundles over the line: blocked 19, ran 0, dumped 17, flat 1, open 1 (saving losses: keep it)
 - falling knife (code): blocked 15, ran 4, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
@@ -199,11 +197,11 @@ Trencher: The board is not quiet, but the volume is concentrated in very fresh p
 ## Moving most in its scans, last 30 min (1h volume)
 - DOGEHELP: $190,069 1h vol, $165,579 mcap, -14% 1h  
   CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
-- ZECARD: $104,299 1h vol, $263,624 mcap, +43% 1h  
-  CA `BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump`
-- wobbles: $92,208 1h vol, $149,462 mcap, -49% 1h  
-  CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
-- Daughter: $89,492 1h vol, $5,056 mcap, -84% 1h  
-  CA `2tFdPxVrPp3z6rpfxe3jRnE6zy6mNgxFPrRhNyJPpump`
-- GOAT: $67,725 1h vol, $132,331 mcap, +117% 1h  
-  CA `8oLGZoUEU8cUAoUe3Y2cDzSjqaGzPNzHPP2Rpp1wpump`
+- HUSH: $50,804 1h vol, $18,187 mcap, -30% 1h  
+  CA `FdY7adkJATLogi3nE7wVht57f6pj8hJCMeaLpt6upump`
+- ZPAID: $45,792 1h vol, $2,043 mcap, +15% 1h  
+  CA `5jmqSP5SUfNwGa3yNQ8H8w5zpKdA3TysjNTGJW9pump`
+- FLOOD: $42,810 1h vol, $12,897 mcap, +60% 1h  
+  CA `ARaeXd51EoWHFFwyhG5vHr7jRVg77smdWYgDX4ZbmFLD`
+- VANISH: $31,997 1h vol, $1,783 mcap, +2% 1h  
+  CA `A6C14gWhq5AKKWCnHzZ6z8Pk1mCC1F5kaGTZ5JH4pump`
