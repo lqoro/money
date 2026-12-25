@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T14:32:57Z (paper trading, never real money)
+Updated 2026-12-25T14:48:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3201 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 70 coins being followed, 3203 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T14:32:57Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:32Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 14:47Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:39Z HIVE (MIGRATED, $48,787 mcap, $4,285 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
+  CA `x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z`
+- 14:35Z REPL (MIGRATED, $46,247 mcap, $18,360 5m vol): PASS at conviction 2, PASS — chasing a +51% 5m spike at 5x pace, 12 minutes old with no printed higher low, and one of 13 Replicators copies. Domain is 0.3 days old and the repo is 0.1 days old with no real work behind a "keep Solana on your phone" claim. Blockers: chasing spike, too new, vamp field, bottom-buy narrative  
+  CA `EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL`
 - 14:27Z JELLYPAY (MIGRATED, $57,583 mcap, $17,813 5m vol): PASS at conviction 3, PASS: chasing a +77% 5m spike 8% off a 16-minute-old peak, no printed higher low, and the target is only 1.09x away. Farm-shaped flow on a fresh vamp field (V1, V6).  
   CA `FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump`
 - 14:24Z HELP (MIGRATED, $2,945,343 mcap, $2,770 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
@@ -92,14 +96,10 @@ Updated 2026-12-25T14:32:57Z (paper trading, never real money)
   CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
 - 13:47Z ZECT (DIP, $306,215 mcap, $3,695 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 13:39Z HELP (MIGRATED, $2,785,887 mcap, $5,057 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
-  CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
-- 13:34Z DSI (MIGRATED, $362,385 mcap, $11,526 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 39, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 7, dumped 38, flat 3, open 4 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
@@ -199,9 +199,9 @@ Trencher: The tape is thin. The best 5-minute volume in scan_movers is Niche at 
   CA `FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump`
 - HELP: $80,834 1h vol, $2,945,343 mcap, +4% 1h  
   CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
-- RACCT: $30,889 1h vol, $140,310 mcap, +11% 1h  
-  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
-- FKFS: $21,814 1h vol, $1,343 mcap, -99% 1h  
-  CA `CFDzXqtLz8dPQFUjhcsC2sXuFVHkv3hSjBuMaKBpump`
-- STAMP: $21,636 1h vol, $39,770 mcap, -15% 1h  
-  CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
+- HIVE: $49,811 1h vol, $49,888 mcap, +25% 1h  
+  CA `x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z`
+- REPL: $48,593 1h vol, $56,615 mcap, +134% 1h  
+  CA `EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL`
+- ZECT: $36,725 1h vol, $315,215 mcap, +4% 1h  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
