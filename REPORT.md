@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T17:19:02Z (paper trading, never real money)
+Updated 2026-12-25T17:34:06Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 201 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3234 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3238 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-25T17:19:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:18Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 17:33Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:26Z CATMAS (MIGRATED, $408,585 mcap, $4,995 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.7% of supply (>20%) (V17)  
+  CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
 - 17:16Z Pumpmas (MIGRATED, $127,553 mcap, $21,067 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 96.4% of supply (>20%) (V17)  
   CA `9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump`
 - 17:05Z FUKU (MIGRATED, $32,968 mcap, $2,025 5m vol): REJECT, Top 10 hold 28.2% ex-pool (>25%) (V13)  
@@ -94,12 +96,10 @@ Updated 2026-12-25T17:19:02Z (paper trading, never real money)
   CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
 - 16:30Z Pumpmas (DIP, $52,599 mcap, $7,232 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.49x the hour's pace, under 0.6x)  
   CA `9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump`
-- 16:18Z JELLYPAY (DIP, $45,845 mcap, $2,124 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
-  CA `FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 54, ran 7, dumped 40, flat 4, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 39, flat 4, open 3 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
@@ -127,9 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- bundles over the line: blocked 21, ran 2, dumped 15, flat 2, open 2 (saving losses: keep it)
-  - ran: CATMAS up to 1.58x  
-    CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
+- bundles over the line: blocked 21, ran 1, dumped 15, flat 2, open 3 (saving losses: keep it)
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
 - near the high / chasing: blocked 18, ran 2, dumped 15, flat 1, open 0 (saving losses: keep it)
@@ -199,11 +197,11 @@ The trenches are awake but narrow. The real flow is in utility-app names (TAPP a
 ## Moving most in its scans, last 30 min (1h volume)
 - Pumpmas: $144,582 1h vol, $122,700 mcap, +96% 1h  
   CA `9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump`
-- TAPP: $113,633 1h vol, $64,056 mcap, +144% 1h  
-  CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
-- REPL: $74,800 1h vol, $143,940 mcap, +11% 1h  
-  CA `EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL`
-- ZECT: $57,823 1h vol, $397,228 mcap, +26% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 2027: $46,795 1h vol, $5,280 mcap, +157% 1h  
+- CATMAS: $75,731 1h vol, $418,898 mcap, +70% 1h  
+  CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
+- 2027: $49,238 1h vol, $3,372 mcap, +64% 1h  
   CA `D4Tg3xfsjr7CjqStmefT3wZaif9d9956JHVCu7Zzpump`
+- FUKU: $44,478 1h vol, $32,752 mcap, +178% 1h  
+  CA `FYtmzgvspFbjPYXcgZWcX8wnh75jUt9i6zaMK3Gwpump`
+- Jellypad: $34,186 1h vol, $16,783 mcap, +352% 1h  
+  CA `29BTtASdxwvodDsF8hticPtpk6GvkQ2MpHC2BUk2pump`
