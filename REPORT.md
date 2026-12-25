@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T13:32:24Z (paper trading, never real money)
+Updated 2026-12-25T13:47:37Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3191 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 71 coins being followed, 3192 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T13:32:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:32Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 13:46Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:39Z HELP (MIGRATED, $2,785,887 mcap, $5,057 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
+  CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
+- 13:34Z DSI (MIGRATED, $362,385 mcap, $11,526 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
 - 13:26Z RACCT (DIP, $109,391 mcap, $2,137 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
   CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
 - 13:17Z PIE (MIGRATED, $554,277 mcap, $3,093 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-25T13:32:24Z (paper trading, never real money)
   CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
 - 12:53Z FKFS (MIGRATED, $161,718 mcap, $5,448 5m vol): PASS at conviction 3, PASS: chasing spike. FKFS's last 5m candle is up 41% and the coin is still bouncing off an hour low. No higher low has printed yet and no story is attached. Wait for the retrace (V1, V6).  
   CA `CFDzXqtLz8dPQFUjhcsC2sXuFVHkv3hSjBuMaKBpump`
-- 12:49Z DSI (MIGRATED, $373,357 mcap, $7,043 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
-- 12:41Z RACCT (DIP, $127,109 mcap, $2,437 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
-  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 41, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 7, dumped 40, flat 3, open 2 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- near the high / chasing: blocked 22, ran 2, dumped 18, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 2, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
@@ -195,13 +195,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 The trenches are thin and split across several small themes, not one. Rising: fresh pump.fun names with buy-heavy flow, HIVE (Hivemind, 0.7h old, $46k cap, +75% 1h, 55% buys, $12.9k 5m) and FKFS (Fat Kid Fatter Stacks, +72% 1h, 74% buys, $10.2k 5m), plus ZBOND (+71%, 64% buys, $6.2k 5m, under the bar). Help/charity names are mixed: HELP SOMEBODY has $10.8k 5m and 72% buys on a $2.7M cap but is down 12% 1h, while THE HELPING BULL runs on $394 5m and JESUS is quiet, and the holiday KEKMAS (+47%) is fading now that Christmas is today. Fading: jellyball -74%, Example -89%, TRANSPARENCY -59%, Mootoo -45% at 12% buys, and ZECT (the privacy/ZEC name) at -11% on $3k 5m, so ZEC is not carrying volume in this scan. Setups to research now: HIVE as a small probe only if its 5m holds above $10k with the stop written first; FKFS on a pullback that keeps its 5m volume; HELP SOMEBODY as a watch only if its 5m stays above $10k. The crawler's summary numbers (ZECT $36.5k 5m, zbond +1075%, the "Example" +405%, STAMP $13.9k) don't match scan_movers, so I used scan_movers only; holder, dev and bundle checks still run on each before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- HIVE: $185,737 1h vol, $45,752 mcap, +75% 1h  
-  CA `x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z`
-- ZBOND: $60,466 1h vol, $8,076 mcap, -72% 1h  
-  CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
+- FKFS: $141,957 1h vol, $1,508 mcap, -99% 1h  
+  CA `CFDzXqtLz8dPQFUjhcsC2sXuFVHkv3hSjBuMaKBpump`
+- DSI: $97,424 1h vol, $362,385 mcap, -4% 1h  
+  CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
+- HELP: $95,782 1h vol, $2,788,100 mcap, -4% 1h  
+  CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
 - RACCT: $43,768 1h vol, $112,832 mcap, -23% 1h  
   CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
-- STAMP: $24,312 1h vol, $42,384 mcap, +4% 1h  
-  CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
-- Imagine: $21,245 1h vol, $935,216 mcap, +0% 1h  
-  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
+- ZBOND: $33,686 1h vol, $5,989 mcap, -85% 1h  
+  CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
