@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T07:27:32Z (paper trading, never real money)
+Updated 2026-12-25T07:42:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 221 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3138 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
+- Watch log: 50 coins being followed, 3142 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-25T07:27:32Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:26Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 07:42Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:39Z SANT (MIGRATED, $432,769 mcap, $14,104 5m vol): REJECT, Dev holds 2.8% (>1%) (V13, V17)  
+  CA `4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump`
 - 07:20Z ULTRON (MIGRATED, $94,536 mcap, $2,438 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
 - 07:13Z 2099 (DIP, $203,529 mcap, $3,110 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.21x the hour's pace, under 0.6x)  
@@ -94,8 +96,6 @@ Updated 2026-12-25T07:27:32Z (paper trading, never real money)
   CA `DdcZrtzYyZtjLqEmpEegbF5rGz6moTanGMRiV5PXMASS`
 - 06:34Z ULTRON (MIGRATED, $79,646 mcap, $28,303 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
-- 06:27Z 2099 (DIP, $268,989 mcap, $9,606 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.34x the hour's pace, under 0.6x)  
-  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- RugCheck danger: blocked 32, ran 7, dumped 22, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 6, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
     CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
-- dev share over 1%: blocked 8, ran 1, dumped 7, flat 0, open 0 (saving losses: keep it)
+- dev share over 1%: blocked 9, ran 1, dumped 7, flat 0, open 1 (saving losses: keep it)
   - ran: STAMPED up to 1.57x  
     CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
 - thin 5m volume: blocked 7, ran 2, dumped 5, flat 0, open 0 (saving losses: keep it)
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 The trenches are running two live themes, Christmas and sci-fi/robot names, while the Jesus and joke launches are dead. Santa Ant (pumpswap, $280k cap, $94k 5m, 96% buys, 2.4h old) has the cleanest flow in the set and is the strongest Christmas name, with Exponential XMass ($15k cap, +114% 1h, 63% buys) as the small rider. Ultron on pumpswap ($80k cap, $16k 5m, 67% buys, +90% 1h) is the live robot name. The crawler's "-28% fading" read matches the raydium copy ($105 5m), not the real one, so confirm which contract you're looking at. Rising: Christmas and robot names. Fading or dead: JESUS 1225 ($389 5m), So Did Jesus ($101 5m), Solana 3000, Kekius, stairwell, FUGGLER and 2027 coin. Setups, paper only: SANT on a pullback with a written stop, conviction 5, probe size, because Christmas is today and new holiday launches are late (V1, V6). Fronke ($24k, +946% in about 6 minutes, still on the pump.fun curve) is PASS until it cools, since a pre-bond dump and a parabolic chart are the blockers (V1). Ultron stays on watch until it is about an hour old and holds $10k on 5m. Not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SANT: $538,525 1h vol, $432,769 mcap, +110% 1h  
+  CA `4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump`
 - ULTRON: $385,912 1h vol, $98,049 mcap, +134% 1h  
   CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
 - 2099: $174,272 1h vol, $199,795 mcap, -11% 1h  
   CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
-- cca: $94,336 1h vol, $20,112 mcap, -19% 1h  
+- cca: $126,837 1h vol, $7,196 mcap, -71% 1h  
   CA `66WEP7H7ZujKTQ23w7E2XmGcf7yEiaVXXCxsWpKGpump`
-- nousball: $37,074 1h vol, $18,387 mcap, +217% 1h  
-  CA `Dcj44K4KsQbZs8Sh7AksTGJ1sjUpL6XeyUiNphZjpump`
-- ZECT: $32,032 1h vol, $344,367 mcap, -12% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- Fronke: $30,268 1h vol, $24,898 mcap, +963% 1h  
+  CA `3m5ZkPj9sgo273AucNLTFbygJtbvyK3Vf9i7SvjTpump`
