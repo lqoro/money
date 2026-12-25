@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T13:17:20Z (paper trading, never real money)
+Updated 2026-12-25T13:32:24Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3190 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 3191 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T13:17:20Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:16Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 13:32Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:26Z RACCT (DIP, $109,391 mcap, $2,137 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
+  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
+- 13:17Z PIE (MIGRATED, $554,277 mcap, $3,093 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
+  CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
 - 13:10Z Imagine (DIP, $961,458 mcap, $792 5m vol): REJECT, 5m volume $792 is dead (<$2,000) (V1)  
   CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
 - 13:08Z HIVE (MIGRATED, $43,422 mcap, $12,656 5m vol): PASS at conviction 3, PASS — flow at 0.82x pace, 43 minutes old, entry would sit far above any printed higher low, and a 4.5% bundle inside a 14-copy hive field. Blockers: flow below pace, too new, mid-range, no bottom-buy catalyst (V1, V3, V6).  
@@ -92,14 +96,10 @@ Updated 2026-12-25T13:17:20Z (paper trading, never real money)
   CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
 - 12:41Z RACCT (DIP, $127,109 mcap, $2,437 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
   CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
-- 12:40Z ZBOND (MIGRATED, $42,730 mcap, $6,178 5m vol): PASS at conviction 3, PASS: flow below pace, no catalyst, 0.6-day-old domain. Farm-shaped copy in a 7-copy field. (V1, V6, V13)  
-  CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
-- 12:25Z Imagine (DIP, $898,015 mcap, $2,987 5m vol): REJECT, Dev holds 1.9% (>1%) (V13, V17)  
-  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 40, flat 4, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 41, flat 3, open 2 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
   - ran: KEKIUS up to 1.64x  
     CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- too new / sniping: blocked 31, ran 3, dumped 25, flat 2, open 1 (saving losses: keep it)
+- too new / sniping: blocked 30, ran 4, dumped 24, flat 2, open 0 (saving losses: keep it)
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
   - ran: BIT up to 1.6x  
@@ -132,12 +132,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- bundles over the line: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 20, ran 2, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- falling knife (code): blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 19, ran 2, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
@@ -197,11 +197,11 @@ The trenches are thin and split across several small themes, not one. Rising: fr
 ## Moving most in its scans, last 30 min (1h volume)
 - HIVE: $185,737 1h vol, $45,752 mcap, +75% 1h  
   CA `x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z`
-- HELP: $139,340 1h vol, $2,738,471 mcap, -12% 1h  
-  CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
-- DSI: $92,635 1h vol, $376,251 mcap, -13% 1h  
-  CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
-- jellyball: $71,185 1h vol, $2,800 mcap, -82% 1h  
-  CA `E29Nt88AEkPTv3gjTB9JkcSii2HBNv1jL3T86HsRpump`
-- ZECT: $67,634 1h vol, $438,577 mcap, -11% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- ZBOND: $60,466 1h vol, $8,076 mcap, -72% 1h  
+  CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
+- RACCT: $43,768 1h vol, $112,832 mcap, -23% 1h  
+  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
+- STAMP: $24,312 1h vol, $42,384 mcap, +4% 1h  
+  CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
+- Imagine: $21,245 1h vol, $935,216 mcap, +0% 1h  
+  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
