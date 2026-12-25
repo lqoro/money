@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T14:17:54Z (paper trading, never real money)
+Updated 2026-12-25T14:32:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 204 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3198 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
+- Watch log: 70 coins being followed, 3201 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T14:17:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:17Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 14:32Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:27Z JELLYPAY (MIGRATED, $57,583 mcap, $17,813 5m vol): PASS at conviction 3, PASS: chasing a +77% 5m spike 8% off a 16-minute-old peak, no printed higher low, and the target is only 1.09x away. Farm-shaped flow on a fresh vamp field (V1, V6).  
+  CA `FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump`
+- 14:24Z HELP (MIGRATED, $2,945,343 mcap, $2,770 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
+  CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
 - 14:12Z KEKIUS (DIP, $96,961 mcap, $3,208 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 78.0% of supply (>20%) (V17)  
   CA `FrGoTHKz7yVYoe1mMHHah3cMY1btZgUz9miA2nYAsbYo`
 - 14:12Z RACCT (MIGRATED, $135,283 mcap, $3,603 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
@@ -92,14 +96,10 @@ Updated 2026-12-25T14:17:54Z (paper trading, never real money)
   CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
 - 13:34Z DSI (MIGRATED, $362,385 mcap, $11,526 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
-- 13:26Z RACCT (DIP, $109,391 mcap, $2,137 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.59x the hour's pace, under 0.6x)  
-  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
-- 13:17Z PIE (MIGRATED, $554,277 mcap, $3,093 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 39, flat 3, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 7, dumped 39, flat 3, open 3 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- near the high / chasing: blocked 22, ran 2, dumped 19, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 23, ran 2, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
@@ -150,7 +150,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - dev share over 1%: blocked 10, ran 1, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: STAMPED up to 1.57x  
     CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
-- thin 5m volume: blocked 9, ran 2, dumped 4, flat 0, open 3 (saving losses: keep it)
+- thin 5m volume: blocked 9, ran 2, dumped 4, flat 1, open 2 (saving losses: keep it)
   - ran: $PASS up to 1.5x  
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
   - ran: Ladder up to 1.6x  
@@ -195,13 +195,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Trencher: The tape is thin. The best 5-minute volume in scan_movers is Niche at $6.9k, and nothing clears the $10k bar, so this is a quiet market, not a meta. The rising pocket is small, fresh pump.fun names with buy-heavy flow: Niche (64% buys, +1055% 1h on a $21k cap) and HIVE (50% buys, +114% 1h on $2.3k 5m). A help/charity theme (HELP SOMEBODY, THE HELPING BULL, So Did Jesus) has buyers but little volume. Fading: KEKMAS, the Christmas name (-21% 1h), ZECT on the ZEC/privacy theme (-32% 1h, 45% buys), and the older Raydium and Meteora names with almost no 5m volume. Trump news is not showing up in the trenches. The crawler's HIVE and FKFS numbers don't match scan_movers (FKFS is -99% with $54 5m and 0% buys), so I ignored them. Setups to research: Niche only as a probe if its 5m holds above $10k after dev, holder and bundle checks, with the stop written first, since a +1000% hour is exit liquidity until proven otherwise. HIVE and HELP SOMEBODY are watch-only until 5m clears $10k. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZECT: $114,155 1h vol, $316,768 mcap, -32% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- HIVE: $111,585 1h vol, $52,602 mcap, +114% 1h  
-  CA `x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z`
-- FKFS: $63,767 1h vol, $1,398 mcap, -99% 1h  
+- JELLYPAY: $156,867 1h vol, $58,137 mcap, +128% 1h  
+  CA `FTd7eGndbcfKzSdqMZNjmv7waeoLQHr7evQm7LXMpump`
+- HELP: $80,834 1h vol, $2,945,343 mcap, +4% 1h  
+  CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
+- RACCT: $30,889 1h vol, $140,310 mcap, +11% 1h  
+  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
+- FKFS: $21,814 1h vol, $1,343 mcap, -99% 1h  
   CA `CFDzXqtLz8dPQFUjhcsC2sXuFVHkv3hSjBuMaKBpump`
-- KEKMAS: $48,538 1h vol, $158,924 mcap, -21% 1h  
-  CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
-- Niche: $39,586 1h vol, $21,060 mcap, +1055% 1h  
-  CA `ED7z3aqN8SyqvJJ6B4fHjqKVFZZHhm4GUkNNairhpump`
+- STAMP: $21,636 1h vol, $39,770 mcap, -15% 1h  
+  CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
