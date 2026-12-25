@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T11:45:14Z (paper trading, never real money)
+Updated 2026-12-25T12:00:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 3175 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 67 coins being followed, 3177 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-25T11:45:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:44Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 12:00Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:56Z RACCT (MIGRATED, $162,575 mcap, $7,808 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
+  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
+- 11:55Z ZBOND (FINAL_STRETCH, $20,843 mcap, $8,942 5m vol): PASS at conviction 3, PASS: chasing spike, 1h +1075% and the 15m candles are already unwinding from 1.9e-5 to 7e-6. 5m volume $8.9k is under the $10k bar, and it's one of four ZBOND copies. (V1, V6, V13)  
+  CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
+- 11:53Z Token (FINAL_STRETCH, $14,445 mcap, $6,035 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
+  CA `FHLAVVeBwSVr2wsagFnfQTmVmE4XTEkMsK5YVMnn2GA5`
+- 11:45Z STAMP (MIGRATED, $52,722 mcap, $8,041 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 29.4% of supply (>20%) (V17)  
+  CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
 - 11:39Z Imagine (DIP, $934,993 mcap, $3,385 5m vol): REJECT, Dev holds 1.9% (>1%) (V13, V17)  
   CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
 - 11:37Z MEMES (FINAL_STRETCH, $17,387 mcap, $10,897 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
@@ -88,38 +96,30 @@ Updated 2026-12-25T11:45:14Z (paper trading, never real money)
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - 11:17Z DSI (MIGRATED, $482,014 mcap, $7,400 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
   CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
-- 11:10Z RACCT (MIGRATED, $165,566 mcap, $9,133 5m vol): REJECT, Top 10 hold 28.4% ex-pool (>25%) (V13)  
-  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
-- 11:09Z TRANSPARENCY (FINAL_STRETCH, $17,632 mcap, $2,076 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
-- 11:03Z REFUND (no setup, $12,175 mcap, $3,013 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `BBSDpsWs7jisD8tvJQoeQofrqWXz5Qoraxve3GB1pump`
-- 10:59Z STAMP (DIP, $99,433 mcap, $11,211 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
-  CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 6, dumped 38, flat 2, open 6 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 39, flat 3, open 4 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 35, ran 8, dumped 24, flat 0, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 8, dumped 25, flat 0, open 2 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
     CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
   - ran: KEKIUS up to 1.64x  
     CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- too new / sniping: blocked 31, ran 4, dumped 25, flat 0, open 2 (saving losses: keep it)
-  - ran: Life up to 1.61x  
-    CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
+- too new / sniping: blocked 30, ran 3, dumped 25, flat 1, open 1 (saving losses: keep it)
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
+  - ran: XMASMOON up to 1.71x  
+    CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
 - flow below pace: blocked 28, ran 3, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
@@ -127,17 +127,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- near the high / chasing: blocked 20, ran 2, dumped 17, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 2, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- bundles over the line: blocked 19, ran 2, dumped 14, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 20, ran 2, dumped 14, flat 2, open 2 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- falling knife (code): blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 2, dumped 16, flat 0, open 0 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 Trencher read, from scan_movers (the crawler's numbers don't match it, so I'm ignoring them): the holiday and charity cluster is fading. Christmas is down 91% in an hour on $115 of 5m volume, HELP is down 95%, THE HELPING BULL has 32% buys, and JESUS 1225 is down 32%. Merry Kekmas is the only holiday name still trading ($2.7k 5m, 75% buys), and V5 says holiday metas front-run, so today on Christmas Day is late. The rising names are small grievance and cat memes, REFUND (+605% 1h, 75% buys, $12.9k cap, 0.9h old) and Depressed Cat (+155% 1h, $10k cap), but both are under the $10k 5m bar, and Ultron is $3.9k 5m, not the $56.9k the crawler claims. Jelly Stamps (STAMP) is the only coin clearing the bar: $13.9k 5m, 59% buys, $104k cap, +134% 1h, 1.1h old. Research only, not a buy: STAMP on a pullback that holds 5m volume, with the stop written before entry and holder, dev and bundle checks run first; REFUND and Depressed Cat stay on watch until they reach $10k 5m. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- HELP: $263,063 1h vol, $2,747,600 mcap, -11% 1h  
-  CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
-- DSI: $115,867 1h vol, $482,014 mcap, +18% 1h  
-  CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
+- STAMP: $195,307 1h vol, $51,877 mcap, -51% 1h  
+  CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
+- RACCT: $101,255 1h vol, $161,131 mcap, +16% 1h  
+  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
 - MEMES: $93,628 1h vol, $19,253 mcap, +56% 1h  
   CA `FeYa5pCAoN4FLKMaYWEwo5qgs1TJQ322odeVobHrmeme`
-- ZECT: $44,762 1h vol, $522,097 mcap, +35% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- ZBOND: $39,797 1h vol, $12,009 mcap, +577% 1h  
+- ZBOND: $58,703 1h vol, $20,843 mcap, +1075% 1h  
   CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
+- Token: $57,290 1h vol, $15,510 mcap, +405% 1h  
+  CA `FHLAVVeBwSVr2wsagFnfQTmVmE4XTEkMsK5YVMnn2GA5`
