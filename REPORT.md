@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T05:56:19Z (paper trading, never real money)
+Updated 2026-12-25T06:11:32Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3118 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 227 routine calls and 0 plan-limit hits in 48h
+- Watch log: 55 coins being followed, 3123 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-25T05:56:19Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:56Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 06:10Z: 2 coins, 2 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 06:10Z JESUS (DIP, $88,619 mcap, $2,034 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 27.2% of supply (>20%) (V17)  
+  CA `5gXkGQd3oEagc7gkRi2m19gpn9zNnkJyxqu5k2w6pump`
 - 05:49Z neuronball (FINAL_STRETCH, $22,921 mcap, $23,670 5m vol): PASS at conviction 3, PASS — 15 copies of one word, and this one isn't the leader. Six minutes old, a website registered today, and a neural-net pitch with no code behind it. Vamp-field noise (V1, V3, V13).  
   CA `4KVxzHCBcjRNaB5kB66e9g7QWJgJpGa1Pp5p6XKSpump`
 - 05:46Z PIE (MIGRATED, $583,491 mcap, $2,508 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-25T05:56:19Z (paper trading, never real money)
   CA `4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump`
 - 04:29Z SANTAKEK (MIGRATED, $605,197 mcap, $7,917 5m vol): REJECT, LP only 33% burned/locked (V2, V3, V6)  
   CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
-- 04:23Z ZECT (DIP, $257,116 mcap, $6,958 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- bundles over the line: blocked 18, ran 2, dumped 12, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 18, ran 2, dumped 12, flat 1, open 3 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
@@ -194,16 +194,16 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The movers aren't quiet, but the flow is concentrated in three themes. Holiday names: SANT (Santa Ant, $214k cap, 0.1h old, 96% buys, $9.6k 5m) is still rising into Christmas tomorrow, so it has a hard time limit. Sci-fi/AI robot names: 2099 ($437k cap, $47.8k 5m, 53% buys) has the only real flow in the set, and Ultron ($161k) has only $1.3k 5m. Young joke launches on the curve: STAMPED ($12.7k), Fuggler ($15.9k) and Hope ($5.2k) are up 34% to 511% in the hour but only $2k to $5k on 5m. Fading: the Kekius/Help Somebody cluster (Help Somebody -41%, Kekius pump.fun 0 5m), PS5 (-97%), Bollien (-95%, 0 5m), Pubkey (-82%, $19 5m) and Coinchain (-59%). Setups to research: 2099 on the MIGRATED rules (cap and 5m pass, but it's up about 5x in an hour, so it needs a pullback and a written stop) and SANT once 5m holds at $10k or more with clean holder, dev and bundle checks. The joke launches are PASS for now because 5m is under $10k. The crawler's BOLLIEN setup ($84k cap, $21.8k 5m) does not match scan_movers ($1.25k cap, $0 5m), so I'm ignoring it. Paper only, not financial advice.
+The meta is three small themes, not one. Sci-fi/AI robot names are rising: 2099 ($445k cap, $32.8k 5m, 56% buys) and neuronball ($23k cap, $7.3k 5m, 60% buys, 0.1h old) have the real flow, while Ultron is fading at -28% with $257 on 5m. Christmas names are mixed: Exponential XMass ($11k, +391% in an hour, $6k 5m, 71% buys) is rising, but Santa Kekius Maximus is dead ($17 5m). Jesus names are fading (Anime Jesus -99.8%, 3000 -44%), and the joke launches (Help Somebody, Fuggler, STAMPED) have almost no 5m volume. Christmas is today, so new holiday launches are late, and the crawler's SANT and Bollien setups are not in scan_movers, so I'm ignoring them. Setups: 2099 is the only coin clearing the $10k 5m bar on MIGRATED rules, so I'd research a pullback entry with a written stop, conviction 5, probe size only. neuronball and XMass are PASS until 5m holds above $10k with buyers still above 60%. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - 2099: $571,958 1h vol, $445,402 mcap, +26% 1h  
   CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
 - SANTAKEK: $243,863 1h vol, $1,270 mcap, -100% 1h  
   CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
+- ˣMass: $72,302 1h vol, $7,331 mcap, +214% 1h  
+  CA `DdcZrtzYyZtjLqEmpEegbF5rGz6moTanGMRiV5PXMASS`
 - neuronball: $57,734 1h vol, $22,921 mcap, +113% 1h  
   CA `4KVxzHCBcjRNaB5kB66e9g7QWJgJpGa1Pp5p6XKSpump`
-- ˣMass: $50,408 1h vol, $12,215 mcap, +423% 1h  
-  CA `DdcZrtzYyZtjLqEmpEegbF5rGz6moTanGMRiV5PXMASS`
-- ZECT: $48,165 1h vol, $303,053 mcap, +18% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 3000: $48,507 1h vol, $7,295 mcap, -71% 1h  
+  CA `HjNBKdDv5FYsLZW3Z5uLpwNb61SkmYHt3oobXCx5pump`
