@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T12:30:34Z (paper trading, never real money)
+Updated 2026-12-25T12:45:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 68 coins being followed, 3182 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 69 coins being followed, 3183 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T12:30:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:30Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 12:44Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:41Z RACCT (DIP, $127,109 mcap, $2,437 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
+  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
+- 12:40Z ZBOND (MIGRATED, $42,730 mcap, $6,178 5m vol): PASS at conviction 3, PASS: flow below pace, no catalyst, 0.6-day-old domain. Farm-shaped copy in a 7-copy field. (V1, V6, V13)  
+  CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
 - 12:25Z Imagine (DIP, $898,015 mcap, $2,987 5m vol): REJECT, Dev holds 1.9% (>1%) (V13, V17)  
   CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
 - 12:14Z KEKMAS (MIGRATED, $163,084 mcap, $2,654 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,14 +96,10 @@ Updated 2026-12-25T12:30:34Z (paper trading, never real money)
   CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
 - 11:55Z ZBOND (FINAL_STRETCH, $20,843 mcap, $8,942 5m vol): PASS at conviction 3, PASS: chasing spike, 1h +1075% and the 15m candles are already unwinding from 1.9e-5 to 7e-6. 5m volume $8.9k is under the $10k bar, and it's one of four ZBOND copies. (V1, V6, V13)  
   CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
-- 11:53Z Token (FINAL_STRETCH, $14,445 mcap, $6,035 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
-  CA `FHLAVVeBwSVr2wsagFnfQTmVmE4XTEkMsK5YVMnn2GA5`
-- 11:45Z STAMP (MIGRATED, $52,722 mcap, $8,041 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 29.4% of supply (>20%) (V17)  
-  CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 40, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 41, flat 3, open 2 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
@@ -120,20 +120,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- flow below pace: blocked 28, ran 3, dumped 25, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 29, ran 3, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- near the high / chasing: blocked 22, ran 3, dumped 18, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 2, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-  - ran: ZBOND up to 2.05x  
-    CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
 - bundles over the line: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
@@ -199,13 +197,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 Trencher: The trenches right now are a few small metas, not one. The biggest real volume is ZecTerminal (ZECT): $36.5k 5m, 53% buys, $507k cap, 27h old, riding the privacy/ZEC theme that also shows in the crawler's trending coins. Fresh pump.fun launches are running hard on 1h percentages: zbond is +1075% at a $20.8k cap with $8.9k 5m and 62% buys, and a token named "Example" is +405% at $15.5k with $7.5k 5m, but its placeholder name makes it look like test data. Both sit just under the $10k 5m bar, so they're watch-only. The charity/holiday cluster is fading: THE HELPING BULL is down 46% on $1.1k 5m, and JESUS 1225 is down 19% with 20% buys on $129 5m. The holiday names the crawler lists aren't in scan_movers, so I can't confirm them, and the crawler's numbers for STAMP ($13.9k 5m, +134%) don't match the scan, which shows $8.4k 5m and -51% 1h. Setups to research: ZECT on a pullback that holds its 5m volume, with the stop written before entry; zbond only if its 5m clears $10k; STAMP as a pullback watch only. Holder, dev and bundle checks run on each before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- HELP: $195,473 1h vol, $2,732,168 mcap, +5% 1h  
-  CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
-- ZECT: $110,982 1h vol, $506,771 mcap, +15% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- DSI: $96,170 1h vol, $452,012 mcap, -14% 1h  
-  CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
-- jellyball: $50,683 1h vol, $20,584 mcap, +89% 1h  
-  CA `E29Nt88AEkPTv3gjTB9JkcSii2HBNv1jL3T86HsRpump`
-- KEKMAS: $38,234 1h vol, $161,882 mcap, -11% 1h  
-  CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
+- ZBOND: $85,772 1h vol, $42,730 mcap, +71% 1h  
+  CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
+- STAMP: $56,862 1h vol, $37,315 mcap, -22% 1h  
+  CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
+- RACCT: $48,084 1h vol, $121,253 mcap, -33% 1h  
+  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
+- Imagine: $35,325 1h vol, $907,220 mcap, -12% 1h  
+  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
+- Token: $31,531 1h vol, $1,703 mcap, -94% 1h  
+  CA `FHLAVVeBwSVr2wsagFnfQTmVmE4XTEkMsK5YVMnn2GA5`
