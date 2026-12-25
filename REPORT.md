@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T21:20:49Z (paper trading, never real money)
+Updated 2026-12-25T21:35:51Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 202 routine calls and 0 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 3278 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
+- Watch log: 73 coins being followed, 3281 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T21:20:49Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 21:20Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 21:35Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 21:24Z DOGEHELP (DIP, $188,083 mcap, $11,925 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.29x the hour's pace, under 0.6x)  
+  CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
+- 21:22Z ZECT (MIGRATED, $204,710 mcap, $1,960 5m vol): REJECT, 5m volume $1,960 is dead (<$2,000) (V1)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - 21:19Z ZECARD (MIGRATED, $180,819 mcap, $7,746 5m vol): REJECT, LP only 65% burned/locked (V2, V3, V6)  
   CA `BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump`
 - 21:17Z wobbles (DIP, $334,236 mcap, $2,703 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.13x the hour's pace, under 0.6x)  
@@ -92,10 +96,6 @@ Updated 2026-12-25T21:20:49Z (paper trading, never real money)
   CA `5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump`
 - 20:43Z PULLEY (FINAL_STRETCH, $18,062 mcap, $19,764 5m vol): PASS at conviction 2, PASS — 12-minute-old pump.fun coin up 57% in 5m at 5.2x its hourly pace, top 10 hold 24%, and the story isn't on my radar. That's a spike, not a setup (V1, V6, V13).  
   CA `DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump`
-- 20:39Z DOGEHELP (MIGRATED, $129,412 mcap, $140,443 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
-- 20:34Z ZECARD (MIGRATED, $153,141 mcap, $6,283 5m vol): REJECT, Top 10 hold 36.5% ex-pool (>25%) (V13)  
-  CA `BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 31, ran 6, dumped 23, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 29, ran 5, dumped 22, flat 0, open 2 (saving losses: keep it)
   - ran: thitcho up to 2.37x  
     CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
   - ran: PQSOL up to 1.59x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- flow below pace: blocked 27, ran 3, dumped 22, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 25, ran 4, dumped 20, flat 0, open 1 (saving losses: keep it)
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
   - ran: NICHOLAS up to 1.63x  
@@ -133,11 +133,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- falling knife (code): blocked 16, ran 2, dumped 10, flat 1, open 3 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 3, dumped 10, flat 1, open 3 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
+  - ran: JELLYINU up to 1.63x  
+    CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
 - falling knife / no higher low: blocked 10, ran 2, dumped 6, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
@@ -195,11 +197,11 @@ Not quiet. The board is mostly fresh pump.fun launches, and the top 5-minute vol
 ## Moving most in its scans, last 30 min (1h volume)
 - ZECARD: $534,532 1h vol, $183,856 mcap, +236% 1h  
   CA `BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump`
+- DOGEHELP: $501,711 1h vol, $189,981 mcap, +247% 1h  
+  CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
 - wobbles: $244,097 1h vol, $329,940 mcap, +132% 1h  
   CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
-- COT: $167,273 1h vol, $2,064 mcap, -92% 1h  
-  CA `3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump`
-- MEMEMAS: $160,375 1h vol, $177,466 mcap, +18% 1h  
-  CA `5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump`
+- PULLEY: $175,185 1h vol, $3,606 mcap, -86% 1h  
+  CA `DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump`
 - JELLYINU: $108,533 1h vol, $87,301 mcap, -15% 1h  
   CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
