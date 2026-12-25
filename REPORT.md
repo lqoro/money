@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T05:11:02Z (paper trading, never real money)
+Updated 2026-12-25T05:26:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 0 plan-limit hits in 48h
-- Watch log: 63 coins being followed, 3110 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 229 routine calls and 0 plan-limit hits in 48h
+- Watch log: 60 coins being followed, 3113 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-25T05:11:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:10Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 05:25Z: 8 coins, 7 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 04:55Z STAMPED (FINAL_STRETCH, $12,810 mcap, $2,327 5m vol): REJECT, Dev holds 6.6% (>1%) (V13, V17)  
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
-- near the high / chasing: blocked 22, ran 2, dumped 19, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 2, dumped 18, flat 1, open 0 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
@@ -142,16 +142,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- falling knife / no higher low: blocked 16, ran 4, dumped 10, flat 2, open 0 (saving losses: keep it)
-  - ran: ZEPE up to 1.64x  
-    CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
+- falling knife / no higher low: blocked 15, ran 3, dumped 10, flat 2, open 0 (saving losses: keep it)
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- dev share over 1%: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
-  - ran: STAMPED up to 1.57x  
-    CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
+  - ran: STACK up to 1.79x  
+    CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
 - other: blocked 9, ran 3, dumped 5, flat 1, open 0 (mixed)
   - ran: Botfeed up to 1.71x  
     CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
@@ -159,6 +156,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
+- thin 5m volume: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
+  - ran: $PASS up to 1.5x  
+    CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
+  - ran: Ladder up to 1.6x  
+    CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
 
 ## Daily review (2026-12-24, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under the simple plan, and every setup and stage is negative. The best bucket is DIP at -5.8%, but that is only 23 coins. Before costs the plan comes out about -1%, so the estimated 9.4% round-trip cost on a $10 buy is what turns it into a real loss. That matches the Nov 3 pause, where fees and slippage were $18.83 of the $25.79 lost. To break even with a +50% target and a -20% stop at 9.4% cost, about 42% of coins have to hit the target first. Overall 25.6% did, with a 95% range of roughly 20–32%, and DIP's 30.4% on 23 coins has a range of about ±19 points. So nothing is close, and one day of correlated Christmas-meta coins can't prove an edge in either direction. The would-buy question can't be answered: the routine model made zero BUY calls in 24h. The 75 coins it passed on did worse (16% ran, -17.9% net) than the 132 the checklist rejected (31.1% ran, -6.3% net). That backs its passes, but it also means clearing the checklist did not pick out better coins.
@@ -199,13 +201,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 Trencher: The movers aren't quiet, but the flow is concentrated in three themes. Holiday names: SANT (Santa Ant, $214k cap, 0.1h old, 96% buys, $9.6k 5m) is still rising into Christmas tomorrow, so it has a hard time limit. Sci-fi/AI robot names: 2099 ($437k cap, $47.8k 5m, 53% buys) has the only real flow in the set, and Ultron ($161k) has only $1.3k 5m. Young joke launches on the curve: STAMPED ($12.7k), Fuggler ($15.9k) and Hope ($5.2k) are up 34% to 511% in the hour but only $2k to $5k on 5m. Fading: the Kekius/Help Somebody cluster (Help Somebody -41%, Kekius pump.fun 0 5m), PS5 (-97%), Bollien (-95%, 0 5m), Pubkey (-82%, $19 5m) and Coinchain (-59%). Setups to research: 2099 on the MIGRATED rules (cap and 5m pass, but it's up about 5x in an hour, so it needs a pullback and a written stop) and SANT once 5m holds at $10k or more with clean holder, dev and bundle checks. The joke launches are PASS for now because 5m is under $10k. The crawler's BOLLIEN setup ($84k cap, $21.8k 5m) does not match scan_movers ($1.25k cap, $0 5m), so I'm ignoring it. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 2099: $661,766 1h vol, $436,869 mcap, +512% 1h  
-  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
-- JESUS: $128,833 1h vol, $1,643 mcap, -100% 1h  
+- SANTAKEK: $278,298 1h vol, $1,301 mcap, -100% 1h  
+  CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
+- JESUS: $94,769 1h vol, $1,211 mcap, -100% 1h  
   CA `2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump`
-- Hope: $57,494 1h vol, $2,559 mcap, -34% 1h  
+- Hope: $57,683 1h vol, $2,155 mcap, -44% 1h  
   CA `P9SzmF6APzJf8MaLkGmmQNPzyCEmQWiPUCGNP6Kpump`
-- STAMPED: $45,807 1h vol, $12,669 mcap, +511% 1h  
-  CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
-- FUGGLER: $42,279 1h vol, $15,926 mcap, +198% 1h  
-  CA `DzxrhU4xLQGbevvTf88mYtcBt53WwuEHnxpXGpmepump`
+- ZECT: $50,376 1h vol, $242,562 mcap, -18% 1h  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- ANTUMP: $22,142 1h vol, $8,535 mcap, +365% 1h  
+  CA `2zMERLkGDC5Ji6DgFQ9JcvThPppGF2i3SwRodzs6pump`
