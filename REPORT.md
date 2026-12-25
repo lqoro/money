@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T17:49:09Z (paper trading, never real money)
+Updated 2026-12-25T18:04:17Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 201 routine calls and 0 plan-limit hits in 48h
-- Watch log: 66 coins being followed, 3241 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 199 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3244 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-25T17:49:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:48Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 18:03Z: 5 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:02Z Pumpmas (MIGRATED, $232,414 mcap, $35,301 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 97.0% of supply (>20%) (V17)  
+  CA `9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump`
 - 17:43Z ZECT (DIP, $350,808 mcap, $4,898 5m vol): PASS at conviction 4, PASS — 16-copy ZECT field with a 10-network bundle cluster (10.75%) and five bigger same-ticker tokens. Split crowd (V1, V3). Site doesn't show this CA and the domain is 1.7 days old (V3).  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - 17:38Z Imagine (DIP, $937,004 mcap, $2,217 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
@@ -94,23 +96,16 @@ Updated 2026-12-25T17:49:09Z (paper trading, never real money)
   CA `FYtmzgvspFbjPYXcgZWcX8wnh75jUt9i6zaMK3Gwpump`
 - 17:05Z Jellypad (FINAL_STRETCH, $16,783 mcap, $8,176 5m vol): PASS at conviction 3, PASS: Jellypad is up 352% on the hour, 20 minutes old and 1.3% off its high, in a jelly meta the radar calls fading. That's a chase, not a setup (V1, V6).  
   CA `29BTtASdxwvodDsF8hticPtpk6GvkQ2MpHC2BUk2pump`
-- 16:56Z ZECT (DIP, $397,228 mcap, $2,638 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.55x the hour's pace, under 0.6x)  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 38, flat 4, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 7, dumped 37, flat 4, open 3 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- too new / sniping: blocked 29, ran 2, dumped 25, flat 2, open 0 (saving losses: keep it)
-  - ran: BIT up to 1.6x  
-    CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
-  - ran: XMASMOON up to 1.71x  
-    CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
 - RugCheck danger: blocked 28, ran 6, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: KEKIUS up to 1.64x  
     CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
@@ -118,7 +113,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Bb66XoabQz3CgGwdiBY5wazMx9HWwu5YVqqTL6PQpump`
   - ran: thitcho up to 2.37x  
     CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
-- flow below pace: blocked 27, ran 3, dumped 24, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 28, ran 2, dumped 24, flat 2, open 0 (saving losses: keep it)
+  - ran: BIT up to 1.6x  
+    CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
+  - ran: XMASMOON up to 1.71x  
+    CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
+- flow below pace: blocked 26, ran 3, dumped 23, flat 0, open 0 (saving losses: keep it)
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
   - ran: NICHOLAS up to 1.63x  
@@ -128,7 +128,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 21, ran 1, dumped 15, flat 2, open 3 (saving losses: keep it)
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- near the high / chasing: blocked 20, ran 2, dumped 16, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 2, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
@@ -197,11 +197,11 @@ The trenches are awake but narrow. The real flow is in utility-app names (TAPP a
 ## Moving most in its scans, last 30 min (1h volume)
 - TAPP: $747,424 1h vol, $372,849 mcap, +1319% 1h  
   CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
+- Pumpmas: $244,063 1h vol, $232,588 mcap, +253% 1h  
+  CA `9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump`
 - OFFICIAL™: $83,220 1h vol, $20,751 mcap, +263% 1h  
   CA `7LaMBinKVe3Zb98cdaHoL1vhNNwF5KJgMzQXoFfiCiaL`
-- CATMAS: $75,731 1h vol, $418,898 mcap, +70% 1h  
-  CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
-- MAINNET: $66,377 1h vol, $4,184 mcap, -83% 1h  
+- MAINNET: $68,280 1h vol, $1,613 mcap, -94% 1h  
   CA `3Y5tT9D8FyRyTfDprkE5EgwjFYitpPunuAgpWZ3Zpump`
-- ZECT: $30,904 1h vol, $341,168 mcap, -20% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- PAYPHONE: $32,287 1h vol, $1,359 mcap, -95% 1h  
+  CA `CKfbYSRC71BzzHEoVmthy8h7V1oeb3iWLyzJEGJ9qnqJ`
