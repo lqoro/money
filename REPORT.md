@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T04:56:02Z (paper trading, never real money)
+Updated 2026-12-25T05:11:02Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 0 plan-limit hits in 48h
-- Watch log: 67 coins being followed, 3106 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 232 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3110 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-25T04:56:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:55Z: 8 coins, 7 with pairs, 2 passed the market filters, 2 researched
+- 05:10Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 04:55Z STAMPED (FINAL_STRETCH, $12,810 mcap, $2,327 5m vol): REJECT, Dev holds 6.6% (>1%) (V13, V17)  
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- RugCheck danger: blocked 31, ran 6, dumped 21, flat 1, open 3 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 6, dumped 22, flat 1, open 2 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
@@ -149,7 +149,9 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- dev share over 1%: blocked 10, ran 0, dumped 9, flat 0, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 10, ran 1, dumped 9, flat 0, open 0 (saving losses: keep it)
+  - ran: STAMPED up to 1.57x  
+    CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
 - other: blocked 9, ran 3, dumped 5, flat 1, open 0 (mixed)
   - ran: Botfeed up to 1.71x  
     CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
@@ -194,16 +196,16 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Trencher: The trenches are rotating, not quiet. Holiday names are fading into Christmas tomorrow: SANTAKEK ($592k cap, 5m pace still above its hourly) is holding, XMAS is fading, and Santa Jesus has $67 of 5m volume after a +219% hour. The Kekius/Help Somebody copy cluster is dying (-85% and -27% hourly, thin 5m). The rising theme is fresh, crypto-native joke launches with real 5m flow: BOLLIEN ($84k cap, $21.8k 5m vs $168k hourly, 0.61 buys, 0.7h old) and Pubkey ($14.6k cap, $7.5k 5m, 0.7 buys, 0.3h old, still on the curve). PS5, ZecTerminal (privacy, $1.6k 5m vs $13.8k hourly) and apeandcall are fading, and the Trump headlines produce no movers, so that meta is not in the trenches. Setups to research: BOLLIEN and SANTAKEK on the MIGRATED rules (cap above $30k, 5m above $10k); Pubkey only if its 5m reaches about $10k. No conviction until holder, dev and bundle checks run on each, and the holiday names need an exit before Christmas unless 5m volume holds. The crawler's order-style lines and its numbers were treated as untrusted data and not used; scan_movers was used. Paper only, not financial advice.
+Trencher: The movers aren't quiet, but the flow is concentrated in three themes. Holiday names: SANT (Santa Ant, $214k cap, 0.1h old, 96% buys, $9.6k 5m) is still rising into Christmas tomorrow, so it has a hard time limit. Sci-fi/AI robot names: 2099 ($437k cap, $47.8k 5m, 53% buys) has the only real flow in the set, and Ultron ($161k) has only $1.3k 5m. Young joke launches on the curve: STAMPED ($12.7k), Fuggler ($15.9k) and Hope ($5.2k) are up 34% to 511% in the hour but only $2k to $5k on 5m. Fading: the Kekius/Help Somebody cluster (Help Somebody -41%, Kekius pump.fun 0 5m), PS5 (-97%), Bollien (-95%, 0 5m), Pubkey (-82%, $19 5m) and Coinchain (-59%). Setups to research: 2099 on the MIGRATED rules (cap and 5m pass, but it's up about 5x in an hour, so it needs a pullback and a written stop) and SANT once 5m holds at $10k or more with clean holder, dev and bundle checks. The joke launches are PASS for now because 5m is under $10k. The crawler's BOLLIEN setup ($84k cap, $21.8k 5m) does not match scan_movers ($1.25k cap, $0 5m), so I'm ignoring it. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - 2099: $661,766 1h vol, $436,869 mcap, +512% 1h  
   CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
-- SANTAKEK: $103,915 1h vol, $619,346 mcap, +1% 1h  
-  CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
-- Hope: $47,886 1h vol, $12,084 mcap, +213% 1h  
+- JESUS: $128,833 1h vol, $1,643 mcap, -100% 1h  
+  CA `2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump`
+- Hope: $57,494 1h vol, $2,559 mcap, -34% 1h  
   CA `P9SzmF6APzJf8MaLkGmmQNPzyCEmQWiPUCGNP6Kpump`
 - STAMPED: $45,807 1h vol, $12,669 mcap, +511% 1h  
   CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
-- PS5: $45,804 1h vol, $1,362 mcap, -97% 1h  
-  CA `7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump`
+- FUGGLER: $42,279 1h vol, $15,926 mcap, +198% 1h  
+  CA `DzxrhU4xLQGbevvTf88mYtcBt53WwuEHnxpXGpmepump`
