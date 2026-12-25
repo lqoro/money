@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T18:49:39Z (paper trading, never real money)
+Updated 2026-12-25T19:04:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3253 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
+- Watch log: 63 coins being followed, 3257 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-25T18:49:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:48Z: 8 coins, 5 with pairs, 1 passed the market filters, 1 researched
+- 19:04Z: 7 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:02Z wobbles (MIGRATED, $236,111 mcap, $3,007 5m vol): PASS at conviction 3, PASS — flow below pace. wobbles is at 0.08x its hourly 5m pace and the theme at 0.11x. Attention is leaving, not arriving (V1, V6).  
+  CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
+- 18:58Z OWL (MIGRATED, $35,653 mcap, $2,328 5m vol): REJECT, Top 10 hold 34.0% ex-pool (>25%) (V13)  
+  CA `3nu6z3sDKi5CRaYnGEtFkBxJfhCNQGHFfBKsVpytpump`
+- 18:57Z CATMAS (DIP, $227,496 mcap, $6,608 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 21.1% of supply (>20%) (V17)  
+  CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
 - 18:48Z JELLYBALL (MIGRATED, $84,122 mcap, $15,102 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `28n5GwEYRU9rykYeWuZHV2S876jWakCAZWw5a8KNpump`
 - 18:39Z GOAT (DIP, $35,606 mcap, $47,687 5m vol): PASS at conviction 2, PASS — 15-minute-old pumpswap copy, -32% on 5m with no higher low, AI-tech claim on a 0.1-day-old domain with no GitHub, and 16 copies in the field. Blockers: too new, no higher low, dead story, split crowd. (V1, V3, V6, V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-25T18:49:39Z (paper trading, never real money)
   CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
 - 18:16Z wobbles (MIGRATED, $196,290 mcap, $158,500 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
-- 18:12Z BAT (MIGRATED, $106,263 mcap, $3,402 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
-  CA `3gSHjSYxeWdEJmyFqwkab24jLKAFUimkK5QLbHW7W5WD`
-- 18:12Z CATMAS (DIP, $370,986 mcap, $7,892 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.58x the hour's pace, under 0.6x)  
-  CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
-- 18:02Z Pumpmas (MIGRATED, $232,414 mcap, $35,301 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 97.0% of supply (>20%) (V17)  
-  CA `9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 39, flat 4, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 39, flat 4, open 3 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 30, ran 6, dumped 23, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 29, ran 6, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: KEKIUS up to 1.64x  
     CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
   - ran: TRUMPIUS up to 1.53x  
@@ -118,7 +118,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- flow below pace: blocked 27, ran 3, dumped 24, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 27, ran 3, dumped 23, flat 0, open 1 (saving losses: keep it)
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
   - ran: NICHOLAS up to 1.63x  
@@ -128,17 +128,17 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 22, ran 1, dumped 18, flat 2, open 1 (saving losses: keep it)
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- near the high / chasing: blocked 21, ran 2, dumped 17, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 2, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- falling knife (code): blocked 18, ran 2, dumped 14, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 17, ran 2, dumped 13, flat 1, open 1 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- falling knife / no higher low: blocked 13, ran 2, dumped 9, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 11, ran 2, dumped 7, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
@@ -193,13 +193,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Trencher on scan_movers: the trenches are running on Christmas rebrands, with a Jelly-family split and a dead batch of app-named launches. Holiday coins still carry the most 5m volume: Pumpmas ($233k cap, $33k 5m, 65% buys, +253% 1h, 2.7h old), CATMAS (cat plus Christmas, $371k cap, 67% buys but only $7.9k 5m and -7.8% 1h), and SHIBMAS ($95k cap, 88% buys on thin $228 5m). Christmas is today, and the crawler says it is fading, so treat this as a decaying theme, not a new one. The Jelly family is split: JELLYPAID is live (+533% 1h on $16k 5m at an $11k cap, 0.1h old, 59% buys) while Jellypad is down 88% in an hour. A batch of app or utility-named launches from about 0.7h ago (Mainnet, Pay Phone, Bankless) fell 92-95% with zero 5m buys, which is the launch-and-dump pattern and it is fading. Research-only setups, no entries and no size yet: Pumpmas, the one holiday coin clearing the $10k 5m rule at a mid cap, and JELLYPAID, the most extreme volume-to-cap but too fresh to trust until holders, dev and bundles are checked and a stop is written. Pass CATMAS on the 5m rule and because chasing a +22k% hour is exit-liquidity territory. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TAPP: $1,069,203 1h vol, $672,536 mcap, +110% 1h  
-  CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
+- wobbles: $428,691 1h vol, $236,111 mcap, +240% 1h  
+  CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
 - GOAT: $196,837 1h vol, $34,149 mcap, +35% 1h  
   CA `tWptfEUbftiQCSF54P1XErzXadDVYFvwZ43iQDgpump`
 - JELLYBALL: $118,113 1h vol, $84,763 mcap, +97% 1h  
   CA `28n5GwEYRU9rykYeWuZHV2S876jWakCAZWw5a8KNpump`
-- Penguin: $110,819 1h vol, $77,528 mcap, +207% 1h  
-  CA `C7DtNC5fmaCBSwNivA1TPtVXD5RPHHdfbeX3y5Ytpump`
-- SOLG: $76,024 1h vol, $19,790 mcap, -21% 1h  
+- SOLG: $89,023 1h vol, $9,526 mcap, -62% 1h  
   CA `53X3pVTCAg3CettXm9JFdKNpeQWJm7L2Y2D7Rezwso1g`
+- CATMAS: $77,310 1h vol, $219,002 mcap, -26% 1h  
+  CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
