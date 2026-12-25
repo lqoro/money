@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T02:09:34Z (paper trading, never real money)
+Updated 2026-12-25T02:24:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 239 routine calls and 0 plan-limit hits in 48h
-- Watch log: 77 coins being followed, 3068 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 238 routine calls and 0 plan-limit hits in 48h
+- Watch log: 80 coins being followed, 3071 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,21 @@ Updated 2026-12-25T02:09:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 02:09Z: 10 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 02:24Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 02:20Z wobbles (MIGRATED, $130,009 mcap, $54,103 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
+  CA `FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump`
+- 02:17Z XMAS (no setup, $12,441 mcap, $3,497 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `2bvMWLRWQonFQznxzUwgBHRiNooo2zrLZndtWzLiETCH`
+- 02:16Z PS5 (MIGRATED, $56,662 mcap, $18,766 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 87.0% of supply (>20%) (V17)  
+  CA `7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump`
+- 02:14Z ZECT (DIP, $270,096 mcap, $3,158 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 02:13Z Ultron (MIGRATED, $161,931 mcap, $4,143 5m vol): REJECT, Top 10 hold 30.2% ex-pool (>25%) (V13)  
+  CA `rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13`
+- 02:12Z SANTAKEK (MIGRATED, $737,580 mcap, $63,300 5m vol): REJECT, LP only 33% burned/locked (V2, V3, V6)  
+  CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
 - 02:00Z call (no setup, $25,241 mcap, $5,026 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `3jFx8YhymiZmqdJVTnU1pBsuzTWTLfyzoS8YNajPpump`
 - 01:58Z JESUS (MIGRATED, $283,213 mcap, $89,098 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -84,28 +96,16 @@ Updated 2026-12-25T02:09:34Z (paper trading, never real money)
   CA `3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump`
 - 01:39Z COINCHAIN (MIGRATED, $42,166 mcap, $23,109 5m vol): PASS at conviction 3, PASS — chasing spike: last 5m candle +57% and 5m volume 3.3x hourly pace. Sits in a 19-copy "coinchain" vamp field with no printed higher low. (V1, V3, V6)  
   CA `Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump`
-- 01:33Z JellyJelly (MIGRATED, $53,138 mcap, $2,834 5m vol): REJECT, Bundles: 6 linked wallet cluster(s) hold 24.9% of supply (>20%) (V17)  
-  CA `99KrSByj1ZFcNiLZ1kEUm3qB7AUYMU36eEBdpiMkVTTR`
-- 01:31Z PS5 (MIGRATED, $48,594 mcap, $35,084 5m vol): REJECT, Top 10 hold 30.6% ex-pool (>25%) (V13)  
-  CA `7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump`
-- 01:26Z SANTAKEK (MIGRATED, $78,068 mcap, $7,164 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
-- 01:12Z SANTAPEPE (MIGRATED, $97,081 mcap, $8,690 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `EWsLZWKAXgf8QdHMMNdP4gTauRs5fCoJHcnrTYdApump`
-- 01:07Z ZECT (MIGRATED, $317,844 mcap, $3,384 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 01:07Z NEOBLOX (FINAL_STRETCH, $13,986 mcap, $17,179 5m vol): PASS at conviction 2, PASS: chasing spike on a 4-minute-old pump.fun launch with a thin AI-game LARP story and no buzz. Blockers: chasing spike, too new, dead story (V1, V6, V13).  
-  CA `GDJNz8UQTzEY5xyBekjper41fEnzqDQd8tyrscq2pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 5, dumped 41, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 4, dumped 41, flat 3, open 4 (saving losses: keep it)
   - ran: Wifmas up to 1.55x  
     CA `BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump`
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
-  - ran: Ultron up to 1.52x  
-    CA `rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13`
+  - ran: RESIST up to 2.38x  
+    CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
 - too new / sniping: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- RugCheck danger: blocked 33, ran 8, dumped 22, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 32, ran 8, dumped 21, flat 1, open 2 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
@@ -134,16 +134,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: COINCHAIN up to 2.18x  
     CA `Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump`
-- falling knife (code): blocked 18, ran 2, dumped 15, flat 0, open 1 (saving losses: keep it)
-  - ran: KolMas up to 1.87x  
-    CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
-  - ran: GOAT up to 1.51x  
-    CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- bundles over the line: blocked 16, ran 2, dumped 11, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 17, ran 2, dumped 11, flat 1, open 3 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
+- falling knife (code): blocked 17, ran 2, dumped 14, flat 0, open 1 (saving losses: keep it)
+  - ran: KolMas up to 1.87x  
+    CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
+  - ran: GOAT up to 1.51x  
+    CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
 - falling knife / no higher low: blocked 16, ran 4, dumped 10, flat 2, open 0 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
@@ -151,7 +151,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- other: blocked 9, ran 4, dumped 4, flat 0, open 1 (mixed)
+- other: blocked 10, ran 4, dumped 4, flat 0, open 2 (mixed)
   - ran: Botfeed up to 1.71x  
     CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
   - ran: Elf up to 1.56x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 The tape is a holiday launch cluster with a fading tail. Christmas and holiday names carry the most live volume: XMAS COOLMOON ($126k cap, $150k 5m, 73% buys) and the PS5 "i hope its a ps5" wish joke ($51k cap, $39k 5m, 67% buys). Sub-hour pump.fun launches are the second theme: JESUS ($271k cap, $90k 5m, 92% buys, +272% 1h, 0.3h old) and COINCHAIN (60% buys). Both are chase territory and unchecked for holders, dev and bundles, and JESUS is only a research candidate on a first pullback that holds 5m volume with buy ratio above about 0.6 (V1, V6). Fading: Santa Pepe and Christmas Coin are already down 93-99% with near-zero 5m volume, and the "Help Somebody" name is splitting across three CAs with two of them dumping, so it reads as a copy cluster. ZECT (16.8h old, $1.7k 5m), Kekius Maximus and NEOBLOX are dead tape. The crawler's SANTAPEPE ($150k 5m), Alma and CEPE numbers don't match scan_movers, so I'm treating them as stale and not anchoring on Trump, ZEC or Skynet news. Christmas is tomorrow, so late holiday buyers are the exit liquidity (V1, V5). Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- SANTAKEK: $1,109,022 1h vol, $730,505 mcap, +1170% 1h  
+  CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
 - JESUS: $411,182 1h vol, $270,936 mcap, +272% 1h  
   CA `2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump`
-- COOLMOON: $156,237 1h vol, $126,336 mcap, +129% 1h  
-  CA `3UzZUFmLnkcp2cZF3PzXQPCPj3TfDpDHGB36dYekpump`
-- COINCHAIN: $85,132 1h vol, $42,497 mcap, +65% 1h  
-  CA `Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump`
-- NEOBLOX: $29,192 1h vol, $1,457 mcap, -94% 1h  
-  CA `GDJNz8UQTzEY5xyBekjper41fEnzqDQd8tyrscq2pump`
-- ZECT: $25,556 1h vol, $313,402 mcap, -10% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- PS5: $253,291 1h vol, $53,232 mcap, +109% 1h  
+  CA `7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump`
+- wobbles: $81,928 1h vol, $112,014 mcap, +969% 1h  
+  CA `FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump`
+- JellyJelly: $46,374 1h vol, $16,078 mcap, -66% 1h  
+  CA `99KrSByj1ZFcNiLZ1kEUm3qB7AUYMU36eEBdpiMkVTTR`
