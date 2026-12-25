@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T00:54:01Z (paper trading, never real money)
+Updated 2026-12-25T01:09:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 242 routine calls and 0 plan-limit hits in 48h
-- Watch log: 83 coins being followed, 3050 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 243 routine calls and 0 plan-limit hits in 48h
+- Watch log: 85 coins being followed, 3052 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-25T00:54:01Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:52Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 01:08Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:07Z ZECT (MIGRATED, $317,844 mcap, $3,384 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 01:07Z NEOBLOX (FINAL_STRETCH, $13,986 mcap, $17,179 5m vol): PASS at conviction 2, PASS: chasing spike on a 4-minute-old pump.fun launch with a thin AI-game LARP story and no buzz. Blockers: chasing spike, too new, dead story (V1, V6, V13).  
+  CA `GDJNz8UQTzEY5xyBekjper41fEnzqDQd8tyrscq2pump`
+- 01:02Z Christmas (FINAL_STRETCH, $15,708 mcap, $17,488 5m vol): REJECT, Top 10 hold 41.6% ex-pool (>25%) (V13)  
+  CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
+- 00:59Z STACK (DIP, $44,132 mcap, $2,498 5m vol): PASS at conviction 3, PASS: STACK is a DIP with no catalyst, no printed higher low and a 7-copy ticker field. Blockers: "no catalyst", "mid-range", "split crowd" (V1, V3, V6).  
+  CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
 - 00:50Z JellyJelly (MIGRATED, $160,605 mcap, $8,916 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump`
 - 00:41Z KEKIUS (MIGRATED, $220,277 mcap, $2,627 5m vol): REJECT, RugCheck danger: Large Amount of LP Unlocked 80.08%  
@@ -88,25 +96,17 @@ Updated 2026-12-25T00:54:01Z (paper trading, never real money)
   CA `5Fw11Bo3zUB3Vn3yTVd4fR6E8UMn8D9aqT5PKVUmpump`
 - 00:29Z Alma (MIGRATED, $51,540 mcap, $40,648 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 77.4% of supply (>20%) (V17)  
   CA `Fo3XNoSr66emqbrqy8SEbNJT14uT6v1y9S6QdW5jpump`
-- 00:28Z MAS (FINAL_STRETCH, $14,295 mcap, $7,965 5m vol): PASS at conviction 3, PASS: chasing spike. MAS is up 103% on the 5m and 594% on the hour, 7.6% off a 15-min-old peak, with no printed higher low and no X or website. Farm-shaped until proven otherwise (V1, V6).  
-  CA `3vdv3oJEzWzPKETjRUsxPhxqSboqVEqPjRhHYfV5pump`
-- 00:27Z JellyJelly (MIGRATED, $53,051 mcap, $5,891 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 24.1% of supply (>20%) (V17)  
-  CA `99KrSByj1ZFcNiLZ1kEUm3qB7AUYMU36eEBdpiMkVTTR`
-- 00:27Z SANTAPEPE (MIGRATED, $166,376 mcap, $148,709 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `EWsLZWKAXgf8QdHMMNdP4gTauRs5fCoJHcnrTYdApump`
-- 00:17Z OTZ (FINAL_STRETCH, $14,687 mcap, $2,819 5m vol): PASS at conviction 2, PASS: flow below pace, no higher low, and the project is an OTC desk with a suspended X history. Farm-shaped. (V1, V6, V13)  
-  CA `3yvqG1UqbDFE7AKvnu7FMm8vDNuJDTQb8JMpniUFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 3, dumped 43, flat 3, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 4, dumped 44, flat 3, open 2 (saving losses: keep it)
   - ran: Wifmas up to 1.55x  
     CA `BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump`
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
-- too new / sniping: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 5, dumped 29, flat 0, open 1 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
@@ -120,13 +120,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
   - ran: KEKIUS up to 1.64x  
     CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- flow below pace: blocked 32, ran 6, dumped 25, flat 1, open 0 (saving losses: keep it)
-  - ran: dih up to 2.2x  
-    CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
+- flow below pace: blocked 30, ran 4, dumped 25, flat 1, open 0 (saving losses: keep it)
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
+  - ran: NICHOLAS up to 1.63x  
+    CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
 - near the high / chasing: blocked 23, ran 2, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
@@ -137,12 +137,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- bundles over the line: blocked 16, ran 2, dumped 8, flat 1, open 5 (saving losses: keep it)
+- bundles over the line: blocked 16, ran 2, dumped 10, flat 1, open 3 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- falling knife / no higher low: blocked 15, ran 3, dumped 10, flat 2, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 16, ran 3, dumped 10, flat 2, open 1 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
@@ -192,16 +192,16 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta on the scan_movers tape is Christmas, and it's the only theme with real volume and buyers across several coins. CEPE (Christmas Pepe, $134k cap, $91k 5m, 86% buys, +160% 1h) and HOE (Hoe Hoe Hoe, $123k cap, $95k 5m, 76% buys, +121% 1h) are both about 6 minutes old, and Plan B ($13k cap, $43k 5m, 63% buys) is a smaller launch in the same mood. Skynet/AI robots are fading: Ultron is at $1.2k 5m after -4% 1h, and Terminator is at $1.6k 5m after -21% 1h. The crawler's meta_summary doesn't match the tape. ELONMAS is at $3 5m and -99% 1h, not the $36k 5m it claimed, Jelly Accounts is at $1.6k 5m, not $127k, and SANTANET isn't on the tape at all, so I'm ignoring those numbers. Setups to research, not buys: CEPE or HOE on a first pullback that holds 5m volume and buy ratio, and Plan B only if its volume survives the first hour. Holder, dev and bundle checks haven't run on any of them, so none is a verdict. Christmas is tomorrow, so late holiday buyers are the exit liquidity (V1, V5). Paper only, not financial advice.
+Trencher, meta read at 2026-12-24. Two themes carry real tape volume. Christmas is the first: SANTAPEPE ($171k cap, $150k 5m, 79% buys, +195% 1h, about 6 min old) and Alma ($52k cap, $41k 5m, 69% buys). Sub-hour pump.fun launches running +500% to +800% on 1h are the second, a launch-style pattern rather than a story: MAS, QUARMA and ANTIOCH all sit under $17k cap with 56-66% buys, and most of them die (V1, V6). The crawler's CEPE numbers don't match the tape: CEPE is at $71k cap, $0 5m volume and -56% 1h, so its +160% and 86% buys are not current. HOE and Plan B did not appear on scan_movers, and the crawler's Skynet/Ultron/Terminator and Trump/ZEC news themes aren't on the tape either, so I'm not anchoring on them. Fading on the tape: Kekius Maximus (38% buys, $1.8k 5m), WIRED ($128 5m) and Agent Smith ($784 5m, -21% 1h). Setups to research, not buys: SANTAPEPE or Alma only on a first pullback that holds 5m volume and a buy ratio above about 0.6, since +195% in 1h is chase territory. Holder, dev and bundle checks haven't run on any coin, so none is a verdict. Christmas is tomorrow, so late holiday buyers are the exit liquidity (V1, V5). Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - JellyJelly: $264,362 1h vol, $129,001 mcap, +10% 1h  
   CA `DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump`
-- SANTAPEPE: $208,812 1h vol, $170,928 mcap, +195% 1h  
-  CA `EWsLZWKAXgf8QdHMMNdP4gTauRs5fCoJHcnrTYdApump`
-- CEPE: $182,487 1h vol, $69,570 mcap, -50% 1h  
-  CA `3nQYxp7Tnhu2QVrm8i2DfdH85b13w1y9VMp2J61ypump`
-- JellyJelly: $151,507 1h vol, $52,565 mcap, +64% 1h  
-  CA `99KrSByj1ZFcNiLZ1kEUm3qB7AUYMU36eEBdpiMkVTTR`
-- WIRED: $131,291 1h vol, $4,366 mcap, -83% 1h  
+- KEKIUS: $125,587 1h vol, $48,441 mcap, +74% 1h  
+  CA `5bJb9LTTogDd9HATCypShSpb9QeL24hyb7XQ8ZVLpump`
+- wobbles: $63,715 1h vol, $13,351 mcap, -47% 1h  
+  CA `FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump`
+- WIRED: $53,993 1h vol, $3,900 mcap, -91% 1h  
   CA `BSvgDQpz7sgXacJD2htbAQZGSFu3b8joHeKAskY7pump`
+- CEPE: $52,000 1h vol, $69,627 mcap, -46% 1h  
+  CA `3nQYxp7Tnhu2QVrm8i2DfdH85b13w1y9VMp2J61ypump`
