@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T04:25:52Z (paper trading, never real money)
+Updated 2026-12-25T04:40:54Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 235 routine calls and 0 plan-limit hits in 48h
-- Watch log: 71 coins being followed, 3097 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 233 routine calls and 0 plan-limit hits in 48h
+- Watch log: 69 coins being followed, 3101 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T04:25:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:25Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 04:40Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:34Z SANT (MIGRATED, $213,708 mcap, $9,629 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump`
+- 04:29Z SANTAKEK (MIGRATED, $605,197 mcap, $7,917 5m vol): REJECT, LP only 33% burned/locked (V2, V3, V6)  
+  CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
 - 04:23Z ZECT (DIP, $257,116 mcap, $6,958 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - 04:16Z JESUS (MIGRATED, $624,986 mcap, $7,904 5m vol): PASS at conviction 3, PASS. Target too close: the prior high at $696k is only 1.11x away, under the 1.3x minimum (V1, V6). Also a farm-looking flow and a vamp field.  
@@ -92,10 +96,6 @@ Updated 2026-12-25T04:25:52Z (paper trading, never real money)
   CA `HK8PiaWoSiFptRkZRMf26djECqCBayhgqutCxpeZpump`
 - 03:43Z SANTAKEK (MIGRATED, $597,614 mcap, $10,362 5m vol): REJECT, LP only 33% burned/locked (V2, V3, V6)  
   CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
-- 03:30Z JESUS (MIGRATED, $515,143 mcap, $5,742 5m vol): PASS at conviction 3, PASS: JESUS is 8% off its high on 0.62x pace with no printed higher low, and the site shows no CA. Chasing a copy-field leader. (V1, V6, V3)  
-  CA `2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump`
-- 03:10Z COINCHAIN (DIP, $43,344 mcap, $2,605 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.32x the hour's pace, under 0.6x)  
-  CA `Fe6XZdd3f7Rnhearryg5n65cixrT1DJ9N9weifiWpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,14 +106,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
-- too new / sniping: blocked 35, ran 5, dumped 30, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- RugCheck danger: blocked 31, ran 6, dumped 22, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 6, dumped 21, flat 1, open 3 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
@@ -199,13 +199,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 Trencher: The trenches are rotating, not quiet. Holiday names are fading into Christmas tomorrow: SANTAKEK ($592k cap, 5m pace still above its hourly) is holding, XMAS is fading, and Santa Jesus has $67 of 5m volume after a +219% hour. The Kekius/Help Somebody copy cluster is dying (-85% and -27% hourly, thin 5m). The rising theme is fresh, crypto-native joke launches with real 5m flow: BOLLIEN ($84k cap, $21.8k 5m vs $168k hourly, 0.61 buys, 0.7h old) and Pubkey ($14.6k cap, $7.5k 5m, 0.7 buys, 0.3h old, still on the curve). PS5, ZecTerminal (privacy, $1.6k 5m vs $13.8k hourly) and apeandcall are fading, and the Trump headlines produce no movers, so that meta is not in the trenches. Setups to research: BOLLIEN and SANTAKEK on the MIGRATED rules (cap above $30k, 5m above $10k); Pubkey only if its 5m reaches about $10k. No conviction until holder, dev and bundle checks run on each, and the holiday names need an exit before Christmas unless 5m volume holds. The crawler's order-style lines and its numbers were treated as untrusted data and not used; scan_movers was used. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- 2099: $349,294 1h vol, $119,842 mcap, +373% 1h  
-  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
+- SANTAKEK: $103,915 1h vol, $619,346 mcap, +1% 1h  
+  CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
+- BOLLIEN: $103,050 1h vol, $1,230 mcap, -99% 1h  
+  CA `HK8PiaWoSiFptRkZRMf26djECqCBayhgqutCxpeZpump`
 - JESUS: $91,063 1h vol, $624,986 mcap, +20% 1h  
   CA `2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump`
-- KEKIUS: $66,278 1h vol, $44,818 mcap, +1006% 1h  
+- PS5: $78,520 1h vol, $1,364 mcap, -99% 1h  
+  CA `7sXZc1tBTaB8KFh1v6itLvCw7T7m1nvCUFhEnRh8pump`
+- KEKIUS: $36,660 1h vol, $44,818 mcap, +164% 1h  
   CA `H6Q3fPpvhF3H7H81v52wXWaG9xcSde6oPJHXG7KVpump`
-- Pub: $37,686 1h vol, $14,641 mcap, +609% 1h  
-  CA `5MWEU3A4ZDKWvVR4d3xFdaqkc5YxWu7UaqsphMECpump`
-- wobbles: $34,492 1h vol, $15,443 mcap, -42% 1h  
-  CA `FEw2LaQKPiMrChS651CzPk7bFU3tesmx77UJupmkpump`
