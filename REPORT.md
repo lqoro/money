@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T11:29:59Z (paper trading, never real money)
+Updated 2026-12-25T11:45:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 3173 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 3175 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T11:29:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:28Z: 5 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 11:44Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:39Z Imagine (DIP, $934,993 mcap, $3,385 5m vol): REJECT, Dev holds 1.9% (>1%) (V13, V17)  
+  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
+- 11:37Z MEMES (FINAL_STRETCH, $17,387 mcap, $10,897 5m vol): REJECT, Top 10 hold 26.4% ex-pool (>25%) (V13)  
+  CA `FeYa5pCAoN4FLKMaYWEwo5qgs1TJQ322odeVobHrmeme`
 - 11:28Z KEKMAS (DIP, $156,448 mcap, $2,620 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
 - 11:22Z HELP (MIGRATED, $2,714,811 mcap, $5,823 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
@@ -92,35 +96,31 @@ Updated 2026-12-25T11:29:59Z (paper trading, never real money)
   CA `BBSDpsWs7jisD8tvJQoeQofrqWXz5Qoraxve3GB1pump`
 - 10:59Z STAMP (DIP, $99,433 mcap, $11,211 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.39x the hour's pace, under 0.6x)  
   CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
-- 10:44Z ULTRON (MIGRATED, $146,007 mcap, $4,437 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
-- 10:43Z KEKMAS (MIGRATED, $187,730 mcap, $2,842 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 6, dumped 38, flat 2, open 5 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 6, dumped 38, flat 2, open 6 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 35, ran 6, dumped 23, flat 0, open 6 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 8, dumped 24, flat 0, open 3 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
     CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
   - ran: KEKIUS up to 1.64x  
     CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- too new / sniping: blocked 32, ran 4, dumped 26, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 31, ran 4, dumped 25, flat 0, open 2 (saving losses: keep it)
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
-- flow below pace: blocked 29, ran 3, dumped 26, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 28, ran 3, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
   - ran: NICHOLAS up to 1.63x  
@@ -137,7 +137,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- falling knife (code): blocked 19, ran 2, dumped 16, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 Trencher read, from scan_movers (the crawler's numbers don't match it, so I'm ignoring them): the holiday and charity cluster is fading. Christmas is down 91% in an hour on $115 of 5m volume, HELP is down 95%, THE HELPING BULL has 32% buys, and JESUS 1225 is down 32%. Merry Kekmas is the only holiday name still trading ($2.7k 5m, 75% buys), and V5 says holiday metas front-run, so today on Christmas Day is late. The rising names are small grievance and cat memes, REFUND (+605% 1h, 75% buys, $12.9k cap, 0.9h old) and Depressed Cat (+155% 1h, $10k cap), but both are under the $10k 5m bar, and Ultron is $3.9k 5m, not the $56.9k the crawler claims. Jelly Stamps (STAMP) is the only coin clearing the bar: $13.9k 5m, 59% buys, $104k cap, +134% 1h, 1.1h old. Research only, not a buy: STAMP on a pullback that holds 5m volume, with the stop written before entry and holder, dev and bundle checks run first; REFUND and Depressed Cat stay on watch until they reach $10k 5m. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- STAMP: $347,695 1h vol, $104,418 mcap, +134% 1h  
-  CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
 - HELP: $263,063 1h vol, $2,747,600 mcap, -11% 1h  
   CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
 - DSI: $115,867 1h vol, $482,014 mcap, +18% 1h  
   CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
-- RACCT: $80,814 1h vol, $171,059 mcap, +48% 1h  
-  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
-- REFUND: $56,333 1h vol, $12,922 mcap, +605% 1h  
-  CA `BBSDpsWs7jisD8tvJQoeQofrqWXz5Qoraxve3GB1pump`
+- MEMES: $93,628 1h vol, $19,253 mcap, +56% 1h  
+  CA `FeYa5pCAoN4FLKMaYWEwo5qgs1TJQ322odeVobHrmeme`
+- ZECT: $44,762 1h vol, $522,097 mcap, +35% 1h  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- ZBOND: $39,797 1h vol, $12,009 mcap, +577% 1h  
+  CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
