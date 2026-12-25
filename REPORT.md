@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T12:45:48Z (paper trading, never real money)
+Updated 2026-12-25T13:02:15Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 69 coins being followed, 3183 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
+- Watch log: 71 coins being followed, 3186 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-25T12:45:48Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:44Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 13:01Z: 9 coins, 8 with pairs, 2 passed the market filters, 2 researched
 
 ## Coins it looked at, and why it passed
+- 13:02Z ZECT (MIGRATED, $435,915 mcap, $2,854 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 13:01Z KEKMAS (MIGRATED, $315,986 mcap, $3,229 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
+- 12:54Z HELP (MIGRATED, $2,683,318 mcap, $10,441 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
+  CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
+- 12:53Z FKFS (MIGRATED, $161,718 mcap, $5,448 5m vol): PASS at conviction 3, PASS: chasing spike. FKFS's last 5m candle is up 41% and the coin is still bouncing off an hour low. No higher low has printed yet and no story is attached. Wait for the retrace (V1, V6).  
+  CA `CFDzXqtLz8dPQFUjhcsC2sXuFVHkv3hSjBuMaKBpump`
+- 12:49Z DSI (MIGRATED, $373,357 mcap, $7,043 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
+  CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
 - 12:41Z RACCT (DIP, $127,109 mcap, $2,437 5m vol): REJECT, Top 10 hold 27.6% ex-pool (>25%) (V13)  
   CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
 - 12:40Z ZBOND (MIGRATED, $42,730 mcap, $6,178 5m vol): PASS at conviction 3, PASS: flow below pace, no catalyst, 0.6-day-old domain. Farm-shaped copy in a 7-copy field. (V1, V6, V13)  
@@ -86,27 +96,17 @@ Updated 2026-12-25T12:45:48Z (paper trading, never real money)
   CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
 - 12:13Z jellyball (FINAL_STRETCH, $20,584 mcap, $50,683 5m vol): PASS at conviction 3, PASS: a 5-minute-old pump.fun copy that spiked +89% on 12x hourly pace, with 18 copies in the field and a fading charity theme. Chasing a spike, and no structure to buy. (V1, V6, V13)  
   CA `E29Nt88AEkPTv3gjTB9JkcSii2HBNv1jL3T86HsRpump`
-- 12:08Z HELP (MIGRATED, $2,750,735 mcap, $12,995 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
-  CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
-- 12:05Z ZECT (MIGRATED, $505,596 mcap, $36,550 5m vol): REJECT, Top 10 hold 26.6% ex-pool (>25%) (V13)  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 12:03Z DSI (MIGRATED, $452,497 mcap, $6,983 5m vol): REJECT, LP only 59% burned/locked (V2, V3, V6)  
-  CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
-- 11:56Z RACCT (MIGRATED, $162,575 mcap, $7,808 5m vol): REJECT, Top 10 hold 27.4% ex-pool (>25%) (V13)  
-  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
-- 11:55Z ZBOND (FINAL_STRETCH, $20,843 mcap, $8,942 5m vol): PASS at conviction 3, PASS: chasing spike, 1h +1075% and the 15m candles are already unwinding from 1.9e-5 to 7e-6. 5m volume $8.9k is under the $10k bar, and it's one of four ZBOND copies. (V1, V6, V13)  
-  CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 41, flat 3, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 40, flat 4, open 2 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 35, ran 8, dumped 25, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 8, dumped 24, flat 0, open 3 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- flow below pace: blocked 29, ran 3, dumped 25, flat 0, open 1 (saving losses: keep it)
+- flow below pace: blocked 29, ran 3, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- near the high / chasing: blocked 21, ran 2, dumped 18, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 22, ran 2, dumped 18, flat 1, open 1 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
@@ -158,18 +158,18 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
 
-## Daily review (2026-12-24, claude-opus-5-5)
-Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under the simple plan, and every setup and stage is negative. The best bucket is DIP at -5.8%, but that is only 23 coins. Before costs the plan comes out about -1%, so the estimated 9.4% round-trip cost on a $10 buy is what turns it into a real loss. That matches the Nov 3 pause, where fees and slippage were $18.83 of the $25.79 lost. To break even with a +50% target and a -20% stop at 9.4% cost, about 42% of coins have to hit the target first. Overall 25.6% did, with a 95% range of roughly 20–32%, and DIP's 30.4% on 23 coins has a range of about ±19 points. So nothing is close, and one day of correlated Christmas-meta coins can't prove an edge in either direction. The would-buy question can't be answered: the routine model made zero BUY calls in 24h. The 75 coins it passed on did worse (16% ran, -17.9% net) than the 132 the checklist rejected (31.1% ran, -6.3% net). That backs its passes, but it also means clearing the checklist did not pick out better coins.
-- finding: Costs decide the result. Average round-trip cost is 9.4% on every setup (9.3–9.6%). Overall net is -10.5%, so the plan is about -1% before costs. Even a perfect filter can't win at $10 with these costs unless its hit rate gets to about 42%.
-- finding: All coins: n=207, 25.6% hit +50% before -20%, 70.5% hit the stop first, median peak 1.24x, net -10.5%. The typical coin that passes the market filters peaks around +24% and then falls.
-- finding: MIGRATED: n=147, 25.9% ran, net -10.2%. It is 71% of the sample, so it is basically the baseline.
-- finding: FINAL_STRETCH: n=37, 21.6% ran, 78.4% dumped, net -14.4%. Worst setup, which fits V1: most coins never bond and the pre-bond dump is common.
-- finding: DIP: n=23, 30.4% ran, 60.9% dumped, net -5.8%. Best setup, but only 13% hit 2x and the sample is too small to tell apart from MIGRATED.
-- idea to test: Cost gate: setup any AND est_round_trip_cost_pct <= 5. Test whether coins with deep pools and cheap trades have a hit rate that clears their own breakeven, which is (20+cost)/70. This is the most likely lever because costs are nearly the whole loss.
-- idea to test: Exit bracket, not a filter: replay all logged coins with sell-initials at 2x and the rest on a trailing or 6h exit, stop -20% or -25%. Breakeven for a 2x target with a -20% stop at 9.4% cost is about 25% of coins hitting 2x first. Measure hit-2x-before-stop, not peak 2x. The 20.3% that peaked at 2x is an upper bound.
-- idea to test: DIP-only: setup=DIP AND drawdown_from_high between 40% and 70% AND flow_ratio (5m vs 1h pace) >= 1.0 AND buy_ratio >= 0.55. Needs about 60+ coins before the ran share can be told apart from 30% vs 42%.
-- idea to test: Drop FINAL_STRETCH unless mcap >= 80% of bond AND 5m volume >= $10k AND buy_ratio >= 0.55 (V1). Otherwise exclude it, since it is the worst setup at -14.4%.
-- idea to test: Find out why checklist rejects beat checklist passes: split checklist_failed into soft-only failures (flow below pace, near the high, thin 5m volume, too new) and hard-line failures (top10, dev, bundles, RugCheck). Compare each with brain_passed on net %. Never loosen the hard lines, but if soft-only rejects beat passes, the soft checks are cutting out momentum.
+## Daily review (2026-12-25, claude-opus-5-5)
+Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on the simple plan. The best setup, MIGRATED, netted -6.2% (n=136). Before costs the whole sample made about +2.2% (net -7.1 plus 9.3 cost), and with roughly ±5pp of noise at this n that gross number can't be told apart from zero. The net loss, though, is clearly real: about -7 ±2.4pp standard error, and the coins are correlated (same day, same Christmas meta, repeated tickers), so the true uncertainty is bigger. The question about the routine model can't be answered: it made 0 would-buys in 24h. The coins it researched and passed on did no better than the coins the checklist rejected (-9.8% vs -5.9%, n=62 vs 132), and that gap is within noise. The ~9.3% round-trip cost on a $10 buy is the main problem, not coin selection. Stay paused.
+- finding: Costs decide the result. Average round trip is 9.3% of a $10 buy; gross is about +2.2% (MIGRATED ~+3.0, FINAL_STRETCH ~+1.7, DIP ~-1.5). No setup beats its own cost.
+- finding: MIGRATED: n=136, ran 30.9%, hit 2x 25.7%, net -6.2%. Least bad, still negative.
+- finding: FINAL_STRETCH: n=32, ran 28.1%, hit 2x 18.8%, net -8.0%, cost 9.7% (the highest; thinner bonding-curve pools).
+- finding: DIP: n=26, ran 19.2%, hit 2x 7.7%, net -10.8%. Worst on every measure. Buying pullbacks didn't work in this sample.
+- finding: Stages: checklist_failed n=132, ran 31.1%, net -5.9%. brain_passed n=62, ran 24.2%, hit 2x 16.1%, net -9.8%. The coins that cleared the checklist and were researched did no better, maybe worse, than the rejects. The ~3.9pp gap has a standard error of ~5pp, so it isn't significant, but nothing says the checklist is picking winners either. Its value shows up as avoided rugs, not better returns.
+- idea to test: Cost gate: within setup=MIGRATED, compare net among coins with est_cost_pct ≤ 5% against the rest. If cheap-to-trade coins aren't positive net, no selection rule will save a $10 size. Also re-cost the same entries at $25 and $50 to see whether fixed fees or slippage dominates.
+- idea to test: Exit variant on the same logged entries (no new selection): sell half at 1.5x, hold the rest to 3x or a trailing stop 30% off the peak, stop -20%, same rule that the loss counts when both levels are crossed between samples. This tests whether the 77% follow-through from 1.5x to 2x pays for the extra drawdown. Report by setup.
+- idea to test: Young MIGRATED bucket: setup=MIGRATED AND age_hours < 1 AND mcap 40k–200k AND 5m_volume ≥ 10k, net vs MIGRATED with age_hours 1–12. Pre-register it now, since the hint comes from a list picked by outcome.
+- idea to test: Flow confirmation: setup=MIGRATED AND flow_ratio (5m vol / (1h vol/12)) ≥ 1.5 AND buy_ratio ≥ 0.55 AND drawdown_from_high between 15% and 50%, vs MIGRATED baseline net -6.2%.
+- idea to test: Retire or narrow DIP: test DIP only where drawdown 40–55% AND flow_ratio ≥ 1.0 AND peak mcap ≥ 150k. If the week's data still shows DIP net below MIGRATED, drop the setup.
 
 ## Rules it changed from results and skips
 - 11-02 23:38Z tightened: DIP gate: flow at least 0.7x the hourly pace plus a printed higher low (DIPs 0 for 5 (-$6.70), every one bought before the higher low held (HEXN x2, SIS, Something, Leverhedge). The code line is now aligned to the owner's 0.7x.)
@@ -197,13 +197,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 Trencher: The trenches right now are a few small metas, not one. The biggest real volume is ZecTerminal (ZECT): $36.5k 5m, 53% buys, $507k cap, 27h old, riding the privacy/ZEC theme that also shows in the crawler's trending coins. Fresh pump.fun launches are running hard on 1h percentages: zbond is +1075% at a $20.8k cap with $8.9k 5m and 62% buys, and a token named "Example" is +405% at $15.5k with $7.5k 5m, but its placeholder name makes it look like test data. Both sit just under the $10k 5m bar, so they're watch-only. The charity/holiday cluster is fading: THE HELPING BULL is down 46% on $1.1k 5m, and JESUS 1225 is down 19% with 20% buys on $129 5m. The holiday names the crawler lists aren't in scan_movers, so I can't confirm them, and the crawler's numbers for STAMP ($13.9k 5m, +134%) don't match the scan, which shows $8.4k 5m and -51% 1h. Setups to research: ZECT on a pullback that holds its 5m volume, with the stop written before entry; zbond only if its 5m clears $10k; STAMP as a pullback watch only. Holder, dev and bundle checks run on each before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- HIVE: $147,057 1h vol, $23,630 mcap, -10% 1h  
+  CA `x8UMiFUa6zfCNvhcVbSFng7osqmGhANi1nXn5XxEx1Z`
+- HELP: $139,340 1h vol, $2,738,471 mcap, -12% 1h  
+  CA `2is7HzXNGndkc2zRVC4GbUJRqtnUGPiVCSSdv1BJjzgG`
+- jellyball: $104,425 1h vol, $2,808 mcap, -74% 1h  
+  CA `E29Nt88AEkPTv3gjTB9JkcSii2HBNv1jL3T86HsRpump`
+- DSI: $92,635 1h vol, $376,251 mcap, -13% 1h  
+  CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
 - ZBOND: $85,772 1h vol, $42,730 mcap, +71% 1h  
   CA `AeUtyij6nnZm3yRd2FZaWWkhYJ48Br1aZfKDKDxwpump`
-- STAMP: $56,862 1h vol, $37,315 mcap, -22% 1h  
-  CA `DepxqkLrKQeia7whYCFQMd7Zuzur3JshmVvg5a4eXL2v`
-- RACCT: $48,084 1h vol, $121,253 mcap, -33% 1h  
-  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
-- Imagine: $35,325 1h vol, $907,220 mcap, -12% 1h  
-  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
-- Token: $31,531 1h vol, $1,703 mcap, -94% 1h  
-  CA `FHLAVVeBwSVr2wsagFnfQTmVmE4XTEkMsK5YVMnn2GA5`
