@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T20:50:31Z (paper trading, never real money)
+Updated 2026-12-25T21:05:35Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 199 routine calls and 0 plan-limit hits in 48h
-- Watch log: 72 coins being followed, 3273 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 72 coins being followed, 3275 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T20:50:31Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:49Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 21:04Z: 8 coins, 7 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 21:04Z PIE (MIGRATED, $786,427 mcap, $1,482 5m vol): REJECT, 5m volume $1,482 is dead (<$2,000) (V1)  
+  CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
+- 20:58Z MEMEMAS (MIGRATED, $175,290 mcap, $5,682 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump`
 - 20:43Z PULLEY (FINAL_STRETCH, $18,062 mcap, $19,764 5m vol): PASS at conviction 2, PASS — 12-minute-old pump.fun coin up 57% in 5m at 5.2x its hourly pace, top 10 hold 24%, and the story isn't on my radar. That's a spike, not a setup (V1, V6, V13).  
   CA `DyaSRfkpsrCp86r1K41s3VAghh5ikffSuxbUeA9pump`
 - 20:39Z DOGEHELP (MIGRATED, $129,412 mcap, $140,443 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,14 +96,10 @@ Updated 2026-12-25T20:50:31Z (paper trading, never real money)
   CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
 - 20:27Z COT (MIGRATED, $47,473 mcap, $61,603 5m vol): PASS at conviction 3, PASS: 4 minutes old, +85% on the 5m at 12x the hourly pace, 7% off a $51k print with no higher low. Chasing a spike in a 10-copy vamp field. (V1, V6)  
   CA `3DPBcViqbYL8VivKHH9Re8LAr2biQCoBjNPftBHepump`
-- 20:21Z Wick (FINAL_STRETCH, $16,509 mcap, $5,003 5m vol): REJECT, Top 10 hold 28.8% ex-pool (>25%) (V13)  
-  CA `29BqDgBaGMWhANEK6u7gmqsoMVZSmeF8bKKsZkSDpump`
-- 20:13Z MEMEMAS (MIGRATED, $149,905 mcap, $31,055 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 7, dumped 36, flat 6, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 7, dumped 36, flat 5, open 1 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
@@ -125,7 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- bundles over the line: blocked 22, ran 1, dumped 18, flat 2, open 1 (saving losses: keep it)
+- bundles over the line: blocked 22, ran 1, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
 - near the high / chasing: blocked 21, ran 2, dumped 18, flat 1, open 0 (saving losses: keep it)
@@ -193,13 +193,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Trencher: The movers are not quiet. Four themes show up across several coins. The loudest is tech and trading-tool names: STARKT (Starknet Terminal, 0.3h old, +129% 1h, $23k 5m, 61% buys), TEX (TEX Screener, 0.3h old, +807% 1h, $11k 5m, but only a $16k cap on pump.fun), GOAT (Greatest Of All Tech, $30k 5m, 51% buys) and TAP (Tap Perps, $4k 5m, below the volume bar). Holiday wordplay is still alive but on borrowed time: MEMEMAS (0.9h old, $151k cap, $22k 5m, 69% buys, +253% 1h) is the strongest buyer-heavy coin on the board, and today is Christmas itself, so expect that theme to fade once the day ends. The Zcash cluster is fading on the chart (ZQASH -53% on $2.4k 5m, ZECT -18% on $1.8k 5m), and the Jelly and cat names are dead or close (JELLYC $7 5m, Fred 0% buys, JELLYROLL $351 5m); those are passes on the 5m rule and the dump pattern, not on holder checks. Research only, no entries: MEMEMAS and STARKT are MIGRATED-style candidates (age under 12h, cap over $30k, 5m over $10k) to examine for a dip with volume holding, with full holder, dev and bundle checks before any size; wobbles ($204k cap, 78% buys, $9.4k 5m) is a watch if its 5m volume clears $10k. The crawler's Jelly, ZEC and Christmas figures (JELLYBALL, JELLYPAID, Pumpmas, SHIBMAS) do not appear in scan_movers, so they stay unverified. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- STARKT: $287,265 1h vol, $16,188 mcap, -58% 1h  
-  CA `AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump`
-- JELLYINU: $260,960 1h vol, $74,321 mcap, +34% 1h  
-  CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
 - DOGEHELP: $218,690 1h vol, $138,403 mcap, +153% 1h  
   CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
-- JCARD: $173,609 1h vol, $19,159 mcap, -22% 1h  
+- JCARD: $177,345 1h vol, $17,078 mcap, -31% 1h  
   CA `94Xt5ED9qFMkUTVNSFTZ6jLehW7sSn4uFwbBiJRopump`
-- ZQASH: $173,295 1h vol, $35,579 mcap, -58% 1h  
-  CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
+- MEMEMAS: $160,375 1h vol, $177,466 mcap, +18% 1h  
+  CA `5bbQUvLLueHJ7sJu2hXz9rbWecaLCw138MckPcbkpump`
+- STARKT: $156,878 1h vol, $12,551 mcap, -87% 1h  
+  CA `AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump`
+- TEX: $138,836 1h vol, $14,281 mcap, -42% 1h  
+  CA `5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX`
