@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T08:43:07Z (paper trading, never real money)
+Updated 2026-12-25T08:58:16Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 217 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3153 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 215 routine calls and 0 plan-limit hits in 48h
+- Watch log: 48 coins being followed, 3155 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-25T08:43:07Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 08:42Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 08:58Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:44Z 2099 (DIP, $197,051 mcap, $4,745 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 58.5% of supply (>20%) (V17)  
+  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
 - 08:37Z JESUS (MIGRATED, $684,839 mcap, $21,273 5m vol): REJECT, Top 10 hold 32.8% ex-pool (>25%) (V13)  
   CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
 - 08:28Z ZOGE (MIGRATED, $1,529,818 mcap, $336 5m vol): REJECT, 5m volume $336 is dead (<$2,000) (V1)  
@@ -94,26 +96,24 @@ Updated 2026-12-25T08:43:07Z (paper trading, never real money)
   CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
 - 07:57Z ZECT (MIGRATED, $363,415 mcap, $3,380 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 07:51Z JESUS (MIGRATED, $286,402 mcap, $133,429 5m vol): REJECT, Top 10 hold 44.9% ex-pool (>25%) (V13)  
-  CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 3, dumped 40, flat 2, open 6 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 5, dumped 39, flat 2, open 4 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- too new / sniping: blocked 35, ran 5, dumped 28, flat 0, open 2 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 5, dumped 27, flat 0, open 2 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- RugCheck danger: blocked 32, ran 8, dumped 22, flat 1, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 32, ran 8, dumped 23, flat 1, open 0 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
@@ -197,11 +197,11 @@ The live meta is Christmas. Santa-named coins carry the volume: SANTAGATE ($24k 
 ## Moving most in its scans, last 30 min (1h volume)
 - JESUS: $612,850 1h vol, $684,839 mcap, +162% 1h  
   CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
-- SANT: $184,081 1h vol, $576,082 mcap, +33% 1h  
-  CA `4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump`
-- DSI: $129,402 1h vol, $78,406 mcap, +85% 1h  
-  CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
-- KEKMAS: $123,113 1h vol, $91,802 mcap, +112% 1h  
-  CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
-- SANTAGATE: $76,876 1h vol, $14,635 mcap, +279% 1h  
-  CA `DiSCmFSVv8m1J82VsaCU3AeX1tJhSuWeQv6dAXAzpump`
+- ULTRON: $94,693 1h vol, $58,314 mcap, -41% 1h  
+  CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
+- 2099: $84,359 1h vol, $190,661 mcap, -1% 1h  
+  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
+- nousball: $14,384 1h vol, $10,554 mcap, +16% 1h  
+  CA `Dcj44K4KsQbZs8Sh7AksTGJ1sjUpL6XeyUiNphZjpump`
+- UNKNOWN: $14,233 1h vol, $1,255 mcap, +174% 1h  
+  CA `BNsRVaxZb8oDE4YDxcvnjVaq6eso5hqAPupHvxq89nBC`
