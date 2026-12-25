@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T07:42:47Z (paper trading, never real money)
+Updated 2026-12-25T07:57:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 219 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3142 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 51 coins being followed, 3143 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T07:42:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:42Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 07:57Z: 8 coins, 8 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 07:57Z ZECT (MIGRATED, $363,415 mcap, $3,380 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 07:51Z JESUS (MIGRATED, $286,402 mcap, $133,429 5m vol): REJECT, Top 10 hold 44.9% ex-pool (>25%) (V13)  
+  CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
 - 07:39Z SANT (MIGRATED, $432,769 mcap, $14,104 5m vol): REJECT, Dev holds 2.8% (>1%) (V13, V17)  
   CA `4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump`
 - 07:20Z ULTRON (MIGRATED, $94,536 mcap, $2,438 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -92,14 +96,10 @@ Updated 2026-12-25T07:42:47Z (paper trading, never real money)
   CA `4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump`
 - 06:52Z Fronke (FINAL_STRETCH, $24,490 mcap, $24,336 5m vol): REJECT, Top 10 hold 29.5% ex-pool (>25%) (V13)  
   CA `3m5ZkPj9sgo273AucNLTFbygJtbvyK3Vf9i7SvjTpump`
-- 06:50Z ˣMass (FINAL_STRETCH, $15,397 mcap, $2,532 5m vol): REJECT, Top 10 hold 25.1% ex-pool (>25%) (V13)  
-  CA `DdcZrtzYyZtjLqEmpEegbF5rGz6moTanGMRiV5PXMASS`
-- 06:34Z ULTRON (MIGRATED, $79,646 mcap, $28,303 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 51, ran 3, dumped 42, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 4, dumped 42, flat 2, open 4 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
@@ -197,11 +197,11 @@ The trenches are running two live themes, Christmas and sci-fi/robot names, whil
 ## Moving most in its scans, last 30 min (1h volume)
 - SANT: $538,525 1h vol, $432,769 mcap, +110% 1h  
   CA `4CbZj9jLbnxoEUJjY5phP12CCr6rDvEo6M2AbS8Npump`
-- ULTRON: $385,912 1h vol, $98,049 mcap, +134% 1h  
-  CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
-- 2099: $174,272 1h vol, $199,795 mcap, -11% 1h  
-  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
-- cca: $126,837 1h vol, $7,196 mcap, -71% 1h  
+- JESUS: $360,129 1h vol, $284,963 mcap, +12% 1h  
+  CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
+- cca: $128,989 1h vol, $3,655 mcap, -85% 1h  
   CA `66WEP7H7ZujKTQ23w7E2XmGcf7yEiaVXXCxsWpKGpump`
-- Fronke: $30,268 1h vol, $24,898 mcap, +963% 1h  
-  CA `3m5ZkPj9sgo273AucNLTFbygJtbvyK3Vf9i7SvjTpump`
+- nousball: $99,375 1h vol, $10,754 mcap, +86% 1h  
+  CA `Dcj44K4KsQbZs8Sh7AksTGJ1sjUpL6XeyUiNphZjpump`
+- ZOGE: $47,585 1h vol, $1,608,988 mcap, +16% 1h  
+  CA `61ZExsqwkQdbSBDjkPYya4UFHGvCtDCTAzz34iYuf4A4`
