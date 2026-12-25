@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T00:08:40Z (paper trading, never real money)
+Updated 2026-12-25T00:23:48Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 246 routine calls and 0 plan-limit hits in 48h
-- Watch log: 83 coins being followed, 3038 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 244 routine calls and 0 plan-limit hits in 48h
+- Watch log: 82 coins being followed, 3042 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-25T00:08:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:07Z: 10 coins, 8 with pairs, 0 passed the market filters, 0 researched
+- 00:22Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:17Z OTZ (FINAL_STRETCH, $14,687 mcap, $2,819 5m vol): PASS at conviction 2, PASS: flow below pace, no higher low, and the project is an OTC desk with a suspended X history. Farm-shaped. (V1, V6, V13)  
+  CA `3yvqG1UqbDFE7AKvnu7FMm8vDNuJDTQb8JMpniUFpump`
+- 00:10Z ZECT (MIGRATED, $333,880 mcap, $2,709 5m vol): REJECT, Top 10 hold 25.8% ex-pool (>25%) (V13)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 00:10Z SA (MIGRATED, $425,321 mcap, $6,743 5m vol): REJECT, LP only 54% burned/locked (V2, V3, V6)  
+  CA `7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump`
 - 00:05Z JellyJelly (MIGRATED, $139,773 mcap, $4,263 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump`
 - 00:03Z Ultron (MIGRATED, $96,697 mcap, $2,203 5m vol): REJECT, Top 10 hold 30.1% ex-pool (>25%) (V13)  
@@ -90,30 +96,24 @@ Updated 2026-12-25T00:08:40Z (paper trading, never real money)
   CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
 - 23:37Z CEPE (MIGRATED, $122,262 mcap, $89,392 5m vol): REJECT, Top 10 hold 46.4% ex-pool (>25%) (V13)  
   CA `3nQYxp7Tnhu2QVrm8i2DfdH85b13w1y9VMp2J61ypump`
-- 23:27Z HOE (MIGRATED, $119,133 mcap, $87,415 5m vol): REJECT, Top 10 hold 59.0% ex-pool (>25%) (V13)  
-  CA `AVEvRLhPZPh9o8npoKGbtPrpBsW8EA4cogh6TCuppump`
-- 23:24Z ZECT (DIP, $295,241 mcap, $2,383 5m vol): REJECT, Top 10 hold 26.3% ex-pool (>25%) (V13)  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 23:24Z SA (MIGRATED, $312,652 mcap, $6,831 5m vol): REJECT, LP only 54% burned/locked (V2, V3, V6)  
-  CA `7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 4, dumped 42, flat 2, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 4, dumped 43, flat 3, open 2 (saving losses: keep it)
   - ran: botbook up to 1.65x  
     CA `CpqHszEMZ28YwqNeeiDw8TRi9s1uMfYFmj1KvAqbpump`
   - ran: Wifmas up to 1.55x  
     CA `BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump`
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
-- too new / sniping: blocked 34, ran 5, dumped 28, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- flow below pace: blocked 33, ran 7, dumped 25, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 33, ran 7, dumped 24, flat 1, open 1 (saving losses: keep it)
   - ran: dih up to 2.2x  
     CA `B1xp3Ymh1HuHNwHB7R5p6k8tH7an5fMLbgVQKZrjmPsU`
   - ran: ZOLC up to 2.13x  
@@ -127,19 +127,19 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
   - ran: KEKIUS up to 1.64x  
     CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- near the high / chasing: blocked 25, ran 3, dumped 20, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 24, ran 3, dumped 19, flat 2, open 0 (saving losses: keep it)
   - ran: ZOLC up to 2.13x  
     CA `9kKg62fQUWWki7ZWEMHvuepFUzHmLtd1VXjGuV16pump`
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- falling knife (code): blocked 20, ran 2, dumped 17, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 19, ran 2, dumped 16, flat 0, open 1 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- falling knife / no higher low: blocked 16, ran 3, dumped 11, flat 2, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 15, ran 3, dumped 10, flat 2, open 0 (saving losses: keep it)
   - ran: ZEPE up to 1.64x  
     CA `AN9ueLD6PrfSH7XmREs27kqU9WY6hgxZjXe7Ybnzpump`
   - ran: zSDOGE up to 1.58x  
@@ -205,11 +205,11 @@ Meta on the scan_movers tape is Christmas, and it's the only theme with real vol
 ## Moving most in its scans, last 30 min (1h volume)
 - JellyJelly: $305,126 1h vol, $137,720 mcap, +295% 1h  
   CA `DrxrgMFmZKghAYpuDMmgBwF5cEFbCgTF1udhTQ58pump`
-- CEPE: $115,640 1h vol, $134,483 mcap, +160% 1h  
-  CA `3nQYxp7Tnhu2QVrm8i2DfdH85b13w1y9VMp2J61ypump`
-- OpenTape: $97,366 1h vol, $5,862 mcap, +54% 1h  
-  CA `openFetfZiHGjCpa92hF1xUhjtS8Wd31D62Ht3Bevvu`
-- STACK: $91,118 1h vol, $30,709 mcap, -3% 1h  
-  CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
-- OTZ: $85,295 1h vol, $30,750 mcap, +131% 1h  
+- HOE: $196,961 1h vol, $2,610 mcap, -95% 1h  
+  CA `AVEvRLhPZPh9o8npoKGbtPrpBsW8EA4cogh6TCuppump`
+- SA: $97,438 1h vol, $426,256 mcap, +38% 1h  
+  CA `7Y3PRi8qypdyoBSAKhXPudDGrwXyeHhfSji7ztTFpump`
+- Jek: $78,872 1h vol, $5,830 mcap, +104% 1h  
+  CA `EfoaLSbvc2xYr1dSxWEdcvbcSXhxSMbKR8iqC1dvpump`
+- OTZ: $72,087 1h vol, $14,265 mcap, -37% 1h  
   CA `3yvqG1UqbDFE7AKvnu7FMm8vDNuJDTQb8JMpniUFpump`
