@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T18:19:32Z (paper trading, never real money)
+Updated 2026-12-25T18:34:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3249 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 197 routine calls and 0 plan-limit hits in 48h
+- Watch log: 64 coins being followed, 3250 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-25T18:19:32Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:19Z: 5 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 18:33Z: 4 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:31Z Penguin (MIGRATED, $67,404 mcap, $63,093 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 86.0% of supply (>20%) (V17)  
+  CA `C7DtNC5fmaCBSwNivA1TPtVXD5RPHHdfbeX3y5Ytpump`
+- 18:24Z Pomo (FINAL_STRETCH, $16,356 mcap, $9,525 5m vol): PASS at conviction 2, PASS: chasing spike. Pomo is up 50% in 5m and 844% in 1h, with no story behind it and a 5m volume under $10k. (V1, V6)  
+  CA `71uUYVKisj4wLdhrpAeuJXyMQi9ZhPug62xqFcK8pump`
+- 18:21Z TAPP (MIGRATED, $677,658 mcap, $45,452 5m vol): PASS at conviction 2, PASS — 5m flow at half its hourly pace, a +134% hour off a crash low, and a site registered today. Blocker: flow below pace. (V1, V6)  
+  CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
 - 18:16Z wobbles (MIGRATED, $196,290 mcap, $158,500 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
 - 18:12Z BAT (MIGRATED, $106,263 mcap, $3,402 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
@@ -90,61 +96,53 @@ Updated 2026-12-25T18:19:32Z (paper trading, never real money)
   CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
 - 17:38Z Fuku (MIGRATED, $66,908 mcap, $2,652 5m vol): PASS at conviction 2, PASS: 5m flow is $2.7k with sells at 2:1, the coin is 71% off its high, and there is no catalyst for a bottom buy. Farm-shaped chart. (V1, V6, V13)  
   CA `297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump`
-- 17:37Z OFFICIAL™ (FINAL_STRETCH, $20,751 mcap, $46,477 5m vol): PASS at conviction 2, PASS: chasing spike in a 6-minute-old generic-name vamp field with no X, no radar mention and no printed higher low. Blocker: "chasing spike" (V1, V6, V13).  
-  CA `7LaMBinKVe3Zb98cdaHoL1vhNNwF5KJgMzQXoFfiCiaL`
-- 17:36Z TAPP (MIGRATED, $367,839 mcap, $89,087 5m vol): PASS at conviction 3, PASS — 0.9h old, +32% on the 5m candle, first resistance ($412k) only 1.12x away, no printed higher low, and the website domain is 0.1 days old. That's a pump, not a base (V1, V6).  
-  CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
-- 17:26Z CATMAS (MIGRATED, $408,585 mcap, $4,995 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.7% of supply (>20%) (V17)  
-  CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 7, dumped 37, flat 4, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 52, ran 7, dumped 38, flat 4, open 3 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 29, ran 6, dumped 21, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 29, ran 6, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: KEKIUS up to 1.64x  
     CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
   - ran: TRUMPIUS up to 1.53x  
     CA `Bb66XoabQz3CgGwdiBY5wazMx9HWwu5YVqqTL6PQpump`
   - ran: thitcho up to 2.37x  
     CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
-- too new / sniping: blocked 27, ran 2, dumped 23, flat 2, open 0 (saving losses: keep it)
-  - ran: BIT up to 1.6x  
-    CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
-  - ran: XMASMOON up to 1.71x  
-    CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- flow below pace: blocked 26, ran 3, dumped 23, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 27, ran 3, dumped 23, flat 0, open 1 (saving losses: keep it)
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- bundles over the line: blocked 21, ran 1, dumped 16, flat 2, open 2 (saving losses: keep it)
+- too new / sniping: blocked 27, ran 2, dumped 23, flat 2, open 0 (saving losses: keep it)
+  - ran: BIT up to 1.6x  
+    CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
+  - ran: XMASMOON up to 1.71x  
+    CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
+- bundles over the line: blocked 22, ran 1, dumped 18, flat 2, open 1 (saving losses: keep it)
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- near the high / chasing: blocked 20, ran 2, dumped 17, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 2, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- falling knife (code): blocked 18, ran 2, dumped 13, flat 1, open 2 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 2, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- falling knife / no higher low: blocked 14, ran 3, dumped 9, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 13, ran 2, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
     CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
-  - ran: TAPP up to 1.69x  
-    CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
 - dev share over 1%: blocked 10, ran 1, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: STAMPED up to 1.57x  
     CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
@@ -195,13 +193,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Trencher on scan_movers: the trenches are running on Christmas rebrands, with a Jelly-family split and a dead batch of app-named launches. Holiday coins still carry the most 5m volume: Pumpmas ($233k cap, $33k 5m, 65% buys, +253% 1h, 2.7h old), CATMAS (cat plus Christmas, $371k cap, 67% buys but only $7.9k 5m and -7.8% 1h), and SHIBMAS ($95k cap, 88% buys on thin $228 5m). Christmas is today, and the crawler says it is fading, so treat this as a decaying theme, not a new one. The Jelly family is split: JELLYPAID is live (+533% 1h on $16k 5m at an $11k cap, 0.1h old, 59% buys) while Jellypad is down 88% in an hour. A batch of app or utility-named launches from about 0.7h ago (Mainnet, Pay Phone, Bankless) fell 92-95% with zero 5m buys, which is the launch-and-dump pattern and it is fading. Research-only setups, no entries and no size yet: Pumpmas, the one holiday coin clearing the $10k 5m rule at a mid cap, and JELLYPAID, the most extreme volume-to-cap but too fresh to trust until holders, dev and bundles are checked and a stop is written. Pass CATMAS on the 5m rule and because chasing a +22k% hour is exit-liquidity territory. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Pumpmas: $244,063 1h vol, $232,588 mcap, +253% 1h  
-  CA `9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump`
+- TAPP: $1,069,203 1h vol, $672,536 mcap, +110% 1h  
+  CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
 - wobbles: $212,644 1h vol, $190,260 mcap, +174% 1h  
   CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
 - CATMAS: $162,520 1h vol, $370,986 mcap, -8% 1h  
   CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
-- MAINNET: $68,359 1h vol, $1,474 mcap, -94% 1h  
-  CA `3Y5tT9D8FyRyTfDprkE5EgwjFYitpPunuAgpWZ3Zpump`
-- JELLYPAID: $50,939 1h vol, $2,397 mcap, +38% 1h  
-  CA `F3FdBHbnjxa6f4qBxHPaRW2RPVAUiNLKpRPr5mGGpump`
+- Penguin: $110,819 1h vol, $77,528 mcap, +207% 1h  
+  CA `C7DtNC5fmaCBSwNivA1TPtVXD5RPHHdfbeX3y5Ytpump`
+- OFFICIAL™: $57,563 1h vol, $3,007 mcap, -89% 1h  
+  CA `7LaMBinKVe3Zb98cdaHoL1vhNNwF5KJgMzQXoFfiCiaL`
