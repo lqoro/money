@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T05:41:05Z (paper trading, never real money)
+Updated 2026-12-25T05:56:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 228 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3115 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 59 coins being followed, 3118 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-25T05:41:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:40Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 05:56Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:49Z neuronball (FINAL_STRETCH, $22,921 mcap, $23,670 5m vol): PASS at conviction 3, PASS — 15 copies of one word, and this one isn't the leader. Six minutes old, a website registered today, and a neural-net pitch with no code behind it. Vamp-field noise (V1, V3, V13).  
+  CA `4KVxzHCBcjRNaB5kB66e9g7QWJgJpGa1Pp5p6XKSpump`
+- 05:46Z PIE (MIGRATED, $583,491 mcap, $2,508 5m vol): REJECT, Top 10 hold 25.6% ex-pool (>25%) (V13)  
+  CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
+- 05:41Z 2099 (MIGRATED, $446,665 mcap, $38,563 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 50.5% of supply (>20%) (V17)  
+  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
 - 05:30Z ZECT (MIGRATED, $303,224 mcap, $6,185 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - 04:55Z STAMPED (FINAL_STRETCH, $12,810 mcap, $2,327 5m vol): REJECT, Dev holds 6.6% (>1%) (V13, V17)  
@@ -90,37 +96,31 @@ Updated 2026-12-25T05:41:05Z (paper trading, never real money)
   CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
 - 04:23Z ZECT (DIP, $257,116 mcap, $6,958 5m vol): REJECT, Top 10 hold 25.7% ex-pool (>25%) (V13)  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 04:16Z JESUS (MIGRATED, $624,986 mcap, $7,904 5m vol): PASS at conviction 3, PASS. Target too close: the prior high at $696k is only 1.11x away, under the 1.3x minimum (V1, V6). Also a farm-looking flow and a vamp field.  
-  CA `2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump`
-- 04:09Z 2099 (MIGRATED, $119,842 mcap, $29,703 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 41.4% of supply (>20%) (V17)  
-  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
-- 03:58Z Pub (FINAL_STRETCH, $14,641 mcap, $7,541 5m vol): PASS at conviction 3, PASS: chasing spike. Pub is up 32% on 5m, 20 minutes old, a pump.fun copy of a dev-tool project with no GitHub and $7.5k of 5m volume. Blocker: chasing spike (V1, V6, V13).  
-  CA `5MWEU3A4ZDKWvVR4d3xFdaqkc5YxWu7UaqsphMECpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 4, dumped 42, flat 3, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 4, dumped 42, flat 2, open 2 (saving losses: keep it)
   - ran: Wifmas up to 1.55x  
     CA `BMCgdcUDUX4LMhsRoaHy1Z1MsePzMVAJzDttgE81pump`
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
-- too new / sniping: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 35, ran 5, dumped 29, flat 0, open 1 (saving losses: keep it)
   - ran: PEPINA up to 2.77x  
     CA `HwpJsTbqmqhYEbXYjd5MuovGkwKhn3bgGKZev39Wpump`
   - ran: Life up to 1.61x  
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- RugCheck danger: blocked 31, ran 6, dumped 22, flat 1, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 6, dumped 22, flat 2, open 1 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
     CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
   - ran: KEKIUS up to 1.64x  
     CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- flow below pace: blocked 30, ran 4, dumped 25, flat 1, open 0 (saving losses: keep it)
+- flow below pace: blocked 29, ran 4, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
   - ran: CLANKER up to 1.65x  
@@ -132,35 +132,31 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- falling knife (code): blocked 20, ran 2, dumped 18, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- bundles over the line: blocked 18, ran 2, dumped 11, flat 2, open 3 (saving losses: keep it)
+- bundles over the line: blocked 18, ran 2, dumped 12, flat 2, open 2 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- falling knife / no higher low: blocked 15, ran 3, dumped 10, flat 2, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 14, ran 3, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: zSDOGE up to 1.58x  
     CA `tbPW8K3kE7KLEqgysmEWLDsG7SWqK5DBnSNjTvzpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
     CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
-- other: blocked 9, ran 3, dumped 5, flat 1, open 0 (mixed)
-  - ran: Botfeed up to 1.71x  
-    CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
-  - ran: Elf up to 1.56x  
-    CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
-  - ran: log(x)ball up to 3.01x  
-    CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
 - thin 5m volume: blocked 9, ran 2, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: $PASS up to 1.5x  
     CA `8Y2x8vgv9qvqN3qPSw2cLxF8mtQGhw3zWtq68xmxpump`
   - ran: Ladder up to 1.6x  
     CA `4MXBHE2wsq96Yb8AWfTALkBnj61SrU69dKJQFNm5pump`
+- dev share over 1%: blocked 9, ran 1, dumped 8, flat 0, open 0 (saving losses: keep it)
+  - ran: STAMPED up to 1.57x  
+    CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
 
 ## Daily review (2026-12-24, claude-opus-5-5)
 Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under the simple plan, and every setup and stage is negative. The best bucket is DIP at -5.8%, but that is only 23 coins. Before costs the plan comes out about -1%, so the estimated 9.4% round-trip cost on a $10 buy is what turns it into a real loss. That matches the Nov 3 pause, where fees and slippage were $18.83 of the $25.79 lost. To break even with a +50% target and a -20% stop at 9.4% cost, about 42% of coins have to hit the target first. Overall 25.6% did, with a 95% range of roughly 20–32%, and DIP's 30.4% on 23 coins has a range of about ±19 points. So nothing is close, and one day of correlated Christmas-meta coins can't prove an edge in either direction. The would-buy question can't be answered: the routine model made zero BUY calls in 24h. The 75 coins it passed on did worse (16% ran, -17.9% net) than the 132 the checklist rejected (31.1% ran, -6.3% net). That backs its passes, but it also means clearing the checklist did not pick out better coins.
@@ -201,13 +197,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 Trencher: The movers aren't quiet, but the flow is concentrated in three themes. Holiday names: SANT (Santa Ant, $214k cap, 0.1h old, 96% buys, $9.6k 5m) is still rising into Christmas tomorrow, so it has a hard time limit. Sci-fi/AI robot names: 2099 ($437k cap, $47.8k 5m, 53% buys) has the only real flow in the set, and Ultron ($161k) has only $1.3k 5m. Young joke launches on the curve: STAMPED ($12.7k), Fuggler ($15.9k) and Hope ($5.2k) are up 34% to 511% in the hour but only $2k to $5k on 5m. Fading: the Kekius/Help Somebody cluster (Help Somebody -41%, Kekius pump.fun 0 5m), PS5 (-97%), Bollien (-95%, 0 5m), Pubkey (-82%, $19 5m) and Coinchain (-59%). Setups to research: 2099 on the MIGRATED rules (cap and 5m pass, but it's up about 5x in an hour, so it needs a pullback and a written stop) and SANT once 5m holds at $10k or more with clean holder, dev and bundle checks. The joke launches are PASS for now because 5m is under $10k. The crawler's BOLLIEN setup ($84k cap, $21.8k 5m) does not match scan_movers ($1.25k cap, $0 5m), so I'm ignoring it. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SANTAKEK: $260,976 1h vol, $1,301 mcap, -100% 1h  
+- 2099: $571,958 1h vol, $445,402 mcap, +26% 1h  
+  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
+- SANTAKEK: $243,863 1h vol, $1,270 mcap, -100% 1h  
   CA `8865ANu2VuLRhA7ECGLVjg4UAwTCEbuqQ9mUQ1Jpump`
-- JESUS: $81,568 1h vol, $1,211 mcap, -100% 1h  
-  CA `2CWbZQxKoGrYcodNjyPChfqpZX439jy3WL3bhR8Spump`
+- neuronball: $57,734 1h vol, $22,921 mcap, +113% 1h  
+  CA `4KVxzHCBcjRNaB5kB66e9g7QWJgJpGa1Pp5p6XKSpump`
+- ˣMass: $50,408 1h vol, $12,215 mcap, +423% 1h  
+  CA `DdcZrtzYyZtjLqEmpEegbF5rGz6moTanGMRiV5PXMASS`
 - ZECT: $48,165 1h vol, $303,053 mcap, +18% 1h  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 3000: $27,778 1h vol, $12,637 mcap, -49% 1h  
-  CA `HjNBKdDv5FYsLZW3Z5uLpwNb61SkmYHt3oobXCx5pump`
-- Hope: $25,255 1h vol, $2,003 mcap, -83% 1h  
-  CA `P9SzmF6APzJf8MaLkGmmQNPzyCEmQWiPUCGNP6Kpump`
