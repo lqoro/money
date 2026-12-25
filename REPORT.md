@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T16:48:54Z (paper trading, never real money)
+Updated 2026-12-25T17:04:01Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 202 routine calls and 0 plan-limit hits in 48h
-- Watch log: 65 coins being followed, 3230 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 201 routine calls and 0 plan-limit hits in 48h
+- Watch log: 67 coins being followed, 3231 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-25T16:48:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:48Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 17:02Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:56Z ZECT (DIP, $397,228 mcap, $2,638 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.55x the hour's pace, under 0.6x)  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 16:51Z REPL (MIGRATED, $139,854 mcap, $6,527 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
+  CA `EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL`
+- 16:50Z TAPP (MIGRATED, $59,884 mcap, $34,211 5m vol): PASS at conviction 2, PASS: TAPP is 11 minutes old, up 65% on the 5m and 3.7x its hourly pace, with no printed higher low and 15 copies of its name splitting the crowd. Chasing a spike on a fresh migration (V1, V6, V13).  
+  CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
 - 16:42Z Fuku (MIGRATED, $59,032 mcap, $2,061 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
   CA `297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump`
 - 16:41Z CATMAS (DIP, $181,627 mcap, $11,024 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.5% of supply (>20%) (V17)  
@@ -90,16 +96,10 @@ Updated 2026-12-25T16:48:54Z (paper trading, never real money)
   CA `297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump`
 - 15:55Z CATMAS (MIGRATED, $293,827 mcap, $15,864 5m vol): PASS at conviction 3, PASS: a Christmas cat copy 3.7% off a vertical spike top, 5m flow at 0.56x pace, no higher low. Chasing (V1, V6).  
   CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
-- 15:51Z Jesus (DIP, $109,994 mcap, $2,808 5m vol): REJECT, Bundles: 7 linked wallet cluster(s) hold 52.3% of supply (>20%) (V17)  
-  CA `4nudep46jxo3zfFX17dtVGDSrw2PGGHuVioxXLbypump`
-- 15:50Z ZECT (DIP, $304,415 mcap, $2,536 5m vol): PASS at conviction 3, PASS: no printed higher low, 5m flow under the $10k gate, and no catalyst for a bottom buy. It's a 1.7-day-old site with no CA on it. (V1, V3, V6)  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 15:49Z ARRAKEEN (FINAL_STRETCH, $15,328 mcap, $14,849 5m vol): REJECT, Top 10 hold 32.0% ex-pool (>25%) (V13)  
-  CA `AboDsez8LSwnmfJrESrL3aLzpVg7w3a4oFC5MzACpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 53, ran 7, dumped 38, flat 4, open 4 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 7, dumped 39, flat 4, open 3 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
@@ -113,27 +113,31 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `HB2dpKwaJteUxvCSnHRqRqtny1z5n4pDbkX8SW1wpump`
   - ran: KEKIUS up to 1.64x  
     CA `6JoK3xvAc9xn5Tg3yG55kAherNwhTkTER84nyUFzpump`
-- flow below pace: blocked 28, ran 3, dumped 25, flat 0, open 0 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 3, dumped 24, flat 2, open 0 (saving losses: keep it)
+  - ran: BIT up to 1.6x  
+    CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
+  - ran: XMASMOON up to 1.71x  
+    CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
+  - ran: TAPP up to 1.95x  
+    CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
+- flow below pace: blocked 27, ran 3, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- too new / sniping: blocked 28, ran 2, dumped 24, flat 2, open 0 (saving losses: keep it)
-  - ran: BIT up to 1.6x  
-    CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
-  - ran: XMASMOON up to 1.71x  
-    CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- bundles over the line: blocked 20, ran 1, dumped 15, flat 2, open 2 (saving losses: keep it)
+- bundles over the line: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
+  - ran: CATMAS up to 1.58x  
+    CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- near the high / chasing: blocked 20, ran 2, dumped 17, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 19, ran 2, dumped 16, flat 1, open 0 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- falling knife (code): blocked 19, ran 2, dumped 13, flat 1, open 3 (saving losses: keep it)
+- falling knife (code): blocked 18, ran 2, dumped 14, flat 1, open 1 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
@@ -193,13 +197,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 The tape is not quiet. CATMAS (86% buys, $17.6k 5m, $271k cap), Pumpmas (64% buys, $8.4k 5m, $47k cap), Fuku (55% buys, $11.4k 5m, $81k cap, 1.1h old) and ARRAKEEN (58% buys, $14.8k 5m, $15k cap, still on pump.fun) all have real buyers. The themes: Christmas "-mas" names are still live on CATMAS and Pumpmas, but today is the 25th and late holiday copies usually fade on the 26th (V5). Cat and animal/character names (CATMAS, Fuku) are the broader pattern. Zcash (ZECT, ZEC-MAS), Jelly (JELLYHANDLE, JELLYPAY), Valentine's and the faith names (Jesus) are fading or dead. The crawler's summary figures for ZEC-MAS ($28k 5m, $61k cap) and JELLYHANDLE ($19k 5m, $8k cap) do not match the scan rows. Both rows show 0 5m volume and are down 76 to 98% on the hour, so I'm not treating them as setups. Research now, no entries yet: Fuku as a MIGRATED candidate (passes age, cap and 5m on paper; needs holder, dev and bundle checks and a written stop before any size). Pumpmas only if 5m volume gets back above $10k. CATMAS is a 93-hour-old coin that just went parabolic (+22,682% on the hour), so it's a chase; pass unless it pulls back and holds. ARRAKEEN is a bonding-curve new pair at $15k, outside my process. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- KEKIUS: $211,567 1h vol, $15,704 mcap, -86% 1h  
-  CA `9voVYWETuQvJx75qww7GF1hnpPjfAvcL2QY5ERcwpump`
 - CATMAS: $178,074 1h vol, $188,377 mcap, -6% 1h  
   CA `AuDPZWVbs7cbeB8q3zCoDpNrKNyvRndLf2UzS2A9pump`
-- Pumpmas: $176,175 1h vol, $51,989 mcap, +55% 1h  
-  CA `9qSojQDhhqsbnCsrFeK6KCV7ZJLcYBNW849ofsgBpump`
 - Fuku: $133,609 1h vol, $58,639 mcap, -32% 1h  
   CA `297JBNh3p2rDuNrHMKPpEDVTN9PaVTJrNe7hA9jVpump`
-- ZECT: $60,998 1h vol, $422,833 mcap, +33% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- TAPP: $113,633 1h vol, $64,056 mcap, +144% 1h  
+  CA `2DJHA6raumg7j1t5GFxzyYLij3sGoEBBsvs1wSs3pump`
+- KEKIUS: $110,063 1h vol, $14,499 mcap, -77% 1h  
+  CA `9voVYWETuQvJx75qww7GF1hnpPjfAvcL2QY5ERcwpump`
+- REPL: $74,800 1h vol, $143,940 mcap, +11% 1h  
+  CA `EFVFJzM2WsjzXim2gQmXsmS6T7H8tu8uA3LdeRCSREPL`
