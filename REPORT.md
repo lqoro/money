@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T10:44:52Z (paper trading, never real money)
+Updated 2026-12-25T10:59:55Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 212 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3170 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 211 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 3173 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-25T10:44:52Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:44Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 10:58Z: 7 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:44Z ULTRON (MIGRATED, $146,007 mcap, $4,437 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
-- RugCheck danger: blocked 35, ran 6, dumped 23, flat 0, open 6 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 7, dumped 24, flat 0, open 4 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
@@ -132,12 +132,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- bundles over the line: blocked 19, ran 2, dumped 12, flat 2, open 3 (saving losses: keep it)
+- bundles over the line: blocked 19, ran 2, dumped 14, flat 2, open 1 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
     CA `23Hgu9qrgp9F7RVEmedgZvd43RApjWMKjEP3wEG5pump`
-- falling knife (code): blocked 19, ran 2, dumped 16, flat 0, open 1 (saving losses: keep it)
+- falling knife (code): blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
@@ -201,7 +201,7 @@ Trencher read: scan_movers shows two live themes and one fading. Christmas/holid
   CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
 - DSI: $101,355 1h vol, $408,073 mcap, +27% 1h  
   CA `3Uc8RDJb3nyeVAqXTJyGpW6DpDUomce6TdkMvXuvpump`
-- RACCT: $98,109 1h vol, $128,846 mcap, +15% 1h  
-  CA `8RXajqePTQccu34s3pmD4BMnHh152xuEzZgoqrhKPDGt`
-- KEKMAS: $48,002 1h vol, $189,965 mcap, +1% 1h  
-  CA `4L5kLF18XA1BjHj1gR3N2KCdQxP6CiMpcoBMzggdpump`
+- Christmas: $52,747 1h vol, $2,634 mcap, -91% 1h  
+  CA `CLeEmbm6tqS9G34ukNk4fHoCY5fidDoWsDXBWcUUpump`
+- REFUND: $48,171 1h vol, $7,096 mcap, +287% 1h  
+  CA `BBSDpsWs7jisD8tvJQoeQofrqWXz5Qoraxve3GB1pump`
