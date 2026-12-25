@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T06:26:42Z (paper trading, never real money)
+Updated 2026-12-25T06:41:57Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 225 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3124 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 222 routine calls and 0 plan-limit hits in 48h
+- Watch log: 53 coins being followed, 3130 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T06:26:42Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:26Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 06:41Z: 0 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:34Z ULTRON (MIGRATED, $79,646 mcap, $28,303 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
+- 06:27Z 2099 (DIP, $268,989 mcap, $9,606 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.34x the hour's pace, under 0.6x)  
+  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
 - 06:16Z Ultron (MIGRATED, $85,076 mcap, $3,542 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
   CA `rvDRpebKGa5VaE6HLDAoMWkW7nyWKp5fL2ip5Hs3g13`
 - 06:15Z ZECT (MIGRATED, $395,065 mcap, $10,231 5m vol): REJECT, Top 10 hold 26.7% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-25T06:26:42Z (paper trading, never real money)
   CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
 - 05:30Z ZECT (MIGRATED, $303,224 mcap, $6,185 5m vol): REJECT, Top 10 hold 26.1% ex-pool (>25%) (V13)  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 04:55Z STAMPED (FINAL_STRETCH, $12,810 mcap, $2,327 5m vol): REJECT, Dev holds 6.6% (>1%) (V13, V17)  
-  CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
-- 04:55Z 2099 (MIGRATED, $438,643 mcap, $43,967 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 48.1% of supply (>20%) (V17)  
-  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `hEAJSHWd7vXguqCodM1LahTqakZyGLma7ouvZwWpump`
   - ran: Zclassic up to 1.77x  
     CA `GA8v1o5FMpfBmxReMVN9X4suiE99YGkSbTwqCwiZCASH`
-- RugCheck danger: blocked 31, ran 6, dumped 22, flat 2, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 32, ran 6, dumped 22, flat 2, open 2 (saving losses: keep it)
   - ran: ICEFROG up to 1.81x  
     CA `8LLRMDqzLQ2QSJRLfhND349W5D6TWhsLgtvkZEhUpump`
   - ran: ZOLC up to 1.53x  
@@ -132,12 +132,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- falling knife (code): blocked 19, ran 2, dumped 17, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 20, ran 2, dumped 17, flat 0, open 1 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-- bundles over the line: blocked 18, ran 2, dumped 12, flat 1, open 3 (saving losses: keep it)
+- bundles over the line: blocked 17, ran 2, dumped 11, flat 1, open 3 (saving losses: keep it)
   - ran: Shoggoth up to 2.14x  
     CA `2SdS1R8DnK3DFeSWNubNyhotyyK4K6LfhsLZ7uQ3pump`
   - ran: JYNX up to 1.6x  
@@ -195,13 +195,13 @@ Nothing has a positive after-cost edge. All 207 settled coins net -10.5% under t
 The meta is three small themes, not one. Sci-fi/AI robot names are rising: 2099 ($445k cap, $32.8k 5m, 56% buys) and neuronball ($23k cap, $7.3k 5m, 60% buys, 0.1h old) have the real flow, while Ultron is fading at -28% with $257 on 5m. Christmas names are mixed: Exponential XMass ($11k, +391% in an hour, $6k 5m, 71% buys) is rising, but Santa Kekius Maximus is dead ($17 5m). Jesus names are fading (Anime Jesus -99.8%, 3000 -44%), and the joke launches (Help Somebody, Fuggler, STAMPED) have almost no 5m volume. Christmas is today, so new holiday launches are late, and the crawler's SANT and Bollien setups are not in scan_movers, so I'm ignoring them. Setups: 2099 is the only coin clearing the $10k 5m bar on MIGRATED rules, so I'd research a pullback entry with a written stop, conviction 5, probe size only. neuronball and XMass are PASS until 5m holds above $10k with buyers still above 60%. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ˣMass: $76,558 1h vol, $7,038 mcap, +201% 1h  
+- 2099: $338,147 1h vol, $280,576 mcap, -30% 1h  
+  CA `GFDABgMvJvuaMujpUbegrWRwU9uu3iy8wXAStCgLpump`
+- ULTRON: $114,120 1h vol, $79,867 mcap, +90% 1h  
+  CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
+- neuronball: $57,734 1h vol, $22,921 mcap, +113% 1h  
+  CA `4KVxzHCBcjRNaB5kB66e9g7QWJgJpGa1Pp5p6XKSpump`
+- ˣMass: $57,648 1h vol, $11,930 mcap, +2% 1h  
   CA `DdcZrtzYyZtjLqEmpEegbF5rGz6moTanGMRiV5PXMASS`
-- 3000: $49,927 1h vol, $6,123 mcap, -75% 1h  
-  CA `HjNBKdDv5FYsLZW3Z5uLpwNb61SkmYHt3oobXCx5pump`
-- ZECT: $37,369 1h vol, $394,411 mcap, +60% 1h  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- crypto: $27,732 1h vol, $24,514 mcap, +945% 1h  
-  CA `3zoHYkDQCEwx8VjGmkAsdBr98n8ZhTRJzW2RJZ6cpump`
-- stairwell: $18,306 1h vol, $10,855 mcap, +57% 1h  
+- stairwell: $38,665 1h vol, $1,881 mcap, -73% 1h  
   CA `Dc6owS2yfXkHgghsxw4fmr3W3kij1iAZvwzABLUZweLL`
