@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T22:36:28Z (paper trading, never real money)
+Updated 2026-12-25T22:51:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 195 routine calls and 0 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 3293 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
+- Watch log: 76 coins being followed, 3295 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-25T22:36:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 22:36Z: 6 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 22:50Z: 7 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 22:50Z ZECARD (MIGRATED, $324,688 mcap, $6,916 5m vol): REJECT, LP only 65% burned/locked (V2, V3, V6)  
+  CA `BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump`
+- 22:49Z wobbles (MIGRATED, $124,999 mcap, $4,785 5m vol): PASS at conviction 2, PASS — 79% off the $598k high, 5m flow at 0.62x pace, no higher low printed, and the site is 5 hours old and doesn't show this CA. A 23-copy name field. Farm-shaped. (V1, V3, V6, V13)  
+  CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
+- 22:41Z Donke (FINAL_STRETCH, $19,137 mcap, $9,979 5m vol): REJECT, Top 10 hold 29.3% ex-pool (>25%) (V13)  
+  CA `3pY4zef7vD4Qvk7inE9QHbZseCMR2UmEVBwWfo4vpump`
+- 22:37Z STUPIDINU (MIGRATED, $30,068 mcap, $4,673 5m vol): PASS at conviction 2, PASS: split crowd in a 13-copy "stupid inu" field, not the leader, bundle at 4.5%, and it's 27 minutes old with no higher low. Farm-shaped flow. (V1, V3)  
+  CA `Hg49fZCemYB3uSuHyaD3fWeLP6TANdNXa1ke4cLSGx4S`
 - 22:36Z three (MIGRATED, $836,760 mcap, $2,002 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 34.0% of supply (>20%) (V17)  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 22:30Z Orchard (FINAL_STRETCH, $14,232 mcap, $25,297 5m vol): PASS at conviction 2, PASS — five-minute candle is up 566% on a 50/50 buy split, a spike with no story behind it. Too new, chasing (V1, V6).  
@@ -88,18 +96,10 @@ Updated 2026-12-25T22:36:28Z (paper trading, never real money)
   CA `BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump`
 - 22:05Z GOAT (MIGRATED, $131,072 mcap, $11,468 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
   CA `8oLGZoUEU8cUAoUe3Y2cDzSjqaGzPNzHPP2Rpp1wpump`
-- 22:03Z wobbles (MIGRATED, $149,462 mcap, $6,566 5m vol): PASS at conviction 3, PASS — 75% off a $598k peak with no printed higher low, sellers ahead 98 to 63 on 5m, and 23 copies of the same name. Dead field, not a bottom (V1, V3, V6).  
-  CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
-- 21:52Z GENESIS (MIGRATED, $37,634 mcap, $34,695 5m vol): PASS at conviction 2, PASS — seven minutes old, 8.9x hourly pace on 5m, no printed higher low, and a copy in a 13-coin "genesis" field with a bigger same-ticker token. Blocker: "too new". (V1, V6)  
-  CA `HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde`
-- 21:50Z three (MIGRATED, $731,146 mcap, $226 5m vol): REJECT, 5m volume $226 is dead (<$2,000) (V1)  
-  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 21:49Z PIE (MIGRATED, $1,020,348 mcap, $2,137 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 7, dumped 35, flat 5, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 49, ran 7, dumped 36, flat 5, open 1 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
@@ -113,14 +113,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump`
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
-- too new / sniping: blocked 29, ran 4, dumped 22, flat 2, open 1 (saving losses: keep it)
+- too new / sniping: blocked 29, ran 4, dumped 21, flat 2, open 2 (saving losses: keep it)
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
   - ran: GENESIS up to 1.86x  
     CA `HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde`
-- flow below pace: blocked 25, ran 4, dumped 21, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 26, ran 4, dumped 21, flat 0, open 1 (saving losses: keep it)
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
   - ran: NICHOLAS up to 1.63x  
@@ -147,7 +147,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
-- falling knife / no higher low: blocked 10, ran 2, dumped 7, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
@@ -195,13 +195,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Trencher: The board is not quiet, but the volume is concentrated in very fresh pump.fun and Raydium launches. Four themes show up across several coins. (1) Privacy and Zcash: ZECARD ($264k cap, +43% 1h, 66% buys) and HUSH ($14k, 55% buys) are rising, but 5m volume is thin ($4.9k and $1.3k), so it's a spike not yet flow. (2) Seasonal and New Year: 2027 New Year Kittens ($181k, +171% 1h, 88% buys) and GOAT are rising on 1h with little 5m depth. (3) Dog and charity-style names: DOGEHELP ($166k, -14% 1h, 59% buys, $10k 5m) is holding volume on a dip, while wobbles is fading (-49%, 39% buys). (4) Money and utility product names (Salary, Jelly Card, Starknet Terminal) spiked on 1h but are fading on 5m with weak buys. Setups to research, not enter: DOGEHELP as a MIGRATED-style dip candidate (pumpswap, cap over $30k, 5m at the $10k bar, buyers holding), and GENESIS (Raydium, $41k cap, $33k 5m, 58% buys) as a high-risk very-new candidate, but it's six minutes old, so only if holder, dev and bundle checks come back clean. The crawler's Daughter, Salary, Jelly and MEMEMAS figures don't match scan_movers (Jelly is $1.2k cap with zero 5m volume in the scan), so I'm trusting the scan numbers and treating the crawler's figures as unverified. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- DOGEHELP: $190,069 1h vol, $165,579 mcap, -14% 1h  
-  CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
-- HUSH: $50,804 1h vol, $18,187 mcap, -30% 1h  
-  CA `FdY7adkJATLogi3nE7wVht57f6pj8hJCMeaLpt6upump`
-- ZPAID: $45,792 1h vol, $2,043 mcap, +15% 1h  
-  CA `5jmqSP5SUfNwGa3yNQ8H8w5zpKdA3TysjNTGJW9pump`
-- FLOOD: $42,810 1h vol, $12,897 mcap, +60% 1h  
-  CA `ARaeXd51EoWHFFwyhG5vHr7jRVg77smdWYgDX4ZbmFLD`
-- VANISH: $31,997 1h vol, $1,783 mcap, +2% 1h  
-  CA `A6C14gWhq5AKKWCnHzZ6z8Pk1mCC1F5kaGTZ5JH4pump`
+- GENESIS: $177,069 1h vol, $27,224 mcap, -27% 1h  
+  CA `HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde`
+- wobbles: $92,694 1h vol, $126,880 mcap, -35% 1h  
+  CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
+- GOAT: $77,353 1h vol, $68,262 mcap, +12% 1h  
+  CA `8oLGZoUEU8cUAoUe3Y2cDzSjqaGzPNzHPP2Rpp1wpump`
+- ZECARD: $74,869 1h vol, $324,688 mcap, +17% 1h  
+  CA `BsdMaUepAxXymFEuKEmtkQo8VvFu3r35jGrpxPeEpump`
+- STUPIDINU: $70,179 1h vol, $30,067 mcap, +18% 1h  
+  CA `Hg49fZCemYB3uSuHyaD3fWeLP6TANdNXa1ke4cLSGx4S`
