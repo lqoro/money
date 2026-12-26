@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T11:13:55Z (paper trading, never real money)
+Updated 2026-12-26T11:28:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 3173 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 38 coins being followed, 3174 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T11:13:55Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:13Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 11:27Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:22Z GROK (no setup, $27,968 mcap, $3,687 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `FhyztwJ7MDiEHAhboYGCuKx1nabfCbjufrQNeDwwWieQ`
 - 11:12Z Freenet (DIP, $216,025 mcap, $102,434 5m vol): PASS at conviction 3, PASS: Freenet dumped 47% off its $407k peak, no printed higher low, no catalyst, and it's one of 20 copies in its theme. Falling knife, not a DIP (V1, V6).  
   CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
 - 10:56Z zMeme (DIP, $66,550 mcap, $5,746 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
@@ -94,8 +96,6 @@ Updated 2026-12-26T11:13:55Z (paper trading, never real money)
   CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
 - 09:16Z ZEAL (MIGRATED, $203,198 mcap, $141,395 5m vol): REJECT, LP only 65% burned/locked (V2, V3, V6)  
   CA `6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump`
-- 09:10Z FMM (MIGRATED, $56,070 mcap, $1,639 5m vol): REJECT, 5m volume $1,639 is dead (<$2,000) (V1)  
-  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -145,13 +145,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
   - ran: FMM up to 2.14x  
     CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
-- other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
-  - ran: Elf up to 1.56x  
-    CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
+- other: blocked 12, ran 3, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
   - ran: ZTRADE up to 2.36x  
     CA `EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump`
+  - ran: TEX up to 2.12x  
+    CA `5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX`
 - dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: STAMPED up to 1.57x  
     CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
@@ -197,11 +197,11 @@ Meta: the live movers are mostly PumpSwap and pump.fun launches under 5 hours ol
 ## Moving most in its scans, last 30 min (1h volume)
 - Freenet: $698,894 1h vol, $215,343 mcap, -38% 1h  
   CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
-- zMeme: $161,590 1h vol, $53,204 mcap, -30% 1h  
-  CA `Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump`
-- GROK: $48,068 1h vol, $16,282 mcap, -34% 1h  
+- GROK: $39,832 1h vol, $30,685 mcap, +192% 1h  
   CA `FhyztwJ7MDiEHAhboYGCuKx1nabfCbjufrQNeDwwWieQ`
-- TFLY: $25,777 1h vol, $4,782 mcap, -81% 1h  
+- TFLY: $29,406 1h vol, $9,211 mcap, -64% 1h  
   CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
-- Fuku : $19,356 1h vol, $26,195 mcap, -41% 1h  
+- CC: $15,520 1h vol, $21,071 mcap, -41% 1h  
+  CA `catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq`
+- Fuku : $10,447 1h vol, $22,067 mcap, -32% 1h  
   CA `G1YHssBEgqtFhnx2NwRdevXkLeAsqVtMz88uGaaKpump`
