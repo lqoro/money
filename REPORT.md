@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T05:55:47Z (paper trading, never real money)
+Updated 2026-12-26T06:10:50Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 202 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3120 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 203 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3123 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-26T05:55:47Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:54Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 06:09Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 06:10Z PEPE++ (MIGRATED, $61,185 mcap, $5,201 5m vol): PASS at conviction 2, PASS: Pepe++ is a 73% dip off a $230k peak on a frog-clone story the radar already calls fading, with $5.2k 5m flow and a jagged 15m chart. Blocker: bottom buy with no rising narrative and no catalyst (V1, V6, V13).  
+  CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
+- 06:01Z Pyon (MIGRATED, $39,440 mcap, $2,329 5m vol): PASS at conviction 2, PASS. Pyon is a 74.6% drawdown with no story behind it, 17 copies of the ticker, and a bounce 29% above its higher low. Dead flow dressed as a dip. (V1, V6, V13)  
+  CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
 - 05:47Z FMM (MIGRATED, $249,439 mcap, $32,268 5m vol): PASS at conviction 2, PASS. FMM is a 1-hour-old pump.fun clone, 5m flow at 0.33x its hourly pace, no higher low, and one of 20 same-name copies. Flow below pace (V1, V6).  
   CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
 - 05:46Z FlyTrader (DIP, $49,675 mcap, $32,227 5m vol): PASS at conviction 3, PASS: vamp field, not the leader, and the site sells a $FLY token, not this CA. No catalyst for a bottom buy. (V1, V3, V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-26T05:55:47Z (paper trading, never real money)
   CA `B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump`
 - 04:34Z JellyStocks (DIP, $659,370 mcap, $14,862 5m vol): PASS at conviction 3, PASS — DIP with 5m flow at 0.65x pace, no catalyst, and 17 same-ticker copies in the field. Blocker: "flow below pace" (V1, V6).  
   CA `4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump`
-- 04:28Z PEPE++ (DIP, $93,836 mcap, $5,341 5m vol): PASS at conviction 3, PASS. Pepe++ is a DIP on a fading frog theme with no catalyst, a 4.75% bundle and a -19% 5m candle. Not a bottom buy (V1, V6, V13).  
-  CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- 04:27Z Imagine (MIGRATED, $1,326,246 mcap, $2,395 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
-  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
     CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
-- flow below pace: blocked 26, ran 3, dumped 20, flat 0, open 3 (saving losses: keep it)
+- flow below pace: blocked 25, ran 3, dumped 20, flat 0, open 2 (saving losses: keep it)
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
@@ -138,14 +138,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
-- other: blocked 12, ran 4, dumped 7, flat 0, open 1 (mixed)
+- other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: Elf up to 1.56x  
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
   - ran: ZTRADE up to 2.36x  
     CA `EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump`
-- falling knife / no higher low: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 2, dumped 6, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
@@ -197,9 +197,9 @@ The meta is barely there. Of 15 movers, 13 show under $2.3k of 5-minute volume, 
   CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
 - FlyTrader: $278,702 1h vol, $50,518 mcap, +101% 1h  
   CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
-- STARKT: $57,326 1h vol, $1,237 mcap, -100% 1h  
-  CA `CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump`
-- NMM: $52,541 1h vol, $9,958 mcap, -5% 1h  
+- NMM: $73,441 1h vol, $1,976 mcap, -81% 1h  
   CA `BPmL21ee6yUhHxF9koybpnoRwvXNsX1CwWwjxLn8pump`
-- JellyStocks: $51,057 1h vol, $1,261 mcap, -100% 1h  
-  CA `4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump`
+- STARKT: $39,750 1h vol, $1,237 mcap, -100% 1h  
+  CA `CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump`
+- PEPE++: $32,469 1h vol, $60,649 mcap, +12% 1h  
+  CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
