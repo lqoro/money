@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T05:09:41Z (paper trading, never real money)
+Updated 2026-12-26T05:25:23Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 199 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3113 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 200 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3115 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T05:09:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:08Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 05:24Z: 10 coins, 10 with pairs, 1 passed the market filters, 1 researched
 
 ## Coins it looked at, and why it passed
+- 05:25Z PEPE++ (MIGRATED, $50,762 mcap, $2,202 5m vol): PASS at conviction 2, PASS: frog meta is fading, no catalyst, and this is a 78% drawdown with flow at 0.57x pace. Blocker "dead story" (V1, V6).  
+  CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
 - 05:01Z FMM (MIGRATED, $218,312 mcap, $122,295 5m vol): PASS at conviction 4, PASS: no printed higher low, bottom-buy rule unmet (no catalyst, story not on the radar), and it's a 19-copy "Fly Market Making" field with a dead website and no X. Blockers: "no higher low", "no catalyst" (V1, V6, V3).  
   CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
 - 04:48Z STARKT (MIGRATED, $734,278 mcap, $39,092 5m vol): PASS at conviction 2, PASS — flow below pace (5m at 0.66x the hourly, theme 0.64x), 21% off a 0.9h-old migration that is still bleeding, and the "Claude backs Starknet" hook is a borrowed Anthropic repo, not a catalyst. (V1, V6, V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-26T05:09:41Z (paper trading, never real money)
   CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
 - 04:02Z STARKT (MIGRATED, $240,671 mcap, $66,099 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump`
-- 03:57Z MICHAEL (MIGRATED, $33,299 mcap, $2,212 5m vol): REJECT, RugCheck danger: Single holder ownership 57.05%  
-  CA `GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
     CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
-- flow below pace: blocked 24, ran 3, dumped 19, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 25, ran 3, dumped 20, flat 0, open 2 (saving losses: keep it)
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
@@ -131,21 +131,21 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
 - bundles over the line: blocked 18, ran 0, dumped 17, flat 1, open 0 (saving losses: keep it)
-- falling knife (code): blocked 14, ran 4, dumped 9, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 4, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
-- other: blocked 13, ran 5, dumped 7, flat 0, open 1 (mixed)
-  - ran: Botfeed up to 1.71x  
-    CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
+- other: blocked 12, ran 4, dumped 7, flat 0, open 1 (mixed)
   - ran: Elf up to 1.56x  
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
-- falling knife / no higher low: blocked 10, ran 2, dumped 6, flat 1, open 1 (saving losses: keep it)
+  - ran: ZTRADE up to 2.36x  
+    CA `EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump`
+- falling knife / no higher low: blocked 10, ran 2, dumped 7, flat 1, open 0 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
@@ -195,11 +195,11 @@ The trenches are not quiet. The flow is in sub-hour pump.fun launches with joke,
 ## Moving most in its scans, last 30 min (1h volume)
 - FMM: $728,561 1h vol, $232,187 mcap, +870% 1h  
   CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
-- STARKT: $712,205 1h vol, $724,063 mcap, +948% 1h  
-  CA `CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump`
-- Pepe++: $101,977 1h vol, $48,581 mcap, -67% 1h  
+- JellyStocks: $122,475 1h vol, $1,337 mcap, -100% 1h  
+  CA `4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump`
+- Pepe++: $80,505 1h vol, $1,249 mcap, -98% 1h  
   CA `B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump`
-- WICK: $43,540 1h vol, $5,634 mcap, +135% 1h  
+- PEPE++: $46,525 1h vol, $51,186 mcap, -50% 1h  
+  CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
+- WICK: $46,183 1h vol, $1,919 mcap, -20% 1h  
   CA `CdTFLYrnMkt9Mh5p97EHC6DXq12FzA15ZgN5TFqNpump`
-- CHEWMOD: $43,414 1h vol, $1,855 mcap, -76% 1h  
-  CA `8i8jADDpDRvtMb83DVG1qaAYER9W4RyVFA2rpjP5pump`
