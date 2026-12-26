@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T06:41:10Z (paper trading, never real money)
+Updated 2026-12-26T06:56:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
-- Watch log: 54 coins being followed, 3128 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 51 coins being followed, 3132 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T06:41:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:40Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 06:56Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:49Z three (MIGRATED, $756,655 mcap, $2,629 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 34.2% of supply (>20%) (V17)  
+  CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 06:33Z FMM (DIP, $93,138 mcap, $15,826 5m vol): PASS at conviction 2, PASS — DIP with 5m flow at 0.65x pace, no catalyst, and FMM isn't the leader of a 17-copy "fly" field. Sellers beat buyers on 5m. Falling knife, not a higher low (V1, V6).  
   CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
 - 06:31Z FlyTrader (MIGRATED, $141,127 mcap, $26,432 5m vol): PASS at conviction 3, PASS: flow at 0.76x pace, no printed higher low, and a 13-copy vamp field with a 5.2% bundle cluster. Blocker: flow below pace (V1, V3, V6).  
@@ -94,12 +96,10 @@ Updated 2026-12-26T06:41:10Z (paper trading, never real money)
   CA `7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump`
 - 05:25Z PEPE++ (MIGRATED, $50,762 mcap, $2,202 5m vol): PASS at conviction 2, PASS: frog meta is fading, no catalyst, and this is a 78% drawdown with flow at 0.57x pace. Blocker "dead story" (V1, V6).  
   CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- 05:01Z FMM (MIGRATED, $218,312 mcap, $122,295 5m vol): PASS at conviction 4, PASS: no printed higher low, bottom-buy rule unmet (no catalyst, story not on the radar), and it's a 19-copy "Fly Market Making" field with a dead website and no X. Blockers: "no higher low", "no catalyst" (V1, V6, V3).  
-  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 8, dumped 32, flat 5, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 8, dumped 31, flat 5, open 3 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- bundles over the line: blocked 18, ran 0, dumped 17, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 18, ran 0, dumped 17, flat 0, open 1 (saving losses: keep it)
 - falling knife (code): blocked 13, ran 4, dumped 8, flat 1, open 0 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
@@ -197,9 +197,9 @@ Trencher: The live meta is thin and it's fresh launches, not a theme. Sub-6h pum
   CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
 - FMM: $292,400 1h vol, $92,871 mcap, -62% 1h  
   CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
-- Eden: $76,661 1h vol, $3,494 mcap, -88% 1h  
+- Eden: $40,942 1h vol, $2,773 mcap, -80% 1h  
   CA `7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump`
-- NMM: $73,519 1h vol, $1,853 mcap, -82% 1h  
-  CA `BPmL21ee6yUhHxF9koybpnoRwvXNsX1CwWwjxLn8pump`
-- MYSTERY: $19,596 1h vol, $6,492 mcap, +66% 1h  
+- CRM: $26,959 1h vol, $50,093 mcap, +237% 1h  
+  CA `E4K47jEdaXj8y2APXhpPVbJAbMv3LpqBTo2dfKmopump`
+- MYSTERY: $17,071 1h vol, $4,400 mcap, -15% 1h  
   CA `13ZjQETFZFDNqsF4Xk1rUo11SduptY1vj1HXxo4M5Udf`
