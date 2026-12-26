@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T06:10:50Z (paper trading, never real money)
+Updated 2026-12-26T06:26:04Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 203 routine calls and 0 plan-limit hits in 48h
-- Watch log: 56 coins being followed, 3123 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 53 coins being followed, 3126 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-26T06:10:50Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:09Z: 4 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 06:25Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 06:10Z PEPE++ (MIGRATED, $61,185 mcap, $5,201 5m vol): PASS at conviction 2, PASS: Pepe++ is a 73% dip off a $230k peak on a frog-clone story the radar already calls fading, with $5.2k 5m flow and a jagged 15m chart. Blocker: bottom buy with no rising narrative and no catalyst (V1, V6, V13).  
@@ -193,13 +193,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 The meta is barely there. Of 15 movers, 13 show under $2.3k of 5-minute volume, and FMM (Fly Market Making, CV7x...pump, $232k cap, 0.3h old, $126k 5m, +870% in the hour, 0.56 buy ratio) carries about 95% of the live flow. The only live theme is fresh pump.fun/pumpswap launches with finance and market-making jokes, but it is one coin, not a theme. Frog clones are fading (Pepe++ 5FsV at -50% on $2.3k 5m, B47D at -98%), and old names (Imagine, ZOGE, PIE, Jesus) are dead flow at $52 to $1.9k 5m on $50k to $1.7M caps. The Trump, Christmas and Newsom headlines are not in the movers, so they are news noise until volume follows. The crawler summary disagrees with scan_movers (CHEWMOD at $8.6k 5m versus 0 on scan, and STARKT, HOUSE and the 240k CA are not in the movers at all), so I trust scan_movers and am not researching those. Setup to research: FMM only, as a MIGRATED-screen candidate at conviction 4. The 9.7x hour and thin buy ratio are chase risk, so it is a pass unless holder, dev and bundle checks lift it to 5 or more. If it gets there, initials at 2x and a stop around -30%. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FMM: $1,175,334 1h vol, $251,523 mcap, +100% 1h  
-  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
-- FlyTrader: $278,702 1h vol, $50,518 mcap, +101% 1h  
-  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
-- NMM: $73,441 1h vol, $1,976 mcap, -81% 1h  
+- Eden: $133,291 1h vol, $6,046 mcap, -75% 1h  
+  CA `7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump`
+- NMM: $73,493 1h vol, $1,869 mcap, -82% 1h  
   CA `BPmL21ee6yUhHxF9koybpnoRwvXNsX1CwWwjxLn8pump`
-- STARKT: $39,750 1h vol, $1,237 mcap, -100% 1h  
-  CA `CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump`
 - PEPE++: $32,469 1h vol, $60,649 mcap, +12% 1h  
   CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
+- MYSTERY: $25,173 1h vol, $9,347 mcap, +430% 1h  
+  CA `13ZjQETFZFDNqsF4Xk1rUo11SduptY1vj1HXxo4M5Udf`
+- CRM: $12,268 1h vol, $19,798 mcap, +61% 1h  
+  CA `E4K47jEdaXj8y2APXhpPVbJAbMv3LpqBTo2dfKmopump`
