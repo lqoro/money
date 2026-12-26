@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T07:56:46Z (paper trading, never real money)
+Updated 2026-12-26T08:11:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 49 coins being followed, 3141 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 48 coins being followed, 3143 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T07:56:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:56Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 08:11Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 08:02Z FlyTrader (DIP, $65,756 mcap, $4,922 5m vol): PASS at conviction 2, PASS — FlyTrader is a DIP on a fading joke theme with no catalyst, no printed higher low, and it isn't the volume leader of its 11-copy field. Blocker: "dead story" plus the bottom-buy rule (V1, V6, V13).  
+  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
 - 07:34Z PIE (MIGRATED, $891,395 mcap, $11,232 5m vol): PASS at conviction 3, PASS — Alpie is down 26% in the last 5 minutes on 8.6x pace, with no printed higher low, a radar that calls PIE dead, and an AI claim with no GitHub. That's a falling knife, not a pullback (V1, V6, V13).  
   CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
 - 07:24Z CC (MIGRATED, $40,217 mcap, $15,690 5m vol): PASS at conviction 3, PASS: chasing spike, no printed higher low, target too close, and a 1.2-day-old site. Vamp field with a 4.5% bundle. Farm risk (V1, V3, V6, V13).  
@@ -94,26 +96,24 @@ Updated 2026-12-26T07:56:46Z (paper trading, never real money)
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
 - 06:33Z FMM (DIP, $93,138 mcap, $15,826 5m vol): PASS at conviction 2, PASS — DIP with 5m flow at 0.65x pace, no catalyst, and FMM isn't the leader of a 17-copy "fly" field. Sellers beat buyers on 5m. Falling knife, not a higher low (V1, V6).  
   CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
-- 06:31Z FlyTrader (MIGRATED, $141,127 mcap, $26,432 5m vol): PASS at conviction 3, PASS: flow at 0.76x pace, no printed higher low, and a 13-copy vamp field with a 5.2% bundle cluster. Blocker: flow below pace (V1, V3, V6).  
-  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 7, dumped 31, flat 5, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 45, ran 7, dumped 30, flat 5, open 3 (saving losses: keep it)
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
   - ran: JESUS up to 1.65x  
     CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
-- RugCheck danger: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 30, ran 5, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: PQSOL up to 1.59x  
     CA `H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump`
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
     CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
-- flow below pace: blocked 25, ran 3, dumped 20, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 25, ran 4, dumped 20, flat 1, open 0 (saving losses: keep it)
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
@@ -125,9 +125,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- near the high / chasing: blocked 20, ran 2, dumped 16, flat 1, open 1 (saving losses: keep it)
-  - ran: KEKIUS up to 2.38x  
-    CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
+- near the high / chasing: blocked 19, ran 1, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
 - bundles over the line: blocked 18, ran 0, dumped 17, flat 0, open 1 (saving losses: keep it)
@@ -138,6 +136,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
   - ran: JELLYINU up to 1.63x  
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
+- falling knife / no higher low: blocked 12, ran 2, dumped 6, flat 1, open 3 (saving losses: keep it)
+  - ran: RIFFLE up to 2.23x  
+    CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
+  - ran: STACK up to 1.79x  
+    CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
 - other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: Elf up to 1.56x  
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
@@ -145,11 +148,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
   - ran: ZTRADE up to 2.36x  
     CA `EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump`
-- falling knife / no higher low: blocked 11, ran 2, dumped 6, flat 1, open 2 (saving losses: keep it)
-  - ran: RIFFLE up to 2.23x  
-    CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-  - ran: STACK up to 1.79x  
-    CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
 - dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: STAMPED up to 1.57x  
     CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
@@ -193,13 +191,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Trencher: The meta in scan_movers is fresh pump.fun, PumpSwap and Meteora launches under 3 hours old, with caps of $8k to $85k. The themes moving across several coins are cats (CC "Cat Cursor", mittens), news-driven flags (CUBA "Free Cuba"), and the fly/trader joke (FlyTrader, FMM), which is fading hard at -57% and -44% over 1h. The dead names are OIL (-91%), Imagine, PIE and LITT, so the old-coin trade is gone. Setups I'd research now: CC ($37k cap, $16.7k 5m, 0.62 buys) and CUBA ($12.9k cap, $21.7k 5m, 0.67 buys), with ZEAL ($84k cap, $35.6k 5m, 0.73 buys) as a third. None of them are a buy yet: they're minutes old, and my rules say I don't snipe new pairs, so I'd wait for them to age and hold volume, then run holder, dev and bundle checks. MYSTERY is +778% in an hour on $5k 5m, a chase I'd skip. The crawler's Pepe++, FMM-style and Trump/Christmas claims don't show up in these movers, so I'm not using them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CRM: $82,954 1h vol, $31,166 mcap, +12% 1h  
+- CC: $149,865 1h vol, $26,002 mcap, +0% 1h  
+  CA `catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq`
+- FlyTrader: $80,945 1h vol, $67,881 mcap, +41% 1h  
+  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
+- CUBA: $46,544 1h vol, $2,643 mcap, -91% 1h  
+  CA `5w9G3xMEpgb9skPLE6jJxAcn1SBXyCmBVeBxahqcpump`
+- FMM: $41,610 1h vol, $57,977 mcap, -34% 1h  
+  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
+- CRM: $40,805 1h vol, $25,173 mcap, -66% 1h  
   CA `E4K47jEdaXj8y2APXhpPVbJAbMv3LpqBTo2dfKmopump`
-- MYSTERY: $34,695 1h vol, $14,784 mcap, +748% 1h  
-  CA `rU2zRiVQqviCpctv9RLgJs3c7PWnXQWZCGbZqfgwhGu`
-- OIL: $30,833 1h vol, $1,639 mcap, -93% 1h  
-  CA `4b36A1GbBNDnv1ULAb6miL1PKxoUP4JigazgxkmYnyPF`
-- PIE: $15,641 1h vol, $891,395 mcap, -14% 1h  
-  CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
-- Imagine: $8,342 1h vol, $1,088,035 mcap, -2% 1h  
-  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
