@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T16:01:24Z (paper trading, never real money)
+Updated 2026-12-26T16:16:27Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3206 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
+- Watch log: 36 coins being followed, 3207 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-26T16:01:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:01Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 16:15Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:12Z Happyfeet (MIGRATED, $79,813 mcap, $31,235 5m vol): PASS at conviction 2, PASS: 20 minutes old, 3.8% off an $83k peak after +115% in 5m, and one of 19 copies of the same name. Chasing a spike with no higher low (V1, V6, V13).  
+  CA `DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump`
+- 16:09Z SolZ (DIP, $36,593 mcap, $4,029 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.17x the hour's pace, under 0.6x)  
+  CA `HUdczrVvaQ4VejmSNpcrz7jThiqZZpTY8och6QtXpump`
 - 15:53Z IQ276 (MIGRATED, $48,371 mcap, $35,554 5m vol): REJECT, Dev holds 5.2% (>1%) (V13, V17)  
   CA `8663k6JAKv9RCV8kathSNQtm6G1fLgaQ8XPdDR6Bpump`
 - 15:49Z BTC3 (MIGRATED, $188,090 mcap, $47,336 5m vol): REJECT, Top 10 hold 33.6% ex-pool (>25%) (V13)  
@@ -92,10 +96,6 @@ Updated 2026-12-26T16:01:24Z (paper trading, never real money)
   CA `7yDHjbWzmVRHU2tk5xvNpX11zcV4AQGDGtaco7Rngqtm`
 - 14:48Z ZECT (MIGRATED, $85,714 mcap, $2,137 5m vol): PASS at conviction 2, PASS. Deep dump on a vamp field, sellers dominate 5m, and the first resistance is about 1.1x away. Blocker: target too close, plus a sell-heavy tape and a weak story (V1, V3, V6, V13).  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 14:38Z Amagaeru (MIGRATED, $80,311 mcap, $71,649 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 98.0% of supply (>20%) (V17)  
-  CA `jaUo5KxgPCcvdJNsYhTQsYrytquXKUujX9VwvFPpump`
-- 14:33Z WLCCC (DIP, $121,709 mcap, $9,955 5m vol): PASS at conviction 3, PASS: blocker "no catalyst". A DIP on a story the radar doesn't name, sellers 72% of 5m flow, theme at 0.95x pace. Bottom buy fails the owner rule (V1, V6, V13).  
-  CA `hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,16 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
   - ran: PEPE++ up to 1.71x  
     CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- too new / sniping: blocked 22, ran 1, dumped 17, flat 4, open 0 (saving losses: keep it)
-  - ran: XMASMOON up to 1.71x  
-    CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
+- too new / sniping: blocked 21, ran 0, dumped 16, flat 4, open 1 (saving losses: keep it)
 - bundles over the line: blocked 20, ran 0, dumped 19, flat 1, open 0 (saving losses: keep it)
 - near the high / chasing: blocked 20, ran 2, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: TFLY up to 1.98x  
     CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
-- falling knife (code): blocked 12, ran 2, dumped 9, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 2, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
   - ran: JELLYINU up to 1.63x  
@@ -191,13 +189,13 @@ No edge after costs. Under the simple plan, every setup and every stage loses mo
 Meta from scan_movers, not the news: the rising cluster is pump.fun launches under about an hour old, up 160-360% on the hour with buy ratios of 0.6-0.7 (Stock Market Maker, LEVY, The Based Queen, Prime Ball, PS5 Jailbreak), plus a Solana self-reference theme where SolZ carries the most 5m flow on the board ($63.6k, buy ratio 0.59, +205% 1h). Japanese-named tickers are fading: Clara (CYeX... at $1.3k mcap, zero 5m volume, -98% 1h) and Amagaeru are dead, and Pyon is flat at $108k with $5.6k 5m. Old coins (WLCCC, 2027, ZECT) and the brand-name ghosts sit near zero on 5m flow, and Trump, Christmas, Pepe and Doge appear in none of the movers, so the news is not the meta. Setups to research, not buy: LEVY (0.1h old, $7.3k mcap, $10.6k 5m, buy 0.62) and Stock Market Maker ($10.3k mcap, $17.8k 5m, buy 0.68) both clear the 5m bar but are minutes old; SolZ has the flow but is already up 205%, so it needs a pullback or a base. Holder, dev and bundle checks have not run on any of them, and the Clara second CA needs a similar-tokens check before anything else. The crawler's Clara and Pyon figures do not match scan_movers, so I used scan_movers. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SolZ: $384,184 1h vol, $29,263 mcap, +16% 1h  
+- SolZ: $286,414 1h vol, $36,743 mcap, -41% 1h  
   CA `HUdczrVvaQ4VejmSNpcrz7jThiqZZpTY8och6QtXpump`
+- Happyfeet: $240,836 1h vol, $69,189 mcap, +163% 1h  
+  CA `DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump`
 - BTC3: $157,092 1h vol, $150,501 mcap, +447% 1h  
   CA `ARFfA63coNk1GpeENETFdWsYwfRpxeVPSr2dbFoEpump`
 - IQ276: $143,519 1h vol, $45,674 mcap, +81% 1h  
   CA `8663k6JAKv9RCV8kathSNQtm6G1fLgaQ8XPdDR6Bpump`
-- elnino: $74,322 1h vol, $65,164 mcap, +161% 1h  
-  CA `HB1T6YA4zmpE4sqgKuGSXKZGVn5Asv1VKeL8fFhGpump`
-- Clara: $39,257 1h vol, $1,240 mcap, -99% 1h  
-  CA `CYeX1v1jRLzZ4dEnfkNznc6XiyGucAAL3LrJqMK9pump`
+- Pyon: $66,164 1h vol, $145,874 mcap, +18% 1h  
+  CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
