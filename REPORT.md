@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T16:31:40Z (paper trading, never real money)
+Updated 2026-12-26T16:46:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3209 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
+- Watch log: 42 coins being followed, 3209 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-26T16:31:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:30Z: 8 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 16:46Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:44Z HCOPY (FINAL_STRETCH, $13,807 mcap, $2,231 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
+  CA `3sBWZvBCQXgpSL5f6E5Sc1yW7HXvbbNK6RnxJRSppump`
+- 16:42Z PPL (MIGRATED, $42,427 mcap, $56,972 5m vol): PASS at conviction 3, PASS: PPL is 4 minutes old, up 71% on 5m at 12x the hourly pace, and sitting 7% off its own high. That's a spike being chased, not a pullback. Too new, no printed higher low. (chasing spike / too new / no higher low)  
+  CA `EKwWFQ4CH5rBSRPLtryJgCpxdGtSMghK4XqTRR8Kpump`
+- 16:41Z Imagine (MIGRATED, $1,259,956 mcap, $521 5m vol): REJECT, 5m volume $521 is dead (<$2,000) (V1)  
+  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
+- 16:39Z Hinode (MIGRATED, $63,121 mcap, $49,208 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 71.4% of supply (>20%) (V17)  
+  CA `9FLhYmBcX2oGLZ1HnHqWAhPH6DPV3SsWQKDTBBf7pump`
+- 16:32Z Inkfold (MIGRATED, $42,508 mcap, $56,327 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
+  CA `4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump`
 - 16:19Z OUTPOST (FINAL_STRETCH, $12,397 mcap, $5,979 5m vol): PASS, PASS — brain unavailable, not trading blind.  
   CA `8T2UgtEpGq9Pz7eurk2Xc3Wi9hSj35QBFm5zNhbgpump`
 - 16:18Z SCF (FINAL_STRETCH, $15,210 mcap, $3,023 5m vol): REJECT, Top 10 hold 32.9% ex-pool (>25%) (V13)  
@@ -86,20 +96,10 @@ Updated 2026-12-26T16:31:40Z (paper trading, never real money)
   CA `DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump`
 - 16:09Z SolZ (DIP, $36,593 mcap, $4,029 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.17x the hour's pace, under 0.6x)  
   CA `HUdczrVvaQ4VejmSNpcrz7jThiqZZpTY8och6QtXpump`
-- 15:53Z IQ276 (MIGRATED, $48,371 mcap, $35,554 5m vol): REJECT, Dev holds 5.2% (>1%) (V13, V17)  
-  CA `8663k6JAKv9RCV8kathSNQtm6G1fLgaQ8XPdDR6Bpump`
-- 15:49Z BTC3 (MIGRATED, $188,090 mcap, $47,336 5m vol): REJECT, Top 10 hold 33.6% ex-pool (>25%) (V13)  
-  CA `ARFfA63coNk1GpeENETFdWsYwfRpxeVPSr2dbFoEpump`
-- 15:36Z elnino (MIGRATED, $63,775 mcap, $12,958 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 84.7% of supply (>20%) (V17)  
-  CA `HB1T6YA4zmpE4sqgKuGSXKZGVn5Asv1VKeL8fFhGpump`
-- 15:21Z Pyon (MIGRATED, $108,567 mcap, $5,516 5m vol): PASS at conviction 3, PASS: flow below pace ($5.5k 5m, 0.81x hourly pace), no printed higher low, and no catalyst for a bottom buy. Pyon is the vamp leader, but that doesn't waive the volume gate (V1, V6).  
-  CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
-- 15:14Z SolZ (MIGRATED, $78,539 mcap, $62,955 5m vol): PASS at conviction 3, PASS: chasing spike, too new, and one of 14 copies. Not a pullback. (V1, V6)  
-  CA `HUdczrVvaQ4VejmSNpcrz7jThiqZZpTY8och6QtXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 8, dumped 32, flat 7, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 8, dumped 33, flat 7, open 2 (saving losses: keep it)
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
@@ -120,8 +120,8 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
   - ran: PEPE++ up to 1.71x  
     CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- too new / sniping: blocked 21, ran 0, dumped 16, flat 4, open 1 (saving losses: keep it)
-- bundles over the line: blocked 20, ran 0, dumped 19, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 0, dumped 16, flat 4, open 2 (saving losses: keep it)
+- bundles over the line: blocked 21, ran 0, dumped 20, flat 1, open 0 (saving losses: keep it)
 - near the high / chasing: blocked 20, ran 2, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
@@ -186,16 +186,16 @@ No edge after costs. Under the simple plan, every setup and every stage loses mo
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta from scan_movers, not the news: the rising cluster is pump.fun launches under about an hour old, up 160-360% on the hour with buy ratios of 0.6-0.7 (Stock Market Maker, LEVY, The Based Queen, Prime Ball, PS5 Jailbreak), plus a Solana self-reference theme where SolZ carries the most 5m flow on the board ($63.6k, buy ratio 0.59, +205% 1h). Japanese-named tickers are fading: Clara (CYeX... at $1.3k mcap, zero 5m volume, -98% 1h) and Amagaeru are dead, and Pyon is flat at $108k with $5.6k 5m. Old coins (WLCCC, 2027, ZECT) and the brand-name ghosts sit near zero on 5m flow, and Trump, Christmas, Pepe and Doge appear in none of the movers, so the news is not the meta. Setups to research, not buy: LEVY (0.1h old, $7.3k mcap, $10.6k 5m, buy 0.62) and Stock Market Maker ($10.3k mcap, $17.8k 5m, buy 0.68) both clear the 5m bar but are minutes old; SolZ has the flow but is already up 205%, so it needs a pullback or a base. Holder, dev and bundle checks have not run on any of them, and the Clara second CA needs a similar-tokens check before anything else. The crawler's Clara and Pyon figures do not match scan_movers, so I used scan_movers. Paper only, not financial advice.
+The meta right now is fresh pump.fun launches under about an hour old pulling real buyers. Hinode (The Unbothered Capybara, $51k mcap, $53k 5m, buy 0.67, +102% 1h), Inkfold ($38k, $60k 5m, buy 0.57, 0.1h old) and the original Happyfeet CA ($69k, $34k 5m, buy 0.53, +163% 1h) share a cute-character look, and the news (Trump, Pepe, Doge, Christmas) doesn't appear in the movers at all. The fading side is the same launch style after the pop: IQ276, BTC3, PS5 Jailbreak and Stock Market Maker are down 73-98% in an hour with almost no 5m volume, Pyon (15h, $131k) has $2.3k 5m, and Imagine and BBLX are dead on flow. Setups to research, not buy: Hinode, Inkfold and Happyfeet's original are the only names clearing the $10k 5m bar with buyers ahead of sellers. Happyfeet's second CA (-79% 1h, buy 0.46) looks like a copy of the first, so run a similar-tokens check on it first. The crawler's LEVY ($7.3k mcap) and Stock Market Maker ($10.3k mcap, $17.8k 5m) figures don't match scan_movers ($1.9k and $2.2k mcap, near-zero 5m), so I dropped both; SolZ isn't in the scan, so its flow is unverified. Holder, dev and bundle checks haven't run on any of these yet, and each one needs them before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SolZ: $286,414 1h vol, $36,743 mcap, -41% 1h  
-  CA `HUdczrVvaQ4VejmSNpcrz7jThiqZZpTY8och6QtXpump`
-- Happyfeet: $240,836 1h vol, $69,189 mcap, +163% 1h  
-  CA `DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump`
-- Happyfeet: $139,492 1h vol, $24,349 mcap, -5% 1h  
+- IQ276: $318,214 1h vol, $2,877 mcap, -89% 1h  
+  CA `8663k6JAKv9RCV8kathSNQtm6G1fLgaQ8XPdDR6Bpump`
+- Happyfeet: $205,961 1h vol, $4,632 mcap, -82% 1h  
   CA `HqJTNcAB8zMCA6h8jbU27DDBHGqBcXRpeZc2Cn13DZTx`
-- elnino: $121,372 1h vol, $1,175 mcap, -96% 1h  
-  CA `HB1T6YA4zmpE4sqgKuGSXKZGVn5Asv1VKeL8fFhGpump`
+- Hinode: $116,670 1h vol, $50,937 mcap, +102% 1h  
+  CA `9FLhYmBcX2oGLZ1HnHqWAhPH6DPV3SsWQKDTBBf7pump`
+- BTC3: $65,780 1h vol, $1,114 mcap, -99% 1h  
+  CA `ARFfA63coNk1GpeENETFdWsYwfRpxeVPSr2dbFoEpump`
 - Pyon: $61,706 1h vol, $131,113 mcap, +22% 1h  
   CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
