@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T00:22:13Z (paper trading, never real money)
+Updated 2026-12-26T00:37:18Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 3050 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 195 routine calls and 0 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 3053 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-26T00:22:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:21Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
+- 00:36Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:34Z GENESIS (DIP, $34,910 mcap, $4,079 5m vol): PASS at conviction 3, PASS: chasing spike. GENESIS is up 247% on the 5m with 5m volume at 3.3x its hourly pace, and the theme is at 0.17x pace with no catalyst. Every bottom-buy gate fails. (V1, V6, V13)  
+  CA `HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde`
+- 00:26Z JELLYSTOCKS (FINAL_STRETCH, $14,941 mcap, $25,715 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `3kWXav913hRkXN4FmdLhNW6TnbrbeVjahLVVP6mspump`
+- 00:24Z STUPIDINU (MIGRATED, $86,765 mcap, $44,420 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump`
 - 00:20Z wobbles (MIGRATED, $111,404 mcap, $2,902 5m vol): PASS at conviction 2, PASS: 81% off a $597k peak, no catalyst, and 1,300 penny buys for $2.9k of 5m volume. Blocker: "bottom buy, narrative not rising." (V1, V3, V6)  
   CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
 - 00:14Z ZECT (MIGRATED, $173,885 mcap, $3,522 5m vol): PASS at conviction 3, PASS: ZECT is a 75%-off-high dip on a fading Zcash story, the lead of a 10-copy ZECT field with a bigger same-ticker token, and its own site doesn't show the CA. Blockers: "dead story" and "split crowd" (V1, V3, V6, V13).  
@@ -90,66 +96,56 @@ Updated 2026-12-26T00:22:13Z (paper trading, never real money)
   CA `QAhr2a2vgaZ78uQxDjs9fpzBju6KFhJGgGUW29Fpump`
 - 23:42Z three (MIGRATED, $876,649 mcap, $7,390 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 34.1% of supply (>20%) (V17)  
   CA `FeMbDoX7R1Psc4GEcvJdsbNbZA3bfztcyDCatJVJpump`
-- 23:41Z DOGEHELP (DIP, $152,751 mcap, $12,578 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
-- 23:38Z STUPIDINU (DIP, $61,392 mcap, $4,120 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
-  CA `9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump`
-- 23:34Z wobbles (MIGRATED, $99,532 mcap, $3,988 5m vol): PASS at conviction 3, PASS: 83% off a $597k high, outside both the DIP band and the MIGRATED zone, theme at 0.8x pace, no catalyst, and a saw-tooth chart. A bottom buy needs a rising story and a catalyst, and this has neither (V1, V13).  
-  CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 7, dumped 33, flat 5, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 7, dumped 32, flat 5, open 2 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 30, ran 6, dumped 24, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 6, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: thitcho up to 2.37x  
     CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
   - ran: PQSOL up to 1.59x  
     CA `H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump`
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
-- flow below pace: blocked 26, ran 4, dumped 22, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 27, ran 4, dumped 22, flat 0, open 1 (saving losses: keep it)
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- too new / sniping: blocked 26, ran 3, dumped 21, flat 2, open 0 (saving losses: keep it)
+- too new / sniping: blocked 25, ran 2, dumped 21, flat 2, open 0 (saving losses: keep it)
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-  - ran: GENESIS up to 1.86x  
-    CA `HFM7vTd3u9C1VXtJ9NgtPjmmsoJqmbbQhrUx5DKFpvde`
-- bundles over the line: blocked 20, ran 1, dumped 17, flat 1, open 1 (saving losses: keep it)
-  - ran: STUPIDINU up to 1.77x  
-    CA `9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump`
+- bundles over the line: blocked 20, ran 0, dumped 17, flat 1, open 2 (saving losses: keep it)
 - near the high / chasing: blocked 19, ran 2, dumped 16, flat 1, open 0 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-- falling knife (code): blocked 15, ran 5, dumped 9, flat 1, open 0 (mixed)
+- falling knife (code): blocked 14, ran 4, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
-- other: blocked 13, ran 5, dumped 6, flat 0, open 2 (mixed)
+- other: blocked 13, ran 5, dumped 7, flat 0, open 1 (mixed)
   - ran: Botfeed up to 1.71x  
     CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
   - ran: Elf up to 1.56x  
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
-- falling knife / no higher low: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 8, ran 2, dumped 5, flat 1, open 0 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
@@ -197,13 +193,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 The board is a fast pump-and-fade tape: volume sits in brand-new pumpswap and pumpfun names with joke or holiday hooks, and most older names have gone quiet. Rising: SLIDE (pumpswap, $35k cap, $22k 5m, 56% buys, 0.7h old) is the cleanest candidate and fits the MIGRATED setup (cap over $30k, 5m over $10k, under 12h), conviction about 4 until holder, dev and bundle checks come back. Christmas Cat (Gany, +286% 1h, $6.7k cap, $2k 5m) and Ratio ($14k cap, $2.9k 5m, 64% buys) show the holiday-cat and joke-name theme, but both are still on the curve with too little 5m flow, so watch only. Fading: the dog-charity cluster (wobbles, $97k, -6% 1h, 85% 5m buys on only $3.8k 5m), the Zcash names (ZECT -13% 1h, $3.7k 5m), and VIBES, TwitchAI, FLOOD and JELLYTAPP, which have near-zero 5m flow after a 1h spike. Scanny (+105% 1h, 0.0h old, 5m volume equal to its 1h volume, 40% buys) looks bot-filled, so PASS. The crawler's numbers conflict with scan_movers (VIBES, SLIDE, STUPIDINU is actually raydium with $325 5m, not a migrated candidate), so I used scan figures and treated the crawler's as unverified. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- SLIDE: $252,510 1h vol, $35,210 mcap, +43% 1h  
-  CA `j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump`
-- TwitchAI: $61,713 1h vol, $1,836 mcap, -93% 1h  
-  CA `FuW9VhvgeNPjTE5nPpzWQoaZqfydy1Yucpq5D7Kcpump`
+- STUPIDINU: $327,793 1h vol, $90,112 mcap, +56% 1h  
+  CA `9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump`
+- DOGEHELP: $85,260 1h vol, $1,254 mcap, -99% 1h  
+  CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
 - ratio: $59,912 1h vol, $14,113 mcap, +72% 1h  
   CA `uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump`
+- INFINITY: $51,877 1h vol, $6,958 mcap, -54% 1h  
+  CA `QAhr2a2vgaZ78uQxDjs9fpzBju6KFhJGgGUW29Fpump`
 - wobbles: $50,275 1h vol, $96,623 mcap, -6% 1h  
   CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
-- Scanny: $46,939 1h vol, $52,060 mcap, +105% 1h  
-  CA `FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump`
