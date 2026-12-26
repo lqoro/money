@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T19:48:13Z (paper trading, never real money)
+Updated 2026-12-26T20:03:19Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 57 coins being followed, 3225 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
+- Watch log: 56 coins being followed, 3228 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-26T19:48:13Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:47Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 20:02Z: 8 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:01Z FRIED (MIGRATED, $154,110 mcap, $15,423 5m vol): REJECT, Top 10 hold 34.1% ex-pool (>25%) (V13)  
+  CA `EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump`
+- 19:57Z FRIED (DIP, $160,109 mcap, $41,163 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump`
 - 19:41Z IMP (MIGRATED, $47,751 mcap, $38,661 5m vol): PASS at conviction 3, PASS: chasing spike, no higher low, too new. It's a copy in a 9-coin pump.fun field, and that field is fading. (V1, V6)  
   CA `Cqeg5FMF5uJ28vhz4mnCyyxfv2marTMuUCVjyY7hVXd9`
 - 19:36Z BLASTED (DIP, $93,387 mcap, $16,342 5m vol): PASS at conviction 3, PASS — DIP with no printed higher low, theme pace 0.47x and no catalyst. Blasted is a word-meme, 2h old, and the 70% dump is still printing. (V1, V6, V13)  
@@ -92,28 +96,24 @@ Updated 2026-12-26T19:48:13Z (paper trading, never real money)
   CA `9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump`
 - 19:11Z FRIED (MIGRATED, $229,665 mcap, $68,466 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
   CA `Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump`
-- 19:10Z Prompt (MIGRATED, $62,952 mcap, $2,116 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `73KEeEpFnCYME7Jyyw6viR7xodST1U7ovAHcLovypump`
-- 18:55Z Pyon (MIGRATED, $148,030 mcap, $2,094 5m vol): PASS at conviction 3, PASS. Pyon is 17.8% off its high on $2.1k of 5m volume at 0.94x pace, and the copy-field leader has no printed higher low. Blocker: flow below pace. Also no printed higher low and a fan-account X. (V1, V6, V13)  
-  CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 52, ran 9, dumped 35, flat 6, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 53, ran 9, dumped 35, flat 6, open 3 (saving losses: keep it)
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
   - ran: JESUS up to 1.65x  
     CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
-- RugCheck danger: blocked 36, ran 6, dumped 28, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 6, dumped 27, flat 0, open 2 (saving losses: keep it)
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
     CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
   - ran: STARKT up to 1.61x  
     CA `AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump`
-- bundles over the line: blocked 23, ran 1, dumped 21, flat 1, open 0 (saving losses: keep it)
+- bundles over the line: blocked 23, ran 1, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: didi up to 1.94x  
     CA `FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump`
 - flow below pace: blocked 22, ran 3, dumped 16, flat 2, open 1 (saving losses: keep it)
@@ -127,7 +127,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - near the high / chasing: blocked 19, ran 1, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: TFLY up to 1.98x  
     CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
-- falling knife (code): blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
   - ran: JELLYINU up to 1.63x  
@@ -139,7 +139,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump`
   - ran: TEX up to 2.12x  
     CA `5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX`
-- falling knife / no higher low: blocked 8, ran 2, dumped 3, flat 1, open 2 (mixed)
+- falling knife / no higher low: blocked 8, ran 2, dumped 4, flat 1, open 1 (saving losses: keep it)
   - ran: STACK up to 1.79x  
     CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
   - ran: FMM up to 2.14x  
@@ -187,13 +187,13 @@ No edge after costs. Under the simple plan, every setup and every stage loses mo
 Meta: fresh pump.fun/PumpSwap launches with animal mascots and absurd or utility-joke names, most under 3 hours old, with flow concentrated in the newest coins. Three themes repeat across several movers: animal mascots (Anonymous Ant/ZANT, didi camel, Ferus, Elf Pepe), joke "utility" names (Infinite Money Printer, Call2Earn, Bumpo Perps, Attention), and a clone wave (two didi camel CAs, so run a similar-tokens check first). Rising with real buyers: TELEPAD (6 min old, $115k 5m on a $122k mcap, 86% buys, so hot it could be bots or bundles and needs the bundle check first), IMP (6 min old, $35k 5m, 60% buys), and BRICK (+668% 1h, $27k 5m, 57% buys, still on the bonding curve). Fading: PRINT (-95%), didi FK8P ($0 5m), C2E (-59%), BLASTED (-54%), so this is spike-and-fade and any entry needs a tight stop, with holder, dev and bundle checks deciding it. Setups to research, not buy: TELEPAD and IMP as the fresh-flow names, and ZANT only if its 1h run holds above its 5m volume base. The crawler's FERUS and ZANT figures don't match scan_movers, so I used scan_movers. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZANT: $336,634 1h vol, $398,545 mcap, +443% 1h  
-  CA `dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump`
+- FRIED: $346,097 1h vol, $165,718 mcap, -24% 1h  
+  CA `Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump`
 - BLASTED: $231,552 1h vol, $94,015 mcap, -54% 1h  
   CA `9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump`
+- Prompt: $197,567 1h vol, $1,507 mcap, -96% 1h  
+  CA `73KEeEpFnCYME7Jyyw6viR7xodST1U7ovAHcLovypump`
 - TELEPAD: $191,759 1h vol, $122,398 mcap, +126% 1h  
   CA `Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump`
-- didi: $121,938 1h vol, $1,431 mcap, -99% 1h  
-  CA `FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump`
-- ATTENTION: $64,700 1h vol, $20,993 mcap, -32% 1h  
-  CA `BA6Pxj7DLea743T4PqCXA5WbeCL9AsCFVDhjb57upump`
+- FRIED: $115,113 1h vol, $154,894 mcap, +462% 1h  
+  CA `EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump`
