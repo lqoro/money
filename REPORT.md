@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T15:31:03Z (paper trading, never real money)
+Updated 2026-12-26T15:46:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3203 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
+- Watch log: 33 coins being followed, 3206 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T15:31:03Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 15:30Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 15:45Z: 8 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 15:36Z elnino (MIGRATED, $63,775 mcap, $12,958 5m vol): REJECT, Bundles: 5 linked wallet cluster(s) hold 84.7% of supply (>20%) (V17)  
+  CA `HB1T6YA4zmpE4sqgKuGSXKZGVn5Asv1VKeL8fFhGpump`
 - 15:21Z Pyon (MIGRATED, $108,567 mcap, $5,516 5m vol): PASS at conviction 3, PASS: flow below pace ($5.5k 5m, 0.81x hourly pace), no printed higher low, and no catalyst for a bottom buy. Pyon is the vamp leader, but that doesn't waive the volume gate (V1, V6).  
   CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
 - 15:14Z SolZ (MIGRATED, $78,539 mcap, $62,955 5m vol): PASS at conviction 3, PASS: chasing spike, too new, and one of 14 copies. Not a pullback. (V1, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-26T15:31:03Z (paper trading, never real money)
   CA `CYeX1v1jRLzZ4dEnfkNznc6XiyGucAAL3LrJqMK9pump`
 - 14:25Z Pyon (MIGRATED, $121,472 mcap, $6,299 5m vol): PASS at conviction 2, PASS. Pyon is up 26% on the 5m at 4x its hourly pace, with 19 same-ticker copies and a 4.8% bundle cluster. That's a chase into a vamp field, not a pullback (V1, V3, V6).  
   CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
-- 14:09Z Clara  (MIGRATED, $35,239 mcap, $20,976 5m vol): REJECT, Top 10 hold 28.1% ex-pool (>25%) (V13)  
-  CA `FJjsekFi4D5W8jkpMegwR2PiWPMhnGbE4ADheqSdpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -123,12 +123,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - too new / sniping: blocked 22, ran 1, dumped 17, flat 4, open 0 (saving losses: keep it)
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
+- bundles over the line: blocked 20, ran 0, dumped 18, flat 1, open 1 (saving losses: keep it)
 - near the high / chasing: blocked 20, ran 2, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: TFLY up to 1.98x  
     CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
-- bundles over the line: blocked 19, ran 0, dumped 18, flat 1, open 0 (saving losses: keep it)
 - falling knife (code): blocked 12, ran 2, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
@@ -188,16 +188,16 @@ No edge after costs. Under the simple plan, every setup and every stage loses mo
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta from scan_movers, not the news. Two live clusters: (1) very fresh pump.fun/PumpSwap launches with cute Japanese-name tickers. Clara (0.3h old, $37k and $61k mcap, $16k and $10k 5m volume, buy ratio 0.65 and 0.61) and Pyon (13h, $122k mcap, +46% 1h, buy ratio 0.51, but only $6.5k 5m). (2) Brand and tech-name launches like SCREENR and MEMETAPP, which have thin 5m flow ($812 and $232) and are mostly dead. Fading: the old joke coins and WLCCC (-41% 1h, buy ratio 0.26), with ZOGE, Imagine, PIE and BBLX near zero on 5m volume. Trump, Christmas, Pepe and Doge headlines appear in none of the movers. Setups to research, not buy: Clara is the only name clearing the $10k 5m bar, but it has two different CAs, so I must find the original via similar tokens first; Pyon is a watch until its 5m volume clears $10k. Holder, dev and bundle checks run on each before any entry. Not used: the crawler's Freenet, Zplit, TFLY, GROK, zMeme, royaldex and Aileak figures, and ZECT's +57% 1h (scan shows -12.6%), since they are not in scan_movers or disagree with it. Paper only, not financial advice.
+Meta from scan_movers, not the news: the rising cluster is pump.fun launches under about an hour old, up 160-360% on the hour with buy ratios of 0.6-0.7 (Stock Market Maker, LEVY, The Based Queen, Prime Ball, PS5 Jailbreak), plus a Solana self-reference theme where SolZ carries the most 5m flow on the board ($63.6k, buy ratio 0.59, +205% 1h). Japanese-named tickers are fading: Clara (CYeX... at $1.3k mcap, zero 5m volume, -98% 1h) and Amagaeru are dead, and Pyon is flat at $108k with $5.6k 5m. Old coins (WLCCC, 2027, ZECT) and the brand-name ghosts sit near zero on 5m flow, and Trump, Christmas, Pepe and Doge appear in none of the movers, so the news is not the meta. Setups to research, not buy: LEVY (0.1h old, $7.3k mcap, $10.6k 5m, buy 0.62) and Stock Market Maker ($10.3k mcap, $17.8k 5m, buy 0.68) both clear the 5m bar but are minutes old; SolZ has the flow but is already up 205%, so it needs a pullback or a base. Holder, dev and bundle checks have not run on any of them, and the Clara second CA needs a similar-tokens check before anything else. The crawler's Clara and Pyon figures do not match scan_movers, so I used scan_movers. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Amagaeru: $233,655 1h vol, $1,259 mcap, -95% 1h  
-  CA `jaUo5KxgPCcvdJNsYhTQsYrytquXKUujX9VwvFPpump`
-- Clara: $204,145 1h vol, $1,226 mcap, -98% 1h  
+- Clara: $160,544 1h vol, $1,260 mcap, -98% 1h  
   CA `CYeX1v1jRLzZ4dEnfkNznc6XiyGucAAL3LrJqMK9pump`
-- SolZ: $154,661 1h vol, $76,984 mcap, +205% 1h  
-  CA `HUdczrVvaQ4VejmSNpcrz7jThiqZZpTY8och6QtXpump`
 - Pyon: $81,983 1h vol, $107,596 mcap, +11% 1h  
   CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
-- JkRowling: $52,185 1h vol, $12,613 mcap, +325% 1h  
-  CA `7yDHjbWzmVRHU2tk5xvNpX11zcV4AQGDGtaco7Rngqtm`
+- elnino: $74,322 1h vol, $65,164 mcap, +161% 1h  
+  CA `HB1T6YA4zmpE4sqgKuGSXKZGVn5Asv1VKeL8fFhGpump`
+- Amagaeru: $57,734 1h vol, $1,257 mcap, -97% 1h  
+  CA `jaUo5KxgPCcvdJNsYhTQsYrytquXKUujX9VwvFPpump`
+- prime: $41,925 1h vol, $7,281 mcap, +306% 1h  
+  CA `G24rZ6Z7PMky31vhrThBZMBxzURaoJduQdCdEogxpump`
