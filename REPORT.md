@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T13:29:59Z (paper trading, never real money)
+Updated 2026-12-26T13:45:05Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3189 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
+- Watch log: 35 coins being followed, 3190 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-26T13:29:59Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:29Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 13:44Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 13:28Z Freenet (MIGRATED, $277,830 mcap, $4,780 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.9% of supply (>20%) (V17)  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
   - ran: PEPE++ up to 1.71x  
     CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- too new / sniping: blocked 23, ran 2, dumped 17, flat 4, open 0 (saving losses: keep it)
+- too new / sniping: blocked 22, ran 2, dumped 16, flat 4, open 0 (saving losses: keep it)
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
@@ -143,7 +143,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
   - ran: FMM up to 2.14x  
     CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
-- other: blocked 10, ran 3, dumped 7, flat 0, open 0 (saving losses: keep it)
+- other: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
   - ran: ZTRADE up to 2.36x  
@@ -190,16 +190,16 @@ No edge after costs. Under the simple plan, every setup and every stage loses mo
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Two themes show up across the movers: cute, animal and joke launches (Fuku chan, Anonymous Zebra, Cat Cursor, Ducky, The Nietzschean Chick, Grotlings) and recognizable brand or tech names (Bankless, Grokchain, Theseus Fly). Most are sub-3-day-old pump.fun or PumpSwap coins. The jokes are fading: ZEAL, CHICK, DUCKY, GROK and TFLY are down 26-98% in the hour on thin 5m volume, and the old $1M+ coins (Imagine, ZOGE) are nearly dead. The Trump, Christmas, Pepe and Dogecoin headlines appear in none of the movers, so the news is not the meta right now. Setups to research, not buy: BANKLESS (+90% 1h, $128k 1h volume, 0.58 buy ratio, but only $6k on 5m, so it needs 5m above $10k on the next check); Aileak.Zip (-64% 1h but $11.6k 5m and 0.56 buys, a dip candidate with the stop below the dip low); and Fuku chan (+54% 1h, 0.62 buys, but $2.3k 5m needs to build). Freenet, the crawler's top pick, is not in the scan_movers JSON and its +466% claim conflicts with the crawler's own numbers, so I can't verify its flow and won't trade it from the summary. Holder, dev and bundle checks run on each coin before any entry. Paper only, not financial advice.
+Meta read from scan_movers, not the news. The two live themes are (1) fresh pump.fun/PumpSwap launches under 5 hours old with brand or tech names (Freenet 4.7h, MemeTapp 0.5h, royaldex 0.4h, Zplit 0.9h, TFLY 2.8h, GROK 3.2h, zMeme 4.1h), mostly thin 5m flow, and (2) a privacy/Zcash sliver (ZECT, 52h, $104k mcap, +57% 1h, buy ratio 0.32). The fading side is the old and the joke coins: ZOGE, Imagine, PIE, BBLX and Grotlings have almost no 5m volume, and Aileak.Zip is down 94% in an hour with 5m volume at $10. The Trump, Christmas, Pepe and Doge headlines show up in none of the movers, so the news is not the meta. Setups to research, not buy: Freenet ($278k mcap, $4.8k 5m, 0.53 buys) is the only one with real size, but it is below the $10k 5m bar and its +466% claim does not match the +17% in scan_movers, so I'm using the scan number. MemeTapp and royaldex are very early and very thin, so they are lottery tickets at most. Bankless, Fuku chan and the crawler's Aileak numbers are not in scan_movers, so I can't verify them. Holder, dev and bundle checks still need to run on any name before entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- zMeme: $201,518 1h vol, $1,302 mcap, -99% 1h  
+  CA `Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump`
 - Freenet: $88,067 1h vol, $277,751 mcap, +17% 1h  
   CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
-- MEMETAPP: $57,519 1h vol, $9,431 mcap, +105% 1h  
+- MEMETAPP: $63,565 1h vol, $6,128 mcap, +33% 1h  
   CA `EvAn44Kjq2TRqDzqN5ZKgwZTfoyNwpYvVVYDiYv8TAPP`
-- Aileak.Zip: $30,671 1h vol, $1,697 mcap, -94% 1h  
-  CA `89VZ6qqfS6HwSuC1FGqNx4nxDpmtEmEhMq9diYjGpump`
-- e/acc: $27,884 1h vol, $18,223 mcap, +486% 1h  
-  CA `39J8Azm7RiGTbqpuTnChZCJ4qBP7z9nnpyiAY9vopump`
-- ROYALDEX: $19,875 1h vol, $5,106 mcap, +199% 1h  
+- ZPLIT: $39,267 1h vol, $1,867 mcap, -75% 1h  
+  CA `8rAj4Ku89Gxb35D2drUz1VAq4fscHYggsYS2sb1upump`
+- ROYALDEX: $24,817 1h vol, $9,338 mcap, +446% 1h  
   CA `EtcXG4pvfv5dcXKvebtJ9iA4ViBskkr5TaZeRCHepump`
