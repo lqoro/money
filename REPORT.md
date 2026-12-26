@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T12:44:45Z (paper trading, never real money)
+Updated 2026-12-26T12:59:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3182 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
+- Watch log: 39 coins being followed, 3183 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-26T12:44:45Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:44Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 12:59Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:58Z Pyon (DIP, $80,864 mcap, $2,041 5m vol): PASS at conviction 2, PASS: Pyon is a mid-range bounce off a 48% dip, with no catalyst, a fading joke meme, $2k 5m flow under the $10k bar, a 4.8% bundle cluster and a fan-account X. Blocker: mid-range (V1, V6, V13).  
+  CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
+- 12:48Z zMeme (DIP, $128,972 mcap, $37,134 5m vol): REJECT, LP only 64% burned/locked (V2, V3, V6)  
+  CA `Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump`
+- 12:47Z ZPLIT (FINAL_STRETCH, $13,414 mcap, $18,984 5m vol): PASS at conviction 2, PASS: Zplit is up 166% in 5m on 9.5x hourly pace, eight minutes old, with no story and a website that doesn't show this CA. That's chasing a spike on a coin with nothing behind it (V1, V6, V13).  
+  CA `8rAj4Ku89Gxb35D2drUz1VAq4fscHYggsYS2sb1upump`
 - 12:43Z Freenet (DIP, $230,240 mcap, $7,800 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.51x the hour's pace, under 0.6x)  
   CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
 - 12:32Z Fuku  (MIGRATED, $34,522 mcap, $2,246 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
@@ -90,23 +96,17 @@ Updated 2026-12-26T12:44:45Z (paper trading, never real money)
   CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
 - 11:31Z ZEAL (MIGRATED, $77,692 mcap, $2,782 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `DmXCkZ8RfDb9vDoxgzkkrP113Vb8hRAR1KnNtSbMpump`
-- 11:22Z GROK (no setup, $27,968 mcap, $3,687 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `FhyztwJ7MDiEHAhboYGCuKx1nabfCbjufrQNeDwwWieQ`
-- 11:12Z Freenet (DIP, $216,025 mcap, $102,434 5m vol): PASS at conviction 3, PASS: Freenet dumped 47% off its $407k peak, no printed higher low, no catalyst, and it's one of 20 copies in its theme. Falling knife, not a DIP (V1, V6).  
-  CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
-- 10:56Z zMeme (DIP, $66,550 mcap, $5,746 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.44x the hour's pace, under 0.6x)  
-  CA `Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 7, dumped 29, flat 7, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 44, ran 7, dumped 29, flat 7, open 1 (saving losses: keep it)
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
   - ran: JESUS up to 1.65x  
     CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
-- RugCheck danger: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 5, dumped 29, flat 0, open 0 (saving losses: keep it)
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
   - ran: PEPE++ up to 1.71x  
     CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- too new / sniping: blocked 22, ran 2, dumped 16, flat 4, open 0 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 2, dumped 17, flat 4, open 0 (saving losses: keep it)
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: TFLY up to 1.98x  
     CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
-- bundles over the line: blocked 18, ran 0, dumped 17, flat 0, open 1 (saving losses: keep it)
+- bundles over the line: blocked 18, ran 0, dumped 17, flat 1, open 0 (saving losses: keep it)
 - falling knife / no higher low: blocked 12, ran 3, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
@@ -193,13 +193,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Two themes show up across the movers: cute, animal and joke launches (Fuku chan, Anonymous Zebra, Cat Cursor, Ducky, The Nietzschean Chick, Grotlings) and recognizable brand or tech names (Bankless, Grokchain, Theseus Fly). Most are sub-3-day-old pump.fun or PumpSwap coins. The jokes are fading: ZEAL, CHICK, DUCKY, GROK and TFLY are down 26-98% in the hour on thin 5m volume, and the old $1M+ coins (Imagine, ZOGE) are nearly dead. The Trump, Christmas, Pepe and Dogecoin headlines appear in none of the movers, so the news is not the meta right now. Setups to research, not buy: BANKLESS (+90% 1h, $128k 1h volume, 0.58 buy ratio, but only $6k on 5m, so it needs 5m above $10k on the next check); Aileak.Zip (-64% 1h but $11.6k 5m and 0.56 buys, a dip candidate with the stop below the dip low); and Fuku chan (+54% 1h, 0.62 buys, but $2.3k 5m needs to build). Freenet, the crawler's top pick, is not in the scan_movers JSON and its +466% claim conflicts with the crawler's own numbers, so I can't verify its flow and won't trade it from the summary. Holder, dev and bundle checks run on each coin before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- zMeme: $468,210 1h vol, $122,436 mcap, +118% 1h  
+  CA `Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump`
 - Freenet: $184,492 1h vol, $229,884 mcap, -3% 1h  
   CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
-- ZEAL: $74,409 1h vol, $1,110 mcap, -97% 1h  
+- BANKLESS: $77,162 1h vol, $1,183 mcap, -98% 1h  
+  CA `GbhJbbPj9u24bans9mphovCzUCBumf7k99texugrpump`
+- ZEAL: $70,796 1h vol, $1,110 mcap, -98% 1h  
   CA `2KeRyQACSUpvkVQu4aryfT9AQk5ngfPc48PJiN5Apump`
-- Aileak.Zip: $35,167 1h vol, $8,632 mcap, -64% 1h  
+- Aileak.Zip: $46,052 1h vol, $2,680 mcap, -89% 1h  
   CA `89VZ6qqfS6HwSuC1FGqNx4nxDpmtEmEhMq9diYjGpump`
-- CHICK: $32,559 1h vol, $1,864 mcap, -37% 1h  
-  CA `9ZYz72dgJmZfAhir7uhnBuvysgT1KJ1PaP3RCdSMpump`
-- GROK: $15,449 1h vol, $3,641 mcap, -78% 1h  
-  CA `FhyztwJ7MDiEHAhboYGCuKx1nabfCbjufrQNeDwwWieQ`
