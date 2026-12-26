@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T16:16:27Z (paper trading, never real money)
+Updated 2026-12-26T16:31:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 36 coins being followed, 3207 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
+- Watch log: 37 coins being followed, 3209 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-26T16:16:27Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:15Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 16:30Z: 8 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:19Z OUTPOST (FINAL_STRETCH, $12,397 mcap, $5,979 5m vol): PASS, PASS — brain unavailable, not trading blind.  
+  CA `8T2UgtEpGq9Pz7eurk2Xc3Wi9hSj35QBFm5zNhbgpump`
+- 16:18Z SCF (FINAL_STRETCH, $15,210 mcap, $3,023 5m vol): REJECT, Top 10 hold 32.9% ex-pool (>25%) (V13)  
+  CA `46V32XAUWodVJ6kaGTetevXSjbQUrxM5sX6wtn6Xpump`
+- 16:17Z Pyon (MIGRATED, $132,248 mcap, $2,081 5m vol): PASS at conviction 3, PASS: 5m flow is 0.41x its hourly pace, no printed higher low, and the Japanese-ticker theme is fading. Blocker: "flow below pace" (V1, V6).  
+  CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
 - 16:12Z Happyfeet (MIGRATED, $79,813 mcap, $31,235 5m vol): PASS at conviction 2, PASS: 20 minutes old, 3.8% off an $83k peak after +115% in 5m, and one of 19 copies of the same name. Chasing a spike with no higher low (V1, V6, V13).  
   CA `DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump`
 - 16:09Z SolZ (DIP, $36,593 mcap, $4,029 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.17x the hour's pace, under 0.6x)  
@@ -90,16 +96,10 @@ Updated 2026-12-26T16:16:27Z (paper trading, never real money)
   CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
 - 15:14Z SolZ (MIGRATED, $78,539 mcap, $62,955 5m vol): PASS at conviction 3, PASS: chasing spike, too new, and one of 14 copies. Not a pullback. (V1, V6)  
   CA `HUdczrVvaQ4VejmSNpcrz7jThiqZZpTY8och6QtXpump`
-- 15:12Z Imagine (MIGRATED, $1,378,869 mcap, $2,979 5m vol): REJECT, Dev holds 2.1% (>1%) (V13, V17)  
-  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
-- 15:10Z JkRowling (FINAL_STRETCH, $12,867 mcap, $4,282 5m vol): PASS at conviction 2, PASS — 24-minute-old pump.fun copy of a famous author's name, 5m volume $4.3k under the $10k bar, theme at 0.26x its hourly pace with no catalyst. Blocker: bottom-buy gate. (V1, V6)  
-  CA `7yDHjbWzmVRHU2tk5xvNpX11zcV4AQGDGtaco7Rngqtm`
-- 14:48Z ZECT (MIGRATED, $85,714 mcap, $2,137 5m vol): PASS at conviction 2, PASS. Deep dump on a vamp field, sellers dominate 5m, and the first resistance is about 1.1x away. Blocker: target too close, plus a sell-heavy tape and a weak story (V1, V3, V6, V13).  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 8, dumped 32, flat 7, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 8, dumped 32, flat 7, open 1 (saving losses: keep it)
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
@@ -193,9 +193,9 @@ Meta from scan_movers, not the news: the rising cluster is pump.fun launches und
   CA `HUdczrVvaQ4VejmSNpcrz7jThiqZZpTY8och6QtXpump`
 - Happyfeet: $240,836 1h vol, $69,189 mcap, +163% 1h  
   CA `DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump`
-- BTC3: $157,092 1h vol, $150,501 mcap, +447% 1h  
-  CA `ARFfA63coNk1GpeENETFdWsYwfRpxeVPSr2dbFoEpump`
-- IQ276: $143,519 1h vol, $45,674 mcap, +81% 1h  
-  CA `8663k6JAKv9RCV8kathSNQtm6G1fLgaQ8XPdDR6Bpump`
-- Pyon: $66,164 1h vol, $145,874 mcap, +18% 1h  
+- Happyfeet: $139,492 1h vol, $24,349 mcap, -5% 1h  
+  CA `HqJTNcAB8zMCA6h8jbU27DDBHGqBcXRpeZc2Cn13DZTx`
+- elnino: $121,372 1h vol, $1,175 mcap, -96% 1h  
+  CA `HB1T6YA4zmpE4sqgKuGSXKZGVn5Asv1VKeL8fFhGpump`
+- Pyon: $61,706 1h vol, $131,113 mcap, +22% 1h  
   CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
