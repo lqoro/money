@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T04:54:29Z (paper trading, never real money)
+Updated 2026-12-26T05:09:41Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 199 routine calls and 0 plan-limit hits in 48h
-- Watch log: 62 coins being followed, 3110 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 60 coins being followed, 3113 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T04:54:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:53Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 05:08Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:01Z FMM (MIGRATED, $218,312 mcap, $122,295 5m vol): PASS at conviction 4, PASS: no printed higher low, bottom-buy rule unmet (no catalyst, story not on the radar), and it's a 19-copy "Fly Market Making" field with a dead website and no X. Blockers: "no higher low", "no catalyst" (V1, V6, V3).  
+  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
 - 04:48Z STARKT (MIGRATED, $734,278 mcap, $39,092 5m vol): PASS at conviction 2, PASS — flow below pace (5m at 0.66x the hourly, theme 0.64x), 21% off a 0.9h-old migration that is still bleeding, and the "Claude backs Starknet" hook is a borrowed Anthropic repo, not a catalyst. (V1, V6, V13)  
   CA `CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump`
 - 04:39Z Pepe++ (MIGRATED, $41,995 mcap, $44,757 5m vol): REJECT, LP only 66% burned/locked (V2, V3, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-26T04:54:29Z (paper trading, never real money)
   CA `CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump`
 - 03:57Z MICHAEL (MIGRATED, $33,299 mcap, $2,212 5m vol): REJECT, RugCheck danger: Single holder ownership 57.05%  
   CA `GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump`
-- 03:50Z JellyStocks (DIP, $444,253 mcap, $15,514 5m vol): PASS at conviction 3, PASS. Falling knife, no higher low, price under the hourly low, and the story has no catalyst. Blocker: "no higher low" (V1, V6).  
-  CA `4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
     CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
-- flow below pace: blocked 25, ran 3, dumped 20, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 24, ran 3, dumped 19, flat 0, open 2 (saving losses: keep it)
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
@@ -131,7 +131,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
 - bundles over the line: blocked 18, ran 0, dumped 17, flat 1, open 0 (saving losses: keep it)
-- falling knife (code): blocked 14, ran 4, dumped 8, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 4, dumped 9, flat 1, open 0 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
@@ -145,7 +145,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
-- falling knife / no higher low: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 2, dumped 6, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
@@ -193,13 +193,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 The trenches are not quiet. The flow is in sub-hour pump.fun launches with joke, people and tool names (STARKT, HOUSE, CHEWMOD, ARRAKEEN), all up 200%+ in the hour and 0.2 to 0.8h old; the "terminal" naming is a sub-theme (STARKT, ZecTerminal, ZC, three.ws), but the Zcash/privacy angle is fading (ZECT $256 5m, ZC $60 5m). Frogs look like the second theme but are fading: Pepe++ B47D is at $72k with 88% buys but only $722 5m and -40% in the hour. The crawler's Pepe++ 5FsV at $136k does not appear in scan_movers, so I treat it as unverified. Older names (Imagine, CBUCKS, PIE, three.ws, Jesus, ZOGE) are on under $2k of 5m volume, which is dead flow, not a meta. Setup to research: STARKT CA 84Fhh... no, use the 240k CA (CYvPs4...pump, pumpswap, 0.2h old, $66k 5m, 84% buys) as a MIGRATED-screen probe at conviction 5, initials at 2x, stop about -30%, and only after holder, dev and bundle checks pass. The same ticker has a -98% clone (A324...pump, $1.1k cap), so confirm the right token first and do not chase the +248% hour. HOUSE ($5.9k 5m) and CHEWMOD ($8.6k 5m) are under the $10k volume bar, so research only, no buy. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
+- FMM: $728,561 1h vol, $232,187 mcap, +870% 1h  
+  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
 - STARKT: $712,205 1h vol, $724,063 mcap, +948% 1h  
   CA `CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump`
-- JellyStocks: $275,464 1h vol, $669,842 mcap, +7% 1h  
-  CA `4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump`
 - Pepe++: $101,977 1h vol, $48,581 mcap, -67% 1h  
   CA `B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump`
-- CHEWMOD: $61,620 1h vol, $1,868 mcap, +4% 1h  
+- WICK: $43,540 1h vol, $5,634 mcap, +135% 1h  
+  CA `CdTFLYrnMkt9Mh5p97EHC6DXq12FzA15ZgN5TFqNpump`
+- CHEWMOD: $43,414 1h vol, $1,855 mcap, -76% 1h  
   CA `8i8jADDpDRvtMb83DVG1qaAYER9W4RyVFA2rpjP5pump`
-- PEPE++: $42,796 1h vol, $97,641 mcap, -11% 1h  
-  CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
