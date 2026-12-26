@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-25T23:51:58Z (paper trading, never real money)
+Updated 2026-12-26T00:07:09Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 194 routine calls and 0 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 3307 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 75 coins being followed, 3047 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-25T23:51:58Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 23:51Z: 9 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 00:06Z: 6 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:04Z SLIDE (DIP, $37,671 mcap, $21,395 5m vol): PASS at conviction 2, PASS: SLIDE is a 45-minute-old DIP with no printed higher low, the story is fading (theme pace 0.09x), and the site doesn't show this CA. Blocker: "no catalyst / bottom-buy gate". (V1, V3, V13)  
+  CA `j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump`
+- 23:59Z Scanny (MIGRATED, $52,060 mcap, $46,939 5m vol): PASS at conviction 2, PASS: chasing spike. Scanny is up 105% in 5m on 12x its hourly pace, with sells beating buys 1103 to 728. Five coins share the ticker. Site is a 2-day-old "caller feed" (V7). Blocker: chasing spike.  
+  CA `FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump`
 - 23:45Z INFINITY (no setup, $11,549 mcap, $5,509 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `QAhr2a2vgaZ78uQxDjs9fpzBju6KFhJGgGUW29Fpump`
 - 23:42Z three (MIGRATED, $876,649 mcap, $7,390 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 34.1% of supply (>20%) (V17)  
@@ -92,10 +96,6 @@ Updated 2026-12-25T23:51:58Z (paper trading, never real money)
   CA `j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump`
 - 23:05Z FLOOD (MIGRATED, $43,522 mcap, $9,121 5m vol): PASS at conviction 2, PASS: chasing a +35% 5m spike in a 14-copy "flood" vamp field whose theme flow is at 0.15x pace. No higher low printed. Blocker: "chasing spike" plus "flow below pace" (V1, V6, V3).  
   CA `ARaeXd51EoWHFFwyhG5vHr7jRVg77smdWYgDX4ZbmFLD`
-- 22:56Z DOGEHELP (DIP, $168,473 mcap, $5,877 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.45x the hour's pace, under 0.6x)  
-  CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
-- 22:53Z STUPIDINU (MIGRATED, $59,841 mcap, $9,731 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 78.1% of supply (>20%) (V17)  
-  CA `9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -120,7 +120,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- too new / sniping: blocked 27, ran 4, dumped 21, flat 2, open 0 (saving losses: keep it)
+- too new / sniping: blocked 26, ran 3, dumped 21, flat 2, open 0 (saving losses: keep it)
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 20, ran 1, dumped 17, flat 1, open 1 (saving losses: keep it)
   - ran: STUPIDINU up to 1.77x  
     CA `9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump`
-- near the high / chasing: blocked 20, ran 2, dumped 17, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 19, ran 2, dumped 16, flat 1, open 0 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
@@ -149,7 +149,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
-- falling knife / no higher low: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 10, ran 2, dumped 6, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
@@ -199,11 +199,11 @@ The meta on the board right now is brand-new launches pumping on 1h with real 5m
 ## Moving most in its scans, last 30 min (1h volume)
 - STUPIDINU: $319,628 1h vol, $61,931 mcap, +85% 1h  
   CA `9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump`
+- SLIDE: $252,510 1h vol, $35,210 mcap, +43% 1h  
+  CA `j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump`
 - DOGEHELP: $163,654 1h vol, $123,263 mcap, -23% 1h  
   CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
-- JELLYTAPP: $65,450 1h vol, $4,615 mcap, -40% 1h  
-  CA `2gR9bK9hpqqmPBKHmB7LXVYJashQYYL9YjUa2vuzTAPP`
-- wobbles: $61,973 1h vol, $100,319 mcap, -13% 1h  
-  CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
+- TwitchAI: $61,624 1h vol, $2,080 mcap, -92% 1h  
+  CA `FuW9VhvgeNPjTE5nPpzWQoaZqfydy1Yucpq5D7Kcpump`
 - INFINITY: $56,591 1h vol, $12,783 mcap, +604% 1h  
   CA `QAhr2a2vgaZ78uQxDjs9fpzBju6KFhJGgGUW29Fpump`
