@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T12:14:29Z (paper trading, never real money)
+Updated 2026-12-26T12:29:34Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3179 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 37 coins being followed, 3180 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T12:14:29Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 12:13Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 12:29Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 12:25Z ZECT (MIGRATED, $80,512 mcap, $3,524 5m vol): PASS at conviction 2, PASS: ZECT is a vamp in an 18-copy "zect" field, 86% off its peak, sellers winning 5m flow, and a 2.5-day-old site. Blocker: "split crowd" plus "target too far / no printed higher low" (V1, V3, V6).  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - 12:09Z BANKLESS (MIGRATED, $78,458 mcap, $6,070 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
   CA `GbhJbbPj9u24bans9mphovCzUCBumf7k99texugrpump`
 - 12:03Z zMeme (MIGRATED, $144,066 mcap, $38,635 5m vol): REJECT, Top 10 hold 38.0% ex-pool (>25%) (V13)  
@@ -94,8 +96,6 @@ Updated 2026-12-26T12:14:29Z (paper trading, never real money)
   CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
 - 10:19Z FlyTrader (DIP, $216,907 mcap, $10,154 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.43x the hour's pace, under 0.6x)  
   CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
-- 10:12Z Fuku  (MIGRATED, $46,235 mcap, $6,566 5m vol): REJECT, Top 10 hold 31.3% ex-pool (>25%) (V13)  
-  CA `G1YHssBEgqtFhnx2NwRdevXkLeAsqVtMz88uGaaKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
   - ran: JESUS up to 1.65x  
     CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
-- RugCheck danger: blocked 33, ran 5, dumped 27, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 33, ran 5, dumped 28, flat 0, open 0 (saving losses: keep it)
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
@@ -125,19 +125,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- near the high / chasing: blocked 19, ran 2, dumped 15, flat 2, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: TFLY up to 1.98x  
     CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
 - bundles over the line: blocked 18, ran 0, dumped 17, flat 0, open 1 (saving losses: keep it)
-- falling knife (code): blocked 13, ran 3, dumped 8, flat 1, open 1 (saving losses: keep it)
-  - ran: GOAT up to 1.51x  
-    CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
-  - ran: ZQASH up to 1.59x  
-    CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
-  - ran: JELLYINU up to 1.63x  
-    CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
 - falling knife / no higher low: blocked 12, ran 3, dumped 6, flat 2, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
@@ -145,7 +138,12 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
   - ran: FMM up to 2.14x  
     CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
-- other: blocked 11, ran 3, dumped 8, flat 0, open 0 (saving losses: keep it)
+- falling knife (code): blocked 12, ran 2, dumped 8, flat 1, open 1 (saving losses: keep it)
+  - ran: ZQASH up to 1.59x  
+    CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
+  - ran: JELLYINU up to 1.63x  
+    CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
+- other: blocked 10, ran 3, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
   - ran: ZTRADE up to 2.36x  
@@ -195,13 +193,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Trencher read: the only mover with real flow is Freenet (FreenetOrg, PumpSwap, $215k cap, $104k 5m, 0.61 buy ratio), and it's cooling, down 38% in the hour after its spike. That makes it a dip candidate, not a chase. The rest of the list shares a launch style, not a story: sub-5-day-old PumpSwap jokes with cute, animal or Japanese names (Fuku chan, Pyon, Cat Cursor, mittens, Anonymous Zebra). Their 1h gains (ZEAL +80%) sit on 5m volume of $155 to $2.8k, which is fading meme noise, not a meta. Fly names (TFLY, down 71% on $185 5m) and the Grok-named GROK (+192% 1h on $4.1k 5m) follow the same thin pattern, and the old $1M+ coins (Imagine, PIE, ZOGE, three.ws, CBUCKS) have almost no 5m flow. The Trump, Christmas, Pepe and Dogecoin headlines show up in none of the movers, so the news isn't the meta right now. Setup to research: Freenet, only if 5m volume holds above $10k and buyers keep stepping in on the dip, with the stop below the dip low. Holder, dev and bundle checks still run before any entry. I'm trusting scan_movers JSON over the crawler summary, which lists coins not in the JSON and a different Freenet move (+466%). Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Freenet: $784,861 1h vol, $210,310 mcap, -3% 1h  
-  CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
 - BANKLESS: $128,020 1h vol, $78,458 mcap, +90% 1h  
   CA `GbhJbbPj9u24bans9mphovCzUCBumf7k99texugrpump`
 - zMeme: $68,079 1h vol, $155,600 mcap, +372% 1h  
   CA `Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump`
-- GROK: $40,456 1h vol, $7,935 mcap, -21% 1h  
+- ZEAL: $66,674 1h vol, $72,333 mcap, +71% 1h  
+  CA `2KeRyQACSUpvkVQu4aryfT9AQk5ngfPc48PJiN5Apump`
+- CHICK: $32,157 1h vol, $1,919 mcap, -35% 1h  
+  CA `9ZYz72dgJmZfAhir7uhnBuvysgT1KJ1PaP3RCdSMpump`
+- GROK: $23,504 1h vol, $4,108 mcap, -83% 1h  
   CA `FhyztwJ7MDiEHAhboYGCuKx1nabfCbjufrQNeDwwWieQ`
-- Trenchnet: $21,629 1h vol, $1,695 mcap, -26% 1h  
-  CA `HUP4dyTPzhNKnoDt36iGFmQ4hXgzRcM2Jyn4ywgpump`
