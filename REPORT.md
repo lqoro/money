@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T03:08:51Z (paper trading, never real money)
+Updated 2026-12-26T03:23:58Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 198 routine calls and 0 plan-limit hits in 48h
-- Watch log: 70 coins being followed, 3086 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
+- Watch log: 65 coins being followed, 3092 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T03:08:51Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 03:07Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 03:22Z: 2 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 03:12Z MICHAEL (MIGRATED, $93,197 mcap, $10,799 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
+  CA `GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump`
 - 03:03Z JellyStocks (DIP, $693,654 mcap, $14,082 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.54x the hour's pace, under 0.6x)  
   CA `4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump`
 - 03:01Z Scanny (MIGRATED, $146,852 mcap, $2,450 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
@@ -94,30 +96,23 @@ Updated 2026-12-26T03:08:51Z (paper trading, never real money)
   CA `uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump`
 - 02:34Z ZECT (MIGRATED, $127,595 mcap, $3,384 5m vol): PASS at conviction 2, PASS — 41h old and 81% off the 24h peak, outside both the MIGRATED screen and the DIP range. The Zcash story has no live flow and no catalyst. (V1, V6)  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 02:33Z wobbles (MIGRATED, $62,998 mcap, $16,873 5m vol): PASS at conviction 2, PASS: wobbles is 89.5% off a $598k peak, still dropping (-31% on 5m), with no printed higher low and no catalyst. Bottom-buy blocker. (V1, V6)  
-  CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 7, dumped 31, flat 5, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 7, dumped 31, flat 6, open 2 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 31, ran 6, dumped 25, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 32, ran 6, dumped 25, flat 0, open 1 (saving losses: keep it)
   - ran: thitcho up to 2.37x  
     CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
   - ran: PQSOL up to 1.59x  
     CA `H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump`
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
-- too new / sniping: blocked 26, ran 2, dumped 20, flat 2, open 2 (saving losses: keep it)
-  - ran: BIT up to 1.6x  
-    CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
-  - ran: XMASMOON up to 1.71x  
-    CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
 - flow below pace: blocked 24, ran 3, dumped 20, flat 0, open 1 (saving losses: keep it)
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
@@ -125,6 +120,11 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
   - ran: JELLYINU up to 1.63x  
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
+- too new / sniping: blocked 24, ran 2, dumped 18, flat 2, open 2 (saving losses: keep it)
+  - ran: BIT up to 1.6x  
+    CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
+  - ran: XMASMOON up to 1.71x  
+    CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
 - near the high / chasing: blocked 19, ran 2, dumped 16, flat 1, open 0 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
@@ -193,13 +193,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Trencher: The trenches are not quiet, but the flow is concentrated in three or four pumpswap frog and jelly coins. Most of the list is dead by the scan numbers (under $2k on the 5-minute, which is a hard no). The themes I can see in scan_movers: (1) Classic Pepe frogs, rising. Pepe++ (B47D…) has $46.7k 5m, 68% buys, +204% 1h at a $185k cap, 0.9h old. A second Pepe++ (5FsV…) at $140k with $5.2k 5m is a copycat/vamp risk, so confirm the right CA. (2) Jelly stocks, hot but blow-off. JellyStocks is $611k cap, $10.9k 5m, 65% buys, +1073% 1h, 0.9h old; JELLY BRAIN is only $835 5m. (3) Holiday cats, fading and thin. Christmas Cat has 83% buys but $325 5m, and today's Dec 25 expiry works against it. Zcash (ZC, ZECT) and the dog-charity Help Somebody coin (wobbles, $1.9k 5m) show no organic flow in scan. The crawler's figures for JellyStocks (-70%), wobbles (-51%) and Zec Client (+363%) conflict with scan, so I used scan numbers and treated the crawler as unverified. Setups to research, not buys yet: Pepe++ (B47D…) passes the MIGRATED screen (pumpswap, cap above $30k, 5m above $10k, under 12h). Conviction 5 as a probe until holder, dev and bundle checks run; initials at 2x, stop about -30% from entry. JellyStocks passes the same screen but is up 10x in an hour, so I would only look at it on a clean dip with 5m volume holding, not chase. Trump and memecoin headlines have no mover in the trenches. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Pepe++: $623,290 1h vol, $146,247 mcap, -33% 1h  
-  CA `B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump`
 - JellyStocks: $314,153 1h vol, $710,513 mcap, -12% 1h  
   CA `4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump`
+- wobbles: $158,377 1h vol, $1,433 mcap, -98% 1h  
+  CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
 - PEPE++: $101,387 1h vol, $135,570 mcap, +8% 1h  
   CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- HOLD: $93,256 1h vol, $1,908 mcap, -10% 1h  
+- HOLD: $93,259 1h vol, $1,863 mcap, -12% 1h  
   CA `2y9e9PafuMU5uJf53mZAs8QR8ETxiXM75575cP6Apump`
 - Scanny: $53,630 1h vol, $142,253 mcap, +12% 1h  
   CA `FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump`
