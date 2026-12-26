@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T01:37:41Z (paper trading, never real money)
+Updated 2026-12-26T01:52:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 197 routine calls and 0 plan-limit hits in 48h
-- Watch log: 74 coins being followed, 3066 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 69 coins being followed, 3072 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T01:37:41Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 01:37Z: 2 coins, 1 with pairs, 1 passed the market filters, 1 researched
+- 01:51Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 01:40Z RACK (FINAL_STRETCH, $17,636 mcap, $31,684 5m vol): PASS at conviction 2, PASS: RACK is a 4-minute-old pump.fun spike up 758% on 5m with no socials, no higher low, and a Christmas meta that expires today. Blocker: chasing spike / too new. (V1, V6)  
+  CA `5LYkrDnByPZ3juJJKnH9WQ2bMy7tMNx45mZGzN8opump`
 - 01:37Z wobbles (MIGRATED, $93,691 mcap, $3,013 5m vol): PASS at conviction 2, PASS — 84% off a $598k peak is outside the buy zone, 5m flow is $3k under the $10k bar, and the story is fading with no catalyst. Blocker: deep drawdown / no catalyst. (V1, V6)  
   CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
 - 01:31Z JellyStocks (MIGRATED, $231,486 mcap, $122,625 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,8 +96,6 @@ Updated 2026-12-26T01:37:41Z (paper trading, never real money)
   CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
 - 00:53Z FROSTY (FINAL_STRETCH, $19,410 mcap, $41,631 5m vol): PASS at conviction 2, PASS: 4-minute-old pump.fun copy in a 16-coin "frosty tech" field, up 709% on the last candle, buys 695 vs sells 686. Chasing a spike with no structure (V1, V6, V13).  
   CA `HfvKLuzB1CwxMufAYFNGj1amKucmgsXT42ChoQaZpump`
-- 00:51Z JELLYPAY (MIGRATED, $124,114 mcap, $136,139 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `GgTKAkYMRC82BzwAHYeN5mB2mHyfDxD3wYjAz3kRpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,25 +106,25 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 34, ran 6, dumped 27, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 7, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: thitcho up to 2.37x  
     CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
   - ran: PQSOL up to 1.59x  
     CA `H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump`
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
-- flow below pace: blocked 26, ran 4, dumped 21, flat 0, open 1 (saving losses: keep it)
+- too new / sniping: blocked 26, ran 2, dumped 21, flat 2, open 1 (saving losses: keep it)
+  - ran: BIT up to 1.6x  
+    CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
+  - ran: XMASMOON up to 1.71x  
+    CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
+- flow below pace: blocked 25, ran 4, dumped 20, flat 0, open 1 (saving losses: keep it)
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
-- too new / sniping: blocked 25, ran 2, dumped 21, flat 2, open 0 (saving losses: keep it)
-  - ran: BIT up to 1.6x  
-    CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
-  - ran: XMASMOON up to 1.71x  
-    CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
 - bundles over the line: blocked 20, ran 0, dumped 18, flat 1, open 1 (saving losses: keep it)
 - near the high / chasing: blocked 20, ran 2, dumped 17, flat 1, open 0 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
@@ -150,7 +150,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
     CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
-- dev share over 1%: blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 8, ran 1, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: STAMPED up to 1.57x  
     CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
 
@@ -195,11 +195,11 @@ Trencher: The meta is fresh holiday and Zcash launches on pump.fun and pumpswap,
 ## Moving most in its scans, last 30 min (1h volume)
 - JellyStocks: $296,170 1h vol, $232,515 mcap, +346% 1h  
   CA `4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump`
-- JELLYPAY: $274,958 1h vol, $1,215 mcap, -98% 1h  
-  CA `GgTKAkYMRC82BzwAHYeN5mB2mHyfDxD3wYjAz3kRpump`
 - Scanny: $247,862 1h vol, $106,679 mcap, +139% 1h  
   CA `FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump`
-- Pepe++: $216,236 1h vol, $149,016 mcap, +145% 1h  
-  CA `B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump`
+- JELLYPAY: $118,275 1h vol, $1,215 mcap, -99% 1h  
+  CA `GgTKAkYMRC82BzwAHYeN5mB2mHyfDxD3wYjAz3kRpump`
+- FROSTY: $66,948 1h vol, $1,852 mcap, -23% 1h  
+  CA `HfvKLuzB1CwxMufAYFNGj1amKucmgsXT42ChoQaZpump`
 - SPACE: $58,545 1h vol, $1,808 mcap, -30% 1h  
   CA `k9zDNqBUguXWSK2eCn6fPp9DKcjwMx3W6Qm5mkSpump`
