@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T18:47:43Z (paper trading, never real money)
+Updated 2026-12-26T19:02:53Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3220 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 209 routine calls and 0 plan-limit hits in 48h
+- Watch log: 51 coins being followed, 3222 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-26T18:47:43Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:47Z: 4 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 19:02Z: 5 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:55Z Pyon (MIGRATED, $148,030 mcap, $2,094 5m vol): PASS at conviction 3, PASS. Pyon is 17.8% off its high on $2.1k of 5m volume at 0.94x pace, and the copy-field leader has no printed higher low. Blocker: flow below pace. Also no printed higher low and a fan-account X. (V1, V6, V13)  
+  CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
+- 18:50Z BLASTED (DIP, $113,600 mcap, $16,450 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.46x the hour's pace, under 0.6x)  
+  CA `9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump`
+- 18:49Z ATTENTION (MIGRATED, $43,932 mcap, $4,113 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
+  CA `BA6Pxj7DLea743T4PqCXA5WbeCL9AsCFVDhjb57upump`
 - 18:34Z ZANT (MIGRATED, $71,008 mcap, $53,239 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump`
 - 18:31Z FERUS (FINAL_STRETCH, $14,853 mcap, $25,761 5m vol): PASS at conviction 2, PASS. FERUS is up 766% in 5m on 12x its hourly pace, with no X, no site, no story and top 10 at 23.9%. That's a spike, not a setup (V1, V6, V13).  
@@ -90,30 +96,24 @@ Updated 2026-12-26T18:47:43Z (paper trading, never real money)
   CA `FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump`
 - 18:05Z BLASTED (MIGRATED, $162,787 mcap, $23,470 5m vol): PASS at conviction 3, PASS: too new, flow below pace, and a 14-copy "blasted" field with no narrative behind it. Spike-and-whipsaw launch, not a base (V1, V3, V6).  
   CA `9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump`
-- 18:03Z ELFP (MIGRATED, $31,326 mcap, $5,569 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `38E7jh4WnUUm1LTcE1hj3DFAwe4hvQV8vbfvshVTpump`
-- 17:49Z WIN (MIGRATED, $72,397 mcap, $46,135 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 95.7% of supply (>20%) (V17)  
-  CA `6o71azzd6dZCiFyjkzb9CbSwBeEQEMa3qy9SDPCfpump`
-- 17:42Z Happyfeet (DIP, $32,351 mcap, $2,341 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.27x the hour's pace, under 0.6x)  
-  CA `DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 49, ran 8, dumped 34, flat 6, open 1 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 8, dumped 34, flat 6, open 2 (saving losses: keep it)
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
   - ran: JESUS up to 1.65x  
     CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
-- RugCheck danger: blocked 35, ran 5, dumped 28, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 34, ran 5, dumped 27, flat 0, open 2 (saving losses: keep it)
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
     CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
   - ran: STARKT up to 1.61x  
     CA `AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump`
-- flow below pace: blocked 24, ran 3, dumped 19, flat 2, open 0 (saving losses: keep it)
+- flow below pace: blocked 24, ran 3, dumped 18, flat 2, open 1 (saving losses: keep it)
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
   - ran: JELLYINU up to 1.63x  
@@ -125,18 +125,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump`
   - ran: FRIED up to 1.8x  
     CA `Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump`
-- too new / sniping: blocked 21, ran 1, dumped 16, flat 4, open 0 (saving losses: keep it)
-  - ran: BLASTED up to 1.7x  
-    CA `9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump`
+- too new / sniping: blocked 20, ran 0, dumped 16, flat 4, open 0 (saving losses: keep it)
 - near the high / chasing: blocked 19, ran 1, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: TFLY up to 1.98x  
     CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
-- falling knife (code): blocked 14, ran 2, dumped 11, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
   - ran: JELLYINU up to 1.63x  
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
-- other: blocked 12, ran 3, dumped 9, flat 0, open 0 (saving losses: keep it)
+- other: blocked 11, ran 3, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
   - ran: ZTRADE up to 2.36x  
@@ -191,13 +189,13 @@ No edge after costs. Under the simple plan, every setup and every stage loses mo
 Meta: fresh pump.fun/pumpswap launches with cute mascot or absurd names, most under an hour old, pumping hard then fading (Anonymous Ant, Happyfeet, Deep Fried, Ferus, didi camel). A "2027 will be great" future-hype pair (WIN, 2027WBG) is mostly dead, and Baby Zoge is Doge-adjacent but has zero 5m volume at 11 hours old. The news (Trump, Pepe, Doge, Christmas) isn't in the movers, so it isn't driving this. Rising with real flow: ZANT (Anonymous Ant, $74k mcap, $53k 5m, 63% buys, +74% 1h) and FERUS ($13.7k mcap, $18k 5m, 56% buys, six minutes old, +699% 1h), both research-only; spike-and-fade is the default here, so the stop has to be tight and the holder, dev and bundle checks decide it. Fading: WIN (-95%), OSEIBO (-80%, zero 5m), Happyfeet (-68%), TOMMY (-38%), MM (-32%). The crawler's OSEIBO/BLASTED +725%/+593% figures and its didi camel CA (FK8P...) don't match scan_movers, so I'm ignoring them. The two didi camel CAs in the scan (9GC5... at $31k, Cras9... at $10k) are a copy cluster, so a similar-tokens check comes before either. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- WIN: $504,428 1h vol, $1,593 mcap, -97% 1h  
+- BLASTED: $427,059 1h vol, $120,093 mcap, -18% 1h  
+  CA `9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump`
+- WIN: $402,651 1h vol, $1,622 mcap, -98% 1h  
   CA `6o71azzd6dZCiFyjkzb9CbSwBeEQEMa3qy9SDPCfpump`
-- didi: $208,521 1h vol, $30,850 mcap, +23% 1h  
-  CA `9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump`
-- FRIED: $158,420 1h vol, $61,891 mcap, +23% 1h  
-  CA `Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump`
+- didi: $353,275 1h vol, $1,376 mcap, -98% 1h  
+  CA `FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump`
 - ZANT: $108,944 1h vol, $73,843 mcap, +74% 1h  
   CA `dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump`
-- MM: $55,888 1h vol, $1,923 mcap, -32% 1h  
-  CA `74zCkN2kMqirmrhTnfuZjtZoX6yLcenYXemMW6Uepump`
+- ATTENTION: $58,312 1h vol, $43,932 mcap, +120% 1h  
+  CA `BA6Pxj7DLea743T4PqCXA5WbeCL9AsCFVDhjb57upump`
