@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T13:45:05Z (paper trading, never real money)
+Updated 2026-12-26T14:00:11Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 35 coins being followed, 3190 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
+- Watch log: 38 coins being followed, 3190 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-26T13:45:05Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 13:44Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 13:59Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 13:48Z SCREENR (FINAL_STRETCH, $14,046 mcap, $43,859 5m vol): PASS at conviction 2, PASS. Four-minute-old copy-ticker spike, up 682% on 5m, with no printed higher low and a day-old site that doesn't show this CA. Blocker: "chasing spike" (V1, V6, V13).  
+  CA `5H9oGHsMbsKN7SNUsYLCdBKYHzbAcN2VNd699SF9pump`
+- 13:48Z Laifu (FINAL_STRETCH, $16,362 mcap, $7,799 5m vol): REJECT, Top 10 hold 29.0% ex-pool (>25%) (V13)  
+  CA `EoyBk4D8tRS2wykAQR1D1JyoMZg2XU71JkENr2xJpump`
+- 13:48Z WLCCC (MIGRATED, $225,341 mcap, $8,183 5m vol): PASS at conviction 3, PASS. Volume spike at 4.5x pace, and the prior high is only 1.21x away. Chasing a spike into a target too close to pay (V1, V6).  
+  CA `hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump`
 - 13:28Z Freenet (MIGRATED, $277,830 mcap, $4,780 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.9% of supply (>20%) (V17)  
   CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
 - 13:20Z ZECT (MIGRATED, $104,979 mcap, $2,036 5m vol): PASS at conviction 2, PASS. ZECT is 82% off its $592k peak with $2k of 5m volume and a 0.44 buy share, and its theme runs at half pace. Blocker: "flow below pace" plus no catalyst. Dip gate failed. (V1, V6, V13)  
@@ -90,16 +96,10 @@ Updated 2026-12-26T13:45:05Z (paper trading, never real money)
   CA `8rAj4Ku89Gxb35D2drUz1VAq4fscHYggsYS2sb1upump`
 - 12:43Z Freenet (DIP, $230,240 mcap, $7,800 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.51x the hour's pace, under 0.6x)  
   CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
-- 12:32Z Fuku  (MIGRATED, $34,522 mcap, $2,246 5m vol): REJECT, Top 10 hold 29.1% ex-pool (>25%) (V13)  
-  CA `G1YHssBEgqtFhnx2NwRdevXkLeAsqVtMz88uGaaKpump`
-- 12:25Z ZECT (MIGRATED, $80,512 mcap, $3,524 5m vol): PASS at conviction 2, PASS: ZECT is a vamp in an 18-copy "zect" field, 86% off its peak, sellers winning 5m flow, and a 2.5-day-old site. Blocker: "split crowd" plus "target too far / no printed higher low" (V1, V3, V6).  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 12:09Z BANKLESS (MIGRATED, $78,458 mcap, $6,070 5m vol): REJECT, LP only 56% burned/locked (V2, V3, V6)  
-  CA `GbhJbbPj9u24bans9mphovCzUCBumf7k99texugrpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 45, ran 8, dumped 30, flat 7, open 0 (saving losses: keep it)
+- top 10 over 25%: blocked 46, ran 8, dumped 30, flat 7, open 1 (saving losses: keep it)
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
@@ -120,16 +120,16 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
   - ran: PEPE++ up to 1.71x  
     CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
+- near the high / chasing: blocked 22, ran 2, dumped 16, flat 2, open 2 (saving losses: keep it)
+  - ran: RIFFLE up to 2.23x  
+    CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
+  - ran: TFLY up to 1.98x  
+    CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
 - too new / sniping: blocked 22, ran 2, dumped 16, flat 4, open 0 (saving losses: keep it)
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- near the high / chasing: blocked 20, ran 2, dumped 15, flat 2, open 1 (saving losses: keep it)
-  - ran: RIFFLE up to 2.23x  
-    CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-  - ran: TFLY up to 1.98x  
-    CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
 - bundles over the line: blocked 19, ran 0, dumped 17, flat 1, open 1 (saving losses: keep it)
 - falling knife (code): blocked 12, ran 2, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: ZQASH up to 1.59x  
@@ -193,13 +193,13 @@ No edge after costs. Under the simple plan, every setup and every stage loses mo
 Meta read from scan_movers, not the news. The two live themes are (1) fresh pump.fun/PumpSwap launches under 5 hours old with brand or tech names (Freenet 4.7h, MemeTapp 0.5h, royaldex 0.4h, Zplit 0.9h, TFLY 2.8h, GROK 3.2h, zMeme 4.1h), mostly thin 5m flow, and (2) a privacy/Zcash sliver (ZECT, 52h, $104k mcap, +57% 1h, buy ratio 0.32). The fading side is the old and the joke coins: ZOGE, Imagine, PIE, BBLX and Grotlings have almost no 5m volume, and Aileak.Zip is down 94% in an hour with 5m volume at $10. The Trump, Christmas, Pepe and Doge headlines show up in none of the movers, so the news is not the meta. Setups to research, not buy: Freenet ($278k mcap, $4.8k 5m, 0.53 buys) is the only one with real size, but it is below the $10k 5m bar and its +466% claim does not match the +17% in scan_movers, so I'm using the scan number. MemeTapp and royaldex are very early and very thin, so they are lottery tickets at most. Bankless, Fuku chan and the crawler's Aileak numbers are not in scan_movers, so I can't verify them. Holder, dev and bundle checks still need to run on any name before entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- zMeme: $201,518 1h vol, $1,302 mcap, -99% 1h  
-  CA `Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump`
-- Freenet: $88,067 1h vol, $277,751 mcap, +17% 1h  
-  CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
-- MEMETAPP: $63,565 1h vol, $6,128 mcap, +33% 1h  
+- MEMETAPP: $65,632 1h vol, $7,029 mcap, +53% 1h  
   CA `EvAn44Kjq2TRqDzqN5ZKgwZTfoyNwpYvVVYDiYv8TAPP`
-- ZPLIT: $39,267 1h vol, $1,867 mcap, -75% 1h  
-  CA `8rAj4Ku89Gxb35D2drUz1VAq4fscHYggsYS2sb1upump`
-- ROYALDEX: $24,817 1h vol, $9,338 mcap, +446% 1h  
+- SCREENR: $43,859 1h vol, $14,046 mcap, +682% 1h  
+  CA `5H9oGHsMbsKN7SNUsYLCdBKYHzbAcN2VNd699SF9pump`
+- ROYALDEX: $26,075 1h vol, $7,791 mcap, +356% 1h  
   CA `EtcXG4pvfv5dcXKvebtJ9iA4ViBskkr5TaZeRCHepump`
+- Council: $24,577 1h vol, $3,634 mcap, +97% 1h  
+  CA `ER8LzY7Brid2DkdYU1pM66C68UqkkpEGLtrRhEkVpump`
+- WLCCC: $23,292 1h vol, $220,823 mcap, +29% 1h  
+  CA `hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump`
