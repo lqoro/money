@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T20:18:24Z (paper trading, never real money)
+Updated 2026-12-26T20:33:38Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 60 coins being followed, 3229 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3231 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T20:18:24Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:17Z: 5 coins, 3 with pairs, 1 passed the market filters, 1 researched
+- 20:33Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:19Z TELEPAD (MIGRATED, $150,620 mcap, $8,157 5m vol): PASS at conviction 3, PASS — flow below pace (5m at 0.22x the hourly average), too new at 53 min off its bond spike, and no printed higher low. Holders are clean, but this is one of 15 TELEPAD copies and the site doesn't show the CA. (V1, V3, V13)  
+  CA `Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump`
 - 20:17Z DINO (MIGRATED, $37,287 mcap, $1,722 5m vol): REJECT, 5m volume $1,722 is dead (<$2,000) (V1)  
   CA `2tCcEZEBqnfmYZELvBY92iuXHaUKQjNg3EbMnc585G5R`
 - 20:16Z PAIR (MIGRATED, $45,933 mcap, $9,761 5m vol): PASS at conviction 2, PASS: flow below pace, 15-copy "pair" field with no printed higher low, and a 0.2-day-old project site. Farm risk. (V1, V3, V6)  
@@ -94,8 +96,6 @@ Updated 2026-12-26T20:18:24Z (paper trading, never real money)
   CA `Cqeg5FMF5uJ28vhz4mnCyyxfv2marTMuUCVjyY7hVXd9`
 - 19:36Z BLASTED (DIP, $93,387 mcap, $16,342 5m vol): PASS at conviction 3, PASS — DIP with no printed higher low, theme pace 0.47x and no catalyst. Blasted is a word-meme, 2h old, and the 70% dump is still printing. (V1, V6, V13)  
   CA `9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump`
-- 19:35Z BRICK (FINAL_STRETCH, $15,604 mcap, $27,484 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `i9XU6uvNJTxsb47YrANSg7FU4BysGjxociy5xLbrick`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -116,7 +116,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - bundles over the line: blocked 24, ran 1, dumped 21, flat 1, open 1 (saving losses: keep it)
   - ran: didi up to 1.94x  
     CA `FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump`
-- flow below pace: blocked 23, ran 3, dumped 17, flat 2, open 1 (saving losses: keep it)
+- flow below pace: blocked 23, ran 3, dumped 18, flat 2, open 0 (saving losses: keep it)
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
   - ran: JELLYINU up to 1.63x  
@@ -126,7 +126,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - near the high / chasing: blocked 20, ran 1, dumped 17, flat 2, open 0 (saving losses: keep it)
   - ran: TFLY up to 1.98x  
     CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
-- too new / sniping: blocked 20, ran 0, dumped 16, flat 4, open 0 (saving losses: keep it)
+- too new / sniping: blocked 20, ran 0, dumped 15, flat 4, open 1 (saving losses: keep it)
 - falling knife (code): blocked 15, ran 2, dumped 12, flat 1, open 0 (saving losses: keep it)
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
@@ -189,11 +189,11 @@ Meta: fresh pump.fun/PumpSwap launches with animal mascots and absurd or utility
 ## Moving most in its scans, last 30 min (1h volume)
 - ZANT: $540,337 1h vol, $551,735 mcap, +123% 1h  
   CA `dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump`
-- FRIED: $346,097 1h vol, $165,718 mcap, -24% 1h  
-  CA `Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump`
+- TELEPAD: $436,629 1h vol, $146,593 mcap, +171% 1h  
+  CA `Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump`
+- IMP: $228,505 1h vol, $14,611 mcap, -40% 1h  
+  CA `Cqeg5FMF5uJ28vhz4mnCyyxfv2marTMuUCVjyY7hVXd9`
 - PAIR: $139,503 1h vol, $44,836 mcap, +71% 1h  
   CA `G3GqqK7VBnkudpNnCZhTUYADrqpDvunrzAfbHEwX1jyJ`
 - neuron: $128,956 1h vol, $43,664 mcap, +67% 1h  
   CA `G83NWQGJAbp5KxApMfy6N6WUkGNfZkLzA4rdoBQmXjc1`
-- FRIED: $115,113 1h vol, $154,894 mcap, +462% 1h  
-  CA `EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump`
