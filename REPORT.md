@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T00:07:09Z (paper trading, never real money)
+Updated 2026-12-26T00:22:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 194 routine calls and 0 plan-limit hits in 48h
-- Watch log: 75 coins being followed, 3047 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
+- Watch log: 75 coins being followed, 3050 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-26T00:07:09Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 00:06Z: 6 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 00:21Z: 1 coins, 0 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 00:20Z wobbles (MIGRATED, $111,404 mcap, $2,902 5m vol): PASS at conviction 2, PASS: 81% off a $597k peak, no catalyst, and 1,300 penny buys for $2.9k of 5m volume. Blocker: "bottom buy, narrative not rising." (V1, V3, V6)  
+  CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
+- 00:14Z ZECT (MIGRATED, $173,885 mcap, $3,522 5m vol): PASS at conviction 3, PASS: ZECT is a 75%-off-high dip on a fading Zcash story, the lead of a 10-copy ZECT field with a bigger same-ticker token, and its own site doesn't show the CA. Blockers: "dead story" and "split crowd" (V1, V3, V6, V13).  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
+- 00:07Z ratio (FINAL_STRETCH, $14,113 mcap, $2,854 5m vol): PASS at conviction 2, PASS: 5m flow is $2.9k at 0.57x the hourly pace, under the $10k bar, and top 10 sits at 24.8%, one point under the hard line. No catalyst. (V1, V6, V13)  
+  CA `uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump`
 - 00:04Z SLIDE (DIP, $37,671 mcap, $21,395 5m vol): PASS at conviction 2, PASS: SLIDE is a 45-minute-old DIP with no printed higher low, the story is fading (theme pace 0.09x), and the site doesn't show this CA. Blocker: "no catalyst / bottom-buy gate". (V1, V3, V13)  
   CA `j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump`
 - 23:59Z Scanny (MIGRATED, $52,060 mcap, $46,939 5m vol): PASS at conviction 2, PASS: chasing spike. Scanny is up 105% in 5m on 12x its hourly pace, with sells beating buys 1103 to 728. Five coins share the ticker. Site is a 2-day-old "caller feed" (V7). Blocker: chasing spike.  
@@ -90,30 +96,24 @@ Updated 2026-12-26T00:07:09Z (paper trading, never real money)
   CA `9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump`
 - 23:34Z wobbles (MIGRATED, $99,532 mcap, $3,988 5m vol): PASS at conviction 3, PASS: 83% off a $597k high, outside both the DIP band and the MIGRATED zone, theme at 0.8x pace, no catalyst, and a saw-tooth chart. A bottom buy needs a rising story and a catalyst, and this has neither (V1, V13).  
   CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
-- 23:21Z ratio (FINAL_STRETCH, $12,686 mcap, $9,453 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
-  CA `uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump`
-- 23:18Z SLIDE (FINAL_STRETCH, $15,263 mcap, $19,907 5m vol): PASS at conviction 2, PASS: four minutes old, sells outnumber buys, and the site is a real-SOL betting house on a two-hour-old domain. Blocker "too new" with a chasing spike on top. (V1, V3, V6, V16)  
-  CA `j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump`
-- 23:05Z FLOOD (MIGRATED, $43,522 mcap, $9,121 5m vol): PASS at conviction 2, PASS: chasing a +35% 5m spike in a 14-copy "flood" vamp field whose theme flow is at 0.15x pace. No higher low printed. Blocker: "chasing spike" plus "flow below pace" (V1, V6, V3).  
-  CA `ARaeXd51EoWHFFwyhG5vHr7jRVg77smdWYgDX4ZbmFLD`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 7, dumped 34, flat 5, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 7, dumped 33, flat 5, open 2 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 30, ran 5, dumped 24, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 30, ran 6, dumped 24, flat 0, open 0 (saving losses: keep it)
   - ran: thitcho up to 2.37x  
     CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
   - ran: PQSOL up to 1.59x  
     CA `H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump`
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
-- flow below pace: blocked 27, ran 4, dumped 23, flat 0, open 0 (saving losses: keep it)
+- flow below pace: blocked 26, ran 4, dumped 22, flat 0, open 0 (saving losses: keep it)
   - ran: CLANKER up to 1.65x  
     CA `F8mgpdnore7BpgzNuQPizTfasCGpmYW1YwSiybeVvqGK`
   - ran: NICHOLAS up to 1.63x  
@@ -142,14 +142,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
-- other: blocked 12, ran 5, dumped 6, flat 0, open 1 (mixed)
+- other: blocked 13, ran 5, dumped 6, flat 0, open 2 (mixed)
   - ran: Botfeed up to 1.71x  
     CA `fWsEuMB9H9ftjhfexUq3RAdH62nJHAuNDdJN3Dspump`
   - ran: Elf up to 1.56x  
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
-- falling knife / no higher low: blocked 10, ran 2, dumped 6, flat 1, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
@@ -194,16 +194,16 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta on the board right now is brand-new launches pumping on 1h with real 5m flow: SLIDE (+903%, $17.7k cap, $23.9k 5m), VIBES (+1059%, $19.9k cap, $6.4k 5m), ratio (+523%, $11.4k cap, $6.7k 5m, 58% buys), and STUPIDINU (+111%, $54k cap, $10.9k 5m, 51% buys). These are cheap, under-an-hour-old, joke-style names soaking up volume. That is the trenches working, and it is also the most rug-shaped part of the board. The second theme is the charity/dog cluster: DOGEHELP ($175k, -11% 1h, 57% buys) and wobbles ("Help Somebody", $127k, -35% 1h, 81% buys on 5m) are fading on the hour, but buyers are still stepping in. Zcash/privacy (ZECARD $325k at +17% 1h, HUSH, ZECT) has attention on 1h but thin 5m, so I read it as fading. The dead ones (Orchard at $1.8k with zero 5m, JELLYTAPP at $170 5m, GENESIS at -82% 1h) are where earlier buyers already left. Setups to research, not enter: STUPIDINU is the cleanest MIGRATED-style candidate (pumpswap, cap over $30k, 5m above $10k, 0.4h old), and DOGEHELP and FLOOD ($9.4k 5m, +75% 1h) are near-misses on the $10k bar, so watch only. SLIDE and VIBES are minutes-old New Pairs risk, conviction 3-4 at most, and only if holder, dev and bundle checks come back clean. The crawler's DOGEHELP, GENESIS, Jelly and Salary figures don't match scan_movers, so I'm using the scan numbers and treating the crawler's as unverified. Paper only, not financial advice.
+The board is a fast pump-and-fade tape: volume sits in brand-new pumpswap and pumpfun names with joke or holiday hooks, and most older names have gone quiet. Rising: SLIDE (pumpswap, $35k cap, $22k 5m, 56% buys, 0.7h old) is the cleanest candidate and fits the MIGRATED setup (cap over $30k, 5m over $10k, under 12h), conviction about 4 until holder, dev and bundle checks come back. Christmas Cat (Gany, +286% 1h, $6.7k cap, $2k 5m) and Ratio ($14k cap, $2.9k 5m, 64% buys) show the holiday-cat and joke-name theme, but both are still on the curve with too little 5m flow, so watch only. Fading: the dog-charity cluster (wobbles, $97k, -6% 1h, 85% 5m buys on only $3.8k 5m), the Zcash names (ZECT -13% 1h, $3.7k 5m), and VIBES, TwitchAI, FLOOD and JELLYTAPP, which have near-zero 5m flow after a 1h spike. Scanny (+105% 1h, 0.0h old, 5m volume equal to its 1h volume, 40% buys) looks bot-filled, so PASS. The crawler's numbers conflict with scan_movers (VIBES, SLIDE, STUPIDINU is actually raydium with $325 5m, not a migrated candidate), so I used scan figures and treated the crawler's as unverified. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- STUPIDINU: $319,628 1h vol, $61,931 mcap, +85% 1h  
-  CA `9YimK9GJTQFwXrG8riFg8VayK9BBQ1P4uPFRXSQRpump`
 - SLIDE: $252,510 1h vol, $35,210 mcap, +43% 1h  
   CA `j2BxoQ5SQtqeEL1NJ6BSxFqHzDdEFUsek9VX7XQpump`
-- DOGEHELP: $163,654 1h vol, $123,263 mcap, -23% 1h  
-  CA `BWRoQeGzCMJPLgk83YDHNKShDoG5ANrZWLeWV5cgpump`
-- TwitchAI: $61,624 1h vol, $2,080 mcap, -92% 1h  
+- TwitchAI: $61,713 1h vol, $1,836 mcap, -93% 1h  
   CA `FuW9VhvgeNPjTE5nPpzWQoaZqfydy1Yucpq5D7Kcpump`
-- INFINITY: $56,591 1h vol, $12,783 mcap, +604% 1h  
-  CA `QAhr2a2vgaZ78uQxDjs9fpzBju6KFhJGgGUW29Fpump`
+- ratio: $59,912 1h vol, $14,113 mcap, +72% 1h  
+  CA `uXqH99sPv3DGmnX5zW7uyg34E37A1SZgZYruJ7opump`
+- wobbles: $50,275 1h vol, $96,623 mcap, -6% 1h  
+  CA `49wR7hXJhdJQ5Ji6S6gvQFBkNE7wS6EZL87pz2YSpump`
+- Scanny: $46,939 1h vol, $52,060 mcap, +105% 1h  
+  CA `FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump`
