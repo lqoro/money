@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T04:09:16Z (paper trading, never real money)
+Updated 2026-12-26T04:24:24Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 196 routine calls and 0 plan-limit hits in 48h
-- Watch log: 64 coins being followed, 3102 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 63 coins being followed, 3104 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T04:09:16Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 04:08Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 04:23Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 04:09Z HOUSE (FINAL_STRETCH, $22,701 mcap, $5,926 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
+  CA `GirknhWaAzif5rqpRnWzKTpWCWiPmENP7qv1nrLepump`
 - 04:05Z PIE (MIGRATED, $1,113,402 mcap, $3,022 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
   CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
 - 04:02Z STARKT (MIGRATED, $240,671 mcap, $66,099 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
@@ -94,19 +96,17 @@ Updated 2026-12-26T04:09:16Z (paper trading, never real money)
   CA `B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump`
 - 03:24Z HOUSE (FINAL_STRETCH, $12,490 mcap, $39,935 5m vol): PASS at conviction 3, PASS — 3-minute-old pump.fun pre-bond coin up 87% on 5m, 12x its hourly pace, with 4 bigger tokens sharing the ticker and no story on the radar. Chasing a spike with no structure. Farm-shaped until proven otherwise (V1, V6, V13).  
   CA `GirknhWaAzif5rqpRnWzKTpWCWiPmENP7qv1nrLepump`
-- 03:12Z MICHAEL (MIGRATED, $93,197 mcap, $10,799 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
-  CA `GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 46, ran 7, dumped 31, flat 5, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 47, ran 7, dumped 31, flat 5, open 4 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
-- RugCheck danger: blocked 33, ran 6, dumped 25, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 32, ran 7, dumped 25, flat 0, open 0 (saving losses: keep it)
   - ran: thitcho up to 2.37x  
     CA `FH4XtdffUYVbpGDc24fq1mhSFmioWq9F5ykmTULQpump`
   - ran: PQSOL up to 1.59x  
@@ -125,13 +125,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- near the high / chasing: blocked 20, ran 2, dumped 17, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 19, ran 2, dumped 16, flat 1, open 0 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
 - bundles over the line: blocked 18, ran 0, dumped 17, flat 1, open 0 (saving losses: keep it)
-- falling knife (code): blocked 17, ran 4, dumped 11, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 16, ran 4, dumped 10, flat 1, open 1 (saving losses: keep it)
   - ran: KolMas up to 1.87x  
     CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
   - ran: GOAT up to 1.51x  
@@ -195,11 +195,11 @@ The trenches aren't dead, but the flow sits in a few coins. Rising: people-name 
 ## Moving most in its scans, last 30 min (1h volume)
 - STARKT: $287,299 1h vol, $240,671 mcap, +248% 1h  
   CA `CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump`
-- JellyStocks: $183,115 1h vol, $458,155 mcap, -42% 1h  
-  CA `4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump`
-- PEPE++: $82,573 1h vol, $99,106 mcap, -38% 1h  
-  CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
+- STARKT: $270,555 1h vol, $1,147 mcap, -98% 1h  
+  CA `A324qhZFeGL5Eefi7TfbNPNnJ9g75FnKaSUxUTrdpump`
+- HOUSE: $133,663 1h vol, $22,701 mcap, +240% 1h  
+  CA `GirknhWaAzif5rqpRnWzKTpWCWiPmENP7qv1nrLepump`
+- CHEWMOD: $56,871 1h vol, $5,490 mcap, +207% 1h  
+  CA `8i8jADDpDRvtMb83DVG1qaAYER9W4RyVFA2rpjP5pump`
 - MICHAEL: $53,588 1h vol, $33,299 mcap, -28% 1h  
   CA `GjrF89VnFWGtjA92Y5xE7ydU95Gv2tnGV8feNfaXpump`
-- Scanny: $45,652 1h vol, $131,419 mcap, +27% 1h  
-  CA `FLweqpDc9sFvPTksDo5kcotVfSvBovADH4bGQGFHpump`
