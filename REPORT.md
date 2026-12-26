@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T10:28:34Z (paper trading, never real money)
+Updated 2026-12-26T10:43:45Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3167 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 38 coins being followed, 3171 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-26T10:28:34Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 10:27Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 10:43Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 10:27Z Freenet (MIGRATED, $283,722 mcap, $35,270 5m vol): PASS at conviction 3, PASS: Freenet is a 21-copy same-name field, not the leader, with 5m flow at 0.69x pace and price about 6x above its printed higher low. Pump-and-fade shape, no story behind it (V1, V3, V6).  
@@ -190,16 +190,16 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The movers show a meta of fresh pump.fun/PumpSwap launches with animal and fly-trader jokes, and the flow is concentrated in one coin. ZEAL (Anonymous Zebra, about 6 min old, $201k cap, $142k 5m, 0.67 buys, +193% 1h) is the only mover clearing the $10k 5m bar, and $142k of volume on a $201k cap is either a real frenzy or wash, so it's the first thing to check. Animals and flies are the two themes across several coins: TFLY (Theseus Fly, $11k, +43% 1h, 0.56 buys, but only $566 5m) and PYON ($56k, 0.62 buys, flat) are holding, while FMM (Fly Market Making, -4% 1h, 0.39 buys) and CC (Cat Cursor, -19% 1h in the scan) are fading. The crawler's summary doesn't match its own movers: AATS is now $2k with $5 of 5m volume and -92% 1h (not $31k), CC is -19% (not +45%), and the Trump, Christmas and Pepe stories don't appear in the movers, so the news isn't driving this. Setups to research, none a buy yet: ZEAL only if 5m volume holds above $10k and buys stay near 0.6 once it's an hour old (I don't chase minute-old pairs), and TFLY only if its 5m volume climbs past $2k. zMeme, mort, MYSTERY and the old coins are dead; ignore them. Paper only, not financial advice.
+Meta: the live movers are mostly PumpSwap and pump.fun launches under 5 hours old, with fly, animal and cute Japanese-named jokes. Flies: FlyTrader ($207k cap, $14.9k 5m, 0.56 buys, -8% 1h) is holding on real volume, while TFLY is thin ($9.8k 1h, nothing in 5m). Animals and cute names: Fuku chan (+97% 1h, $6.7k 5m) and Cat Cursor (0.78 buys, but only $706 5m) are rising on small volume. Freenet is the only mover running hot (+466% 1h, $36k 5m, 0.62 buys, $277k cap, 1.6h old), which is a chase risk, not a buy. Setups to research: FlyTrader, since it clears the $10k 5m bar and is pulling back rather than running, and Freenet only if 5m volume holds above $10k after it cools. Both still need holder, dev and bundle checks. The crawler's summary doesn't match its own JSON (ZEAL, AATS and FMM aren't in scan_movers, and the TFLY and PYON figures differ), so I'm trusting the JSON. The Trump, Christmas and Pepe headlines aren't driving any of these coins. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - Freenet: $612,083 1h vol, $277,005 mcap, +466% 1h  
   CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
 - FlyTrader: $286,803 1h vol, $206,858 mcap, -8% 1h  
   CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
-- r/ast: $28,114 1h vol, $2,984 mcap, +1% 1h  
+- r/ast: $24,636 1h vol, $2,984 mcap, -15% 1h  
   CA `2t3BMqjnqYrkYkRePCStGedE5uZpcf44gmmbr1pepump`
-- Fuku : $17,004 1h vol, $47,761 mcap, +97% 1h  
-  CA `G1YHssBEgqtFhnx2NwRdevXkLeAsqVtMz88uGaaKpump`
-- TFLY: $11,491 1h vol, $14,915 mcap, +29% 1h  
-  CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
+- CRM: $11,750 1h vol, $33,298 mcap, +3% 1h  
+  CA `E4K47jEdaXj8y2APXhpPVbJAbMv3LpqBTo2dfKmopump`
+- CC: $10,841 1h vol, $24,201 mcap, -34% 1h  
+  CA `catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq`
