@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T14:30:35Z (paper trading, never real money)
+Updated 2026-12-26T14:45:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3194 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
+- Watch log: 37 coins being followed, 3196 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-26T14:30:35Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:30Z: 6 coins, 4 with pairs, 1 passed the market filters, 1 researched
+- 14:44Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:38Z Amagaeru (MIGRATED, $80,311 mcap, $71,649 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 98.0% of supply (>20%) (V17)  
+  CA `jaUo5KxgPCcvdJNsYhTQsYrytquXKUujX9VwvFPpump`
+- 14:33Z WLCCC (DIP, $121,709 mcap, $9,955 5m vol): PASS at conviction 3, PASS: blocker "no catalyst". A DIP on a story the radar doesn't name, sellers 72% of 5m flow, theme at 0.95x pace. Bottom buy fails the owner rule (V1, V6, V13).  
+  CA `hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump`
 - 14:30Z Clara (MIGRATED, $59,845 mcap, $9,996 5m vol): REJECT, Bundles: 4 linked wallet cluster(s) hold 70.3% of supply (>20%) (V17)  
   CA `CYeX1v1jRLzZ4dEnfkNznc6XiyGucAAL3LrJqMK9pump`
 - 14:25Z Pyon (MIGRATED, $121,472 mcap, $6,299 5m vol): PASS at conviction 2, PASS. Pyon is up 26% on the 5m at 4x its hourly pace, with 19 same-ticker copies and a 4.8% bundle cluster. That's a chase into a vamp field, not a pullback (V1, V3, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-26T14:30:35Z (paper trading, never real money)
   CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
 - 13:20Z ZECT (MIGRATED, $104,979 mcap, $2,036 5m vol): PASS at conviction 2, PASS. ZECT is 82% off its $592k peak with $2k of 5m volume and a 0.44 buy share, and its theme runs at half pace. Blocker: "flow below pace" plus no catalyst. Dip gate failed. (V1, V6, V13)  
   CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
-- 13:03Z e/acc (FINAL_STRETCH, $12,380 mcap, $13,390 5m vol): REJECT, Top 10 hold 27.8% ex-pool (>25%) (V13)  
-  CA `39J8Azm7RiGTbqpuTnChZCJ4qBP7z9nnpyiAY9vopump`
-- 12:58Z Pyon (DIP, $80,864 mcap, $2,041 5m vol): PASS at conviction 2, PASS: Pyon is a mid-range bounce off a 48% dip, with no catalyst, a fading joke meme, $2k 5m flow under the $10k bar, a 4.8% bundle cluster and a fan-account X. Blocker: mid-range (V1, V6, V13).  
-  CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,38 +113,29 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
   - ran: STARKT up to 1.61x  
     CA `AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump`
-- flow below pace: blocked 24, ran 3, dumped 19, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 25, ran 3, dumped 19, flat 1, open 2 (saving losses: keep it)
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
   - ran: JELLYINU up to 1.63x  
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
   - ran: PEPE++ up to 1.71x  
     CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- near the high / chasing: blocked 23, ran 3, dumped 17, flat 2, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 3, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: Pyon up to 1.68x  
     CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
   - ran: TFLY up to 1.98x  
     CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
-- too new / sniping: blocked 22, ran 2, dumped 16, flat 4, open 0 (saving losses: keep it)
-  - ran: BIT up to 1.6x  
-    CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
+- too new / sniping: blocked 21, ran 1, dumped 16, flat 4, open 0 (saving losses: keep it)
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- bundles over the line: blocked 20, ran 0, dumped 17, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 20, ran 0, dumped 16, flat 1, open 3 (saving losses: keep it)
 - falling knife (code): blocked 12, ran 2, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
   - ran: JELLYINU up to 1.63x  
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
-- falling knife / no higher low: blocked 9, ran 3, dumped 3, flat 2, open 1 (mixed)
-  - ran: RIFFLE up to 2.23x  
-    CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-  - ran: STACK up to 1.79x  
-    CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
-  - ran: FMM up to 2.14x  
-    CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
 - other: blocked 9, ran 3, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
@@ -152,6 +143,13 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump`
   - ran: TEX up to 2.12x  
     CA `5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX`
+- falling knife / no higher low: blocked 8, ran 3, dumped 3, flat 1, open 1 (mixed)
+  - ran: RIFFLE up to 2.23x  
+    CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
+  - ran: STACK up to 1.79x  
+    CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
+  - ran: FMM up to 2.14x  
+    CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
 - dev share over 1%: blocked 7, ran 1, dumped 6, flat 0, open 0 (saving losses: keep it)
   - ran: STAMPED up to 1.57x  
     CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
@@ -192,16 +190,16 @@ No edge after costs. Under the simple plan, every setup and every stage loses mo
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta read from scan_movers, not the news. The two live themes are (1) fresh pump.fun/PumpSwap launches under 5 hours old with brand or tech names (Freenet 4.7h, MemeTapp 0.5h, royaldex 0.4h, Zplit 0.9h, TFLY 2.8h, GROK 3.2h, zMeme 4.1h), mostly thin 5m flow, and (2) a privacy/Zcash sliver (ZECT, 52h, $104k mcap, +57% 1h, buy ratio 0.32). The fading side is the old and the joke coins: ZOGE, Imagine, PIE, BBLX and Grotlings have almost no 5m volume, and Aileak.Zip is down 94% in an hour with 5m volume at $10. The Trump, Christmas, Pepe and Doge headlines show up in none of the movers, so the news is not the meta. Setups to research, not buy: Freenet ($278k mcap, $4.8k 5m, 0.53 buys) is the only one with real size, but it is below the $10k 5m bar and its +466% claim does not match the +17% in scan_movers, so I'm using the scan number. MemeTapp and royaldex are very early and very thin, so they are lottery tickets at most. Bankless, Fuku chan and the crawler's Aileak numbers are not in scan_movers, so I can't verify them. Holder, dev and bundle checks still need to run on any name before entry. Paper only, not financial advice.
+Meta from scan_movers, not the news. Two live clusters: (1) very fresh pump.fun/PumpSwap launches with cute Japanese-name tickers. Clara (0.3h old, $37k and $61k mcap, $16k and $10k 5m volume, buy ratio 0.65 and 0.61) and Pyon (13h, $122k mcap, +46% 1h, buy ratio 0.51, but only $6.5k 5m). (2) Brand and tech-name launches like SCREENR and MEMETAPP, which have thin 5m flow ($812 and $232) and are mostly dead. Fading: the old joke coins and WLCCC (-41% 1h, buy ratio 0.26), with ZOGE, Imagine, PIE and BBLX near zero on 5m volume. Trump, Christmas, Pepe and Doge headlines appear in none of the movers. Setups to research, not buy: Clara is the only name clearing the $10k 5m bar, but it has two different CAs, so I must find the original via similar tokens first; Pyon is a watch until its 5m volume clears $10k. Holder, dev and bundle checks run on each before any entry. Not used: the crawler's Freenet, Zplit, TFLY, GROK, zMeme, royaldex and Aileak figures, and ZECT's +57% 1h (scan shows -12.6%), since they are not in scan_movers or disagree with it. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Clara : $87,005 1h vol, $36,912 mcap, +52% 1h  
-  CA `FJjsekFi4D5W8jkpMegwR2PiWPMhnGbE4ADheqSdpump`
+- WLCCC: $124,952 1h vol, $121,709 mcap, -41% 1h  
+  CA `hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump`
+- Amagaeru: $122,706 1h vol, $71,675 mcap, +182% 1h  
+  CA `jaUo5KxgPCcvdJNsYhTQsYrytquXKUujX9VwvFPpump`
+- SCREENR: $101,326 1h vol, $6,371 mcap, +255% 1h  
+  CA `5H9oGHsMbsKN7SNUsYLCdBKYHzbAcN2VNd699SF9pump`
 - Clara: $83,680 1h vol, $60,777 mcap, +143% 1h  
   CA `CYeX1v1jRLzZ4dEnfkNznc6XiyGucAAL3LrJqMK9pump`
 - Pyon: $18,977 1h vol, $122,077 mcap, +46% 1h  
   CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
-- MEMETAPP: $16,843 1h vol, $4,007 mcap, -39% 1h  
-  CA `EvAn44Kjq2TRqDzqN5ZKgwZTfoyNwpYvVVYDiYv8TAPP`
-- BTC3: $14,765 1h vol, $4,727 mcap, -9% 1h  
-  CA `3BYsH9QPhkdfwgWrT8xpwBC9Qc5XnF1xeyh9gaMV5dp9`
