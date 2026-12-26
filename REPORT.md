@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T18:17:21Z (paper trading, never real money)
+Updated 2026-12-26T18:32:36Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
-- Watch log: 50 coins being followed, 3216 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 52 coins being followed, 3217 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-26T18:17:21Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 18:16Z: 6 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 18:32Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 18:31Z FERUS (FINAL_STRETCH, $14,853 mcap, $25,761 5m vol): PASS at conviction 2, PASS. FERUS is up 766% in 5m on 12x its hourly pace, with no X, no site, no story and top 10 at 23.9%. That's a spike, not a setup (V1, V6, V13).  
+  CA `E8QzsxUeVsECNSMes6nMJDvJhq45utHD6xvSCw8gpump`
+- 18:26Z FRIED (MIGRATED, $61,891 mcap, $4,983 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
+  CA `Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump`
+- 18:20Z didi (no setup, $28,273 mcap, $2,204 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
+  CA `9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump`
 - 18:09Z Pyon (MIGRATED, $120,594 mcap, $6,184 5m vol): PASS at conviction 3, PASS: no printed higher low, a copy-cluster meta that's fading, and 5m flow under $10k. Pyon is the leader of a 25-copy pump.fun field, which is not a reason to buy. (V1, V3, V6)  
   CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
 - 18:08Z didi (DIP, $58,972 mcap, $22,655 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
@@ -90,12 +96,6 @@ Updated 2026-12-26T18:17:21Z (paper trading, never real money)
   CA `DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump`
 - 17:40Z FRIED (MIGRATED, $56,890 mcap, $4,448 5m vol): REJECT, Bundles: 1 linked wallet cluster(s) hold 74.6% of supply (>20%) (V17)  
   CA `Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump`
-- 17:34Z didi (MIGRATED, $30,312 mcap, $62,053 5m vol): PASS at conviction 3, PASS — too new, chasing a spike, no printed higher low, and a 24-copy camel field with no catalyst. Blockers: "too new", "chasing spike", "no higher low" (V1, V6).  
-  CA `9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump`
-- 17:33Z OSEIBO (no setup, $11,197 mcap, $32,131 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
-  CA `3jxnC2TnpyaagRJ56jyNw2xN8UQeTLBp78FKwRRapump`
-- 17:23Z didi (MIGRATED, $60,844 mcap, $12,746 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 80.5% of supply (>20%) (V17)  
-  CA `FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,17 +113,15 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
   - ran: STARKT up to 1.61x  
     CA `AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump`
-- flow below pace: blocked 25, ran 3, dumped 20, flat 1, open 1 (saving losses: keep it)
+- flow below pace: blocked 24, ran 3, dumped 19, flat 1, open 1 (saving losses: keep it)
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
   - ran: JELLYINU up to 1.63x  
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
   - ran: PEPE++ up to 1.71x  
     CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- bundles over the line: blocked 23, ran 1, dumped 19, flat 1, open 2 (saving losses: keep it)
-  - ran: FRIED up to 1.5x  
-    CA `Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump`
-- too new / sniping: blocked 22, ran 1, dumped 17, flat 4, open 0 (saving losses: keep it)
+- bundles over the line: blocked 23, ran 0, dumped 19, flat 1, open 3 (saving losses: keep it)
+- too new / sniping: blocked 21, ran 1, dumped 16, flat 4, open 0 (saving losses: keep it)
   - ran: BLASTED up to 1.7x  
     CA `9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump`
 - near the high / chasing: blocked 19, ran 1, dumped 16, flat 1, open 1 (saving losses: keep it)
@@ -134,7 +132,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
   - ran: JELLYINU up to 1.63x  
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
-- other: blocked 11, ran 3, dumped 8, flat 0, open 0 (saving losses: keep it)
+- other: blocked 12, ran 3, dumped 8, flat 0, open 1 (saving losses: keep it)
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
   - ran: ZTRADE up to 2.36x  
@@ -193,9 +191,9 @@ Meta: fresh pump.fun/pumpswap launches under about 2 hours old with absurd or cu
   CA `9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump`
 - didi: $360,157 1h vol, $65,811 mcap, +159% 1h  
   CA `FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump`
-- ATTENTION: $129,200 1h vol, $23,653 mcap, -14% 1h  
-  CA `BA6Pxj7DLea743T4PqCXA5WbeCL9AsCFVDhjb57upump`
-- WIN: $118,717 1h vol, $70,157 mcap, +177% 1h  
-  CA `6o71azzd6dZCiFyjkzb9CbSwBeEQEMa3qy9SDPCfpump`
-- MM: $55,813 1h vol, $1,836 mcap, -35% 1h  
+- didi: $208,521 1h vol, $30,850 mcap, +23% 1h  
+  CA `9GC5eq7DFZsTaxni3443UTrNUdnH5X9VuudZwaFrpump`
+- FRIED: $158,420 1h vol, $61,891 mcap, +23% 1h  
+  CA `Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump`
+- MM: $55,856 1h vol, $1,905 mcap, -33% 1h  
   CA `74zCkN2kMqirmrhTnfuZjtZoX6yLcenYXemMW6Uepump`
