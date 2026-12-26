@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T17:16:56Z (paper trading, never real money)
+Updated 2026-12-26T17:32:12Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
-- Watch log: 44 coins being followed, 3211 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 44 coins being followed, 3213 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-26T17:16:56Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 17:16Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 17:31Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 17:23Z didi (MIGRATED, $60,844 mcap, $12,746 5m vol): REJECT, Bundles: 2 linked wallet cluster(s) hold 80.5% of supply (>20%) (V17)  
+  CA `FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump`
+- 17:19Z BLASTED (FINAL_STRETCH, $12,621 mcap, $22,858 5m vol): PASS at conviction 2, PASS: five minutes old, up 593% on the 5m, no story, no X, no site. Blockers: "too new / sniping", "chasing spike", "dead story". Lottery ticket, not a setup. (V1, V6, V13)  
+  CA `9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump`
 - 17:11Z ATTENTION (no setup, $29,243 mcap, $33,106 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
   CA `BA6Pxj7DLea743T4PqCXA5WbeCL9AsCFVDhjb57upump`
 - 17:02Z Pyon (MIGRATED, $152,754 mcap, $4,801 5m vol): PASS at conviction 3, PASS: the last 5m candle is up 27%, which is chasing a spike, not buying a pullback. It's also one of 23 same-ticker copies with a 4.8% bundle cluster inside the field. (V1, V3, V6)  
@@ -92,10 +96,6 @@ Updated 2026-12-26T17:16:56Z (paper trading, never real money)
   CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
 - 16:39Z Hinode (MIGRATED, $63,121 mcap, $49,208 5m vol): REJECT, Bundles: 3 linked wallet cluster(s) hold 71.4% of supply (>20%) (V17)  
   CA `9FLhYmBcX2oGLZ1HnHqWAhPH6DPV3SsWQKDTBBf7pump`
-- 16:32Z Inkfold (MIGRATED, $42,508 mcap, $56,327 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
-  CA `4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump`
-- 16:19Z OUTPOST (FINAL_STRETCH, $12,397 mcap, $5,979 5m vol): PASS, PASS — brain unavailable, not trading blind.  
-  CA `8T2UgtEpGq9Pz7eurk2Xc3Wi9hSj35QBFm5zNhbgpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,26 +113,30 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
   - ran: STARKT up to 1.61x  
     CA `AUbALvvRHsxNBTWdhzjj7JTCRFNzzdjk6yAuYJSBpump`
-- flow below pace: blocked 26, ran 3, dumped 20, flat 1, open 2 (saving losses: keep it)
+- flow below pace: blocked 26, ran 4, dumped 20, flat 1, open 1 (saving losses: keep it)
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
   - ran: JELLYINU up to 1.63x  
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
   - ran: PEPE++ up to 1.71x  
     CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- near the high / chasing: blocked 21, ran 2, dumped 16, flat 1, open 2 (saving losses: keep it)
+- bundles over the line: blocked 21, ran 0, dumped 19, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 21, ran 3, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
+  - ran: Pyon up to 1.58x  
+    CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
   - ran: TFLY up to 1.98x  
     CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
-- too new / sniping: blocked 21, ran 0, dumped 17, flat 4, open 0 (saving losses: keep it)
-- bundles over the line: blocked 20, ran 0, dumped 19, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 21, ran 1, dumped 16, flat 4, open 0 (saving losses: keep it)
+  - ran: BLASTED up to 3.28x  
+    CA `9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump`
 - falling knife (code): blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
   - ran: JELLYINU up to 1.63x  
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
-- other: blocked 10, ran 3, dumped 6, flat 0, open 1 (saving losses: keep it)
+- other: blocked 10, ran 3, dumped 7, flat 0, open 0 (saving losses: keep it)
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
   - ran: ZTRADE up to 2.36x  
@@ -189,13 +193,13 @@ No edge after costs. Under the simple plan, every setup and every stage loses mo
 The meta right now is fresh pump.fun launches under about an hour old pulling real buyers. Hinode (The Unbothered Capybara, $51k mcap, $53k 5m, buy 0.67, +102% 1h), Inkfold ($38k, $60k 5m, buy 0.57, 0.1h old) and the original Happyfeet CA ($69k, $34k 5m, buy 0.53, +163% 1h) share a cute-character look, and the news (Trump, Pepe, Doge, Christmas) doesn't appear in the movers at all. The fading side is the same launch style after the pop: IQ276, BTC3, PS5 Jailbreak and Stock Market Maker are down 73-98% in an hour with almost no 5m volume, Pyon (15h, $131k) has $2.3k 5m, and Imagine and BBLX are dead on flow. Setups to research, not buy: Hinode, Inkfold and Happyfeet's original are the only names clearing the $10k 5m bar with buyers ahead of sellers. Happyfeet's second CA (-79% 1h, buy 0.46) looks like a copy of the first, so run a similar-tokens check on it first. The crawler's LEVY ($7.3k mcap) and Stock Market Maker ($10.3k mcap, $17.8k 5m) figures don't match scan_movers ($1.9k and $2.2k mcap, near-zero 5m), so I dropped both; SolZ isn't in the scan, so its flow is unverified. Holder, dev and bundle checks haven't run on any of these yet, and each one needs them before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Happyfeet: $389,267 1h vol, $61,007 mcap, +70% 1h  
-  CA `DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump`
+- PPL: $234,807 1h vol, $5,196 mcap, -79% 1h  
+  CA `EKwWFQ4CH5rBSRPLtryJgCpxdGtSMghK4XqTRR8Kpump`
+- Hinode: $204,124 1h vol, $1,430 mcap, -96% 1h  
+  CA `9FLhYmBcX2oGLZ1HnHqWAhPH6DPV3SsWQKDTBBf7pump`
 - ATTENTION: $133,596 1h vol, $42,304 mcap, +44% 1h  
   CA `BA6Pxj7DLea743T4PqCXA5WbeCL9AsCFVDhjb57upump`
-- Happyfeet: $96,505 1h vol, $6,677 mcap, -58% 1h  
-  CA `HqJTNcAB8zMCA6h8jbU27DDBHGqBcXRpeZc2Cn13DZTx`
-- OUTPOST: $43,252 1h vol, $10,836 mcap, +61% 1h  
-  CA `8T2UgtEpGq9Pz7eurk2Xc3Wi9hSj35QBFm5zNhbgpump`
-- BBLX: $34,036 1h vol, $73,665 mcap, +60% 1h  
-  CA `FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump`
+- Inkfold: $106,144 1h vol, $2,127 mcap, -90% 1h  
+  CA `4unQqLAfNac7D4T1X5sVCeEeqn3sFoymo9Gmmdm2pump`
+- didi: $79,753 1h vol, $61,326 mcap, +142% 1h  
+  CA `FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump`
