@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T14:45:36Z (paper trading, never real money)
+Updated 2026-12-26T15:00:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 37 coins being followed, 3196 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 34 coins being followed, 3200 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T14:45:36Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 14:44Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 15:00Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 14:48Z ZECT (MIGRATED, $85,714 mcap, $2,137 5m vol): PASS at conviction 2, PASS. Deep dump on a vamp field, sellers dominate 5m, and the first resistance is about 1.1x away. Blocker: target too close, plus a sell-heavy tape and a weak story (V1, V3, V6, V13).  
+  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 - 14:38Z Amagaeru (MIGRATED, $80,311 mcap, $71,649 5m vol): REJECT, Bundles: 8 linked wallet cluster(s) hold 98.0% of supply (>20%) (V17)  
   CA `jaUo5KxgPCcvdJNsYhTQsYrytquXKUujX9VwvFPpump`
 - 14:33Z WLCCC (DIP, $121,709 mcap, $9,955 5m vol): PASS at conviction 3, PASS: blocker "no catalyst". A DIP on a story the radar doesn't name, sellers 72% of 5m flow, theme at 0.95x pace. Bottom buy fails the owner rule (V1, V6, V13).  
@@ -94,8 +96,6 @@ Updated 2026-12-26T14:45:36Z (paper trading, never real money)
   CA `hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump`
 - 13:28Z Freenet (MIGRATED, $277,830 mcap, $4,780 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 20.9% of supply (>20%) (V17)  
   CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
-- 13:20Z ZECT (MIGRATED, $104,979 mcap, $2,036 5m vol): PASS at conviction 2, PASS. ZECT is 82% off its $592k peak with $2k of 5m volume and a 0.44 buy share, and its theme runs at half pace. Blocker: "flow below pace" plus no catalyst. Dip gate failed. (V1, V6, V13)  
-  CA `699K4kfFvvbn3yFgEt8UgXLBRrvqT2udut1JLCcKpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -130,7 +130,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
 - too new / sniping: blocked 21, ran 1, dumped 16, flat 4, open 0 (saving losses: keep it)
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- bundles over the line: blocked 20, ran 0, dumped 16, flat 1, open 3 (saving losses: keep it)
+- bundles over the line: blocked 20, ran 0, dumped 17, flat 1, open 2 (saving losses: keep it)
 - falling knife (code): blocked 12, ran 2, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
@@ -197,9 +197,9 @@ Meta from scan_movers, not the news. Two live clusters: (1) very fresh pump.fun/
   CA `hnnqquBhsDMByZ8mX2WUoxBTPGH8oL9Z7EbpsiCpump`
 - Amagaeru: $122,706 1h vol, $71,675 mcap, +182% 1h  
   CA `jaUo5KxgPCcvdJNsYhTQsYrytquXKUujX9VwvFPpump`
-- SCREENR: $101,326 1h vol, $6,371 mcap, +255% 1h  
+- Clara : $118,837 1h vol, $11,570 mcap, -74% 1h  
+  CA `FJjsekFi4D5W8jkpMegwR2PiWPMhnGbE4ADheqSdpump`
+- JkRowling: $41,992 1h vol, $7,824 mcap, +164% 1h  
+  CA `7yDHjbWzmVRHU2tk5xvNpX11zcV4AQGDGtaco7Rngqtm`
+- SCREENR: $34,080 1h vol, $6,082 mcap, -33% 1h  
   CA `5H9oGHsMbsKN7SNUsYLCdBKYHzbAcN2VNd699SF9pump`
-- Clara: $83,680 1h vol, $60,777 mcap, +143% 1h  
-  CA `CYeX1v1jRLzZ4dEnfkNznc6XiyGucAAL3LrJqMK9pump`
-- Pyon: $18,977 1h vol, $122,077 mcap, +46% 1h  
-  CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
