@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T09:43:14Z (paper trading, never real money)
+Updated 2026-12-26T09:58:28Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 46 coins being followed, 3160 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 43 coins being followed, 3163 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,7 +73,7 @@ Updated 2026-12-26T09:43:14Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:42Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 09:57Z: 2 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 09:40Z Freenet (MIGRATED, $74,129 mcap, $22,316 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
@@ -99,7 +99,7 @@ Updated 2026-12-26T09:43:14Z (paper trading, never real money)
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 48, ran 7, dumped 32, flat 6, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 8, dumped 32, flat 6, open 2 (saving losses: keep it)
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
@@ -193,13 +193,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 The movers show a meta of fresh pump.fun/PumpSwap launches with animal and fly-trader jokes, and the flow is concentrated in one coin. ZEAL (Anonymous Zebra, about 6 min old, $201k cap, $142k 5m, 0.67 buys, +193% 1h) is the only mover clearing the $10k 5m bar, and $142k of volume on a $201k cap is either a real frenzy or wash, so it's the first thing to check. Animals and flies are the two themes across several coins: TFLY (Theseus Fly, $11k, +43% 1h, 0.56 buys, but only $566 5m) and PYON ($56k, 0.62 buys, flat) are holding, while FMM (Fly Market Making, -4% 1h, 0.39 buys) and CC (Cat Cursor, -19% 1h in the scan) are fading. The crawler's summary doesn't match its own movers: AATS is now $2k with $5 of 5m volume and -92% 1h (not $31k), CC is -19% (not +45%), and the Trump, Christmas and Pepe stories don't appear in the movers, so the news isn't driving this. Setups to research, none a buy yet: ZEAL only if 5m volume holds above $10k and buys stay near 0.6 once it's an hour old (I don't chase minute-old pairs), and TFLY only if its 5m volume climbs past $2k. zMeme, mort, MYSTERY and the old coins are dead; ignore them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- ZEAL: $305,050 1h vol, $200,829 mcap, +193% 1h  
-  CA `6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump`
 - Freenet: $299,783 1h vol, $75,816 mcap, +207% 1h  
   CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
 - FlyTrader: $206,583 1h vol, $341,040 mcap, +155% 1h  
   CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
-- zMeme: $109,102 1h vol, $1,142 mcap, -98% 1h  
+- zMeme: $33,285 1h vol, $1,172 mcap, -99% 1h  
   CA `CvUcSSchra9LkFjJTAHr6hLdSF92BhtmQJmE8pAKpump`
-- AATS: $24,692 1h vol, $2,367 mcap, -91% 1h  
-  CA `ARbT279EqmKsiALLh8HWz3Y21BfE9qytVKsW5T6gpump`
+- r/ast: $27,888 1h vol, $3,274 mcap, +10% 1h  
+  CA `2t3BMqjnqYrkYkRePCStGedE5uZpcf44gmmbr1pepump`
+- TFLY: $14,233 1h vol, $14,170 mcap, +9% 1h  
+  CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
