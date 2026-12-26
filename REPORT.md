@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T20:48:39Z (paper trading, never real money)
+Updated 2026-12-26T21:03:42Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 206 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3234 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
+- Watch log: 59 coins being followed, 3234 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T20:48:39Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 20:48Z: 9 coins, 7 with pairs, 0 passed the market filters, 0 researched
+- 21:02Z: 4 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 20:50Z ZANT (MIGRATED, $463,630 mcap, $5,107 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
+  CA `dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump`
 - 20:47Z FRIED (MIGRATED, $261,678 mcap, $21,099 5m vol): PASS at conviction 2, PASS. Deep Fried is 18% off a $320k peak with 5m flow at 0.93x its hourly pace and no printed higher low. Its "2027 meta" is one X post on a 0.1-day-old domain whose site says "CA TBA". Blockers: flow below pace, no higher low, weak narrative. (V1, V6, V13)  
   CA `EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump`
 - 20:44Z Happyfeet (MIGRATED, $81,510 mcap, $36,331 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
@@ -94,19 +96,17 @@ Updated 2026-12-26T20:48:39Z (paper trading, never real money)
   CA `dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump`
 - 20:01Z FRIED (MIGRATED, $154,110 mcap, $15,423 5m vol): REJECT, Top 10 hold 34.1% ex-pool (>25%) (V13)  
   CA `EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump`
-- 19:57Z FRIED (DIP, $160,109 mcap, $41,163 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 100.0% of supply (>20%) (V17)  
-  CA `Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 7, dumped 35, flat 6, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 50, ran 7, dumped 36, flat 6, open 1 (saving losses: keep it)
   - ran: Christmas up to 1.73x  
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
   - ran: JESUS up to 1.65x  
     CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
   - ran: SANTAGATE up to 1.57x  
     CA `DiSCmFSVv8m1J82VsaCU3AeX1tJhSuWeQv6dAXAzpump`
-- RugCheck danger: blocked 35, ran 6, dumped 28, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 35, ran 6, dumped 27, flat 0, open 2 (saving losses: keep it)
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
@@ -144,7 +144,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
   - ran: FMM up to 2.14x  
     CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
-- thin 5m volume: blocked 6, ran 1, dumped 3, flat 1, open 1 (saving losses: keep it)
+- thin 5m volume: blocked 6, ran 1, dumped 4, flat 1, open 0 (saving losses: keep it)
   - ran: FMM up to 2.14x  
     CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
 
@@ -187,13 +187,13 @@ No edge after costs. Under the simple plan, every setup and every stage loses mo
 Meta: fresh pump.fun/PumpSwap launches, mostly under 3 hours old, with animal or creature mascots (didi camel and its clone, FERUS, The Dovekie, Pyon) and joke-utility names (Infinite Money Printer, "just buy 1SOL worth of this coin", PAIR), plus one retro-game joke (Chrome Dino). The news narratives (Trump dinner, ZEC, dogecoin) don't show up in the movers, so I'm not weighting them. Rising with real buyers: PAIR ($9.9k 5m, 58% buys, +71% 1h, $45k mcap, about 54 min old) and TELEPAD (+171% 1h, 73% buys, $147k mcap), though TELEPAD's 5m is $8.8k, under the $10k bar. Fading or dead on 5m: IMP (-74% 1h, $475 5m), 1SOL (-57% 1h), FERUS, didi, Pyon and RYOSHI, so this is spike-and-fade. Setups to research, not buy: PAIR and TELEPAD as the fresh-flow names, each needing the $10k 5m bar confirmed plus holder, dev and bundle checks, and The Dovekie ($5.6k 5m, 59% buys, $29k mcap) only if its volume holds. The crawler's TELEPAD ($115k 5m), IMP ($35k 5m), FERUS and ZANT figures don't match scan_movers, so I used scan_movers and treat the crawler's numbers as unverified. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- TELEPAD: $436,629 1h vol, $146,593 mcap, +171% 1h  
-  CA `Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump`
 - FRIED: $277,629 1h vol, $252,460 mcap, +130% 1h  
   CA `EfkwSn5CpQnsMPDpW9B4CzWwzH7W21XuoD9sQN3wpump`
+- UBERDRIVER: $268,065 1h vol, $1,241 mcap, -97% 1h  
+  CA `56PCdMWNiSFkkjiLhLDv6HxY1Uywuv3WkKezS4dxpump`
+- neuron: $205,880 1h vol, $1,835 mcap, -93% 1h  
+  CA `G83NWQGJAbp5KxApMfy6N6WUkGNfZkLzA4rdoBQmXjc1`
 - Happyfeet: $150,345 1h vol, $82,086 mcap, +234% 1h  
   CA `HhAzD3aDCJMjmtHmfFrtjxkj3dT2JBYDjNwnfyz8pump`
-- IMP: $80,207 1h vol, $13,099 mcap, -59% 1h  
-  CA `Cqeg5FMF5uJ28vhz4mnCyyxfv2marTMuUCVjyY7hVXd9`
-- 1SOL: $60,127 1h vol, $3,175 mcap, -89% 1h  
-  CA `8P5efoiVfNKtUbM2ujmb6JGYC3WxenBF483T2GBxpump`
+- ZANT: $125,330 1h vol, $453,457 mcap, -3% 1h  
+  CA `dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump`
