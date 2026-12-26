@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T05:25:23Z (paper trading, never real money)
+Updated 2026-12-26T05:40:33Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 200 routine calls and 0 plan-limit hits in 48h
-- Watch log: 59 coins being followed, 3115 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 58 coins being followed, 3117 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T05:25:23Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:24Z: 10 coins, 10 with pairs, 1 passed the market filters, 1 researched
+- 05:39Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:33Z Eden (FINAL_STRETCH, $15,502 mcap, $18,671 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
+  CA `7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump`
 - 05:25Z PEPE++ (MIGRATED, $50,762 mcap, $2,202 5m vol): PASS at conviction 2, PASS: frog meta is fading, no catalyst, and this is a 78% drawdown with flow at 0.57x pace. Blocker "dead story" (V1, V6).  
   CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
 - 05:01Z FMM (MIGRATED, $218,312 mcap, $122,295 5m vol): PASS at conviction 4, PASS: no printed higher low, bottom-buy rule unmet (no catalyst, story not on the radar), and it's a 19-copy "Fly Market Making" field with a dead website and no X. Blockers: "no higher low", "no catalyst" (V1, V6, V3).  
@@ -94,12 +96,10 @@ Updated 2026-12-26T05:25:23Z (paper trading, never real money)
   CA `GirknhWaAzif5rqpRnWzKTpWCWiPmENP7qv1nrLepump`
 - 04:05Z PIE (MIGRATED, $1,113,402 mcap, $3,022 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
   CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
-- 04:02Z STARKT (MIGRATED, $240,671 mcap, $66,099 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 7, dumped 32, flat 5, open 3 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 8, dumped 32, flat 5, open 3 (saving losses: keep it)
   - ran: Christmas up to 2.14x  
     CA `3gBsjiKtDyftVgf9SQH7vpgMVFYuZG65SWdzL8y9pump`
   - ran: RESIST up to 2.38x  
@@ -150,7 +150,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
     CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
-- dev share over 1%: blocked 8, ran 1, dumped 6, flat 0, open 1 (saving losses: keep it)
+- dev share over 1%: blocked 7, ran 1, dumped 5, flat 0, open 1 (saving losses: keep it)
   - ran: STAMPED up to 1.57x  
     CA `6jWn6hCQSzDHG7FvQ7sLYiWN5xExsKMW3qLj529bpump`
 
@@ -190,16 +190,16 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The trenches are not quiet. The flow is in sub-hour pump.fun launches with joke, people and tool names (STARKT, HOUSE, CHEWMOD, ARRAKEEN), all up 200%+ in the hour and 0.2 to 0.8h old; the "terminal" naming is a sub-theme (STARKT, ZecTerminal, ZC, three.ws), but the Zcash/privacy angle is fading (ZECT $256 5m, ZC $60 5m). Frogs look like the second theme but are fading: Pepe++ B47D is at $72k with 88% buys but only $722 5m and -40% in the hour. The crawler's Pepe++ 5FsV at $136k does not appear in scan_movers, so I treat it as unverified. Older names (Imagine, CBUCKS, PIE, three.ws, Jesus, ZOGE) are on under $2k of 5m volume, which is dead flow, not a meta. Setup to research: STARKT CA 84Fhh... no, use the 240k CA (CYvPs4...pump, pumpswap, 0.2h old, $66k 5m, 84% buys) as a MIGRATED-screen probe at conviction 5, initials at 2x, stop about -30%, and only after holder, dev and bundle checks pass. The same ticker has a -98% clone (A324...pump, $1.1k cap), so confirm the right token first and do not chase the +248% hour. HOUSE ($5.9k 5m) and CHEWMOD ($8.6k 5m) are under the $10k volume bar, so research only, no buy. Paper only, not financial advice.
+The meta is barely there. Of 15 movers, 13 show under $2.3k of 5-minute volume, and FMM (Fly Market Making, CV7x...pump, $232k cap, 0.3h old, $126k 5m, +870% in the hour, 0.56 buy ratio) carries about 95% of the live flow. The only live theme is fresh pump.fun/pumpswap launches with finance and market-making jokes, but it is one coin, not a theme. Frog clones are fading (Pepe++ 5FsV at -50% on $2.3k 5m, B47D at -98%), and old names (Imagine, ZOGE, PIE, Jesus) are dead flow at $52 to $1.9k 5m on $50k to $1.7M caps. The Trump, Christmas and Newsom headlines are not in the movers, so they are news noise until volume follows. The crawler summary disagrees with scan_movers (CHEWMOD at $8.6k 5m versus 0 on scan, and STARKT, HOUSE and the 240k CA are not in the movers at all), so I trust scan_movers and am not researching those. Setup to research: FMM only, as a MIGRATED-screen candidate at conviction 4. The 9.7x hour and thin buy ratio are chase risk, so it is a pass unless holder, dev and bundle checks lift it to 5 or more. If it gets there, initials at 2x and a stop around -30%. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FMM: $728,561 1h vol, $232,187 mcap, +870% 1h  
-  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
-- JellyStocks: $122,475 1h vol, $1,337 mcap, -100% 1h  
+- STARKT: $258,232 1h vol, $1,246 mcap, -100% 1h  
+  CA `CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump`
+- JellyStocks: $103,500 1h vol, $1,242 mcap, -100% 1h  
   CA `4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump`
 - Pepe++: $80,505 1h vol, $1,249 mcap, -98% 1h  
   CA `B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump`
 - PEPE++: $46,525 1h vol, $51,186 mcap, -50% 1h  
   CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- WICK: $46,183 1h vol, $1,919 mcap, -20% 1h  
+- WICK: $46,185 1h vol, $1,895 mcap, -21% 1h  
   CA `CdTFLYrnMkt9Mh5p97EHC6DXq12FzA15ZgN5TFqNpump`
