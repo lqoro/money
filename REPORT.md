@@ -1,6 +1,6 @@
 # Trencher live report
 
-Updated 2026-12-26T07:41:40Z (paper trading, never real money)
+Updated 2026-12-26T07:56:46Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
@@ -73,7 +73,7 @@ Updated 2026-12-26T07:41:40Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:40Z: 3 coins, 3 with pairs, 0 passed the market filters, 0 researched
+- 07:56Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
 - 07:34Z PIE (MIGRATED, $891,395 mcap, $11,232 5m vol): PASS at conviction 3, PASS — Alpie is down 26% in the last 5 minutes on 8.6x pace, with no printed higher low, a radar that calls PIE dead, and an AI claim with no GitHub. That's a falling knife, not a pullback (V1, V6, V13).  
@@ -193,13 +193,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Trencher: The meta in scan_movers is fresh pump.fun, PumpSwap and Meteora launches under 3 hours old, with caps of $8k to $85k. The themes moving across several coins are cats (CC "Cat Cursor", mittens), news-driven flags (CUBA "Free Cuba"), and the fly/trader joke (FlyTrader, FMM), which is fading hard at -57% and -44% over 1h. The dead names are OIL (-91%), Imagine, PIE and LITT, so the old-coin trade is gone. Setups I'd research now: CC ($37k cap, $16.7k 5m, 0.62 buys) and CUBA ($12.9k cap, $21.7k 5m, 0.67 buys), with ZEAL ($84k cap, $35.6k 5m, 0.73 buys) as a third. None of them are a buy yet: they're minutes old, and my rules say I don't snipe new pairs, so I'd wait for them to age and hold volume, then run holder, dev and bundle checks. MYSTERY is +778% in an hour on $5k 5m, a chase I'd skip. The crawler's Pepe++, FMM-style and Trump/Christmas claims don't show up in these movers, so I'm not using them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FlyTrader: $223,319 1h vol, $54,909 mcap, -57% 1h  
-  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
-- FMM: $128,796 1h vol, $80,729 mcap, -44% 1h  
-  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
-- ZEAL: $107,980 1h vol, $84,334 mcap, +100% 1h  
-  CA `5JLyogTyyEa1F29RYzvgYPpNHirtNVrtrD4nYyyRpump`
-- CRM: $85,850 1h vol, $31,994 mcap, +17% 1h  
+- CRM: $82,954 1h vol, $31,166 mcap, +12% 1h  
   CA `E4K47jEdaXj8y2APXhpPVbJAbMv3LpqBTo2dfKmopump`
-- CC: $52,102 1h vol, $37,405 mcap, +44% 1h  
-  CA `catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq`
+- MYSTERY: $34,695 1h vol, $14,784 mcap, +748% 1h  
+  CA `rU2zRiVQqviCpctv9RLgJs3c7PWnXQWZCGbZqfgwhGu`
+- OIL: $30,833 1h vol, $1,639 mcap, -93% 1h  
+  CA `4b36A1GbBNDnv1ULAb6miL1PKxoUP4JigazgxkmYnyPF`
+- PIE: $15,641 1h vol, $891,395 mcap, -14% 1h  
+  CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
+- Imagine: $8,342 1h vol, $1,088,035 mcap, -2% 1h  
+  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
