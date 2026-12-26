@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T07:11:28Z (paper trading, never real money)
+Updated 2026-12-26T07:26:40Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
-- Watch log: 52 coins being followed, 3132 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
+- Watch log: 52 coins being followed, 3137 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,19 @@ Updated 2026-12-26T07:11:28Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 07:10Z: 6 coins, 6 with pairs, 0 passed the market filters, 0 researched
+- 07:25Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 07:24Z CC (MIGRATED, $40,217 mcap, $15,690 5m vol): PASS at conviction 3, PASS: chasing spike, no printed higher low, target too close, and a 1.2-day-old site. Vamp field with a 4.5% bundle. Farm risk (V1, V3, V6, V13).  
+  CA `catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq`
+- 07:18Z FMM (MIGRATED, $80,183 mcap, $3,678 5m vol): PASS at conviction 3, PASS: bottom buy with no catalyst, flow at 0.34x pace, and a vamp-field bundle cluster. Dumped 73% in under 2h and still falling. (V1, V3, V6)  
+  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
+- 07:16Z FlyTrader (DIP, $57,360 mcap, $10,303 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.55x the hour's pace, under 0.6x)  
+  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
+- 07:13Z CUBA (FINAL_STRETCH, $12,926 mcap, $21,667 5m vol): PASS at conviction 2, PASS. CUBA is four minutes old, has no catalyst, and its 29-copy theme is running at 0.14x pace. Blocker: too new, no catalyst, theme pace (V1, V6).  
+  CA `5w9G3xMEpgb9skPLE6jJxAcn1SBXyCmBVeBxahqcpump`
+- 07:13Z ZEAL (MIGRATED, $84,788 mcap, $34,529 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `5JLyogTyyEa1F29RYzvgYPpNHirtNVrtrD4nYyyRpump`
 - 07:09Z Imagine (MIGRATED, $1,073,193 mcap, $3,803 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
   CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
 - 06:49Z three (MIGRATED, $756,655 mcap, $2,629 5m vol): REJECT, Bundles: 10 linked wallet cluster(s) hold 34.2% of supply (>20%) (V17)  
@@ -86,16 +96,6 @@ Updated 2026-12-26T07:11:28Z (paper trading, never real money)
   CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
 - 06:27Z PIE (MIGRATED, $1,036,145 mcap, $2,860 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
   CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
-- 06:10Z PEPE++ (MIGRATED, $61,185 mcap, $5,201 5m vol): PASS at conviction 2, PASS: Pepe++ is a 73% dip off a $230k peak on a frog-clone story the radar already calls fading, with $5.2k 5m flow and a jagged 15m chart. Blocker: bottom buy with no rising narrative and no catalyst (V1, V6, V13).  
-  CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- 06:01Z Pyon (MIGRATED, $39,440 mcap, $2,329 5m vol): PASS at conviction 2, PASS. Pyon is a 74.6% drawdown with no story behind it, 17 copies of the ticker, and a bounce 29% above its higher low. Dead flow dressed as a dip. (V1, V6, V13)  
-  CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
-- 05:47Z FMM (MIGRATED, $249,439 mcap, $32,268 5m vol): PASS at conviction 2, PASS. FMM is a 1-hour-old pump.fun clone, 5m flow at 0.33x its hourly pace, no higher low, and one of 20 same-name copies. Flow below pace (V1, V6).  
-  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
-- 05:46Z FlyTrader (DIP, $49,675 mcap, $32,227 5m vol): PASS at conviction 3, PASS: vamp field, not the leader, and the site sells a $FLY token, not this CA. No catalyst for a bottom buy. (V1, V3, V13)  
-  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
-- 05:33Z Eden (FINAL_STRETCH, $15,502 mcap, $18,671 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
-  CA `7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,38 +106,38 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
   - ran: JESUS up to 1.65x  
     CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
-- RugCheck danger: blocked 30, ran 5, dumped 25, flat 0, open 0 (saving losses: keep it)
+- RugCheck danger: blocked 31, ran 5, dumped 26, flat 0, open 0 (saving losses: keep it)
   - ran: PQSOL up to 1.59x  
     CA `H1qCdzitM2CcFmXpWavTE3GGZmpUeMY5dPQruqPppump`
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
     CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
-- flow below pace: blocked 26, ran 3, dumped 20, flat 0, open 3 (saving losses: keep it)
+- flow below pace: blocked 25, ran 3, dumped 19, flat 1, open 2 (saving losses: keep it)
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
   - ran: JELLYINU up to 1.63x  
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
-- too new / sniping: blocked 22, ran 2, dumped 16, flat 2, open 2 (saving losses: keep it)
+- too new / sniping: blocked 23, ran 2, dumped 17, flat 2, open 2 (saving losses: keep it)
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- near the high / chasing: blocked 19, ran 2, dumped 16, flat 1, open 0 (saving losses: keep it)
+- near the high / chasing: blocked 20, ran 2, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: KEKIUS up to 2.38x  
     CA `3NB4NWyVC3zDyQzGmDeBWnwY4hZ9vLH6eUwcy3urpump`
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
 - bundles over the line: blocked 18, ran 0, dumped 17, flat 0, open 1 (saving losses: keep it)
-- falling knife (code): blocked 13, ran 4, dumped 8, flat 1, open 0 (saving losses: keep it)
-  - ran: KolMas up to 1.87x  
-    CA `3hZDcUFZLUUj6wyUmharAmySu5X7NhhXdddbCXvdpump`
+- falling knife (code): blocked 13, ran 3, dumped 8, flat 1, open 1 (saving losses: keep it)
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
+  - ran: JELLYINU up to 1.63x  
+    CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
 - other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: Elf up to 1.56x  
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
@@ -193,13 +193,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Trencher: The live meta is thin and it's fresh launches, not a theme. Sub-6h pump.fun, PumpSwap and Meteora launches at $4k to $60k caps are the only young flow, and they swing hard: MYSTERY is +430% over 1h on 0.73 buys, while Eden and NMM are both down 82-83%. Frog clones have the highest 5m volume (Pepe++ at $5.2k, 0.60 buys), but the crawler calls it fading while scan_movers shows +11.6% over 1h, so that's unresolved. Old names (PIE, Imagine, ZOGE, Jesus, CBUCKS) are dead at $49 to $2.9k 5m, and the Trump, Christmas and Newsom headlines don't appear in the movers at all. No coin clears the $10k 5m bar, so nothing qualifies as a MIGRATED or FINAL_STRETCH setup today: PASS on all. Research list only: Pepe++ and Pyon ($2.3k 5m, 0.66 buys, $39k cap, -9% over 1h) at conviction 4 until volume reaches $10k; MYSTERY is a chase I'd skip. The crawler's FMM, CHEWMOD and STARKT claims aren't in scan_movers, so I'm not using them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- CRM: $54,460 1h vol, $59,356 mcap, +333% 1h  
+- FlyTrader: $223,319 1h vol, $54,909 mcap, -57% 1h  
+  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
+- FMM: $128,796 1h vol, $80,729 mcap, -44% 1h  
+  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
+- ZEAL: $107,980 1h vol, $84,334 mcap, +100% 1h  
+  CA `5JLyogTyyEa1F29RYzvgYPpNHirtNVrtrD4nYyyRpump`
+- CRM: $73,936 1h vol, $60,187 mcap, +306% 1h  
   CA `E4K47jEdaXj8y2APXhpPVbJAbMv3LpqBTo2dfKmopump`
-- Eden: $17,986 1h vol, $2,212 mcap, -73% 1h  
-  CA `7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump`
-- Imagine: $12,624 1h vol, $1,073,193 mcap, -8% 1h  
-  CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
-- MYSTERY: $10,683 1h vol, $4,307 mcap, -56% 1h  
-  CA `13ZjQETFZFDNqsF4Xk1rUo11SduptY1vj1HXxo4M5Udf`
-- Pyon: $8,283 1h vol, $43,094 mcap, +2% 1h  
-  CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
+- CC: $52,102 1h vol, $37,405 mcap, +44% 1h  
+  CA `catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq`
