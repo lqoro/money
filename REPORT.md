@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T06:26:04Z (paper trading, never real money)
+Updated 2026-12-26T06:41:10Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 203 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3126 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
+- Watch log: 54 coins being followed, 3128 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-26T06:26:04Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 06:25Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 06:40Z: 5 coins, 5 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 06:33Z FMM (DIP, $93,138 mcap, $15,826 5m vol): PASS at conviction 2, PASS — DIP with 5m flow at 0.65x pace, no catalyst, and FMM isn't the leader of a 17-copy "fly" field. Sellers beat buyers on 5m. Falling knife, not a higher low (V1, V6).  
+  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
+- 06:31Z FlyTrader (MIGRATED, $141,127 mcap, $26,432 5m vol): PASS at conviction 3, PASS: flow at 0.76x pace, no printed higher low, and a 13-copy vamp field with a 5.2% bundle cluster. Blocker: flow below pace (V1, V3, V6).  
+  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
+- 06:27Z PIE (MIGRATED, $1,036,145 mcap, $2,860 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
+  CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
 - 06:10Z PEPE++ (MIGRATED, $61,185 mcap, $5,201 5m vol): PASS at conviction 2, PASS: Pepe++ is a 73% dip off a $230k peak on a frog-clone story the radar already calls fading, with $5.2k 5m flow and a jagged 15m chart. Blocker: bottom buy with no rising narrative and no catalyst (V1, V6, V13).  
   CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
 - 06:01Z Pyon (MIGRATED, $39,440 mcap, $2,329 5m vol): PASS at conviction 2, PASS. Pyon is a 74.6% drawdown with no story behind it, 17 copies of the ticker, and a bounce 29% above its higher low. Dead flow dressed as a dip. (V1, V6, V13)  
@@ -90,12 +96,6 @@ Updated 2026-12-26T06:26:04Z (paper trading, never real money)
   CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
 - 05:01Z FMM (MIGRATED, $218,312 mcap, $122,295 5m vol): PASS at conviction 4, PASS: no printed higher low, bottom-buy rule unmet (no catalyst, story not on the radar), and it's a 19-copy "Fly Market Making" field with a dead website and no X. Blockers: "no higher low", "no catalyst" (V1, V6, V3).  
   CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
-- 04:48Z STARKT (MIGRATED, $734,278 mcap, $39,092 5m vol): PASS at conviction 2, PASS — flow below pace (5m at 0.66x the hourly, theme 0.64x), 21% off a 0.9h-old migration that is still bleeding, and the "Claude backs Starknet" hook is a borrowed Anthropic repo, not a catalyst. (V1, V6, V13)  
-  CA `CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump`
-- 04:39Z Pepe++ (MIGRATED, $41,995 mcap, $44,757 5m vol): REJECT, LP only 66% burned/locked (V2, V3, V6)  
-  CA `B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump`
-- 04:34Z JellyStocks (DIP, $659,370 mcap, $14,862 5m vol): PASS at conviction 3, PASS — DIP with 5m flow at 0.65x pace, no catalyst, and 17 same-ticker copies in the field. Blocker: "flow below pace" (V1, V6).  
-  CA `4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
     CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
-- flow below pace: blocked 25, ran 3, dumped 20, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 26, ran 3, dumped 20, flat 0, open 3 (saving losses: keep it)
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
@@ -190,16 +190,16 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-The meta is barely there. Of 15 movers, 13 show under $2.3k of 5-minute volume, and FMM (Fly Market Making, CV7x...pump, $232k cap, 0.3h old, $126k 5m, +870% in the hour, 0.56 buy ratio) carries about 95% of the live flow. The only live theme is fresh pump.fun/pumpswap launches with finance and market-making jokes, but it is one coin, not a theme. Frog clones are fading (Pepe++ 5FsV at -50% on $2.3k 5m, B47D at -98%), and old names (Imagine, ZOGE, PIE, Jesus) are dead flow at $52 to $1.9k 5m on $50k to $1.7M caps. The Trump, Christmas and Newsom headlines are not in the movers, so they are news noise until volume follows. The crawler summary disagrees with scan_movers (CHEWMOD at $8.6k 5m versus 0 on scan, and STARKT, HOUSE and the 240k CA are not in the movers at all), so I trust scan_movers and am not researching those. Setup to research: FMM only, as a MIGRATED-screen candidate at conviction 4. The 9.7x hour and thin buy ratio are chase risk, so it is a pass unless holder, dev and bundle checks lift it to 5 or more. If it gets there, initials at 2x and a stop around -30%. Paper only, not financial advice.
+Trencher: The live meta is thin and it's fresh launches, not a theme. Sub-6h pump.fun, PumpSwap and Meteora launches at $4k to $60k caps are the only young flow, and they swing hard: MYSTERY is +430% over 1h on 0.73 buys, while Eden and NMM are both down 82-83%. Frog clones have the highest 5m volume (Pepe++ at $5.2k, 0.60 buys), but the crawler calls it fading while scan_movers shows +11.6% over 1h, so that's unresolved. Old names (PIE, Imagine, ZOGE, Jesus, CBUCKS) are dead at $49 to $2.9k 5m, and the Trump, Christmas and Newsom headlines don't appear in the movers at all. No coin clears the $10k 5m bar, so nothing qualifies as a MIGRATED or FINAL_STRETCH setup today: PASS on all. Research list only: Pepe++ and Pyon ($2.3k 5m, 0.66 buys, $39k cap, -9% over 1h) at conviction 4 until volume reaches $10k; MYSTERY is a chase I'd skip. The crawler's FMM, CHEWMOD and STARKT claims aren't in scan_movers, so I'm not using them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- Eden: $133,291 1h vol, $6,046 mcap, -75% 1h  
+- FlyTrader: $415,791 1h vol, $140,705 mcap, +109% 1h  
+  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
+- FMM: $292,400 1h vol, $92,871 mcap, -62% 1h  
+  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
+- Eden: $76,661 1h vol, $3,494 mcap, -88% 1h  
   CA `7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump`
-- NMM: $73,493 1h vol, $1,869 mcap, -82% 1h  
+- NMM: $73,519 1h vol, $1,853 mcap, -82% 1h  
   CA `BPmL21ee6yUhHxF9koybpnoRwvXNsX1CwWwjxLn8pump`
-- PEPE++: $32,469 1h vol, $60,649 mcap, +12% 1h  
-  CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- MYSTERY: $25,173 1h vol, $9,347 mcap, +430% 1h  
+- MYSTERY: $19,596 1h vol, $6,492 mcap, +66% 1h  
   CA `13ZjQETFZFDNqsF4Xk1rUo11SduptY1vj1HXxo4M5Udf`
-- CRM: $12,268 1h vol, $19,798 mcap, +61% 1h  
-  CA `E4K47jEdaXj8y2APXhpPVbJAbMv3LpqBTo2dfKmopump`
