@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T09:27:54Z (paper trading, never real money)
+Updated 2026-12-26T09:43:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
-- Watch log: 45 coins being followed, 3158 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 46 coins being followed, 3160 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,15 @@ Updated 2026-12-26T09:27:54Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 09:27Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
+- 09:42Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 09:40Z Freenet (MIGRATED, $74,129 mcap, $22,316 5m vol): REJECT, Top 10 hold 25.0% ex-pool (>25%) (V13)  
+  CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
+- 09:36Z TFLY (FINAL_STRETCH, $13,070 mcap, $3,142 5m vol): PASS at conviction 3, PASS — TFLY is a 2-hour-old, 14-copy fly field with a bundle cluster inside it, a +25.6% 5m spike, and no printed higher low. Blocker: chasing spike, split crowd, no catalyst (V1, V3, V6).  
+  CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
+- 09:33Z FlyTrader (MIGRATED, $341,363 mcap, $21,061 5m vol): PASS at conviction 3, PASS — 12 copies of the ticker, one linked bundle holds 9%, and it's up about 7x off its hour low with no higher low printed. Split crowd, no structure (V1, V3, V6).  
+  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
 - 09:16Z ZEAL (MIGRATED, $203,198 mcap, $141,395 5m vol): REJECT, LP only 65% burned/locked (V2, V3, V6)  
   CA `6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump`
 - 09:10Z FMM (MIGRATED, $56,070 mcap, $1,639 5m vol): REJECT, 5m volume $1,639 is dead (<$2,000) (V1)  
@@ -90,16 +96,10 @@ Updated 2026-12-26T09:27:54Z (paper trading, never real money)
   CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
 - 08:45Z zMeme (MIGRATED, $82,671 mcap, $33,047 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `CvUcSSchra9LkFjJTAHr6hLdSF92BhtmQJmE8pAKpump`
-- 08:42Z Pyon (DIP, $65,435 mcap, $1,872 5m vol): REJECT, 5m volume $1,872 is dead (<$2,000) (V1)  
-  CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
-- 08:36Z ARRAKEEN (MIGRATED, $271,454 mcap, $100,881 5m vol): REJECT, RugCheck danger: Top 10 holders high ownership  
-  CA `3oUZobaFH3gdcfTYG6vswQVBYtqpNBDj1faf3Mofpump`
-- 08:24Z FMM (MIGRATED, $49,728 mcap, $3,266 5m vol): PASS at conviction 3, PASS: falling knife in a copycat field. Down 83% from a $294k peak with no higher low printed, and the meta it rides is fading. (V1, V6, V13)  
-  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 47, ran 7, dumped 32, flat 6, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 48, ran 7, dumped 32, flat 6, open 3 (saving losses: keep it)
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
@@ -113,22 +113,29 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
     CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
-- flow below pace: blocked 25, ran 5, dumped 19, flat 1, open 0 (saving losses: keep it)
-  - ran: NICHOLAS up to 1.63x  
-    CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
+- flow below pace: blocked 23, ran 3, dumped 19, flat 1, open 0 (saving losses: keep it)
   - ran: CI up to 1.5x  
     CA `GQAthKNHV9coigwCivcALtMy7vHigLsPypeWEnBKpump`
   - ran: JELLYINU up to 1.63x  
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
-- too new / sniping: blocked 23, ran 2, dumped 17, flat 4, open 0 (saving losses: keep it)
+  - ran: PEPE++ up to 1.71x  
+    CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
+- too new / sniping: blocked 22, ran 2, dumped 16, flat 4, open 0 (saving losses: keep it)
   - ran: BIT up to 1.6x  
     CA `569Km53Gy6mgr5fvDAfFJS7WP2gnk6C5df1LzB92Dbit`
   - ran: XMASMOON up to 1.71x  
     CA `4begi4sT8xAHeeqwEZEoa9qPUrtGLD6bn3wKKAPKpump`
-- near the high / chasing: blocked 19, ran 1, dumped 16, flat 1, open 1 (saving losses: keep it)
+- near the high / chasing: blocked 19, ran 1, dumped 15, flat 1, open 2 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
 - bundles over the line: blocked 18, ran 0, dumped 17, flat 0, open 1 (saving losses: keep it)
+- falling knife / no higher low: blocked 12, ran 3, dumped 6, flat 1, open 2 (saving losses: keep it)
+  - ran: RIFFLE up to 2.23x  
+    CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
+  - ran: STACK up to 1.79x  
+    CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
+  - ran: FMM up to 2.14x  
+    CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
 - other: blocked 12, ran 4, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: Elf up to 1.56x  
     CA `CJNHNXpCSNfaFXnyTsV4kyugbC3YkEyjiqqs45K8pump`
@@ -136,11 +143,6 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
   - ran: ZTRADE up to 2.36x  
     CA `EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump`
-- falling knife / no higher low: blocked 11, ran 2, dumped 6, flat 1, open 2 (saving losses: keep it)
-  - ran: RIFFLE up to 2.23x  
-    CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
-  - ran: STACK up to 1.79x  
-    CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
 - falling knife (code): blocked 11, ran 3, dumped 7, flat 1, open 0 (saving losses: keep it)
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
@@ -188,16 +190,16 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta, from scan_movers only: fresh pump.fun and PumpSwap launches under about 3 hours old, mostly cute, animal and trader jokes. Cats are rising: CC (Cat Cursor, $42k cap, +45% 1h, $4.5k 5m, 0.51 buys) and Fuku chan (+151% 1h on $329 5m, 0.86 buys, too thin to trust). The fly/trader joke is split: FlyTrader ($68k cap, $5.3k 5m, 0.55 buys, +41% 1h) is holding while FMM ($49k cap, -42% 1h) is fading. The loudest mover is AATS (Artificially Alive, about 6 minutes old, $31k cap, $39k 5m, 0.57 buys); its 5m volume exceeds its cap, so it is either a real frenzy or wash, and it is the first thing to check. mort (+234% 1h on $6k 5m) is a chase I'd skip, and the old coins are dead (PIE, Imagine, three.ws, ZOGE at $4 5m). Setups to research: AATS and FlyTrader, with CC if its volume lifts; none is a buy yet because they are minutes old and holder, dev and bundle checks haven't run. The crawler's meta_summary doesn't match its own scan_movers data (CUBA and ZEAL aren't in the list, CC shows $42k not $37k, MYSTERY is -0.3% 1h not +778%), and its Trump/Christmas/Pepe stories don't show up in the movers, so I used the raw numbers only. Paper only, not financial advice.
+The movers show a meta of fresh pump.fun/PumpSwap launches with animal and fly-trader jokes, and the flow is concentrated in one coin. ZEAL (Anonymous Zebra, about 6 min old, $201k cap, $142k 5m, 0.67 buys, +193% 1h) is the only mover clearing the $10k 5m bar, and $142k of volume on a $201k cap is either a real frenzy or wash, so it's the first thing to check. Animals and flies are the two themes across several coins: TFLY (Theseus Fly, $11k, +43% 1h, 0.56 buys, but only $566 5m) and PYON ($56k, 0.62 buys, flat) are holding, while FMM (Fly Market Making, -4% 1h, 0.39 buys) and CC (Cat Cursor, -19% 1h in the scan) are fading. The crawler's summary doesn't match its own movers: AATS is now $2k with $5 of 5m volume and -92% 1h (not $31k), CC is -19% (not +45%), and the Trump, Christmas and Pepe stories don't appear in the movers, so the news isn't driving this. Setups to research, none a buy yet: ZEAL only if 5m volume holds above $10k and buys stay near 0.6 once it's an hour old (I don't chase minute-old pairs), and TFLY only if its 5m volume climbs past $2k. zMeme, mort, MYSTERY and the old coins are dead; ignore them. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
 - ZEAL: $305,050 1h vol, $200,829 mcap, +193% 1h  
   CA `6RT58Uc1fZAFkb3QQWLjSi6M9foW7cYu8iAEj5G6pump`
-- AATS: $111,807 1h vol, $2,156 mcap, -91% 1h  
+- Freenet: $299,783 1h vol, $75,816 mcap, +207% 1h  
+  CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
+- FlyTrader: $206,583 1h vol, $341,040 mcap, +155% 1h  
+  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
+- zMeme: $109,102 1h vol, $1,142 mcap, -98% 1h  
+  CA `CvUcSSchra9LkFjJTAHr6hLdSF92BhtmQJmE8pAKpump`
+- AATS: $24,692 1h vol, $2,367 mcap, -91% 1h  
   CA `ARbT279EqmKsiALLh8HWz3Y21BfE9qytVKsW5T6gpump`
-- FMM: $32,164 1h vol, $57,459 mcap, -4% 1h  
-  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
-- CC: $21,735 1h vol, $30,807 mcap, -19% 1h  
-  CA `catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq`
-- MYSTERY: $20,895 1h vol, $6,125 mcap, -53% 1h  
-  CA `rU2zRiVQqviCpctv9RLgJs3c7PWnXQWZCGbZqfgwhGu`
