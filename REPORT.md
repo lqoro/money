@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T16:46:46Z (paper trading, never real money)
+Updated 2026-12-26T17:01:52Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 210 routine calls and 0 plan-limit hits in 48h
-- Watch log: 42 coins being followed, 3209 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 43 coins being followed, 3210 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-26T16:46:46Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 16:46Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
+- 17:01Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 16:58Z BBLX (MIGRATED, $73,665 mcap, $9,996 5m vol): REJECT, Top 10 hold 32.1% ex-pool (>25%) (V13)  
+  CA `FTm1bfhjFwbecFL5EeFXb5hU6Rj6jnV72szmAMWFpump`
+- 16:57Z Happyfeet (MIGRATED, $61,084 mcap, $5,598 5m vol): PASS at conviction 2, PASS — flow below pace, no printed higher low, and this CA isn't the Happyfeet theme leader. 23 copies splitting one crowd. Farm bait until proven otherwise (V1, V3).  
+  CA `DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump`
 - 16:44Z HCOPY (FINAL_STRETCH, $13,807 mcap, $2,231 5m vol): REJECT, Top 10 hold 30.9% ex-pool (>25%) (V13)  
   CA `3sBWZvBCQXgpSL5f6E5Sc1yW7HXvbbNK6RnxJRSppump`
 - 16:42Z PPL (MIGRATED, $42,427 mcap, $56,972 5m vol): PASS at conviction 3, PASS: PPL is 4 minutes old, up 71% on 5m at 12x the hourly pace, and sitting 7% off its own high. That's a spike being chased, not a pullback. Too new, no printed higher low. (chasing spike / too new / no higher low)  
@@ -92,14 +96,10 @@ Updated 2026-12-26T16:46:46Z (paper trading, never real money)
   CA `46V32XAUWodVJ6kaGTetevXSjbQUrxM5sX6wtn6Xpump`
 - 16:17Z Pyon (MIGRATED, $132,248 mcap, $2,081 5m vol): PASS at conviction 3, PASS: 5m flow is 0.41x its hourly pace, no printed higher low, and the Japanese-ticker theme is fading. Blocker: "flow below pace" (V1, V6).  
   CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
-- 16:12Z Happyfeet (MIGRATED, $79,813 mcap, $31,235 5m vol): PASS at conviction 2, PASS: 20 minutes old, 3.8% off an $83k peak after +115% in 5m, and one of 19 copies of the same name. Chasing a spike with no higher low (V1, V6, V13).  
-  CA `DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump`
-- 16:09Z SolZ (DIP, $36,593 mcap, $4,029 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.17x the hour's pace, under 0.6x)  
-  CA `HUdczrVvaQ4VejmSNpcrz7jThiqZZpTY8och6QtXpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
-- top 10 over 25%: blocked 50, ran 8, dumped 33, flat 7, open 2 (saving losses: keep it)
+- top 10 over 25%: blocked 51, ran 8, dumped 35, flat 7, open 1 (saving losses: keep it)
   - ran: RESIST up to 2.38x  
     CA `2u6j2HGmT6GvkLYNXnahSakb224FPLjThZyQfXUbznfc`
   - ran: Christmas up to 1.73x  
@@ -120,14 +120,14 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
   - ran: PEPE++ up to 1.71x  
     CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- too new / sniping: blocked 22, ran 0, dumped 16, flat 4, open 2 (saving losses: keep it)
 - bundles over the line: blocked 21, ran 0, dumped 20, flat 1, open 0 (saving losses: keep it)
+- too new / sniping: blocked 21, ran 0, dumped 17, flat 4, open 0 (saving losses: keep it)
 - near the high / chasing: blocked 20, ran 2, dumped 16, flat 1, open 1 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: TFLY up to 1.98x  
     CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
-- falling knife (code): blocked 13, ran 2, dumped 9, flat 1, open 1 (saving losses: keep it)
+- falling knife (code): blocked 13, ran 2, dumped 10, flat 1, open 0 (saving losses: keep it)
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
   - ran: JELLYINU up to 1.63x  
@@ -189,13 +189,13 @@ No edge after costs. Under the simple plan, every setup and every stage loses mo
 The meta right now is fresh pump.fun launches under about an hour old pulling real buyers. Hinode (The Unbothered Capybara, $51k mcap, $53k 5m, buy 0.67, +102% 1h), Inkfold ($38k, $60k 5m, buy 0.57, 0.1h old) and the original Happyfeet CA ($69k, $34k 5m, buy 0.53, +163% 1h) share a cute-character look, and the news (Trump, Pepe, Doge, Christmas) doesn't appear in the movers at all. The fading side is the same launch style after the pop: IQ276, BTC3, PS5 Jailbreak and Stock Market Maker are down 73-98% in an hour with almost no 5m volume, Pyon (15h, $131k) has $2.3k 5m, and Imagine and BBLX are dead on flow. Setups to research, not buy: Hinode, Inkfold and Happyfeet's original are the only names clearing the $10k 5m bar with buyers ahead of sellers. Happyfeet's second CA (-79% 1h, buy 0.46) looks like a copy of the first, so run a similar-tokens check on it first. The crawler's LEVY ($7.3k mcap) and Stock Market Maker ($10.3k mcap, $17.8k 5m) figures don't match scan_movers ($1.9k and $2.2k mcap, near-zero 5m), so I dropped both; SolZ isn't in the scan, so its flow is unverified. Holder, dev and bundle checks haven't run on any of these yet, and each one needs them before any entry. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- IQ276: $318,214 1h vol, $2,877 mcap, -89% 1h  
-  CA `8663k6JAKv9RCV8kathSNQtm6G1fLgaQ8XPdDR6Bpump`
-- Happyfeet: $205,961 1h vol, $4,632 mcap, -82% 1h  
+- Happyfeet: $389,267 1h vol, $61,007 mcap, +70% 1h  
+  CA `DdeWPm6gfPyUvxuHP577LFMFF48DTgyhucg2rYa6pump`
+- Happyfeet: $207,570 1h vol, $3,331 mcap, -87% 1h  
   CA `HqJTNcAB8zMCA6h8jbU27DDBHGqBcXRpeZc2Cn13DZTx`
 - Hinode: $116,670 1h vol, $50,937 mcap, +102% 1h  
   CA `9FLhYmBcX2oGLZ1HnHqWAhPH6DPV3SsWQKDTBBf7pump`
-- BTC3: $65,780 1h vol, $1,114 mcap, -99% 1h  
-  CA `ARFfA63coNk1GpeENETFdWsYwfRpxeVPSr2dbFoEpump`
-- Pyon: $61,706 1h vol, $131,113 mcap, +22% 1h  
-  CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
+- IQ276: $78,986 1h vol, $2,374 mcap, -95% 1h  
+  CA `8663k6JAKv9RCV8kathSNQtm6G1fLgaQ8XPdDR6Bpump`
+- PPL: $60,289 1h vol, $39,604 mcap, +60% 1h  
+  CA `EKwWFQ4CH5rBSRPLtryJgCpxdGtSMghK4XqTRR8Kpump`
