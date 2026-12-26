@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T11:44:10Z (paper trading, never real money)
+Updated 2026-12-26T11:59:14Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
 - Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 208 routine calls and 0 plan-limit hits in 48h
-- Watch log: 38 coins being followed, 3175 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Watch log: 37 coins being followed, 3177 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,11 @@ Updated 2026-12-26T11:44:10Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 11:43Z: 3 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 11:58Z: 3 coins, 2 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 11:57Z Freenet (DIP, $212,829 mcap, $9,755 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.15x the hour's pace, under 0.6x)  
+  CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
 - 11:31Z ZEAL (MIGRATED, $77,692 mcap, $2,782 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
   CA `DmXCkZ8RfDb9vDoxgzkkrP113Vb8hRAR1KnNtSbMpump`
 - 11:22Z GROK (no setup, $27,968 mcap, $3,687 5m vol): REJECT, No setup fits: not Final Stretch, not a migrated runner, not a healthy dip  
@@ -94,8 +96,6 @@ Updated 2026-12-26T11:44:10Z (paper trading, never real money)
   CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
 - 09:36Z TFLY (FINAL_STRETCH, $13,070 mcap, $3,142 5m vol): PASS at conviction 3, PASS — TFLY is a 2-hour-old, 14-copy fly field with a bundle cluster inside it, a +25.6% 5m spike, and no printed higher low. Blocker: chasing spike, split crowd, no catalyst (V1, V3, V6).  
   CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
-- 09:33Z FlyTrader (MIGRATED, $341,363 mcap, $21,061 5m vol): PASS at conviction 3, PASS — 12 copies of the ticker, one linked bundle holds 9%, and it's up about 7x off its hour low with no higher low printed. Split crowd, no structure (V1, V3, V6).  
-  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
   - ran: JESUS up to 1.65x  
     CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
-- RugCheck danger: blocked 32, ran 5, dumped 26, flat 0, open 1 (saving losses: keep it)
+- RugCheck danger: blocked 32, ran 5, dumped 27, flat 0, open 0 (saving losses: keep it)
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
@@ -131,7 +131,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
   - ran: TFLY up to 1.98x  
     CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
 - bundles over the line: blocked 18, ran 0, dumped 17, flat 0, open 1 (saving losses: keep it)
-- falling knife (code): blocked 13, ran 3, dumped 9, flat 1, open 0 (saving losses: keep it)
+- falling knife (code): blocked 14, ran 3, dumped 9, flat 1, open 1 (saving losses: keep it)
   - ran: GOAT up to 1.51x  
     CA `6bctRewKLjwwx8GqeRB1iywLgQz2HZGVjKKMNouZpump`
   - ran: ZQASH up to 1.59x  
@@ -145,7 +145,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
   - ran: FMM up to 2.14x  
     CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
-- other: blocked 12, ran 3, dumped 9, flat 0, open 0 (saving losses: keep it)
+- other: blocked 11, ran 3, dumped 8, flat 0, open 0 (saving losses: keep it)
   - ran: log(x)ball up to 3.01x  
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
   - ran: ZTRADE up to 2.36x  
@@ -195,13 +195,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 Trencher read: the only mover with real flow is Freenet (FreenetOrg, PumpSwap, $215k cap, $104k 5m, 0.61 buy ratio), and it's cooling, down 38% in the hour after its spike. That makes it a dip candidate, not a chase. The rest of the list shares a launch style, not a story: sub-5-day-old PumpSwap jokes with cute, animal or Japanese names (Fuku chan, Pyon, Cat Cursor, mittens, Anonymous Zebra). Their 1h gains (ZEAL +80%) sit on 5m volume of $155 to $2.8k, which is fading meme noise, not a meta. Fly names (TFLY, down 71% on $185 5m) and the Grok-named GROK (+192% 1h on $4.1k 5m) follow the same thin pattern, and the old $1M+ coins (Imagine, PIE, ZOGE, three.ws, CBUCKS) have almost no 5m flow. The Trump, Christmas, Pepe and Dogecoin headlines show up in none of the movers, so the news isn't the meta right now. Setup to research: Freenet, only if 5m volume holds above $10k and buyers keep stepping in on the dip, with the stop below the dip low. Holder, dev and bundle checks still run before any entry. I'm trusting scan_movers JSON over the crawler summary, which lists coins not in the JSON and a different Freenet move (+466%). Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- zMeme: $185,692 1h vol, $57,492 mcap, -27% 1h  
-  CA `Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump`
+- Freenet: $784,861 1h vol, $210,310 mcap, -3% 1h  
+  CA `4fLuSiBTiMsJRmYqnY5sGuVsaDR7UwRt3cZTur4npump`
 - ZEAL: $107,609 1h vol, $79,096 mcap, +80% 1h  
   CA `DmXCkZ8RfDb9vDoxgzkkrP113Vb8hRAR1KnNtSbMpump`
-- GROK: $39,832 1h vol, $30,685 mcap, +192% 1h  
-  CA `FhyztwJ7MDiEHAhboYGCuKx1nabfCbjufrQNeDwwWieQ`
-- TFLY: $30,218 1h vol, $7,225 mcap, -71% 1h  
-  CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
-- CC: $12,349 1h vol, $15,373 mcap, -41% 1h  
+- zMeme: $33,616 1h vol, $53,627 mcap, -15% 1h  
+  CA `Dmbdo5JHdF3i1KRK9M5RiEZ4NtxaCPKHfqBHYmHppump`
+- DUCKY: $24,969 1h vol, $3,266 mcap, +10% 1h  
+  CA `HA1MqEMj8JTCDVt21B62hs9f2Q8geRsHUnMYyZhEpump`
+- CC: $12,466 1h vol, $22,922 mcap, +25% 1h  
   CA `catcGFMatG2qR1SrX2BL5HTQpcTNt5FNzLr4QnxZdjq`
