@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T19:33:02Z (paper trading, never real money)
+Updated 2026-12-26T19:48:13Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 205 routine calls and 0 plan-limit hits in 48h
-- Watch log: 53 coins being followed, 3225 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 207 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 3225 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,17 @@ Updated 2026-12-26T19:33:02Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 19:32Z: 6 coins, 5 with pairs, 0 passed the market filters, 0 researched
+- 19:47Z: 5 coins, 3 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 19:41Z IMP (MIGRATED, $47,751 mcap, $38,661 5m vol): PASS at conviction 3, PASS: chasing spike, no higher low, too new. It's a copy in a 9-coin pump.fun field, and that field is fading. (V1, V6)  
+  CA `Cqeg5FMF5uJ28vhz4mnCyyxfv2marTMuUCVjyY7hVXd9`
+- 19:36Z BLASTED (DIP, $93,387 mcap, $16,342 5m vol): PASS at conviction 3, PASS — DIP with no printed higher low, theme pace 0.47x and no catalyst. Blasted is a word-meme, 2h old, and the 70% dump is still printing. (V1, V6, V13)  
+  CA `9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump`
+- 19:35Z BRICK (FINAL_STRETCH, $15,604 mcap, $27,484 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `i9XU6uvNJTxsb47YrANSg7FU4BysGjxociy5xLbrick`
+- 19:33Z TELEPAD (MIGRATED, $109,358 mcap, $113,936 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
+  CA `Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump`
 - 19:20Z PAIR (FINAL_STRETCH, $16,889 mcap, $4,267 5m vol): REJECT, Top 10 hold 25.4% ex-pool (>25%) (V13)  
   CA `G3GqqK7VBnkudpNnCZhTUYADrqpDvunrzAfbHEwX1jyJ`
 - 19:19Z ZANT (MIGRATED, $398,545 mcap, $34,251 5m vol): REJECT, LP only 61% burned/locked (V2, V3, V6)  
@@ -88,14 +96,6 @@ Updated 2026-12-26T19:33:02Z (paper trading, never real money)
   CA `73KEeEpFnCYME7Jyyw6viR7xodST1U7ovAHcLovypump`
 - 18:55Z Pyon (MIGRATED, $148,030 mcap, $2,094 5m vol): PASS at conviction 3, PASS. Pyon is 17.8% off its high on $2.1k of 5m volume at 0.94x pace, and the copy-field leader has no printed higher low. Blocker: flow below pace. Also no printed higher low and a fan-account X. (V1, V6, V13)  
   CA `75di7CCrMEZCuWRutH5CXHW2pNAmhLCRfWhMZFSBpump`
-- 18:50Z BLASTED (DIP, $113,600 mcap, $16,450 5m vol): REJECT, Dip with fading attention is a falling knife, not a dip (5m at 0.46x the hour's pace, under 0.6x)  
-  CA `9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump`
-- 18:49Z ATTENTION (MIGRATED, $43,932 mcap, $4,113 5m vol): REJECT, Top 10 hold 26.5% ex-pool (>25%) (V13)  
-  CA `BA6Pxj7DLea743T4PqCXA5WbeCL9AsCFVDhjb57upump`
-- 18:34Z ZANT (MIGRATED, $71,008 mcap, $53,239 5m vol): REJECT, RugCheck danger: Creator history of rugged tokens  
-  CA `dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump`
-- 18:31Z FERUS (FINAL_STRETCH, $14,853 mcap, $25,761 5m vol): PASS at conviction 2, PASS. FERUS is up 766% in 5m on 12x its hourly pace, with no X, no site, no story and top 10 at 23.9%. That's a spike, not a setup (V1, V6, V13).  
-  CA `E8QzsxUeVsECNSMes6nMJDvJhq45utHD6xvSCw8gpump`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -106,7 +106,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `3ikRLUUYS153cHXEgmcZuayt6y9De2gtbR6pp2VFpump`
   - ran: JESUS up to 1.65x  
     CA `8zD4ckMYmxGU9oMBtV2YeJAdyJMS5kduN2C63bTepump`
-- RugCheck danger: blocked 34, ran 5, dumped 27, flat 0, open 2 (saving losses: keep it)
+- RugCheck danger: blocked 36, ran 6, dumped 28, flat 0, open 2 (saving losses: keep it)
   - ran: ULTRON up to 1.78x  
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
@@ -123,10 +123,10 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `C9VuAHASjyagP4bdSdLV8z2XsuHYLo1qiamYwAnEpump`
   - ran: PEPE++ up to 1.71x  
     CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
+- too new / sniping: blocked 20, ran 0, dumped 15, flat 4, open 1 (saving losses: keep it)
 - near the high / chasing: blocked 19, ran 1, dumped 16, flat 2, open 0 (saving losses: keep it)
   - ran: TFLY up to 1.98x  
     CA `H2u3sszKhW6PoM4uK73Q6cTesZFttVZB1fFo6yzipump`
-- too new / sniping: blocked 19, ran 0, dumped 15, flat 4, open 0 (saving losses: keep it)
 - falling knife (code): blocked 15, ran 2, dumped 11, flat 1, open 1 (saving losses: keep it)
   - ran: ZQASH up to 1.59x  
     CA `67xChm6KNRBuWXrW74Xarp3VayzYgC4x2Eiug9qpump`
@@ -139,7 +139,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump`
   - ran: TEX up to 2.12x  
     CA `5YxYkQhDy9dAb4tk3MUngR8unHpXWJneRMfXFGuACTEX`
-- falling knife / no higher low: blocked 7, ran 2, dumped 3, flat 1, open 1 (mixed)
+- falling knife / no higher low: blocked 8, ran 2, dumped 3, flat 1, open 2 (mixed)
   - ran: STACK up to 1.79x  
     CA `4qz4JjW7zv8mr1PT3o7szqSce72gFz8vuAaZMBQstack`
   - ran: FMM up to 2.14x  
@@ -184,16 +184,16 @@ No edge after costs. Under the simple plan, every setup and every stage loses mo
 - [2026-11-02 20:25] I expected Slingoor, a clean MIGRATED leader with $25k of 5m flow at pace and a 0.77 buy share, to retest its $408k high from $304k. It never went green (0.98x peak) and hit the -20% stop in 2 minutes, a -$2.86 probe. My own thesis admitted there was no printed higher low after a peak only 6 minutes old, so this confirms the money-shape rule: buy share and flow are not structure (V1, V6). Next time a MIGRATED pullback with no higher low above the hourly low is a PASS with blocker "no higher low", not a probe. This is one loss, so it adds no new ban beyond the rule I already have.
 
 ## Meta right now
-Meta: fresh pump.fun/pumpswap launches with cute mascot or absurd names, most under an hour old, pumping hard then fading (Anonymous Ant, Happyfeet, Deep Fried, Ferus, didi camel). A "2027 will be great" future-hype pair (WIN, 2027WBG) is mostly dead, and Baby Zoge is Doge-adjacent but has zero 5m volume at 11 hours old. The news (Trump, Pepe, Doge, Christmas) isn't in the movers, so it isn't driving this. Rising with real flow: ZANT (Anonymous Ant, $74k mcap, $53k 5m, 63% buys, +74% 1h) and FERUS ($13.7k mcap, $18k 5m, 56% buys, six minutes old, +699% 1h), both research-only; spike-and-fade is the default here, so the stop has to be tight and the holder, dev and bundle checks decide it. Fading: WIN (-95%), OSEIBO (-80%, zero 5m), Happyfeet (-68%), TOMMY (-38%), MM (-32%). The crawler's OSEIBO/BLASTED +725%/+593% figures and its didi camel CA (FK8P...) don't match scan_movers, so I'm ignoring them. The two didi camel CAs in the scan (9GC5... at $31k, Cras9... at $10k) are a copy cluster, so a similar-tokens check comes before either. Paper only, not financial advice.
+Meta: fresh pump.fun/PumpSwap launches with animal mascots and absurd or utility-joke names, most under 3 hours old, with flow concentrated in the newest coins. Three themes repeat across several movers: animal mascots (Anonymous Ant/ZANT, didi camel, Ferus, Elf Pepe), joke "utility" names (Infinite Money Printer, Call2Earn, Bumpo Perps, Attention), and a clone wave (two didi camel CAs, so run a similar-tokens check first). Rising with real buyers: TELEPAD (6 min old, $115k 5m on a $122k mcap, 86% buys, so hot it could be bots or bundles and needs the bundle check first), IMP (6 min old, $35k 5m, 60% buys), and BRICK (+668% 1h, $27k 5m, 57% buys, still on the bonding curve). Fading: PRINT (-95%), didi FK8P ($0 5m), C2E (-59%), BLASTED (-54%), so this is spike-and-fade and any entry needs a tight stop, with holder, dev and bundle checks deciding it. Setups to research, not buy: TELEPAD and IMP as the fresh-flow names, and ZANT only if its 1h run holds above its 5m volume base. The crawler's FERUS and ZANT figures don't match scan_movers, so I used scan_movers. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- FRIED: $436,471 1h vol, $201,887 mcap, +201% 1h  
-  CA `Ef15LCcLDPmu3UGDHpJC12ytnfKMWBuaTD3FtgmZpump`
 - ZANT: $336,634 1h vol, $398,545 mcap, +443% 1h  
   CA `dtnW33eVqxCNvt3cFTHe6hYWmBwPyHtjnwdQ6Cjpump`
-- didi: $168,048 1h vol, $1,428 mcap, -98% 1h  
+- BLASTED: $231,552 1h vol, $94,015 mcap, -54% 1h  
+  CA `9DmmqVkxZwVo1wSgc9o6tvZoYcsC3eo3X8M8LJzWpump`
+- TELEPAD: $191,759 1h vol, $122,398 mcap, +126% 1h  
+  CA `Fx3QHv1rM7f94X3p2iumnzbWG9f1v1YmjxS1DVakpump`
+- didi: $121,938 1h vol, $1,431 mcap, -99% 1h  
   CA `FK8PvXJdhqNUGmSUJ36XVNwAS9xmS1fAT5ZFuq4kpump`
-- WIN: $72,989 1h vol, $1,577 mcap, -99% 1h  
-  CA `6o71azzd6dZCiFyjkzb9CbSwBeEQEMa3qy9SDPCfpump`
-- PAIR: $57,739 1h vol, $16,889 mcap, +871% 1h  
-  CA `G3GqqK7VBnkudpNnCZhTUYADrqpDvunrzAfbHEwX1jyJ`
+- ATTENTION: $64,700 1h vol, $20,993 mcap, -32% 1h  
+  CA `BA6Pxj7DLea743T4PqCXA5WbeCL9AsCFVDhjb57upump`
