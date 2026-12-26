@@ -1,13 +1,13 @@
 # Trencher live report
 
-Updated 2026-12-26T05:40:33Z (paper trading, never real money)
+Updated 2026-12-26T05:55:47Z (paper trading, never real money)
 
 - Equity: $74.23 (-25.8% vs $100 start)
 - Closed trades: 22, 3 wins
 - Fees paid: $14.78 (axiom $2.81, network $9.18, pool $2.66), plus $4.15 lost to slippage
 - New trades: WATCH-ONLY (scans and decides, buys nothing)
-- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 200 routine calls and 0 plan-limit hits in 48h
-- Watch log: 58 coins being followed, 3117 filed, 0 would-buys (6h follow, sampled every 2 min)
+- Brain: subscription, claude-haiku-5-5 for routine calls, claude-opus-5-5 for the daily review; 202 routine calls and 0 plan-limit hits in 48h
+- Watch log: 57 coins being followed, 3120 filed, 0 would-buys (6h follow, sampled every 2 min)
 
 ## Scorecard (after fees)
 - 22 closed, 3 won (14%), net $-25.79
@@ -73,9 +73,13 @@ Updated 2026-12-26T05:40:33Z (paper trading, never real money)
   CA `H4gHnZ3NCU7Z9XQwGX6YYJNyieGEW8pqwGRUcdSxpump`
 
 ## Last scan
-- 05:39Z: 1 coins, 1 with pairs, 0 passed the market filters, 0 researched
+- 05:54Z: 4 coins, 4 with pairs, 0 passed the market filters, 0 researched
 
 ## Coins it looked at, and why it passed
+- 05:47Z FMM (MIGRATED, $249,439 mcap, $32,268 5m vol): PASS at conviction 2, PASS. FMM is a 1-hour-old pump.fun clone, 5m flow at 0.33x its hourly pace, no higher low, and one of 20 same-name copies. Flow below pace (V1, V6).  
+  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
+- 05:46Z FlyTrader (DIP, $49,675 mcap, $32,227 5m vol): PASS at conviction 3, PASS: vamp field, not the leader, and the site sells a $FLY token, not this CA. No catalyst for a bottom buy. (V1, V3, V13)  
+  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
 - 05:33Z Eden (FINAL_STRETCH, $15,502 mcap, $18,671 5m vol): REJECT, Top 10 hold 29.4% ex-pool (>25%) (V13)  
   CA `7wt1yWvwu9e2vaXEaA7WwsnuUEKmyKMAFZtkSwfnpump`
 - 05:25Z PEPE++ (MIGRATED, $50,762 mcap, $2,202 5m vol): PASS at conviction 2, PASS: frog meta is fading, no catalyst, and this is a 78% drawdown with flow at 0.57x pace. Blocker "dead story" (V1, V6).  
@@ -92,10 +96,6 @@ Updated 2026-12-26T05:40:33Z (paper trading, never real money)
   CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
 - 04:27Z Imagine (MIGRATED, $1,326,246 mcap, $2,395 5m vol): REJECT, Dev holds 2.0% (>1%) (V13, V17)  
   CA `EpFTb2XcGiMyGLykZ9VYmyPWz2AHEwAggqSbwJpypump`
-- 04:09Z HOUSE (FINAL_STRETCH, $22,701 mcap, $5,926 5m vol): REJECT, Top 10 hold 27.1% ex-pool (>25%) (V13)  
-  CA `GirknhWaAzif5rqpRnWzKTpWCWiPmENP7qv1nrLepump`
-- 04:05Z PIE (MIGRATED, $1,113,402 mcap, $3,022 5m vol): REJECT, Top 10 hold 25.2% ex-pool (>25%) (V13)  
-  CA `aqQRs3UJmHs7ktoLo46HZAzvG9P3oCoZ41nENqFbory`
 
 ## What its skips did next (last 48h)
 A skip "ran" if the coin reached the first target (1.5x) from the skip price before a 20% drop, "dumped" if the drop came first. Sampled every 10 min, followed 6h.
@@ -113,7 +113,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `ALXj4BYUA19qwPsdamekep1Dr7tpPXwYtEToou8gpump`
   - ran: TRANSPARENCY up to 2.04x  
     CA `AeS7E2ZdxCdMScgTMFzeAUG4g377yvwkwYvAhzLRpump`
-- flow below pace: blocked 25, ran 3, dumped 20, flat 0, open 2 (saving losses: keep it)
+- flow below pace: blocked 26, ran 3, dumped 20, flat 0, open 3 (saving losses: keep it)
   - ran: NICHOLAS up to 1.63x  
     CA `Cy5LN1GxraWVjVM9f43no4XVu31wdokJFCbbJtFFpump`
   - ran: CI up to 1.5x  
@@ -145,7 +145,7 @@ A skip "ran" if the coin reached the first target (1.5x) from the skip price bef
     CA `D6mm4f4r5dJQqxqpXWuRVMqbuyBjhw3Ywhdex84spump`
   - ran: ZTRADE up to 2.36x  
     CA `EpHMyMWEu5eECwfr1koDPiBiT7e5zAUuU8Ef91JNpump`
-- falling knife / no higher low: blocked 10, ran 2, dumped 7, flat 1, open 0 (saving losses: keep it)
+- falling knife / no higher low: blocked 9, ran 2, dumped 6, flat 1, open 0 (saving losses: keep it)
   - ran: RIFFLE up to 2.23x  
     CA `CNXbwB4ZeT2FepTyTVuyRttb23WSt8MFpQYueG1Apump`
   - ran: STACK up to 1.79x  
@@ -193,13 +193,13 @@ Nothing shows a positive edge after costs. All 194 settled coins netted -7.1% on
 The meta is barely there. Of 15 movers, 13 show under $2.3k of 5-minute volume, and FMM (Fly Market Making, CV7x...pump, $232k cap, 0.3h old, $126k 5m, +870% in the hour, 0.56 buy ratio) carries about 95% of the live flow. The only live theme is fresh pump.fun/pumpswap launches with finance and market-making jokes, but it is one coin, not a theme. Frog clones are fading (Pepe++ 5FsV at -50% on $2.3k 5m, B47D at -98%), and old names (Imagine, ZOGE, PIE, Jesus) are dead flow at $52 to $1.9k 5m on $50k to $1.7M caps. The Trump, Christmas and Newsom headlines are not in the movers, so they are news noise until volume follows. The crawler summary disagrees with scan_movers (CHEWMOD at $8.6k 5m versus 0 on scan, and STARKT, HOUSE and the 240k CA are not in the movers at all), so I trust scan_movers and am not researching those. Setup to research: FMM only, as a MIGRATED-screen candidate at conviction 4. The 9.7x hour and thin buy ratio are chase risk, so it is a pass unless holder, dev and bundle checks lift it to 5 or more. If it gets there, initials at 2x and a stop around -30%. Paper only, not financial advice.
 
 ## Moving most in its scans, last 30 min (1h volume)
-- STARKT: $258,232 1h vol, $1,246 mcap, -100% 1h  
+- FMM: $1,175,334 1h vol, $251,523 mcap, +100% 1h  
+  CA `CV7xZTRa6RtoxPdmF7ZijjDq9nML84hGXZXTGW97pump`
+- FlyTrader: $278,702 1h vol, $50,518 mcap, +101% 1h  
+  CA `8vNF7pyB33EyUn6fJVi2j6RimGtV7DUaDYojRzmLpump`
+- STARKT: $57,326 1h vol, $1,237 mcap, -100% 1h  
   CA `CYvPs4SYUkxJeVn1WrvDNKkhS4415VKViuhkNf4Apump`
-- JellyStocks: $103,500 1h vol, $1,242 mcap, -100% 1h  
+- NMM: $52,541 1h vol, $9,958 mcap, -5% 1h  
+  CA `BPmL21ee6yUhHxF9koybpnoRwvXNsX1CwWwjxLn8pump`
+- JellyStocks: $51,057 1h vol, $1,261 mcap, -100% 1h  
   CA `4nmCqF3MP2pD5t8WJnv3DU2UxA2hL3AwHhRqGfCHpump`
-- Pepe++: $80,505 1h vol, $1,249 mcap, -98% 1h  
-  CA `B47DbJqBipHYEVUfhTiRaa8huYAaAHbnYWEvcpLLpump`
-- PEPE++: $46,525 1h vol, $51,186 mcap, -50% 1h  
-  CA `5FsVPJKQKmhN4LhTBSsFwfHBS9fyb7BZhMpodbx2pump`
-- WICK: $46,185 1h vol, $1,895 mcap, -21% 1h  
-  CA `CdTFLYrnMkt9Mh5p97EHC6DXq12FzA15ZgN5TFqNpump`
